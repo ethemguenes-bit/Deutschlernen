@@ -2,7 +2,7 @@
 
 Almanca cümle ezber programı (Anki tarzı aralıklı tekrar). Tek dosya: `index.html` — tarayıcıda açmanız yeterli.
 
-- **Ana ekran:** üstte arama ("Ne çalışmak istersin?"), bugünkü kartlar halkası ve tek "Çalışmaya başla" düğmesi; seviye, konu ve yön seçim kutularıyla seçilir. Altında **Kaldığın yerden devam et** (Rehber'de son açılan sayfa), seviye ilerlemesi ve 6 kutuluk **Hızlı erişim**. Alt menü: Ana sayfa · Cümleler · Rehber · Oyun · İlerleme. Rehber sekmesi A1–B1 / B2 / C1 bölümlerini ve dersleri tek ekranda listeler; seviye yolu İlerleme sekmesindedir.
+- **Ana ekran:** üstte **bugünkü hedef** (kelime, cümle, 1 mektup, 1 resim, 1 alıştırma), altında üç bölüm: **Sınava hazırlık** (A1–B1 / B2 / C1: yazma, konuşma, gramer — Rehber), **Kelime ezberi** (seviyeye göre resimli kelime listesi, kelime kartları, kelime oyunu, Kartlarım), **Cümle ezberi** (Anki kartları, Almanca İfadeler, Doğruyu seç / Dinle ve anla / Cümle kur, tüm cümleler, dersler ve hikâyeler). Alt menü: Ana sayfa · Ara · İlerleme · Ayarlar.
 - 800 hazır cümle (A1, A2 ve B1 için her biri 200, ayrıca B1 · Almanca İfadeler: günlük konuşmada sık kullanılan 200 kalıp ifade; kartlarda anlam grubuna göre gerçek fotoğraf — Wikimedia Commons, özgür lisanslı), konulara göre destelere ayrılmış
 - Aralıklı tekrar: Tekrar / Zor / İyi / Kolay puanlaması; yanlış cümleler dakikalar içinde yeniden gelir, aralıkları kısalır
 - Üç yön: Türkçe → Almanca, Almanca → Türkçe, Dinle → Yaz

@@ -965,6 +965,7 @@ function grade(ok) {
   if (S.deck.id === 'mine') { const k = CARDS[c.id]; if (k) { k.box = ok ? Math.min((k.box || 0) + 1, STEPS.length - 1) : 0; k.due = Date.now() + (ok ? STEPS[k.box] * DAY : 0); } }
   else if (!ok) { const id = hash(c.de + '|' + c.tr); if (!CARDS[id]) CARDS[id] = { de: c.de, tr: c.tr, box: 0, due: 0, t: Date.now() }; }
   store.set('cards', CARDS);
+  goalMark('k', 1); if (/^(w-|b2wort|c1wort|mine)/.test(S.deck.id)) { try { const ks = JSON.parse(localStorage.getItem('satzheft.kseen') || '{}'); ks[c.de] = 1; localStorage.setItem('satzheft.kseen', JSON.stringify(ks)); } catch (e) {} }
   if (ok) S.ok++; else S.bad++;
   S.i++; S.flip = false; render();
 }
@@ -1035,12 +1036,25 @@ function render() {
   app.innerHTML = html;
   fillVerbList(); fillWords(); fillGloss(); fillBriefe(); fillSearch();
   applyTr();
-  saveLast();
+  saveLast(); markSinav();
   const t = { home: 'Wegweiser', search: 'Ara · Wegweiser', study: 'Kartlar · Wegweiser' }[ROUTE.v] || ((ROUTE.v === 'sec' && SEC[ROUTE.id] ? SEC[ROUTE.id].de : 'Fiil') + ' · Wegweiser');
   document.title = t;
 }
 /* Satzheft ana sayfasındaki "Kaldığın yerden devam et" için son açılan bölüm, kart destesi ve kaydırma konumu */
 const SEC_DECK = { wortschatz: () => 'w-' + UI.wl, wichtig: 'verbs', stark: 'stamm', unreg: 'stamm', alltag: 'alltag', b2wort: 'b2wort', b2praep: 'b2praep', b2nvv: 'nvv', c1wort: 'c1wort', sprich: 'sprich', redew: 'redew' };
+/* Satzheft ana sayfasındaki günlük hedef ve bölüm ilerlemesi için */
+function goalMark(f, n) { try { const d = new Date().toDateString(); let g = JSON.parse(localStorage.getItem('satzheft.goal') || 'null'); if (!g || g.d !== d) g = { d, k: 0, b: 0, i: 0, q: 0 }; g[f] = (g[f] || 0) + n; localStorage.setItem('satzheft.goal', JSON.stringify(g)); } catch (e) {} }
+function markSinav() {
+  const r = ROUTE; if (r.v !== 'sec') return;
+  const item = r.id === 'briefe' && /^\d+$/.test(r.sub || '') ? 'b' : r.id === 'bild' && /^\d+$/.test(r.sub2 || '') ? 'i' : r.id === 'planen' && /^\d+$/.test(r.sub || '') ? 'p' : '';
+  if (!item) return;
+  try { const sv = JSON.parse(localStorage.getItem('satzheft.sinav') || '{"seen":{}}'); const key = r.id + '/' + (r.sub2 || r.sub);
+    sv.total = D.briefe.length + D.bild.length + D.planen.length;
+    if (!sv.seen[key]) { sv.seen[key] = 1; }
+    const today = new Date().toDateString(); sv.day = sv.day && sv.day.d === today ? sv.day : { d: today, k: {} };
+    if (!sv.day.k[key]) { sv.day.k[key] = 1; if (item !== 'p') goalMark(item, 1); }
+    localStorage.setItem('satzheft.sinav', JSON.stringify(sv)); } catch (e) {}
+}
 function saveLast() {
   if (ROUTE.v !== 'sec' || !SEC[ROUTE.id]) return;
   const h = $('#app .bar h2'), ht = h && h.firstChild ? h.firstChild.textContent.trim() : '';

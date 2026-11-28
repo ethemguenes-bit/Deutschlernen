@@ -355,6 +355,52 @@ details.how .method{margin-top:12px}
 .sbar .meter i{display:block;height:100%;background:var(--green);border-radius:99px;transition:width .3s}
 .sbar .cnt{font-size:13px;font-variant-numeric:tabular-nums;color:var(--ink-soft);white-space:nowrap}
 .card{display:flex;flex-direction:column;gap:16px;min-height:300px}
+.goal{display:flex;align-items:center;gap:12px;background:var(--sheet);border:1px solid var(--line);border-radius:18px;padding:10px 14px;box-shadow:var(--shadow)}
+.gring{position:relative;width:56px;height:56px;flex:none}
+.gring svg{width:56px;height:56px;transform:rotate(-90deg)}
+.gring circle{fill:none;stroke-width:6}.gring .bg{stroke:var(--line)}.gring .fg{stroke:var(--accent);stroke-linecap:round}
+.gring b{position:absolute;inset:0;display:grid;place-items:center;font-size:14px}
+.gbody{flex:1;min-width:0}.gbody>b{font-size:15px}
+.gchips{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
+.gchips span{font-size:11.5px;font-weight:600;padding:3px 8px;border-radius:999px;background:var(--paper);color:var(--ink-soft);border:1px solid var(--line)}
+.gchips span.ok{background:var(--green-bg);color:var(--green);border-color:transparent}
+.gchips span.nw{background:var(--accent-bg);color:var(--accent);border-color:transparent}
+.gchips span.lr{background:var(--red-bg);color:var(--red);border-color:transparent}
+.big{position:relative;border-radius:22px;padding:16px;color:#fff;display:flex;flex-direction:column;gap:8px;cursor:pointer;box-shadow:var(--shadow)}
+.big h3{margin:0;font-size:19px;color:#fff;padding-right:52px}.big p{margin:0;font-size:13px;opacity:.92;line-height:1.35;padding-right:40px}
+.big .bar{height:6px;border-radius:9px;background:rgba(255,255,255,.3)}.big .bar i{display:block;height:100%;border-radius:9px;background:#fff}
+a.btn{text-decoration:none}
+.big .go{align-self:flex-start;max-width:100%;background:#fff;color:#1b2350;font-weight:700;font-size:13.5px;border-radius:999px;padding:9px 14px;border:0;text-decoration:none;min-height:40px;display:inline-flex;align-items:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.big .ic{position:absolute;right:14px;top:14px;width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.22);display:grid;place-items:center;font-size:22px}
+.big.b1{background:linear-gradient(135deg,#0f766e,#14958a)}.big.b2{background:linear-gradient(135deg,#2f4fd8,#4a68ee)}.big.b3{background:linear-gradient(135deg,#b8630a,#d9821f)}
+.shead h2{font-family:var(--f-sent);font-size:24px;text-transform:none;letter-spacing:0;color:var(--ink);margin:0}
+.shead p{margin:2px 0 0}
+.lpills{display:flex;gap:6px;flex-wrap:wrap}
+.lpills button{border:1px solid var(--line);background:var(--sheet);border-radius:999px;padding:7px 14px;font-weight:700;font-size:14px;color:var(--ink);min-height:40px}
+.lpills button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.ssec{font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-soft);margin-top:4px}
+.lrows{display:flex;flex-direction:column;gap:8px}
+.lrow{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;padding:12px 14px;min-height:50px;background:var(--sheet);border:1px solid var(--line);border-radius:14px;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;text-align:left}
+.lrow svg{width:16px;height:16px;color:var(--ink-soft);flex:none;vertical-align:middle}
+.lrow:disabled{opacity:.55}
+.tiles2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile2{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--sheet);text-align:left;color:var(--ink);text-decoration:none;min-height:96px}
+.tile2 .e{font-size:22px}.tile2 b{font-size:14.5px}.tile2>span:last-child{font-size:12px;color:var(--ink-soft)}
+.krow{display:flex;align-items:center;gap:12px;padding:8px 10px;background:var(--sheet);border:1px solid var(--line);border-radius:14px}
+.krow .kt{flex:1;min-width:0;display:flex;flex-direction:column}
+.krow .kt b{font-family:var(--f-sent);font-weight:500;font-size:17px}.krow .kt span{font-size:13px;color:var(--ink-soft)}
+.kthumb{flex:none;width:52px;height:52px;border-radius:12px;overflow:hidden;border:1px solid var(--line);padding:0;background:var(--paper)}
+.kthumb img{width:100%;height:100%;object-fit:cover;display:block}
+.kzoom{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.72);display:grid;place-items:center;padding:20px}
+.kzoom figure{margin:0;max-width:min(92vw,520px);text-align:center}.kzoom img{width:100%;border-radius:18px;display:block}
+.kzoom figcaption{color:#fff;font-size:22px;margin-top:10px;font-family:var(--f-sent)}
+.hitr{display:grid;grid-template-columns:1fr auto;gap:0 8px;align-items:center;padding:10px 12px;background:var(--sheet);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink)}
+.hitr b{font-size:15px;font-weight:600}.hitr span{grid-column:1;font-size:12.5px;color:var(--ink-soft)}.hitr .iconbtn{grid-column:2;grid-row:1/3}
+.hitr em{font-style:normal;font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:999px;margin-left:4px;white-space:nowrap;vertical-align:2px}
+em.tk{background:var(--accent-bg);color:var(--accent)} em.tc{background:var(--amber-bg);color:var(--amber)} em.ts{background:var(--green-bg);color:var(--green)}
+.prow{display:flex;flex-direction:column;gap:5px;background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:11px 13px}
+.prow .t{display:flex;justify-content:space-between;font-size:14.5px;font-weight:700}
+.pbar2{height:7px;border-radius:9px;background:var(--line)}.pbar2 i{display:block;height:100%;border-radius:9px}
 .qmodes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .qm{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:12px 10px;border:1px solid var(--line);border-radius:16px;background:var(--sheet);text-align:left;color:var(--ink);min-height:118px;box-shadow:var(--shadow)}
 .qm .qi{width:36px;height:36px;border-radius:11px;background:var(--accent-bg);color:var(--accent);display:grid;place-items:center;margin-bottom:6px}
@@ -496,27 +542,27 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 
 <div class="app">
   <header class="top gut"><div class="inner">
-    <div class="hleft"><button class="hback" data-tab="study" aria-label="Ana sayfaya dön" title="Ana sayfa" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button><div class="brand">Satz<b>heft</b></div></div>
+    <div class="hleft"><button class="hback" data-act="hback" aria-label="Geri" title="Geri" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button><div class="brand">Satz<b>heft</b></div></div>
     <div class="hchips">
       
       <span class="hchip" title="Günlük seri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"/></svg><span id="hStreak">0</span><small>gün seri</small></span>
       <span class="hchip" title="Bugün çalışılacak"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg><span id="hDue">0</span><small>bugün</small></span>
-    <button class="hbtn" data-tab="settings" aria-label="Ayarlar" title="Ayarlar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
     </div>
   </div></header>
   <main id="main" class="gut"><div class="inner" id="view"></div></main>
   <nav class="tabs gut" aria-label="Bölümler"><div class="inner">
     <button data-tab="study"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Ana sayfa</button>
-    <button data-tab="list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>Cümleler</button>
-    <button data-tab="rehber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h11a1 1 0 0 1 1 1v17l-6.5-4L5 21V4a1 1 0 0 1 1-1z"/></svg>Rehber</button>
-    <button data-tab="game"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M14 6.5h4a2.5 2.5 0 0 1 2.5 2.5v1.5M10 17.5H6A2.5 2.5 0 0 1 3.5 15v-1.5"/></svg>Oyun</button>
+    <button data-tab="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Ara</button>
     <button data-tab="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>İlerleme</button>
+    <button data-tab="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>Ayarlar</button>
   </div></nav>
 </div>
 <div class="overlay" id="overlay" hidden><div class="modal" id="modal" role="dialog" aria-modal="true"></div></div>
 <div id="wordbar" role="status" hidden></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<script src="rehber/woerter.js"></script>
+<script src="rehber/kelimebild.js"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -3920,7 +3966,7 @@ function gameTap(el) {
 }
 function finishGame() {
   if (!game || game.end) return;
-  game.end = Date.now(); clearInterval(gameTick);
+  game.end = Date.now(); clearInterval(gameTick); goalAdd('k', game.words.length);
   S.words = S.words || {};
   for (const w of game.words) {
     const s = S.words[w.id] || { w: 0, k: 0 };
@@ -5049,6 +5095,7 @@ function pickNext() {
 }
 function deckRank(d) { const i = DECK_ORDER.indexOf(d); return i < 0 ? -1 : i; }
 function startSession(mode) {
+  tab = 'study'; quiz = null;
   sess = { mode, done: 0, ok: 0, lastId: null, cur: null, revealed: false, typed: '', start: Date.now(), weakQueue: [] };
   if (mode === 'weak') {
     sess.weakQueue = weakCards().slice(0, 20).map(x => x.s.id);
@@ -5134,11 +5181,13 @@ function speak(text, slow) {
 }
 
 /* ---------- rendering ---------- */
+const TAB_PARENT = { sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', read: 'cumle', game: 'kelime' };
+const NAV_OF = { sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', read: 'study', game: 'study', quiz: 'study' };
 function renderHeader() {
-  const hb = $('.hback'); if (hb) hb.hidden = (tab === 'study' || tab === 'quiz');
+  const hb = $('.hback'); if (hb) hb.hidden = !TAB_PARENT[tab];
   $('#hStreak').textContent = streak();
   const c = counts(); $('#hDue').textContent = c.learn + c.rev + c.fresh;
-  document.querySelectorAll('nav.tabs button').forEach(b => b.setAttribute('aria-current', b.dataset.tab === (tab === 'read' ? 'rehber' : tab === 'quiz' ? 'study' : tab) ? 'page' : 'false'));
+  document.querySelectorAll('nav.tabs button').forEach(b => b.setAttribute('aria-current', b.dataset.tab === (NAV_OF[tab] || tab) ? 'page' : 'false'));
 }
 function render() {
   renderHeader();
@@ -5148,7 +5197,10 @@ function render() {
   else if (tab === 'list') v.innerHTML = viewList();
   else if (tab === 'game') v.innerHTML = viewGame();
   else if (tab === 'read') v.innerHTML = viewLearn();
-  else if (tab === 'rehber') v.innerHTML = viewRehber();
+  else if (tab === 'rehber' || tab === 'sinav') v.innerHTML = viewSinav();
+  else if (tab === 'kelime') v.innerHTML = viewKelime();
+  else if (tab === 'cumle') v.innerHTML = viewCumle();
+  else if (tab === 'search') v.innerHTML = viewSearch();
   else if (tab === 'quiz') v.innerHTML = viewQuiz();
   else if (tab === 'stats') v.innerHTML = viewStats();
   else v.innerHTML = viewSettings();
@@ -5220,86 +5272,154 @@ function homeSuggest(v) {
   box.hidden = false;
 }
 
+/* ============ Yeni ana yapı: Ana sayfa (hedef + 3 bölüm) · Sınava hazırlık · Kelime ezberi · Cümle ezberi · Ara ============ */
+const GKEY = 'satzheft.goal';
+function goalRead() { try { const g = JSON.parse(localStorage.getItem(GKEY) || 'null'); if (g && g.d === new Date().toDateString()) return g; } catch (e) {} return { d: new Date().toDateString(), k: 0, b: 0, i: 0, q: 0 }; }
+function goalAdd(f, n = 1) { const g = goalRead(); g[f] = (g[f] || 0) + n; try { localStorage.setItem(GKEY, JSON.stringify(g)); } catch (e) {} }
+function lsJSON(k, d) { try { const v = JSON.parse(localStorage.getItem(k) || 'null'); return v == null ? d : v; } catch (e) { return d; } }
+function goalTasks() {
+  const g = goalRead(), gk = S.settings.goalK || 10, gc = S.settings.goalC || 10;
+  return [
+    { ad: `${gk} kelime`, ok: g.k >= gk, n: Math.min(g.k, gk) + '/' + gk },
+    { ad: `${gc} cümle`, ok: todayRO().n >= gc, n: Math.min(todayRO().n, gc) + '/' + gc },
+    { ad: '1 mektup', ok: g.b >= 1 }, { ad: '1 resim', ok: g.i >= 1 }, { ad: '1 alıştırma', ok: g.q >= 1 },
+  ];
+}
+/* Kelime verisi (Rehber'in A1–B1 listesi) */
+const KEL = (() => { const out = []; if (typeof WOERTER === 'undefined') return out; let lvl = '', grp = '';
+  for (const raw of WOERTER.split('\n')) { const l = raw.trim(); if (!l) continue;
+    if (l.startsWith('#')) { const m = /^#(A1|A2|B1)\s*·\s*(.+)$/.exec(l); if (m) { lvl = m[1]; grp = m[2]; } continue; }
+    const i = l.indexOf(';'); if (i > 0 && lvl) out.push({ lvl, grp, de: l.slice(0, i).trim(), tr: l.slice(i + 1).trim() }); }
+  return out; })();
+const kbildI = de => (window.KELIME_BILD || {})[de];
+function sectionStats() {
+  const sv = lsJSON('satzheft.sinav', { seen: {}, total: 0 }), sn = Object.keys(sv.seen || {}).length, st = sv.total || 129;
+  const ks = lsJSON('satzheft.kseen', {}), kn = Object.keys(ks).length, kt = KEL.length || 1;
+  const cards = lsJSON('wg.cards', {}), now = Date.now(), due = Object.values(cards).filter(c => (c.due || 0) <= now).length;
+  let cl = 0, ct = 0; for (const s of allSentences()) { ct++; const c = cardOf(s.id); if (c && c.s === 2) cl++; }
+  return { sinav: { n: sn, t: st, p: Math.min(100, Math.round(100 * sn / st)) }, kelime: { n: kn, t: kt, p: Math.min(100, Math.round(100 * kn / kt)), due, cards: Object.keys(cards).length },
+    cumle: { n: cl, t: ct, p: ct ? Math.round(100 * cl / ct) : 0 } };
+}
+const SEC_ICON = { sinav: '📝', kelime: '🖼️', cumle: '💬' };
 function viewHome() {
-  const lvl = S.settings.level || 'all';
-  if (S.settings.topic && (!deckNames().includes(S.settings.topic) || (lvl !== 'all' && levelOfDeck(S.settings.topic) !== lvl))) { S.settings.topic = ''; save(); }
-  const topic = S.settings.topic || '';
-  const c = counts(); const left = c.learn + c.rev + c.fresh; const t = todayRO();
-  const goal = t.n + left, pct = goal ? t.n / goal : 1, R = 40, CIRC = 2 * Math.PI * R;
-  const weak = weakCards().length, dir = S.settings.dir;
-  const tomorrow = (() => { const end = startOfDay() + 2 * DAY; let n = 0; for (const s of allSentences()) { const cc = cardOf(s.id); if (cc && cc.s === 2 && cc.d > Date.now() && cc.d < end && activeDeck(s.deck)) n++; } return n; })();
-  const startBtn = left
-    ? `<button class="btn primary wide" data-act="start" style="min-height:52px;font-size:17px">${t.n ? 'Çalışmaya devam et' : 'Çalışmaya başla'}</button>`
-    : `<div class="stack"><p style="margin:0"><b>Bugünkü kartlar bitti.</b> <span class="muted">${t.n ? `Bugün ${t.n} kart, %${Math.round(100 * t.ok / t.n)} doğru. ` : ''}Yarın ${tomorrow} tekrar seni bekliyor.</span></p>
-        ${c.freshTotal ? `<button class="btn wide" data-act="morenew">${ICON.plus} 5 yeni cümle daha</button>` : `<p class="muted small" style="margin:0">Burada yeni cümle kalmadı. Aşağıdan başka bir seviye ya da konu seç.</p>`}</div>`;
-
-  const st = levelStats();
+  const tasks = goalTasks(), done = tasks.filter(t => t.ok).length, R = 22, C = 2 * Math.PI * R;
+  const st = sectionStats(), last = lastRehber(), c = counts(), left = c.learn + c.rev + c.fresh;
+  const kl = S.settings.kelLvl || 'A1', kdeck = { A1: 'w-A1', A2: 'w-A2', B1: 'w-B1', B2: 'b2wort', C1: 'c1wort' }[kl];
+  const card = (id, cls, title, sub, p, btn) => `<section class="big ${cls}" data-go="${id}" role="link" tabindex="0" aria-label="${esc(title)}"><span class="ic" aria-hidden="true">${SEC_ICON[id]}</span><h3>${title}</h3><p>${sub}</p><div class="bar" aria-hidden="true"><i style="width:${Math.max(2, p)}%"></i></div>${btn}</section>`;
+  return `<section class="goal" aria-label="Bugünkü hedef">
+      <div class="gring" role="img" aria-label="Bugünkü hedef: 5 görevden ${done} tamam"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="${R}" class="bg"/>${done ? `<circle cx="28" cy="28" r="${R}" class="fg" stroke-dasharray="${(done / 5 * C).toFixed(1)} ${C.toFixed(1)}"/>` : ''}</svg><b>${done}/5</b></div>
+      <div class="gbody"><b>Bugünkü hedef</b><div class="gchips">${tasks.map(t => `<span class="${t.ok ? 'ok' : ''}">${t.ok ? '✓ ' : ''}${esc(t.ad)}</span>`).join('')}</div></div>
+    </section>
+    ${card('sinav', 'b1', 'Sınava hazırlık', 'Mektup · resim anlatma · konuşma · gramer', st.sinav.p,
+      last ? `<a class="go" href="rehber.html?devam${esc(last.h)}">Devam: ${esc(last.t)} →</a>` : `<a class="go" href="rehber.html#/s/briefe">Başla: B1 Briefe →</a>`)}
+    ${card('kelime', 'b2', 'Kelime ezberi', 'Resimli kartlar · kelime oyunu', st.kelime.p,
+      st.kelime.due ? `<a class="go" href="rehber.html#/karten/start/mine">${st.kelime.due} kelime tekrar bekliyor →</a>` : `<a class="go" href="rehber.html#/karten/start/${kdeck}">Kartlarla çalış · ${kl} →</a>`)}
+    ${card('cumle', 'b3', 'Cümle ezberi', 'Anki kartları · Almanca İfadeler · alıştırmalar', st.cumle.p,
+      left ? `<button class="go" data-act="start">${left} cümle bekliyor →</button>` : `<button class="go" data-go="cumle">Yeni cümleler →</button>`)}
+    <details class="how"><summary>Nasıl çalışmalıyım?</summary>
+      <ol class="method">
+        <li><span>Her gün <b>bugünkü hedefi</b> tamamla: kelime ve cümle kartları, bir mektup, bir resim ve bir alıştırma.</span></li>
+        <li><span>Kartlarda Almancayı <b>önce sesli söyle</b>, sonra cevabı aç ve dinleyip tekrar et.</span></li>
+        <li><span>Dürüstçe puanla: bilmediğin kartlar kısa süre sonra yine gelir, bildiklerin seyrekleşir.</span></li>
+      </ol></details>`;
+}
+const secHead = (title, sub) => `<div class="shead"><h2>${title}</h2>${sub ? `<p class="muted small">${sub}</p>` : ''}</div>`;
+const pills = (attr, list, cur) => `<div class="lpills" role="group">${list.map(([v, l]) => `<button ${attr}="${v}" aria-pressed="${v === cur}">${l}</button>`).join('')}</div>`;
+const SINAV_H = { 'Schreiben · Yazma': '✍️ Yazma', 'Sprechen · Konuşma': '🗣️ Konuşma', 'Grammatik · Gramer': '📚 Gramer', 'Wortschatz · Kelime': '🔤 Kelime ve fiiller' };
+function viewSinav() {
+  const k = rehberLvl || (rehberLvl = rehberKeyFor(S.settings.level)), m = REHBER_MENU[k], last = lastRehber();
+  return secHead('Sınava hazırlık', m.sub) + pills('data-rlvl', [['a', 'A1–B1'], ['b2', 'B2'], ['c1', 'C1']], k)
+    + (last ? `<a class="btn primary wide" href="rehber.html?devam${esc(last.h)}">▶ Devam: ${esc(last.t)}</a>` : '')
+    + m.groups.map(([h, items, chips]) => `<div class="ssec">${SINAV_H[h] || h}</div>${chips
+      ? `<div class="rd-chips">${items.map(([id, n]) => `<a href="rehber.html#/s/${id}">${esc(n)}</a>`).join('')}</div>`
+      : `<div class="lrows">${items.map(([id, n]) => `<a class="lrow" href="rehber.html#/s/${id}"><span>${esc(n)}</span>${CHEV}</a>`).join('')}</div>`}`).join('')
+    + `<a class="lrow" href="rehber.html#/lvl/${m.lvl}" style="margin-top:6px"><span class="muted">Rehber'in tamamı · ${m.title}</span>${CHEV}</a>`;
+}
+let kelQ = '', kelMore = false;
+function kelRow(w) {
+  const im = kbildI(w.de);
+  return `<div class="krow">${im ? `<button class="kthumb" data-kzoom="${esc(w.de)}" aria-label="Resmi büyüt"><img src="rehber/img/kelime/${im}" alt="" loading="lazy" decoding="async"></button>` : ''}<div class="kt"><b lang="de">${artHtml(w.de)}</b><span>${esc(w.tr)}</span></div>${canSpeak() ? `<button class="iconbtn" data-say="${esc(w.de)}" aria-label="Dinle">${ICON.play}</button>` : ''}</div>`;
+}
+function kelList() {
+  const kl = S.settings.kelLvl || 'A1', q = homeNorm(kelQ.trim());
+  let ws = KEL.filter(w => w.lvl === kl && (!q || homeNorm(w.de + ' ' + w.tr).includes(q)));
+  const total = ws.length; if (!kelMore && !q) ws = ws.slice(0, 80);
+  let html = '', g = '';
+  for (const w of ws) { if (w.grp !== g) { g = w.grp; html += `<div class="ssec">${esc(g)}</div>`; } html += kelRow(w); }
+  if (!ws.length) html = '<p class="muted">Sonuç yok.</p>';
+  if (ws.length < total) html += `<button class="btn wide" data-act="kelmore">Tümünü göster (${total})</button>`;
+  return html;
+}
+function viewKelime() {
+  const kl = S.settings.kelLvl || 'A1', st = sectionStats().kelime;
+  const deck = { A1: 'w-A1', A2: 'w-A2', B1: 'w-B1', B2: 'b2wort', C1: 'c1wort' }[kl];
+  const list = ['A1', 'A2', 'B1'].includes(kl)
+    ? `<form class="hsearch" id="kelsearch" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="kq" type="search" value="${esc(kelQ)}" placeholder="Kelime ara…" autocomplete="off" spellcheck="false" aria-label="Kelime ara"></form><div id="klist" class="stack" style="gap:8px">${kelList()}</div>`
+    : `<a class="lrow" href="rehber.html#/s/${kl === 'B2' ? 'b2wort' : 'c1wort'}"><span>${kl} kelime listesi</span>${CHEV}</a>`;
+  return secHead('Kelime ezberi', `${st.n} kelime çalışıldı · Kartlarım: ${st.cards}`) + pills('data-kellvl', ['A1', 'A2', 'B1', 'B2', 'C1'].map(x => [x, x]), kl)
+    + `<a class="btn primary wide" href="rehber.html#/karten/start/${deck}">▶ Kartlarla çalış · ${kl}</a>
+    <div class="tiles2">
+      <button class="tile2" data-tab="game"><span class="e">🎮</span><b>Kelime oyunu</b><span>Eşleştir, süreye karşı</span></button>
+      <a class="tile2" href="rehber.html#/karten/${st.cards ? 'start/mine' : ''}"><span class="e">⭐</span><b>Kartlarım</b><span>${st.due ? st.due + ' tekrar bekliyor' : st.cards ? st.cards + ' kart' : 'Bilmediklerin burada toplanır'}</span></a>
+    </div>` + list;
+}
+function viewCumle() {
+  const lvl = S.settings.level || 'all', topic = S.settings.topic || '', dir = S.settings.dir;
+  if (topic && (!deckNames().includes(topic) || (lvl !== 'all' && levelOfDeck(topic) !== lvl))) { S.settings.topic = ''; save(); }
+  const c = counts(), left = c.learn + c.rev + c.fresh, st = levelStats();
   const levels = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'mine'].filter(l => st[l]);
   const decks = lvl === 'all' ? [] : deckNames().filter(d => levelOfDeck(d) === lvl && deckOn(d));
   const opt = (v, label, sel) => `<option value="${esc(v)}"${sel ? ' selected' : ''}>${esc(label)}</option>`;
-  const selects = `<div class="fsel">
-      <label><span>Seviye</span><select id="selLevel">${opt('all', 'Tüm seviyeler', lvl === 'all')}${levels.map(l => opt(l, (l === 'mine' ? 'Benim cümlelerim' : l + ' · ' + LEVEL_NAME[l]), l === lvl)).join('')}</select></label>
-      <label><span>Konu</span><select id="selTopic" ${decks.length > 1 ? '' : 'disabled'}>${opt('', 'Karışık', !topic)}${decks.map(d => opt(d, d.replace(/^(A1|A2|B1|B2|C1|C2) · /, ''), d === topic)).join('')}</select></label>
-      <label class="wide"><span>Yön</span><select id="selDir">${opt('tr-de', 'Türkçe → Almanca', dir === 'tr-de')}${opt('de-tr', 'Almanca → Türkçe', dir === 'de-tr')}${opt('listen', 'Dinle → Yaz', dir === 'listen')}</select></label>
-    </div>`;
-  const focus = `<section class="sheet focus" aria-label="Bugün">
-    <div class="focus-top">
-      <div class="ring" role="img" aria-label="Bugün ${t.n} kart çalışıldı, ${left} kart kaldı">
-        <svg viewBox="0 0 104 104" aria-hidden="true"><circle class="bg" cx="52" cy="52" r="${R}"/>${t.n ? `<circle class="fg" cx="52" cy="52" r="${R}" stroke-dasharray="${(pct * CIRC).toFixed(1)} ${CIRC.toFixed(1)}"/>` : ''}</svg>
-        <div class="mid"><b>${t.n}<small>/${goal}</small></b><span>bugün</span></div>
+  const weak = weakCards().length, all = allSentences().length;
+  return secHead('Cümle ezberi', `${sectionStats().cumle.n} / ${all} cümle öğrenildi`)
+    + `<section class="sheet stack" style="gap:12px">
+      <div class="fsel">
+        <label><span>Seviye</span><select id="selLevel">${opt('all', 'Tümü', lvl === 'all')}${levels.map(l => opt(l, l === 'mine' ? 'Benim cümlelerim' : l + ' · ' + LEVEL_NAME[l], l === lvl)).join('')}</select></label>
+        <label><span>Konu</span><select id="selTopic" ${decks.length > 1 ? '' : 'disabled'}>${opt('', 'Karışık', !topic)}${decks.map(d => opt(d, d.replace(/^(A1|A2|B1|B2|C1|C2) · /, ''), d === S.settings.topic)).join('')}</select></label>
+        <label class="wide"><span>Yön</span><select id="selDir">${opt('tr-de', 'Türkçe → Almanca', dir === 'tr-de')}${opt('de-tr', 'Almanca → Türkçe', dir === 'de-tr')}${opt('listen', 'Dinle → Yaz', dir === 'listen')}</select></label>
       </div>
-      <div class="focus-info">
-        <div class="ftitle">Bugünkü çalışman</div>
-        <div class="focus-nums"><b class="c-new">${c.fresh}</b> yeni · <b class="c-rev">${c.rev}</b> tekrar<br><b class="c-learn">${c.learn}</b> öğreniliyor</div>
-      </div>
-    </div>
-    ${startBtn}
-    ${selects}
-    ${weak ? `<button class="weaklink" data-act="weak">${WARN_SVG}Zayıf cümleler: ${Math.min(20, weak)} · ayrıca çalış</button>` : ''}
-  </section>`;
-
-  const last = lastRehber();
-  const cont = !last ? '' : last.deck
-    ? `<section class="cont two" aria-label="Kaldığın yerden devam et"><span class="ci">${hicon('book')}</span><span class="ct"><small>Kaldığın yerden devam et</small><b>${esc(last.dn || last.t)}</b><span>${esc(last.t === last.s ? 'Rehber' : 'Rehber · ' + last.s)}</span></span>
-        <span class="cbtns"><a class="btn primary" href="rehber.html#/karten/start/${encodeURIComponent(last.deck)}">Kartlarla çalış</a><a class="btn" href="rehber.html?devam${esc(last.h)}">Listeye dön</a></span></section>`
-    : `<a class="cont" href="rehber.html?devam${esc(last.h)}"><span class="ci">${hicon('book')}</span><span class="ct"><small>Kaldığın yerden devam et</small><b>${esc(last.t)}</b><span>${esc(last.t === last.s ? 'Rehber' : 'Rehber · ' + last.s)}</span></span>${CHEV}</a>`;
-
-  const cur = lvl !== 'all' && st[lvl] ? lvl : null;
-  const sum = cur ? st[cur] : levels.reduce((o, l) => ({ total: o.total + st[l].total, learned: o.learned + st[l].learned }), { total: 0, learned: 0 });
-  const p = sum.total ? Math.round(100 * sum.learned / sum.total) : 0;
-  const prog = `<button class="plink" data-tab="stats"><span class="pl-t"><b>${cur ? (cur === 'mine' ? 'Benim cümlelerim' : cur + ' · ' + LEVEL_NAME[cur]) : 'Tüm seviyeler'}</b><span>${sum.learned} / ${sum.total} cümle öğrenildi · seviye yolu</span></span><span class="pl-p">%${p}</span>${CHEV}<span class="pbar"><i style="width:${p}%"></i></span></button>`;
-
-  const rk = rehberKeyFor(lvl);
-  const IFD = 'B1 · Almanca İfadeler';
-  const ifdAll = allSentences().filter(x => x.deck === IFD), ifdLearned = ifdAll.filter(x => { const cc = cardOf(x.id); return cc && cc.s === 2; }).length;
-  const ifdTile = ifdAll.length ? `<button class="qt wide" data-act="ifade"><span class="qi r">${hicon('talk')}</span><span class="qw"><b>Almanca İfadeler</b><span>Günlük konuşmada ${ifdAll.length} kalıp ifade · ${ifdLearned} öğrenildi</span></span><span class="qgo">Çalış</span></button>` : '';
-  const tiles = ifdTile + QUICK[rk].map(([id, n, sub, ic]) => `<a class="qt" href="rehber.html#/s/${id}"><span class="qi">${hicon(ic)}</span><b>${esc(n)}</b><span>${esc(sub)}</span></a>`).join('')
-    + `<button class="qt" data-tab="game"><span class="qi g">${hicon('game')}</span><b>Oyun</b><span>Kelime eşleştirme</span></button>`
-    + `<button class="qt" data-tab="read"><span class="qi g">${hicon('book')}</span><b>Dersler</b><span>Gramer ve hikâyeler</span></button>`;
-
-  return `<form class="hsearch" id="hsearch" role="search">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-      <input id="hq" type="search" placeholder="Ne çalışmak istersin?" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-label="Ara">
-    </form>
-    <div class="hsugg" id="hsugg" hidden></div>
-  ${focus}
-  ${cont}
-  ${prog}
-  <section class="stack plain" aria-label="Alıştırmalar">
-    <div class="qhead"><h2>Alıştırmalar</h2><span class="muted small">${esc(lvl === 'all' ? 'Tüm seviyeler' : (lvl === 'mine' ? 'Benim cümlelerim' : lvl))}${topic ? ' · ' + esc(topic.replace(/^(A1|A2|B1|B2|C1|C2) · /, '')) : ''}</span></div>
+      <div class="gchips"><span class="nw">${c.fresh} yeni</span><span class="ok">${c.rev} tekrar</span><span class="lr">${c.learn} öğreniliyor</span></div>
+      ${left ? `<button class="btn primary wide" data-act="start" style="min-height:50px">▶ Çalış · ${left} kart</button>`
+        : `<p class="muted small" style="margin:0">Şu an bekleyen kart yok.</p>${c.freshTotal ? '<button class="btn wide" data-act="morenew10">10 yeni kart daha</button>' : ''}`}
+    </section>
+    <button class="lrow" data-act="ifade"><span>💬 <b>Almanca İfadeler</b> · 200 kalıp ifade, resimli</span>${CHEV}</button>
+    <div class="ssec">Alıştırmalar</div>
     <div class="qmodes">${Object.entries(QUIZ_MODES).map(([k, m]) => `<button class="qm" data-qmode="${k}"><span class="qi">${hicon(m.ic)}</span><b>${m.ad}</b><span>${m.alt}</span></button>`).join('')}</div>
-  </section>
-  <section class="stack plain" aria-label="Hızlı erişim">
-    <div class="qhead"><h2>Hızlı erişim</h2><button class="linkbtn" data-tab="rehber">Tüm bölümler ${CHEV}</button></div>
-    <div class="qgrid">${tiles}</div>
-  </section>
-  <details class="how"><summary>Nasıl çalışmalıyım?</summary>
-    <ol class="method">
-      <li><span>Türkçe cümleyi oku. Almancasını <b>önce sesli söyle</b>, istersen yaz. Tanımak yetmez, kendin üretmelisin.</span></li>
-      <li><span>Cevabı aç, dinle ve cümleyi konuşmacıyla birlikte <b>yüksek sesle tekrar et</b> (gölgeleme).</span></li>
-      <li><span>Dürüstçe puanla. <b>Bilemedim</b> dediğin cümle birkaç dakika sonra yine gelir, bildiğin cümleler giderek seyrekleşir.</span></li>
-    </ol>
-  </details>`;
+    <div class="ssec">Daha fazla</div>
+    <div class="lrows">
+      <button class="lrow" data-tab="list"><span>Tüm cümleler</span><span class="muted small">${all} ${CHEV}</span></button>
+      <button class="lrow" data-act="weak" ${weak ? '' : 'disabled'}><span>Zayıf cümleler</span><span class="muted small">${weak} ${CHEV}</span></button>
+      <button class="lrow" data-tab="read"><span>Dersler ve hikâyeler</span>${CHEV}</button>
+      <button class="lrow" data-act="add"><span>Kendi cümleni ekle</span>${CHEV}</button>
+    </div>`;
+}
+let searchQ = '';
+function searchResults() {
+  const q = homeNorm(searchQ.trim());
+  if (q.length < 2) return '<p class="muted">En az 2 harf yaz. Örnek: <i>Termin</i>, <i>kira</i>, <i>Brot</i>.</p>';
+  const hits = [];
+  for (const w of KEL) if (homeNorm(w.de + ' ' + w.tr).includes(q)) hits.push({ tag: 'Kelime', cls: 'tk', de: w.de, tr: w.tr + ' · ' + w.lvl, say: w.de });
+  for (const s of allSentences()) if (homeNorm(s.de + ' ' + s.tr).includes(q)) hits.push({ tag: 'Cümle', cls: 'tc', de: s.de, tr: s.tr, say: s.de });
+  for (const m of Object.values(REHBER_MENU)) for (const [g, items] of m.groups) for (const [id, n] of items) if (homeNorm(n).includes(q)) hits.push({ tag: 'Sınav · ' + m.title, cls: 'ts', de: n, tr: g.split(' · ')[1] || g, href: 'rehber.html#/s/' + id });
+  const shown = hits.slice(0, 60);
+  return `<p class="muted small" style="margin:0">${hits.length} sonuç${hits.length > 60 ? ' · ilk 60' : ''}</p>`
+    + shown.map(h => h.href ? `<a class="hitr" href="${h.href}"><b>${esc(h.de)} <em class="${h.cls}">${esc(h.tag)}</em></b><span>${esc(h.tr)}</span></a>`
+      : `<div class="hitr"><b lang="de">${esc(h.de)} <em class="${h.cls}">${h.tag}</em></b><span>${esc(h.tr)}</span>${canSpeak() ? `<button class="iconbtn" data-say="${esc(h.say)}" aria-label="Dinle">${ICON.play}</button>` : ''}</div>`).join('')
+    + `<a class="lrow" href="rehber.html#/suche/${encodeURIComponent(searchQ.trim())}"><span>Mektup, resim ve gramer metinlerinde ara</span>${CHEV}</a>`;
+}
+function viewSearch() {
+  return secHead('Ara', 'Kelime, cümle ve sınav bölümlerinde')
+    + `<form class="hsearch" id="ssearch" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="sq" type="search" value="${esc(searchQ)}" placeholder="Almanca veya Türkçe yaz…" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-label="Ara"></form>
+    <div id="sres" class="stack" style="gap:8px">${searchResults()}</div>`;
+}
+function sectionProgressHtml() {
+  const st = sectionStats();
+  const row = (ic, ad, p, col, sub) => `<div class="prow"><div class="t"><span>${ic} ${ad}</span><span style="color:${col}">%${p}</span></div><div class="pbar2"><i style="width:${p}%;background:${col}"></i></div><span class="muted small">${sub}</span></div>`;
+  return `<section class="stack plain" style="margin-bottom:16px"><h2>Bölümler</h2>
+    ${row('📝', 'Sınava hazırlık', st.sinav.p, '#0f766e', `${st.sinav.n} mektup / resim / diyalog açıldı`)}
+    ${row('🖼️', 'Kelime ezberi', st.kelime.p, '#2f4fd8', `${st.kelime.n} / ${st.kelime.t} kelime çalışıldı (A1–B1)`)}
+    ${row('💬', 'Cümle ezberi', st.cumle.p, '#b8630a', `${st.cumle.n} / ${st.cumle.t} cümle öğrenildi`)}
+  </section>`;
 }
 
 /* İlerleme sekmesinin başındaki seviye yolu */
@@ -5629,7 +5749,7 @@ function viewStats() {
   const dn = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
   const weak = weakCards().slice(0, 10);
   const path = levelPath();
-  return `${path}
+  return `${sectionProgressHtml()}${path}
   <div class="tiles">
     <div class="tile"><strong>${streak()}</strong><span>gün seri</span></div>
     <div class="tile"><strong>${todayRO().n}</strong><span>bugün çalışılan</span></div>
@@ -5678,6 +5798,10 @@ function viewSettings() {
   return `
   <section class="sheet">
     <h2>Çalışma</h2>
+    <div class="setrow"><div><b>Günlük hedef · kelime</b><p class="muted small">Ana sayfadaki hedefte kaç kelime kartı sayılsın.</p></div>
+      <select id="setGoalK" style="border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--sheet)">${[5, 10, 15, 20, 30, 50].map(n => `<option value="${n}" ${n === (st.goalK || 10) ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
+    <div class="setrow"><div><b>Günlük hedef · cümle</b><p class="muted small">Ana sayfadaki hedefte kaç cümle kartı sayılsın.</p></div>
+      <select id="setGoalC" style="border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--sheet)">${[5, 10, 15, 20, 30, 50].map(n => `<option value="${n}" ${n === (st.goalC || 10) ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
     <div class="setrow"><div><b>Günlük yeni cümle</b><p class="muted small">Her gün kaç yeni cümle gelsin. Tekrarların sınırı yok, zamanı gelen her cümle sorulur.</p></div>
       <select id="setNew" class="toolbar" style="border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--sheet)">${[5, 10, 15, 20, 30, 50, 100, 9999].map(n => `<option value="${n}" ${n === st.newPerDay ? 'selected' : ''}>${n === 9999 ? 'Sınırsız' : n}</option>`).join('')}</select></div>
     <div class="setrow"><div><b>Cevapta otomatik seslendir</b><p class="muted small">Cevabı açınca Almanca cümle okunur.</p></div><input type="checkbox" class="switch" id="setSpeak" ${st.autoSpeak ? 'checked' : ''} aria-label="Otomatik seslendirme"></div>
@@ -5802,6 +5926,7 @@ document.addEventListener('click', e => {
 document.addEventListener('click', e => {
   if (!e.target.closest('#wordbar') && !e.target.closest('.w') && !$('#wordbar').hidden) hideWord();
   if (e.target.closest('[data-tapreveal]') && !e.target.closest('a,button')) { reveal(); return; }
+  { const gz = e.target.closest('[data-go]'); if (gz && !e.target.closest('a') && (!e.target.closest('button') || e.target.closest('button') === gz || e.target.closest('button').dataset.go)) { tab = (e.target.closest('button') && e.target.closest('button').dataset.go) || gz.dataset.go; render(); $('#main').scrollTop = 0; return; } }
   const t = e.target.closest('button,[data-edit]'); if (!t) return;
   if (t.dataset.gde || t.dataset.gtr) { gameTap(t); return; }
   if (t.classList.contains('w')) { showWord(t); return; }
@@ -5817,6 +5942,8 @@ document.addEventListener('click', e => {
   if (t.dataset.level) { const changed = S.settings.level !== t.dataset.level; S.settings.level = t.dataset.level; if (changed) { S.settings.topic = ''; homeTopicsAll = false; } if (tab === 'stats') tab = 'study'; save(); render(); $('#main').scrollTop = 0; if (changed) toast(t.dataset.level === 'all' ? 'Tüm seviyeler karışık' : 'Seviye: ' + LEVEL_LABEL[t.dataset.level]); return; }
   if (t.dataset.topic !== undefined) { S.settings.topic = t.dataset.topic; save(); render(); toast(t.dataset.topic ? 'Konu: ' + t.dataset.topic.replace(/^(A1|A2|B1|B2|C1|C2) · /, '') : 'Karışık: seviyenin tüm konuları'); return; }
   if (t.dataset.rlvl) { rehberLvl = t.dataset.rlvl; render(); return; }
+  if (t.dataset.kellvl) { S.settings.kelLvl = t.dataset.kellvl; kelQ = ''; kelMore = false; save(); render(); return; }
+  if (t.dataset.kzoom) { const k = kbildI(t.dataset.kzoom); if (!k) return; const ov = document.createElement('div'); ov.className = 'kzoom'; ov.innerHTML = `<figure><img src="rehber/img/kelime/${k}" alt="${esc(t.dataset.kzoom)}"><figcaption lang="de">${esc(t.dataset.kzoom)}</figcaption></figure>`; ov.addEventListener('click', () => ov.remove()); document.body.appendChild(ov); return; }
   if (t.dataset.qmode) { startQuiz(t.dataset.qmode); return; }
   if (t.dataset.qopt !== undefined) { quizAnswer(+t.dataset.qopt); return; }
   if (t.dataset.qadd !== undefined) { if (quiz && quiz.ans === null && !quiz.built.includes(+t.dataset.qadd)) { quiz.built.push(+t.dataset.qadd); render(); } return; }
@@ -5836,8 +5963,10 @@ document.addEventListener('click', e => {
   else if (a === 'morenew') { today().x = (today().x || 0) + 5; save(); startSession('srs'); }
   else if (a === 'add') openAdd();
   else if (a === 'ifade') { S.settings.level = 'B1'; S.settings.topic = 'B1 · Almanca İfadeler'; const sk = S.settings.skipDecks || []; if (sk.includes(S.settings.topic)) S.settings.skipDecks = sk.filter(d => d !== S.settings.topic); const cc = counts(); if (!(cc.learn + cc.rev + cc.fresh) && cc.freshTotal) { addNew(10); toast('Bugünkü yeni kart sınırı dolmuştu: 10 yeni ifade daha açıldı'); } else toast('Konu: Almanca İfadeler'); save(); startSession('srs'); }
+  else if (a === 'hback') { const pt = TAB_PARENT[tab] || 'study'; tab = pt; hideWord(); stopStory(); render(); $('#main').scrollTop = 0; }
+  else if (a === 'kelmore') { kelMore = true; const k = $('#klist'); if (k) k.innerHTML = kelList(); }
   else if (a === 'qquit') { quiz = null; tab = 'study'; render(); $('#main').scrollTop = 0; }
-  else if (a === 'qnext') { if (quiz) { quiz.i++; if (quiz.i < quiz.items.length) quizPrep(); render(); $('#main').scrollTop = 0; } }
+  else if (a === 'qnext') { if (quiz) { quiz.i++; if (quiz.i === quiz.items.length) goalAdd('q'); if (quiz.i < quiz.items.length) quizPrep(); render(); $('#main').scrollTop = 0; } }
   else if (a === 'qcheck') quizCheck();
   else if (a === 'qclear') { if (quiz && quiz.ans === null) { quiz.built = []; render(); } }
   else if (a === 'qsay' || a === 'qsayslow') { const qs = quiz && findSentence(quiz.items[quiz.i]); if (qs) speak(qs.de, a === 'qsayslow'); }
@@ -5873,6 +6002,7 @@ document.addEventListener('click', e => {
 $('#overlay').addEventListener('click', e => { if (e.target.id === 'overlay') closeModal(); });
 document.addEventListener('submit', e => {
   e.preventDefault();
+  if (e.target.id === 'kelsearch' || e.target.id === 'ssearch') { const i = e.target.querySelector('input'); if (i) i.blur(); return; }
   if (e.target.id === 'hsearch') { const q = $('#hq').value.trim(); location.replace('rehber.html#/suche' + (q ? '/' + encodeURIComponent(q) : '')); return; }
   if (e.target.id === 'addForm') {
     const deck = ($('#fDeck').value || '').trim() || 'Benim cümlelerim';
@@ -5895,6 +6025,8 @@ document.addEventListener('submit', e => {
 document.addEventListener('input', e => {
   if (e.target.id === 'ans' && /\n/.test(e.target.value)) { e.target.value = e.target.value.replace(/\n/g, ' ').trim(); reveal(); return; }
   if (e.target.id === 'hq') { homeSuggest(e.target.value); return; }
+  if (e.target.id === 'kq') { kelQ = e.target.value; const k = $('#klist'); if (k) k.innerHTML = kelList(); return; }
+  if (e.target.id === 'sq') { searchQ = e.target.value; const r = $('#sres'); if (r) r.innerHTML = searchResults(); return; }
   if (e.target.id === 'q') { listState.q = e.target.value; listState.limit = 150; listState.focus = true; render(); }
   else if (e.target.id === 'setRate') { S.settings.rate = +e.target.value; $('#rateVal').textContent = S.settings.rate.toFixed(2); }
 });
@@ -5905,6 +6037,8 @@ document.addEventListener('change', e => {
   else if (t.id === 'selTopic') { S.settings.topic = t.value; save(); render(); }
   else if (t.id === 'selDir') { S.settings.dir = t.value; save(); render(); }
   else if (t.id === 'setNew') { S.settings.newPerDay = +t.value; save(); }
+  else if (t.id === 'setGoalK') { S.settings.goalK = +t.value; save(); }
+  else if (t.id === 'setGoalC') { S.settings.goalC = +t.value; save(); }
   else if (t.id === 'setSpeak') { S.settings.autoSpeak = t.checked; save(); }
   else if (t.id === 'setRate') { save(); }
   else if (t.dataset.deck !== undefined) {
