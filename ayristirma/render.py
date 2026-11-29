@@ -1,4 +1,4 @@
-import math, subprocess, sys
+import math, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 U = "/root/.claude/uploads/f2fd100f-fab9-5dce-a9dc-45c6d788ab21/"
@@ -116,12 +116,39 @@ def scene(name, dur):
     def deco(fn): SCENES.append((name, dur, fn)); return fn
     return deco
 
+CLIP_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "clip")
+CLIP = [Image.open(os.path.join(CLIP_DIR, f)).convert("RGB") for f in sorted(os.listdir(CLIP_DIR))]
+
+def footage(base, t):
+    """Referans videodaki gercek goruntu: ekranin tam ortasinda, sonra kuculerek yavasca kaybolur."""
+    HOLD, END = 1.8, 3.9
+    if t >= END: return
+    if t < HOLD:
+        s, a = 1.0 - 0.04 * (t / HOLD), 1.0
+    else:
+        p = (t - HOLD) / (END - HOLD)
+        e = p * p * (3 - 2 * p)  # smoothstep
+        s, a = 0.96 - 0.78 * e, 1.0 - e
+    fr = CLIP[min(int(t * FPS), len(CLIP) - 1)]
+    w = int(960 * s); h = int(w * fr.height / fr.width)
+    if w < 8: return
+    bw = max(2, int(16 * s))
+    card = Image.new("RGBA", (w + 2 * bw, h + 2 * bw), (250, 245, 236, 255))
+    card.paste(fr.resize((w, h), Image.LANCZOS), (bw, bw))
+    sh = Image.new("RGBA", (card.width + 80, card.height + 80), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([40, 50, 40 + card.width, 50 + card.height], radius=8, fill=(30, 20, 10, 110))
+    sh = sh.filter(ImageFilter.GaussianBlur(18))
+    sh.alpha_composite(card, (40, 40))
+    if a < 1: sh.putalpha(sh.getchannel("A").point(lambda v: int(v * a)))
+    base.alpha_composite(sh, (int(W / 2 - sh.width / 2), int(H / 2 - sh.height / 2 + 5)))
+
 @scene("hook", 4.2)
 def s_hook(t, d):
     b = kenburns(IMG["hook"], t, d, 1.12, 1.0, 0.5, 0.75).convert("RGBA")
     b.alpha_composite(TOP_FADE)
+    footage(b, t)
     draw_block(b, t, "BU KADIN", "NEDEN GÖTÜRÜLÜYOR?", "Görüntüdeki işlemin gerekçesi teyit edilemedi.", delay=0.05)
-    footer(b, "Temsili çizim · Olay görüntüsü: X / @YucelGokce25")
+    footer(b, "Görüntü: X / @YucelGokce25 · Çizimler temsilidir")
     return b
 
 @scene("kermes", 4.6)
