@@ -194,6 +194,12 @@ def s_soru(t, d):
     draw_block(b, t, "AYNI ÜLKEDE", "TUTUKLAMA ÖLÇÜSÜ HERKES İÇİN AYNI MI?", None, delay=0.1)
     return b
 
+import os
+if os.environ.get("REF"):  # referans videonun kesim noktalarina birebir uy (seslendirme senkronu)
+    _m = {n: fn for n, _, fn in SCENES}
+    SCENES[:] = [(n, d, _m[n]) for n, d in
+                 [("hook", 4.0), ("ifade", 4.0), ("tutuk", 3.5), ("ev", 4.0), ("kermes", 4.5), ("soru", 5.6)]]
+
 XF = 0.35  # crossfade
 total = sum(d for _, d, _ in SCENES)
 starts = []; acc = 0
