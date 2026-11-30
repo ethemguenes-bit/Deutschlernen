@@ -54,4 +54,5 @@ Tek sayfalık dijital tesbih: `zikirmatik/index.html` (adres: `.../Deutschlernen
 - Hazır zikirler (Sübhanallah, Elhamdülillah, Allahu Ekber, Lâ ilâhe illallah, Estağfirullah, Salavat, Yâ Latîf 129); kendi zikrini ekleme, düzenleme, silme
 - İstenen hedef sayı (örn. 129) veya sınırsız; tesbihat sırası (33-33-33) otomatik ilerler
 - Geri al, onaylı sıfırla, ses, bugün / toplam / tamamlanan tur sayaçları
-- Sayılar yalnızca o tarayıcıda saklanır; Satzheft service worker'ı bu sayfaya karışmaz
+- İlk açılıştan sonra çevrimdışı çalışır (`zikirmatik/sw.js`); telefonda "Ana ekrana ekle" ile uygulama gibi kurulur (`manifest.webmanifest`, simgeler)
+- Sayılar yalnızca o tarayıcıda saklanır; Satzheft ve Zikirmatik service worker'ları birbirinin önbelleğine dokunmaz
