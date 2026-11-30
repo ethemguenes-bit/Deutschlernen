@@ -5315,7 +5315,7 @@ function viewHome() {
     ${card('kelime', 'b2', 'Kelime ezberi', 'Resimli kartlar · kelime oyunu', st.kelime.p,
       st.kelime.due ? `<a class="go" href="rehber.html#/karten/start/mine">${st.kelime.due} kelime tekrar bekliyor →</a>` : `<a class="go" href="rehber.html#/karten/start/${kdeck}">Kartlarla çalış · ${kl} →</a>`)}
     ${card('cumle', 'b3', 'Cümle ezberi', 'Anki kartları · Almanca İfadeler · alıştırmalar', st.cumle.p,
-      left ? `<button class="go" data-act="start">${left} cümle bekliyor →</button>` : `<button class="go" data-go="cumle">Yeni cümleler →</button>`)}
+      `<button class="go" data-go="cumle">${esc(LEVEL_LABEL[S.settings.level || 'all'] === 'Tümü' ? 'Tüm seviyeler' : LEVEL_LABEL[S.settings.level])} · ${left ? left + ' cümle bekliyor' : 'Seviye seç'} →</button>`)}
     <details class="how"><summary>Nasıl çalışmalıyım?</summary>
       <ol class="method">
         <li><span>Her gün <b>bugünkü hedefi</b> tamamla: kelime ve cümle kartları, bir mektup, bir resim ve bir alıştırma.</span></li>
@@ -5372,10 +5372,10 @@ function viewCumle() {
   const opt = (v, label, sel) => `<option value="${esc(v)}"${sel ? ' selected' : ''}>${esc(label)}</option>`;
   const weak = weakCards().length, all = allSentences().length;
   return secHead('Cümle ezberi', `${sectionStats().cumle.n} / ${all} cümle öğrenildi`)
+    + `<div class="ssec">Seviye seç</div>` + pills('data-level', [['all', 'Tümü'], ...levels.map(l => [l, l === 'mine' ? '★ Benim' : l])], lvl)
     + `<section class="sheet stack" style="gap:12px">
       <div class="fsel">
-        <label><span>Seviye</span><select id="selLevel">${opt('all', 'Tümü', lvl === 'all')}${levels.map(l => opt(l, l === 'mine' ? 'Benim cümlelerim' : l + ' · ' + LEVEL_NAME[l], l === lvl)).join('')}</select></label>
-        <label><span>Konu</span><select id="selTopic" ${decks.length > 1 ? '' : 'disabled'}>${opt('', 'Karışık', !topic)}${decks.map(d => opt(d, d.replace(/^(A1|A2|B1|B2|C1|C2) · /, ''), d === S.settings.topic)).join('')}</select></label>
+        <label class="wide"><span>Konu</span><select id="selTopic" ${decks.length > 1 ? '' : 'disabled'}>${opt('', 'Karışık', !topic)}${decks.map(d => opt(d, d.replace(/^(A1|A2|B1|B2|C1|C2) · /, ''), d === S.settings.topic)).join('')}</select></label>
         <label class="wide"><span>Yön</span><select id="selDir">${opt('tr-de', 'Türkçe → Almanca', dir === 'tr-de')}${opt('de-tr', 'Almanca → Türkçe', dir === 'de-tr')}${opt('listen', 'Dinle → Yaz', dir === 'listen')}</select></label>
       </div>
       <div class="gchips"><span class="nw">${c.fresh} yeni</span><span class="ok">${c.rev} tekrar</span><span class="lr">${c.learn} öğreniliyor</span></div>
