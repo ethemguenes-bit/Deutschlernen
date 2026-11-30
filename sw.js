@@ -17,7 +17,7 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   // DHL Almancası ayrı bir uygulamadır (dhl/ klasörü, kendi service worker'ı); ona karışma.
   if (/\/dhl(\/|\.html$)/.test(new URL(req.url).pathname)) return;
-  // Zikirmatik de ayrı bir sayfadır (zikirmatik/ klasörü); Satzheft önbelleğine karışmasın.
+  // Zikirmatik ayrı bir uygulamadır (zikirmatik/ yalnızca yönlendirir); Satzheft önbelleğine karışmasın.
   if (/\/zikirmatik(\/|$)/.test(new URL(req.url).pathname)) return;
   // The page itself: ask the server every time (no-cache revalidates instead of trusting GitHub Pages' 10-minute cache),
   // fall back to the cached copy offline.

@@ -46,13 +46,7 @@ Android'de Chrome ile açıp menüden **Uygulamayı yükle** (veya **Ana ekrana 
 
 Uygulama dosyaları değişince `sw.js` içindeki `VERSION` değerini artırın; telefonlar yeni sürümü bir sonraki açılışta alır.
 
-## Zikirmatik (`zikirmatik/`)
+## Zikirmatik
 
-Tek sayfalık dijital tesbih: `zikirmatik/index.html` (adres: `.../Deutschlernen/zikirmatik/`).
-
-- 33 boncuklu tesbih halkası; halkaya, **Say** düğmesine ya da boşluk tuşuna basarak sayılır
-- Hazır zikirler (Sübhanallah, Elhamdülillah, Allahu Ekber, Lâ ilâhe illallah, Estağfirullah, Salavat, Yâ Latîf 129); kendi zikrini ekleme, düzenleme, silme
-- İstenen hedef sayı (örn. 129) veya sınırsız; tesbihat sırası (33-33-33) otomatik ilerler
-- Geri al, onaylı sıfırla, ses, bugün / toplam / tamamlanan tur sayaçları
-- İlk açılıştan sonra çevrimdışı çalışır (`zikirmatik/sw.js`); telefonda "Ana ekrana ekle" ile uygulama gibi kurulur (`manifest.webmanifest`, simgeler)
-- Sayılar yalnızca o tarayıcıda saklanır; Satzheft ve Zikirmatik service worker'ları birbirinin önbelleğine dokunmaz
+Ayrı bir depoya taşındı: https://github.com/ethemguenes-bit/zikirmatik — uygulama adresi https://ethemguenes-bit.github.io/zikirmatik/ .
+Buradaki `zikirmatik/` yalnızca yeni adrese yönlendirir.
