@@ -45,3 +45,13 @@ Android'de Chrome ile açıp menüden **Uygulamayı yükle** (veya **Ana ekrana 
 İlerleme o telefonun tarayıcısında saklanır; başka cihaza geçerken **Ayarlar → Yedeği dışa aktar** kullanın.
 
 Uygulama dosyaları değişince `sw.js` içindeki `VERSION` değerini artırın; telefonlar yeni sürümü bir sonraki açılışta alır.
+
+## Zikirmatik (`zikirmatik/`)
+
+Tek sayfalık dijital tesbih: `zikirmatik/index.html` (adres: `.../Deutschlernen/zikirmatik/`).
+
+- 33 boncuklu tesbih halkası; halkaya, **Say** düğmesine ya da boşluk tuşuna basarak sayılır
+- Hazır zikirler (Sübhanallah, Elhamdülillah, Allahu Ekber, Lâ ilâhe illallah, Estağfirullah, Salavat, Yâ Latîf 129); kendi zikrini ekleme, düzenleme, silme
+- İstenen hedef sayı (örn. 129) veya sınırsız; tesbihat sırası (33-33-33) otomatik ilerler
+- Geri al, onaylı sıfırla, ses, bugün / toplam / tamamlanan tur sayaçları
+- Sayılar yalnızca o tarayıcıda saklanır; Satzheft service worker'ı bu sayfaya karışmaz

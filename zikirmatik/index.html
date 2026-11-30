@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e2a22">
+<title>Zikirmatik</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, calm and devotional
+   IDEA a tesbih: a ring of 33 wooden beads with an imame, each tap slides one bead
+   PICTURE the bead ring drawn large, counted beads glowing amber, the count in its centre
+   COLOUR deep pine ground, warm ivory ink, olive-wood beads, amber for counted
+   TYPE Amiri for Arabic, Outfit for numbers and UI
+   LAYOUT laptop: ring centred left, dhikr list and daily tally at right; phone: chips, ring, big tap button */
+:root{color-scheme:light dark;--bg:light-dark(#f3efe6,#0e2a22);--panel:light-dark(#fffdf8,#14372d);--ink:light-dark(#173a2f,#efe8d8);--soft:light-dark(#5f7268,#a9b9ae);--line:light-dark(#d9d2c2,#2a5244);--bead:light-dark(#b9a88a,#3d5a4d);--beadEdge:light-dark(#9c8b6c,#2c463b);--done:#d9982b;--doneHi:#f2c46a;--accent:light-dark(#1f6b52,#5cc39a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Outfit,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+.app{min-height:100%;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);padding-block:clamp(16px,3vw,36px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1240px;margin:0 auto}
+h1{font-weight:700;font-size:clamp(30px,4vw,42px);line-height:1.05;letter-spacing:-.02em;margin:0}
+.main{display:flex;flex-direction:column;gap:14px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+.head p{margin:0;color:var(--soft)}
+.fig{position:relative;width:100%;aspect-ratio:1;max-height:min(62vh,560px);margin:0 auto;cursor:pointer;user-select:none;touch-action:manipulation}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.centre{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;text-align:center}
+.ar{font-family:Amiri,serif;font-size:clamp(24px,4.2vw,36px);line-height:1.3;direction:rtl}
+.tr{color:var(--soft);font-size:15px}
+.num{font-weight:300;font-size:clamp(64px,13vw,120px);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.of{color:var(--soft);font-size:15px;white-space:nowrap}
+.controls{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center}
+button{font:inherit;color:inherit;border:1px solid var(--line);background:var(--panel);border-radius:999px;min-height:44px;padding:0 18px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button:active{transform:scale(.97)}
+.tap{background:var(--accent);color:light-dark(#fff,#0e2a22);border:0;font-weight:700;font-size:20px;min-height:64px}
+.tap:hover{filter:brightness(1.08)}
+.side{display:flex;flex-direction:column;gap:16px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px}
+.panel h2{font-size:17px;margin:0 0 10px;font-weight:700}
+.list{display:flex;flex-direction:column;gap:6px}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;text-align:left;border-radius:12px;padding:8px 12px;min-height:52px}
+.item.on{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.item b{font-weight:500;display:block}
+.item small{color:var(--soft);font-family:Amiri,serif;font-size:16px}
+.item .c{font-variant-numeric:tabular-nums;color:var(--soft);white-space:nowrap}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row label{color:var(--soft)}
+select,input{font:inherit;font-size:16px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 10px}
+input{width:7em}
+.stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center}
+.stat div{font-size:28px;font-weight:500;font-variant-numeric:tabular-nums;line-height:1.1}
+.stat section{display:flex;flex-direction:column;align-items:center;gap:2px}
+.stat span{font-size:13px;color:var(--soft)}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--done);color:#2a1a00;padding:10px 18px;border-radius:999px;font-weight:500;opacity:0;transition:opacity .3s;pointer-events:none}
+.toast.show{opacity:1}
+.confirm{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.hint{color:var(--soft);font-size:13px;margin:0}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
+.ph h2{margin:0}
+.ed{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) 6.5em;gap:6px;padding:10px;border:1px solid var(--line);border-radius:12px}
+.ed input{width:100%}
+.ed .ea{font-family:Amiri,serif}
+.ed .row{grid-column:1/-1;justify-content:space-between}
+.danger{border-color:#c0392b;color:#c0392b}
+@media(max-width:420px){.ed{grid-template-columns:minmax(0,1fr) 6em}.ed .ea{grid-column:1/-1;grid-row:2}}
+@media(max-width:820px){.app{grid-template-columns:minmax(0,1fr)}.fig{max-height:58vh}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="app">
+  <section class="main">
+    <div class="head">
+      <h1>Zikirmatik</h1>
+      <p id="sub">Halkaya dokun ya da boşluk tuşuna bas</p>
+    </div>
+    <div class="fig" id="fig" role="button" tabindex="0" aria-label="Zikir say">
+      <svg id="ring" aria-hidden="true"></svg>
+      <div class="centre">
+        <div class="ar" id="ar"></div>
+        <div class="num" id="num">0</div>
+        <div class="of" id="of"></div>
+        <div class="tr" id="tr"></div>
+      </div>
+    </div>
+    <div class="controls">
+      <button id="undo" title="Geri al">↶ Geri</button>
+      <button class="tap" id="tap">Say</button>
+      <span class="confirm" id="resetBox"><button id="reset">Sıfırla</button></span>
+    </div>
+  </section>
+
+  <aside class="side">
+    <div class="panel">
+      <div class="ph"><h2>Zikirler</h2><button id="editBtn">Düzenle</button></div>
+      <div class="list" id="list"></div>
+    </div>
+    <div class="panel">
+      <h2>Hedef ve ayarlar</h2>
+      <div class="row">
+        <label for="target">Hedef</label>
+        <input type="number" id="target" min="0" max="1000000" step="1" inputmode="numeric" placeholder="ör. 129">
+        <span class="row" id="quick"><button type="button" data-t="33">33</button><button type="button" data-t="99">99</button><button type="button" data-t="100">100</button><button type="button" data-t="1000">1000</button><button type="button" data-t="0">Sınırsız</button></span>
+      </div>
+      <p class="hint" style="margin-top:6px">İstediğiniz sayıyı yazın (ör. Yâ Latîf için 129). 0 = sınırsız.</p>
+      <div class="row" style="margin-top:8px">
+        <label><input type="checkbox" id="sound" checked style="width:auto;min-height:auto"> Ses</label>
+        <label><input type="checkbox" id="auto" checked style="width:auto;min-height:auto"> Tesbihat sırası</label>
+      </div>
+      <p class="hint" style="margin-top:8px">Tesbihat sırası açıkken 33 Sübhanallah, 33 Elhamdülillah, 33 Allahu Ekber otomatik ilerler.</p>
+      <form class="row" id="addForm" style="margin-top:12px">
+        <input id="newName" placeholder="Yeni zikir adı" style="flex:1;width:auto" maxlength="40">
+        <button type="submit">Ekle</button>
+      </form>
+    </div>
+    <div class="panel">
+      <h2>Bugün</h2>
+      <div class="stat">
+        <section><div id="sToday">0</div><span>bugün</span></section>
+        <section><div id="sAll">0</div><span>toplam</span></section>
+        <section><div id="sRounds">0</div><span>tamamlanan tur</span></section>
+      </div>
+    </div>
+  </aside>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const KEY='zikirmatik-v1';
+const presets=[
+  {id:'subhan',name:'Sübhanallah',ar:'سُبْحَانَ ٱللَّٰهِ',t:33},
+  {id:'hamd',name:'Elhamdülillah',ar:'ٱلْحَمْدُ لِلَّٰهِ',t:33},
+  {id:'ekber',name:'Allahu Ekber',ar:'ٱللَّٰهُ أَكْبَرُ',t:33},
+  {id:'tevhid',name:'Lâ ilâhe illallah',ar:'لَا إِلَٰهَ إِلَّا ٱللَّٰهُ',t:100},
+  {id:'istigfar',name:'Estağfirullah',ar:'أَسْتَغْفِرُ ٱللَّٰهَ',t:100},
+  {id:'salavat',name:'Salavat',ar:'ٱللَّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ',t:100},
+  {id:'latif',name:'Yâ Latîf',ar:'يَا لَطِيفُ',t:129}
+];
+const today=()=>new Date().toISOString().slice(0,10);
+let st={items:presets.map(p=>({...p,c:0})),cur:'subhan',day:today(),todayN:0,all:0,rounds:0,sound:true,auto:true,hist:[],removed:[]};
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.items)st={...st,...s}}catch(e){}
+if(!Array.isArray(st.removed))st.removed=[];
+const addMissing=()=>presets.forEach(p=>{if(!st.removed.includes(p.id)&&!st.items.find(i=>i.id===p.id))st.items.push({...p,c:0})});
+addMissing();
+let editing=false;
+if(st.day!==today()){st.day=today();st.todayN=0}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({...st,hist:st.hist.slice(-200)}))}catch(e){}};
+const $=id=>document.getElementById(id);
+const cur=()=>st.items.find(i=>i.id===st.cur)||st.items[0];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const N=33,svg=$('ring');
+function drawRing(){
+  const W=svg.clientWidth,H=svg.clientHeight,cx=W/2,cy=H/2,R=Math.min(W,H)/2-Math.min(W,H)*.09,r=Math.max(6,R*Math.PI/N*.82);
+  let h=`<defs><radialGradient id="g0" cx=".35" cy=".3"><stop offset="0" stop-color="var(--bead)" stop-opacity=".55"/><stop offset="1" stop-color="var(--bead)"/></radialGradient><radialGradient id="g1" cx=".35" cy=".3"><stop offset="0" stop-color="var(--doneHi)"/><stop offset="1" stop-color="var(--done)"/></radialGradient></defs>`;
+  h+=`<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="var(--beadEdge)" stroke-width="1.5"/>`;
+  // imame (head bead) at the bottom
+  const iy=cy+R;
+  h+=`<path d="M${cx-r*.55} ${iy+r*.6} L${cx-r*.35} ${iy+r*3.4} L${cx+r*.35} ${iy+r*3.4} L${cx+r*.55} ${iy+r*.6}Z" fill="var(--beadEdge)" opacity=".9"/>`;
+  for(let i=0;i<N;i++){
+    const a=Math.PI/2+(i+1)*(2*Math.PI/(N+1));
+    const x=cx+R*Math.cos(a),y=cy+R*Math.sin(a);
+    h+=`<circle class="b" data-i="${i}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" stroke="var(--beadEdge)" stroke-width="1" style="transition:fill .2s,transform .2s;transform-origin:${x.toFixed(1)}px ${y.toFixed(1)}px"/>`;
+  }
+  h+=`<ellipse cx="${cx}" cy="${iy}" rx="${r*.8}" ry="${r*1.15}" fill="var(--accent)" stroke="var(--beadEdge)"/>`;
+  svg.innerHTML=h;paintBeads();
+}
+function paintBeads(){
+  const it=cur(),t=it.t||N;
+  const k=it.t===0?it.c%N:(t<=N?it.c:Math.floor(it.c/t*N));
+  const filled=it.c>0&&k===0&&(it.t===0||it.c>=t)?N:Math.min(k,N);
+  svg.querySelectorAll('.b').forEach(b=>{const i=+b.dataset.i;b.setAttribute('fill',i<filled?'url(#g1)':'url(#g0)');b.style.transform=i===filled-1?'scale(1.18)':'scale(1)'});
+}
+const ro=new ResizeObserver(drawRing);ro.observe(svg);
+
+let ac;
+function click(hi){
+  if(!st.sound)return;
+  try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=hi?660:1400;g.gain.setValueAtTime(.12,ac.currentTime);g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+(hi?.6:.06));o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+(hi?.6:.07))}catch(e){}
+}
+function buzz(ms){try{navigator.vibrate&&navigator.vibrate(ms)}catch(e){}}
+let tt;function toast(m){const e=$('toast');e.textContent=m;e.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('show'),2200)}
+
+function count(){
+  const it=cur();
+  if(it.t&&it.c>=it.t)it.c=0;
+  it.c++;st.todayN++;st.all++;st.hist.push(it.id);
+  if(it.t&&it.c===it.t){
+    st.rounds++;click(true);buzz([60,60,120]);
+    const seq=['subhan','hamd','ekber'],ix=seq.indexOf(it.id);
+    if(st.auto&&ix>-1&&ix<2){const nx=st.items.find(i=>i.id===seq[ix+1]);if(nx){nx.c=0;st.cur=nx.id;toast(it.name+' tamam · sırada '+nx.name)}}
+    else toast(it.name+' · '+it.t+' tamamlandı');
+  }else{click(false);buzz(15)}
+  save();render();
+}
+function undo(){
+  const id=st.hist.pop();if(!id)return;
+  const it=st.items.find(i=>i.id===id);if(!it)return;
+  if(it.c===0&&it.t)it.c=it.t;
+  if(it.t&&it.c===it.t)st.rounds=Math.max(0,st.rounds-1);
+  it.c=Math.max(0,it.c-1);st.cur=id;st.todayN=Math.max(0,st.todayN-1);st.all=Math.max(0,st.all-1);
+  save();render();
+}
+function askReset(){
+  $('resetBox').innerHTML='<button id="yes" style="border-color:var(--done)">Evet</button><button id="no">Hayır</button>';
+  $('yes').onclick=()=>{cur().c=0;st.hist=st.hist.filter(h=>h!==st.cur);save();restoreReset();render()};
+  $('no').onclick=restoreReset;
+}
+function restoreReset(){$('resetBox').innerHTML='<button id="reset">Sıfırla</button>';$('reset').onclick=askReset}
+
+function render(){
+  const it=cur();
+  $('ar').textContent=it.ar||'';$('tr').textContent=it.name;
+  $('num').textContent=it.c;
+  $('of').textContent=it.t?('/ '+it.t+(it.c>=it.t?' · tamam':'')):'sınırsız';
+  if(document.activeElement!==$('target'))$('target').value=String(it.t);
+  document.querySelectorAll('#quick button').forEach(b=>b.style.borderColor=+b.dataset.t===it.t?'var(--accent)':'');
+  $('sound').checked=st.sound;$('auto').checked=st.auto;
+  if(!editing)renderList();
+  $('sToday').textContent=st.todayN.toLocaleString('tr-TR');$('sAll').textContent=st.all.toLocaleString('tr-TR');$('sRounds').textContent=st.rounds;
+  paintBeads();
+}
+
+$('fig').addEventListener('pointerdown',e=>{e.preventDefault();count()});
+$('tap').onclick=count;$('undo').onclick=undo;$('reset').onclick=askReset;
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(e.code==='Space'||e.key==='Enter'){if(e.target.tagName==='BUTTON'&&e.target.id!=='tap')return;e.preventDefault();if(e.target.id!=='tap')count()}if((e.ctrlKey||e.metaKey)&&e.key==='z'){e.preventDefault();undo()}});
+function renderList(){
+  $('editBtn').textContent=editing?'Bitti':'Düzenle';
+  if(!editing){$('list').innerHTML=st.items.map(i=>`<button class="item${i.id===st.cur?' on':''}" data-id="${esc(i.id)}"><span><b>${esc(i.name)}</b><small>${esc(i.ar||'')}</small></span><span class="c">${i.c}${i.t?' / '+i.t:''}</span></button>`).join('');return}
+  $('list').innerHTML=st.items.map(i=>`<div class="ed" data-id="${esc(i.id)}"><input class="en" value="${esc(i.name)}" maxlength="40" aria-label="Zikir adı" placeholder="Ad"><input class="ea" dir="rtl" value="${esc(i.ar||'')}" maxlength="80" aria-label="Arapça yazılış" placeholder="Arapça (isteğe bağlı)"><input class="et" type="number" min="0" max="1000000" inputmode="numeric" value="${i.t}" aria-label="Hedef"><span class="row"><span class="hint">Sayı: ${i.c} · hedef 0 = sınırsız</span><span class="row"><button data-act="save">Kaydet</button><button class="danger" data-act="del">Sil</button></span></span></div>`).join('')
+    +(st.removed.length?'<button id="restore">Silinen hazır zikirleri geri getir</button>':'');
+}
+$('editBtn').onclick=()=>{editing=!editing;renderList()};
+$('list').onclick=e=>{
+  if(e.target.id==='restore'){st.removed=[];addMissing();save();renderList();toast('Hazır zikirler geri getirildi');return}
+  const b=e.target.closest('.item');if(b){st.cur=b.dataset.id;save();render();return}
+  const btn=e.target.closest('button[data-act]');if(!btn)return;
+  const row=btn.closest('.ed'),id=row.dataset.id,it=st.items.find(i=>i.id===id);if(!it)return;
+  const act=btn.dataset.act;
+  if(act==='save'){
+    const n=row.querySelector('.en').value.trim();if(!n){toast('Zikir adı boş olamaz');return}
+    const t=Math.floor(Number(row.querySelector('.et').value));
+    it.name=n;it.ar=row.querySelector('.ea').value.trim();if(Number.isFinite(t)&&t>=0)it.t=Math.min(t,1000000);
+    save();render();toast(n+' kaydedildi');
+  }else if(act==='del'){btn.dataset.act='del2';btn.textContent='Emin misiniz?'}
+  else if(act==='del2'){
+    if(st.items.length<=1){toast('En az bir zikir kalmalı');return}
+    st.items=st.items.filter(i=>i.id!==id);st.hist=st.hist.filter(h=>h!==id);
+    if(presets.some(p=>p.id===id)&&!st.removed.includes(id))st.removed.push(id);
+    if(st.cur===id)st.cur=st.items[0].id;
+    save();render();renderList();toast(it.name+' silindi');
+  }
+};
+const setT=v=>{v=Math.floor(Number(v));if(!Number.isFinite(v)||v<0)return;cur().t=Math.min(v,1000000);save();render()};
+$('target').addEventListener('input',e=>{if(e.target.value!=='')setT(e.target.value)});
+$('target').addEventListener('change',e=>{if(e.target.value==='')e.target.value=String(cur().t)});
+$('quick').onclick=e=>{const b=e.target.closest('button');if(b){setT(b.dataset.t);$('target').value=b.dataset.t}};
+$('sound').onchange=e=>{st.sound=e.target.checked;save()};
+$('auto').onchange=e=>{st.auto=e.target.checked;save()};
+$('addForm').addEventListener('submit',e=>{e.preventDefault();const n=$('newName').value.trim();if(!n)return;const id='u'+Date.now();st.items.push({id,name:n,ar:'',t:Math.max(0,Math.floor(+$('target').value))||0,c:0});st.cur=id;$('newName').value='';save();render();if(editing)renderList()});
+render();
+}
+</script>
+</body>
+</html>
