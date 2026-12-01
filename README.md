@@ -46,3 +46,8 @@ Android'de Chrome ile açıp menüden **Uygulamayı yükle** (veya **Ana ekrana 
 İlerleme o telefonun tarayıcısında saklanır; başka cihaza geçerken **Ayarlar → Yedeği dışa aktar** kullanın.
 
 Uygulama dosyaları değişince `sw.js` içindeki `VERSION` değerini artırın; telefonlar yeni sürümü bir sonraki açılışta alır.
+
+## Zikirmatik
+
+Ayrı bir depoya taşındı: https://github.com/ethemguenes-bit/zikirmatik — uygulama adresi https://ethemguenes-bit.github.io/zikirmatik/ .
+Buradaki `zikirmatik/` yalnızca yeni adrese yönlendirir.
