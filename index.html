@@ -401,6 +401,38 @@ em.tk{background:var(--accent-bg);color:var(--accent)} em.tc{background:var(--am
 .prow{display:flex;flex-direction:column;gap:5px;background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:11px 13px}
 .prow .t{display:flex;justify-content:space-between;font-size:14.5px;font-weight:700}
 .pbar2{height:7px;border-radius:9px;background:var(--line)}.pbar2 i{display:block;height:100%;border-radius:9px}
+.tip{background:var(--accent-bg);border-radius:12px;padding:10px 12px;font-size:13.5px;line-height:1.55}
+.big.b4{background:linear-gradient(135deg,#7c3aed,#9b5cf6)}
+.blk{display:inline-flex;align-items:center;font-weight:800;font-size:15px;padding:9px 13px;border-radius:10px;position:relative;box-shadow:0 3px 0 rgba(0,0,0,.18);line-height:1.2}
+.blk.y{background:#f4c430;color:#3b2a00}.blk.r{background:#e0453a;color:#fff}
+.blk.xl{font-size:20px;padding:13px 18px}
+.blk.okb{outline:3px solid var(--green);outline-offset:2px}.blk.nob{outline:3px solid var(--red);outline-offset:2px;opacity:.85}
+.join{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.bslot{display:inline-flex;align-items:center;justify-content:center;min-width:110px;height:40px;padding:0 10px;border:2.5px dashed var(--line);border-radius:10px;color:var(--ink-soft);font-weight:700;font-size:13px}
+.bsteps{display:flex;gap:6px}.bsteps span{flex:1;height:6px;border-radius:9px;background:var(--line)}.bsteps span.f{background:#7c3aed}
+.bdots{display:inline-flex;gap:4px}.bdots i{width:9px;height:9px;border-radius:50%;background:var(--line)}.bdots i.f{background:var(--green)}
+.bcard{display:flex;flex-direction:column;align-items:stretch;gap:8px;width:100%;padding:12px;background:var(--sheet);border:1px solid var(--line);border-radius:16px;text-align:left;color:var(--ink)}
+.bcard .bh{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.bscene{display:flex;gap:12px;align-items:center;border-radius:16px;padding:13px;background:#fff4dd;border:1px solid #f1d9a8;color:#3b2a00}
+.bscene.blue{background:var(--accent-bg);border-color:transparent;color:var(--ink)}
+.bscene .em{font-size:34px;flex:none}.bscene b{font-size:16px;display:block}.bscene span{font-size:12.5px;opacity:.8}
+.bopts{display:flex;flex-direction:column;gap:8px}
+.blkopt,.blkbtn{border:0;background:none;padding:0}
+.blkopt .blk{width:100%;justify-content:center;min-height:46px}
+.blkopt.good .blk{outline:3px solid var(--green);outline-offset:2px}.blkopt.bad .blk{opacity:.55}
+.blkbtn.sel .blk{outline:3px solid var(--accent);outline-offset:2px}
+.blkopt:disabled,.blkbtn:disabled{cursor:default}
+.bbuilt{min-height:52px;padding:6px;border-radius:12px}.bbuilt.good{background:var(--green-bg)}.bbuilt.bad{background:var(--red-bg)}
+.bok{display:flex;flex-direction:column;gap:3px;border-radius:14px;padding:12px;background:var(--green-bg);border:1.5px solid var(--green)}
+.bok.no{background:var(--red-bg);border-color:var(--red)}
+.bok>span:first-child{font-weight:700;font-size:13px}.bok b{font-family:var(--f-sent);font-size:19px;font-weight:600}
+.bex{display:flex;gap:10px;align-items:center;padding:8px 10px;background:var(--sheet);border:1px solid var(--line);border-radius:12px}
+.bex>span{font-size:22px}.bex b{display:block;font-family:var(--f-sent);font-weight:500;font-size:16px}.bex div span{font-size:12.5px;color:var(--ink-soft)}
+.bbad{background:var(--red-bg);border-radius:12px;padding:10px 12px;font-size:13.5px;line-height:1.6}.bbad s{color:var(--red);font-weight:700}
+.stats3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stats3 div{background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center}.stats3 b{font-size:20px;display:block}.stats3 span{font-size:11.5px;color:var(--ink-soft)}
+.bmic{align-self:center;width:84px;height:84px;border-radius:50%;border:0;background:#7c3aed;color:#fff;font-size:36px;box-shadow:var(--shadow)}
+.bmic.on{animation:pulse 1s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
 .qmodes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .qm{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:12px 10px;border:1px solid var(--line);border-radius:16px;background:var(--sheet);text-align:left;color:var(--ink);min-height:118px;box-shadow:var(--shadow)}
 .qm .qi{width:36px;height:36px;border-radius:11px;background:var(--accent-bg);color:var(--accent);display:grid;place-items:center;margin-bottom:6px}
@@ -563,6 +595,7 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
+<script src="blocks.js"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5181,8 +5214,8 @@ function speak(text, slow) {
 }
 
 /* ---------- rendering ---------- */
-const TAB_PARENT = { sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', read: 'cumle', game: 'kelime' };
-const NAV_OF = { sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', read: 'study', game: 'study', quiz: 'study' };
+const TAB_PARENT = { blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', read: 'cumle', game: 'kelime' };
+const NAV_OF = { blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', read: 'study', game: 'study', quiz: 'study' };
 function renderHeader() {
   const hb = $('.hback'); if (hb) hb.hidden = !TAB_PARENT[tab];
   $('#hStreak').textContent = streak();
@@ -5201,6 +5234,9 @@ function render() {
   else if (tab === 'kelime') v.innerHTML = viewKelime();
   else if (tab === 'cumle') v.innerHTML = viewCumle();
   else if (tab === 'search') v.innerHTML = viewSearch();
+  else if (tab === 'blok') v.innerHTML = viewBlok();
+  else if (tab === 'blokdetay') v.innerHTML = viewBlokDetay();
+  else if (tab === 'kutuphane') v.innerHTML = viewKutuphane();
   else if (tab === 'quiz') v.innerHTML = viewQuiz();
   else if (tab === 'stats') v.innerHTML = viewStats();
   else v.innerHTML = viewSettings();
@@ -5282,7 +5318,7 @@ function goalTasks() {
   return [
     { ad: `${gk} kelime`, ok: g.k >= gk, n: Math.min(g.k, gk) + '/' + gk },
     { ad: `${gc} cümle`, ok: todayRO().n >= gc, n: Math.min(todayRO().n, gc) + '/' + gc },
-    { ad: '1 mektup', ok: g.b >= 1 }, { ad: '1 resim', ok: g.i >= 1 }, { ad: '1 alıştırma', ok: g.q >= 1 },
+    { ad: '1 mektup', ok: g.b >= 1 }, { ad: '1 resim', ok: g.i >= 1 }, { ad: '1 alıştırma', ok: g.q >= 1 }, { ad: '3 blok', ok: (g.bl || 0) >= 3, n: Math.min(g.bl || 0, 3) + '/3' },
   ];
 }
 /* Kelime verisi (Rehber'in A1–B1 listesi) */
@@ -5300,14 +5336,14 @@ function sectionStats() {
   return { sinav: { n: sn, t: st, p: Math.min(100, Math.round(100 * sn / st)) }, kelime: { n: kn, t: kt, p: Math.min(100, Math.round(100 * kn / kt)), due, cards: Object.keys(cards).length },
     cumle: { n: cl, t: ct, p: ct ? Math.round(100 * cl / ct) : 0 } };
 }
-const SEC_ICON = { sinav: '📝', kelime: '🖼️', cumle: '💬' };
+const SEC_ICON = { sinav: '📝', kelime: '🖼️', cumle: '💬', blok: '🧱' };
 function viewHome() {
   const tasks = goalTasks(), done = tasks.filter(t => t.ok).length, R = 22, C = 2 * Math.PI * R;
   const st = sectionStats(), last = lastRehber(), c = counts(), left = c.learn + c.rev + c.fresh;
   const kl = S.settings.kelLvl || 'A1', kdeck = { A1: 'w-A1', A2: 'w-A2', B1: 'w-B1', B2: 'b2wort', C1: 'c1wort' }[kl];
   const card = (id, cls, title, sub, p, btn) => `<section class="big ${cls}" data-go="${id}" role="link" tabindex="0" aria-label="${esc(title)}"><span class="ic" aria-hidden="true">${SEC_ICON[id]}</span><h3>${title}</h3><p>${sub}</p><div class="bar" aria-hidden="true"><i style="width:${Math.max(2, p)}%"></i></div>${btn}</section>`;
   return `<section class="goal" aria-label="Bugünkü hedef">
-      <div class="gring" role="img" aria-label="Bugünkü hedef: 5 görevden ${done} tamam"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="${R}" class="bg"/>${done ? `<circle cx="28" cy="28" r="${R}" class="fg" stroke-dasharray="${(done / 5 * C).toFixed(1)} ${C.toFixed(1)}"/>` : ''}</svg><b>${done}/5</b></div>
+      <div class="gring" role="img" aria-label="Bugünkü hedef: ${tasks.length} görevden ${done} tamam"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="${R}" class="bg"/>${done ? `<circle cx="28" cy="28" r="${R}" class="fg" stroke-dasharray="${(done / tasks.length * C).toFixed(1)} ${C.toFixed(1)}"/>` : ''}</svg><b>${done}/${tasks.length}</b></div>
       <div class="gbody"><b>Bugünkü hedef</b><div class="gchips">${tasks.map(t => `<span class="${t.ok ? 'ok' : ''}">${t.ok ? '✓ ' : ''}${esc(t.ad)}</span>`).join('')}</div></div>
     </section>
     ${card('sinav', 'b1', 'Sınava hazırlık', 'Mektup · resim anlatma · konuşma · gramer', st.sinav.p,
@@ -5316,6 +5352,8 @@ function viewHome() {
       st.kelime.due ? `<a class="go" href="rehber.html#/karten/start/mine">${st.kelime.due} kelime tekrar bekliyor →</a>` : `<a class="go" href="rehber.html#/karten/start/${kdeck}">Kartlarla çalış · ${kl} →</a>`)}
     ${card('cumle', 'b3', 'Cümle ezberi', 'Anki kartları · Almanca İfadeler · alıştırmalar', st.cumle.p,
       `<button class="go" data-go="cumle">${esc(LEVEL_LABEL[S.settings.level || 'all'] === 'Tümü' ? 'Tüm seviyeler' : LEVEL_LABEL[S.settings.level])} · ${left ? left + ' cümle bekliyor' : 'Seviye seç'} →</button>`)}
+    ${card('blok', 'b4', 'Kalıp blokları', 'Almancayı kelime kelime değil, hazır bloklarla kur', Math.round(100 * BLOCKS.filter(b => blkState(b.id).st >= 3).length / (BLOCKS.length || 1)),
+      blkNext() ? `<button class="go" data-blk="${blkNext().id}">Sıradaki blok: ${esc(blkFrame(blkNext()))} →</button>` : `<button class="go" data-act="blkmix">Karışık tekrar →</button>`)}
     <details class="how"><summary>Nasıl çalışmalıyım?</summary>
       <ol class="method">
         <li><span>Her gün <b>bugünkü hedefi</b> tamamla: kelime ve cümle kartları, bir mektup, bir resim ve bir alıştırma.</span></li>
@@ -5583,6 +5621,186 @@ function viewQuiz() {
     : quiz.mode === 'build' ? `<div class="row" style="flex-wrap:nowrap"><button class="btn" data-act="qclear" style="flex:1" ${quiz.built.length ? '' : 'disabled'}>Temizle</button><button class="btn primary" data-act="qcheck" style="flex:2" ${quiz.built.length ? '' : 'disabled'}>Kontrol et</button></div>` : '';
   return top + `<section class="sheet card quiz">${ifadeFoto(s)}${body}</section>${foot}`;
 }
+/* ============ Kalıp blokları: kalıbı tanı → tak → kendin kur; kütüphane, karışık tekrar, sesli kur ============ */
+const BLOCKS = (() => { const out = []; if (typeof BLOCKS_RAW === 'undefined') return out; let b = null;
+  for (const raw of BLOCKS_RAW.split('\n')) { const l = raw.trim(); if (!l) continue;
+    if (l[0] === '#') { const p = l.slice(1).split('|'); b = { id: p[0], lvl: p[1], grp: p[2], f: p[3], tr: p[4], w: p[5] || '', parts: [] }; out.push(b); continue; }
+    if (b) { const p = l.split('|'); b.parts.push({ de: p[0], tr: p[1], em: p[2] || '' }); } }
+  return out; })();
+const BLK = Object.fromEntries(BLOCKS.map(b => [b.id, b]));
+const blkFrame = b => b.f.replace(/\s*\.$/, '');
+const blkSplit = b => { const f = b.f; const i = f.indexOf('…'); const z = f.slice(i + 1).trim(); return [f.slice(0, i).trim(), /^[.?!,]*$/.test(z) ? '' : z]; };
+const blkSent = (b, p) => b.f.replace('…', p.de).replace(/\s+([.?!])$/, '$1');
+const blkState = id => (S.blk = S.blk || {})[id] || { st: 0 };
+function blkSet(id, o) { S.blk = S.blk || {}; S.blk[id] = Object.assign(blkState(id), o); save(); }
+function blkNext() { return BLOCKS.find(b => blkState(b.id).st < 3); }
+let blkCur = null;
+const yb = (t, cls = '') => `<span class="blk y ${cls}" lang="de">${esc(t)}</span>`;
+const rb = (t, cls = '') => `<span class="blk r ${cls}" lang="de">${esc(t)}</span>`;
+const blkDots = st => `<span class="bdots" aria-label="${st}/3 adım">${[1, 2, 3].map(k => `<i class="${st >= k ? 'f' : ''}"></i>`).join('')}</span>`;
+const blkSteps = n => `<div class="bsteps" aria-hidden="true">${[1, 2, 3].map(k => `<span class="${n >= k ? 'f' : ''}"></span>`).join('')}</div>`;
+function viewBlok() {
+  const lv = S.settings.blkLvl || 'A1–A2', list = BLOCKS.filter(b => b.lvl === lv);
+  const learned = BLOCKS.filter(b => blkState(b.id).st >= 3).length;
+  let html = '', g = '';
+  for (const b of list) {
+    if (b.grp !== g) { g = b.grp; html += `<div class="ssec">${esc(g)}</div>`; }
+    const st = blkState(b.id).st;
+    html += `<button class="bcard" data-blk="${b.id}"><span class="bh">${yb(blkFrame(b))}${blkDots(st)}</span><span class="muted small">= ${esc(b.tr)} · ${b.parts.length} parça</span></button>`;
+  }
+  return secHead('Kalıp blokları', 'Almancayı kelime kelime değil, hazır bloklarla kur') + pills('data-blklvl', [['A1–A2', 'A1–A2'], ['B1', 'B1']], lv)
+    + `<button class="lrow" data-go="kutuphane"><span>📚 <b>Blok kütüphanem</b> · ${learned} / ${BLOCKS.length} blok öğrenildi</span>${CHEV}</button>
+    <div class="tip">Sarı blok <b>kalıptır</b>, kırmızı blok ona <b>takılan parçadır</b>. Her blok 3 adımda öğrenilir: <b>tanı · tak · kendin kur</b>.</div>` + html;
+}
+function blkOpen(id) {
+  const st = blkState(id).st;
+  blkCur = { id, step: st === 1 ? 'tak' : st === 2 ? 'kur' : 'tani' };
+  if (blkCur.step === 'tak') blkPrepTak(); if (blkCur.step === 'kur') blkPrepKur([id]);
+  tab = 'blokdetay'; render(); $('#main').scrollTop = 0;
+}
+function blkPrepTak() { const b = BLK[blkCur.id]; blkCur.order = shuffle(b.parts.map((_, k) => k)); blkCur.i = 0; blkCur.ans = null; blkCur.ok = 0; blkQTak(); }
+function blkQTak() { const b = BLK[blkCur.id], k = blkCur.order[blkCur.i]; const others = shuffle(b.parts.map((_, j) => j).filter(j => j !== k)).slice(0, 2); blkCur.opts = shuffle([k, ...others]); blkCur.ans = null; }
+/* Kendin kur: soru = [blokId, parçaNo]; seçenekler aynı seviyedeki başka kalıplar ve parçalar */
+function blkPrepKur(ids, n = 5, mode = 'kur') {
+  const qs = [];
+  const pool = ids.flatMap(id => BLK[id].parts.map((_, k) => [id, k]));
+  const focus = ids.length === 1 ? ids[0] : null;
+  let extra = []; if (focus) extra = BLOCKS.filter(b => b.id !== focus && blkState(b.id).st >= 3 && b.lvl === BLK[focus].lvl).flatMap(b => b.parts.map((_, k) => [b.id, k]));
+  const main = shuffle(pool.slice()), add = shuffle(extra);
+  for (let i = 0; i < n; i++) { const q = (focus && i >= 3 && add.length) ? add.pop() : main[i % main.length]; qs.push(q); }
+  blkCur = Object.assign(blkCur || {}, { step: mode, qs: shuffle(qs), i: 0, ok: 0, pf: null, pp: null, ans: null });
+  blkQKur();
+}
+function blkQKur() {
+  const [id, k] = blkCur.qs[blkCur.i], b = BLK[id];
+  const sameLvl = BLOCKS.filter(x => x.id !== id && x.lvl === b.lvl);
+  blkCur.fopts = shuffle([id, ...shuffle(sameLvl.slice()).slice(0, 2).map(x => x.id)]);
+  const otherParts = shuffle(sameLvl.flatMap(x => x.parts.map(p => p.de)).filter(t => t !== b.parts[k].de)).slice(0, 1);
+  const samePart = shuffle(b.parts.filter((_, j) => j !== k).map(p => p.de)).slice(0, 1);
+  blkCur.popts = shuffle([b.parts[k].de, ...samePart, ...otherParts]);
+  blkCur.pf = null; blkCur.pp = null; blkCur.ans = null; blkCur.heard = '';
+}
+function blkDoneStep() { goalAdd('bl'); }
+function viewBlokDetay() {
+  if (!blkCur || !BLK[blkCur.id] && blkCur.step !== 'mix' && blkCur.step !== 'voice') { tab = 'blok'; return viewBlok(); }
+  const step = blkCur.step;
+  if (step === 'tani') {
+    const b = BLK[blkCur.id], [a, z] = blkSplit(b), ex = b.parts[0];
+    return blkSteps(1) + `<div class="ssec">Yeni blok</div>
+      <div class="join">${yb(blkFrame(b), 'xl')}</div>
+      <p style="margin:0;font-size:16px">= <b>${esc(b.tr)}</b></p>
+      ${canSpeak() ? `<div class="row"><button class="btn" data-say="${esc(blkSent(b, ex))}">${ICON.play} Örnek dinle</button><button class="btn" data-sayslow="${esc(blkSent(b, ex))}">${ICON.slow} Yavaş</button></div>` : ''}
+      <div class="ssec">Bu bloğa takılan parçalar · dokun, dinle</div>
+      <div class="join">${b.parts.map(p => `<button class="blkbtn" data-say="${esc(blkSent(b, p))}" title="${esc(p.tr)}">${rb(p.de)}</button>`).join('')}</div>
+      <div class="stack" style="gap:6px">${b.parts.slice(0, 3).map(p => `<div class="bex"><span>${p.em}</span><div><b lang="de">${esc(blkSent(b, p))}</b><span>${esc(p.tr)}</span></div></div>`).join('')}</div>
+      ${b.w ? `<div class="bbad">❌ Kelime kelime kurarsan: <s lang="de">${esc(b.w)}</s><br>✅ Blokla: <b lang="de">${esc(blkSent(b, ex))}</b></div>` : ''}
+      <button class="btn primary wide" data-act="blkgo" style="min-height:50px">Anladım · Takmayı dene →</button>`;
+  }
+  if (step === 'tak') {
+    const b = BLK[blkCur.id], [a, z] = blkSplit(b), n = b.parts.length;
+    if (blkCur.i >= n) return blkSteps(2) + `<section class="sheet stack"><h3>✓ Takma adımı tamam</h3><p class="muted" style="margin:0">${blkCur.ok} / ${n} doğru. Son adım: kalıbı ve parçayı kendin seç.</p>
+      <button class="btn primary wide" data-act="blkgo">Kendin kur →</button></section>`;
+    const p = b.parts[blkCur.order[blkCur.i]], done = blkCur.ans !== null, right = blkCur.order[blkCur.i];
+    return blkSteps(2) + `<div class="muted small">${blkCur.i + 1} / ${n}</div>
+      <div class="bscene"><span class="em">${p.em}</span><div><b>${esc(p.tr)}</b><span>Almancasını kur: kırmızı parçayı tak.</span></div></div>
+      <div class="join">${yb(a)}${done ? rb(b.parts[blkCur.ans].de, blkCur.ans === right ? 'okb' : 'nob') : '<span class="bslot">buraya tak</span>'}${z ? yb(z) : ''}</div>
+      <div class="bopts">${blkCur.opts.map(k => `<button class="blkopt${done ? (k === right ? ' good' : k === blkCur.ans ? ' bad' : '') : ''}" data-blktak="${k}" ${done ? 'disabled' : ''}>${rb(b.parts[k].de)}</button>`).join('')}</div>
+      ${done ? `<div class="bok ${blkCur.ans === right ? '' : 'no'}"><span>${blkCur.ans === right ? '✓ Doğru' : '✗ Doğrusu'}</span><b lang="de">${esc(blkSent(b, p))}</b><span class="muted">= ${esc(p.tr)}</span></div>
+        <button class="btn primary wide" data-act="blknext">Devam</button>` : ''}`;
+  }
+  if (step === 'kur' || step === 'mix') {
+    const n = blkCur.qs.length;
+    if (blkCur.i >= n) {
+      const fin = step === 'kur' ? `<p class="muted" style="margin:0">Bu bloğu öğrendin. Kütüphanene eklendi; tekrarı ileride karışık turda gelecek.</p>` : '';
+      const nx = blkNext();
+      return blkSteps(3) + `<section class="sheet stack"><h3>${step === 'kur' ? '🎉 Blok öğrenildi' : 'Karışık tekrar bitti'}</h3><div class="today"><div class="n-rev"><strong>${blkCur.ok} / ${n}</strong><span>doğru</span></div></div>${fin}
+        ${nx ? `<button class="btn primary wide" data-blk="${nx.id}">Sıradaki blok: ${esc(blkFrame(nx))} →</button>` : ''}
+        <button class="btn wide" data-go="kutuphane">Blok kütüphanem</button></section>`;
+    }
+    const [id, k] = blkCur.qs[blkCur.i], b = BLK[id], p = b.parts[k], done = blkCur.ans !== null;
+    const fsel = blkCur.pf, psel = blkCur.pp;
+    const built = fsel ? (() => { const [a, z] = blkSplit(BLK[fsel]); return yb(a) + (psel ? rb(psel) : '<span class="bslot">parça seç</span>') + (z ? yb(z) : ''); })() : (psel ? '<span class="bslot">kalıp seç</span>' + rb(psel) : '<span class="bslot">kalıp ve parça seç</span>');
+    return (step === 'kur' ? blkSteps(3) : `<div class="ssec">Karışık tekrar</div>`) + `<div class="muted small">${blkCur.i + 1} / ${n}</div>
+      <div class="bscene blue"><span class="em">${p.em}</span><div><b>${esc(p.tr)}</b><span>Almancasını bloklarla kur.</span></div></div>
+      <div class="join bbuilt ${done ? (blkCur.ans ? 'good' : 'bad') : ''}">${built}</div>
+      <div class="ssec">Kalıplar</div><div class="join">${blkCur.fopts.map(f => `<button class="blkbtn${fsel === f ? ' sel' : ''}" data-blkf="${f}" ${done ? 'disabled' : ''}>${yb(blkFrame(BLK[f]))}</button>`).join('')}</div>
+      <div class="ssec">Parçalar</div><div class="join">${blkCur.popts.map(t => `<button class="blkbtn${psel === t ? ' sel' : ''}" data-blkp="${esc(t)}" ${done ? 'disabled' : ''}>${rb(t)}</button>`).join('')}</div>
+      ${done ? `<div class="bok ${blkCur.ans ? '' : 'no'}"><span>${blkCur.ans ? '✓ Doğru' : '✗ Doğrusu'}</span><b lang="de">${esc(blkSent(b, p))}</b></div><button class="btn primary wide" data-act="blknext">Devam</button>`
+        : `<button class="btn primary wide" data-act="blkcheck" ${fsel && psel ? '' : 'disabled'}>Kontrol et</button>`}`;
+  }
+  if (step === 'voice') {
+    const n = blkCur.qs.length;
+    if (blkCur.i >= n) return `<section class="sheet stack"><h3>Sesli kur bitti</h3><div class="today"><div class="n-rev"><strong>${blkCur.ok} / ${n}</strong><span>doğru</span></div></div><button class="btn wide" data-go="kutuphane">Blok kütüphanem</button></section>`;
+    const [id, k] = blkCur.qs[blkCur.i], b = BLK[id], p = b.parts[k], done = blkCur.ans !== null;
+    return `<div class="ssec">🎤 Sesli kur</div><div class="muted small">${blkCur.i + 1} / ${n}</div>
+      <div class="bscene blue"><span class="em">${p.em}</span><div><b>${esc(p.tr)}</b><span>Almancasını bloklarla sesli söyle.</span></div></div>
+      <div class="tip">İpucu: kalıp ${yb(blkFrame(b))}</div>
+      ${!done ? `<button class="bmic${blkCur.listening ? ' on' : ''}" data-act="blkmic" aria-label="Konuşmaya başla">🎤</button>
+        <p class="muted small" style="text-align:center;margin:0">${blkCur.listening ? 'Dinliyorum… şimdi söyle.' : SR ? 'Mikrofona dokun ve cümleyi söyle.' : 'Bu tarayıcıda ses tanıma yok. Cümleyi sesli söyle, sonra cevabı gör.'}</p>
+        <button class="btn wide" data-act="blkreveal">Cevabı göster</button>`
+      : `${blkCur.heard ? `<div class="muted small">Duyduğum: <b lang="de">${esc(blkCur.heard)}</b></div>` : ''}
+        <div class="bok ${blkCur.ans ? '' : 'no'}"><span>${blkCur.ans === true ? '✓ Doğru söyledin' : blkCur.ans === false ? '✗ Tam olmadı · doğrusu' : 'Doğrusu'}</span><b lang="de">${esc(blkSent(b, p))}</b></div>
+        ${canSpeak() ? `<button class="btn wide" data-say="${esc(blkSent(b, p))}">${ICON.play} Dinle</button>` : ''}
+        <button class="btn primary wide" data-act="blknext">Devam</button>`}`;
+  }
+  return viewBlok();
+}
+function viewKutuphane() {
+  const learned = BLOCKS.filter(b => blkState(b.id).st >= 3), now = Date.now();
+  const due = learned.filter(b => (blkState(b.id).due || 0) <= now).length, bs = S.blkStats || { n: 0, ok: 0 };
+  return secHead('Blok kütüphanem', '') + `<div class="stats3"><div><b>${learned.length}</b><span>öğrenilen blok</span></div><div><b>${bs.n}</b><span>kurulan cümle</span></div><div><b>%${bs.n ? Math.round(100 * bs.ok / bs.n) : 0}</b><span>doğru</span></div></div>
+    ${learned.length ? `<div class="ssec">Öğrendiğin bloklar</div><div class="join">${learned.map(b => `<button class="blkbtn" data-blk="${b.id}">${yb(blkFrame(b))}</button>`).join('')}</div>
+      <div class="ssec">Parçalar</div><div class="join">${learned.flatMap(b => b.parts.slice(0, 2)).slice(0, 12).map(p => rb(p.de)).join('')}</div>`
+      : '<p class="muted">Henüz öğrenilen blok yok. Bir bloğun 3 adımını bitirince burada görünür.</p>'}
+    <button class="btn primary wide" data-act="blkmix" ${learned.length >= 2 ? '' : 'disabled'}>🔁 Karışık tekrar · 10 cümle${due ? ` · ${due} blok tekrar zamanı` : ''}</button>
+    <button class="btn wide" data-act="blkvoice" ${learned.length ? '' : 'disabled'}>🎤 Sesli kur (isteğe bağlı)</button>
+    ${learned.length < 2 ? '<p class="muted small" style="margin:0">Karışık tekrar için en az 2 blok öğrenmelisin.</p>' : ''}`;
+}
+/* Ses tanıma (Chrome / Android: webkitSpeechRecognition) */
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
+const deNorm = x => x.toLowerCase().replace(/ß/g, 'ss').replace(/[.,!?;:„“"']/g, '').replace(/\s+/g, ' ').trim();
+function blkVoiceCheck(heard) {
+  const [id, k] = blkCur.qs[blkCur.i], target = deNorm(blkSent(BLK[id], BLK[id].parts[k])).split(' ');
+  const got = new Set(deNorm(heard).split(' ')); const hit = target.filter(w => got.has(w)).length;
+  return hit / target.length >= 0.8;
+}
+function blkStat(ok) { S.blkStats = S.blkStats || { n: 0, ok: 0 }; S.blkStats.n++; if (ok) S.blkStats.ok++; save(); }
+function blkHandle(t, a) {
+  if (t && t.dataset.blk) { blkOpen(t.dataset.blk); return true; }
+  if (t && t.dataset.blklvl) { S.settings.blkLvl = t.dataset.blklvl; save(); render(); return true; }
+  if (t && t.dataset.blktak !== undefined) { if (blkCur.ans !== null) return true; const k = +t.dataset.blktak, b = BLK[blkCur.id], right = blkCur.order[blkCur.i]; blkCur.ans = k; if (k === right) blkCur.ok++; blkStat(k === right); speak(blkSent(b, b.parts[right])); render(); return true; }
+  if (t && t.dataset.blkf) { blkCur.pf = t.dataset.blkf; render(); return true; }
+  if (t && t.dataset.blkp !== undefined) { blkCur.pp = t.dataset.blkp; render(); return true; }
+  if (t && t.dataset.sayslow) { speak(t.dataset.sayslow, true); return true; }
+  if (!a) return false;
+  if (a === 'blkgo') { const b = blkCur.id, st = blkState(b).st;
+    if (blkCur.step === 'tani') { if (st < 1) { blkSet(b, { st: 1 }); blkDoneStep(); } blkCur.step = 'tak'; blkPrepTak(); }
+    else if (blkCur.step === 'tak') { if (st < 2) { blkSet(b, { st: 2 }); blkDoneStep(); } blkPrepKur([b]); }
+    render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'blknext') { blkCur.i++;
+    if (blkCur.step === 'tak') { if (blkCur.i < BLK[blkCur.id].parts.length) blkQTak(); }
+    else if (blkCur.i < blkCur.qs.length) blkQKur();
+    else if (blkCur.step === 'kur') { const b = blkCur.id; if (blkState(b).st < 3) { blkSet(b, { st: 3, due: Date.now() + DAY, iv: 1 }); blkDoneStep(); } }
+    else if (blkCur.step === 'mix') { const now = Date.now(); for (const id of new Set(blkCur.qs.map(q => q[0]))) { const s = blkState(id); const iv = Math.min(60, (s.iv || 1) * 2); blkSet(id, { iv, due: now + iv * DAY }); } goalAdd('bl'); }
+    render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'blkcheck') { const [id, k] = blkCur.qs[blkCur.i]; const ok = blkCur.pf === id && blkCur.pp === BLK[id].parts[k].de; blkCur.ans = ok; if (ok) blkCur.ok++; blkStat(ok); speak(blkSent(BLK[id], BLK[id].parts[k])); render(); return true; }
+  if (a === 'blkmix') { const now = Date.now(); const learned = BLOCKS.filter(b => blkState(b.id).st >= 3); const due = learned.filter(b => (blkState(b.id).due || 0) <= now);
+    const ids = (due.length >= 2 ? due : learned).map(b => b.id); blkCur = { id: null }; blkPrepKur(ids, 10, 'mix'); tab = 'blokdetay'; render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'blkvoice') { const learned = BLOCKS.filter(b => blkState(b.id).st >= 3).map(b => b.id); blkCur = { id: null }; blkPrepKur(learned, 5, 'voice'); tab = 'blokdetay'; render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'blkreveal') { blkCur.ans = 'shown'; const [id, k] = blkCur.qs[blkCur.i]; speak(blkSent(BLK[id], BLK[id].parts[k])); render(); return true; }
+  if (a === 'blkmic') {
+    if (!SR) { toast('Bu tarayıcıda ses tanıma yok'); return true; }
+    if (blkCur.listening) return true;
+    const r = new SR(); r.lang = 'de-DE'; r.interimResults = false; r.maxAlternatives = 3;
+    blkCur.listening = true; render();
+    r.onresult = e => { const alts = [...e.results[0]].map(x => x.transcript); const ok = alts.some(blkVoiceCheck); blkCur.heard = alts[0] || ''; blkCur.ans = ok; if (ok) blkCur.ok++; blkStat(ok); };
+    r.onerror = e => { blkCur.listening = false; toast(e.error === 'not-allowed' ? 'Mikrofon izni verilmedi' : 'Ses anlaşılamadı, tekrar dene'); render(); };
+    r.onend = () => { blkCur.listening = false; render(); };
+    try { r.start(); } catch (e) { blkCur.listening = false; render(); }
+    return true; }
+  return false;
+}
+
 function viewSession() {
   const c = counts();
   const left = sess.mode === 'weak' ? sess.weakQueue.length : c.learn + c.rev + c.fresh;
@@ -5928,6 +6146,7 @@ document.addEventListener('click', e => {
   if (e.target.closest('[data-tapreveal]') && !e.target.closest('a,button')) { reveal(); return; }
   { const gz = e.target.closest('[data-go]'); if (gz && !e.target.closest('a') && (!e.target.closest('button') || e.target.closest('button') === gz || e.target.closest('button').dataset.go)) { tab = (e.target.closest('button') && e.target.closest('button').dataset.go) || gz.dataset.go; render(); $('#main').scrollTop = 0; return; } }
   const t = e.target.closest('button,[data-edit]'); if (!t) return;
+  if (blkHandle(t, t.dataset.act)) return;
   if (t.dataset.gde || t.dataset.gtr) { gameTap(t); return; }
   if (t.classList.contains('w')) { showWord(t); return; }
   if (t.dataset.learn) { learnSub = t.dataset.learn; reader = null; lesson = null; render(); return; }
