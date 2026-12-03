@@ -410,6 +410,7 @@ em.tk{background:var(--accent-bg);color:var(--accent)} em.tc{background:var(--am
 .kme>span:nth-child(2){flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.kme b{display:block;font-size:16px}.kme span span{font-size:12.5px;opacity:.92}.kme>svg{width:20px;height:20px;flex:none}
 .ktiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:8px}
 .ktile{display:flex;flex-direction:column;align-items:center;gap:3px;padding:11px 6px;background:var(--sheet);border:1px solid var(--line);border-radius:14px;color:var(--ink);text-align:center;min-height:96px;justify-content:center}
+.kgrp{font-weight:700;font-size:14.5px;margin:2px 0 -4px}
 .ktile .e{font-size:24px}.ktile b{font-size:13px;line-height:1.25}
 .kph{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;background:var(--sheet);border:1px solid var(--line);border-radius:14px}
 .kph.hear{border-left:4px solid var(--green)}
@@ -5846,13 +5847,13 @@ function blkHandle(t, a) {
 /* ============ Cep kılavuzu: duruma göre hazır cümleler (Türkçe okunuşlu) + Kendimi tanıtıyorum ============ */
 const KIL = (() => { const out = []; if (typeof KILAVUZ_RAW === 'undefined') return out; let t = null, sec = 's';
   for (const raw of KILAVUZ_RAW.split('\n')) { const l = raw.trim(); if (!l) continue;
-    if (l[0] === '=') { const p = l.slice(1).split('|'); t = { id: p[0], sec: p[1], em: p[2], ad: p[3], s: [], h: [] }; out.push(t); continue; }
+    if (l[0] === '=') { const p = l.slice(1).split('|'); t = { id: p[0], sec: p[1], em: p[2], ad: p[3], grp: p[4] || '', s: [], h: [] }; out.push(t); continue; }
     if (l === '>s' || l === '>h') { sec = l[1]; continue; }
     if (t) { const p = l.split('|'); t[sec].push({ tr: p[0], de: p[1], pr: p[2] || '', tip: p[3] || '', k: t.id + ':' + sec + t[sec].length, hear: sec === 'h' }); } }
   return out; })();
 const KILT = Object.fromEntries(KIL.map(t => [t.id, t]));
 const KIL_ALL = KIL.flatMap(t => [...t.s, ...t.h]);
-const KIL_B = ['🩺 Doktorda', '🦷 Dişçide', '💊 Eczanede', '🏦 Bankada', '📮 Postanede', '🏛️ Bürgeramt', '🛂 Ausländerbehörde', '💼 Jobcenter', '🛒 Markette', '🍽️ Restoranda', '🚆 Trende', '🏠 Ev ve kira', '🏫 Okul', '🆘 Acil durum'];
+const KIL_GRP_IC = { 'Sağlık': '🏥', 'Resmî işler': '🏛️', 'Alışveriş': '🛍️', 'Yol ve seyahat': '🧳', 'Günlük yaşam': '🏡' };
 let kilCur = null, kilCard = null, kilQ = '';
 const kilKnown = () => (S.kil = S.kil || {});
 function kilStat(list) { const k = kilKnown(); return list.filter(x => k[x.k]).length; }
@@ -5869,11 +5870,11 @@ function viewKilavuz() {
   const tile = t => { const all = [...t.s, ...t.h], n = kilStat(all); return `<button class="ktile" data-kil="${t.id}"><span class="e" aria-hidden="true">${t.em}</span><b>${esc(t.ad)}</b><span class="muted small">${n ? `${n} / ${all.length} ✓` : `${all.length} cümle`}</span></button>`; };
   const T = S.tanit;
   return secHead('Cep kılavuzu', 'Nerede ne denir? Türkçe okunuşlu hazır cümleler')
-    + `<div class="hsearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="kq" type="search" value="${esc(kilQ)}" placeholder="Ara: teşekkür, saat, Danke…" autocomplete="off" spellcheck="false" aria-label="Kılavuzda ara"></div>
+    + `<div class="hsearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="kilq" type="search" value="${esc(kilQ)}" placeholder="Ara: randevu, kira, Termin…" autocomplete="off" spellcheck="false" aria-label="Kılavuzda ara"></div>
     <div id="kres" class="stack" style="gap:8px">${kilSearch()}</div>
     <button class="kme" data-act="${T ? 'kilmetin' : 'kiltanit'}"><span class="e" aria-hidden="true">🙋</span><span><b>Kendimi tanıtıyorum</b><span>${T ? 'Tanıtım metnin hazır · dinle ve ezberle' : 'Bilgilerini yaz, tanıtım metnin hazır olsun'}</span></span>${CHEV}</button>
     <div class="ssec">A · Günlük konuşma</div><div class="ktiles">${KIL.filter(t => t.sec === 'A').map(tile).join('')}</div>
-    <div class="ssec">B · Nerede?</div><div class="tip">Yakında: ${KIL_B.map(esc).join(' · ')} ve diğer durumlar. Her konuda söyleyeceklerin ve karşı taraftan duyacakların olacak.</div>`;
+    <div class="ssec">B · Nerede?</div>${[...new Set(KIL.filter(t => t.sec === 'B').map(t => t.grp))].map(g => `<div class="kgrp">${KIL_GRP_IC[g] || ''} ${esc(g)}</div><div class="ktiles">${KIL.filter(t => t.sec === 'B' && t.grp === g).map(tile).join('')}</div>`).join('')}`;
 }
 function viewKilKonu() {
   const t = KILT[kilCur.id], tb = kilCur.tab, list = t[tb];
@@ -6454,7 +6455,7 @@ document.addEventListener('input', e => {
   if (e.target.id === 'ans' && /\n/.test(e.target.value)) { e.target.value = e.target.value.replace(/\n/g, ' ').trim(); reveal(); return; }
   if (e.target.id === 'hq') { homeSuggest(e.target.value); return; }
   if (e.target.id === 'kq') { kelQ = e.target.value; const k = $('#klist'); if (k) k.innerHTML = kelList(); return; }
-  if (e.target.id === 'kq') { kilQ = e.target.value; const r = $('#kres'); if (r) r.innerHTML = kilSearch(); return; }
+  if (e.target.id === 'kilq') { kilQ = e.target.value; const r = $('#kres'); if (r) r.innerHTML = kilSearch(); return; }
   if (e.target.id === 'sq') { searchQ = e.target.value; const r = $('#sres'); if (r) r.innerHTML = searchResults(); return; }
   if (e.target.id === 'q') { listState.q = e.target.value; listState.limit = 150; listState.focus = true; render(); }
   else if (e.target.id === 'setRate') { S.settings.rate = +e.target.value; $('#rateVal').textContent = S.settings.rate.toFixed(2); }
