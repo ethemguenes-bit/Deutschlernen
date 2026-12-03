@@ -5873,6 +5873,19 @@ function viewKilavuz() {
     + `<div class="hsearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="kilq" type="search" value="${esc(kilQ)}" placeholder="Ara: randevu, kira, Termin…" autocomplete="off" spellcheck="false" aria-label="Kılavuzda ara"></div>
     <div id="kres" class="stack" style="gap:8px">${kilSearch()}</div>
     <button class="kme" data-act="${T ? 'kilmetin' : 'kiltanit'}"><span class="e" aria-hidden="true">🙋</span><span><b>Kendimi tanıtıyorum</b><span>${T ? 'Tanıtım metnin hazır · dinle ve ezberle' : 'Bilgilerini yaz, tanıtım metnin hazır olsun'}</span></span>${CHEV}</button>
+    <details class="how ktav"><summary>💡 Tavsiyeler · Ezber konuşmamı hızlandırır mı?</summary>
+      <p class="small" style="margin:12px 0 0;line-height:1.55"><b>Evet.</b> Kelime kelime cümle kurmak yavaştır: kelimeyi, artikeli, fiilin yerini düşünürsün. Ezberlenmiş bir cümle ise tek parça olarak hazır gelir; aklın karşındakini anlamaya ve ne söyleyeceğine kalır. Anadili konuşanlar da konuşmalarının büyük kısmında bu hazır kalıpları kullanır. "Duyacakların" listesini bilmek de karşındakini daha hızlı anlamanı sağlar.</p>
+      <ol class="method">
+        <li><span><b>Sesli söyle.</b> Sessiz okumak ezberletir ama konuşturmaz; ağzın kalıba alışmalı.</span></li>
+        <li><span><b>Dinle ve hemen tekrar et.</b> 🔊 ile dinle, aynı tonla tekrar et. Önce 🐢 yavaş, sonra normal hızda.</span></li>
+        <li><span><b>Okunuşu bir süre sonra bırak.</b> Türkçe okunuş başlangıçta yardımcıdır ama bazı Almanca sesleri (ch, r) tam veremez. Birkaç tekrardan sonra Almanca yazılışa ve sese odaklan.</span></li>
+        <li><span><b>Kalıbın bir parçasını değiştir.</b> <i lang="de">Ich habe seit drei Tagen Fieber</i> → <i lang="de">seit zwei Wochen Husten</i>. Böylece ezber, kendi cümlen olur. <b>Kalıp blokları</b> bunun için birebir.</span></li>
+        <li><span><b>Az ama her gün.</b> Günde 10–15 dakika, bir konu: Kartla çalış, bilmediklerin tekrar gelsin. Ertesi gün aynı konuya kısaca bak.</span></li>
+        <li><span><b>Gerçek hayatta kullan.</b> Markette, doktorda, Bürgeramt'ta öğrendiğin 1–2 cümleyi bilerek söyle. Bir kez gerçekten kullandığın cümle kalıcı olur.</span></li>
+        <li><span><b>Kendini tanıtma metnini tamamen ezberle.</b> Sınavın ilk bölümü ve günlük tanışmalar için en hızlı kazanç budur.</span></li>
+      </ol>
+      <p class="muted small" style="margin:12px 0 0;line-height:1.55"><b>Gerçekçi beklenti:</b> Birkaç hafta düzenli çalışırsan sık karşılaştığın durumlarda (selamlaşma, randevu, alışveriş, doktor) belirgin şekilde daha hızlı ve rahat konuşursun. Serbest sohbette de yavaş yavaş hızlanırsın; orada asıl ilerlemeyi bol dinleme ve gerçek konuşma pratiği getirir.</p>
+    </details>
     <div class="ssec">A · Günlük konuşma</div><div class="ktiles">${KIL.filter(t => t.sec === 'A').map(tile).join('')}</div>
     <div class="ssec">B · Nerede?</div>${[...new Set(KIL.filter(t => t.sec === 'B').map(t => t.grp))].map(g => `<div class="kgrp">${KIL_GRP_IC[g] || ''} ${esc(g)}</div><div class="ktiles">${KIL.filter(t => t.sec === 'B' && t.grp === g).map(tile).join('')}</div>`).join('')}`;
 }
