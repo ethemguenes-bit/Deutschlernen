@@ -403,6 +403,39 @@ em.tk{background:var(--accent-bg);color:var(--accent)} em.tc{background:var(--am
 .pbar2{height:7px;border-radius:9px;background:var(--line)}.pbar2 i{display:block;height:100%;border-radius:9px}
 .tip{background:var(--accent-bg);border-radius:12px;padding:10px 12px;font-size:13.5px;line-height:1.55}
 .big.b4{background:linear-gradient(135deg,#7c3aed,#9b5cf6)}
+.big.b5{background:linear-gradient(135deg,#be3455,#dd5a77)}
+:root{--pink:#be3455;--pink-bg:rgba(190,52,85,.13)}
+.kme{display:flex;align-items:center;gap:12px;width:100%;padding:13px 14px;border:0;border-radius:18px;background:linear-gradient(135deg,#be3455,#dd5a77);color:#fff;text-align:left}
+.kme .e{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.22);display:grid;place-items:center;font-size:22px;flex:none}
+.kme>span:nth-child(2){flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.kme b{display:block;font-size:16px}.kme span span{font-size:12.5px;opacity:.92}.kme>svg{width:20px;height:20px;flex:none}
+.ktiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:8px}
+.ktile{display:flex;flex-direction:column;align-items:center;gap:3px;padding:11px 6px;background:var(--sheet);border:1px solid var(--line);border-radius:14px;color:var(--ink);text-align:center;min-height:96px;justify-content:center}
+.ktile .e{font-size:24px}.ktile b{font-size:13px;line-height:1.25}
+.kph{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;background:var(--sheet);border:1px solid var(--line);border-radius:14px}
+.kph.hear{border-left:4px solid var(--green)}
+.kph .kt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.kph b{font-size:14.5px}
+.kph p{margin:0;font-family:var(--f-sent);font-size:17px;color:var(--accent);font-weight:600}
+.kph i,.kflip i,.tmetin i{color:var(--amber);font-size:13px}
+.khear{font-style:normal;font-size:11px;font-weight:700;color:var(--green);text-transform:uppercase;letter-spacing:.05em}
+.ktip{font-size:12.5px;color:var(--ink-soft);margin-top:2px}
+.kbt{display:flex;flex-direction:column;gap:4px}
+.kflip{display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center;padding:22px 16px;background:var(--sheet);border:1px solid var(--line);border-radius:22px;min-height:260px;justify-content:center}
+.kflip .q{font-size:21px;line-height:1.35}.kflip hr{width:60%;border:0;border-top:1px dashed var(--line);margin:2px 0}
+.kflip .de{margin:0;font-family:var(--f-sent);font-size:22px;color:var(--accent);font-weight:600}
+.kno{background:var(--red-bg);color:var(--red);border-color:transparent}.kyes{background:var(--green-bg);color:var(--green);border-color:transparent}
+.kpink{background:var(--pink);color:#fff;border-color:var(--pink)}
+.tform{display:flex;flex-direction:column;gap:12px}
+.t2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tfld{display:flex;flex-direction:column;gap:5px;min-width:0}.tfld>span{font-size:12.5px;font-weight:700;color:var(--ink-soft)}
+.tfld input,.tfld select{width:100%;min-height:44px;padding:9px 11px;border:1px solid var(--line);border-radius:12px;background:var(--sheet);color:var(--ink);font:inherit;font-size:16px}
+.tchips{display:flex;flex-wrap:wrap;gap:6px}
+.tchips button{border:1px solid var(--line);background:var(--sheet);color:var(--ink);border-radius:999px;padding:7px 13px;font-weight:600;font-size:14px;min-height:38px}
+.tchips button[aria-pressed="true"]{background:var(--pink);border-color:var(--pink);color:#fff}
+.tmetin{display:flex;flex-direction:column}
+.tl{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px dashed var(--line)}.tl:last-child{border:0}
+.tl>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.tl p{margin:0;font-family:var(--f-sent);font-size:17px;color:var(--accent);font-weight:600}
+.tl mark{background:var(--pink-bg);color:var(--rose);border-radius:5px;padding:0 3px}
 .blk{display:inline-flex;align-items:center;font-weight:800;font-size:15px;padding:9px 13px;border-radius:10px;position:relative;box-shadow:0 3px 0 rgba(0,0,0,.18);line-height:1.2}
 .blk.y{background:#f4c430;color:#3b2a00}.blk.r{background:#e0453a;color:#fff}
 .blk.xl{font-size:20px;padding:13px 18px}
@@ -596,6 +629,7 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="blocks.js"></script>
+<script src="kilavuz.js"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5214,8 +5248,8 @@ function speak(text, slow) {
 }
 
 /* ---------- rendering ---------- */
-const TAB_PARENT = { blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', read: 'cumle', game: 'kelime' };
-const NAV_OF = { blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', read: 'study', game: 'study', quiz: 'study' };
+const TAB_PARENT = { kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', read: 'cumle', game: 'kelime' };
+const NAV_OF = { kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', read: 'study', game: 'study', quiz: 'study' };
 function renderHeader() {
   const hb = $('.hback'); if (hb) hb.hidden = !TAB_PARENT[tab];
   $('#hStreak').textContent = streak();
@@ -5237,6 +5271,11 @@ function render() {
   else if (tab === 'blok') v.innerHTML = viewBlok();
   else if (tab === 'blokdetay') v.innerHTML = viewBlokDetay();
   else if (tab === 'kutuphane') v.innerHTML = viewKutuphane();
+  else if (tab === 'kilavuz') v.innerHTML = viewKilavuz();
+  else if (tab === 'kilkonu') v.innerHTML = viewKilKonu();
+  else if (tab === 'kilkart') v.innerHTML = viewKilKart();
+  else if (tab === 'tanit') v.innerHTML = viewTanit();
+  else if (tab === 'tanitmetin') v.innerHTML = viewTanitMetin();
   else if (tab === 'quiz') v.innerHTML = viewQuiz();
   else if (tab === 'stats') v.innerHTML = viewStats();
   else v.innerHTML = viewSettings();
@@ -5336,7 +5375,7 @@ function sectionStats() {
   return { sinav: { n: sn, t: st, p: Math.min(100, Math.round(100 * sn / st)) }, kelime: { n: kn, t: kt, p: Math.min(100, Math.round(100 * kn / kt)), due, cards: Object.keys(cards).length },
     cumle: { n: cl, t: ct, p: ct ? Math.round(100 * cl / ct) : 0 } };
 }
-const SEC_ICON = { sinav: '📝', kelime: '🖼️', cumle: '💬', blok: '🧱' };
+const SEC_ICON = { sinav: '📝', kelime: '🖼️', cumle: '💬', blok: '🧱', kilavuz: '🧭' };
 function viewHome() {
   const tasks = goalTasks(), done = tasks.filter(t => t.ok).length, R = 22, C = 2 * Math.PI * R;
   const st = sectionStats(), last = lastRehber(), c = counts(), left = c.learn + c.rev + c.fresh;
@@ -5354,6 +5393,8 @@ function viewHome() {
       `<button class="go" data-go="cumle">${esc(LEVEL_LABEL[S.settings.level || 'all'] === 'Tümü' ? 'Tüm seviyeler' : LEVEL_LABEL[S.settings.level])} · ${left ? left + ' cümle bekliyor' : 'Seviye seç'} →</button>`)}
     ${card('blok', 'b4', 'Kalıp blokları', 'Almancayı kelime kelime değil, hazır bloklarla kur', Math.round(100 * BLOCKS.filter(b => blkState(b.id).st >= 3).length / (BLOCKS.length || 1)),
       blkNext() ? `<button class="go" data-blk="${blkNext().id}">Sıradaki blok: ${esc(blkFrame(blkNext()))} →</button>` : `<button class="go" data-act="blkmix">Karışık tekrar →</button>`)}
+    ${card('kilavuz', 'b5', 'Cep kılavuzu', 'Nerede ne denir? Türkçe okunuşlu hazır cümleler', Math.round(100 * kilStat(KIL_ALL) / (KIL_ALL.length || 1)),
+      S.tanit ? `<button class="go" data-go="kilavuz">Kılavuzu aç →</button>` : `<button class="go" data-act="kiltanit">Kendimi tanıtıyorum →</button>`)}
     <details class="how"><summary>Nasıl çalışmalıyım?</summary>
       <ol class="method">
         <li><span>Her gün <b>bugünkü hedefi</b> tamamla: kelime ve cümle kartları, bir mektup, bir resim ve bir alıştırma.</span></li>
@@ -5438,6 +5479,7 @@ function searchResults() {
   const hits = [];
   for (const w of KEL) if (homeNorm(w.de + ' ' + w.tr).includes(q)) hits.push({ tag: 'Kelime', cls: 'tk', de: w.de, tr: w.tr + ' · ' + w.lvl, say: w.de });
   for (const s of allSentences()) if (homeNorm(s.de + ' ' + s.tr).includes(q)) hits.push({ tag: 'Cümle', cls: 'tc', de: s.de, tr: s.tr, say: s.de });
+  for (const x of KIL_ALL) if (homeNorm(x.de + ' ' + x.tr).includes(q)) hits.push({ tag: 'Kılavuz', cls: 'tc', de: x.de, tr: x.tr, say: x.de });
   for (const m of Object.values(REHBER_MENU)) for (const [g, items] of m.groups) for (const [id, n] of items) if (homeNorm(n).includes(q)) hits.push({ tag: 'Sınav · ' + m.title, cls: 'ts', de: n, tr: g.split(' · ')[1] || g, href: 'rehber.html#/s/' + id });
   const shown = hits.slice(0, 60);
   return `<p class="muted small" style="margin:0">${hits.length} sonuç${hits.length > 60 ? ' · ilk 60' : ''}</p>`
@@ -5801,6 +5843,172 @@ function blkHandle(t, a) {
   return false;
 }
 
+/* ============ Cep kılavuzu: duruma göre hazır cümleler (Türkçe okunuşlu) + Kendimi tanıtıyorum ============ */
+const KIL = (() => { const out = []; if (typeof KILAVUZ_RAW === 'undefined') return out; let t = null, sec = 's';
+  for (const raw of KILAVUZ_RAW.split('\n')) { const l = raw.trim(); if (!l) continue;
+    if (l[0] === '=') { const p = l.slice(1).split('|'); t = { id: p[0], sec: p[1], em: p[2], ad: p[3], s: [], h: [] }; out.push(t); continue; }
+    if (l === '>s' || l === '>h') { sec = l[1]; continue; }
+    if (t) { const p = l.split('|'); t[sec].push({ tr: p[0], de: p[1], pr: p[2] || '', tip: p[3] || '', k: t.id + ':' + sec + t[sec].length, hear: sec === 'h' }); } }
+  return out; })();
+const KILT = Object.fromEntries(KIL.map(t => [t.id, t]));
+const KIL_ALL = KIL.flatMap(t => [...t.s, ...t.h]);
+const KIL_B = ['🩺 Doktorda', '🦷 Dişçide', '💊 Eczanede', '🏦 Bankada', '📮 Postanede', '🏛️ Bürgeramt', '🛂 Ausländerbehörde', '💼 Jobcenter', '🛒 Markette', '🍽️ Restoranda', '🚆 Trende', '🏠 Ev ve kira', '🏫 Okul', '🆘 Acil durum'];
+let kilCur = null, kilCard = null, kilQ = '';
+const kilKnown = () => (S.kil = S.kil || {});
+function kilStat(list) { const k = kilKnown(); return list.filter(x => k[x.k]).length; }
+function kilRow(x) {
+  return `<div class="kph${x.hear ? ' hear' : ''}"><div class="kt">${x.hear ? '<em class="khear">Duyacağın</em>' : ''}<b>${esc(x.tr)}</b><p lang="de">${esc(x.de)}</p>${x.pr ? `<i>(${esc(x.pr)})</i>` : ''}${x.tip ? `<span class="ktip">💡 ${esc(x.tip)}</span>` : ''}</div>`
+    + (canSpeak() ? `<div class="kbt"><button class="iconbtn" data-say="${esc(x.de)}" aria-label="Dinle">${ICON.play}</button><button class="iconbtn" data-sayslow="${esc(x.de)}" aria-label="Yavaş dinle">${ICON.slow}</button></div>` : '') + '</div>';
+}
+function kilSearch() {
+  const q = homeNorm(kilQ.trim()); if (q.length < 2) return '';
+  const hits = KIL_ALL.filter(x => homeNorm(x.tr + ' ' + x.de).includes(q));
+  return `<p class="muted small" style="margin:0">${hits.length} sonuç${hits.length > 30 ? ' · ilk 30' : ''}</p>` + hits.slice(0, 30).map(kilRow).join('');
+}
+function viewKilavuz() {
+  const tile = t => { const all = [...t.s, ...t.h], n = kilStat(all); return `<button class="ktile" data-kil="${t.id}"><span class="e" aria-hidden="true">${t.em}</span><b>${esc(t.ad)}</b><span class="muted small">${n ? `${n} / ${all.length} ✓` : `${all.length} cümle`}</span></button>`; };
+  const T = S.tanit;
+  return secHead('Cep kılavuzu', 'Nerede ne denir? Türkçe okunuşlu hazır cümleler')
+    + `<div class="hsearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="kq" type="search" value="${esc(kilQ)}" placeholder="Ara: teşekkür, saat, Danke…" autocomplete="off" spellcheck="false" aria-label="Kılavuzda ara"></div>
+    <div id="kres" class="stack" style="gap:8px">${kilSearch()}</div>
+    <button class="kme" data-act="${T ? 'kilmetin' : 'kiltanit'}"><span class="e" aria-hidden="true">🙋</span><span><b>Kendimi tanıtıyorum</b><span>${T ? 'Tanıtım metnin hazır · dinle ve ezberle' : 'Bilgilerini yaz, tanıtım metnin hazır olsun'}</span></span>${CHEV}</button>
+    <div class="ssec">A · Günlük konuşma</div><div class="ktiles">${KIL.filter(t => t.sec === 'A').map(tile).join('')}</div>
+    <div class="ssec">B · Nerede?</div><div class="tip">Yakında: ${KIL_B.map(esc).join(' · ')} ve diğer durumlar. Her konuda söyleyeceklerin ve karşı taraftan duyacakların olacak.</div>`;
+}
+function viewKilKonu() {
+  const t = KILT[kilCur.id], tb = kilCur.tab, list = t[tb];
+  return secHead(`${t.em} ${esc(t.ad)}`, `${t.s.length + t.h.length} cümle · ${kilStat([...t.s, ...t.h])} biliniyor`)
+    + pills('data-kiltab', [['s', 'Söyleyeceklerin'], ['h', 'Duyacakların']], tb)
+    + `<button class="btn primary wide" data-act="kilkart">🃏 Kartla çalış (${t.s.length + t.h.length})</button>`
+    + `<div class="stack" style="gap:8px">${list.map(kilRow).join('')}</div>`;
+}
+function kilStartCard(items, title, back) {
+  kilCard = { items: items.slice(), i: 0, open: false, ok: 0, n: items.length, title, back, seen: new Set() };
+  TAB_PARENT.kilkart = back; tab = 'kilkart'; render(); $('#main').scrollTop = 0;
+}
+function viewKilKart() {
+  const c = kilCard;
+  if (!c) return '';
+  if (c.i >= c.items.length) return secHead(esc(c.title), '') + `<section class="sheet stack"><h3>🎉 Bitti</h3><div class="today"><div class="n-rev"><strong>${c.ok} / ${c.n}</strong><span>ilk seferde bildin</span></div></div>
+    <p class="muted" style="margin:0">Bilmediğin cümleler tur içinde tekrar geldi. Yarın yine çalışırsan kalıcı olur.</p>
+    <div class="row"><button class="btn primary" data-act="kilagain" style="flex:1">Yeniden başla</button><button class="btn" data-act="hback" style="flex:1">Geri dön</button></div></section>`;
+  const x = c.items[c.i], p = Math.round(100 * c.i / c.items.length);
+  return secHead(esc(c.title), `${Math.min(c.i + 1, c.items.length)} / ${c.items.length}`)
+    + `<div class="pbar2"><i style="width:${Math.max(3, p)}%;background:var(--pink)"></i></div>
+    <section class="kflip"><span class="muted small">${x.hear ? 'Bunu duyarsan ne anlarsın? Almancası:' : 'Almancası ne? Önce sesli söyle.'}</span><b class="q">${esc(x.tr)}</b>
+      ${c.open ? `<hr><p class="de" lang="de">${esc(x.de)}</p>${x.pr ? `<i>(${esc(x.pr)})</i>` : ''}${canSpeak() ? `<div class="row" style="justify-content:center"><button class="btn" data-say="${esc(x.de)}">${ICON.play} Dinle</button><button class="btn" data-sayslow="${esc(x.de)}">${ICON.slow} Yavaş</button></div>` : ''}${x.tip ? `<div class="tip" style="text-align:left">💡 ${esc(x.tip)}</div>` : ''}`
+        : `<button class="btn primary" data-act="kilflip">Kartı çevir</button>`}</section>
+    ${c.open ? `<div class="row" style="flex-wrap:nowrap"><button class="btn kno" data-act="kilno" style="flex:1">Bilmiyorum</button><button class="btn kyes" data-act="kilyes" style="flex:1">Biliyorum</button></div>` : ''}`;
+}
+/* --- Kendimi tanıtıyorum --- */
+const NUM1 = ['', 'eins', 'zwei', 'drei', 'vier', 'fünf', 'sechs', 'sieben', 'acht', 'neun', 'zehn', 'elf', 'zwölf', 'dreizehn', 'vierzehn', 'fünfzehn', 'sechzehn', 'siebzehn', 'achtzehn', 'neunzehn'];
+const NUM1P = ['', 'ayns', 'tsvay', 'dray', 'fi:r', 'fünf', 'zeks', 'zi:bın', 'aht', 'noyn', 'tse:n', 'elf', 'tsvölf', 'draytse:n', 'firtse:n', 'fünftse:n', 'zehtse:n', 'zi:ptse:n', 'ahtse:n', 'noyntse:n'];
+const NUM10 = ['', '', 'zwanzig', 'dreißig', 'vierzig', 'fünfzig', 'sechzig', 'siebzig', 'achtzig', 'neunzig'];
+const NUM10P = ['', '', 'tsvantsih', 'draysih', 'firtsih', 'fünftsih', 'zehtsih', 'zi:ptsih', 'ahtsih', 'noyntsih'];
+function numDe(n) { n = +n;
+  if (!(n >= 1 && n <= 99)) return [String(n), String(n)];
+  if (n < 20) return [NUM1[n], NUM1P[n]];
+  const u = n % 10, z = Math.floor(n / 10);
+  return u ? [(u === 1 ? 'ein' : NUM1[u]) + 'und' + NUM10[z], (u === 1 ? 'ayn' : NUM1P[u]) + 'unt' + NUM10P[z]] : [NUM10[z], NUM10P[z]]; }
+function trEk(w, back, front) { // Türkçe hâl eki: Ankara'dan, İzmir'den, Köln'de, Erfurt'ta
+  const s = w.trim(), m = /[aıouâûAIOU]/.test((s.match(/[aıoueiöüâûAIOUEİÖÜ]/g) || ['e']).pop()) ? back : front;
+  return s + "'" + (/[fçşhstkp]$/i.test(s) ? m.replace('d', 't') : m); }
+const MEDENI = { ledig: ['Bekâr', 'ledig', 'le:dih', 'Bekârım.'], verheiratet: ['Evli', 'verheiratet', 'ferhayra:tet', 'Evliyim.'], geschieden: ['Boşanmış', 'geschieden', 'geşi:dın', 'Boşandım.'], verwitwet: ['Dul', 'verwitwet', 'fervitvet', 'Eşimi kaybettim.'] };
+function tanitLines(T) {
+  const D = TANIT, L = [], H = s => ({ h: s });
+  const add = (tr, segs, pr) => L.push({ tr, segs, de: segs.map(x => typeof x === 'string' ? x : x.h).join(''), pr });
+  const ad = [T.ad, T.soyad].filter(Boolean).join(' ').trim();
+  if (ad) add(`Adım ${ad}.`, ['Mein Name ist ', H(ad), '.'], `mayn na:me ist ${ad.toLocaleLowerCase('tr')}`);
+  if (+T.yas) add(`${+T.yas} yaşındayım.`, ['Ich bin ', H(String(+T.yas)), ' Jahre alt.'], `ih bin ${numDe(T.yas)[1]} ya:re alt`);
+  const u = D.ulke[+T.ulke || 0], mem = (T.memleket || '').trim();
+  add(`${u[3]} geliyorum${mem ? ', ' + trEk(mem, 'dan', 'den') : ''}.`, ['Ich komme ', H(u[1]), ...(mem ? [', aus ', H(mem)] : []), '.'], `ih kome ${u[2]}${mem ? ', aus ' + mem.toLocaleLowerCase('tr') : ''}`);
+  const sh = (T.sehir || '').trim();
+  if (sh) add(`Şu an ${trEk(sh, 'da', 'de')} oturuyorum.`, ['Ich wohne jetzt in ', H(sh), '.'], `ih vo:ne yetst in ${D.sehir[sh] || sh.toLowerCase()}`);
+  const md = MEDENI[T.medeni] || MEDENI.ledig;
+  add(md[3], ['Ich bin ', H(md[1]), '.'], `ih bin ${md[2]}`);
+  if (T.cocuk !== '' && T.cocuk != null) { const c = +T.cocuk;
+    if (c === 0) add('Çocuğum yok.', ['Ich habe ', H('keine'), ' Kinder.'], 'ih ha:be kayne kindır');
+    else if (c === 1) add('Bir çocuğum var.', ['Ich habe ', H('ein Kind'), '.'], 'ih ha:be ayn kint');
+    else { const [w, p] = numDe(c); add(`${c} çocuğum var.`, ['Ich habe ', H(c <= 12 ? w : String(c)), ' Kinder.'], `ih ha:be ${p} kindır`); } }
+  const j = D.meslek[+T.meslek || 0], f = T.g === 'f', jw = f ? j[2] : j[1], jp = f ? j[4] : j[3], jt = (j[6] || '').split('|');
+  if (j[5] === 'b') add(`${(f ? jt[1] : jt[0]) || j[0]} olarak çalışıyorum.`, ['Ich bin ', H(jw), ' von Beruf.'], `ih bin ${jp} fon beru:f`);
+  else add((f ? jt[1] : jt[0]) || j[0], ['Ich bin ', H(jw), '.'], `ih bin ${jp}`);
+  const ne = D.neden.find(x => x[0] === T.neden) || D.neden[0];
+  if (ne[0] !== 'dogma' && +T.sure) { const n = +T.sure, ay = T.birim === 'a';
+    const de = n === 1 ? (ay ? 'einem Monat' : 'einem Jahr') : `${n <= 12 ? numDe(n)[0] : n} ${ay ? 'Monaten' : 'Jahren'}`;
+    const pr = n === 1 ? (ay ? 'aynım mo:nat' : 'aynım ya:r') : `${numDe(n)[1]} ${ay ? 'mo:natın' : 'ya:rın'}`;
+    add(`${n} ${ay ? 'aydır' : 'yıldır'} Almanya'da yaşıyorum.`, ['Ich lebe seit ', H(de), ' in Deutschland.'], `ih le:be zayt ${pr} in doyçlant`); }
+  { const s = ne[2], i = s.indexOf(ne[0] === 'dogma' ? 'in Deutschland' : ' nach'), hl = ne[0] === 'dogma' ? null : s.slice(8, i);
+    add(ne[4], hl ? ['Ich bin ', H(hl), s.slice(i)] : [s], ne[3]); }
+  const dl = D.dil[+T.dil || 0];
+  add(`Anadilim ${dl[0]} ve Almanca öğreniyorum.`, ['Meine Muttersprache ist ', H(dl[1]), ', und ich lerne Deutsch.'], `mayne mutırşpra:he ist ${dl[2]}, unt ih lerne doyç`);
+  (T.hobi || []).slice(0, 2).forEach((h, i) => { const x = D.hobi[+h]; if (!x) return;
+    add(`${i ? 'Ayrıca' : 'Boş zamanlarımda'} ${x[3]} severim.`, [i ? 'Außerdem ' : 'In meiner Freizeit ', H(x[1]), '.'], `${i ? 'ausırde:m' : 'in maynır fraytsayt'} ${x[2]}`); });
+  return L;
+}
+const tanitDefault = () => ({ g: 'm', ad: '', soyad: '', yas: '', ulke: 0, memleket: '', sehir: '', medeni: 'ledig', cocuk: '', sure: '', birim: 'y', neden: 'is', meslek: 0, dil: 0, hobi: [] });
+function viewTanit() {
+  const T = Object.assign(tanitDefault(), S.tanit || {}), D = TANIT;
+  const ch = (f, list, multi) => `<div class="tchips" data-tf="${f}"${multi ? ' data-multi="2"' : ''}>${list.map(([v, l]) => `<button type="button" data-tv="${v}" aria-pressed="${multi ? (T[f] || []).map(String).includes(String(v)) : String(T[f]) === String(v)}">${esc(l)}</button>`).join('')}</div>`;
+  const inp = (f, l, ph, type = 'text') => `<label class="tfld"><span>${l}</span><input id="tf-${f}" type="${type}" ${type === 'number' ? 'inputmode="numeric" min="0" max="120"' : ''} value="${esc(T[f])}" placeholder="${esc(ph)}" autocomplete="off"></label>`;
+  const sel = (f, l, list) => `<label class="tfld"><span>${l}</span><select id="tf-${f}">${list.map((x, i) => `<option value="${i}" ${+T[f] === i ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select></label>`;
+  return secHead('🙋 Kendimi tanıtıyorum', 'Bilgiler yalnızca bu telefonda saklanır. Boş bıraktığın alanlar metne girmez.')
+    + `<div class="tform">${ch('g', [['m', 'Erkek'], ['f', 'Kadın']])}
+      <div class="t2">${inp('ad', 'Adın', 'örn. Ahmet')}${inp('soyad', 'Soyadın', 'örn. Yılmaz')}</div>
+      <div class="t2">${inp('yas', 'Yaşın', 'örn. 34', 'number')}${sel('ulke', 'Ülken', D.ulke.map(x => x[0]))}</div>
+      <div class="t2">${inp('memleket', 'Memleketin (şehir)', 'örn. İzmir')}${inp('sehir', "Almanya'da oturduğun şehir", 'örn. Köln')}</div>
+      <div class="tfld"><span>Medeni durum</span>${ch('medeni', Object.entries(MEDENI).map(([k, v]) => [k, v[0]]))}</div>
+      <div class="t2">${inp('cocuk', 'Çocuk sayısı', 'örn. 2', 'number')}${inp('sure', "Kaç zamandır Almanya'da", 'örn. 3', 'number')}</div>
+      <div class="tfld"><span>Süre birimi</span>${ch('birim', [['y', 'Yıl'], ['a', 'Ay']])}</div>
+      ${sel('meslek', 'Mesleğin', D.meslek.map(x => x[0]))}
+      <div class="tfld"><span>Almanya'ya neden geldin?</span>${ch('neden', D.neden.map(x => [x[0], x[1]]))}</div>
+      ${sel('dil', 'Anadilin', D.dil.map(x => x[0]))}
+      <div class="tfld"><span>Hobilerin (en çok 2)</span>${ch('hobi', D.hobi.map((x, i) => [i, x[0]]), true)}</div>
+      <button class="btn kpink wide" data-act="tanitsave">Tanıtım metnimi hazırla →</button></div>`;
+}
+function tanitRead() {
+  const T = tanitDefault(), v = id => { const e = $('#tf-' + id); return e ? e.value.trim() : ''; };
+  for (const f of ['ad', 'soyad', 'yas', 'memleket', 'sehir', 'cocuk', 'sure']) T[f] = v(f);
+  for (const f of ['ulke', 'meslek', 'dil']) T[f] = +v(f) || 0;
+  document.querySelectorAll('.tchips').forEach(g => { const on = [...g.querySelectorAll('[aria-pressed="true"]')].map(b => b.dataset.tv); T[g.dataset.tf] = g.dataset.multi ? on.map(Number) : (on[0] || T[g.dataset.tf]); });
+  return T;
+}
+function viewTanitMetin() {
+  const L = tanitLines(S.tanit || tanitDefault());
+  return secHead('🙋 Tanıtımım', 'Pembe yerler senin bilgilerin. Her cümleyi dinle ve sesli tekrar et.')
+    + `<section class="sheet tmetin">${L.map(l => `<div class="tl"><div><p lang="de">${l.segs.map(x => typeof x === 'string' ? esc(x) : `<mark>${esc(x.h)}</mark>`).join('')}</p><i>(${esc(l.pr)})</i><span class="muted small">${esc(l.tr)}</span></div>${canSpeak() ? `<button class="iconbtn" data-say="${esc(l.de)}" aria-label="Dinle">${ICON.play}</button>` : ''}</div>`).join('')}</section>
+    <div class="row" style="flex-wrap:nowrap">${canSpeak() ? `<button class="btn" data-act="tanitall" style="flex:1">${ICON.play} Tamamını dinle</button>` : ''}<button class="btn kpink" data-act="tanitkart" style="flex:1">Cümle cümle ezberle</button></div>
+    <button class="btn wide" data-act="kiltanit">✎ Bilgilerimi düzenle</button>
+    <div class="tip">💡 DTZ ve Goethe sözlü sınavlarının ilk bölümü kendini tanıtmaktır. Bu metni her gün bir kez sesli oku; sınavda rahatça anlatırsın.</div>`;
+}
+function speakSeq(list) {
+  if (speech.synth) { try { speech.synth.cancel(); for (const t of list) { const u = new SpeechSynthesisUtterance(t); u.lang = 'de-DE'; if (speech.voice) u.voice = speech.voice; u.rate = S.settings.rate || 0.9; speech.synth.speak(u); } return; } catch (e) {} }
+  speak(list.join(' '));
+}
+function kilHandle(t, a) {
+  if (t.dataset.kil) { kilCur = { id: t.dataset.kil, tab: 's' }; tab = 'kilkonu'; render(); $('#main').scrollTop = 0; return true; }
+  if (t.dataset.kiltab) { kilCur.tab = t.dataset.kiltab; render(); return true; }
+  if (t.dataset.tv !== undefined && t.parentElement && t.parentElement.classList.contains('tchips')) {
+    const g = t.parentElement, max = +g.dataset.multi || 0;
+    if (max) { const on = t.getAttribute('aria-pressed') === 'true'; if (!on && g.querySelectorAll('[aria-pressed="true"]').length >= max) { toast(`En çok ${max} tane seçebilirsin`); return true; } t.setAttribute('aria-pressed', String(!on)); }
+    else g.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === t)));
+    return true; }
+  if (!a) return false;
+  if (a === 'kiltanit') { tab = 'tanit'; render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'kilmetin') { tab = 'tanitmetin'; render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'tanitsave') { const T = tanitRead(); if (!T.ad) { toast('Önce adını yaz'); const e = $('#tf-ad'); if (e) e.focus(); return true; } S.tanit = T; save(); tab = 'tanitmetin'; render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'tanitall') { speakSeq(tanitLines(S.tanit || tanitDefault()).map(l => l.de)); return true; }
+  if (a === 'tanitkart') { kilStartCard(tanitLines(S.tanit || tanitDefault()).map((l, i) => ({ tr: l.tr, de: l.de, pr: l.pr, tip: '', k: 'tanit:' + i })), '🙋 Tanıtımım · kart', 'tanitmetin'); return true; }
+  if (a === 'kilkart') { const tp = KILT[kilCur.id]; kilStartCard([...tp.s, ...tp.h], `${tp.em} ${tp.ad} · kart`, 'kilkonu'); return true; }
+  if (a === 'kilflip') { if (!kilCard.open) { kilCard.open = true; render(); speak(kilCard.items[kilCard.i].de); } return true; }
+  if (a === 'kilyes' || a === 'kilno') { const c = kilCard, x = c.items[c.i];
+    if (a === 'kilyes') { if (!c.seen.has(x.k)) c.ok++; if (!x.k.startsWith('tanit:')) { kilKnown()[x.k] = 1; save(); } }
+    else { c.items.push(x); if (!x.k.startsWith('tanit:')) { delete kilKnown()[x.k]; save(); } }
+    c.seen.add(x.k); c.i++; c.open = false; render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'kilagain') { const c = kilCard; const base = []; const ks = new Set(); for (const x of c.items) if (!ks.has(x.k)) { ks.add(x.k); base.push(x); } kilStartCard(base, c.title, c.back); return true; }
+  return false;
+}
+
 function viewSession() {
   const c = counts();
   const left = sess.mode === 'weak' ? sess.weakQueue.length : c.learn + c.rev + c.fresh;
@@ -6147,6 +6355,7 @@ document.addEventListener('click', e => {
   { const gz = e.target.closest('[data-go]'); if (gz && !e.target.closest('a') && (!e.target.closest('button') || e.target.closest('button') === gz || e.target.closest('button').dataset.go)) { tab = (e.target.closest('button') && e.target.closest('button').dataset.go) || gz.dataset.go; render(); $('#main').scrollTop = 0; return; } }
   const t = e.target.closest('button,[data-edit]'); if (!t) return;
   if (blkHandle(t, t.dataset.act)) return;
+  if (kilHandle(t, t.dataset.act)) return;
   if (t.dataset.gde || t.dataset.gtr) { gameTap(t); return; }
   if (t.classList.contains('w')) { showWord(t); return; }
   if (t.dataset.learn) { learnSub = t.dataset.learn; reader = null; lesson = null; render(); return; }
@@ -6245,6 +6454,7 @@ document.addEventListener('input', e => {
   if (e.target.id === 'ans' && /\n/.test(e.target.value)) { e.target.value = e.target.value.replace(/\n/g, ' ').trim(); reveal(); return; }
   if (e.target.id === 'hq') { homeSuggest(e.target.value); return; }
   if (e.target.id === 'kq') { kelQ = e.target.value; const k = $('#klist'); if (k) k.innerHTML = kelList(); return; }
+  if (e.target.id === 'kq') { kilQ = e.target.value; const r = $('#kres'); if (r) r.innerHTML = kilSearch(); return; }
   if (e.target.id === 'sq') { searchQ = e.target.value; const r = $('#sres'); if (r) r.innerHTML = searchResults(); return; }
   if (e.target.id === 'q') { listState.q = e.target.value; listState.limit = 150; listState.focus = true; render(); }
   else if (e.target.id === 'setRate') { S.settings.rate = +e.target.value; $('#rateVal').textContent = S.settings.rate.toFixed(2); }
