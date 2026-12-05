@@ -5913,7 +5913,7 @@ const INSA = (() => { const out = []; if (typeof INSA_RAW === 'undefined') retur
     if (!s) continue;
     if (l[0] === '+') { s.grow = l.slice(1); continue; }
     if (l[0] === '!') { s.rule = l.slice(1); continue; }
-    const p = l.split('|'); s.ex.push({ de: p[0], tr: p[1], pr: p[2] || '', note: p[3] || '', dia: p[4] || '', lb: p[5] ? p[5].split(';') : null, me: p[6] === 'me' }); }
+    const p = l.split('|'); s.ex.push({ de: p[0], tr: p[1], pr: p[2] || '', note: p[3] || '', dia: p[4] || '', lb: p[5] ? p[5].split(';') : null, me: p[6] === 'me', x: p[6] === 'x' }); }
   return out; })();
 const INSAT = Object.fromEntries(INSA.map(s => [s.id, s]));
 let insaCur = null;
@@ -5932,6 +5932,7 @@ function insaEx(x) {
   return Object.assign({}, x, { de: parts.join(' / '), tr: x.tr.split('çünkü ')[0] + 'çünkü ' + m[1], pr: x.pr.split(', vayl')[0] + ', ' + m[2], mine: true });
 }
 const insaExs = s => s.ex.map(insaEx);
+const INSA_TUR = 6; // Diz ve Söyle: her turda havuzdan rastgele 6 cümle
 function insaSent(x, big) {
   const parts = x.de.split(' / ');
   if (x.lb) return `<div class="ichain">${parts.map((p, j) => `<div class="ilk c${j % 3}${x.mine && j === parts.length - 1 ? ' mine' : ''}"><span class="t">${esc(x.lb[j] || '')}</span><span class="isen" lang="de"><span>${insaMark(p)}</span></span></div>`).join('')}</div>`;
@@ -5981,8 +5982,8 @@ function insaOpen(id) {
 function insaMode(m) {
   const s = INSAT[insaCur.id], ex = insaExs(s); insaCur.m = m;
   if (m === 'g') insaCur.i = 0;
-  if (m === 'd') { insaCur.d = { order: shuffle(ex.map((_, k) => k)), i: 0, ok: 0 }; insaDPrep(); }
-  if (m === 's') insaCur.s = { items: shuffle(ex.map((_, k) => k)), i: 0, ok: 0, open: false, again: new Set() };
+  if (m === 'd') { insaCur.d = { order: shuffle(ex.map((_, k) => k)).slice(0, INSA_TUR), i: 0, ok: 0 }; insaDPrep(); }
+  if (m === 's') { const it = shuffle(ex.map((_, k) => k)).slice(0, INSA_TUR); insaCur.s = { items: it, n: it.length, i: 0, ok: 0, open: false, again: new Set() }; }
 }
 function insaDPrep() {
   const s = INSAT[insaCur.id], D = insaCur.d, x = insaExs(s)[D.order[D.i]];
@@ -5993,24 +5994,24 @@ function insaDPrep() {
 }
 function viewInsa() {
   if (!insaCur || !INSAT[insaCur.id]) { tab = 'blok'; return viewBlok(); }
-  const s = INSAT[insaCur.id], m = insaCur.m, st = insaSt(s.id), no = INSA.indexOf(s) + 1, ex = insaExs(s);
+  const s = INSAT[insaCur.id], m = insaCur.m, st = insaSt(s.id), no = INSA.indexOf(s) + 1, ex = insaExs(s), gex = ex.filter(x => !x.x);
   const tabs = `<div class="isteps" role="group">${[['g', '👁', 'Gör'], ['d', '🧩', 'Diz'], ['s', '🗣', 'Söyle']].map(([k, e, l]) => `<button data-insam="${k}" aria-pressed="${k === m}" class="${st[k] ? 'ok' : ''}">${st[k] && k !== m ? '✓' : e} ${l}</button>`).join('')}</div>`;
   const head = secHead(`${no} · ${s.em} ${esc(s.ad)}`, esc(s.alt)) + tabs;
   const nxt = INSA[no];
   const mine = s.ex.some(x => x.me) ? (S.tanit ? `<div class="tip">🙋 Pembe parça, "Kendimi tanıtıyorum" bölümünde seçtiğin nedenden geliyor. Bu cümle senin cümlen.</div>` : `<div class="tip">🙋 "Kendimi tanıtıyorum" bölümünde bilgilerini doldurursan ilk zincirin son parçası senin nedenine göre değişir. <button class="linkbtn" data-act="kiltanit">Bilgilerimi gir</button></div>`) : '';
   if (m === 'g') {
     const i = insaCur.i;
-    if (i >= ex.length) return head + `<section class="sheet stack"><h3>✓ Gör tamam</h3><p class="muted" style="margin:0">${ex.length} örneği gördün. Şimdi kelimeleri kendin sırala.</p><button class="btn primary wide" data-insam="d">🧩 Diz →</button></section>`;
-    const x = ex[i];
-    return head + `<section class="sheet isc"><span class="lang">Örnek ${i + 1} / ${ex.length}</span>${insaSent(x, true)}
+    if (i >= gex.length) return head + `<section class="sheet stack"><h3>✓ Gör tamam</h3><p class="muted" style="margin:0">${gex.length} örneği gördün. Diz ve Söyle'de bunlara ek ${ex.length - gex.length} yeni cümle de çıkacak; her turda rastgele ${INSA_TUR} cümle. Şimdi kelimeleri kendin sırala.</p><button class="btn primary wide" data-insam="d">🧩 Diz →</button></section>`;
+    const x = gex[i];
+    return head + `<section class="sheet isc"><span class="lang">Örnek ${i + 1} / ${gex.length}</span>${insaSent(x, true)}
       ${x.lb ? `<div class="ifull"><span class="lang">Tam cümle</span><span class="isen" lang="de">${esc(insaPlain(x.de))}</span></div>` : ''}
       <div class="itr">${esc(x.tr)}</div>${x.pr ? `<i class="ipr">(${esc(x.pr)})</i>` : ''}${x.note ? `<span class="inote">${esc(x.note)}</span>` : ''}${insaSay(x.de)}</section>
       ${insaDia(x.dia)}${i === 0 && x.me ? mine : ''}<div class="tip">💡 ${esc(s.rule)}</div>
-      <div class="row" style="flex-wrap:nowrap">${i ? `<button class="btn" data-act="insaprev" style="flex:1">‹ Önceki</button>` : ''}<button class="btn primary" data-act="insanext" style="flex:2;min-height:50px">${i + 1 < ex.length ? 'Sonraki örnek →' : 'Bitti · Diz’e geç →'}</button></div>`;
+      <div class="row" style="flex-wrap:nowrap">${i ? `<button class="btn" data-act="insaprev" style="flex:1">‹ Önceki</button>` : ''}<button class="btn primary" data-act="insanext" style="flex:2;min-height:50px">${i + 1 < gex.length ? 'Sonraki örnek →' : 'Bitti · Diz’e geç →'}</button></div>`;
   }
   if (m === 'd') {
     const D = insaCur.d, n = D.order.length;
-    if (D.i >= n) return head + `<section class="sheet stack"><h3>✓ Diz tamam</h3><div class="today"><div class="n-rev"><strong>${D.ok} / ${n}</strong><span>ilk denemede doğru</span></div></div><p class="muted" style="margin:0">Son bölüm: cümleleri bakmadan sesli söyle.</p><button class="btn primary wide" data-insam="s">🗣 Söyle →</button></section>`;
+    if (D.i >= n) return head + `<section class="sheet stack"><h3>✓ Diz tamam</h3><div class="today"><div class="n-rev"><strong>${D.ok} / ${n}</strong><span>ilk denemede doğru</span></div></div><p class="muted" style="margin:0">Son bölüm: cümleleri bakmadan sesli söyle.</p><button class="btn primary wide" data-insam="s">🗣 Söyle →</button><button class="btn wide" data-insam="d">🔁 Yeni Diz turu · ${INSA_TUR} cümle</button></section>`;
     const x = ex[D.order[D.i]], done = D.ans !== null, used = new Set(D.built);
     let fb = '';
     if (done) {
@@ -6026,10 +6027,10 @@ function viewInsa() {
         : `<div class="row" style="flex-wrap:nowrap"><button class="btn" data-act="insaclear" style="flex:1" ${D.built.length ? '' : 'disabled'}>↺ Temizle</button><button class="btn primary" data-act="insacheck" style="flex:2" ${D.built.length === D.opts.length ? '' : 'disabled'}>Kontrol et</button></div>`}`;
   }
   const C = insaCur.s, n = C.items.length;
-  if (C.i >= n) return head + `<section class="sheet stack"><h3>🎉 Adım ${no} tamam</h3><div class="today"><div class="n-rev"><strong>${C.ok} / ${ex.length}</strong><span>ilk seferde söyledin</span></div></div>
+  if (C.i >= n) return head + `<section class="sheet stack"><h3>🎉 Adım ${no} tamam</h3><div class="today"><div class="n-rev"><strong>${C.ok} / ${C.n}</strong><span>ilk seferde söyledin</span></div></div>
     <p class="muted" style="margin:0">Cümlen büyüdü: <b lang="de">${esc(s.grow)}</b></p>
     ${nxt ? `<button class="btn primary wide" data-insa="${nxt.id}">Sonraki adım: ${nxt.em} ${esc(nxt.ad)} →</button>` : '<p style="margin:0"><b>Tüm adımları bitirdin. Tebrikler!</b></p>'}
-    <div class="row"><button class="btn" data-insam="s" style="flex:1">Yeniden söyle</button><button class="btn" data-act="hback" style="flex:1">Yola dön</button></div></section>`;
+    <div class="row"><button class="btn" data-insam="s" style="flex:1">Yeni tur · ${INSA_TUR} cümle</button><button class="btn" data-act="hback" style="flex:1">Yola dön</button></div></section>`;
   const x = ex[C.items[C.i]], keys = insaKeys(x.de);
   return head + `<div class="muted small">${C.i + 1} / ${n}</div>
     <section class="kflip"><span class="muted small">Almancasını yüksek sesle söyle, sonra kartı çevir.</span><b class="q">${esc(x.tr)}</b>${keys.length ? `<span class="inote">ipucu: ${esc(keys.join(' · '))}</span>` : ''}
@@ -6047,7 +6048,7 @@ function insaHandle(t, a) {
   if (t.dataset.insarm !== undefined && D) { if (D.ans === null) { D.built.splice(+t.dataset.insarm, 1); render(); } return true; }
   if (!a) return false;
   const s = INSAT[insaCur.id];
-  if (a === 'insanext') { insaCur.i++; if (insaCur.i >= s.ex.length) insaMarkDone(s.id, 'g'); render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'insanext') { insaCur.i++; if (insaCur.i >= s.ex.filter(x => !x.x).length) insaMarkDone(s.id, 'g'); render(); $('#main').scrollTop = 0; return true; }
   if (a === 'insaprev') { insaCur.i = Math.max(0, insaCur.i - 1); render(); return true; }
   if (a === 'insaclear') { D.built = []; render(); return true; }
   if (a === 'insacheck') { const ok = D.built.map(k => D.opts[k].t).join(' ') === D.target.join(' '); D.ans = ok; if (ok) D.ok++; speak(D.target.join(' ')); render(); return true; }
