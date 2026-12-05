@@ -405,6 +405,63 @@ em.tk{background:var(--accent-bg);color:var(--accent)} em.tc{background:var(--am
 .big.b4{background:linear-gradient(135deg,#7c3aed,#9b5cf6)}
 .big.b5{background:linear-gradient(135deg,#be3455,#dd5a77)}
 :root{--pink:#be3455;--pink-bg:rgba(190,52,85,.13)}
+:root{--ins:#2e6b4f;--ins-bg:rgba(46,107,79,.12)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--ins:#7cc4a0;--ins-bg:rgba(124,196,160,.14)}}
+:root[data-theme="dark"]{--ins:#7cc4a0;--ins-bg:rgba(124,196,160,.14)}
+.btabs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.btabs button{border:1px solid var(--line);background:var(--sheet);border-radius:12px;padding:10px 0;font-weight:700;font-size:14.5px;color:var(--ink);min-height:44px}
+.btabs button[aria-pressed="true"]{background:var(--ins);border-color:var(--ins);color:var(--sheet)}
+.ihero{background:linear-gradient(135deg,#2e6b4f,#3f8a68);color:#fff;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.ihero b{font-size:15px}.ihero .s{font-family:var(--f-sent);font-size:17px;line-height:1.4;background:rgba(255,255,255,.14);border-radius:10px;padding:9px 11px}
+.ibar{height:6px;border-radius:9px;background:rgba(255,255,255,.3)}.ibar i{display:block;height:100%;border-radius:9px;background:#fff}
+.ipath{display:flex;flex-direction:column;gap:6px}
+.ist{display:flex;align-items:center;gap:11px;width:100%;padding:9px 11px;background:var(--sheet);border:1px solid var(--line);border-radius:14px;text-align:left;color:var(--ink)}
+.ist .n{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px;flex:none;border:2px solid var(--line);color:var(--ink-soft)}
+.ist.d .n{background:var(--ins);border-color:var(--ins);color:var(--sheet)}
+.ist.c{border-color:var(--ins);box-shadow:0 0 0 3px var(--ins-bg)}.ist.c .n{border-color:var(--ins);color:var(--ins)}
+.ist .tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}.ist .tx b{font-size:14.5px}
+.ist .go{font-size:12px;font-weight:700;color:var(--sheet);background:var(--ins);border-radius:999px;padding:5px 11px;flex:none}
+.isteps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.isteps button{border:1px solid var(--line);background:var(--sheet);border-radius:11px;padding:8px 0;font-weight:700;font-size:13.5px;color:var(--ink-soft);min-height:42px}
+.isteps button.ok{color:var(--ins);background:var(--ins-bg);border-color:transparent}
+.isteps button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.isc{display:flex;flex-direction:column;gap:8px}
+.isen{font-family:var(--f-sent);font-size:19px;line-height:1.4;display:flex;flex-direction:column;gap:2px;overflow-wrap:anywhere}
+.isen.ibig{font-size:21px}
+.isen em,.isen u{font-style:normal;color:var(--red);font-weight:600}
+.isen u{text-decoration:none;border-bottom:2.5px solid var(--red)}
+.isen .imain{color:var(--ink-soft)}
+.isub{display:flex;gap:6px}.isub .ar{color:var(--ink-soft);opacity:.7}
+.itr{font-weight:600;font-size:15px}.ipr{color:var(--amber);font-size:13.5px}
+.inote{align-self:flex-start;font-size:13px;font-weight:700;color:var(--ins);background:var(--ins-bg);border-radius:9px;padding:5px 10px}
+.kflip .inote{align-self:center}
+.ifull{border-top:1px dashed var(--line);padding-top:8px;display:flex;flex-direction:column;gap:3px}.ifull .isen{font-size:16px}
+.ichain{display:flex;flex-direction:column;gap:7px;text-align:left;width:100%}
+.ilk{border:1px solid var(--line);border-left:5px solid #8a5be0;border-radius:12px;padding:7px 10px;display:flex;flex-direction:column;gap:2px;background:var(--sheet)}
+.ilk .t{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:#8a5be0}
+.ilk.c1{border-left-color:var(--accent)}.ilk.c1 .t{color:var(--accent)}
+.ilk.c2{border-left-color:var(--pink)}.ilk.c2 .t{color:var(--pink)}
+.ilk.mine{background:var(--pink-bg)}
+.ilk .isen{font-size:17px}
+.idia{background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:6px}
+.islots{display:flex;gap:5px;flex-wrap:wrap;align-items:flex-end}
+.islots span{display:flex;flex-direction:column;align-items:center;gap:3px}
+.islots i{font-style:normal;font-size:13px;font-weight:700;padding:6px 9px;border-radius:8px;background:var(--paper);border:1px solid var(--line)}
+.islots i.k{background:var(--red-bg);color:var(--red);border-color:transparent}.islots i.v{background:var(--red);color:var(--sheet);border-color:transparent}
+.islots small{font-size:10px;color:var(--ink-soft);font-weight:700;text-transform:uppercase}
+.iarr{font-size:12.5px;color:var(--red);font-weight:700}
+.isvg{width:100%;height:auto;display:block}.isvg.sm{max-width:220px;margin:0 auto}
+.isvg .ln{stroke:var(--ink-soft);stroke-width:2}.isvg .th{stroke:var(--ins);stroke-width:5;stroke-linecap:round}
+.isvg .dt{fill:var(--red)}.isvg text{fill:var(--ink-soft);font-size:12px;text-anchor:middle;font-family:var(--f-ui)}
+.isvg .tbl{stroke:var(--ink);stroke-width:2.5;fill:none}.isvg .arw{stroke:var(--red);stroke-width:2;fill:none}
+.isvg .bk{fill:var(--sheet);stroke:var(--ins);stroke-width:2}.isvg .bt{fill:var(--ins)}
+.iar{flex-direction:row;align-items:center;justify-content:center;gap:14px;font-size:16px}.iar span{color:var(--ink-soft);font-size:20px}.iar .t{color:var(--ins)}
+.isc3{flex-direction:row;justify-content:space-between;position:relative;padding:14px 12px 10px}
+.isc3::before{content:'';position:absolute;left:24px;right:24px;top:18px;height:2px;background:var(--line)}
+.isc3 span{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12.5px;color:var(--ink-soft);z-index:1;flex:1}
+.isc3 i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.isc3 span.on{color:var(--red);font-weight:700}.isc3 span.on i{background:var(--red);width:13px;height:13px;margin-top:-1.5px}
+.tip .linkbtn{display:inline-flex;padding:0;min-height:0;font-size:inherit}
 .kme{display:flex;align-items:center;gap:12px;width:100%;padding:13px 14px;border:0;border-radius:18px;background:linear-gradient(135deg,#be3455,#dd5a77);color:#fff;text-align:left}
 .kme .e{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.22);display:grid;place-items:center;font-size:22px;flex:none}
 .kme>span:nth-child(2){flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.kme b{display:block;font-size:16px}.kme span span{font-size:12.5px;opacity:.92}.kme>svg{width:20px;height:20px;flex:none}
@@ -631,6 +688,7 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/kelimebild.js"></script>
 <script src="blocks.js"></script>
 <script src="kilavuz.js"></script>
+<script src="insa.js"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5249,8 +5307,8 @@ function speak(text, slow) {
 }
 
 /* ---------- rendering ---------- */
-const TAB_PARENT = { kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', read: 'cumle', game: 'kelime' };
-const NAV_OF = { kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', read: 'study', game: 'study', quiz: 'study' };
+const TAB_PARENT = { insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', read: 'cumle', game: 'kelime' };
+const NAV_OF = { insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', read: 'study', game: 'study', quiz: 'study' };
 function renderHeader() {
   const hb = $('.hback'); if (hb) hb.hidden = !TAB_PARENT[tab];
   $('#hStreak').textContent = streak();
@@ -5271,6 +5329,7 @@ function render() {
   else if (tab === 'search') v.innerHTML = viewSearch();
   else if (tab === 'blok') v.innerHTML = viewBlok();
   else if (tab === 'blokdetay') v.innerHTML = viewBlokDetay();
+  else if (tab === 'insa') v.innerHTML = viewInsa();
   else if (tab === 'kutuphane') v.innerHTML = viewKutuphane();
   else if (tab === 'kilavuz') v.innerHTML = viewKilavuz();
   else if (tab === 'kilkonu') v.innerHTML = viewKilKonu();
@@ -5683,6 +5742,9 @@ const rb = (t, cls = '') => `<span class="blk r ${cls}" lang="de">${esc(t)}</spa
 const blkDots = st => `<span class="bdots" aria-label="${st}/3 adım">${[1, 2, 3].map(k => `<i class="${st >= k ? 'f' : ''}"></i>`).join('')}</span>`;
 const blkSteps = n => `<div class="bsteps" aria-hidden="true">${[1, 2, 3].map(k => `<span class="${n >= k ? 'f' : ''}"></span>`).join('')}</div>`;
 function viewBlok() {
+  const bt = S.settings.blkTab === 'i' ? 'i' : 'b';
+  const btabs = `<div class="btabs" role="group"><button data-blktab="b" aria-pressed="${bt === 'b'}">🧱 Bloklar</button><button data-blktab="i" aria-pressed="${bt === 'i'}">🏗️ Cümle inşası</button></div>`;
+  if (bt === 'i') return secHead('Kalıp blokları', 'Tek cümleyi adım adım büyüt: Gör · Diz · Söyle') + btabs + viewInsaPath();
   const lv = S.settings.blkLvl || 'A1–A2', list = BLOCKS.filter(b => b.lvl === lv);
   const learned = BLOCKS.filter(b => blkState(b.id).st >= 3).length;
   let html = '', g = '';
@@ -5691,7 +5753,7 @@ function viewBlok() {
     const st = blkState(b.id).st;
     html += `<button class="bcard" data-blk="${b.id}"><span class="bh">${yb(blkFrame(b))}${blkDots(st)}</span><span class="muted small">= ${esc(b.tr)} · ${b.parts.length} parça</span></button>`;
   }
-  return secHead('Kalıp blokları', 'Almancayı kelime kelime değil, hazır bloklarla kur') + pills('data-blklvl', [['A1–A2', 'A1–A2'], ['B1', 'B1']], lv)
+  return secHead('Kalıp blokları', 'Almancayı kelime kelime değil, hazır bloklarla kur') + btabs + pills('data-blklvl', [['A1–A2', 'A1–A2'], ['B1', 'B1']], lv)
     + `<button class="lrow" data-go="kutuphane"><span>📚 <b>Blok kütüphanem</b> · ${learned} / ${BLOCKS.length} blok öğrenildi</span>${CHEV}</button>
     <div class="tip">Sarı blok <b>kalıptır</b>, kırmızı blok ona <b>takılan parçadır</b>. Her blok 3 adımda öğrenilir: <b>tanı · tak · kendin kur</b>.</div>` + html;
 }
@@ -5841,6 +5903,160 @@ function blkHandle(t, a) {
     r.onend = () => { blkCur.listening = false; render(); };
     try { r.start(); } catch (e) { blkCur.listening = false; render(); }
     return true; }
+  return false;
+}
+
+/* ============ Cümle inşası: tek cümleyi adım adım büyüt (Gör · Diz · Söyle) ============ */
+const INSA = (() => { const out = []; if (typeof INSA_RAW === 'undefined') return out; let s = null;
+  for (const raw of INSA_RAW.split('\n')) { const l = raw.trim(); if (!l) continue;
+    if (l[0] === '=') { const p = l.slice(1).split('|'); s = { id: p[0], em: p[1], ad: p[2], alt: p[3] || '', grow: '', rule: '', ex: [] }; out.push(s); continue; }
+    if (!s) continue;
+    if (l[0] === '+') { s.grow = l.slice(1); continue; }
+    if (l[0] === '!') { s.rule = l.slice(1); continue; }
+    const p = l.split('|'); s.ex.push({ de: p[0], tr: p[1], pr: p[2] || '', note: p[3] || '', dia: p[4] || '', lb: p[5] ? p[5].split(';') : null, me: p[6] === 'me' }); }
+  return out; })();
+const INSAT = Object.fromEntries(INSA.map(s => [s.id, s]));
+let insaCur = null;
+const insaPlain = d => d.replace(/[*_]/g, '').replace(/ \/ /g, ' ');
+const insaMark = d => esc(d).replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(/_([^_]+)_/g, '<u>$1</u>');
+const insaKeys = d => (d.match(/\*([^*]+)\*/g) || []).map(x => x.slice(1, -1));
+const insaSt = id => (S.insa = S.insa || {})[id] || {};
+const insaDone = id => { const o = insaSt(id); return !!(o.g && o.d && o.s); };
+function insaMarkDone(id, m) { S.insa = S.insa || {}; const o = S.insa[id] || (S.insa[id] = {}); if (!o[m]) { o[m] = 1; save(); if (m === 's') goalAdd('bl'); } }
+/* Zincirde son parça: "Kendimi tanıtıyorum"da seçilen nedenden */
+function insaEx(x) {
+  if (!x.me) return x;
+  const T = S.tanit, m = typeof INSA_NEDEN !== 'undefined' && T ? INSA_NEDEN[T.neden] : null;
+  if (!m) return x;
+  const parts = x.de.split(' / '); parts[parts.length - 1] = m[0];
+  return Object.assign({}, x, { de: parts.join(' / '), tr: x.tr.split('çünkü ')[0] + 'çünkü ' + m[1], pr: x.pr.split(', vayl')[0] + ', ' + m[2], mine: true });
+}
+const insaExs = s => s.ex.map(insaEx);
+function insaSent(x, big) {
+  const parts = x.de.split(' / ');
+  if (x.lb) return `<div class="ichain">${parts.map((p, j) => `<div class="ilk c${j % 3}${x.mine && j === parts.length - 1 ? ' mine' : ''}"><span class="t">${esc(x.lb[j] || '')}</span><span class="isen" lang="de"><span>${insaMark(p)}</span></span></div>`).join('')}</div>`;
+  return `<div class="isen${big ? ' ibig' : ''}" lang="de">${parts.map((p, j) => j ? `<span class="isub"><span class="ar" aria-hidden="true">└</span><span>${insaMark(p)}</span></span>` : `<span class="${parts.length > 1 ? 'imain' : ''}">${insaMark(p)}</span>`).join('')}</div>`;
+}
+const insaSay = de => canSpeak() ? `<div class="row"><button class="btn" data-say="${esc(insaPlain(de))}">${ICON.play} Dinle</button><button class="btn" data-sayslow="${esc(insaPlain(de))}">${ICON.slow} Yavaş</button></div>` : '';
+function insaDia(code) {
+  if (!code) return '';
+  const [k, a, b] = code.split(':');
+  if (k === 'vend') return `<div class="idia"><span class="lang">Fiil nereye gitti?</span>
+    <div class="islots"><span><i>ich</i><small>özne</small></span><span><i class="v">möchte</i><small>fiil</small></span><span><i>… arbeiten</i><small>&nbsp;</small></span></div>
+    <div class="iarr">↓ weil gelince</div>
+    <div class="islots"><span><i class="k">weil</i><small>bağlaç</small></span><span><i>ich</i><small>özne</small></span><span><i>… arbeiten</i><small>&nbsp;</small></span><span><i class="v">möchte</i><small>fiil sonda</small></span></div></div>`;
+  if (k === 'tl') {
+    const base = '<line class="ln" x1="20" y1="22" x2="300" y2="22"/><line class="ln" x1="160" y1="15" x2="160" y2="29"/><text x="160" y="44">şimdi</text>';
+    const m = a === 'now' ? '<circle class="dt" cx="160" cy="22" r="6"/>'
+      : a === 'fut' ? '<circle class="dt" cx="250" cy="22" r="6"/><text x="250" y="44">sonra</text>'
+      : a === 'past' ? '<circle class="dt" cx="70" cy="22" r="6"/><text x="70" y="44">önce</text>'
+      : '<line class="th" x1="70" y1="22" x2="160" y2="22"/><circle class="dt" cx="70" cy="22" r="5"/><text x="115" y="12">süre (hâlâ)</text>';
+    return `<div class="idia"><svg viewBox="0 0 320 50" class="isvg" aria-hidden="true">${base}${m}</svg></div>`;
+  }
+  if (k === 'tb') {
+    const tbl = '<path class="tbl" d="M14 50h112M24 50v16M116 50v16"/>', arr = '<path class="arw" d="M104 8v24M99 27l5 6 5-6"/>';
+    const obj = a === 'book' ? `<rect class="bk" x="48" y="${b === 'm' ? 22 : 41}" width="44" height="9" rx="2"/>` : `<rect class="bt" x="62" y="${b === 'm' ? 6 : 20}" width="16" height="30" rx="4"/>`;
+    return `<div class="idia"><svg viewBox="0 0 140 70" class="isvg sm" aria-hidden="true">${obj}${b === 'm' ? arr : ''}${tbl}</svg></div>`;
+  }
+  if (k === 'ar') return `<div class="idia iar"><b>${esc(a)}</b><span aria-hidden="true">⟶</span><b class="t">${esc(b)}</b></div>`;
+  if (k === 'sc') { const L = a.split(';'), on = +b;
+    return `<div class="idia isc3">${L.map((l, j) => `<span class="${j === on ? 'on' : ''}"><i></i>${esc(l)}</span>`).join('')}</div>`; }
+  return '';
+}
+function insaGrow() {
+  const done = INSA.filter(s => insaDone(s.id)), last = done.length ? done[done.length - 1] : INSA[0];
+  return { n: done.length, txt: last ? last.grow : '' };
+}
+function viewInsaPath() {
+  const g = insaGrow(), cur = INSA.find(s => !insaDone(s.id));
+  return `<div class="ihero"><b>Cümlen büyüyor · ${g.n} / ${INSA.length}</b><div class="s" lang="de">${esc(g.txt)}</div><div class="ibar"><i style="width:${Math.max(3, Math.round(100 * g.n / (INSA.length || 1)))}%"></i></div></div>
+    <div class="tip">Tek bir cümle adım adım büyür. Her adım 3 bölüm: <b>👁 Gör · 🧩 Diz · 🗣 Söyle</b>. Sırayla gitmen önerilir ama istediğin adımı açabilirsin.</div>
+    <div class="ipath">${INSA.map((s, j) => { const st = insaSt(s.id), d = insaDone(s.id), c = cur && cur.id === s.id;
+      return `<button class="ist${d ? ' d' : ''}${c ? ' c' : ''}" data-insa="${s.id}"><span class="n">${d ? '✓' : j + 1}</span><span class="tx"><b>${s.em} ${esc(s.ad)}</b><span class="muted small">${esc(s.alt)}</span></span>${c ? '<span class="go">Devam</span>' : `<span class="bdots" aria-label="Gör, Diz, Söyle">${['g', 'd', 's'].map(k => `<i class="${st[k] ? 'f' : ''}"></i>`).join('')}</span>`}</button>`; }).join('')}</div>`;
+}
+function insaOpen(id) {
+  const st = insaSt(id); insaCur = { id, m: st.g ? (st.d ? 's' : 'd') : 'g', i: 0 };
+  insaMode(insaCur.m); tab = 'insa'; render(); $('#main').scrollTop = 0;
+}
+function insaMode(m) {
+  const s = INSAT[insaCur.id], ex = insaExs(s); insaCur.m = m;
+  if (m === 'g') insaCur.i = 0;
+  if (m === 'd') { insaCur.d = { order: shuffle(ex.map((_, k) => k)), i: 0, ok: 0 }; insaDPrep(); }
+  if (m === 's') insaCur.s = { items: shuffle(ex.map((_, k) => k)), i: 0, ok: 0, open: false, again: new Set() };
+}
+function insaDPrep() {
+  const s = INSAT[insaCur.id], D = insaCur.d, x = insaExs(s)[D.order[D.i]];
+  if (!x) return;
+  const target = insaPlain(x.de).split(' '), w = target.map((t, k) => ({ t, k })); let n = 0;
+  do { shuffle(w); } while (w.map(o => o.t).join(' ') === target.join(' ') && ++n < 8);
+  Object.assign(D, { target, opts: w, built: [], ans: null });
+}
+function viewInsa() {
+  if (!insaCur || !INSAT[insaCur.id]) { tab = 'blok'; return viewBlok(); }
+  const s = INSAT[insaCur.id], m = insaCur.m, st = insaSt(s.id), no = INSA.indexOf(s) + 1, ex = insaExs(s);
+  const tabs = `<div class="isteps" role="group">${[['g', '👁', 'Gör'], ['d', '🧩', 'Diz'], ['s', '🗣', 'Söyle']].map(([k, e, l]) => `<button data-insam="${k}" aria-pressed="${k === m}" class="${st[k] ? 'ok' : ''}">${st[k] && k !== m ? '✓' : e} ${l}</button>`).join('')}</div>`;
+  const head = secHead(`${no} · ${s.em} ${esc(s.ad)}`, esc(s.alt)) + tabs;
+  const nxt = INSA[no];
+  const mine = s.ex.some(x => x.me) ? (S.tanit ? `<div class="tip">🙋 Pembe parça, "Kendimi tanıtıyorum" bölümünde seçtiğin nedenden geliyor. Bu cümle senin cümlen.</div>` : `<div class="tip">🙋 "Kendimi tanıtıyorum" bölümünde bilgilerini doldurursan ilk zincirin son parçası senin nedenine göre değişir. <button class="linkbtn" data-act="kiltanit">Bilgilerimi gir</button></div>`) : '';
+  if (m === 'g') {
+    const i = insaCur.i;
+    if (i >= ex.length) return head + `<section class="sheet stack"><h3>✓ Gör tamam</h3><p class="muted" style="margin:0">${ex.length} örneği gördün. Şimdi kelimeleri kendin sırala.</p><button class="btn primary wide" data-insam="d">🧩 Diz →</button></section>`;
+    const x = ex[i];
+    return head + `<section class="sheet isc"><span class="lang">Örnek ${i + 1} / ${ex.length}</span>${insaSent(x, true)}
+      ${x.lb ? `<div class="ifull"><span class="lang">Tam cümle</span><span class="isen" lang="de">${esc(insaPlain(x.de))}</span></div>` : ''}
+      <div class="itr">${esc(x.tr)}</div>${x.pr ? `<i class="ipr">(${esc(x.pr)})</i>` : ''}${x.note ? `<span class="inote">${esc(x.note)}</span>` : ''}${insaSay(x.de)}</section>
+      ${insaDia(x.dia)}${i === 0 && x.me ? mine : ''}<div class="tip">💡 ${esc(s.rule)}</div>
+      <div class="row" style="flex-wrap:nowrap">${i ? `<button class="btn" data-act="insaprev" style="flex:1">‹ Önceki</button>` : ''}<button class="btn primary" data-act="insanext" style="flex:2;min-height:50px">${i + 1 < ex.length ? 'Sonraki örnek →' : 'Bitti · Diz’e geç →'}</button></div>`;
+  }
+  if (m === 'd') {
+    const D = insaCur.d, n = D.order.length;
+    if (D.i >= n) return head + `<section class="sheet stack"><h3>✓ Diz tamam</h3><div class="today"><div class="n-rev"><strong>${D.ok} / ${n}</strong><span>ilk denemede doğru</span></div></div><p class="muted" style="margin:0">Son bölüm: cümleleri bakmadan sesli söyle.</p><button class="btn primary wide" data-insam="s">🗣 Söyle →</button></section>`;
+    const x = ex[D.order[D.i]], done = D.ans !== null, used = new Set(D.built);
+    let fb = '';
+    if (done) {
+      if (D.ans) fb = `<div class="qfb good"><b>✓ Doğru!</b> ${insaSent(x)}</div>`;
+      else { const got = D.built.map(k => D.opts[k].t), j = got.findIndex((t, q) => t !== D.target[q]);
+        const why = j < 0 ? 'Bir kelime eksik.' : `<b lang="de">«${esc(got[j])}»</b> burada olmamalı; bu yere <b lang="de">«${esc(D.target[j])}»</b> gelir.`;
+        fb = `<div class="qfb bad"><b>✗ ${why}</b><div class="small" style="margin-top:6px">💡 ${esc(s.rule)}</div><div style="margin-top:8px"><span class="lang">Doğrusu</span>${insaSent(x)}</div></div>`; }
+    }
+    return head + `<div class="muted small">${D.i + 1} / ${n}</div><div class="lang">Türkçesi</div><div class="prompt">${esc(x.tr)}</div>
+      <div class="qline${done ? (D.ans ? ' good' : ' bad') : ''}" aria-label="Senin cümlen">${D.built.length ? D.built.map((k, j) => `<button class="qchip in" data-insarm="${j}" ${done ? 'disabled' : ''} lang="de">${esc(D.opts[k].t)}</button>`).join('') : '<span class="muted small">Kelimelere doğru sırayla dokun</span>'}</div>
+      <div class="qbank">${D.opts.map((o, k) => `<button class="qchip" data-insaadd="${k}" ${used.has(k) || done ? 'disabled' : ''} lang="de">${esc(o.t)}</button>`).join('')}</div>${fb}
+      ${done ? `${canSpeak() ? `<button class="btn wide" data-say="${esc(insaPlain(x.de))}">${ICON.play} Dinle</button>` : ''}<button class="btn primary wide" data-act="insadnext" style="min-height:50px">Devam</button>`
+        : `<div class="row" style="flex-wrap:nowrap"><button class="btn" data-act="insaclear" style="flex:1" ${D.built.length ? '' : 'disabled'}>↺ Temizle</button><button class="btn primary" data-act="insacheck" style="flex:2" ${D.built.length === D.opts.length ? '' : 'disabled'}>Kontrol et</button></div>`}`;
+  }
+  const C = insaCur.s, n = C.items.length;
+  if (C.i >= n) return head + `<section class="sheet stack"><h3>🎉 Adım ${no} tamam</h3><div class="today"><div class="n-rev"><strong>${C.ok} / ${ex.length}</strong><span>ilk seferde söyledin</span></div></div>
+    <p class="muted" style="margin:0">Cümlen büyüdü: <b lang="de">${esc(s.grow)}</b></p>
+    ${nxt ? `<button class="btn primary wide" data-insa="${nxt.id}">Sonraki adım: ${nxt.em} ${esc(nxt.ad)} →</button>` : '<p style="margin:0"><b>Tüm adımları bitirdin. Tebrikler!</b></p>'}
+    <div class="row"><button class="btn" data-insam="s" style="flex:1">Yeniden söyle</button><button class="btn" data-act="hback" style="flex:1">Yola dön</button></div></section>`;
+  const x = ex[C.items[C.i]], keys = insaKeys(x.de);
+  return head + `<div class="muted small">${C.i + 1} / ${n}</div>
+    <section class="kflip"><span class="muted small">Almancasını yüksek sesle söyle, sonra kartı çevir.</span><b class="q">${esc(x.tr)}</b>${keys.length ? `<span class="inote">ipucu: ${esc(keys.join(' · '))}</span>` : ''}
+      ${C.open ? `<hr>${insaSent(x)}${x.pr ? `<i>(${esc(x.pr)})</i>` : ''}${insaSay(x.de).replace('class="row"', 'class="row" style="justify-content:center"')}` : `<button class="btn primary" data-act="insaflip">Kartı çevir</button>`}</section>
+    ${C.open ? `<div class="row" style="flex-wrap:nowrap"><button class="btn kno" data-act="insano" style="flex:1">Bilmiyorum</button><button class="btn kyes" data-act="insayes" style="flex:1">Doğru söyledim</button></div>` : ''}
+    <div class="tip">💡 Önce Almancasına bakmadan söyle. Cümleyi yüksek sesle kurmak, okumaktan çok daha kalıcıdır.</div>`;
+}
+function insaHandle(t, a) {
+  if (t.dataset.blktab) { S.settings.blkTab = t.dataset.blktab; save(); render(); return true; }
+  if (t.dataset.insa) { insaOpen(t.dataset.insa); return true; }
+  if (!insaCur) return false;
+  if (t.dataset.insam) { insaMode(t.dataset.insam); render(); $('#main').scrollTop = 0; return true; }
+  const D = insaCur.d;
+  if (t.dataset.insaadd !== undefined && D) { if (D.ans === null) { D.built.push(+t.dataset.insaadd); render(); } return true; }
+  if (t.dataset.insarm !== undefined && D) { if (D.ans === null) { D.built.splice(+t.dataset.insarm, 1); render(); } return true; }
+  if (!a) return false;
+  const s = INSAT[insaCur.id];
+  if (a === 'insanext') { insaCur.i++; if (insaCur.i >= s.ex.length) insaMarkDone(s.id, 'g'); render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'insaprev') { insaCur.i = Math.max(0, insaCur.i - 1); render(); return true; }
+  if (a === 'insaclear') { D.built = []; render(); return true; }
+  if (a === 'insacheck') { const ok = D.built.map(k => D.opts[k].t).join(' ') === D.target.join(' '); D.ans = ok; if (ok) D.ok++; speak(D.target.join(' ')); render(); return true; }
+  if (a === 'insadnext') { D.i++; if (D.i < D.order.length) insaDPrep(); else insaMarkDone(s.id, 'd'); render(); $('#main').scrollTop = 0; return true; }
+  const C = insaCur.s;
+  if (a === 'insaflip') { C.open = true; speak(insaPlain(insaExs(s)[C.items[C.i]].de)); render(); return true; }
+  if (a === 'insayes' || a === 'insano') { const k = C.items[C.i];
+    if (a === 'insayes') { if (!C.again.has(k)) C.ok++; } else if (!C.again.has(k)) { C.again.add(k); C.items.push(k); }
+    C.i++; C.open = false; if (C.i >= C.items.length) insaMarkDone(s.id, 's'); render(); $('#main').scrollTop = 0; return true; }
   return false;
 }
 
@@ -6370,6 +6586,7 @@ document.addEventListener('click', e => {
   const t = e.target.closest('button,[data-edit]'); if (!t) return;
   if (blkHandle(t, t.dataset.act)) return;
   if (kilHandle(t, t.dataset.act)) return;
+  if (insaHandle(t, t.dataset.act)) return;
   if (t.dataset.gde || t.dataset.gtr) { gameTap(t); return; }
   if (t.classList.contains('w')) { showWord(t); return; }
   if (t.dataset.learn) { learnSub = t.dataset.learn; reader = null; lesson = null; render(); return; }
