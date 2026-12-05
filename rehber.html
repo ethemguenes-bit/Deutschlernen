@@ -141,6 +141,7 @@ main{padding-block:16px 40px}
 .kzoom figure{margin:0;max-width:min(92vw,520px);text-align:center}
 .kzoom img{width:100%;border-radius:18px;display:block}
 .kzoom figcaption{color:#fff;font-size:22px;margin-top:10px;font-family:var(--f-de)}
+.kzoom .kcred{display:block;color:rgba(255,255,255,.75);font-size:11.5px;margin-top:6px;font-family:var(--f-ui,system-ui)}.kzoom .kcred a{color:#fff}
 .ph{display:flex;gap:6px;padding:12px 8px 12px 14px;align-items:flex-start}
 .ph .t{flex:1;min-width:0;cursor:pointer}
 .de{font-family:var(--f-de);font-size:18px;line-height:1.35;margin:0;overflow-wrap:anywhere}
@@ -1092,8 +1093,8 @@ document.addEventListener('click', e => {
   const d = t.dataset;
   if (d.back !== undefined) return goBack();
   if (d.zoom) { e.preventDefault(); const k = kbild(d.zoom); if (!k) return;
-    const ov = document.createElement('div'); ov.className = 'kzoom'; ov.innerHTML = `<figure><img src="rehber/img/kelime/${k}" alt="${esc(d.zoom)}"><figcaption lang="de">${esc(d.zoom)}</figcaption></figure>`;
-    ov.addEventListener('click', () => ov.remove()); document.body.appendChild(ov); return; }
+    const ov = document.createElement('div'); ov.className = 'kzoom'; ov.innerHTML = `<figure><img src="rehber/img/kelime/${k}" alt="${esc(d.zoom)}"><figcaption lang="de">${esc(d.zoom)}</figcaption>${(() => { const c = (window.KELIME_KAYNAK || {})[k]; return c ? `<small class="kcred">Foto: ${esc(c[0])} · <a href="${esc(c[2])}" target="_blank" rel="noopener">${esc(c[1])}</a> · Wikimedia Commons</small>` : ''; })()}</figure>`;
+    ov.addEventListener('click', ev => { if (!ev.target.closest('a')) ov.remove(); }); document.body.appendChild(ov); return; }
   if (d.star) { e.preventDefault(); return toggleStar(d.star, t); }
   if (d.say) { e.preventDefault(); return say(d.say); }
   if (d.lvl) { store.set('lvl', d.lvl); go(d.lvl === 'karten' ? '#/karten' : '#/lvl/' + d.lvl); return; }
