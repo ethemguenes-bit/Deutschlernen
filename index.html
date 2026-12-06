@@ -493,6 +493,9 @@ em.tk{background:var(--accent-bg);color:var(--accent)} em.tc{background:var(--am
 .pdots{display:flex;gap:3px;flex:none}.pdots i{width:9px;height:9px;border-radius:3px;background:var(--line)}.pdots i.on{background:var(--pol)}
 .pgold{background:var(--gold-bg);border:1px solid var(--gold);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:8px}.pgold h4{margin:0;color:var(--gold);font-size:15px}
 .pgi{display:flex;align-items:center;gap:8px;background:var(--sheet);border-radius:10px;padding:7px 10px;font-size:14px}.pgi b{flex:1;min-width:0;font-family:var(--f-sent);font-weight:600}.pgi.x b{text-decoration:line-through;color:var(--ink-soft);font-weight:500}
+.palt{display:flex;flex-direction:column;gap:8px;padding:14px 16px}
+.pal{display:flex;align-items:center;gap:8px;border-top:1px dashed var(--line);padding-top:8px}.pal .t{flex:1;min-width:0}
+.pal p{margin:0;font-family:var(--f-sent);font-size:16.5px;line-height:1.4;overflow-wrap:anywhere}.pal p b{color:var(--pol)}.pal .t>span{font-size:13px;color:var(--ink-soft)}
 .kno.sugg,.kyes.sugg{box-shadow:0 0 0 3px currentColor}
 .kme{display:flex;align-items:center;gap:12px;width:100%;padding:13px 14px;border:0;border-radius:18px;background:linear-gradient(135deg,#be3455,#dd5a77);color:#fff;text-align:left}
 .kme .e{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.22);display:grid;place-items:center;font-size:22px;flex:none}
@@ -6110,6 +6113,18 @@ const POL = (() => { const out = []; if (typeof POL_RAW === 'undefined') return 
     s.ex.push({ id: s.id + ':' + s.ex.length, st: s.id, de: p[0], tr: p[1], pr: p[2] || '', wbw: p[3] || '', tip: p[4] || '', me: p[5] === 'me' }); }
   return out; })();
 const POLT = Object.fromEntries(POL.map(s => [s.id, s]));
+const POL_ALT = (() => { const out = {}; if (typeof POL_ALT_RAW === 'undefined') return out; let st = '', i = 0;
+  for (const raw of POL_ALT_RAW.split('\n')) { const l = raw.trim(); if (!l) continue;
+    if (l[0] === '=') { st = l.slice(1); i = 0; continue; }
+    const p = l.split('|'); if (st && p.length >= 4) out[st + ':' + i] = [[p[0], p[1]], [p[2], p[3]]]; i++; }
+  return out; })();
+const polAltMark = d => esc(d).replace(/\*([^*]+)\*/g, '<b>$1</b>');
+function polAltHtml(id) {
+  const alt = POL_ALT[id]; if (!alt) return '';
+  return `<section class="sheet palt"><span class="lang">Aynı kalıpla</span>${alt.map(([de, tr]) => { const plain = de.replace(/\*/g, '');
+    return `<div class="pal"><div class="t"><p lang="de">${polAltMark(de)}</p><span>${esc(tr)}</span></div>${canSpeak() ? `<button class="iconbtn" data-say="${esc(plain)}" aria-label="Dinle">${ICON.play}</button>` : ''}</div>`; }).join('')}
+    <span class="muted small">Kalın yer değişti, kalıp aynı kaldı. Kendin de bir cümle kurmayı dene.</span></section>`;
+}
 const POL_ALL = POL.flatMap(s => s.ex);
 const POL_NEW = 5;              // günde önerilen yeni cümle
 const POL_GAP = [1, 2, 4, 14, 60]; // gün: öğrenince +1 (1. gün), sonra 3., 7., 21. gün, sonra seyrek
@@ -6215,6 +6230,7 @@ function viewPolC() {
   return head + `<section class="sheet pcard left"><div class="pde" lang="de">${esc(x.de)}</div><div class="itr">${esc(x.tr)}</div>${x.pr ? `<i class="ipr">(${esc(x.pr)})</i>` : ''}
       ${w ? `<span class="lang" style="margin-top:4px">Kelime kelime</span><div class="pwbw">${w}</div>` : ''}
       ${x.tip ? `<div class="tip">📌 ${esc(x.tip)}</div>` : ''}${polSay(x.de)}</section>
+    ${polAltHtml(x.id)}
     ${x.me ? polMeTip() : ''}
     ${learned ? `<div class="tip">${(o.r || 0) >= 3 ? '🥇 Bu cümle altın.' : `📅 Sıradaki tekrar: ${o.d <= Date.now() ? 'bugün' : fmtIvl(o.d - Date.now()) + ' sonra'} · ${o.r || 0}/4 tekrar geçti.`}</div>` : ''}
     <div class="row" style="flex-wrap:nowrap">${i ? `<button class="btn" data-pol="${s.ex[i - 1].id}" style="flex:1">‹ Önceki</button>` : ''}<button class="btn primary pbtn" data-act="polstep2" style="flex:2;min-height:50px">${learned ? (s.ex[i + 1] ? 'Sonraki cümle →' : 'Aşamaya dön') : 'Anladım →'}</button></div>`;

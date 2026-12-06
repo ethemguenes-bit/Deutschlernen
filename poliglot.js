@@ -225,3 +225,218 @@ Ich würde das anders machen.|Ben bunu farklı yapardım.|ih vürde das andırs 
 Hätten Sie vielleicht einen Moment Zeit?|Acaba bir dakikanız var mı?|hetın zi: fi:layht aynın moment tsayt|!Hätten=olur muydu;Sie=siz;vielleicht=acaba;einen Moment=bir an;Zeit=vakit|En kibar soru biçimi: Hätten Sie …?
 Zusammenfassend kann man sagen, dass Deutsch sich lohnt.|Özetle Almancanın emeğe değdiği söylenebilir.|tsuzamınfasınt kan man za:gın, das doyç zih lo:nt|zusammenfassend=özetle;!kann=-ebilir;man=insan;!sagen=söylemek;dass=ki;Deutsch=Almanca;sich=kendini;!lohnt=değer|Konuşmanın sonunda toparlamak için.
 `;
+
+// "Aynı kalıpla": her cümle için aynı yapıda 2 örnek, sırası yukarıdakiyle aynı.
+// "=aşama" sonra 20 satır: "Almanca 1|Türkçe 1|Almanca 2|Türkçe 2" · *…* = değişen kısım (kalın).
+window.POL_ALT_RAW = `
+=ilk
+*Guten Tag!*|İyi günler!|*Guten Abend!*|İyi akşamlar!
+Hallo, wie geht's *dir*?|Merhaba, nasılsın?|Guten Tag, wie geht es *Ihnen*?|İyi günler, nasılsınız?
+Danke, *sehr gut*. Und *Ihnen*?|Teşekkürler, çok iyiyim. Ya siz?|*Es geht*. Und dir?|Şöyle böyle. Ya sen?
+*Mein Name ist* Ayşe.|Adım Ayşe.|Ich heiße *Mehmet Kaya*.|Adım Mehmet Kaya.
+Wie *heißt du*?|Adın ne?|Wie *ist Ihr Name*?|Adınız nedir?
+*Freut mich auch!*|Ben de memnun oldum!|*Schön, Sie kennenzulernen!*|Sizinle tanıştığıma sevindim!
+Ich komme aus *Syrien*.|Suriye'den geliyorum.|Ich komme aus *dem Irak*.|Irak'tan geliyorum.
+Woher *kommst du*?|Nerelisin?|Woher *kommt Ihre Familie*?|Aileniz nereli?
+Ich wohne in *Berlin*.|Berlin'de oturuyorum.|Ich wohne *in der Nähe vom Bahnhof*.|İstasyonun yakınında oturuyorum.
+Wo *wohnst du*?|Nerede oturuyorsun?|Wo *arbeiten* Sie?|Nerede çalışıyorsunuz?
+Ich lerne *Englisch*.|İngilizce öğreniyorum.|*Wir lernen* Deutsch.|Almanca öğreniyoruz.
+Ich spreche *gut* Deutsch.|İyi Almanca konuşuyorum.|Ich spreche *Türkisch und Kurdisch*.|Türkçe ve Kürtçe konuşuyorum.
+*Sprichst du* Türkisch?|Türkçe konuşuyor musun?|Sprechen Sie *Englisch*?|İngilizce konuşuyor musunuz?
+Ich bin *ledig*.|Bekârım.|Ich bin *geschieden*.|Boşandım.
+Ich habe *einen Sohn*.|Bir oğlum var.|Ich habe *keine Kinder*.|Çocuğum yok.
+Ich arbeite als *Krankenpfleger*.|Hasta bakıcı olarak çalışıyorum.|Ich arbeite *in einer Bäckerei*.|Bir fırında çalışıyorum.
+Ich bin seit *sechs Monaten* hier.|Altı aydır buradayım.|Ich *wohne* seit *2020* in Köln.|2020'den beri Köln'de oturuyorum.
+Entschuldigung, ich verstehe *das Wort* nicht.|Pardon, bu kelimeyi anlamıyorum.|Entschuldigung, ich *weiß es* nicht.|Pardon, bilmiyorum.
+Können Sie *bitte langsamer sprechen*?|Lütfen daha yavaş konuşabilir misiniz?|Können Sie das bitte *aufschreiben*?|Bunu lütfen yazabilir misiniz?
+Tschüss, *bis später*!|Hoşça kal, sonra görüşürüz!|*Auf Wiedersehen*, bis *Montag*!|Hoşça kalın, pazartesi görüşürüz!
+=istek
+Ich hätte gern *einen Tee*.|Bir çay rica ediyorum.|Ich hätte gern *ein Stück Kuchen*.|Bir dilim pasta rica ediyorum.
+Ich möchte *eine Cola*, bitte.|Bir kola istiyorum, lütfen.|Ich möchte *bezahlen*, bitte.|Ödemek istiyorum, lütfen.
+*Kannst du* mir bitte helfen?|Bana yardım edebilir misin?|Können Sie *uns* bitte helfen?|Bize yardım edebilir misiniz?
+Wie viel kostet *die Jacke*?|Ceket ne kadar?|Wie viel *kosten die Schuhe*?|Ayakkabılar ne kadar?
+Das ist zu *groß*.|Bu çok büyük.|Das ist *nicht so* teuer.|Bu o kadar pahalı değil.
+Haben Sie das auch in *Schwarz*?|Bunun siyahı da var mı?|Haben Sie das *eine Nummer größer*?|Bunun bir büyük numarası var mı?
+Ich suche *eine Arbeit*.|İş arıyorum.|Ich suche *den Ausgang*.|Çıkışı arıyorum.
+Ich brauche *eine Bescheinigung*.|Bir belgeye ihtiyacım var.|Ich brauche *Hilfe*.|Yardıma ihtiyacım var.
+Darf ich hier *parken*?|Buraya park edebilir miyim?|Darf ich *das Fenster aufmachen*?|Pencereyi açabilir miyim?
+Ich möchte das *zurückgeben*.|Bunu iade etmek istiyorum.|Ich möchte das *anprobieren*.|Bunu denemek istiyorum.
+Kann ich *bar* zahlen?|Nakit ödeyebilir miyim?|Kann ich *hier telefonieren*?|Burada telefon edebilir miyim?
+*Die Speisekarte*, bitte.|Menü, lütfen.|*Noch ein Wasser*, bitte.|Bir su daha, lütfen.
+Ich nehme *die Suppe*.|Çorbayı alıyorum.|Ich nehme *das rote Kleid*.|Kırmızı elbiseyi alıyorum.
+Geben Sie mir bitte *ein Brot*.|Bana bir ekmek verin, lütfen.|Geben Sie mir bitte *die Quittung*.|Bana makbuzu verin, lütfen.
+Ich hätte gern *ein Pfund Hackfleisch*.|Yarım kilo kıyma istiyorum.|Ich hätte gern *sechs Eier*.|Altı yumurta istiyorum.
+Haben Sie etwas *Kleineres*?|Daha küçük bir şeyiniz var mı?|Haben Sie etwas *ohne Zucker*?|Şekersiz bir şeyiniz var mı?
+Ich möchte *mein Konto kündigen*.|Hesabımı kapatmak istiyorum.|Ich möchte *Geld abheben*.|Para çekmek istiyorum.
+Könnten Sie das Fenster *zumachen*?|Pencereyi kapatabilir miydiniz?|Könnten Sie *die Musik leiser machen*?|Müziği kısabilir miydiniz?
+Ich hätte gern eine Fahrkarte nach *München, hin und zurück*.|Münih'e gidiş dönüş bir bilet istiyorum.|Ich hätte gern *eine Monatskarte*.|Aylık bir bilet istiyorum.
+Das ist *alles für heute*.|Bugünlük bu kadar.|*Das war's*, danke.|Bu kadardı, teşekkürler.
+=soru
+Wo ist *die Toilette*?|Tuvalet nerede?|Wo ist *die nächste Apotheke*?|En yakın eczane nerede?
+Wie komme ich *zur Post*?|Postaneye nasıl giderim?|Wie komme ich *zum Flughafen*?|Havalimanına nasıl giderim?
+Wann fährt *der letzte Zug*?|Son tren ne zaman kalkıyor?|Wann *kommt* der Bus?|Otobüs ne zaman geliyor?
+Wann beginnt *der Film*?|Film ne zaman başlıyor?|Wann *endet* der Kurs?|Kurs ne zaman bitiyor?
+Was bedeutet *„Feierabend“*?|"Feierabend" ne demek?|Was bedeutet *dieser Satz*?|Bu cümle ne demek?
+Wie sagt man das auf *Türkisch*?|Bu Türkçede nasıl denir?|Wie *schreibt* man das?|Bu nasıl yazılır?
+Warum *kommt der Bus nicht*?|Otobüs neden gelmiyor?|Warum *bist du so müde*?|Neden bu kadar yorgunsun?
+Wer ist *Ihre Ansprechpartnerin*?|Muhatabınız kim?|Wer *hat das gesagt*?|Bunu kim söyledi?
+Wie lange dauert *die Fahrt*?|Yolculuk ne kadar sürer?|Wie lange *muss ich warten*?|Ne kadar beklemem gerekiyor?
+*Wie viel Uhr* ist es?|Saat kaç?|*Um wie viel Uhr* beginnt es?|Saat kaçta başlıyor?
+Ist hier *eine Bank* in der Nähe?|Yakında bir banka var mı?|Ist hier *ein Parkplatz* in der Nähe?|Yakında bir otopark var mı?
+Welche *Linie* fährt zum *Bahnhof*?|Hangi hat istasyona gidiyor?|Welcher Zug fährt *nach Hamburg*?|Hangi tren Hamburg'a gidiyor?
+Wo kann ich *Briefmarken kaufen*?|Nereden pul alabilirim?|Wo kann ich *mich anmelden*?|Nerede kayıt yaptırabilirim?
+*Hast du* heute Zeit?|Bugün vaktin var mı?|Haben Sie *morgen* Zeit?|Yarın vaktiniz var mı?
+Was *machst du* beruflich?|Mesleğin ne?|Was machen Sie *am Wochenende*?|Hafta sonu ne yapıyorsunuz?
+Wie alt *bist du*?|Kaç yaşındasın?|Wie alt ist *Ihre Tochter*?|Kızınız kaç yaşında?
+Woher *weißt du* das?|Bunu nereden biliyorsun?|Woher *haben Sie die Nummer*?|Numarayı nereden aldınız?
+Kann ich *dich* etwas fragen?|Sana bir şey sorabilir miyim?|Kann ich *eine Frage stellen*?|Bir soru sorabilir miyim?
+Muss ich hier *aussteigen*?|Burada inmem gerekiyor mu?|Muss ich *einen Termin machen*?|Randevu almam gerekiyor mu?
+Gibt es hier *einen Aufzug*?|Burada asansör var mı?|Gibt es *noch Plätze*?|Hâlâ yer var mı?
+=gun
+Ich stehe um *halb sieben* auf.|Altı buçukta kalkarım.|*Wir stehen* früh auf.|Erken kalkarız.
+Zuerst *dusche ich*.|Önce duş alırım.|Zuerst *mache ich das Frühstück*.|Önce kahvaltıyı hazırlarım.
+Dann *ziehe ich mich an*.|Sonra giyinirim.|Dann frühstücke ich *allein*.|Sonra tek başıma kahvaltı yaparım.
+Ich bringe die Kinder *in den Kindergarten*.|Çocukları anaokuluna götürürüm.|Ich *hole* die Kinder *von der Schule ab*.|Çocukları okuldan alırım.
+Ich fahre mit *dem Fahrrad* zur Arbeit.|İşe bisikletle giderim.|Ich *gehe zu Fuß* zur Arbeit.|İşe yürüyerek giderim.
+Ich arbeite von *Montag bis Freitag*.|Pazartesiden cumaya çalışırım.|Ich arbeite *in der Nachtschicht*.|Gece vardiyasında çalışırım.
+In der Mittagspause *gehe ich spazieren*.|Öğle arasında yürüyüşe çıkarım.|In der Mittagspause *rufe ich meine Frau an*.|Öğle arasında eşimi ararım.
+Um *sechs* komme ich nach Hause.|Altıda eve gelirim.|*Spät abends* komme ich nach Hause.|Akşam geç saatte eve gelirim.
+Am Abend *helfe ich den Kindern bei den Hausaufgaben*.|Akşam çocuklara ödevlerinde yardım ederim.|Am Abend *lese ich ein Buch*.|Akşam kitap okurum.
+Danach *räume ich die Küche auf*.|Ondan sonra mutfağı toplarım.|Danach *telefoniere ich mit meiner Mutter*.|Ondan sonra annemle telefonda konuşurum.
+Ich gehe *früh* ins Bett.|Erken yatarım.|*Die Kinder gehen* um acht ins Bett.|Çocuklar sekizde yatar.
+Am Wochenende *besuche ich Freunde*.|Hafta sonu arkadaşlarımı ziyaret ederim.|Am Wochenende *gehen wir in den Park*.|Hafta sonu parka gideriz.
+*Dienstags* habe ich *frei*.|Salıları boşum.|Montags habe ich *Fußballtraining*.|Pazartesileri futbol antrenmanım var.
+Ich kaufe *nach der Arbeit* ein.|İşten sonra alışveriş yaparım.|*Wir kaufen* im Supermarkt ein.|Süpermarkette alışveriş yaparız.
+*Oft* gehe ich spazieren.|Sık sık yürüyüşe çıkarım.|Manchmal *gehe ich schwimmen*.|Bazen yüzmeye giderim.
+Ich habe heute *keine Lust*.|Bugün canım istemiyor.|Ich habe *morgen frei*.|Yarın izinliyim.
+Ich bin *hungrig*.|Açım.|Ich bin *krank*.|Hastayım.
+Ich muss heute *einkaufen*.|Bugün alışveriş yapmam gerekiyor.|Ich muss *morgen früh aufstehen*.|Yarın erken kalkmam gerekiyor.
+*Mein Mann* arbeitet *in einer Fabrik*.|Eşim bir fabrikada çalışıyor.|*Meine Schwester* arbeitet *im Büro*.|Kız kardeşim ofiste çalışıyor.
+Jeden Tag *höre ich deutsches Radio*.|Her gün Almanca radyo dinlerim.|Jeden *Abend* lerne ich *eine halbe Stunde*.|Her akşam yarım saat çalışırım.
+=dun
+Gestern habe ich *lange geschlafen*.|Dün uzun uyudum.|Gestern habe ich *Deutsch gelernt*.|Dün Almanca çalıştım.
+Ich habe *meinen Chef* angerufen.|Patronumu aradım.|Ich habe *den Arzt* angerufen.|Doktoru aradım.
+Wir sind *in den Park* gegangen.|Parka gittik.|Wir sind *nach Hause* gegangen.|Eve gittik.
+Ich bin mit dem *Auto* gefahren.|Arabayla gittim.|Ich bin *nach Berlin* gefahren.|Berlin'e gittim.
+Was hast du *gestern* gemacht?|Dün ne yaptın?|Was *haben Sie im Urlaub* gemacht?|Tatilde ne yaptınız?
+Ich habe *meinen Nachbarn* getroffen.|Komşumla karşılaştım.|Ich habe *dich gestern* gesehen.|Seni dün gördüm.
+Wir haben zusammen *gekocht*.|Birlikte yemek pişirdik.|Wir haben zusammen *Tee getrunken*.|Birlikte çay içtik.
+Ich habe *schlecht* geschlafen.|Kötü uyudum.|Ich habe *zu wenig* geschlafen.|Çok az uyudum.
+Ich habe *den Termin* verpasst.|Randevuyu kaçırdım.|Ich habe *den Zug* verpasst.|Treni kaçırdım.
+Ich bin *pünktlich* gekommen.|Zamanında geldim.|*Er ist nicht* gekommen.|O gelmedi.
+Hast du *meinen Brief* bekommen?|Mektubumu aldın mı?|*Haben Sie* die *Unterlagen* bekommen?|Belgeleri aldınız mı?
+Ich habe *den Schlüssel* vergessen.|Anahtarı unuttum.|Ich habe *seinen Namen* vergessen.|Adını unuttum.
+Letzte Woche war ich *im Urlaub*.|Geçen hafta tatildeydim.|*Gestern* war ich *beim Arzt*.|Dün doktordaydım.
+Ich hatte *Kopfschmerzen*.|Başım ağrıyordu.|*Wir hatten* keine Zeit.|Vaktimiz yoktu.
+Ich habe *eine Wohnung* gefunden.|Bir ev buldum.|Ich habe *mein Handy* gefunden.|Telefonumu buldum.
+Wir sind *in eine größere Wohnung* umgezogen.|Daha büyük bir eve taşındık.|*Meine Eltern sind* nach *Bremen* umgezogen.|Annemle babam Bremen'e taşındı.
+Ich habe die Prüfung *nicht* bestanden.|Sınavı geçemedim.|Ich habe *den Test* bestanden.|Testi geçtim.
+Was ist *los*?|Ne oluyor?|Was ist *mit dir* passiert?|Sana ne oldu?
+Ich habe *Ihnen eine E-Mail* geschrieben.|Size bir e-posta yazdım.|Ich habe *einen Brief an das Amt* geschrieben.|Daireye bir mektup yazdım.
+Ich bin vor *einem Jahr* nach Deutschland gekommen.|Bir yıl önce Almanya'ya geldim.|Ich bin *2019* nach Deutschland gekommen.|2019'da Almanya'ya geldim.
+=plan
+Morgen gehe ich *zum Jobcenter*.|Yarın iş ajansına gidiyorum.|*Heute Abend* gehe ich *ins Kino*.|Bu akşam sinemaya gidiyorum.
+Ich werde nächstes Jahr *eine Ausbildung* machen.|Gelecek yıl mesleki eğitim alacağım.|*Wir werden* im Sommer *heiraten*.|Yazın evleneceğiz.
+Hast du *heute Abend* Zeit?|Bu akşam vaktin var mı?|Hast du *Lust auf Kino*?|Sinemaya gitmek ister misin?
+Wollen wir zusammen *essen gehen*?|Birlikte yemeğe çıkalım mı?|Wollen wir *morgen* zusammen *lernen*?|Yarın birlikte çalışalım mı?
+Ich möchte einen Termin *absagen*.|Bir randevuyu iptal etmek istiyorum.|Ich möchte *einen Tisch reservieren*.|Bir masa ayırtmak istiyorum.
+Passt *dir* Freitag *Nachmittag*?|Cuma öğleden sonra sana uyar mı?|Passt Ihnen *der nächste Montag*?|Gelecek pazartesi size uyar mı?
+*Heute* kann ich leider nicht.|Bugün maalesef olmuyor.|Am Montag *habe ich schon einen Termin*.|Pazartesi zaten bir randevum var.
+Wir fahren im *Winter in die Berge*.|Kışın dağlara gidiyoruz.|Wir *fliegen* im Sommer *nach Izmir*.|Yazın İzmir'e uçuyoruz.
+Ich lade dich *zum Essen* ein.|Seni yemeğe davet ediyorum.|Ich lade *euch* zu *unserer Hochzeit* ein.|Sizi düğünümüze davet ediyorum.
+*Wir kommen* gern.|Memnuniyetle geliriz.|Ich komme *leider nicht*.|Maalesef gelmiyorum.
+Ich muss *heute früher gehen*.|Bugün daha erken çıkmam gerekiyor.|Ich muss den Termin *verschieben*.|Randevuyu ertelemem gerekiyor.
+Können wir *uns später* treffen?|Daha sonra buluşabilir miyiz?|Können wir *morgen telefonieren*?|Yarın telefonda konuşabilir miyiz?
+Ich plane, *eine Wohnung zu kaufen*.|Bir ev almayı planlıyorum.|Ich *versuche*, *jeden Tag Deutsch zu sprechen*.|Her gün Almanca konuşmaya çalışıyorum.
+Nächste Woche fange ich *mit dem Kurs* an.|Gelecek hafta kursa başlıyorum.|*Morgen* fange ich *früh* an.|Yarın erken başlıyorum.
+Ich hoffe, dass *du bald gesund wirst*.|Umarım yakında iyileşirsin.|Ich hoffe, dass *ich die Prüfung bestehe*.|Umarım sınavı geçerim.
+*Wo* treffen wir uns?|Nerede buluşuyoruz?|Wann *sehen* wir uns *wieder*?|Ne zaman yeniden görüşüyoruz?
+Treffen wir uns *am Bahnhof*!|İstasyonda buluşalım!|Treffen wir uns *nach der Arbeit*!|İşten sonra buluşalım!
+Ich rufe *Sie morgen* an.|Sizi yarın ararım.|Ich rufe dich *später zurück*.|Seni sonra geri ararım.
+Im Urlaub möchte ich *meine Familie besuchen*.|Tatilde ailemi ziyaret etmek istiyorum.|*Am Wochenende* möchte ich mich ausruhen.|Hafta sonu dinlenmek istiyorum.
+Bis *später*!|Sonra görüşürüz!|Bis *nächste Woche*!|Gelecek hafta görüşürüz!
+=fikir
+Ich finde, das ist *keine* gute Idee.|Bence bu iyi bir fikir değil.|Ich finde *den Film langweilig*.|Bence film sıkıcı.
+Meiner Meinung nach ist das *richtig*.|Bana göre bu doğru.|Meiner Meinung nach *sollten wir warten*.|Bana göre beklemeliyiz.
+Ich glaube, *das stimmt nicht*.|Bence bu doğru değil.|Ich glaube, *sie kommt heute nicht*.|Sanırım o bugün gelmiyor.
+Da *haben Sie* recht.|Orada haklısınız.|Da hast du *nicht ganz* recht.|Orada tamamen haklı değilsin.
+Das stimmt *nicht*.|Bu doğru değil.|*Stimmt genau*.|Aynen öyle.
+Ich bin *Ihrer* Meinung.|Sizinle aynı fikirdeyim.|Ich bin *anderer* Meinung.|Ben farklı düşünüyorum.
+Ich bin *ganz* sicher.|Kesinlikle eminim.|Ich bin *mir nicht sicher, ob das stimmt*.|Bunun doğru olup olmadığından emin değilim.
+Das sehe ich *genauso*.|Ben de aynen öyle görüyorum.|Das sehe ich *ein bisschen* anders.|Ben bunu biraz farklı görüyorum.
+Ich bin *dafür*.|Ben bundan yanayım.|*Viele Leute sind* dagegen.|Birçok insan buna karşı.
+Einerseits *ist die Stadt schön*, andererseits *laut*.|Bir yandan şehir güzel, öte yandan gürültülü.|Einerseits *will ich bleiben*, andererseits *vermisse ich meine Familie*.|Bir yandan kalmak istiyorum, öte yandan ailemi özlüyorum.
+Das ist *nicht so* wichtig für mich.|Bu benim için o kadar önemli değil.|*Die Familie* ist wichtig für *uns*.|Aile bizim için önemli.
+Mir gefällt *die Arbeit*.|İş hoşuma gidiyor.|*Dir gefällt* die Stadt, *oder*?|Şehir hoşuna gidiyor, değil mi?
+*Die Farbe* gefällt mir nicht.|Renk hoşuma gitmiyor.|Das gefällt *meinen Kindern*.|Bu çocuklarımın hoşuna gidiyor.
+Ich denke, dass *die Grammatik schwer* ist.|Bence dilbilgisi zor.|Ich denke, dass *wir mehr üben müssen*.|Bence daha çok pratik yapmalıyız.
+Es ist besser, *zu Hause zu bleiben*.|Evde kalmak daha iyi.|Es ist *wichtig*, *pünktlich zu sein*.|Dakik olmak önemli.
+Das ist doch *nicht normal*!|Bu normal değil ki!|Das ist doch *kein Problem*!|Bu sorun değil ki!
+Vielleicht *kommt er später*.|Belki o daha sonra gelir.|Vielleicht *haben Sie* recht.|Belki haklısınız.
+Ich stimme *dir* zu.|Sana katılıyorum.|Ich stimme Ihnen *nicht* zu.|Size katılmıyorum.
+Was *meinst du* dazu?|Sen bu konuda ne düşünüyorsun?|Was *halten Sie davon*?|Bunun hakkında ne düşünüyorsunuz?
+Das kommt *auf das Wetter* an.|Bu havaya bağlı.|Das kommt darauf an, *wie viel es kostet*.|Bu ne kadar tuttuğuna bağlı.
+=sorun
+*Die Waschmaschine* funktioniert nicht.|Çamaşır makinesi çalışmıyor.|*Der Aufzug* funktioniert *wieder*.|Asansör yine çalışıyor.
+*Die Tür* im Bad ist kaputt.|Banyodaki kapı bozuk.|*Mein Fahrrad* ist kaputt.|Bisikletim bozuk.
+Ich habe *meinen Ausweis* verloren.|Kimliğimi kaybettim.|Ich habe *mein Portemonnaie* verloren.|Cüzdanımı kaybettim.
+Mein Kind hat *Husten*.|Çocuğumun öksürüğü var.|*Ich habe* Fieber.|Ateşim var.
+Ich habe seit gestern *Bauchschmerzen*.|Dünden beri karnım ağrıyor.|Ich habe seit *drei Tagen Zahnschmerzen*.|Üç gündür dişim ağrıyor.
+Können Sie mir das bitte *zeigen*?|Bunu bana gösterebilir misiniz?|Können Sie mir *den Weg* bitte erklären?|Yolu bana tarif edebilir misiniz?
+Ich habe *die Frage* nicht verstanden.|Soruyu anlamadım.|Ich habe *Sie* nicht verstanden.|Sizi anlamadım.
+Was muss ich *mitbringen*?|Ne getirmem gerekiyor?|*Wohin* muss ich jetzt *gehen*?|Şimdi nereye gitmem gerekiyor?
+Ich möchte mich *anmelden*.|Kayıt yaptırmak istiyorum.|Ich möchte mich *über den Lärm* beschweren.|Gürültüden şikâyet etmek istiyorum.
+Die Nachbarn sind *sehr nett*.|Komşular çok kibar.|*Die Straße* ist *nachts* sehr laut.|Sokak geceleri çok gürültülü.
+*Meine Bestellung* ist nicht angekommen.|Siparişim gelmedi.|Mein Paket ist *beschädigt*.|Paketim hasarlı.
+Die *Adresse* ist falsch.|Adres yanlış.|Die Rechnung ist *zu hoch*.|Fatura çok yüksek.
+Ich warte schon seit *zwei Wochen auf eine Antwort*.|İki haftadır bir cevap bekliyorum.|*Wir warten* schon *lange*.|Uzun zamandır bekliyoruz.
+Es tut mir leid, *ich komme zu spät*.|Özür dilerim, geç kalıyorum.|Es tut mir leid, *das wusste ich nicht*.|Özür dilerim, bunu bilmiyordum.
+Kein Problem, *das macht nichts*.|Sorun değil, önemli değil.|*Alles gut*, das kann passieren.|Her şey yolunda, olabilir.
+Können Sie bitte *einen Techniker* schicken?|Lütfen bir teknisyen gönderebilir misiniz?|Können Sie *mir die Unterlagen* schicken?|Bana belgeleri gönderebilir misiniz?
+Mein *Akku* ist leer.|Pilim bitti.|*Der Kühlschrank* ist leer.|Buzdolabı boş.
+Ich brauche eine *Krankmeldung* für meinen Arbeitgeber.|İşverenim için bir hastalık raporuna ihtiyacım var.|Ich brauche *einen Dolmetscher*.|Bir tercümana ihtiyacım var.
+Wen kann ich *fragen*?|Kime sorabilirim?|*Wo* kann ich anrufen?|Nereyi arayabilirim?
+Ich rufe wegen *meines Termins* an.|Randevum için arıyorum.|Ich rufe wegen *der Wohnungsanzeige* an.|Ev ilanı için arıyorum.
+=anlat
+Ich lerne Deutsch, weil *ich hier lebe*.|Burada yaşadığım için Almanca öğreniyorum.|Ich *bleibe zu Hause*, weil *ich krank bin*.|Hasta olduğum için evde kalıyorum.
+Ich bin *froh*, denn *ich habe frei*.|Mutluyum, çünkü izinliyim.|Ich komme nicht, denn *ich muss arbeiten*.|Gelmiyorum, çünkü çalışmam gerekiyor.
+Als ich *ein Kind war*, *wohnte ich in Konya*.|Çocukken Konya'da oturuyordum.|Als ich *nach Hause kam*, *war niemand da*.|Eve geldiğimde kimse yoktu.
+Am Anfang war alles *schwer* für mich.|Başta her şey benim için zordu.|*Jetzt* ist alles *einfacher*.|Şimdi her şey daha kolay.
+Zuerst habe ich *eine Wohnung gesucht*.|Önce bir ev aradım.|Zuerst *bin ich zum Amt gegangen*.|Önce daireye gittim.
+Danach habe ich *eine Ausbildung angefangen*.|Ondan sonra mesleki eğitime başladım.|*Später* habe ich *meine Familie geholt*.|Daha sonra ailemi getirdim.
+Es war *teuer*, aber *es hat sich gelohnt*.|Pahalıydı ama değdi.|Es war schwer, aber *ich habe nicht aufgegeben*.|Zordu ama vazgeçmedim.
+Wenn ich Zeit habe, *koche ich gern*.|Vaktim olduğunda yemek yapmayı severim.|Wenn *das Wetter schön ist*, *gehen wir raus*.|Hava güzel olduğunda dışarı çıkarız.
+Ich weiß, dass *du recht hast*.|Haklı olduğunu biliyorum.|Ich weiß *nicht*, *ob er kommt*.|Onun gelip gelmeyeceğini bilmiyorum.
+Obwohl *ich müde bin*, *lerne ich noch*.|Yorgun olmama rağmen hâlâ çalışıyorum.|Obwohl *es teuer ist*, *kaufe ich es*.|Pahalı olmasına rağmen onu alıyorum.
+Ich lerne viel, damit *ich die Prüfung bestehe*.|Sınavı geçmek için çok çalışıyorum.|Ich spreche langsam, damit *mich alle verstehen*.|Herkes beni anlasın diye yavaş konuşuyorum.
+Früher habe ich *viel geraucht*.|Eskiden çok sigara içerdim.|Früher *war ich Lehrer*.|Eskiden öğretmendim.
+Das war der *schwerste* Tag in meinem Leben.|O, hayatımın en zor günüydü.|Das war *die beste Zeit* in meinem Leben.|O, hayatımın en güzel dönemiydi.
+Ich erinnere mich gut an *meine Großmutter*.|Büyükannemi iyi hatırlıyorum.|Ich erinnere mich *nicht mehr* an *seinen Namen*.|Adını artık hatırlamıyorum.
+Deshalb *lerne ich jeden Tag*.|Bu yüzden her gün çalışıyorum.|Deshalb *habe ich angerufen*.|Bu yüzden aradım.
+*Die Frau*, die *neben uns* wohnt, ist *Lehrerin*.|Yanımızda oturan kadın öğretmen.|*Das Buch*, *das ich lese*, ist *spannend*.|Okuduğum kitap heyecanlı.
+Seit ich hier bin, *habe ich viele Freunde gefunden*.|Burada olduğumdan beri birçok arkadaş edindim.|Seit *ich arbeite*, *habe ich weniger Zeit*.|Çalıştığımdan beri daha az vaktim var.
+Ich habe gehört, dass *die Wohnung frei ist*.|Evin boş olduğunu duydum.|Ich habe *gelesen*, dass *es morgen schneit*.|Yarın kar yağacağını okudum.
+Nach der Arbeit *bin ich direkt ins Bett gegangen*.|İşten sonra doğrudan yattım.|Nach *dem Urlaub* war ich *erholt*.|Tatilden sonra dinlenmiştim.
+Ich bin froh, dass *du gekommen bist*.|Geldiğin için mutluyum.|Ich bin *traurig*, dass *du gehst*.|Gittiğin için üzgünüm.
+=tartis
+Ich würde gern *am Meer* leben.|Deniz kenarında yaşamak isterdim.|Ich würde gern *Arzt werden*.|Doktor olmak isterdim.
+Wenn ich mehr *Geld* hätte, würde ich *ein Haus kaufen*.|Daha çok param olsa bir ev alırdım.|Wenn *ich du wäre*, würde ich *das machen*.|Senin yerinde olsam bunu yapardım.
+An *Ihrer* Stelle würde ich *anrufen*.|Sizin yerinizde olsam arardım.|An deiner Stelle würde ich *mehr schlafen*.|Senin yerinde olsam daha çok uyurdum.
+Du solltest *mehr Sport machen*.|Daha çok spor yapmalısın.|*Sie sollten einen Anwalt fragen*.|Bir avukata danışmalısınız.
+Wie wäre es mit *einem Spaziergang*?|Bir yürüyüşe ne dersin?|Wie wäre es *am Sonntag*?|Pazar günü nasıl olur?
+Ich schlage vor, dass wir *eine Pause machen*.|Bir mola vermemizi öneriyorum.|Ich schlage vor, dass *Sie morgen wiederkommen*.|Yarın tekrar gelmenizi öneriyorum.
+Lass uns *ins Kino gehen*.|Sinemaya gidelim.|*Lasst uns* lieber *den Bus nehmen*.|Otobüse binelim daha iyi.
+Das Leben in der Stadt ist *interessanter* als auf dem Land.|Şehirde yaşam kırsaldakinden daha ilginç.|*Deutsch* ist *schwerer* als *Englisch*.|Almanca İngilizceden daha zor.
+Der Zug ist *teurer* als der Bus.|Tren otobüsten daha pahalı.|*Mein Bruder* ist *älter* als *ich*.|Ağabeyim benden büyük.
+Für mich ist *die Gesundheit* am wichtigsten.|Benim için en önemlisi sağlık.|*Im Winter* ist es hier am *kältesten*.|Burası en çok kışın soğuk olur.
+Ein Vorteil ist, dass man *flexibel* ist.|Bir avantajı esnek olunması.|Ein Vorteil ist, dass *man viele Leute kennenlernt*.|Bir avantajı birçok insanla tanışılması.
+Ein Nachteil ist, dass es *teuer* ist.|Bir dezavantajı pahalı olması.|Ein Nachteil ist, dass *man allein ist*.|Bir dezavantajı yalnız olunması.
+Könnten Sie mir *helfen*?|Bana yardım edebilir miydiniz?|Könnten Sie mir *eine Adresse* geben?|Bana bir adres verebilir miydiniz?
+Es wäre schön, wenn *wir uns bald sehen*.|Yakında görüşsek güzel olurdu.|Es wäre *besser*, wenn *Sie früher kommen*.|Daha erken gelseniz daha iyi olurdu.
+Ich hätte lieber *ein Zimmer mit Balkon*.|Balkonlu bir oda tercih ederdim.|*Ich würde* lieber *zu Hause bleiben*.|Evde kalmayı tercih ederdim.
+Je *früher* wir *anfangen*, desto *schneller* sind wir fertig.|Ne kadar erken başlarsak o kadar çabuk biteriz.|Je mehr *ich lese*, desto *mehr Wörter kenne ich*.|Ne kadar çok okursam o kadar çok kelime bilirim.
+Es ist wichtig, *viel zu lesen*.|Çok okumak önemli.|Es ist *schwer*, *eine Wohnung zu finden*.|Ev bulmak zor.
+Ich würde das *genauso* machen.|Ben de bunu aynen böyle yapardım.|*Wir würden* das *nicht* machen.|Biz bunu yapmazdık.
+Hätten Sie vielleicht *einen Stift*?|Acaba bir kaleminiz var mı?|*Hättest du* vielleicht *morgen* Zeit?|Acaba yarın vaktin olur mu?
+Zusammenfassend kann man sagen, dass *das Projekt ein Erfolg war*.|Özetle projenin başarılı olduğu söylenebilir.|*Insgesamt* kann man sagen, dass *es eine gute Erfahrung war*.|Genel olarak iyi bir deneyim olduğu söylenebilir.
+`;
