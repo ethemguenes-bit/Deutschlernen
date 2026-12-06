@@ -300,6 +300,55 @@ Kişinin bilinci açık mı?|Ist die Person bei Bewusstsein?|ist di: perzo:n bay
 Ambulans yolda.|Der Krankenwagen ist unterwegs.|de:r krankınva:gın ist untırve:ks
 Telefonu kapatmayın.|Bleiben Sie am Telefon.|blaybın zi: am telefo:n
 
+=krankenhaus|B|🏥|Hastanede|Sağlık
+>s
+Acil servis nerede?|Wo ist die Notaufnahme?|vo: ist di: no:taufna:me
+Annemi ziyaret etmek istiyorum. Hangi odada?|Ich möchte meine Mutter besuchen. In welchem Zimmer liegt sie?|ih möhte mayne mutır bezu:hın. in velhım tsimır li:kt zi:
+Ziyaret saatleri ne zaman?|Wann ist die Besuchszeit?|van ist di: bezu:hstsayt
+Ameliyat ne zaman?|Wann ist die Operation?|van ist di: operatsyo:n
+Ağrım var, ağrı kesici alabilir miyim?|Ich habe Schmerzen. Kann ich ein Schmerzmittel bekommen?|ih ha:be şmertsın. kan ih ayn şmertsmitıl bekomın
+Ne zaman taburcu olabilirim?|Wann kann ich nach Hause gehen?|van kan ih na:h hauze ge:ın
+Tercümana ihtiyacım var.|Ich brauche einen Dolmetscher.|ih brauhe aynın dolmeçır|Büyük hastanelerde çoğu zaman tercüman ayarlanabilir; önceden sorun.
+Doktorla konuşabilir miyim?|Kann ich mit dem Arzt sprechen?|kan ih mit de:m artst şprehın
+Domuz eti yemiyorum.|Ich esse kein Schweinefleisch.|ih ese kayn şvaynıflayş
+>h
+Sigorta kartınız yanınızda mı?|Haben Sie Ihre Versichertenkarte dabei?|ha:bın zi: i:re ferzihırtınkarte dabay
+Ameliyattan önce bir şey yememelisiniz.|Vor der Operation dürfen Sie nichts essen.|fo:r de:r operatsyo:n dürfın zi: nihts esın
+Bu formu imzalamanız gerekiyor.|Sie müssen dieses Formular unterschreiben.|zi: müsın di:zes formula:r untırşraybın
+Bir gece burada kalmanız gerekiyor.|Sie müssen eine Nacht hierbleiben.|zi: müsın ayne naht hi:rblaybın
+
+=kinderarzt|B|👶|Çocuk doktorunda|Sağlık
+>s
+Kızımın ateşi var.|Meine Tochter hat Fieber.|mayne tohtır hat fi:bır
+Oğlum iki gündür kusuyor.|Mein Sohn erbricht sich seit zwei Tagen.|mayn zo:n erbriht zih zayt tsvay ta:gın
+Çocuğum yemek yemiyor.|Mein Kind isst nicht.|mayn kint ist niht
+Kızımın kulağı ağrıyor.|Meine Tochter hat Ohrenschmerzen.|mayne tohtır hat o:rınşmertsın
+U muayenesi için randevu istiyorum.|Ich möchte einen Termin für die U-Untersuchung.|ih möhte aynın termi:n fü:r di: u:-untırzu:hung|U1–U9: çocuklar için zorunlu kontrol muayeneleri; sarı U-Heft'i yanınıza alın.
+Aşı karnesi burada.|Hier ist der Impfpass.|hi:r ist de:r impfpas
+Hangi aşılar gerekli?|Welche Impfungen sind nötig?|velhe impfungın zint nö:tih
+Kreş için sağlık belgesi lazım.|Ich brauche ein Attest für die Kita.|ih brauhe ayn atest fü:r di: kita
+>h
+Ateşi kaç derece?|Wie hoch ist das Fieber?|vi: ho:h ist das fi:bır
+Bol sıvı vermelisiniz.|Geben Sie ihm viel zu trinken.|ge:bın zi: i:m fi:l tsu trinkın
+Üç gün evde kalması gerekiyor.|Es muss drei Tage zu Hause bleiben.|es mus dray ta:ge tsu hauze blaybın
+Şurubu günde üç kez verin.|Geben Sie den Saft dreimal täglich.|ge:bın zi: de:n zaft draymal te:klih
+
+=krankenkasse|B|💳|Sağlık sigortası|Sağlık
+>s
+Sigortalı olmak istiyorum.|Ich möchte mich versichern.|ih möhte mih ferzihırn
+Yeni sigorta kartı lazım.|Ich brauche eine neue Versichertenkarte.|ih brauhe ayne noye ferzihırtınkarte
+Kartımı kaybettim.|Ich habe meine Karte verloren.|ih ha:be mayne karte ferlo:rın
+Eşim ve çocuklarım da sigortalı mı?|Sind meine Frau und meine Kinder mitversichert?|zint mayne frau unt mayne kindır mitferzihırt|Familienversicherung: geliri olmayan eş ve çocuklar ücretsiz aile sigortasına girebilir.
+Bunu sigorta öder mi?|Bezahlt die Krankenkasse das?|betsa:lt di: krankınkase das
+Hastalık raporumu gönderdim.|Ich habe meine Krankmeldung geschickt.|ih ha:be mayne krankmeldung geşikt
+Adresim değişti.|Meine Adresse hat sich geändert.|mayne adrese hat zih ge:endırt
+Diş tedavisi için ne kadar ödemem gerekiyor?|Wie viel muss ich für die Zahnbehandlung bezahlen?|vi: fi:l mus ih fü:r di: tsa:nbehandlung betsa:lın
+>h
+Sigorta numaranız nedir?|Wie ist Ihre Versichertennummer?|vi: ist i:re ferzihırtınnumır
+Lütfen bir vesikalık fotoğraf gönderin.|Bitte schicken Sie uns ein Passfoto.|bite şikın zi: uns ayn pasfo:to
+Bu masrafı biz karşılamıyoruz.|Diese Kosten übernehmen wir nicht.|di:ze kostın ü:bırne:mın vi:r niht
+Faturayı bize gönderin.|Schicken Sie uns die Rechnung.|şikın zi: uns di: rehnung
+
 =burgeramt|B|🏛️|Bürgeramt|Resmî işler
 >s
 Adres kaydı yaptırmak istiyorum.|Ich möchte mich anmelden.|ih möhte mih anmeldın|Anmeldung = yeni adrese kayıt. Taşındıktan sonra 2 hafta içinde yapılmalı.
@@ -404,6 +453,67 @@ Faili tarif edebilir misiniz?|Können Sie den Täter beschreiben?|könın zi: de
 Kimliğiniz, lütfen.|Ihren Ausweis, bitte.|i:rın ausvays, bite
 Ehliyetiniz ve ruhsatınız, lütfen.|Ihren Führerschein und die Fahrzeugpapiere, bitte.|i:rın fü:rırşayn unt di: fa:rtsoykpapi:re, bite
 
+=finanzamt|B|🧾|Finanzamt (vergi)|Resmî işler
+>s
+Vergi beyannamesi vermek istiyorum.|Ich möchte eine Steuererklärung machen.|ih möhte ayne ştoyırerkle:rung mahın|Steuererklärung çoğu zaman ELSTER (internet) üzerinden verilir; para iadesi alabilirsiniz.
+Vergi numaramı bilmiyorum.|Ich kenne meine Steuernummer nicht.|ih kene mayne ştoyırnumır niht
+Vergi kimlik numarası nereden alınır?|Wo bekomme ich die Steuer-ID?|vo: bekome ih di: ştoyır-i:de:
+Vergi sınıfımı değiştirmek istiyorum.|Ich möchte meine Steuerklasse wechseln.|ih möhte mayne ştoyırklase vekseln
+Evlendim.|Ich habe geheiratet.|ih ha:be gehayra:tet
+Bu mektubu anlamadım.|Ich verstehe diesen Brief nicht.|ih ferşte:e di:zın bri:f niht
+Süre uzatımı istiyorum.|Ich bitte um Fristverlängerung.|ih bite um fristferlengırung
+Ne zaman para iadesi alırım?|Wann bekomme ich die Erstattung?|van bekome ih di: erştatung
+>h
+Vergi kimlik numaranızı yazın.|Bitte geben Sie Ihre Steuer-ID an.|bite ge:bın zi: i:re ştoyır-i:de: an
+Belgeleri 31 Temmuz'a kadar gönderin.|Reichen Sie die Unterlagen bis zum 31. Juli ein.|rayhın zi: di: untırla:gın bis tsum aynunddraysihstın yu:li ayn
+Vergi borcunuz var.|Sie müssen Steuern nachzahlen.|zi: müsın ştoyırn na:htsa:lın
+Vergi iadesi alacaksınız.|Sie bekommen eine Rückerstattung.|zi: bekomın ayne rükerştatung
+
+=kindergeld|B|👨‍👩‍👧|Kindergeld · Familienkasse|Resmî işler
+>s
+Çocuk parası için başvurmak istiyorum.|Ich möchte Kindergeld beantragen.|ih möhte kindırgelt beantra:gın|Kindergeld: Familienkasse'ye başvurulur; çocuğun vergi kimlik numarası gerekir.
+Kızım iki ay önce doğdu.|Meine Tochter ist vor zwei Monaten geboren.|mayne tohtır ist fo:r tsvay mo:natın gebo:rın
+Doğum belgesi burada.|Hier ist die Geburtsurkunde.|hi:r ist di: gebu:rtsu:rkunde
+Para henüz gelmedi.|Das Geld ist noch nicht gekommen.|das gelt ist noh niht gekomın
+Banka hesabım değişti.|Meine Bankverbindung hat sich geändert.|mayne bankferbindung hat zih ge:endırt
+Oğlum meslek eğitimine başladı.|Mein Sohn hat eine Ausbildung begonnen.|mayn zo:n hat ayne ausbildung begonın
+Ebeveyn parası da alabilir miyim?|Kann ich auch Elterngeld bekommen?|kan ih auh eltırngelt bekomın
+>h
+Çocuğun vergi kimlik numarası lazım.|Wir brauchen die Steuer-ID des Kindes.|vi:r brauhın di: ştoyır-i:de: des kindes
+Okul belgesini gönderin.|Schicken Sie uns die Schulbescheinigung.|şikın zi: uns di: şu:lbeşaynigung
+Başvurunuz işleniyor.|Ihr Antrag wird bearbeitet.|i:r antra:k virt bearbaytet
+Kindergeld numaranız nedir?|Wie ist Ihre Kindergeldnummer?|vi: ist i:re kindırgeltnumır
+
+=standesamt|B|💍|Standesamt (nikâh, doğum)|Resmî işler
+>s
+Evlenmek istiyoruz.|Wir möchten heiraten.|vi:r möhtın hayra:tın
+Nikâh için randevu almak istiyoruz.|Wir möchten einen Termin für die Trauung.|vi:r möhtın aynın termi:n fü:r di: trauung
+Hangi belgeler gerekli?|Welche Unterlagen brauchen wir?|velhe untırla:gın brauhın vi:r
+Bebeğimizin doğumunu bildirmek istiyoruz.|Wir möchten die Geburt unseres Babys anmelden.|vi:r möhtın di: gebu:rt unzırıs be:bis anmeldın
+Doğum belgesi lazım.|Ich brauche eine Geburtsurkunde.|ih brauhe ayne gebu:rtsu:rkunde
+Belgenin tercümesi gerekli mi?|Muss die Urkunde übersetzt werden?|mus di: u:rkunde ü:bırzetst ve:rdın|Yabancı belgeler genelde yeminli tercüman çevirisi ve bazen apostil ister.
+Babam vefat etti, ölüm belgesi lazım.|Mein Vater ist gestorben. Ich brauche eine Sterbeurkunde.|mayn fa:tır ist geştorbın. ih brauhe ayne şterbıu:rkunde
+>h
+Doğum belgenizin aslını getirin.|Bringen Sie Ihre Geburtsurkunde im Original mit.|bringın zi: i:re gebu:rtsu:rkunde im origina:l mit
+Bekârlık belgesi lazım.|Wir brauchen ein Ehefähigkeitszeugnis.|vi:r brauhın ayn e:efe:ihkaytstsoyknis
+Şahitleriniz olacak mı?|Haben Sie Trauzeugen?|ha:bın zi: trautsoygın
+Belgeler apostilli olmalı.|Die Dokumente brauchen eine Apostille.|di: dokumente brauhın ayne apostile
+
+=anwalt|B|⚖️|Avukatta|Resmî işler
+>s
+Bir avukata ihtiyacım var.|Ich brauche einen Anwalt.|ih brauhe aynın anvalt
+Danışmanlık ne kadar tutar?|Was kostet eine Beratung?|vas kostet ayne bera:tung
+Ev sahibim beni çıkarmak istiyor.|Mein Vermieter will mir kündigen.|mayn fermi:tır vil mi:r kündigın
+İşverenim beni işten çıkardı.|Mein Arbeitgeber hat mir gekündigt.|mayn arbaytge:bır hat mi:r gekündikt|İşten çıkarılmaya itiraz süresi genelde 3 haftadır; hemen danışın.
+Bu mektuba itiraz etmek istiyorum.|Ich möchte gegen diesen Bescheid Widerspruch einlegen.|ih möhte ge:gın di:zın beşayt vi:dırşpruh aynle:gın
+Hukuki yardım alabilir miyim?|Kann ich Beratungshilfe bekommen?|kan ih bera:tungshilfe bekomın|Beratungshilfe: geliri düşük olanlar için mahkemeden alınan düşük ücretli hukuki danışmanlık belgesi.
+Hukuk sigortam var.|Ich habe eine Rechtsschutzversicherung.|ih ha:be ayne rehtsşutsferzihırung
+>h
+Tüm belgeleri getirin.|Bringen Sie alle Unterlagen mit.|bringın zi: ale untırla:gın mit
+Süre iki hafta içinde doluyor.|Die Frist läuft in zwei Wochen ab.|di: frist loyft in tsvay vohın ap
+Size bir vekâletname lazım.|Wir brauchen eine Vollmacht von Ihnen.|vi:r brauhın ayne folmaht fon i:nın
+Mektubu ne zaman aldınız?|Wann haben Sie den Brief bekommen?|van ha:bın zi: de:n bri:f bekomın
+
 =market|B|🛒|Markette|Alışveriş
 >s
 Sütü nerede bulabilirim?|Wo finde ich die Milch?|vo: finde ih di: milh
@@ -500,6 +610,38 @@ Ne zaman hazır olur?|Wann ist sie fertig?|van ist zi: fertih
 Bu çerçeveyi deneyin.|Probieren Sie diese Fassung.|probi:rın zi: di:ze fasung
 Lütfen harfleri okuyun.|Lesen Sie bitte die Buchstaben vor.|le:zın zi: bite di: bu:hşta:bın fo:r
 Gözlüğünüz bir hafta içinde hazır olur.|Ihre Brille ist in einer Woche fertig.|i:re brile ist in aynır vohe fertih
+
+=online|B|📦|Online sipariş ve iade|Alışveriş
+>s
+Paketim gelmedi.|Mein Paket ist nicht angekommen.|mayn pake:t ist niht angekomın
+Ürün bozuk geldi.|Der Artikel ist kaputt angekommen.|de:r artikıl ist kaput angekomın
+Bunu iade etmek istiyorum.|Ich möchte das zurückschicken.|ih möhte das tsurükşikın|Online alışverişte genelde 14 gün içinde sebepsiz iade hakkınız vardır (Widerrufsrecht).
+Paramı ne zaman geri alırım?|Wann bekomme ich mein Geld zurück?|van bekome ih mayn gelt tsurük
+Yanlış beden geldi.|Ich habe die falsche Größe bekommen.|ih ha:be di: falşe grö:se bekomın
+Paketim komşuda.|Mein Paket ist beim Nachbarn.|mayn pake:t ist baym nahbarn
+Paketi nereden alabilirim?|Wo kann ich das Paket abholen?|vo: kan ih das pake:t apho:lın
+Siparişimi iptal etmek istiyorum.|Ich möchte meine Bestellung stornieren.|ih möhte mayne beştelung ştorni:rın
+>h
+Sipariş numaranız nedir?|Wie ist Ihre Bestellnummer?|vi: ist i:re beştelnumır
+İade etiketini yazdırın.|Drucken Sie das Rücksendeetikett aus.|drukın zi: das rükzendeetiket aus
+Paket yarın teslim edilecek.|Das Paket wird morgen zugestellt.|das pake:t virt morgın tsu:geştelt
+Para beş gün içinde iade edilecek.|Das Geld wird in fünf Tagen erstattet.|das gelt virt in fünf ta:gın erştatet
+
+=mobilya|B|🛋️|Mobilya mağazasında|Alışveriş
+>s
+Bir kanepe arıyorum.|Ich suche ein Sofa.|ih zu:he ayn zo:fa
+Bu dolabın başka rengi var mı?|Gibt es diesen Schrank auch in einer anderen Farbe?|gipt es di:zın şrank auh in aynır andırın farbe
+Teslimat ne kadar tutar?|Was kostet die Lieferung?|vas kostet di: li:fırung
+Kurulum da yapıyor musunuz?|Bauen Sie die Möbel auch auf?|bauın zi: di: mö:bıl auh auf
+Ne zaman teslim edebilirsiniz?|Wann können Sie liefern?|van könın zi: li:fırn
+Taksitle ödeyebilir miyim?|Kann ich in Raten zahlen?|kan ih in ra:tın tsa:lın
+Bu yatağın ölçüsü ne?|Wie groß ist dieses Bett?|vi: gro:s ist di:zes bet
+Eski mobilyalarımı alır mısınız?|Nehmen Sie meine alten Möbel mit?|ne:mın zi: mayne altın mö:bıl mit
+>h
+Bu ürün stokta yok.|Dieser Artikel ist nicht auf Lager.|di:zır artikıl ist niht auf la:gır
+Teslimat süresi altı hafta.|Die Lieferzeit beträgt sechs Wochen.|di: li:fırtsayt betre:kt zeks vohın
+Hangi kattasınız? Asansör var mı?|In welchem Stock wohnen Sie? Gibt es einen Aufzug?|in velhım ştok vo:nın zi:? gipt es aynın auftsu:k
+Ürünü depodan kendiniz alabilirsiniz.|Sie können den Artikel im Lager selbst abholen.|zi: könın de:n artikıl im la:gır zelpst apho:lın
 
 =tren|B|🚆|Trende ve otobüste|Yol ve seyahat
 >s
@@ -600,6 +742,37 @@ Kaza tutanağını birlikte dolduralım.|Lassen Sie uns den Unfallbericht ausfü
 Ne olduğunu anlatın.|Erzählen Sie, was passiert ist.|ertse:lın zi:, vas pasi:rt ist
 Yaralandınız mı?|Sind Sie verletzt?|zint zi: ferletst
 Tanık var mı?|Gibt es Zeugen?|gipt es tsoygın
+
+=ehliyet|B|🪪|Sürücü kursu ve ehliyet|Yol ve seyahat
+>s
+Ehliyet almak istiyorum.|Ich möchte den Führerschein machen.|ih möhte de:n fü:rırşayn mahın
+Bir ders ne kadar?|Was kostet eine Fahrstunde?|vas kostet ayne fa:rştunde
+Teorik dersler ne zaman?|Wann ist der Theorieunterricht?|van ist de:r te:ori:untırriht
+Teori sınavını Türkçe verebilir miyim?|Kann ich die Theorieprüfung auf Türkisch machen?|kan ih di: te:ori:prü:fung auf türkiş mahın|Teori sınavı Türkçe dahil birçok dilde yapılabilir.
+Türk ehliyetimi çevirtmek istiyorum.|Ich möchte meinen türkischen Führerschein umschreiben lassen.|ih möhte maynın türkişın fü:rırşayn umşraybın lasın|Yabancı ehliyet Almanya'ya yerleştikten sonra genelde 6 ay geçerlidir; sonra çevrilmesi gerekir.
+İlk yardım kursuna nereden kaydolurum?|Wo mache ich den Erste-Hilfe-Kurs?|vo: mahe ih de:n e:rste-hilfe-kurs
+Göz testi lazım mı?|Brauche ich einen Sehtest?|brauhe ih aynın ze:test
+>h
+Biyometrik fotoğraf getirin.|Bringen Sie ein biometrisches Foto mit.|bringın zi: ayn biome:trişes fo:to mit
+Aynaya bak, sonra sinyal ver.|Erst in den Spiegel schauen, dann blinken.|e:rst in de:n şpi:gıl şauın, dan blinkın
+Sağa dönün.|Biegen Sie rechts ab.|bi:gın zi: rehts ap
+Sınavı geçtiniz, tebrikler!|Sie haben bestanden, herzlichen Glückwunsch!|zi: ha:bın beştandın, hertslihın glükvunş
+
+=taksi|B|🚕|Taksi|Yol ve seyahat
+>s
+Bir taksi çağırabilir misiniz?|Können Sie mir ein Taxi rufen?|könın zi: mi:r ayn taksi ru:fın
+Tren istasyonuna lütfen.|Zum Bahnhof, bitte.|tsum ba:nho:f, bite
+Bu adrese gitmek istiyorum.|Ich möchte zu dieser Adresse.|ih möhte tsu: di:zır adrese
+Havalimanına kadar ne kadar tutar?|Was kostet es bis zum Flughafen?|vas kostet es bis tsum flu:kha:fın
+Kartla ödeyebilir miyim?|Kann ich mit Karte zahlen?|kan ih mit karte tsa:lın
+Burada durun, lütfen.|Halten Sie bitte hier.|haltın zi: bite hi:r
+Biraz acelem var.|Ich habe es etwas eilig.|ih ha:be es etvas aylih
+Fiş alabilir miyim?|Kann ich eine Quittung bekommen?|kan ih ayne kvitung bekomın
+>h
+Nereye gidiyoruz?|Wohin soll es gehen?|vohin zol es ge:ın
+Trafik var, biraz sürebilir.|Es ist Stau, es kann etwas dauern.|es ist ştau, es kan etvas dauırn
+Toplam yirmi beş euro.|Das macht fünfundzwanzig Euro.|das maht fünfunttsvantsih oyro
+Bagajınızı arkaya koyayım.|Ich lege Ihr Gepäck in den Kofferraum.|ih le:ge i:r gepek in de:n kofırraum
 
 =ev|B|🏠|Ev ve kira|Günlük yaşam
 >s
@@ -735,6 +908,71 @@ Dizim ağrıyor, bugün koşamam.|Mein Knie tut weh, ich kann heute nicht laufen
 Spor ayakkabılarını unutma.|Vergiss deine Sportschuhe nicht.|fergis dayne şportşu:e niht
 Antrenman salı ve perşembe günleri.|Das Training ist dienstags und donnerstags.|das treyning ist di:nsta:ks unt donırsta:ks
 Isınmayla başlıyoruz.|Wir fangen mit dem Aufwärmen an.|vi:r fangın mit de:m aufvermın an
+
+=umzug|B|🚚|Taşınma|Günlük yaşam
+>s
+Gelecek ay taşınıyoruz.|Wir ziehen nächsten Monat um.|vi:r tsi:ın ne:hstın mo:nat um
+Bir nakliye firması arıyorum.|Ich suche eine Umzugsfirma.|ih zu:he ayne umtsu:ksfirma
+Bir kamyonet kiralamak istiyorum.|Ich möchte einen Transporter mieten.|ih möhte aynın transportır mi:tın
+Taşınmada bana yardım edebilir misin?|Kannst du mir beim Umzug helfen?|kanst du: mi:r baym umtsu:k helfın
+Yeni adresimi kaydettirmem lazım.|Ich muss meine neue Adresse anmelden.|ih mus mayne noye adrese anmeldın|Taşındıktan sonra 2 hafta içinde Bürgeramt'ta adres kaydı yapılmalı.
+Ev sahibinden taşınma belgesi lazım.|Ich brauche eine Wohnungsgeberbestätigung.|ih brauhe ayne vo:nungsge:bırbeşte:tigung
+Postalarımı yeni adrese yönlendirmek istiyorum.|Ich möchte einen Nachsendeauftrag.|ih möhte aynın na:hzendeauftra:k
+Kutular nerede?|Wo sind die Kartons?|vo: zint di: kartons
+>h
+Kaçıncı kattasınız?|In welchem Stock wohnen Sie?|in velhım ştok vo:nın zi:
+Daire teslimi cuma günü.|Die Wohnungsübergabe ist am Freitag.|di: vo:nungsü:bırga:be ist am fraytak
+Duvarları boyamanız gerekiyor.|Sie müssen die Wände streichen.|zi: müsın di: vende ştrayhın
+Anahtarları geri verin, lütfen.|Geben Sie bitte die Schlüssel zurück.|ge:bın zi: bite di: şlüsıl tsurük
+
+=telefon|B|📶|Telefon ve internet sözleşmesi|Günlük yaşam
+>s
+Bir cep telefonu sözleşmesi istiyorum.|Ich möchte einen Handyvertrag.|ih möhte aynın hendifertra:k
+Ön ödemeli kart istiyorum.|Ich möchte eine Prepaid-Karte.|ih möhte ayne pri:peyt-karte
+Evim için internet lazım.|Ich brauche Internet für meine Wohnung.|ih brauhe intırnet fü:r mayne vo:nung
+Aylık ne kadar?|Was kostet das im Monat?|vas kostet das im mo:nat
+Sözleşme süresi ne kadar?|Wie lange ist die Vertragslaufzeit?|vi: lange ist di: fertra:kslauftsayt|Sözleşme genelde 24 aylık olur; feshi zamanında yazılı bildirin.
+İnternetim çalışmıyor.|Mein Internet funktioniert nicht.|mayn intırnet funktsyoni:rt niht
+Sözleşmemi feshetmek istiyorum.|Ich möchte meinen Vertrag kündigen.|ih möhte maynın fertra:k kündigın
+Türkiye'yi aramak ne kadar?|Was kostet ein Anruf in die Türkei?|vas kostet ayn anru:f in di: türkay
+>h
+Kimliğinizi görebilir miyim?|Kann ich Ihren Ausweis sehen?|kan ih i:rın ausvays ze:ın
+Teknisyen salı günü gelecek.|Der Techniker kommt am Dienstag.|de:r tehnikır komt am di:nsta:k
+Router'ı yeniden başlatın.|Starten Sie den Router neu.|ştartın zi: de:n ru:tır noy
+Sözleşme otomatik olarak uzar.|Der Vertrag verlängert sich automatisch.|de:r fertra:k ferlengırt zih automa:tiş
+
+=komsu|B|🏘️|Komşularla|Günlük yaşam
+>s
+Merhaba, yeni komşunuzum.|Hallo, ich bin Ihr neuer Nachbar.|halo, ih bin i:r noyır nahba:r
+Paketimi alabilir misiniz?|Können Sie mein Paket annehmen?|könın zi: mayn pake:t anne:mın
+Cumartesi doğum günü partisi veriyoruz, biraz gürültü olabilir.|Wir feiern am Samstag einen Geburtstag, es kann etwas laut werden.|vi:r fayırn am zamsta:k aynın gebu:rtsta:k, es kan etvas laut ve:rdın
+Müziği biraz kısabilir misiniz?|Können Sie die Musik etwas leiser machen?|könın zi: di: muzi:k etvas layzır mahın
+Tatildeyken çiçeklerimi sular mısınız?|Können Sie im Urlaub meine Blumen gießen?|könın zi: im u:rlaup mayne blu:mın gi:sın
+Biraz tuz ödünç alabilir miyim?|Kann ich etwas Salz ausleihen?|kan ih etvas zalts auslayın
+Arabanız benim yerime park etmiş.|Ihr Auto steht auf meinem Parkplatz.|i:r auto şte:t auf maynım parkplats
+Merdiven temizliği bu hafta kimde?|Wer hat diese Woche Treppendienst?|ve:r hat di:ze vohe trepındi:nst|Kehrwoche / Treppendienst: bazı binalarda merdiven temizliği sırayla yapılır.
+>h
+Sizin için bir paket aldım.|Ich habe ein Paket für Sie angenommen.|ih ha:be ayn pake:t fü:r zi: angenomın
+Saat 22'den sonra lütfen sessiz olun.|Bitte seien Sie nach 22 Uhr leise.|bite zayın zi: na:h tsvayunttsvantsih u:r layze
+Bizi kahveye bekleriz.|Kommen Sie doch mal auf einen Kaffee vorbei.|komın zi: doh ma:l auf aynın kafe: forbay
+Bisikletler bodruma.|Die Fahrräder gehören in den Keller.|di: fa:rre:dır gehö:rın in de:n kelır
+
+=cop|B|♻️|Çöp ayırma|Günlük yaşam
+>s
+Bunu hangi çöpe atıyorum?|In welche Tonne kommt das?|in velhe tone komt das
+Sarı çöp kutusu ne için?|Wofür ist die gelbe Tonne?|vofü:r ist di: gelbe tone|Sarı: plastik ve ambalaj · Mavi: kâğıt · Kahverengi: organik · Siyah/gri: diğer çöp.
+Şişeleri nereye götürebilirim?|Wo kann ich die Flaschen abgeben?|vo: kan ih di: flaşın apge:bın
+Depozitolu şişeleri geri vermek istiyorum.|Ich möchte das Pfand zurückgeben.|ih möhte das pfant tsurükge:bın|Pfand: üzerinde Pfand işareti olan şişe ve kutuları marketteki makineye verip para alırsınız.
+Eski bir buzdolabım var.|Ich habe einen alten Kühlschrank.|ih ha:be aynın altın kü:lşrank
+Büyük eşya toplama için randevu istiyorum.|Ich möchte einen Termin für den Sperrmüll.|ih möhte aynın termi:n fü:r de:n şpermül
+Çöp ne zaman toplanıyor?|Wann wird der Müll abgeholt?|van virt de:r mül apgeholt
+Pilleri nereye atarım?|Wo kann ich Batterien entsorgen?|vo: kan ih bateri:ın entzorgın
+>h
+Cam kumbara konteynerine atılır.|Glas kommt in den Glascontainer.|gla:s komt in de:n gla:skonte:nır
+Pazar günleri şişe atmak yasak.|Sonntags dürfen Sie kein Glas einwerfen.|zonta:ks dürfın zi: kayn gla:s aynverfın
+Çöp kutusu salı günü boşaltılıyor.|Die Tonne wird dienstags geleert.|di: tone virt di:nsta:ks gele:rt
+Bunu geri dönüşüm merkezine götürün.|Bringen Sie das zum Wertstoffhof.|bringın zi: das tsum ve:rtştofho:f
+
 `;
 
 // Kendimi tanıtıyorum: seçenekler. [Türkçe, Almanca, okunuş, Türkçe ek bilgisi]
