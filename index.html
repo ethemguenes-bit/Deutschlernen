@@ -498,6 +498,57 @@ em.tk{background:var(--accent-bg);color:var(--accent)} em.tc{background:var(--am
 .pal{display:flex;align-items:center;gap:8px;border-top:1px dashed var(--line);padding-top:8px}.pal .t{flex:1;min-width:0}
 .pal p{margin:0;font-family:var(--f-sent);font-size:16.5px;line-height:1.4;overflow-wrap:anywhere}.pal p b{color:var(--pol)}.pal .t>span{font-size:13px;color:var(--ink-soft)}
 .kno.sugg,.kyes.sugg{box-shadow:0 0 0 3px currentColor}
+:root{--onk:#0e6f78;--onk-bg:rgba(14,111,120,.12);--opx:#c8352b}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--onk:#5fc8cf;--onk-bg:rgba(95,200,207,.14);--opx:#ff8c80}}
+:root[data-theme="dark"]{--onk:#5fc8cf;--onk-bg:rgba(95,200,207,.14);--opx:#ff8c80}
+.big.b7{background:linear-gradient(135deg,#0e6f78,#1a8f8a)}
+.ohero{background:linear-gradient(135deg,#0e6f78,#1a8f8a);color:#fff;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.ohero b{font-size:15px}.ohero p{margin:0;font-size:13.5px;opacity:.93;line-height:1.45}.ohero>span{font-size:12px;opacity:.9}
+.obtn{min-height:50px}.btn.primary.obtn{background:var(--onk);border-color:var(--onk);color:var(--sheet)}
+.olist{display:flex;flex-direction:column;gap:6px}
+.oroot{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:10px 12px;color:var(--ink)}
+.oroot .t{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}.oroot .t b{font-family:var(--f-sent);font-size:17px;font-weight:600}.oroot .t span{font-size:12.5px;color:var(--ink-soft);overflow-wrap:anywhere}
+.oroot.done{border-color:var(--onk);box-shadow:0 0 0 3px var(--onk-bg)}.oroot .pdots i.on{background:var(--onk)}
+.orow2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opills{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px}
+.opills button{border:1px solid var(--line);background:var(--sheet);border-radius:11px;padding:8px 2px;font-weight:800;font-size:14px;color:var(--ink-soft);min-height:42px;overflow-wrap:anywhere}
+.opills button.ok{background:var(--onk-bg);color:var(--onk);border-color:transparent}
+.opills button.on{background:var(--amber-bg);border-color:var(--amber);color:var(--opx)}
+.overb{text-align:center;font-family:var(--f-sent);font-size:clamp(30px,10vw,40px);font-weight:700;line-height:1.15;letter-spacing:-.01em;overflow-wrap:anywhere;margin-top:4px}
+.opx,.ov{color:var(--opx)}
+.opx.anim{display:inline-block;animation:opxIn .8s cubic-bezier(.2,.8,.2,1)}
+@keyframes opxIn{from{transform:translateX(-30px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.opx.anim{animation:none}}
+.obase{text-align:center;font-size:13.5px;color:var(--ink-soft);margin-top:-6px}
+.omean{align-self:center;background:var(--onk-bg);color:var(--onk);font-weight:800;border-radius:12px;padding:8px 16px;font-size:17px;text-align:center}
+.ohint{align-self:center;border:1px dashed var(--line);border-radius:12px;padding:8px 14px;font-size:13.5px;color:var(--ink-soft)}
+.oex{display:flex;flex-direction:column;gap:6px;padding:13px 14px}
+.oex .s{margin:0;font-family:var(--f-sent);font-size:18px;font-weight:600;line-height:1.4;overflow-wrap:anywhere}.oex .t{margin:0;font-size:13.5px;color:var(--ink-soft)}
+.oex .a{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-soft)}
+.otag{display:inline-block;font-size:11.5px;font-weight:800;border-radius:7px;padding:2px 7px;flex:none}.otag.t{background:var(--green-bg);color:var(--green)}.otag.u{background:var(--red-bg);color:var(--red)}.otag.b{background:var(--amber-bg);color:var(--amber)}
+.onote{background:var(--amber-bg);border-radius:12px;padding:10px 12px;font-size:13.5px;line-height:1.55}.onote>b:first-child{color:var(--amber)}
+.osteps{display:flex;gap:5px;justify-content:center}.osteps i{width:22px;height:5px;border-radius:9px;background:var(--line)}.osteps i.on{background:var(--onk)}
+.osum{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.osum>button,.osum>div{display:flex;flex-direction:column;align-items:flex-start;gap:1px;text-align:left;background:var(--sheet);border:1px solid var(--line);border-radius:12px;padding:8px 10px;color:var(--ink);min-width:0}
+.osum b{font-family:var(--f-sent);font-size:15.5px;font-weight:600;overflow-wrap:anywhere}.osum>*>span{font-size:12px;color:var(--ink-soft)}
+.osum .dim{opacity:.55}
+.oqs{padding:16px 12px;display:flex;flex-direction:column;gap:6px}
+.oq{margin:0;font-family:var(--f-sent);font-size:20px;font-weight:600;text-align:center;line-height:1.5;overflow-wrap:anywhere}
+.ogap{display:inline-block;min-width:52px;border-bottom:3px solid var(--opx);color:var(--opx);text-align:center;line-height:1.2}
+.oopts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.oopts button{background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:12px 4px;font-weight:800;font-size:16px;color:var(--ink);min-height:50px}
+.oopts button.right{background:var(--green-bg);border-color:var(--green);color:var(--green)}.oopts button.wrong{background:var(--red-bg);border-color:transparent;color:var(--red)}
+.oopts button:disabled{opacity:1;cursor:default}
+.ofb{border-radius:12px;padding:10px 12px;font-size:13.5px;line-height:1.5}.ofb.ok{background:var(--green-bg)}.ofb.no{background:var(--red-bg)}.ofb b{display:block;margin-bottom:2px}
+.oex-line{display:flex;align-items:center;gap:10px;font-family:var(--f-sent);font-size:16px;font-weight:600;line-height:1.4}.oex-line>span{min-width:0;overflow-wrap:anywhere}
+.oscore{display:flex;justify-content:space-between;font-size:13px;color:var(--ink-soft);font-weight:600}
+.ofin{text-align:center;display:flex;flex-direction:column;gap:4px;align-items:center}.ofin .big{font-size:42px;margin:0;line-height:1}.ofin p{margin:0}
+.odict{display:flex;flex-direction:column;gap:7px}
+.odi{display:flex;flex-direction:column;gap:9px;background:var(--sheet);border:1px solid var(--line);border-radius:13px;padding:9px 11px}
+.odi>button{display:flex;gap:10px;align-items:center;width:100%;text-align:left;background:none;border:0;padding:0;color:var(--ink)}
+.odi .px{min-width:56px;font-family:var(--f-sent);font-weight:700;font-size:18px;color:var(--opx);flex:none}
+.odi .m{flex:1;min-width:0;display:flex;flex-direction:column}.odi .m b{font-size:13.5px}.odi .m span{color:var(--ink-soft);font-size:12px;overflow-wrap:anywhere}
+.ochips{display:flex;flex-wrap:wrap;gap:6px}.ochips button{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 11px;font-size:13px;color:var(--ink);text-align:left}.ochips b{font-family:var(--f-sent)}
 .kme{display:flex;align-items:center;gap:12px;width:100%;padding:13px 14px;border:0;border-radius:18px;background:linear-gradient(135deg,#be3455,#dd5a77);color:#fff;text-align:left}
 .kme .e{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.22);display:grid;place-items:center;font-size:22px;flex:none}
 .kme>span:nth-child(2){flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.kme b{display:block;font-size:16px}.kme span span{font-size:12.5px;opacity:.92}.kme>svg{width:20px;height:20px;flex:none}
@@ -726,6 +777,7 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="kilavuz.js"></script>
 <script src="insa.js"></script>
 <script src="poliglot.js"></script>
+<script src="onek.js"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5344,8 +5396,8 @@ function speak(text, slow) {
 }
 
 /* ---------- rendering ---------- */
-const TAB_PARENT = { pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', read: 'cumle', game: 'kelime' };
-const NAV_OF = { pol: 'study', polst: 'study', polc: 'study', polr: 'study', insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', read: 'study', game: 'study', quiz: 'study' };
+const TAB_PARENT = { onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', read: 'cumle', game: 'kelime' };
+const NAV_OF = { onek: 'study', onekr: 'study', onekt: 'study', onekd: 'study', pol: 'study', polst: 'study', polc: 'study', polr: 'study', insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', read: 'study', game: 'study', quiz: 'study' };
 function renderHeader() {
   const hb = $('.hback'); if (hb) hb.hidden = !TAB_PARENT[tab];
   $('#hStreak').textContent = streak();
@@ -5368,6 +5420,10 @@ function render() {
   else if (tab === 'blokdetay') v.innerHTML = viewBlokDetay();
   else if (tab === 'insa') v.innerHTML = viewInsa();
   else if (tab === 'pol') v.innerHTML = viewPol();
+  else if (tab === 'onek') v.innerHTML = viewOnek();
+  else if (tab === 'onekr') v.innerHTML = viewOnekR();
+  else if (tab === 'onekt') v.innerHTML = viewOnekT();
+  else if (tab === 'onekd') v.innerHTML = viewOnekD();
   else if (tab === 'polst') v.innerHTML = viewPolSt();
   else if (tab === 'polc') v.innerHTML = viewPolC();
   else if (tab === 'polr') v.innerHTML = viewPolR();
@@ -5476,7 +5532,7 @@ function sectionStats() {
   return { sinav: { n: sn, t: st, p: Math.min(100, Math.round(100 * sn / st)) }, kelime: { n: kn, t: kt, p: Math.min(100, Math.round(100 * kn / kt)), due, cards: Object.keys(cards).length },
     cumle: { n: cl, t: ct, p: ct ? Math.round(100 * cl / ct) : 0 } };
 }
-const SEC_ICON = { sinav: '📝', kelime: '🖼️', cumle: '💬', blok: '🧱', kilavuz: '🧭', pol: '🌍' };
+const SEC_ICON = { sinav: '📝', kelime: '🖼️', cumle: '💬', blok: '🧱', kilavuz: '🧭', pol: '🌍', onek: '🧩' };
 function viewHome() {
   const tasks = goalTasks(), done = tasks.filter(t => t.ok).length, R = 22, C = 2 * Math.PI * R;
   const st = sectionStats(), last = lastRehber(), c = counts(), left = c.learn + c.rev + c.fresh;
@@ -5499,6 +5555,9 @@ function viewHome() {
     ${(() => { const due = polDueList().length, nx = polNextIn(polStage());
       return card('pol', 'b6', 'Poliglot yolu', 'Dinle · anla · çevir · tekrar et · ' + POL_ALL.length + ' temel cümle', Math.round(100 * POL_ALL.filter(x => (polSt(x.id).s || 0) >= 2).length / (POL_ALL.length || 1)),
         due ? `<button class="go" data-act="polrev">${due} cümle tekrar bekliyor →</button>` : nx ? `<button class="go" data-pol="${nx.id}">Sıradaki cümle: ${esc(polEx(nx).de)} →</button>` : `<button class="go" data-go="pol">Yolu aç →</button>`); })()}
+    ${(() => { const n = ONEK_ALL.filter(onekKnown).length, nx = onekNextRoot();
+      return card('onek', 'b7', 'Ön ekli fiiller', '1 kök fiil · birçok anlam · ' + ONEK_ALL.length + ' fiil', Math.round(100 * n / (ONEK_ALL.length || 1)),
+        nx ? `<button class="go" data-onek="${esc(nx.k)}">${n ? 'Devam et' : 'Başla'}: ${esc(nx.k)} →</button>` : `<button class="go" data-go="onek">Bölümü aç →</button>`); })()}
     <details class="how"><summary>Nasıl çalışmalıyım?</summary>
       <ol class="method">
         <li><span>Her gün <b>bugünkü hedefi</b> tamamla: kelime ve cümle kartları, bir mektup, bir resim ve bir alıştırma.</span></li>
@@ -6327,6 +6386,144 @@ function polHandle(t, a) {
 }
 document.addEventListener('keydown', e => { if (!e.target || e.key !== 'Enter' || e.shiftKey) return; if (e.target.id === 'polans') { e.preventDefault(); polCheck(false); } else if (e.target.id === 'poltans') { e.preventDefault(); polTrialCheck(false); } });
 
+/* ============ Ön ekli fiiller: 1 kök fiil, birçok anlam ============ */
+const ONEK = (() => { const out = []; let r = null;
+  for (const raw of (window.ONEK_RAW || '').split('\n')) { const l = raw.trim(); if (!l) continue;
+    if (l[0] === '=') { const [k, tr] = l.slice(1).split('|'); r = { k, tr, v: [] }; out.push(r); continue; }
+    const f = l.split('|'); if (!r || f.length < 9) continue;
+    r.v.push({ id: r.k + ':' + f[0], root: r.k, px: f[0], sep: f[1] === 't', pxm: f[2], tr: f[3], pp: f[4], e1: f[5], t1: f[6], e2: f[7], t2: f[8], inf: f[0] + r.k }); }
+  return out; })();
+const ONEKT = Object.fromEntries(ONEK.map(r => [r.k, r]));
+const ONEK_ALL = ONEK.flatMap(r => r.v);
+const ONEK_PXL = (window.ONEK_PX || '').split('\n').map(l => l.trim()).filter(Boolean).map(l => { const [px, m, t] = l.split('|'); return { px, m, t }; });
+let onekCur = null, onekTest = null, onekDict = { f: 'all', open: null };
+const onekS = () => (S.onek = S.onek || {});
+const onekKnown = v => !!onekS()[v.id];
+const onekNextRoot = () => ONEK.find(r => r.v.some(v => !onekKnown(v)));
+const onekPlain = s => s.replace(/\*/g, '');
+const onekMark = s => onekPlain(s).length ? s.split(/(\*[^*]+\*)/).map(p => /^\*[^*]+\*$/.test(p) ? `<span class="ov">${esc(p.slice(1, -1))}</span>` : esc(p)).join('') : '';
+function onekPP(v) { const w = v.pp.split(' '), last = w.pop(), lw = last.toLowerCase(), head = w.length ? esc(w.join(' ')) + ' ' : '';
+  if (v.sep && lw.startsWith(v.px + 'ge')) return head + `<span class="opx">${esc(last.slice(0, v.px.length))}</span><b>ge</b>${esc(last.slice(v.px.length + 2))}`;
+  if (lw.startsWith(v.px)) return head + `<span class="opx">${esc(last.slice(0, v.px.length))}</span>${esc(last.slice(v.px.length))}`;
+  return head + esc(last); }
+function onekCloze(v) { let done = false, apart = false;
+  const q = v.e1.split(/(\*[^*]+\*)/).map(p => { if (!/^\*[^*]+\*$/.test(p)) return esc(p); const w = p.slice(1, -1), lw = w.toLowerCase();
+    if (!done && lw === v.px) { done = true; apart = true; return '{G}'; }
+    if (!done && lw.startsWith(v.px) && lw.length > v.px.length) { done = true; return '{G}' + esc(w.slice(v.px.length)); }
+    return esc(w); }).join('');
+  return { q, apart, ok: done }; }
+const onekWord = (v, anim) => `<span class="opx${anim ? ' anim' : ''}">${esc(v.px)}</span>${esc(v.root)}`;
+const onekPlay = de => canSpeak() ? `<button class="iconbtn" data-say="${esc(de)}" aria-label="Dinle">${ICON.play}</button>` : '';
+function onekSum(r, tap) { return `<div class="osum">${r.v.map(x => { const k = onekKnown(x);
+  return `<${tap ? `button data-onekpx="${esc(x.px)}"` : 'div'} class="${k ? '' : 'dim'}"><b lang="de">${onekWord(x)}</b><span>${k ? esc(x.tr) : '?'}</span></${tap ? 'button' : 'div'}>`; }).join('')}</div>`; }
+function viewOnek() {
+  const tot = ONEK_ALL.length, n = ONEK_ALL.filter(onekKnown).length, nx = onekNextRoot();
+  return secHead('🧩 Ön ekli fiiller', '1 kök fiil · birçok anlam')
+    + `<div class="ohero"><b>${ONEK.length} kök fiil · ${tot} ön ekli fiil</b><p>Kökü bilince yeni fiilleri tahmin edebilirsin: önce ön ekin temel anlamına, sonra cümleye bak.</p>
+      <div class="ibar"><i style="width:${Math.max(3, Math.round(100 * n / (tot || 1)))}%"></i></div><span>${n}/${tot} fiil öğrenildi</span></div>
+    ${nx ? `<button class="btn primary wide obtn" data-onek="${esc(nx.k)}">▶ Devam et: ${esc(nx.k)}</button>` : `<button class="btn primary wide obtn" data-act="onekmix">🎯 Hepsini bitirdin! Karışık test</button>`}
+    <div class="ssec">Kök fiiller</div>
+    <div class="olist">${ONEK.map(r => { const k = r.v.filter(onekKnown).length;
+      return `<button class="oroot${k === r.v.length ? ' done' : ''}" data-onek="${esc(r.k)}"><span class="t"><b lang="de">${esc(r.k)}</b><span>${esc(r.tr)} · ${r.v.map(v => esc(v.px)).join(' · ')}</span></span><span class="pdots" aria-label="${k}/${r.v.length}">${r.v.map(v => `<i class="${onekKnown(v) ? 'on' : ''}"></i>`).join('')}</span></button>`; }).join('')}</div>
+    <div class="orow2"><button class="btn wide" data-act="onekdict">📖 Ön ek sözlüğü</button><button class="btn wide" data-act="onekmix">🎯 Karışık test</button></div>
+    <details class="how"><summary>💡 Nasıl çalışmalıyım?</summary><ol class="method">
+      <li><span>Bir kök fiil seç, üstteki <b>ön eklere</b> sırayla dokun.</span></li>
+      <li><span>Önce ön ekin <b>temel anlamına</b> bak, sonra fiilin anlamını tahmin et.</span></li>
+      <li><span>Örnek cümleleri dinle ve sesli tekrar et. <b>Ayrılabilen</b> ön ek çekimli fiilde cümlenin sonuna gider.</span></li>
+      <li><span>Kökün bütün ön eklerini bitirince <b>mini testi</b> çöz.</span></li>
+    </ol></details>`;
+}
+function viewOnekR() {
+  const r = ONEKT[onekCur && onekCur.root] || ONEK[0], v = onekCur && onekCur.px ? r.v.find(x => x.px === onekCur.px) : null, i = v ? r.v.indexOf(v) : -1;
+  const pills = `<div class="opills" style="--n:${r.v.length <= 4 ? r.v.length : 3}">${r.v.map(x => `<button data-onekpx="${esc(x.px)}" class="${x === v ? 'on' : onekKnown(x) ? 'ok' : ''}" aria-pressed="${x === v}">${esc(x.px)}</button>`).join('')}</div>`;
+  if (!v) { const all = r.v.every(onekKnown);
+    return secHead(esc(r.k), `1 fiil, ${r.v.length} farklı anlam`) + pills
+      + `<div class="overb" lang="de">${esc(r.k)}</div><div class="obase">${esc(r.tr)}</div>
+      <div class="ohint">👆 Bir ön ek seç</div>
+      <div class="ssec">Öğrendiklerin</div>${onekSum(r, true)}
+      <div class="tip">💡 <b>Neden önemli?</b> Kökü bilince yeni fiilleri tahmin edebilirsin: önce ön ekin temel anlamına, sonra cümleye bak.</div>
+      ${canSpeak() ? `<button class="btn wide" data-act="oneksayall">▶ Hepsini sırayla dinle</button>` : ''}
+      ${all ? `<button class="btn primary wide obtn" data-act="onektest">🎯 Mini test · ${r.v.length} soru</button>` : ''}`; }
+  const anim = onekCur.anim; onekCur.anim = false;
+  const sv = !v.sep && r.v.find(x => x.sep);
+  const last = i === r.v.length - 1;
+  return secHead(esc(r.k), `${esc(v.px)} · ${i + 1}/${r.v.length}`) + pills
+    + `<div class="overb" lang="de">${onekWord(v, anim)}</div>
+    <div class="obase"><b>${esc(v.px)}</b> = ${esc(v.pxm)}</div>
+    <div class="omean">${esc(v.tr)}</div>
+    <section class="sheet oex"><p class="s" lang="de">${onekMark(v.e1)}</p><p class="t">${esc(v.t1)}</p>
+      <div class="a">${onekPlay(onekPlain(v.e1))}<span class="otag ${v.sep ? 't' : 'u'}">${v.sep ? 'ayrılabilir' : 'ayrılmaz'}</span><span>${v.sep ? 'çekimli fiilde ön ek cümlenin sonuna gider' : 'ön ek fiilden hiç ayrılmaz'}</span></div></section>
+    <section class="sheet oex"><p class="s" lang="de">${onekMark(v.e2)}</p><p class="t">${esc(v.t2)}</p>
+      <div class="a">${onekPlay(onekPlain(v.e2))}<span>Perfekt: <span lang="de">${onekPP(v)}</span></span></div></section>
+    ${v.sep ? '' : `<div class="onote"><b>Dikkat:</b> Ayrılmaz ön ekte Perfekt'e <b>ge-</b> eklenmez: <span lang="de">${onekPP(v)}</span>.${sv ? ` Karşılaştır: <span lang="de">${esc(sv.inf)} → ${onekPP(sv)}</span>.` : ''} Ayrılmaz ön ek vurgu almaz, vurgu kökte olur.</div>`}
+    <div class="osteps" aria-hidden="true">${r.v.map((x, j) => `<i class="${j <= i ? 'on' : ''}"></i>`).join('')}</div>
+    ${last ? `<button class="btn primary wide obtn" data-act="onektest">🎯 Özet ve mini test →</button>` : `<button class="btn primary wide obtn" data-onekpx="${esc(r.v[i + 1].px)}">Sonraki: ${esc(r.v[i + 1].px)} →</button>`}`;
+}
+function onekItem(v) { const r = ONEKT[v.root], c = onekCloze(v), others = shuffle(r.v.filter(x => x.px !== v.px).map(x => x.px)).slice(0, 3);
+  return { v, q: c.q, apart: c.apart, opts: shuffle([v.px, ...others]), ans: null }; }
+function onekStartTest(mixed) {
+  let vs;
+  if (mixed) { vs = ONEK_ALL.filter(onekKnown); if (vs.length < 4) { toast('Karışık test için önce en az 4 fiil öğren'); return; } vs = shuffle(vs).slice(0, 10); }
+  else { const r = ONEKT[onekCur && onekCur.root]; if (!r) return; onekCur.px = null; vs = shuffle(r.v.slice()); }
+  onekTest = { mixed, root: mixed ? null : onekCur.root, items: vs.map(onekItem), i: 0, ok: 0, again: new Set(), n: vs.length };
+  tab = 'onekt'; render(); $('#main').scrollTop = 0;
+}
+function viewOnekT() {
+  const T = onekTest; if (!T) return viewOnek();
+  const title = T.mixed ? '🎯 Karışık test' : `${esc(T.root)} · test`;
+  if (T.i >= T.items.length) return secHead(title, 'Bitti')
+    + `<div class="sheet ofin"><p class="big">🎉</p><b>${T.ok}/${T.n} soruyu ilk denemede bildin</b><p class="muted small">${T.ok === T.n ? 'Harika, hepsi doğru!' : 'Yanlış yaptıklarını tekrar sordum; bir sonraki turda daha kolay gelecek.'}</p></div>
+      ${T.mixed ? '' : onekSum(ONEKT[T.root], false)}
+      <button class="btn primary wide obtn" data-act="${T.mixed ? 'onekmix' : 'onektest'}">↺ Testi tekrarla</button>
+      ${T.mixed ? `<button class="btn wide" data-act="onekhome">Ön ekli fiiller</button>` : (() => { const nx = onekNextRoot(); return `${nx ? `<button class="btn wide" data-onek="${esc(nx.k)}">Sıradaki kök: ${esc(nx.k)} →</button>` : ''}<button class="btn wide" data-act="onekhome">Ön ekli fiiller</button>`; })()}`;
+  const it = T.items[T.i], v = it.v, done = it.ans !== null, right = it.ans === v.px;
+  const q = it.q.replace('{G}', `<span class="ogap">${done ? esc(v.px) : '&nbsp;'}</span>`);
+  return secHead(title, 'Hangi ön ek?')
+    + (T.mixed ? '' : onekSum(ONEKT[T.root], false))
+    + `<div class="oscore"><span>Soru ${T.i + 1} / ${T.items.length}</span><span>✓ ${T.ok}</span></div>
+    <section class="sheet oqs"><p class="oq" lang="de">${q}</p><p class="muted small" style="margin:0;text-align:center">${esc(v.t1)}</p></section>
+    <div class="oopts">${it.opts.map(o => `<button data-onekans="${esc(o)}" class="${done && o === v.px ? 'right' : done && o === it.ans ? 'wrong' : ''}" ${done ? 'disabled' : ''}>${esc(o)}${done && o === v.px ? ' ✓' : ''}</button>`).join('')}</div>
+    ${done ? `<div class="ofb ${right ? 'ok' : 'no'}"><b>${right ? 'Doğru' : 'Doğru cevap'}: <span lang="de">${onekWord(v)}</span> · ${esc(v.tr)}</b>${esc(v.px)} = ${esc(v.pxm)}.${it.apart ? ' Ön ek cümlenin sonuna gitti.' : v.sep ? '' : ' Bu ön ek ayrılmaz.'}${right ? '' : ' Bu soru sonra tekrar gelecek.'}</div>
+      <div class="oex-line">${onekPlay(onekPlain(v.e1))}<span lang="de">${onekMark(v.e1)}</span></div>
+      <button class="btn primary wide obtn" data-act="oneknext">${T.i + 1 < T.items.length ? 'Sonraki soru →' : 'Sonucu gör →'}</button>` : ''}`;
+}
+function viewOnekD() {
+  const f = onekDict.f, list = ONEK_PXL.filter(p => f === 'all' || p.t === f || p.t === 'b');
+  return secHead('📖 Ön ek sözlüğü', `${ONEK_PXL.length} ön ek`)
+    + pills('data-onekdf', [['all', 'Hepsi'], ['t', 'Ayrılabilen'], ['u', 'Ayrılmayan']], f)
+    + `<div class="tip">💡 Ayrılabilen ön ek vurguludur ve çekimli fiilde cümlenin sonuna gider (Ich <b>rufe</b> dich <b>an</b>). Ayrılmayan ön ek vurgu almaz, Perfekt'e ge- eklenmez (verstanden).</div>
+    <div class="odict">${list.map(p => { const vs = ONEK_ALL.filter(v => v.px === p.px), open = onekDict.open === p.px;
+      return `<div class="odi"><button data-onekdo="${esc(p.px)}" aria-expanded="${open}"><span class="px" lang="de">${esc(p.px)}</span><span class="m"><b>${esc(p.m)}</b><span lang="de">${vs.slice(0, 3).map(v => esc(v.inf)).join(' · ')}${vs.length > 3 ? ' …' : ''}</span></span><span class="otag ${p.t}">${p.t === 't' ? 'ayrılır' : p.t === 'u' ? 'ayrılmaz' : 'ikisi de'}</span></button>
+        ${open ? `<div class="ochips">${vs.map(v => `<button data-onekgo="${esc(v.id)}"><b lang="de">${esc(v.inf)}</b> · ${esc(v.tr)}</button>`).join('')}</div>` : ''}</div>`; }).join('')}</div>`;
+}
+function onekOpenPx(root, px) {
+  const r = ONEKT[root]; if (!r) return; const v = r.v.find(x => x.px === px); if (!v) return;
+  onekCur = { root, px, anim: true }; onekS()[v.id] = 1; save();
+  tab = 'onekr'; render(); $('#main').scrollTop = 0;
+  if (speech.synth) speak(v.inf);
+}
+function onekHandle(t, a) {
+  if (a === 'hback' && tab === 'onekt' && onekTest && onekTest.mixed) { tab = 'onek'; render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'hback' && tab === 'onekr' && onekCur && onekCur.px) { onekCur.px = null; render(); $('#main').scrollTop = 0; return true; }
+  if (t.dataset.onek) { onekCur = { root: t.dataset.onek, px: null }; tab = 'onekr'; render(); $('#main').scrollTop = 0; return true; }
+  if (t.dataset.onekpx && onekCur) { onekOpenPx(onekCur.root, t.dataset.onekpx); return true; }
+  if (t.dataset.onekgo) { const [root, px] = t.dataset.onekgo.split(':'); onekOpenPx(root, px); return true; }
+  if (t.dataset.onekdf) { onekDict.f = t.dataset.onekdf; render(); return true; }
+  if (t.dataset.onekdo) { onekDict.open = onekDict.open === t.dataset.onekdo ? null : t.dataset.onekdo; render(); return true; }
+  if (t.dataset.onekans !== undefined && onekTest) { const T = onekTest, it = T.items[T.i]; if (!it || it.ans !== null) return true;
+    it.ans = t.dataset.onekans; const ok = it.ans === it.v.px;
+    if (!T.again.has(it.v.id)) { if (ok) T.ok++; else { T.again.add(it.v.id); T.items.push(onekItem(it.v)); } }
+    render(); if (ok && speech.synth) speak(onekPlain(it.v.e1)); return true; }
+  if (!a || !/^onek/.test(a)) return false;
+  if (a === 'onekhome') { onekTest = null; tab = 'onek'; render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'onekdict') { tab = 'onekd'; render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'onekmix') { onekStartTest(true); return true; }
+  if (a === 'onektest') { if (onekTest && !onekTest.mixed && onekTest.root) onekCur = { root: onekTest.root, px: null }; onekStartTest(false); return true; }
+  if (a === 'oneknext') { if (onekTest) { onekTest.i++; render(); $('#main').scrollTop = 0; } return true; }
+  if (a === 'oneksayall') { const r = ONEKT[onekCur && onekCur.root]; if (r) speakSeq(r.v.map(v => v.inf)); return true; }
+  return false;
+}
+
 /* ============ Cep kılavuzu: duruma göre hazır cümleler (Türkçe okunuşlu) + Kendimi tanıtıyorum ============ */
 const KIL = (() => { const out = []; if (typeof KILAVUZ_RAW === 'undefined') return out; let t = null, sec = 's';
   for (const raw of KILAVUZ_RAW.split('\n')) { const l = raw.trim(); if (!l) continue;
@@ -6855,6 +7052,7 @@ document.addEventListener('click', e => {
   if (kilHandle(t, t.dataset.act)) return;
   if (insaHandle(t, t.dataset.act)) return;
   if (polHandle(t, t.dataset.act)) return;
+  if (onekHandle(t, t.dataset.act)) return;
   if (t.dataset.gde || t.dataset.gtr) { gameTap(t); return; }
   if (t.classList.contains('w')) { showWord(t); return; }
   if (t.dataset.learn) { learnSub = t.dataset.learn; reader = null; lesson = null; render(); return; }
