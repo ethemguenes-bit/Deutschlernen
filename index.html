@@ -6518,7 +6518,7 @@ function onekHandle(t, a) {
   if (a === 'onekhome') { onekTest = null; tab = 'onek'; render(); $('#main').scrollTop = 0; return true; }
   if (a === 'onekdict') { tab = 'onekd'; render(); $('#main').scrollTop = 0; return true; }
   if (a === 'onekmix') { onekStartTest(true); return true; }
-  if (a === 'onektest') { if (onekTest && !onekTest.mixed && onekTest.root) onekCur = { root: onekTest.root, px: null }; onekStartTest(false); return true; }
+  if (a === 'onektest') { if (tab === 'onekt' && onekTest && !onekTest.mixed && onekTest.root) onekCur = { root: onekTest.root, px: null }; onekStartTest(false); return true; }
   if (a === 'oneknext') { if (onekTest) { onekTest.i++; render(); $('#main').scrollTop = 0; } return true; }
   if (a === 'oneksayall') { const r = ONEKT[onekCur && onekCur.root]; if (r) speakSeq(r.v.map(v => v.inf)); return true; }
   return false;
