@@ -233,6 +233,22 @@ body.hide-tr .ph:not(.open) .t::after{content:'Türkçesi için dokun';display:b
 .photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
 .photo figcaption{font-size:11px;color:var(--soft);padding:6px 10px;line-height:1.4}
 .photo figcaption a{color:inherit}
+.bwort{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.bw{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:10px 12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;color:var(--ink);min-width:0}
+.bw b{font-family:var(--f-de);font-size:17px;font-weight:600;overflow-wrap:anywhere;line-height:1.25}.bw b small{font-family:var(--f-ui);font-size:11px;font-weight:500;color:var(--soft)}
+.bw>span{font-size:13px;color:var(--soft);line-height:1.3}
+.selfmode .bsec{display:none!important}
+.selfbox>.btn{width:100%}
+.self{display:flex;flex-direction:column;gap:12px}
+.selftop{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.selft{font-size:34px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.02em}.selft.done{font-size:22px;color:var(--gold)}
+.tag.rec{background:var(--bad-bg);color:var(--bad);border-color:transparent}
+.selfbar{height:6px;border-radius:99px;background:var(--surface2);overflow:hidden}.selfbar i{display:block;height:100%;background:var(--accent);transition:width .9s linear}
+.selfh{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.selfh li{display:flex;gap:10px;align-items:flex-start}.selfh li>b{flex:none;width:24px;height:24px;border-radius:50%;background:var(--accent-bg);color:var(--accent);display:grid;place-items:center;font-size:13px}
+.selfh li span{display:flex;flex-direction:column;gap:1px;min-width:0}.selfh li span b{font-size:14.5px}.selfh li small{font-family:var(--f-de);font-size:14px;color:var(--soft);overflow-wrap:anywhere}
+.selfbtns{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.selfplay{display:flex;flex-direction:column;gap:6px}.selfplay audio{width:100%}
 .thumb.ph{padding:0;overflow:hidden;width:60px;height:44px}
 .thumb.ph img{width:100%;height:100%;object-fit:cover;display:block}
 .thumb{width:52px;height:40px;border-radius:9px;display:grid;place-items:center;font-size:17px;background:color-mix(in srgb,var(--hue) 16%,var(--surface));flex:none;letter-spacing:-.1em}
@@ -283,6 +299,8 @@ body.hide-tr .ph:not(.open) .t::after{content:'Türkçesi için dokun';display:b
 <script src="rehber/bild.js"></script>
 <script src="rehber/bilder.js"></script>
 <script src="rehber/bild2.js"></script>
+<script src="rehber/bild3.js"></script>
+<script src="rehber/bildwort.js"></script>
 <script src="rehber/planen.js"></script>
 <script src="rehber/briefe.js"></script>
 <script src="rehber/briefe2.js"></script>
@@ -377,6 +395,10 @@ const D = {
   c1wort: mergeGroups(parseGroups(C1_WORT, 4)), idiom: parseGroups(C1_IDIOM, 4), passers: parseGroups(C1_PASSERS, 4), grafik: parseGroups(C1_GRAFIK, 2), c1nvv: parseGroups(C1_NVV, 4), sprich: parseGroups(C1_SPRICH, 2),
   nominal: mergeGroups(parseGroups(C1_NOMINAL, 4)), redew: parseGroups(C1_REDEWENDUNGEN, 4), c1red: parseGroups(C1_REDEMITTEL, 2), partikeln: parseGroups(C1_PARTIKELN, 4), c1konn: parseGroups(C1_KONN, 4),
 };
+D.bildWort = (() => { const m = {}; let cur = null;
+  for (const raw of (window.BILD_WORT || '').split('\n')) { const l = raw.trim(); if (!l) continue;
+    if (l[0] === '=') { cur = m[l.slice(1)] = []; continue; } const i = l.indexOf('|'); if (cur && i > 0) cur.push([l.slice(0, i), l.slice(i + 1)]); }
+  return m; })();
 D.words = (() => {
   const out = []; let g = null;
   for (const raw of WOERTER.split('\n')) {
@@ -676,14 +698,72 @@ function fotoFig(b) {
   return `<figure class="photo"><a href="rehber/img/bild/${f.f}" target="_blank" rel="noopener"><img src="rehber/img/bild/${f.f}" alt="${esc(b.tr)}" width="${f.w}" height="${f.h}" loading="lazy" decoding="async"></a>
     <figcaption>Foto: ${esc(f.by)} · <a href="${esc(f.page)}" target="_blank" rel="noopener">${esc(f.lic)}</a> · Wikimedia Commons</figcaption></figure>`;
 }
+function bildWortHtml(b, mit) {
+  const ws = D.bildWort[b.title]; if (!ws || !ws.length) return '';
+  return `<div class="grp">${mit ? '🔍 Resimdeki kelimeler' : '🔍 Konunun kelimeleri'}<span>${canSpeak() ? 'dokun, dinle' : ''}</span></div>
+    <div class="bwort">${ws.map(([de, tr]) => { const m = /^(der|die|das)\s+(.*)$/.exec(de); const w = m ? m[2] : de;
+      return `<button class="bw" data-say="${esc(de)}"><b lang="de">${m ? `<span class="art-${m[1]}">${m[1]}</span> ` : ''}${esc(w).replace(/\s*\(Pl\.\)/, ' <small>(çoğul)</small>')}</b><span>${esc(tr)}</span></button>`; }).join('')}</div>`;
+}
 function bildDetail(b, mit, i, mode) {
   const hue = SEC.bild.hue;
-  return bar(b.title, b.tr + ' · ' + b.b, { tr: true }) + `<main class="wrap stack">
-    ${mit ? `${fotoFig(b) || `<div class="scene" style="--hue:${hue}" role="img" aria-label="${esc(b.tr)}">${esc(b.a)}</div>`}<p class="muted small" style="margin:-6px 2px 0">Önce sahneye bakıp kendin anlatmayı dene, sonra örnek metni oku.</p>` : ''}
+  return bar(b.title, b.tr + ' · ' + b.b, { tr: true }) + `<main class="wrap stack" data-bild="${i}">
+    ${mit ? `${fotoFig(b) || `<div class="scene" style="--hue:${hue}" role="img" aria-label="${esc(b.tr)}">${esc(b.a)}</div>`}<p class="muted small bsec" style="margin:-6px 2px 0">Önce sahneye bakıp kendin anlatmayı dene, sonra örnek metni oku.</p>
+    <div class="selfbox" data-selfbox><button class="btn pri" data-self="${i}">🎤 Kendin anlat · 1 dakika</button></div>` : ''}
+    <div class="bsec stack">
     ${b.secs.map(sc => { const [t] = BILD_SEC[sc.name] || [sc.name]; return `<div class="grp">${esc(t)}</div><ul class="list">${sc.lines.map(([de, tr]) => phrase(de, tr)).join('')}</ul>`; }).join('')}
+    ${bildWortHtml(b, mit)}
     <button class="btn" data-sayall="${i}">${I.play} Tüm metni dinle</button>
+    </div>
     ${nextPrevBild(mode, i)}
   </main>`;
+}
+/* Kendin anlat: sınavdaki gibi yalnız fotoğrafa bakıp 1 dakika konuş, istersen kaydet, sonra örnek metinle karşılaştır */
+const SELF = { t: null, left: 60, run: false, rec: null, chunks: [], url: null, stream: null };
+const SELF_HINTS = [['1', 'Ne görüyorsun?', 'Auf dem Bild sehe ich … · Im Vordergrund / Im Hintergrund … · Links / Rechts …'], ['2', 'Tahmin et', 'Ich vermute, dass … · Es sieht so aus, als ob …'], ['3', 'Kendi deneyimin', 'Das erinnert mich an … · Ich habe auch schon …'], ['4', 'Kendi ülken', 'In meiner Heimat ist das ähnlich / anders …']];
+const canRec = () => !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
+function selfStopRec() { try { if (SELF.rec && SELF.rec.state !== 'inactive') SELF.rec.stop(); } catch (e) {} if (SELF.stream) { SELF.stream.getTracks().forEach(t => t.stop()); SELF.stream = null; } }
+function selfReset() { clearInterval(SELF.t); SELF.t = null; SELF.run = false; selfStopRec(); SELF.rec = null; if (SELF.url) { URL.revokeObjectURL(SELF.url); SELF.url = null; } }
+function selfPanel() {
+  const m = Math.floor(SELF.left / 60), sec = String(SELF.left % 60).padStart(2, '0'), pct = Math.round(100 * (60 - SELF.left) / 60);
+  const recOn = SELF.rec && SELF.rec.state === 'recording';
+  return `<div class="card pad self">
+    <div class="selftop"><b class="selft ${SELF.left === 0 ? 'done' : ''}" aria-live="polite">${SELF.left === 0 ? 'Süre doldu' : m + ':' + sec}</b>${recOn ? '<span class="tag rec">● Kayıt</span>' : ''}</div>
+    <div class="selfbar"><i style="width:${pct}%"></i></div>
+    <ol class="selfh">${SELF_HINTS.map(([n, t, d]) => `<li><b>${n}</b><span><b>${t}</b><small lang="de">${esc(d)}</small></span></li>`).join('')}</ol>
+    <div class="selfbtns">
+      <button class="btn" data-selfrun>${SELF.left === 0 ? '↺ Yeniden' : SELF.run ? '❚❚ Durdur' : '▶ Devam'}</button>
+      ${canRec() ? `<button class="btn ${recOn ? 'bad' : ''}" data-selfrec>${recOn ? '■ Kaydı bitir' : '🎙️ Sesimi kaydet'}</button>` : ''}
+    </div>
+    ${SELF.url ? `<div class="selfplay"><span class="muted small">Kaydın:</span><audio controls src="${SELF.url}"></audio></div>` : ''}
+    <button class="btn pri" data-selfend>Örnek metni göster</button>
+  </div>`;
+}
+function selfPaint() { const box = $('[data-selfbox]'); if (box) box.innerHTML = selfPanel(); }
+function selfTick() { if (!SELF.run) return; SELF.left = Math.max(0, SELF.left - 1);
+  if (SELF.left === 0) { clearInterval(SELF.t); SELF.t = null; SELF.run = false; selfStopRec(); try { navigator.vibrate && navigator.vibrate([120, 80, 120]); } catch (e) {} }
+  selfPaint(); }
+function selfStart() { selfReset(); SELF.left = 60; SELF.run = true; SELF.t = setInterval(selfTick, 1000);
+  const main = $('main[data-bild]'); if (main) main.classList.add('selfmode'); selfPaint(); window.scrollTo(0, 0); }
+async function selfRec() {
+  if (SELF.rec && SELF.rec.state === 'recording') { selfStopRec(); return; }
+  try {
+    SELF.stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    if (SELF.url) { URL.revokeObjectURL(SELF.url); SELF.url = null; }
+    SELF.chunks = []; SELF.rec = new MediaRecorder(SELF.stream);
+    SELF.rec.ondataavailable = e => { if (e.data && e.data.size) SELF.chunks.push(e.data); };
+    SELF.rec.onstop = () => { if (SELF.chunks.length) SELF.url = URL.createObjectURL(new Blob(SELF.chunks, { type: SELF.rec.mimeType || 'audio/webm' })); if (SELF.stream) { SELF.stream.getTracks().forEach(t => t.stop()); SELF.stream = null; } selfPaint(); };
+    SELF.rec.start();
+    if (!SELF.run && SELF.left > 0) { SELF.run = true; if (!SELF.t) SELF.t = setInterval(selfTick, 1000); }
+    selfPaint();
+  } catch (e) { toast('Mikrofona izin verilmedi'); selfStopRec(); selfPaint(); }
+}
+function selfEnd() {
+  clearInterval(SELF.t); SELF.t = null; SELF.run = false; selfStopRec();
+  const main = $('main[data-bild]'); if (main) main.classList.remove('selfmode');
+  const box = $('[data-selfbox]'); if (!box) return;
+  const play = () => { box.innerHTML = (SELF.url ? `<div class="card pad selfplay"><span class="muted small">Kaydın: örnek metinle karşılaştır</span><audio controls src="${SELF.url}"></audio></div>` : '') + `<button class="btn pri" data-self="${main ? main.dataset.bild : 0}">🎤 Tekrar anlat · 1 dakika</button>`; };
+  if (SELF.rec && SELF.rec.state !== 'inactive') setTimeout(play, 300); else play();
+  const first = $('.bsec .grp'); if (first) first.scrollIntoView({ block: 'start', behavior: 'smooth' });
 }
 function nextPrevBild(mode, i) {
   const n = D.bild.length;
@@ -1026,6 +1106,7 @@ function parseHash() {
   return { v: 'home', lvl: 'a' };
 }
 function render() {
+  selfReset();
   ROUTE = parseHash();
   if (ROUTE.v === 'start') { const ok = prepStudy(ROUTE.deck); history.replaceState(history.state, '', ok ? '#/karten/lernen' : '#/karten'); NAV.cur = location.href; lastHash = location.hash; navStack[navStack.length - 1] = location.hash; ROUTE = parseHash(); }
   const app = $('#app'); let html;
@@ -1111,6 +1192,10 @@ document.addEventListener('click', e => {
   if (d.study) { e.preventDefault(); return startStudy(d.study); }
   if (d.flip !== undefined) { if (SESSION && !SESSION.flip) { SESSION.flip = true; render(); } return; }
   if (d.grade) return grade(d.grade === '1');
+  if (d.self) return selfStart();
+  if (d.selfrun !== undefined) { if (SELF.left === 0) return selfStart(); SELF.run = !SELF.run; if (SELF.run && !SELF.t) SELF.t = setInterval(selfTick, 1000); return selfPaint(); }
+  if (d.selfrec !== undefined) return selfRec();
+  if (d.selfend !== undefined) return selfEnd();
   if (d.sayall) { const b = D.bild[+d.sayall]; return say(b.secs.flatMap(s => s.name === 'fragen' ? [] : s.lines.map(l => l[0])).join(' '), t); }
   if (d.sayplan) { const p = D.planen[+d.sayplan]; return say(p.secs.flatMap(s => s.lines.map(l => l[0].replace(/^[AB]:\s*/, ''))).join(' '), t); }
   if (d.saybrief) { const [k, n] = d.saybrief.split(':'); const b = D[k][+n]; return say(b.secs.flatMap(s => s.lines.map(l => l[0])).join(' '), t); }
