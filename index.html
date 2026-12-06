@@ -5497,7 +5497,7 @@ function viewHome() {
     ${card('kilavuz', 'b5', 'Cep kılavuzu', 'Nerede ne denir? Türkçe okunuşlu hazır cümleler', Math.round(100 * kilStat(KIL_ALL) / (KIL_ALL.length || 1)),
       S.tanit ? `<button class="go" data-go="kilavuz">Kılavuzu aç →</button>` : `<button class="go" data-act="kiltanit">Kendimi tanıtıyorum →</button>`)}
     ${(() => { const due = polDueList().length, nx = polNextIn(polStage());
-      return card('pol', 'b6', 'Poliglot yolu', 'Dinle · anla · çevir · tekrar et · 200 temel cümle', Math.round(100 * POL_ALL.filter(x => (polSt(x.id).s || 0) >= 2).length / (POL_ALL.length || 1)),
+      return card('pol', 'b6', 'Poliglot yolu', 'Dinle · anla · çevir · tekrar et · ' + POL_ALL.length + ' temel cümle', Math.round(100 * POL_ALL.filter(x => (polSt(x.id).s || 0) >= 2).length / (POL_ALL.length || 1)),
         due ? `<button class="go" data-act="polrev">${due} cümle tekrar bekliyor →</button>` : nx ? `<button class="go" data-pol="${nx.id}">Sıradaki cümle: ${esc(polEx(nx).de)} →</button>` : `<button class="go" data-go="pol">Yolu aç →</button>`); })()}
     <details class="how"><summary>Nasıl çalışmalıyım?</summary>
       <ol class="method">
