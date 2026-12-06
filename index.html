@@ -462,6 +462,38 @@ em.tk{background:var(--accent-bg);color:var(--accent)} em.tc{background:var(--am
 .isc3 i{width:10px;height:10px;border-radius:50%;background:var(--line)}
 .isc3 span.on{color:var(--red);font-weight:700}.isc3 span.on i{background:var(--red);width:13px;height:13px;margin-top:-1.5px}
 .tip .linkbtn{display:inline-flex;padding:0;min-height:0;font-size:inherit}
+:root{--pol:#5b3fa8;--pol-bg:rgba(91,63,168,.12);--gold:#a8700f;--gold-bg:rgba(183,121,31,.1)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--pol:#b9a3ee;--pol-bg:rgba(185,163,238,.15);--gold:#e8bb62;--gold-bg:rgba(232,187,98,.1)}}
+:root[data-theme="dark"]{--pol:#b9a3ee;--pol-bg:rgba(185,163,238,.15);--gold:#e8bb62;--gold-bg:rgba(232,187,98,.1)}
+.big.b6{background:linear-gradient(135deg,#5b3fa8,#7b5cc9)}
+.phero{background:linear-gradient(135deg,#5b3fa8,#7b5cc9);color:#fff;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.phero b{font-size:15px}.phero p{margin:0;font-size:13.5px;opacity:.93;line-height:1.45}
+.ptoday{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.ptoday div{background:rgba(255,255,255,.16);border-radius:10px;padding:6px 2px;text-align:center;font-size:11.5px}.ptoday b{display:block;font-size:18px}
+.pbtn{min-height:50px}.btn.primary.pbtn{background:var(--pol);border-color:var(--pol);color:var(--sheet)}
+.pst.d .n{background:var(--gold-bg);border-color:var(--gold)}
+.pst.c{border-color:var(--pol);box-shadow:0 0 0 3px var(--pol-bg)}.pst.c .n{border-color:var(--pol);color:var(--pol)}.pst .go{background:var(--pol)}
+.psteps{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+.psteps button{border:1px solid var(--line);background:var(--sheet);border-radius:11px;padding:8px 0;font-weight:700;font-size:12.5px;color:var(--ink-soft);min-height:42px}
+.psteps button.ok{color:var(--pol);background:var(--pol-bg);border-color:transparent}
+.psteps button[aria-pressed="true"]{background:var(--pol);border-color:var(--pol);color:var(--sheet)}
+.psteps button:disabled{opacity:1}
+.pcard{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:20px 16px}
+.pcard.left{align-items:stretch;text-align:left}
+.pde{font-family:var(--f-sent);font-size:22px;line-height:1.35;font-weight:600;overflow-wrap:anywhere}
+.bigplay.pplay{background:var(--pol);color:var(--sheet)}
+.pcnt{display:flex;gap:8px}.pcnt i{width:13px;height:13px;border-radius:50%;background:var(--line)}.pcnt i.on{background:var(--pol)}
+.pcard .lpills{justify-content:center}.pcard .lpills button[aria-pressed="true"]{background:var(--pol);border-color:var(--pol);color:var(--sheet)}.pcard .answer .score{align-self:flex-start}
+.pwbw{display:flex;flex-wrap:wrap;gap:6px}.pwbw div{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:5px 9px;text-align:center;display:flex;flex-direction:column;gap:1px}
+.pwbw b{font-family:var(--f-sent);font-size:16px;font-weight:600}.pwbw span{font-size:11.5px;color:var(--ink-soft)}
+.pwbw div.v{background:var(--red-bg);border-color:transparent}.pwbw div.v b{color:var(--red)}
+.pme{display:inline-block;font-size:10.5px;font-weight:800;color:var(--rose);background:var(--pol-bg);border-radius:6px;padding:1px 6px;vertical-align:middle;align-self:center}
+.plist{display:flex;flex-direction:column;gap:6px}
+.pli{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--sheet);border:1px solid var(--line);border-radius:12px;padding:9px 11px;color:var(--ink)}
+.pli .t{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.pli .t b{font-family:var(--f-sent);font-weight:600;font-size:15px}.pli .t>span{font-size:12.5px;color:var(--ink-soft)}
+.pdots{display:flex;gap:3px;flex:none}.pdots i{width:9px;height:9px;border-radius:3px;background:var(--line)}.pdots i.on{background:var(--pol)}
+.pgold{background:var(--gold-bg);border:1px solid var(--gold);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:8px}.pgold h4{margin:0;color:var(--gold);font-size:15px}
+.pgi{display:flex;align-items:center;gap:8px;background:var(--sheet);border-radius:10px;padding:7px 10px;font-size:14px}.pgi b{flex:1;min-width:0;font-family:var(--f-sent);font-weight:600}.pgi.x b{text-decoration:line-through;color:var(--ink-soft);font-weight:500}
+.kno.sugg,.kyes.sugg{box-shadow:0 0 0 3px currentColor}
 .kme{display:flex;align-items:center;gap:12px;width:100%;padding:13px 14px;border:0;border-radius:18px;background:linear-gradient(135deg,#be3455,#dd5a77);color:#fff;text-align:left}
 .kme .e{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.22);display:grid;place-items:center;font-size:22px;flex:none}
 .kme>span:nth-child(2){flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.kme b{display:block;font-size:16px}.kme span span{font-size:12.5px;opacity:.92}.kme>svg{width:20px;height:20px;flex:none}
@@ -689,6 +721,7 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="blocks.js"></script>
 <script src="kilavuz.js"></script>
 <script src="insa.js"></script>
+<script src="poliglot.js"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5307,8 +5340,8 @@ function speak(text, slow) {
 }
 
 /* ---------- rendering ---------- */
-const TAB_PARENT = { insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', read: 'cumle', game: 'kelime' };
-const NAV_OF = { insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', read: 'study', game: 'study', quiz: 'study' };
+const TAB_PARENT = { pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', read: 'cumle', game: 'kelime' };
+const NAV_OF = { pol: 'study', polst: 'study', polc: 'study', polr: 'study', insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', read: 'study', game: 'study', quiz: 'study' };
 function renderHeader() {
   const hb = $('.hback'); if (hb) hb.hidden = !TAB_PARENT[tab];
   $('#hStreak').textContent = streak();
@@ -5330,6 +5363,10 @@ function render() {
   else if (tab === 'blok') v.innerHTML = viewBlok();
   else if (tab === 'blokdetay') v.innerHTML = viewBlokDetay();
   else if (tab === 'insa') v.innerHTML = viewInsa();
+  else if (tab === 'pol') v.innerHTML = viewPol();
+  else if (tab === 'polst') v.innerHTML = viewPolSt();
+  else if (tab === 'polc') v.innerHTML = viewPolC();
+  else if (tab === 'polr') v.innerHTML = viewPolR();
   else if (tab === 'kutuphane') v.innerHTML = viewKutuphane();
   else if (tab === 'kilavuz') v.innerHTML = viewKilavuz();
   else if (tab === 'kilkonu') v.innerHTML = viewKilKonu();
@@ -5435,7 +5472,7 @@ function sectionStats() {
   return { sinav: { n: sn, t: st, p: Math.min(100, Math.round(100 * sn / st)) }, kelime: { n: kn, t: kt, p: Math.min(100, Math.round(100 * kn / kt)), due, cards: Object.keys(cards).length },
     cumle: { n: cl, t: ct, p: ct ? Math.round(100 * cl / ct) : 0 } };
 }
-const SEC_ICON = { sinav: '📝', kelime: '🖼️', cumle: '💬', blok: '🧱', kilavuz: '🧭' };
+const SEC_ICON = { sinav: '📝', kelime: '🖼️', cumle: '💬', blok: '🧱', kilavuz: '🧭', pol: '🌍' };
 function viewHome() {
   const tasks = goalTasks(), done = tasks.filter(t => t.ok).length, R = 22, C = 2 * Math.PI * R;
   const st = sectionStats(), last = lastRehber(), c = counts(), left = c.learn + c.rev + c.fresh;
@@ -5455,6 +5492,9 @@ function viewHome() {
       blkNext() ? `<button class="go" data-blk="${blkNext().id}">Sıradaki blok: ${esc(blkFrame(blkNext()))} →</button>` : `<button class="go" data-act="blkmix">Karışık tekrar →</button>`)}
     ${card('kilavuz', 'b5', 'Cep kılavuzu', 'Nerede ne denir? Türkçe okunuşlu hazır cümleler', Math.round(100 * kilStat(KIL_ALL) / (KIL_ALL.length || 1)),
       S.tanit ? `<button class="go" data-go="kilavuz">Kılavuzu aç →</button>` : `<button class="go" data-act="kiltanit">Kendimi tanıtıyorum →</button>`)}
+    ${(() => { const due = polDueList().length, nx = polNextIn(polStage());
+      return card('pol', 'b6', 'Poliglot yolu', 'Dinle · anla · çevir · tekrar et · 200 temel cümle', Math.round(100 * POL_ALL.filter(x => (polSt(x.id).s || 0) >= 2).length / (POL_ALL.length || 1)),
+        due ? `<button class="go" data-act="polrev">${due} cümle tekrar bekliyor →</button>` : nx ? `<button class="go" data-pol="${nx.id}">Sıradaki cümle: ${esc(polEx(nx).de)} →</button>` : `<button class="go" data-go="pol">Yolu aç →</button>`); })()}
     <details class="how"><summary>Nasıl çalışmalıyım?</summary>
       <ol class="method">
         <li><span>Her gün <b>bugünkü hedefi</b> tamamla: kelime ve cümle kartları, bir mektup, bir resim ve bir alıştırma.</span></li>
@@ -6061,6 +6101,185 @@ function insaHandle(t, a) {
   return false;
 }
 
+/* ============ Poliglot yolu: 10 aşama × 20 cümle · Dinle-gölgele · Anla · İki yönlü çeviri · Aralıklı tekrar ============ */
+const POL = (() => { const out = []; if (typeof POL_RAW === 'undefined') return out; let s = null;
+  for (const raw of POL_RAW.split('\n')) { const l = raw.trim(); if (!l || l.startsWith('//')) continue;
+    if (l[0] === '=') { const p = l.slice(1).split('|'); s = { id: p[0], em: p[1], ad: p[2], alt: p[3] || '', ex: [] }; out.push(s); continue; }
+    if (!s) continue;
+    const p = l.split('|');
+    s.ex.push({ id: s.id + ':' + s.ex.length, st: s.id, de: p[0], tr: p[1], pr: p[2] || '', wbw: p[3] || '', tip: p[4] || '', me: p[5] === 'me' }); }
+  return out; })();
+const POLT = Object.fromEntries(POL.map(s => [s.id, s]));
+const POL_ALL = POL.flatMap(s => s.ex);
+const POL_NEW = 5;              // günde önerilen yeni cümle
+const POL_GAP = [1, 2, 4, 14, 60]; // gün: öğrenince +1 (1. gün), sonra 3., 7., 21. gün, sonra seyrek
+let polCur = null, polRev = null;
+const polS = () => (S.pol = S.pol || {});
+const polSt = id => polS()[id] || {};
+const polDayStart = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d.getTime(); };
+const polDue = id => { const o = polSt(id); return o.s >= 2 && o.d && o.d <= Date.now(); };
+const polGold = id => (polSt(id).r || 0) >= 3;
+const polDots = id => { const o = polSt(id); return [o.s >= 1, o.s >= 2, (o.r || 0) >= 1, (o.r || 0) >= 3]; };
+const polLearnedToday = () => { const k = dayKey(); return POL_ALL.filter(x => polSt(x.id).l === k).length; };
+function trDat(w) { const s = w.trim(), v = (s.match(/[aıoueiöüâû]/gi) || ['e']).pop(), back = /[aıouâû]/i.test(v);
+  return s + "'" + (/[aıoueiöüâû]$/i.test(s) ? (back ? 'ya' : 'ye') : (back ? 'a' : 'e')); }
+function polEx(x) {
+  if (!x.me) return x;
+  const T = S.tanit || {}, ad = (T.ad || '').trim() || 'Ahmet', sh = (T.sehir || '').trim() || 'Köln';
+  const shp = (typeof TANIT !== 'undefined' && TANIT.sehir && TANIT.sehir[sh]) || sh.toLocaleLowerCase('tr');
+  const f = (s, pr) => s.replace(/\{ad\}/g, pr ? ad.toLocaleLowerCase('tr') : ad).replace(/\{sehirde\}/g, trEk(sh, 'da', 'de')).replace(/\{sehire\}/g, trDat(sh)).replace(/\{sehir\}/g, pr ? shp : sh);
+  return Object.assign({}, x, { de: f(x.de), tr: f(x.tr), pr: f(x.pr, true), wbw: f(x.wbw), mine: !!S.tanit });
+}
+const polX = id => { const [s, i] = id.split(':'); return POLT[s] && POLT[s].ex[+i] ? polEx(POLT[s].ex[+i]) : null; };
+const polDueList = () => POL_ALL.filter(x => polDue(x.id)).map(x => x.id);
+function polStage() { // devam edilecek aşama: son açılan, yoksa öğrenilmemiş cümlesi olan ilk aşama
+  const last = S.settings.polSt && POLT[S.settings.polSt];
+  if (last && last.ex.some(x => (polSt(x.id).s || 0) < 2)) return last;
+  return POL.find(s => s.ex.some(x => (polSt(x.id).s || 0) < 2)) || POL[POL.length - 1];
+}
+const polNextIn = s => s && s.ex.find(x => (polSt(x.id).s || 0) < 2);
+function polMark(id, f) {
+  const o = polS()[id] || (polS()[id] = {});
+  if (f === 1) { if (!o.s) o.s = 1; }
+  if (f === 2 && (o.s || 0) < 2) { o.s = 2; o.r = 0; o.l = dayKey(); o.d = polDayStart() + POL_GAP[0] * DAY; }
+  save();
+}
+function polGrade(id, ok, practice) {
+  const o = polS()[id]; if (!o) return;
+  if (ok) { if (!practice || polDue(id)) { o.r = Math.min(4, (o.r || 0) + 1); o.d = polDayStart() + POL_GAP[o.r] * DAY; } }
+  else { o.r = Math.max(0, (o.r || 0) - 1); o.w = (o.w || 0) + 1; o.d = polDayStart() + DAY; }
+  save();
+}
+const polDotsHtml = id => `<span class="pdots" aria-hidden="true">${polDots(id).map(v => `<i class="${v ? 'on' : ''}"></i>`).join('')}</span>`;
+const polSay = de => canSpeak() ? `<div class="row" style="justify-content:center"><button class="btn" data-say="${esc(de)}">${ICON.play} Dinle</button><button class="btn" data-sayslow="${esc(de)}">${ICON.slow} Yavaş</button></div>` : '';
+const polMeTip = () => S.tanit ? '' : `<div class="tip">🙋 Pembe "sen" etiketli cümleler adınla ve şehrinle dolar. <button class="linkbtn" data-act="kiltanit">Bilgilerimi gir</button></div>`;
+function viewPol() {
+  const learned = POL_ALL.filter(x => (polSt(x.id).s || 0) >= 2).length, gold = POL_ALL.filter(x => polGold(x.id)).length;
+  const due = polDueList().length, newLeft = Math.max(0, POL_NEW - polLearnedToday()), cur = polStage(), nx = polNextIn(cur);
+  return secHead('🌍 Poliglot yolu', 'Çok dil bilenlerin yöntemi: az cümle, derin öğrenme')
+    + `<div class="phero"><b>Bugünkü çalışman</b><p>${newLeft ? `${newLeft} yeni cümle` : 'Yeni cümle hedefin tamam'}${due ? ` + ${due} tekrar` : ''}. Her cümlede 4 adım: dinle, anla, çevir, tekrar et.</p>
+      <div class="ptoday"><div><b>${newLeft}</b>yeni</div><div><b>${due}</b>tekrar</div><div><b>${learned}</b>öğrenildi</div><div><b>${gold}</b>altın</div></div>
+      <div class="ibar"><i style="width:${Math.max(3, Math.round(100 * learned / (POL_ALL.length || 1)))}%"></i></div></div>
+    ${due ? `<button class="btn primary wide pbtn" data-act="polrev">🔁 Tekrar · ${due} cümle</button>` : ''}
+    ${nx ? `<button class="btn ${due ? '' : 'primary '}wide pbtn" data-pol="${nx.id}">▶ Sıradaki yeni cümle · ${esc(cur.ad)}</button>` : ''}
+    <div class="ipath">${POL.map((s, j) => { const n = s.ex.filter(x => (polSt(x.id).s || 0) >= 2).length, g = s.ex.filter(x => polGold(x.id)).length, c = s === cur && nx, d = g === s.ex.length;
+      return `<button class="ist pst${d ? ' d' : ''}${c ? ' c' : ''}" data-polst="${s.id}"><span class="n">${d ? '🥇' : j + 1}</span><span class="tx"><b>${s.em} ${esc(s.ad)}</b><span class="muted small">${esc(s.alt)} · ${n}/${s.ex.length}${g ? ` · ${g} altın` : ''}</span></span>${c ? '<span class="go">Devam</span>' : ''}</button>`; }).join('')}</div>
+    <details class="how"><summary>💡 Yöntem nasıl işler?</summary><ol class="method">
+      <li><span><b>Dinle ve gölgele.</b> Cümleyi 3 kez dinle, her seferinde konuşmacıyla aynı anda sesli söyle (shadowing).</span></li>
+      <li><span><b>Anla.</b> Kelime kelime eşleşmeye bak; fiil kırmızı. Cümleyi parçalarıyla kavra.</span></li>
+      <li><span><b>Çevir.</b> Ertesi gün yalnız Türkçesi gelir, Almancasını kendin kurarsın (iki yönlü çeviri).</span></li>
+      <li><span><b>Tekrar.</b> Cümle 1., 3., 7. ve 21. günde yeniden gelir. 7. gün tekrarını geçen cümle <b>altın</b> olur.</span></li>
+    </ol><p class="small muted" style="margin:8px 0 0">Günde ${POL_NEW} yeni cümle yeterli. Az ama her gün çalışmak, çok ama arada bir çalışmaktan daha kalıcıdır.</p></details>`;
+}
+function viewPolSt() {
+  const s = POLT[S.settings.polSt] || POL[0], no = POL.indexOf(s) + 1, n = s.ex.filter(x => (polSt(x.id).s || 0) >= 2).length, nx = polNextIn(s);
+  const lrn = s.ex.filter(x => (polSt(x.id).s || 0) >= 2), rest = lrn.filter(x => !polGold(x.id));
+  const gl = n === s.ex.length ? `<section class="pgold"><h4>🥇 Altın liste</h4>
+      <p class="small" style="margin:0">${s.ex.length - rest.length} cümle oturdu, listeden çıktı · <b>${rest.length}</b> cümle çalışmaya devam.</p>
+      ${s.ex.map(x0 => { const x = polEx(x0), g = polGold(x.id); return `<div class="pgi${g ? ' x' : ''}"><b lang="de">${esc(x.de)}</b>${x.me ? '<span class="pme">sen</span>' : ''}<span aria-label="${g ? 'altın' : 'devam'}">${g ? '✓' : '↺'}</span></div>`; }).join('')}
+      ${rest.length ? `<button class="btn primary wide pbtn" data-act="polgold">Kalanları çalış · ${rest.length} cümle</button>` : '<p style="margin:0"><b>Bu aşamanın bütün cümleleri altın. Tebrikler!</b></p>'}</section>`
+    : `<div class="tip">🥇 Altın liste, 20 cümlenin hepsini öğrenince açılır. Bildiğin cümleler listeden çıkar, bilmediklerin yeni tura kalır.</div>`;
+  return secHead(`${no} · ${s.em} ${esc(s.ad)}`, `${esc(s.alt)} · ${n}/${s.ex.length}`)
+    + `<div class="tip">💡 Sırayla git ama istediğin cümleyi açabilirsin. Noktalar 4 adımı gösterir: dinle · anla · çevir · tekrar.</div>
+    ${s.ex.some(x => x.me) ? polMeTip() : ''}
+    ${nx ? `<button class="btn primary wide pbtn" data-pol="${nx.id}">▶ Sıradaki cümle</button>` : ''}
+    <div class="plist">${s.ex.map(x0 => { const x = polEx(x0); return `<button class="pli" data-pol="${x.id}"><span class="t"><b lang="de">${esc(x.de)}</b><span>${esc(x.tr)}${x.me ? ' <span class="pme">sen</span>' : ''}</span></span>${polDotsHtml(x.id)}</button>`; }).join('')}</div>
+    ${lrn.length && n < s.ex.length ? `<button class="btn wide" data-act="polpractice">🔁 Öğrendiklerini çevir · ${lrn.length} cümle</button>` : ''}${gl}`;
+}
+function polOpen(id) {
+  const [st] = id.split(':'); S.settings.polSt = st; save();
+  const o = polSt(id); polCur = { id, step: (o.s || 0) >= 1 ? 2 : 1, plays: 0, slow: true, fin: false };
+  tab = 'polc'; render(); $('#main').scrollTop = 0;
+}
+function viewPolC() {
+  if (!polCur || !polX(polCur.id)) { tab = 'pol'; return viewPol(); }
+  const x = polX(polCur.id), s = POLT[x.st], i = s.ex.findIndex(e => e.id === x.id), o = polSt(x.id), d = polDots(x.id);
+  if (polCur.fin) return secHead(`${s.em} ${esc(s.ad)}`, '') + `<section class="sheet stack"><h3>🎉 Bugünkü ${POL_NEW} yeni cümle tamam</h3>
+    <p class="muted" style="margin:0">Yarın bu cümlelerin Türkçesi gelecek, Almancasını sen kuracaksın. Az ama her gün: yöntemin gücü burada.</p>
+    <button class="btn primary wide pbtn" data-act="polmore">Bir cümle daha öğren</button><button class="btn wide" data-act="polhome">Yola dön</button></section>`;
+  const tabs = `<div class="psteps" role="group">${[['1', 'Dinle'], ['2', 'Anla'], ['3', 'Çevir'], ['4', 'Tekrar']].map(([k, l], j) => { const on = +k === polCur.step, can = k === '1' || (k === '2' && o.s >= 1);
+    return `<button ${can ? `data-polstep="${k}"` : 'disabled'} aria-pressed="${on}" class="${d[j] && !on ? 'ok' : ''}">${d[j] && !on ? '✓' : k} ${l}</button>`; }).join('')}</div>`;
+  const head = secHead(`Cümle ${i + 1} / ${s.ex.length}`, `${s.em} ${esc(s.ad)}`) + tabs;
+  if (polCur.step === 1) {
+    const p = Math.min(3, polCur.plays);
+    return head + `<section class="sheet pcard"><span class="lang">Dinle ve aynı anda söyle</span>
+      ${canSpeak() ? `<button class="bigplay pplay" data-act="polplay" aria-label="Cümleyi dinle">${ICON.play}</button>
+      <div class="pcnt" aria-label="${p} / 3 tekrar">${[0, 1, 2].map(k => `<i class="${k < p ? 'on' : ''}"></i>`).join('')}</div><span class="muted small">${p} / 3 tekrar</span>
+      <div class="lpills" role="group"><button data-polslow="1" aria-pressed="${polCur.slow}">🐢 Yavaş</button><button data-polslow="0" aria-pressed="${!polCur.slow}">Normal</button></div>` : '<p class="muted small" style="margin:0">Bu cihazda seslendirme yok. Cümleyi okunuşuna bakarak 3 kez sesli söyle.</p>'}
+      <div class="pde" lang="de">${esc(x.de)}</div>${x.pr ? `<i class="ipr">(${esc(x.pr)})</i>` : ''}${x.me ? '<span class="pme">sen</span>' : ''}</section>
+      <div class="tip">🗣️ Sessiz okuma değil: sesli, aynı tonla, konuşmacıyla birlikte söyle. Önce yavaş, sonra normal hızda.</div>
+      <button class="btn primary wide pbtn" data-act="polstep1">Söyledim, devam →</button>`;
+  }
+  const w = x.wbw ? x.wbw.split(';').map(p => { const k = p.indexOf('='), de = p.slice(0, k), tr = p.slice(k + 1), v = de[0] === '!'; return `<div class="${v ? 'v' : ''}"><b lang="de">${esc(v ? de.slice(1) : de)}</b><span>${esc(tr)}</span></div>`; }).join('') : '';
+  const learned = o.s >= 2;
+  return head + `<section class="sheet pcard left"><div class="pde" lang="de">${esc(x.de)}</div><div class="itr">${esc(x.tr)}</div>${x.pr ? `<i class="ipr">(${esc(x.pr)})</i>` : ''}
+      ${w ? `<span class="lang" style="margin-top:4px">Kelime kelime</span><div class="pwbw">${w}</div>` : ''}
+      ${x.tip ? `<div class="tip">📌 ${esc(x.tip)}</div>` : ''}${polSay(x.de)}</section>
+    ${x.me ? polMeTip() : ''}
+    ${learned ? `<div class="tip">${(o.r || 0) >= 3 ? '🥇 Bu cümle altın.' : `📅 Sıradaki tekrar: ${o.d <= Date.now() ? 'bugün' : fmtIvl(o.d - Date.now()) + ' sonra'} · ${o.r || 0}/4 tekrar geçti.`}</div>` : ''}
+    <div class="row" style="flex-wrap:nowrap">${i ? `<button class="btn" data-pol="${s.ex[i - 1].id}" style="flex:1">‹ Önceki</button>` : ''}<button class="btn primary pbtn" data-act="polstep2" style="flex:2;min-height:50px">${learned ? (s.ex[i + 1] ? 'Sonraki cümle →' : 'Aşamaya dön') : 'Anladım →'}</button></div>`;
+}
+function polStartRev(ids, practice, label) {
+  if (!ids.length) { toast('Şu an çevrilecek cümle yok'); return; }
+  polRev = { items: ids.slice(), n: ids.length, i: 0, ok: 0, res: null, typed: '', again: new Set(), practice, label };
+  tab = 'polr'; render(); $('#main').scrollTop = 0;
+}
+function viewPolR() {
+  const R = polRev; if (!R) { tab = 'pol'; return viewPol(); }
+  const head = secHead(R.label, `${Math.min(R.i + 1, R.items.length)} / ${R.items.length}`) + `<div class="pbar2"><i style="width:${Math.max(3, Math.round(100 * R.i / R.items.length))}%;background:var(--pol)"></i></div>`;
+  if (R.i >= R.items.length) return secHead(R.label, '') + `<section class="sheet stack"><h3>🎉 Tur bitti</h3><div class="today"><div class="n-rev"><strong>${R.ok} / ${R.n}</strong><span>ilk seferde bildin</span></div></div>
+    <p class="muted" style="margin:0">Bilemediğin cümleler yarın yine gelecek. Bildiklerin 3., 7. ve 21. günde tekrar gelir.</p>
+    <button class="btn primary wide pbtn" data-act="polhome">Yola dön</button></section>`;
+  const x = polX(R.items[R.i]), o = polSt(x.id), stp = Math.min(4, 3 + ((o.r || 0) >= 1 ? 1 : 0));
+  const steps = `<div class="psteps" aria-hidden="true">${['Dinle', 'Anla', 'Çevir', 'Tekrar'].map((l, j) => `<button disabled class="${j < 2 || (j === 2 && (o.r || 0) >= 1) ? 'ok' : ''}" aria-pressed="${j + 1 === stp}">${j < 2 || (j === 2 && (o.r || 0) >= 1) ? '✓' : j + 1} ${l}</button>`).join('')}</div>`;
+  if (!R.res) return head + steps + `<section class="sheet pcard left"><span class="lang">Türkçe</span><div class="prompt">${esc(x.tr)}</div>
+      <span class="lang">Almancası</span><textarea id="polans" class="ans" lang="de" enterkeyhint="go" autocomplete="off" autocapitalize="sentences" spellcheck="false" placeholder="Almancasını yaz ya da sesli söyle">${esc(R.typed)}</textarea>
+      <div class="row" style="flex-wrap:nowrap"><button class="btn" data-act="polshow" style="flex:1">Göster</button><button class="btn primary pbtn" data-act="polcheck" style="flex:2">Kontrol et</button></div></section>
+    <div class="tip">↔️ İki yönlü çeviri: önce Almancayı anladın, şimdi Türkçeden Almancaya geri kur. Yazmak istemezsen sesli söyle, sonra Göster'e dokun.</div>`;
+  const c = R.res.cmp, sc = c ? c.score : null, sugg = sc == null ? 0 : sc >= 0.999 ? 1 : sc >= 0.7 ? 0 : -1;
+  return head + steps + `<section class="sheet pcard left"><span class="lang">Türkçe</span><div class="prompt">${esc(x.tr)}</div>
+      <div class="answer">${c ? `<span class="score ${sc >= 0.999 ? 'good' : sc >= 0.7 ? 'mid' : 'bad'}">%${Math.round(sc * 100)} eşleşme</span>` : ''}
+        <div class="pde" lang="de">${c ? c.ansHtml : esc(x.de)}</div>${x.pr ? `<i class="ipr">(${esc(x.pr)})</i>` : ''}
+        ${c ? `<div class="typed">Senin cevabın: ${c.typedHtml}</div>` : ''}</div>${polSay(x.de)}</section>
+    <div class="row" style="flex-wrap:nowrap"><button class="btn kno${sugg < 0 ? ' sugg' : ''}" data-act="polno" style="flex:1">Bilemedim</button><button class="btn kyes${sugg > 0 ? ' sugg' : ''}" data-act="polyes" style="flex:1">Bildim</button></div>`;
+}
+function polCheck(show) {
+  const R = polRev; if (!R || R.res) return;
+  const ta = $('#polans'), typed = ta ? ta.value.trim() : ''; R.typed = typed;
+  const x = polX(R.items[R.i]); R.res = { cmp: typed && !show ? compare(x.de, typed, 'de') : null };
+  speak(x.de); render();
+}
+function polHandle(t, a) {
+  if (t.dataset.polst) { S.settings.polSt = t.dataset.polst; save(); tab = 'polst'; render(); $('#main').scrollTop = 0; return true; }
+  if (t.dataset.pol) { polOpen(t.dataset.pol); return true; }
+  if (t.dataset.polstep && polCur) { polCur.step = +t.dataset.polstep; render(); return true; }
+  if (t.dataset.polslow !== undefined && polCur) { polCur.slow = t.dataset.polslow === '1'; render(); return true; }
+  if (!a || !/^pol/.test(a)) return false;
+  if (a === 'polrev') { polStartRev(shuffle(polDueList()), false, '🔁 Bugünkü tekrar'); return true; }
+  if (a === 'polhome') { polRev = null; polCur = null; tab = 'pol'; render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'polgold' || a === 'polpractice') { const s = POLT[S.settings.polSt]; if (!s) return true;
+    const ids = s.ex.filter(x => (polSt(x.id).s || 0) >= 2 && (a === 'polpractice' || !polGold(x.id))).map(x => x.id);
+    polStartRev(shuffle(ids), true, a === 'polgold' ? '🥇 Altın liste turu' : '🔁 ' + s.ad); return true; }
+  if (a === 'polcheck') { polCheck(false); return true; }
+  if (a === 'polshow') { polCheck(true); return true; }
+  if (a === 'polyes' || a === 'polno') { const R = polRev; if (!R || !R.res) return true; const id = R.items[R.i];
+    if (!R.again.has(id)) { polGrade(id, a === 'polyes', R.practice); if (a === 'polyes') R.ok++; else { R.again.add(id); R.items.push(id); } }
+    R.i++; R.res = null; R.typed = ''; render(); $('#main').scrollTop = 0; return true; }
+  if (!polCur) return false;
+  const x = polX(polCur.id);
+  if (a === 'polplay') { polCur.plays++; speak(x.de, polCur.slow); render(); return true; }
+  if (a === 'polstep1') { polMark(x.id, 1); polCur.step = 2; render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'polstep2') { const was = (polSt(x.id).s || 0) >= 2; polMark(x.id, 2);
+    const s = POLT[x.st], i = s.ex.findIndex(e => e.id === x.id);
+    if (!was) { toast('Öğrenildi. Yarın Türkçesinden çevireceksin.'); if (polLearnedToday() === POL_NEW) { polCur.fin = true; render(); $('#main').scrollTop = 0; return true; } }
+    const nx = was ? s.ex[i + 1] : (polNextIn(s));
+    if (nx) polOpen(nx.id); else { tab = 'polst'; render(); $('#main').scrollTop = 0; }
+    return true; }
+  if (a === 'polmore') { const nx = polNextIn(POLT[x.st]) || polNextIn(polStage()); if (nx) polOpen(nx.id); else { tab = 'pol'; render(); } return true; }
+  return false;
+}
+document.addEventListener('keydown', e => { if (e.target && e.target.id === 'polans' && e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); polCheck(false); } });
+
 /* ============ Cep kılavuzu: duruma göre hazır cümleler (Türkçe okunuşlu) + Kendimi tanıtıyorum ============ */
 const KIL = (() => { const out = []; if (typeof KILAVUZ_RAW === 'undefined') return out; let t = null, sec = 's';
   for (const raw of KILAVUZ_RAW.split('\n')) { const l = raw.trim(); if (!l) continue;
@@ -6588,6 +6807,7 @@ document.addEventListener('click', e => {
   if (blkHandle(t, t.dataset.act)) return;
   if (kilHandle(t, t.dataset.act)) return;
   if (insaHandle(t, t.dataset.act)) return;
+  if (polHandle(t, t.dataset.act)) return;
   if (t.dataset.gde || t.dataset.gtr) { gameTap(t); return; }
   if (t.classList.contains('w')) { showWord(t); return; }
   if (t.dataset.learn) { learnSub = t.dataset.learn; reader = null; lesson = null; render(); return; }
