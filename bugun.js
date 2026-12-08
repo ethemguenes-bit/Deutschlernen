@@ -2,7 +2,7 @@
 // Her kart kendi bölümündeki kaydı günceller; burada ayrı bir ilerleme tutulmaz (yalnız bugünkü sıra: satzheft.plan).
 // Kart: { t: 'w' kelime | 's' cümle | 'p' Poliglot | 'b' kalıp, id, ph: 'rev' | 'new' | 'say', intro?, re? }
 const BG_KEY = 'satzheft.plan';
-const BG_LVL = ['A1', 'A2', 'B1'], BG_MIN = [5, 10, 15, 20, 30];
+const BG_LVL = ['A1', 'A2', 'B1', 'B2', 'C1'], BG_MIN = [5, 10, 15, 20, 30];
 const BG_PH = { rev: '🔁 Tekrar', new: '✨ Yeni', say: '🗣️ Konuşma' };
 const BG_TYPE = { w: 'Kelime', s: 'Cümle', p: 'Poliglot', b: 'Kalıp' };
 let bg = null, bgOpen = false, bgHeard = null, bgMic = null, bgEdit = false;
@@ -131,8 +131,9 @@ function viewBugun() {
   const head = `<div class="bghead"><div class="bgph">${Object.entries(BG_PH).filter(([k]) => bg.q.some(q => q.ph === k)).map(([k, l]) => `<span class="${k === it.ph ? 'on' : ''}">${l}</span>`).join('')}</div>
     <div class="pbar2" role="progressbar" aria-valuemin="0" aria-valuemax="${bg.q.length}" aria-valuenow="${bg.i}" aria-label="İlerleme"><i style="width:${Math.max(2, 100 * bg.i / bg.q.length)}%;background:var(--accent)"></i></div>
     <div class="bgsub"><span>${bg.q.length - bg.i} kart kaldı</span><button class="linkbtn" data-act="bghome">Ara ver</button></div></div>`;
+  const ek = it.t === 'w' ? (cogulYaz(x.de) ? `<span class="muted small">${esc(cogulYaz(x.de))}</span>` : '') + (e => e ? `<div class="bgex" data-say="${esc(e[0])}"><span lang="de">${esc(e[0])}</span><span class="muted small">${esc(e[1])}</span></div>` : '')(ornekCumle(x.de)) : '';
   const tag = t => `<span class="muted small">${t}</span>`;
-  if (it.intro) return head + `<section class="kflip">${tag('Yeni ' + BG_TYPE[it.t].toLocaleLowerCase('tr') + ' · dinle ve sesli tekrarla')}${img}<p class="de" lang="de">${de}</p><hr><b class="q">${esc(x.tr)}</b><div class="row" style="justify-content:center">${say}</div></section>
+  if (it.intro) return head + `<section class="kflip">${tag('Yeni ' + BG_TYPE[it.t].toLocaleLowerCase('tr') + ' · dinle ve sesli tekrarla')}${img}<p class="de" lang="de">${de}</p><hr><b class="q">${esc(x.tr)}</b>${ek}<div class="row" style="justify-content:center">${say}</div></section>
     <button class="btn primary wide bgbtn" data-act="bgintro">Anladım</button>`;
   const ask = bgAsk(it), front = ask === 'de-tr' ? `<p class="de" lang="de">${de}</p>` : ask === 'listen' ? `<button class="bigplay" data-say="${esc(x.de)}" aria-label="Dinle">${ICON.play}</button>` : `<b class="q">${esc(x.tr)}</b>`;
   const back = ask === 'de-tr' ? `<b class="q">${esc(x.tr)}</b>` : `<p class="de" lang="de">${de}</p>${x.pr ? `<i class="muted">(${esc(x.pr)})</i>` : ''}${ask === 'listen' ? `<b class="q">${esc(x.tr)}</b>` : ''}`;
@@ -143,7 +144,7 @@ function viewBugun() {
       : `${SR ? `<button class="btn primary wide bgbtn" data-act="bgmic" aria-pressed="${!!bgMic}">${bgMic ? '● Dinliyorum…' : '🎤 Söyle'}</button>` : ''}<button class="btn wide bgbtn ${SR ? '' : 'primary'}" data-act="bgflip">Cevabı göster</button>`)
     : bgOpen ? `<div class="row" style="flex-wrap:nowrap"><button class="btn kno bgbtn" data-act="bgno" style="flex:1">Bilmedim</button><button class="btn kyes bgbtn" data-act="bgyes" style="flex:1">Bildim</button></div>`
       : `${SR && ask === 'tr-de' ? `<button class="btn wide bgbtn" data-act="bgmic" aria-pressed="${!!bgMic}">${bgMic ? '● Dinliyorum…' : '🎤 Söyle'}</button>` : ''}<button class="btn primary wide bgbtn" data-act="bgflip">Cevabı göster</button>`;
-  return head + `<section class="kflip"${bgOpen ? '' : ' data-bgflip'}>${tag(hint)}${bgOpen || ask !== 'de-tr' ? (ask === 'listen' && !bgOpen ? '' : img) : ''}${front}${bgOpen ? `<hr>${back}${heard}<div class="row" style="justify-content:center">${say}</div>` : ''}</section>${foot}`;
+  return head + `<section class="kflip"${bgOpen ? '' : ' data-bgflip'}>${tag(hint)}${bgOpen || ask !== 'de-tr' ? (ask === 'listen' && !bgOpen ? '' : img) : ''}${front}${bgOpen ? `<hr>${back}${ek}${heard}<div class="row" style="justify-content:center">${say}</div>` : ''}</section>${foot}`;
 }
 /* Ana sayfadaki kart */
 function bgCard() {

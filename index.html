@@ -408,7 +408,8 @@ a.btn{text-decoration:none}
 .tile2 .e{font-size:22px}.tile2 b{font-size:14.5px}.tile2>span:last-child{font-size:12px;color:var(--ink-soft)}
 .krow{display:flex;align-items:center;gap:12px;padding:8px 10px;background:var(--sheet);border:1px solid var(--line);border-radius:14px}
 .krow .kt{flex:1;min-width:0;display:flex;flex-direction:column}
-.krow .kt b{font-family:var(--f-sent);font-weight:500;font-size:17px}.krow .kt span{font-size:13px;color:var(--ink-soft)}
+.krow .kex{font-family:var(--f-sent);font-size:15.5px;font-style:normal;margin-top:5px;color:var(--ink)}.kflip .bgex{display:flex;flex-direction:column;gap:3px;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,var(--accent) 7%,transparent);max-width:100%}.bgex span:first-child{font-family:var(--f-sent);font-size:17px}
+.krow .kt b{font-family:var(--f-sent);font-weight:500;font-size:17px}.krow .kt>span{font-size:13px;color:var(--ink-soft)}
 .kthumb{flex:none;width:52px;height:52px;border-radius:12px;overflow:hidden;border:1px solid var(--line);padding:0;background:var(--paper)}
 .kthumb img{width:100%;height:100%;object-fit:cover;display:block}
 .kzoom{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.72);display:grid;place-items:center;padding:20px}
@@ -800,6 +801,8 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="poliglot.js"></script>
 <script src="onek.js"></script>
 <script src="tekrar.js"></script>
+<script src="kelimeek.js"></script>
+<script src="ileri.js"></script>
 <script src="bugun.js"></script>
 <script>
 "use strict";
@@ -5133,7 +5136,7 @@ function viewLearn() {
 const BUILTIN = []; const DECK_ORDER = [];
 (function parse() {
   let deck = 'Genel'; const seen = new Set();
-  for (const raw of DATA.split('\n')) {
+  for (const raw of (DATA + '\n' + (window.ILERI_CUMLE || '')).split('\n')) {
     const line = raw.trim(); if (!line) continue;
     if (line.startsWith('#')) { deck = line.slice(1).trim(); if (!DECK_ORDER.includes(deck)) DECK_ORDER.push(deck); continue; }
     const i = line.indexOf(';'); if (i < 0) continue;
@@ -5551,8 +5554,8 @@ function goalAdd(f, n = 1) { markAct(); const g = goalRead(); g[f] = (g[f] || 0)
 function lsJSON(k, d) { try { const v = JSON.parse(localStorage.getItem(k) || 'null'); return v == null ? d : v; } catch (e) { return d; } }
 /* Kelime verisi (Rehber'in A1–B1 listesi) */
 const KEL = (() => { const out = []; if (typeof WOERTER === 'undefined') return out; let lvl = '', grp = '';
-  for (const raw of WOERTER.split('\n')) { const l = raw.trim(); if (!l) continue;
-    if (l.startsWith('#')) { const m = /^#(A1|A2|B1)\s*·\s*(.+)$/.exec(l); if (m) { lvl = m[1]; grp = m[2]; } continue; }
+  for (const raw of (WOERTER + '\n' + (window.ILERI_KELIME || '')).split('\n')) { const l = raw.trim(); if (!l) continue;
+    if (l.startsWith('#')) { const m = /^#(A1|A2|B1|B2|C1)\s*·\s*(.+)$/.exec(l); if (m) { lvl = m[1]; grp = m[2]; } continue; }
     const i = l.indexOf(';'); if (i > 0 && lvl) out.push({ lvl, grp, de: l.slice(0, i).trim(), tr: l.slice(i + 1).trim() }); }
   return out; })();
 /* Kelime destelerinin tekrar takvimi Rehber'de tutulur (wg.srs) */
@@ -5600,7 +5603,7 @@ function viewSinav() {
 let kelQ = '', kelMore = false;
 function kelRow(w) {
   const im = kbildI(w.de);
-  return `<div class="krow">${im ? `<button class="kthumb" data-kzoom="${esc(w.de)}" aria-label="Resmi büyüt"><img src="rehber/img/kelime/${im}" alt="" loading="lazy" decoding="async"></button>` : ''}<div class="kt"><b lang="de">${artHtml(w.de)}</b><span>${esc(w.tr)}</span></div>${canSpeak() ? `<button class="iconbtn" data-say="${esc(w.de)}" aria-label="Dinle">${ICON.play}</button>` : ''}</div>`;
+  return `<div class="krow">${im ? `<button class="kthumb" data-kzoom="${esc(w.de)}" aria-label="Resmi büyüt"><img src="rehber/img/kelime/${im}" alt="" loading="lazy" decoding="async"></button>` : ''}<div class="kt"><b lang="de">${artHtml(w.de)}</b><span>${esc(w.tr)}${cogulYaz(w.de) ? ` · ${esc(cogulYaz(w.de))}` : ''}</span>${(x => x ? `<i class="kex" lang="de">${esc(x[0])}</i><span>${esc(x[1])}</span>` : '')(ornekCumle(w.de))}</div>${canSpeak() ? `<button class="iconbtn" data-say="${esc(w.de)}" aria-label="Dinle">${ICON.play}</button>` : ''}</div>`;
 }
 function kelList() {
   const kl = S.settings.kelLvl || 'A1', q = homeNorm(kelQ.trim());
@@ -5615,7 +5618,7 @@ function kelList() {
 function viewKelime() {
   const kl = S.settings.kelLvl || 'A1', st = sectionStats().kelime;
   const deck = { A1: 'w-A1', A2: 'w-A2', B1: 'w-B1', B2: 'b2wort', C1: 'c1wort' }[kl];
-  const list = ['A1', 'A2', 'B1'].includes(kl)
+  const list = KEL.some(w => w.lvl === kl)
     ? `<form class="hsearch" id="kelsearch" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="kq" type="search" value="${esc(kelQ)}" placeholder="Kelime ara…" autocomplete="off" spellcheck="false" aria-label="Kelime ara"></form><div id="klist" class="stack" style="gap:8px">${kelList()}</div>`
     : `<a class="lrow" href="rehber.html#/s/${kl === 'B2' ? 'b2wort' : 'c1wort'}"><span>${kl} kelime listesi</span>${CHEV}</a>`;
   return secHead('Kelime ezberi', `${st.n} kelime çalışıldı · Kartlarım: ${st.cards}`) + pills('data-kellvl', ['A1', 'A2', 'B1', 'B2', 'C1'].map(x => [x, x]), kl)
@@ -5767,6 +5770,7 @@ const qWords = de => de.split(/\s+/).filter(Boolean);
 const qNorm = x => x.toLocaleLowerCase('de').replace(/[.,!?;:„“"»«…]/g, '').replace(/\s+/g, ' ').trim();
 function quizPool(mode) {
   let pool = allSentences().filter(s => activeDeck(s.deck));
+  if ((S.settings.level || 'all') === 'all' && !S.settings.topic) pool = pool.filter(s => cardOf(s.id) || !/^[BC][12] /.test(s.deck) || levelOfDeck(s.deck) === 'B1'); // "Tümü"nde B2–C1 ancak çalışılmışsa sorulur
   if (pool.length < 8) pool = allSentences().filter(s => inLevel(s.deck));
   if (pool.length < 8) pool = allSentences();
   if (mode === 'build') { const b = pool.filter(s => { const n = qWords(s.de).length; return n >= 3 && n <= 12; }); if (b.length >= 4) pool = b; }

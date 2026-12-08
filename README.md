@@ -10,6 +10,7 @@ Almanca cümle ezber programı (Anki tarzı aralıklı tekrar). Tek dosya: `inde
 - **Ön ekli fiiller** (ana sayfada 7. kart): 1 kök fiil, birçok anlam. 19 kök fiil (sehen, kommen, gehen, stehen, nehmen, machen, fahren, rufen, hören, stellen, ziehen, sprechen, legen, halten, geben, schlagen, laden, suchen, bringen), 93 ön ekli fiil. Ön eke dokununca ön ek kırmızıyla köke kayar; ön ekin bu fiildeki temel anlamı, fiilin anlamı, 2 örnek cümle (çekimli ve Perfekt, sesli) ve ayrılabilir/ayrılmaz etiketi gelir; ayrılmaz ön ekte ge- uyarısı ve karşılaştırma. Kök bitince özet ve "Hangi ön ek?" mini testi (yanlışlar tekrar sorulur), öğrenilen fiillerden karışık test, 26 ön eklik sözlük (Hepsi / Ayrılabilen / Ayrılmayan, dokununca fiillere gider). Veri: `onek.js`.
 - 800 hazır cümle (A1, A2 ve B1 için her biri 200, ayrıca B1 · Almanca İfadeler: günlük konuşmada sık kullanılan 200 kalıp ifade; kartlarda anlam grubuna göre gerçek fotoğraf — Wikimedia Commons, özgür lisanslı), konulara göre destelere ayrılmış
 - Aralıklı tekrar: Tekrar / Zor / İyi / Kolay puanlaması; yanlış cümleler dakikalar içinde yeniden gelir, aralıkları kısalır
+- B2–C1: Rehber'den üretilen 328 cümle kartı ve 541 kelime (`ileri.js`); A1–B1 kelimelerinde çoğul ve örnek cümle (`kelimeek.js`). İkisini `node araclar/icerik-uret.js` üretir, çoğul listesi `araclar/cogul.txt`
 - Üç yön: Türkçe → Almanca, Almanca → Türkçe, Dinle → Yaz
 - Yazılan cevabı kelime kelime karşılaştırma, Almanca seslendirme (normal ve yavaş)
 - "Zayıf cümleler" alıştırması: en çok yanlış yapılanlar
