@@ -11,6 +11,7 @@ Almanca cümle ezber programı (Anki tarzı aralıklı tekrar). Tek dosya: `inde
 - 800 hazır cümle (A1, A2 ve B1 için her biri 200, ayrıca B1 · Almanca İfadeler: günlük konuşmada sık kullanılan 200 kalıp ifade; kartlarda anlam grubuna göre gerçek fotoğraf — Wikimedia Commons, özgür lisanslı), konulara göre destelere ayrılmış
 - Aralıklı tekrar: Tekrar / Zor / İyi / Kolay puanlaması; yanlış cümleler dakikalar içinde yeniden gelir, aralıkları kısalır
 - B2–C1: Rehber'den üretilen 328 cümle kartı ve 541 kelime (`ileri.js`); A1–B1 kelimelerinde çoğul ve örnek cümle (`kelimeek.js`). İkisini `node araclar/icerik-uret.js` üretir, çoğul listesi `araclar/cogul.txt`
+- Kelime resimleri: ilk 100 kelime elle (`rehber/kelimebild.js`), diğerleri `araclar/resim-uret.py` ile (`rehber/kelimebild2.js`, eşleştirme `araclar/kelimeresim.txt`). Çizimler: Microsoft Fluent Emoji, MIT (`rehber/img/kelime/LISANS.txt`)
 - Üç yön: Türkçe → Almanca, Almanca → Türkçe, Dinle → Yaz
 - Yazılan cevabı kelime kelime karşılaştırma, Almanca seslendirme (normal ve yavaş)
 - "Zayıf cümleler" alıştırması: en çok yanlış yapılanlar
