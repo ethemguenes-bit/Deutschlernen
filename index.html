@@ -87,7 +87,7 @@ header.top .inner{display:flex;align-items:center;justify-content:space-between;
 main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch}
 main .inner{padding-block:18px 28px;display:flex;flex-direction:column;gap:16px}
 nav.tabs{flex:none;background:var(--sheet);border-top:1px solid var(--line)}
-nav.tabs .inner{display:grid;grid-template-columns:repeat(5,1fr)}
+nav.tabs .inner{display:grid;grid-template-columns:repeat(4,1fr)}
 .rulebox .rule{font-size:17px;line-height:1.5;margin:0}
 .hl{color:var(--accent);font-weight:700}
 .ig-wrap{overflow-x:auto;margin:0 -4px}
@@ -667,6 +667,7 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 .w-miss{color:var(--red);text-decoration:underline wavy var(--red);text-underline-offset:4px;text-decoration-thickness:1.5px}
 .typed{font-family:var(--f-sent);font-size:16px;color:var(--ink-soft);overflow-wrap:anywhere}
 .typed s{color:var(--red)}
+.cmpnote{display:block;margin-top:6px;font:500 13px/1.4 var(--f-ui,system-ui,sans-serif);color:var(--amber)}
 .score{font-size:13px;font-weight:600;padding:2px 9px;border-radius:999px}
 .score.good{background:var(--green-bg);color:var(--green)} .score.mid{background:var(--amber-bg);color:var(--amber)} .score.bad{background:var(--red-bg);color:var(--red)}
 .rate{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
@@ -5257,10 +5258,14 @@ function today() { const k = dayKey(); if (!S.days[k]) S.days[k] = { n: 0, ok: 0
 function todayRO() { return S.days[dayKey()] || { n: 0, ok: 0, nw: 0, x: 0 }; }
 function addNew(n) { const t = today(); t.x = Math.max((t.x || 0) + n, t.nw - S.settings.newPerDay + n); }
 function newLimitLeft() { const t = todayRO(); return Math.max(0, S.settings.newPerDay + (t.x || 0) - t.nw); }
+/* Kelime, Poliglot, blok vb. çalışılan günler (Rehber de yazar): seri bunları da sayar */
+function markAct() { try { const a = JSON.parse(localStorage.getItem('satzheft.act') || '{}'), d = new Date(), k = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); if (!a[k]) { a[k] = 1; localStorage.setItem('satzheft.act', JSON.stringify(a)); } } catch (e) {} }
 function streak() {
+  const act = lsJSON('satzheft.act', {}), on = k => !!(act[k] || (S.days[k] && S.days[k].n > 0));
+  const prevDay = t => { const d = new Date(t); d.setDate(d.getDate() - 1); return d.getTime(); }; // yaz/kış saati geçişinde gün atlamaz
   let n = 0; let t = startOfDay();
-  if (!(S.days[dayKey(t)] && S.days[dayKey(t)].n)) t -= DAY; // today not done yet still keeps yesterday's streak
-  while (S.days[dayKey(t)] && S.days[dayKey(t)].n > 0) { n++; t -= DAY; }
+  if (!on(dayKey(t))) t = prevDay(t); // today not done yet still keeps yesterday's streak
+  while (on(dayKey(t))) { n++; t = prevDay(t); }
   return n;
 }
 function counts() {
@@ -5339,7 +5344,7 @@ function rate(g) {
   if (sess.mode === 'srs') {
     if (!prev) t.nw++;
     S.cards[id] = schedule(prev, g, now);
-  } else if (!prev) { S.cards[id] = schedule(null, g, now); }
+  } else if (!prev || prev.d <= now || (g === 1 && prev.s === 2)) { S.cards[id] = schedule(prev, g, now); } // alıştırmada yanlış: kart hemen tekrara döner; erken doğru takvimi değiştirmez
   const c = S.cards[id];
   if (g === 1) c.w = (c.w || 0) + 1; else c.k = (c.k || 0) + 1;
   c.ls = now;
@@ -5355,7 +5360,7 @@ function rate(g) {
 /* ---------- answer comparison ---------- */
 function normTok(w, lang) {
   let s = w.toLocaleLowerCase(lang === 'tr' ? 'tr' : 'de');
-  if (lang === 'de') s = s.replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/ß/g, 'ss').replace(/ae/g, 'a').replace(/oe/g, 'o').replace(/ue/g, 'u');
+  if (lang === 'de') s = s.normalize('NFC').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss'); // ae/oe/ue/ss yazımı kabul, noktasız a/o/u yanlış
   else s = s.replace(/ı/g, 'i').replace(/ç/g, 'c').replace(/ğ/g, 'g').replace(/ö/g, 'o').replace(/ş/g, 's').replace(/ü/g, 'u').replace(/â/g, 'a');
   return s.replace(/[^\p{L}\p{N}]/gu, '');
 }
@@ -5368,7 +5373,19 @@ function compare(answer, typed, lang) {
   while (i < n && j < m) { if (an[i] && an[i] === tn[j]) { okA.add(i); okT.add(j); i++; j++; } else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++; }
   const real = an.filter(Boolean).length, realT = tn.filter(Boolean).length;
   const score = real ? okA.size / Math.max(real, realT) : 1;
-  const ansHtml = A.map((w, k) => `<span class="${okA.has(k) || !an[k] ? 'w-ok' : 'w-miss'}">${esc(w)}</span>`).join(' ');
+  const pairs = []; // eşleşen kelimelerin sırası
+  { const a = [...okA], t = [...okT]; a.forEach((x, q) => pairs.push([x, t[q]])); }
+  const notes = [];
+  if (lang === 'de') {
+    const bare = w => w.normalize('NFC'), letters = w => bare(w).replace(/[^\p{L}\p{N}]/gu, '');
+    const cs = pairs.filter(([x, y]) => x > 0 && !/[.!?:…]["“”]?$/.test(A[x - 1]) && letters(A[x])[0] !== letters(T[y])[0] && letters(A[x])[0].toLowerCase() === letters(T[y])[0].toLowerCase()).map(([x]) => letters(A[x]));
+    if (cs.length) notes.push('Büyük/küçük harfe dikkat: ' + cs.join(', '));
+    const loose = w => bare(w).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').replace(/[^\p{L}\p{N}]/gu, '');
+    const bad = new Set(T.filter((_, q) => !okT.has(q)).map(loose));
+    const um = A.filter((w, q) => !okA.has(q) && /[äöü]/i.test(bare(w)) && bad.has(loose(w))).map(letters);
+    if (um.length) notes.push('Noktalar anlamı değiştirir: ' + um.join(', ') + ' (ä yerine ae de yazabilirsin)');
+  }
+  const ansHtml = A.map((w, k) => `<span class="${okA.has(k) || !an[k] ? 'w-ok' : 'w-miss'}">${esc(w)}</span>`).join(' ') + notes.map(n => `<small class="cmpnote" lang="tr">${esc(n)}</small>`).join('');
   const typedHtml = T.map((w, k) => okT.has(k) || !tn[k] ? esc(w) : `<s>${esc(w)}</s>`).join(' ');
   return { score, ansHtml, typedHtml };
 }
@@ -5507,7 +5524,7 @@ function homeSuggest(v) {
 /* ============ Yeni ana yapı: Ana sayfa (hedef + 3 bölüm) · Sınava hazırlık · Kelime ezberi · Cümle ezberi · Ara ============ */
 const GKEY = 'satzheft.goal';
 function goalRead() { try { const g = JSON.parse(localStorage.getItem(GKEY) || 'null'); if (g && g.d === new Date().toDateString()) return g; } catch (e) {} return { d: new Date().toDateString(), k: 0, b: 0, i: 0, q: 0 }; }
-function goalAdd(f, n = 1) { const g = goalRead(); g[f] = (g[f] || 0) + n; try { localStorage.setItem(GKEY, JSON.stringify(g)); } catch (e) {} }
+function goalAdd(f, n = 1) { markAct(); const g = goalRead(); g[f] = (g[f] || 0) + n; try { localStorage.setItem(GKEY, JSON.stringify(g)); } catch (e) {} }
 function lsJSON(k, d) { try { const v = JSON.parse(localStorage.getItem(k) || 'null'); return v == null ? d : v; } catch (e) { return d; } }
 function goalTasks() {
   const g = goalRead(), gk = S.settings.goalK || 10, gc = S.settings.goalC || 10;
@@ -5523,9 +5540,11 @@ const KEL = (() => { const out = []; if (typeof WOERTER === 'undefined') return 
     if (l.startsWith('#')) { const m = /^#(A1|A2|B1)\s*·\s*(.+)$/.exec(l); if (m) { lvl = m[1]; grp = m[2]; } continue; }
     const i = l.indexOf(';'); if (i > 0 && lvl) out.push({ lvl, grp, de: l.slice(0, i).trim(), tr: l.slice(i + 1).trim() }); }
   return out; })();
+/* Kelime destelerinin tekrar takvimi Rehber'de tutulur (wg.srs) */
+function kelDue(lvl) { const srs = lsJSON('wg.srs', {}), now = Date.now(); let n = 0; for (const w of KEL) if (w.lvl === lvl) { const r = srs[hash(w.de + '|' + w.tr)]; if (r && r.due <= now) n++; } return n; }
 const kbildI = de => (window.KELIME_BILD || {})[de];
 function sectionStats() {
-  const sv = lsJSON('satzheft.sinav', { seen: {}, total: 0 }), sn = Object.keys(sv.seen || {}).length, st = sv.total || 129;
+  const sv = lsJSON('satzheft.sinav', { seen: {}, total: 0 }), sn = Object.keys(sv.seen || {}).length, st = sv.total || 170;
   const ks = lsJSON('satzheft.kseen', {}), kn = Object.keys(ks).length, kt = KEL.length || 1;
   const cards = lsJSON('wg.cards', {}), now = Date.now(), due = Object.values(cards).filter(c => (c.due || 0) <= now).length;
   let cl = 0, ct = 0; for (const s of allSentences()) { ct++; const c = cardOf(s.id); if (c && c.s === 2) cl++; }
@@ -5545,7 +5564,7 @@ function viewHome() {
     ${card('sinav', 'b1', 'Sınava hazırlık', 'Mektup · resim anlatma · konuşma · gramer', st.sinav.p,
       last ? `<a class="go" href="rehber.html?devam${esc(last.h)}">Devam: ${esc(last.t)} →</a>` : `<a class="go" href="rehber.html#/s/briefe">Başla: B1 Briefe →</a>`)}
     ${card('kelime', 'b2', 'Kelime ezberi', 'Resimli kartlar · kelime oyunu', st.kelime.p,
-      st.kelime.due ? `<a class="go" href="rehber.html#/karten/start/mine">${st.kelime.due} kelime tekrar bekliyor →</a>` : `<a class="go" href="rehber.html#/karten/start/${kdeck}">Kartlarla çalış · ${kl} →</a>`)}
+      st.kelime.due ? `<a class="go" href="rehber.html#/karten/start/mine">${st.kelime.due} kelime tekrar bekliyor →</a>` : `<a class="go" href="rehber.html#/karten/start/${kdeck}">Kartlarla çalış · ${kl}${kelDue(kl) ? ` · ${kelDue(kl)} tekrar` : ''} →</a>`)}
     ${card('cumle', 'b3', 'Cümle ezberi', 'Anki kartları · Almanca İfadeler · alıştırmalar', st.cumle.p,
       `<button class="go" data-go="cumle">${esc(LEVEL_LABEL[S.settings.level || 'all'] === 'Tümü' ? 'Tüm seviyeler' : LEVEL_LABEL[S.settings.level])} · ${left ? left + ' cümle bekliyor' : 'Seviye seç'} →</button>`)}
     ${card('blok', 'b4', 'Kalıp blokları', 'Almancayı kelime kelime değil, hazır bloklarla kur', Math.round(100 * BLOCKS.filter(b => blkState(b.id).st >= 3).length / (BLOCKS.length || 1)),
@@ -5599,7 +5618,7 @@ function viewKelime() {
     ? `<form class="hsearch" id="kelsearch" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="kq" type="search" value="${esc(kelQ)}" placeholder="Kelime ara…" autocomplete="off" spellcheck="false" aria-label="Kelime ara"></form><div id="klist" class="stack" style="gap:8px">${kelList()}</div>`
     : `<a class="lrow" href="rehber.html#/s/${kl === 'B2' ? 'b2wort' : 'c1wort'}"><span>${kl} kelime listesi</span>${CHEV}</a>`;
   return secHead('Kelime ezberi', `${st.n} kelime çalışıldı · Kartlarım: ${st.cards}`) + pills('data-kellvl', ['A1', 'A2', 'B1', 'B2', 'C1'].map(x => [x, x]), kl)
-    + `<a class="btn primary wide" href="rehber.html#/karten/start/${deck}">▶ Kartlarla çalış · ${kl}</a>
+    + `<a class="btn primary wide" href="rehber.html#/karten/start/${deck}">▶ Kartlarla çalış · ${kl}${kelDue(kl) ? ` · ${kelDue(kl)} tekrar` : ''}</a>
     <div class="tiles2">
       <button class="tile2" data-tab="game"><span class="e">🎮</span><b>Kelime oyunu</b><span>Eşleştir, süreye karşı</span></button>
       <a class="tile2" href="rehber.html#/karten/${st.cards ? 'start/mine' : ''}"><span class="e">⭐</span><b>Kartlarım</b><span>${st.due ? st.due + ' tekrar bekliyor' : st.cards ? st.cards + ' kart' : 'Bilmediklerin burada toplanır'}</span></a>
@@ -5777,7 +5796,7 @@ function quizPrep() {
 function quizAnswer(k) {
   if (!quiz || quiz.ans !== null) return;
   const s = findSentence(quiz.items[quiz.i]), key = quiz.mode === 'choose' ? 'de' : 'tr';
-  quiz.ans = k; const ok = quiz.opts[k] === s[key];
+  markAct(); quiz.ans = k; const ok = quiz.opts[k] === s[key];
   if (ok) quiz.ok++; else quiz.wrong.push(s.id);
   if (quiz.mode === 'choose' && canSpeak()) speak(s.de);
   render();
@@ -5786,7 +5805,7 @@ function quizCheck() {
   if (!quiz || quiz.ans !== null || !quiz.built.length) return;
   const s = findSentence(quiz.items[quiz.i]);
   const ok = qNorm(quiz.built.map(k => quiz.opts[k].t).join(' ')) === qNorm(s.de);
-  quiz.ans = ok ? 1 : 0; if (ok) quiz.ok++; else quiz.wrong.push(s.id);
+  markAct(); quiz.ans = ok ? 1 : 0; if (ok) quiz.ok++; else quiz.wrong.push(s.id);
   if (canSpeak()) speak(s.de);
   render();
 }
@@ -5972,7 +5991,7 @@ function blkVoiceCheck(heard) {
   const got = new Set(deNorm(heard).split(' ')); const hit = target.filter(w => got.has(w)).length;
   return hit / target.length >= 0.8;
 }
-function blkStat(ok) { S.blkStats = S.blkStats || { n: 0, ok: 0 }; S.blkStats.n++; if (ok) S.blkStats.ok++; save(); }
+function blkStat(ok) { markAct(); S.blkStats = S.blkStats || { n: 0, ok: 0 }; S.blkStats.n++; if (ok) S.blkStats.ok++; save(); }
 function blkHandle(t, a) {
   if (t && t.dataset.blk) { blkOpen(t.dataset.blk); return true; }
   if (t && t.dataset.blklvl) { S.settings.blkLvl = t.dataset.blklvl; save(); render(); return true; }
@@ -6025,7 +6044,7 @@ const insaMark = d => esc(d).replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(/_([
 const insaKeys = d => (d.match(/\*([^*]+)\*/g) || []).map(x => x.slice(1, -1));
 const insaSt = id => (S.insa = S.insa || {})[id] || {};
 const insaDone = id => { const o = insaSt(id); return !!(o.g && o.d && o.s); };
-function insaMarkDone(id, m) { S.insa = S.insa || {}; const o = S.insa[id] || (S.insa[id] = {}); if (!o[m]) { o[m] = 1; save(); if (m === 's') goalAdd('bl'); } }
+function insaMarkDone(id, m) { S.insa = S.insa || {}; const o = S.insa[id] || (S.insa[id] = {}); if (!o[m]) { o[m] = 1; markAct(); save(); if (m === 's') goalAdd('bl'); } }
 /* Zincirde son parça: "Kendimi tanıtıyorum"da seçilen nedenden */
 function insaEx(x) {
   if (!x.me) return x;
@@ -6216,11 +6235,12 @@ const polNextIn = s => s && s.ex.find(x => (polSt(x.id).s || 0) < 2);
 function polMark(id, f) {
   const o = polS()[id] || (polS()[id] = {});
   if (f === 1) { if (!o.s) o.s = 1; }
-  if (f === 2 && (o.s || 0) < 2) { o.s = 2; o.r = 0; o.l = dayKey(); o.d = polDayStart() + POL_GAP[0] * DAY; }
+  if (f === 2 && (o.s || 0) < 2) { markAct(); o.s = 2; o.r = 0; o.l = dayKey(); o.d = polDayStart() + POL_GAP[0] * DAY; }
   save();
 }
 function polGrade(id, ok, practice) {
   const o = polS()[id]; if (!o) return;
+  markAct();
   if (ok) { if (!practice || polDue(id)) { o.r = Math.min(4, (o.r || 0) + 1); o.d = polDayStart() + POL_GAP[o.r] * DAY; } }
   else { o.r = Math.max(0, (o.r || 0) - 1); o.w = (o.w || 0) + 1; o.d = polDayStart() + DAY; }
   save();
@@ -6511,7 +6531,7 @@ function onekHandle(t, a) {
   if (t.dataset.onekdf) { onekDict.f = t.dataset.onekdf; render(); return true; }
   if (t.dataset.onekdo) { onekDict.open = onekDict.open === t.dataset.onekdo ? null : t.dataset.onekdo; render(); return true; }
   if (t.dataset.onekans !== undefined && onekTest) { const T = onekTest, it = T.items[T.i]; if (!it || it.ans !== null) return true;
-    it.ans = t.dataset.onekans; const ok = it.ans === it.v.px;
+    markAct(); it.ans = t.dataset.onekans; const ok = it.ans === it.v.px;
     if (!T.again.has(it.v.id)) { if (ok) T.ok++; else { T.again.add(it.v.id); T.items.push(onekItem(it.v)); } }
     render(); if (ok && speech.synth) speak(onekPlain(it.v.e1)); return true; }
   if (!a || !/^onek/.test(a)) return false;
@@ -6695,7 +6715,7 @@ function kilHandle(t, a) {
   if (a === 'tanitkart') { kilStartCard(tanitLines(S.tanit || tanitDefault()).map((l, i) => ({ tr: l.tr, de: l.de, pr: l.pr, tip: '', k: 'tanit:' + i })), '🙋 Tanıtımım · kart', 'tanitmetin'); return true; }
   if (a === 'kilkart') { const tp = KILT[kilCur.id]; kilStartCard([...tp.s, ...tp.h], `${tp.em} ${tp.ad} · kart`, 'kilkonu'); return true; }
   if (a === 'kilflip') { if (!kilCard.open) { kilCard.open = true; render(); speak(kilCard.items[kilCard.i].de); } return true; }
-  if (a === 'kilyes' || a === 'kilno') { const c = kilCard, x = c.items[c.i];
+  if (a === 'kilyes' || a === 'kilno') { markAct(); const c = kilCard, x = c.items[c.i];
     if (a === 'kilyes') { if (!c.seen.has(x.k)) c.ok++; if (!x.k.startsWith('tanit:')) { kilKnown()[x.k] = 1; save(); } }
     else { c.items.push(x); if (!x.k.startsWith('tanit:')) { delete kilKnown()[x.k]; save(); } }
     c.seen.add(x.k); c.i++; c.open = false; render(); $('#main').scrollTop = 0; return true; }
@@ -6939,7 +6959,7 @@ function viewSettings() {
   </section>
   <section class="sheet stack">
     <h2 style="margin:0">Sıfırlama</h2>
-    <p class="muted small">Tüm ilerlemeyi ve istatistikleri siler. Eklediğin cümleler kalır.</p>
+    <p class="muted small">Tüm bölümlerdeki ilerlemeyi ve istatistikleri siler. Eklediğin cümleler ve yıldızlı kartların kalır.</p>
     <button class="btn danger" data-act="reset">İlerlemeyi sıfırla</button>
   </section>
   <p class="muted small" style="margin:8px 2px 0;font-size:11px;word-break:break-word">Ekran bilgisi: ${esc(window.__dz || '-')}</p>`;
@@ -6994,10 +7014,27 @@ function openEdit(id) {
       <div class="row" style="justify-content:flex-end"><button type="button" class="btn" data-act="close">Vazgeç</button><button class="btn primary" type="submit">Kaydet</button></div>
     </form>`);
 }
+/* Rehber'in ve günlük sayaçların ayrı saklanan kayıtları: yedeğe onlar da girer */
+const EXTRA_KEY = /^(wg\.|satzheft\.(act|goal|kseen|sinav|lastRehber)$)/;
+function extraKeys() { const out = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (EXTRA_KEY.test(k)) out.push(k); } } catch (e) {} return out; }
+function readExtra() { const o = {}; for (const k of extraKeys()) o[k] = localStorage.getItem(k); return o; }
+function writeExtra(x) {
+  if (!x || typeof x !== 'object') return; // eski yedek: Rehber kayıtlarına dokunma
+  for (const k of extraKeys()) localStorage.removeItem(k);
+  for (const [k, v] of Object.entries(x)) if (EXTRA_KEY.test(k) && typeof v === 'string') { try { JSON.parse(v); localStorage.setItem(k, v); } catch (e) {} }
+}
+function resetAll() {
+  for (const k of ['cards', 'days', 'stories', 'lessons', 'words', 'pol', 'blk', 'insa', 'onek', 'kil']) S[k] = {};
+  S.game = { best: {}, rounds: 0 }; S.blkStats = { n: 0, ok: 0 }; delete S.settings.polSt;
+  for (const k of ['satzheft.act', 'satzheft.goal', 'satzheft.kseen', 'satzheft.sinav', 'satzheft.lastRehber', 'wg.srs']) { try { localStorage.removeItem(k); } catch (e) {} }
+  const mine = lsJSON('wg.cards', {}); for (const c of Object.values(mine)) { c.box = 0; c.due = 0; } // yıldızlı kartlar kalır, baştan başlar
+  try { localStorage.setItem('wg.cards', JSON.stringify(mine)); } catch (e) {}
+  sess = null; quiz = null; polCur = null; polRev = null; save(); render(); toast('İlerleme sıfırlandı');
+}
 function openExport() {
-  const json = JSON.stringify(S);
+  const json = JSON.stringify({ ...S, extra: readExtra() });
   openModal(`<div class="mh"><h3>Yedeği dışa aktar</h3><button class="iconbtn" data-act="close" aria-label="Kapat">${ICON.close}</button></div>
-    <p class="muted small">Tüm cümlelerin, ilerlemen ve istatistiklerin bu yedekte. Dosya olarak kaydet ya da metni kopyalayıp bir yere sakla.</p>
+    <p class="muted small">Tüm cümlelerin, kelime kartların, sınav ilerlemen ve istatistiklerin bu yedekte. Dosya olarak kaydet ya da metni kopyalayıp bir yere sakla.</p>
     <div class="row"><button class="btn primary" id="dlBtn">Dosya olarak kaydet</button><button class="btn" id="cpBtn">Metni kopyala</button></div>
     <textarea id="expTxt" class="ans" readonly style="font-family:ui-monospace,monospace;font-size:12px;min-height:120px">${esc(json)}</textarea>`);
   $('#cpBtn').onclick = () => { const ta = $('#expTxt'); navigator.clipboard ? navigator.clipboard.writeText(json).then(() => toast('Yedek kopyalandı'), () => { ta.select(); toast('Metni seçtim, kopyala diyebilirsin'); }) : (ta.select(), toast('Metni seçtim, kopyala diyebilirsin')); };
@@ -7021,7 +7058,8 @@ function openImport() {
   $('#impBtn').onclick = () => {
     let o; try { o = JSON.parse($('#impTxt').value); } catch (e) { toast('Bu metin geçerli bir yedek değil.'); return; }
     if (!o || o.v !== 1 || typeof o.cards !== 'object') { toast('Bu metin geçerli bir Satzheft yedeği değil.'); return; }
-    S = normalize(o); save(); closeModal(); render(); toast('Yedek yüklendi');
+    const extra = o.extra; delete o.extra;
+    writeExtra(extra); S = normalize(o); save(); closeModal(); render(); toast(extra ? 'Yedek yüklendi' : 'Eski yedek yüklendi. Kelime kartların değişmedi.');
   };
 }
 
@@ -7098,7 +7136,7 @@ document.addEventListener('click', e => {
   else if (a === 'moretopics') { homeTopicsAll = !homeTopicsAll; render(); }
   else if (a === 'lback') { lesson = null; render(); $('#main').scrollTop = 0; }
   else if (a === 'lretry') { lesson.ans = {}; lesson.checked = false; render(); }
-  else if (a === 'lcheck') { const L = curLesson(); lesson.checked = true; const sc = L.quiz.reduce((n, q, i) => n + (lesson.ans[i] === q.a ? 1 : 0), 0); S.lessons = S.lessons || {}; S.lessons[L.id] = { score: sc, total: L.quiz.length, at: Date.now() }; save(); render(); }
+  else if (a === 'lcheck') { markAct(); const L = curLesson(); lesson.checked = true; const sc = L.quiz.reduce((n, q, i) => n + (lesson.ans[i] === q.a ? 1 : 0), 0); S.lessons = S.lessons || {}; S.lessons[L.id] = { score: sc, total: L.quiz.length, at: Date.now() }; save(); render(); }
   else if (a === 'lpractice') { const L = curLesson(); startPractice(lessonSentences(L).ids, 'Gramer: ' + L.title); }
   else if (a === 'sback') { stopStory(); hideWord(); reader = null; render(); $('#main').scrollTop = 0; }
   else if (a === 'splay') playStory();
@@ -7106,7 +7144,7 @@ document.addEventListener('click', e => {
   else if (a === 'wclose') hideWord();
   else if (a === 'strall') { reader.all = !reader.all; reader.open.clear(); render(); }
   else if (a === 'sretry') { reader.ans = {}; reader.checked = false; render(); }
-  else if (a === 'scheck') { const st = curStory(); reader.checked = true; const sc = st.qs.reduce((n, q, i) => n + (reader.ans[i] === q.ok ? 1 : 0), 0); S.stories = S.stories || {}; S.stories[st.id] = { read: 1, score: sc, total: st.qs.length, at: Date.now() }; save(); render(); }
+  else if (a === 'scheck') { markAct(); const st = curStory(); reader.checked = true; const sc = st.qs.reduce((n, q, i) => n + (reader.ans[i] === q.ok ? 1 : 0), 0); S.stories = S.stories || {}; S.stories[st.id] = { read: 1, score: sc, total: st.qs.length, at: Date.now() }; save(); render(); }
   else if (a === 'gstart') startGame();
   else if (a === 'gquit') { game = null; clearInterval(gameTick); render(); }
   else if (a === 'more') { listState.limit += 150; render(); }
@@ -7114,7 +7152,7 @@ document.addEventListener('click', e => {
   else if (a === 'export') openExport();
   else if (a === 'import') openImport();
   else if (a === 'testsay') speak('Ich lerne jeden Tag ein bisschen Deutsch.');
-  else if (a === 'reset') confirmBox('İlerlemeyi sıfırla', 'Tüm tekrar geçmişi ve istatistikler silinecek. Eklediğin cümleler kalacak. Bu geri alınamaz.', 'Sıfırla', () => { S.cards = {}; S.days = {}; S.stories = {}; S.lessons = {}; S.words = {}; S.game = { best: {}, rounds: 0 }; save(); render(); toast('İlerleme sıfırlandı'); });
+  else if (a === 'reset') confirmBox('İlerlemeyi sıfırla', 'Tüm bölümlerdeki tekrar geçmişi ve istatistikler silinecek. Eklediğin cümleler ve yıldızlı kartların kalacak. Bu geri alınamaz.', 'Sıfırla', resetAll);
   else if (a === 'resetcard') { const id = $('#editForm').dataset.id; delete S.cards[id]; save(); closeModal(); render(); toast('Cümle yeniden “yeni” oldu'); }
   else if (a === 'delcard') {
     const id = $('#editForm').dataset.id; const s = findSentence(id);
@@ -7192,6 +7230,8 @@ if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol) && !(win
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(reg => {
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
   }).catch(() => {});
+  // Resimleri çevrimdışı için arka planda indir (veri tasarrufu açıksa indirme).
+  if (!(navigator.connection && navigator.connection.saveData)) navigator.serviceWorker.ready.then(reg => setTimeout(() => { if (reg.active) reg.active.postMessage('cache-images'); }, 4000)).catch(() => {});
   // When a new version takes over, reload once so it shows right away (not in the middle of a study session).
   const hadController = !!navigator.serviceWorker.controller; let swReloading = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {

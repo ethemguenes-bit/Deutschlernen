@@ -853,6 +853,20 @@ function briefDetail(b, i, key = 'briefe') {
 }
 
 /* Fiil listeleri */
+/* Listede olmayan fiil: önce listedeki karşılığını, sonra ayrılabilen ön eki ve sein/haben'i bul */
+const AUTO_SEIN = /^(aufstehen|aufwachen|aufwachsen|einschlafen|umziehen|einziehen|ausziehen|wegziehen|reisen|abreisen|anreisen|verreisen|einreisen|ausreisen|wandern|auswandern|einwandern|landen|passieren|folgen|begegnen|entkommen|entstehen|vergehen|erscheinen|ertrinken|verschwinden|rennen|klettern|stolpern|segeln|joggen|umsteigen)$/;
+const SEP_PREFIX = ['zusammen', 'zurück', 'vorbei', 'weiter', 'heraus', 'herein', 'hinaus', 'hinein', 'statt', 'teil', 'fest', 'fort', 'heim', 'nach', 'weg', 'ab', 'an', 'auf', 'aus', 'bei', 'ein', 'her', 'hin', 'los', 'mit', 'um', 'vor', 'zu'];
+let KNOWN_V = null;
+function autoSpec(raw) {
+  const s = raw.trim().toLowerCase().replace('|', '·'), refl = /^sich(\(d\))? /.test(s) ? s.match(/^sich(\(d\))? /)[0].replace('(d)', '(D)') : '', inf = s.replace(/^sich(\(d\))? /, '').replace(/\[(s|h)\]$/, '');
+  const plain = inf.replace('·', '');
+  const hit = [...VMAP.values()].filter(v => E.parseSpec(v.spec).inf === plain);
+  const best = hit.find(v => !!E.parseSpec(v.spec).refl === !!refl) || hit[0]; if (best) return best.spec;
+  if (!KNOWN_V) { KNOWN_V = new Set(E.IRRMAP.keys()); for (const v of VMAP.values()) KNOWN_V.add(E.parseSpec(v.spec).base); for (const g of D.words) for (const [de] of g.items) if (/^[a-zäöüß]+e?n$/.test(de)) KNOWN_V.add(de); }
+  let out = inf;
+  if (!inf.includes('·')) { const p = SEP_PREFIX.find(x => inf.startsWith(x) && inf.length > x.length + 3 && KNOWN_V.has(inf.slice(x.length))); if (p && !E.IRRMAP.has(inf)) out = p + '·' + inf.slice(p.length); }
+  return refl + out + (AUTO_SEIN.test(plain) && !refl ? '[s]' : '');
+}
 function verbRowHtml(spec, tr, forms) {
   const c = E.conjugate(spec);
   return `<li><a class="row" href="#/verb/${encodeURIComponent(spec)}"><span class="t"><b lang="de">${esc(c.label)}</b><span>${esc(tr)}${forms ? ` · <span lang="de">${esc(c.stamm.join(' · '))}</span>` : ''}</span></span>${I.chev}</a></li>`;
@@ -871,8 +885,8 @@ function fillVerbList() {
   const match = items.filter(v => !q || norm(E.parseSpec(v.spec).label).includes(q) || norm(v.tr).includes(q));
   let html = match.slice(0, 400).map(v => verbRowHtml(v.spec, v.tr, id !== 'wichtig')).join('');
   if (id === 'zeitformen' && q && /^[a-zäöüß·|\s]+$/i.test(UI.q.trim()) && !VMAP.has(UI.q.trim().toLowerCase())) {
-    const raw = UI.q.trim().toLowerCase().replace('|', '·');
-    if (/(e?n)$/.test(raw.replace(/^sich /, ''))) html += `<li><a class="row" href="#/verb/${encodeURIComponent(raw)}"><span class="t"><b lang="de">${esc(raw.replace('·', ''))}</b><span>Otomatik çekim (düzenli kural)</span></span>${I.chev}</a></li>`;
+    const raw = autoSpec(UI.q);
+    if (!VMAP.has(raw) && /(e?n)$/.test(UI.q.trim().toLowerCase())) html += `<li><a class="row" href="#/verb/${encodeURIComponent(raw)}"><span class="t"><b lang="de">${esc(E.parseSpec(raw).label)}</b><span>Otomatik çekim</span></span>${I.chev}</a></li>`;
   }
   el.hidden = false;
   el.innerHTML = html || '<li class="empty">Sonuç yok.</li>';
@@ -881,6 +895,7 @@ function fillVerbList() {
 /* Fiil sayfası */
 const TENSE_TR = { 'Präsens': 'şimdiki / geniş zaman', 'Präteritum': 'geçmiş (yazı dili)', 'Perfekt': 'geçmiş (konuşma dili)', 'Plusquamperfekt': '-mıştı', 'Futur I': 'gelecek zaman', 'Konjunktiv II': 'dilek / varsayım (-erdi)', 'Imperativ': 'emir: du · ihr · Sie' };
 function renderVerb(spec) {
+  if (!VMAP.has(spec)) spec = autoSpec(spec);
   const v = VMAP.get(spec) || { spec, tr: '', rek: '', ex: '', extr: '', auto: true };
   let c; try { c = E.conjugate(v.spec); } catch (e) { return bar('Fiil', '') + '<main class="wrap"><p class="empty">Bu fiil çekilemedi.</p></main>'; }
   const irr = E.IRRMAP.get(c.base) || (c.forms.root && E.IRRMAP.get(c.forms.root));
@@ -896,7 +911,7 @@ function renderVerb(spec) {
       <div class="stamm"><div><small>Präsens</small><b lang="de">${esc(c.stamm[0])}</b></div><div><small>Präteritum</small><b lang="de">${esc(c.stamm[1])}</b></div><div><small>Perfekt</small><b lang="de">${esc(c.stamm[2])}</b></div></div></section>
     ${v.rek ? `<div class="note"><b>Kullanım:</b> <span lang="de">${esc(v.rek)}</span></div>` : ''}
     ${v.ex ? `<ul class="list">${phrase(v.ex, v.extr)}</ul>` : ''}
-    ${v.auto ? '<div class="note"><b>Not:</b> Bu fiil listede yok; çekim düzenli fiil kurallarıyla üretildi.</div>' : ''}
+    ${v.auto ? '<div class="note"><b>Not:</b> Bu fiil listede yok; çekim otomatik üretildi, hatalı olabilir. Sözlükten kontrol et.</div>' : ''}
     <div class="tabs" role="group" aria-label="Zaman">${Object.keys(c.tenses).map(t => `<button data-tense="${t}" aria-pressed="${t === tense}">${t}</button>`).join('')}</div>
     <p class="muted small" style="margin:-6px 2px 0">${esc(TENSE_TR[tense] || '')}</p>
     <section class="card"><table class="ctab">${rows.map((f, i) => { const line = tense === 'Imperativ' ? f : `${pron[i].split('/')[0]} ${f}`; return `<tr><td class="p">${esc(pron[i])}</td><td class="f" lang="de">${esc(f)}</td><td class="a">${sayBtn(line)}</td></tr>`; }).join('')}</table></section>
@@ -933,7 +948,7 @@ function answerQuiz(btn) {
   if (k !== ok) btn.classList.add('no');
   q.dataset.right = k === ok ? '1' : '0';
   const box = q.closest('[data-quiz]'); const all = box.querySelectorAll('.q'), done = box.querySelectorAll('.q[data-done]');
-  if (all.length === done.length) { const r = box.querySelectorAll('.q[data-right="1"]').length; const sc = box.querySelector('.score'); sc.hidden = false; sc.innerHTML = `${r} / ${all.length} doğru ${r === all.length ? '🎉' : ''} <button class="btn" data-retry style="margin:10px auto 0">Tekrar dene</button>`; }
+  if (all.length === done.length) { const r = box.querySelectorAll('.q[data-right="1"]').length; const sc = box.querySelector('.score'); sc.hidden = false; goalMark('q', 1); sc.innerHTML = `${r} / ${all.length} doğru ${r === all.length ? '🎉' : ''} <button class="btn" data-retry style="margin:10px auto 0">Tekrar dene</button>`; }
 }
 
 /* Alıştırmalar */
@@ -1010,7 +1025,7 @@ function renderKarten() {
     <div class="stats"><div class="stat"><b>${all.length}</b><span>kartım</span></div><div class="stat"><b>${due}</b><span>tekrar zamanı</span></div><div class="stat"><b>${learned}</b><span>öğrenildi</span></div></div>
     <div class="chips" role="group" aria-label="Yön"><button class="chip" data-dir="de" aria-pressed="${dir === 'de'}">Almanca → Türkçe</button><button class="chip" data-dir="tr" aria-pressed="${dir === 'tr'}">Türkçe → Almanca</button></div>
     ${all.length ? `<button class="btn pri" data-study="mine">${I.cards} ${due ? `Tekrar et (${due})` : 'Kartlarımı çalış'}</button>` : `<div class="card pad"><b>Henüz kartın yok.</b><p class="muted" style="margin:6px 0 0">Herhangi bir cümlenin, kelimenin veya fiilin yanındaki ${I.star.replace('<svg', '<svg style="width:16px;height:16px;vertical-align:-3px"')} işaretine dokun; burada kartın olur ve aralıklı tekrarla çalışırsın.</p></div>`}
-    <div class="grp">Hazır desteler<span>20 rastgele kart</span></div>
+    <div class="grp">Hazır desteler<span>önce tekrarlar, sonra yeniler</span></div>
     <ul class="list">${decks().slice(1).map(d => `<li><button class="row" data-study="${d.id}"><span class="t"><b lang="de">${esc(d.de)}</b><span>${esc(d.tr)} · ${d.cards().length}</span></span>${I.chev}</button></li>`).join('')}</ul>
     ${all.length ? `<div class="grp">Kartlarım<span>${all.length}</span></div><ul class="list">${all.sort((a, b) => (b[1].t || 0) - (a[1].t || 0)).map(([id, c]) => { REG.set(id, { de: c.de, tr: c.tr }); return `<li class="ph"><div class="t"><p class="de" lang="de">${esc(c.de)}</p><p class="tr">${esc(c.tr)}</p></div><div class="acts">${sayBtn(c.de)}${starBtn(id)}</div></li>`; }).join('')}</ul>` : ''}
   </main>`;
@@ -1019,23 +1034,41 @@ function startStudy(deckId) {
   if (!prepStudy(deckId)) return;
   go('#/karten/lernen');
 }
+/* Hazır destelerin tekrar takvimi: kart kimliği → { box, due }. Kartlarım (CARDS) kendi takvimini korur. */
+let SRS = store.get('srs', {});
+const cardId = c => c.id || hash(c.de + '|' + c.tr);
+function srsNext(r, ok) { // ok: kutu bir artar; yanlış: başa döner ve hemen tekrar beklenir
+  const now = Date.now(); if (ok && r.box > 0 && r.due > now) return; // günü gelmeden bilmek aralığı uzatmaz
+  r.box = ok ? Math.min((r.box || 0) + 1, STEPS.length - 1) : 0;
+  const d = new Date(); d.setHours(4, 0, 0, 0); if (ok) d.setDate(d.getDate() + STEPS[r.box]);
+  r.due = ok ? d.getTime() : now;
+}
+function deckQueue(cards, n) { // önce günü gelenler, sonra sıradaki yeniler, yer kalırsa en yakın tekrarlar
+  const now = Date.now(), due = [], fresh = [], later = [];
+  for (const c of cards) { const r = SRS[cardId(c)]; (!r ? fresh : r.due <= now ? due : later).push(c); }
+  const by = (a, b) => SRS[cardId(a)].due - SRS[cardId(b)].due;
+  due.sort(by); later.sort(by);
+  const take = fresh.length ? due.slice(0, Math.max(n - 5, n - fresh.length)) : due.slice(0, n); // birikmiş tekrar varken de 5 yeni kart
+  const out = [...take, ...fresh.slice(0, n - take.length)];
+  return shuffle(out.length ? out : later.slice(0, n));
+}
 function prepStudy(deckId) {
   const d = decks().find(x => x.id === deckId); if (!d) return false;
   let cards = d.cards();
   if (deckId === 'mine') { const now = Date.now(); const due = cards.filter(c => (CARDS[c.id].due || 0) <= now); cards = (due.length ? shuffle(due) : shuffle(cards)).slice(0, 30); }
-  else cards = shuffle(cards).slice(0, 20);
+  else cards = deckQueue(cards, 20);
   if (!cards.length) { toast('Bu destede kart yok'); return false; }
   SESSION = { deck: d, cards, i: 0, flip: false, ok: 0, bad: 0, dir: store.get('dir', 'de') };
   return true;
 }
 function renderStudy() {
   const S = SESSION; if (!S) { return renderKarten(); }
-  if (S.i >= S.cards.length) return bar(S.deck.de, 'Bitti') + `<main class="wrap stack"><div class="card pad" style="text-align:center"><p style="font-size:40px;margin:0">🎉</p><h3 style="margin:6px 0">Tur bitti</h3><p class="muted">${S.ok} bildin · ${S.bad} tekrar</p></div>
+  if (S.i >= S.cards.length) return bar(S.deck.de, 'Bitti') + `<main class="wrap stack"><div class="card pad" style="text-align:center"><p style="font-size:40px;margin:0">🎉</p><h3 style="margin:6px 0">Tur bitti</h3><p class="muted">${S.ok} bildin · ${S.bad} tekrar</p><p class="muted small">Bildiğin kartlar 1, 3, 7, 16 ve 35 gün sonra yeniden sorulur.</p></div>
     <button class="btn pri" data-study="${S.deck.id}">Yeni tur</button><a class="btn" href="#/karten">Kartlara dön</a></main>`;
   const c = S.cards[S.i], front = S.dir === 'de' ? c.de : c.tr, back = S.dir === 'de' ? c.tr : c.de;
   return bar(S.deck.de, `${S.i + 1} / ${S.cards.length}`) + `<main class="wrap stack">
     <div class="prog"><i style="width:${(S.i / S.cards.length) * 100}%"></i></div>
-    <section class="card fc" data-flip>${kbild(c.de) ? `<img class="fcimg" src="rehber/img/kelime/${kbild(c.de)}" alt="" decoding="async">` : ''}<div class="front" ${S.dir === 'de' ? 'lang="de"' : ''}>${esc(front)}</div>${S.flip ? `<div class="back" ${S.dir === 'tr' ? 'lang="de"' : ''}>${esc(back)}</div>` : '<div class="hint">Cevabı görmek için dokun</div>'}</section>
+    <section class="card fc" data-flip>${kbild(c.de) && (S.flip || S.dir === 'tr') ? `<img class="fcimg" src="rehber/img/kelime/${kbild(c.de)}" alt="" decoding="async">` : ''}<div class="front" ${S.dir === 'de' ? 'lang="de"' : ''}>${esc(front)}</div>${S.flip ? `<div class="back" ${S.dir === 'tr' ? 'lang="de"' : ''}>${esc(back)}</div>` : '<div class="hint">Cevabı görmek için dokun</div>'}</section>
     ${S.flip ? `<div class="fcbtns"><button class="btn bad" data-grade="0">Bilmedim</button><button class="btn good" data-grade="1">Bildim</button></div>` : `<button class="btn pri" data-flip>Cevabı göster</button>`}
     <button class="btn" data-say="${esc(c.de)}">${I.play} Almancasını dinle</button>
     ${S.deck.id !== 'mine' ? '<p class="muted small" style="text-align:center;margin:0">"Bilmedim" dediğin kartlar otomatik olarak Kartlarım\'a eklenir.</p>' : ''}
@@ -1043,10 +1076,13 @@ function renderStudy() {
 }
 function grade(ok) {
   const S = SESSION; const c = S.cards[S.i];
-  if (S.deck.id === 'mine') { const k = CARDS[c.id]; if (k) { k.box = ok ? Math.min((k.box || 0) + 1, STEPS.length - 1) : 0; k.due = Date.now() + (ok ? STEPS[k.box] * DAY : 0); } }
-  else if (!ok) { const id = hash(c.de + '|' + c.tr); if (!CARDS[id]) CARDS[id] = { de: c.de, tr: c.tr, box: 0, due: 0, t: Date.now() }; }
-  store.set('cards', CARDS);
-  goalMark('k', 1); if (/^(w-|b2wort|c1wort|mine)/.test(S.deck.id)) { try { const ks = JSON.parse(localStorage.getItem('satzheft.kseen') || '{}'); ks[c.de] = 1; localStorage.setItem('satzheft.kseen', JSON.stringify(ks)); } catch (e) {} }
+  const id = cardId(c);
+  if (S.deck.id !== 'mine' || SRS[id]) srsNext(SRS[id] || (SRS[id] = { box: 0, due: 0 }), ok);
+  if (CARDS[id]) srsNext(CARDS[id], ok);
+  else if (!ok) CARDS[id] = { de: c.de, tr: c.tr, box: 0, due: Date.now(), t: Date.now() };
+  store.set('srs', SRS); store.set('cards', CARDS);
+  if (!ok && (c.re || 0) < 2) S.cards.splice(Math.min(S.i + 5, S.cards.length), 0, { ...c, re: (c.re || 0) + 1 }); // bilinmeyen kart aynı turda yeniden gelir
+  if (!c.re) goalMark('k', 1); if (ok && /^(w-|b2wort|c1wort|mine)/.test(S.deck.id)) { try { const ks = JSON.parse(localStorage.getItem('satzheft.kseen') || '{}'); ks[c.de] = 1; localStorage.setItem('satzheft.kseen', JSON.stringify(ks)); } catch (e) {} }
   if (ok) S.ok++; else S.bad++;
   S.i++; S.flip = false; render();
 }
@@ -1125,13 +1161,14 @@ function render() {
 /* Satzheft ana sayfasındaki "Kaldığın yerden devam et" için son açılan bölüm, kart destesi ve kaydırma konumu */
 const SEC_DECK = { wortschatz: () => 'w-' + UI.wl, wichtig: 'verbs', stark: 'stamm', unreg: 'stamm', alltag: 'alltag', b2wort: 'b2wort', b2praep: 'b2praep', b2nvv: 'nvv', c1wort: 'c1wort', sprich: 'sprich', redew: 'redew' };
 /* Satzheft ana sayfasındaki günlük hedef ve bölüm ilerlemesi için */
-function goalMark(f, n) { try { const d = new Date().toDateString(); let g = JSON.parse(localStorage.getItem('satzheft.goal') || 'null'); if (!g || g.d !== d) g = { d, k: 0, b: 0, i: 0, q: 0 }; g[f] = (g[f] || 0) + n; localStorage.setItem('satzheft.goal', JSON.stringify(g)); } catch (e) {} }
+function markAct() { try { const a = JSON.parse(localStorage.getItem('satzheft.act') || '{}'), d = new Date(), k = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); if (!a[k]) { a[k] = 1; localStorage.setItem('satzheft.act', JSON.stringify(a)); } } catch (e) {} }
+function goalMark(f, n) { if (f === 'k' || f === 'q') markAct(); try { const d = new Date().toDateString(); let g = JSON.parse(localStorage.getItem('satzheft.goal') || 'null'); if (!g || g.d !== d) g = { d, k: 0, b: 0, i: 0, q: 0 }; g[f] = (g[f] || 0) + n; localStorage.setItem('satzheft.goal', JSON.stringify(g)); } catch (e) {} }
 function markSinav() {
   const r = ROUTE; if (r.v !== 'sec') return;
-  const item = r.id === 'briefe' && /^\d+$/.test(r.sub || '') ? 'b' : r.id === 'bild' && /^\d+$/.test(r.sub2 || '') ? 'i' : r.id === 'planen' && /^\d+$/.test(r.sub || '') ? 'p' : '';
+  const item = /^(briefe|b2briefe|beruf|c1briefe)$/.test(r.id) && /^\d+$/.test(r.sub || '') ? 'b' : r.id === 'bild' && /^\d+$/.test(r.sub2 || '') ? 'i' : r.id === 'planen' && /^\d+$/.test(r.sub || '') ? 'p' : '';
   if (!item) return;
   try { const sv = JSON.parse(localStorage.getItem('satzheft.sinav') || '{"seen":{}}'); const key = r.id + '/' + (r.sub2 || r.sub);
-    sv.total = D.briefe.length + D.bild.length + D.planen.length;
+    sv.total = D.briefe.length + D.bild.length + D.planen.length + D.b2briefe.length + D.beruf.length + D.c1briefe.length;
     if (!sv.seen[key]) { sv.seen[key] = 1; }
     const today = new Date().toDateString(); sv.day = sv.day && sv.day.d === today ? sv.day : { d: today, k: {} };
     if (!sv.day.k[key]) { sv.day.k[key] = 1; if (item !== 'p') goalMark(item, 1); }
