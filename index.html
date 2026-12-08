@@ -5590,8 +5590,8 @@ const pills = (attr, list, cur) => `<div class="lpills" role="group">${list.map(
 const SINAV_H = { 'Schreiben · Yazma': '✍️ Yazma', 'Sprechen · Konuşma': '🗣️ Konuşma', 'Grammatik · Gramer': '📚 Gramer', 'Wortschatz · Kelime': '🔤 Kelime ve fiiller' };
 function viewSinav() {
   const k = rehberLvl || (rehberLvl = rehberKeyFor(S.settings.level)), m = REHBER_MENU[k], last = lastRehber();
-  return secHead('Sınava hazırlık', m.sub) + pills('data-rlvl', [['a', 'A1–B1'], ['b2', 'B2'], ['c1', 'C1']], k)
-    + (last ? `<a class="btn primary wide" href="rehber.html?devam${esc(last.h)}">▶ Devam: ${esc(last.t)}</a>` : '')
+  return secHead('Sınava hazırlık', m.sub) + `<a class="btn primary wide" href="rehber.html#/sinav" style="min-height:52px">📝 Sınav modu: mektup, deneme, konuşma</a>` + pills('data-rlvl', [['a', 'A1–B1'], ['b2', 'B2'], ['c1', 'C1']], k)
+    + (last ? `<a class="btn wide" href="rehber.html?devam${esc(last.h)}">▶ Devam: ${esc(last.t)}</a>` : '')
     + m.groups.map(([h, items, chips]) => `<div class="ssec">${SINAV_H[h] || h}</div>${chips
       ? `<div class="rd-chips">${items.map(([id, n]) => `<a href="rehber.html#/s/${id}">${esc(n)}</a>`).join('')}</div>`
       : `<div class="lrows">${items.map(([id, n]) => `<a class="lrow" href="rehber.html#/s/${id}"><span>${esc(n)}</span>${CHEV}</a>`).join('')}</div>`}`).join('')
@@ -5621,6 +5621,7 @@ function viewKelime() {
   return secHead('Kelime ezberi', `${st.n} kelime çalışıldı · Kartlarım: ${st.cards}`) + pills('data-kellvl', ['A1', 'A2', 'B1', 'B2', 'C1'].map(x => [x, x]), kl)
     + `<a class="btn primary wide" href="rehber.html#/karten/start/${deck}">▶ Kartlarla çalış · ${kl}${kelDue(kl) ? ` · ${kelDue(kl)} tekrar` : ''}</a>
     <div class="tiles2">
+      <a class="tile2" href="rehber.html#/sinav/artikel"><span class="e">🎯</span><b>der, die, das</b><span>Artikel oyunu</span></a>
       <button class="tile2" data-tab="game"><span class="e">🎮</span><b>Kelime oyunu</b><span>Eşleştir, süreye karşı</span></button>
       <a class="tile2" href="rehber.html#/karten/${st.cards ? 'start/mine' : ''}"><span class="e">⭐</span><b>Kartlarım</b><span>${st.due ? st.due + ' tekrar bekliyor' : st.cards ? st.cards + ' kart' : 'Bilmediklerin burada toplanır'}</span></a>
     </div>` + list;
@@ -6960,7 +6961,7 @@ function viewSettings() {
   </section>
   <section class="sheet stack">
     <h2 style="margin:0">Sıfırlama</h2>
-    <p class="muted small">Tüm bölümlerdeki ilerlemeyi ve istatistikleri siler. Eklediğin cümleler ve yıldızlı kartların kalır.</p>
+    <p class="muted small">Tüm bölümlerdeki ilerlemeyi ve istatistikleri siler. Eklediğin cümleler, yıldızlı kartların ve mektupların kalır.</p>
     <button class="btn danger" data-act="reset">İlerlemeyi sıfırla</button>
   </section>
   <p class="muted small" style="margin:8px 2px 0;font-size:11px;word-break:break-word">Ekran bilgisi: ${esc(window.__dz || '-')}</p>`;
@@ -7027,7 +7028,7 @@ function writeExtra(x) {
 function resetAll() {
   for (const k of ['cards', 'days', 'stories', 'lessons', 'words', 'pol', 'blk', 'insa', 'onek', 'kil']) S[k] = {};
   S.game = { best: {}, rounds: 0 }; S.blkStats = { n: 0, ok: 0 }; delete S.settings.polSt;
-  for (const k of ['satzheft.act', 'satzheft.goal', 'satzheft.kseen', 'satzheft.sinav', 'satzheft.lastRehber', 'wg.srs']) { try { localStorage.removeItem(k); } catch (e) {} }
+  for (const k of ['satzheft.act', 'satzheft.goal', 'satzheft.kseen', 'satzheft.sinav', 'satzheft.lastRehber', 'wg.srs', 'wg.deneme', 'wg.denemeler', 'wg.art']) { try { localStorage.removeItem(k); } catch (e) {} }
   const mine = lsJSON('wg.cards', {}); for (const c of Object.values(mine)) { c.box = 0; c.due = 0; } // yıldızlı kartlar kalır, baştan başlar
   try { localStorage.setItem('wg.cards', JSON.stringify(mine)); } catch (e) {}
   bgDrop(); sess = null; quiz = null; polCur = null; polRev = null; save(); render(); toast('İlerleme sıfırlandı');
@@ -7156,7 +7157,7 @@ document.addEventListener('click', e => {
   else if (a === 'export') openExport();
   else if (a === 'import') openImport();
   else if (a === 'testsay') speak('Ich lerne jeden Tag ein bisschen Deutsch.');
-  else if (a === 'reset') confirmBox('İlerlemeyi sıfırla', 'Tüm bölümlerdeki tekrar geçmişi ve istatistikler silinecek. Eklediğin cümleler ve yıldızlı kartların kalacak. Bu geri alınamaz.', 'Sıfırla', resetAll);
+  else if (a === 'reset') confirmBox('İlerlemeyi sıfırla', 'Tüm bölümlerdeki tekrar geçmişi ve istatistikler silinecek. Eklediğin cümleler, yıldızlı kartların ve mektupların kalacak. Bu geri alınamaz.', 'Sıfırla', resetAll);
   else if (a === 'resetcard') { const id = $('#editForm').dataset.id; delete S.cards[id]; save(); closeModal(); render(); toast('Cümle yeniden “yeni” oldu'); }
   else if (a === 'delcard') {
     const id = $('#editForm').dataset.id; const s = findSentence(id);

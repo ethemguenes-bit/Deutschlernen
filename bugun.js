@@ -142,7 +142,7 @@ function viewBugun() {
     ? (bgOpen ? `<div class="row" style="flex-wrap:nowrap">${SR ? '<button class="btn bgbtn" data-act="bgmic" style="flex:1">🎤 Tekrar söyle</button>' : ''}<button class="btn primary bgbtn" data-act="bgsaid" style="flex:1">Devam</button></div>`
       : `${SR ? `<button class="btn primary wide bgbtn" data-act="bgmic" aria-pressed="${!!bgMic}">${bgMic ? '● Dinliyorum…' : '🎤 Söyle'}</button>` : ''}<button class="btn wide bgbtn ${SR ? '' : 'primary'}" data-act="bgflip">Cevabı göster</button>`)
     : bgOpen ? `<div class="row" style="flex-wrap:nowrap"><button class="btn kno bgbtn" data-act="bgno" style="flex:1">Bilmedim</button><button class="btn kyes bgbtn" data-act="bgyes" style="flex:1">Bildim</button></div>`
-      : `<button class="btn primary wide bgbtn" data-act="bgflip">Cevabı göster</button>`;
+      : `${SR && ask === 'tr-de' ? `<button class="btn wide bgbtn" data-act="bgmic" aria-pressed="${!!bgMic}">${bgMic ? '● Dinliyorum…' : '🎤 Söyle'}</button>` : ''}<button class="btn primary wide bgbtn" data-act="bgflip">Cevabı göster</button>`;
   return head + `<section class="kflip"${bgOpen ? '' : ' data-bgflip'}>${tag(hint)}${bgOpen || ask !== 'de-tr' ? (ask === 'listen' && !bgOpen ? '' : img) : ''}${front}${bgOpen ? `<hr>${back}${heard}<div class="row" style="justify-content:center">${say}</div>` : ''}</section>${foot}`;
 }
 /* Ana sayfadaki kart */

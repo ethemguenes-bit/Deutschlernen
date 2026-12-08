@@ -237,6 +237,17 @@ body.hide-tr .ph:not(.open) .t::after{content:'Türkçesi için dokun';display:b
 .bw{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:10px 12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;color:var(--ink);min-width:0}
 .bw b{font-family:var(--f-de);font-size:17px;font-weight:600;overflow-wrap:anywhere;line-height:1.25}.bw b small{font-family:var(--f-ui);font-size:11px;font-weight:500;color:var(--soft)}
 .bw>span{font-size:13px;color:var(--soft);line-height:1.3}
+/* Sınav modu */
+#snvtext{width:100%;box-sizing:border-box;padding:14px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);color:var(--ink);font-family:var(--f-de);font-size:18px;line-height:1.5;resize:vertical}
+.snvtop{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;font-weight:600}.snvtop .selft{font-size:22px}.snvtop .selft.done{font-size:18px}
+.snvkeys{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.snvkeys .btn{padding:10px 0;font-size:18px}
+.snvred{display:flex;flex-direction:column;gap:3px;margin:12px 0 0;font-size:15px}.snvred span{font-family:var(--f-de);font-size:16px}
+.snvc{display:flex;gap:12px;align-items:flex-start;padding:12px 14px}.snvc>b{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--gold-bg);color:var(--gold)}.snvc.ok>b{background:var(--ok-bg);color:var(--ok)}.snvc span{display:flex;flex-direction:column;min-width:0}.snvc small{color:var(--soft);font-size:14px}
+.snvpt{display:flex;gap:10px;align-items:flex-start;padding:7px 0}.snvpt input{width:20px;height:20px;flex:none;accent-color:var(--accent)}
+.snvmine{white-space:pre-wrap;font-family:var(--f-de);font-size:17px;overflow-wrap:anywhere}.snvtxt p{font-family:var(--f-de);font-size:17.5px;line-height:1.55;margin:0 0 10px}
+.qopts.snvo{grid-template-columns:1fr}.snvo button{text-align:left;color:var(--ink)}.snvo button[aria-pressed="true"]:not(.ok):not(.no){border-color:var(--accent);background:var(--accent-bg);font-weight:600}
+.stats.snvres{grid-template-columns:1fr 1fr}.snvart{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.snvart .btn{min-height:60px;font-size:20px}.snvheard{padding:10px 12px;border-radius:10px;background:var(--gold-bg)}.snvheard.ok{background:var(--ok-bg);color:var(--ok)}
+.btn:disabled{opacity:.55}details.card>summary{font-weight:700;cursor:pointer}
 .selfmode .bsec{display:none!important}
 .selfbox>.btn{width:100%}
 .self{display:flex;flex-direction:column;gap:12px}
@@ -319,6 +330,8 @@ body.hide-tr .ph:not(.open) .t::after{content:'Türkçesi için dokun';display:b
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="tekrar.js"></script>
+<script src="rehber/sinavveri.js"></script>
+<script src="rehber/sinav.js"></script>
 <script>
 'use strict';
 const $ = s => document.querySelector(s);
@@ -550,6 +563,7 @@ function renderHome(lvl) {
     ${levelSeg(L.id)}
     <main class="wrap stack">
       <div class="hero"><div><h3>${L.label}</h3><p>${L.sub} · ${secs.length} bölüm</p></div></div>
+      <a class="banner" href="#/sinav"><span>Sınav modu<small>Süreli mektup · deneme · konuşma</small></span>${I.chev}</a>
       <div class="grid">${secs.map(s => `<a class="tile" href="#/s/${s.id}" style="--hue:${s.hue}"><span class="ico" aria-hidden="true">${s.icon}</span><b lang="de">${esc(s.de)}</b><span>${esc(s.tr)}</span><em>${esc(s.n())}</em></a>`).join('')}</div>
       <a class="searchlink" href="#/suche">${I.search}<span>Tüm bölümlerde ara: kelime, fiil, cümle …</span></a>
       <p class="foot">Kaydettiğin cümleler <a href="#/karten">Kartlar</a> sekmesinde · Aralıklı tekrar için <a href="index.html">Satzheft</a></p>
@@ -846,6 +860,7 @@ function briefDetail(b, i, key = 'briefe') {
   const lines = b.secs.flatMap(s => s.lines);
   return bar(b.title, b.tr + kindLabel(b.a), { tr: true }) + `<main class="wrap stack">
     <div class="task"><b>Görev</b>${esc(b.b)}</div>
+    <a class="btn" href="#/sinav/yaz/${key}/${i}">✍️ Önce kendin yaz · süreli</a>
     <div class="paper">${lines.map(([de, tr], k) => { const sig = k === lines.length - 1 || k === lines.length - 2 && /Grüß|Gruß|Grüße/.test(de); const id = reg(de, tr);
       return `<div class="ln ph${sig ? ' sig' : ''}" style="padding-inline:0"><div class="t" data-reveal><p class="de" lang="de">${esc(de)}</p><p class="tr">${esc(tr)}</p></div><div class="acts">${sayBtn(de)}${starBtn(id)}</div></div>`; }).join('')}</div>
     <button class="btn" data-saybrief="${key}:${i}">${I.play} Mektubu dinle</button>
@@ -1132,6 +1147,7 @@ function parseHash() {
   if (!h) return { v: 'home', lvl: store.get('lvl', 'a') };
   if (p[0] === 'lvl') return { v: 'home', lvl: p[1] };
   if (p[0] === 's') return { v: 'sec', id: p[1], sub: p[2], sub2: p[3] };
+  if (p[0] === 'sinav') return { v: 'sinav', a: p[1], b: p[2], c: p[3] };
   if (p[0] === 'verb') return { v: 'verb', spec: p.slice(1).join('/') };
   if (p[0] === 'karten') return p[1] === 'start' ? { v: 'start', deck: p[2] } : { v: p[1] === 'lernen' ? 'study' : 'home', lvl: 'karten' };
   if (p[0] === 'suche') { if (p[1]) UI.sq = p.slice(1).join('/'); return { v: 'search' }; }
@@ -1147,11 +1163,12 @@ function render() {
   else if (ROUTE.v === 'verb') html = renderVerb(ROUTE.spec);
   else if (ROUTE.v === 'study') html = renderStudy();
   else if (ROUTE.v === 'search') html = renderSearch();
+  else if (ROUTE.v === 'sinav') html = renderSinav(ROUTE);
   app.innerHTML = html;
   fillVerbList(); fillWords(); fillGloss(); fillBriefe(); fillSearch();
   applyTr();
   saveLast(); markSinav();
-  const t = { home: 'Wegweiser', search: 'Ara · Wegweiser', study: 'Kartlar · Wegweiser' }[ROUTE.v] || ((ROUTE.v === 'sec' && SEC[ROUTE.id] ? SEC[ROUTE.id].de : 'Fiil') + ' · Wegweiser');
+  const t = { home: 'Wegweiser', search: 'Ara · Wegweiser', study: 'Kartlar · Wegweiser', sinav: 'Sınav modu · Wegweiser' }[ROUTE.v] || ((ROUTE.v === 'sec' && SEC[ROUTE.id] ? SEC[ROUTE.id].de : 'Fiil') + ' · Wegweiser');
   document.title = t;
 }
 /* Satzheft ana sayfasındaki "Kaldığın yerden devam et" için son açılan bölüm, kart destesi ve kaydırma konumu */
@@ -1184,7 +1201,7 @@ let lastHash = location.hash;
 function go(hash, back = false) {
   if (!hash.startsWith('#')) hash = '#' + hash;
   if (hash === location.hash && !back) { render(); window.scrollTo(0, 0); return; }
-  scrollMem.set(location.hash, window.scrollY);
+  scrollMem.set(location.hash, window.scrollY); snvMicStop(); if (/^#\/sinav/.test(location.hash) && canSpeak()) speechSynthesis.cancel();
   if (back) navStack.pop(); else navStack.push(hash);
   history.replaceState(history.state, '', hash); NAV.cur = location.href;
   const prev = parseHash();
