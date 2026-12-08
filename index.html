@@ -86,6 +86,26 @@ header.top .inner{display:flex;align-items:center;justify-content:space-between;
 @media (max-width:360px){.hchip small{display:none}}
 main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch}
 main .inner{padding-block:18px 28px;display:flex;flex-direction:column;gap:16px}
+/* Bugün çalış */
+.bgcard{background:linear-gradient(140deg,#2440c4,#4a68ee);color:#fff;border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:14px;box-shadow:var(--shadow)}
+.bgtop{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.bgcard h2{margin:0;font-family:var(--f-sent);font-size:26px;line-height:1.2;color:#fff;text-transform:none;letter-spacing:0}.bgcard p{margin:4px 0 0;font-size:14px}
+.bgedit{flex:none;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;min-height:40px}
+.bggo{border:0;border-radius:14px;background:#fff;color:#1b2350;font-weight:700;font-size:18px;min-height:56px}
+.bgcard :focus-visible{outline-color:#fff}
+.bgset{display:flex;flex-direction:column;gap:8px;font-size:13.5px;font-weight:600}
+.bgset .lpills button{background:transparent;border-color:rgba(255,255,255,.55);color:#fff;padding:7px 9px}.bgset .lpills button[aria-pressed="true"]{background:#fff;border-color:#fff;color:#1b2350}
+.bgweek{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,1fr)}
+.bgweek li{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:12px}.bgweek i{width:26px;height:26px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:700}
+.bgweek .on i{background:#fff;color:#2440c4;border-color:#fff}.bgweek .now{font-weight:700}
+.kesfet{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kesfet button{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;align-items:center;text-align:left;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--sheet);color:var(--ink);min-height:72px}
+.kesfet .e{grid-row:1/3;font-size:24px}.kesfet b{font-size:14.5px;line-height:1.25}.kesfet small{font-size:12px;color:var(--ink-soft)}
+.bghead{display:flex;flex-direction:column;gap:8px}.bgph{display:flex;gap:6px;flex-wrap:wrap}.bgph span{font-size:13px;font-weight:600;color:var(--ink-soft);padding:4px 10px;border-radius:999px}.bgph .on{background:var(--accent-bg);color:var(--accent)}
+.bgsub{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--ink-soft)}.bgsub button{min-height:36px}
+.bgimg{width:130px;height:130px;object-fit:cover;border-radius:16px}.bgbtn{min-height:52px}
+.bgheard{display:flex;flex-direction:column;background:var(--amber-bg);color:var(--amber);border-radius:12px;padding:8px 14px;font-size:14px}.bgheard.ok{background:var(--green-bg);color:var(--green)}
+.bgend{text-align:center}.bgend h2{margin:0;font-family:var(--f-sent);font-size:24px;text-transform:none;letter-spacing:0;color:var(--ink)}.bgparty{font-size:44px}.bgstats{display:grid;grid-template-columns:repeat(3,1fr)}.bgstats div{display:flex;flex-direction:column}.bgstats b{font-size:24px}.bgstats span{font-size:13px;color:var(--ink-soft)}
 nav.tabs{flex:none;background:var(--sheet);border-top:1px solid var(--line)}
 nav.tabs .inner{display:grid;grid-template-columns:repeat(4,1fr)}
 .rulebox .rule{font-size:17px;line-height:1.5;margin:0}
@@ -779,6 +799,8 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="insa.js"></script>
 <script src="poliglot.js"></script>
 <script src="onek.js"></script>
+<script src="tekrar.js"></script>
+<script src="bugun.js"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5413,12 +5435,12 @@ function speak(text, slow) {
 }
 
 /* ---------- rendering ---------- */
-const TAB_PARENT = { onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', read: 'cumle', game: 'kelime' };
-const NAV_OF = { onek: 'study', onekr: 'study', onekt: 'study', onekd: 'study', pol: 'study', polst: 'study', polc: 'study', polr: 'study', insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', read: 'study', game: 'study', quiz: 'study' };
+const TAB_PARENT = { bugun: 'study', onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', read: 'cumle', game: 'kelime' };
+const NAV_OF = { bugun: 'study', onek: 'study', onekr: 'study', onekt: 'study', onekd: 'study', pol: 'study', polst: 'study', polc: 'study', polr: 'study', insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', read: 'study', game: 'study', quiz: 'study' };
 function renderHeader() {
   const hb = $('.hback'); if (hb) hb.hidden = !TAB_PARENT[tab];
   $('#hStreak').textContent = streak();
-  const c = counts(); $('#hDue').textContent = c.learn + c.rev + c.fresh;
+  $('#hDue').textContent = bgLeft();
   document.querySelectorAll('nav.tabs button').forEach(b => b.setAttribute('aria-current', b.dataset.tab === (NAV_OF[tab] || tab) ? 'page' : 'false'));
 }
 function render() {
@@ -5426,6 +5448,7 @@ function render() {
   document.body.classList.toggle('home', tab === 'study' && !sess);
   const v = $('#view');
   if (tab === 'study') v.innerHTML = sess ? viewSession() : viewHome();
+  else if (tab === 'bugun') { const h = viewBugun(); if (h) v.innerHTML = h; else { tab = 'study'; v.innerHTML = viewHome(); } }
   else if (tab === 'list') v.innerHTML = viewList();
   else if (tab === 'game') v.innerHTML = viewGame();
   else if (tab === 'read') v.innerHTML = viewLearn();
@@ -5505,7 +5528,7 @@ function homeNorm(x) { return (x || '').toLocaleLowerCase('tr').normalize('NFD')
 function homeIndex() {
   const out = [
     ['Cümleler', 'Tüm cümleler, arama', { tab: 'list' }], ['Oyun', 'Kelime oyunu', { tab: 'game' }], ['Dersler ve hikâyeler', 'Gramer dersleri, okuma', { tab: 'read' }],
-    ['İlerleme', 'İstatistik ve seviye yolu', { tab: 'stats' }], ['Ayarlar', 'Günlük hedef, ses, yedek', { tab: 'settings' }], ['Zayıf cümleler', 'Sık yanıldıkların', { act: 'weak' }],
+    ['İlerleme', 'İstatistik ve seviye yolu', { tab: 'stats' }], ['Ayarlar', 'Seviye, süre, ses, yedek', { tab: 'settings' }], ['Zayıf cümleler', 'Sık yanıldıkların', { act: 'weak' }],
   ];
   for (const m of Object.values(REHBER_MENU)) for (const [g, items] of m.groups) for (const [id, n] of items) out.push([n, `Rehber ${m.title} · ${g.split(' · ')[1] || g}`, { href: 'rehber.html#/s/' + id }]);
   return out;
@@ -5526,14 +5549,6 @@ const GKEY = 'satzheft.goal';
 function goalRead() { try { const g = JSON.parse(localStorage.getItem(GKEY) || 'null'); if (g && g.d === new Date().toDateString()) return g; } catch (e) {} return { d: new Date().toDateString(), k: 0, b: 0, i: 0, q: 0 }; }
 function goalAdd(f, n = 1) { markAct(); const g = goalRead(); g[f] = (g[f] || 0) + n; try { localStorage.setItem(GKEY, JSON.stringify(g)); } catch (e) {} }
 function lsJSON(k, d) { try { const v = JSON.parse(localStorage.getItem(k) || 'null'); return v == null ? d : v; } catch (e) { return d; } }
-function goalTasks() {
-  const g = goalRead(), gk = S.settings.goalK || 10, gc = S.settings.goalC || 10;
-  return [
-    { ad: `${gk} kelime`, ok: g.k >= gk, n: Math.min(g.k, gk) + '/' + gk },
-    { ad: `${gc} cümle`, ok: todayRO().n >= gc, n: Math.min(todayRO().n, gc) + '/' + gc },
-    { ad: '1 mektup', ok: g.b >= 1 }, { ad: '1 resim', ok: g.i >= 1 }, { ad: '1 alıştırma', ok: g.q >= 1 }, { ad: '3 blok', ok: (g.bl || 0) >= 3, n: Math.min(g.bl || 0, 3) + '/3' },
-  ];
-}
 /* Kelime verisi (Rehber'in A1–B1 listesi) */
 const KEL = (() => { const out = []; if (typeof WOERTER === 'undefined') return out; let lvl = '', grp = '';
   for (const raw of WOERTER.split('\n')) { const l = raw.trim(); if (!l) continue;
@@ -5553,35 +5568,21 @@ function sectionStats() {
 }
 const SEC_ICON = { sinav: '📝', kelime: '🖼️', cumle: '💬', blok: '🧱', kilavuz: '🧭', pol: '🌍', onek: '🧩' };
 function viewHome() {
-  const tasks = goalTasks(), done = tasks.filter(t => t.ok).length, R = 22, C = 2 * Math.PI * R;
-  const st = sectionStats(), last = lastRehber(), c = counts(), left = c.learn + c.rev + c.fresh;
-  const kl = S.settings.kelLvl || 'A1', kdeck = { A1: 'w-A1', A2: 'w-A2', B1: 'w-B1', B2: 'b2wort', C1: 'c1wort' }[kl];
-  const card = (id, cls, title, sub, p, btn) => `<section class="big ${cls}" data-go="${id}" role="link" tabindex="0" aria-label="${esc(title)}"><span class="ic" aria-hidden="true">${SEC_ICON[id]}</span><h3>${title}</h3><p>${sub}</p><div class="bar" aria-hidden="true"><i style="width:${Math.max(2, p)}%"></i></div>${btn}</section>`;
-  return `<section class="goal" aria-label="Bugünkü hedef">
-      <div class="gring" role="img" aria-label="Bugünkü hedef: ${tasks.length} görevden ${done} tamam"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="${R}" class="bg"/>${done ? `<circle cx="28" cy="28" r="${R}" class="fg" stroke-dasharray="${(done / tasks.length * C).toFixed(1)} ${C.toFixed(1)}"/>` : ''}</svg><b>${done}/${tasks.length}</b></div>
-      <div class="gbody"><b>Bugünkü hedef</b><div class="gchips">${tasks.map(t => `<span class="${t.ok ? 'ok' : ''}">${t.ok ? '✓ ' : ''}${esc(t.ad)}</span>`).join('')}</div></div>
-    </section>
-    ${card('sinav', 'b1', 'Sınava hazırlık', 'Mektup · resim anlatma · konuşma · gramer', st.sinav.p,
-      last ? `<a class="go" href="rehber.html?devam${esc(last.h)}">Devam: ${esc(last.t)} →</a>` : `<a class="go" href="rehber.html#/s/briefe">Başla: B1 Briefe →</a>`)}
-    ${card('kelime', 'b2', 'Kelime ezberi', 'Resimli kartlar · kelime oyunu', st.kelime.p,
-      st.kelime.due ? `<a class="go" href="rehber.html#/karten/start/mine">${st.kelime.due} kelime tekrar bekliyor →</a>` : `<a class="go" href="rehber.html#/karten/start/${kdeck}">Kartlarla çalış · ${kl}${kelDue(kl) ? ` · ${kelDue(kl)} tekrar` : ''} →</a>`)}
-    ${card('cumle', 'b3', 'Cümle ezberi', 'Anki kartları · Almanca İfadeler · alıştırmalar', st.cumle.p,
-      `<button class="go" data-go="cumle">${esc(LEVEL_LABEL[S.settings.level || 'all'] === 'Tümü' ? 'Tüm seviyeler' : LEVEL_LABEL[S.settings.level])} · ${left ? left + ' cümle bekliyor' : 'Seviye seç'} →</button>`)}
-    ${card('blok', 'b4', 'Kalıp blokları', 'Almancayı kelime kelime değil, hazır bloklarla kur', Math.round(100 * BLOCKS.filter(b => blkState(b.id).st >= 3).length / (BLOCKS.length || 1)),
-      blkNext() ? `<button class="go" data-blk="${blkNext().id}">Sıradaki blok: ${esc(blkFrame(blkNext()))} →</button>` : `<button class="go" data-act="blkmix">Karışık tekrar →</button>`)}
-    ${card('kilavuz', 'b5', 'Cep kılavuzu', 'Nerede ne denir? Türkçe okunuşlu hazır cümleler', Math.round(100 * kilStat(KIL_ALL) / (KIL_ALL.length || 1)),
-      S.tanit ? `<button class="go" data-go="kilavuz">Kılavuzu aç →</button>` : `<button class="go" data-act="kiltanit">Kendimi tanıtıyorum →</button>`)}
-    ${(() => { const due = polDueList().length, nx = polNextIn(polStage());
-      return card('pol', 'b6', 'Poliglot yolu', 'Dinle · anla · çevir · tekrar et · ' + POL_ALL.length + ' temel cümle', Math.round(100 * POL_ALL.filter(x => (polSt(x.id).s || 0) >= 2).length / (POL_ALL.length || 1)),
-        due ? `<button class="go" data-act="polrev">${due} cümle tekrar bekliyor →</button>` : nx ? `<button class="go" data-pol="${nx.id}">Sıradaki cümle: ${esc(polEx(nx).de)} →</button>` : `<button class="go" data-go="pol">Yolu aç →</button>`); })()}
-    ${(() => { const n = ONEK_ALL.filter(onekKnown).length, nx = onekNextRoot();
-      return card('onek', 'b7', 'Ön ekli fiiller', '1 kök fiil · birçok anlam · ' + ONEK_ALL.length + ' fiil', Math.round(100 * n / (ONEK_ALL.length || 1)),
-        nx ? `<button class="go" data-onek="${esc(nx.k)}">${n ? 'Devam et' : 'Başla'}: ${esc(nx.k)} →</button>` : `<button class="go" data-go="onek">Bölümü aç →</button>`); })()}
+  const st = sectionStats(), last = lastRehber(), pct = (n, t) => Math.round(100 * n / (t || 1));
+  const tile = (id, title, p) => `<button data-go="${id}"><span class="e" aria-hidden="true">${SEC_ICON[id]}</span><b>${title}</b><small>%${p}</small></button>`;
+  return bgCard()
+    + (last ? `<a class="lrow" href="rehber.html?devam${esc(last.h)}"><span>Kaldığın yer: ${esc(last.t)}</span>${CHEV}</a>` : '')
+    + `<div class="ssec">Keşfet</div><div class="kesfet">
+      ${tile('sinav', 'Sınava hazırlık', st.sinav.p)}${tile('kelime', 'Kelimeler', st.kelime.p)}${tile('cumle', 'Cümleler', st.cumle.p)}
+      ${tile('blok', 'Kalıp blokları', pct(BLOCKS.filter(b => blkState(b.id).st >= 3).length, BLOCKS.length))}${tile('kilavuz', 'Cep kılavuzu', pct(kilStat(KIL_ALL), KIL_ALL.length))}
+      ${tile('pol', 'Poliglot yolu', pct(POL_ALL.filter(x => (polSt(x.id).s || 0) >= 2).length, POL_ALL.length))}${tile('onek', 'Ön ekli fiiller', pct(ONEK_ALL.filter(onekKnown).length, ONEK_ALL.length))}
+      <button data-tab="read"><span class="e" aria-hidden="true">📖</span><b>Ders ve hikâye</b><small>Gramer, okuma</small></button>
+    </div>
     <details class="how"><summary>Nasıl çalışmalıyım?</summary>
       <ol class="method">
-        <li><span>Her gün <b>bugünkü hedefi</b> tamamla: kelime ve cümle kartları, bir mektup, bir resim ve bir alıştırma.</span></li>
-        <li><span>Kartlarda Almancayı <b>önce sesli söyle</b>, sonra cevabı aç ve dinleyip tekrar et.</span></li>
-        <li><span>Dürüstçe puanla: bilmediğin kartlar kısa süre sonra yine gelir, bildiklerin seyrekleşir.</span></li>
+        <li><span>Her gün <b>Bugün çalış</b>'a bas. Tekrarların, yeni kelimelerin ve cümlelerin hazır gelir.</span></li>
+        <li><span>Almancayı <b>önce sesli söyle</b>, sonra cevabı aç ve dinleyip tekrar et.</span></li>
+        <li><span>Dürüst ol: bilmediğin kart az sonra yine gelir, bildiğin seyrekleşir.</span></li>
       </ol></details>`;
 }
 const secHead = (title, sub) => `<div class="shead"><h2>${title}</h2>${sub ? `<p class="muted small">${sub}</p>` : ''}</div>`;
@@ -6938,10 +6939,10 @@ function viewSettings() {
   return `
   <section class="sheet">
     <h2>Çalışma</h2>
-    <div class="setrow"><div><b>Günlük hedef · kelime</b><p class="muted small">Ana sayfadaki hedefte kaç kelime kartı sayılsın.</p></div>
-      <select id="setGoalK" style="border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--sheet)">${[5, 10, 15, 20, 30, 50].map(n => `<option value="${n}" ${n === (st.goalK || 10) ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
-    <div class="setrow"><div><b>Günlük hedef · cümle</b><p class="muted small">Ana sayfadaki hedefte kaç cümle kartı sayılsın.</p></div>
-      <select id="setGoalC" style="border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--sheet)">${[5, 10, 15, 20, 30, 50].map(n => `<option value="${n}" ${n === (st.goalC || 10) ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
+    <div class="setrow"><div><b>Bugün çalış · seviye</b><p class="muted small">Yeni kelime ve cümleler bu seviyeden gelir.</p></div>
+      <select id="setBgL" style="border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--sheet)">${BG_LVL.map(l => `<option ${l === bgPlan().lvl ? 'selected' : ''}>${l}</option>`).join('')}</select></div>
+    <div class="setrow"><div><b>Bugün çalış · süre</b><p class="muted small">Günde yaklaşık kaç dakika çalışmak istiyorsun.</p></div>
+      <select id="setBgM" style="border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--sheet)">${BG_MIN.map(m => `<option value="${m}" ${m === bgPlan().min ? 'selected' : ''}>${m} dk</option>`).join('')}</select></div>
     <div class="setrow"><div><b>Günlük yeni cümle</b><p class="muted small">Her gün kaç yeni cümle gelsin. Tekrarların sınırı yok, zamanı gelen her cümle sorulur.</p></div>
       <select id="setNew" class="toolbar" style="border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--sheet)">${[5, 10, 15, 20, 30, 50, 100, 9999].map(n => `<option value="${n}" ${n === st.newPerDay ? 'selected' : ''}>${n === 9999 ? 'Sınırsız' : n}</option>`).join('')}</select></div>
     <div class="setrow"><div><b>Cevapta otomatik seslendir</b><p class="muted small">Cevabı açınca Almanca cümle okunur.</p></div><input type="checkbox" class="switch" id="setSpeak" ${st.autoSpeak ? 'checked' : ''} aria-label="Otomatik seslendirme"></div>
@@ -7029,7 +7030,7 @@ function resetAll() {
   for (const k of ['satzheft.act', 'satzheft.goal', 'satzheft.kseen', 'satzheft.sinav', 'satzheft.lastRehber', 'wg.srs']) { try { localStorage.removeItem(k); } catch (e) {} }
   const mine = lsJSON('wg.cards', {}); for (const c of Object.values(mine)) { c.box = 0; c.due = 0; } // yıldızlı kartlar kalır, baştan başlar
   try { localStorage.setItem('wg.cards', JSON.stringify(mine)); } catch (e) {}
-  sess = null; quiz = null; polCur = null; polRev = null; save(); render(); toast('İlerleme sıfırlandı');
+  bgDrop(); sess = null; quiz = null; polCur = null; polRev = null; save(); render(); toast('İlerleme sıfırlandı');
 }
 function openExport() {
   const json = JSON.stringify({ ...S, extra: readExtra() });
@@ -7059,7 +7060,7 @@ function openImport() {
     let o; try { o = JSON.parse($('#impTxt').value); } catch (e) { toast('Bu metin geçerli bir yedek değil.'); return; }
     if (!o || o.v !== 1 || typeof o.cards !== 'object') { toast('Bu metin geçerli bir Satzheft yedeği değil.'); return; }
     const extra = o.extra; delete o.extra;
-    writeExtra(extra); S = normalize(o); save(); closeModal(); render(); toast(extra ? 'Yedek yüklendi' : 'Eski yedek yüklendi. Kelime kartların değişmedi.');
+    bgDrop(); writeExtra(extra); S = normalize(o); save(); closeModal(); render(); toast(extra ? 'Yedek yüklendi' : 'Eski yedek yüklendi. Kelime kartların değişmedi.');
   };
 }
 
@@ -7085,7 +7086,10 @@ document.addEventListener('click', e => {
   if (!e.target.closest('#wordbar') && !e.target.closest('.w') && !$('#wordbar').hidden) hideWord();
   if (e.target.closest('[data-tapreveal]') && !e.target.closest('a,button')) { reveal(); return; }
   { const gz = e.target.closest('[data-go]'); if (gz && !e.target.closest('a') && (!e.target.closest('button') || e.target.closest('button') === gz || e.target.closest('button').dataset.go)) { tab = (e.target.closest('button') && e.target.closest('button').dataset.go) || gz.dataset.go; render(); $('#main').scrollTop = 0; return; } }
+  if (e.target.closest('[data-bgflip]') && !e.target.closest('button')) { bgHandle({ dataset: {} }, 'bgflip'); return; }
   const t = e.target.closest('button,[data-edit]'); if (!t) return;
+  if (bgHandle(t, t.dataset.act)) return;
+  if (tab === 'bugun') bgMicStop();
   if (blkHandle(t, t.dataset.act)) return;
   if (kilHandle(t, t.dataset.act)) return;
   if (insaHandle(t, t.dataset.act)) return;
@@ -7201,8 +7205,7 @@ document.addEventListener('change', e => {
   else if (t.id === 'selTopic') { S.settings.topic = t.value; save(); render(); }
   else if (t.id === 'selDir') { S.settings.dir = t.value; save(); render(); }
   else if (t.id === 'setNew') { S.settings.newPerDay = +t.value; save(); }
-  else if (t.id === 'setGoalK') { S.settings.goalK = +t.value; save(); }
-  else if (t.id === 'setGoalC') { S.settings.goalC = +t.value; save(); }
+  else if (t.id === 'setBgL' || t.id === 'setBgM') { const p = bgPlan(); if (t.id === 'setBgL') p.lvl = t.value; else p.min = +t.value; const o = bgLoad(); if (!(o && o.i >= o.q.length)) bgDrop(); S.settings.plan = p; save(); }
   else if (t.id === 'setSpeak') { S.settings.autoSpeak = t.checked; save(); }
   else if (t.id === 'setRate') { save(); }
   else if (t.dataset.deck !== undefined) {
@@ -7236,7 +7239,7 @@ if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol) && !(win
   const hadController = !!navigator.serviceWorker.controller; let swReloading = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
     if (!hadController || swReloading) return;
-    if (sess) { toast('Yeni sürüm hazır. Oturumu bitirince uygulamayı yeniden aç.'); return; }
+    if (sess || tab === 'bugun') { toast('Yeni sürüm hazır. Oturumu bitirince uygulamayı yeniden aç.'); return; }
     swReloading = true; location.reload();
   });
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
