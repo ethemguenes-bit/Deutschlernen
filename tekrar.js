@@ -10,3 +10,6 @@ window.TEKRAR = {
     r.due = ok ? d.getTime() : now;
   },
 };
+/* Kelimenin çoğulu ve örnek cümlesi (kelimeek.js, ileri.js) */
+function cogulYaz(de) { const p = ((window.KELIME_EK || {})[de] || [])[0]; return !p ? '' : p === '-' ? 'genelde tekil' : p === '*' ? 'çoğul kelime' : 'çoğulu: die ' + p; }
+function ornekCumle(de) { const e = (window.KELIME_EK || {})[de], x = (window.ILERI_EK || {})[de]; return e && e[1] ? [e[1], e[2]] : x || null; }

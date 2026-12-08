@@ -327,9 +327,11 @@ body.hide-tr .ph:not(.open) .t::after{content:'Türkçesi için dokun';display:b
 <script src="rehber/c1wort2.js"></script>
 <script src="rehber/c1wort3.js"></script>
 <script src="rehber/c1nominal.js"></script>
+<script src="rehber/pruefung.js"></script>
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="tekrar.js"></script>
+<script src="kelimeek.js"></script>
 <script src="rehber/sinavveri.js"></script>
 <script src="rehber/sinav.js"></script>
 <script>
@@ -385,7 +387,7 @@ function mergeGroups(groups) { // aynı adlı kategorileri tek grupta toplar
   for (const g of groups) { const t = out.find(x => x.title === g.title); if (t) t.items.push(...g.items); else out.push(g); }
   return out;
 }
-const BRIEF_GROUPS = [['Einladung', 'Davet, tebrik ve cevap'], ['Bitte', 'Rica, yardım ve teşekkür'], ['Entschuldigung', 'Mazeret, hastalık ve erteleme'], ['Anfrage', 'Bilgi talebi ve başvuru'], ['Beschwerde', 'Şikâyet ve reklamasyon'], ['Mitteilung', 'Arıza ve bildirim'], ['Kündigung', 'Fesih ve iptal']];
+const BRIEF_GROUPS = [['Einladung', 'Davet, tebrik ve cevap'], ['Bitte', 'Rica, yardım ve teşekkür'], ['Entschuldigung', 'Mazeret, hastalık ve erteleme'], ['Anfrage', 'Bilgi talebi ve başvuru'], ['Beschwerde', 'Şikâyet ve reklamasyon'], ['Mitteilung', 'Arıza ve bildirim'], ['Kündigung', 'Fesih ve iptal'], ['Prüfung', 'Sınav uzunluğunda örnekler']];
 function sortBriefe(list) { const o = g => { const k = BRIEF_GROUPS.findIndex(x => x[0] === g); return k < 0 ? 99 : k; }; return list.map((b, k) => [b, k]).sort((x, y) => o(x[0].g) - o(y[0].g) || x[1] - y[1]).map(x => x[0]); }
 function parseEntries(str) { // "=başlık|…" + "~bölüm" / "?noktalar" + satırlar
   const out = []; let e = null, sec = null;
@@ -484,11 +486,11 @@ function bar(title, sub, { tr = false } = {}) {
 }
 function artClass(de) { const m = /^(der|die|das) /.exec(de); return m ? 'art-' + m[1] : ''; }
 const kbild = de => (window.KELIME_BILD || {})[de];
-function phrase(de, tr, { ex, extr, term = false, art = false, img = false } = {}) {
+function phrase(de, tr, { ex, extr, term = false, art = false, img = false, pl = '' } = {}) {
   const id = reg(de, tr);
   const main = term ? `<p class="term ${art ? artClass(de) : ''}" lang="de">${esc(de)}</p>` : `<p class="de ${art ? artClass(de) : ''}" lang="de">${esc(de)}</p>`;
   const kb = img && kbild(de);
-  return `<li class="ph${kb ? ' hasimg' : ''}">${kb ? `<button class="kthumb" data-zoom="${esc(de)}" aria-label="Resmi büyüt"><img src="rehber/img/kelime/${kb}" alt="" loading="lazy" decoding="async"></button>` : ''}<div class="t" data-reveal>${main}<p class="tr">${esc(tr)}</p>${ex ? `<p class="ex" lang="de">${esc(ex)}</p><p class="tr">${esc(extr)}</p>` : ''}</div>
+  return `<li class="ph${kb ? ' hasimg' : ''}">${kb ? `<button class="kthumb" data-zoom="${esc(de)}" aria-label="Resmi büyüt"><img src="rehber/img/kelime/${kb}" alt="" loading="lazy" decoding="async"></button>` : ''}<div class="t" data-reveal>${main}${pl ? `<p class="muted small" style="margin:0">${esc(pl)}</p>` : ''}<p class="tr">${esc(tr)}</p>${ex ? `<p class="ex" lang="de">${esc(ex)}</p><p class="tr">${esc(extr)}</p>` : ''}</div>
     <div class="acts">${sayBtn(ex ? de + '. ' + ex : de)}${starBtn(id)}</div></li>`;
 }
 function phraseGroups(groups, opts = {}) {
@@ -940,7 +942,7 @@ function fillWords() {
   const el = $('#wlist'); if (!el) return;
   const lv = UI.wl || 'B1', q = norm(UI.q || '');
   const groups = D.words.filter(g => g.lvl === lv).map(g => ({ ...g, items: g.items.filter(([de, tr]) => !q || norm(de).includes(q) || norm(tr).includes(q)) })).filter(g => g.items.length);
-  el.innerHTML = groups.length ? groups.map(g => `<div class="grp">${esc(g.title)}<span>${g.items.length}</span></div><ul class="list">${g.items.map(([de, tr]) => phrase(de, tr, { art: true, img: true })).join('')}</ul>`).join('') : '<p class="empty">Sonuç yok.</p>';
+  el.innerHTML = groups.length ? groups.map(g => `<div class="grp">${esc(g.title)}<span>${g.items.length}</span></div><ul class="list">${g.items.map(([de, tr]) => (x => phrase(de, tr, { art: true, img: true, pl: cogulYaz(de), ex: x && x[0], extr: x && x[1] }))(ornekCumle(de))).join('')}</ul>`).join('') : '<p class="empty">Sonuç yok.</p>';
 }
 
 /* Ders */
@@ -1079,7 +1081,7 @@ function renderStudy() {
   const c = S.cards[S.i], front = S.dir === 'de' ? c.de : c.tr, back = S.dir === 'de' ? c.tr : c.de;
   return bar(S.deck.de, `${S.i + 1} / ${S.cards.length}`) + `<main class="wrap stack">
     <div class="prog"><i style="width:${(S.i / S.cards.length) * 100}%"></i></div>
-    <section class="card fc" data-flip>${kbild(c.de) && (S.flip || S.dir === 'tr') ? `<img class="fcimg" src="rehber/img/kelime/${kbild(c.de)}" alt="" decoding="async">` : ''}<div class="front" ${S.dir === 'de' ? 'lang="de"' : ''}>${esc(front)}</div>${S.flip ? `<div class="back" ${S.dir === 'tr' ? 'lang="de"' : ''}>${esc(back)}</div>` : '<div class="hint">Cevabı görmek için dokun</div>'}</section>
+    <section class="card fc" data-flip>${kbild(c.de) && (S.flip || S.dir === 'tr') ? `<img class="fcimg" src="rehber/img/kelime/${kbild(c.de)}" alt="" decoding="async">` : ''}<div class="front" ${S.dir === 'de' ? 'lang="de"' : ''}>${esc(front)}</div>${S.flip ? `<div class="back" ${S.dir === 'tr' ? 'lang="de"' : ''}>${esc(back)}</div>` : '<div class="hint">Cevabı görmek için dokun</div>'}${S.flip ? `${cogulYaz(c.de) ? `<div class="hint">${esc(cogulYaz(c.de))}</div>` : ''}${(x => x ? `<p class="ex" lang="de">${esc(x[0])}</p><div class="hint">${esc(x[1])}</div>` : '')(ornekCumle(c.de))}` : ''}</section>
     ${S.flip ? `<div class="fcbtns"><button class="btn bad" data-grade="0">Bilmedim</button><button class="btn good" data-grade="1">Bildim</button></div>` : `<button class="btn pri" data-flip>Cevabı göster</button>`}
     <button class="btn" data-say="${esc(c.de)}">${I.play} Almancasını dinle</button>
     ${S.deck.id !== 'mine' ? '<p class="muted small" style="text-align:center;margin:0">"Bilmedim" dediğin kartlar otomatik olarak Kartlarım\'a eklenir.</p>' : ''}
