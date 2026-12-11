@@ -164,3 +164,63 @@ Yakını cezaevinde olan ailenin temel ihtiyacına destek olmak suç değildir. 
 
 Hukuk, somut delille hesap sormalı... insani yardımı suçlamalardan korumalıdır.
 ```
+
+---
+
+## 10. Duygu talimatlı seslendirme (ElevenLabs, 30 sn versiyon)
+
+**Model:** Eleven v3 (köşeli parantezli duygu etiketlerini yalnızca bu model okur).
+**Ayarlar:** Stability **Natural** (ya da ~45), Similarity ~75, Speed ~0.95.
+**Ses:** Olgun, sıcak, ciddi; bağırmayan ama kararlı bir ton. Haber spikeri gibi değil, "bir tanığın anlatımı" gibi.
+
+```
+[serious] Yüz on sekiz kişi gözaltına alındı. [pause] [quietly] Delil... [slow] bir market fişi mi?
+
+[matter-of-fact] Otuz dokuz ilde düzenlenen operasyonlarda yüz on sekiz kişi yakalandı, altmış kişi tutuklandı. [slight emphasis] Maddi destek iddiaları da soruşturmalara konu edildi.
+
+[sad] Kirası... mutfak alışverişi için gönderilen para... [pause] suç sayılıyor. [frustrated, restrained] Bir çocuğun karnını doyurmakla bir örgütü finanse etmek arasındaki fark... nasıl görmezden geliniyor?
+
+[firm] Yakını cezaevinde olan ailenin temel ihtiyacına destek olmak suç değildir. [softly] Aksini söylemek aileyi yalnızlaştırır, dayanışmayı zedeler.
+
+[determined] Hukuk, somut delille hesap sormalı... [warm] insani yardımı suçlamalardan korumalıdır.
+```
+
+**Model v2 (Multilingual v2) kullanırsanız:** Etiketleri silin, duraklamalar için `<break time="0.8s" />` kullanın:
+```
+Yüz on sekiz kişi gözaltına alındı. <break time="0.6s" /> Delil... bir market fişi mi? <break time="0.9s" />
+Otuz dokuz ilde düzenlenen operasyonlarda yüz on sekiz kişi yakalandı, altmış kişi tutuklandı. Maddi destek iddiaları da soruşturmalara konu edildi. <break time="0.8s" />
+Kirası, mutfak alışverişi için gönderilen para... <break time="0.5s" /> suç sayılıyor. Bir çocuğun karnını doyurmakla bir örgütü finanse etmek arasındaki fark nasıl görmezden geliniyor? <break time="0.8s" />
+Yakını cezaevinde olan ailenin temel ihtiyacına destek olmak suç değildir. Aksini söylemek aileyi yalnızlaştırır, dayanışmayı zedeler. <break time="0.8s" />
+Hukuk, somut delille hesap sormalı; insani yardımı suçlamalardan korumalıdır.
+```
+
+**İpuçları:**
+- 3–4 kez üretin ve en doğal olanı seçin; v3 her seferinde biraz farklı yorumlar.
+- "Delil... bir market fişi mi?" cümlesi videonun kancası: yavaş ve alçak sesle söylenmeli. Olmadıysa yalnızca bu cümleyi ayrıca üretin.
+- İndirirken **MP3 44.1 kHz** seçin.
+
+---
+
+## 11. ChatGPT ile görsel üretimi (30 sn versiyon)
+
+**Nasıl kullanılacak:** Görseller beyaz zemine yumuşak geçişle (alttan/kenarlardan beyaza eriyerek) yerleştirilir; yazılar görselin üstündeki boş beyaz alanda kalır. Tasarımın sade, beyaz karakteri korunur.
+
+**Her prompta eklenecek ortak stil satırı** (tutarlılık için):
+> *Style: high-key, soft natural daylight, clean off-white background, minimal, warm but restrained colors, documentary still-life photography, lots of empty white space in the top third, no text, no letters, no logos, no faces.*
+
+**Boyut:** ChatGPT'de **dikey (2:3, 1024×1536)** isteyin.
+
+| # | Sahne | Prompt (İngilizce önerilir) |
+|---|---|---|
+| 1 | Hook (0–3 sn) | `A crumpled supermarket receipt lying on a clean white table, close-up, soft shadow, a single red evidence tag clipped to its corner like in a police evidence bag, top third of the image empty white. [stil satırı]` |
+| 2 | Rakamlar (3–8 sn) | `Minimalist flat map of Turkey drawn with a thin light-grey line on off-white paper, 39 small red dots spread across the provinces, editorial infographic look, large empty white margin at the top. [stil satırı]` |
+| 3 | Sofra (8–18 sn) | `A humble kitchen table seen from above: half a loaf of bread, a bottle of milk, a small bag of rice, a child's school notebook and a folded rent receipt; a small child's hand reaching for the bread from the edge of the frame. [stil satırı]` |
+| 4 | Yalnızlık (18–25 sn) | `A small family dinner table set for four in a bright white room, one wooden chair empty and pushed back, one plate untouched, a child's cup on the table, quiet and lonely mood. [stil satırı]` |
+| 5 | Kapanış (25–30 sn) | `Close-up of an adult hand gently giving a piece of bread to a small child's open hand, soft morning light, dignified and hopeful, clean white background. [stil satırı]` |
+
+**ChatGPT'ye ek talimat (ilk mesaja yazın):**
+> "Bu 5 görseli aynı seride, aynı ışık ve renk tonunda üret. Görsellerde kesinlikle yazı, harf, logo, bayrak, polis, kelepçe veya tanınabilir yüz olmasın. Her görselin üst üçte biri boş ve beyaz kalsın."
+
+**Kaçınılacaklar:** Karanlık/korku estetiği, gerçek kişilere benzeyen yüzler, sahte belge/resmî evrak görüntüsü, tanınabilir kurum logoları.
+
+Görselleri (PNG/JPG) gönderdiğinizde 30 sn videoya yerleştirip seslendirmeyle senkronlayacağım.
