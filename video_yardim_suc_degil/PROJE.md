@@ -113,3 +113,22 @@ Minimal, serious instrumental, 55 seconds, no vocals. Soft felt piano with low s
 1. Görselleri üretip gönderin (1–4, hepsi isteğe bağlı).
 2. ElevenLabs seslendirmesini **MP3** olarak indirip gönderin.
 3. Sahneleri sesin zamanlamasına göre ayarlayıp görselleri, sesi ve müziği birleştireceğim.
+
+---
+
+## 8. Konuşmalı versiyon (`yardim_suc_degil_konusmali.mp4`, 52 sn)
+
+Konuşma videosundaki en güçlü cümleler, beyaz zeminli sahnelerle birleştirildi. Konuşmacının gerçek sesi kullanıldı, müzik altında hafifçe çalıyor.
+
+| Video | Kaynak video | Sahne |
+|---|---|---|
+| 0:00–0:04 | 16,9–21,3 sn | **Hook:** "Bir çocuğun sofrası nasıl terörün finansmanı olur?" + "…farkı göremiyor muyuz?" |
+| 0:04–0:11 | — (müzik) | Rakamlar: 39 il · 118 gözaltı · 60 tutuklama · 31 adli kontrol → "Peki ya gerekçeler?" |
+| 0:11–0:17 | 10,9–16,5 sn | Fiş + damga: "Kirası, mutfak alışverişi için gönderilen para…" |
+| 0:17–0:29 | 31,3–43,3 sn | "Somut delil nerede?" Para kime, ne amaçla verilmiş? |
+| 0:29–0:33 | 60,8–64,8 sn | "Çocuklara bu mu denecek?" |
+| 0:33–0:40 | 87,9–95,6 sn | "Dayanışma nerede?" Yalnızlaştırıyor, uzaklaştırıyor |
+| 0:40–0:47 | 100,8–107,9 sn | "Hangi adalet?" Büyük paraların hesabı |
+| 0:47–0:52 | — (müzik) | Kapanış: "Somut delil şart, yardım eline dokunulmasın." |
+
+Videonun ilk 10 saniyesi (kırmızı başlık animasyonu) kullanılmadı. Konuşmacının videosu, gömülü altyazılar görünmeyecek şekilde üst kısımdan kare olarak kırpıldı ve altına zamanlanmış yeni altyazı eklendi.
