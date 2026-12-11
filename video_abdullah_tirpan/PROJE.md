@@ -33,7 +33,7 @@
 
 [wistful] Hani sanmıştık ki ölüm hatırlanır... [gentle emphasis] vakit geçmeden helallik istenir.
 
-[sad, restrained] Yetmiş üç yaşında, ağır hastalıklarına rağmen tahliye edilmeyen ve hayatını kaybeden Abdullah Tırpan... [firm, low] Ölüme giden yolun adı ihmal olunca, sözün ağırlığı ikiye katlanıyor.
+[sad, restrained] Yetmiş üç yaşında, ağır hastalıklarına rağmen tahliye edilmeyen ve hayatını kaybeden Abdullah Tırpan... [firm, low] İhmal mi... [pause] adaletsizlik mi?
 
 [slow, hopeful, poetic] Bugünlerden geriye... bir yarına gidenler kalır... [pause] bir de yarınlar için direnenler.
 ```
