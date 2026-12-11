@@ -132,3 +132,35 @@ Konuşma videosundaki en güçlü cümleler, beyaz zeminli sahnelerle birleştir
 | 0:47–0:52 | — (müzik) | Kapanış: "Somut delil şart, yardım eline dokunulmasın." |
 
 Videonun ilk 10 saniyesi (kırmızı başlık animasyonu) kullanılmadı. Konuşmacının videosu, gömülü altyazılar görünmeyecek şekilde üst kısımdan kare olarak kırpıldı ve altına zamanlanmış yeni altyazı eklendi.
+
+---
+
+## 9. 30 saniyelik versiyon (`yardim_suc_degil_30sn.mp4`)
+
+Ekranda akan metinle çalışıyor; seslendirme olmadan da anlaşılır. Geçici müzik: "Quiet Vigil" (22.–52. sn).
+
+**Hook:** "118 kişi gözaltına alındı." → *"Delil: bir market fişi mi?"*
+
+| Süre | Ekran |
+|---|---|
+| 0:00–0:03 | Hook |
+| 0:03–0:08 | 39 İL · 118 YAKALAMA · 60 TUTUKLAMA · +31 adli kontrol · "maddi destek" iddiası |
+| 0:08–0:18 | "Bir çocuğun sofrası nasıl suç olur?" Fiş + "TERÖRÜN FİNANSMANI"? damgası · "Kira. Mutfak alışverişi. Suç sayılıyor." · "Bir çocuğu doyurmak ≠ bir örgütü finanse etmek" |
+| 0:18–0:25 | "Somut delil nerede?" yalnızlık · korku · haksız suçlama · "…destek olmak suç değildir." |
+| 0:25–0:30 | "Somut delil şart, yardım eline dokunulmasın." |
+
+### ElevenLabs seslendirme metni (30 sn)
+
+Hız ~1.0. Tek parça halinde seslendirin; `...` kısa duraklamadır.
+
+```
+Yüz on sekiz kişi gözaltına alındı. Delil... bir market fişi mi?
+
+Otuz dokuz ilde düzenlenen operasyonlarda yüz on sekiz kişi yakalandı, altmış kişi tutuklandı. Maddi destek iddiaları da soruşturmalara konu edildi.
+
+Kirası, mutfak alışverişi için gönderilen para... suç sayılıyor. Bir çocuğun karnını doyurmakla bir örgütü finanse etmek arasındaki fark nasıl görmezden geliniyor?
+
+Yakını cezaevinde olan ailenin temel ihtiyacına destek olmak suç değildir. Aksini söylemek aileyi yalnızlaştırır, dayanışmayı zedeler.
+
+Hukuk, somut delille hesap sormalı... insani yardımı suçlamalardan korumalıdır.
+```
