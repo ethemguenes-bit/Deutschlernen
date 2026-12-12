@@ -166,6 +166,6 @@ Kullanılmayan kısımlar: tartışma kısmı ("vicdansızsın", "yuh sana"). Ka
 ## Bozdağ vurgulu yeni tasarım (Gergerlioğlu ile başlıyor)
 
 - `yusuf_kerim_bozdag.mp4` (50,5 sn): sade versiyon.
-- `yusuf_kerim_bozdag_haber.mp4` (50,5 sn): sansasyonel haber tarzı. Her cümlede hızlı kamera zoom'u, sert cümlelerde sarsıntı; Bozdağ karesinde üç kez yüze zoom, beyaz flaş, darbe sesi, siyah-beyaz dondurma ve "BEKİR / BOZDAĞ" yazısı. Kayan haber bandı, kelime kelime altyazı.
+- `yusuf_kerim_bozdag_haber.mp4` (59 sn, kapanışta ElevenLabs sesi): sansasyonel haber tarzı. Her cümlede hızlı kamera zoom'u, sert cümlelerde sarsıntı; Bozdağ karesinde üç kez yüze zoom, beyaz flaş, darbe sesi, siyah-beyaz dondurma ve "BEKİR / BOZDAĞ" yazısı. Kayan haber bandı, kelime kelime altyazı.
 - Konuşmanın 0:00–0:44,9 bölümü kullanıldı (0:18–0:21 arası net anlaşılmadığı için çıkarıldı). "Ne biçim adamsın, yuh sana diyorum" kısmı dahil edilmedi.
 - Bozdağ, Gergerlioğlu'nun "oradan bağırıp duruyorsun" dediği anda görünen oturum başkanı (TBMM Başkanvekili). Gergerlioğlu'nun ona seslendiği cümlelerde köşede "→ Bekir Bozdağ'a" etiketli küçük fotoğrafı görünüyor.
