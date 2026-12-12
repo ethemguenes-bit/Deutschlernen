@@ -49,3 +49,13 @@ Boyut: **dikey 9:16**. Görsellerde yüz ve yazı olmasın. Sahne promptunun son
 - **B · Çocuk Defteri:** `Style: a child's crayon and colored-pencil drawing on lined notebook paper, naive hand-drawn style, simple shapes, bright but soft colors, white paper background.`
 - **C · Gece Lambası:** `Style: night scene, deep navy blue shadows, a single warm bedside lamp glow, cinematic, moody, soft film grain, lots of dark empty space at the top.`
 - **D · Dosya / Belgesel:** `Style: documentary photograph, slightly desaturated, muted earthy tones, natural light, realistic, printed-photo look with subtle grain.`
+
+### E · Pastel Boya / Çizgi Film (yeni öneri)
+Stil satırı (her sahne promptunun sonuna):
+`Style: soft hand-drawn 2D animated film look, oil pastel and crayon texture on warm paper, gentle pastel palette (blush pink, lavender, mint, cream), rounded simple shapes, visible crayon strokes, storybook illustration, calm and tender mood, no text, lots of empty space in the top third, vertical 9:16.`
+
+Ek sahne (Sahne 1 – açılış):
+`A small cozy child's room drawn in pastel crayon, a little bed with a pink blanket, a teddy bear sitting alone, a window with soft daylight, toys on the floor, nobody in the room.`
+
+Elif Nur'un fotoğrafından illüstrasyon (isteğe bağlı, aileden izin alınarak):
+Fotoğrafı ChatGPT'ye yükleyip: `Turn this photo of a little girl into a soft pastel crayon storybook illustration. Keep her long curly dark hair, the turquoise dress and the green-white flower details. Gentle, respectful, warm cream background, no text.`
