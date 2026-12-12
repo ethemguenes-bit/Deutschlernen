@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tasarım terimleri</title>
+<meta name="claude:search" content="Tasarım terimleri uygulaması: sosyal medya gönderisi, görsel ve video için tasarım, renk, tipografi, düzen, kamera dili, görsel stil, dosya, baskı ve marka terimleri Türkçe ve İngilizce. Aranabilir sözlük, çevrilen çalışma kartları, çoktan seçmeli test ve yapay zekâ görsel/video araçları için adım adım prompt oluşturucu. Beyaz zemin, siyah yazı ve kırmızı vurgulu İsviçre stili bir görünüm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151514);--ink:light-dark(#111,#f2f2ee);--mute:light-dark(#5d5d58,#a9a9a2);--line:light-dark(#d8d8d4,#34342f);--panel:light-dark(#f3f3f0,#1f1f1d);--red:#e30613;--redt:light-dark(#e30613,#ff4a52);--yel:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--redt);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+header{border-bottom:2px solid var(--ink)}
+header .wrap{display:flex;align-items:center;gap:12px;padding-block:14px}
+.logo{width:34px;height:34px;flex:none}
+h1{font-size:20px;line-height:1.1;margin:0;font-weight:800}
+header small{color:var(--mute);font-size:13px;display:block}
+h2{font-size:clamp(30px,6vw,46px);line-height:1.05;margin:28px 0 6px;font-weight:800}
+h3{font-size:20px;margin:26px 0 8px;line-height:1.2}
+p{margin:6px 0 12px}
+.mute{color:var(--mute)}
+nav.tabs{position:fixed;inset:auto 0 0 0;background:var(--bg);border-top:2px solid var(--ink);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));z-index:10;padding-bottom:env(safe-area-inset-bottom)}
+nav.tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 4px 10px;text-decoration:none;color:var(--mute);font-size:13px;font-weight:700;min-height:60px}
+nav.tabs a svg{width:22px;height:22px}
+nav.tabs a.on{color:var(--ink);box-shadow:inset 0 4px 0 var(--red)}
+@media(min-width:900px){nav.tabs{position:sticky;top:0;inset:auto;border-top:0;border-bottom:1px solid var(--line);grid-template-columns:repeat(4,auto);justify-content:start;padding-inline:max(16px,calc(50vw - 504px))}nav.tabs a{flex-direction:row;padding:12px 18px;min-height:48px;font-size:15px}nav.tabs a.on{box-shadow:inset 0 -4px 0 var(--red)}body{padding-bottom:40px}}
+section.view{display:none}section.view.on{display:block}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;margin-top:22px}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}}
+.frame{position:relative;aspect-ratio:4/3;background:var(--ink);color:var(--bg);overflow:hidden}
+.frame .g{position:absolute;inset:0;background:linear-gradient(90deg,transparent calc(33.33% - 1px),rgba(255,255,255,.28) calc(33.33% - 1px) 33.33%,transparent 33.33% calc(66.66% - 1px),rgba(255,255,255,.28) calc(66.66% - 1px) 66.66%,transparent 66.66%),linear-gradient(transparent calc(33.33% - 1px),rgba(255,255,255,.28) calc(33.33% - 1px) 33.33%,transparent 33.33% calc(66.66% - 1px),rgba(255,255,255,.28) calc(66.66% - 1px) 66.66%,transparent 66.66%)}
+:root[data-theme=dark] .frame .g,:root:not([data-theme=light]) .frame .g{}
+.frame .dot{position:absolute;left:66.66%;top:33.33%;width:18px;height:18px;margin:-9px;border-radius:50%;background:var(--red)}
+.frame .t{position:absolute;left:6%;right:6%;bottom:7%}
+.frame .k{font-size:13px;opacity:.75;font-weight:700}
+.frame .w{font-size:clamp(28px,5.4vw,46px);font-weight:800;line-height:1.05;margin:4px 0}
+.frame .e{color:var(--yel);font-weight:700;font-size:18px}
+.frame .d{font-size:15px;opacity:.85;margin-top:6px;max-width:44ch}
+.corner{position:absolute;width:22px;height:22px;border:0 solid var(--bg)}
+.c1{top:12px;left:12px;border-top-width:3px;border-left-width:3px}.c2{top:12px;right:12px;border-top-width:3px;border-right-width:3px}
+.rec{position:absolute;top:14px;left:44px;font-size:12px;font-weight:700;letter-spacing:.02em}.rec::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--red);margin-right:6px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink);margin-top:14px}
+.stats div{padding:10px 0}.stats b{display:block;font-size:30px;line-height:1.1}.stats span{font-size:13px;color:var(--mute)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{border:2px solid var(--ink);background:var(--bg);color:var(--ink);padding:10px 16px;min-height:44px;font-weight:700}
+.btn.p{background:var(--ink);color:var(--bg)}a.btn{text-decoration:none;display:inline-flex;align-items:center}
+.btn.r{background:var(--red);border-color:var(--red);color:#fff}
+.btn:disabled{opacity:.4;cursor:default}
+.search{display:flex;gap:8px;margin:22px 0 10px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5;border-bottom:1px solid var(--line)}
+@media(min-width:900px){.search{top:48px}}
+.search input{flex:1;font-size:16px;padding:10px 12px;border:2px solid var(--ink);background:var(--bg);min-height:46px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:thin}
+.chip{flex:none;border:1.5px solid var(--line);background:var(--bg);padding:7px 12px;min-height:40px;font-size:14px;font-weight:600;border-radius:999px}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip.red.on{background:var(--red);border-color:var(--red);color:#fff}
+.ch{border-top:2px solid var(--ink);margin-top:34px;padding-top:4px}
+.ch h2{margin-top:10px}
+.ch .en{color:var(--redt);font-weight:700}
+.terms{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 22px}
+.term{border-bottom:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px}
+.term .tr{font-weight:800;font-size:17px}
+.term .eng{color:var(--redt);font-weight:700;font-size:15px}
+.term .ds{grid-column:1/-1;font-size:15px}
+.term .x{grid-column:1/-1;font-size:14px;color:var(--mute)}
+.term .x b{color:var(--ink);font-weight:600}
+.ic{border:0;background:none;width:40px;height:40px;display:grid;place-items:center;color:var(--mute);padding:0}
+.ic svg{width:20px;height:20px}
+.ic.on{color:var(--red)}
+.acts{display:flex;grid-row:1/3;grid-column:2;align-self:start}
+.note{background:var(--panel);padding:12px 14px;margin:14px 0;font-size:15px;border-left:4px solid var(--red)}
+.list{margin:8px 0;padding:0;list-style:none}
+.list li{padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.list li b{font-weight:800}
+.sw{display:flex;height:46px;margin:10px 0 4px;border:2px solid var(--ink)}
+.sw div{display:flex;align-items:end;padding:4px 6px;font-size:12px;font-weight:700}
+.pal{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.pal span{padding:6px 10px;font-size:13px;font-weight:700;color:#fff}
+.ratios{display:flex;gap:14px;align-items:end;flex-wrap:wrap;margin:10px 0}
+.ratios div{border:2px solid var(--ink);display:grid;place-items:center;font-size:12px;font-weight:700}
+.empty{padding:30px 0;color:var(--mute)}
+mark{background:var(--yel);color:#111}
+/* cards */
+.card{perspective:1200px;margin:16px auto;max-width:560px;cursor:pointer}
+.card .in{position:relative;min-height:300px;transition:transform .45s;transform-style:preserve-3d}
+.card.f .in{transform:rotateY(180deg)}
+.card .s{position:absolute;inset:0;backface-visibility:hidden;border:2px solid var(--ink);padding:22px;display:flex;flex-direction:column;justify-content:center;background:var(--bg)}
+.card .b{transform:rotateY(180deg);background:var(--ink);color:var(--bg)}
+.card .b .eng2{color:var(--yel)}
+.card .big{font-size:clamp(26px,6vw,38px);font-weight:800;line-height:1.1}
+.card .lab{font-size:13px;font-weight:700;color:var(--mute);margin-bottom:8px}
+.card .b .lab{color:inherit;opacity:.7}
+.card .sm{font-size:15px;margin-top:10px}
+.prog{height:6px;background:var(--line);margin:8px 0}.prog i{display:block;height:100%;background:var(--red)}
+.ctl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:560px;margin:0 auto}
+.set{background:var(--panel);padding:14px;margin:14px 0}
+.set label{font-size:13px;font-weight:700;color:var(--mute);display:block;margin:6px 0 4px}
+select{font-size:16px;padding:9px;border:2px solid var(--ink);background:var(--bg);min-height:44px;width:100%}
+/* quiz */
+.q{max-width:640px;margin:0 auto}
+.q .qq{font-size:clamp(22px,4.5vw,30px);font-weight:800;line-height:1.2;margin:10px 0 16px}
+.opt{display:block;width:100%;text-align:left;border:2px solid var(--ink);background:var(--bg);padding:12px 14px;margin:8px 0;min-height:52px;font-weight:600}
+.opt.ok{background:#0a7d3b;border-color:#0a7d3b;color:#fff}
+.opt.no{background:var(--red);border-color:var(--red);color:#fff}
+.res{font-size:64px;font-weight:800;line-height:1}
+/* prompt */
+.step{border-top:2px solid var(--ink);padding:10px 0 6px;margin-top:16px}
+.step h3{margin:4px 0 2px;display:flex;gap:10px;align-items:baseline}
+.step h3 span{background:var(--red);color:#fff;font-size:14px;min-width:26px;height:26px;display:inline-grid;place-items:center}
+.step p{font-size:14px;color:var(--mute);margin:0 0 6px}
+.wrapchips{display:flex;flex-wrap:wrap;gap:6px}
+.out{position:sticky;bottom:72px;background:var(--ink);color:var(--bg);padding:14px;margin-top:20px;z-index:4}
+@media(min-width:900px){.out{bottom:12px}}
+.out code{display:block;font:600 16px/1.45 "Hanken Grotesk",sans-serif;min-height:24px}
+.out .row{margin-top:10px}
+.out .btn{border-color:var(--bg);background:transparent;color:var(--bg)}
+.out .btn.r{background:var(--red);border-color:var(--red);color:#fff}
+.tpl{border:2px solid var(--ink);padding:14px;margin:12px 0}
+.tpl h4{margin:0 0 8px;font-size:17px}
+.tpl .txt{background:var(--panel);padding:10px;font-size:15px;margin:8px 0}
+.tpl .txt em{font-style:normal;background:var(--yel);color:#111;padding:0 3px}
+.tpl input,.pin{font-size:16px;padding:9px 10px;border:2px solid var(--ink);background:var(--bg);width:100%;min-height:44px;margin:4px 0}
+.seg{display:inline-flex;border:2px solid var(--ink)}
+.seg button{border:0;background:var(--bg);padding:8px 14px;min-height:40px;font-weight:700}
+.seg button.on{background:var(--ink);color:var(--bg)}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--red);color:#fff;padding:10px 16px;font-weight:700;opacity:0;transition:opacity .2s;pointer-events:none;z-index:20}
+.toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){.card .in,.toast{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<svg class="logo" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" fill="#111"/><path d="M11.3 0v34M22.6 0v34M0 11.3h34M0 22.6h34" stroke="#fff" stroke-opacity=".35"/><circle cx="22.6" cy="11.3" r="4" fill="#e30613"/></svg>
+<div><h1>Tasarım terimleri</h1><small>Gönderi, görsel ve video için cep sözlüğü</small></div>
+</div></header>
+
+<nav class="tabs" id="tabs">
+<a href="#sozluk" data-v="sozluk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h11a3 3 0 0 1 3 3v12H7a3 3 0 0 1-3-3z"/><path d="M8 9h6M8 13h6"/></svg>Sözlük</a>
+<a href="#kartlar" data-v="kartlar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="14" height="14"/><path d="M7 3h14v14"/></svg>Kartlar</a>
+<a href="#test" data-v="test"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>Test</a>
+<a href="#prompt" data-v="prompt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="13" height="12"/><path d="m16 10 5-3v10l-5-3"/></svg>Prompt</a>
+</nav>
+
+<main class="wrap">
+<section class="view" id="v-sozluk">
+  <div class="hero">
+    <div class="frame" id="daily" role="button" tabindex="0" aria-label="Günün terimi, değiştirmek için dokun">
+      <div class="g"></div><div class="dot"></div><i class="corner c1"></i><i class="corner c2"></i><span class="rec">Günün terimi</span>
+      <div class="t"><div class="k" id="dk"></div><div class="w" id="dw"></div><div class="e" id="de"></div><div class="d" id="dd"></div></div>
+    </div>
+    <div>
+      <p>Sosyal medya gönderisi, görsel ve video hazırlarken gereken temel terimler. Her terim Türkçe adı ve İngilizce karşılığıyla. Yapay zekâ görsel ve video araçlarına (Midjourney, Runway, Kling, Sora vb.) komut yazarken İngilizce terimi kullan.</p>
+      <div class="stats"><div><b id="sTerm">0</b><span>terim</span></div><div><b id="sCh">0</b><span>bölüm</span></div><div><b id="sKnow">0</b><span>biliyorum</span></div></div>
+      <div class="row" style="margin-top:12px"><a class="btn p" href="#kartlar" style="text-decoration:none">Kartlarla çalış</a><a class="btn" href="#prompt" style="text-decoration:none">Prompt kur</a></div>
+    </div>
+  </div>
+  <div class="search"><input id="q" type="search" placeholder="Ara: bokeh, kontrast, taşma payı…" aria-label="Terim ara" autocomplete="off"></div>
+  <div class="chips" id="chapChips"></div>
+  <div id="dict"></div>
+</section>
+
+<section class="view" id="v-kartlar">
+  <h2>Kartlar</h2>
+  <p class="mute">Karta dokun, çevir. Bildiklerin ayrılır, bilmediklerin tekrar gelir.</p>
+  <div class="set">
+    <label for="cSet">Deste</label><select id="cSet"></select>
+    <label>Yön</label>
+    <div class="seg" id="cDir"><button data-d="tr" class="on">Türkçe → English</button><button data-d="en">English → Türkçe</button></div>
+  </div>
+  <div id="cardBox"></div>
+</section>
+
+<section class="view" id="v-test">
+  <h2>Test</h2>
+  <p class="mute">10 soru. Anlamı verilen terimi veya terimin karşılığını bul.</p>
+  <div class="set">
+    <label for="tSet">Bölüm</label><select id="tSet"></select>
+    <label>Soru türü</label>
+    <div class="seg" id="tMode"><button data-m="mix" class="on">Karışık</button><button data-m="en">İngilizcesi</button><button data-m="ds">Anlamından</button></div>
+    <div style="margin-top:12px"><button class="btn r" id="tStart">Teste başla</button></div>
+  </div>
+  <div id="quiz" class="q"></div>
+</section>
+
+<section class="view" id="v-prompt">
+  <h2>Prompt oluşturucu</h2>
+  <p class="mute">İyi bir komutun sırası: çekim ölçeği, açı, hareket, konu ve sahne, lens ve ışık, format. Seç, yaz, kopyala.</p>
+  <div class="row"><div class="seg" id="pKind"><button data-k="foto" class="on">Fotoğraf</button><button data-k="video">Video</button></div><button class="btn" id="pReset">Temizle</button><button class="btn" id="pRand">Rastgele</button></div>
+  <div id="steps"></div>
+  <div class="out"><code id="pOut"></code><div class="row"><button class="btn r" id="pCopy">Kopyala</button><span id="pLen" style="font-size:13px;opacity:.7"></span></div></div>
+  <h3 style="margin-top:36px">Hazır prompt kalıpları</h3>
+  <p class="mute">Boşlukları kendi konunla doldur, kopyala.</p>
+  <div id="tpls"></div>
+  <h3>Hikâye / Reels ölçüleri</h3>
+  <div class="ratios" id="ratios"></div>
+</section>
+</main>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+// ---------- DATA (kitapçıktan) ----------
+const CH=[
+{id:'ilke',t:'Temel tasarım ilkeleri',en:'Design principles',intro:'İyi bir gönderi bu ilkelere dayanır; tasarım dağınık görünüyorsa sorun genelde bunlardan birindedir.',parts:[{cols:['Anlamı','Gönderide uygulama'],items:[
+['Görsel hiyerarşi','Visual hierarchy','En önemli öğe ilk görülür','Başlık en büyük, sonra görsel, en son küçük detaylar'],
+['Kontrast','Contrast','Öğeler arasındaki belirgin fark','Koyu zemin + açık yazı; büyük + küçük'],
+['Denge','Balance','Görsel ağırlığın dağılımı','Simetrik (resmî) veya asimetrik (dinamik)'],
+['Hizalama','Alignment','Öğelerin ortak bir çizgiye oturması','Tüm metinler sola veya ortaya; karışık hizalama yapma'],
+['Yakınlık','Proximity','İlgili öğeler yan yana durur','Başlık ile alt başlık yakın, logo ayrı köşede'],
+['Tekrar / Tutarlılık','Repetition / Consistency','Aynı renk, font ve düzenin tekrar kullanılması','Her gönderide aynı şablon = tanınan marka'],
+['Beyaz alan','White space / Negative space','Öğeler arasındaki boşluk','Kalabalık yerine nefes alan tasarım'],
+['Odak noktası','Focal point','Gözün ilk gittiği yer','Gönderide tek bir odak olsun'],
+['Vurgu','Emphasis','Bir öğeyi öne çıkarmak','Renkli kelime, kalın yazı, etiket bandı'],
+['Birlik','Unity','Tüm öğelerin bir bütün gibi görünmesi','Az renk, az font, ortak stil'],
+['Ritim','Rhythm','Tekrarlanan öğelerle oluşan akış','Carousel gönderilerde aynı düzen'],
+['Ölçek / Oran','Scale / Proportion','Öğelerin birbirine göre büyüklüğü','Ana mesaj diğerlerinden en az 2 kat büyük']]}]},
+{id:'renk',t:'Renk terimleri',en:'Color',intro:'Renk, gönderinin ilk saniyede verdiği duyguyu belirler. Bir marka için 2–3 ana renk yeterlidir.',parts:[
+{h:'Rengin özellikleri',cols:['Anlamı'],items:[
+['Renk tonu','Hue','Rengin kendisi: kırmızı, mavi, yeşil'],
+['Doygunluk','Saturation','Rengin canlılığı; düşük doygunluk = gri, soluk'],
+['Parlaklık / Değer','Brightness / Value','Rengin açıklığı-koyuluğu'],
+['Açık ton','Tint','Renge beyaz eklenmiş hali (pastel)'],
+['Koyu ton','Shade','Renge siyah eklenmiş hali'],
+['Gri ton','Tone','Renge gri eklenmiş hali'],
+['Sıcak renkler','Warm colors','Kırmızı, turuncu, sarı: enerji, aciliyet'],
+['Soğuk renkler','Cool colors','Mavi, yeşil, mor: güven, sakinlik'],
+['Nötr renkler','Neutral colors','Siyah, beyaz, gri, bej: zemin ve metin için'],
+['Renk paleti','Color palette','Markanın sabit renk seti'],
+['Gradyan','Gradient','Bir renkten diğerine yumuşak geçiş'],
+['Monokrom','Monochrome','Tek rengin tonlarıyla tasarım']]},
+{h:'Renk uyumları (Color harmonies)',sub:'Renk çemberine göre seçilir.',cols:['Anlamı'],viz:'harm',items:[
+['Tamamlayıcı','Complementary','Çemberde karşı renkler (mavi + turuncu). En güçlü kontrast.'],
+['Benzer','Analogous','Yan yana renkler (mavi + turkuaz + yeşil). Uyumlu, sakin.'],
+['Üçlü','Triadic','Eşit aralıklı üç renk. Canlı, dengeli.'],
+['Bölünmüş tamamlayıcı','Split-complementary','Bir renk + karşısının iki komşusu. Kontrastlı ama daha yumuşak.'],
+['60-30-10 kuralı','60-30-10 rule','%60 ana renk (zemin), %30 ikinci renk, %10 vurgu rengi.']]},
+{h:'Renk kodları',cols:['Nerede kullanılır','Örnek'],items:[
+['HEX','','Web, Canva, sosyal medya','#E30613'],
+['RGB','','Ekranlar (sosyal medya, video)','227, 6, 19'],
+['CMYK','','Baskı (kartvizit, afiş, tişört)','0, 97, 92, 11'],
+['Pantone (PMS)','','Profesyonel baskıda birebir renk','Pantone 485 C']]},
+{h:'Renklerin duygusal anlamı',sub:'Color psychology',cols:['Anlamı'],viz:'psy',items:[
+['Kırmızı','Red','Aciliyet, son dakika'],['Mavi','Blue','Güven, ciddiyet'],['Sarı','Yellow','Dikkat, uyarı'],['Yeşil','Green','Doğa, olumlu'],['Siyah','Black','Güç, lüks'],['Beyaz','White','Sadelik, temizlik']]}]},
+{id:'tipo',t:'Tipografi',en:'Typography',intro:'Bir gönderide en fazla 2 font kullan: biri başlık, biri metin için.',parts:[
+{h:'Font türleri',cols:['Özelliği','Örnek font'],items:[
+['Tırnaklı','Serif','Harf uçlarında küçük çıkıntılar; klasik, ciddi, gazete havası','Times New Roman, Playfair Display, Merriweather'],
+['Tırnaksız','Sans-serif','Sade, modern, ekranda okunaklı','Arial, Montserrat, Roboto, Inter'],
+['El yazısı','Script','Bağlı el yazısı; zarif, kişisel','Great Vibes, Pacifico'],
+['Gösteri fontu','Display','Sadece büyük başlık için, dikkat çekici','Bebas Neue, Anton'],
+['Eş aralıklı','Monospace','Her harf aynı genişlikte; teknik, daktilo','Courier, Roboto Mono'],
+['Kalın köşeli','Slab serif','Kalın, köşeli tırnaklar; güçlü','Rockwell, Roboto Slab']]},
+{h:'Temel terimler',cols:['Anlamı'],items:[
+['Yazı ailesi','Typeface / Font family','Aynı tasarımın tüm kalınlıkları (Montserrat)'],
+['Font ağırlığı','Font weight','Kalınlık: Light, Regular, Bold, Black'],
+['Punto','Font size (pt / px)','Yazı büyüklüğü'],
+['Satır aralığı','Leading / Line height','Satırlar arası boşluk; metin için yazı boyunun ~1,4 katı'],
+['Harf aralığı','Tracking / Letter spacing','Tüm harfler arası boşluk; büyük harfli başlıkta biraz aç'],
+['Çift harf aralığı','Kerning','İki belirli harf arasındaki boşluk (AV, To)'],
+['Hizalama','Alignment','Sola, sağa, ortaya, iki yana yaslı'],
+['Büyük harf','Uppercase / All caps','Kısa başlık ve etiketler için; uzun metinde okunmaz'],
+['Okunabilirlik','Legibility / Readability','Yazının telefonda rahat okunması'],
+['Yazı hiyerarşisi','Type hierarchy','Başlık (H1) > alt başlık (H2) > gövde metni (Body) > not (Caption)'],
+['Dul / Yetim satır','Widow / Orphan','Paragraf sonunda tek kalan kelime veya satır; düzeltilmeli'],
+['Yazı gölgesi / kontur','Drop shadow / Stroke (outline)','Yazıyı fotoğraf üstünde okunur kılar']]}],
+notes:['Telefon için pratik kural: 1080 px genişliğindeki bir gönderide başlık en az 60–80 px, metin en az 32 px olsun.']},
+{id:'duzen',t:'Düzen ve yerleşim',en:'Layout',intro:'Düzen, öğelerin sayfadaki yerini ve okunma sırasını belirler.',parts:[
+{cols:['Anlamı'],items:[
+['Izgara','Grid','Sayfayı eşit sütun ve satırlara bölen görünmez çizgiler'],
+['Kenar boşluğu','Margin','Tasarımın dış kenarındaki boşluk'],
+['İç boşluk','Padding','Bir kutunun içindeki yazı ile kenarı arasındaki boşluk'],
+['Sütun aralığı','Gutter','Sütunlar arasındaki boşluk'],
+['Güvenli alan','Safe zone','Platform butonlarının ve kırpmanın kapatmadığı orta alan'],
+['Kadraj / Tuval','Canvas / Artboard','Üzerinde çalışılan tasarım alanı'],
+['En-boy oranı','Aspect ratio','1:1 kare, 4:5 dikey, 9:16 hikâye, 16:9 yatay'],
+['Katman','Layer','Üst üste dizilen tasarım öğeleri (Photoshop, Canva)'],
+['Bindirme','Overlay','Fotoğrafın üstüne yarı saydam renk katmanı; yazıyı okunur kılar'],
+['Opaklık / Saydamlık','Opacity / Transparency','Bir öğenin ne kadar göründüğü'],
+['Kırpma','Crop','Görselin bir kısmını kesip atmak'],
+['Maske','Mask','Görseli bir şeklin içine yerleştirmek'],
+['Banner / Band','Banner / Lower third','Üstte veya altta yazı şeridi (“SON DAKİKA”)'],
+['Şablon','Template','Her gönderide tekrar kullanılan hazır düzen'],
+['Kaydırmalı gönderi','Carousel','Yana kaydırılan çok sayfalı gönderi']]},
+{h:'Göz akışı desenleri (Reading patterns)',cols:['Anlamı'],items:[
+['Z deseni','Z-pattern','Göz sol üstten sağa, sonra çaprazdan sol alta, oradan sağ alta gider. Az yazılı gönderiler için: logo sol üst, başlık üst, harekete geçirici mesaj sağ alt.'],
+['F deseni','F-pattern','Çok yazılı içerikte göz soldan satır satır tarar. Önemli kelimeleri satır başına koy.']]},
+{h:'Hizalama ve düzen tipleri',cols:['Anlamı'],items:[
+['Merkezi düzen','Centered layout','Her şey ortada; alıntı ve duyuru gönderileri.'],
+['Bölünmüş ekran','Split layout','Bir yarısı görsel, bir yarısı yazı.'],
+['Tam ekran görsel','Full-bleed','Görsel kenarlara kadar dolu, yazı bindirme üstünde.']]}]},
+{id:'olcek',t:'Çekim ölçekleri',en:'Shot sizes',intro:'Çekim ölçeği, konunun kadrajda ne kadar yer kapladığını belirler. Uzaktan yakına sıralıdır.',parts:[{cols:['Ne gösterir','Ne zaman kullanılır','Kısaltma'],items:[
+['Çok geniş plan','Extreme wide shot','Manzara, kişi çok küçük','Yer, ölçek, yalnızlık hissi','EWS'],
+['Geniş plan','Wide shot / Long shot','Kişi baştan ayağa + çevre','Olayın geçtiği yeri tanıtmak','WS / LS'],
+['Tam boy plan','Full shot','Kişi baştan ayağa','Kıyafet, duruş, hareket','FS'],
+['Diz plan','Medium long shot / Cowboy shot','Dizden yukarı','Yürüyen, ayakta konuşan kişi','MLS'],
+['Bel plan','Medium shot','Belden yukarı','Röportaj, haber sunumu','MS'],
+['Göğüs plan','Medium close-up','Göğüsten yukarı','Konuşan kişi, sosyal medya videosu','MCU'],
+['Yakın plan','Close-up','Yüz','Duygu, tepki','CU'],
+['Çok yakın plan','Extreme close-up','Göz, el, ürün detayı','Vurgu, detay, gerilim','ECU'],
+['Omuz üstü','Over-the-shoulder','Birinin omzunun arkasından diğeri','Diyalog, karşılıklı konuşma','OTS'],
+['Bakış açısı çekimi','Point of view','Karakterin gözünden','İzleyiciyi olayın içine sokmak','POV'],
+['Kurgu/oluşturma planı','Establishing shot','Mekânın genel görünümü','Haberin veya videonun açılışı',''],
+['İki kişilik plan','Two shot','İki kişi aynı kadrajda','İlişki, karşılaşma','']]}]},
+{id:'aci',t:'Kamera açıları',en:'Camera angles',intro:'Açı, izleyicinin konuya nasıl baktığını ve konu hakkında ne hissettiğini belirler.',parts:[{cols:['Kamera nerede','Verdiği his'],items:[
+['Göz hizası','Eye-level shot','Göz yüksekliğinde','Doğal, tarafsız, güvenilir (haber için ideal)'],
+['Alt açı','Low angle shot','Aşağıdan yukarı bakar','Güç, otorite, büyüklük'],
+['Üst açı','High angle shot','Yukarıdan aşağı bakar','Küçüklük, zayıflık, savunmasızlık'],
+['Kuş bakışı',"Bird's-eye view / Overhead shot",'Tam tepeden, dik','Düzen, harita gibi görünüm, yemek/ürün çekimi'],
+['Solucan bakışı',"Worm's-eye view",'Yerden, çok alçaktan','Dev gibi, dramatik'],
+['Yatık açı','Dutch angle / Canted angle','Kamera yana eğik','Huzursuzluk, kriz, gerilim'],
+['Drone / havadan','Aerial shot / Drone shot','Havadan, yüksekten','Büyük olay, şehir, kalabalık'],
+['Omuz hizası','Shoulder-level shot','Omuz yüksekliğinde','Hafif güç, sinematik doğallık'],
+['Kalça hizası','Hip-level shot','Bel/kalça yüksekliğinde','Western ve aksiyon havası'],
+['Yer hizası','Ground-level shot','Yerde','Ayak adımları, yerdeki detay']]}],
+notes:['Haber sayfası için kural: kişileri çoğunlukla göz hizasında çek; alt ve üst açıyı sadece bilinçli bir mesaj vermek istediğinde kullan.']},
+{id:'hareket',t:'Kamera hareketleri',en:'Camera movements',intro:'Hareketler sadece video içindir. Yapay zekâ video araçlarında hızı da yaz: slow, smooth, fast.',parts:[{cols:['Kamera ne yapar','Etkisi'],items:[
+['Sabit','Static shot / Locked-off','Hiç kıpırdamaz','Sakin, ciddi, haber sunumu'],
+['Yatay çevirme','Pan left / Pan right','Yerinde sağa-sola döner','Mekânı taramak, birini takip'],
+['Dikey çevirme','Tilt up / Tilt down','Yerinde yukarı-aşağı döner','Bina yüksekliği, kişiyi tepeden tırnağa göstermek'],
+['İleri/geri kayma','Dolly in / Dolly out (Push in / Pull out)','Kamera fiziksel olarak yaklaşır/uzaklaşır','Dolly in: gerilim, odak; dolly out: genişleyen hikâye'],
+['Yandan kayma','Truck left / Truck right','Kamera yana doğru kayar','Yürüyen kişiye eşlik'],
+['Takip','Tracking shot / Follow shot','Konuyu arkadan veya yandan izler','Hareket, aksiyon, belgesel havası'],
+['Yakınlaştırma','Zoom in / Zoom out','Lens yaklaşır, kamera yerinde','Hızlıysa şok/vurgu (crash zoom)'],
+['Yükselme/alçalma','Pedestal up / down, Crane shot','Kamera dikey yükselir/iner','Crane: görkemli açılış veya kapanış'],
+['Çevresinde dönme','Orbit / Arc shot (360°)','Konunun etrafında daire çizer','Ürün tanıtımı, kahraman anı'],
+['Elde kamera','Handheld','Hafif sallantılı','Gerçeklik, sahadan haber'],
+['Dengeli takip','Steadicam / Gimbal shot','Akıcı, sarsıntısız yürür','Profesyonel akış'],
+['Drone uçuşu','Drone flyover / Fly-through','Havadan ilerler','Mekân tanıtımı'],
+['Vertigo etkisi','Dolly zoom','Dolly in + zoom out aynı anda','Baş dönmesi, şok anı'],
+['Odak kaydırma','Rack focus','Netlik öndeki nesneden arkadakine geçer','Dikkati yönlendirmek'],
+['Yavaş çekim','Slow motion','Görüntü yavaşlar','Dram, detay'],
+['Hızlandırılmış','Timelapse / Hyperlapse','Zaman hızlı akar','Şehir, gün batımı, kalabalık']]}]},
+{id:'lens',t:'Lens, odak ve ışık',en:'Lens, focus & light',intro:'Bu terimler görüntünün havasını belirler; prompt’un sonuna eklenir.',parts:[{cols:['Ne yapar'],items:[
+['Geniş açı lens','Wide-angle lens (14–24mm)','Çok alan sığar, kenarlar uzar; mekân, kalabalık'],
+['Normal lens','35mm / 50mm lens','İnsan gözüne yakın, doğal; sokak, haber'],
+['Portre lens','85mm portrait lens','Yüz güzel görünür, arka plan bulanık'],
+['Tele lens','Telephoto lens (200mm+)','Uzağı yakınlaştırır, arka planı sıkıştırır'],
+['Balık gözü','Fisheye lens','Yuvarlak, aşırı bükülmüş görüntü'],
+['Makro','Macro shot','Çok küçük detay (böcek, damla, metin)'],
+['Sığ alan derinliği','Shallow depth of field / Bokeh','Konu net, arka plan bulanık'],
+['Derin alan derinliği','Deep focus','Önden arkaya her şey net'],
+['Altın saat','Golden hour','Gün doğumu/batımı, sıcak yumuşak ışık'],
+['Mavi saat','Blue hour','Gün batımı sonrası, soğuk mavi ton'],
+['Arkadan ışık','Backlight / Rim light','Konunun kenarında ışık hâlesi, siluet'],
+['Sert ışık','Hard light / High contrast','Keskin gölgeler, dramatik'],
+['Yumuşak ışık','Soft light / Diffused light','Gölgesiz, temiz, ürün ve portre'],
+['Loş ve kontrastlı','Low-key lighting','Karanlık ağırlıklı, gizem, ciddiyet'],
+['Aydınlık','High-key lighting','Beyaz ağırlıklı, ferah, pozitif'],
+['Sinematik','Cinematic, film grain, anamorphic','Film havası, geniş ekran parlamaları']]}]},
+{id:'komp',t:'Kompozisyon kuralları',en:'Composition',intro:'Kompozisyon, kadrajdaki öğelerin yerleşimidir; hem fotoğraf hem gönderi tasarımında geçerlidir.',parts:[{cols:['Anlamı'],items:[
+['Üçler kuralı','Rule of thirds','Kadrajı 3×3 böl; konuyu çizgilerin kesiştiği noktalara koy, tam ortaya değil.'],
+['Merkezi kompozisyon','Centered / Symmetrical','Konu tam ortada; resmi, güçlü, logo ve portre için iyi.'],
+['Yönlendiren çizgiler','Leading lines','Yol, ray, duvar gibi çizgiler gözü konuya taşır.'],
+['Çerçeve içinde çerçeve','Frame within a frame','Kapı, pencere, kemer konuyu çevreler.'],
+['Boş alan','Negative space','Konunun etrafında boşluk bırak; başlık ve yazı için yer açar.'],
+['Bakış boşluğu','Lead room / Look room','Kişi sağa bakıyorsa sağında daha çok boşluk bırak.'],
+['Baş boşluğu','Headroom','Başın üstünde az ama yeterli boşluk; başı kesme, fazla boşluk da bırakma.'],
+['Ön plan – arka plan','Foreground / Background','Öne bir nesne koymak derinlik katar.']]}],
+notes:['Sosyal medya notu: Dikey videoda (9:16) alt %20’yi ve sağ kenarı boş tut; platform butonları ve altyazı oraya gelir.']},
+{id:'stil',t:'Görsel stiller',en:'Visual styles',intro:'Bu terimler yapay zekâ görsel araçlarında stili belirler; prompt’a “in the style of …” yerine doğrudan terimi yaz (örn. flat illustration).',parts:[
+{cols:['Görünümü'],items:[
+['Gerçekçi fotoğraf','Photorealistic / Photography','Gerçek fotoğraf gibi'],
+['Belgesel / haber fotoğrafı','Documentary / Photojournalism','Doğal, düzenlenmemiş, sahadan'],
+['Sinematik','Cinematic still','Film karesi gibi, dramatik ışık'],
+['Düz illüstrasyon','Flat illustration / Flat design','Gölgesiz, sade renkli çizim'],
+['Minimalist','Minimalist','Çok az öğe, bol boşluk'],
+['Çizgi sanatı','Line art','Sadece çizgilerle çizim; tişört için ideal'],
+['Vektör çizim','Vector art','Keskin kenarlı, düz renkli; logo ve baskı için'],
+['3B görsel','3D render','Üç boyutlu model görünümü'],
+['İzometrik','Isometric','Çapraz yukarıdan, 3B gibi düz çizim'],
+['Suluboya','Watercolor','Yumuşak, dağılan boya etkisi'],
+['Yağlı boya','Oil painting','Klasik tablo dokusu'],
+['Retro / Nostaljik','Retro / Vintage','70’ler–80’ler renkleri, eskimiş doku'],
+['Pop art','Pop art','Canlı renkler, çizgi roman noktaları'],
+['Grafiti / Sokak sanatı','Graffiti / Street art','Sprey boya, duvar havası'],
+['Tipografik poster','Typographic poster','Yazının ana görsel olduğu tasarım'],
+['Kolaj','Collage','Kesilip yapıştırılmış görsel parçaları'],
+['Duotone','Duotone','Fotoğrafın iki renge indirgenmesi'],
+['Siyah-beyaz','Black and white / Monochrome','Renksiz, güçlü kontrast'],
+['Neon','Neon / Cyberpunk','Karanlık zemin, parlayan renkler'],
+['Bauhaus / İsviçre stili','Bauhaus / Swiss style','Geometrik şekiller, ızgaralı düzen, sade font']]},
+{h:'Doku ve efekt terimleri',cols:['Anlamı'],items:[
+['Gren','Grain','Film grenli doku'],['Kumlanma','Noise','Görüntüde kumlu parazit'],['Baskı noktaları','Halftone','Matbaa noktalarıyla ton etkisi'],['Kağıt dokusu','Paper texture','Kağıt yüzeyi hissi'],['Parlama','Glow','Işık saçan kenarlar'],['Bulanıklık','Blur','Netliği azaltılmış alan'],['Kenar karartma','Vignette','Köşelere doğru kararan kadraj']]}]},
+{id:'dosya',t:'Dosya ve teknik terimler',en:'File & technical',intro:'Yanlış format veya çözünürlük, iyi bir tasarımı bulanık veya baskıda bozuk yapar.',parts:[
+{cols:['Anlamı'],items:[
+['Vektör','Vector','Matematiksel çizgilerden oluşur; ne kadar büyütülürse büyütülsün bozulmaz (logo, tişört baskısı)'],
+['Raster / Bitmap','Raster','Piksellerden oluşur; büyütülünce bulanıklaşır (fotoğraf)'],
+['Piksel','Pixel (px)','Ekrandaki en küçük nokta'],
+['Çözünürlük','Resolution','Görüntünün piksel sayısı (1080×1080)'],
+['DPI / PPI','Dots / Pixels per inch','Baskı kalitesi; ekran için 72, baskı için 300'],
+['Saydam arka plan','Transparent background','Arka plansız görsel; logo ve tişört tasarımı için'],
+['Sıkıştırma','Compression','Dosya boyutunu küçültme; fazlası kaliteyi bozar'],
+['Dışa aktarma','Export','Tasarımı son dosya formatına çevirme'],
+['Arka plan silme','Background removal','Konuyu arka plandan ayırma'],
+['Kare hızı','Frame rate (fps)','Videoda saniyedeki kare sayısı: 24 sinematik, 30 sosyal medya, 60 akıcı'],
+['Bit hızı','Bitrate','Video kalitesi ve dosya boyutu']]},
+{h:'Dosya formatları',cols:['Ne için','Türü'],items:[
+['JPG / JPEG','','Fotoğraf; küçük dosya, saydamlık yok','Raster'],
+['PNG','','Saydam arka plan, logo, yazılı görsel','Raster'],
+['WebP','','Web için küçük ve kaliteli','Raster'],
+['GIF','','Kısa, sessiz animasyon','Raster'],
+['SVG','','Web logoları ve ikonlar','Vektör'],
+['PDF','','Baskıya gönderilecek dosya','Vektör + raster'],
+['AI / EPS','','Illustrator kaynak dosyası, matbaa','Vektör'],
+['PSD','','Photoshop kaynak dosyası','Katmanlı raster'],
+['MP4','','Sosyal medya videoları (H.264)','Video'],
+['MOV','','Yüksek kaliteli ham video','Video']]}]},
+{id:'baski',t:'Baskı ve tişört terimleri',en:'Print & apparel',intro:'Baskıya giden tasarım ekrandakinden farklı hazırlanır: CMYK renk, 300 DPI ve mümkünse vektör dosya.',parts:[{cols:['Anlamı'],items:[
+['Taşma payı','Bleed','Kesimde beyaz kenar kalmasın diye tasarımın kenardan 3 mm taşırılması'],
+['Kesim çizgisi','Trim line / Crop marks','Kağıdın kesileceği çizgi'],
+['Baskı alanı','Print area','Tişörtte basılabilecek en büyük alan (ör. ön yüz ~30×40 cm)'],
+['Maket / Önizleme','Mockup','Tasarımın tişört, kupa vb. üzerinde nasıl görüneceğini gösteren görsel'],
+['Talebe göre baskı','Print on demand (POD)','Stok tutmadan, sipariş gelince basılan ürün'],
+['Serigrafi / İpek baskı','Screen printing','Her renk için ayrı kalıp; çok adette ucuz, az renkli tasarım için'],
+['Dijital tekstil baskı','DTG (Direct to garment)','Tişörte doğrudan yazıcıyla baskı; çok renkli, az adet için'],
+['Transfer baskı','DTF (Direct to film) / Heat transfer','Filme basılıp ısıyla tişörte aktarılır'],
+['Folyo kesim','Vinyl / Flex cutting','Renkli folyonun kesilip ısıyla yapıştırılması; isim, numara'],
+['Nakış','Embroidery','İplikle işleme; logo, şapka'],
+['Süblimasyon','Sublimation','Polyester ürünlere boyanın buharlaştırılarak basılması'],
+['Renk ayrımı','Color separation','Serigrafi için tasarımın renklerine ayrılması'],
+['Kumaş rengi','Garment color','Tasarım koyu tişörtte farklı görünür; açık ve koyu için ayrı sürüm yap'],
+['Göğüs logosu','Left chest print','Sol göğüste küçük baskı (~10 cm)'],
+['Prova','Proof','Baskıdan önce onaylanan son örnek']]}]},
+{id:'marka',t:'Marka ve sosyal medya',en:'Branding & social',intro:'Marka, insanların sayfanı logoya bakmadan tanımasıdır; bunu tutarlı renk, font ve şablon sağlar.',parts:[
+{h:'Marka terimleri',cols:['Anlamı'],items:[
+['Marka kimliği','Brand identity','Logo, renk, font ve dilin tamamı'],
+['Marka kılavuzu','Brand guidelines / Style guide','Bu öğelerin nasıl kullanılacağını anlatan belge'],
+['Kurumsal ses','Brand voice / Tone of voice','Markanın konuşma tarzı: ciddi, samimi, esprili'],
+['Slogan','Tagline / Slogan','Kısa marka cümlesi'],
+['Yazı logo','Wordmark / Logotype','Sadece yazıdan oluşan logo'],
+['Harf logo','Lettermark / Monogram','Baş harflerden logo (ör. SH)'],
+['Simge logo','Logo mark / Icon / Symbol','Sadece sembol'],
+['Birleşik logo','Combination mark','Simge + yazı birlikte'],
+['Amblem','Emblem / Badge','Yazının bir şeklin içinde olduğu logo'],
+['Logo koruma alanı','Clear space','Logonun etrafında boş bırakılması gereken alan'],
+['Filigran','Watermark','Görselin üstünde yarı saydam logo; içerik hırsızlığına karşı'],
+['Profil fotoğrafı / Kapak','Profile picture / Cover photo','Sayfanın vitrini']]},
+{h:'Sosyal medya terimleri',cols:['Anlamı'],items:[
+['Kapak görseli','Thumbnail / Cover','Videonun akışta görünen ilk karesi'],
+['Kanca','Hook','İlk 1–3 saniyede dikkat çeken cümle veya görüntü'],
+['Harekete geçirici mesaj','Call to action (CTA)','“Takip et”, “Yorum yaz”, “Paylaş”'],
+['Gönderi metni','Caption','Gönderinin altındaki yazı'],
+['Altyazı','Subtitles / Captions','Videodaki yazılı konuşma; çoğu kişi sessiz izler'],
+['Etiket','Hashtag','# ile başlayan konu etiketi'],
+['Etkileşim','Engagement','Beğeni, yorum, paylaşım, kaydetme'],
+['Erişim / Gösterim','Reach / Impressions','Kaç kişinin / kaç kez gördüğü'],
+['İçerik takvimi','Content calendar','Hangi gün ne paylaşılacağının planı'],
+['İçerik sütunları','Content pillars','Sayfanın düzenli işlediği 3–5 ana konu'],
+['Geçiş','Transition','Video sahneleri arasındaki geçiş efekti'],
+['Hareketli grafik','Motion graphics','Hareket eden yazı ve şekiller'],
+['Güvenilirlik','Credibility','Haber sayfasında kaynak belirtmek, düzeltme yayınlamak']]}]}
+];
+const TPL=[
+['Haber kapak görseli (fotoğraf, 1:1)','Eye-level medium shot of [konu], [mekân], natural daylight, 35mm lens, realistic news photography, negative space at the top for headline, 1:1'],
+['Dramatik haber görseli','Low angle shot of [konu], dramatic overcast sky, high contrast, cinematic lighting, 24mm wide-angle lens, 4:5'],
+['Olay yeri açılışı (video, 9:16)','Aerial drone shot, slow flyover of [şehir/mekân], golden hour, smooth camera movement, cinematic, vertical 9:16'],
+['Konuşan kişi / röportaj (video)','Static medium close-up, eye-level, [kişi] speaking to camera, soft key light, shallow depth of field, blurred [mekân] background, 9:16'],
+['Vurgu anı (video)','Slow dolly in to an extreme close-up of [detay], rack focus, low-key lighting, tense atmosphere'],
+['Ürün / tişört tanıtımı (video)','Smooth 360-degree orbit shot around [ürün] on a clean studio background, soft diffused light, macro details, 1:1']];
+
+// ---------- helpers ----------
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ı/g,'i');
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const store={get(k,d){try{const v=localStorage.getItem('tt.'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('tt.'+k,JSON.stringify(v))}catch(e){}}};
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),1600)};
+const ICO={star:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 6 6.5.6-4.9 4.4 1.4 6.4L12 16.9l-5.8 3.3 1.4-6.4-4.9-4.4 6.5-.6z"/></svg>',star0:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 2.8 2.8 6 6.5.6-4.9 4.4 1.4 6.4L12 16.9l-5.8 3.3 1.4-6.4-4.9-4.4 6.5-.6z"/></svg>',spk:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg>'};
+
+// flatten
+const ALL=[];
+CH.forEach(c=>c.parts.forEach((p,pi)=>p.items.forEach((it,ii)=>{
+  const [tr,en,...x]=it;
+  ALL.push({id:c.id+'.'+pi+'.'+ii,ch:c,part:p,tr,en,ds:x[0],x:x.slice(1).map((v,i)=>[p.cols[i+1],v]).filter(a=>a[1])});
+})));
+let fav=new Set(store.get('fav',[])),known=new Set(store.get('known',[]));
+const saveSets=()=>{store.set('fav',[...fav]);store.set('known',[...known]);$('#sKnow').textContent=known.size};
+
+const say=t=>{try{if(!t)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t.replace(/\(.*?\)/g,''));u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)}catch(e){}};
+
+// ---------- Sözlük ----------
+let chapF='all';
+$('#sTerm').textContent=ALL.length;$('#sCh').textContent=CH.length;$('#sKnow').textContent=known.size;
+const chipsHTML=()=>[['all','Tümü'],['fav','Yıldızlı'],...CH.map(c=>[c.id,c.t])].map(([id,t])=>`<button class="chip${id==='fav'?' red':''}${chapF===id?' on':''}" data-c="${id}">${esc(t)}</button>`).join('');
+const hl=(s,q)=>{s=esc(s);if(!q)return s;const n=norm(s),i=n.indexOf(q);return i<0?s:s.slice(0,i)+'<mark>'+s.slice(i,i+q.length)+'</mark>'+s.slice(i+q.length)};
+const termHTML=(t,q)=>`<div class="term"><div><div class="tr">${hl(t.tr,q)}</div>${t.en?`<div class="eng">${hl(t.en,q)}</div>`:''}</div>
+<div class="acts">${t.en?`<button class="ic" data-say="${t.id}" aria-label="İngilizcesini dinle">${ICO.spk}</button>`:''}<button class="ic${fav.has(t.id)?' on':''}" data-fav="${t.id}" aria-label="Yıldızla">${fav.has(t.id)?ICO.star:ICO.star0}</button></div>
+<div class="ds">${hl(t.ds,q)}</div>${t.x.map(([l,v])=>`<div class="x">${esc(l)}: <b>${hl(v,q)}</b></div>`).join('')}</div>`;
+const VIZ={
+harm:`<div class="sw" aria-label="60-30-10 örneği"><div style="flex:60;background:#111;color:#fff">%60 ana</div><div style="flex:30;background:#d8d8d4;color:#111">%30</div><div style="flex:10;background:#e30613;color:#fff">%10</div></div>`,
+psy:`<div class="pal"><span style="background:#e30613">Kırmızı</span><span style="background:#1f5fbf">Mavi</span><span style="background:#ffe600;color:#111">Sarı</span><span style="background:#1e8a45">Yeşil</span><span style="background:#111">Siyah</span><span style="background:#fff;color:#111;outline:1px solid #ccc">Beyaz</span></div>`};
+function renderDict(){
+  const q=norm($('#q').value.trim());
+  let h='';
+  if(q||chapF==='fav'){
+    const list=ALL.filter(t=>chapF==='fav'?fav.has(t.id):true).filter(t=>!q||norm([t.tr,t.en,t.ds,...t.x.map(a=>a[1])].join(' ')).includes(q));
+    h=`<p class="mute" style="margin-top:16px">${list.length} terim${q?` · “${esc($('#q').value.trim())}”`:''}</p>`+(list.length?`<div class="terms">${list.map(t=>termHTML(t,q)).join('')}</div>`:`<div class="empty">${chapF==='fav'?'Henüz yıldızlı terim yok. Bir terimin yanındaki yıldıza dokun.':'Bulunamadı. Türkçe veya İngilizce yaz.'}</div>`);
+  }else{
+    h=CH.filter(c=>chapF==='all'||c.id===chapF).map(c=>`<div class="ch" id="ch-${c.id}"><h2>${esc(c.t)}</h2><div class="en">${esc(c.en)}</div><p>${esc(c.intro)}</p>
+${c.parts.map(p=>`${p.h?`<h3>${esc(p.h)}</h3>`:''}${p.sub?`<p class="mute">${esc(p.sub)}</p>`:''}${p.viz?VIZ[p.viz]:''}<div class="terms">${ALL.filter(t=>t.part===p).map(t=>termHTML(t,'')).join('')}</div>`).join('')}
+${(c.notes||[]).map(n=>`<div class="note">${esc(n)}</div>`).join('')}</div>`).join('');
+  }
+  $('#dict').innerHTML=h;
+  $('#chapChips').innerHTML=chipsHTML();
+}
+$('#q').addEventListener('input',renderDict);
+$('#chapChips').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;chapF=b.dataset.c;renderDict();b.scrollIntoView&&$('#chapChips').querySelector(`[data-c="${chapF}"]`)?.scrollIntoView({inline:'center',block:'nearest'})});
+document.addEventListener('click',e=>{
+  const f=e.target.closest('[data-fav]');if(f){const id=f.dataset.fav;fav.has(id)?fav.delete(id):fav.add(id);saveSets();f.classList.toggle('on',fav.has(id));f.innerHTML=fav.has(id)?ICO.star:ICO.star0;e.stopPropagation();return}
+  const s=e.target.closest('[data-say]');if(s){const t=ALL.find(a=>a.id===s.dataset.say);say(t&&t.en);e.stopPropagation()}
+});
+// günün terimi
+const dayIdx=(()=>{const d=new Date();return (d.getFullYear()*372+d.getMonth()*31+d.getDate())%ALL.length})();
+let dI=dayIdx;
+const showDaily=()=>{const t=ALL[dI];$('#dk').textContent=t.ch.t;$('#dw').textContent=t.tr;$('#de').textContent=t.en||'';$('#dd').textContent=t.ds};
+showDaily();
+const nextDaily=()=>{dI=Math.floor(Math.random()*ALL.length);showDaily()};
+$('#daily').addEventListener('click',nextDaily);$('#daily').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();nextDaily()}});
+
+// ---------- Kartlar ----------
+const setOpts=extra=>[['all',`Tüm terimler (${ALL.length})`],...extra,...CH.map(c=>[c.id,`${c.t} (${ALL.filter(t=>t.ch===c).length})`])].map(([v,t])=>`<option value="${v}">${esc(t)}</option>`).join('');
+$('#cSet').innerHTML=setOpts([['new','Bilmediklerim'],['fav','Yıldızlılar']]);
+$('#tSet').innerHTML=setOpts([]);
+const pool=v=>v==='all'?ALL:v==='new'?ALL.filter(t=>!known.has(t.id)):v==='fav'?ALL.filter(t=>fav.has(t.id)):ALL.filter(t=>t.ch.id===v);
+let deck=[],di=0,dir='tr',ok=0;
+function startDeck(){const v=$('#cSet').value;deck=shuf(pool(v).filter(t=>v==='new'||v==='fav'||true));di=0;ok=0;renderCard()}
+function renderCard(){
+  const b=$('#cardBox');
+  if(!deck.length){b.innerHTML=`<div class="empty">Bu destede kart yok.${$('#cSet').value==='fav'?' Sözlükte terimleri yıldızla.':''}</div>`;return}
+  if(di>=deck.length){b.innerHTML=`<div class="q" style="text-align:center;padding:20px 0"><div class="res">${ok}/${deck.length}</div><p>Deste bitti. Bildiklerin: ${ok}. Toplam bildiğin terim: ${known.size}/${ALL.length}.</p><div class="row" style="justify-content:center"><button class="btn r" id="cAgain">Yeniden karıştır</button><button class="btn" id="cNew">Bilmediklerimi çalış</button></div></div>`;
+    $('#cAgain').onclick=startDeck;$('#cNew').onclick=()=>{$('#cSet').value='new';startDeck()};return}
+  const t=deck[di],front=dir==='tr'?t.tr:(t.en||t.tr),back=dir==='tr'?(t.en||t.tr):t.tr;
+  b.innerHTML=`<div class="prog" style="max-width:560px;margin:8px auto"><i style="width:${di/deck.length*100}%"></i></div><p class="mute" style="text-align:center;font-size:14px;margin:0">${di+1} / ${deck.length} · ${esc(t.ch.t)}</p>
+<div class="card" id="card" tabindex="0" role="button" aria-label="Kartı çevir"><div class="in">
+<div class="s"><div class="lab">${dir==='tr'?'Türkçe':'English'}</div><div class="big">${esc(front)}</div><div class="sm mute">Karşılığı ve anlamı? Dokun, çevir.</div></div>
+<div class="s b"><div class="lab">${dir==='tr'?'English':'Türkçe'}</div><div class="big eng2">${esc(back)}</div><div class="sm">${esc(t.ds)}</div>${t.x.map(([l,v])=>`<div class="sm" style="opacity:.8">${esc(l)}: ${esc(v)}</div>`).join('')}</div>
+</div></div>
+<div class="ctl"><button class="btn" id="cNo">Tekrar gelsin</button><button class="btn p" id="cYes">Biliyorum</button></div>
+<div style="text-align:center;margin-top:10px">${t.en?`<button class="btn" data-say="${t.id}">${ICO.spk.replace('<svg','<svg width="18" height="18" style="vertical-align:-3px"')} Dinle</button>`:''}</div>`;
+  const c=$('#card');const flip=()=>c.classList.toggle('f');c.onclick=flip;c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}};
+  $('#cYes').onclick=()=>{known.add(t.id);ok++;saveSets();di++;renderCard()};
+  $('#cNo').onclick=()=>{known.delete(t.id);saveSets();deck.push(t);di++;renderCard()};
+}
+$('#cSet').onchange=startDeck;
+$('#cDir').onclick=e=>{const b=e.target.closest('button');if(!b)return;dir=b.dataset.d;[...$('#cDir').children].forEach(x=>x.classList.toggle('on',x===b));renderCard()};
+startDeck();
+
+// ---------- Test ----------
+let tm='mix',qs=[],qi=0,score=0,wrong=[];
+$('#tMode').onclick=e=>{const b=e.target.closest('button');if(!b)return;tm=b.dataset.m;[...$('#tMode').children].forEach(x=>x.classList.toggle('on',x===b))};
+function startQuiz(){
+  const p=pool($('#tSet').value);
+  qs=shuf(p).slice(0,10).map(t=>{
+    let m=tm==='mix'?(Math.random()<.5?'en':'ds'):tm;if(m==='en'&&!t.en)m='ds';
+    const sameCh=shuf(ALL.filter(o=>o!==t&&o.ch===t.ch&&(m!=='en'||o.en)));
+    const others=shuf(ALL.filter(o=>o!==t&&o.ch!==t.ch&&(m!=='en'||o.en)));
+    const ds=[...sameCh,...others].filter((o,i,a)=>a.findIndex(z=>z.tr===o.tr)===i&&o.tr!==t.tr).slice(0,3);
+    return {t,m,opts:shuf([t,...ds])};
+  });qi=0;score=0;wrong=[];renderQ();
+}
+function renderQ(){
+  const box=$('#quiz');
+  if(qi>=qs.length){box.innerHTML=`<div style="text-align:center;padding:10px 0"><div class="res">${score}/${qs.length}</div><p>${score===qs.length?'Tamamı doğru.':score>=7?'İyi gidiyor.':'Biraz daha tekrar.'}</p></div>${wrong.length?`<h3>Yanlışlar</h3><div class="terms">${wrong.map(t=>termHTML(t,'')).join('')}</div>`:''}<div class="row" style="margin-top:16px"><button class="btn r" id="tAgain">Yeni test</button></div>`;$('#tAgain').onclick=startQuiz;return}
+  const {t,m,opts}=qs[qi];
+  const q=m==='en'?t.tr:t.ds, lab=m==='en'?'İngilizcesi hangisi?':'Bu hangi terim?';
+  box.innerHTML=`<div class="prog"><i style="width:${qi/qs.length*100}%"></i></div><p class="mute" style="font-size:14px">${qi+1} / ${qs.length} · ${esc(t.ch.t)} · ${lab}</p><div class="qq">${esc(q)}</div>${opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(m==='en'?o.en:o.tr+(o.en?' · '+o.en:''))}</button>`).join('')}<div id="qn"></div>`;
+  box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+    if(box.dataset.lock==='1')return;box.dataset.lock='1';
+    const o=opts[+b.dataset.i],right=o===t;
+    box.querySelectorAll('.opt').forEach((x,i)=>{if(opts[i]===t)x.classList.add('ok')});
+    if(right){score++;known.add(t.id)}else{b.classList.add('no');wrong.push(t)}saveSets();
+    $('#qn').innerHTML=`<div class="note"><b>${esc(t.tr)}${t.en?' · '+esc(t.en):''}</b><br>${esc(t.ds)}</div><button class="btn p" id="qNext">${qi+1<qs.length?'Sonraki':'Sonucu gör'}</button>`;
+    $('#qNext').onclick=()=>{box.dataset.lock='0';qi++;renderQ()};$('#qNext').focus();
+  });
+}
+$('#tStart').onclick=startQuiz;
+
+// ---------- Prompt ----------
+const opt1=s=>s.split(' / ')[0].replace(/\s*\(.*?\)\s*/g,' ').trim();
+const fromCh=(id,fn)=>ALL.filter(t=>t.ch.id===id&&t.part===CH.find(c=>c.id===id).parts[0]).map(t=>({tr:t.tr,v:(fn||opt1)(t.en)}));
+const STEPS=[
+{k:'shot',h:'Çekim ölçeği',p:'Ne kadar yakın?',o:fromCh('olcek')},
+{k:'angle',h:'Açı',p:'Kamera nereden bakıyor?',o:fromCh('aci')},
+{k:'move',h:'Hareket',p:'Kamera ne yapıyor? Sadece video için; hızı da seç.',video:1,o:[['Sabit','Static shot'],['Sola çevirme','Pan left'],['Sağa çevirme','Pan right'],['Yukarı çevirme','Tilt up'],['Aşağı çevirme','Tilt down'],['Yaklaşma','Dolly in'],['Uzaklaşma','Dolly out'],['Yandan kayma','Truck left'],['Takip','Tracking shot'],['Yakınlaştırma','Zoom in'],['Ani zoom','Crash zoom'],['Vinç','Crane shot'],['Çevresinde dönme','Orbit shot'],['Elde kamera','Handheld'],['Gimbal','Gimbal shot'],['Drone uçuşu','Drone flyover'],['Vertigo','Dolly zoom'],['Odak kaydırma','Rack focus'],['Yavaş çekim','Slow motion'],['Hızlandırılmış','Timelapse']].map(([tr,v])=>({tr,v}))},
+{k:'subj',h:'Konu ve sahne',p:'Kim, ne, nerede? İngilizce yazarsan araçlar daha iyi anlar.',input:1},
+{k:'lens',h:'Lens ve ışık',p:'Havası nasıl? Birden çok seçebilirsin.',multi:1,o:fromCh('lens',e=>e.split(' / ')[0].replace(/ \((14–24mm|200mm\+)\)/,'').toLowerCase())},
+{k:'style',h:'Görsel stil',p:'İsteğe bağlı. Birden çok seçebilirsin.',multi:1,o:fromCh('stil',e=>e.split(' / ')[0].toLowerCase())},
+{k:'fmt',h:'Format',p:'Nerede paylaşılacak?',o:[{tr:'9:16 dikey (Reels, Story)',v:'vertical 9:16'},{tr:'4:5 dikey gönderi',v:'4:5'},{tr:'1:1 kare',v:'1:1'},{tr:'16:9 yatay',v:'16:9'}]}];
+let kind='foto',sel=store.get('psel',{}),speed=sel.speed||'slow';
+function stepsHTML(){let n=0;return STEPS.filter(s=>!s.video||kind==='video').map(s=>{n++;return `<div class="step"><h3><span>${n}</span>${esc(s.h)}</h3><p>${esc(s.p)}</p>${s.input?`<input class="pin" id="pSubj" placeholder="ör. a young woman reading a newspaper, Istanbul ferry" value="${esc(sel.subj||'')}">`:`${s.k==='move'?`<div class="seg" id="pSpeed" style="margin-bottom:8px">${['slow','smooth','fast'].map(x=>`<button data-s="${x}" class="${speed===x?'on':''}">${x}</button>`).join('')}</div>`:''}<div class="wrapchips">${s.o.map((o,i)=>{const on=s.multi?(sel[s.k]||[]).includes(i):sel[s.k]===i;return `<button class="chip${on?' on':''}" data-k="${s.k}" data-i="${i}" title="${esc(o.v)}">${esc(o.tr)}</button>`}).join('')}</div>`}</div>`}).join('')}
+function build(){
+  const g=k=>{const s=STEPS.find(x=>x.k===k);const v=sel[k];if(s.multi)return (v||[]).map(i=>s.o[i].v);return v==null?[]:[s.o[v].v]};
+  let shot=g('shot')[0],angle=g('angle')[0],move=kind==='video'?g('move')[0]:null;
+  const parts=[];
+  if(move)parts.push((/^(Static|Handheld|Slow motion|Timelapse|Crash)/.test(move)?'':speed+' ')+move.toLowerCase());
+  if(shot)parts.push(shot.toLowerCase());if(angle)parts.push(angle.toLowerCase());
+  if(sel.subj)parts.push((shot||angle?'of ':'')+sel.subj.trim());
+  parts.push(...g('lens'),...g('style'));
+  parts.push(...g('fmt'));
+  let s=parts.filter(Boolean).join(', ').replace(/, of /,' of ');
+  s=s.charAt(0).toUpperCase()+s.slice(1);
+  $('#pOut').textContent=s||'Seçim yaptıkça prompt burada oluşur.';
+  $('#pLen').textContent=s?s.split(/\s+/).length+' kelime':'';
+  store.set('psel',{...sel,speed});
+  return s;
+}
+function renderSteps(){$('#steps').innerHTML=stepsHTML();build();
+  $('#pSubj').oninput=e=>{sel.subj=e.target.value;build()};
+  const sp=$('#pSpeed');if(sp)sp.onclick=e=>{const b=e.target.closest('button');if(!b)return;speed=b.dataset.s;[...sp.children].forEach(x=>x.classList.toggle('on',x===b));build()};
+}
+$('#steps').addEventListener('click',e=>{const b=e.target.closest('.chip[data-k]');if(!b)return;const k=b.dataset.k,i=+b.dataset.i,s=STEPS.find(x=>x.k===k);
+  if(s.multi){const a=sel[k]||[];sel[k]=a.includes(i)?a.filter(x=>x!==i):[...a,i]}else sel[k]=sel[k]===i?null:i;
+  b.parentNode.querySelectorAll('.chip').forEach(c=>{const ci=+c.dataset.i;c.classList.toggle('on',s.multi?sel[k].includes(ci):sel[k]===ci)});build()});
+$('#pKind').onclick=e=>{const b=e.target.closest('button');if(!b)return;kind=b.dataset.k;[...$('#pKind').children].forEach(x=>x.classList.toggle('on',x===b));renderSteps()};
+$('#pReset').onclick=()=>{sel={};renderSteps()};
+$('#pRand').onclick=()=>{const r=n=>Math.floor(Math.random()*n);const S=k=>STEPS.find(x=>x.k===k).o.length;sel={subj:sel.subj||'',shot:r(S('shot')),angle:r(S('angle')),move:r(S('move')),lens:[...new Set([r(S('lens')),r(S('lens'))])],style:Math.random()<.5?[r(S('style'))]:[],fmt:r(4)};renderSteps()};
+const copy=s=>{try{navigator.clipboard.writeText(s).then(()=>toast('Kopyalandı'),()=>toast('Kopyalanamadı, metni seç'))}catch(e){toast('Kopyalanamadı, metni seç')}};
+$('#pCopy').onclick=()=>{const s=build();if(s)copy(s)};
+renderSteps();
+// şablonlar
+$('#tpls').innerHTML=TPL.map(([h,t],ti)=>{const holes=[...new Set(t.match(/\[[^\]]+\]/g)||[])];return `<div class="tpl"><h4>${esc(h)}</h4>${holes.map((x,hi)=>`<input data-t="${ti}" data-h="${esc(x)}" placeholder="${esc(x.slice(1,-1))}" aria-label="${esc(x.slice(1,-1))}">`).join('')}<div class="txt" id="tt${ti}"></div><button class="btn" data-copy="${ti}">Kopyala</button></div>`}).join('');
+const fillT=ti=>{let t=TPL[ti][1];const ins=[...document.querySelectorAll(`#tpls input[data-t="${ti}"]`)];let out=esc(t);ins.forEach(i=>{const v=i.value.trim();out=out.split(esc(i.dataset.h)).join(`<em>${esc(v||i.dataset.h)}</em>`);if(v)t=t.split(i.dataset.h).join(v)});$('#tt'+ti).innerHTML=out;return t};
+TPL.forEach((_,i)=>fillT(i));
+$('#tpls').addEventListener('input',e=>{if(e.target.dataset.t)fillT(+e.target.dataset.t)});
+$('#tpls').addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(b)copy(fillT(+b.dataset.copy))});
+$('#ratios').innerHTML=[['Kare','1080×1080',1,1],['Dikey gönderi 4:5','1080×1350',4,5],['Reels / Story 9:16','1080×1920',9,16]].map(([n,s,w,h])=>`<div style="width:${w/h*110}px;height:110px;text-align:center;padding:4px">${esc(s)}</div>`).join('')+`<p class="mute" style="font-size:14px;margin:0;flex-basis:100%">Kare 1080×1080 · dikey gönderi 1080×1350 (4:5) · Reels/Story 1080×1920 (9:16)</p>`;
+
+// ---------- routing ----------
+const views=['sozluk','kartlar','test','prompt'];
+function route(){const v=views.includes(location.hash.slice(1))?location.hash.slice(1):'sozluk';views.forEach(x=>$('#v-'+x).classList.toggle('on',x===v));document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.dataset.v===v));if(v==='kartlar')renderCard();window.scrollTo(0,0)}
+addEventListener('hashchange',route);
+renderDict();route();
+}
+</script>
+</body>
+</html>

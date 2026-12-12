@@ -58,3 +58,13 @@ Uygulama dosyaları değişince `sw.js` içindeki `VERSION` değerini artırın;
 
 Ayrı bir depoya taşındı: https://github.com/ethemguenes-bit/zikirmatik — uygulama adresi https://ethemguenes-bit.github.io/zikirmatik/ .
 Buradaki `zikirmatik/` yalnızca yeni adrese yönlendirir.
+
+## Tasarım terimleri (`tasarim/`)
+
+"Tasarım terimleri kitapçığı"nın uygulaması: sosyal medya gönderisi, görsel ve video için 13 bölüm, 227 terim (Türkçe + İngilizce). Tek dosya: `tasarim/index.html`.
+
+- **Sözlük:** bölümlere göre terimler, anlık arama (Türkçe/İngilizce, aksansız), yıldızlama, İngilizce terimi sesli dinleme, günün terimi.
+- **Kartlar:** Türkçe → English veya English → Türkçe; bilinenler ayrılır, bilinmeyenler deste sonuna eklenir. Deste: tümü, bölüm, bilmediklerim, yıldızlılar.
+- **Test:** 10 soruluk çoktan seçmeli test (İngilizcesi / anlamından / karışık), sonunda yanlışların listesi.
+- **Prompt oluşturucu:** kitapçıktaki sıraya göre çekim ölçeği → açı → hareket (video) → konu → lens ve ışık → stil → format; kopyala. Altında 6 hazır prompt kalıbı (boşluklar doldurulur) ve Reels/Story ölçüleri.
+- İlerleme ve yıldızlar tarayıcıda saklanır.
