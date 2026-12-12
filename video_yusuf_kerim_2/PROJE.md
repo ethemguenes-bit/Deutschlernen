@@ -63,3 +63,28 @@ Then gentle cinematic strings swell softly with rising tension, and resolve back
 ending on a quiet A minor chord. Sad, tender, hopeful, intimate, hospital-at-night mood.
 No drums, no vocals, no build-up drops. Chord progression: Am F Am G | Am F C G | Am F Dm E | F G C Am.
 ```
+
+## ElevenLabs seslendirme metni
+
+**Model:** Eleven v3 · **Stability:** Natural · **Speed:** 0.9 · **Ses:** sıcak, yumuşak, alçak tonlu (kadın ya da sakin erkek sesi). Hüzünlü ama ağlamaklı değil.
+
+```
+[soft, gentle, slow] Yusuf… [pause] sen ne istemiştin?
+
+[curious, softly] Bir oyuncak mı? [short pause]
+Yeni bir kıyafet mi? [short pause]
+Güzel bir tatil mi?
+
+[long pause] [quietly, sad] Hayır…
+
+[tender, emotional, slow] Sen yalnızca… hastane odanda… annene yakın olmak istemiştin.
+
+[pause] [whispering, sad] Henüz altı yaşındaydın.
+
+[long pause] [serious, thoughtful] Bir çocuğun annesine ihtiyaç duyması… [pause] ne zaman bu kadar zorlaştı?
+
+[long pause] [warm, firm] Yusuf Kerim'i unutmadık.
+
+[serious, calm, clear] Çocukların üstün yararı… her koşulda korunmalı.
+```
+Beklenen süre: ~35–40 sn.
