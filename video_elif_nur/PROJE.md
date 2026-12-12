@@ -104,3 +104,9 @@ Fotoğrafı ChatGPT'ye yükleyip: `Turn this photo of a little girl into a soft 
 [strong, emotional] Çocukların suçu yok! [pause] [firm, warm] Bir çocuğun üstün yararı, her şeyden önce gelmeli.
 ```
 Flow klipleri: 1 oyuncak ayı · 2 boş ev/kapı · 3 ayrılan eller · 4 çiçekli toka (alındı).
+
+## Haber görüntülü versiyon — `nur_elif_haber_goruntulu.mp4` (57 sn)
+Kaynak: kullanıcının yüklediği haber videosu (103 sn, İHA/DHA görüntüleri) + 2 ev fotoğrafı.
+Kurgu: 0–3.4 fotoğraf kancası → 3.4–16.5 haber (çatı katı, aç bırakıldılar) → 16.5–34.1 (anne-baba cezaevinde; yatak ve kapı fotoğrafları) → 34.1–44.4 (Nur Elif kurtarılamadı) → 44.4–53.4 gözaltı görüntüleri ("Babaanne, hala ve amca tutuklandı") → anma kartı.
+Ses: haber muhabirinin orijinal anlatımı + alt müzik. Gözaltı bölümünde muhabir sesi kapalı (o bölümde amcanın başka suçtan tutuklandığı ve babaannenin arandığı söyleniyor; kullanıcının bilgisiyle çelişiyor).
+Not: "Cani" ifadesi videoya konmadı (tutuklama ≠ mahkûmiyet). Haberde isim "Nur Elif" geçiyor.
