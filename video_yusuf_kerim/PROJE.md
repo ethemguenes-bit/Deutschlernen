@@ -58,3 +58,33 @@ Ortak stil: *soft natural light, muted pastel tones, cinematic still, shallow de
 
 1. "Kemoterapiyi bir çocuk taşıyabilir mi bilmiyoruz. Ama annesiz taşımak zorunda kalmamalıydı. #YusufKerim"
 2. "Bir annenin çocuğunun yanında olabilmesi bir 'çağrıya' bağlı olmamalı. #YusufKerim #AnnelerÇocuklarınaKavuşsun"
+
+---
+
+## Meclis konuşması — yazıya döküm (otomatik, kontrol edilmeli)
+
+Kaynak: Ömer Faruk Gergerlioğlu, TBMM Genel Kurulu (X paylaşımı 5 Ekim 2023). Süre 48 sn.
+
+| Süre | Metin |
+|---|---|
+| 0:00 | Çok vicdansızsın, oradan bağırıp duruyorsun. |
+| 0:03,7 | Bu çocuk, bu çocuk hasta bir şekilde yatıyordu. |
+| 0:06,3 | Zavallı, şu çocuğu görmüyor musun? Vicdanın hiç yok mu senin? |
+| 0:10,6 | Şu haldeki bir çocuğun anasını nasıl cezaevinde tutabilirsin ya? Allah'tan kork! |
+| 0:16,0 | Bizim bir sürü baskılarımız sonrasında, bu Meclis'te Yusuf Kerim … *(burası net anlaşılmadı)* |
+| 0:20,9 | … ve bu çocuğa en sonunda cezaevinden annesi geldi, o çocuğa sarıldı, hepimiz ağladık ya. |
+| 0:27,0 | Senin gözünde gözyaşı yok tabii, ağlamazsın. Başka şeylere bakarsın. Vicdanlı insanlar hüngür hüngür ağladı, vallahi billahi. |
+| 0:35,6 | Senin çocuğun yok mu? Allah'tan korkmuyor musun sen? |
+| 0:39,1 | Şu çocuğu gösterirken nasıl bana laf yetiştirmeye çalışıyorsun? Allah'tan korkmuyor musun sen? Ne biçim adamsın, yuh sana diyorum. |
+
+## Meclis görüntülü video — `yusuf_kerim_meclis.mp4` (38,5 sn)
+
+| Süre | Sahne |
+|---|---|
+| 0–3 sn | Hook: "6 yaşındaydı. Kanserdi. Tek istediği annesiydi." + Yusuf Kerim'in fotoğrafı (konuşmadaki kareden) |
+| 3–9,5 sn | Siyah ekran: sorular → "Ama bazen en çok annesine." |
+| 9,5–24 sn | Meclis konuşması 0:03,7–0:18,1 (altyazılı) |
+| 24–30 sn | Meclis konuşması 0:20,9–0:27,0: "annesi geldi, o çocuğa sarıldı, hepimiz ağladık" |
+| 30–38,5 sn | Siyah ekran: "Annesi sonunda geldi. Ama geriye bir soru kaldı: …" → "Yusuf Kerim'i unutmadık." |
+
+Kullanılmayan kısımlar: tartışma kısmı ("vicdansızsın", "yuh sana"). Kavgaya odaklanmasın, çocuğa odaklansın diye çıkarıldı.
