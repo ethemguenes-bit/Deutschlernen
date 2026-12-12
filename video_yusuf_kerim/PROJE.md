@@ -88,3 +88,43 @@ Kaynak: Ömer Faruk Gergerlioğlu, TBMM Genel Kurulu (X paylaşımı 5 Ekim 2023
 | 30–38,5 sn | Siyah ekran: "Annesi sonunda geldi. Ama geriye bir soru kaldı: …" → "Yusuf Kerim'i unutmadık." |
 
 Kullanılmayan kısımlar: tartışma kısmı ("vicdansızsın", "yuh sana"). Kavgaya odaklanmasın, çocuğa odaklansın diye çıkarıldı.
+
+---
+
+## ElevenLabs seslendirme v2 (güncel: anne sonunda geldi)
+
+**Model:** Eleven v3 · **Stability:** Natural · **Speed:** 0.95 · Ses: sıcak, yumuşak, hüzünlü ama ağlamaklı değil.
+
+### A) Tam seslendirme (konuşmasız video, ~38 sn)
+```
+[soft, heartfelt] Altı yaşındaydı. [pause] Kanserdi. [sad, slow] Tek istediği… annesiydi.
+
+[gentle, questioning] Bir çocuğun hastanede en çok neye ihtiyacı vardır? [short pause] Doktorlara mı? [short pause] İlaçlara mı? [short pause] Tedaviye mi?
+
+[long pause] [softly] Bunların hepsine… [emotional, slow] ama bazen en çok… annesine.
+
+[sad, restrained] Yusuf Kerim henüz altı yaşındaydı. Ewing sarkomuyla mücadele ederken, annesi cezaevindeydi… [whispers] yanına gelemiyordu.
+
+[firm] Onun için çağrılar yapıldı. [pause] Meclis'te gündeme getirildi.
+
+[warm, slightly hopeful] Ve sonunda… annesi geldi. [pause] Oğluna sarıldı.
+
+[serious, slow] Ama geriye bir soru kaldı: [pause] Bir çocuk annesine kavuşabilmek için… neden bu kadar çok kişinin çağrısına ihtiyaç duymalı?
+
+[long pause] [quiet, warm] Yusuf Kerim'i unutmadık.
+```
+
+### B) Meclis konuşmalı videoya ek (giriş + kapanış, ortada konuşmacının sesi)
+**Giriş (0–9,5 sn):**
+```
+[soft, heartfelt] Altı yaşındaydı. Kanserdi. [sad] Tek istediği annesiydi.
+[gentle, questioning] Bir çocuğun hastanede en çok neye ihtiyacı vardır? Doktorlara mı? İlaçlara mı? Tedaviye mi?
+[softly] Bunların hepsine… [emotional, slow] ama bazen en çok annesine.
+```
+**Kapanış (30–38,5 sn):**
+```
+[warm] Annesi sonunda geldi. [serious, slow] Ama geriye bir soru kaldı: [pause] Bir çocuk annesine kavuşabilmek için… neden bu kadar çok kişinin çağrısına ihtiyaç duymalı?
+[long pause] [quiet] Yusuf Kerim'i unutmadık.
+```
+
+**Not:** Eleven v2 / Multilingual v2 kullanırsanız köşeli parantezli etiketleri silin, `[pause]` yerine `<break time="0.8s" />` yazın.
