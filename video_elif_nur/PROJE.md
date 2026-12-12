@@ -59,3 +59,26 @@ Ek sahne (Sahne 1 – açılış):
 
 Elif Nur'un fotoğrafından illüstrasyon (isteğe bağlı, aileden izin alınarak):
 Fotoğrafı ChatGPT'ye yükleyip: `Turn this photo of a little girl into a soft pastel crayon storybook illustration. Keep her long curly dark hair, the turquoise dress and the green-white flower details. Gentle, respectful, warm cream background, no text.`
+
+---
+
+## SEÇİLEN TARZ: E · Pastel Boya / Çizgi Film — görsel + Google Flow planı
+
+**Ortak stil (her görsel promptunun sonuna):**
+`Soft hand-drawn 2D animated film look, oil pastel and crayon texture on warm paper, gentle pastel palette (blush pink, lavender, mint, cream), rounded simple shapes, visible crayon strokes, storybook illustration, calm and tender mood, no text, no faces visible, empty space in the top third, vertical 9:16.`
+
+**Flow ipuçları:** 9:16 seçin · her klip 8 sn · ilk görseli "stil referansı" olarak diğer üretimlere de ekleyin (tutarlılık) · kamera hareketleri yavaş · Flow'un ürettiği sesi kullanmayacağız (müzik + ElevenLabs) · ekranda yazı istemeyin (yazıları ben ekliyorum).
+
+| # | Seslendirme | Görsel promptu (ChatGPT) | Hareket promptu (Flow) |
+|---|---|---|---|
+| 1 | "Bir an durun… kendinizi onun yerine koyun." | A small cozy child's room, a little bed with a pink blanket, a teddy bear sitting alone on the bed, a window with soft daylight, toys on the floor, nobody in the room. | Very slow push-in toward the teddy bear, curtains gently moving in a soft breeze, dust particles floating in the sunlight. |
+| 2 | "Masum olduğunuz hâlde… cezaevine alındığınızı düşünün." | An empty family living room, a coat still hanging by the door, two adult pairs of shoes gone, small children's shoes left behind, the front door half open, evening light. | Slow pan across the room to the half-open door, light through the door slowly dims, the coat sways slightly. |
+| 3 | "Küçük çocuklarınız var… emanet etmek zorunda kalıyorsunuz." | At the door of an unfamiliar house, a mother's hand slowly letting go of a small child's hand, only hands and sleeves visible, two other small children's hands nearby, soft sad light. | The two hands slowly separate, fingers sliding apart, gentle slow motion, camera stays still. |
+| 4 | "Peki ya güvende olduğundan emin değilseniz? Ya onlara bir daha sarılamazsanız?" | An empty little girl's bedroom at dusk, a neatly made small bed, a hair clip with small green and white flowers on the nightstand, a turquoise dress hanging on a chair. | Slow push-in toward the flower hair clip, the room light slowly fades from warm to cool lavender. |
+| 5 | "Elif Nur Tiftik henüz altı yaşındaydı…" | (Gerçek fotoğraf kullanılacak – ben pastel çerçeveye yerleştiriyorum. İsterseniz pastel illüstrasyonu da ekleyebiliriz.) | — (fotoğrafı hareketlendirmeyin) |
+| 6 | "…iki kardeşiyle birlikte akrabalarına emanet edildi." | Three small children seen from behind, holding hands, walking up a path toward an unfamiliar grey house on a hill, small backpacks, cloudy pastel sky. | The children walk slowly forward along the path, clouds drift, camera slowly follows from behind. |
+| 7 | "Ama Elif Nur korunamadı… hayatını kaybetti." | An empty wooden swing hanging from a tree in a quiet pastel garden at sunset, a few flower petals on the ground, no people. | The empty swing moves gently back and forth, a few petals drift away in the wind, very slow. |
+| 8 | "Şimdi kendinize sorun… çocukları mı çekmeli?" | A small child's drawing of a family (mother, father, three children) pinned on a wall, the parents in the drawing partly faded, soft light. | Slow push-in on the drawing, the faded parents slowly fade a bit more. |
+| 9 | "Çocukların suçu yok! Bir çocuğun üstün yararı her şeyden önce gelmeli." | A small child's hand reaching up toward an adult's hand in warm sunrise light, the hands almost touching, pastel sky, hopeful. | The hands slowly move closer and gently hold each other, sunrise light grows warmer. |
+
+**Not:** 5. sahnede gerçek bir çocuğun yüzünü yapay zekâyla hareketlendirmeyi önermiyorum; tekinsiz görünebilir ve aileyi incitebilir. Gerçek fotoğraf sabit kalsın.
