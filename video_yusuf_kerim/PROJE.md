@@ -128,3 +128,35 @@ Kullanılmayan kısımlar: tartışma kısmı ("vicdansızsın", "yuh sana"). Ka
 ```
 
 **Not:** Eleven v2 / Multilingual v2 kullanırsanız köşeli parantezli etiketleri silin, `[pause]` yerine `<break time="0.8s" />` yazın.
+
+---
+
+## Almanca / İngilizce versiyonlar
+
+- `yusuf_kerim_meclis_en.mp4` / `yusuf_kerim_meclis_de.mp4` (38,5 sn): tüm yazılar çevrildi. Meclis konuşması Türkçe ses, İngilizce/Almanca altyazıyla.
+
+### ElevenLabs — EN (isteğe bağlı, giriş + kapanış)
+```
+[soft, heartfelt] He was six. He had cancer. [sad] All he wanted was his mother.
+[gentle, questioning] What does a child in hospital need most? Doctors? Medicine? Treatment?
+[softly] All of these… [emotional, slow] but sometimes, most of all, his mother.
+```
+```
+[warm] In the end, his mother came. [serious, slow] But one question remains: [pause] why should a child need so many people's appeals… just to be with his mother?
+[long pause] [quiet] We have not forgotten Yusuf Kerim.
+```
+
+### ElevenLabs — DE (isteğe bağlı, giriş + kapanış)
+```
+[soft, heartfelt] Er war sechs. Er hatte Krebs. [sad] Er wollte nur seine Mutter.
+[gentle, questioning] Was braucht ein Kind im Krankenhaus am meisten? Ärzte? Medikamente? Behandlung?
+[softly] All das… [emotional, slow] aber manchmal am meisten seine Mutter.
+```
+```
+[warm] Am Ende kam seine Mutter. [serious, slow] Doch eine Frage bleibt: [pause] Warum braucht ein Kind so viele Appelle… um bei seiner Mutter sein zu dürfen?
+[long pause] [quiet] Wir haben Yusuf Kerim nicht vergessen.
+```
+
+### Tweet
+- EN: "He was 6, fighting cancer — and his mother was in prison. It took a debate in parliament to bring her to his bedside. #YusufKerim"
+- DE: "Er war 6, krebskrank – und seine Mutter saß im Gefängnis. Erst eine Debatte im Parlament brachte sie an sein Bett. #YusufKerim"
