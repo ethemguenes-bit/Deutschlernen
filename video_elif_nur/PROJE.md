@@ -34,3 +34,18 @@ Seçilen tarza göre ChatGPT görsel promptları hazırlanacak.
 [strong, emotional] Çocukların suçu yok! [pause] [firm, warm] Bir çocuğun üstün yararı, her şeyden önce gelmeli.
 ```
 Eleven v2 / Multilingual v2 için: köşeli parantezli etiketleri silin, `[pause]` yerine `<break time="0.8s" />`, `[long pause]` yerine `<break time="1.5s" />` yazın.
+
+## ChatGPT görsel promptları
+Boyut: **dikey 9:16**. Görsellerde yüz ve yazı olmasın. Sahne promptunun sonuna seçtiğiniz tarzın stil satırını ekleyin.
+
+### Sahne promptları
+1. **Boş ev (Sahne 2):** `An empty family living room, children's toys left on the floor (a small doll, colorful blocks, a toy car), two small pairs of shoes by the door, a coat still hanging, quiet and abandoned feeling, nobody in the room.`
+2. **Boş çocuk odası (Sahne 3):** `An empty little girl's bedroom, a neatly made small bed, one stuffed teddy bear sitting alone on the pillow, a hair clip with small green and white flowers on the nightstand, soft light from a window.`
+3. **Kardeşler (Sahne 4, isteğe bağlı):** `Three small children seen from behind, holding hands, walking toward an unfamiliar house, a small backpack on each, no faces visible.`
+4. **Kapanış (Sahne 5):** `A single small child's hand reaching for an adult's hand through soft light, the hands almost touching, hopeful but sad.`
+
+### Stil satırları
+- **A · Sabah Işığı:** `Style: soft morning window light, warm cream and beige tones, gentle pastel palette, cinematic photograph, shallow depth of field, light film grain, lots of empty space in the top third.`
+- **B · Çocuk Defteri:** `Style: a child's crayon and colored-pencil drawing on lined notebook paper, naive hand-drawn style, simple shapes, bright but soft colors, white paper background.`
+- **C · Gece Lambası:** `Style: night scene, deep navy blue shadows, a single warm bedside lamp glow, cinematic, moody, soft film grain, lots of dark empty space at the top.`
+- **D · Dosya / Belgesel:** `Style: documentary photograph, slightly desaturated, muted earthy tones, natural light, realistic, printed-photo look with subtle grain.`
