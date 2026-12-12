@@ -82,3 +82,25 @@ Fotoğrafı ChatGPT'ye yükleyip: `Turn this photo of a little girl into a soft 
 | 9 | "Çocukların suçu yok! Bir çocuğun üstün yararı her şeyden önce gelmeli." | A small child's hand reaching up toward an adult's hand in warm sunrise light, the hands almost touching, pastel sky, hopeful. | The hands slowly move closer and gently hold each other, sunrise light grows warmer. |
 
 **Not:** 5. sahnede gerçek bir çocuğun yüzünü yapay zekâyla hareketlendirmeyi önermiyorum; tekinsiz görünebilir ve aileyi incitebilir. Gerçek fotoğraf sabit kalsın.
+
+---
+
+## Seslendirme v2 (Flow kliplerine göre, sahne sahne)
+```
+[soft, calm] Bir an durun… [pause] Bir an için… kendinizi onun yerine koyun.
+
+[serious, slow] Masum olduğunuz hâlde… eşinizle birlikte cezaevine alındığınızı düşünün.
+
+[concerned] Küçük çocuklarınız var. Onlara bakacak kimseniz yok. [sad] Çocuklarınızı emanet etmek zorunda kalıyorsunuz.
+
+[anxious, quiet] Peki ya güvende olduklarından emin değilseniz? [pause] [trembling] Ya onlara… bir daha sarılamazsanız?
+
+[long pause] [sad, restrained] Elif Nur Tiftik… henüz altı yaşındaydı. Anne ve babası cezaevine girdikten sonra, iki kardeşiyle birlikte akrabalarına emanet edildi.
+
+[heavy] Ama Elif Nur… korunamadı. [pause] [whispers] Bakımsızlık nedeniyle hayatını kaybetti.
+
+[long pause] [firm, questioning] Şimdi kendinize sorun: [pause] Bir anne ve babanın cezasını… çocukları mı çekmeli?
+
+[strong, emotional] Çocukların suçu yok! [pause] [firm, warm] Bir çocuğun üstün yararı, her şeyden önce gelmeli.
+```
+Flow klipleri: 1 oyuncak ayı · 2 boş ev/kapı · 3 ayrılan eller · 4 çiçekli toka (alındı).
