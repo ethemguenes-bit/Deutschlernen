@@ -1,10 +1,10 @@
 // "Bugün çalış": kelime, cümle, Poliglot ve kalıp tekrarlarını tek günlük akışta toplar.
 // Her kart kendi bölümündeki kaydı günceller; burada ayrı bir ilerleme tutulmaz (yalnız bugünkü sıra: satzheft.plan).
-// Kart: { t: 'w' kelime | 's' cümle | 'p' Poliglot | 'b' kalıp, id, ph: 'rev' | 'new' | 'say', intro?, re? }
+// Kart: { t: 'w' kelime | 's' cümle | 'p' Poliglot | 'b' kalıp | 'd' Daha iyi söyle, id, ph: 'rev' | 'new' | 'say', intro?, re? }
 const BG_KEY = 'satzheft.plan';
 const BG_LVL = ['A1', 'A2', 'B1', 'B2', 'C1'], BG_MIN = [5, 10, 15, 20, 30];
 const BG_PH = { rev: '🔁 Tekrar', new: '✨ Yeni', say: '🗣️ Konuşma' };
-const BG_TYPE = { w: 'Kelime', s: 'Cümle', p: 'Poliglot', b: 'Kalıp' };
+const BG_TYPE = { w: 'Kelime', s: 'Cümle', p: 'Poliglot', b: 'Kalıp', d: 'Daha iyi söyle' };
 let bg = null, bgOpen = false, bgHeard = null, bgMic = null, bgEdit = false;
 
 function bgPlan() {
@@ -24,6 +24,7 @@ function bgText(it) {
   if (it.t === 'w') return bgWord(it.id);
   if (it.t === 's') { const s = findSentence(it.id); return s ? { de: s.de, tr: s.tr } : null; }
   if (it.t === 'p') { const x = polX(it.id); return x ? { de: x.de, tr: x.tr, pr: x.pr } : null; }
+  if (it.t === 'd') { const x = BES_T[it.id], e = x && x.ex[it.k || 0]; return e ? { de: besPlain(e.b), tr: e.tr, pair: x, ex: e } : null; }
   const b = BLK[it.id], p = b && b.parts[it.k || 0]; return p ? { de: blkSent(b, p), tr: p.tr } : null;
 }
 /* Günü gelen her şey, en çok gecikmiş önce */
@@ -34,11 +35,12 @@ function bgDue() {
   for (const s of allSentences()) { if (!deckOn(s.deck)) continue; const c = cardOf(s.id); if (c && c.d <= now) add('s', s.id, c.d); }
   for (const id of polDueList()) add('p', id, polSt(id).d);
   for (const b of BLOCKS) { const o = blkState(b.id); if (o.st >= 3 && (o.due || 0) <= now) add('b', b.id, o.due || 0); }
+  for (const x of besDue()) add('d', x.id, besS()[x.id].due || 0);
   return [...m.values()].sort((a, b) => a.due - b.due);
 }
 function bgBuild(min) {
   const P = bgPlan(), M = min || P.min, due = bgDue(), cap = Math.round(M * 1.4);
-  const rev = due.slice(0, cap).map(({ t, id }) => ({ t, id, ph: 'rev', ...(t === 'b' ? { k: Math.floor(Math.random() * BLK[id].parts.length) } : {}) }));
+  const rev = due.slice(0, cap).map(({ t, id }) => ({ t, id, ph: 'rev', ...(t === 'b' ? { k: Math.floor(Math.random() * BLK[id].parts.length) } : t === 'd' ? { k: Math.floor(Math.random() * BES_T[id].ex.length) } : {}) }));
   let nw = Math.round(M * 0.4), ns = Math.max(1, Math.round(M * 0.27));
   if (due.length > cap * 2) { nw = Math.ceil(nw / 2); ns = Math.ceil(ns / 2); } // tekrar biriktiyse daha az yeni
   else if (rev.length < cap / 2) nw = Math.round(nw * 1.6);                     // tekrar azsa daha çok yeni kelime
@@ -48,7 +50,7 @@ function bgBuild(min) {
   const words = from.flatMap(l => KEL.filter(w => w.lvl === l)).filter(w => !srs[bgWid(w)] && !mine[bgWid(w)]).slice(0, nw).map(w => ({ t: 'w', id: bgWid(w), ph: 'new', intro: 1 }));
   const all = allSentences().filter(s => deckOn(s.deck) && !cardOf(s.id));
   const sents = [...all.filter(s => s.custom), ...from.flatMap(l => all.filter(s => !s.custom && levelOfDeck(s.deck) === l))].slice(0, ns).map(s => ({ t: 's', id: s.id, ph: 'new', intro: 1 }));
-  const talk = [...rev, ...sents].filter(x => x.t !== 'w');
+  const talk = [...rev, ...sents].filter(x => x.t !== 'w' && x.t !== 'd');
   const say = shuffle(talk.slice()).slice(0, M <= 5 ? 2 : 3).map(x => ({ t: x.t, id: x.id, k: x.k, ph: 'say' }));
   return { d: dayKey(), min: M, q: [...shuffle(rev), ...words, ...sents, ...say], i: 0, ok: 0, bad: 0, nw: words.length, ns: sents.length, nr: rev.length, say: say.length };
 }
@@ -71,7 +73,7 @@ function bgArrive() {
 }
 /* Hangi yönden sorulur */
 function bgAsk(it) {
-  if (it.ph === 'say' || it.t === 'p' || it.t === 'b') return 'tr-de';
+  if (it.ph === 'say' || it.t === 'p' || it.t === 'b' || it.t === 'd') return 'tr-de';
   if (it.t === 'w') return lsJSON('wg.dir', 'de') === 'de' ? 'de-tr' : 'tr-de';
   const d = S.settings.dir; return d === 'listen' && !canSpeak() ? 'tr-de' : d;
 }
@@ -91,6 +93,7 @@ function bgGrade(it, ok) {
     const c = S.cards[it.id]; if (ok) c.k = (c.k || 0) + 1; else c.w = (c.w || 0) + 1; c.ls = now; t.n++; if (ok) t.ok++;
     again = c.s !== 2; save(); // öğrenme adımı bitene kadar aynı turda yine gelir
   } else if (it.t === 'p') { if (ok || !it.re) polGrade(it.id, ok, true); }
+  else if (it.t === 'd') besGrade(it.id, ok);
   else { const o = blkState(it.id); if (!ok || (o.due || 0) <= now) { const iv = ok ? Math.min(60, (o.iv || 1) * 2) : 1; blkSet(it.id, { iv, due: now + iv * DAY }); } }
   markAct(); if (ok) bg.ok++; else bg.bad++;
   return again;
@@ -135,9 +138,9 @@ function viewBugun() {
   const tag = t => `<span class="muted small">${t}</span>`;
   if (it.intro) return head + `<section class="kflip">${tag('Yeni ' + BG_TYPE[it.t].toLocaleLowerCase('tr') + ' · dinle ve sesli tekrarla')}${img}<p class="de" lang="de">${de}</p><hr><b class="q">${esc(x.tr)}</b>${ek}<div class="row" style="justify-content:center">${say}</div></section>
     <button class="btn primary wide bgbtn" data-act="bgintro">Anladım</button>`;
-  const ask = bgAsk(it), front = ask === 'de-tr' ? `<p class="de" lang="de">${de}</p>` : ask === 'listen' ? `<button class="bigplay" data-say="${esc(x.de)}" aria-label="Dinle">${ICON.play}</button>` : `<b class="q">${esc(x.tr)}</b>`;
-  const back = ask === 'de-tr' ? `<b class="q">${esc(x.tr)}</b>` : `<p class="de" lang="de">${de}</p>${x.pr ? `<i class="muted">(${esc(x.pr)})</i>` : ''}${ask === 'listen' ? `<b class="q">${esc(x.tr)}</b>` : ''}`;
-  const hint = it.ph === 'say' ? 'Almancasını yüksek sesle söyle' : BG_TYPE[it.t] + ' · ' + (ask === 'de-tr' ? 'Türkçesi ne?' : ask === 'listen' ? 'Ne duydun?' : 'Almancası ne? Önce sesli söyle.');
+  const ask = bgAsk(it), front = it.t === 'd' ? `<p class="de" lang="de" style="color:var(--ink)">${besMark(x.ex.a, 'dis-old')}</p><span class="muted small">${esc(x.tr)}</span>` : ask === 'de-tr' ? `<p class="de" lang="de">${de}</p>` : ask === 'listen' ? `<button class="bigplay" data-say="${esc(x.de)}" aria-label="Dinle">${ICON.play}</button>` : `<b class="q">${esc(x.tr)}</b>`;
+  const back = it.t === 'd' ? `<p class="de" lang="de" style="color:var(--ink)">${besMark(x.ex.b, 'dis-hl')}</p><span class="muted small">${esc(x.pair.note)}</span>` : ask === 'de-tr' ? `<b class="q">${esc(x.tr)}</b>` : `<p class="de" lang="de">${de}</p>${x.pr ? `<i class="muted">(${esc(x.pr)})</i>` : ''}${ask === 'listen' ? `<b class="q">${esc(x.tr)}</b>` : ''}`;
+  const hint = it.ph === 'say' ? 'Almancasını yüksek sesle söyle' : it.t === 'd' ? 'Daha iyi söyle · Renkli yerin yerine ne dersin?' : BG_TYPE[it.t] + ' · ' + (ask === 'de-tr' ? 'Türkçesi ne?' : ask === 'listen' ? 'Ne duydun?' : 'Almancası ne? Önce sesli söyle.');
   const heard = bgHeard ? `<div class="bgheard ${bgHeard.score >= 0.8 ? 'ok' : ''}"><b>${bgHeard.score >= 0.8 ? '✓ Çok iyi!' : 'Az kaldı'}</b><span>Duyduğum: <span lang="de">${esc(bgHeard.text)}</span></span></div>` : '';
   const foot = it.ph === 'say'
     ? (bgOpen ? `<div class="row" style="flex-wrap:nowrap">${SR ? '<button class="btn bgbtn" data-act="bgmic" style="flex:1">🎤 Tekrar söyle</button>' : ''}<button class="btn primary bgbtn" data-act="bgsaid" style="flex:1">Devam</button></div>`
