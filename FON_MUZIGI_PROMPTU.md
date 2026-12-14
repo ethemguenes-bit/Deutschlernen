@@ -46,3 +46,31 @@ Suno'da **Instrumental** düğmesini açın. Yapıyı kontrol etmek için "Lyric
 - 3–4 kez üretip en iyisini seçin. Başı sakin olan versiyon seslendirmeyle daha iyi oturur.
 - Videoda müziği seslendirmenin altında −14 ile −18 dB arasında tutuyoruz; konuşma girince otomatik kısılıyor.
 - Sevdiğiniz bir parçayı bulunca dosyasını bana gönderin, bütün videolarda ortak "imza müziği" olarak kullanırız.
+
+---
+
+# 2. Sansasyonel haber / hukuksuzluk / adaletsizlik müziği (Suno)
+
+Karakter: gergin, karanlık, haber jeneriği hissi; dalga dalga yükselip düşen dinamik.
+
+**Şarkı Sözleri kutusu:**
+```
+[Intro - ticking clock, low drone, heartbeat bass, tense and quiet]
+[Verse - staccato strings ostinato, soft pulse, suspense]
+[Rise - building strings, taiko hits, rising tension]
+[Hit - full orchestra brass stab, big impact, dramatic]
+[Drop - sudden silence, solo piano, low cello, dark and quiet]
+[Rise - pounding drums, aggressive strings, urgent news pulse, louder]
+[Climax - epic orchestra, choir, heavy percussion, injustice, anger]
+[Drop - single sustained low note, ticking clock, whisper quiet]
+[Outro - final brass hit, deep boom, silence]
+[End]
+```
+
+**Stiller kutusu:**
+```
+dark cinematic news thriller underscore, instrumental, investigative documentary, tension and injustice, dynamic rises and sudden drops, 95 BPM, C minor, ticking clock, heartbeat sub bass, staccato string ostinato, pizzicato, low brass stabs, french horns, taiko, timpani, braams, risers, impact hits, dark piano, low cello, choir swells, suspenseful, dramatic, no lyrics, no vocals, no singing
+```
+
+**Stilleri hariç tut:** `vocals, singing, rap, pop, EDM drop, happy, electric guitar`
+Stil etkisi: ~%70 · Model: v6-mini
