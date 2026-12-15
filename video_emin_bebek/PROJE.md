@@ -75,3 +75,9 @@ Seslendirme (tek paragraf, Speed 1.1):
 ```
 [serious, punchy] Hüküm yok. Suç kanıtlanmadı. [short pause] Ama bu anne altı aydır cezaevinde. [fast] Rümeysa Şanal tutuklandığında bebeği Emin dokuz aylıktı. Emzirmesine bile izin verilmedi. [serious] Emin'in akciğerlerinde kistler var. Doktorlar diyor ki: ameliyattan sonra annesi yanında olmalı. [firm] Mahkeme ise bütün bu sağlık gerekçelerine rağmen tutuklama kararı verdi. [questioning, strong] Masumiyet karinesi nerede? [short pause] Lekelenmeme hakkı nerede? [heartfelt, firm] Bir çocuğun sağlığı, hukukun gerisinde kalamaz.
 ```
+
+## Senaryo 3: "Sağlık Gerekçesi Kimin İçin?"
+Seslendirme (tek paragraf, Speed 1.1):
+```
+[serious, punchy] Sağlık gerekçesi kimin için? [short pause] Bazıları için kapıları hemen açıyor. [firm] Emin bebek için ise kilitliyor. [fast, serious] On beş aylık Emin'in akciğerinde kist var. Ameliyat olması gerekiyor. [emotional] Ama ameliyat takvimi kilitli, çünkü annesi cezaevinde. [serious] Üstelik kesinleşmiş bir mahkûmiyet bile yok. [firm] Masumiyet karinesi ve lekelenmeme hakkı, sadece belli çevrelerin değil, herkesin hakkı. [slow, strong] En çok da savunmasız bir bebeğin. [heartfelt, firm] Emin bebeğin ameliyatı için, Rümeysa Şanal serbest bırakılsın.
+```
