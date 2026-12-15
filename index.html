@@ -692,6 +692,8 @@ em.tk{background:var(--accent-bg);color:var(--accent)} em.tc{background:var(--am
 .qchip:disabled:not(.in){opacity:.3}
 .qfb{border-radius:12px;padding:10px 12px;font-size:15px}
 .qfb.good{background:var(--green-bg);color:var(--ink)} .qfb.bad{background:var(--red-bg);color:var(--ink)}
+.soruin{width:100%;font:inherit;font-size:18px;padding:12px 14px;min-height:52px;border:1.5px solid var(--line);border-radius:12px;background:var(--sheet);color:var(--ink)}
+.soruin:focus{outline:none;border-color:var(--accent)} .soruin.good{border-color:var(--green);background:var(--green-bg)} .soruin.bad{border-color:var(--red);background:var(--red-bg)}
 .qfb span{font-family:var(--f-sent);font-size:17px}
 .qwrong{display:flex;flex-direction:column;gap:8px}
 .qwr{display:grid;grid-template-columns:1fr auto;gap:0 8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
@@ -848,6 +850,7 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="kelimeek.js"></script>
 <script src="ileri.js"></script>
 <script src="film.js"></script>
+<script src="sorular.js"></script>
 <script src="bugun.js"></script>
 <script>
 "use strict";
@@ -5140,6 +5143,7 @@ function viewGrammar() {
   const list = LESSONS.filter(l => inLevel(l.deck));
   const done = LESSONS.filter(l => lessonStat(l.id)).length;
   return `<div><h3>Gramer</h3><p class="muted small">Kısa dersler: kural, görsel özet, örnekler ve mini test. ${done} / ${LESSONS.length} ders tamamlandı.</p></div>
+    <button class="lrow" data-tab="soru"><span>❓ <b>Soru bankası</b> · ${SORU_KONU.length} konu, ${soruStat(SORU_KONU).n} soru</span>${CHEV}</button>
     ${levelButtons(LESSONS)}
     ${list.length ? `<ul class="slist">${list.map((l, i) => { const st = lessonStat(l.id);
       return `<li><button data-lesson="${l.id}"><span class="de" lang="de">${esc(l.title)}</span><span class="tr">${esc(l.sub)}</span>
@@ -5483,8 +5487,8 @@ function speak(text, slow) {
 }
 
 /* ---------- rendering ---------- */
-const TAB_PARENT = { bugun: 'study', dil: 'study', dilses: 'dil', dilear: 'dilses', diltek: 'dil', besser: 'kelime', besserk: 'besser', bessert: 'besserk', bessers: 'besserk', onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', film: 'cumle', read: 'cumle', game: 'kelime' };
-const NAV_OF = { bugun: 'study', dil: 'study', dilses: 'study', dilear: 'study', diltek: 'study', besser: 'study', besserk: 'study', bessert: 'study', bessers: 'study', onek: 'study', onekr: 'study', onekt: 'study', onekd: 'study', pol: 'study', polst: 'study', polc: 'study', polr: 'study', insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', film: 'study', read: 'study', game: 'study', quiz: 'study' };
+const TAB_PARENT = { bugun: 'study', dil: 'study', dilses: 'dil', dilear: 'dilses', diltek: 'dil', besser: 'kelime', besserk: 'besser', bessert: 'besserk', bessers: 'besserk', onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', film: 'cumle', soru: 'study', sorut: 'soru', read: 'cumle', game: 'kelime' };
+const NAV_OF = { bugun: 'study', dil: 'study', dilses: 'study', dilear: 'study', diltek: 'study', besser: 'study', besserk: 'study', bessert: 'study', bessers: 'study', onek: 'study', onekr: 'study', onekt: 'study', onekd: 'study', pol: 'study', polst: 'study', polc: 'study', polr: 'study', insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', film: 'study', soru: 'study', sorut: 'study', read: 'study', game: 'study', quiz: 'study' };
 function renderHeader() {
   const hb = $('.hback'); if (hb) hb.hidden = !TAB_PARENT[tab];
   $('#hStreak').textContent = streak();
@@ -5498,6 +5502,8 @@ function render() {
   if (tab === 'study') v.innerHTML = sess ? viewSession() : viewHome();
   else if (tab === 'bugun') { const h = viewBugun(); if (h) v.innerHTML = h; else { tab = 'study'; v.innerHTML = viewHome(); } }
   else if (tab === 'film') v.innerHTML = viewFilm();
+  else if (tab === 'soru') v.innerHTML = viewSoru();
+  else if (tab === 'sorut') v.innerHTML = viewSoruT();
   else if (tab === 'list') v.innerHTML = viewList();
   else if (tab === 'game') v.innerHTML = viewGame();
   else if (tab === 'read') v.innerHTML = viewLearn();
@@ -5635,6 +5641,7 @@ function viewHome() {
       ${tile('pol', 'Poliglot yolu', pct(POL_ALL.filter(x => (polSt(x.id).s || 0) >= 2).length, POL_ALL.length))}${tile('onek', 'Ön ekli fiiller', pct(ONEK_ALL.filter(onekKnown).length, ONEK_ALL.length))}
       <button data-tab="dil"><span class="e" aria-hidden="true">👅</span><b>Dil egzersizi</b><small>%${dilPct()}</small></button>
       <button data-tab="read"><span class="e" aria-hidden="true">📖</span><b>Ders ve hikâye</b><small>Gramer, okuma</small></button>
+      <button data-tab="soru"><span class="e" aria-hidden="true">❓</span><b>Soru bankası</b><small>%${(s => pct(s.ok, s.n))(soruStat(SORU_KONU))}</small></button>
     </div>
     <details class="how"><summary>Nasıl çalışmalıyım?</summary>
       <ol class="method">
@@ -7087,7 +7094,7 @@ function writeExtra(x) {
   for (const [k, v] of Object.entries(x)) if (EXTRA_KEY.test(k) && typeof v === 'string') { try { JSON.parse(v); localStorage.setItem(k, v); } catch (e) {} }
 }
 function resetAll() {
-  for (const k of ['cards', 'days', 'stories', 'lessons', 'words', 'pol', 'blk', 'insa', 'onek', 'besser', 'dil', 'kil']) S[k] = {};
+  for (const k of ['cards', 'days', 'stories', 'lessons', 'words', 'pol', 'blk', 'insa', 'onek', 'besser', 'dil', 'kil', 'soru']) S[k] = {};
   S.game = { best: {}, rounds: 0 }; S.blkStats = { n: 0, ok: 0 }; delete S.settings.polSt;
   for (const k of ['satzheft.act', 'satzheft.goal', 'satzheft.kseen', 'satzheft.sinav', 'satzheft.lastRehber', 'wg.srs', 'wg.deneme', 'wg.denemeler', 'wg.art']) { try { localStorage.removeItem(k); } catch (e) {} }
   const mine = lsJSON('wg.cards', {}); for (const c of Object.values(mine)) { c.box = 0; c.due = 0; } // yıldızlı kartlar kalır, baştan başlar
@@ -7175,6 +7182,7 @@ document.addEventListener('click', e => {
   if (t.dataset.rlvl) { rehberLvl = t.dataset.rlvl; render(); return; }
   if (t.dataset.kellvl) { S.settings.kelLvl = t.dataset.kellvl; kelQ = ''; kelMore = false; save(); render(); return; }
   if (t.dataset.kzoom) { const k = kbildI(t.dataset.kzoom); if (!k) return; const ov = document.createElement('div'); ov.className = 'kzoom'; ov.innerHTML = `<figure><img src="rehber/img/kelime/${k}" alt="${esc(t.dataset.kzoom)}"><figcaption lang="de">${esc(t.dataset.kzoom)}</figcaption></figure>`; ov.addEventListener('click', () => ov.remove()); document.body.appendChild(ov); return; }
+  if (soruClick(t)) return;
   if (t.dataset.film) { filmStart(+t.dataset.film); return; }
   if (t.dataset.qmode) { startQuiz(t.dataset.qmode); return; }
   if (t.dataset.qopt !== undefined) { quizAnswer(+t.dataset.qopt); return; }
