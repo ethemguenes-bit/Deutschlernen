@@ -1,0 +1,38 @@
+# Emin bebek / Rümeysa Şanal: 3 × 20 sn video
+
+Kaynak bilgi (kullanıcının metni): 15 aylık Emin'in akciğerinde doğuştan kistler var, raporlar "hemen ameliyat" diyor; doktorun şartı "ameliyattan sonra annesi mutlaka yanında olmalı". Annesi Rümeysa Şanal, kesinleşmiş hüküm yokken 6 aydır cezaevinde (İzmir Kadın Kapalı Ceza İnfaz Kurumu).
+Doğrulanmalı: ay sayısı (6 ay), doktor şartının yazılı olup olmadığı. Rapor görüntülerindeki kimlik/protokol numaraları videoda bulanıklaştırılacak.
+
+Giriş görselleri: `giris_1.jpg` (Reçete), `giris_2.jpg` (Nefes), `giris_3.jpg` (6 aydır). Reçete kartı semboliktir, resmi belge taklidi değildir.
+
+ElevenLabs ayarları (üçü için): Eleven v3 · Stability: Natural · Speed 0.95–1.0 · Ses: sıcak, ciddi kadın sesi. Hedef süre ~18–20 sn.
+
+## Video 1: "Reçete"
+Giriş: `giris_1.jpg`
+```
+[serious, slow] Bir doktorun yazabileceği en ağır reçete nedir? [pause]
+[soft, emotional] İlaç değil… bir annenin özgürlüğü.
+[calm] On beş aylık Emin'in akciğerinde doğuştan kistler var. Raporlar "hemen ameliyat" diyor.
+[serious] Ama doktorun tek bir şartı var: [pause] "Ameliyattan sonra annesi mutlaka yanında olmalı."
+[firm, heartfelt] Emin bebek için… annesi serbest bırakılsın.
+```
+
+## Video 2: "Nefes"
+Giriş: `giris_2.jpg`
+```
+[soft, slow] On beş aylık Emin… nefes almak için ameliyat bekliyor. [pause]
+[sad] Ameliyat ise… annesini bekliyor.
+[serious] Annesi Rümeysa Şanal, hakkında kesinleşmiş bir hüküm bile yokken, altı aydır cezaevinde.
+[emotional, quiet] Küçücük bir nefes… dört duvar arkasındaki annesini bekliyor.
+[firm] Emin'in annesi serbest bırakılsın.
+```
+
+## Video 3: "6 Aydır"
+Giriş: `giris_3.jpg`
+```
+[serious, slow] Hüküm yok. [pause] Kesinleşmiş bir ceza yok.
+[sad] Ama altı aydır… bir anne cezaevinde.
+[calm, emotional] On beş aylık oğlu Emin, akciğer ameliyatı için onu bekliyor.
+[serious] Doktorlar açık: Annesi yanında olmadan bu ameliyat yapılamıyor.
+[firm, heartfelt] Bir bebeğin nefesi bir karara bağlı. Rümeysa Şanal serbest bırakılsın.
+```
