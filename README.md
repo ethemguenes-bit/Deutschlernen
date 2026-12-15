@@ -60,3 +60,7 @@ Uygulama dosyaları değişince `sw.js` içindeki `VERSION` değerini artırın;
 
 Ayrı bir depoya taşındı: https://github.com/ethemguenes-bit/zikirmatik — uygulama adresi https://ethemguenes-bit.github.io/zikirmatik/ .
 Buradaki `zikirmatik/` yalnızca yeni adrese yönlendirir.
+
+## Barkod oluşturucu (`barkod/`)
+
+Numaradan Code 128 barkod üretir (ör. paket numarası), barkodu PNG olarak indirir ve fotoğraftan barkod okur. Ana ekrana eklenebilir, internetsiz de çalışır. Barkod okuyucu: ZXing (`barkod/zxing.min.js`, Apache-2.0, `barkod/ZXING-LICENSE.txt`).

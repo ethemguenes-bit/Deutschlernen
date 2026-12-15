@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Barkod oluşturucu</title>
+<meta name="theme-color" content="#0b1f4b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700&family=Red+Hat+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#070f26);--band:#0b1f4b;--ink:light-dark(#0b1f4b,#e8ecf7);--acc:#e0115f;--line:light-dark(#c9d0e3,#2a3a66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--band);color:#fff;padding:28px 16px}
+header div,main{max-width:720px;margin:0 auto}
+h1{font:700 clamp(32px,7vw,48px)/1.05 "Red Hat Display",system-ui,sans-serif;margin:0}
+header p{margin:8px 0 0;opacity:.85}
+main{padding:24px 16px 48px}
+label{font-weight:600;display:block;margin-bottom:6px}
+input,select{width:100%;font:16px "Red Hat Text",sans-serif;padding:12px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:48px}
+input{font-size:20px;letter-spacing:.04em}
+input:focus,select:focus,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-bottom:16px}
+button{font:600 16px "Red Hat Text",sans-serif;min-height:48px;padding:0 18px;border:0;border-radius:8px;background:var(--acc);color:#fff;cursor:pointer}
+button.sec{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.card{background:#fff;border-radius:12px;padding:20px 12px;margin:20px 0;text-align:center;border:2px solid var(--line)}
+.card img{max-width:100%;height:auto;image-rendering:pixelated}
+#err{color:var(--acc);font-weight:600;min-height:1.5em}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.scan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-bottom:8px}
+#st{min-height:1.6em;margin-bottom:12px;font-weight:600}
+small{opacity:.75;display:block;margin-top:16px}
+</style>
+</head>
+<body>
+<header><div><h1>Barkod oluşturucu</h1><p>Numarayı yaz, barkod anında çıksın (Code 128).</p></div></header>
+<main>
+  <div class="scan">
+    <button id="cam" type="button">Kamerayla okut</button>
+    <button class="sec" id="gal" type="button">Galeriden seç</button>
+    <input id="fcam" type="file" accept="image/*" capture="environment" hidden>
+    <input id="fgal" type="file" accept="image/*" hidden>
+  </div>
+  <div id="st"></div>
+  <label for="code">Numara veya metin</label>
+  <div class="row">
+    <input id="code" inputmode="numeric" autocomplete="off" value="00340435096778895664">
+    <button class="sec" id="clear" type="button">Temizle</button>
+  </div>
+  <label for="mode">Yazı tipi</label>
+  <select id="mode">
+    <option value="num">Sadece rakam (sayısal klavye)</option>
+    <option value="txt">Harf ve rakam</option>
+  </select>
+  <div class="card"><img id="out" alt="Barkod"></div>
+  <div id="err"></div>
+  <div class="acts">
+    <button id="save" type="button" hidden>Barkodu telefona kaydet</button>
+    <button class="sec" id="copy" type="button">Numarayı kopyala</button>
+  </div>
+  <small>Barkodu kaydetmek için görüntüye uzun bas → “Resmi kaydet”. Okutmak için barkodun fotoğrafını yakından, düz ve net çek.</small>
+</main>
+<script>
+{
+const P=["212222","222122","222221","121223","121322","131222","122213","122312","132212","221213","221312","231212","112232","122132","122231","113222","123122","123221","223211","221132","221231","213212","223112","312131","311222","321122","321221","312212","322112","322211","212123","212321","232121","111323","131123","131321","112313","132113","132311","211313","231113","231311","112133","112331","132131","113123","113321","133121","313121","211331","231131","213113","213311","213131","311123","311321","331121","312113","312311","332111","314111","221411","431111","111224","111422","121124","121421","141122","141221","112214","112412","122114","122411","142112","142211","241211","221114","413111","241112","134111","111242","121142","121241","114212","124112","124211","411212","421112","421211","212141","214121","412121","111143","111341","131141","114113","114311","411113","411311","113141","114131","311141","411131","211412","211214","211232","2331112"];
+// Kod listesi: Code C sayılar için (çift rakam), aksi halde Code B
+function encode(s){
+  if(!s) throw "Bir numara yaz.";
+  const v=[];
+  const digits=/^\d+$/.test(s);
+  if(digits){
+    let i=0;
+    if(s.length%2){v.push(104,s.charCodeAt(0)-32,99);i=1}else v.push(105);
+    for(;i<s.length;i+=2)v.push(+s.substr(i,2));
+  }else{
+    v.push(104);
+    for(const ch of s){const c=ch.charCodeAt(0);if(c<32||c>126)throw "Desteklenmeyen karakter: "+ch;v.push(c-32)}
+  }
+  let sum=v[0];for(let i=1;i<v.length;i++)sum+=v[i]*i;
+  v.push(sum%103,106);
+  return v.map(x=>P[x]).join("");
+}
+const $=id=>document.getElementById(id);
+let last=null;
+function draw(){
+  const s=$("code").value.trim();
+  try{
+    const w=encode(s), m=3, quiet=10*m, h=140, textH=34;
+    let total=0;for(const c of w)total+=+c;
+    const cv=document.createElement("canvas");
+    cv.width=total*m+quiet*2; cv.height=h+textH+20;
+    const g=cv.getContext("2d");
+    g.fillStyle="#fff";g.fillRect(0,0,cv.width,cv.height);
+    g.fillStyle="#000";
+    let x=quiet;
+    [...w].forEach((c,i)=>{const bw=+c*m;if(i%2===0)g.fillRect(x,10,bw,h);x+=bw});
+    g.font="28px monospace";g.textAlign="center";g.textBaseline="top";
+    g.fillText(s,cv.width/2,h+16);
+    $("out").src=cv.toDataURL("image/png");
+    last={cv,s};
+    $("out").alt="Barkod: "+s;
+    $("err").textContent="";
+  }catch(e){last=null;$("out").removeAttribute("src");$("err").textContent=e}
+}
+$("code").addEventListener("input",draw);
+$("mode").addEventListener("change",()=>{$("code").inputMode=$("mode").value==="num"?"numeric":"text";$("code").focus()});
+$("clear").addEventListener("click",()=>{$("code").value="";draw();$("code").focus()});
+$("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("code").value.trim());$("copy").textContent="Kopyalandı"}catch(e){$("copy").textContent="Kopyalanamadı"}setTimeout(()=>$("copy").textContent="Numarayı kopyala",1500)});
+$("save").hidden=false;
+$("save").addEventListener("click",()=>{
+  if(!last){$("err").textContent="Önce geçerli bir numara yaz.";return}
+  const a=document.createElement("a");
+  a.href=last.cv.toDataURL("image/png");
+  a.download="barkod_"+last.s.replace(/[^A-Za-z0-9_-]/g,"_").slice(0,60)+".png";
+  document.body.appendChild(a);a.click();a.remove();
+});
+let zx;
+function loadZx(){
+  if(zx)return zx;
+  zx=new Promise((ok,no)=>{const s=document.createElement("script");s.src="zxing.min.js";s.onload=()=>ok(window.ZXing);s.onerror=()=>{zx=null;no("Okuyucu yüklenemedi, sayfayı yenile.")};document.head.appendChild(s)});
+  return zx;
+}
+async function scan(file){
+  if(!file)return;
+  const st=$("st");st.style.color="";st.textContent="Okunuyor…";
+  try{
+    const img=await createImageBitmap(file);
+    const big=Math.max(img.width,img.height);
+    const k=big>1600?1600/big:big<800?Math.ceil(800/big):1;
+    const w=Math.round(img.width*k),hh=Math.round(img.height*k),pad=40;
+    const cv=document.createElement("canvas");cv.width=w+pad*2;cv.height=hh+pad*2;
+    const g=cv.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,cv.width,cv.height);
+    g.imageSmoothingEnabled=k<1;g.drawImage(img,pad,pad,w,hh);
+    let text=null;
+    if("BarcodeDetector" in window){
+      try{const r=await new BarcodeDetector().detect(cv);if(r.length)text=r[0].rawValue}catch(e){}
+    }
+    if(!text){
+      const Z=await loadZx();
+      const hints=new Map();hints.set(Z.DecodeHintType.TRY_HARDER,true);
+      const r=new Z.MultiFormatReader();r.setHints(hints);
+      const bmp=new Z.BinaryBitmap(new Z.HybridBinarizer(new Z.HTMLCanvasElementLuminanceSource(cv)));
+      try{text=r.decode(bmp).getText()}catch(e){}
+    }
+    if(!text)throw "Barkod bulunamadı. Daha yakından ve net bir fotoğraf dene.";
+    text=text.replace(/[\x00-\x1f]/g,"");
+    $("code").value=text;
+    if(!/^\d+$/.test(text)){$("mode").value="txt";$("code").inputMode="text"}
+    draw();
+    st.textContent="Okundu: "+text;
+  }catch(e){st.style.color="var(--acc)";st.textContent=String(e)}
+}
+$("cam").addEventListener("click",()=>$("fcam").click());
+$("gal").addEventListener("click",()=>$("fgal").click());
+for(const id of["fcam","fgal"])$(id).addEventListener("change",e=>{scan(e.target.files[0]);e.target.value=""});
+draw();
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+}
+</script>
+</body>
+</html>
