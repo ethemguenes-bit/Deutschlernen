@@ -50,3 +50,19 @@ Sonra: "Biri evine gönderildi. Diğeri hâlâ cezaevinde." → "Çocukların ü
 [sad] Rümeysa Şanal'ın gerekçesi ise on beş aylık oğlunun akciğer ameliyatı. [pause] O hâlâ cezaevinde.
 [firm] Çocukların üstün yararı herkes için eşit olmalı. Emin bebek için annesi serbest bırakılsın.
 ```
+
+## Video 5: Hızlı karşılaştırma — `emin_bebek_karsilastirma_hizli.mp4` (17 sn)
+Üst panel görselleri: `gorseller/eski_bakan_*.png` (ChatGPT, sembolik, yüz yok).
+
+Seslendirme (ElevenLabs, ~17 sn, Speed 1.05–1.1, hızlı ve vurucu):
+```
+[serious, punchy] İki anne. [short pause] Aynı gerekçe.
+[slow] Biri… evine gönderildi.
+[questioning] Diğeri?
+[fast, serious] Eski bir bakan, kızının psikolojisini gerekçe gösterdi: ev hapsi.
+[serious] Rümeysa Şanal'ın gerekçesi, on beş aylık oğlunun akciğer ameliyatı: cezaevi.
+[firm] Altı aydır. [short pause] Hüküm yok.
+[soft, emotional] Doktorun şartı: annesi yanında olmalı.
+[firm] Biri evinde. Diğeri cezaevinde.
+[heartfelt, strong] Emin bebek için… annesi serbest bırakılsın.
+```
