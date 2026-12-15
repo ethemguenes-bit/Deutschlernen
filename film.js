@@ -193,6 +193,118 @@ Bunun üzerinde bir gece düşünmem lazım.;Ich muss noch eine Nacht darüber s
 Haklısın, bunu hiç düşünmemiştim.;Du hast recht, daran habe ich gar nicht gedacht.
 Bu benim işim, senin değil.;Das ist meine Sache, nicht deine.
 Öyle demek istemedim, özür dilerim.;So habe ich das nicht gemeint, entschuldige bitte.
+
+#Deyimler|🎭|mecaz anlamlı kalıplar
+İş, aile ve kurs: hepsini birden idare etmek zor.;Arbeit, Familie und Kurs: Es ist schwer, alles unter einen Hut zu bringen.
+Müşteri hizmetlerinde insanın derisi kalın olmalı.;Im Kundendienst braucht man ein dickes Fell.
+Satıcı bizi kazıklamak istedi.;Der Verkäufer wollte uns über den Tisch ziehen.
+Sana bol şans diliyorum!;Ich drücke dir die Daumen.
+Sınav çocuk oyuncağıydı.;Die Prüfung war ein Kinderspiel.
+Hiçbir şey anlamıyorum.;Ich verstehe nur Bahnhof.
+Bugün sol tarafından kalkmış.;Er ist heute mit dem falschen Fuß aufgestanden.
+Lafı dolandırma, söyle artık!;Red nicht um den heißen Brei herum!
+Ayakkabılar bir servete mal oldu.;Die Schuhe haben ein Vermögen gekostet.
+Bu konuda hâlâ kararsızım.;Bei diesem Thema bin ich noch hin- und hergerissen.
+Bir taşla iki kuş vuruyoruz.;So schlagen wir zwei Fliegen mit einer Klappe.
+Sabrım taşmak üzere.;Mir platzt gleich der Kragen.
+
+#Özgeçmiş yazmak|📄|okul, staj, beceriler
+Özgeçmiş en fazla iki sayfa olmalı.;Der Lebenslauf sollte höchstens zwei Seiten lang sein.
+2015'te liseyi bitirdim.;2015 habe ich die Schule abgeschlossen.
+Diplomamı Almancaya çevirttim.;Ich habe mein Zeugnis ins Deutsche übersetzen lassen.
+Diplomam burada tanınıyor mu?;Wird mein Abschluss hier anerkannt?
+Bir hastanede üç ay staj yaptım.;Ich habe drei Monate ein Praktikum im Krankenhaus gemacht.
+Beş yıllık iş deneyimim var.;Ich habe fünf Jahre Berufserfahrung.
+Ana dilim Türkçe, İngilizcem iyi.;Meine Muttersprache ist Türkisch, Englisch spreche ich gut.
+Bilgisayarla iyi çalışabiliyorum.;Ich kann gut mit dem Computer umgehen.
+B sınıfı ehliyetim var.;Ich habe einen Führerschein der Klasse B.
+En son işi en üste yazın.;Schreiben Sie die letzte Arbeitsstelle ganz oben hin.
+Fotoğraf zorunlu değil.;Ein Foto ist keine Pflicht.
+Göndermeden önce biri metni okumalı.;Vor dem Abschicken sollte jemand den Text lesen.
+
+#Bayramlar ve şenlikler|🎄|an, zu + bayram · man
+Noel'de çoğu dükkân kapalı.;An Weihnachten sind die meisten Geschäfte geschlossen.
+Aralıkta Noel pazarına gidiyoruz.;Im Dezember gehen wir auf den Weihnachtsmarkt.
+Çocuklar ağacı yıldızlarla süslüyor.;Die Kinder schmücken den Baum mit Sternen.
+Paskalyada bahçede yumurta aranır.;Zu Ostern sucht man im Garten Eier.
+Karnavalda birçok kişi kılık değiştirir.;Im Karneval verkleiden sich viele Leute.
+Bu yıl korsan olarak gidiyorum.;Dieses Jahr gehe ich als Pirat.
+Oktoberfest aslında eylülde başlar.;Das Oktoberfest beginnt eigentlich schon im September.
+Yılbaşı gecesi saat on ikide havai fişek atılır.;An Silvester gibt es um Mitternacht ein Feuerwerk.
+Ramazan Bayramı'nda çocuklara şeker verilir.;Beim Zuckerfest bekommen die Kinder Süßigkeiten.
+Sizin ülkede bu bayram nasıl kutlanır?;Wie feiert man dieses Fest in Ihrem Land?
+Bayramın kutlu olsun!;Ich wünsche dir ein frohes Fest!
+Yeni yılda her şey gönlünce olsun!;Alles Gute für das neue Jahr!
+
+#Film ve dizi dünyası|🎬|es geht um · eine Rolle spielen
+Dizinin yeni bölümü bu akşam yayınlanıyor.;Die neue Folge der Serie kommt heute Abend.
+Başrolü genç bir kadın oynuyor.;Eine junge Frau spielt die Hauptrolle.
+Polisiyeleri komedilerden daha çok seviyorum.;Ich sehe Krimis lieber als Komödien.
+Senaryoyu kim yazdı?;Wer hat das Drehbuch geschrieben?
+Film gerçek bir olaya dayanıyor.;Der Film beruht auf einer wahren Geschichte.
+Bizim sokakta bir film çekiliyor.;In unserer Straße wird ein Film gedreht.
+Sahneyi on kez tekrarlamak zorunda kaldılar.;Sie mussten die Szene zehnmal wiederholen.
+Yönetmen (kadın) oyunculardan memnun.;Die Regisseurin ist mit den Schauspielern zufrieden.
+Sonu beni çok şaşırttı.;Das Ende hat mich sehr überrascht.
+Bana sonunu anlatma!;Verrate mir bitte nicht das Ende!
+Filmi Almanca altyazıyla izliyorum.;Ich schaue den Film mit deutschen Untertiteln.
+Kitap filmden çok daha heyecanlıydı.;Das Buch war viel spannender als der Film.
+
+#Futbol ve spor|⚽|gewinnen, verlieren, üben
+Maç kaç kaç?;Wie steht es im Spiel?
+Takımımız iki bir kazandı.;Unsere Mannschaft hat zwei zu eins gewonnen.
+Son dakikada bir gol yedik.;In der letzten Minute haben wir ein Tor bekommen.
+Hakem bunu görmedi.;Der Schiedsrichter hat das nicht gesehen.
+Maçı birlikte izleyelim mi?;Wollen wir das Spiel zusammen anschauen?
+Kaleci bugün harika oynuyor.;Der Torwart spielt heute großartig.
+Haftada iki kez antrenman yapıyorum.;Ich trainiere zweimal pro Woche.
+Kızıma bisiklete binmeyi öğretiyorum.;Ich bringe meiner Tochter das Radfahren bei.
+Gidonu iki elinle tut!;Halt den Lenker mit beiden Händen fest!
+İlk başta birkaç kez düştüm.;Am Anfang bin ich ein paarmal hingefallen.
+Pes etme, neredeyse başardın!;Gib nicht auf, du hast es fast geschafft!
+Bir spor kulübüne üye olmak istiyorum.;Ich möchte Mitglied in einem Sportverein werden.
+
+#Müşteri şikâyeti|☎️|iade, garanti, kibar tepki
+Geçen hafta sizden bir ütü aldım.;Ich habe letzte Woche bei Ihnen ein Bügeleisen gekauft.
+Cihaz artık açılmıyor.;Das Gerät geht nicht mehr an.
+Bunun hâlâ garantisi var mı?;Ist da noch Garantie drauf?
+Fişiniz yanınızda mı?;Haben Sie den Kassenbon dabei?
+Malı değiştirmek istiyorum.;Ich möchte die Ware umtauschen.
+Paramı geri istiyorum.;Ich hätte gern mein Geld zurück.
+Yarım saattir hatta bekliyorum.;Ich warte seit einer halben Stunde in der Leitung.
+Beni yetkili kişiye bağlar mısınız?;Können Sie mich mit der zuständigen Person verbinden?
+Rahatsızlık için özür dileriz.;Wir bitten um Entschuldigung für die Unannehmlichkeiten.
+Size hemen yeni bir cihaz gönderiyoruz.;Wir schicken Ihnen sofort ein neues Gerät.
+Tamir ne kadar sürer?;Wie lange dauert die Reparatur?
+Hizmetinizden memnun değilim.;Mit Ihrem Service bin ich nicht zufrieden.
+
+#Hamilelik ve çocuk bakımı|👶|doktor, kreş, izin
+Kız kardeşim bebek bekliyor.;Meine Schwester erwartet ein Baby.
+Doğum mayıs ayında bekleniyor.;Das Kind soll im Mai zur Welt kommen.
+Kadın doktorunda bir muayenem var.;Ich habe eine Untersuchung bei der Frauenärztin.
+Muayeneye benimle gelir misin?;Begleitest du mich zur Untersuchung?
+Hamileyken alkol içilmemeli.;In der Schwangerschaft sollte man keinen Alkohol trinken.
+Bebek her üç saatte bir acıkıyor.;Das Baby bekommt alle drei Stunden Hunger.
+Bezini ben değiştiririm.;Ich wechsle ihm die Windel.
+Oğlumuz için bir kreş yeri arıyoruz.;Wir suchen für unseren Sohn einen Kitaplatz.
+Bekleme listesi çok uzun.;Die Warteliste ist sehr lang.
+Altı ay ebeveyn izni alıyorum.;Ich nehme sechs Monate Elternzeit.
+Bu akşam çocuklara kim bakacak?;Wer passt heute Abend auf die Kinder auf?
+Bazen çok yorgunum ama mutluyum.;Manchmal bin ich sehr müde, aber glücklich.
+
+#Ebeveynler ve gelenekler|🏠|dürfen, erlauben · anlaşmazlık
+Ailem buna izin vermiyor.;Meine Eltern erlauben das nicht.
+En geç onda evde olmalıyım.;Ich muss spätestens um zehn zu Hause sein.
+Babam çok katı, annem daha rahat.;Mein Vater ist sehr streng, meine Mutter ist lockerer.
+Onlara gerçeği anlatmak istiyorum.;Ich will ihnen die Wahrheit erzählen.
+Yalan söylemek sorunu çözmez.;Lügen lösen das Problem nicht.
+Bizim ailede büyüklere saygı çok önemlidir.;In unserer Familie ist Respekt vor Älteren sehr wichtig.
+Burada bazı şeyler bizdekinden farklı.;Hier ist manches anders als bei uns.
+Kararlarımı kendim vermek istiyorum.;Ich möchte meine Entscheidungen selbst treffen.
+Ailemi hayal kırıklığına uğratmak istemiyorum.;Ich möchte meine Familie nicht enttäuschen.
+Onlarla sakin bir şekilde konuşmayı dene.;Versuch, in Ruhe mit ihnen zu reden.
+Kavgadan sonra barıştık.;Nach dem Streit haben wir uns wieder vertragen.
+Sonunda beni anladılar.;Am Ende haben sie mich verstanden.
 `;
 /* Deste metni: DATA ile aynı biçim ("#A2 · Film: konu" + "Türkçe;Almanca") */
 window.FILM_KONU = [];
