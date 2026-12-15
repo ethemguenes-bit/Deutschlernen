@@ -66,3 +66,12 @@ Seslendirme (ElevenLabs, ~17 sn, Speed 1.05–1.1, hızlı ve vurucu):
 [firm] Biri evinde. Diğeri cezaevinde.
 [heartfelt, strong] Emin bebek için… annesi serbest bırakılsın.
 ```
+
+## Senaryo 2: "Masumiyet Karinesi Nerede?"
+Görseller: `trendrights/tr1–tr8.jpg` (Trend Rights paylaşımları; logoları korunacak).
+Bilgiler (Trend Rights): 31 yaşında, 9 Haziran 2026'da tutuklandı, Şakran Cezaevi; bebek o sırada 9 aylık, anne sütüyle besleniyor, akciğerde kistler; gözaltında görmesine ve emzirmesine izin verilmediği bildirildi; mahkeme sağlık gerekçelerine rağmen tutuklama kararı verdi.
+
+Seslendirme (tek paragraf, Speed 1.1):
+```
+[serious, punchy] Hüküm yok. Suç kanıtlanmadı. [short pause] Ama bu anne altı aydır cezaevinde. [fast] Rümeysa Şanal tutuklandığında bebeği Emin dokuz aylıktı. Emzirmesine bile izin verilmedi. [serious] Emin'in akciğerlerinde kistler var. Doktorlar diyor ki: ameliyattan sonra annesi yanında olmalı. [firm] Mahkeme ise bütün bu sağlık gerekçelerine rağmen tutuklama kararı verdi. [questioning, strong] Masumiyet karinesi nerede? [short pause] Lekelenmeme hakkı nerede? [heartfelt, firm] Bir çocuğun sağlığı, hukukun gerisinde kalamaz.
+```
