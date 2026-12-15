@@ -847,6 +847,7 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="dilegz.js"></script>
 <script src="kelimeek.js"></script>
 <script src="ileri.js"></script>
+<script src="film.js"></script>
 <script src="bugun.js"></script>
 <script>
 "use strict";
@@ -5180,7 +5181,7 @@ function viewLearn() {
 const BUILTIN = []; const DECK_ORDER = [];
 (function parse() {
   let deck = 'Genel'; const seen = new Set();
-  for (const raw of (DATA + '\n' + (window.ILERI_CUMLE || '')).split('\n')) {
+  for (const raw of (DATA + '\n' + (window.FILM_CUMLE || '') + '\n' + (window.ILERI_CUMLE || '')).split('\n')) {
     const line = raw.trim(); if (!line) continue;
     if (line.startsWith('#')) { deck = line.slice(1).trim(); if (!DECK_ORDER.includes(deck)) DECK_ORDER.push(deck); continue; }
     const i = line.indexOf(';'); if (i < 0) continue;
@@ -5482,8 +5483,8 @@ function speak(text, slow) {
 }
 
 /* ---------- rendering ---------- */
-const TAB_PARENT = { bugun: 'study', dil: 'study', dilses: 'dil', dilear: 'dilses', diltek: 'dil', besser: 'kelime', besserk: 'besser', bessert: 'besserk', bessers: 'besserk', onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', read: 'cumle', game: 'kelime' };
-const NAV_OF = { bugun: 'study', dil: 'study', dilses: 'study', dilear: 'study', diltek: 'study', besser: 'study', besserk: 'study', bessert: 'study', bessers: 'study', onek: 'study', onekr: 'study', onekt: 'study', onekd: 'study', pol: 'study', polst: 'study', polc: 'study', polr: 'study', insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', read: 'study', game: 'study', quiz: 'study' };
+const TAB_PARENT = { bugun: 'study', dil: 'study', dilses: 'dil', dilear: 'dilses', diltek: 'dil', besser: 'kelime', besserk: 'besser', bessert: 'besserk', bessers: 'besserk', onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', film: 'cumle', read: 'cumle', game: 'kelime' };
+const NAV_OF = { bugun: 'study', dil: 'study', dilses: 'study', dilear: 'study', diltek: 'study', besser: 'study', besserk: 'study', bessert: 'study', bessers: 'study', onek: 'study', onekr: 'study', onekt: 'study', onekd: 'study', pol: 'study', polst: 'study', polc: 'study', polr: 'study', insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', film: 'study', read: 'study', game: 'study', quiz: 'study' };
 function renderHeader() {
   const hb = $('.hback'); if (hb) hb.hidden = !TAB_PARENT[tab];
   $('#hStreak').textContent = streak();
@@ -5496,6 +5497,7 @@ function render() {
   const v = $('#view');
   if (tab === 'study') v.innerHTML = sess ? viewSession() : viewHome();
   else if (tab === 'bugun') { const h = viewBugun(); if (h) v.innerHTML = h; else { tab = 'study'; v.innerHTML = viewHome(); } }
+  else if (tab === 'film') v.innerHTML = viewFilm();
   else if (tab === 'list') v.innerHTML = viewList();
   else if (tab === 'game') v.innerHTML = viewGame();
   else if (tab === 'read') v.innerHTML = viewLearn();
@@ -5703,6 +5705,7 @@ function viewCumle() {
         : `<p class="muted small" style="margin:0">Şu an bekleyen kart yok.</p>${c.freshTotal ? '<button class="btn wide" data-act="morenew10">10 yeni kart daha</button>' : ''}`}
     </section>
     <button class="lrow" data-act="ifade"><span>💬 <b>Almanca İfadeler</b> · 200 kalıp ifade, resimli</span>${CHEV}</button>
+    <button class="lrow" data-tab="film"><span>🎬 <b>Film Almancası</b> · ${FILM_KONU.length} konu, ${filmStat().n} cümle</span>${CHEV}</button>
     <div class="ssec">Alıştırmalar</div>
     <div class="qmodes">${Object.entries(QUIZ_MODES).map(([k, m]) => `<button class="qm" data-qmode="${k}"><span class="qi">${hicon(m.ic)}</span><b>${m.ad}</b><span>${m.alt}</span></button>`).join('')}</div>
     <div class="ssec">Daha fazla</div>
@@ -7172,6 +7175,7 @@ document.addEventListener('click', e => {
   if (t.dataset.rlvl) { rehberLvl = t.dataset.rlvl; render(); return; }
   if (t.dataset.kellvl) { S.settings.kelLvl = t.dataset.kellvl; kelQ = ''; kelMore = false; save(); render(); return; }
   if (t.dataset.kzoom) { const k = kbildI(t.dataset.kzoom); if (!k) return; const ov = document.createElement('div'); ov.className = 'kzoom'; ov.innerHTML = `<figure><img src="rehber/img/kelime/${k}" alt="${esc(t.dataset.kzoom)}"><figcaption lang="de">${esc(t.dataset.kzoom)}</figcaption></figure>`; ov.addEventListener('click', () => ov.remove()); document.body.appendChild(ov); return; }
+  if (t.dataset.film) { filmStart(+t.dataset.film); return; }
   if (t.dataset.qmode) { startQuiz(t.dataset.qmode); return; }
   if (t.dataset.qopt !== undefined) { quizAnswer(+t.dataset.qopt); return; }
   if (t.dataset.qadd !== undefined) { if (quiz && quiz.ans === null && !quiz.built.includes(+t.dataset.qadd)) { quiz.built.push(+t.dataset.qadd); render(); } return; }
