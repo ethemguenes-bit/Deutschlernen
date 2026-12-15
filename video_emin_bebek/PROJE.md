@@ -36,3 +36,17 @@ Giriş: `giris_3.jpg`
 [serious] Doktorlar açık: Annesi yanında olmadan bu ameliyat yapılamıyor.
 [firm, heartfelt] Bir bebeğin nefesi bir karara bağlı. Rümeysa Şanal serbest bırakılsın.
 ```
+
+## Video 4: Karşılaştırma ("Aynı gerekçe: bir çocuk. Farklı adalet.") — `emin_bebek_karsilastirma.mp4` (23 sn)
+Seslendirmesiz (yazı + müzik). İsim kullanılmadan "Eski bir bakan" olarak anılıyor; fotoğrafı yok.
+Üst panel: Eski bir bakan · Gerekçe: kızının psikolojisi · EV HAPSİ · Evine gönderildi.
+Alt panel: Rümeysa Şanal · Gerekçe: 15 aylık oğlunun akciğer ameliyatı · CEZAEVİNDE · 6 aydır. Hüküm yok.
+Sonra: "Biri evine gönderildi. Diğeri hâlâ cezaevinde." → "Çocukların üstün yararı herkes için eşit olmalı." → "Emin bebek için annesi serbest bırakılsın."
+
+İsteğe bağlı seslendirme (ElevenLabs, ~20 sn):
+```
+[serious] Aynı gerekçe: bir çocuk. [pause] Farklı adalet.
+[calm] Eski bir bakan, kızının psikolojisini gerekçe gösterdi… [pause] ve evine gönderildi.
+[sad] Rümeysa Şanal'ın gerekçesi ise on beş aylık oğlunun akciğer ameliyatı. [pause] O hâlâ cezaevinde.
+[firm] Çocukların üstün yararı herkes için eşit olmalı. Emin bebek için annesi serbest bırakılsın.
+```
