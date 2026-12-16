@@ -41,6 +41,8 @@ self.addEventListener('fetch', e => {
   if (/\/dhl(\/|\.html$)/.test(new URL(req.url).pathname)) return;
   // Zikirmatik ayrı bir uygulamadır (zikirmatik/ yalnızca yönlendirir); Satzheft önbelleğine karışmasın.
   if (/\/zikirmatik(\/|$)/.test(new URL(req.url).pathname)) return;
+  // Barkod oluşturucu ayrı bir uygulamadır (barkod/ klasörü, kendi service worker'ı); ona karışma.
+  if (/\/barkod(\/|$)/.test(new URL(req.url).pathname)) return;
   // The page itself: ask the server every time (no-cache revalidates instead of trusting GitHub Pages' 10-minute cache),
   // fall back to the cached copy offline.
   if (req.mode === 'navigate') {

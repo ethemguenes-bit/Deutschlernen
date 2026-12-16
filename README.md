@@ -65,4 +65,4 @@ Buradaki `zikirmatik/` yalnızca yeni adrese yönlendirir.
 
 ## Barkod oluşturucu (`barkod/`)
 
-Numaradan Code 128 barkod üretir (ör. paket numarası), barkodu PNG olarak indirir ve fotoğraftan barkod okur. Ana ekrana eklenebilir, internetsiz de çalışır. Barkod okuyucu: ZXing (`barkod/zxing.min.js`, Apache-2.0, `barkod/ZXING-LICENSE.txt`).
+Numaradan Code 128 barkod üretir (ör. paket numarası), barkodu PNG olarak indirir ve fotoğraftan barkod okur. Fotoğrafta barkod yoksa numarayı yazıdan okur (Tesseract.js, `barkod/ocr/`, Apache-2.0); 00 ile başlayan 20 haneli SSCC numaralarında GS1 kontrol hanesini denetler. Ana ekrana eklenebilir, internetsiz de çalışır. Barkod okuyucu: ZXing (`barkod/zxing.min.js`, Apache-2.0, `barkod/ZXING-LICENSE.txt`).
