@@ -26,7 +26,18 @@ def avatar(sz):
     m = Image.new("L", (sz, sz)); ImageDraw.Draw(m).ellipse((0, 0, sz - 1, sz - 1), fill=255)
     o = Image.new("RGBA", (sz + 16, sz + 16)); ImageDraw.Draw(o).ellipse((0, 0, sz + 15, sz + 15), fill=RED + (255,))
     o.paste(a, (8, 8), m); return o
-AV = avatar(300)
+AV = avatar(300); AVS = avatar(170)
+GD = "/home/user/Deutschlernen/video_osman_pepe/gorseller/"
+IM = {k: Image.open(GD + f).convert("RGB") for k, f in [("q0", "g2_mal_cokuyor.png"), ("q1", "g3_hak_gasp.png"), ("q2", "g4_kuvvetler.jpg"),
+      ("q3", "g5_mahkemeler.jpg"), ("q4", "g6_ekonomi.jpg"), ("q5", "g7_egitim.jpg"), ("s1", "g8_magdurlar.jpg"), ("koltuk", "g9_koltuk.jpg"), ("final", "g10_final.jpg")]}
+_ic = {}
+_GR = Image.new("RGBA", (W, H)); _gd = ImageDraw.Draw(_GR)
+for y in range(H): _gd.line((0, y, W, y), fill=(6, 6, 8, int(clamp((y - 700) / 600) * 215 + clamp((300 - y) / 300) * 120)))
+def bgimg(key, k, dim=0.7, grad=True):
+    if key not in _ic: _ic[key] = cover(IM[key], int(W * 1.1), int(H * 1.1), 0.5, 0.4)
+    b = _ic[key]; sc = 1 / (1 + 0.08 * k); vw, vh = b.width * sc, b.height * sc; x0, y0 = (b.width - vw) / 2, (b.height - vh) / 2
+    im = b.crop((int(x0), int(y0), int(x0 + vw), int(y0 + vh))).resize((W, H), Image.BILINEAR)
+    fr = Image.blend(Image.new("RGB", (W, H), (8, 8, 10)), im, dim).convert("RGBA"); (fr.alpha_composite(_GR) if grad else None); return fr
 def dark(): return Image.new("RGBA", (W, H), (12, 12, 14, 255))
 def wraptext(d, y, txt, size, col, a, maxw=960, font="black"):
     f = F(font, size); words = txt.split(); lines = []; cur = []
@@ -67,31 +78,31 @@ def scene(i, t):
         if t >= v(8.46): ctext(d, 1650, "KENDİ İFADELERİYLE:", 60, YEL, ap(t, v(8.46), 0.2))
         return fr
     if kind[0] == "q":
-        n = kind[1]; _, a_, b_ = QT[n]; fr = BGD.copy().convert("RGBA")
-        e = eo((t - t0) / 0.3); fr.alpha_composite(AV, (W // 2 - AV.width // 2, 360 - int(30 * (1 - e))))
-        d = ImageDraw.Draw(fr, "RGBA"); d.text((540, 300), f"{n + 1} / 6", font=F("mono", 40), fill=(200, 200, 200, 200), anchor="mm")
-        d.text((540, 820), "“", font=F("ital", 220), fill=RED + (230,), anchor="mm")
-        y = wraptext(d, 960, a_, 78, WHITE, ap(t, t0, 0.15))
+        n = kind[1]; _, a_, b_ = QT[n]; fr = bgimg(f"q{n}", k)
+        e = eo((t - t0) / 0.3); fr.alpha_composite(AVS, (60, 120 - int(20 * (1 - e))))
+        d = ImageDraw.Draw(fr, "RGBA"); d.text((270, 175), "OSMAN PEPE", font=F("black", 50), fill=WHITE + (255,))
+        d.text((270, 235), f"{n + 1} / 6", font=F("mono", 36), fill=YEL + (230,))
+        d.text((540, 1020), "“", font=F("ital", 200), fill=RED + (230,), anchor="mm")
+        y = wraptext(d, 1150, a_, 76, WHITE, ap(t, t0, 0.15))
         if t > t0 + 0.35:
-            tt = t - t0 - 0.35; sc = 1.25 - 0.25 * eo(tt / 0.25); f = F("black", int(104 * sc)); al = min(1, tt / 0.1)
-            dd = ImageDraw.Draw(fr, "RGBA")
-            wraptext(dd, y + 70, b_, int(104 * sc), YEL, al)
-        d.text((540, 1600), "— Osman Pepe", font=F("italb", 46), fill=(220, 220, 220, 220), anchor="mm")
+            tt = t - t0 - 0.35; sc = 1.25 - 0.25 * eo(tt / 0.25); al = min(1, tt / 0.1)
+            wraptext(ImageDraw.Draw(fr, "RGBA"), y + 60, b_, int(104 * sc), YEL, al)
         return fr
     if kind[0] == "s":
-        n = kind[1]; _, a_, b_ = QS[n]; fr = dark(); d = ImageDraw.Draw(fr, "RGBA")
-        d.text((540, 520), "?", font=F("black", 260), fill=RED + (int(200 * ap(t, t0, 0.2)),), anchor="mm")
-        y = wraptext(d, 820, a_, 80, WHITE, ap(t, t0, 0.15))
+        n = kind[1]; _, a_, b_ = QS[n]; fr = bgimg("s1", k, 0.6, False) if n == 1 else dark(); d = ImageDraw.Draw(fr, "RGBA")
+        oy = -420 if n == 1 else 0
+        d.text((540, 520 + oy), "?", font=F("black", 260), fill=RED + (int(200 * ap(t, t0, 0.2)),), anchor="mm")
+        y = wraptext(d, 820 + oy, a_, 80, WHITE, ap(t, t0, 0.15))
         dl = 0.5 if n else 0.9
         wraptext(d, y + 40, b_, 96, YEL, ap(t, t0 + dl, 0.2) if t > t0 + dl else 0)
         return fr
     if kind == "koltuk":
-        fr = dark(); chair(fr, ap(t, t0, 0.3)); d = ImageDraw.Draw(fr, "RGBA")
-        y = wraptext(d, 1060, "Yoksa oturduğunuz koltuk o kadar rahat ki,", 76, WHITE, ap(t, t0 + 0.1, 0.2))
+        fr = bgimg("koltuk", k, 0.85); d = ImageDraw.Draw(fr, "RGBA")
+        y = wraptext(d, 1250, "Yoksa oturduğunuz koltuk o kadar rahat ki,", 76, WHITE, ap(t, t0 + 0.1, 0.2))
         wraptext(d, y + 40, "kalkmaya mı kıyamıyorsunuz?", 96, YEL, ap(t, v(39.0), 0.2) if t > v(39.0) else 0)
         return fr
     if kind == "final":
-        fr = dark(); d = ImageDraw.Draw(fr, "RGBA")
+        fr = bgimg("final", k, 0.45); d = ImageDraw.Draw(fr, "RGBA")
         ctext(d, 560, "Vatandaşın hakkı,", 88, WHITE, ap(t, t0, 0.3))
         ctext(d, 680, "siyasetin konforundan", 88, WHITE, ap(t, t0 + 0.6, 0.3) if t > t0 + 0.6 else 0)
         ctext(d, 800, "daha değerli değil mi?", 88, WHITE, ap(t, v(43.6), 0.3) if t > v(43.6) else 0)
