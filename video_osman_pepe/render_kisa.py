@@ -7,7 +7,7 @@ v = O.v; L = O.L; YEL, WHITE, RED = O.YEL, O.WHITE, O.RED
 HOLD = 0.7
 VIDS = {
     1: dict(seg=[(v(3.92), v(17.05))], top=("AK PARTİ'NİN İÇİNDEN", "SERT ELEŞTİRİLER"), tail="DEVAMI 2. BÖLÜMDE →"),
-    2: dict(seg=[(v(3.92), v(9.65)), (v(17.25), v(24.0)), (v(24.45), v(27.0))], top=("AK PARTİLİ ESKİ BAKAN:", "“SİSTEM BOZUK!”"), tail="DEVAMI 3. BÖLÜMDE →"),
+    2: dict(seg=[(v(3.92), v(9.65)), (v(17.25), v(24.0))], top=("AK PARTİLİ ESKİ BAKAN:", "“SİSTEM BOZUK!”"), tail="DEVAMI 3. BÖLÜMDE →"),
     3: dict(seg=[(v(25.45), v(33.6)), (v(36.95), v(41.3)), (v(45.85), v(48.6))], top=("OSMAN PEPE'YE", "SORULARIMIZ VAR"), tail=None),
     4: dict(seg=[(v(3.92), v(48.6))], top=("AK PARTİ'NİN İÇİNDEN", "SERT ELEŞTİRİLER"), tail=None),
 }
