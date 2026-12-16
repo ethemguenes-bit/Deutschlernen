@@ -62,7 +62,7 @@ small{opacity:.75;display:block;margin-top:16px}
     <button id="save" type="button" hidden>Barkodu telefona kaydet</button>
     <button class="sec" id="copy" type="button">Numarayı kopyala</button>
   </div>
-  <small>Barkodu kaydetmek için görüntüye uzun bas → “Resmi kaydet”. Okutmak için barkodun fotoğrafını yakından, düz ve net çek.</small>
+  <small>Barkodu kaydetmek için görüntüye uzun bas → “Resmi kaydet”. Okutmak için barkodun ya da numaranın fotoğrafını yakından, düz ve net çek. Fotoğrafta barkod yoksa numara yazıdan okunur; 00 ile başlayan 20 haneli paket numaralarında kontrol hanesi de denetlenir.</small>
 </main>
 <script>
 {
@@ -146,13 +146,94 @@ async function scan(file){
       const bmp=new Z.BinaryBitmap(new Z.HybridBinarizer(new Z.HTMLCanvasElementLuminanceSource(cv)));
       try{text=r.decode(bmp).getText()}catch(e){}
     }
-    if(!text)throw "Barkod bulunamadı. Daha yakından ve net bir fotoğraf dene.";
+    let note="Okundu: ";
+    if(!text){
+      const o=await ocr(img,st);
+      if(!o)throw "Fotoğrafta barkod ya da numara bulunamadı. Numarayı daha yakından, düz ve net çek.";
+      text=o.text;note=o.ok?"Yazıdan okundu (kontrol hanesi doğru): ":"Yazıdan okundu, numarayı kontrol et: ";
+    }
     text=text.replace(/[\x00-\x1f]/g,"");
     $("code").value=text;
     if(!/^\d+$/.test(text)){$("mode").value="txt";$("code").inputMode="text"}
     draw();
-    st.textContent="Okundu: "+text;
+    st.textContent=note+text;
   }catch(e){st.style.color="var(--acc)";st.textContent=String(e)}
+}
+// GS1 kontrol hanesi (SSCC, GTIN): son hane, öncekilerden hesaplanır
+function gs1ok(s){
+  if(!/^\d{8,20}$/.test(s))return false;
+  let t=0;const b=s.slice(0,-1);
+  for(let i=0;i<b.length;i++)t+=(+b[b.length-1-i])*(i%2?1:3);
+  return (10-t%10)%10===+s.slice(-1);
+}
+function valid(s){
+  if(/^00\d{18}$/.test(s))return gs1ok(s.slice(2));
+  if(/^\d{18}$/.test(s))return gs1ok(s);
+  return false;
+}
+let ocrW=null;
+async function ocrWorker(st){
+  if(ocrW)return ocrW;
+  if(!window.Tesseract){
+    st.textContent="Yazı okuyucu yükleniyor (ilk seferde biraz sürer)…";
+    await new Promise((ok,no)=>{const s=document.createElement("script");s.src="ocr/tesseract.min.js";s.onload=ok;s.onerror=()=>no("Yazı okuyucu yüklenemedi, internet bağlantısını kontrol et.");document.head.appendChild(s)});
+  }
+  const u=p=>new URL(p,location.href).href;
+  ocrW=Tesseract.createWorker("eng",1,{workerPath:u("ocr/worker.min.js"),corePath:u("ocr/"),langPath:u("ocr"),workerBlobURL:false});
+  ocrW.catch(()=>{ocrW=null});
+  return ocrW;
+}
+function prep(img,size,ct){
+  const k=size/Math.max(img.width,img.height);
+  const cv=document.createElement("canvas");cv.width=Math.round(img.width*k);cv.height=Math.round(img.height*k);
+  const g=cv.getContext("2d");g.filter=ct?"grayscale(1) contrast("+ct+")":"none";g.drawImage(img,0,0,cv.width,cv.height);
+  return cv;
+}
+async function ocr(img,st){
+  const w=await ocrWorker(st);
+  const found=[],lines=[];
+  const add=s=>{s=s.replace(/\D/g,"");if(s.length>=10){found.push(s);if(s.length===19)found.push("0"+s)}};
+  const nd=t=>(t.match(/\d/g)||[]).length;
+  // 1. geçiş: tüm fotoğraf, birkaç ayarla; kontrol hanesi tutunca dur
+  await w.setParameters({tessedit_char_whitelist:"",tessedit_pageseg_mode:"6"});
+  const opts=[[1600,2],[2000,1.5],[1100,2],[2600,1.5],[1300,1.5],[2000,0]];
+  for(let i=0;i<opts.length;i++){
+    st.textContent="Numara aranıyor… ("+(i+1)+"/"+opts.length+")";
+    const cv=prep(img,...opts[i]);
+    const r=await w.recognize(cv,{},{blocks:true});
+    for(const b of r.data.blocks||[])for(const p of b.paragraphs)for(const l of p.lines)if(nd(l.text)>=10){add(l.text);lines.push([cv,l.bbox,nd(l.text)])}
+    const ok=found.find(valid);if(ok)return{text:ok,ok:true};
+  }
+  if(!lines.length){
+    // yakın çekim: tüm fotoğrafı yalnız rakam olarak oku
+    await w.setParameters({tessedit_char_whitelist:"0123456789 ",tessedit_pageseg_mode:"6"});
+    for(const [sz,ct] of [[900,2],[1300,1.5],[700,2]]){
+      const r=await w.recognize(prep(img,sz,ct));
+      for(const t of r.data.text.split("\n"))add(t);
+      const ok=found.find(valid);if(ok)return{text:ok,ok:true};
+    }
+    if(!found.length)return null;
+    const c={};for(const s of found)c[s]=(c[s]||0)+1;
+    return{text:Object.keys(c).sort((a,b)=>c[b]-c[a]||b.length-a.length)[0],ok:false};
+  }
+  // 2. geçiş: numaranın satırını kes, büyüt, yalnız rakam oku
+  st.textContent="Numara aranıyor… (son deneme)";
+  await w.setParameters({tessedit_char_whitelist:"0123456789",tessedit_pageseg_mode:"7"});
+  lines.sort((a,b)=>b[2]-a[2]);
+  for(const [cv,bb] of lines.slice(0,2)){
+    const lh=bb.y1-bb.y0;
+    for(const [px,hgt,ct] of [[1,64,1.6],[1.5,48,2.4],[2,80,2]]){
+      const x0=Math.max(0,bb.x0-lh*px),y0=Math.max(0,bb.y0-lh*0.5),x1=Math.min(cv.width,bb.x1+lh*px),y1=Math.min(cv.height,bb.y1+lh*0.5);
+      const s=Math.max(1,hgt/lh);
+      const c2=document.createElement("canvas");c2.width=Math.round((x1-x0)*s);c2.height=Math.round((y1-y0)*s);
+      const g=c2.getContext("2d");g.filter="grayscale(1) contrast("+ct+")";g.drawImage(cv,x0,y0,x1-x0,y1-y0,0,0,c2.width,c2.height);
+      add((await w.recognize(c2)).data.text);
+      const ok=found.find(valid);if(ok)return{text:ok,ok:true};
+    }
+  }
+  // kontrol hanesi tutmadı: en sık okunan, en uzun sonucu öner
+  const cnt={};for(const s of found)cnt[s]=(cnt[s]||0)+1;
+  return{text:Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]||b.length-a.length)[0],ok:false};
 }
 $("cam").addEventListener("click",()=>$("fcam").click());
 $("gal").addEventListener("click",()=>$("fgal").click());
