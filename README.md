@@ -66,3 +66,7 @@ Buradaki `zikirmatik/` yalnızca yeni adrese yönlendirir.
 ## Barkod oluşturucu (`barkod/`)
 
 Numaradan Code 128 barkod üretir (ör. paket numarası), barkodu PNG olarak indirir ve fotoğraftan barkod okur. Fotoğrafta barkod yoksa numarayı yazıdan okur (Tesseract.js, `barkod/ocr/`, Apache-2.0); 00 ile başlayan 20 haneli SSCC numaralarında GS1 kontrol hanesini denetler. Ana ekrana eklenebilir, internetsiz de çalışır. Barkod okuyucu: ZXing (`barkod/zxing.min.js`, Apache-2.0, `barkod/ZXING-LICENSE.txt`).
+
+## Barkod Android uygulaması (`barkod-android/`)
+
+`barkod/` sayfasını telefona kurulan bir uygulama olarak paketler: `Barkod.apk`. Sayfa uygulamanın içinde, yalnız telefondan erişilen küçük bir sunucuyla açılır (internetsiz çalışır). "Kamerayla okut" kamerayı doğrudan açar; "Barkodu telefona kaydet" resmi galeride `Pictures/Barkod` klasörüne koyar. Derleme: `barkod-android/build.sh` (Ubuntu paketleri: android-sdk-platform-23, aapt, apksigner, dalvik-exchange, zipalign).

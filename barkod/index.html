@@ -34,6 +34,7 @@ button.sec{background:transparent;color:var(--ink);border:2px solid var(--line)}
 .acts{display:flex;flex-wrap:wrap;gap:8px}
 .scan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-bottom:8px}
 #st{min-height:1.6em;margin-bottom:12px;font-weight:600}
+#apk{margin:20px 0 0;font-weight:600}#apk a{color:var(--acc)}
 small{opacity:.75;display:block;margin-top:16px}
 </style>
 </head>
@@ -63,6 +64,7 @@ small{opacity:.75;display:block;margin-top:16px}
     <button id="save" type="button" hidden>Barkodu telefona kaydet</button>
     <button class="sec" id="copy" type="button">Numarayı kopyala</button>
   </div>
+  <p id="apk" hidden><a href="../barkod-android/Barkod.apk">Android uygulamasını indir (APK)</a></p>
   <small>Barkodu kaydetmek için görüntüye uzun bas → “Resmi kaydet”. Okutmak için barkodun ya da numaranın fotoğrafını yakından, düz ve net çek. Fotoğrafta barkod yoksa numara yazıdan okunur; 00 ile başlayan 20 haneli paket numaralarında kontrol hanesi de denetlenir.</small>
 </main>
 <script>
@@ -120,6 +122,10 @@ $("save").addEventListener("click",async()=>{
   const b=$("save");
   if(!last){$("err").textContent="Önce geçerli bir numara yaz.";return}
   const name="barkod_"+last.s.replace(/[^A-Za-z0-9_-]/g,"_").slice(0,60)+".png";
+  if(window.BarkodApp){
+    // Android uygulaması: galeriye (Pictures/Barkod) kaydeder
+    window.BarkodApp.savePng(last.cv.toDataURL("image/png").split(",")[1],name);return;
+  }
   if(!inClaude){
     const a=document.createElement("a");a.href=last.cv.toDataURL("image/png");a.download=name;
     document.body.appendChild(a);a.click();a.remove();return;
@@ -256,7 +262,8 @@ $("cam").addEventListener("click",()=>$("fcam").click());
 $("gal").addEventListener("click",()=>$("fgal").click());
 for(const id of["fcam","fgal"])$(id).addEventListener("change",e=>{scan(e.target.files[0]);e.target.value=""});
 draw();
-if(!inClaude&&"serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+if(!inClaude&&!window.BarkodApp&&/Android/i.test(navigator.userAgent))$("apk").hidden=false;
+if(!inClaude&&!window.BarkodApp&&"serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
 </script>
 </body>
