@@ -27,3 +27,7 @@ Ortak stil: dikey 9:16, fotogerçekçi, sinematik, düşük doygunluk, karanlık
 - g9 (koltuk): Boş, loş bir makam odasında spot ışığı altında kırmızı kadife lüks bir koltuk.
 - g10 (final): Karanlık bir sokakta ufukta doğan ilk ışık; yalnız bir adalet terazisi silueti.
 Video için: aynı prompt + "5 saniye, çok yavaş kamera ileri kayması (dolly-in), hafif toz/ışık hareketi, sabit kadraj, sesiz".
+
+## Yumuşatılmış soru bölümü (seslendirme 2 — "Peki…" kısmının yerine geçer)
+[calm] Bu sözler önemli bir uyarı. [pause] Peki, bundan sonra ne olacak? [serious] Yıllardır mağduriyet yaşayan vatandaşların hakkı nasıl iade edilecek? Hukuka olan güveni yeniden sağlamak için hangi adımlar atılacak? [thoughtful] Çünkü makamlar geçicidir, adalet ise kalıcıdır. [warm] Vatandaşın hakkı, hangi partiden olursa olsun, hepimizin ortak değeridir. [pause] Artık söz değil, çözüm zamanı.
+Sahneler: uyarı/ne olacak (siyah, ?) → mağdurlar (g8) → hukuka güven (g4) → makamlar geçici (g9 koltuk) → ortak değer (g10) → ÇÖZÜM ZAMANI
