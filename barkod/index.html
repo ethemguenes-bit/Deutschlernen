@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Barkod oluşturucu</title>
+<meta name="claude:search" content="Basit bir Code 128 barkod oluşturucu. Numarayı yazınca altında rakamları olan siyah beyaz barkod anında çizilir ve PNG olarak kaydedilebilir. Fotoğraftaki barkodu ya da ekranda yazan numarayı okuyabilir. Barcode generator, OCR.">
 <meta name="theme-color" content="#0b1f4b">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
@@ -110,13 +111,29 @@ $("code").addEventListener("input",draw);
 $("mode").addEventListener("change",()=>{$("code").inputMode=$("mode").value==="num"?"numeric":"text";$("code").focus()});
 $("clear").addEventListener("click",()=>{$("code").value="";draw();$("code").focus()});
 $("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("code").value.trim());$("copy").textContent="Kopyalandı"}catch(e){$("copy").textContent="Kopyalanamadı"}setTimeout(()=>$("copy").textContent="Numarayı kopyala",1500)});
-$("save").hidden=false;
-$("save").addEventListener("click",()=>{
+// Claude içinde açıldıysa dosya Claude'un indirme penceresiyle, tarayıcıda doğrudan iner
+const inClaude=!!(window.claude&&window.claude.use);
+let dl=null;
+if(inClaude)(async()=>{try{dl=await window.claude.use("downloads")}catch(e){}if(dl)$("save").hidden=false})();
+else $("save").hidden=false;
+$("save").addEventListener("click",async()=>{
+  const b=$("save");
   if(!last){$("err").textContent="Önce geçerli bir numara yaz.";return}
-  const a=document.createElement("a");
-  a.href=last.cv.toDataURL("image/png");
-  a.download="barkod_"+last.s.replace(/[^A-Za-z0-9_-]/g,"_").slice(0,60)+".png";
-  document.body.appendChild(a);a.click();a.remove();
+  const name="barkod_"+last.s.replace(/[^A-Za-z0-9_-]/g,"_").slice(0,60)+".png";
+  if(!inClaude){
+    const a=document.createElement("a");a.href=last.cv.toDataURL("image/png");a.download=name;
+    document.body.appendChild(a);a.click();a.remove();return;
+  }
+  try{
+    const blob=await new Promise(r=>last.cv.toBlob(r,"image/png"));
+    await dl.save({filename:name,data:blob});
+    b.textContent="Kaydedildi";
+  }catch(e){
+    const c=e&&e.code;
+    b.textContent=c==="declined"?"İptal edildi":"Kaydedilemedi";
+    if(c==="host_unavailable"||c==="unavailable")$("err").textContent="Bu uygulama dosya kaydedemiyor. Resme uzun basıp kaydet ya da sayfayı tarayıcıda aç.";
+  }
+  setTimeout(()=>b.textContent="Barkodu telefona kaydet",1800);
 });
 let zx;
 function loadZx(){
@@ -179,7 +196,7 @@ async function ocrWorker(st){
     await new Promise((ok,no)=>{const s=document.createElement("script");s.src="ocr/tesseract.min.js";s.onload=ok;s.onerror=()=>no("Yazı okuyucu yüklenemedi, internet bağlantısını kontrol et.");document.head.appendChild(s)});
   }
   const u=p=>new URL(p,location.href).href;
-  ocrW=Tesseract.createWorker("eng",1,{workerPath:u("ocr/worker.min.js"),corePath:u("ocr/"),langPath:u("ocr"),workerBlobURL:false});
+  ocrW=Tesseract.createWorker("eng",1,{workerPath:u("ocr/worker-wrap.js"),corePath:u("ocr/"),langPath:u("ocr"),workerBlobURL:false});
   ocrW.catch(()=>{ocrW=null});
   return ocrW;
 }
@@ -239,7 +256,7 @@ $("cam").addEventListener("click",()=>$("fcam").click());
 $("gal").addEventListener("click",()=>$("fgal").click());
 for(const id of["fcam","fgal"])$(id).addEventListener("change",e=>{scan(e.target.files[0]);e.target.value=""});
 draw();
-if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+if(!inClaude&&"serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
 </script>
 </body>
