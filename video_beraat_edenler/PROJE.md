@@ -11,3 +11,9 @@ Kaynak: ssstwitter.com_1797723926269.mp4 (TBMM Genel Kurulu, 92 sn). Konuşmacı
 Hepsi 1080x1920, 30 fps, ses 48 kHz, videoda hashtag yok.
 
 Doğrulanacak: 39.5–41.6 sn arasındaki ifade "uzaklaştırıldı diyebilirsiniz" diye yazıldı, ses net değil.
+
+## Haber kanalı tarzı (sansasyonel)
+
+beraat_haber_tarzi_40sn.mp4 (39.5 sn): ilk kare dev manşet "MECLİS'TE SERT ÇIKIŞ", haber kuşağı (kırmızı etiket + beyaz manşet kutusu), kayan haber bandı, manşet değişimlerinde kırmızı çapraz geçiş ve boom sesi. "SON DAKİKA/CANLI" kullanılmadı (eski kayıt), etiket "GÜNDEM · TBMM KAYDI".
+Sıra: "Hukukun üstünde başka bir güç mü var?" (açılış) → beraat edenler neden dönemiyor → devlet kademelerinde değerlendirin / hukuk devleti denmez → bakanlıklara çağrı.
+Doğrulanacak: "hakkaniyet duygusunu" ifadesi (ses net değil).
