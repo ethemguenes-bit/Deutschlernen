@@ -112,8 +112,8 @@ def style_A(E, arr, s, t, idx, local):
     ctext(d, 140, l1, 66 if len(l1) < 18 else 58, WHITE, a); ctext(d, 252, l2, 86 if len(l2) < 18 else 70, YEL, a)
     if 50.95 <= s < 52.75:
         St = stamp("UYGULANMIYOR", RED, s - 50.95); fr.alpha_composite(St, (W // 2 - St.width // 2, 1180))
-    if t < 3.0:
-        a2 = ap(t, 0.25, 0.3) * va(t, 2.7, 0.3); rect(fr, (40, 1290, 560, 1410), (10, 10, 12, int(215 * a2))); rect(fr, (40, 1290, 52, 1410), RED + (int(255 * a2),)); d = ImageDraw.Draw(fr, "RGBA")
+    if True:
+        a2 = 1.0; rect(fr, (40, 1290, 640, 1410), (10, 10, 12, int(215 * a2))); rect(fr, (40, 1290, 52, 1410), RED + (int(255 * a2),)); d = ImageDraw.Draw(fr, "RGBA")
         if a2 > 0.01:
             d.text((80, 1300), "Mahmut Dindar", font=F("black", 48), fill=WHITE + (int(255 * a2),)); d.text((80, 1362), "DEM Parti Van Milletvekili", font=F("bold", 32), fill=YEL + (int(255 * a2),))
     for a0, b0, txt, hl in [c for c in CAP if c[0] - 0.05 <= s][-1:]:
@@ -144,7 +144,7 @@ def style_B(E, arr, s, t, idx, local):
     if int(t * 2) % 2 == 0: d.ellipse((72, 133, 96, 157), fill=WHITE + (255,))
     d.text((112, 145), "GÜNDEM", font=F("black", 42), fill=WHITE + (255,), anchor="lm")
     rect(fr, (345, 110, 715, 180), (245, 245, 245, 240), 6); d = ImageDraw.Draw(fr, "RGBA"); d.text((367, 145), "TBMM KAYDI", font=F("black", 40), fill=(20, 20, 22, 255), anchor="lm")
-    if t < 2.6:
+    if False and t < 2.6:
         a = va(t, 2.3, 0.28)
         for i, (txt, bgc, fg, sz) in enumerate([("152 BİN", RED, WHITE, 130), ("KHK’LI", WHITE, RED, 130)]):
             f = F("black", sz); tw = d.textlength(txt, font=f); y = 330 + i * 165; x0 = 540 - tw / 2 - 30
@@ -229,12 +229,22 @@ def end_C(E, t):
     d.text((540, 880), "haklar iade, zararlar", font=SER("bi", 76), fill=RED + (int(255 * a2),), anchor="mm"); d.text((540, 975), "tazmin edilmeli.”", font=SER("bi", 76), fill=RED + (int(255 * a2),), anchor="mm")
     d.text((540, 1100), "— Mahmut Dindar, DEM Parti Van Milletvekili", font=SER("i", 40), fill=INK + (int(255 * a2),), anchor="mm"); d.text((540, 1760), "Kaynak: TBMM Genel Kurulu kaydı", font=SER("i", 34), fill=GREY + (255,), anchor="mm"); return fr
 
+def nameplate(fr, style):
+    d = ImageDraw.Draw(fr, "RGBA")
+    if style == "B":
+        f1 = F("black", 40); f2 = F("bold", 32); x = 52; y = 200
+        w1 = d.textlength("MAHMUT DİNDAR", font=f1); w2 = d.textlength("DEM Parti Van Milletvekili", font=f2)
+        rect(fr, (x - 2, y, int(x + w1 + 40), y + 62), (250, 250, 250, 245)); rect(fr, (int(x + w1 + 40), y, int(x + w1 + w2 + 80), y + 62), (14, 14, 18, 235)); d = ImageDraw.Draw(fr, "RGBA")
+        d.text((x + 20, y + 31), "MAHMUT DİNDAR", font=f1, fill=(15, 15, 18, 255), anchor="lm"); d.text((x + w1 + 60, y + 31), "DEM Parti Van Milletvekili", font=f2, fill=WHITE + (255,), anchor="lm")
+    elif style == "C":
+        y = VY + VS - 116; rect(fr, (VX + 20, y, VX + 560, y + 96), (250, 248, 242, 235)); rect(fr, (VX + 20, y, VX + 30, y + 96), RED + (255,)); d = ImageDraw.Draw(fr, "RGBA")
+        d.text((VX + 46, y + 6), "Mahmut Dindar", font=SER("b", 46), fill=INK + (255,)); d.text((VX + 46, y + 58), "DEM Parti Van Milletvekili", font=SER("i", 30), fill=GREY + (255,))
 STY = {"A": style_A, "B": style_B, "C": style_C}
 def render_t(E, t, arr, cache):
     s, local, idx = E.orig(t); S_NOW[0] = s
     if t >= E.D - E.end:
         fr = end_A(E, t) if E.style == "A" else end_C(E, t) if E.style == "C" else end_B(E, t, cache.setdefault("last", STY["B"](E, arr, s, t, idx, 1.0)))
-    else: fr = STY[E.style](E, arr, s, t, idx, local)
+    else: fr = STY[E.style](E, arr, s, t, idx, local); nameplate(fr, E.style)
     if t > 0.3 and local < 0.2:
         k = eo(local / 0.2); sc = 1.05 - 0.05 * k; w, h = int(W / sc), int(H / sc)
         fr = fr.crop(((W - w) // 2, (H - h) // 2, (W - w) // 2 + w, (H - h) // 2 + h)).resize((W, H), Image.BILINEAR)
