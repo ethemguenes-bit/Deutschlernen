@@ -130,7 +130,7 @@ def style_B(E, arr, s, t, idx, local):
     if int(t * 2) % 2 == 0: d.ellipse((72, 133, 96, 157), fill=WHITE + (255,))
     d.text((112, 145), "GÜNDEM", font=F("black", 42), fill=WHITE + (255,), anchor="lm")
     rect(fr, (345, 110, 715, 180), (245, 245, 245, 240), 6); d = ImageDraw.Draw(fr, "RGBA"); d.text((367, 145), "TBMM KAYDI", font=F("black", 40), fill=(20, 20, 22, 255), anchor="lm")
-    if t < 2.6:
+    if False and t < 2.6:
         a = va(t, 2.3, 0.28)
         for i, (txt, bgc, fg, sz) in enumerate([("MECLİS'TE", RED, WHITE, 116), ("SERT ÇIKIŞ", WHITE, RED, 134)]):
             f = F("black", sz); tw = d.textlength(txt, font=f); y = 330 + i * 165; x0 = 540 - tw / 2 - 30
