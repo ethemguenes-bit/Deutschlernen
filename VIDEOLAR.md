@@ -38,12 +38,12 @@ Toplam 101 dosya; taslak/eski/klip hariç 93 video, 16 konu.
 
 | No | Dosya | Süre | Not |
 |---|---|---|---|
-| Tasarım 42 | 1_bantli_kisa.mp4 | 12 sn |  |
-| Tasarım 43 | 1_bantli_uzun.mp4 | 23 sn |  |
-| Tasarım 44 | 2_haber_kisa.mp4 | 12 sn |  |
-| Tasarım 45 | 2_haber_uzun.mp4 | 23 sn |  |
-| Tasarım 46 | 3_dosya_kisa.mp4 | 12 sn |  |
-| Tasarım 47 | 3_dosya_uzun.mp4 | 23 sn |  |
+| Tasarım 19 | 1_bantli_kisa.mp4 | 12 sn |  |
+| Tasarım 20 | 1_bantli_uzun.mp4 | 23 sn |  |
+| Tasarım 21 | 2_haber_kisa.mp4 | 12 sn |  |
+| Tasarım 22 | 2_haber_uzun.mp4 | 23 sn |  |
+| Tasarım 23 | 3_dosya_kisa.mp4 | 12 sn |  |
+| Tasarım 24 | 3_dosya_uzun.mp4 | 23 sn |  |
 
 ## Beraat edenler
 `video_beraat_edenler/`
