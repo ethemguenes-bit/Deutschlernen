@@ -1,61 +1,161 @@
 ﻿ad,durum,platform,format,yon,sure,yayin_tarihi,baglanti,etiketler,gorsel_prompt,video_prompt,negatif_prompt,diger_prompt,arac,aciklama,hashtagler,muzik,notlar
-Tasarım 1 – Bantlı Tarz,Hazır,Instagram Reels; TikTok; YouTube Shorts,9:16,Dikey,45,,,Bantlı tarz; TBMM; Meclis konuşması; ciddi,,,,"Bantlı tarzda hazırla.
+Tasarım 1 – Bantlı Tarz,Hazır,Instagram Reels; TikTok; YouTube Shorts,9:16,Dikey,45,,,Bantlı tarz; TBMM; Meclis konuşması; ciddi,"Bantlı tarzında bu videonun kapak görselini hazırla.
+Boyut: 1080x1920 (dikey). Ayrıca X için 1600x900 yatay sürüm.
+Kare: konuşmacının yüzünün net göründüğü, ağzı kapalı ya da vurgulu konuştuğu bir kare seç.
+Başlık: [kapak başlığı] (boş bırakırsam videonun hook'unu kullan).
+Düzen: üstte siyah bant, 2 satır kalın başlık (beyaz + sarı), altında kırmızı çizgi; ortada kare; sol altta isim bandı.
+Yüz yazıyla kapanmasın; yapay zekâ ile yüz üretme, sadece videodan gerçek kare kullan.","Kurgu talimatı (Bantlı):
+- Format: 9:16, 1080x1920, 30 fps.
+- 0. kare: üst siyah bantta 2 satır hook (üst beyaz, alt sarı #F5C828), altında ince kırmızı çizgi. Konuşma doğrudan en güçlü cümleyle başlar.
+- Konuşmacı ortada kare pencerede; her kesimde %5 punch-in zoom; cümle aralarındaki boşluklar ~0,3 sn'ye kısaltılır.
+- Üst başlık her 4-8 sn'de konuşmaya göre değişir (0,2 sn fade).
+- Sol altta sürekli isim bandı: koyu kutu, kırmızı dikey çizgi, ad beyaz, parti/il sarı.
+- Alt siyah bantta büyük kalın altyazı (en fazla 2 satır), kilit kelimeler sarı.
+- Kritik cümlede kırmızı eğik damga + alçak boom.
+- Son 2-3 sn: siyah zemin, tırnak içinde alıntı + ""— Ad Soyad, TBMM"" + ""Kaynak: TBMM Genel Kurulu kaydı""; son 0,3 sn karartma.
+- En altta sarı ilerleme çubuğu.",,"CLAUDE TALİMATI:
+Bantlı tarzda hazırla.
 Video: [dosya]
-Başlangıç: [ör. ""Teşekkürler Sayın Başkan""dan sonra]
+Başlangıç/bitiş: [ör. ""Teşekkürler Sayın Başkan""dan sonra başlat]
 Konuşmacı: [Ad Soyad – Parti, İl Milletvekili]
-Süre: [uzun / kısa / ikisi de]
-Açılış hook'u: [cümle veya boş]
-Damga kelimesi: [ör. UYGULANMIYOR]",Claude Code (Python + ffmpeg),,,"Hafif, gergin enstrümantal; konuşma altında kısık (ducking); kesimlerde whoosh, damgada alçak boom","Ton: ciddi, sade; her hesapta güvenle kullanılır.
-Üstte siyah bant: 2 satır başlık, üst satır beyaz, alt satır sarı (#F5C828); başlık konuşma ilerledikçe değişir; bandın altında kırmızı ince çizgi.
-Ortada konuşmacı (kare pencere, kesimlerde hafif yakınlaşma).
-Sol altta sürekli isim bandı: koyu kutu, kırmızı dikey çizgi, ad beyaz, parti/il sarı.
-Altta siyah bantta büyük kalın altyazı, kilit kelimeler sarı.
-Kritik cümlede kırmızı eğik damga (ör. İADE YOK, UYGULANMIYOR).
-Kapanış: alıntı kartı + ""Kaynak: TBMM Genel Kurulu kaydı"". En altta sarı ilerleme çubuğu.
-Her zaman: ilk karede hook, hızlı akış (izleyici %50'yi hızla geçsin), ses 48 kHz, videoda hashtag yok, isim bandı baştan sona ekranda, yazılar yüzü kapatmaz, iddialar konuşmacıya atfedilir, açık muhalif hesap değilse başlıklar tarafsız, netleşmeyen kelimeler sorulur."
-Tasarım 2 – Haber Tarzı,Hazır,Instagram Reels; TikTok; YouTube Shorts,9:16,Dikey,45,,,Haber tarzı; TBMM; Meclis konuşması; sansasyonel,,,,"Haber tarzında hazırla.
+Süre: [uzun ~45 sn / kısa ~15-20 sn / ikisi de]
+Açılış hook'u: [üst satır / alt satır veya boş]
+Damga kelimesi: [ör. UYGULANMIYOR veya boş]
+Ton: [tarafsız / muhalif hesap için sert]
+[İstersen: Önce yorum yap, onayımı bekle.]
+
+X (TWITTER) METNİ:
+[Ad Soyad] TBMM'de: ""[en güçlü alıntı]""
+[tek cümle bağlam]
+
+DİĞER:
+Kontrol listesi: hook ilk karede mi? · isim/parti doğru mu? · netleşmeyen kelime işaretlendi mi? · kesimlerde kelime kırpılmış mı? · ses 48 kHz mi? · videoda hashtag yok mu?
+Kısa versiyon: tek bir vakaya/cümleye odaklan, 15-20 sn, aynı hook kuralı.",Claude Code (Python + ffmpeg),"[Ad Soyad], TBMM Genel Kurulu'nda [konu] hakkında konuştu:
+""[en güçlü alıntı]""
+[1-2 cümle bağlam; rakam ve iddialar konuşmacıya atfedilerek: ""...dedi"", ""...ifade etti""]
+Siz ne düşünüyorsunuz? Yorumlara yazın.",#TBMM #Meclis #[konu] #hukuk #adalet,"Hafif, gergin enstrümantal; konuşma altında kısık. Konuşma: highpass + kompresör, -16 LUFS. Müzik: -16 dB, konuşma altında ducking (sidechain). Efekt: kesimlerde hafif whoosh, vurguda alçak boom. Toplam: -14 LUFS, tepe -1,5 dB, 48 kHz.","Ciddi, sade; her hesapta güvenle kullanılır.
+Üst siyah bant + 2 satır başlık (beyaz/sarı #F5C828), kırmızı çizgi. Kare pencerede konuşmacı. Sürekli isim bandı. Alt siyah bantta büyük altyazı, kilit kelime sarı. Kırmızı damga. Kapanış alıntı kartı + kaynak. Sarı ilerleme çubuğu.
+Her zaman: ilk karede hook · hızlı akış · ses 48 kHz · videoda hashtag yok · isim bandı baştan sona ekranda · yazılar yüzü kapatmaz · iddialar konuşmacıya atfedilir · açık muhalif hesap değilse başlıklar tarafsız · netleşmeyen kelimeler sorulur · eski kayıtta SON DAKİKA/CANLI yazılmaz."
+Tasarım 2 – Haber Tarzı,Hazır,Instagram Reels; TikTok; YouTube Shorts,9:16,Dikey,45,,,Haber tarzı; TBMM; Meclis konuşması; sansasyonel,"Haber tarzında bu videonun kapak görselini hazırla.
+Boyut: 1080x1920 (dikey). Ayrıca X için 1600x900 yatay sürüm.
+Kare: konuşmacının yüzünün net göründüğü, ağzı kapalı ya da vurgulu konuştuğu bir kare seç.
+Başlık: [kapak başlığı] (boş bırakırsam videonun hook'unu kullan).
+Düzen: üstte GÜNDEM + TBMM KAYDI etiketleri; altta kırmızı etiketli beyaz manşet kutusu; kayan bant görünümü.
+Yüz yazıyla kapanmasın; yapay zekâ ile yüz üretme, sadece videodan gerçek kare kullan.","Kurgu talimatı (Haber):
+- Format: 9:16, 1080x1920, 30 fps.
+- Üstte yanıp sönen kırmızı GÜNDEM etiketi + beyaz TBMM KAYDI etiketi; altında sürekli isim bandı (beyaz kutuda AD SOYAD, koyu kutuda parti/il).
+- Konuşmacı tam genişlikte; yüzün üstüne büyük yazı konmaz.
+- Altta kelime kelime yanan büyük altyazı (2-3 kelimelik gruplar; aktif kelime sarı kutuda, vurgulu kelime kırmızı kutuda).
+- Alt üçte birde haber kuşağı: kırmızı etiket (ör. MECLİS'TE KHK TARTIŞMASI) + beyaz manşet kutusu, siyah metin, alt kenar kırmızı. 0. karede ilk manşet görünür.
+- Manşet her bölümde değişir: kırmızı çapraz geçiş şeridi + whoosh + boom, kutu soldan açılır.
+- En altta koyu kayan haber bandı, solda sarı GÜNDEM bloğu.
+- Kapanış: karartılmış kare üzerinde çağrı metni + ""Kaynak: TBMM Genel Kurulu kaydı"".
+- Eski kayıtlarda SON DAKİKA/CANLI yazılmaz.",,"CLAUDE TALİMATI:
+Haber tarzında hazırla.
 Video: [dosya]
-Başlangıç: [...]
+Başlangıç/bitiş: [...]
 Konuşmacı: [Ad Soyad – Parti, İl Milletvekili]
-Süre: [uzun / kısa / ikisi de]
-Manşetler: [istediğin cümleler veya boş]
-Ton: [tarafsız / muhalif hesap için sert]",Claude Code (Python + ffmpeg),,,Haber kuşağı hissi veren gergin enstrümantal; manşet değişiminde whoosh + boom,"Ton: sansasyonel, hızlı, televizyon haber kuşağı hissi.
-Üstte yanıp sönen kırmızı GÜNDEM etiketi + beyaz TBMM KAYDI etiketi; altında sürekli isim bandı (beyaz kutuda AD SOYAD, koyu kutuda parti/il).
-Konuşmacı tam genişlikte; altta kelime kelime yanan büyük altyazı (aktif kelime sarı/kırmızı kutuda).
-Alt üçte birde kırmızı etiket + beyaz manşet kutusu (siyah metin), alt kenarı kırmızı.
-En altta koyu kayan haber bandı, solda sarı GÜNDEM bloğu.
-Manşet değişiminde kırmızı çapraz geçiş şeridi.
-Eski kayıtlarda SON DAKİKA/CANLI yazılmaz; yüzü kapatan büyük açılış yazısı kullanılmaz.
-Kapanış: karartılmış kare üzerinde çağrı metni + kaynak.
-Her zaman: ilk karede hook, hızlı akış (izleyici %50'yi hızla geçsin), ses 48 kHz, videoda hashtag yok, isim bandı baştan sona ekranda, yazılar yüzü kapatmaz, iddialar konuşmacıya atfedilir, açık muhalif hesap değilse başlıklar tarafsız, netleşmeyen kelimeler sorulur."
-Tasarım 3 – Dosya Tarzı,Hazır,Instagram Reels; TikTok; YouTube Shorts,9:16,Dikey,50,,,Dosya tarzı; TBMM; Meclis konuşması; belgesel,,,,"Dosya tarzında hazırla.
+Süre: [uzun ~45 sn / kısa ~15-20 sn / ikisi de]
+Manşetler: [sırayla istediğin manşetler veya boş]
+Kayan bant metni: [veya boş]
+Ton: [tarafsız / muhalif hesap için sert]
+[İstersen: Önce yorum yap, onayımı bekle.]
+
+X (TWITTER) METNİ:
+MECLİS'TE GÜNDEM | [manşet]
+[Ad Soyad]: ""[alıntı]""
+
+DİĞER:
+Kontrol listesi: manşetler konuşmacının sözüyle uyumlu mu? · tırnak içi alıntılar birebir mi? · kayıt eskiyse ""SON DAKİKA/CANLI"" yok mu? · yüz açık mı? · isim bandı sürekli mi?
+Kısa versiyon: tek manşet, 15-20 sn.",Claude Code (Python + ffmpeg),"MECLİS'TE GÜNDEM | [manşet]
+[Ad Soyad] ([Parti] [İl] Milletvekili), TBMM Genel Kurulu'nda [konu] hakkında konuştu.
+""[alıntı 1]""
+""[alıntı 2]""
+[rakam ve iddialar konuşmacıya atfedilerek]
+Kaynak: TBMM Genel Kurulu kaydı",#TBMM #Meclis #Gündem #[konu],"Haber kuşağı hissi veren gergin enstrümantal; manşet değişiminde whoosh + boom. Konuşma: highpass + kompresör, -16 LUFS. Müzik: -16 dB, konuşma altında ducking (sidechain). Efekt: kesimlerde hafif whoosh, vurguda alçak boom. Toplam: -14 LUFS, tepe -1,5 dB, 48 kHz.","Sansasyonel, hızlı; televizyon haber kuşağı hissi.
+Kırmızı GÜNDEM + TBMM KAYDI etiketleri, sürekli isim bandı. Tam genişlik video. Kelime kelime yanan altyazı. Kırmızı etiket + beyaz manşet kutusu. Kayan haber bandı (sarı GÜNDEM bloğu). Kırmızı çapraz geçiş. Yüzü kapatan büyük yazı yok.
+Her zaman: ilk karede hook · hızlı akış · ses 48 kHz · videoda hashtag yok · isim bandı baştan sona ekranda · yazılar yüzü kapatmaz · iddialar konuşmacıya atfedilir · açık muhalif hesap değilse başlıklar tarafsız · netleşmeyen kelimeler sorulur · eski kayıtta SON DAKİKA/CANLI yazılmaz."
+Tasarım 3 – Dosya Tarzı,Hazır,Instagram Reels; TikTok; YouTube Shorts,9:16,Dikey,50,,,Dosya tarzı; TBMM; Meclis konuşması; belgesel,"Dosya tarzında bu videonun kapak görselini hazırla.
+Boyut: 1080x1920 (dikey). Ayrıca X için 1600x900 yatay sürüm.
+Kare: konuşmacının yüzünün net göründüğü, ağzı kapalı ya da vurgulu konuştuğu bir kare seç.
+Başlık: [kapak başlığı] (boş bırakırsam videonun hook'unu kullan).
+Düzen: krem kâğıt zemin, 'MECLİS KÜRSÜSÜ' serif başlık, 2 satır serif manşet (koyu + kırmızı italik, kırmızı alt çizgi), beyaz çerçeveli kare.
+Yüz yazıyla kapanmasın; yapay zekâ ile yüz üretme, sadece videodan gerçek kare kullan.","Kurgu talimatı (Dosya):
+- Format: 9:16, 1080x1920, 30 fps.
+- Zemin: krem gazete kâğıdı (#F3EEE4), hafif doku; üstte çift çizgili ""MECLİS KÜRSÜSÜ"" başlığı (serif).
+- 0. kare: 2 satır serif manşet; üst satır koyu mürekkep (#1C1A18), alt satır kırmızı italik + soldan çizilen kırmızı alt çizgi.
+- Ortada beyaz çerçeveli, gölgeli video; çerçevede kırmızı ""TBMM · GENEL KURUL"" etiketi, sol altta serif isim bandı.
+- Altyazı: daktilo gibi kelime kelime yazılır; kilit kelimeler sarı fosforlu kalemle işaretlenir.
+- Altta şema: süreç (ör. KHK ile ihraç → Beraat → 10 yıl → Özür·İade·Tazmin?) ya da yıl çizelgesi; adımlar konuşmacı söyledikçe kırmızı yanar.
+- Manşet bölümlere göre değişir; yakın/geniş kadraj dönüşümlü.
+- Kapanış: kâğıt zeminde serif alıntı + ""— Ad Soyad"" + ""Kaynak: TBMM Genel Kurulu kaydı"".",,"CLAUDE TALİMATI:
+Dosya tarzında hazırla.
 Video: [dosya]
-Başlangıç: [...]
+Başlangıç/bitiş: [...]
 Konuşmacı: [Ad Soyad – Parti, İl Milletvekili]
-Süre: [uzun / kısa / ikisi de]
-Şema: [süreç: A → B → C / yıllar: 1960 → 1980 → 2016]
-Açılış hook'u: [cümle veya boş]",Claude Code (Python + ffmpeg),,,"Sakin, düşündüren piyano/ambiyans; konuşma altında kısık","Ton: belgesel, ağırbaşlı, düşündüren.
-Zemin: krem gazete kâğıdı (#F3EEE4) hafif doku; üstte çift çizgili ""MECLİS KÜRSÜSÜ"" başlığı (serif).
-Manşet: 2 satır serif (Caladea), üst satır koyu mürekkep, alt satır kırmızı italik + soldan çizilen kırmızı alt çizgi.
-Ortada beyaz çerçeveli, gölgeli video; çerçevede kırmızı ""TBMM · GENEL KURUL"" etiketi ve sol altta serif isim bandı.
-Altyazı: daktilo gibi kelime kelime yazılır, kilit kelimeler sarı fosforlu kalemle işaretlenir.
-Altta şema: süreç (ör. KHK ile ihraç → Beraat → 10 yıl → Özür·İade·Tazmin?) veya yıl çizelgesi (1960 → 1971 → 1980 → 1997 → 15 Temmuz); adımlar konuşmacı söyledikçe kırmızı yanar.
-Kapanış: serif alıntı + ""Kaynak: TBMM Genel Kurulu kaydı"".
-Her zaman: ilk karede hook, hızlı akış (izleyici %50'yi hızla geçsin), ses 48 kHz, videoda hashtag yok, isim bandı baştan sona ekranda, yazılar yüzü kapatmaz, iddialar konuşmacıya atfedilir, açık muhalif hesap değilse başlıklar tarafsız, netleşmeyen kelimeler sorulur."
-Tasarım 4 – Çember Tarzı,Fikir,Instagram Reels; TikTok; YouTube Shorts,9:16,Dikey,50,,,Çember tarzı; TBMM; Meclis konuşması; duygusal; sinematik,"Sinematik, belgesel tarzı dikey (9:16) fotoğraf: [sahne, ör. gece ışığı sönük bir ofiste boş bir çalışma masası]. İnsansız ya da yalnızca arkadan görünen tanınmaz figür. Loş, sıcak-soğuk kontrast ışık, hafif film grenli, gerçekçi, sığ alan derinliği, merkez boş bırakılmış kompozisyon (ortaya yuvarlak çerçeve konacak). Yazı, logo, tanınabilir yüz yok.",,"yazı, logo, filigran, tanınabilir yüz, gerçek kişi, bayrak, parti sembolü, kan, şiddet, abartılı renk, çizgi film","Çember tarzında hazırla.
+Süre: [uzun ~50 sn / kısa ~15-20 sn / ikisi de]
+Şema: [süreç: A → B → C → D / yıllar: 1960 → 1980 → 2016 / boş: sen seç]
+Açılış hook'u: [üst satır / alt satır veya boş]
+[İstersen: Önce yorum yap, onayımı bekle.]
+
+X (TWITTER) METNİ:
+[Ad Soyad] TBMM'de [konu]: ""[alıntı]""
+[süreç tek satır: A → B → C]
+
+DİĞER:
+Kontrol listesi: şema adımları konuşmadaki sırayla mı yanıyor? · yıllar/rakamlar doğrulandı mı? · alıntılar birebir mi? · altyazı taşmıyor mu?
+Şema önerisi yoksa: konuşmadaki tarih, rakam veya süreç adımlarından 3-5 düğüm çıkar.",Claude Code (Python + ffmpeg),"[Ad Soyad], TBMM kürsüsünden [konu] meselesini anlattı.
+[Süreç/yıllar: ör. İhraç → beraat → 10 yıl… cümlesiyle 1-2 satır bağlam]
+""[en düşündürücü alıntı]""
+Bu dosya kapanmadı. Siz ne düşünüyorsunuz?
+Kaynak: TBMM Genel Kurulu kaydı",#TBMM #Meclis #[konu] #hukuk #insanhakları,"Sakin, düşündüren piyano/ambiyans; konuşma altında kısık; daktilo efekti yok (dikkat dağıtır). Konuşma: highpass + kompresör, -16 LUFS. Müzik: -16 dB, konuşma altında ducking (sidechain). Efekt: kesimlerde hafif whoosh, vurguda alçak boom. Toplam: -14 LUFS, tepe -1,5 dB, 48 kHz.","Belgesel, ağırbaşlı, düşündüren.
+Krem kâğıt zemin, MECLİS KÜRSÜSÜ başlığı. Serif manşet (koyu + kırmızı italik, alt çizgi). Beyaz çerçeveli gölgeli video, çerçevede isim. Daktilo altyazı + fosforlu kalem. Altta süreç şeması/yıl çizelgesi. Serif alıntı kapanışı.
+Her zaman: ilk karede hook · hızlı akış · ses 48 kHz · videoda hashtag yok · isim bandı baştan sona ekranda · yazılar yüzü kapatmaz · iddialar konuşmacıya atfedilir · açık muhalif hesap değilse başlıklar tarafsız · netleşmeyen kelimeler sorulur · eski kayıtta SON DAKİKA/CANLI yazılmaz."
+Tasarım 4 – Çember Tarzı,Fikir,Instagram Reels; TikTok; YouTube Shorts,9:16,Dikey,50,,,Çember tarzı; TBMM; Meclis konuşması; duygusal; sinematik,"Arka plan görseli (ChatGPT / Gemini), her sahne için ayrı:
+Sinematik, belgesel tarzı dikey (9:16) fotoğraf: [sahne]. İnsansız ya da yalnızca arkadan görünen tanınmaz figür. Loş, sıcak-soğuk kontrast ışık, hafif film grenli, gerçekçi, sığ alan derinliği. Kompozisyonun ortası sade bırakılsın (üstüne yuvarlak çerçeve gelecek). Yazı, logo, tanınabilir yüz yok.
+
+Sahne örnekleri: gece boş bir çalışma masası · boş yemek masası · boş bir üniversite amfisi · kalabalık sokakta arkası dönük yalnız adam · tozlu arşivde yığılmış dosyalar · uzun okul koridoru · boş sınıf ve kara tahta.
+
+Çember tarzında bu videonun kapak görselini hazırla.
+Boyut: 1080x1920 (dikey). Ayrıca X için 1600x900 yatay sürüm.
+Kare: konuşmacının yüzünün net göründüğü, ağzı kapalı ya da vurgulu konuştuğu bir kare seç.
+Başlık: [kapak başlığı] (boş bırakırsam videonun hook'unu kullan).
+Düzen: koyu atmosferik arka plan, ortada turuncu-turkuaz halkalı daire içinde konuşmacı, üstte dev dar harfli başlık (beyaz + turuncu).
+Yüz yazıyla kapanmasın; yapay zekâ ile yüz üretme, sadece videodan gerçek kare kullan.","Kurgu talimatı (Çember):
+- Format: 9:16, 1080x1920, 30 fps.
+- 0-2,5 sn: dev dar harfli açılış başlığı (beyaz satır + turuncu #F58C1E satır), sonra kaybolur.
+- Konuşmacı ortada daire içinde; etrafında turuncu ve turkuaz halkalar (yavaş döner).
+- Dairenin arkasında kelimeye göre değişen atmosferik görseller (4-8 sn'de bir, yavaş zoom/pan, koyu filtre).
+- En güçlü 2-3 cümlede daire kalkar: konuşmacı tam ekran, alt kısım kararır, cümle dev dar harflerle.
+- Dairenin altında sürekli isim bandı: koyu kutu, solda turuncu çizgi, ad beyaz, parti/il turuncu.
+- Altyazı 2-3 kelime, beyaz kalın, bir kelime turuncu; altında turkuaz İngilizce çeviri.
+- Başkasının sözünde mor etiket (""… sözleri""); soru cümlelerinde uçuşan turuncu/mor/turkuaz soru işaretleri.
+- Kapanış: boş mekân görseli üzerinde son cümle.
+
+B-roll video promptu (Runway / Kling, isteğe bağlı):
+Yavaş, sinematik dolly-in; [sahne, ör. boş bir amfide tozlu kürsü], loş sıcak ışık, toz zerreleri, insansız, 5 sn, 9:16, gerçekçi, film grenli.","yazı, harf, logo, filigran, tanınabilir yüz, gerçek kişi, ünlü, bayrak, parti sembolü, kan, şiddet, silah, abartılı doygun renk, çizgi film, 3D render görünümü","CLAUDE TALİMATI:
+Çember tarzında hazırla.
 Video: [dosya]
-Başlangıç: [...]
+Başlangıç/bitiş: [...]
 Konuşmacı: [Ad Soyad – Parti, İl Milletvekili]
-Açılış başlığı: [ör. MAZLUMUN AHI / DEVİRİR ŞAHI]
+Süre: [uzun ~50 sn / kısa ~20 sn / ikisi de]
+Açılış başlığı: [ör. MAZLUMUN AHI / DEVİRİR ŞAHI veya boş]
 İngilizce altyazı: [evet / hayır]
-Alıntı etiketi: [""… sözleri"" + cümleler]
-Görseller: [gönderiyorum / sahne listesi çıkar / görselsiz]",ChatGPT; Gemini; Claude Code (Python + ffmpeg),,,"Duygusal, yavaş sinematik müzik; vurgu cümlelerinde sessizlik veya alçak vuruş","Ton: duygusal, sinematik; görsellerle anlatım.
-Açılış: ilk 2,5 sn dev dar harfli başlık (beyaz satır + turuncu #F58C1E satır), sonra kaybolur.
-Konuşmacı ortada daire içinde, etrafında turuncu ve turkuaz halkalar.
-Dairenin arkasında kelimeye göre değişen atmosferik görseller (iş → boş masa, aile → boş yemek masası, kürsü → boş amfi, dışlanma → kalabalık sokakta arkası dönük adam, KHK → yığılmış dosyalar).
-En güçlü cümlelerde daire kalkar, konuşmacı tam ekran, alt kısım kararır.
-Dairenin altında sürekli isim bandı: koyu kutu, solda turuncu çizgi, ad beyaz, parti/il turuncu.
-Altyazı 2–3 kelime, beyaz kalın, bir kelime turuncu; altında turkuaz İngilizce çeviri.
-Başkasının sözü okunurken mor etiket (""… sözleri""); soru cümlelerinde uçuşan turuncu/mor/turkuaz soru işaretleri.
-Görseller ChatGPT/Gemini ile üretilip gönderilir; tanınabilir gerçek kişi içermez.
-Her zaman: ilk karede hook, hızlı akış (izleyici %50'yi hızla geçsin), ses 48 kHz, videoda hashtag yok, isim bandı baştan sona ekranda, yazılar yüzü kapatmaz, iddialar konuşmacıya atfedilir, açık muhalif hesap değilse başlıklar tarafsız, netleşmeyen kelimeler sorulur."
+Alıntı etiketi: [""… sözleri"" + hangi cümleler]
+Görseller: [gönderiyorum / sahne listesi çıkar, ben üreteyim / görselsiz]
+[İstersen: Önce yorum yap, onayımı bekle.]
+
+X (TWITTER) METNİ:
+[Ad Soyad] TBMM'de: ""[duygusal alıntı]""
+EN: ""[İngilizcesi]""
+
+DİĞER:
+Kontrol listesi: görsellerde tanınabilir yüz/gerçek kişi yok mu? · İngilizce çeviri doğru mu? · alıntı etiketi doğru kişiye mi? · daire konuşmacının yüzünü kesmiyor mu?
+Görsel yoksa: video karesinden bulanık, koyu arka plan kullanılır (daha sade sonuç).",ChatGPT; Gemini; Runway; Kling; Claude Code (Python + ffmpeg),"[açılış başlığı, ör. ""Mazlumun ahı devirir şahı.""]
+[Ad Soyad], TBMM'de [konu] hakkında konuştu.
+""[duygusal alıntı]""
+[1-2 cümle insan hikâyesi bağlamı, konuşmacıya atfedilerek]
+Bu konuşmayı izleyin ve paylaşın.
+EN: ""[alıntının İngilizcesi]"" – [Ad Soyad], Turkish Parliament",#TBMM #KHK #[konu] #insanhakları #HumanRights #Turkey,"Duygusal, yavaş sinematik müzik (piyano + yaylılar); vurgu cümlelerinde müzik kısılır ya da durur. Konuşma: highpass + kompresör, -16 LUFS. Müzik: -16 dB, konuşma altında ducking (sidechain). Efekt: kesimlerde hafif whoosh, vurguda alçak boom. Toplam: -14 LUFS, tepe -1,5 dB, 48 kHz.","Duygusal, sinematik; görsellerle anlatım.
+Dev dar harfli açılış (beyaz + turuncu #F58C1E). Daire içinde konuşmacı, turuncu-turkuaz halkalar. Kelimeye göre değişen atmosferik arka plan. Vurguda tam ekran. Sürekli isim bandı (turuncu çizgi). Altyazı + turkuaz İngilizce çeviri. Mor alıntı etiketi, uçuşan soru işaretleri.
+Her zaman: ilk karede hook · hızlı akış · ses 48 kHz · videoda hashtag yok · isim bandı baştan sona ekranda · yazılar yüzü kapatmaz · iddialar konuşmacıya atfedilir · açık muhalif hesap değilse başlıklar tarafsız · netleşmeyen kelimeler sorulur · eski kayıtta SON DAKİKA/CANLI yazılmaz."
