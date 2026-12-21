@@ -1,0 +1,61 @@
+﻿ad,durum,platform,format,yon,sure,yayin_tarihi,baglanti,etiketler,gorsel_prompt,video_prompt,negatif_prompt,diger_prompt,arac,aciklama,hashtagler,muzik,notlar
+Tasarım 1 – Bantlı Tarz,Hazır,Instagram Reels; TikTok; YouTube Shorts,9:16,Dikey,45,,,Bantlı tarz; TBMM; Meclis konuşması; ciddi,,,,"Bantlı tarzda hazırla.
+Video: [dosya]
+Başlangıç: [ör. ""Teşekkürler Sayın Başkan""dan sonra]
+Konuşmacı: [Ad Soyad – Parti, İl Milletvekili]
+Süre: [uzun / kısa / ikisi de]
+Açılış hook'u: [cümle veya boş]
+Damga kelimesi: [ör. UYGULANMIYOR]",Claude Code (Python + ffmpeg),,,"Hafif, gergin enstrümantal; konuşma altında kısık (ducking); kesimlerde whoosh, damgada alçak boom","Ton: ciddi, sade; her hesapta güvenle kullanılır.
+Üstte siyah bant: 2 satır başlık, üst satır beyaz, alt satır sarı (#F5C828); başlık konuşma ilerledikçe değişir; bandın altında kırmızı ince çizgi.
+Ortada konuşmacı (kare pencere, kesimlerde hafif yakınlaşma).
+Sol altta sürekli isim bandı: koyu kutu, kırmızı dikey çizgi, ad beyaz, parti/il sarı.
+Altta siyah bantta büyük kalın altyazı, kilit kelimeler sarı.
+Kritik cümlede kırmızı eğik damga (ör. İADE YOK, UYGULANMIYOR).
+Kapanış: alıntı kartı + ""Kaynak: TBMM Genel Kurulu kaydı"". En altta sarı ilerleme çubuğu.
+Her zaman: ilk karede hook, hızlı akış (izleyici %50'yi hızla geçsin), ses 48 kHz, videoda hashtag yok, isim bandı baştan sona ekranda, yazılar yüzü kapatmaz, iddialar konuşmacıya atfedilir, açık muhalif hesap değilse başlıklar tarafsız, netleşmeyen kelimeler sorulur."
+Tasarım 2 – Haber Tarzı,Hazır,Instagram Reels; TikTok; YouTube Shorts,9:16,Dikey,45,,,Haber tarzı; TBMM; Meclis konuşması; sansasyonel,,,,"Haber tarzında hazırla.
+Video: [dosya]
+Başlangıç: [...]
+Konuşmacı: [Ad Soyad – Parti, İl Milletvekili]
+Süre: [uzun / kısa / ikisi de]
+Manşetler: [istediğin cümleler veya boş]
+Ton: [tarafsız / muhalif hesap için sert]",Claude Code (Python + ffmpeg),,,Haber kuşağı hissi veren gergin enstrümantal; manşet değişiminde whoosh + boom,"Ton: sansasyonel, hızlı, televizyon haber kuşağı hissi.
+Üstte yanıp sönen kırmızı GÜNDEM etiketi + beyaz TBMM KAYDI etiketi; altında sürekli isim bandı (beyaz kutuda AD SOYAD, koyu kutuda parti/il).
+Konuşmacı tam genişlikte; altta kelime kelime yanan büyük altyazı (aktif kelime sarı/kırmızı kutuda).
+Alt üçte birde kırmızı etiket + beyaz manşet kutusu (siyah metin), alt kenarı kırmızı.
+En altta koyu kayan haber bandı, solda sarı GÜNDEM bloğu.
+Manşet değişiminde kırmızı çapraz geçiş şeridi.
+Eski kayıtlarda SON DAKİKA/CANLI yazılmaz; yüzü kapatan büyük açılış yazısı kullanılmaz.
+Kapanış: karartılmış kare üzerinde çağrı metni + kaynak.
+Her zaman: ilk karede hook, hızlı akış (izleyici %50'yi hızla geçsin), ses 48 kHz, videoda hashtag yok, isim bandı baştan sona ekranda, yazılar yüzü kapatmaz, iddialar konuşmacıya atfedilir, açık muhalif hesap değilse başlıklar tarafsız, netleşmeyen kelimeler sorulur."
+Tasarım 3 – Dosya Tarzı,Hazır,Instagram Reels; TikTok; YouTube Shorts,9:16,Dikey,50,,,Dosya tarzı; TBMM; Meclis konuşması; belgesel,,,,"Dosya tarzında hazırla.
+Video: [dosya]
+Başlangıç: [...]
+Konuşmacı: [Ad Soyad – Parti, İl Milletvekili]
+Süre: [uzun / kısa / ikisi de]
+Şema: [süreç: A → B → C / yıllar: 1960 → 1980 → 2016]
+Açılış hook'u: [cümle veya boş]",Claude Code (Python + ffmpeg),,,"Sakin, düşündüren piyano/ambiyans; konuşma altında kısık","Ton: belgesel, ağırbaşlı, düşündüren.
+Zemin: krem gazete kâğıdı (#F3EEE4) hafif doku; üstte çift çizgili ""MECLİS KÜRSÜSÜ"" başlığı (serif).
+Manşet: 2 satır serif (Caladea), üst satır koyu mürekkep, alt satır kırmızı italik + soldan çizilen kırmızı alt çizgi.
+Ortada beyaz çerçeveli, gölgeli video; çerçevede kırmızı ""TBMM · GENEL KURUL"" etiketi ve sol altta serif isim bandı.
+Altyazı: daktilo gibi kelime kelime yazılır, kilit kelimeler sarı fosforlu kalemle işaretlenir.
+Altta şema: süreç (ör. KHK ile ihraç → Beraat → 10 yıl → Özür·İade·Tazmin?) veya yıl çizelgesi (1960 → 1971 → 1980 → 1997 → 15 Temmuz); adımlar konuşmacı söyledikçe kırmızı yanar.
+Kapanış: serif alıntı + ""Kaynak: TBMM Genel Kurulu kaydı"".
+Her zaman: ilk karede hook, hızlı akış (izleyici %50'yi hızla geçsin), ses 48 kHz, videoda hashtag yok, isim bandı baştan sona ekranda, yazılar yüzü kapatmaz, iddialar konuşmacıya atfedilir, açık muhalif hesap değilse başlıklar tarafsız, netleşmeyen kelimeler sorulur."
+Tasarım 4 – Çember Tarzı,Fikir,Instagram Reels; TikTok; YouTube Shorts,9:16,Dikey,50,,,Çember tarzı; TBMM; Meclis konuşması; duygusal; sinematik,"Sinematik, belgesel tarzı dikey (9:16) fotoğraf: [sahne, ör. gece ışığı sönük bir ofiste boş bir çalışma masası]. İnsansız ya da yalnızca arkadan görünen tanınmaz figür. Loş, sıcak-soğuk kontrast ışık, hafif film grenli, gerçekçi, sığ alan derinliği, merkez boş bırakılmış kompozisyon (ortaya yuvarlak çerçeve konacak). Yazı, logo, tanınabilir yüz yok.",,"yazı, logo, filigran, tanınabilir yüz, gerçek kişi, bayrak, parti sembolü, kan, şiddet, abartılı renk, çizgi film","Çember tarzında hazırla.
+Video: [dosya]
+Başlangıç: [...]
+Konuşmacı: [Ad Soyad – Parti, İl Milletvekili]
+Açılış başlığı: [ör. MAZLUMUN AHI / DEVİRİR ŞAHI]
+İngilizce altyazı: [evet / hayır]
+Alıntı etiketi: [""… sözleri"" + cümleler]
+Görseller: [gönderiyorum / sahne listesi çıkar / görselsiz]",ChatGPT; Gemini; Claude Code (Python + ffmpeg),,,"Duygusal, yavaş sinematik müzik; vurgu cümlelerinde sessizlik veya alçak vuruş","Ton: duygusal, sinematik; görsellerle anlatım.
+Açılış: ilk 2,5 sn dev dar harfli başlık (beyaz satır + turuncu #F58C1E satır), sonra kaybolur.
+Konuşmacı ortada daire içinde, etrafında turuncu ve turkuaz halkalar.
+Dairenin arkasında kelimeye göre değişen atmosferik görseller (iş → boş masa, aile → boş yemek masası, kürsü → boş amfi, dışlanma → kalabalık sokakta arkası dönük adam, KHK → yığılmış dosyalar).
+En güçlü cümlelerde daire kalkar, konuşmacı tam ekran, alt kısım kararır.
+Dairenin altında sürekli isim bandı: koyu kutu, solda turuncu çizgi, ad beyaz, parti/il turuncu.
+Altyazı 2–3 kelime, beyaz kalın, bir kelime turuncu; altında turkuaz İngilizce çeviri.
+Başkasının sözü okunurken mor etiket (""… sözleri""); soru cümlelerinde uçuşan turuncu/mor/turkuaz soru işaretleri.
+Görseller ChatGPT/Gemini ile üretilip gönderilir; tanınabilir gerçek kişi içermez.
+Her zaman: ilk karede hook, hızlı akış (izleyici %50'yi hızla geçsin), ses 48 kHz, videoda hashtag yok, isim bandı baştan sona ekranda, yazılar yüzü kapatmaz, iddialar konuşmacıya atfedilir, açık muhalif hesap değilse başlıklar tarafsız, netleşmeyen kelimeler sorulur."
