@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageOps, ImageEnhance
 B = os.path.dirname(os.path.abspath(__file__)); SC = '/tmp/claude-0/s/176994638755/scratchpad'
 OUTF = sys.argv[1] if len(sys.argv) > 1 else f'{B}/nobet.mp4'
 W, H, FPS = 1080, 1920, 30
-OFF = 0.8                      # seslendirmenin başındaki sessizlikten kırpılan
+OFF = 0.0
 VEND = 53.4                    # VO zamanı cinsinden bitiş
 DOUT = VEND - OFF; N = int(DOUT * FPS)
 WHITE = (245, 245, 245); WARM = (236, 196, 140); GREY = (165, 170, 180); RED = (214, 52, 44); GREEN = (90, 230, 140)
@@ -102,7 +102,7 @@ def frame(v):          # v = seslendirme zamanı
         im = black(v).convert('RGBA'); photo(im, v, 0, 430, 0.55)
         txt(im, (W / 2, 290), 'CEZAEVİNDE', F('k', 92), WHITE, 1, rise=0)
         txt(im, (W / 2, 385), 'BİR ÖLÜM DAHA', F('k', 92), RED, 1, rise=0)
-        words_in(im, 1560, 'Elli sekiz yaşındaydı.', SB(78), WHITE, v, 1.85, 0.2)
+        words_in(im, 1560, 'Elli sekiz yaşındaydı.', SB(78), WHITE, v, 0.05, 0.4)
     elif v < 9.6:                                                 # 2 – nöbet / kararname
         im = bg('sapka', v, 3.4, 9.6, 0.30, 1.0, 1.10, 0.62).convert('RGBA')
         if v < 6.55:
