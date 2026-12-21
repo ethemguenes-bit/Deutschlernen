@@ -6,8 +6,20 @@ from common import *
 
 B = os.path.dirname(os.path.abspath(__file__))
 OUTF = sys.argv[1]
+VER = os.environ.get('VER', 'uzun')
+if VER == 'kisa':
+    WP = [(0, 0), (3.5, 4.2), (8.0, 11.5), (13.2, 21.0), (16.2, 27.5), (20.6, 34.0), (20.6001, 38.5), (23.8, 43.0)]
+else:
+    WP = [(0, 0), (43.0, 43.0)]
+_S = [a for a, b in WP]; _L = [b for a, b in WP]
+def warp(ts): return float(np.interp(ts, _S, _L))
+def M(tl):  # uzun zaman -> çıktı zamanı
+    if VER == 'kisa' and 34.0 < tl < 38.5: return 20.6
+    return float(np.interp(tl, _L, _S))
 W, H, FPS = 1080, 1920, 30
-DUR = 43.0; N = int(DUR * FPS)
+DUR = 43.0
+DOUT = 23.8 if os.environ.get('VER') == 'kisa' else 43.0
+N = int(DOUT * FPS)
 SC = '/tmp/claude-0/s/176994638755/scratchpad'
 WARM = (236, 196, 140); REDK = (232, 72, 58); GREY = (165, 170, 180)
 
@@ -146,11 +158,11 @@ def frame(t):
 if os.environ.get('PREVIEW'):
     os.makedirs(f'{B}/prev', exist_ok=True)
     for s in os.environ['PREVIEW'].split(','):
-        frame(float(s)).save(f'{B}/prev/kapi_{s}.jpg', quality=85)
+        frame(warp(float(s))).save(f'{B}/prev/kapi_{VER}_{s}.jpg', quality=85)
     sys.exit()
 
 # ---------------- ses (sentez) ----------------
-SR = 48000; n = int(DUR * SR); tt = np.arange(n) / SR
+SR = 48000; n = int(DOUT * SR); tt = np.arange(n) / SR
 L = np.zeros(n); R = np.zeros(n)
 def env(a, d, s=None):
     return np.clip(np.minimum((tt - a) / 0.01, 1), 0, 1) * np.exp(-np.clip(tt - a, 0, None) / d) * (tt >= a)
@@ -161,11 +173,12 @@ def add(sig, g=1.0, pan=0.0):
 dr = np.zeros(n)
 for f0, g in [(55, .5), (82.41, .35), (110, .3), (130.81, .18), (164.81, .12)]:
     dr += g * np.sin(2 * np.pi * f0 * tt + np.sin(2 * np.pi * 0.07 * tt) * 0.6) * (0.75 + 0.25 * np.sin(2 * np.pi * 0.11 * tt + f0))
-lvl = np.interp(tt, [0, 3, 11.5, 21, 27.5, 30, 34, 38.2, 38.5, 39.5, DUR - 1, DUR],
+lvl = np.interp(tt, [M(x) + i * 1e-4 for i, x in enumerate([0, 3, 11.5, 21, 27.5, 30, 34, 38.2, 38.5, 39.5, DUR - 1, DUR])],
                     [0.5, .7, .6, .75, .8, 1.0, .8, .7, 0.0, .45, .45, 0])
 add(dr * lvl * 0.10, 1, 0)
 # tik-tak
 def tick(a, g=1.0, hi=True):
+    a = M(a)
     m = (tt >= a) & (tt < a + 0.05); x = tt[m] - a
     s = np.zeros(n); s[m] = (np.sin(2 * np.pi * (2400 if hi else 1700) * x) * np.exp(-x / 0.006) + np.random.randn(m.sum()) * np.exp(-x / 0.002) * 0.4)
     add(s * g * 0.35, 1, 0.3 if hi else -0.3)
@@ -176,12 +189,14 @@ while a < 8.6:
     tick(a, 1.0, k % 2 == 0); k += 1; a += it; it = max(0.07, it * 0.86)
 # kalp atışı
 def thump(a, g):
+    a = M(a)
     m = (tt >= a) & (tt < a + 0.4); x = tt[m] - a; s = np.zeros(n)
     s[m] = np.sin(2 * np.pi * (48 + 20 * np.exp(-x / 0.03)) * x) * np.exp(-x / 0.09); add(s * g, 1, 0)
-for a in np.arange(11.6, 24.5, 1.05): thump(a, .55); thump(a + .26, .38)
+for a in np.arange(11.6, 24.5, 1.05): thump(a, .55); thump(a + (.26 if VER == 'uzun' else .5), .38)
 for a in np.arange(38.9, DUR - 1.2, 1.4): thump(a, .30); thump(a + .26, .2)
 # çan / piyano benzeri nota (kapanış)
 def bell(a, f0, g):
+    a = M(a)
     s = sum(np.sin(2 * np.pi * f0 * h * tt) * (0.6 / h) for h in (1, 2, 3, 4.2)) * env(a, 1.6); add(s * g, 1, 0)
 bell(27.7, 220, .10); bell(30.6, 261.6, .08); bell(31.2, 329.6, .07); bell(38.9, 220, .12); bell(39.6, 164.8, .10)
 mix = np.stack([L, R], 1); mix /= max(1e-6, np.abs(mix).max()) / 0.8
@@ -191,14 +206,14 @@ sf.write(f'{B}/kapi_bed.wav', mix.astype(np.float32), SR)
 tmp = f'{B}/tmp_kapi.mp4'
 p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                       '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-maxrate', '8M', '-bufsize', '16M', '-pix_fmt', 'yuv420p', tmp], stdin=subprocess.PIPE)
-for i in range(N): p.stdin.write(frame(i / FPS).tobytes())
+for i in range(N): p.stdin.write(frame(warp(i / FPS)).tobytes())
 p.stdin.close(); p.wait()
 BOOMS = [2.1, 13.0, 15.8, 18.6, 24.6]
 inp = ['-i', tmp, '-i', f'{B}/kapi_bed.wav']; fl = ['[1:a]aresample=48000[bed]']; lab = ['[bed]']
 for i, c in enumerate(BOOMS):
     inp += ['-i', f'{SC}/yk/boom.wav']
-    fl.append(f'[{i + 2}:a]aresample=48000,lowpass=f=900,volume={-2 if c == 24.6 else -6}dB,adelay={int(c * 1000)}:all=1[b{i}]'); lab.append(f'[b{i}]')
-fl.append(f'anullsrc=r=48000:cl=stereo,atrim=0:{DUR}[base]')
+    fl.append(f'[{i + 2}:a]aresample=48000,lowpass=f=900,volume={-2 if c == 24.6 else -6}dB,adelay={int(M(c) * 1000)}:all=1[b{i}]'); lab.append(f'[b{i}]')
+fl.append(f'anullsrc=r=48000:cl=stereo,atrim=0:{DOUT}[base]')
 fl.append(f'[base]{"".join(lab)}amix=inputs={len(lab) + 1}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5[a]')
 subprocess.run(['ffmpeg', '-v', 'error', '-y', *inp, '-filter_complex', ';'.join(fl), '-map', '0:v', '-map', '[a]',
                 '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', OUTF], check=True)
