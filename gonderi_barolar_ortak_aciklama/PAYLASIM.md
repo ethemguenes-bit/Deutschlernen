@@ -74,3 +74,34 @@ Kaynak: İmzacı 60 baronun ortak açıklaması.
 Bu videoyu, hukukun herkes için işlemesi gerektiğini düşünen biriyle paylaş.
 
 #hukukdevleti #AnayasaMahkemesi #AYM #Anayasa153 #baro #TayfunKahraman #adalet #insanhakları #hukukunüstünlüğü
+
+## YouTube Shorts ("Kapı" tarzı)
+**Başlık (seçenekler, ≤100 karakter):**
+1. İki kez "hakkı ihlal edildi" denildi. Kapı yine açılmadı. | 60 barodan ortak açıklama
+2. 1.600 günü aşkın süre, 2 ihlal kararı: 60 baro "Kararlar uygulansın" diyor
+3. Anayasa Mahkemesi kararı herkesi bağlar mı? 60 barodan ortak açıklama
+
+**Açıklama:**
+İki kez "hakkı ihlal edildi" denildi. Kapı yine açılmadı.
+
+Barolardan ortak açıklamaya göre Tayfun Kahraman, Gezi davası kapsamında 4,5 yıldır (1.600 günü aşkın süredir) özgürlüğünden yoksun.
+
+Açıklamaya göre süreç:
+• 31 Temmuz 2025 – Anayasa Mahkemesi: hak ihlali kararı
+• 2 Nisan 2026 – Anayasa Mahkemesi: ikinci hak ihlali kararı
+• 18 Aralık 2026 – İstanbul 13. Ağır Ceza Mahkemesi kararları bir kez daha tanımadı
+
+Anayasa'nın 153. maddesine göre Anayasa Mahkemesi kararları yasama, yürütme ve yargı organlarını, idare makamlarını, gerçek ve tüzel kişileri bağlar.
+
+60 baro aynı cümleyi kurdu: "Kararlar derhal uygulanmalıdır."
+Baroların talepleri: hukuka aykırı biçimde alıkonulan herkesin serbest bırakılması, yeniden yargılama başlatılması ve sorumlular hakkında soruşturma açılması.
+
+Kaynak: İmzacı 60 baronun ortak açıklaması.
+Sizce mahkeme kararları herkes için aynı şekilde uygulanıyor mu? Yorumlarda yazın.
+
+#hukukdevleti #AnayasaMahkemesi #Shorts
+
+**Etiketler (YouTube "Etiketler" alanı, virgülle):**
+Anayasa Mahkemesi, AYM kararı, hak ihlali, Tayfun Kahraman, Gezi davası, barolar ortak açıklama, 60 baro, Anayasa 153, hukuk devleti, hukukun üstünlüğü, insan hakları, AİHM, adalet, Türkiye
+
+**Ayarlar:** Kategori: Haberler ve Politika · Kitle: Çocuklar için yapılmamış · Kapak: 0. kare ("İki kez 'hakkı ihlal edildi' denildi.") · Video: sesli uzun (49 sn) Shorts sınırına uygun.
