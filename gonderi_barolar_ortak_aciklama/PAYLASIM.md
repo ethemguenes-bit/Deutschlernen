@@ -26,3 +26,51 @@ Kaynak: İmzacı 60 baronun ortak açıklaması.
 ## Not
 - Tarihler ve olgular açıklamanın görselinden alınmıştır; yayından önce kontrol edin.
 - Videoda hashtag yok; hashtag'ler yalnızca açıklamada.
+
+---
+
+# "Kapı" tarzı videolar için
+
+## X (Twitter) – tek gönderi (249 karakter)
+İki kez "hakkı ihlal edildi" denildi.
+Kapı yine açılmadı.
+
+Barolara göre Tayfun Kahraman 4,5 yıldır özgürlüğünden yoksun. AYM iki kez ihlal kararı verdi; yerel mahkeme bu kararları yine tanımadı.
+
+60 baro tek sesle: "Kararlar derhal uygulanmalıdır."
+
+## X – flood (isteğe bağlı, ilk gönderinin altına)
+2/ Tarihler, açıklamaya göre:
+31 Temmuz 2025 – AYM: hak ihlali
+2 Nisan 2026 – AYM: yine hak ihlali
+18 Aralık 2026 – İstanbul 13. Ağır Ceza Mahkemesi kararları bir kez daha tanımadı
+
+3/ Anayasa md. 153: AYM kararları yasama, yürütme ve yargı organlarını, idare makamlarını, gerçek ve tüzel kişileri bağlar.
+Barolara göre bu kararlara uymak "bir tercih değil, anayasal bir zorunluluktur."
+
+4/ 60 baronun talepleri: hukuka aykırı biçimde alıkonulan herkesin serbest bırakılması, yeniden yargılama ve sorumlular hakkında soruşturma.
+Kaynak: imzacı 60 baronun ortak açıklaması.
+
+## Instagram (Reels / gönderi açıklaması)
+İki kez "hakkı ihlal edildi" denildi.
+Kapı yine açılmadı. 🚪
+
+Barolardan ortak açıklamaya göre Tayfun Kahraman, Gezi davası kapsamında 4,5 yıldır, yani 1.600 günü aşkın süredir özgürlüğünden yoksun.
+
+▪️ 31 Temmuz 2025: Anayasa Mahkemesi, hak ihlali kararı verdi.
+▪️ 2 Nisan 2026: Anayasa Mahkemesi, yine hak ihlali kararı verdi.
+▪️ 18 Aralık 2026: Barolara göre İstanbul 13. Ağır Ceza Mahkemesi bu kararları bir kez daha tanımadı.
+
+Anayasa'nın 153. maddesi açık: Anayasa Mahkemesi kararları yasama, yürütme ve yargı organlarını, idare makamlarını, gerçek ve tüzel kişileri bağlar. Herkesi. Mahkemeleri de.
+
+Bugün 60 baro aynı cümleyi kurdu:
+"Kararlar derhal uygulanmalıdır."
+
+Barolara göre bu tablo, adalete olan inancı derinden sarsıyor.
+Ve kapı… hâlâ kapalı.
+
+Kaynak: İmzacı 60 baronun ortak açıklaması.
+
+Bu videoyu, hukukun herkes için işlemesi gerektiğini düşünen biriyle paylaş.
+
+#hukukdevleti #AnayasaMahkemesi #AYM #Anayasa153 #baro #TayfunKahraman #adalet #insanhakları #hukukunüstünlüğü
