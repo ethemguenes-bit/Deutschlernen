@@ -348,3 +348,198 @@ Alçak, gergin, ağırbaşlı sinematik alt yapı (melodisi belirgin olmayan); d
 Kontrol listesi: tarihler ve sayılar açıklamayla aynı mı? · imzacı listesi eksiksiz mi (harita + tuğla)? · her iddia "açıklamaya göre / barolara göre" diye atfedildi mi? · açıklamada olmayan bilgi eklenmedi mi? · seslendirme ile altyazı birebir mi (ASR ile kontrol)? · kişi fotoğrafı varsa gerçek mi?
 Paylaşım: video Reels/TikTok/Shorts'a, karusel Instagram ve X'e; ikisi ayrı gönderi.
 Kısa versiyon kuralı: ~25 sn; hook, harita, en kritik olay + damga, tek kanun maddesi, tek çağrı kartı.
+
+---
+
+## Tasarım 6 – Kapı Tarzı
+*Duygusal, sinematik; tek bir metafor (kapalı kapı) üzerinden bekleyişi ve uygulanmayan kararları anlatır.*
+
+### 1. Claude talimatı
+```
+Kapı tarzında hazırla.
+Konu: [açıklama / karar / dosya – görsel, metin ya da bağlantı]
+Kişi / dosya: [ör. Tayfun Kahraman – Gezi davası]
+Metafor cümlesi: [ör. "Kapı yine açılmadı." veya boş: sen seç]
+Sayaç: [ör. 1.600+ gün veya boş]
+Süre: [uzun ~43-49 sn / kısa ~24 sn / ikisi de]
+Seslendirme: [sessiz (sentez ses yatağı) / metni sen yaz, ben ElevenLabs'ta okutayım / ses dosyası gönderiyorum]
+Arka plan görselleri: [gönderiyorum / prompt yaz]
+[İstersen: Önce yorum yap, onayımı bekle.]
+```
+### 2. Video (kurgu) talimatı
+```
+Kurgu talimatı (Kapı):
+- Format: 9:16, 1080x1920, 30 fps. Sessiz sürüm sentez ses yatağıyla; sesli sürüm seslendirmeye kilitli (ASR + sessizlik tespiti ile zaman eşleme).
+- Renkler: siyah zemin, beyaz serif, sıcak krem #ECC48C, kırmızı #E8483A, altın #D6B062.
+- Üstte baştan sona kaynak bandı (ör. "BAROLARDAN ORTAK AÇIKLAMA").
+- 0. kare (hook): kapalı kapı görseli üzerinde serif cümle; 2. saniyede kırmızı "Kapı yine açılmadı." + alçak boom.
+- Gün sayacı: siyah zeminde dev sayı 0→[N]+ "GÜN"; tik-tak sesi hızlanarak sayaca eşlik eder.
+- Zaman çizelgesi: 3 tarih alt alta, her biri altında kırmızı "Kapı açılmadı." (boom ile).
+- Kanun maddesi: kelime kelime belirir; kilit kelime dev puntoyla tek başına (ör. "HERKESİ.").
+- Sayı maskesi: dev sayı (ör. "60") içini imzacı adları doldurur + serif alıntı.
+- Kapanış: kapı görseli yavaş zoom, "Kapı / hâlâ kapalı." + kaynak satırı; son 0,8 sn karartma.
+- Sahne geçişleri siyaha 0,25 sn; arka planlar yavaş zoom, vinyet, koyu filtre; film greni.
+- Kısa sürüm (~24 sn): hook → sayaç → tek tarih → madde → sayı maskesi → kapanış.
+```
+### 3. Görsel talimatı
+```
+Arka plan görselleri (ChatGPT / Gemini), dikey 9:16, insansız:
+1. Kapalı kapı: Sinematik dikey (9:16) fotoğraf: eski bir adliye koridorunun sonunda kapalı, ağır, iki kanatlı ahşap kapı; kapının altından sızan ince sıcak ışık, soğuk lacivert tonlar, film greni, insansız.
+2. Cübbe: loş odada askıda boş avukat cübbesi, yandan sıcak ışık, koyu zemin.
+3. Kanun kitabı + tokmak: koyu masada açık kitap, masa lambası ışığı, yazılar okunmaz.
+Kapak: videonun 0. karesi (kapı + hook cümlesi).
+```
+### Negatif prompt
+```
+yazı, harf, logo, filigran, insan, yüz, el, tanınabilir kişi, bayrak, parti sembolü, Adalet heykeli, abartılı doygun renk, çizgi film, 3D render görünümü, kan, şiddet
+```
+### 4. Paylaşım
+**Instagram / TikTok / YouTube açıklaması:**
+```
+İki kez "hakkı ihlal edildi" denildi. Kapı yine açılmadı.
+[Kişi], [açıklamaya göre süre] özgürlüğünden yoksun.
+[Kurumlar], [kanun maddesi]ni hatırlatıyor: "[alıntı]"
+Kaynak: [açıklama]
+```
+**X (Twitter):**
+```
+İki kez "hakkı ihlal edildi" denildi. Kapı yine açılmadı.
+[Kişi]: [N]+ gün. [Kurumlara göre] [tek cümle özet].
+"[alıntı]" 
+```
+**Hashtag'ler (sadece açıklamada, videoda değil):** `#hukukdevleti #AnayasaMahkemesi #AYM #baro #[kişi] #adalet #insanhakları`
+
+### 5. Müzik / ses
+Sessiz sürüm: numpy ile sentez yatak – A minör drone, hızlanan tik-tak, kalp atışı, çan notaları, kritik anlarda alçak boom. Sesli sürüm: aynı yatak %35'e kısılır, seslendirme önde. ElevenLabs: alçak, yavaş, kırgın ton; metin tek paragraf. Konuşma: highpass + kompresör, -16 LUFS. Müzik: -16 dB, konuşma altında ducking (sidechain). Efekt: kesimlerde hafif whoosh, vurguda alçak boom. Toplam: -14 LUFS, tepe -1,5 dB, 48 kHz.
+
+### 6. Diğer
+Kontrol listesi: hook ilk karede mi? · sayaç ve tarihler kaynakla aynı mı? · her iddia kaynağa atfedildi mi? · sesli sürümde yazılar seslendirmeyle eş zamanlı mı (ASR ile kontrol)? · videoda hashtag yok mu?
+Kısa versiyon kuralı: ~24 sn; hook, sayaç, tek tarih + "Kapı açılmadı", madde, kapanış.
+
+---
+
+## Tasarım 7 – Nöbet (Anma) Tarzı
+*Hüzünlü, ağır; bir kaybı hayat hikâyesiyle anlatır, sonunda karar vericilere yönelik partisiz bir sitemle biter.*
+
+### 1. Claude talimatı
+```
+Nöbet (anma) tarzında hazırla.
+Kişi: [Ad Soyad, meslek, yaş, aile]
+Olay: [haber metni / bağlantı]
+Fotoğraf: [gönderiyorum – gerçek fotoğraf]
+Seslendirme: [metni sen yaz, ben ElevenLabs'ta okutayım / ses dosyası gönderiyorum]
+Arka plan görselleri: [prompt yaz, ben üreteyim / gönderiyorum / görselsiz: siyah zemin + fotoğraf]
+Süre: [~50 sn]
+[İstersen: Önce yorum yap, onayımı bekle.]
+```
+### 2. Video (kurgu) talimatı
+```
+Kurgu talimatı (Nöbet):
+- Format: 9:16, 1080x1920, 30 fps; seslendirmeye kilitli (ASR + sessizlik tespiti; seslendirmenin başı kırpılmaz, ilk kelime kontrol edilir).
+- Üstte baştan sona isim bandı: kırmızı dikey çizgi, ad (beyaz serif), "meslek · yaş · aile" (sıcak krem #ECC48C); sağ üstte siyah yas kurdelesi.
+- 0. kare (hook): siyah zemin, yarı görünür siyah-beyaz fotoğraf, "CEZAEVİNDE" (beyaz) / "BİR ÖLÜM DAHA" (kırmızı #D6342C).
+- Hayatı: üniforma şapkası görseli – "Yıllarca başkalarının huzuru için / nöbet tuttu."; kırmızı italik "bir kararnameyle".
+- Cezaevi: koridor görseli – "6 yıl 3 ay", "Ordu Cezaevi'nde", kırmızı "Kalbi rahatsızdı."; saat tıkırtısı.
+- Hastane: koridor görseli + kalp monitörü çizgisi; "hayatını kaybetti"de çizgi kırmızılaşıp düzleşir, görüntü griye döner; bip → düz ton → sessizlik.
+- İsim: fotoğraf tam görünür, "Adı … 'dı." + "Üç çocuk babasıydı."
+- Evlatlar: aralık kapı görseli – "artık hiç / beklemeyecek."
+- Sitem: siyah zemin, satırlar sırayla düşer: "Kürsülerde adaletten söz edenler… / Kararı verenler, / imzayı atanlar… / ve susanlar…" (son satır kırmızı, boom). Parti/isim anılmaz.
+- Sorular: "Daha kaç mezarla bitecek?", "Daha kaç çocuk babasız kalacak?", "Daha kaç anne … bekleyecek?" – her biri ayrı arka planda.
+- Çağrı: karanfil görseli – "Bu hukuksuzluğa / artık son verin.", "Çünkü adalet geciktiğinde… / bazen hiç gelmiyor."
+- Kapanış: fotoğraf + "Daha kaç ölüm?"; son 0,7 sn karartma. (Kaynak satırı kullanıcı isteğine bağlı.)
+- Geçişler siyaha 0,15-0,35 sn; arka planlar yavaş zoom + vinyet; film greni.
+```
+### 3. Görsel talimatı
+```
+Arka plan görselleri (ChatGPT / Gemini), her biri ayrı, dikey 9:16, insansız:
+1. Şapka: Sinematik, belgesel tarzı dikey (9:16) fotoğraf: loş, boş bir odada eski ahşap masanın üzerinde duran beyaz tepeli, siyah siperlikli resmi bir üniforma şapkası; yanında soğumuş bir çay bardağı. Pencereden süzülen soğuk mavi ışık, gerisi karanlık. Hafif film greni, sığ alan derinliği, insan yok, yazı ve logo yok.
+2. Cezaevi koridoru: loş cezaevi koridoru, demir kapılar, parmaklıklı küçük pencereden tek ışık huzmesi, toz zerreleri, soğuk gri-mavi, insansız.
+3. Hastane koridoru: gece, boş ve uzun hastane koridoru, titreyen floresan ışıklar, sonda kapalı kapı, soğuk yeşilimsi tonlar, insansız.
+4. Bekleyen kapı: akşam, sade bir evin aralık giriş kapısı, içeriden sıcak sarı ışık, ıslak taş zemin, hafif yağmur, kimse yok.
+5. Karanfil: koyu zemin üzerinde tek kırmızı karanfil, yağmur damlaları, yumuşak yan ışık, arka plan karanlık.
+Kişi fotoğrafı: yalnızca kullanıcının gönderdiği gerçek fotoğraf, siyah-beyaz + yumuşak kenar; yapay zekâ ile yüz üretilmez.
+Kapak: 0. kare (fotoğraf + CEZAEVİNDE / BİR ÖLÜM DAHA).
+```
+### Negatif prompt
+```
+insan, yüz, el, tanınabilir kişi, yazı, harf, logo, filigran, bayrak, parti sembolü, kan, şiddet, abartılı doygun renk, çizgi film, 3D render görünümü
+```
+### 4. Paylaşım
+**Instagram / TikTok / YouTube açıklaması:**
+```
+Cezaevinde bir ölüm daha. 🖤
+[meslek] [Ad Soyad] ([yaş]), haberlere göre [süre] [cezaevi]'nde tutuklu bulunuyordu. [ölüm koşulu]. [aile].
+Daha kaç ölüm?
+Allah rahmet eylesin, ailesine sabır versin.
+```
+**X (Twitter):**
+```
+Cezaevinde bir ölüm daha.
+[meslek] [Ad Soyad] ([yaş]), haberlere göre [olay özeti]. [aile].
+Daha kaç ölüm?
+```
+**Hashtag'ler (sadece açıklamada, videoda değil):** `#[AdSoyad] #KHK #Adalet #İnsanHakları #HastaTutsaklar`
+
+### 5. Müzik / ses
+Sentez ses yatağı (%35): D minör alçak drone, cezaevinde saat tıkırtısı, hastanede monitör bip → düz ton → sessizlik, sitemde kalp atışı, isim ve kapanışta çan; 'susanlar', 'son verin' ve 'Daha kaç ölüm?'de alçak boom. Seslendirme: ElevenLabs, alçak, yavaş, kırgın ton (Stability 35-40, hız 0,9; v3'te [sad] [pause] [voice breaking] gibi duygu etiketleri), metin tek paragraf. Konuşma: highpass + kompresör, -16 LUFS. Müzik: -16 dB, konuşma altında ducking (sidechain). Efekt: kesimlerde hafif whoosh, vurguda alçak boom. Toplam: -14 LUFS, tepe -1,5 dB, 48 kHz.
+
+### 6. Diğer
+Kontrol listesi: yaş/ceza/cezaevi bilgisi haberle aynı mı ve "haberlere göre" diye atfedildi mi? · kanıtlanmamış ölüm nedeni yazılmadı mı? · tarih bilinmiyorsa "bugün" kullanılmadı mı? · sitem partisiz mi? · seslendirmenin ilk kelimesi kesilmedi mi (ASR ile)? · fotoğraf gerçek mi? · yapay zekâ etiketi açık mı?
+Kısa versiyon: Tasarım 8 (Anma Kartı) kullanılır.
+
+---
+
+## Tasarım 8 – Anma Kartı Tarzı
+*Sade, saygılı; tek bir anma kartını kısa videoya çevirir (seslendirmeli ya da seslendirmesiz).*
+
+### 1. Claude talimatı
+```
+Anma kartı tarzında hazırla.
+Kişi: [Ad Soyad, meslek, yaş, aile]
+Olay: [haber metni / bağlantı]
+Fotoğraf: [gönderiyorum – gerçek fotoğraf]
+İstediklerim: [kart 1080x1350 / video ~15 sn sessiz / video seslendirmeli ~23 sn / hepsi]
+Seslendirme: [metni sen yaz (duygu etiketli) / ses dosyası gönderiyorum]
+[İstersen: Önce yorum yap, onayımı bekle.]
+```
+### 2. Video (kurgu) talimatı
+```
+Kurgu talimatı (Anma Kartı):
+- Format: 9:16, 1080x1920, 30 fps; seslendirmeli sürümde yazılar seslendirmeye kilitli.
+- Siyah zemin + film greni; sağ üstte siyah yas kurdelesi.
+- 0. kare (hook): üstte "CEZAEVİNDE" (beyaz) / "BİR ÖLÜM DAHA" (kırmızı), ortada yarı görünür siyah-beyaz fotoğraf (1,5 sn'de tam görünür, baştan sona yavaş yakınlaşma).
+- Fotoğraf altında: ad (beyaz serif) → "meslek · yaş · aile" (sıcak krem) → gri bilgi satırları ("Haberlere göre…") → beyaz "hayatını kaybetti."
+- Altta kalp monitörü çizgisi; "hayatını kaybetti"de kırmızıya dönüp düzleşir.
+- Kapanış: bilgi satırları silinir, ad küçük kalır, dev serif italik "Daha kaç ölüm?"; son 0,9 sn karartma.
+- Yazılar yüzün üstüne gelmez.
+
+Kart (1080x1350): aynı düzen tek görselde – üstte başlık, ortada fotoğraf, altta ad, bilgi, "Daha kaç ölüm?".
+```
+### 3. Görsel talimatı
+```
+Arka plan görseli gerekmez. Yalnızca kullanıcının gönderdiği gerçek fotoğraf: siyah-beyaz, kontrast 1,08, yumuşak kenar maskesi, alt kısım siyaha kararır. Yapay zekâ ile yüz üretilmez.
+Kapak: 0. kare ya da anma kartı (1080x1350).
+```
+### 4. Paylaşım
+**Instagram / TikTok / YouTube açıklaması:**
+```
+Cezaevinde bir ölüm daha. 🖤
+[meslek] [Ad Soyad] ([yaş]), haberlere göre [süre] [cezaevi]'nde tutuklu bulunuyordu. [ölüm koşulu]. [aile].
+[tek cümle hayat özeti]
+Daha kaç ölüm?
+Allah rahmet eylesin, ailesine sabır versin.
+```
+**X (Twitter):**
+```
+Cezaevinde bir ölüm daha.
+[meslek] [Ad Soyad] ([yaş]), haberlere göre [olay özeti]. [aile].
+Daha kaç ölüm?
+```
+**Hashtag'ler (sadece açıklamada, videoda değil):** `#[AdSoyad] #KHK #Adalet #İnsanHakları #HastaTutsaklar`
+
+### 5. Müzik / ses
+Sentez ses yatağı: D minör alçak drone, kalp atışı, monitör bip → düz ton → sessizlik, 'Daha kaç ölüm?'de çan + alçak boom. Seslendirmeli sürümde yatak %35. ElevenLabs v3 duygu etiketleri: [sad] [slowly] [softly] [voice breaking] [long pause] [sighs] [quietly, with restrained anger]; metin tek paragraf. Konuşma: highpass + kompresör, -16 LUFS. Müzik: -16 dB, konuşma altında ducking (sidechain). Efekt: kesimlerde hafif whoosh, vurguda alçak boom. Toplam: -14 LUFS, tepe -1,5 dB, 48 kHz.
+
+### 6. Diğer
+Kontrol listesi: bilgiler haberle aynı ve "haberlere göre" diye atfedildi mi? · hook ilk karede mi? · EKG çizgisi yazıların üstüne binmiyor mu? · seslendirmenin ilk kelimesi kesilmedi mi? · videoda hashtag yok mu?
+Not: ad seslendirmede söylenince belirir; isim bandının baştan sona kalması istenirse ad 0. kareden gösterilir.
