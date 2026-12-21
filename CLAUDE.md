@@ -1,0 +1,23 @@
+# Çalışma talimatları
+
+## Tasarım talimatları formatı
+Kullanıcı herhangi bir tasarım için "tasarım talimatları" istediğinde, `prompt_kutuphanesi/tasarim_talimatlari.md` dosyasındaki formatı kullan. Her tasarım için şu bölümler, bu sırayla:
+
+1. Başlık: `## Tasarım N – [Ad] Tarzı` ve altında italik tek cümlelik ton
+2. `### 1. Claude talimatı`: doldurulacak kalıp, kod bloğunda
+3. `### 2. Video (kurgu) talimatı`: format, 0. kare hook, düzen, renk kodları, geçişler, isim bandı, kapanış, ses; gerekiyorsa Runway/Kling B-roll promptu. Kod bloğunda.
+4. `### 3. Görsel talimatı`: kapak talimatı (videodan gerçek kare, yapay zekâ yüzü yok); gerekiyorsa ChatGPT/Gemini arka plan promptu ve sahne örnekleri. Kod bloğunda.
+5. `### Negatif prompt`: yalnızca görsel/video üretimi varsa
+6. `### 4. Paylaşım`: Instagram/TikTok/YouTube açıklaması, X metni, hashtag'ler (yalnızca açıklamada)
+7. `### 5. Müzik / ses`
+8. `### 6. Diğer`: kontrol listesi, kısa versiyon kuralı
+
+Ardından aynı içeriği Tasarım Arşivi CSV formatında da ver (`prompt_kutuphanesi/tasarimlar.csv`, 18 sütun: ad,durum,platform,format,yon,sure,yayin_tarihi,baglanti,etiketler,gorsel_prompt,video_prompt,negatif_prompt,diger_prompt,arac,aciklama,hashtagler,muzik,notlar). Üretici script: `prompt_kutuphanesi/talimat.py`.
+
+## Video kuralları
+- Tarzlar: Bantlı (ciddi), Haber (sansasyonel), Dosya (belgesel), Çember (duygusal); kartlar `prompt_kutuphanesi/` içinde.
+- İlk karede güçlü hook, hızlı akış; ses 48 kHz; videoda hashtag yok; isim bandı baştan sona; yazılar yüzü kapatmaz.
+- Hesap açıkça muhalif değilse tarafsız dil; iddialar konuşmacıya atfedilir; netleşmeyen kelimeler kullanıcıya sorulur; eski kayıtta SON DAKİKA/CANLI yazılmaz.
+- Konuşmacı yüzden tanımlanmaz; ad yalnızca kullanıcıdan, videodaki yazıdan veya oturum başkanının hitabından alınır.
+- ElevenLabs seslendirme metni tek paragraf, boş satırsız.
+- "Önce yorum yap, onayımı bekle" denirse işlemeye başlamadan görüş yaz ve bekle.
