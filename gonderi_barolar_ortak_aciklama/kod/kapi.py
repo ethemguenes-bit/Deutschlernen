@@ -7,18 +7,27 @@ from common import *
 B = os.path.dirname(os.path.abspath(__file__))
 OUTF = sys.argv[1]
 VER = os.environ.get('VER', 'uzun')
-if VER == 'kisa':
-    WP = [(0, 0), (3.5, 4.2), (8.0, 11.5), (13.2, 21.0), (16.2, 27.5), (20.6, 34.0), (20.6001, 38.5), (23.8, 43.0)]
-else:
-    WP = [(0, 0), (43.0, 43.0)]
+WPS = {
+ 'kisa': [(0, 0), (3.5, 4.2), (8.0, 11.5), (13.2, 21.0), (16.2, 27.5), (20.6, 34.0), (20.6001, 38.5), (23.8, 43.0)],
+ 'uzun': [(0, 0), (43.0, 43.0)],
+ 'vo_u': [(0, 0), (3.5, 2.1), (5.3, 4.2), (5.45, 4.7), (7.5, 8.6), (10.6, 8.9), (11.4, 9.8), (12.4, 11.5), (12.6, 11.8),
+          (14.8, 12.15), (17.1, 13.0), (18.5, 14.6), (20.5, 14.95), (21.8, 15.8), (23.6, 17.4), (25.0, 17.75), (27.0, 18.6),
+          (27.9, 21.0), (28.1, 21.3), (29.8, 22.0), (31.4, 23.0), (32.85, 24.6), (33.75, 25.6), (34.9, 27.5), (35.0, 27.7),
+          (35.6, 29.2), (37.75, 30.6), (38.5, 31.2), (40.1, 34.0), (40.3, 34.2), (41.2, 34.7), (42.3, 35.6), (43.9, 38.5),
+          (44.0, 38.9), (44.9, 39.6), (46.3, 40.6), (49.0, 43.0)],
+ 'vo_k': [(0, 0), (2.9, 2.1), (4.4, 4.2), (4.5, 4.3), (6.8, 4.7), (8.3, 8.6), (8.9, 8.9), (9.6, 9.8), (10.0, 11.5),
+          (10.0001, 21.0), (10.1, 21.3), (11.4, 22.0), (12.9, 23.0), (14.45, 24.6), (15.0, 25.6), (15.4, 27.5),
+          (16.3, 29.2), (18.3, 30.6), (19.1, 31.2), (20.7, 34.0), (20.7001, 38.5), (21.0, 38.9), (21.9, 39.6),
+          (22.9, 40.6), (25.0, 43.0)]}
+WP = WPS[VER]
+VOF = {'vo_u': 'src/kvo_u.mp3', 'vo_k': 'src/kvo_k.mp3'}.get(VER)
 _S = [a for a, b in WP]; _L = [b for a, b in WP]
 def warp(ts): return float(np.interp(ts, _S, _L))
 def M(tl):  # uzun zaman -> çıktı zamanı
-    if VER == 'kisa' and 34.0 < tl < 38.5: return 20.6
     return float(np.interp(tl, _L, _S))
 W, H, FPS = 1080, 1920, 30
 DUR = 43.0
-DOUT = 23.8 if os.environ.get('VER') == 'kisa' else 43.0
+DOUT = WP[-1][0]
 N = int(DOUT * FPS)
 SC = '/tmp/claude-0/s/176994638755/scratchpad'
 WARM = (236, 196, 140); REDK = (232, 72, 58); GREY = (165, 170, 180)
@@ -192,7 +201,7 @@ def thump(a, g):
     a = M(a)
     m = (tt >= a) & (tt < a + 0.4); x = tt[m] - a; s = np.zeros(n)
     s[m] = np.sin(2 * np.pi * (48 + 20 * np.exp(-x / 0.03)) * x) * np.exp(-x / 0.09); add(s * g, 1, 0)
-for a in np.arange(11.6, 24.5, 1.05): thump(a, .55); thump(a + (.26 if VER == 'uzun' else .5), .38)
+for a in np.arange(11.6, 24.5, 1.05): thump(a, .55); thump(a + (.5 if VER == 'kisa' else .26), .38)
 for a in np.arange(38.9, DUR - 1.2, 1.4): thump(a, .30); thump(a + .26, .2)
 # çan / piyano benzeri nota (kapanış)
 def bell(a, f0, g):
@@ -200,19 +209,23 @@ def bell(a, f0, g):
     s = sum(np.sin(2 * np.pi * f0 * h * tt) * (0.6 / h) for h in (1, 2, 3, 4.2)) * env(a, 1.6); add(s * g, 1, 0)
 bell(27.7, 220, .10); bell(30.6, 261.6, .08); bell(31.2, 329.6, .07); bell(38.9, 220, .12); bell(39.6, 164.8, .10)
 mix = np.stack([L, R], 1); mix /= max(1e-6, np.abs(mix).max()) / 0.8
+if VOF: mix *= 0.35
 import soundfile as sf
-sf.write(f'{B}/kapi_bed.wav', mix.astype(np.float32), SR)
+sf.write(f'{B}/kapi_bed_{VER}.wav', mix.astype(np.float32), SR)
 
-tmp = f'{B}/tmp_kapi.mp4'
+tmp = f'{B}/tmp_kapi_{VER}.mp4'
 p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                       '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-maxrate', '8M', '-bufsize', '16M', '-pix_fmt', 'yuv420p', tmp], stdin=subprocess.PIPE)
 for i in range(N): p.stdin.write(frame(warp(i / FPS)).tobytes())
 p.stdin.close(); p.wait()
 BOOMS = [2.1, 13.0, 15.8, 18.6, 24.6]
-inp = ['-i', tmp, '-i', f'{B}/kapi_bed.wav']; fl = ['[1:a]aresample=48000[bed]']; lab = ['[bed]']
+inp = ['-i', tmp, '-i', f'{B}/kapi_bed_{VER}.wav']; fl = ['[1:a]aresample=48000[bed]']; lab = ['[bed]']
 for i, c in enumerate(BOOMS):
     inp += ['-i', f'{SC}/yk/boom.wav']
-    fl.append(f'[{i + 2}:a]aresample=48000,lowpass=f=900,volume={-2 if c == 24.6 else -6}dB,adelay={int(M(c) * 1000)}:all=1[b{i}]'); lab.append(f'[b{i}]')
+    fl.append(f'[{i + 2}:a]aresample=48000,lowpass=f=900,volume={(-2 if c == 24.6 else -6) - (6 if VOF else 0)}dB,adelay={int(M(c) * 1000)}:all=1[b{i}]'); lab.append(f'[b{i}]')
+if VOF:
+    inp += ['-i', f'{B}/{VOF}']; k = len(BOOMS) + 2
+    fl.append(f'[{k}:a]aresample=48000,highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,loudnorm=I=-16:TP=-2,aformat=channel_layouts=stereo[vo]'); lab.append('[vo]')
 fl.append(f'anullsrc=r=48000:cl=stereo,atrim=0:{DOUT}[base]')
 fl.append(f'[base]{"".join(lab)}amix=inputs={len(lab) + 1}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5[a]')
 subprocess.run(['ffmpeg', '-v', 'error', '-y', *inp, '-filter_complex', ';'.join(fl), '-map', '0:v', '-map', '[a]',
