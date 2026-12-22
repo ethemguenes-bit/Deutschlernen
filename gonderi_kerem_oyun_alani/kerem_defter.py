@@ -242,15 +242,18 @@ if __name__ == '__main__':
         for t in map(float, os.environ['PREVIEW'].split(',')): frame(t).save(f'{SC}/d_{t:05.1f}.jpg', quality=85)
         sys.exit()
     vid = f'{SC}/vd.mp4'
-    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+    if not os.environ.get('AUDIO_ONLY'):
+     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                           '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', vid], stdin=subprocess.PIPE)
-    for i in range(N): p.stdin.write(frame(i / FPS).tobytes())
-    p.stdin.close(); p.wait()
-    af = (f'[1:a]aresample=48000,highpass=f=80,acompressor=threshold=-20dB:ratio=3,loudnorm=I=-16,asplit=2[v][sc];'
-          f'[2:a]aresample=48000,atrim=end={DUR},volume=-11dB,afade=t=out:st={DUR - 2.5}:d=2.5[m0];'
+     for i in range(N): p.stdin.write(frame(i / FPS).tobytes())
+     p.stdin.close(); p.wait()
+    wav = f'{SC}/mix.wav'
+    af = (f'[0:a]aresample=48000,highpass=f=80,acompressor=threshold=-20dB:ratio=3,loudnorm=I=-16,apad=whole_dur={DUR},asplit=2[v][sc];'
+          f'[1:a]aresample=48000,atrim=end={DUR},volume=-11dB,afade=t=out:st={DUR - 2.5}:d=2.5[m0];'
           f'[m0][sc]sidechaincompress=threshold=0.04:ratio=6:attack=20:release=300[m];'
-          f'[v][m]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', vid, '-i', f'{B}/vo.mp3', '-i', f'{B}/fon_muzigi.wav', '-filter_complex', af,
-                    '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', str(DUR),
-                    '-movflags', '+faststart', OUTF], check=True)
+          f'[m][v]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5,aresample=48000[a]')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{B}/vo.mp3', '-i', f'{B}/fon_muzigi.wav', '-filter_complex', af,
+                    '-map', '[a]', '-t', str(DUR), wav], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', vid, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
+                    '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', str(DUR), '-movflags', '+faststart', OUTF], check=True)
     print('ok', OUTF)
