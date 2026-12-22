@@ -169,7 +169,8 @@ public class MainActivity extends Activity {
         try {
             String when = new SimpleDateFormat("dd.MM.yyyy HH:mm", Locale.GERMANY).format(new Date(r.getLong("created")));
             JSONArray pk = r.getJSONArray("packages"), ph = r.getJSONArray("photos");
-            StringBuilder t = new StringBuilder("Teslim kaydı").append(r.optString("title").length() > 0 ? ": " + r.optString("title") : "").append("\nTeslim: ").append(when)
+            StringBuilder t = new StringBuilder("Teslim kaydı").append(r.optString("title").length() > 0 ? ": " + r.optString("title") : "")
+                .append(r.has("titleEditedAt") ? " (kayıt adı " + new SimpleDateFormat("dd.MM.yyyy HH:mm", Locale.GERMANY).format(new Date(r.optLong("titleEditedAt"))) + " tarihinde değiştirildi)" : "").append("\nTeslim: ").append(when)
                 .append("elle".equals(r.optString("dateSource")) ? " (tarih elle girildi)" : "foto".equals(r.optString("dateSource")) ? " (tarih fotoğraftan alındı)" : "")
                 .append("\nPaket: ");
             JSONArray lc = r.optJSONArray("leit");
@@ -210,6 +211,7 @@ public class MainActivity extends Activity {
             try { return Records.save(MainActivity.this, json); } catch (Exception e) { return "ERR " + e.getClass().getSimpleName(); }
         }
         @JavascriptInterface public String recList() { return Records.list(MainActivity.this); }
+        @JavascriptInterface public boolean recSetTitle(String id, String title) { return Records.setTitle(MainActivity.this, id, title); }
         @JavascriptInterface public void recDelete(String id) { Records.delete(MainActivity.this, id); }
         @JavascriptInterface public void recShare(final String id) {
             runOnUiThread(new Runnable() { public void run() { share(id); } });
