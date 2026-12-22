@@ -116,6 +116,7 @@ small{opacity:.75;display:block;margin-top:16px}
   <small>Barkodu kaydetmek için görüntüye uzun bas → “Resmi kaydet”. Okutmak için barkodun ya da numaranın fotoğrafını yakından, düz ve net çek. Fotoğrafta barkod yoksa numara yazıdan okunur; 00 ile başlayan 20 haneli paket numaralarında kontrol hanesi de denetlenir.</small>
 </section>
 <section id="vDel" role="tabpanel" aria-labelledby="tDel" hidden>
+  <button id="dFindGo" class="sec" type="button" style="width:100%;margin-top:20px">Kayıt bul</button>
   <h2>Yeni teslim</h2>
   <div class="fld"><label for="dTitle">Kayıt adı</label><input id="dTitle" list="dTitles" autocomplete="off" autocapitalize="words" placeholder="Örn. mahalle adı ve numara" style="font-size:18px;letter-spacing:0"><datalist id="dTitles"></datalist></div>
   <div class="fld"><label for="dDate">Teslim tarihi ve saati</label>
@@ -151,9 +152,17 @@ small{opacity:.75;display:block;margin-top:16px}
   <div class="fld"><label for="dNote">Not (isteğe bağlı)</label><textarea id="dNote" placeholder="Örn. kapıyı oğlu açtı"></textarea></div>
   <button id="dSave" class="big" type="button">Teslimi kaydet</button>
   <div id="dErr" role="status"></div>
-  <h2>Kayıtlar</h2>
-  <div class="fld"><label for="dQ">Ara: adres, paket numarası veya isim</label><input id="dQ" type="search" autocomplete="off" placeholder="Örn. Gau-Algesheim" style="font-size:16px;letter-spacing:0"></div>
-  <div class="filt"><div><label for="dDay">Tarih</label><input id="dDay" type="date"></div><button class="sec" id="dDayX" type="button" hidden>Tüm tarihler</button></div>
+  <h2 id="dFind" style="scroll-margin-top:12px">Kayıt bul</h2>
+  <div class="seg" role="radiogroup" aria-label="Arama türü" id="dMode">
+    <button type="button" role="radio" aria-checked="true" data-m="addr">Adres ile</button>
+    <button type="button" role="radio" aria-checked="false" data-m="date">Tarih ile</button>
+  </div>
+  <div id="fAddr" class="fld"><label for="dQ">Adres (paket numarası ya da isim de olur)</label><input id="dQ" type="search" list="dTitles" autocomplete="off" enterkeyhint="search" placeholder="Örn. Gau-Algesheim" style="font-size:18px;letter-spacing:0"></div>
+  <div id="fDate" class="fld" hidden><label for="dDay">Teslim tarihi</label><input id="dDay" type="date" style="font-size:18px;letter-spacing:0">
+    <div class="acts" style="margin-top:8px"><button class="sec" type="button" data-d="0">Bugün</button><button class="sec" type="button" data-d="1">Dün</button></div></div>
+  <div class="acts" style="margin-bottom:8px"><button id="dFindBtn" type="button">Bul</button><button class="sec" id="dFindX" type="button">Temizle</button></div>
+  <p id="dFound" class="note" role="status" style="margin:4px 0 12px"></p>
+  <h2 id="dRes" style="scroll-margin-top:12px">Kayıtlar</h2>
   <div class="seg" role="radiogroup" aria-label="Gruplama" id="dGrp">
     <button type="button" role="radio" aria-checked="true" data-g="date">Tarihe göre</button>
     <button type="button" role="radio" aria-checked="false" data-g="addr">Adrese göre</button>
@@ -601,9 +610,10 @@ function renderList(){
   $("dTitles").innerHTML=ts.map(t=>'<option value="'+esc(t)+'">').join("");
   const q=$("dQ").value.trim().toLowerCase().replace(/\s+/g," ");
   const qd=q.replace(/\s/g,""),day=$("dDay").value;
-  $("dDayX").hidden=!day;
+  $("dFindX").hidden=!q&&!day;
   const list=recs.filter(r=>(!day||dayKey(r.created)===day)&&(!q||r.packages.some(p=>p.toLowerCase().includes(qd))||(r.leit||[]).some(l=>l.toLowerCase().replace(/\s/g,"").includes(qd))||(r.name||"").toLowerCase().includes(q)||(r.title||"").toLowerCase().includes(q)||(r.who||"").toLowerCase().includes(q)));
   for(const b of $("dGrp").children)b.setAttribute("aria-checked",b.dataset.g===group);
+  $("dFound").textContent=q||day?(list.length?list.length+" kayıt bulundu"+(day?" · "+dayLabel(day):""):"")+"":"";
   if(!list.length){$("dList").innerHTML='<p class="empty">'+(recs.length?"Aramaya uyan kayıt yok.":"Henüz kayıt yok.")+'</p>';return}
   list.sort((x,y)=>y.created-x.created);
   const groups=new Map();
@@ -684,7 +694,22 @@ if(App&&App.recSave){
   $("dDate").addEventListener("input",()=>setDateMode("elle"));
   $("dNow").addEventListener("click",()=>setDateMode("otomatik"));
   $("dDay").addEventListener("input",renderList);
-  $("dDayX").addEventListener("click",()=>{$("dDay").value="";renderList()});
+  // Kayıt bul: adres ile ya da tarih ile
+  let fMode="addr";
+  const setMode=m=>{fMode=m;for(const b of $("dMode").children)b.setAttribute("aria-checked",b.dataset.m===m);
+    $("fAddr").hidden=m!=="addr";$("fDate").hidden=m!=="date";
+    if(m==="addr")$("dDay").value="";else $("dQ").value="";renderList()};
+  $("dMode").addEventListener("click",e=>{const b=e.target.closest("button");if(b)setMode(b.dataset.m)});
+  $("fDate").addEventListener("click",e=>{const b=e.target.closest("button[data-d]");if(!b)return;$("dDay").value=dayKey(Date.now()-b.dataset.d*DAY);renderList()});
+  const find=()=>{
+    renderList();document.activeElement&&document.activeElement.blur();
+    if(fMode==="addr"?!$("dQ").value.trim():!$("dDay").value){$("dFound").textContent=fMode==="addr"?"Bir adres yaz.":"Bir tarih seç.";return}
+    $("dRes").scrollIntoView({behavior:"smooth"});
+  };
+  $("dFindBtn").addEventListener("click",find);
+  $("dQ").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();find()}});
+  $("dFindX").addEventListener("click",()=>{$("dQ").value="";$("dDay").value="";renderList();$("dFind").scrollIntoView({behavior:"smooth"})});
+  $("dFindGo").addEventListener("click",()=>{$("dFind").scrollIntoView({behavior:"smooth"});setTimeout(()=>(fMode==="addr"?$("dQ"):$("dDay")).focus({preventScroll:true}),350)});
   $("dGrp").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;group=b.dataset.g;try{localStorage.setItem("barkodGroup",group)}catch(x){}renderList()});
   $("dQ").addEventListener("input",renderList);
   $("dList").addEventListener("click",e=>{const b=e.target.closest(".rec");if(b)openRec(b.dataset.id)});
