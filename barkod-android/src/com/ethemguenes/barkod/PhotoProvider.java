@@ -27,7 +27,7 @@ public class PhotoProvider extends ContentProvider {
     private File resolve(Uri uri) throws FileNotFoundException {
         List<String> p = uri.getPathSegments();
         if (p.size() == 2 && p.get(0).equals("cap") && Records.safe(p.get(1))) return capFile(getContext(), p.get(1));
-        if (p.size() == 3 && p.get(0).equals("rec") && Records.safe(p.get(1)) && Records.safe(p.get(2)))
+        if (p.size() == 3 && p.get(0).equals("rec") && Records.safe(p.get(1)) && Records.safe(p.get(2)) && p.get(2).endsWith(".jpg"))
             return new File(Records.dir(getContext(), p.get(1)), p.get(2));
         throw new FileNotFoundException(uri.toString());
     }

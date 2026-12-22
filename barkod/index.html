@@ -624,12 +624,27 @@ let openId=null;
 function openRec(id){
   const r=recs.find(x=>x.id===id);if(!r)return;openId=id;
   $("ovT").textContent=r.title||fmt(r.created);
-  $("ovBody").innerHTML='<dl>'+(r.title?'<dt>Kayıt adı</dt><dd>'+esc(r.title)+'</dd>':'')+'<dt>Teslim</dt><dd>'+esc(fmt(r.created)+(SRC[r.dateSource]||""))+'</dd>'+(r.savedAt&&Math.abs(r.savedAt-r.created)>2*60e3?'<dt>Kayıt girildi</dt><dd>'+esc(fmt(r.savedAt))+'</dd>':'')+'<dt>Paket</dt><dd>'+r.packages.map((p,i)=>esc(p)+((r.leit||[])[i]?'<br><small style="margin:0">Leitcode: '+esc(r.leit[i])+'</small>':'')).join("<br>")+'</dd><dt>Teslim alan</dt><dd>'+esc(r.who+(r.name?" – "+r.name:""))+'</dd>'
+  $("ovBody").innerHTML='<dl><dt>Kayıt adı</dt><dd id="ovTitle">'+(r.title?esc(r.title):'<span style="opacity:.7">yok</span>')+(r.titleEditedAt?'<br><small style="margin:0">Sonradan değiştirildi: '+esc(fmt(r.titleEditedAt))+'</small>':'')+'</dd><dt>Teslim</dt><dd>'+esc(fmt(r.created)+(SRC[r.dateSource]||""))+'</dd>'+(r.savedAt&&Math.abs(r.savedAt-r.created)>2*60e3?'<dt>Kayıt girildi</dt><dd>'+esc(fmt(r.savedAt))+'</dd>':'')+'<dt>Paket</dt><dd>'+r.packages.map((p,i)=>esc(p)+((r.leit||[])[i]?'<br><small style="margin:0">Leitcode: '+esc(r.leit[i])+'</small>':'')).join("<br>")+'</dd><dt>Teslim alan</dt><dd>'+esc(r.who+(r.name?" – "+r.name:""))+'</dd>'
     +(r.note?'<dt>Not</dt><dd>'+esc(r.note)+'</dd>':'')+'<dt>Silinme</dt><dd>'+daysLeft(r)+' gün sonra</dd></dl>'
+    +(App.recSetTitle?'<div id="ovEdit" class="fld" hidden><label for="ovIn">Kayıt adı</label><div class="row"><input id="ovIn" list="dTitles" autocomplete="off" autocapitalize="words" maxlength="120" placeholder="Örn. mahalle adı ve numara" style="font-size:18px;letter-spacing:0"><button id="ovOk" type="button">Kaydet</button></div><button class="sec" id="ovNo" type="button">Vazgeç</button><p id="ovErr" class="note" style="color:var(--acc);margin-top:8px"></p></div>'
+      +'<button class="sec" id="ovEd" type="button" style="width:100%;margin-bottom:12px">'+(r.title?'Kayıt adını düzenle':'Kayıt adı ekle')+'</button>':'')
     +'<div class="acts" style="margin-bottom:16px"><button id="ovShare" type="button">Paylaş</button><button class="sec" id="ovDel" type="button">Kaydı sil</button></div>'
     +r.photos.map((f,i)=>'<img src="/rec/'+encodeURIComponent(r.id)+'/'+encodeURIComponent(f)+'" alt="Fotoğraf '+(i+1)+'">').join("");
   $("ov").hidden=false;$("ov").scrollTop=0;$("ovX").focus();
   $("ovShare").onclick=()=>App.recShare(id);
+  if(App.recSetTitle){
+    const show=on=>{$("ovEdit").hidden=!on;$("ovEd").hidden=on;if(on){$("ovIn").value=r.title||"";$("ovErr").textContent="";$("ovIn").focus()}};
+    $("ovEd").onclick=()=>show(true);
+    $("ovNo").onclick=()=>show(false);
+    const ok=()=>{
+      const t=$("ovIn").value.trim().replace(/\s+/g," ");
+      if(t===(r.title||""))return show(false);
+      if(!App.recSetTitle(id,t))return $("ovErr").textContent="Kaydedilemedi.";
+      renderList();openRec(id);
+    };
+    $("ovOk").onclick=ok;
+    $("ovIn").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();ok()}};
+  }
   $("ovDel").onclick=ev=>{
     const b=ev.currentTarget;
     if(b.dataset.sure){App.recDelete(id);closeRec();renderList()}

@@ -99,6 +99,25 @@ final class Records {
         try { return new JSONObject(read(new File(dir(c, id), "record.json"))); } catch (Exception e) { return null; }
     }
 
+    // Yalnız kayıt adı değişir; fotoğraflar ve şeritleri olduğu gibi kalır. Değiştirme anı kayda yazılır.
+    static synchronized boolean setTitle(Context c, String id, String title) {
+        if (!safe(id) || title == null) return false;
+        File j = new File(dir(c, id), "record.json");
+        if (!j.isFile()) return false;
+        try {
+            JSONObject r = new JSONObject(read(j));
+            String t = title.trim().replaceAll("\\s+", " ");
+            if (t.length() > 120) t = t.substring(0, 120);
+            if (t.equals(r.optString("title", ""))) return true;
+            r.put("title", t);
+            r.put("titleEditedAt", System.currentTimeMillis());
+            File tmp = new File(dir(c, id), "record.json.tmp");
+            FileOutputStream o = new FileOutputStream(tmp);
+            try { o.write(r.toString().getBytes("UTF-8")); o.getFD().sync(); } finally { o.close(); }
+            return tmp.renameTo(j);
+        } catch (Exception e) { return false; }
+    }
+
     static synchronized void delete(Context c, String id) { if (safe(id)) deleteDir(dir(c, id)); }
 
     /** 60 günden eski kayıtları ve yarım kalmış klasörleri siler. */

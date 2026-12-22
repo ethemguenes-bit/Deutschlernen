@@ -88,7 +88,7 @@ class AssetServer extends Thread {
                     InputStream a;
                     String[] seg = path.split("/");
                     if (seg.length == 3 && seg[0].equals("rec")) {
-                        if (!Records.safe(seg[1]) || !Records.safe(seg[2]) || seg[2].equals("record.json")) throw new IOException("no");
+                        if (!Records.safe(seg[1]) || !Records.safe(seg[2]) || !seg[2].endsWith(".jpg")) throw new IOException("no");
                         a = new java.io.FileInputStream(new java.io.File(new java.io.File(records, seg[1]), seg[2]));
                     } else {
                         a = assets.open("web/" + path);
