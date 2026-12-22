@@ -170,7 +170,12 @@ public class MainActivity extends Activity {
             String when = new SimpleDateFormat("dd.MM.yyyy HH:mm", Locale.GERMANY).format(new Date(r.getLong("created")));
             JSONArray pk = r.getJSONArray("packages"), ph = r.getJSONArray("photos");
             StringBuilder t = new StringBuilder("Teslim kaydı\nTeslim: ").append(when).append("\nPaket: ");
-            for (int i = 0; i < pk.length(); i++) t.append(i > 0 ? ", " : "").append(pk.getString(i));
+            JSONArray lc = r.optJSONArray("leit");
+            for (int i = 0; i < pk.length(); i++) {
+                t.append(i > 0 ? "\nPaket: " : "").append(pk.getString(i));
+                String l = lc != null ? lc.optString(i, "") : "";
+                if (l.length() > 0) t.append(" (Leitcode: ").append(l).append(")");
+            }
             t.append("\nTeslim alan: ").append(r.optString("who"));
             if (r.optString("name").length() > 0) t.append(" – ").append(r.optString("name"));
             if (r.optString("note").length() > 0) t.append("\nNot: ").append(r.optString("note"));

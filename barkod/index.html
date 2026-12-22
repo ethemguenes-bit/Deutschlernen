@@ -229,6 +229,65 @@ function loadZx(){
   zx=new Promise((ok,no)=>{const s=document.createElement("script");s.src="zxing.min.js";s.onload=()=>ok(window.ZXing);s.onerror=()=>{zx=null;no("Okuyucu yüklenemedi, sayfayı yenile.")};document.head.appendChild(s)});
   return zx;
 }
+// Fotoğraftaki barkod bölgelerini bulur (dikey çizgi yoğunluğu), her bölgeyi büyütüp okur. [{t,f}] döner.
+async function findBarcodes(img){
+  const Z=await loadZx();
+  const SW=800,k=SW/img.width,SH=Math.max(1,Math.round(img.height*k));
+  const c=document.createElement("canvas");c.width=SW;c.height=SH;const g=c.getContext("2d",{willReadFrequently:true});g.drawImage(img,0,0,SW,SH);
+  const px=g.getImageData(0,0,SW,SH).data,N=SW*SH,gray=new Float32Array(N);
+  for(let i=0;i<N;i++)gray[i]=px[i*4]*.3+px[i*4+1]*.59+px[i*4+2]*.11;
+  const d=new Float32Array(N);
+  for(let y=1;y<SH-1;y++)for(let x=1;x<SW-1;x++){const i=y*SW+x;d[i]=Math.max(0,Math.abs(gray[i+1]-gray[i-1])-Math.abs(gray[i+SW]-gray[i-SW]))}
+  const W1=SW+1,I=new Float64Array(W1*(SH+1));
+  for(let y=0;y<SH;y++){let row=0;for(let x=0;x<SW;x++){row+=d[y*SW+x];I[(y+1)*W1+x+1]=I[y*W1+x+1]+row}}
+  const rx=12,ry=4,b=new Float32Array(N);let mx=0;
+  for(let y=0;y<SH;y++)for(let x=0;x<SW;x++){const x0=Math.max(0,x-rx),x1=Math.min(SW,x+rx+1),y0=Math.max(0,y-ry),y1=Math.min(SH,y+ry+1);
+    const v=(I[y1*W1+x1]-I[y0*W1+x1]-I[y1*W1+x0]+I[y0*W1+x0])/((x1-x0)*(y1-y0));b[y*SW+x]=v;if(v>mx)mx=v}
+  const th=mx*.35,seen=new Uint8Array(N),boxes=[],st=[];
+  for(let i=0;i<N;i++){if(b[i]<=th||seen[i])continue;let x0=1e9,y0=1e9,x1=-1,y1=-1,cnt=0;st.push(i);seen[i]=1;
+    while(st.length){const j=st.pop(),x=j%SW,y=(j/SW)|0;cnt++;if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y;
+      if(x>0&&b[j-1]>th&&!seen[j-1]){seen[j-1]=1;st.push(j-1)}if(x<SW-1&&b[j+1]>th&&!seen[j+1]){seen[j+1]=1;st.push(j+1)}
+      if(y>0&&b[j-SW]>th&&!seen[j-SW]){seen[j-SW]=1;st.push(j-SW)}if(y<SH-1&&b[j+SW]>th&&!seen[j+SW]){seen[j+SW]=1;st.push(j+SW)}}
+    const w=x1-x0+1,hh=y1-y0+1;if(cnt>300&&w>40&&w>hh*.8)boxes.push({x0,y0,x1,y1,cnt})}
+  boxes.sort((a,b)=>b.cnt-a.cnt);
+  const hints=new Map();hints.set(Z.DecodeHintType.TRY_HARDER,true);
+  hints.set(Z.DecodeHintType.POSSIBLE_FORMATS,[Z.BarcodeFormat.CODE_128,Z.BarcodeFormat.ITF,Z.BarcodeFormat.EAN_13]);
+  const rd=new Z.MultiFormatReader();rd.setHints(hints);
+  const dec=cc=>{for(const B of [Z.HybridBinarizer,Z.GlobalHistogramBinarizer]){try{return rd.decode(new Z.BinaryBitmap(new B(new Z.HTMLCanvasElementLuminanceSource(cc))))}catch(e){}}return null};
+  const out=[];
+  for(const bx of boxes.slice(0,8)){
+    const w=bx.x1-bx.x0,hh=bx.y1-bx.y0;
+    // kenar payı fazla olunca etiketin dışındaki karton okumayı bozabiliyor: birkaç pay dene
+    for(const [px2,py] of [[.04,.1],[.1,.25],[.02,.02],[.16,.4]]){
+      const X0=Math.max(0,(bx.x0-w*px2)/k),Y0=Math.max(0,(bx.y0-hh*py)/k),X1=Math.min(img.width,(bx.x1+w*px2)/k),Y1=Math.min(img.height,(bx.y1+hh*py)/k);
+      const s=1200/(X1-X0),cc=document.createElement("canvas");cc.width=1200;cc.height=Math.max(20,Math.round((Y1-Y0)*s));
+      const cg=cc.getContext("2d");cg.imageSmoothingQuality="high";cg.drawImage(img,X0,Y0,X1-X0,Y1-Y0,0,0,cc.width,cc.height);
+      const r=dec(cc);
+      if(r){const t=r.getText().replace(/[\x00-\x1f]/g,""),f=Z.BarcodeFormat[r.getBarcodeFormat()];if(!out.some(o=>o.t===t))out.push({t,f});break}
+    }
+  }
+  return out;
+}
+// Tüm barkodlar: önce telefonun kendi okuyucusu, sonra bölge arama
+async function scanAll(img){
+  const out=[];
+  if("BarcodeDetector" in window){
+    try{for(const r of await new BarcodeDetector().detect(img)){const t=r.rawValue.replace(/[\x00-\x1f]/g,"");if(!out.some(o=>o.t===t))out.push({t,f:String(r.format).toUpperCase()})}}catch(e){}
+  }
+  for(const o of await findBarcodes(img))if(!out.some(x=>x.t===o.t))out.push(o);
+  return out;
+}
+// Etiket barkodlarını ayırır: Sendungsnummer (00 + SSCC, JJD…) ve Leitcode/Routingcode
+function classify(list){
+  const nrs=[],leits=[];
+  for(const {t,f} of list){
+    if(/^00\d{18}/.test(t)&&valid(t.slice(0,20))){if(!nrs.includes(t.slice(0,20)))nrs.push(t.slice(0,20))}
+    else if(/^JJD\d{10,}/i.test(t)){if(!nrs.includes(t.toUpperCase()))nrs.push(t.toUpperCase())}
+    else if(/^403\d/.test(t)){const l="(403)"+t.slice(3);if(!leits.includes(l))leits.push(l)}
+    else if(/ITF/.test(f||"")&&/^\d{14}$/.test(t)){if(!leits.includes(t))leits.push(t)}
+  }
+  return{nrs,leits};
+}
 // Fotoğraftan numara okur: önce barkod, bulunamazsa yazı. {text, note} döner ya da hata fırlatır.
 async function readCode(file,st){
   const img=await createImageBitmap(file);
@@ -250,6 +309,11 @@ async function readCode(file,st){
     try{text=r.decode(bmp).getText()}catch(e){}
   }
   let note="Okundu: ";
+  if(!text){
+    st.textContent="Barkod aranıyor…";
+    const all=await findBarcodes(img);
+    if(all.length){const {nrs}=classify(all);text=nrs[0]||all[0].t}
+  }
   if(!text){
     const o=await ocr(img,st);
     if(!o)throw "Fotoğrafta barkod ya da numara bulunamadı. Numarayı daha yakından, düz ve net çek.";
@@ -359,15 +423,28 @@ function showTab(t){
   if(t==="tDel")renderList();
 }
 function renderPk(){
-  $("dPk").innerHTML=pk.map((n,i)=>'<li><span>'+esc(n)+'</span><button type="button" data-i="'+i+'" aria-label="Numarayı çıkar">×</button></li>').join("");
+  $("dPk").innerHTML=pk.map((p,i)=>'<li><span>'+esc(p.nr)+(p.leit?'<br><small style="margin:0">Leitcode: '+esc(p.leit)+'</small>':'')+'</span><button type="button" data-i="'+i+'" aria-label="Numarayı çıkar">×</button></li>').join("");
 }
-function addPk(raw,st){
+function addPk(raw,st,leit){
   const n=String(raw).replace(/\s+/g,"").trim();
   const msg=t=>{st.style.color="var(--acc)";st.textContent=t};
   if(!n)return msg("Bir numara yaz ya da okut.");
-  if(pk.includes(n))return msg("Bu numara zaten ekli.");
+  const ex=pk.find(p=>p.nr===n);
+  if(ex){if(leit&&!ex.leit){ex.leit=leit;renderPk();return true}return msg("Bu numara zaten ekli.")}
   if(pk.length>=5)return msg("En çok 5 paket eklenebilir.");
-  pk.push(n);renderPk();return true;
+  pk.push({nr:n,leit:leit||""});renderPk();return true;
+}
+// Etiket fotoğrafından Sendungsnummer ve Leitcode ekler; eklenenleri yazı olarak döner
+function addFromLabel(c,st){
+  const added=[];
+  c.nrs.forEach((n,i)=>{
+    // tek numara varsa Leitcode ona aittir
+    const leit=c.nrs.length===1?(c.leits[0]||""):"";
+    const ex=pk.find(p=>p.nr===n);
+    if(ex){if(leit&&!ex.leit){ex.leit=leit;renderPk();added.push(n+" · Leitcode "+leit)}return}
+    if(addPk(n,st,leit)===true)added.push(n+(leit?" · Leitcode "+leit:""));
+  });
+  return added;
 }
 function renderPh(){
   $("pTh").innerHTML=photos.map((p,i)=>'<div><img src="'+p.url+'" alt="Fotoğraf '+(i+1)+'"><span>'+(p.src==="kamera"?"Kamera":"Galeri")+'</span><button type="button" data-i="'+i+'" aria-label="Fotoğrafı çıkar">×</button></div>').join("");
@@ -385,7 +462,14 @@ async function addPhotos(files,src){
       const t=document.createElement("canvas");const tk=240/Math.max(cv.width,cv.height);t.width=Math.round(cv.width*tk);t.height=Math.round(cv.height*tk);
       t.getContext("2d").drawImage(cv,0,0,t.width,t.height);
       photos.push({cv,src,url:t.toDataURL("image/jpeg",.7)});
-      st.textContent="";
+      st.textContent="Fotoğrafta etiket aranıyor…";
+      renderPh();
+      try{
+        const c=classify(await scanAll(img));
+        const ds=$("dSt");const a=c.nrs.length?addFromLabel(c,ds):[];
+        st.textContent=a.length?"Etiketten eklendi: "+a.join(", "):"";
+        if(a.length)ds.textContent="";
+      }catch(e){st.textContent=""}
     }catch(e){st.style.color="var(--acc)";st.textContent="Bu fotoğraf açılamadı."}
   }
   renderPh();
@@ -414,7 +498,7 @@ function resetForm(){
 function save(){
   const e=$("dErr");e.style.color="var(--acc)";
   const n=$("dNum").value.trim();
-  if(n&&!pk.includes(n)&&addPk(n,$("dSt"))!==true)return;
+  if(n&&!pk.some(p=>p.nr===n)&&addPk(n,$("dSt"))!==true)return;
   $("dNum").value="";
   if(!pk.length)return e.textContent="En az bir paket numarası ekle.";
   if(!photos.length)return e.textContent="En az bir fotoğraf ekle.";
@@ -425,10 +509,10 @@ function save(){
     try{
       const ph=photos.map(p=>({src:p.src,b64:stamp(p,[
         "Teslim: "+fmt(t),
-        "Paket: "+pk.join(", "),
+        ...pk.map(p=>"Sendungsnr: "+p.nr+(p.leit?" · Leitcode: "+p.leit:"")),
         "Teslim alan: "+who+(name?" – "+name:""),
         p.src==="galeri"?"Fotoğraf galeriden eklendi":"Fotoğraf kamerayla çekildi"])}));
-      const r=App.recSave(JSON.stringify({created:t,packages:pk.slice(),who,name,note,photos:ph}));
+      const r=App.recSave(JSON.stringify({created:t,packages:pk.map(p=>p.nr),leit:pk.map(p=>p.leit),who,name,note,photos:ph}));
       if(!r||r.startsWith("ERR"))throw r;
       resetForm();e.textContent="Kaydedildi ✓";setTimeout(()=>{if(e.textContent==="Kaydedildi ✓")e.textContent=""},2500);
       renderList();
@@ -441,7 +525,7 @@ function renderList(){
   try{recs=JSON.parse(App.recList()||"[]")}catch(e){recs=[]}
   const q=$("dQ").value.trim().toLowerCase().replace(/\s+/g," ");
   const qd=q.replace(/\s/g,"");
-  const list=recs.filter(r=>!q||r.packages.some(p=>p.toLowerCase().includes(qd))||(r.name||"").toLowerCase().includes(q)||(r.who||"").toLowerCase().includes(q));
+  const list=recs.filter(r=>!q||r.packages.some(p=>p.toLowerCase().includes(qd))||(r.leit||[]).some(l=>l.toLowerCase().replace(/\s/g,"").includes(qd))||(r.name||"").toLowerCase().includes(q)||(r.who||"").toLowerCase().includes(q));
   $("dList").innerHTML=list.length?list.map(r=>'<button type="button" class="rec" data-id="'+esc(r.id)+'">'
     +(r.photos[0]?'<img src="/rec/'+encodeURIComponent(r.id)+'/'+encodeURIComponent(r.photos[0])+'" alt="">':'<span></span>')
     +'<div><b>'+esc(fmt(r.created))+' · '+r.packages.length+' paket</b><span>'+esc(r.packages.join(", "))+'</span><span>'+esc(r.who+(r.name?" – "+r.name:""))+' · '+daysLeft(r)+' gün kaldı</span></div></button>').join("")
@@ -451,7 +535,7 @@ let openId=null;
 function openRec(id){
   const r=recs.find(x=>x.id===id);if(!r)return;openId=id;
   $("ovT").textContent=fmt(r.created);
-  $("ovBody").innerHTML='<dl><dt>Teslim</dt><dd>'+esc(fmt(r.created))+'</dd><dt>Paket</dt><dd>'+r.packages.map(esc).join("<br>")+'</dd><dt>Teslim alan</dt><dd>'+esc(r.who+(r.name?" – "+r.name:""))+'</dd>'
+  $("ovBody").innerHTML='<dl><dt>Teslim</dt><dd>'+esc(fmt(r.created))+'</dd><dt>Paket</dt><dd>'+r.packages.map((p,i)=>esc(p)+((r.leit||[])[i]?'<br><small style="margin:0">Leitcode: '+esc(r.leit[i])+'</small>':'')).join("<br>")+'</dd><dt>Teslim alan</dt><dd>'+esc(r.who+(r.name?" – "+r.name:""))+'</dd>'
     +(r.note?'<dt>Not</dt><dd>'+esc(r.note)+'</dd>':'')+'<dt>Silinme</dt><dd>'+daysLeft(r)+' gün sonra</dd></dl>'
     +'<div class="acts" style="margin-bottom:16px"><button id="ovShare" type="button">Paylaş</button><button class="sec" id="ovDel" type="button">Kaydı sil</button></div>'
     +r.photos.map((f,i)=>'<img src="/rec/'+encodeURIComponent(r.id)+'/'+encodeURIComponent(f)+'" alt="Fotoğraf '+(i+1)+'">').join("");
@@ -476,8 +560,13 @@ if(App&&App.recSave){
   for(const id of["dfCam","dfGal"])$(id).addEventListener("change",async e=>{
     const f=e.target.files[0];e.target.value="";if(!f)return;
     const st=$("dSt");st.style.color="";st.textContent="Okunuyor…";
-    try{const {text,note}=await readCode(f,st);if(addPk(text,st)===true){st.style.color="";st.textContent=note+text}}
-    catch(err){st.style.color="var(--acc)";st.textContent=String(err)}
+    try{
+      st.textContent="Barkod aranıyor…";
+      const img=await createImageBitmap(f);
+      const c=classify(await scanAll(img));
+      if(c.nrs.length){const a=addFromLabel(c,st);if(a.length){st.style.color="";st.textContent="Etiketten okundu: "+a.join(", ")}return}
+      const {text,note}=await readCode(f,st);if(addPk(text,st)===true){st.style.color="";st.textContent=note+text}
+    }catch(err){st.style.color="var(--acc)";st.textContent=String(err)}
   });
   $("pCam").addEventListener("click",()=>$("pfCam").click());
   $("pGal").addEventListener("click",()=>$("pfGal").click());
