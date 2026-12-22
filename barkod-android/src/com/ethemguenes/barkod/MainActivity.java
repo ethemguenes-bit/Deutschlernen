@@ -2,6 +2,7 @@ package com.ethemguenes.barkod;
 
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
+import android.content.ClipData;
 import android.content.ContentValues;
 import android.content.Intent;
 import android.net.Uri;
@@ -17,22 +18,38 @@ import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.Toast;
+import java.io.File;
 import java.io.IOException;
 import java.io.OutputStream;
+import java.text.SimpleDateFormat;
+import java.util.ArrayList;
+import java.util.Date;
+import java.util.Locale;
+import org.json.JSONArray;
+import org.json.JSONObject;
 
 public class MainActivity extends Activity {
     private static final int REQ_CAMERA = 1, REQ_GALLERY = 2, REQ_SAVE = 3;
     private WebView web;
     private AssetServer server;
     private ValueCallback<Uri[]> pending;
+    private String captureName;
     private byte[] pendingPng;
 
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
         requestWindowFeature(Window.FEATURE_NO_TITLE);
         getWindow().setStatusBarColor(0xFF0B1F4B);
+        if (b != null) captureName = b.getString("captureName");
+        // eski geçici kamera dosyalarını ve 60 günü geçen kayıtları temizle
+        new Thread(new Runnable() { public void run() {
+            File[] fs = getCacheDir().listFiles();
+            long now = System.currentTimeMillis();
+            if (fs != null) for (File f : fs) if (f.getName().startsWith("cap-") && now - f.lastModified() > 6 * 3600 * 1000L) f.delete();
+            Records.purge(MainActivity.this);
+        } }).start();
         try {
-            server = new AssetServer(getAssets());
+            server = new AssetServer(getAssets(), Records.root(this));
             server.start();
         } catch (IOException e) {
             Toast.makeText(this, "Uygulama başlatılamadı", Toast.LENGTH_LONG).show();
@@ -60,24 +77,32 @@ public class MainActivity extends Activity {
                 if (pending != null) pending.onReceiveValue(null);
                 pending = cb;
                 if (p.isCaptureEnabled() && openCamera()) return true;
-                return openGallery();
+                return openGallery(p.getMode() == FileChooserParams.MODE_OPEN_MULTIPLE);
             }
         });
         web.loadUrl("http://127.0.0.1:" + server.port() + "/index.html");
     }
 
+    @Override protected void onSaveInstanceState(Bundle out) {
+        super.onSaveInstanceState(out);
+        if (captureName != null) out.putString("captureName", captureName);
+    }
+
     private boolean openCamera() {
+        captureName = "cap-" + System.currentTimeMillis() + ".jpg";
+        Uri u = PhotoProvider.capture(captureName);
         Intent i = new Intent(MediaStore.ACTION_IMAGE_CAPTURE);
-        i.putExtra(MediaStore.EXTRA_OUTPUT, PhotoProvider.CAPTURE);
+        i.putExtra(MediaStore.EXTRA_OUTPUT, u);
+        i.setClipData(ClipData.newRawUri("", u));
         i.addFlags(Intent.FLAG_GRANT_WRITE_URI_PERMISSION | Intent.FLAG_GRANT_READ_URI_PERMISSION);
-        PhotoProvider.file(this).delete();
         try { startActivityForResult(i, REQ_CAMERA); return true; } catch (ActivityNotFoundException e) { return false; }
     }
 
-    private boolean openGallery() {
+    private boolean openGallery(boolean multiple) {
         Intent i = new Intent(Intent.ACTION_GET_CONTENT);
         i.addCategory(Intent.CATEGORY_OPENABLE);
         i.setType("image/*");
+        if (multiple) i.putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true);
         try { startActivityForResult(i, REQ_GALLERY); return true; }
         catch (ActivityNotFoundException e) { pending.onReceiveValue(null); pending = null; return false; }
     }
@@ -98,8 +123,18 @@ public class MainActivity extends Activity {
         if (pending == null) return;
         Uri[] result = null;
         if (res == RESULT_OK) {
-            if (req == REQ_CAMERA && PhotoProvider.file(this).length() > 0) result = new Uri[] { PhotoProvider.CAPTURE };
-            else if (req == REQ_GALLERY && data != null && data.getData() != null) result = new Uri[] { data.getData() };
+            if (req == REQ_CAMERA) {
+                if (captureName != null && PhotoProvider.capFile(this, captureName).length() > 0)
+                    result = new Uri[] { PhotoProvider.capture(captureName) };
+            } else if (req == REQ_GALLERY && data != null) {
+                ClipData cd = data.getClipData();
+                if (cd != null && cd.getItemCount() > 0) {
+                    result = new Uri[cd.getItemCount()];
+                    for (int i = 0; i < result.length; i++) result[i] = cd.getItemAt(i).getUri();
+                } else if (data.getData() != null) {
+                    result = new Uri[] { data.getData() };
+                }
+            }
         }
         pending.onReceiveValue(result);
         pending = null;
@@ -128,6 +163,35 @@ public class MainActivity extends Activity {
         }
     }
 
+    private void share(String id) {
+        JSONObject r = Records.get(this, id);
+        if (r == null) return;
+        try {
+            String when = new SimpleDateFormat("dd.MM.yyyy HH:mm", Locale.GERMANY).format(new Date(r.getLong("created")));
+            JSONArray pk = r.getJSONArray("packages"), ph = r.getJSONArray("photos");
+            StringBuilder t = new StringBuilder("Teslim kaydı\nTeslim: ").append(when).append("\nPaket: ");
+            for (int i = 0; i < pk.length(); i++) t.append(i > 0 ? ", " : "").append(pk.getString(i));
+            t.append("\nTeslim alan: ").append(r.optString("who"));
+            if (r.optString("name").length() > 0) t.append(" – ").append(r.optString("name"));
+            if (r.optString("note").length() > 0) t.append("\nNot: ").append(r.optString("note"));
+            ArrayList<Uri> uris = new ArrayList<>();
+            for (int i = 0; i < ph.length(); i++) uris.add(PhotoProvider.record(id, ph.getString(i)));
+            Intent i = new Intent(uris.size() == 1 ? Intent.ACTION_SEND : Intent.ACTION_SEND_MULTIPLE);
+            i.setType("image/jpeg");
+            if (uris.size() == 1) i.putExtra(Intent.EXTRA_STREAM, uris.get(0));
+            else i.putParcelableArrayListExtra(Intent.EXTRA_STREAM, uris);
+            i.putExtra(Intent.EXTRA_TEXT, t.toString());
+            i.putExtra(Intent.EXTRA_SUBJECT, "Teslim kaydı " + when);
+            ClipData cd = ClipData.newRawUri("", uris.get(0));
+            for (int k = 1; k < uris.size(); k++) cd.addItem(new ClipData.Item(uris.get(k)));
+            i.setClipData(cd);
+            i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+            startActivity(Intent.createChooser(i, "Teslim kaydını paylaş"));
+        } catch (Exception e) {
+            Toast.makeText(this, "Paylaşılamadı", Toast.LENGTH_SHORT).show();
+        }
+    }
+
     class Bridge {
         @JavascriptInterface public void savePng(final String base64, final String name) {
             final byte[] png;
@@ -135,10 +199,23 @@ public class MainActivity extends Activity {
             final String safe = name.replaceAll("[^A-Za-z0-9_.-]", "_");
             runOnUiThread(new Runnable() { public void run() { MainActivity.this.savePng(png, safe); } });
         }
+        @JavascriptInterface public String recSave(String json) {
+            try { return Records.save(MainActivity.this, json); } catch (Exception e) { return "ERR " + e.getClass().getSimpleName(); }
+        }
+        @JavascriptInterface public String recList() { return Records.list(MainActivity.this); }
+        @JavascriptInterface public void recDelete(String id) { Records.delete(MainActivity.this, id); }
+        @JavascriptInterface public void recShare(final String id) {
+            runOnUiThread(new Runnable() { public void run() { share(id); } });
+        }
     }
 
     @Override public void onBackPressed() {
-        if (web != null && web.canGoBack()) web.goBack(); else super.onBackPressed();
+        if (web == null) { super.onBackPressed(); return; }
+        web.evaluateJavascript("window.barkodBack?window.barkodBack():false", new ValueCallback<String>() {
+            public void onReceiveValue(String v) {
+                if (!"true".equals(v)) MainActivity.super.onBackPressed();
+            }
+        });
     }
 
     @Override protected void onDestroy() {
