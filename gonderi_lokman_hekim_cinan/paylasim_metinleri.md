@@ -66,7 +66,7 @@ Elli sekiz yaşındaydı.
 
 Yıllarca üniforma giydi. Sonra bir kararnameyle mesleğinden edildi. 6 yıl 3 ay hapis cezası, bir yıldır Ordu Cezaevi'nde…
 
-Lokman Hekim Cinan, kalp rahatsızlığıyla kaldırıldığı hastanede hayatını kaybetti. Üç evladı artık babalarını kapıda beklemeyecek.
+Lokman Hekim Cinan hastanede hayatını kaybetti. Üç evladı artık babalarını kapıda beklemeyecek.
 
 #LokmanHekimCinan #KHK
 
