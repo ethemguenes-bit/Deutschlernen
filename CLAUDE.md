@@ -21,3 +21,4 @@ Ardından aynı içeriği Tasarım Arşivi CSV formatında da ver (`prompt_kutup
 - Konuşmacı yüzden tanımlanmaz; ad yalnızca kullanıcıdan, videodaki yazıdan veya oturum başkanının hitabından alınır.
 - ElevenLabs seslendirme metni tek paragraf, boş satırsız.
 - "Önce yorum yap, onayımı bekle" denirse işlemeye başlamadan görüş yaz ve bekle.
+- Görsellere "Temsili görsel" yazısı konmaz; yalnızca kullanıcı açıkça isterse eklenir.

@@ -124,7 +124,7 @@ def place(fr, P, ang, cx=540, cy=975, s=1.0, a=1.0):
 # sahneler: (başlangıç, kaynak, kutu, z0, z1, açı, alt yazı, renk)
 BOX1 = (110, 360, 870, 1310); BOX2 = (200, 470, 760, 1170)
 BOXK = (0, 250, 941, 1426); BOXT = (180, 560, 941, 1511)
-T_ = 'Temsili görsel'; K_ = 'Kerem ve annesi'
+T_ = ''; K_ = 'Kerem ve annesi'
 SCN = [(0.0,   PARK, BOX1, 1.00, 1.05, -2.5, K_, INK),
        (5.0,   SAL, (90, 520, 850, 1470), 1.00, 1.06, 2.5, T_, GREYI),
        (9.2,   AVL, (90, 650, 850, 1600), 1.00, 1.06, -2.0, T_, GREYI),
