@@ -13,11 +13,18 @@ import java.net.URLDecoder;
 /** Uygulamanın içindeki sayfayı yalnız bu telefondan (127.0.0.1) erişilen küçük bir sunucuyla verir. */
 class AssetServer extends Thread {
     private final AssetManager assets;
+    private final java.io.File records;
     private final ServerSocket server;
+    /** Sabit adres: sayfanın tarayıcı verileri (yazı okuyucunun önbelleği) her açılışta aynı yerde kalsın. */
+    static final int PORT = 47813;
 
-    AssetServer(AssetManager assets) throws IOException {
+    AssetServer(AssetManager assets, java.io.File records) throws IOException {
         this.assets = assets;
-        this.server = new ServerSocket(0, 50, InetAddress.getByName("127.0.0.1"));
+        this.records = records;
+        ServerSocket s;
+        try { s = new ServerSocket(PORT, 50, InetAddress.getByName("127.0.0.1")); }
+        catch (IOException busy) { s = new ServerSocket(0, 50, InetAddress.getByName("127.0.0.1")); }
+        this.server = s;
         setDaemon(true);
     }
 
@@ -42,6 +49,7 @@ class AssetServer extends Thread {
         if (p.endsWith(".html")) return "text/html; charset=utf-8";
         if (p.endsWith(".js")) return "application/javascript; charset=utf-8";
         if (p.endsWith(".png")) return "image/png";
+        if (p.endsWith(".jpg")) return "image/jpeg";
         if (p.endsWith(".json") || p.endsWith(".webmanifest")) return "application/json";
         if (p.endsWith(".txt")) return "text/plain; charset=utf-8";
         if (p.endsWith(".wasm")) return "application/wasm";
@@ -77,7 +85,14 @@ class AssetServer extends Thread {
             byte[] body = null;
             if (!path.contains("..")) {
                 try {
-                    InputStream a = assets.open("web/" + path);
+                    InputStream a;
+                    String[] seg = path.split("/");
+                    if (seg.length == 3 && seg[0].equals("rec")) {
+                        if (!Records.safe(seg[1]) || !Records.safe(seg[2]) || seg[2].equals("record.json")) throw new IOException("no");
+                        a = new java.io.FileInputStream(new java.io.File(new java.io.File(records, seg[1]), seg[2]));
+                    } else {
+                        a = assets.open("web/" + path);
+                    }
                     ByteArrayOutputStream buf = new ByteArrayOutputStream();
                     byte[] b = new byte[65536]; int r;
                     while ((r = a.read(b)) != -1) buf.write(b, 0, r);

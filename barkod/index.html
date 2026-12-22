@@ -35,12 +35,52 @@ button.sec{background:transparent;color:var(--ink);border:2px solid var(--line)}
 .scan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-bottom:8px}
 #st{min-height:1.6em;margin-bottom:12px;font-weight:600}
 #apk{margin:20px 0 0;font-weight:600}#apk a{color:var(--acc)}
+nav{display:flex;max-width:720px;margin:0 auto;padding:0 16px;gap:4px}
+.tabs{background:var(--band)}
+.tabs button{flex:1;background:transparent;color:#fff;opacity:.7;border-radius:8px 8px 0 0;min-height:48px}
+.tabs button[aria-selected=true]{background:var(--bg);color:var(--ink);opacity:1}
+h2{font:700 24px/1.2 "Red Hat Display",system-ui,sans-serif;margin:28px 0 12px}
+h2:first-child{margin-top:0}
+textarea{width:100%;font:16px "Red Hat Text",sans-serif;padding:12px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:72px;resize:vertical}
+.fld{margin-bottom:16px}
+.st{min-height:1.6em;margin-bottom:8px;font-weight:600}
+.chips{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:6px}
+.chips li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;border:2px solid var(--line);border-radius:8px;padding:4px 4px 4px 12px;font-size:18px;letter-spacing:.03em;overflow-wrap:anywhere}
+.chips button,.thumbs button{min-height:44px;padding:0 14px;background:transparent;color:var(--acc);border:0;font-size:22px}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;margin:0 0 16px}
+.thumbs div{position:relative;border-radius:8px;overflow:hidden;border:2px solid var(--line);aspect-ratio:1}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.thumbs button{position:absolute;top:0;right:0;background:rgba(0,0,0,.55);color:#fff;border-radius:0 0 0 8px;min-height:40px;padding:0 12px}
+.thumbs span{position:absolute;left:0;bottom:0;background:rgba(0,0,0,.55);color:#fff;font-size:12px;padding:2px 6px;border-radius:0 6px 0 0}
+.who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.who button{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.who button[aria-checked=true]{background:var(--band);color:#fff;border-color:var(--band)}
+button.big{width:100%;min-height:56px;font-size:18px;margin-top:8px}
+#dErr{color:var(--acc);font-weight:600;min-height:1.5em;margin-top:8px}
+.rec{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;align-items:center;width:100%;text-align:start;background:transparent;color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:8px;margin-bottom:8px;font-weight:400;min-height:88px}
+.rec img{width:72px;height:72px;object-fit:cover;border-radius:6px;display:block}
+.rec b{display:block;font-size:16px}
+.rec span{display:block;font-size:14px;opacity:.8;overflow-wrap:anywhere}
+#ov{position:fixed;inset:0;background:var(--bg);overflow:auto;z-index:10;padding:0 0 32px}
+#ov .bar{position:sticky;top:0;background:var(--band);color:#fff;display:flex;align-items:center;gap:8px;padding:8px 16px}
+#ov .bar b{flex:1}
+#ov .bar button{background:transparent;border:2px solid rgba(255,255,255,.5)}
+#ovBody{max-width:720px;margin:0 auto;padding:16px}
+#ovBody img{width:100%;border-radius:8px;margin-bottom:12px;display:block}
+#ovBody dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:0 0 16px}
+#ovBody dt{font-weight:600}#ovBody dd{margin:0;overflow-wrap:anywhere}
+.empty{opacity:.75}
 small{opacity:.75;display:block;margin-top:16px}
 </style>
 </head>
 <body>
 <header><div><h1>Barkod oluşturucu</h1><p>Numarayı yaz, barkod anında çıksın (Code 128).</p></div></header>
+<div class="tabs" id="tabs" hidden><nav role="tablist">
+  <button role="tab" id="tBar" aria-selected="true" aria-controls="vBar" type="button">Barkod</button>
+  <button role="tab" id="tDel" aria-selected="false" aria-controls="vDel" type="button">Teslim kaydı</button>
+</nav></div>
 <main>
+<section id="vBar" role="tabpanel" aria-labelledby="tBar">
   <div class="scan">
     <button id="cam" type="button">Kamerayla okut</button>
     <button class="sec" id="gal" type="button">Galeriden seç</button>
@@ -66,7 +106,49 @@ small{opacity:.75;display:block;margin-top:16px}
   </div>
   <p id="apk" hidden><a href="../barkod-android/Barkod.apk">Android uygulamasını indir (APK)</a></p>
   <small>Barkodu kaydetmek için görüntüye uzun bas → “Resmi kaydet”. Okutmak için barkodun ya da numaranın fotoğrafını yakından, düz ve net çek. Fotoğrafta barkod yoksa numara yazıdan okunur; 00 ile başlayan 20 haneli paket numaralarında kontrol hanesi de denetlenir.</small>
+</section>
+<section id="vDel" role="tabpanel" aria-labelledby="tDel" hidden>
+  <h2>Yeni teslim</h2>
+  <div class="fld">
+    <label for="dNum">Paket numaraları (en çok 5)</label>
+    <div class="row"><input id="dNum" inputmode="numeric" autocomplete="off" placeholder="Numara yaz"><button id="dAdd" type="button">Ekle</button></div>
+    <div class="scan"><button class="sec" id="dCam" type="button">Kamerayla okut</button><button class="sec" id="dGal" type="button">Galeriden okut</button></div>
+    <input id="dfCam" type="file" accept="image/*" capture="environment" hidden>
+    <input id="dfGal" type="file" accept="image/*" hidden>
+    <div id="dSt" class="st"></div>
+    <ul id="dPk" class="chips"></ul>
+  </div>
+  <div class="fld">
+    <label>Fotoğraflar</label>
+    <div class="scan"><button id="pCam" type="button">Fotoğraf çek</button><button class="sec" id="pGal" type="button">Telefondan ekle</button></div>
+    <input id="pfCam" type="file" accept="image/*" capture="environment" hidden>
+    <input id="pfGal" type="file" accept="image/*" multiple hidden>
+    <div id="pSt" class="st"></div>
+    <div id="pTh" class="thumbs"></div>
+  </div>
+  <div class="fld">
+    <label id="whoL">Teslim alan</label>
+    <div class="who" id="dWho" role="radiogroup" aria-labelledby="whoL">
+      <button type="button" role="radio" aria-checked="false" data-v="Alıcının kendisi">Alıcının kendisi</button>
+      <button type="button" role="radio" aria-checked="false" data-v="Aile üyesi">Aile üyesi</button>
+      <button type="button" role="radio" aria-checked="false" data-v="Komşu">Komşu</button>
+      <button type="button" role="radio" aria-checked="false" data-v="Kapı önü">Kapı önü</button>
+    </div>
+  </div>
+  <div class="fld"><label for="dName">Teslim alan kişinin adı</label><input id="dName" autocomplete="off" autocapitalize="words" style="font-size:18px;letter-spacing:0"></div>
+  <div class="fld"><label for="dNote">Not (isteğe bağlı)</label><textarea id="dNote" placeholder="Örn. kapıyı oğlu açtı"></textarea></div>
+  <button id="dSave" class="big" type="button">Teslimi kaydet</button>
+  <div id="dErr" role="status"></div>
+  <h2>Kayıtlar</h2>
+  <div class="fld"><input id="dQ" type="search" autocomplete="off" placeholder="Paket numarası veya isim ara" style="font-size:16px;letter-spacing:0"></div>
+  <div id="dList"></div>
+  <small>Kayıtlar yalnız bu telefonda durur ve 60 gün sonra kendiliğinden silinir. Uygulama silinirse kayıtlar da silinir; önemli bir kaydı “Paylaş” ile kendine gönder.</small>
+</section>
 </main>
+<div id="ov" hidden role="dialog" aria-modal="true" aria-labelledby="ovT">
+  <div class="bar"><b id="ovT">Teslim kaydı</b><button id="ovX" type="button">Kapat</button></div>
+  <div id="ovBody"></div>
+</div>
 <script>
 {
 const P=["212222","222122","222221","121223","121322","131222","122213","122312","132212","221213","221312","231212","112232","122132","122231","113222","123122","123221","223211","221132","221231","213212","223112","312131","311222","321122","321221","312212","322112","322211","212123","212321","232121","111323","131123","131321","112313","132113","132311","211313","231113","231311","112133","112331","132131","113123","113321","133121","313121","211331","231131","213113","213311","213131","311123","311321","331121","312113","312311","332111","314111","221411","431111","111224","111422","121124","121421","141122","141221","112214","112412","122114","122411","142112","142211","241211","221114","413111","241112","134111","111242","121142","121241","114212","124112","124211","411212","421112","421211","212141","214121","412121","111143","111341","131141","114113","114311","411113","411311","113141","114131","311141","411131","211412","211214","211232","2331112"];
@@ -147,35 +229,39 @@ function loadZx(){
   zx=new Promise((ok,no)=>{const s=document.createElement("script");s.src="zxing.min.js";s.onload=()=>ok(window.ZXing);s.onerror=()=>{zx=null;no("Okuyucu yüklenemedi, sayfayı yenile.")};document.head.appendChild(s)});
   return zx;
 }
+// Fotoğraftan numara okur: önce barkod, bulunamazsa yazı. {text, note} döner ya da hata fırlatır.
+async function readCode(file,st){
+  const img=await createImageBitmap(file);
+  const big=Math.max(img.width,img.height);
+  const k=big>1600?1600/big:big<800?Math.ceil(800/big):1;
+  const w=Math.round(img.width*k),hh=Math.round(img.height*k),pad=40;
+  const cv=document.createElement("canvas");cv.width=w+pad*2;cv.height=hh+pad*2;
+  const g=cv.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,cv.width,cv.height);
+  g.imageSmoothingEnabled=k<1;g.drawImage(img,pad,pad,w,hh);
+  let text=null;
+  if("BarcodeDetector" in window){
+    try{const r=await new BarcodeDetector().detect(cv);if(r.length)text=r[0].rawValue}catch(e){}
+  }
+  if(!text){
+    const Z=await loadZx();
+    const hints=new Map();hints.set(Z.DecodeHintType.TRY_HARDER,true);
+    const r=new Z.MultiFormatReader();r.setHints(hints);
+    const bmp=new Z.BinaryBitmap(new Z.HybridBinarizer(new Z.HTMLCanvasElementLuminanceSource(cv)));
+    try{text=r.decode(bmp).getText()}catch(e){}
+  }
+  let note="Okundu: ";
+  if(!text){
+    const o=await ocr(img,st);
+    if(!o)throw "Fotoğrafta barkod ya da numara bulunamadı. Numarayı daha yakından, düz ve net çek.";
+    text=o.text;note=o.ok?"Yazıdan okundu (kontrol hanesi doğru): ":"Yazıdan okundu, numarayı kontrol et: ";
+  }
+  return{text:text.replace(/[\x00-\x1f]/g,""),note};
+}
 async function scan(file){
   if(!file)return;
   const st=$("st");st.style.color="";st.textContent="Okunuyor…";
   try{
-    const img=await createImageBitmap(file);
-    const big=Math.max(img.width,img.height);
-    const k=big>1600?1600/big:big<800?Math.ceil(800/big):1;
-    const w=Math.round(img.width*k),hh=Math.round(img.height*k),pad=40;
-    const cv=document.createElement("canvas");cv.width=w+pad*2;cv.height=hh+pad*2;
-    const g=cv.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,cv.width,cv.height);
-    g.imageSmoothingEnabled=k<1;g.drawImage(img,pad,pad,w,hh);
-    let text=null;
-    if("BarcodeDetector" in window){
-      try{const r=await new BarcodeDetector().detect(cv);if(r.length)text=r[0].rawValue}catch(e){}
-    }
-    if(!text){
-      const Z=await loadZx();
-      const hints=new Map();hints.set(Z.DecodeHintType.TRY_HARDER,true);
-      const r=new Z.MultiFormatReader();r.setHints(hints);
-      const bmp=new Z.BinaryBitmap(new Z.HybridBinarizer(new Z.HTMLCanvasElementLuminanceSource(cv)));
-      try{text=r.decode(bmp).getText()}catch(e){}
-    }
-    let note="Okundu: ";
-    if(!text){
-      const o=await ocr(img,st);
-      if(!o)throw "Fotoğrafta barkod ya da numara bulunamadı. Numarayı daha yakından, düz ve net çek.";
-      text=o.text;note=o.ok?"Yazıdan okundu (kontrol hanesi doğru): ":"Yazıdan okundu, numarayı kontrol et: ";
-    }
-    text=text.replace(/[\x00-\x1f]/g,"");
+    const {text,note}=await readCode(file,st);
     $("code").value=text;
     if(!/^\d+$/.test(text)){$("mode").value="txt";$("code").inputMode="text"}
     draw();
@@ -261,6 +347,151 @@ async function ocr(img,st){
 $("cam").addEventListener("click",()=>$("fcam").click());
 $("gal").addEventListener("click",()=>$("fgal").click());
 for(const id of["fcam","fgal"])$(id).addEventListener("change",e=>{scan(e.target.files[0]);e.target.value=""});
+// ---------- Teslim kaydı (yalnız Android uygulamasında) ----------
+const App=window.BarkodApp;
+const DAY=864e5,KEEP=60;
+const pad2=n=>String(n).padStart(2,"0");
+const fmt=t=>{const d=new Date(t);return pad2(d.getDate())+"."+pad2(d.getMonth()+1)+"."+d.getFullYear()+" "+pad2(d.getHours())+":"+pad2(d.getMinutes())};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const pk=[],photos=[];let who="";
+function showTab(t){
+  for(const [b,v] of [["tBar","vBar"],["tDel","vDel"]]){const on=b===t;$(b).setAttribute("aria-selected",on);$(v).hidden=!on}
+  if(t==="tDel")renderList();
+}
+function renderPk(){
+  $("dPk").innerHTML=pk.map((n,i)=>'<li><span>'+esc(n)+'</span><button type="button" data-i="'+i+'" aria-label="Numarayı çıkar">×</button></li>').join("");
+}
+function addPk(raw,st){
+  const n=String(raw).replace(/\s+/g,"").trim();
+  const msg=t=>{st.style.color="var(--acc)";st.textContent=t};
+  if(!n)return msg("Bir numara yaz ya da okut.");
+  if(pk.includes(n))return msg("Bu numara zaten ekli.");
+  if(pk.length>=5)return msg("En çok 5 paket eklenebilir.");
+  pk.push(n);renderPk();return true;
+}
+function renderPh(){
+  $("pTh").innerHTML=photos.map((p,i)=>'<div><img src="'+p.url+'" alt="Fotoğraf '+(i+1)+'"><span>'+(p.src==="kamera"?"Kamera":"Galeri")+'</span><button type="button" data-i="'+i+'" aria-label="Fotoğrafı çıkar">×</button></div>').join("");
+}
+async function addPhotos(files,src){
+  const st=$("pSt");st.style.color="";
+  for(const f of files){
+    if(photos.length>=10){st.style.color="var(--acc)";st.textContent="En çok 10 fotoğraf eklenebilir.";break}
+    try{
+      st.textContent="Fotoğraf hazırlanıyor…";
+      const img=await createImageBitmap(f);
+      const k=Math.min(1,1600/Math.max(img.width,img.height));
+      const cv=document.createElement("canvas");cv.width=Math.round(img.width*k);cv.height=Math.round(img.height*k);
+      cv.getContext("2d").drawImage(img,0,0,cv.width,cv.height);
+      const t=document.createElement("canvas");const tk=240/Math.max(cv.width,cv.height);t.width=Math.round(cv.width*tk);t.height=Math.round(cv.height*tk);
+      t.getContext("2d").drawImage(cv,0,0,t.width,t.height);
+      photos.push({cv,src,url:t.toDataURL("image/jpeg",.7)});
+      st.textContent="";
+    }catch(e){st.style.color="var(--acc)";st.textContent="Bu fotoğraf açılamadı."}
+  }
+  renderPh();
+}
+// Fotoğrafın altına kalıcı bilgi şeridi basar
+function stamp(p,info){
+  const c=document.createElement("canvas");c.width=p.cv.width;
+  const fs=Math.max(16,Math.round(c.width/34)),lh=Math.round(fs*1.3),padX=Math.round(fs*.6);
+  const g0=c.getContext("2d");g0.font="600 "+fs+"px sans-serif";
+  const wrap=t=>{const out=[];let line="";for(const w of t.split(" ")){const s=line?line+" "+w:w;if(g0.measureText(s).width>c.width-padX*2&&line){out.push(line);line=w}else line=s}if(line)out.push(line);return out};
+  const lines=[].concat(...info.map(wrap));
+  const band=lines.length*lh+Math.round(fs*.8);
+  c.height=p.cv.height+band;
+  const g=c.getContext("2d");
+  g.drawImage(p.cv,0,0);
+  g.fillStyle="#0b1f4b";g.fillRect(0,p.cv.height,c.width,band);
+  g.fillStyle="#fff";g.font="600 "+fs+"px sans-serif";g.textBaseline="top";
+  lines.forEach((l,i)=>g.fillText(l,padX,p.cv.height+Math.round(fs*.4)+i*lh));
+  return c.toDataURL("image/jpeg",.8).split(",")[1];
+}
+function resetForm(){
+  pk.length=0;photos.length=0;who="";renderPk();renderPh();
+  for(const b of $("dWho").children)b.setAttribute("aria-checked","false");
+  $("dName").value="";$("dNote").value="";$("dNum").value="";$("dSt").textContent="";$("pSt").textContent="";
+}
+function save(){
+  const e=$("dErr");e.style.color="var(--acc)";
+  const n=$("dNum").value.trim();
+  if(n&&!pk.includes(n)&&addPk(n,$("dSt"))!==true)return;
+  $("dNum").value="";
+  if(!pk.length)return e.textContent="En az bir paket numarası ekle.";
+  if(!photos.length)return e.textContent="En az bir fotoğraf ekle.";
+  if(!who)return e.textContent="Teslim alanı seç.";
+  const name=$("dName").value.trim(),note=$("dNote").value.trim(),t=Date.now();
+  e.style.color="";e.textContent="Kaydediliyor…";
+  setTimeout(()=>{
+    try{
+      const ph=photos.map(p=>({src:p.src,b64:stamp(p,[
+        "Teslim: "+fmt(t),
+        "Paket: "+pk.join(", "),
+        "Teslim alan: "+who+(name?" – "+name:""),
+        p.src==="galeri"?"Fotoğraf galeriden eklendi":"Fotoğraf kamerayla çekildi"])}));
+      const r=App.recSave(JSON.stringify({created:t,packages:pk.slice(),who,name,note,photos:ph}));
+      if(!r||r.startsWith("ERR"))throw r;
+      resetForm();e.textContent="Kaydedildi ✓";setTimeout(()=>{if(e.textContent==="Kaydedildi ✓")e.textContent=""},2500);
+      renderList();
+    }catch(err){e.style.color="var(--acc)";e.textContent="Kaydedilemedi. Telefonda yer kalmamış olabilir."}
+  },30);
+}
+let recs=[];
+function daysLeft(r){return Math.max(0,KEEP-Math.floor((Date.now()-r.created)/DAY))}
+function renderList(){
+  try{recs=JSON.parse(App.recList()||"[]")}catch(e){recs=[]}
+  const q=$("dQ").value.trim().toLowerCase().replace(/\s+/g," ");
+  const qd=q.replace(/\s/g,"");
+  const list=recs.filter(r=>!q||r.packages.some(p=>p.toLowerCase().includes(qd))||(r.name||"").toLowerCase().includes(q)||(r.who||"").toLowerCase().includes(q));
+  $("dList").innerHTML=list.length?list.map(r=>'<button type="button" class="rec" data-id="'+esc(r.id)+'">'
+    +(r.photos[0]?'<img src="/rec/'+encodeURIComponent(r.id)+'/'+encodeURIComponent(r.photos[0])+'" alt="">':'<span></span>')
+    +'<div><b>'+esc(fmt(r.created))+' · '+r.packages.length+' paket</b><span>'+esc(r.packages.join(", "))+'</span><span>'+esc(r.who+(r.name?" – "+r.name:""))+' · '+daysLeft(r)+' gün kaldı</span></div></button>').join("")
+    :'<p class="empty">'+(recs.length?"Aramaya uyan kayıt yok.":"Henüz kayıt yok.")+'</p>';
+}
+let openId=null;
+function openRec(id){
+  const r=recs.find(x=>x.id===id);if(!r)return;openId=id;
+  $("ovT").textContent=fmt(r.created);
+  $("ovBody").innerHTML='<dl><dt>Teslim</dt><dd>'+esc(fmt(r.created))+'</dd><dt>Paket</dt><dd>'+r.packages.map(esc).join("<br>")+'</dd><dt>Teslim alan</dt><dd>'+esc(r.who+(r.name?" – "+r.name:""))+'</dd>'
+    +(r.note?'<dt>Not</dt><dd>'+esc(r.note)+'</dd>':'')+'<dt>Silinme</dt><dd>'+daysLeft(r)+' gün sonra</dd></dl>'
+    +'<div class="acts" style="margin-bottom:16px"><button id="ovShare" type="button">Paylaş</button><button class="sec" id="ovDel" type="button">Kaydı sil</button></div>'
+    +r.photos.map((f,i)=>'<img src="/rec/'+encodeURIComponent(r.id)+'/'+encodeURIComponent(f)+'" alt="Fotoğraf '+(i+1)+'">').join("");
+  $("ov").hidden=false;$("ov").scrollTop=0;$("ovX").focus();
+  $("ovShare").onclick=()=>App.recShare(id);
+  $("ovDel").onclick=ev=>{
+    const b=ev.currentTarget;
+    if(b.dataset.sure){App.recDelete(id);closeRec();renderList()}
+    else{b.dataset.sure="1";b.textContent="Emin misin? Silmek için tekrar bas";b.style.color="var(--acc)"}
+  };
+}
+function closeRec(){$("ov").hidden=true;openId=null}
+if(App&&App.recSave){
+  $("tabs").hidden=false;
+  $("tBar").addEventListener("click",()=>showTab("tBar"));
+  $("tDel").addEventListener("click",()=>showTab("tDel"));
+  $("dAdd").addEventListener("click",()=>{const st=$("dSt");st.style.color="";if(addPk($("dNum").value,st)===true){$("dNum").value="";st.textContent=""}});
+  $("dNum").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();$("dAdd").click()}});
+  $("dPk").addEventListener("click",e=>{const b=e.target.closest("button");if(b){pk.splice(+b.dataset.i,1);renderPk()}});
+  $("dCam").addEventListener("click",()=>$("dfCam").click());
+  $("dGal").addEventListener("click",()=>$("dfGal").click());
+  for(const id of["dfCam","dfGal"])$(id).addEventListener("change",async e=>{
+    const f=e.target.files[0];e.target.value="";if(!f)return;
+    const st=$("dSt");st.style.color="";st.textContent="Okunuyor…";
+    try{const {text,note}=await readCode(f,st);if(addPk(text,st)===true){st.style.color="";st.textContent=note+text}}
+    catch(err){st.style.color="var(--acc)";st.textContent=String(err)}
+  });
+  $("pCam").addEventListener("click",()=>$("pfCam").click());
+  $("pGal").addEventListener("click",()=>$("pfGal").click());
+  $("pfCam").addEventListener("change",e=>{const f=[...e.target.files];e.target.value="";addPhotos(f,"kamera")});
+  $("pfGal").addEventListener("change",e=>{const f=[...e.target.files];e.target.value="";addPhotos(f,"galeri")});
+  $("pTh").addEventListener("click",e=>{const b=e.target.closest("button");if(b){photos.splice(+b.dataset.i,1);renderPh()}});
+  $("dWho").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;who=b.dataset.v;$("dErr").textContent="";for(const x of $("dWho").children)x.setAttribute("aria-checked",x===b)});
+  $("dSave").addEventListener("click",save);
+  $("dQ").addEventListener("input",renderList);
+  $("dList").addEventListener("click",e=>{const b=e.target.closest(".rec");if(b)openRec(b.dataset.id)});
+  $("ovX").addEventListener("click",closeRec);
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("ov").hidden)closeRec()});
+  window.barkodBack=()=>{if(!$("ov").hidden){closeRec();return true}if(!$("vDel").hidden){showTab("tBar");return true}return false};
+}
 draw();
 if(!inClaude&&!window.BarkodApp&&/Android/i.test(navigator.userAgent))$("apk").hidden=false;
 if(!inClaude&&!window.BarkodApp&&"serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
