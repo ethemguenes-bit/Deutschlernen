@@ -169,7 +169,7 @@ public class MainActivity extends Activity {
         try {
             String when = new SimpleDateFormat("dd.MM.yyyy HH:mm", Locale.GERMANY).format(new Date(r.getLong("created")));
             JSONArray pk = r.getJSONArray("packages"), ph = r.getJSONArray("photos");
-            StringBuilder t = new StringBuilder("Teslim kaydı\nTeslim: ").append(when).append("\nPaket: ");
+            StringBuilder t = new StringBuilder("Teslim kaydı").append(r.optString("title").length() > 0 ? ": " + r.optString("title") : "").append("\nTeslim: ").append(when).append("\nPaket: ");
             JSONArray lc = r.optJSONArray("leit");
             for (int i = 0; i < pk.length(); i++) {
                 t.append(i > 0 ? "\nPaket: " : "").append(pk.getString(i));
@@ -186,7 +186,7 @@ public class MainActivity extends Activity {
             if (uris.size() == 1) i.putExtra(Intent.EXTRA_STREAM, uris.get(0));
             else i.putParcelableArrayListExtra(Intent.EXTRA_STREAM, uris);
             i.putExtra(Intent.EXTRA_TEXT, t.toString());
-            i.putExtra(Intent.EXTRA_SUBJECT, "Teslim kaydı " + when);
+            i.putExtra(Intent.EXTRA_SUBJECT, "Teslim kaydı " + (r.optString("title").length() > 0 ? r.optString("title") + " " : "") + when);
             ClipData cd = ClipData.newRawUri("", uris.get(0));
             for (int k = 1; k < uris.size(); k++) cd.addItem(new ClipData.Item(uris.get(k)));
             i.setClipData(cd);

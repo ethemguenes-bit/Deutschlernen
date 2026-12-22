@@ -53,6 +53,7 @@ final class Records {
             }
             JSONObject rec = new JSONObject();
             rec.put("created", created);
+            rec.put("title", in.optString("title", ""));
             rec.put("packages", pk);
             JSONArray leit = in.optJSONArray("leit"), lo = new JSONArray();
             for (int i = 0; i < pk.length(); i++) lo.put(leit != null ? leit.optString(i, "") : "");

@@ -109,6 +109,7 @@ small{opacity:.75;display:block;margin-top:16px}
 </section>
 <section id="vDel" role="tabpanel" aria-labelledby="tDel" hidden>
   <h2>Yeni teslim</h2>
+  <div class="fld"><label for="dTitle">Kayıt adı</label><input id="dTitle" list="dTitles" autocomplete="off" autocapitalize="words" placeholder="Örn. mahalle adı ve numara" style="font-size:18px;letter-spacing:0"><datalist id="dTitles"></datalist></div>
   <div class="fld">
     <label for="dNum">Paket numaraları (en çok 5)</label>
     <div class="row"><input id="dNum" inputmode="numeric" autocomplete="off" placeholder="Numara yaz"><button id="dAdd" type="button">Ekle</button></div>
@@ -140,7 +141,7 @@ small{opacity:.75;display:block;margin-top:16px}
   <button id="dSave" class="big" type="button">Teslimi kaydet</button>
   <div id="dErr" role="status"></div>
   <h2>Kayıtlar</h2>
-  <div class="fld"><input id="dQ" type="search" autocomplete="off" placeholder="Paket numarası veya isim ara" style="font-size:16px;letter-spacing:0"></div>
+  <div class="fld"><input id="dQ" type="search" autocomplete="off" placeholder="Kayıt adı, paket numarası veya isim ara" style="font-size:16px;letter-spacing:0"></div>
   <div id="dList"></div>
   <small>Kayıtlar yalnız bu telefonda durur ve 60 gün sonra kendiliğinden silinir. Uygulama silinirse kayıtlar da silinir; önemli bir kaydı “Paylaş” ile kendine gönder.</small>
 </section>
@@ -493,7 +494,7 @@ function stamp(p,info){
 function resetForm(){
   pk.length=0;photos.length=0;who="";renderPk();renderPh();
   for(const b of $("dWho").children)b.setAttribute("aria-checked","false");
-  $("dName").value="";$("dNote").value="";$("dNum").value="";$("dSt").textContent="";$("pSt").textContent="";
+  $("dTitle").value="";$("dName").value="";$("dNote").value="";$("dNum").value="";$("dSt").textContent="";$("pSt").textContent="";
 }
 function save(){
   const e=$("dErr");e.style.color="var(--acc)";
@@ -503,16 +504,17 @@ function save(){
   if(!pk.length)return e.textContent="En az bir paket numarası ekle.";
   if(!photos.length)return e.textContent="En az bir fotoğraf ekle.";
   if(!who)return e.textContent="Teslim alanı seç.";
-  const name=$("dName").value.trim(),note=$("dNote").value.trim(),t=Date.now();
+  const title=$("dTitle").value.trim(),name=$("dName").value.trim(),note=$("dNote").value.trim(),t=Date.now();
   e.style.color="";e.textContent="Kaydediliyor…";
   setTimeout(()=>{
     try{
       const ph=photos.map(p=>({src:p.src,b64:stamp(p,[
+        ...(title?["Kayıt: "+title]:[]),
         "Teslim: "+fmt(t),
         ...pk.map(p=>"Sendungsnr: "+p.nr+(p.leit?" · Leitcode: "+p.leit:"")),
         "Teslim alan: "+who+(name?" – "+name:""),
         p.src==="galeri"?"Fotoğraf galeriden eklendi":"Fotoğraf kamerayla çekildi"])}));
-      const r=App.recSave(JSON.stringify({created:t,packages:pk.map(p=>p.nr),leit:pk.map(p=>p.leit),who,name,note,photos:ph}));
+      const r=App.recSave(JSON.stringify({created:t,title,packages:pk.map(p=>p.nr),leit:pk.map(p=>p.leit),who,name,note,photos:ph}));
       if(!r||r.startsWith("ERR"))throw r;
       resetForm();e.textContent="Kaydedildi ✓";setTimeout(()=>{if(e.textContent==="Kaydedildi ✓")e.textContent=""},2500);
       renderList();
@@ -523,19 +525,21 @@ let recs=[];
 function daysLeft(r){return Math.max(0,KEEP-Math.floor((Date.now()-r.created)/DAY))}
 function renderList(){
   try{recs=JSON.parse(App.recList()||"[]")}catch(e){recs=[]}
+  const ts=[...new Set(recs.map(r=>r.title).filter(Boolean))].slice(0,30);
+  $("dTitles").innerHTML=ts.map(t=>'<option value="'+esc(t)+'">').join("");
   const q=$("dQ").value.trim().toLowerCase().replace(/\s+/g," ");
   const qd=q.replace(/\s/g,"");
-  const list=recs.filter(r=>!q||r.packages.some(p=>p.toLowerCase().includes(qd))||(r.leit||[]).some(l=>l.toLowerCase().replace(/\s/g,"").includes(qd))||(r.name||"").toLowerCase().includes(q)||(r.who||"").toLowerCase().includes(q));
+  const list=recs.filter(r=>!q||r.packages.some(p=>p.toLowerCase().includes(qd))||(r.leit||[]).some(l=>l.toLowerCase().replace(/\s/g,"").includes(qd))||(r.name||"").toLowerCase().includes(q)||(r.title||"").toLowerCase().includes(q)||(r.who||"").toLowerCase().includes(q));
   $("dList").innerHTML=list.length?list.map(r=>'<button type="button" class="rec" data-id="'+esc(r.id)+'">'
     +(r.photos[0]?'<img src="/rec/'+encodeURIComponent(r.id)+'/'+encodeURIComponent(r.photos[0])+'" alt="">':'<span></span>')
-    +'<div><b>'+esc(fmt(r.created))+' · '+r.packages.length+' paket</b><span>'+esc(r.packages.join(", "))+'</span><span>'+esc(r.who+(r.name?" – "+r.name:""))+' · '+daysLeft(r)+' gün kaldı</span></div></button>').join("")
+    +'<div><b>'+(r.title?esc(r.title)+'</b><span>':'')+esc(fmt(r.created))+' · '+r.packages.length+' paket'+(r.title?'</span>':'</b>')+'<span>'+esc(r.packages.join(", "))+'</span><span>'+esc(r.who+(r.name?" – "+r.name:""))+' · '+daysLeft(r)+' gün kaldı</span></div></button>').join("")
     :'<p class="empty">'+(recs.length?"Aramaya uyan kayıt yok.":"Henüz kayıt yok.")+'</p>';
 }
 let openId=null;
 function openRec(id){
   const r=recs.find(x=>x.id===id);if(!r)return;openId=id;
-  $("ovT").textContent=fmt(r.created);
-  $("ovBody").innerHTML='<dl><dt>Teslim</dt><dd>'+esc(fmt(r.created))+'</dd><dt>Paket</dt><dd>'+r.packages.map((p,i)=>esc(p)+((r.leit||[])[i]?'<br><small style="margin:0">Leitcode: '+esc(r.leit[i])+'</small>':'')).join("<br>")+'</dd><dt>Teslim alan</dt><dd>'+esc(r.who+(r.name?" – "+r.name:""))+'</dd>'
+  $("ovT").textContent=r.title||fmt(r.created);
+  $("ovBody").innerHTML='<dl>'+(r.title?'<dt>Kayıt adı</dt><dd>'+esc(r.title)+'</dd>':'')+'<dt>Teslim</dt><dd>'+esc(fmt(r.created))+'</dd><dt>Paket</dt><dd>'+r.packages.map((p,i)=>esc(p)+((r.leit||[])[i]?'<br><small style="margin:0">Leitcode: '+esc(r.leit[i])+'</small>':'')).join("<br>")+'</dd><dt>Teslim alan</dt><dd>'+esc(r.who+(r.name?" – "+r.name:""))+'</dd>'
     +(r.note?'<dt>Not</dt><dd>'+esc(r.note)+'</dd>':'')+'<dt>Silinme</dt><dd>'+daysLeft(r)+' gün sonra</dd></dl>'
     +'<div class="acts" style="margin-bottom:16px"><button id="ovShare" type="button">Paylaş</button><button class="sec" id="ovDel" type="button">Kaydı sil</button></div>'
     +r.photos.map((f,i)=>'<img src="/rec/'+encodeURIComponent(r.id)+'/'+encodeURIComponent(f)+'" alt="Fotoğraf '+(i+1)+'">').join("");
