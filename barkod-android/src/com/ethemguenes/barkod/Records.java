@@ -54,6 +54,9 @@ final class Records {
             JSONObject rec = new JSONObject();
             rec.put("created", created);
             rec.put("title", in.optString("title", ""));
+            rec.put("savedAt", System.currentTimeMillis());
+            String ds = in.optString("dateSource", "otomatik");
+            rec.put("dateSource", ds.equals("elle") || ds.equals("foto") ? ds : "otomatik");
             rec.put("packages", pk);
             JSONArray leit = in.optJSONArray("leit"), lo = new JSONArray();
             for (int i = 0; i < pk.length(); i++) lo.put(leit != null ? leit.optString(i, "") : "");
@@ -106,7 +109,7 @@ final class Records {
         for (File d : ds) {
             File j = new File(d, "record.json");
             long created;
-            try { created = new JSONObject(read(j)).optLong("created", d.lastModified()); }
+            try { JSONObject o = new JSONObject(read(j)); created = o.optLong("savedAt", o.optLong("created", d.lastModified())); }
             catch (Exception e) { created = d.lastModified(); if (now - created < 60 * 60 * 1000) continue; created = 0; }
             if (now - created > KEEP_MS) deleteDir(d);
         }

@@ -70,6 +70,14 @@ button.big{width:100%;min-height:56px;font-size:18px;margin-top:8px}
 #ovBody dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:0 0 16px}
 #ovBody dt{font-weight:600}#ovBody dd{margin:0;overflow-wrap:anywhere}
 .empty{opacity:.75}
+.note{font-size:14px;font-weight:600;min-height:1.2em;margin-top:-10px}
+.filt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end;margin-bottom:12px}
+.filt input{font-size:16px;letter-spacing:0}
+.seg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-bottom:16px;border:2px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border-radius:0;background:transparent;color:var(--ink);font-weight:600}
+.seg button[aria-checked=true]{background:var(--band);color:#fff}
+h3.grp{font:700 18px/1.3 "Red Hat Display",system-ui,sans-serif;margin:20px 0 8px;display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:2px solid var(--line);padding-bottom:4px}
+h3.grp span{font:400 14px "Red Hat Text",sans-serif;opacity:.8;white-space:nowrap}
 small{opacity:.75;display:block;margin-top:16px}
 </style>
 </head>
@@ -110,6 +118,9 @@ small{opacity:.75;display:block;margin-top:16px}
 <section id="vDel" role="tabpanel" aria-labelledby="tDel" hidden>
   <h2>Yeni teslim</h2>
   <div class="fld"><label for="dTitle">Kayıt adı</label><input id="dTitle" list="dTitles" autocomplete="off" autocapitalize="words" placeholder="Örn. mahalle adı ve numara" style="font-size:18px;letter-spacing:0"><datalist id="dTitles"></datalist></div>
+  <div class="fld"><label for="dDate">Teslim tarihi ve saati</label>
+    <div class="row"><input id="dDate" type="datetime-local" style="font-size:18px;letter-spacing:0"><button class="sec" id="dNow" type="button">Şimdi</button></div>
+    <div id="dDateSt" class="note"></div></div>
   <div class="fld">
     <label for="dNum">Paket numaraları (en çok 5)</label>
     <div class="row"><input id="dNum" inputmode="numeric" autocomplete="off" placeholder="Numara yaz"><button id="dAdd" type="button">Ekle</button></div>
@@ -141,7 +152,12 @@ small{opacity:.75;display:block;margin-top:16px}
   <button id="dSave" class="big" type="button">Teslimi kaydet</button>
   <div id="dErr" role="status"></div>
   <h2>Kayıtlar</h2>
-  <div class="fld"><input id="dQ" type="search" autocomplete="off" placeholder="Kayıt adı, paket numarası veya isim ara" style="font-size:16px;letter-spacing:0"></div>
+  <div class="fld"><label for="dQ">Ara: adres, paket numarası veya isim</label><input id="dQ" type="search" autocomplete="off" placeholder="Örn. Gau-Algesheim" style="font-size:16px;letter-spacing:0"></div>
+  <div class="filt"><div><label for="dDay">Tarih</label><input id="dDay" type="date"></div><button class="sec" id="dDayX" type="button" hidden>Tüm tarihler</button></div>
+  <div class="seg" role="radiogroup" aria-label="Gruplama" id="dGrp">
+    <button type="button" role="radio" aria-checked="true" data-g="date">Tarihe göre</button>
+    <button type="button" role="radio" aria-checked="false" data-g="addr">Adrese göre</button>
+  </div>
   <div id="dList"></div>
   <small>Kayıtlar yalnız bu telefonda durur ve 60 gün sonra kendiliğinden silinir. Uygulama silinirse kayıtlar da silinir; önemli bir kaydı “Paylaş” ile kendine gönder.</small>
 </section>
@@ -417,6 +433,41 @@ const App=window.BarkodApp;
 const DAY=864e5,KEEP=60;
 const pad2=n=>String(n).padStart(2,"0");
 const fmt=t=>{const d=new Date(t);return pad2(d.getDate())+"."+pad2(d.getMonth()+1)+"."+d.getFullYear()+" "+pad2(d.getHours())+":"+pad2(d.getMinutes())};
+const toLocal=t=>{const d=new Date(t);return d.getFullYear()+"-"+pad2(d.getMonth()+1)+"-"+pad2(d.getDate())+"T"+pad2(d.getHours())+":"+pad2(d.getMinutes())};
+const dayKey=t=>{const d=new Date(t);return d.getFullYear()+"-"+pad2(d.getMonth()+1)+"-"+pad2(d.getDate())};
+const SRC={otomatik:"",elle:" (tarih elle girildi)",foto:" (tarih fotoğraftan alındı)"};
+// Teslim tarihi: "otomatik" (şimdi), "elle" ya da "foto" (galerideki fotoğrafın çekim tarihi)
+let dateMode="otomatik";
+function setDateMode(m,t){
+  dateMode=m;
+  if(m==="otomatik")$("dDate").value=toLocal(Date.now());else if(t)$("dDate").value=toLocal(t);
+  $("dDateSt").textContent=m==="elle"?"Tarih elle girildi; fotoğraflara bu da yazılır.":m==="foto"?"Tarih galerideki fotoğrafın çekim tarihinden alındı.":"";
+}
+// JPEG içindeki çekim tarihi (EXIF DateTimeOriginal); yoksa null
+async function exifDate(file){
+  try{
+    const v=new DataView(await file.slice(0,262144).arrayBuffer());
+    if(v.byteLength<4||v.getUint16(0)!==0xFFD8)return null;
+    let o=2;
+    while(o+10<v.byteLength){
+      const m=v.getUint16(o);if((m&0xFF00)!==0xFF00||m===0xFFDA)return null;
+      const len=v.getUint16(o+2);
+      if(m===0xFFE1&&v.getUint32(o+4)===0x45786966){
+        const t=o+10,le=v.getUint16(t)===0x4949;
+        const u16=q=>v.getUint16(q,le),u32=q=>v.getUint32(q,le);
+        const str=(q,n)=>{let s="";for(let i=0;i<n-1&&q+i<v.byteLength;i++)s+=String.fromCharCode(v.getUint8(q+i));return s};
+        const ifd=(off,want)=>{const r={};const n=u16(t+off);for(let i=0;i<n;i++){const e=t+off+2+i*12;const tag=u16(e);if(want.includes(tag)){const ty=u16(e+2),c=u32(e+4);r[tag]=ty===2?str(c>4?t+u32(e+8):e+8,c):u32(e+8)}}return r};
+        const i0=ifd(u32(t+4),[0x8769,0x0132]);
+        let d=null;if(i0[0x8769]){const ex=ifd(i0[0x8769],[0x9003,0x9004]);d=ex[0x9003]||ex[0x9004]}
+        const mm=/^(\d{4}):(\d\d):(\d\d) (\d\d):(\d\d)/.exec(d||i0[0x0132]||"");if(!mm)return null;
+        const ms=new Date(+mm[1],+mm[2]-1,+mm[3],+mm[4],+mm[5]).getTime();
+        return ms>new Date(2000,0,1).getTime()&&ms<Date.now()+DAY?ms:null;
+      }
+      o+=2+len;
+    }
+  }catch(e){}
+  return null;
+}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const pk=[],photos=[];let who="";
 function showTab(t){
@@ -448,7 +499,7 @@ function addFromLabel(c,st){
   return added;
 }
 function renderPh(){
-  $("pTh").innerHTML=photos.map((p,i)=>'<div><img src="'+p.url+'" alt="Fotoğraf '+(i+1)+'"><span>'+(p.src==="kamera"?"Kamera":"Galeri")+'</span><button type="button" data-i="'+i+'" aria-label="Fotoğrafı çıkar">×</button></div>').join("");
+  $("pTh").innerHTML=photos.map((p,i)=>'<div><img src="'+p.url+'" alt="Fotoğraf '+(i+1)+'"><span>'+(p.src==="kamera"?"Kamera":"Galeri")+(p.taken?" · "+esc(fmt(p.taken)):"")+'</span><button type="button" data-i="'+i+'" aria-label="Fotoğrafı çıkar">×</button></div>').join("");
 }
 async function addPhotos(files,src){
   const st=$("pSt");st.style.color="";
@@ -456,13 +507,15 @@ async function addPhotos(files,src){
     if(photos.length>=10){st.style.color="var(--acc)";st.textContent="En çok 10 fotoğraf eklenebilir.";break}
     try{
       st.textContent="Fotoğraf hazırlanıyor…";
+      const taken=await exifDate(f);
       const img=await createImageBitmap(f);
       const k=Math.min(1,1600/Math.max(img.width,img.height));
       const cv=document.createElement("canvas");cv.width=Math.round(img.width*k);cv.height=Math.round(img.height*k);
       cv.getContext("2d").drawImage(img,0,0,cv.width,cv.height);
       const t=document.createElement("canvas");const tk=240/Math.max(cv.width,cv.height);t.width=Math.round(cv.width*tk);t.height=Math.round(cv.height*tk);
       t.getContext("2d").drawImage(cv,0,0,t.width,t.height);
-      photos.push({cv,src,url:t.toDataURL("image/jpeg",.7)});
+      photos.push({cv,src,taken,url:t.toDataURL("image/jpeg",.7)});
+      if(src==="galeri"&&taken&&dateMode==="otomatik")setDateMode("foto",taken);
       st.textContent="Fotoğrafta etiket aranıyor…";
       renderPh();
       try{
@@ -494,6 +547,7 @@ function stamp(p,info){
 function resetForm(){
   pk.length=0;photos.length=0;who="";renderPk();renderPh();
   for(const b of $("dWho").children)b.setAttribute("aria-checked","false");
+  setDateMode("otomatik");
   $("dTitle").value="";$("dName").value="";$("dNote").value="";$("dNum").value="";$("dSt").textContent="";$("pSt").textContent="";
 }
 function save(){
@@ -504,17 +558,23 @@ function save(){
   if(!pk.length)return e.textContent="En az bir paket numarası ekle.";
   if(!photos.length)return e.textContent="En az bir fotoğraf ekle.";
   if(!who)return e.textContent="Teslim alanı seç.";
-  const title=$("dTitle").value.trim(),name=$("dName").value.trim(),note=$("dNote").value.trim(),t=Date.now();
+  const t=new Date($("dDate").value).getTime(),now=Date.now();
+  if(!$("dDate").value||isNaN(t))return e.textContent="Teslim tarihini ve saatini gir.";
+  if(t>now+5*60e3)return e.textContent="Teslim tarihi ileri bir zaman olamaz.";
+  if(t<now-KEEP*DAY)return e.textContent="Teslim tarihi 60 günden eski olamaz.";
+  const title=$("dTitle").value.trim(),name=$("dName").value.trim(),note=$("dNote").value.trim(),mode=dateMode;
   e.style.color="";e.textContent="Kaydediliyor…";
   setTimeout(()=>{
     try{
       const ph=photos.map(p=>({src:p.src,b64:stamp(p,[
         ...(title?["Kayıt: "+title]:[]),
-        "Teslim: "+fmt(t),
+        "Teslim: "+fmt(t)+SRC[mode],
+        ...(mode!=="otomatik"?["Kayıt girildi: "+fmt(now)]:[]),
+        ...(p.taken?["Fotoğraf çekim: "+fmt(p.taken)]:[]),
         ...pk.map(p=>"Sendungsnr: "+p.nr+(p.leit?" · Leitcode: "+p.leit:"")),
         "Teslim alan: "+who+(name?" – "+name:""),
         p.src==="galeri"?"Fotoğraf galeriden eklendi":"Fotoğraf kamerayla çekildi"])}));
-      const r=App.recSave(JSON.stringify({created:t,title,packages:pk.map(p=>p.nr),leit:pk.map(p=>p.leit),who,name,note,photos:ph}));
+      const r=App.recSave(JSON.stringify({created:t,savedAt:now,dateSource:mode,title,packages:pk.map(p=>p.nr),leit:pk.map(p=>p.leit),who,name,note,photos:ph}));
       if(!r||r.startsWith("ERR"))throw r;
       resetForm();e.textContent="Kaydedildi ✓";setTimeout(()=>{if(e.textContent==="Kaydedildi ✓")e.textContent=""},2500);
       renderList();
@@ -522,24 +582,49 @@ function save(){
   },30);
 }
 let recs=[];
-function daysLeft(r){return Math.max(0,KEEP-Math.floor((Date.now()-r.created)/DAY))}
+function daysLeft(r){return Math.max(0,KEEP-Math.floor((Date.now()-(r.savedAt||r.created))/DAY))}
+let group="date";try{group=localStorage.getItem("barkodGroup")||"date"}catch(e){}
+function dayLabel(k){
+  const d=new Date(k+"T12:00"),t=new Date();t.setHours(12,0,0,0);
+  const diff=Math.round((t-d)/DAY);
+  const s=pad2(d.getDate())+"."+pad2(d.getMonth()+1)+"."+d.getFullYear();
+  return diff===0?"Bugün · "+s:diff===1?"Dün · "+s:d.toLocaleDateString("tr-TR",{weekday:"long"})+" · "+s;
+}
+function card(r){
+  return '<button type="button" class="rec" data-id="'+esc(r.id)+'">'
+    +(r.photos[0]?'<img src="/rec/'+encodeURIComponent(r.id)+'/'+encodeURIComponent(r.photos[0])+'" alt="">':'<span></span>')
+    +'<div><b>'+(r.title?esc(r.title)+'</b><span>':'')+esc(fmt(r.created))+(r.dateSource==="elle"?" (elle)":"")+' · '+r.packages.length+' paket'+(r.title?'</span>':'</b>')+'<span>'+esc(r.packages.join(", "))+'</span><span>'+esc(r.who+(r.name?" – "+r.name:""))+' · '+daysLeft(r)+' gün kaldı</span></div></button>';
+}
 function renderList(){
   try{recs=JSON.parse(App.recList()||"[]")}catch(e){recs=[]}
   const ts=[...new Set(recs.map(r=>r.title).filter(Boolean))].slice(0,30);
   $("dTitles").innerHTML=ts.map(t=>'<option value="'+esc(t)+'">').join("");
   const q=$("dQ").value.trim().toLowerCase().replace(/\s+/g," ");
-  const qd=q.replace(/\s/g,"");
-  const list=recs.filter(r=>!q||r.packages.some(p=>p.toLowerCase().includes(qd))||(r.leit||[]).some(l=>l.toLowerCase().replace(/\s/g,"").includes(qd))||(r.name||"").toLowerCase().includes(q)||(r.title||"").toLowerCase().includes(q)||(r.who||"").toLowerCase().includes(q));
-  $("dList").innerHTML=list.length?list.map(r=>'<button type="button" class="rec" data-id="'+esc(r.id)+'">'
-    +(r.photos[0]?'<img src="/rec/'+encodeURIComponent(r.id)+'/'+encodeURIComponent(r.photos[0])+'" alt="">':'<span></span>')
-    +'<div><b>'+(r.title?esc(r.title)+'</b><span>':'')+esc(fmt(r.created))+' · '+r.packages.length+' paket'+(r.title?'</span>':'</b>')+'<span>'+esc(r.packages.join(", "))+'</span><span>'+esc(r.who+(r.name?" – "+r.name:""))+' · '+daysLeft(r)+' gün kaldı</span></div></button>').join("")
-    :'<p class="empty">'+(recs.length?"Aramaya uyan kayıt yok.":"Henüz kayıt yok.")+'</p>';
+  const qd=q.replace(/\s/g,""),day=$("dDay").value;
+  $("dDayX").hidden=!day;
+  const list=recs.filter(r=>(!day||dayKey(r.created)===day)&&(!q||r.packages.some(p=>p.toLowerCase().includes(qd))||(r.leit||[]).some(l=>l.toLowerCase().replace(/\s/g,"").includes(qd))||(r.name||"").toLowerCase().includes(q)||(r.title||"").toLowerCase().includes(q)||(r.who||"").toLowerCase().includes(q)));
+  for(const b of $("dGrp").children)b.setAttribute("aria-checked",b.dataset.g===group);
+  if(!list.length){$("dList").innerHTML='<p class="empty">'+(recs.length?"Aramaya uyan kayıt yok.":"Henüz kayıt yok.")+'</p>';return}
+  list.sort((x,y)=>y.created-x.created);
+  const groups=new Map();
+  for(const r of list){
+    const tt=(r.title||"").trim().replace(/\s+/g," ");
+    const k=group==="addr"?tt.toLocaleLowerCase("tr"):dayKey(r.created);
+    if(!groups.has(k))groups.set(k,{label:group==="addr"?"":dayLabel(k),names:{},items:[]});
+    const g=groups.get(k);g.items.push(r);g.names[tt]=(g.names[tt]||0)+1;
+  }
+  // adres grubunun başlığı: en sık kullanılan yazılış
+  if(group==="addr")for(const g of groups.values())g.label=Object.entries(g.names).sort((a,b)=>b[1]-a[1]||(/\p{Lu}/u.test(b[0])-/\p{Lu}/u.test(a[0])))[0][0]||"Kayıt adı yok";
+  const keys=[...groups.keys()];
+  if(group==="addr")keys.sort((a,b)=>a===""?1:b===""?-1:a.localeCompare(b,"tr"));
+  $("dList").innerHTML=keys.map(k=>{const g=groups.get(k);
+    return '<h3 class="grp">'+esc(g.label)+'<span>'+g.items.length+' kayıt · '+g.items.reduce((s,r)=>s+r.packages.length,0)+' paket</span></h3>'+g.items.map(card).join("")}).join("");
 }
 let openId=null;
 function openRec(id){
   const r=recs.find(x=>x.id===id);if(!r)return;openId=id;
   $("ovT").textContent=r.title||fmt(r.created);
-  $("ovBody").innerHTML='<dl>'+(r.title?'<dt>Kayıt adı</dt><dd>'+esc(r.title)+'</dd>':'')+'<dt>Teslim</dt><dd>'+esc(fmt(r.created))+'</dd><dt>Paket</dt><dd>'+r.packages.map((p,i)=>esc(p)+((r.leit||[])[i]?'<br><small style="margin:0">Leitcode: '+esc(r.leit[i])+'</small>':'')).join("<br>")+'</dd><dt>Teslim alan</dt><dd>'+esc(r.who+(r.name?" – "+r.name:""))+'</dd>'
+  $("ovBody").innerHTML='<dl>'+(r.title?'<dt>Kayıt adı</dt><dd>'+esc(r.title)+'</dd>':'')+'<dt>Teslim</dt><dd>'+esc(fmt(r.created)+(SRC[r.dateSource]||""))+'</dd>'+(r.savedAt&&Math.abs(r.savedAt-r.created)>2*60e3?'<dt>Kayıt girildi</dt><dd>'+esc(fmt(r.savedAt))+'</dd>':'')+'<dt>Paket</dt><dd>'+r.packages.map((p,i)=>esc(p)+((r.leit||[])[i]?'<br><small style="margin:0">Leitcode: '+esc(r.leit[i])+'</small>':'')).join("<br>")+'</dd><dt>Teslim alan</dt><dd>'+esc(r.who+(r.name?" – "+r.name:""))+'</dd>'
     +(r.note?'<dt>Not</dt><dd>'+esc(r.note)+'</dd>':'')+'<dt>Silinme</dt><dd>'+daysLeft(r)+' gün sonra</dd></dl>'
     +'<div class="acts" style="margin-bottom:16px"><button id="ovShare" type="button">Paylaş</button><button class="sec" id="ovDel" type="button">Kaydı sil</button></div>'
     +r.photos.map((f,i)=>'<img src="/rec/'+encodeURIComponent(r.id)+'/'+encodeURIComponent(f)+'" alt="Fotoğraf '+(i+1)+'">').join("");
@@ -579,6 +664,13 @@ if(App&&App.recSave){
   $("pTh").addEventListener("click",e=>{const b=e.target.closest("button");if(b){photos.splice(+b.dataset.i,1);renderPh()}});
   $("dWho").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;who=b.dataset.v;$("dErr").textContent="";for(const x of $("dWho").children)x.setAttribute("aria-checked",x===b)});
   $("dSave").addEventListener("click",save);
+  setDateMode("otomatik");
+  setInterval(()=>{if(dateMode==="otomatik"&&document.activeElement!==$("dDate"))$("dDate").value=toLocal(Date.now())},20000);
+  $("dDate").addEventListener("input",()=>setDateMode("elle"));
+  $("dNow").addEventListener("click",()=>setDateMode("otomatik"));
+  $("dDay").addEventListener("input",renderList);
+  $("dDayX").addEventListener("click",()=>{$("dDay").value="";renderList()});
+  $("dGrp").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;group=b.dataset.g;try{localStorage.setItem("barkodGroup",group)}catch(x){}renderList()});
   $("dQ").addEventListener("input",renderList);
   $("dList").addEventListener("click",e=>{const b=e.target.closest(".rec");if(b)openRec(b.dataset.id)});
   $("ovX").addEventListener("click",closeRec);

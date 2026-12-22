@@ -169,7 +169,9 @@ public class MainActivity extends Activity {
         try {
             String when = new SimpleDateFormat("dd.MM.yyyy HH:mm", Locale.GERMANY).format(new Date(r.getLong("created")));
             JSONArray pk = r.getJSONArray("packages"), ph = r.getJSONArray("photos");
-            StringBuilder t = new StringBuilder("Teslim kaydı").append(r.optString("title").length() > 0 ? ": " + r.optString("title") : "").append("\nTeslim: ").append(when).append("\nPaket: ");
+            StringBuilder t = new StringBuilder("Teslim kaydı").append(r.optString("title").length() > 0 ? ": " + r.optString("title") : "").append("\nTeslim: ").append(when)
+                .append("elle".equals(r.optString("dateSource")) ? " (tarih elle girildi)" : "foto".equals(r.optString("dateSource")) ? " (tarih fotoğraftan alındı)" : "")
+                .append("\nPaket: ");
             JSONArray lc = r.optJSONArray("leit");
             for (int i = 0; i < pk.length(); i++) {
                 t.append(i > 0 ? "\nPaket: " : "").append(pk.getString(i));
