@@ -565,7 +565,7 @@ Konuşmacı videosu / seslendirme: [...]
  diger="""Kontrol listesi: gün adları doğru mu (takvimden kontrol)? · tarihler kaynakla uyumlu mu? · geçen günler doğru işaretli mi?
 """ + ORNEK.format(n=15, k="takvim"),
  notlar="Duvar takvimi yaprağı, ay ızgarası (geçen günlere çarpı, işaretli günlere daire), yaprak koparma geçişi. Örnek: Asuman Birinci, Aralık 2026."),
-dict(no="16", ad="Tasarım 16 – Monitör Tarzı", durum="Örnek", sure="40", etiketler="Monitör; hasta mahpus; sağlık; acil tedavi; EKG",
+dict(no="16", ad="Tasarım 16 – Monitör Tarzı", durum="Hazır", sure="40", etiketler="Monitör; hasta mahpus; sağlık; acil tedavi; EKG",
  ton="Acil, gergin; sağlık durumunu monitör ekranı estetiğiyle anlatır.",
  claude="""Monitör tarzında hazırla.
 Kişi: [Ad Soyad, cezaevi]
@@ -595,7 +595,7 @@ Kaynak: [...]""",
  diger="""Kontrol listesi: her bilgi aktarana atıflı mı? · tıbbi yorum eklenmedi mi? · gerçek rapor izlenimi yok mu? · ses 48 kHz mi?
 Kısa versiyon: 3 kutu + tek alıntı, 20 sn.
 """ + ORNEK.format(n=16, k="monitor"),
- notlar="Koyu petrol monitör ekranı, yeşil EKG, kırmızı/amber değer kutuları, aktarılan bilgi atfı. Örnek: Asuman Birinci."),
+ notlar="Koyu petrol monitör ekranı, yeşil EKG, kırmızı/amber değer kutuları, aktarılan bilgi atfı. İlk kullanım: Asuman Birinci (Aralık 2026) – gonderi_asuman_birinci/asuman_monitor.py, 60 sn; kritik değerde alarm (kırmızı EKG + kenar parlaması), monitör bipleri sentezlenir."),
 ]
 
 # ---------- Markdown ----------
