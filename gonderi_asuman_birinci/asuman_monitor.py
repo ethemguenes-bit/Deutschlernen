@@ -188,7 +188,7 @@ def sfx_track(path):                              # monitör bipleri + alarm (48
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(y, -1, 1) * 32767).astype(np.int16).tobytes())
 
 if __name__ == '__main__':
-    cut = f'{SC}/ab_cut_gorus.mkv' if C.GORUS else f'{SC}/ab_cut60.mkv'; VW0, VH0 = 1080, 900
+    cut = f"{SC}/ab_cut_{os.environ.get('KESIT')}.mkv" if C.GORUS else f'{SC}/ab_cut60.mkv'; VW0, VH0 = 1080, 900
     def frames():
         p = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', cut, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
         last = None

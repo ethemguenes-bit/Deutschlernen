@@ -13,9 +13,10 @@ W, H, FPS = 1080, 1920, 30
 CREAM = (238, 231, 218); INK = (24, 22, 28); RED = (196, 36, 44); WHITE = (248, 246, 242); GREY = (196, 190, 182); AMBER = (236, 188, 112)
 END_HOLD = 3.2
 
-GORUS = os.environ.get('KESIT') == 'gorus'      # "Bugün 23 Aralık" cümlesinden başlayan kısa kesit
+GORUS = os.environ.get('KESIT') in ('gorus', 'gorus40')      # "Bugün 23 Aralık" cümlesinden başlayan kısa kesit
 CUTS = [(0.0, 5.49), (23.55, 36.94), (37.49, 46.47), (99.87, 115.31), (149.2, 152.13), (162.71, 164.56), (166.77, 175.96)]
 if GORUS: CUTS = [(0.0, 5.49), (31.0, 36.94), (102.4, 118.3), (149.2, 152.13), (158.08, 164.56), (166.77, 175.96)]
+if os.environ.get('KESIT') == 'gorus40': CUTS = [(0.0, 5.49), (31.0, 36.94), (102.4, 118.3), (149.2, 152.13), (162.71, 164.56), (166.77, 168.4), (171.4, 175.96)]
 GSUB = [(0.0, 1.6, 'Ben Eyüp Birinci.'), (1.6, 5.49, 'Antalya L Tipi Ceza İnfaz Kurumu’nda bulunan Asuman Birinci’nin eşiyim.'),
         (31.0, 33.0, 'Mide kanaması devam ediyor.'), (33.3, 35.3, 'O günkü kan değerlerine bakıyoruz,'), (35.3, 36.94, 'hemoglobini 6’ya düşmüş.'),
         (102.4, 105.6, 'Bugün, 23 Aralık’ta görüşte eşimi gördüm.'), (105.6, 108.6, 'İyice erimiş, bitmiş durumda. Kemikleri çıkmış.'),
@@ -42,7 +43,7 @@ for a, b, s in A.SUB + EXTRA:
     ea, eb = to_edit(a), to_edit(b)
     if ea is not None and eb is not None and eb - ea > 0.3 and (a, b, s) not in [(23.0, 25.0, 'Yemek borusu yırtılmış.'), (43.25, 46.0, 'yine ceza infaz kurumuna taburcu ettiler.'), (103.0, 105.6, 'Bugün, 23 Aralık’ta görüşte eşimi gördüm.')]:
         SUBS.append((ea, eb, s))
-if GORUS: SUBS = [(to_edit(a), to_edit(b), s_) for a, b, s_ in GSUB]
+if GORUS: SUBS = [(to_edit(a), to_edit(b), s_) for a, b, s_ in GSUB if to_edit(a) is not None and to_edit(b) is not None]
 SUBS.sort()
 
 @lru_cache(None)
@@ -140,7 +141,7 @@ def frame(t, vf):
     return out if a >= 1 else Image.blend(Image.new('RGB', (W, H)), out, max(a, 0))
 
 if __name__ == '__main__':
-    src = f'{B}/kaynak.mp4'; cut = f'{SC}/ab_cut_gorus.mkv' if GORUS else f'{SC}/ab_cut60.mkv'; VW, VH = 1080, 900
+    src = f'{B}/kaynak.mp4'; cut = f"{SC}/ab_cut_{os.environ.get('KESIT')}.mkv" if GORUS else f'{SC}/ab_cut60.mkv'; VW, VH = 1080, 900
     A.CUTS[:] = CUTS
     if not os.path.exists(cut):
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-filter_complex',
