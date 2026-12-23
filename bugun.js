@@ -150,14 +150,15 @@ function viewBugun() {
   return head + `<section class="kflip"${bgOpen ? '' : ' data-bgflip'}>${tag(hint)}${bgOpen || ask !== 'de-tr' ? (ask === 'listen' && !bgOpen ? '' : img) : ''}${front}${bgOpen ? `<hr>${back}${ek}${heard}<div class="row" style="justify-content:center">${say}</div>` : ''}</section>${foot}`;
 }
 /* Ana sayfadaki kart */
-function bgCard() {
+function bgCard(nx) {
   const p = bgLoad(), P = bgPlan(), act = lsJSON('satzheft.act', {}), q = p || bgBuild(), done = p && p.i >= p.q.length, going = p && !done, first = !S.settings.plan;
   const dn = ['Pz', 'Pt', 'Sa', 'Ça', 'Pe', 'Cu', 'Ct'], days = [];
   for (let i = 6; i >= 0; i--) { const d = new Date(); d.setDate(d.getDate() - i); const k = dayKey(d.getTime()), on = act[k] || (S.days[k] && S.days[k].n); days.push(`<li class="${on ? 'on' : ''}${i ? '' : ' now'}"><i>${on ? '✓' : ''}</i>${dn[d.getDay()]}</li>`); }
-  const parts = [[q.nr, 'tekrar'], [q.nw, 'yeni kelime'], [q.ns, 'yeni cümle'], [q.say, 'konuşma']].filter(x => x[0]).map(x => x[0] + ' ' + x[1]).join(' · ');
   const edit = first || bgEdit ? `<div class="bgset"><span>Seviyen</span>${pills('data-bglvl', BG_LVL.map(l => [l, l]), P.lvl)}<span>Günde kaç dakika?</span>${pills('data-bgmin', BG_MIN.map(m => [String(m), m + ' dk']), String(P.min))}</div>` : '';
-  return `<section class="bgcard" aria-label="Bugün çalış"><div class="bgtop"><div><h2>${done ? 'Bugün tamam ✓' : 'Bugün çalış'}</h2><p>${done ? 'Yarın yeni kartların hazır olacak.' : going ? `${p.q.length - p.i} kart kaldı` : parts || 'Şu an bekleyen kart yok'}</p></div>${first ? '' : `<button class="bgedit" data-act="bgedit" aria-expanded="${bgEdit}">${P.lvl} · ${P.min} dk ▾</button>`}</div>
-    ${edit}<button class="bggo" data-act="${done ? 'bgmore' : 'bgstart'}">${done ? '5 dakika daha' : going ? '▶ Devam et' : '▶ Başla'}</button>
+  const chips = [[q.nr, '🔁', 'tekrar'], [q.nw, '⚡', 'yeni kelime'], [q.ns, '💬', 'yeni cümle'], [q.say, '🗣️', 'konuşma']].filter(x => x[0]).map(x => `<span>${x[1]} ${x[0]} ${x[2]}</span>`).join('');
+  const story = nx ? `<button class="bgstory" data-act="hknext"><b lang="de">${esc(nx.title)}</b><small>Sıradaki hikaye · ${esc(nx.level)} · ${esc(nx.titleTr)}</small></button>` : '';
+  return `<section class="bgcard" aria-label="Bugün çalış"><div class="bgtop"><div><span class="bgbadge">📅 ${done ? 'Bugün tamam ✓' : 'Bugün çalış'}</span><p>${done ? 'Yarın yeni kartların hazır olacak.' : going ? `${p.q.length - p.i} kart kaldı` : chips ? `<span class="bgchips">${chips}</span>` : 'Şu an bekleyen kart yok'}</p></div>${first ? '' : `<button class="bgedit" data-act="bgedit" aria-expanded="${bgEdit}">${P.lvl} · ${P.min} dk ▾</button>`}</div>
+    ${edit}${story}<button class="bggo" data-act="${done ? 'bgmore' : 'bgstart'}">${done ? '5 dakika daha' : going ? '▶ Devam et' : '▶ Çalışmaya başla'}</button>
     <ol class="bgweek" aria-label="Son 7 gün">${days.join('')}</ol></section>`;
 }
 function bgHandle(t, a) {
