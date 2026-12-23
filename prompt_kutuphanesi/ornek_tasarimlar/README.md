@@ -1,6 +1,6 @@
 # Yeni tasarım örnekleri (Tasarım 9–16)
 
-Henüz kullanılmamış tarzlar. Örnek kareler `tasarim_N_ad.png`, genel bakış `tasarim_00_yeni_ornekler.png`, üretici `ornekler.py`.
+Örnek kareler ve genel bakış `prompt_kutuphanesi/` içinde (`tasarim_N_ad.png`, `tasarim_00_yeni_ornekler.png`); üretici bu klasördeki `ornekler.py`. Tam talimatlar `tasarim_talimatlari.md` ve `tasarimlar.csv` içinde.
 
 | No | Tarz | Ton | Ne zaman | Videoda nasıl çalışır |
 |---|---|---|---|---|

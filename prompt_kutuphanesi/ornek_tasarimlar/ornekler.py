@@ -255,7 +255,7 @@ DES = [('tutanak', 'TUTANAK', 'Resmî kayıt · ciddi', tutanak, (178, 34, 38)),
 if __name__ == '__main__':
     ims = []
     for i, (k, n, s, fn, c) in enumerate(DES, 9):
-        im = fn().convert('RGB'); im.save(f'{D}/tasarim_{i}_{k}.png'); ims.append((n, s, im, c)); print('ok', k)
+        im = fn().convert('RGB'); im.save(f'{os.path.dirname(D)}/tasarim_{i}_{k}.png'); ims.append((n, s, im, c)); print('ok', k)
     # genel bakış: 4x2
     S = Image.new('RGB', (2160, 2560), (16, 16, 18)); d = ImageDraw.Draw(S)
     d.text((1080, 110), 'YENİ TASARIM ÖRNEKLERİ', font=MS('Black', 96), fill=(255, 255, 255), anchor='mm')
@@ -266,4 +266,4 @@ if __name__ == '__main__':
         d.rectangle([x - 8, y - 8, x + tw + 8, y + th + 8], fill=c); S.paste(im.resize((tw, th), Image.LANCZOS), (x, y))
         d.text((x + tw / 2, y + th + 70), f'{i + 9}. {n}', font=MS('Black', 54), fill=(255, 255, 255), anchor='mm')
         d.text((x + tw / 2, y + th + 140), s, font=MS('SemiBold', 38), fill=c, anchor='mm')
-    S.save(f'{D}/tasarim_00_yeni_ornekler.png'); print('sheet')
+    S.save(f'{os.path.dirname(D)}/tasarim_00_yeni_ornekler.png'); print('sheet')

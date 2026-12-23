@@ -15,7 +15,7 @@ Kullanıcı herhangi bir tasarım için "tasarım talimatları" istediğinde, `p
 Ardından aynı içeriği Tasarım Arşivi CSV formatında da ver (`prompt_kutuphanesi/tasarimlar.csv`, 18 sütun: ad,durum,platform,format,yon,sure,yayin_tarihi,baglanti,etiketler,gorsel_prompt,video_prompt,negatif_prompt,diger_prompt,arac,aciklama,hashtagler,muzik,notlar). Üretici script: `prompt_kutuphanesi/talimat.py`.
 
 ## Video kuralları
-- Tarzlar: Bantlı (ciddi), Haber (sansasyonel), Dosya (belgesel), Çember (duygusal), Tuğla & Harita (ortak açıklama; video + karusel), Kapı (duygusal ortak açıklama), Nöbet (anma, seslendirmeli), Anma Kartı (kısa anma); kartlar `prompt_kutuphanesi/` içinde.
+- Tarzlar: Bantlı (ciddi), Haber (sansasyonel), Dosya (belgesel), Çember (duygusal), Tuğla & Harita (ortak açıklama; video + karusel), Kapı (duygusal ortak açıklama), Nöbet (anma, seslendirmeli), Anma Kartı (kısa anma), Tutanak (resmî kayıt), Rakam (veri), Manifesto (kinetik tipografi), Mektup (el yazısı), Pano (soruşturma panosu), Karşılaştırma (bölünmüş ekran), Takvim (gün gün süreç), Monitör (hasta mahpus); kartlar `prompt_kutuphanesi/` içinde.
 - İlk karede güçlü hook, hızlı akış; ses 48 kHz; videoda hashtag yok; isim bandı baştan sona; yazılar yüzü kapatmaz.
 - Hesap açıkça muhalif değilse tarafsız dil; iddialar konuşmacıya atfedilir; netleşmeyen kelimeler kullanıcıya sorulur; eski kayıtta SON DAKİKA/CANLI yazılmaz.
 - Konuşmacı yüzden tanımlanmaz; ad yalnızca kullanıcıdan, videodaki yazıdan veya oturum başkanının hitabından alınır.

@@ -347,6 +347,257 @@ Not: ad seslendirmede söylenince belirir; isim bandının baştan sona kalması
  notlar="Tek kart → kısa video. Siyah zemin, siyah-beyaz gerçek fotoğraf, yas kurdelesi, EKG düzleşmesi, 'Daha kaç ölüm?' kapanışı. Sessiz (15 sn) ve seslendirmeli (23 sn) sürüm. Örnek: Lokman Hekim Cinan, Aralık 2026."),
 ]
 
+
+# ---------- Tasarım 9–16 (yeni örnekler, Aralık 2026) ----------
+KAPAK_N = lambda tarz, detay: f"""{tarz} tarzında bu videonun kapak görselini hazırla.
+Boyut: 1080x1920 (dikey). Ayrıca X için 1600x900 yatay sürüm.
+{detay}
+Konuşmacı varsa yalnızca videodan gerçek kare kullan; yapay zekâ ile yüz üretme; yüz yazıyla kapanmasın. "Temsili görsel" yazısı konmaz."""
+ORNEK = "Örnek kare: prompt_kutuphanesi/tasarim_{n}_{k}.png (üretici: ornek_tasarimlar/ornekler.py)."
+D += [
+dict(no="9", ad="Tasarım 9 – Tutanak Tarzı", durum="Örnek", sure="40", etiketler="Tutanak; resmî kayıt; ortak açıklama; talepler; daktilo; ciddi",
+ ton="Resmî, soğukkanlı; açıklamayı bir kayıt belgesi gibi sunar.",
+ claude="""Tutanak tarzında hazırla.
+Konu: [açıklama / karar / talepler]
+Taraf ve tarih: [ör. 60 baro, 21 Aralık 2026]
+Kaynak: [kurum / bağlantı]
+Maddeler: [talepler veya bulgular]
+Damga metni: [ör. ORTAK AÇIKLAMA]
+Ses: [seslendirme dosyası / metni sen yaz / sessiz]
+[İstersen: Önce yorum yap, onayımı bekle.]""",
+ video="""Kurgu talimatı (Tutanak):
+- Format: 9:16, 1080x1920, 30 fps; seslendirmeye kilitli.
+- Zemin: kirli beyaz kâğıt dokusu, çift ince çerçeve; yazı tipi daktilo (Courier Prime).
+- 0. kare (hook): başlık "KAYIT" ve konu satırı hazır; ilk madde kırmızı ile görünür.
+- Üst bilgi alanı: KONU / TARAF / TARİH / KAYNAK satırları.
+- Maddeler seslendirmeyle eşzamanlı harf harf yazılır (daktilo sesi, satır sonunda zil); yanıp sönen imleç.
+- Kamera kâğıt üzerinde yavaşça kayar; okunan satır hafif büyür.
+- Kapanış: kırmızı mürekkep damgası "küt" diye iner (alçak boom) + soru cümlesi.
+- Resmî kurum logosu, "T.C." ya da gerçek belge başlığı taklit edilmez; başlık "Adalet Terazisi · Kayıt".
+- İsim/kaynak satırı baştan sona görünür.""",
+ gorsel=KAPAK_N("Tutanak", "Düzen: kâğıt dokusu, daktilo başlığı, 3-4 madde, eğik kırmızı damga; en güçlü madde kırmızı."),
+ negatif="", araclar="Claude Code (Python + PIL + ffmpeg)",
+ aciklama="""[Taraf], [tarih] tarihli açıklamasında [konu] ile ilgili şu talepleri sıraladı:
+1. [...]
+2. [...]
+"[en güçlü cümle]"
+Kaynak: [kurum, tarih]""",
+ x="""[Taraf]: [konu] için [N] talep. "[en güçlü cümle]"
+Kaynak: [kurum, tarih]""",
+ hashtag="#[konu] #HukukDevleti #Barolar #Adalet",
+ muzik="Minimal piyano ya da düşük drone; daktilo tıkırtısı, satır zili, damgada alçak boom. " + SES,
+ diger="""Kontrol listesi: maddeler kaynaktaki metinle birebir mi? · tarih/kurum doğru mu? · gerçek resmî belge izlenimi yaratmıyor mu? · damga kaynağa atıflı mı?
+Kısa versiyon: tek madde + damga, 15 sn.
+""" + ORNEK.format(n=9, k="tutanak"),
+ notlar="Kirli beyaz kâğıt, Courier Prime daktilo, KONU/TARAF/TARİH/KAYNAK satırları, harf harf yazılan maddeler, kırmızı damga. Örnek içerik: 60 Baro ortak açıklaması."),
+dict(no="10", ad="Tasarım 10 – Rakam Tarzı", durum="Örnek", sure="30", etiketler="Rakam; veri; infografik; çarpıcı; hasta mahpus; istatistik",
+ ton="Çarpıcı, sade; hikâyeyi tek bir dev sayı taşır.",
+ claude="""Rakam tarzında hazırla.
+Ana sayı: [ör. 6 – hemoglobin değeri] ve kaynağı: [kim söyledi / hangi rapor]
+Yan veriler: [ör. 9 gün – yemek yiyemediği süre]
+Konuşmacı videosu / seslendirme: [dosya]
+[İstersen: Önce yorum yap, onayımı bekle.]""",
+ video="""Kurgu talimatı (Rakam):
+- Format: 9:16, 1080x1920, 30 fps.
+- Zemin siyah (#0A0A0C), tek vurgu rengi kırmızı (#E62832), yazı Montserrat Black.
+- 0. kare (hook): ekranın yarısını kaplayan dev rakam + kısa etiket (ör. HEMOGLOBİN 6'ya düştü).
+- Rakam 0'dan sayarak gelir (sayaç tıkırtısı), sonra hafif nabız.
+- Alt satırlar sırayla: büyük değer + küçük açıklama + dolan kırmızı çubuk.
+- Konuşmacı varsa üstte küçük pencere ya da rakamlar arasında tam ekran ara; isim bandı baştan sona.
+- Her rakamın altında atıf satırı: "Eşinin aktardığına göre", "… raporuna göre".
+- Kapanış: tek soru cümlesi + kaynak.""",
+ gorsel=KAPAK_N("Rakam", "Düzen: siyah zemin, ekranın yarısında dev beyaz rakam, kırmızı etiket, altta 2-3 satır yan veri."),
+ negatif="", araclar="Claude Code (Python + PIL + ffmpeg)",
+ aciklama="""[Kişi/olay]: [ana sayı ve anlamı].
+[kaynağa göre] [yan veriler]
+"[alıntı]"
+[soru]""",
+ x="""[ana sayı] [anlamı]. [Kişi] için [talep]. [kaynağa göre]""",
+ hashtag="#[AdSoyad] #HastaMahpuslar #YaşamHakkı",
+ muzik="Gergin, ritmik pulse; sayaçta tıkırtı, rakam oturunca alçak boom. " + SES,
+ diger="""Kontrol listesi: her sayı kaynağa atıflı mı? · birim doğru mu? · tıbbi değer yorumlanmadan aktarıldı mı?
+Kısa versiyon: yalnız ana sayı + tek alıntı, 12-15 sn.
+""" + ORNEK.format(n=10, k="rakam"),
+ notlar="Siyah zemin, dev Montserrat Black rakam, kırmızı vurgu, sayaç animasyonu, dolan çubuklar, her satırda atıf. Örnek içerik: Asuman Birinci."),
+dict(no="11", ad="Tasarım 11 – Manifesto Tarzı", durum="Örnek", sure="15", etiketler="Manifesto; kinetik tipografi; slogan; kapanış; kısa video",
+ ton="Güçlü, net; görsel yok, yalnızca kelimeler.",
+ claude="""Manifesto tarzında hazırla.
+Ana cümle: [ör. YAŞAM HAKKI ERTELENEMEZ.]
+Vurgulanacak kelime: [ör. ERTELENEMEZ]
+Alt alıntı ve sahibi: [alıntı — Ad Soyad]
+Ses: [seslendirme / yalnızca müzik]
+[İstersen: Önce yorum yap, onayımı bekle.]""",
+ video="""Kurgu talimatı (Manifesto):
+- Format: 9:16, 1080x1920, 30 fps; 10-20 sn.
+- Zemin kırık beyaz (#FAF8F2), yazı siyah Anton, tek kırmızı blok vurgu.
+- 0. kare (hook): ilk kelime ekranı doldurur.
+- Kelimeler ritimle tek tek "çarpar" (0,12 sn ölçek 1,2→1,0 + hafif sarsıntı); vurgulu kelimenin arkasına kırmızı blok soldan açılır.
+- Son kelimede ekran 2 kare siyaha döner, sonra tam cümle sabit kalır.
+- Altta küçük alıntı + atıf (kişi adı) baştan sona.
+- Görsel yok; istenirse son 3 sn'de konuşmacı videosuna geçilir.""",
+ gorsel=KAPAK_N("Manifesto", "Düzen: kırık beyaz zemin, 3-4 satır dev Anton yazı, bir kelime kırmızı blok üzerinde beyaz, altta küçük alıntı."),
+ negatif="", araclar="Claude Code (Python + PIL + ffmpeg)",
+ aciklama="""[ANA CÜMLE]
+"[alıntı]" — [Ad Soyad]
+[tek cümle bağlam]""",
+ x="""[ANA CÜMLE]
+"[alıntı]" — [Ad Soyad]""",
+ hashtag="#[konu] #YaşamHakkı #Adalet",
+ muzik="Kelimelere kilitli vuruşlu perküsyon (her kelime bir vuruş); son kelimede sessizlik + alçak boom. " + SES,
+ diger="""Kontrol listesi: slogan kaynağa ya da hesaba ait mi? · alıntı birebir mi? · kelime vuruşu müzikle eşleşiyor mu?
+Uzun videoların kapanış kartı olarak da kullanılabilir.
+""" + ORNEK.format(n=11, k="manifesto"),
+ notlar="Kırık beyaz zemin, Anton dev yazı, kırmızı blok vurgu, kelime kelime çarpma animasyonu, altta atıflı alıntı."),
+dict(no="12", ad="Tasarım 12 – Mektup Tarzı", durum="Örnek", sure="35", etiketler="Mektup; el yazısı; aile; cezaevi; duygusal; seslendirme",
+ ton="Duygusal, sessiz; sözler çizgili kâğıda el yazısıyla dökülür.",
+ claude="""Mektup tarzında hazırla.
+Metin: [aile sözleri / gerçek mektup metni – kaynağıyla]
+Kimin sözleri: [Ad Soyad, yakınlık]
+Ses: [konuşma videosu / seslendirme / müzik]
+[İstersen: Önce yorum yap, onayımı bekle.]""",
+ video="""Kurgu talimatı (Mektup):
+- Format: 9:16, 1080x1920, 30 fps.
+- Zemin koyu ahşap masa, kenarlar vinyet; ortada hafif eğik çizgili defter kâğıdı + ataç.
+- Üstte serif italik başlık (ör. "Bir eşin sözleri") ve alt satır; isim baştan sona.
+- 0. kare (hook): en güçlü cümle kâğıtta yazılı hâlde.
+- Cümleler el yazısıyla (Caveat) satır satır yazılır; mürekkep akışı soldan sağa maske.
+- Kâğıt çok yavaş yakınlaşır ve 1-2° sallanır.
+- Konuşma videosu varsa kâğıdın üstünde küçük polaroid olarak oynar.
+- Altta not: "Sözler [kaynak]tan alınmıştır." Gerçek mektup değilse mektup gibi sunulmaz.
+- Kapanış: imza satırı "— Ad Soyad".""",
+ gorsel=KAPAK_N("Mektup", "Düzen: koyu ahşap zemin, eğik çizgili kâğıt, el yazısıyla 4-6 satır, imza; üstte serif italik başlık."),
+ negatif="", araclar="Claude Code (Python + PIL + ffmpeg); ElevenLabs (isteğe bağlı)",
+ aciklama="""[Ad Soyad], [yakınlık] [kişi] için konuştu:
+"[alıntı]"
+[tek cümle bağlam]""",
+ x="""[Ad Soyad]: "[alıntı]"
+[tek cümle bağlam]""",
+ hashtag="#[AdSoyad] #[konu] #İnsanHakları",
+ muzik="Yalın piyano ya da çello; kalem cızırtısı çok düşük. Seslendirme varsa ElevenLabs tek paragraf. " + SES,
+ diger="""Kontrol listesi: metin kaynaktaki sözlerle birebir mi? · gerçek mektup değilse 'sözlerinden' diye belirtildi mi? · el yazısı Türkçe karakterleri doğru gösteriyor mu?
+Kısa versiyon: tek cümle + imza, 10 sn.
+""" + ORNEK.format(n=12, k="mektup"),
+ notlar="Ahşap masa, çizgili kâğıt, Caveat el yazısı, ataç, satır satır yazım, serif italik başlık. Örnek: Eyüp Birinci'nin sözleri."),
+dict(no="13", ad="Tasarım 13 – Pano Tarzı", durum="Örnek", sure="50", etiketler="Pano; soruşturma panosu; zaman çizelgesi; belgesel; olay zinciri",
+ ton="Belgesel, merak uyandırıcı; olayları tarihli kartlar ve kırmızı iple bağlar.",
+ claude="""Pano tarzında hazırla.
+Dosya adı: [ör. ASUMAN BİRİNCİ DOSYASI]
+Tarihli olaylar: [tarih – kısa olay; kaynakla]
+Konuşmacı videosu: [dosya, başlangıç/bitiş, konuşmacı]
+[İstersen: Önce yorum yap, onayımı bekle.]""",
+ video="""Kurgu talimatı (Pano):
+- Format: 9:16, 1080x1920, 30 fps.
+- Zemin mantar pano dokusu; üstte bantlı kâğıt şerit başlık (daktilo).
+- Ortada polaroid: konuşma videosu bunun içinde oynar; altında el yazısıyla isim (baştan sona).
+- Tarihli not kartları (kırmızı üst şerit, daktilo tarih, el yazısı olay) iğneyle tutturulur.
+- 0. kare (hook): en çarpıcı kart yakın planda.
+- Kamera kırmızı ipi takip ederek karttan karta kayar; her kart konuşmada ilgili an geldiğinde iğnelenir (tık sesi).
+- İpler yüzün üzerinden geçmez (polaroidin alt kenarından çıkar).
+- Kapanış: geniş plan bütün pano + soru kartı.""",
+ gorsel=KAPAK_N("Pano", "Düzen: mantar pano, ortada gerçek kare polaroid, 3-4 tarihli kart, kırmızı ipler; başlık şeridi üstte."),
+ negatif="", araclar="Claude Code (Python + PIL + ffmpeg)",
+ aciklama="""[Dosya adı]
+📌 [tarih] – [olay]
+📌 [tarih] – [olay]
+"[alıntı]" — [Ad Soyad]
+Kaynak: [...]""",
+ x="""[tarih] [olay] → [tarih] [olay] → [tarih] [olay].
+"[alıntı]" — [Ad Soyad]""",
+ hashtag="#[AdSoyad] #[konu] #Adalet",
+ muzik="Gerilimli belgesel altlığı; iğne tıkı, ip gerilme sesi, kart geçişlerinde hafif whoosh. " + SES,
+ diger="""Kontrol listesi: her tarih kaynakla uyumlu mu? · ipler yüzü kesmiyor mu? · kart yazıları okunuyor mu?
+Kısa versiyon: 3 kart + tek alıntı, 20 sn.
+""" + ORNEK.format(n=13, k="pano"),
+ notlar="Mantar pano, polaroid içinde konuşma, tarihli kartlar (Courier + Caveat), kırmızı ip, kamera ipi takip eder. Örnek: Asuman Birinci."),
+dict(no="14", ad="Tasarım 14 – Karşılaştırma Tarzı", durum="Örnek", sure="30", etiketler="Karşılaştırma; bölünmüş ekran; karar ve uygulama; çelişki; VS",
+ ton="Net, kışkırtıcı olmadan çelişkiyi gösterir; iki taraf da kaynağa atıflı.",
+ claude="""Karşılaştırma tarzında hazırla.
+Üst taraf (karar / söylenen): [başlık + 1 cümle + kaynak]
+Alt taraf (uygulama / yaşanan): [başlık + 1 cümle + kaynak]
+Görseller / video: [...]
+[İstersen: Önce yorum yap, onayımı bekle.]""",
+ video="""Kurgu talimatı (Karşılaştırma):
+- Format: 9:16, 1080x1920, 30 fps.
+- Ekran yatay ikiye bölünür: üst yarı lacivert tonlu, alt yarı bordo tonlu; ortada beyaz çizgi ve "VS" dairesi.
+- Başlıklar Anton (ör. KARAR / UYGULAMA), açıklama Montserrat; her tarafta atıf satırı.
+- 0. kare (hook): iki başlık ve VS görünür.
+- Önce üst yarı konuşur/açılır, sonra alt yarı soldan sağa silinerek açılır; VS dairesi her geçişte nabız atar.
+- Konuşmacı varsa ilgili yarıda oynar; isim bandı o yarının altında.
+- Kapanış: iki yarı birleşir, tek soru cümlesi.""",
+ gorsel=KAPAK_N("Karşılaştırma", "Düzen: üst/alt bölünmüş, mavi ve bordo ton, ortada VS dairesi, iki Anton başlık."),
+ negatif="", araclar="Claude Code (Python + PIL + ffmpeg)",
+ aciklama="""[ÜST BAŞLIK]: [cümle] ([kaynak])
+[ALT BAŞLIK]: [cümle] ([kaynak])
+[soru]""",
+ x="""[Üst]: [...]
+[Alt]: [...]
+[soru] ([kaynak])""",
+ hashtag="#[konu] #HukukDevleti #Adalet",
+ muzik="İki tonlu altlık: üst yarıda sakin, alt yarıda gergin; VS'de alçak boom. " + SES,
+ diger="""Kontrol listesi: her iki taraf da kaynağa atıflı mı? · tarafsız dil korundu mu? · yüzler bölme çizgisinin altında kalmıyor mu?
+""" + ORNEK.format(n=14, k="karsilastirma"),
+ notlar="Üst/alt bölünmüş ekran, lacivert/bordo tonlama, VS dairesi, Anton başlıklar. Örnek: 60 Baro – Karar / Uygulama."),
+dict(no="15", ad="Tasarım 15 – Takvim Tarzı", durum="Örnek", sure="40", etiketler="Takvim; süreç; tarih; tutukluluk süresi; gün sayacı",
+ ton="Sakin ama ağır; zamanın geçişini hissettirir.",
+ claude="""Takvim tarzında hazırla.
+Ay ve gün: [ör. Aralık 2026, bugün 23]
+İşaretli günler: [tarih – olay; kaynakla]
+Gün sayacı: [ör. tutukluluğun 412. günü veya boş]
+Konuşmacı videosu / seslendirme: [...]
+[İstersen: Önce yorum yap, onayımı bekle.]""",
+ video="""Kurgu talimatı (Takvim):
+- Format: 9:16, 1080x1920, 30 fps.
+- Zemin açık gri; üstte kırmızı başlıklı duvar takvimi yaprağı (dev gün rakamı + gün adı).
+- 0. kare (hook): bugünün yaprağı ve kısa başlık.
+- Yapraklar koparak (kâğıt yırtılma sesi) işaretli günlere atlar; her işaretli günde 1-2 cümle konuşma ya da bilgi kartı.
+- Altta ay ızgarası: geçen günler kırmızı çarpı, işaretli günler kırmızı daire; altta açıklama listesi.
+- İsim bandı / konu satırı baştan sona.
+- Kapanış: bugünün yaprağı + soru.""",
+ gorsel=KAPAK_N("Takvim", "Düzen: üstte duvar takvimi yaprağı (dev rakam), altta ay ızgarası ve işaretli günler listesi."),
+ negatif="", araclar="Claude Code (Python + PIL + ffmpeg)",
+ aciklama="""📅 [tarih] – [olay]
+📅 [tarih] – [olay]
+📅 Bugün [tarih] – [durum]
+"[alıntı]" — [Ad Soyad]""",
+ x="""[tarih] [olay]. [tarih] [olay]. Bugün [tarih]: [durum]. "[alıntı]" """,
+ hashtag="#[AdSoyad] #[konu] #Adalet",
+ muzik="Saat tıkırtısı + sade piyano; yaprak koparken kâğıt sesi. " + SES,
+ diger="""Kontrol listesi: gün adları doğru mu (takvimden kontrol)? · tarihler kaynakla uyumlu mu? · geçen günler doğru işaretli mi?
+""" + ORNEK.format(n=15, k="takvim"),
+ notlar="Duvar takvimi yaprağı, ay ızgarası (geçen günlere çarpı, işaretli günlere daire), yaprak koparma geçişi. Örnek: Asuman Birinci, Aralık 2026."),
+dict(no="16", ad="Tasarım 16 – Monitör Tarzı", durum="Örnek", sure="40", etiketler="Monitör; hasta mahpus; sağlık; acil tedavi; EKG",
+ ton="Acil, gergin; sağlık durumunu monitör ekranı estetiğiyle anlatır.",
+ claude="""Monitör tarzında hazırla.
+Kişi: [Ad Soyad, cezaevi]
+Aktarılan sağlık bilgileri: [madde madde – kimin aktardığı]
+Konuşmacı videosu / seslendirme: [...]
+[İstersen: Önce yorum yap, onayımı bekle.]""",
+ video="""Kurgu talimatı (Monitör):
+- Format: 9:16, 1080x1920, 30 fps.
+- Zemin koyu petrol (#040E10) + ince ızgara; yeşil (#3CFF96) EKG çizgisi parlamalı akar.
+- Üstte: "HASTA MAHPUS · ACİL TEDAVİ ÇAĞRISI", kişi adı, "[kişi]nin aktardığı bilgiler" (baştan sona).
+- 0. kare (hook): kritik değer kutusu (ör. HEMOGLOBİN 6) kırmızı yanar.
+- Değer kutuları konuşmayla eşzamanlı tek tek yanar: kritikler kırmızı, diğerleri amber.
+- Konuşma videosu alt bölümde ya da tam ekran araya girer; altyazı monitör fontunda.
+- Kapanış: EKG yavaşlar, tek alıntı + atıf; son 0,5 sn karartma.
+- Gerçek hastane raporu ya da resmî belge gibi görünmez; her kutu "aktarılan bilgi" başlığı altındadır.""",
+ gorsel=KAPAK_N("Monitör", "Düzen: koyu petrol zemin, yeşil EKG çizgisi, 2x3 değer kutusu (kırmızı/amber), altta alıntı."),
+ negatif="", araclar="Claude Code (Python + PIL + ffmpeg)",
+ aciklama="""[Kişi] için acil tedavi çağrısı.
+[Aktaran]'ın aktardığına göre:
+🔴 [bilgi]
+🔴 [bilgi]
+"[alıntı]"
+Kaynak: [...]""",
+ x="""[Aktaran]: "[kişi]nin [sağlık bilgileri]. [talep]." """,
+ hashtag="#[AdSoyad] #AcilTedavi #HastaMahpuslar #YaşamHakkı",
+ muzik="Monitör bip sesi (konuşma altında çok kısık), gergin drone; kritik kutuda alarm tonu kısa. " + SES,
+ diger="""Kontrol listesi: her bilgi aktarana atıflı mı? · tıbbi yorum eklenmedi mi? · gerçek rapor izlenimi yok mu? · ses 48 kHz mi?
+Kısa versiyon: 3 kutu + tek alıntı, 20 sn.
+""" + ORNEK.format(n=16, k="monitor"),
+ notlar="Koyu petrol monitör ekranı, yeşil EKG, kırmızı/amber değer kutuları, aktarılan bilgi atfı. Örnek: Asuman Birinci."),
+]
+
 # ---------- Markdown ----------
 md = ["# Tasarım Talimatları", "", "Her tasarım için: **Claude**, **Video (kurgu)**, **Görsel**, **Negatif**, **Paylaşım** (Instagram/TikTok/YouTube + X), **Müzik/Ses** ve **Diğer**.", "", ORTAK_KURAL, ""]
 for d in D:
