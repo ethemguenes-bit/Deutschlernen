@@ -169,6 +169,83 @@ nav.tabs .inner{display:grid;grid-template-columns:repeat(5,1fr)}
 .opt.right{border-color:var(--green);background:var(--green-bg);color:var(--green);font-weight:600}
 .opt.wrong{border-color:var(--red);background:var(--red-bg);color:var(--red)}
 .opt:disabled{cursor:default;opacity:1}
+:root{--hk:#7a3fb8;--hk-bg:rgba(122,63,184,.11);--hk-ink:#fff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--hk:#c49bf0;--hk-bg:rgba(196,155,240,.15);--hk-ink:#1d0f33}}
+:root[data-theme="dark"]{--hk:#c49bf0;--hk-bg:rgba(196,155,240,.15);--hk-ink:#1d0f33}
+.hk-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.hk-meta{min-width:0}
+.hk-tools{margin-left:auto;display:flex;gap:6px;align-items:center}
+.hk-ib{min-width:36px;height:36px;border:1px solid var(--line);border-radius:10px;background:var(--sheet);color:var(--ink);font-weight:700;font-size:15px;display:inline-grid;place-items:center;padding:0 6px}
+.hk-ib.add{background:var(--hk-bg);color:var(--hk);border-color:transparent;font-size:18px}.hk-ib.add.on{background:var(--green-bg);color:var(--green)}
+.hk-learn{height:36px;border:1px solid var(--line);border-radius:999px;background:var(--sheet);color:var(--ink-soft);font-weight:700;font-size:13px;padding:0 12px}
+.hk-learn.on{background:var(--green-bg);color:var(--green);border-color:transparent}
+.hk-sticky{position:sticky;top:0;z-index:6;background:var(--paper);margin:0 -4px;padding:10px 4px 4px;display:flex;flex-direction:column;gap:8px}
+.hk-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;background:var(--sheet);border:1px solid var(--line);border-radius:12px;padding:4px}
+.hk-tabs button{border:0;background:none;border-radius:9px;padding:8px 2px;font-weight:700;font-size:13px;color:var(--ink-soft);min-height:40px;overflow-wrap:anywhere}
+.hk-tabs button small{font-size:11px;color:var(--green)}
+.hk-tabs button[aria-selected="true"]{background:var(--hk);color:var(--hk-ink)}.hk-tabs button[aria-selected="true"] small{color:inherit}
+.hk-gl{background:var(--sheet);border:1px solid var(--hk);box-shadow:0 0 0 3px var(--hk-bg);border-radius:12px;padding:8px 8px 8px 12px;display:flex;align-items:center;gap:8px;font-size:14px}
+.hk-gl>b{font-family:var(--f-sent);font-size:17px;color:var(--hk);flex:none;max-width:45%;overflow-wrap:anywhere}.hk-gl>span{flex:1;min-width:0;line-height:1.35;overflow-wrap:anywhere}
+.hk-gb{width:34px;height:34px;flex:none;border:0;border-radius:9px;background:var(--hk-bg);color:var(--hk);font-size:15px;font-weight:700}
+.hk-hint{display:flex;align-items:center;gap:8px;justify-content:space-between}.hk-hint .mini{flex:none}
+.hk-read .w.on{background:var(--hk);color:var(--hk-ink);box-shadow:0 0 0 2px var(--hk)}
+.hk-fs1 .sent .de{font-size:21px}.hk-fs2 .sent .de{font-size:24px}
+.hk-btn{min-height:48px}.btn.primary.hk-btn{background:var(--hk);border-color:var(--hk);color:var(--hk-ink)}
+.hk-player{position:sticky;bottom:8px;z-index:6;background:var(--sheet);border:1px solid var(--line);border-radius:18px;box-shadow:0 6px 22px rgba(27,35,80,.16);padding:7px 8px;display:flex;align-items:center;gap:6px}
+.hk-pb{width:40px;height:40px;flex:none;border-radius:50%;border:0;background:var(--hk);color:var(--hk-ink);font-size:14px;font-weight:800;display:grid;place-items:center;padding:0}
+.hk-pb.s{background:var(--hk-bg);color:var(--hk);font-size:12px}.hk-pb.s.on{background:var(--hk);color:var(--hk-ink)}
+.hk-pb.c{width:auto;border-radius:999px;padding:0 11px}
+.hk-pl{display:flex;flex-direction:column;font-size:12px;line-height:1.2;flex:none}.hk-pl span{color:var(--ink-soft)}
+.hk-bar{flex:1;min-width:16px;height:4px;background:var(--line);border-radius:4px;overflow:hidden}.hk-bar i{display:block;height:100%;background:var(--hk);border-radius:4px;transition:width .3s}
+.hk-prog{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--ink-soft)}
+.hk-pbar{flex:1;height:6px;background:var(--line);border-radius:6px;overflow:hidden}.hk-pbar i{display:block;height:100%;background:var(--hk);border-radius:6px;transition:width .3s}
+.hk-x{border:0;background:none;color:var(--ink-soft);font-size:16px;padding:2px 4px}
+.hk-qs{display:flex;flex-direction:column;gap:8px;padding:16px 12px;align-items:center}
+.hk-kind{font-size:12px;font-weight:800;color:var(--hk);letter-spacing:.05em;text-transform:uppercase}
+.hk-q{margin:0;font-family:var(--f-sent);font-size:19px;font-weight:600;text-align:center;line-height:1.5;overflow-wrap:anywhere}
+.hk-gap{display:inline-block;min-width:60px;border-bottom:3px solid var(--hk);color:var(--hk);text-align:center;line-height:1.2}
+.hk-say{border:1px solid var(--line);background:var(--sheet);color:var(--ink);border-radius:999px;padding:6px 13px;font-size:13px;font-weight:700;align-self:center}
+.hk-opts{display:flex;flex-direction:column;gap:8px}
+.hk-opts button{background:var(--sheet);border:1.5px solid var(--line);border-radius:13px;padding:12px;min-height:50px;font-weight:700;font-size:16px;color:var(--ink);overflow-wrap:anywhere}
+.hk-opts button[lang]{font-family:var(--f-sent)}
+.hk-opts button.right,.hk-mini .mo button.right{background:var(--green-bg);border-color:var(--green);color:var(--green)}
+.hk-opts button.wrong,.hk-mini .mo button.wrong{background:var(--red-bg);border-color:transparent;color:var(--red)}
+.hk-opts button:disabled,.hk-mini .mo button:disabled{opacity:1;cursor:default}
+.hk-fb{border-radius:12px;padding:10px 12px;font-size:13.5px;line-height:1.5}.hk-fb b{display:block}.hk-fb.ok{background:var(--green-bg)}.hk-fb.no{background:var(--red-bg)}
+.hk-fin{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}.hk-fin p{margin:0}.hk-big{font-size:40px;line-height:1.1}
+.hk-row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.hk-wl{display:flex;flex-direction:column;gap:7px}
+.hk-kw{background:var(--sheet);border:1px solid var(--line);border-radius:13px;padding:9px 10px 9px 12px;display:flex;align-items:center;gap:9px}
+.hk-kw .m{flex:1;min-width:0}.hk-kw .m b{font-family:var(--f-sent);font-size:17px;font-weight:600}.hk-kw .m small{color:var(--ink-soft);font-size:12px;font-weight:600}
+.hk-kw .m p{margin:1px 0 0;font-size:13px;color:var(--ink-soft);overflow-wrap:anywhere}.hk-kw .b{display:flex;gap:5px;flex:none}
+.hk-ok{font-size:11.5px;font-weight:700;color:var(--green)}
+.hk-lvb{display:inline-block;font-size:10.5px;font-weight:800;border-radius:6px;padding:1px 5px;margin-right:5px;vertical-align:2px;background:var(--green-bg);color:var(--green)}
+.hk-lvb.A2{background:var(--amber-bg);color:var(--amber)}.hk-lvb.B1{background:var(--accent-bg);color:var(--accent)}
+.hk-der{color:var(--accent)}.hk-die{color:var(--red)}.hk-das{color:var(--green)}
+.hk-card{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;padding:22px 14px}
+.hk-card>b{font-family:var(--f-sent);font-size:28px;font-weight:700;overflow-wrap:anywhere}.hk-card>small{color:var(--ink-soft);font-weight:600}
+.hk-card p{margin:0}.hk-ctr{font-size:18px;font-weight:700;color:var(--hk)}
+.hk-gcard{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--sheet)}
+.hk-gcard .gh{background:var(--hk);color:var(--hk-ink);padding:11px 14px;font-weight:800;font-size:15.5px}
+.hk-gcard .gs{padding:11px 14px;display:flex;flex-direction:column;gap:6px}.hk-gcard .gs+.gs{border-top:1px solid var(--line)}
+.hk-gcard h4{margin:0;font-size:12px;color:var(--hk);text-transform:uppercase;letter-spacing:.05em}
+.hk-gcard p{margin:0;font-size:14px;line-height:1.55}
+.hk-gcard .ex{font-family:var(--f-sent);font-size:17px;line-height:1.5;overflow-wrap:anywhere}.hk-gcard .ex u{text-decoration:none;color:var(--hk);font-weight:700}
+.hk-gcard .hk-say{align-self:flex-start}
+.hk-form{display:flex;gap:5px;flex-wrap:wrap}.hk-form span{font-size:13px;font-weight:700;border-radius:7px;padding:3px 8px;background:var(--paper);border:1px solid var(--line)}
+.hk-form span.v{background:var(--hk-bg);color:var(--hk);border-color:transparent}
+.hk-mini{background:var(--amber-bg);border-radius:13px;padding:11px 12px;display:flex;flex-direction:column;gap:8px;font-size:13.5px}
+.hk-mini>b{color:var(--amber)}.hk-mini.done{align-items:flex-start}.hk-mini.done>b{color:var(--green)}
+.hk-mini .ms{margin:0;font-family:var(--f-sent);font-size:17px;line-height:1.5;overflow-wrap:anywhere}
+.hk-mini .mo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.hk-mini .mo button{background:var(--sheet);border:1.5px solid var(--line);border-radius:10px;padding:8px 2px;min-height:44px;font-weight:700;font-size:14px;color:var(--ink);font-family:var(--f-sent);overflow-wrap:anywhere}
+.hk-mfb{margin:0;line-height:1.5}.hk-mfb.ok b{color:var(--green)}.hk-mfb.no b{color:var(--red)}
+.hk-flt{display:flex;gap:6px}
+.hk-chip{border:1px solid var(--line);background:var(--sheet);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700;color:var(--ink)}
+.hk-chip.on{background:var(--hk);border-color:var(--hk);color:var(--hk-ink)}
+.hk-list .hk-steps{grid-column:1/-1;display:flex;gap:4px;flex-wrap:wrap}
+.hk-steps i{font-style:normal;font-size:11px;font-weight:800;border-radius:6px;padding:1px 6px;background:var(--paper);color:var(--ink-soft);border:1px solid var(--line)}
+.hk-steps i.on{background:var(--green-bg);color:var(--green);border-color:transparent}
+.hk-lrn{grid-column:1/-1;font-size:11.5px;font-weight:800;color:var(--green)}
 #wordbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(76px + env(safe-area-inset-bottom,0px));width:calc(100% - 24px);max-width:600px;z-index:40;background:var(--sheet);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:10px 10px 10px 16px;display:flex;align-items:center;gap:10px;font-size:15px}
 #wordbar>div{flex:1}
 body.wb main .inner{padding-bottom:120px}
@@ -778,6 +855,7 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="insa.js"></script>
 <script src="poliglot.js"></script>
 <script src="onek.js"></script>
+<script src="hikaye.js"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -4599,69 +4677,239 @@ function lookupWord(raw, story, sentence) {
   for (const t of tries) if (WORD_INDEX.has(t)) return { head: t, tr: WORD_INDEX.get(t), base: true };
   return null;
 }
-let reader = null; // {id, open:Set, all, ans:{}, checked, playing}
+let reader = null; // {id, tab, open:Set, all, pi, hl, playing, rate, loop, tok, q, kc, g}
+let hkFavOnly = false;
+const HK = (() => {
+  const m = {}; let c = null;
+  for (const raw of (window.HIKAYE_RAW || '').split('\n')) {
+    const l = raw.trim(); if (!l) continue;
+    if (l[0] === '=') { c = m[l.slice(1).trim()] = { cz: [], kw: [], g: { t: '', ex: '', tx: '', fm: [], q: [] } }; continue; }
+    if (!c) continue;
+    if (l[0] === '!') { const p = l.slice(1).split('|'), mm = /\{([^}]+)\}/.exec(p[0]); if (mm) c.cz.push({ s: p[0], a: mm[1], opts: [mm[1], ...p.slice(1)] }); }
+    else if (l[0] === '#') { const p = l.slice(1).split('|'); c.kw.push({ de: p[0], ty: p[1], lv: p[2], tr: p[3], pp: p[4] || '' }); }
+    else if (l.startsWith('&ex|')) c.g.ex = l.slice(4);
+    else if (l.startsWith('&tx|')) c.g.tx = l.slice(4);
+    else if (l.startsWith('&fm|')) c.g.fm = l.slice(4).split('|');
+    else if (l.startsWith('&q|')) { const p = l.slice(3).split('|'), o = p.slice(1, -1); c.g.q.push({ s: p[0], a: (o.find(x => x[0] === '*') || '*').slice(1), opts: o.map(x => x.replace(/^\*/, '')), tr: p[p.length - 1] }); }
+    else if (l[0] === '&') c.g.t = l.slice(1);
+  }
+  return m;
+})();
+function hkOf(st) { return HK[st.title] || { cz: [], kw: [], g: { t: '', ex: '', tx: '', fm: [], q: [] } }; }
 function storyStat(id) { return (S.stories || {})[id] || null; }
-function openStory(id) { reader = { id, open: new Set(), all: false, ans: {}, checked: false }; hideWord(); render(); $('#main').scrollTop = 0; }
+function hkSet(id, patch) { S.stories = S.stories || {}; S.stories[id] = Object.assign({}, S.stories[id] || {}, patch); save(); }
+function hkKnownN(st) { const k = (storyStat(st.id) || {}).kw || {}; return hkOf(st).kw.filter(w => k[w.de]).length; }
+function openStory(id) { reader = { id, tab: 'h', open: new Set(), all: false, pi: 0, hl: false, playing: false, rate: 1, loop: false, tok: 0, q: null, kc: null, g: { i: 0, ans: null, ok: 0 } }; hideWord(); render(); $('#main').scrollTop = 0; }
 function curStory() { return reader && STORIES.find(s => s.id === reader.id); }
 function showWord(btn) {
   const st = curStory(); if (!st) return;
   const si = +btn.closest('[data-si]').dataset.si; const sent = st.sents[si][0];
   const r = lookupWord(btn.textContent, st, sent);
   document.querySelectorAll('.w.on').forEach(x => x.classList.remove('on')); btn.classList.add('on');
+  const miss = /^\p{Lu}/u.test(btn.textContent) ? 'Sözlükte yok, bir isim olabilir. Cümlenin çevirisine bak.' : 'Sözlükte yok. Cümlenin çevirisine bak.';
+  const gl = $('#hkgl');
+  if (gl) {
+    if (!reader.playing) { reader.pi = si; reader.hl = false; hkPaint(); } else reader.sel = si;
+    const raw = btn.textContent.replace(/[^\p{L}\-]/gu, '');
+    gl.innerHTML = `<b lang="de">${esc(r && r.head !== cleanWord(raw) ? r.head : raw)}</b><span>${r ? esc(r.tr) + (r.base ? ' <i class="muted small">(temel biçim)</i>' : '') : `<i class="muted">${miss}</i>`}</span>
+      ${canSpeak() ? `<button class="hk-gb" data-say="${esc(btn.textContent.replace(/[^\p{L}\-]/gu, ''))}" aria-label="Dinle">🔊</button>` : ''}<button class="hk-gb" data-sadd="${si}" aria-label="Cümleyi kartlarıma ekle">＋</button><button class="hk-gb" data-act="wclose" aria-label="Kapat">✕</button>`;
+    gl.hidden = false; return;
+  }
   const bar = $('#wordbar');
-  bar.innerHTML = `<div style="min-width:0"><b lang="de">${esc(r ? r.head : cleanWord(btn.textContent))}</b> <span>${r ? esc(r.tr) + (r.base ? ' <span class="muted small">(temel biçim)</span>' : '') : (/^\p{Lu}/u.test(btn.textContent) ? '<span class="muted">Sözlükte yok, bir isim olabilir. Cümlenin çevirisine bak.</span>' : '<span class="muted">Sözlükte yok. Cümlenin çevirisine bak.</span>')}</span></div>
+  bar.innerHTML = `<div style="min-width:0"><b lang="de">${esc(r ? r.head : cleanWord(btn.textContent))}</b> <span>${r ? esc(r.tr) + (r.base ? ' <span class="muted small">(temel biçim)</span>' : '') : `<span class="muted">${miss}</span>`}</span></div>
     ${canSpeak() ? `<button class="iconbtn" data-say="${esc(btn.textContent)}" aria-label="Dinle">${ICON.play}</button>` : ''}<button class="iconbtn" data-act="wclose" aria-label="Kapat">${ICON.close}</button>`;
   bar.hidden = false; document.body.classList.add('wb');
 }
-function hideWord() { const bar = $('#wordbar'); if (bar) bar.hidden = true; document.body.classList.remove('wb'); document.querySelectorAll('.w.on').forEach(x => x.classList.remove('on')); }
-function playStory() {
-  const st = curStory(); if (!st) return;
-  if (speech.synth) {
-    speech.synth.cancel();
-    st.sents.forEach(([de], i) => {
-      const u = new SpeechSynthesisUtterance(de); u.lang = 'de-DE'; if (speech.voice) u.voice = speech.voice; u.rate = S.settings.rate || 0.9;
-      u.onstart = () => { document.querySelectorAll('.sent.cur').forEach(x => x.classList.remove('cur')); const el = document.querySelector(`[data-si="${i}"]`); if (el) { el.classList.add('cur'); el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } };
-      u.onend = () => { if (i === st.sents.length - 1) document.querySelectorAll('.sent.cur').forEach(x => x.classList.remove('cur')); };
-      speech.synth.speak(u);
-    });
-  } else speak(st.sents.map(x => x[0]).join(' '));
+function hideWord() { const bar = $('#wordbar'); if (bar) bar.hidden = true; const gl = $('#hkgl'); if (gl) gl.hidden = true; document.body.classList.remove('wb'); document.querySelectorAll('.w.on').forEach(x => x.classList.remove('on')); }
+/* --- oynatıcı --- */
+function hkRate() { return (S.settings.rate || 0.9) * (reader ? reader.rate : 1); }
+function hkPlayerHtml() {
+  const st = curStory(), n = st.sents.length, p = reader.playing;
+  return `<button class="hk-pb" data-act="hkplay" aria-label="${p ? 'Duraklat' : 'Hikayeyi dinle'}">${p ? '❚❚' : '▶'}</button>
+    <div class="hk-pl"><b>Hikaye</b><span>${reader.pi + 1} / ${n}</span></div>
+    <div class="hk-bar"><i style="width:${Math.round(100 * (reader.pi + (p || reader.hl ? 1 : 0)) / n)}%"></i></div>
+    <button class="hk-pb s${reader.rate !== 1 ? ' on' : ''}" data-act="hkrate" aria-label="Okuma hızı">${reader.rate === 1 ? '1x' : '0.75x'}</button>
+    <button class="hk-pb s${reader.loop ? ' on' : ''}" data-act="hkloop" aria-pressed="${reader.loop}" aria-label="Sürekli tekrar">↻</button>
+    <button class="hk-pb s c" data-act="hksent" aria-label="Bu cümleyi dinle">Cümle</button>`;
 }
-function stopStory() { if (speech.synth) speech.synth.cancel(); if (speech.tts) try { speech.tts.stop(); } catch (e) {} document.querySelectorAll('.sent.cur').forEach(x => x.classList.remove('cur')); }
+function hkPaint() {
+  const el = $('#hkpl'); if (el && reader) el.innerHTML = hkPlayerHtml();
+  document.querySelectorAll('.sent.cur').forEach(x => x.classList.remove('cur'));
+  if (reader && (reader.playing || reader.hl)) { const e = document.querySelector(`.sent[data-si="${reader.pi}"]`); if (e) e.classList.add('cur'); }
+}
+function hkSpeakAt(i, chain, cont) {
+  const st = curStory(); if (!st) return;
+  reader.pi = i; reader.hl = true; const tok = ++reader.tok;
+  if (!speech.synth) {
+    if (speech.tts) speech.tts.speak(chain ? st.sents.slice(i).map(x => x[0]).join(' ') : st.sents[i][0], { language: 'de', rate: Math.min(1.5, Math.max(0.7, hkRate())) }).catch(() => {});
+    else toast('Bu cihazda seslendirme yok. Sayfayı Chrome veya Safari ile açmayı deneyin.');
+    reader.playing = false; hkPaint(); return;
+  }
+  if (!cont) speech.synth.cancel();
+  const u = new SpeechSynthesisUtterance(st.sents[i][0]); u.lang = 'de-DE'; if (speech.voice) u.voice = speech.voice; u.rate = hkRate();
+  u.onstart = () => { if (!reader || reader.tok !== tok) return; hkPaint(); const e = document.querySelector(`.sent[data-si="${i}"]`); if (e) e.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); };
+  u.onend = () => {
+    if (!reader || reader.tok !== tok) return;
+    if (!chain || !reader.playing) { reader.playing = false; hkPaint(); return; }
+    if (i + 1 < st.sents.length) hkSpeakAt(i + 1, true, true);
+    else if (reader.loop) hkSpeakAt(0, true, true);
+    else { reader.playing = false; reader.hl = false; reader.pi = 0; hkSet(st.id, { read: 1 }); hkPaint(); }
+  };
+  speech.synth.speak(u); hkPaint();
+}
+function stopStory() { if (reader) { reader.playing = false; reader.hl = false; reader.tok++; } if (speech.synth) speech.synth.cancel(); if (speech.tts) try { speech.tts.stop(); } catch (e) {} document.querySelectorAll('.sent.cur').forEach(x => x.classList.remove('cur')); }
 function wordsHtml(de) { return de.split(/(\s+)/).map(t => /\p{L}/u.test(t) ? `<button class="w">${esc(t)}</button>` : t).join(''); }
+/* --- yardımcılar --- */
+function hkStar(s, tag) { return esc(s).replace(/\*([^*]+)\*/g, `<${tag}>$1</${tag}>`); }
+function hkArt(de) { const m = /^(der|die|das) (.+)$/.exec(de); return m ? `<span class="hk-${m[1]}">${m[1]}</span> ${esc(m[2])}` : esc(de); }
+function hkStartQuiz() {
+  const st = curStory(), H = hkOf(st);
+  const cz = shuffle(H.cz.slice()).slice(0, 2).map(c => { const de = c.s.replace(/[{}]/g, ''), s = st.sents.find(x => x[0] === de); return { k: 'c', s: c.s, de, tr: s ? s[1] : '', a: c.a, opts: shuffle(c.opts.slice()), ans: null }; });
+  const qs = shuffle(st.qs.slice()).slice(0, 4 - cz.length).map(q => ({ k: 'q', s: q.q, a: q.opts[q.ok], opts: shuffle(q.opts.slice()), ans: null }));
+  const items = shuffle([...cz, ...qs]);
+  reader.q = { items, i: 0, ok: 0, n: items.length };
+}
+function hkQuizHtml(st) {
+  const Q = reader.q;
+  if (Q.i >= Q.items.length) {
+    const full = Q.ok === Q.n;
+    return `<section class="sheet hk-fin"><p class="hk-big">${full ? '🎉' : Q.ok >= Q.n / 2 ? '👍' : '💪'}</p><b>${Q.ok} / ${Q.n} ilk denemede doğru</b>
+      <p class="muted small">${full ? 'Harika! Hikayeyi çok iyi anladın.' : 'Yanlış cevapladığın soruları sonunda doğru yaptın. İstersen hikayeyi bir kez daha oku.'}</p></section>
+      <div class="hk-row2"><button class="btn hk-btn" data-act="hkqre">↺ Tekrar çöz</button><button class="btn primary hk-btn" data-hktab="k">Kelimeler →</button></div>`;
+  }
+  const it = Q.items[Q.i], done = it.ans != null, right = done && it.opts[it.ans] === it.a, tot = Q.items.length;
+  const q = it.k === 'c' ? esc(it.s).replace(/\{[^}]+\}/, `<span class="hk-gap">${done ? esc(it.a) : '&nbsp;'}</span>`) : esc(it.s);
+  const no = Q.items.slice(0, Q.i + 1).filter(x => !x.re).length;
+  return `<div class="hk-prog"><span>${it.re ? '↺ Tekrar' : `Soru ${no} / ${Q.n}`}</span><div class="hk-pbar"><i style="width:${Math.round(100 * Q.i / tot)}%"></i></div><span>✓ ${Q.ok}</span></div>
+    <section class="sheet hk-qs"><div class="hk-kind">${it.k === 'c' ? 'Boşluğu doldur' : 'Anladın mı?'}</div>
+      <p class="hk-q"${it.k === 'c' ? ' lang="de"' : ''}>${q}</p>
+      ${done && it.k === 'c' && canSpeak() ? `<button class="hk-say" data-say="${esc(it.de)}">🔊 Cümleyi dinle</button>` : ''}</section>
+    <div class="hk-opts">${it.opts.map((o, k) => `<button data-hkans="${k}" class="${done ? (o === it.a ? 'right' : k === it.ans ? 'wrong' : '') : ''}" ${done ? 'disabled' : ''}${it.k === 'c' ? ' lang="de"' : ''}>${esc(o)}</button>`).join('')}</div>
+    ${done ? `<div class="hk-fb ${right ? 'ok' : 'no'}"><b>${right ? '✓ Doğru!' : '✗ Doğru cevap: ' + esc(it.a)}</b>${it.k === 'c' && it.tr ? `„${esc(it.tr)}“` : right ? '' : 'Bu soru sonda bir kez daha gelecek.'}</div>
+      <button class="btn primary wide hk-btn" data-act="hkqnext">${Q.i + 1 < tot ? 'Sonraki soru →' : 'Sonucu gör →'}</button>` : ''}`;
+}
+function hkWordsHtml(st) {
+  const H = hkOf(st), stt = storyStat(st.id) || {}, kn = stt.kw || {};
+  if (!H.kw.length) return `<div class="sheet empty">Bu hikaye için kelime listesi yok.</div>`;
+  const K = reader.kc;
+  if (K) {
+    if (K.i >= K.list.length) return `<section class="sheet hk-fin"><p class="hk-big">🗂</p><b>Kart turu bitti</b><p class="muted small">${hkKnownN(st)} / ${H.kw.length} kelimeyi biliyorsun.</p></section>
+      <div class="hk-row2"><button class="btn hk-btn" data-act="hkkc">↺ Yeniden</button><button class="btn primary hk-btn" data-hktab="g">Gramer →</button></div>
+      <button class="btn wide" data-act="hkkend">Kelime listesine dön</button>`;
+    const w = H.kw[K.list[K.i]];
+    return `<div class="hk-prog"><span>${K.i + 1} / ${K.list.length}</span><div class="hk-pbar"><i style="width:${Math.round(100 * K.i / K.list.length)}%"></i></div><button class="hk-x" data-act="hkkend" aria-label="Kart turunu bitir">✕</button></div>
+      <section class="sheet hk-card"><span class="hk-lvb ${w.lv}">${w.lv}</span><b lang="de">${hkArt(w.de)}</b><small>${esc(w.ty)}</small>
+        ${K.show ? `<p class="hk-ctr">${esc(w.tr)}</p>${w.pp ? `<p class="muted small" lang="de">Perfekt: ${esc(w.pp)}</p>` : ''}` : '<p class="muted small">Anlamını hatırlamaya çalış, sonra kartı çevir.</p>'}
+        ${canSpeak() ? `<button class="hk-say" data-say="${esc(w.de)}">🔊 Dinle</button>` : ''}</section>
+      ${K.show ? `<div class="hk-row2"><button class="btn hk-btn" data-act="hkkno">↺ Tekrar sor</button><button class="btn primary hk-btn" data-act="hkkyes">✓ Biliyorum</button></div>` : `<button class="btn primary wide hk-btn" data-act="hkkshow">Kartı çevir</button>`}`;
+  }
+  const have = new Set(allSentences().map(s => s.de.trim().toLowerCase()));
+  return `<button class="btn primary wide hk-btn" data-act="hkkc">🗂 Anahtar kelimeleri hatırla · ${H.kw.length} kart →</button>
+    <div class="hk-wl">${H.kw.map((w, i) => { const has = have.has(w.de.toLowerCase());
+      return `<div class="hk-kw"><div class="m"><span class="hk-lvb ${w.lv}">${w.lv}</span><b lang="de">${hkArt(w.de)}</b> <small>· ${esc(w.ty)}${w.pp ? ` · <span lang="de">${esc(w.pp)}</span>` : ''}</small><p>${esc(w.tr)}${kn[w.de] ? ' <span class="hk-ok">✓ biliyorum</span>' : ''}</p></div>
+        <div class="b">${canSpeak() ? `<button class="hk-ib" data-say="${esc(w.de)}" aria-label="Dinle">🔊</button>` : ''}<button class="hk-ib add${has ? ' on' : ''}" data-hkadd="${i}" aria-label="${has ? 'Kartlarında var' : 'Kartlarıma ekle'}">${has ? '✓' : '＋'}</button></div></div>`; }).join('')}</div>
+    <p class="muted small">＋ ile kelimeyi kendi kartlarına eklersin; tekrar listesinde çıkar.</p>`;
+}
+function hkGramHtml(st) {
+  const G = hkOf(st).g, g = reader.g, stt = storyStat(st.id) || {};
+  if (!G || !G.t) return `<div class="sheet empty">Bu hikaye için gramer kartı yok.</div>`;
+  const exPlain = G.ex.replace(/\*/g, '');
+  let mini;
+  if (g.i >= G.q.length) mini = `<div class="hk-mini done"><b>✓ Mini alıştırma bitti · ${g.ok} / ${G.q.length} doğru</b><button class="btn hk-btn" data-act="hkgre">↺ Tekrar</button></div>`;
+  else {
+    const q = G.q[g.i], done = g.ans != null, right = done && q.opts[g.ans] === q.a;
+    mini = `<div class="hk-mini"><b>Mini alıştırma · ${g.i + 1}/${G.q.length}</b>
+      <p class="ms" lang="de">${esc(q.s).replace('___', `<span class="hk-gap">${done ? esc(q.a) : '&nbsp;'}</span>`)}</p>
+      <div class="mo">${q.opts.map((o, k) => `<button data-hkgans="${k}" lang="de" class="${done ? (o === q.a ? 'right' : k === g.ans ? 'wrong' : '') : ''}" ${done ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>
+      ${done ? `<p class="hk-mfb ${right ? 'ok' : 'no'}"><b>${right ? '✓ Doğru!' : '✗ Doğrusu: ' + esc(q.a)}</b> ${esc(q.tr)}</p><button class="btn primary wide hk-btn" data-act="hkgnext">${g.i + 1 < G.q.length ? 'Sonraki →' : 'Bitir ✓'}</button>` : ''}</div>`;
+  }
+  return `<section class="hk-gcard"><div class="gh">${esc(G.t)}${stt.gram ? ' <span>✓</span>' : ''}</div>
+      <div class="gs"><h4>Hikayeden örnek</h4><p class="ex" lang="de">${hkStar(G.ex, 'u')}</p>${canSpeak() ? `<button class="hk-say" data-say="${esc(exPlain)}">🔊 Örneği dinle</button>` : ''}</div>
+      <div class="gs"><h4>Açıklama</h4><p>${hkStar(G.tx, 'b')}</p>
+        ${G.fm.length ? `<div class="hk-form" lang="de">${G.fm.map(x => x[0] === '*' ? `<span class="v">${esc(x.slice(1))}</span>` : `<span>${esc(x)}</span>`).join('')}</div>` : ''}</div></section>
+    ${mini}`;
+}
+function hkStepsHtml(s) {
+  const t = storyStat(s.id) || {}, H = hkOf(s), kn = hkKnownN(s);
+  return `<span class="hk-steps"><i class="${t.read ? 'on' : ''}">📖${t.read ? ' Okundu' : ''}</i><i class="${t.total ? 'on' : ''}">🎯${t.total ? ` ${t.score}/${t.total}` : ''}</i><i class="${H.kw.length && kn === H.kw.length ? 'on' : ''}">🗂${kn ? ` ${kn}/${H.kw.length}` : ''}</i><i class="${t.gram ? 'on' : ''}">📐</i></span>`;
+}
 function viewStories() {
   const st = curStory();
   if (st) {
-    const stat = storyStat(st.id);
-    const sents = st.sents.map(([de, tr], i) => {
-      const open = reader.all || reader.open.has(i);
-      return `<div class="sent" data-si="${i}"><p class="de" lang="de">${wordsHtml(de)} <button class="tbtn" data-st="${i}" aria-expanded="${open}" aria-label="Çeviri">TR</button></p>
-        ${open ? `<div class="trow"><p class="tr">${esc(tr)}</p><div class="row">${canSpeak() ? `<button class="mini" data-say="${esc(de)}">${ICON.play} Dinle</button>` : ''}<button class="mini" data-sadd="${i}">${ICON.plus} Kartlarıma ekle</button></div></div>` : ''}</div>`;
-    }).join('');
-    const qs = st.qs.map((q, qi) => `<div class="q"><p><b>${qi + 1}.</b> ${esc(q.q)}</p><div class="opts">${q.opts.map((o, oi) => {
-      let cls = reader.ans[qi] === oi ? ' sel' : '';
-      if (reader.checked) cls = oi === q.ok ? ' right' : (reader.ans[qi] === oi ? ' wrong' : '');
-      return `<button class="opt${cls}" data-sq="${qi}:${oi}" ${reader.checked ? 'disabled' : ''}>${esc(o)}</button>`;
-    }).join('')}</div></div>`).join('');
-    const score = st.qs.reduce((n, q, i) => n + (reader.ans[i] === q.ok ? 1 : 0), 0);
-    return `<div class="row"><button class="iconbtn" data-act="sback" aria-label="Hikaye listesine dön">${ICON.back}</button><span class="chip">${st.level}</span><span class="muted small">${st.words} kelime · ${st.sents.length} cümle</span></div>
-      <div><h3 class="stitle" lang="de">${esc(st.title)}</h3><p class="muted">${esc(st.titleTr)}</p></div>
-      <div class="row">${canSpeak() ? `<button class="btn" data-act="splay">${ICON.play} Tamamını dinle</button><button class="btn" data-act="sstop">Durdur</button>` : ''}<button class="btn" data-act="strall">${reader.all ? 'Çevirileri gizle' : 'Tüm çevirileri göster'}</button></div>
-      <p class="muted small">Bilmediğin kelimeye dokun, anlamı altta çıkar. Önce kendin anlamaya çalış, sonra cümlenin yanındaki <b>TR</b>'ye dokun.</p>
-      <section class="sheet story">${sents}</section>
-      <section class="sheet stack"><h2 style="margin:0">Anladın mı?</h2>${qs}
-        ${reader.checked ? `<p class="score ${score === st.qs.length ? 'good' : score ? 'mid' : 'bad'}" style="align-self:flex-start">${score} / ${st.qs.length} doğru</p><div class="row"><button class="btn" data-act="sretry">Tekrar dene</button><button class="btn primary" data-act="sback">Hikayelere dön</button></div>`
-          : `<button class="btn primary wide" data-act="scheck" ${Object.keys(reader.ans).length < st.qs.length ? 'disabled' : ''}>Cevapları kontrol et</button>`}
-        ${stat && stat.read && !reader.checked ? `<p class="muted small">Daha önce okudun: ${stat.score}/${stat.total} doğru.</p>` : ''}
-      </section>`;
+    const stt = storyStat(st.id) || {}, H = hkOf(st), tb = reader.tab;
+    const tabs = [['h', 'Hikaye', stt.read], ['s', 'Sınav', stt.total], ['k', 'Kelimeler', H.kw.length && hkKnownN(st) === H.kw.length], ['g', 'Gramer', stt.gram]];
+    let body = '';
+    if (tb === 'h') {
+      const sents = st.sents.map(([de, tr], i) => {
+        const open = reader.all || reader.open.has(i), cur = (reader.playing || reader.hl) && reader.pi === i;
+        return `<div class="sent${cur ? ' cur' : ''}" data-si="${i}"><p class="de" lang="de">${wordsHtml(de)} <button class="tbtn" data-st="${i}" aria-expanded="${open}" aria-label="Çeviri">TR</button></p>
+          ${open ? `<div class="trow"><p class="tr">${esc(tr)}</p><div class="row">${canSpeak() ? `<button class="mini" data-say="${esc(de)}">${ICON.play} Dinle</button>` : ''}<button class="mini" data-sadd="${i}">${ICON.plus} Kartlarıma ekle</button></div></div>` : ''}</div>`;
+      }).join('');
+      body = `<div class="hk-hint"><span class="muted small">Bilmediğin kelimeye dokun. Önce kendin anlamaya çalış, sonra <b>TR</b>'ye dokun.</span><button class="mini" data-act="strall">${reader.all ? 'Çevirileri gizle' : 'Tüm çeviriler'}</button></div>
+        <section class="sheet story hk-read hk-fs${S.settings.hfs || 0}">${sents}</section>
+        <button class="btn primary wide hk-btn" data-act="hkread">${stt.read ? '✓ Okundu · ' : 'Okudum · '}Sınava geç →</button>
+        ${canSpeak() ? `<div class="hk-player" id="hkpl">${hkPlayerHtml()}</div>` : ''}`;
+    } else if (tb === 's') { if (!reader.q) hkStartQuiz(); body = hkQuizHtml(st); }
+    else if (tb === 'k') body = hkWordsHtml(st);
+    else body = hkGramHtml(st);
+    return `<div class="hk-top"><button class="iconbtn" data-act="sback" aria-label="Hikaye listesine dön">${ICON.back}</button><span class="chip">${st.level}</span>
+        <span class="hk-tools"><button class="hk-learn${stt.learned ? ' on' : ''}" data-act="hklearn" aria-pressed="${!!stt.learned}">✓ Öğrenildi</button><button class="hk-ib" data-act="hkfs" aria-label="Yazı boyutu">Aa</button><button class="hk-ib" data-act="hkfav" aria-pressed="${!!stt.fav}" aria-label="Favorilere ekle">${stt.fav ? '❤️' : '🤍'}</button></span></div>
+      <div><h3 class="stitle" lang="de">${esc(st.title)}</h3><p class="muted" style="margin:0">${esc(st.titleTr)} · ${st.words} kelime · ${st.sents.length} cümle</p></div>
+      <div class="hk-sticky"><div class="hk-tabs" role="tablist">${tabs.map(([k, l, ok]) => `<button role="tab" data-hktab="${k}" aria-selected="${tb === k}">${l}${ok ? '<small> ✓</small>' : ''}</button>`).join('')}</div><div class="hk-gl" id="hkgl" role="status" hidden></div></div>
+      ${body}`;
   }
-  const list = STORIES.filter(s => inLevel(s.deck));
+  const list = STORIES.filter(s => inLevel(s.deck) && (!hkFavOnly || (storyStat(s.id) || {}).fav));
   const readN = STORIES.filter(s => storyStat(s.id) && storyStat(s.id).read).length;
-  return `<div><h3>Hikayeler</h3><p class="muted small">Seviyene göre kısa hikayeler. ${readN} / ${STORIES.length} okundu.</p></div>
+  return `<div><h3>Hikayeler</h3><p class="muted small">Her hikaye 4 adımda çalışılır: oku ve dinle → sınav → kelimeler → gramer. ${readN} / ${STORIES.length} okundu.</p></div>
     ${levelButtons(STORIES)}
-    ${list.length ? `<ul class="slist">${list.map(s => { const stt = storyStat(s.id);
+    <div class="hk-flt"><button class="hk-chip${hkFavOnly ? ' on' : ''}" data-act="hkfavf" aria-pressed="${hkFavOnly}">❤️ Favoriler</button></div>
+    ${list.length ? `<ul class="slist hk-list">${list.map(s => { const t = storyStat(s.id) || {};
       return `<li><button data-story="${s.id}"><span class="de" lang="de">${esc(s.title)}</span><span class="tr">${esc(s.titleTr)} · ${s.words} kelime</span>
-        <span class="meta"><span class="chip">${s.level}</span>${stt && stt.read ? `<span class="chip mature">Okundu ${stt.score}/${stt.total}</span>` : '<span class="chip new">Yeni</span>'}</span></button></li>`; }).join('')}</ul>`
-      : `<div class="sheet empty">Bu seviyede hikaye yok. Başka bir seviye seç.</div>`}`;
+        <span class="meta"><span class="chip">${s.level}</span>${t.fav ? '<span aria-label="Favori">❤️</span>' : ''}</span>${hkStepsHtml(s)}${t.learned ? '<span class="hk-lrn">✓ Öğrenildi</span>' : ''}</button></li>`; }).join('')}</ul>`
+      : `<div class="sheet empty">${hkFavOnly ? 'Bu seviyede favori hikaye yok. Hikayede 🤍 işaretine dokunarak favorilere ekleyebilirsin.' : 'Bu seviyede hikaye yok. Başka bir seviye seç.'}</div>`}`;
+}
+function hkHandle(t, a) {
+  if (a === 'hkfavf') { hkFavOnly = !hkFavOnly; render(); return true; }
+  if (!reader) return false;
+  const st = curStory(); if (!st) return false;
+  const top = () => { const h = $('.hk-sticky'); const m = $('#main'); if (h && m && m.scrollTop > h.offsetTop) m.scrollTop = h.offsetTop - 4; };
+  if (t.dataset.hktab) { stopStory(); hideWord(); reader.tab = t.dataset.hktab; render(); top(); return true; }
+  if (t.dataset.hkans !== undefined) {
+    const Q = reader.q, it = Q && Q.items[Q.i]; if (!it || it.ans != null) return true;
+    it.ans = +t.dataset.hkans;
+    if (it.opts[it.ans] === it.a) { if (!it.re) Q.ok++; } else Q.items.push({ ...it, ans: null, re: true, opts: shuffle(it.opts.slice()) });
+    render(); return true;
+  }
+  if (t.dataset.hkgans !== undefined) {
+    const g = reader.g, q = hkOf(st).g.q[g.i]; if (!q || g.ans != null) return true;
+    g.ans = +t.dataset.hkgans; if (q.opts[g.ans] === q.a) g.ok++; render(); return true;
+  }
+  if (t.dataset.hkadd !== undefined) {
+    const w = hkOf(st).kw[+t.dataset.hkadd]; if (!w) return true;
+    const r = addSentences([[w.tr, w.de]], st.level + ' · Hikaye kelimeleri'); toast(r.added ? 'Kartlarına eklendi' : 'Bu kelime zaten kartlarında'); render(); return true;
+  }
+  if (!a) return false;
+  const R = reader;
+  switch (a) {
+    case 'hkplay': if (R.playing) { R.playing = false; R.tok++; if (speech.synth) speech.synth.cancel(); hkPaint(); } else { R.playing = true; hideWord(); hkSpeakAt(R.pi, true); } return true;
+    case 'hkrate': R.rate = R.rate === 1 ? 0.75 : 1; if (R.playing) hkSpeakAt(R.pi, true); else hkPaint(); return true;
+    case 'hkloop': R.loop = !R.loop; hkPaint(); return true;
+    case 'hksent': { const i = R.sel != null ? R.sel : R.pi; R.sel = null; R.playing = false; hkSpeakAt(i, false); return true; }
+    case 'hkread': stopStory(); hideWord(); hkSet(st.id, { read: 1 }); R.tab = 's'; render(); top(); return true;
+    case 'hkfs': S.settings.hfs = ((S.settings.hfs || 0) + 1) % 3; save(); render(); return true;
+    case 'hkfav': { const f = !(storyStat(st.id) || {}).fav; hkSet(st.id, { fav: f ? 1 : 0 }); render(); toast(f ? 'Favorilere eklendi' : 'Favorilerden çıkarıldı'); return true; }
+    case 'hklearn': { const f = !(storyStat(st.id) || {}).learned; hkSet(st.id, { learned: f ? 1 : 0 }); render(); toast(f ? 'Öğrenildi olarak işaretlendi' : 'İşaret kaldırıldı'); return true; }
+    case 'hkqnext': { const Q = R.q; Q.i++; if (Q.i >= Q.items.length) hkSet(st.id, { read: 1, score: Q.ok, total: Q.n, at: Date.now() }); render(); top(); return true; }
+    case 'hkqre': hkStartQuiz(); render(); top(); return true;
+    case 'hkkc': R.kc = { list: shuffle(hkOf(st).kw.map((_, i) => i)), i: 0, show: false }; render(); top(); return true;
+    case 'hkkshow': { R.kc.show = true; const w = hkOf(st).kw[R.kc.list[R.kc.i]]; render(); if (w && canSpeak()) speak(w.de); return true; }
+    case 'hkkyes': { const w = hkOf(st).kw[R.kc.list[R.kc.i]]; const kw = Object.assign({}, (storyStat(st.id) || {}).kw || {}); kw[w.de] = 1; hkSet(st.id, { kw }); R.kc.i++; R.kc.show = false; render(); return true; }
+    case 'hkkno': R.kc.list.push(R.kc.list[R.kc.i]); R.kc.i++; R.kc.show = false; render(); return true;
+    case 'hkkend': R.kc = null; render(); top(); return true;
+    case 'hkgnext': { const G = hkOf(st).g; R.g.i++; R.g.ans = null; if (R.g.i >= G.q.length) hkSet(st.id, { gram: 1, gok: R.g.ok }); render(); return true; }
+    case 'hkgre': R.g = { i: 0, ans: null, ok: 0 }; render(); return true;
+  }
+  return false;
 }
 
 /* ---------- grammar lessons ---------- */
@@ -6896,7 +7144,7 @@ function viewStats() {
   <section class="sheet">
     <h2>Öğren</h2>
     <p>${LESSONS.filter(l => lessonStat(l.id)).length} / ${LESSONS.length} gramer dersi tamamlandı.</p>
-    <p>${STORIES.filter(s => storyStat(s.id) && storyStat(s.id).read).length} / ${STORIES.length} hikaye okundu.${(() => { const r = Object.values(S.stories || {}); const a = r.reduce((n, x) => n + x.score, 0), b = r.reduce((n, x) => n + x.total, 0); return b ? ` Anlama sorularında ${a}/${b} doğru.` : ''; })()}</p>
+    <p>${STORIES.filter(s => storyStat(s.id) && storyStat(s.id).read).length} / ${STORIES.length} hikaye okundu.${(() => { const r = Object.values(S.stories || {}); const a = r.reduce((n, x) => n + (x.score || 0), 0), b = r.reduce((n, x) => n + (x.total || 0), 0); return b ? ` Hikaye sınavlarında ${a}/${b} doğru.` : ''; })()}</p>
   </section>
   <section class="sheet">
     <h2>Kelime oyunu</h2>
@@ -7044,7 +7292,7 @@ document.addEventListener('click', e => {
 });
 /* ---------- events ---------- */
 document.addEventListener('click', e => {
-  if (!e.target.closest('#wordbar') && !e.target.closest('.w') && !$('#wordbar').hidden) hideWord();
+  if (!e.target.closest('#wordbar') && !e.target.closest('#hkgl') && !e.target.closest('.w') && (!$('#wordbar').hidden || ($('#hkgl') && !$('#hkgl').hidden))) hideWord();
   if (e.target.closest('[data-tapreveal]') && !e.target.closest('a,button')) { reveal(); return; }
   { const gz = e.target.closest('[data-go]'); if (gz && !e.target.closest('a') && (!e.target.closest('button') || e.target.closest('button') === gz || e.target.closest('button').dataset.go)) { tab = (e.target.closest('button') && e.target.closest('button').dataset.go) || gz.dataset.go; render(); $('#main').scrollTop = 0; return; } }
   const t = e.target.closest('button,[data-edit]'); if (!t) return;
@@ -7053,6 +7301,7 @@ document.addEventListener('click', e => {
   if (insaHandle(t, t.dataset.act)) return;
   if (polHandle(t, t.dataset.act)) return;
   if (onekHandle(t, t.dataset.act)) return;
+  if (hkHandle(t, t.dataset.act)) return;
   if (t.dataset.gde || t.dataset.gtr) { gameTap(t); return; }
   if (t.classList.contains('w')) { showWord(t); return; }
   if (t.dataset.learn) { learnSub = t.dataset.learn; reader = null; lesson = null; render(); return; }
@@ -7101,7 +7350,6 @@ document.addEventListener('click', e => {
   else if (a === 'lcheck') { const L = curLesson(); lesson.checked = true; const sc = L.quiz.reduce((n, q, i) => n + (lesson.ans[i] === q.a ? 1 : 0), 0); S.lessons = S.lessons || {}; S.lessons[L.id] = { score: sc, total: L.quiz.length, at: Date.now() }; save(); render(); }
   else if (a === 'lpractice') { const L = curLesson(); startPractice(lessonSentences(L).ids, 'Gramer: ' + L.title); }
   else if (a === 'sback') { stopStory(); hideWord(); reader = null; render(); $('#main').scrollTop = 0; }
-  else if (a === 'splay') playStory();
   else if (a === 'sstop') stopStory();
   else if (a === 'wclose') hideWord();
   else if (a === 'strall') { reader.all = !reader.all; reader.open.clear(); render(); }
