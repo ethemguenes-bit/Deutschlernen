@@ -2,7 +2,7 @@
 // Bu dosya rehber.html'deki ana koddan önce yüklenir; D, bar, say, store … yalnız işlevlerin içinde kullanılır.
 const SNV_SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
 const SNV_KEYS = { a: ['briefe'], b2: ['b2briefe', 'beruf'], c1: ['c1briefe'] };
-const SNV_LVL = { a: { ad: 'A1–B1', min: 30, w: 80 }, b2: { ad: 'B2', min: 30, w: 150 }, c1: { ad: 'C1', min: 60, w: 200 } };
+const SNV_LVL = { a: { ad: 'A1–B1 · DTZ', min: 30, w: 0 }, b2: { ad: 'B2', min: 30, w: 150 }, c1: { ad: 'C1', min: 60, w: 200 } };
 const SNV_TESTS = (() => { const out = []; let t = null, x = null;
   for (const raw of (window.SINAV_B1 || '').split('\n')) { const l = raw.trim(); if (!l) continue;
     if (l[0] === '=') { const p = l.slice(1).split('|'); t = { id: p[0], ad: p[1], h: [], l: [] }; out.push(t); }
@@ -45,7 +45,8 @@ function snvCheck(text, kind, target) {
   const w = snvWords(text), low = w.map(x => x.toLowerCase()), has = a => a.some(x => low.includes(x)), out = [];
   const lines = text.split('\n').map(l => l.trim()).filter(Boolean), first = lines[0] || '', tail = lines.slice(-3).join('\n');
   const add = (ok, t, tip) => out.push({ ok, t, tip: ok ? '' : tip });
-  add(w.length >= target * 0.9, `Uzunluk: ${w.length} kelime`, `Hedef yaklaşık ${target} kelime. Bir neden, bir örnek veya bir soru daha ekle.`);
+  if (target) add(w.length >= target * 0.9, `Uzunluk: ${w.length} kelime`, `Hedef yaklaşık ${target} kelime. Bir neden, bir örnek veya bir soru daha ekle.`);
+  else add(true, `Uzunluk: ${w.length} kelime · DTZ'de kelime sınırı yok; görevdeki 4 maddenin hepsini işle.`, '');
   if (kind === 'formell' || kind === 'informell') {
     const hi = /^(Sehr geehrte[rns]?|Liebe[rs]?|Hallo|Hi|Guten Tag)\s/i.test(first);
     add(hi, 'Hitap var', kind === 'formell' ? 'Sehr geehrte Damen und Herren, veya Sehr geehrte Frau … ile başla.' : 'Liebe … / Lieber … / Hallo …, ile başla.');
@@ -77,7 +78,7 @@ const snvSample = b => `<div class="paper">${b.secs.flatMap(s => s.lines).map(([
 function snvEditor(b, d, target) {
   const lvl = snvLvlOf(d.key || 'briefe');
   return `<div class="task"><b>Görev</b>${esc(b.b)}<br><small>${b.a === 'formell' ? 'Resmî mektup (Sie)' : b.a === 'informell' ? 'Samimi mektup (du)' : esc(b.a)}</small></div>
-    <div class="snvtop"><b class="selft" data-snvtimer>${snvFmt(Math.round((d.end - Date.now()) / 1000))}</b><span id="snvn">${snvWords(d.text).length} / ${target} kelime</span></div>
+    <div class="snvtop"><b class="selft" data-snvtimer>${snvFmt(Math.round((d.end - Date.now()) / 1000))}</b><span id="snvn">${snvWords(d.text).length}${target ? ' / ' + target : ''} kelime</span></div>
     <textarea id="snvtext" lang="de" rows="13" spellcheck="false" autocomplete="off" autocorrect="off" aria-label="Mektubun" placeholder="Mektubunu buraya yaz …">${esc(d.text)}</textarea>
     <div class="snvkeys" role="group" aria-label="Almanca harfler">${[...'äöüßÄÖÜ'].map(c => `<button class="btn" data-snv="key:${c}" lang="de">${c}</button>`).join('')}</div>
     <details class="card pad"><summary>İpucu: hazır kalıplar</summary>${(lvl === 'a' ? D.briefRed : lvl === 'b2' ? D.b2red : D.c1red).map(g => `<p class="snvred"><b>${esc(g.tr || g.title)}</b>${g.items.slice(0, 4).map(x => `<span lang="de">${esc(x[0])}</span>`).join('')}</p>`).join('')}</details>`;
@@ -85,7 +86,7 @@ function snvEditor(b, d, target) {
 /* ---------- Tek mektup ---------- */
 function snvYaz(key, i) {
   const b = D[key][i], L = SNV_LVL[snvLvlOf(key)], d = store.get('yaz', null), mine = d && d.key === key && d.i === i;
-  if (!mine) return bar('Mektup yaz', L.ad) + `<main class="wrap stack"><div class="card pad stack"><h3 style="margin:0">${esc(b.tr)}</h3><p style="margin:0">${L.min} dakikan var. Yaklaşık ${L.w} kelime yaz, sonra örnek mektupla karşılaştır. Süre dolsa da yazmaya devam edebilirsin.</p>
+  if (!mine) return bar('Mektup yaz', L.ad) + `<main class="wrap stack"><div class="card pad stack"><h3 style="margin:0">${esc(b.tr)}</h3><p style="margin:0">${L.min} dakikan var. ${L.w ? `Yaklaşık ${L.w} kelime yaz` : 'Görevdeki 4 maddenin hepsini işle (kelime sınırı yok)'}, sonra örnek mektupla karşılaştır. Süre dolsa da yazmaya devam edebilirsin.</p>
     ${d && d.text ? '<p class="note" style="margin:0"><b>Dikkat:</b> Başlarsan yarım kalan diğer mektubun silinir.</p>' : ''}${snvBtn(`basla:${key}:${i}`, '▶ Başla', 'pri')}${snvBtn('rastgele', 'Başka görev ver')}</div></main>`;
   return bar('Mektup yaz', b.tr) + `<main class="wrap stack">${snvEditor(b, d, L.w)}${snvBtn('bitir', 'Bitir ve kontrol et', 'pri')}</main>`;
 }
@@ -125,12 +126,12 @@ function snvDeneme(id) {
   const left = k => t[k].reduce((n, x, i) => n + x.qs.filter((q, j) => d.ans[k + i + j] == null).length, 0);
   if (d.st === 0) return head + t.h.map((x, i) => { const p = d.plays[i] || 0; return `<div class="grp">Metin ${i + 1}</div>${canSpeak() ? `<button class="btn pri" data-snv="dinle:${i}" ${p >= 2 ? 'disabled' : ''}>${I.play} ${p >= 2 ? 'İki kez dinledin' : p ? 'Bir kez daha dinle' : 'Dinle (en çok 2 kez)'}</button>` : `<div class="card pad" lang="de">${esc(x.text.join(' '))}</div>`}${snvQs(x, 'h', i, d)}`; }).join('') + snvBtn('ileri', `Okumaya geç${left('h') ? ` · ${left('h')} soru boş` : ''}`, 'pri') + '</main>';
   if (d.st === 1) return head + t.l.map((x, i) => `<div class="grp">${esc(x.title)}</div><div class="card pad snvtxt" lang="de">${x.text.map(p => `<p>${esc(p)}</p>`).join('')}</div>${snvQs(x, 'l', i, d)}`).join('') + snvBtn('ileri', `Yazmaya geç${left('l') ? ` · ${left('l')} soru boş` : ''}`, 'pri') + '</main>';
-  if (d.st === 2) return head + snvEditor(D.briefe[d.bi], d, 80) + snvBtn('ileri', 'Konuşmaya geç', 'pri') + '</main>';
+  if (d.st === 2) return head + snvEditor(D.briefe[d.bi], d, 0) + snvBtn('ileri', 'Konuşmaya geç', 'pri') + '</main>';
   const f = D.bild[d.foto];
   if (d.st === 3) return head + `${fotoFig(f)}<p class="muted" style="margin:0">Fotoğrafı 1 dakika anlat. İstersen sesini kaydet, sonra örnek metinle karşılaştır.</p><div class="selfbox" data-selfbox><button class="btn pri" data-self="${d.foto}">🎤 Anlatmaya başla</button></div>
     <div class="bsec stack"><details class="card pad"><summary>Örnek metin</summary>${f.secs.map(sc => `<ul class="list" style="margin-top:8px">${sc.lines.map(([de, tr]) => phrase(de, tr)).join('')}</ul>`).join('')}</details>
     <div class="grp">Nasıl geçti?</div><div class="chips">${['Zorlandım', 'İdare eder', 'İyi', 'Çok iyi'].map((x, n) => `<button class="chip" data-snv="self:${n + 1}" aria-pressed="${d.self === n + 1}">${x}</button>`).join('')}</div>${snvBtn('ileri', 'Sonucu gör', 'pri')}</div></main>`;
-  const h = snvScore(d, 'h'), l = snvScore(d, 'l'), wrote = !!d.text.trim(), c = snvCheck(d.text, D.briefe[d.bi].a, 80), low = [['Dinleme', h / 6], ['Okuma', l / 6], ['Yazma', wrote ? c.filter(x => x.ok).length / c.length : 0], ['Konuşma', d.self / 4]].sort((a, b) => a[1] - b[1])[0];
+  const h = snvScore(d, 'h'), l = snvScore(d, 'l'), wrote = !!d.text.trim(), c = snvCheck(d.text, D.briefe[d.bi].a, 0), low = [['Dinleme', h / 6], ['Okuma', l / 6], ['Yazma', wrote ? c.filter(x => x.ok).length / c.length : 0], ['Konuşma', d.self / 4]].sort((a, b) => a[1] - b[1])[0];
   return head + `<div class="stats snvres"><div class="stat"><b>${h}/6</b><span>Dinleme</span></div><div class="stat"><b>${l}/6</b><span>Okuma</span></div><div class="stat"><b>${wrote ? c.filter(x => x.ok).length + '/' + c.length : '–'}</b><span>Yazma (biçim)</span></div><div class="stat"><b>${d.self ? d.self + '/4' : '–'}</b><span>Konuşma (senin puanın)</span></div></div>
     <div class="note"><b>Öneri:</b> ${low[1] >= 0.99 ? 'Her bölüm çok iyi. Sıradaki denemeye geç.' : `Önce <b>${low[0]}</b> çalış.`}</div>
     ${['h', 'l'].map(k => t[k].map((x, i) => `<details class="card pad"><summary>${k === 'h' ? 'Dinleme' : 'Okuma'}: ${esc(x.title)}</summary><div class="snvtxt" lang="de" style="margin-top:10px">${x.text.map(p => `<p>${esc(p)}</p>`).join('')}</div>${snvQs(x, k, i, d, true)}</details>`).join('')).join('')}
@@ -229,6 +230,6 @@ document.addEventListener('click', e => {
 document.addEventListener('input', e => {
   if (e.target.id !== 'snvtext') return;
   const k = ROUTE.a === 'deneme' ? 'deneme' : 'yaz', d = store.get(k, null); if (!d) return; d.text = e.target.value; store.set(k, d);
-  const n = $('#snvn'); if (n) n.textContent = `${snvWords(d.text).length} / ${k === 'deneme' ? 80 : SNV_LVL[snvLvlOf(d.key)].w} kelime`;
+  const n = $('#snvn'); if (n) n.textContent = (t => `${snvWords(d.text).length}${t ? ' / ' + t : ''} kelime`)(k === 'deneme' ? 0 : SNV_LVL[snvLvlOf(d.key)].w);
 });
 setInterval(() => { const el = document.querySelector('[data-snvtimer]'); if (!el) return; const d = store.get(ROUTE.a === 'deneme' ? 'deneme' : 'yaz', null); if (!d) return; const s = Math.round((d.end - Date.now()) / 1000); el.textContent = s < 0 ? 'Süre doldu ' + snvFmt(s) : snvFmt(s); el.classList.toggle('done', s < 0); }, 1000);
