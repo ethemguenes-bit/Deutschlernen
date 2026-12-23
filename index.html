@@ -86,8 +86,28 @@ header.top .inner{display:flex;align-items:center;justify-content:space-between;
 @media (max-width:360px){.hchip small{display:none}}
 main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch}
 main .inner{padding-block:18px 28px;display:flex;flex-direction:column;gap:16px}
+/* Bugün çalış */
+.bgcard{background:linear-gradient(140deg,#2440c4,#4a68ee);color:#fff;border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:14px;box-shadow:var(--shadow)}
+.bgtop{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.bgcard h2{margin:0;font-family:var(--f-sent);font-size:26px;line-height:1.2;color:#fff;text-transform:none;letter-spacing:0}.bgcard p{margin:4px 0 0;font-size:14px}
+.bgedit{flex:none;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;min-height:40px}
+.bggo{border:0;border-radius:14px;background:#fff;color:#1b2350;font-weight:700;font-size:18px;min-height:56px}
+.bgcard :focus-visible{outline-color:#fff}
+.bgset{display:flex;flex-direction:column;gap:8px;font-size:13.5px;font-weight:600}
+.bgset .lpills button{background:transparent;border-color:rgba(255,255,255,.55);color:#fff;padding:7px 9px}.bgset .lpills button[aria-pressed="true"]{background:#fff;border-color:#fff;color:#1b2350}
+.bgweek{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,1fr)}
+.bgweek li{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:12px}.bgweek i{width:26px;height:26px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:700}
+.bgweek .on i{background:#fff;color:#2440c4;border-color:#fff}.bgweek .now{font-weight:700}
+.kesfet{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kesfet button{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;align-items:center;text-align:left;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--sheet);color:var(--ink);min-height:72px}
+.kesfet .e{grid-row:1/3;font-size:24px}.kesfet b{font-size:14.5px;line-height:1.25}.kesfet small{font-size:12px;color:var(--ink-soft)}
+.bghead{display:flex;flex-direction:column;gap:8px}.bgph{display:flex;gap:6px;flex-wrap:wrap}.bgph span{font-size:13px;font-weight:600;color:var(--ink-soft);padding:4px 10px;border-radius:999px}.bgph .on{background:var(--accent-bg);color:var(--accent)}
+.bgsub{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--ink-soft)}.bgsub button{min-height:36px}
+.bgimg{width:130px;height:130px;object-fit:cover;border-radius:16px}.bgbtn{min-height:52px}
+.bgheard{display:flex;flex-direction:column;background:var(--amber-bg);color:var(--amber);border-radius:12px;padding:8px 14px;font-size:14px}.bgheard.ok{background:var(--green-bg);color:var(--green)}
+.bgend{text-align:center}.bgend h2{margin:0;font-family:var(--f-sent);font-size:24px;text-transform:none;letter-spacing:0;color:var(--ink)}.bgparty{font-size:44px}.bgstats{display:grid;grid-template-columns:repeat(3,1fr)}.bgstats div{display:flex;flex-direction:column}.bgstats b{font-size:24px}.bgstats span{font-size:13px;color:var(--ink-soft)}
 nav.tabs{flex:none;background:var(--sheet);border-top:1px solid var(--line)}
-nav.tabs .inner{display:grid;grid-template-columns:repeat(5,1fr)}
+nav.tabs .inner{display:grid;grid-template-columns:repeat(4,1fr)}
 .rulebox .rule{font-size:17px;line-height:1.5;margin:0}
 .hl{color:var(--accent);font-weight:700}
 .ig-wrap{overflow-x:auto;margin:0 -4px}
@@ -460,12 +480,54 @@ a.btn{text-decoration:none}
 .lrow{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;padding:12px 14px;min-height:50px;background:var(--sheet);border:1px solid var(--line);border-radius:14px;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;text-align:left}
 .lrow svg{width:16px;height:16px;color:var(--ink-soft);flex:none;vertical-align:middle}
 .lrow:disabled{opacity:.55}
+/* Daha iyi söyle: çalışma kâğıdı, cevaplar mavi tükenmezle */
+@font-face{font-family:'Caveat';font-weight:600;font-display:swap;src:url(fonts/caveat.woff2) format('woff2')}
+:root{--pen:#2533b8}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--pen:#a9b6ff}}
+:root[data-theme="dark"]{--pen:#a9b6ff}
+.dis-pen{font-family:'Caveat','Segoe Print',cursive;font-weight:600;font-style:normal;font-size:27px;line-height:1.05;color:var(--pen)}.dis-pen.red{color:var(--red)}
+.dis-pen.anim{animation:dispen .75s cubic-bezier(.4,0,.5,1) both}@keyframes dispen{from{clip-path:inset(-20% 100% -30% 0)}to{clip-path:inset(-20% -5% -30% 0)}}
+@media (prefers-reduced-motion:reduce){.dis-pen.anim{animation:none}}
+.btn.primary.obtn.dis-go{background:var(--rose);border-color:var(--rose);color:var(--sheet)}
+.dis-hero{display:flex;flex-direction:column;gap:10px}.dis-hero p{margin:0;font-size:14px;line-height:1.5}
+.dis-demo{display:flex;align-items:center;gap:14px;font-size:24px}.dis-demo .dis-ln{flex:0 1 150px}
+.dis-nx{font-style:normal;font-size:11px;font-weight:700;color:var(--rose);background:color-mix(in srgb,var(--rose) 12%,transparent);border-radius:9px;padding:2px 7px}
+.dis-steps{display:flex;gap:6px}.dis-steps button{flex:1 1 auto;min-height:44px;padding:6px 4px;border:1px solid var(--line);border-radius:12px;background:var(--sheet);color:var(--ink-soft);font-weight:700;font-size:13px}
+.dis-steps button[aria-pressed="true"]{border-color:var(--rose);color:var(--rose)}
+.dis-sheet{padding:10px 14px}.dis-top{text-align:center;font-weight:800;font-size:24px;padding:8px 0 6px}.dis-top em{font-style:normal;color:var(--rose)}
+.dis-list{list-style:none;margin:0;padding:0}.dis-list li+li{border-top:1px dashed var(--line)}
+.dis-row{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1.12fr);align-items:center;gap:9px;width:100%;min-height:62px;padding:8px 0;background:none;border:0;text-align:left;color:var(--ink);font:inherit}
+.dis-a{display:flex;gap:6px;min-width:0}.dis-a em{font-style:normal;font-weight:800;color:var(--rose);font-size:16px;line-height:1.25}.dis-a>span{min-width:0}
+.dis-a b{display:block;font-size:17px;line-height:1.2;overflow-wrap:anywhere}.dis-a small{display:block;font-size:12px;color:var(--ink-soft);line-height:1.3;margin-top:2px}
+.dis-ar{width:28px;height:14px;color:var(--rose);flex:none}
+.dis-ln{position:relative;display:flex;flex-wrap:wrap;align-items:flex-end;column-gap:8px;min-height:36px;border-bottom:2px solid var(--ink);padding:0 4px 1px;min-width:0}.dis-ln s{text-decoration-thickness:2px;opacity:.6}.dis-ln u.ok{text-decoration:none;color:var(--green);font-weight:800;position:absolute;right:0;top:-9px;font-size:15px}
+.dis-in{width:100%;min-width:0;height:44px;border:0;border-bottom:2px solid var(--ink);border-radius:0;background:transparent;padding:4px 4px 0}.dis-in:focus{outline:none;border-bottom-color:var(--rose);background:color-mix(in srgb,var(--rose) 7%,transparent)}
+.dis-det{display:flex;flex-direction:column;gap:10px;padding:2px 0 14px;font-size:14px;line-height:1.5}.dis-det p{margin:0}.dis-note{background:var(--amber-bg);border-radius:10px;padding:8px 11px}
+.dis-ex{display:flex;gap:10px;align-items:center}.dis-ex>div{min-width:0}.dis-ex s{color:var(--ink-soft);font-size:13.5px}.dis-ex p{font-family:var(--f-sent);font-size:16.5px;font-weight:600;line-height:1.4}.dis-ex small{color:var(--ink-soft);font-size:12.5px}
+.dis-hl{color:var(--pen)}.dis-old{color:var(--rose)}
+.dis-q{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}.dis-q p{margin:0;font-family:var(--f-sent);line-height:1.5}.dis-from{font-size:17px;color:var(--ink-soft)}.dis-to{font-size:20px;font-weight:600}.dis-down{color:var(--rose);font-weight:800;font-size:20px;line-height:1}
+.dis-gap{display:inline-block;max-width:100%;height:38px;text-align:center;vertical-align:baseline}.dis-hint{background:var(--amber-bg);border-radius:10px;padding:6px 10px}
+@media (max-width:379px){.dis-sheet{padding:10px 11px}.dis-row{grid-template-columns:minmax(0,1fr) 20px minmax(0,1.1fr);gap:7px}.dis-row .dis-ar{width:20px}.dis-row .dis-a b{font-size:15.5px}.dis-row .dis-a em{font-size:15px}.dis-row .dis-pen{font-size:23.5px}}
+/* Dil egzersizi */
+.btn.primary.obtn.dil-go{background:var(--green);border-color:var(--green);color:var(--sheet)}.dil-nw{white-space:nowrap}
+.dil-how{display:flex;flex-direction:column;gap:12px}.dil-how ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:7px;font-size:14.5px;line-height:1.45}
+.dil-agiz{width:100%;max-width:290px;align-self:center;border-radius:14px}.dil-agiz .skin{fill:#f0c9a8}.dil-agiz .cav{fill:#7a2f3a}.dil-agiz .tooth{fill:#fff}.dil-agiz .tongue{fill:#ef7f8e;stroke:#c9515f;stroke-width:2}.dil-agiz .air{fill:none;stroke:#2f7de0;stroke-width:3.5;stroke-dasharray:7 5;stroke-linecap:round}.dil-agiz .airh{fill:#2f7de0}.dil-agiz text{font-size:13px;font-weight:700;fill:#5b1f28;text-anchor:middle}
+.dil-bar{display:flex;flex-direction:column;gap:10px}.dil-bar div{display:grid;grid-template-columns:74px 1fr 40px;align-items:center;gap:10px}.dil-bar b{font-size:20px}.dil-bar u{text-decoration:none;color:var(--green)}.dil-bar i{height:14px;border-radius:7px;background:var(--green)}.dil-bar small{color:var(--ink-soft)}
+.dil-pairs{padding:8px 12px}.dil-p{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:7px 0}.dil-p+.dil-p{border-top:1px dashed var(--line)}
+.dil-p button,.dil-opts button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;padding:8px 6px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);min-width:0}.dil-p b{font-size:18px}.dil-p small,.dil-opts small{font-size:12px;color:var(--ink-soft);line-height:1.25;text-align:center}
+.dil-ear{display:flex;flex-direction:column;align-items:center;gap:14px}.dil-big{width:92px;height:92px;border-radius:50%;border:0;background:var(--green);color:var(--sheet);display:grid;place-items:center}.dil-big svg{width:42px;height:42px}
+.dil-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}.dil-opts button{min-height:84px;background:var(--sheet);border-width:2px}.dil-opts b{font-size:21px}.dil-opts .ok{border-color:var(--green);background:var(--green-bg)}.dil-opts .no{border-color:var(--red);background:var(--red-bg)}.dil-cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dil-tw{display:flex;flex-direction:column;gap:10px}.dil-tw p{margin:0}.dil-tw .dis-note{font-size:14px;line-height:1.5}.dil-parts{display:flex;flex-wrap:wrap;gap:8px}.dil-parts button{font-family:var(--f-sent);font-size:20px;font-weight:600;line-height:1.3;text-align:left;min-height:44px;padding:6px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink)}
+.dil-hiz{display:flex;flex-direction:column;gap:8px}.dil-hiz div{display:grid;grid-template-columns:1.2fr 1fr;gap:8px}.dil-ok{min-height:44px;border:1px solid var(--line);border-radius:12px;background:none;color:var(--ink-soft);font-weight:700;font-size:14px}.dil-ok[aria-pressed="true"]{background:var(--green-bg);color:var(--green);border-color:var(--green)}
+.dil-rec{display:flex;flex-direction:column;gap:10px}.dil-rec p{margin:0}.dil-rec audio{width:100%}.dil-rec .on{background:var(--red-bg);color:var(--red);border-color:var(--red)}
+@media (max-width:350px){.dis-row .dis-a b{font-size:14px}.dis-row .dis-pen{font-size:20.5px}}
 .tiles2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .tile2{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--sheet);text-align:left;color:var(--ink);text-decoration:none;min-height:96px}
 .tile2 .e{font-size:22px}.tile2 b{font-size:14.5px}.tile2>span:last-child{font-size:12px;color:var(--ink-soft)}
 .krow{display:flex;align-items:center;gap:12px;padding:8px 10px;background:var(--sheet);border:1px solid var(--line);border-radius:14px}
 .krow .kt{flex:1;min-width:0;display:flex;flex-direction:column}
-.krow .kt b{font-family:var(--f-sent);font-weight:500;font-size:17px}.krow .kt span{font-size:13px;color:var(--ink-soft)}
+.krow .kex{font-family:var(--f-sent);font-size:15.5px;font-style:normal;margin-top:5px;color:var(--ink)}.kflip .bgex{display:flex;flex-direction:column;gap:3px;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,var(--accent) 7%,transparent);max-width:100%}.bgex span:first-child{font-family:var(--f-sent);font-size:17px}
+.krow .kt b{font-family:var(--f-sent);font-weight:500;font-size:17px}.krow .kt>span{font-size:13px;color:var(--ink-soft)}
 .kthumb{flex:none;width:52px;height:52px;border-radius:12px;overflow:hidden;border:1px solid var(--line);padding:0;background:var(--paper)}
 .kthumb img{width:100%;height:100%;object-fit:cover;display:block}
 .kzoom{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.72);display:grid;place-items:center;padding:20px}
@@ -707,6 +769,8 @@ em.tk{background:var(--accent-bg);color:var(--accent)} em.tc{background:var(--am
 .qchip:disabled:not(.in){opacity:.3}
 .qfb{border-radius:12px;padding:10px 12px;font-size:15px}
 .qfb.good{background:var(--green-bg);color:var(--ink)} .qfb.bad{background:var(--red-bg);color:var(--ink)}
+.soruin{width:100%;font:inherit;font-size:18px;padding:12px 14px;min-height:52px;border:1.5px solid var(--line);border-radius:12px;background:var(--sheet);color:var(--ink)}
+.soruin:focus{outline:none;border-color:var(--accent)} .soruin.good{border-color:var(--green);background:var(--green-bg)} .soruin.bad{border-color:var(--red);background:var(--red-bg)}
 .qfb span{font-family:var(--f-sent);font-size:17px}
 .qwrong{display:flex;flex-direction:column;gap:8px}
 .qwr{display:grid;grid-template-columns:1fr auto;gap:0 8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
@@ -744,6 +808,7 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 .w-miss{color:var(--red);text-decoration:underline wavy var(--red);text-underline-offset:4px;text-decoration-thickness:1.5px}
 .typed{font-family:var(--f-sent);font-size:16px;color:var(--ink-soft);overflow-wrap:anywhere}
 .typed s{color:var(--red)}
+.cmpnote{display:block;margin-top:6px;font:500 13px/1.4 var(--f-ui,system-ui,sans-serif);color:var(--amber)}
 .score{font-size:13px;font-weight:600;padding:2px 9px;border-radius:999px}
 .score.good{background:var(--green-bg);color:var(--green)} .score.mid{background:var(--amber-bg);color:var(--amber)} .score.bad{background:var(--red-bg);color:var(--red)}
 .rate{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
@@ -850,12 +915,21 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
+<script src="rehber/kelimebild2.js"></script>
 <script src="blocks.js"></script>
 <script src="kilavuz.js"></script>
 <script src="insa.js"></script>
 <script src="poliglot.js"></script>
 <script src="onek.js"></script>
 <script src="hikaye.js"></script>
+<script src="tekrar.js"></script>
+<script src="besser.js"></script>
+<script src="dilegz.js"></script>
+<script src="kelimeek.js"></script>
+<script src="ileri.js"></script>
+<script src="film.js"></script>
+<script src="sorular.js"></script>
+<script src="bugun.js"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5317,6 +5391,7 @@ function viewGrammar() {
   const list = LESSONS.filter(l => inLevel(l.deck));
   const done = LESSONS.filter(l => lessonStat(l.id)).length;
   return `<div><h3>Gramer</h3><p class="muted small">Kısa dersler: kural, görsel özet, örnekler ve mini test. ${done} / ${LESSONS.length} ders tamamlandı.</p></div>
+    <button class="lrow" data-tab="soru"><span>❓ <b>Soru bankası</b> · ${SORU_KONU.length} konu, ${soruStat(SORU_KONU).n} soru</span>${CHEV}</button>
     ${levelButtons(LESSONS)}
     ${list.length ? `<ul class="slist">${list.map((l, i) => { const st = lessonStat(l.id);
       return `<li><button data-lesson="${l.id}"><span class="de" lang="de">${esc(l.title)}</span><span class="tr">${esc(l.sub)}</span>
@@ -5358,7 +5433,7 @@ function viewLearn() {
 const BUILTIN = []; const DECK_ORDER = [];
 (function parse() {
   let deck = 'Genel'; const seen = new Set();
-  for (const raw of DATA.split('\n')) {
+  for (const raw of (DATA + '\n' + (window.FILM_CUMLE || '') + '\n' + (window.ILERI_CUMLE || '')).split('\n')) {
     const line = raw.trim(); if (!line) continue;
     if (line.startsWith('#')) { deck = line.slice(1).trim(); if (!DECK_ORDER.includes(deck)) DECK_ORDER.push(deck); continue; }
     const i = line.indexOf(';'); if (i < 0) continue;
@@ -5505,10 +5580,14 @@ function today() { const k = dayKey(); if (!S.days[k]) S.days[k] = { n: 0, ok: 0
 function todayRO() { return S.days[dayKey()] || { n: 0, ok: 0, nw: 0, x: 0 }; }
 function addNew(n) { const t = today(); t.x = Math.max((t.x || 0) + n, t.nw - S.settings.newPerDay + n); }
 function newLimitLeft() { const t = todayRO(); return Math.max(0, S.settings.newPerDay + (t.x || 0) - t.nw); }
+/* Kelime, Poliglot, blok vb. çalışılan günler (Rehber de yazar): seri bunları da sayar */
+function markAct() { try { const a = JSON.parse(localStorage.getItem('satzheft.act') || '{}'), d = new Date(), k = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); if (!a[k]) { a[k] = 1; localStorage.setItem('satzheft.act', JSON.stringify(a)); } } catch (e) {} }
 function streak() {
+  const act = lsJSON('satzheft.act', {}), on = k => !!(act[k] || (S.days[k] && S.days[k].n > 0));
+  const prevDay = t => { const d = new Date(t); d.setDate(d.getDate() - 1); return d.getTime(); }; // yaz/kış saati geçişinde gün atlamaz
   let n = 0; let t = startOfDay();
-  if (!(S.days[dayKey(t)] && S.days[dayKey(t)].n)) t -= DAY; // today not done yet still keeps yesterday's streak
-  while (S.days[dayKey(t)] && S.days[dayKey(t)].n > 0) { n++; t -= DAY; }
+  if (!on(dayKey(t))) t = prevDay(t); // today not done yet still keeps yesterday's streak
+  while (on(dayKey(t))) { n++; t = prevDay(t); }
   return n;
 }
 function counts() {
@@ -5587,7 +5666,7 @@ function rate(g) {
   if (sess.mode === 'srs') {
     if (!prev) t.nw++;
     S.cards[id] = schedule(prev, g, now);
-  } else if (!prev) { S.cards[id] = schedule(null, g, now); }
+  } else if (!prev || prev.d <= now || (g === 1 && prev.s === 2)) { S.cards[id] = schedule(prev, g, now); } // alıştırmada yanlış: kart hemen tekrara döner; erken doğru takvimi değiştirmez
   const c = S.cards[id];
   if (g === 1) c.w = (c.w || 0) + 1; else c.k = (c.k || 0) + 1;
   c.ls = now;
@@ -5603,7 +5682,7 @@ function rate(g) {
 /* ---------- answer comparison ---------- */
 function normTok(w, lang) {
   let s = w.toLocaleLowerCase(lang === 'tr' ? 'tr' : 'de');
-  if (lang === 'de') s = s.replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/ß/g, 'ss').replace(/ae/g, 'a').replace(/oe/g, 'o').replace(/ue/g, 'u');
+  if (lang === 'de') s = s.normalize('NFC').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss'); // ae/oe/ue/ss yazımı kabul, noktasız a/o/u yanlış
   else s = s.replace(/ı/g, 'i').replace(/ç/g, 'c').replace(/ğ/g, 'g').replace(/ö/g, 'o').replace(/ş/g, 's').replace(/ü/g, 'u').replace(/â/g, 'a');
   return s.replace(/[^\p{L}\p{N}]/gu, '');
 }
@@ -5616,7 +5695,19 @@ function compare(answer, typed, lang) {
   while (i < n && j < m) { if (an[i] && an[i] === tn[j]) { okA.add(i); okT.add(j); i++; j++; } else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++; }
   const real = an.filter(Boolean).length, realT = tn.filter(Boolean).length;
   const score = real ? okA.size / Math.max(real, realT) : 1;
-  const ansHtml = A.map((w, k) => `<span class="${okA.has(k) || !an[k] ? 'w-ok' : 'w-miss'}">${esc(w)}</span>`).join(' ');
+  const pairs = []; // eşleşen kelimelerin sırası
+  { const a = [...okA], t = [...okT]; a.forEach((x, q) => pairs.push([x, t[q]])); }
+  const notes = [];
+  if (lang === 'de') {
+    const bare = w => w.normalize('NFC'), letters = w => bare(w).replace(/[^\p{L}\p{N}]/gu, '');
+    const cs = pairs.filter(([x, y]) => x > 0 && !/[.!?:…]["“”]?$/.test(A[x - 1]) && letters(A[x])[0] !== letters(T[y])[0] && letters(A[x])[0].toLowerCase() === letters(T[y])[0].toLowerCase()).map(([x]) => letters(A[x]));
+    if (cs.length) notes.push('Büyük/küçük harfe dikkat: ' + cs.join(', '));
+    const loose = w => bare(w).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').replace(/[^\p{L}\p{N}]/gu, '');
+    const bad = new Set(T.filter((_, q) => !okT.has(q)).map(loose));
+    const um = A.filter((w, q) => !okA.has(q) && /[äöü]/i.test(bare(w)) && bad.has(loose(w))).map(letters);
+    if (um.length) notes.push('Noktalar anlamı değiştirir: ' + um.join(', ') + ' (ä yerine ae de yazabilirsin)');
+  }
+  const ansHtml = A.map((w, k) => `<span class="${okA.has(k) || !an[k] ? 'w-ok' : 'w-miss'}">${esc(w)}</span>`).join(' ') + notes.map(n => `<small class="cmpnote" lang="tr">${esc(n)}</small>`).join('');
   const typedHtml = T.map((w, k) => okT.has(k) || !tn[k] ? esc(w) : `<s>${esc(w)}</s>`).join(' ');
   return { score, ansHtml, typedHtml };
 }
@@ -5644,12 +5735,12 @@ function speak(text, slow) {
 }
 
 /* ---------- rendering ---------- */
-const TAB_PARENT = { onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', read: 'cumle', game: 'kelime' };
-const NAV_OF = { onek: 'study', onekr: 'study', onekt: 'study', onekd: 'study', pol: 'study', polst: 'study', polc: 'study', polr: 'study', insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', read: 'study', game: 'study', quiz: 'study' };
+const TAB_PARENT = { bugun: 'study', dil: 'study', dilses: 'dil', dilear: 'dilses', diltek: 'dil', besser: 'kelime', besserk: 'besser', bessert: 'besserk', bessers: 'besserk', onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', film: 'cumle', soru: 'study', sorut: 'soru', read: 'cumle', game: 'kelime' };
+const NAV_OF = { bugun: 'study', dil: 'study', dilses: 'study', dilear: 'study', diltek: 'study', besser: 'study', besserk: 'study', bessert: 'study', bessers: 'study', onek: 'study', onekr: 'study', onekt: 'study', onekd: 'study', pol: 'study', polst: 'study', polc: 'study', polr: 'study', insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', film: 'study', soru: 'study', sorut: 'study', read: 'study', game: 'study', quiz: 'study' };
 function renderHeader() {
   const hb = $('.hback'); if (hb) hb.hidden = !TAB_PARENT[tab];
   $('#hStreak').textContent = streak();
-  const c = counts(); $('#hDue').textContent = c.learn + c.rev + c.fresh;
+  $('#hDue').textContent = bgLeft();
   document.querySelectorAll('nav.tabs button').forEach(b => b.setAttribute('aria-current', b.dataset.tab === (NAV_OF[tab] || tab) ? 'page' : 'false'));
 }
 function render() {
@@ -5657,6 +5748,10 @@ function render() {
   document.body.classList.toggle('home', tab === 'study' && !sess);
   const v = $('#view');
   if (tab === 'study') v.innerHTML = sess ? viewSession() : viewHome();
+  else if (tab === 'bugun') { const h = viewBugun(); if (h) v.innerHTML = h; else { tab = 'study'; v.innerHTML = viewHome(); } }
+  else if (tab === 'film') v.innerHTML = viewFilm();
+  else if (tab === 'soru') v.innerHTML = viewSoru();
+  else if (tab === 'sorut') v.innerHTML = viewSoruT();
   else if (tab === 'list') v.innerHTML = viewList();
   else if (tab === 'game') v.innerHTML = viewGame();
   else if (tab === 'read') v.innerHTML = viewLearn();
@@ -5669,6 +5764,14 @@ function render() {
   else if (tab === 'insa') v.innerHTML = viewInsa();
   else if (tab === 'pol') v.innerHTML = viewPol();
   else if (tab === 'onek') v.innerHTML = viewOnek();
+  else if (tab === 'dil') v.innerHTML = viewDil();
+  else if (tab === 'dilses') v.innerHTML = viewDilS();
+  else if (tab === 'dilear') v.innerHTML = viewDilEar();
+  else if (tab === 'diltek') v.innerHTML = viewDilT();
+  else if (tab === 'besser') v.innerHTML = viewBesser();
+  else if (tab === 'besserk') v.innerHTML = viewBesserK();
+  else if (tab === 'bessert') v.innerHTML = viewBesserT();
+  else if (tab === 'bessers') v.innerHTML = viewBesserS();
   else if (tab === 'onekr') v.innerHTML = viewOnekR();
   else if (tab === 'onekt') v.innerHTML = viewOnekT();
   else if (tab === 'onekd') v.innerHTML = viewOnekD();
@@ -5736,7 +5839,7 @@ function homeNorm(x) { return (x || '').toLocaleLowerCase('tr').normalize('NFD')
 function homeIndex() {
   const out = [
     ['Cümleler', 'Tüm cümleler, arama', { tab: 'list' }], ['Oyun', 'Kelime oyunu', { tab: 'game' }], ['Dersler ve hikâyeler', 'Gramer dersleri, okuma', { tab: 'read' }],
-    ['İlerleme', 'İstatistik ve seviye yolu', { tab: 'stats' }], ['Ayarlar', 'Günlük hedef, ses, yedek', { tab: 'settings' }], ['Zayıf cümleler', 'Sık yanıldıkların', { act: 'weak' }],
+    ['İlerleme', 'İstatistik ve seviye yolu', { tab: 'stats' }], ['Ayarlar', 'Seviye, süre, ses, yedek', { tab: 'settings' }], ['Zayıf cümleler', 'Sık yanıldıkların', { act: 'weak' }],
   ];
   for (const m of Object.values(REHBER_MENU)) for (const [g, items] of m.groups) for (const [id, n] of items) out.push([n, `Rehber ${m.title} · ${g.split(' · ')[1] || g}`, { href: 'rehber.html#/s/' + id }]);
   return out;
@@ -5755,25 +5858,19 @@ function homeSuggest(v) {
 /* ============ Yeni ana yapı: Ana sayfa (hedef + 3 bölüm) · Sınava hazırlık · Kelime ezberi · Cümle ezberi · Ara ============ */
 const GKEY = 'satzheft.goal';
 function goalRead() { try { const g = JSON.parse(localStorage.getItem(GKEY) || 'null'); if (g && g.d === new Date().toDateString()) return g; } catch (e) {} return { d: new Date().toDateString(), k: 0, b: 0, i: 0, q: 0 }; }
-function goalAdd(f, n = 1) { const g = goalRead(); g[f] = (g[f] || 0) + n; try { localStorage.setItem(GKEY, JSON.stringify(g)); } catch (e) {} }
+function goalAdd(f, n = 1) { markAct(); const g = goalRead(); g[f] = (g[f] || 0) + n; try { localStorage.setItem(GKEY, JSON.stringify(g)); } catch (e) {} }
 function lsJSON(k, d) { try { const v = JSON.parse(localStorage.getItem(k) || 'null'); return v == null ? d : v; } catch (e) { return d; } }
-function goalTasks() {
-  const g = goalRead(), gk = S.settings.goalK || 10, gc = S.settings.goalC || 10;
-  return [
-    { ad: `${gk} kelime`, ok: g.k >= gk, n: Math.min(g.k, gk) + '/' + gk },
-    { ad: `${gc} cümle`, ok: todayRO().n >= gc, n: Math.min(todayRO().n, gc) + '/' + gc },
-    { ad: '1 mektup', ok: g.b >= 1 }, { ad: '1 resim', ok: g.i >= 1 }, { ad: '1 alıştırma', ok: g.q >= 1 }, { ad: '3 blok', ok: (g.bl || 0) >= 3, n: Math.min(g.bl || 0, 3) + '/3' },
-  ];
-}
 /* Kelime verisi (Rehber'in A1–B1 listesi) */
 const KEL = (() => { const out = []; if (typeof WOERTER === 'undefined') return out; let lvl = '', grp = '';
-  for (const raw of WOERTER.split('\n')) { const l = raw.trim(); if (!l) continue;
-    if (l.startsWith('#')) { const m = /^#(A1|A2|B1)\s*·\s*(.+)$/.exec(l); if (m) { lvl = m[1]; grp = m[2]; } continue; }
+  for (const raw of (WOERTER + '\n' + (window.ILERI_KELIME || '')).split('\n')) { const l = raw.trim(); if (!l) continue;
+    if (l.startsWith('#')) { const m = /^#(A1|A2|B1|B2|C1)\s*·\s*(.+)$/.exec(l); if (m) { lvl = m[1]; grp = m[2]; } continue; }
     const i = l.indexOf(';'); if (i > 0 && lvl) out.push({ lvl, grp, de: l.slice(0, i).trim(), tr: l.slice(i + 1).trim() }); }
   return out; })();
+/* Kelime destelerinin tekrar takvimi Rehber'de tutulur (wg.srs) */
+function kelDue(lvl) { const srs = lsJSON('wg.srs', {}), now = Date.now(); let n = 0; for (const w of KEL) if (w.lvl === lvl) { const r = srs[hash(w.de + '|' + w.tr)]; if (r && r.due <= now) n++; } return n; }
 const kbildI = de => (window.KELIME_BILD || {})[de];
 function sectionStats() {
-  const sv = lsJSON('satzheft.sinav', { seen: {}, total: 0 }), sn = Object.keys(sv.seen || {}).length, st = sv.total || 129;
+  const sv = lsJSON('satzheft.sinav', { seen: {}, total: 0 }), sn = Object.keys(sv.seen || {}).length, st = sv.total || 170;
   const ks = lsJSON('satzheft.kseen', {}), kn = Object.keys(ks).length, kt = KEL.length || 1;
   const cards = lsJSON('wg.cards', {}), now = Date.now(), due = Object.values(cards).filter(c => (c.due || 0) <= now).length;
   let cl = 0, ct = 0; for (const s of allSentences()) { ct++; const c = cardOf(s.id); if (c && c.s === 2) cl++; }
@@ -5782,35 +5879,23 @@ function sectionStats() {
 }
 const SEC_ICON = { sinav: '📝', kelime: '🖼️', cumle: '💬', blok: '🧱', kilavuz: '🧭', pol: '🌍', onek: '🧩' };
 function viewHome() {
-  const tasks = goalTasks(), done = tasks.filter(t => t.ok).length, R = 22, C = 2 * Math.PI * R;
-  const st = sectionStats(), last = lastRehber(), c = counts(), left = c.learn + c.rev + c.fresh;
-  const kl = S.settings.kelLvl || 'A1', kdeck = { A1: 'w-A1', A2: 'w-A2', B1: 'w-B1', B2: 'b2wort', C1: 'c1wort' }[kl];
-  const card = (id, cls, title, sub, p, btn) => `<section class="big ${cls}" data-go="${id}" role="link" tabindex="0" aria-label="${esc(title)}"><span class="ic" aria-hidden="true">${SEC_ICON[id]}</span><h3>${title}</h3><p>${sub}</p><div class="bar" aria-hidden="true"><i style="width:${Math.max(2, p)}%"></i></div>${btn}</section>`;
-  return `<section class="goal" aria-label="Bugünkü hedef">
-      <div class="gring" role="img" aria-label="Bugünkü hedef: ${tasks.length} görevden ${done} tamam"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="${R}" class="bg"/>${done ? `<circle cx="28" cy="28" r="${R}" class="fg" stroke-dasharray="${(done / tasks.length * C).toFixed(1)} ${C.toFixed(1)}"/>` : ''}</svg><b>${done}/${tasks.length}</b></div>
-      <div class="gbody"><b>Bugünkü hedef</b><div class="gchips">${tasks.map(t => `<span class="${t.ok ? 'ok' : ''}">${t.ok ? '✓ ' : ''}${esc(t.ad)}</span>`).join('')}</div></div>
-    </section>
-    ${card('sinav', 'b1', 'Sınava hazırlık', 'Mektup · resim anlatma · konuşma · gramer', st.sinav.p,
-      last ? `<a class="go" href="rehber.html?devam${esc(last.h)}">Devam: ${esc(last.t)} →</a>` : `<a class="go" href="rehber.html#/s/briefe">Başla: B1 Briefe →</a>`)}
-    ${card('kelime', 'b2', 'Kelime ezberi', 'Resimli kartlar · kelime oyunu', st.kelime.p,
-      st.kelime.due ? `<a class="go" href="rehber.html#/karten/start/mine">${st.kelime.due} kelime tekrar bekliyor →</a>` : `<a class="go" href="rehber.html#/karten/start/${kdeck}">Kartlarla çalış · ${kl} →</a>`)}
-    ${card('cumle', 'b3', 'Cümle ezberi', 'Anki kartları · Almanca İfadeler · alıştırmalar', st.cumle.p,
-      `<button class="go" data-go="cumle">${esc(LEVEL_LABEL[S.settings.level || 'all'] === 'Tümü' ? 'Tüm seviyeler' : LEVEL_LABEL[S.settings.level])} · ${left ? left + ' cümle bekliyor' : 'Seviye seç'} →</button>`)}
-    ${card('blok', 'b4', 'Kalıp blokları', 'Almancayı kelime kelime değil, hazır bloklarla kur', Math.round(100 * BLOCKS.filter(b => blkState(b.id).st >= 3).length / (BLOCKS.length || 1)),
-      blkNext() ? `<button class="go" data-blk="${blkNext().id}">Sıradaki blok: ${esc(blkFrame(blkNext()))} →</button>` : `<button class="go" data-act="blkmix">Karışık tekrar →</button>`)}
-    ${card('kilavuz', 'b5', 'Cep kılavuzu', 'Nerede ne denir? Türkçe okunuşlu hazır cümleler', Math.round(100 * kilStat(KIL_ALL) / (KIL_ALL.length || 1)),
-      S.tanit ? `<button class="go" data-go="kilavuz">Kılavuzu aç →</button>` : `<button class="go" data-act="kiltanit">Kendimi tanıtıyorum →</button>`)}
-    ${(() => { const due = polDueList().length, nx = polNextIn(polStage());
-      return card('pol', 'b6', 'Poliglot yolu', 'Dinle · anla · çevir · tekrar et · ' + POL_ALL.length + ' temel cümle', Math.round(100 * POL_ALL.filter(x => (polSt(x.id).s || 0) >= 2).length / (POL_ALL.length || 1)),
-        due ? `<button class="go" data-act="polrev">${due} cümle tekrar bekliyor →</button>` : nx ? `<button class="go" data-pol="${nx.id}">Sıradaki cümle: ${esc(polEx(nx).de)} →</button>` : `<button class="go" data-go="pol">Yolu aç →</button>`); })()}
-    ${(() => { const n = ONEK_ALL.filter(onekKnown).length, nx = onekNextRoot();
-      return card('onek', 'b7', 'Ön ekli fiiller', '1 kök fiil · birçok anlam · ' + ONEK_ALL.length + ' fiil', Math.round(100 * n / (ONEK_ALL.length || 1)),
-        nx ? `<button class="go" data-onek="${esc(nx.k)}">${n ? 'Devam et' : 'Başla'}: ${esc(nx.k)} →</button>` : `<button class="go" data-go="onek">Bölümü aç →</button>`); })()}
+  const st = sectionStats(), last = lastRehber(), pct = (n, t) => Math.round(100 * n / (t || 1));
+  const tile = (id, title, p) => `<button data-go="${id}"><span class="e" aria-hidden="true">${SEC_ICON[id]}</span><b>${title}</b><small>%${p}</small></button>`;
+  return bgCard()
+    + (last ? `<a class="lrow" href="rehber.html?devam${esc(last.h)}"><span>Kaldığın yer: ${esc(last.t)}</span>${CHEV}</a>` : '')
+    + `<div class="ssec">Keşfet</div><div class="kesfet">
+      ${tile('sinav', 'Sınava hazırlık', st.sinav.p)}${tile('kelime', 'Kelimeler', st.kelime.p)}${tile('cumle', 'Cümleler', st.cumle.p)}
+      ${tile('blok', 'Kalıp blokları', pct(BLOCKS.filter(b => blkState(b.id).st >= 3).length, BLOCKS.length))}${tile('kilavuz', 'Cep kılavuzu', pct(kilStat(KIL_ALL), KIL_ALL.length))}
+      ${tile('pol', 'Poliglot yolu', pct(POL_ALL.filter(x => (polSt(x.id).s || 0) >= 2).length, POL_ALL.length))}${tile('onek', 'Ön ekli fiiller', pct(ONEK_ALL.filter(onekKnown).length, ONEK_ALL.length))}
+      <button data-tab="dil"><span class="e" aria-hidden="true">👅</span><b>Dil egzersizi</b><small>%${dilPct()}</small></button>
+      <button data-tab="read"><span class="e" aria-hidden="true">📖</span><b>Ders ve hikâye</b><small>Gramer, okuma</small></button>
+      <button data-tab="soru"><span class="e" aria-hidden="true">❓</span><b>Soru bankası</b><small>%${(s => pct(s.ok, s.n))(soruStat(SORU_KONU))}</small></button>
+    </div>
     <details class="how"><summary>Nasıl çalışmalıyım?</summary>
       <ol class="method">
-        <li><span>Her gün <b>bugünkü hedefi</b> tamamla: kelime ve cümle kartları, bir mektup, bir resim ve bir alıştırma.</span></li>
-        <li><span>Kartlarda Almancayı <b>önce sesli söyle</b>, sonra cevabı aç ve dinleyip tekrar et.</span></li>
-        <li><span>Dürüstçe puanla: bilmediğin kartlar kısa süre sonra yine gelir, bildiklerin seyrekleşir.</span></li>
+        <li><span>Her gün <b>Bugün çalış</b>'a bas. Tekrarların, yeni kelimelerin ve cümlelerin hazır gelir.</span></li>
+        <li><span>Almancayı <b>önce sesli söyle</b>, sonra cevabı aç ve dinleyip tekrar et.</span></li>
+        <li><span>Dürüst ol: bilmediğin kart az sonra yine gelir, bildiğin seyrekleşir.</span></li>
       </ol></details>`;
 }
 const secHead = (title, sub) => `<div class="shead"><h2>${title}</h2>${sub ? `<p class="muted small">${sub}</p>` : ''}</div>`;
@@ -5818,8 +5903,8 @@ const pills = (attr, list, cur) => `<div class="lpills" role="group">${list.map(
 const SINAV_H = { 'Schreiben · Yazma': '✍️ Yazma', 'Sprechen · Konuşma': '🗣️ Konuşma', 'Grammatik · Gramer': '📚 Gramer', 'Wortschatz · Kelime': '🔤 Kelime ve fiiller' };
 function viewSinav() {
   const k = rehberLvl || (rehberLvl = rehberKeyFor(S.settings.level)), m = REHBER_MENU[k], last = lastRehber();
-  return secHead('Sınava hazırlık', m.sub) + pills('data-rlvl', [['a', 'A1–B1'], ['b2', 'B2'], ['c1', 'C1']], k)
-    + (last ? `<a class="btn primary wide" href="rehber.html?devam${esc(last.h)}">▶ Devam: ${esc(last.t)}</a>` : '')
+  return secHead('Sınava hazırlık', m.sub) + `<a class="btn primary wide" href="rehber.html#/sinav" style="min-height:52px">📝 Sınav modu: mektup, deneme, konuşma</a>` + pills('data-rlvl', [['a', 'A1–B1'], ['b2', 'B2'], ['c1', 'C1']], k)
+    + (last ? `<a class="btn wide" href="rehber.html?devam${esc(last.h)}">▶ Devam: ${esc(last.t)}</a>` : '')
     + m.groups.map(([h, items, chips]) => `<div class="ssec">${SINAV_H[h] || h}</div>${chips
       ? `<div class="rd-chips">${items.map(([id, n]) => `<a href="rehber.html#/s/${id}">${esc(n)}</a>`).join('')}</div>`
       : `<div class="lrows">${items.map(([id, n]) => `<a class="lrow" href="rehber.html#/s/${id}"><span>${esc(n)}</span>${CHEV}</a>`).join('')}</div>`}`).join('')
@@ -5828,7 +5913,7 @@ function viewSinav() {
 let kelQ = '', kelMore = false;
 function kelRow(w) {
   const im = kbildI(w.de);
-  return `<div class="krow">${im ? `<button class="kthumb" data-kzoom="${esc(w.de)}" aria-label="Resmi büyüt"><img src="rehber/img/kelime/${im}" alt="" loading="lazy" decoding="async"></button>` : ''}<div class="kt"><b lang="de">${artHtml(w.de)}</b><span>${esc(w.tr)}</span></div>${canSpeak() ? `<button class="iconbtn" data-say="${esc(w.de)}" aria-label="Dinle">${ICON.play}</button>` : ''}</div>`;
+  return `<div class="krow">${im ? `<button class="kthumb" data-kzoom="${esc(w.de)}" aria-label="Resmi büyüt"><img src="rehber/img/kelime/${im}" alt="" loading="lazy" decoding="async"></button>` : ''}<div class="kt"><b lang="de">${artHtml(w.de)}</b><span>${esc(w.tr)}${cogulYaz(w.de) ? ` · ${esc(cogulYaz(w.de))}` : ''}</span>${(x => x ? `<i class="kex" lang="de">${esc(x[0])}</i><span>${esc(x[1])}</span>` : '')(ornekCumle(w.de))}</div>${canSpeak() ? `<button class="iconbtn" data-say="${esc(w.de)}" aria-label="Dinle">${ICON.play}</button>` : ''}</div>`;
 }
 function kelList() {
   const kl = S.settings.kelLvl || 'A1', q = homeNorm(kelQ.trim());
@@ -5843,12 +5928,14 @@ function kelList() {
 function viewKelime() {
   const kl = S.settings.kelLvl || 'A1', st = sectionStats().kelime;
   const deck = { A1: 'w-A1', A2: 'w-A2', B1: 'w-B1', B2: 'b2wort', C1: 'c1wort' }[kl];
-  const list = ['A1', 'A2', 'B1'].includes(kl)
+  const list = KEL.some(w => w.lvl === kl)
     ? `<form class="hsearch" id="kelsearch" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="kq" type="search" value="${esc(kelQ)}" placeholder="Kelime ara…" autocomplete="off" spellcheck="false" aria-label="Kelime ara"></form><div id="klist" class="stack" style="gap:8px">${kelList()}</div>`
     : `<a class="lrow" href="rehber.html#/s/${kl === 'B2' ? 'b2wort' : 'c1wort'}"><span>${kl} kelime listesi</span>${CHEV}</a>`;
   return secHead('Kelime ezberi', `${st.n} kelime çalışıldı · Kartlarım: ${st.cards}`) + pills('data-kellvl', ['A1', 'A2', 'B1', 'B2', 'C1'].map(x => [x, x]), kl)
-    + `<a class="btn primary wide" href="rehber.html#/karten/start/${deck}">▶ Kartlarla çalış · ${kl}</a>
+    + `<a class="btn primary wide" href="rehber.html#/karten/start/${deck}">▶ Kartlarla çalış · ${kl}${kelDue(kl) ? ` · ${kelDue(kl)} tekrar` : ''}</a>
     <div class="tiles2">
+      <button class="tile2" data-tab="besser"><span class="e">✍️</span><b>Daha iyi söyle</b><span>${(n => n ? n + ' tekrar bekliyor' : 'oft → häufig')(besDue().length)}</span></button>
+      <a class="tile2" href="rehber.html#/sinav/artikel"><span class="e">🎯</span><b>der, die, das</b><span>Artikel oyunu</span></a>
       <button class="tile2" data-tab="game"><span class="e">🎮</span><b>Kelime oyunu</b><span>Eşleştir, süreye karşı</span></button>
       <a class="tile2" href="rehber.html#/karten/${st.cards ? 'start/mine' : ''}"><span class="e">⭐</span><b>Kartlarım</b><span>${st.due ? st.due + ' tekrar bekliyor' : st.cards ? st.cards + ' kart' : 'Bilmediklerin burada toplanır'}</span></a>
     </div>` + list;
@@ -5873,6 +5960,7 @@ function viewCumle() {
         : `<p class="muted small" style="margin:0">Şu an bekleyen kart yok.</p>${c.freshTotal ? '<button class="btn wide" data-act="morenew10">10 yeni kart daha</button>' : ''}`}
     </section>
     <button class="lrow" data-act="ifade"><span>💬 <b>Almanca İfadeler</b> · 200 kalıp ifade, resimli</span>${CHEV}</button>
+    <button class="lrow" data-tab="film"><span>🎬 <b>Film Almancası</b> · ${FILM_KONU.length} konu, ${filmStat().n} cümle</span>${CHEV}</button>
     <div class="ssec">Alıştırmalar</div>
     <div class="qmodes">${Object.entries(QUIZ_MODES).map(([k, m]) => `<button class="qm" data-qmode="${k}"><span class="qi">${hicon(m.ic)}</span><b>${m.ad}</b><span>${m.alt}</span></button>`).join('')}</div>
     <div class="ssec">Daha fazla</div>
@@ -5994,6 +6082,7 @@ const qWords = de => de.split(/\s+/).filter(Boolean);
 const qNorm = x => x.toLocaleLowerCase('de').replace(/[.,!?;:„“"»«…]/g, '').replace(/\s+/g, ' ').trim();
 function quizPool(mode) {
   let pool = allSentences().filter(s => activeDeck(s.deck));
+  if ((S.settings.level || 'all') === 'all' && !S.settings.topic) pool = pool.filter(s => cardOf(s.id) || !/^[BC][12] /.test(s.deck) || levelOfDeck(s.deck) === 'B1'); // "Tümü"nde B2–C1 ancak çalışılmışsa sorulur
   if (pool.length < 8) pool = allSentences().filter(s => inLevel(s.deck));
   if (pool.length < 8) pool = allSentences();
   if (mode === 'build') { const b = pool.filter(s => { const n = qWords(s.de).length; return n >= 3 && n <= 12; }); if (b.length >= 4) pool = b; }
@@ -6025,7 +6114,7 @@ function quizPrep() {
 function quizAnswer(k) {
   if (!quiz || quiz.ans !== null) return;
   const s = findSentence(quiz.items[quiz.i]), key = quiz.mode === 'choose' ? 'de' : 'tr';
-  quiz.ans = k; const ok = quiz.opts[k] === s[key];
+  markAct(); quiz.ans = k; const ok = quiz.opts[k] === s[key];
   if (ok) quiz.ok++; else quiz.wrong.push(s.id);
   if (quiz.mode === 'choose' && canSpeak()) speak(s.de);
   render();
@@ -6034,7 +6123,7 @@ function quizCheck() {
   if (!quiz || quiz.ans !== null || !quiz.built.length) return;
   const s = findSentence(quiz.items[quiz.i]);
   const ok = qNorm(quiz.built.map(k => quiz.opts[k].t).join(' ')) === qNorm(s.de);
-  quiz.ans = ok ? 1 : 0; if (ok) quiz.ok++; else quiz.wrong.push(s.id);
+  markAct(); quiz.ans = ok ? 1 : 0; if (ok) quiz.ok++; else quiz.wrong.push(s.id);
   if (canSpeak()) speak(s.de);
   render();
 }
@@ -6220,7 +6309,7 @@ function blkVoiceCheck(heard) {
   const got = new Set(deNorm(heard).split(' ')); const hit = target.filter(w => got.has(w)).length;
   return hit / target.length >= 0.8;
 }
-function blkStat(ok) { S.blkStats = S.blkStats || { n: 0, ok: 0 }; S.blkStats.n++; if (ok) S.blkStats.ok++; save(); }
+function blkStat(ok) { markAct(); S.blkStats = S.blkStats || { n: 0, ok: 0 }; S.blkStats.n++; if (ok) S.blkStats.ok++; save(); }
 function blkHandle(t, a) {
   if (t && t.dataset.blk) { blkOpen(t.dataset.blk); return true; }
   if (t && t.dataset.blklvl) { S.settings.blkLvl = t.dataset.blklvl; save(); render(); return true; }
@@ -6273,7 +6362,7 @@ const insaMark = d => esc(d).replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(/_([
 const insaKeys = d => (d.match(/\*([^*]+)\*/g) || []).map(x => x.slice(1, -1));
 const insaSt = id => (S.insa = S.insa || {})[id] || {};
 const insaDone = id => { const o = insaSt(id); return !!(o.g && o.d && o.s); };
-function insaMarkDone(id, m) { S.insa = S.insa || {}; const o = S.insa[id] || (S.insa[id] = {}); if (!o[m]) { o[m] = 1; save(); if (m === 's') goalAdd('bl'); } }
+function insaMarkDone(id, m) { S.insa = S.insa || {}; const o = S.insa[id] || (S.insa[id] = {}); if (!o[m]) { o[m] = 1; markAct(); save(); if (m === 's') goalAdd('bl'); } }
 /* Zincirde son parça: "Kendimi tanıtıyorum"da seçilen nedenden */
 function insaEx(x) {
   if (!x.me) return x;
@@ -6464,11 +6553,12 @@ const polNextIn = s => s && s.ex.find(x => (polSt(x.id).s || 0) < 2);
 function polMark(id, f) {
   const o = polS()[id] || (polS()[id] = {});
   if (f === 1) { if (!o.s) o.s = 1; }
-  if (f === 2 && (o.s || 0) < 2) { o.s = 2; o.r = 0; o.l = dayKey(); o.d = polDayStart() + POL_GAP[0] * DAY; }
+  if (f === 2 && (o.s || 0) < 2) { markAct(); o.s = 2; o.r = 0; o.l = dayKey(); o.d = polDayStart() + POL_GAP[0] * DAY; }
   save();
 }
 function polGrade(id, ok, practice) {
   const o = polS()[id]; if (!o) return;
+  markAct();
   if (ok) { if (!practice || polDue(id)) { o.r = Math.min(4, (o.r || 0) + 1); o.d = polDayStart() + POL_GAP[o.r] * DAY; } }
   else { o.r = Math.max(0, (o.r || 0) - 1); o.w = (o.w || 0) + 1; o.d = polDayStart() + DAY; }
   save();
@@ -6759,7 +6849,7 @@ function onekHandle(t, a) {
   if (t.dataset.onekdf) { onekDict.f = t.dataset.onekdf; render(); return true; }
   if (t.dataset.onekdo) { onekDict.open = onekDict.open === t.dataset.onekdo ? null : t.dataset.onekdo; render(); return true; }
   if (t.dataset.onekans !== undefined && onekTest) { const T = onekTest, it = T.items[T.i]; if (!it || it.ans !== null) return true;
-    it.ans = t.dataset.onekans; const ok = it.ans === it.v.px;
+    markAct(); it.ans = t.dataset.onekans; const ok = it.ans === it.v.px;
     if (!T.again.has(it.v.id)) { if (ok) T.ok++; else { T.again.add(it.v.id); T.items.push(onekItem(it.v)); } }
     render(); if (ok && speech.synth) speak(onekPlain(it.v.e1)); return true; }
   if (!a || !/^onek/.test(a)) return false;
@@ -6943,7 +7033,7 @@ function kilHandle(t, a) {
   if (a === 'tanitkart') { kilStartCard(tanitLines(S.tanit || tanitDefault()).map((l, i) => ({ tr: l.tr, de: l.de, pr: l.pr, tip: '', k: 'tanit:' + i })), '🙋 Tanıtımım · kart', 'tanitmetin'); return true; }
   if (a === 'kilkart') { const tp = KILT[kilCur.id]; kilStartCard([...tp.s, ...tp.h], `${tp.em} ${tp.ad} · kart`, 'kilkonu'); return true; }
   if (a === 'kilflip') { if (!kilCard.open) { kilCard.open = true; render(); speak(kilCard.items[kilCard.i].de); } return true; }
-  if (a === 'kilyes' || a === 'kilno') { const c = kilCard, x = c.items[c.i];
+  if (a === 'kilyes' || a === 'kilno') { markAct(); const c = kilCard, x = c.items[c.i];
     if (a === 'kilyes') { if (!c.seen.has(x.k)) c.ok++; if (!x.k.startsWith('tanit:')) { kilKnown()[x.k] = 1; save(); } }
     else { c.items.push(x); if (!x.k.startsWith('tanit:')) { delete kilKnown()[x.k]; save(); } }
     c.seen.add(x.k); c.i++; c.open = false; render(); $('#main').scrollTop = 0; return true; }
@@ -7166,10 +7256,10 @@ function viewSettings() {
   return `
   <section class="sheet">
     <h2>Çalışma</h2>
-    <div class="setrow"><div><b>Günlük hedef · kelime</b><p class="muted small">Ana sayfadaki hedefte kaç kelime kartı sayılsın.</p></div>
-      <select id="setGoalK" style="border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--sheet)">${[5, 10, 15, 20, 30, 50].map(n => `<option value="${n}" ${n === (st.goalK || 10) ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
-    <div class="setrow"><div><b>Günlük hedef · cümle</b><p class="muted small">Ana sayfadaki hedefte kaç cümle kartı sayılsın.</p></div>
-      <select id="setGoalC" style="border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--sheet)">${[5, 10, 15, 20, 30, 50].map(n => `<option value="${n}" ${n === (st.goalC || 10) ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
+    <div class="setrow"><div><b>Bugün çalış · seviye</b><p class="muted small">Yeni kelime ve cümleler bu seviyeden gelir.</p></div>
+      <select id="setBgL" style="border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--sheet)">${BG_LVL.map(l => `<option ${l === bgPlan().lvl ? 'selected' : ''}>${l}</option>`).join('')}</select></div>
+    <div class="setrow"><div><b>Bugün çalış · süre</b><p class="muted small">Günde yaklaşık kaç dakika çalışmak istiyorsun.</p></div>
+      <select id="setBgM" style="border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--sheet)">${BG_MIN.map(m => `<option value="${m}" ${m === bgPlan().min ? 'selected' : ''}>${m} dk</option>`).join('')}</select></div>
     <div class="setrow"><div><b>Günlük yeni cümle</b><p class="muted small">Her gün kaç yeni cümle gelsin. Tekrarların sınırı yok, zamanı gelen her cümle sorulur.</p></div>
       <select id="setNew" class="toolbar" style="border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--sheet)">${[5, 10, 15, 20, 30, 50, 100, 9999].map(n => `<option value="${n}" ${n === st.newPerDay ? 'selected' : ''}>${n === 9999 ? 'Sınırsız' : n}</option>`).join('')}</select></div>
     <div class="setrow"><div><b>Cevapta otomatik seslendir</b><p class="muted small">Cevabı açınca Almanca cümle okunur.</p></div><input type="checkbox" class="switch" id="setSpeak" ${st.autoSpeak ? 'checked' : ''} aria-label="Otomatik seslendirme"></div>
@@ -7187,7 +7277,7 @@ function viewSettings() {
   </section>
   <section class="sheet stack">
     <h2 style="margin:0">Sıfırlama</h2>
-    <p class="muted small">Tüm ilerlemeyi ve istatistikleri siler. Eklediğin cümleler kalır.</p>
+    <p class="muted small">Tüm bölümlerdeki ilerlemeyi ve istatistikleri siler. Eklediğin cümleler, yıldızlı kartların ve mektupların kalır.</p>
     <button class="btn danger" data-act="reset">İlerlemeyi sıfırla</button>
   </section>
   <p class="muted small" style="margin:8px 2px 0;font-size:11px;word-break:break-word">Ekran bilgisi: ${esc(window.__dz || '-')}</p>`;
@@ -7242,10 +7332,27 @@ function openEdit(id) {
       <div class="row" style="justify-content:flex-end"><button type="button" class="btn" data-act="close">Vazgeç</button><button class="btn primary" type="submit">Kaydet</button></div>
     </form>`);
 }
+/* Rehber'in ve günlük sayaçların ayrı saklanan kayıtları: yedeğe onlar da girer */
+const EXTRA_KEY = /^(wg\.|satzheft\.(act|goal|kseen|sinav|lastRehber)$)/;
+function extraKeys() { const out = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (EXTRA_KEY.test(k)) out.push(k); } } catch (e) {} return out; }
+function readExtra() { const o = {}; for (const k of extraKeys()) o[k] = localStorage.getItem(k); return o; }
+function writeExtra(x) {
+  if (!x || typeof x !== 'object') return; // eski yedek: Rehber kayıtlarına dokunma
+  for (const k of extraKeys()) localStorage.removeItem(k);
+  for (const [k, v] of Object.entries(x)) if (EXTRA_KEY.test(k) && typeof v === 'string') { try { JSON.parse(v); localStorage.setItem(k, v); } catch (e) {} }
+}
+function resetAll() {
+  for (const k of ['cards', 'days', 'stories', 'lessons', 'words', 'pol', 'blk', 'insa', 'onek', 'besser', 'dil', 'kil', 'soru']) S[k] = {};
+  S.game = { best: {}, rounds: 0 }; S.blkStats = { n: 0, ok: 0 }; delete S.settings.polSt;
+  for (const k of ['satzheft.act', 'satzheft.goal', 'satzheft.kseen', 'satzheft.sinav', 'satzheft.lastRehber', 'wg.srs', 'wg.deneme', 'wg.denemeler', 'wg.art']) { try { localStorage.removeItem(k); } catch (e) {} }
+  const mine = lsJSON('wg.cards', {}); for (const c of Object.values(mine)) { c.box = 0; c.due = 0; } // yıldızlı kartlar kalır, baştan başlar
+  try { localStorage.setItem('wg.cards', JSON.stringify(mine)); } catch (e) {}
+  bgDrop(); sess = null; quiz = null; polCur = null; polRev = null; save(); render(); toast('İlerleme sıfırlandı');
+}
 function openExport() {
-  const json = JSON.stringify(S);
+  const json = JSON.stringify({ ...S, extra: readExtra() });
   openModal(`<div class="mh"><h3>Yedeği dışa aktar</h3><button class="iconbtn" data-act="close" aria-label="Kapat">${ICON.close}</button></div>
-    <p class="muted small">Tüm cümlelerin, ilerlemen ve istatistiklerin bu yedekte. Dosya olarak kaydet ya da metni kopyalayıp bir yere sakla.</p>
+    <p class="muted small">Tüm cümlelerin, kelime kartların, sınav ilerlemen ve istatistiklerin bu yedekte. Dosya olarak kaydet ya da metni kopyalayıp bir yere sakla.</p>
     <div class="row"><button class="btn primary" id="dlBtn">Dosya olarak kaydet</button><button class="btn" id="cpBtn">Metni kopyala</button></div>
     <textarea id="expTxt" class="ans" readonly style="font-family:ui-monospace,monospace;font-size:12px;min-height:120px">${esc(json)}</textarea>`);
   $('#cpBtn').onclick = () => { const ta = $('#expTxt'); navigator.clipboard ? navigator.clipboard.writeText(json).then(() => toast('Yedek kopyalandı'), () => { ta.select(); toast('Metni seçtim, kopyala diyebilirsin'); }) : (ta.select(), toast('Metni seçtim, kopyala diyebilirsin')); };
@@ -7269,7 +7376,8 @@ function openImport() {
   $('#impBtn').onclick = () => {
     let o; try { o = JSON.parse($('#impTxt').value); } catch (e) { toast('Bu metin geçerli bir yedek değil.'); return; }
     if (!o || o.v !== 1 || typeof o.cards !== 'object') { toast('Bu metin geçerli bir Satzheft yedeği değil.'); return; }
-    S = normalize(o); save(); closeModal(); render(); toast('Yedek yüklendi');
+    const extra = o.extra; delete o.extra;
+    bgDrop(); writeExtra(extra); S = normalize(o); save(); closeModal(); render(); toast(extra ? 'Yedek yüklendi' : 'Eski yedek yüklendi. Kelime kartların değişmedi.');
   };
 }
 
@@ -7295,13 +7403,18 @@ document.addEventListener('click', e => {
   if (!e.target.closest('#wordbar') && !e.target.closest('#hkgl') && !e.target.closest('.w') && (!$('#wordbar').hidden || ($('#hkgl') && !$('#hkgl').hidden))) hideWord();
   if (e.target.closest('[data-tapreveal]') && !e.target.closest('a,button')) { reveal(); return; }
   { const gz = e.target.closest('[data-go]'); if (gz && !e.target.closest('a') && (!e.target.closest('button') || e.target.closest('button') === gz || e.target.closest('button').dataset.go)) { tab = (e.target.closest('button') && e.target.closest('button').dataset.go) || gz.dataset.go; render(); $('#main').scrollTop = 0; return; } }
+  if (e.target.closest('[data-bgflip]') && !e.target.closest('button')) { bgHandle({ dataset: {} }, 'bgflip'); return; }
   const t = e.target.closest('button,[data-edit]'); if (!t) return;
+  if (bgHandle(t, t.dataset.act)) return;
+  if (tab === 'bugun') bgMicStop();
   if (blkHandle(t, t.dataset.act)) return;
   if (kilHandle(t, t.dataset.act)) return;
   if (insaHandle(t, t.dataset.act)) return;
   if (polHandle(t, t.dataset.act)) return;
   if (onekHandle(t, t.dataset.act)) return;
   if (hkHandle(t, t.dataset.act)) return;
+  if (besHandle(t, t.dataset.act)) return;
+  if (dilHandle(t, t.dataset.act)) return;
   if (t.dataset.gde || t.dataset.gtr) { gameTap(t); return; }
   if (t.classList.contains('w')) { showWord(t); return; }
   if (t.dataset.learn) { learnSub = t.dataset.learn; reader = null; lesson = null; render(); return; }
@@ -7318,6 +7431,8 @@ document.addEventListener('click', e => {
   if (t.dataset.rlvl) { rehberLvl = t.dataset.rlvl; render(); return; }
   if (t.dataset.kellvl) { S.settings.kelLvl = t.dataset.kellvl; kelQ = ''; kelMore = false; save(); render(); return; }
   if (t.dataset.kzoom) { const k = kbildI(t.dataset.kzoom); if (!k) return; const ov = document.createElement('div'); ov.className = 'kzoom'; ov.innerHTML = `<figure><img src="rehber/img/kelime/${k}" alt="${esc(t.dataset.kzoom)}"><figcaption lang="de">${esc(t.dataset.kzoom)}</figcaption></figure>`; ov.addEventListener('click', () => ov.remove()); document.body.appendChild(ov); return; }
+  if (soruClick(t)) return;
+  if (t.dataset.film) { filmStart(+t.dataset.film); return; }
   if (t.dataset.qmode) { startQuiz(t.dataset.qmode); return; }
   if (t.dataset.qopt !== undefined) { quizAnswer(+t.dataset.qopt); return; }
   if (t.dataset.qadd !== undefined) { if (quiz && quiz.ans === null && !quiz.built.includes(+t.dataset.qadd)) { quiz.built.push(+t.dataset.qadd); render(); } return; }
@@ -7347,14 +7462,14 @@ document.addEventListener('click', e => {
   else if (a === 'moretopics') { homeTopicsAll = !homeTopicsAll; render(); }
   else if (a === 'lback') { lesson = null; render(); $('#main').scrollTop = 0; }
   else if (a === 'lretry') { lesson.ans = {}; lesson.checked = false; render(); }
-  else if (a === 'lcheck') { const L = curLesson(); lesson.checked = true; const sc = L.quiz.reduce((n, q, i) => n + (lesson.ans[i] === q.a ? 1 : 0), 0); S.lessons = S.lessons || {}; S.lessons[L.id] = { score: sc, total: L.quiz.length, at: Date.now() }; save(); render(); }
+  else if (a === 'lcheck') { markAct(); const L = curLesson(); lesson.checked = true; const sc = L.quiz.reduce((n, q, i) => n + (lesson.ans[i] === q.a ? 1 : 0), 0); S.lessons = S.lessons || {}; S.lessons[L.id] = { score: sc, total: L.quiz.length, at: Date.now() }; save(); render(); }
   else if (a === 'lpractice') { const L = curLesson(); startPractice(lessonSentences(L).ids, 'Gramer: ' + L.title); }
   else if (a === 'sback') { stopStory(); hideWord(); reader = null; render(); $('#main').scrollTop = 0; }
   else if (a === 'sstop') stopStory();
   else if (a === 'wclose') hideWord();
   else if (a === 'strall') { reader.all = !reader.all; reader.open.clear(); render(); }
   else if (a === 'sretry') { reader.ans = {}; reader.checked = false; render(); }
-  else if (a === 'scheck') { const st = curStory(); reader.checked = true; const sc = st.qs.reduce((n, q, i) => n + (reader.ans[i] === q.ok ? 1 : 0), 0); S.stories = S.stories || {}; S.stories[st.id] = { read: 1, score: sc, total: st.qs.length, at: Date.now() }; save(); render(); }
+  else if (a === 'scheck') { markAct(); const st = curStory(); reader.checked = true; const sc = st.qs.reduce((n, q, i) => n + (reader.ans[i] === q.ok ? 1 : 0), 0); S.stories = S.stories || {}; S.stories[st.id] = { read: 1, score: sc, total: st.qs.length, at: Date.now() }; save(); render(); }
   else if (a === 'gstart') startGame();
   else if (a === 'gquit') { game = null; clearInterval(gameTick); render(); }
   else if (a === 'more') { listState.limit += 150; render(); }
@@ -7362,7 +7477,7 @@ document.addEventListener('click', e => {
   else if (a === 'export') openExport();
   else if (a === 'import') openImport();
   else if (a === 'testsay') speak('Ich lerne jeden Tag ein bisschen Deutsch.');
-  else if (a === 'reset') confirmBox('İlerlemeyi sıfırla', 'Tüm tekrar geçmişi ve istatistikler silinecek. Eklediğin cümleler kalacak. Bu geri alınamaz.', 'Sıfırla', () => { S.cards = {}; S.days = {}; S.stories = {}; S.lessons = {}; S.words = {}; S.game = { best: {}, rounds: 0 }; save(); render(); toast('İlerleme sıfırlandı'); });
+  else if (a === 'reset') confirmBox('İlerlemeyi sıfırla', 'Tüm bölümlerdeki tekrar geçmişi ve istatistikler silinecek. Eklediğin cümleler, yıldızlı kartların ve mektupların kalacak. Bu geri alınamaz.', 'Sıfırla', resetAll);
   else if (a === 'resetcard') { const id = $('#editForm').dataset.id; delete S.cards[id]; save(); closeModal(); render(); toast('Cümle yeniden “yeni” oldu'); }
   else if (a === 'delcard') {
     const id = $('#editForm').dataset.id; const s = findSentence(id);
@@ -7411,8 +7526,7 @@ document.addEventListener('change', e => {
   else if (t.id === 'selTopic') { S.settings.topic = t.value; save(); render(); }
   else if (t.id === 'selDir') { S.settings.dir = t.value; save(); render(); }
   else if (t.id === 'setNew') { S.settings.newPerDay = +t.value; save(); }
-  else if (t.id === 'setGoalK') { S.settings.goalK = +t.value; save(); }
-  else if (t.id === 'setGoalC') { S.settings.goalC = +t.value; save(); }
+  else if (t.id === 'setBgL' || t.id === 'setBgM') { const p = bgPlan(); if (t.id === 'setBgL') p.lvl = t.value; else p.min = +t.value; const o = bgLoad(); if (!(o && o.i >= o.q.length)) bgDrop(); S.settings.plan = p; save(); }
   else if (t.id === 'setSpeak') { S.settings.autoSpeak = t.checked; save(); }
   else if (t.id === 'setRate') { save(); }
   else if (t.dataset.deck !== undefined) {
@@ -7440,11 +7554,13 @@ if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol) && !(win
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(reg => {
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
   }).catch(() => {});
+  // Resimleri çevrimdışı için arka planda indir (veri tasarrufu açıksa indirme).
+  if (!(navigator.connection && navigator.connection.saveData)) navigator.serviceWorker.ready.then(reg => setTimeout(() => { if (reg.active) reg.active.postMessage('cache-images'); }, 4000)).catch(() => {});
   // When a new version takes over, reload once so it shows right away (not in the middle of a study session).
   const hadController = !!navigator.serviceWorker.controller; let swReloading = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
     if (!hadController || swReloading) return;
-    if (sess) { toast('Yeni sürüm hazır. Oturumu bitirince uygulamayı yeniden aç.'); return; }
+    if (sess || tab === 'bugun') { toast('Yeni sürüm hazır. Oturumu bitirince uygulamayı yeniden aç.'); return; }
     swReloading = true; location.reload();
   });
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
