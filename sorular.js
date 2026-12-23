@@ -865,7 +865,7 @@ function viewSoruT() {
   } else if (q.t === 'yaz') {
     body = `<div class="lang">Boşluğu doldur</div><div class="prompt" lang="de">${esc(q.q)}</div>
       <form id="soruForm" class="stack" style="gap:10px"><input id="soruIn" type="text" lang="de" aria-label="Cevabın" placeholder="Cevabın" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" value="${esc(T.txt)}" ${T.done ? 'disabled' : ''} class="soruin${T.done ? (T.dogru ? ' good' : ' bad') : ''}">
-      ${T.done ? '' : `<div class="row" style="gap:8px">${['ä', 'ö', 'ü', 'ß'].map(c => `<button type="button" class="btn" data-soruch="${c}" lang="de" style="flex:1">${c}</button>`).join('')}</div><button class="btn primary wide">Kontrol et</button>`}</form>`;
+      ${T.done ? '' : `<button class="btn primary wide">Kontrol et</button>`}</form>`;
   } else {
     const used = new Set(T.built);
     body = `<div class="lang">Cümleyi kur</div><div class="prompt">${esc(q.q)}</div>
@@ -891,7 +891,6 @@ function soruClick(t) {
   if (d.soruders) { lesson = { id: d.soruders, ans: {}, checked: false }; learnSub = 'grammar'; reader = null; tab = 'read'; render(); $('#main').scrollTop = 0; return true; }
   if (d.sorukur) { soruCevap(); return true; }
   if (d.sorunext) { soruIleri(); return true; }
-  if (d.soruch) { const i = $('#soruIn'); if (i) { const p = i.selectionStart ?? i.value.length, e = i.selectionEnd ?? p; i.setRangeText(d.soruch, p, e, 'end'); i.focus(); } return true; }
   return false;
 }
 document.addEventListener('submit', e => { if (e.target.id !== 'soruForm') return; e.preventDefault(); const i = $('#soruIn'); if (i) soruCevap(i.value); });
