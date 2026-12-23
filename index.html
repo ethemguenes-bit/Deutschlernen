@@ -513,7 +513,7 @@ body.sopen #sideScrim{opacity:1;pointer-events:auto}
 #side :focus-visible{outline:2px solid #fff;outline-offset:1px}
 .shr{height:1px;background:rgba(255,255,255,.12);margin:6px 4px}
 .swide{display:none}
-@media (min-width:900px){
+@media (min-width:900px) and (hover:hover) and (pointer:fine){
   #side{width:var(--side-w);transform:none;visibility:visible;transition:none;box-shadow:none}
   #sideScrim,.hmenu,.sx{display:none}
   .app{padding-left:var(--side-w)}
@@ -541,7 +541,7 @@ body.sopen #sideScrim{opacity:1;pointer-events:auto}
 @media (max-width:350px){.hgoal .n{display:none}}
 .hsec{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px;margin-top:2px}
 .hall{margin-left:auto;border:0;background:none;color:var(--accent);font:inherit;font-size:13px;font-weight:700;padding:6px 2px}
-@media (min-width:900px){.hall{display:none}}
+@media (min-width:900px) and (hover:hover) and (pointer:fine){.hall{display:none}}
 .hquick{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .hq{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--sheet);color:var(--ink);text-align:left;min-height:112px}
 .hq .e{font-size:26px}.hq b{font-size:14.5px;line-height:1.25}.hq small{color:var(--ink-soft);font-size:12px;font-weight:600}
@@ -5971,7 +5971,7 @@ function sideHtml() {
       <div class="swide">${item('data-tab="search"', '🔍', 'Ara', tab === 'search')}${item('data-tab="stats"', '📊', 'İlerleme', tab === 'stats')}${item('data-tab="settings"', '⚙️', 'Ayarlar', tab === 'settings')}</div>
     </nav>`;
 }
-const sideWide = () => matchMedia('(min-width: 900px)').matches;
+const SIDE_MQ = matchMedia('(min-width:900px) and (hover:hover) and (pointer:fine)'), sideWide = () => SIDE_MQ.matches;
 function sidePaint() { const a = $('#side'); if (a && (sideWide() || document.body.classList.contains('sopen'))) a.innerHTML = sideHtml(); }
 function sideOpen() { document.body.classList.add('sopen'); sidePaint(); const a = $('#side'); a.removeAttribute('inert'); a.setAttribute('aria-hidden', 'false'); const f = a.querySelector('.si.on') || a.querySelector('.si'); if (f) f.focus({ preventScroll: true }); }
 function sideClose() { if (!document.body.classList.contains('sopen')) return; document.body.classList.remove('sopen'); const a = $('#side'); if (!sideWide()) { a.setAttribute('inert', ''); a.setAttribute('aria-hidden', 'true'); } const b = $('.hmenu'); if (b) b.focus({ preventScroll: true }); }
@@ -5995,7 +5995,7 @@ function openRemind() {
   };
 }
 addEventListener('keydown', e => { if (e.key === 'Escape' && document.body.classList.contains('sopen')) { e.stopPropagation(); sideClose(); } }, true);
-matchMedia('(min-width: 900px)').addEventListener('change', () => { document.body.classList.remove('sopen'); sideSync(); });
+SIDE_MQ.addEventListener('change', () => { document.body.classList.remove('sopen'); sideSync(); });
 function hkNextStory() {
   const lv = bgPlan().lvl, pool = STORIES.filter(s => s.level === lv);
   return (pool.length ? pool : STORIES).find(s => !(storyStat(s.id) || {}).read) || null;
