@@ -13,7 +13,19 @@ W, H, FPS = 1080, 1920, 30
 CREAM = (238, 231, 218); INK = (24, 22, 28); RED = (196, 36, 44); WHITE = (248, 246, 242); GREY = (196, 190, 182); AMBER = (236, 188, 112)
 END_HOLD = 3.2
 
+GORUS = os.environ.get('KESIT') == 'gorus'      # "Bugün 23 Aralık" cümlesinden başlayan kısa kesit
 CUTS = [(0.0, 5.49), (23.55, 36.94), (37.49, 46.47), (99.87, 115.31), (149.2, 152.13), (162.71, 164.56), (166.77, 175.96)]
+if GORUS: CUTS = [(0.0, 5.49), (31.0, 36.94), (102.4, 118.3), (149.2, 152.13), (158.08, 164.56), (166.77, 175.96)]
+GSUB = [(0.0, 1.6, 'Ben Eyüp Birinci.'), (1.6, 5.49, 'Antalya L Tipi Ceza İnfaz Kurumu’nda bulunan Asuman Birinci’nin eşiyim.'),
+        (31.0, 33.0, 'Mide kanaması devam ediyor.'), (33.3, 35.3, 'O günkü kan değerlerine bakıyoruz,'), (35.3, 36.94, 'hemoglobini 6’ya düşmüş.'),
+        (102.4, 105.6, 'Bugün, 23 Aralık’ta görüşte eşimi gördüm.'), (105.6, 108.6, 'İyice erimiş, bitmiş durumda. Kemikleri çıkmış.'),
+        (108.6, 111.2, 'İyice zayıflamış, bir şey yiyip içemiyor.'), (111.2, 114.0, 'Bir haşlanmış patates istiyor, haşlanmış patates bile'),
+        (114.0, 115.6, 'vermiyorlar eşime.'), (115.6, 118.3, 'İlaçlarını vermemişler. Eşim bugün onu söyledi.'),
+        (149.2, 152.13, 'Eşimin yaşaması için ne gerekiyorsa yapılsın.'),
+        (158.08, 160.0, 'Tedaviyi reddetmiyoruz.'), (160.0, 162.1, 'Endişelerimizin giderilmesini, tedavi edilmesini istiyoruz.'),
+        (162.71, 164.56, 'Adam gibi tedavinin tamamlanmasını istiyoruz.'),
+        (166.77, 168.4, 'En doğal hakkı: yaşam hakkı.'), (168.8, 171.1, 'Yaşam hakkımızı elimizden alıyorlar.'),
+        (171.4, 173.0, 'Hastaneye ulaşmak bir dert,'), (173.0, 174.5, 'doktora ulaşmak bir dert,'), (174.5, 175.96, 'ilaçlara ulaşmak bir dert.')]
 OFF = []; acc = 0.0
 for a, b in CUTS: OFF.append((a, b, acc)); acc += b - a
 CUTDUR = acc; DUR = round(CUTDUR + END_HOLD, 2); N = int(DUR * FPS)
@@ -23,12 +35,14 @@ def to_edit(ts):
         if a - 0.01 <= ts <= b + 0.01: return o + min(max(ts, a), b) - a
     return None
 EXTRA = [(23.55, 25.0, 'Yemek borusu yırtılmış.'), (43.25, 46.47, 'yine ceza infaz kurumuna taburcu ettiler.'), (114.0, 115.31, 'vermiyorlar eşime.'),
-         (162.71, 164.56, 'Adam gibi tedavinin tamamlanmasını istiyoruz.'), (166.77, 168.4, 'En doğal hakkı: yaşam hakkı.')]
+         (162.71, 164.56, 'Adam gibi tedavinin tamamlanmasını istiyoruz.'), (166.77, 168.4, 'En doğal hakkı: yaşam hakkı.'),
+         (102.4, 105.6, 'Bugün, 23 Aralık’ta görüşte eşimi gördüm.')]
 SUBS = []
 for a, b, s in A.SUB + EXTRA:
     ea, eb = to_edit(a), to_edit(b)
-    if ea is not None and eb is not None and eb - ea > 0.3 and (a, b, s) not in [(23.0, 25.0, 'Yemek borusu yırtılmış.'), (43.25, 46.0, 'yine ceza infaz kurumuna taburcu ettiler.')]:
+    if ea is not None and eb is not None and eb - ea > 0.3 and (a, b, s) not in [(23.0, 25.0, 'Yemek borusu yırtılmış.'), (43.25, 46.0, 'yine ceza infaz kurumuna taburcu ettiler.'), (103.0, 105.6, 'Bugün, 23 Aralık’ta görüşte eşimi gördüm.')]:
         SUBS.append((ea, eb, s))
+if GORUS: SUBS = [(to_edit(a), to_edit(b), s_) for a, b, s_ in GSUB]
 SUBS.sort()
 
 @lru_cache(None)
@@ -74,8 +88,9 @@ LABELS = labels()
 def title(d, t):
     a_h = 1 - ap(t, 2.9, 0.4); a_t = ap(t, 3.1, 0.5)
     if a_h > 0:                                    # 0. kare kancası
-        txt(d, (W / 2, 175), '“Hemoglobini', P('Bold', 86, True), WHITE, a_h, anchor='mm')
-        txt(d, (W / 2, 280), '6’ya düşmüş”', P('Bold', 86, True), AMBER, a_h, anchor='mm')
+        h1, h2 = ('“İyice erimiş,', 'bitmiş durumda”') if GORUS else ('“Hemoglobini', '6’ya düşmüş”')
+        txt(d, (W / 2, 175), h1, P('Bold', 86, True), WHITE, a_h, anchor='mm')
+        txt(d, (W / 2, 280), h2, P('Bold', 86, True), AMBER, a_h, anchor='mm')
     if a_t > 0:
         f = M('Bold', 26); s = 'ACİL TEDAVİ ÇAĞRISI'; w = TL(s, f)
         d.line([(W / 2 - w / 2 - 90, 150), (W / 2 - w / 2 - 24, 150)], fill=RED + (int(255 * a_t),), width=3)
@@ -125,7 +140,7 @@ def frame(t, vf):
     return out if a >= 1 else Image.blend(Image.new('RGB', (W, H)), out, max(a, 0))
 
 if __name__ == '__main__':
-    src = f'{B}/kaynak.mp4'; cut = f'{SC}/ab_cut60.mkv'; VW, VH = 1080, 900
+    src = f'{B}/kaynak.mp4'; cut = f'{SC}/ab_cut_gorus.mkv' if GORUS else f'{SC}/ab_cut60.mkv'; VW, VH = 1080, 900
     A.CUTS[:] = CUTS
     if not os.path.exists(cut):
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-filter_complex',

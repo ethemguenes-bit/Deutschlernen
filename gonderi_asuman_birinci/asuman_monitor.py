@@ -35,8 +35,12 @@ BY0 = 1300; BW, BH, BG_ = 306, 128, 21          # değer kutuları 3x2
 # kutular: (etiket, değer, renk, konuşmada geçtiği an)
 def at(src):                                   # kaynak zamanı → kurgu zamanı
     v = C.to_edit(src); assert v is not None, src; return v
-BOX = [('YEMEK BORUSU', 'YIRTIK', AM, at(23.6)), ('BÖBREK', 'YETMEZLİK', AM, at(25.4)), ('KARACİĞER', 'SORUNLAR', AM, at(29.1)),
-       ('MİDE KANAMASI', 'DEVAM EDİYOR', RD, at(31.3)), ('HEMOGLOBİN', '6', RD, at(35.4)), ('TEDAVİ', 'TAMAMLANMADI', RD, at(39.3))]
+if C.GORUS:                                    # kısa kesit: tablo, kancadan sonra hızlıca dolar
+    BT = [3.1, 3.4, 3.7, at(31.1), at(35.4), at(162.8)]   # özet + konuşmada geçtikçe
+else:
+    BT = [at(23.6), at(25.4), at(29.1), at(31.3), at(35.4), at(39.3)]
+BOX = [('YEMEK BORUSU', 'YIRTIK', AM, BT[0]), ('BÖBREK', 'YETMEZLİK', AM, BT[1]), ('KARACİĞER', 'SORUNLAR', AM, BT[2]),
+       ('MİDE KANAMASI', 'DEVAM EDİYOR', RD, BT[3]), ('HEMOGLOBİN', '6', RD, BT[4]), ('TEDAVİ', 'TAMAMLANMADI', RD, BT[5])]
 ALARM = BOX[4][3]
 BEAT = 0.86                                     # sn / atım
 
@@ -117,6 +121,12 @@ def hook(d, t):
     if a <= 0: return
     x0, y = 60, BY0                                # boş kutu alanının üstünde, yüzden uzak
     d.rectangle([x0, y, W - 60, y + 274], fill=(30, 4, 8, int(255 * a)), outline=RD + (int(255 * a),), width=4)
+    if C.GORUS:
+        txt(d, (x0 + 34, y + 30), '23 ARALIK · GÖRÜŞ', MS('Bold', 34), AM, a)
+        txt(d, (x0 + 34, y + 84), '“İyice erimiş,', MS('ExtraBold', 62), TX, a)
+        txt(d, (x0 + 34, y + 156), 'bitmiş durumda”', MS('ExtraBold', 62), RD, a)
+        txt(d, (W - 94, y + 238), 'eşi Eyüp Birinci', MS('Medium', 28), MUTE, a, anchor='rs')
+        return
     txt(d, (x0 + 34, y + 30), 'HEMOGLOBİN', MS('Bold', 34), RD, a)
     txt(d, (x0 + 30, y + 250), '6', MS('Black', 210), TX, a, anchor='ls')
     txt(d, (x0 + 210, y + 150), '’ya düştü', MS('ExtraBold', 64), TX, a)
@@ -178,7 +188,7 @@ def sfx_track(path):                              # monitör bipleri + alarm (48
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(y, -1, 1) * 32767).astype(np.int16).tobytes())
 
 if __name__ == '__main__':
-    cut = f'{SC}/ab_cut60.mkv'; VW0, VH0 = 1080, 900
+    cut = f'{SC}/ab_cut_gorus.mkv' if C.GORUS else f'{SC}/ab_cut60.mkv'; VW0, VH0 = 1080, 900
     def frames():
         p = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', cut, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
         last = None
