@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "id": "B1-09",
+  "level": "B1",
+  "order": 9,
+  "titleDe": "Relativsätze im Akkusativ",
+  "titleTr": "Akkusativ ilgi cümlesi",
+  "category": "clause",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B1-08",
+    "A1-12"
+  ],
+  "relatedTopicIds": [
+    "B1-08",
+    "B1-10",
+    "A1-12"
+  ],
+  "subtopics": [
+    "Akkusativ ilgi zamiri: den, die, das, die",
+    "yalnız eril değişir",
+    "zamir nesne, özne başka",
+    "Türkçe '-dığı'"
+  ],
+  "objectivesTr": [
+    "Akkusativ ilgi zamirleriyle ilgi cümlesi kurar.",
+    "Yalnız erilde der → den değiştiğini bilir.",
+    "İlgi cümlesinde öznenin ayrı bir öğe olduğunu fark eder (der Film, den ich gesehen habe)."
+  ],
+  "rules": [
+    {
+      "titleTr": "Biçim",
+      "explanationTr": "Akkusativ ilgi zamiri belirli artikelin Akkusativ biçimidir: den (eril), die, das, die (çoğul).",
+      "formula": "der Film, den ich gesehen habe",
+      "noteTr": "Yalnız eril değişir: der → den."
+    },
+    {
+      "titleTr": "Görev",
+      "explanationTr": "Zamir ilgi cümlesinde nesnedir; özne ayrı bir isim veya zamirdir.",
+      "formula": "Das ist der Mann, den ich liebe.",
+      "noteTr": "Kimi / neyi? sorusu: Ich liebe den Mann → …, den ich liebe."
+    },
+    {
+      "titleTr": "Türkçe",
+      "explanationTr": "Türkçede genellikle '-dığı / -diği' ile çevrilir.",
+      "formula": "der Kuchen, den du gebacken hast = pişirdiğin pasta",
+      "noteTr": "Nominativ (-en/-an) ile Akkusativ (-dığı) karşılığı ayrımı yardımcı olur."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Nominativ / Akkusativ",
+      "head": [
+        "İsim",
+        "Nom.",
+        "Akk."
+      ],
+      "rows": [
+        [
+          "der Film",
+          "der",
+          "den"
+        ],
+        [
+          "die Serie",
+          "die",
+          "die"
+        ],
+        [
+          "das Buch",
+          "das",
+          "das"
+        ],
+        [
+          "die Bücher",
+          "die",
+          "die"
+        ]
+      ],
+      "noteTr": "Örnek: der Film, der läuft / der Film, den ich sehe."
+    }
+  ],
+  "examples": [
+    {
+      "de": "Das ist der Film, den ich gestern gesehen habe.",
+      "tr": "Bu dün izlediğim film.",
+      "analysisTr": "den: eril Akk."
+    },
+    {
+      "de": "Der Kuchen, den du gebacken hast, ist lecker.",
+      "tr": "Pişirdiğin pasta lezzetli.",
+      "analysisTr": "den."
+    },
+    {
+      "de": "Die Frau, die ich gestern getroffen habe, ist Ärztin.",
+      "tr": "Dün karşılaştığım kadın doktor.",
+      "analysisTr": "die: dişil Akk."
+    },
+    {
+      "de": "Das Buch, das ich lese, ist spannend.",
+      "tr": "Okuduğum kitap heyecanlı.",
+      "analysisTr": "das."
+    },
+    {
+      "de": "Die Schuhe, die ich gekauft habe, sind zu klein.",
+      "tr": "Aldığım ayakkabılar çok küçük.",
+      "analysisTr": "die: çoğul."
+    },
+    {
+      "de": "Hast du den Schlüssel, den ich dir gegeben habe?",
+      "tr": "Sana verdiğim anahtar sende mi?",
+      "analysisTr": "den."
+    },
+    {
+      "de": "Das ist der Kollege, den alle mögen.",
+      "tr": "Herkesin sevdiği iş arkadaşı bu.",
+      "analysisTr": "Özne: alle."
+    },
+    {
+      "de": "Die Wohnung, die wir besichtigt haben, war zu teuer.",
+      "tr": "Gezdiğimiz daire çok pahalıydı.",
+      "analysisTr": "die."
+    },
+    {
+      "de": "Wie heißt das Lied, das du immer singst?",
+      "tr": "Hep söylediğin şarkının adı ne?",
+      "analysisTr": "das."
+    },
+    {
+      "de": "Der Arzt, den mir meine Nachbarin empfohlen hat, ist sehr gut.",
+      "tr": "Komşumun bana önerdiği doktor çok iyi.",
+      "analysisTr": "den; özne: meine Nachbarin."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Nominativ / Akkusativ",
+      "items": [
+        {
+          "de": "Der Mann, der mich kennt, …",
+          "tr": "Beni tanıyan adam …"
+        },
+        {
+          "de": "Der Mann, den ich kenne, …",
+          "tr": "Tanıdığım adam …"
+        }
+      ],
+      "explanationTr": "der = özne (-an); den = nesne (-dığım)."
+    },
+    {
+      "titleTr": "Dişil / nötr",
+      "items": [
+        {
+          "de": "Die Frau, die ich kenne, …",
+          "tr": "Tanıdığım kadın"
+        },
+        {
+          "de": "Das Kind, das ich kenne, …",
+          "tr": "Tanıdığım çocuk"
+        }
+      ],
+      "explanationTr": "Dişil ve nötrde Nom. ile Akk. aynı."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Das ist der Film, der ich gesehen habe.",
+      "correct": "Das ist der Film, den ich gesehen habe.",
+      "explanationTr": "Nesne: den."
+    },
+    {
+      "wrong": "Der Kuchen, den du hast gebacken, ist lecker.",
+      "correct": "Der Kuchen, den du gebacken hast, ist lecker.",
+      "explanationTr": "Çekimli fiil sonda."
+    },
+    {
+      "wrong": "Das Buch, dass ich lese, ist spannend.",
+      "correct": "Das Buch, das ich lese, ist spannend.",
+      "explanationTr": "İlgi zamiri: das."
+    },
+    {
+      "wrong": "Der Mann, den mich kennt, …",
+      "correct": "Der Mann, der mich kennt, …",
+      "explanationTr": "Özne: der."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "İlgi cümlesinde başka bir özne varsa zamir büyük olasılıkla nesnedir: den."
+    },
+    {
+      "type": "image",
+      "textTr": "der → den: eril zamir Akkusativ'de 'n' şapkasını takar."
+    }
+  ],
+  "practice": [
+    {
+      "id": "B1-09-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das ist der Film, ___ ich gestern gesehen habe.",
+      "hintTr": "ilgi zamiri",
+      "acceptedAnswers": [
+        "den"
+      ],
+      "explanationTr": "den.",
+      "wrongAnswerFeedbackTr": {
+        "der": "Nesne: den."
+      }
+    },
+    {
+      "id": "B1-09-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Der Kuchen, ___ du gebacken hast, ist lecker.",
+      "hintTr": "ilgi zamiri",
+      "acceptedAnswers": [
+        "den"
+      ],
+      "explanationTr": "den."
+    },
+    {
+      "id": "B1-09-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Frau, ___ ich getroffen habe, ist Ärztin.",
+      "hintTr": "ilgi zamiri",
+      "acceptedAnswers": [
+        "die"
+      ],
+      "explanationTr": "die."
+    },
+    {
+      "id": "B1-09-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das Buch, ___ ich lese, ist spannend.",
+      "hintTr": "ilgi zamiri",
+      "acceptedAnswers": [
+        "das"
+      ],
+      "explanationTr": "das."
+    },
+    {
+      "id": "B1-09-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Hast du den Schlüssel, den ich dir gegeben ___?",
+      "hintTr": "yardımcı fiil",
+      "acceptedAnswers": [
+        "habe"
+      ],
+      "explanationTr": "habe sonda."
+    },
+    {
+      "id": "B1-09-Q06",
+      "type": "multiple_choice",
+      "promptTr": "'Tanıdığım adam' hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "der Mann, den ich kenne"
+        },
+        {
+          "id": "b",
+          "text": "der Mann, der ich kenne"
+        },
+        {
+          "id": "c",
+          "text": "der Mann, der mich kennt"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Nesne: den.",
+      "optionFeedbackTr": {
+        "c": "Bu 'beni tanıyan adam' demek."
+      }
+    },
+    {
+      "id": "B1-09-Q07",
+      "type": "multiple_choice",
+      "promptTr": "'Herkesin sevdiği iş arkadaşı' hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "der Kollege, den alle mögen"
+        },
+        {
+          "id": "b",
+          "text": "der Kollege, der alle mag"
+        },
+        {
+          "id": "c",
+          "text": "der Kollege, den alle mag"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Özne alle (çoğul): mögen.",
+      "optionFeedbackTr": {
+        "b": "Bu 'herkesi seven iş arkadaşı' demek."
+      }
+    },
+    {
+      "id": "B1-09-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Aldığım ayakkabılar çok küçük.",
+      "tokens": [
+        "die",
+        "Schuhe",
+        "die",
+        "ich",
+        "gekauft",
+        "habe",
+        "sind",
+        "zu",
+        "klein"
+      ],
+      "acceptedAnswers": [
+        "Die Schuhe, die ich gekauft habe, sind zu klein."
+      ],
+      "explanationTr": "die: çoğul Akk."
+    },
+    {
+      "id": "B1-09-Q09",
+      "type": "transform",
+      "promptTr": "İlgi cümlesiyle birleştir.",
+      "sourceDe": "Die Wohnung war zu teuer. Wir haben sie besichtigt.",
+      "acceptedAnswers": [
+        "Die Wohnung, die wir besichtigt haben, war zu teuer."
+      ],
+      "explanationTr": "sie → die."
+    },
+    {
+      "id": "B1-09-Q10",
+      "type": "transform",
+      "promptTr": "İlgi cümlesiyle birleştir.",
+      "sourceDe": "Das ist der Arzt. Meine Nachbarin hat ihn empfohlen.",
+      "acceptedAnswers": [
+        "Das ist der Arzt, den meine Nachbarin empfohlen hat."
+      ],
+      "explanationTr": "ihn → den."
+    },
+    {
+      "id": "B1-09-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Das ist der Film, der ich gesehen habe.",
+      "acceptedAnswers": [
+        "Das ist der Film, den ich gesehen habe."
+      ],
+      "explanationTr": "den."
+    },
+    {
+      "id": "B1-09-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Der Kuchen, den du hast gebacken, ist lecker.",
+      "acceptedAnswers": [
+        "Der Kuchen, den du gebacken hast, ist lecker."
+      ],
+      "explanationTr": "hast sonda."
+    },
+    {
+      "id": "B1-09-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Hep söylediğin şarkının adı ne?",
+      "acceptedAnswers": [
+        "Wie heißt das Lied, das du immer singst?"
+      ],
+      "explanationTr": "das."
+    }
+  ],
+  "production": [
+    {
+      "id": "B1-09-P01",
+      "type": "writing",
+      "promptTr": "Bu yıl beğendiğin şeyleri yaz: okuduğun kitap, izlediğin film, tanıdığın biri (Akkusativ ilgi cümleleri).",
+      "sampleDe": "Das beste Buch, das ich dieses Jahr gelesen habe, war ein Roman von Orhan Pamuk. Der Film, den ich am liebsten gesehen habe, war eine Komödie. Und die Person, die ich am meisten bewundere, ist meine Deutschlehrerin.",
+      "sampleTr": "Bu yıl okuduğum en iyi kitap Orhan Pamuk'un bir romanıydı. En çok sevdiğim film bir komediydi. En çok hayran olduğum kişi de Almanca öğretmenim.",
+      "rubric": [
+        "den / die / das",
+        "Fiil sonda",
+        "Perfekt ilgi cümlesinde"
+      ]
+    },
+    {
+      "id": "B1-09-P02",
+      "type": "speaking",
+      "promptTr": "Bir hediyeyi anlat: kimden aldın, ne yaptın?",
+      "sampleDe": "Das ist die Uhr, die mir mein Vater geschenkt hat. Ich trage sie jeden Tag. Den Ring, den ich von meiner Oma bekommen habe, trage ich nur an Feiertagen.",
+      "sampleTr": "Bu babamın bana hediye ettiği saat. Her gün takıyorum. Ninemden aldığım yüzüğü sadece bayramlarda takıyorum.",
+      "rubric": [
+        "Akkusativ ilgi zamiri",
+        "Öznenin yeri",
+        "Doğal anlatım"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "B1-09-R01",
+      "kind": "recall",
+      "frontTr": "Bu dün izlediğim film.",
+      "backDe": "Das ist der Film, den ich gestern gesehen habe."
+    },
+    {
+      "id": "B1-09-R02",
+      "kind": "recognition",
+      "frontTr": "Pişirdiğin pasta lezzetli.",
+      "backDe": "Der Kuchen, den du gebacken hast, ist lecker."
+    },
+    {
+      "id": "B1-09-R03",
+      "kind": "production",
+      "frontTr": "Okuduğum kitap heyecanlı.",
+      "backDe": "Das Buch, das ich lese, ist spannend."
+    },
+    {
+      "id": "B1-09-R04",
+      "kind": "contrast",
+      "frontTr": "Beni tanıyan adam / Tanıdığım adam",
+      "backDe": "der Mann, der mich kennt / der Mann, den ich kenne"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Relativsätze — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

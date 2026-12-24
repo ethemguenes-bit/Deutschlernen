@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "id": "B1-21",
+  "level": "B1",
+  "order": 21,
+  "titleDe": "Temporalsätze mit als und wenn",
+  "titleTr": "Zaman: als-wenn",
+  "category": "clause",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B1-01",
+    "A2-23"
+  ],
+  "relatedTopicIds": [
+    "A2-23",
+    "B1-01",
+    "B1-22"
+  ],
+  "subtopics": [
+    "als: geçmişte tek olay / dönem",
+    "wenn: tekrar (geçmiş dahil), şimdi, gelecek",
+    "immer wenn / jedes Mal wenn",
+    "als Kind / als ich klein war",
+    "wann (soru) ile karıştırmama"
+  ],
+  "objectivesTr": [
+    "Geçmişteki tek bir olay veya dönem için als kullanır.",
+    "Tekrarlanan olaylar (geçmişte de) ve şimdi/gelecek için wenn kullanır.",
+    "wann'ı yalnız soru ve dolaylı soru için kullanır."
+  ],
+  "rules": [
+    {
+      "titleTr": "als",
+      "explanationTr": "Geçmişte bir kez olan olay ya da bir dönem: -dığında / -iken.",
+      "formula": "Als ich nach Deutschland kam, sprach ich kein Deutsch.",
+      "noteTr": "Als ich ein Kind war, … (bir dönem, tek seferlik)."
+    },
+    {
+      "titleTr": "wenn",
+      "explanationTr": "Şimdi ve gelecekte her zaman wenn; geçmişte tekrarlanan olaylar için de wenn (çoğu zaman immer / jedes Mal ile).",
+      "formula": "Immer wenn ich Oma besuchte, backte sie Kuchen.",
+      "noteTr": "Gelecek: Wenn ich in Rente bin, ziehe ich ans Meer."
+    },
+    {
+      "titleTr": "wann",
+      "explanationTr": "wann yalnız soru sözcüğüdür (doğrudan veya dolaylı).",
+      "formula": "Weißt du, wann der Kurs beginnt?",
+      "noteTr": "✗ Wann ich Zeit habe, … → Wenn ich Zeit habe, …"
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "als / wenn",
+      "head": [
+        "",
+        "Bir kez",
+        "Tekrar"
+      ],
+      "rows": [
+        [
+          "Geçmiş",
+          "als",
+          "(immer) wenn"
+        ],
+        [
+          "Şimdi",
+          "wenn",
+          "wenn"
+        ],
+        [
+          "Gelecek",
+          "wenn",
+          "wenn"
+        ]
+      ],
+      "noteTr": "Soru: wann."
+    }
+  ],
+  "examples": [
+    {
+      "de": "Als ich nach Deutschland kam, sprach ich kein Deutsch.",
+      "tr": "Almanya'ya geldiğimde hiç Almanca konuşmuyordum.",
+      "analysisTr": "als: tek olay."
+    },
+    {
+      "de": "Als ich ein Kind war, wohnten wir in Izmir.",
+      "tr": "Çocukken İzmir'de oturuyorduk.",
+      "analysisTr": "als: dönem."
+    },
+    {
+      "de": "Immer wenn ich Oma besuchte, backte sie Kuchen.",
+      "tr": "Nineme her gittiğimde pasta yapardı.",
+      "analysisTr": "Geçmiş tekrar: wenn."
+    },
+    {
+      "de": "Wenn ich müde bin, trinke ich Tee.",
+      "tr": "Yorgun olduğumda çay içerim.",
+      "analysisTr": "Şimdi: wenn."
+    },
+    {
+      "de": "Wenn ich in Rente bin, ziehe ich ans Meer.",
+      "tr": "Emekli olduğumda deniz kenarına taşınacağım.",
+      "analysisTr": "Gelecek: wenn."
+    },
+    {
+      "de": "Als das Telefon klingelte, war ich unter der Dusche.",
+      "tr": "Telefon çaldığında duştaydım.",
+      "analysisTr": "Tek olay."
+    },
+    {
+      "de": "Jedes Mal wenn er kommt, bringt er Blumen mit.",
+      "tr": "Her geldiğinde çiçek getirir.",
+      "analysisTr": "jedes Mal wenn."
+    },
+    {
+      "de": "Als wir uns kennenlernten, studierten wir beide.",
+      "tr": "Tanıştığımızda ikimiz de öğrenciydik.",
+      "analysisTr": "als."
+    },
+    {
+      "de": "Weißt du, wann der Kurs beginnt?",
+      "tr": "Kursun ne zaman başladığını biliyor musun?",
+      "analysisTr": "Dolaylı soru: wann."
+    },
+    {
+      "de": "Wenn es im Winter schneite, bauten wir einen Schneemann.",
+      "tr": "Kışın kar yağınca kardan adam yapardık.",
+      "analysisTr": "Geçmiş tekrar."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "als / wenn (geçmiş)",
+      "items": [
+        {
+          "de": "Als ich in Berlin war, habe ich das Museum besucht.",
+          "tr": "Berlin'deyken müzeyi gezdim. (bir kez)"
+        },
+        {
+          "de": "Wenn ich in Berlin war, habe ich immer das Museum besucht.",
+          "tr": "Berlin'e her gittiğimde müzeyi gezerdim."
+        }
+      ],
+      "explanationTr": "Bir kez: als; her seferinde: wenn."
+    },
+    {
+      "titleTr": "wenn / wann",
+      "items": [
+        {
+          "de": "Ruf mich an, wenn du ankommst.",
+          "tr": "Vardığında beni ara."
+        },
+        {
+          "de": "Sag mir, wann du ankommst.",
+          "tr": "Ne zaman varacağını söyle."
+        }
+      ],
+      "explanationTr": "wann = ne zaman (soru)."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Wenn ich nach Deutschland kam, sprach ich kein Deutsch.",
+      "correct": "Als ich nach Deutschland kam, sprach ich kein Deutsch.",
+      "explanationTr": "Geçmişte tek olay: als."
+    },
+    {
+      "wrong": "Als ich müde bin, trinke ich Tee.",
+      "correct": "Wenn ich müde bin, trinke ich Tee.",
+      "explanationTr": "Şimdi: wenn."
+    },
+    {
+      "wrong": "Wann ich Zeit habe, komme ich.",
+      "correct": "Wenn ich Zeit habe, komme ich.",
+      "explanationTr": "wann yalnız soru."
+    },
+    {
+      "wrong": "Als ich ein Kind war, ich wohnte in Izmir.",
+      "correct": "Als ich ein Kind war, wohnte ich in Izmir.",
+      "explanationTr": "Yan cümle başta: fiil + özne."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Geçmişte BİR kez → als. Geri kalan her şey → wenn. Soru → wann."
+    },
+    {
+      "type": "image",
+      "textTr": "als bir fotoğraf (tek kare), wenn bir film (tekrar eden sahneler)."
+    }
+  ],
+  "practice": [
+    {
+      "id": "B1-21-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ ich nach Deutschland kam, sprach ich kein Deutsch.",
+      "hintTr": "zaman bağlacı",
+      "acceptedAnswers": [
+        "Als"
+      ],
+      "explanationTr": "Geçmişte tek olay: als.",
+      "wrongAnswerFeedbackTr": {
+        "Wenn": "Geçmişte bir kez: als."
+      }
+    },
+    {
+      "id": "B1-21-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Immer ___ ich Oma besuchte, backte sie Kuchen.",
+      "hintTr": "zaman bağlacı",
+      "acceptedAnswers": [
+        "wenn"
+      ],
+      "explanationTr": "Tekrar: wenn.",
+      "wrongAnswerFeedbackTr": {
+        "als": "Tekrar eden olay: wenn."
+      }
+    },
+    {
+      "id": "B1-21-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ ich müde bin, trinke ich Tee.",
+      "hintTr": "zaman bağlacı",
+      "acceptedAnswers": [
+        "Wenn"
+      ],
+      "explanationTr": "Şimdi: wenn."
+    },
+    {
+      "id": "B1-21-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Weißt du, ___ der Kurs beginnt?",
+      "hintTr": "soru",
+      "acceptedAnswers": [
+        "wann"
+      ],
+      "explanationTr": "Dolaylı soru: wann."
+    },
+    {
+      "id": "B1-21-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ das Telefon klingelte, war ich unter der Dusche.",
+      "hintTr": "zaman bağlacı",
+      "acceptedAnswers": [
+        "Als"
+      ],
+      "explanationTr": "Tek olay: als."
+    },
+    {
+      "id": "B1-21-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ ich in Rente bin, ziehe ich ans Meer.",
+      "hintTr": "zaman bağlacı",
+      "acceptedAnswers": [
+        "Wenn"
+      ],
+      "explanationTr": "Gelecek: wenn."
+    },
+    {
+      "id": "B1-21-Q07",
+      "type": "multiple_choice",
+      "promptTr": "'Çocukken İzmir'de oturuyorduk.' hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als ich ein Kind war, wohnten wir in Izmir."
+        },
+        {
+          "id": "b",
+          "text": "Wenn ich ein Kind war, wohnten wir in Izmir."
+        },
+        {
+          "id": "c",
+          "text": "Wann ich ein Kind war, wohnten wir in Izmir."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Dönem: als."
+    },
+    {
+      "id": "B1-21-Q08",
+      "type": "multiple_choice",
+      "promptTr": "Hangisi geçmişte tekrar eden olay?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jedes Mal wenn er kam, brachte er Blumen mit."
+        },
+        {
+          "id": "b",
+          "text": "Als er kam, brachte er Blumen mit."
+        },
+        {
+          "id": "c",
+          "text": "Wann er kam, brachte er Blumen mit."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "jedes Mal wenn.",
+      "optionFeedbackTr": {
+        "b": "als tek bir geliş anlatır."
+      }
+    },
+    {
+      "id": "B1-21-Q09",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Tanıştığımızda ikimiz de öğrenciydik.",
+      "prefixDe": "Als wir uns kennenlernten, ",
+      "tokens": [
+        "studierten",
+        "wir",
+        "beide"
+      ],
+      "acceptedAnswers": [
+        "Als wir uns kennenlernten, studierten wir beide."
+      ],
+      "explanationTr": "Fiil + özne."
+    },
+    {
+      "id": "B1-21-Q10",
+      "type": "transform",
+      "promptTr": "als ya da wenn ile birleştir.",
+      "sourceDe": "Es schneite im Winter (immer). Wir bauten einen Schneemann.",
+      "acceptedAnswers": [
+        "Wenn es im Winter schneite, bauten wir einen Schneemann.",
+        "Immer wenn es im Winter schneite, bauten wir einen Schneemann."
+      ],
+      "explanationTr": "Tekrar: wenn."
+    },
+    {
+      "id": "B1-21-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Wenn ich nach Deutschland kam, sprach ich kein Deutsch.",
+      "acceptedAnswers": [
+        "Als ich nach Deutschland kam, sprach ich kein Deutsch."
+      ],
+      "explanationTr": "als."
+    },
+    {
+      "id": "B1-21-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Wann ich Zeit habe, komme ich.",
+      "acceptedAnswers": [
+        "Wenn ich Zeit habe, komme ich."
+      ],
+      "explanationTr": "wenn."
+    },
+    {
+      "id": "B1-21-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Telefon çaldığında duştaydım.",
+      "acceptedAnswers": [
+        "Als das Telefon klingelte, war ich unter der Dusche.",
+        "Als das Telefon geklingelt hat, war ich unter der Dusche."
+      ],
+      "explanationTr": "als."
+    }
+  ],
+  "production": [
+    {
+      "id": "B1-21-P01",
+      "type": "writing",
+      "promptTr": "Çocukluğunu anlat: bir tek olay (als) ve tekrar eden alışkanlıklar (immer wenn).",
+      "sampleDe": "Als ich sieben Jahre alt war, bin ich in die Schule gekommen. Immer wenn die Schule zu Ende war, habe ich mit meinen Freunden Fußball gespielt. Wenn es regnete, spielten wir bei uns zu Hause. Als wir nach Ankara umzogen, war ich sehr traurig.",
+      "sampleTr": "Yedi yaşındayken okula başladım. Okul her bittiğinde arkadaşlarımla futbol oynardım. Yağmur yağınca bizim evde oynardık. Ankara'ya taşındığımızda çok üzgündüm.",
+      "rubric": [
+        "als / wenn doğru",
+        "Fiil + özne",
+        "Präteritum / Perfekt"
+      ]
+    },
+    {
+      "id": "B1-21-P02",
+      "type": "speaking",
+      "promptTr": "Almanya'daki ilk gününü ve şimdi yaptığın bir alışkanlığı karşılaştır.",
+      "sampleDe": "Als ich zum ersten Mal in einen deutschen Supermarkt ging, habe ich nichts verstanden. Heute ist es anders: Wenn ich einkaufe, spreche ich mit der Kassiererin.",
+      "sampleTr": "Bir Alman süpermarketine ilk gittiğimde hiçbir şey anlamamıştım. Bugün farklı: Alışveriş yaptığımda kasiyerle konuşuyorum.",
+      "rubric": [
+        "als / wenn",
+        "Zaman farkı",
+        "Akıcı anlatım"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "B1-21-R01",
+      "kind": "recall",
+      "frontTr": "Almanya'ya geldiğimde hiç Almanca konuşmuyordum.",
+      "backDe": "Als ich nach Deutschland kam, sprach ich kein Deutsch."
+    },
+    {
+      "id": "B1-21-R02",
+      "kind": "recognition",
+      "frontTr": "Nineme her gittiğimde pasta yapardı.",
+      "backDe": "Immer wenn ich Oma besuchte, backte sie Kuchen."
+    },
+    {
+      "id": "B1-21-R03",
+      "kind": "production",
+      "frontTr": "Çocukken İzmir'de oturuyorduk.",
+      "backDe": "Als ich ein Kind war, wohnten wir in Izmir."
+    },
+    {
+      "id": "B1-21-R04",
+      "kind": "contrast",
+      "frontTr": "Vardığında beni ara. / Ne zaman varacağını söyle.",
+      "backDe": "Ruf mich an, wenn du ankommst. / Sag mir, wann du ankommst."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Temporalsätze: als, wenn — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

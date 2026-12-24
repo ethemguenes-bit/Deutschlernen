@@ -53,11 +53,11 @@ L({ id: "A2-22", related: ["A2-21", "A2-24"], src: "Subjunktion dass",
   rev: [["recall", "Umarım gelirsin.", "Ich hoffe, dass du kommst."], ["recognition", "Hasta olduğunu düşünüyorum.", "Ich glaube, dass er krank ist."], ["production", "Dakik olman önemli.", "Es ist wichtig, dass du pünktlich bist."], ["contrast", "O hasta. / Hasta olduğunu düşünüyorum.", "Er ist krank. / Ich glaube, dass er krank ist."]]
 });
 
-L({ id: "A2-23", related: ["A2-21", "A2-22", "B1-15"], src: "Subjunktion wenn",
-  sub: ["koşul: eğer", "tekrarlanan zaman: -dığında, her … -dığında", "wenn-cümlesi başta: fiil + fiil", "wenn / als (B1)", "wenn / ob"],
+L({ id: "A2-23", related: ["A2-21", "A2-22", "B1-21"], src: "Subjunktion wenn",
+  sub: ["koşul: eğer", "tekrarlanan zaman: -dığında, her … -dığında", "wenn-cümlesi başta: fiil + fiil", "wenn / als (B1-21)", "wenn / ob"],
   goals: ["wenn ile koşul ve tekrarlanan zaman yan cümlesi kurar; fiili sona koyar.", "wenn-cümlesi başa gelince ana cümlenin çekimli fiille başladığını uygular (Wenn ich Zeit habe, komme ich).", "wenn ile ob'u karıştırmaz (ob: -ıp -madığını)."],
   rules: [
-    ["Anlam", "wenn: eğer (koşul) ya da -dığında / her … -dığında (tekrarlanan veya gelecekteki olay).", "Wenn es regnet, bleibe ich zu Hause.", "Geçmişte tek bir olay için als kullanılır (B1-15)."],
+    ["Anlam", "wenn: eğer (koşul) ya da -dığında / her … -dığında (tekrarlanan veya gelecekteki olay).", "Wenn es regnet, bleibe ich zu Hause.", "Geçmişte tek bir olay için als kullanılır (B1-21)."],
     ["Fiil sonda", "wenn yan cümlesinde çekimli fiil sondadır.", "…, wenn ich Zeit habe.", null],
     ["Yan cümle başta", "wenn-cümlesi birinci öğe sayılır; ana cümle hemen çekimli fiille devam eder: fiil, fiil.", "Wenn ich Zeit habe, komme ich.", "Ana cümlede dann eklenebilir: Wenn du willst, dann helfe ich dir."]
   ],
@@ -161,7 +161,7 @@ L({ id: "A2-24", related: ["A2-22", "A1-06", "A1-07"], src: "Indirekte Fragesät
   rev: [["recall", "Trenin ne zaman geleceğini biliyor musunuz?", "Wissen Sie, wann der Zug kommt?"], ["recognition", "Gelip gelmeyeceğini bilmiyorum.", "Ich weiß nicht, ob er kommt."], ["production", "Postanenin nerede olduğunu söyleyebilir misiniz?", "Können Sie mir sagen, wo die Post ist?"], ["contrast", "İstasyon nerede? / İstasyonun nerede olduğunu biliyor musunuz?", "Wo ist der Bahnhof? / Wissen Sie, wo der Bahnhof ist?"]]
 });
 
-L({ id: "A2-25", related: ["A1-19", "A2-04", "B1-19"], src: "Konjunktiv II: Höflichkeitsformen",
+L({ id: "A2-25", related: ["A1-19", "A2-04", "B1-16"], src: "Konjunktiv II: Höflichkeitsformen",
   sub: ["könnten Sie …?", "hätte gern", "wäre", "würden Sie …?", "möchte / hätte gern"],
   goals: ["Kibar rica için Könnten Sie / Würden Sie kalıplarını kullanır.", "Sipariş ve istek için hätte gern ve möchte'yi kullanır.", "wäre ile kibar öneri ve değerlendirme yapar (Das wäre schön)."],
   rules: [
@@ -324,7 +324,7 @@ L({ id: "A2-27", related: ["A2-08", "A1-21", "A2-12"], src: "Wortstellung im Mit
   rev: [["recall", "Onu sana yarın getiririm.", "Ich bringe es dir morgen."], ["recognition", "Bugün işe otobüsle gidiyorum.", "Ich fahre heute mit dem Bus zur Arbeit."], ["production", "Onu bana bu akşam gönderebilir misin?", "Kannst du sie mir heute Abend schicken?"], ["contrast", "Mektubu dün yazdım. / Dün bir mektup yazdım.", "Ich habe den Brief gestern geschrieben. / Ich habe gestern einen Brief geschrieben."]]
 });
 
-L({ id: "A2-28", related: ["A1-21", "A2-05", "B1-13"], src: "Infinitiv mit zu",
+L({ id: "A2-28", related: ["A1-21", "A2-05", "B1-12"], src: "Infinitiv mit zu",
   sub: ["versuchen, anfangen, vorhaben, vergessen + zu", "Es ist + sıfat + zu", "Lust / Zeit haben + zu", "ayrılabilen: aufzustehen", "modal fiilden sonra zu yok"],
   goals: ["Sık fiil ve kalıplardan sonra zu + mastar kullanır (Ich versuche, früher aufzustehen).", "Ayrılabilen fiillerde zu'yu ön ek ile kök arasına koyar (anzurufen).", "Modal fiillerden ve gehen/lassen gibi fiillerden sonra zu kullanmaz."],
   rules: [

@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "id": "B1-18",
+  "level": "B1",
+  "order": 18,
+  "titleDe": "Vorgangspassiv im Präsens",
+  "titleTr": "Şimdiki zamanda süreç edilgeni",
+  "category": "verb",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B1-03",
+    "A2-01",
+    "A1-12"
+  ],
+  "relatedTopicIds": [
+    "B1-03",
+    "B1-19",
+    "B1-20"
+  ],
+  "subtopics": [
+    "werden + Partizip II",
+    "eylem önemli, yapan önemsiz",
+    "von + Dativ (yapan)",
+    "Aktiv nesnesi → Passiv öznesi",
+    "man ile karşılaştırma"
+  ],
+  "objectivesTr": [
+    "Präsens'te süreç edilgenini werden + Partizip II ile kurar.",
+    "Etken cümleyi edilgene çevirir: nesne özne olur, fiil çekimi yeni özneye uyar.",
+    "Yapanı gerektiğinde von + Dativ ile ekler; man ile edilgeni karşılaştırır."
+  ],
+  "rules": [
+    {
+      "titleTr": "Kuruluş",
+      "explanationTr": "werden (çekimli, 2. sırada) + Partizip II (sonda).",
+      "formula": "Das Haus wird gebaut.",
+      "noteTr": "ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
+    },
+    {
+      "titleTr": "Dönüşüm",
+      "explanationTr": "Etken cümlenin Akkusativ nesnesi edilgen cümlenin öznesi (Nominativ) olur. Yapan ya düşer ya da von + Dativ ile eklenir.",
+      "formula": "Der Mechaniker repariert das Auto. → Das Auto wird (vom Mechaniker) repariert.",
+      "noteTr": "Çoğul özne: Die Briefe werden verschickt."
+    },
+    {
+      "titleTr": "Ne zaman?",
+      "explanationTr": "Süreçler, talimatlar, haberler, kurallar: kim yaptığının önemli olmadığı durumlar.",
+      "formula": "Hier wird nicht geraucht.",
+      "noteTr": "man ile aynı anlam: Man raucht hier nicht."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Etken / edilgen",
+      "head": [
+        "Etken (Aktiv)",
+        "Edilgen (Passiv)"
+      ],
+      "rows": [
+        [
+          "Man baut hier ein Haus.",
+          "Hier wird ein Haus gebaut."
+        ],
+        [
+          "Der Arzt untersucht den Patienten.",
+          "Der Patient wird vom Arzt untersucht."
+        ],
+        [
+          "Die Firma liefert die Möbel.",
+          "Die Möbel werden von der Firma geliefert."
+        ],
+        [
+          "Man spricht hier Deutsch.",
+          "Hier wird Deutsch gesprochen."
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Das Haus wird gebaut.",
+      "tr": "Ev inşa ediliyor.",
+      "analysisTr": "wird gebaut."
+    },
+    {
+      "de": "Der Patient wird vom Arzt untersucht.",
+      "tr": "Hasta doktor tarafından muayene ediliyor.",
+      "analysisTr": "von + Dativ."
+    },
+    {
+      "de": "Die Briefe werden morgen verschickt.",
+      "tr": "Mektuplar yarın gönderiliyor.",
+      "analysisTr": "Çoğul: werden."
+    },
+    {
+      "de": "Hier wird Deutsch gesprochen.",
+      "tr": "Burada Almanca konuşulur.",
+      "analysisTr": "Kural / genel."
+    },
+    {
+      "de": "Der Müll wird jeden Dienstag abgeholt.",
+      "tr": "Çöp her salı toplanıyor.",
+      "analysisTr": "abholen → abgeholt."
+    },
+    {
+      "de": "In Deutschland wird viel Brot gegessen.",
+      "tr": "Almanya'da çok ekmek yenir.",
+      "analysisTr": "Genel bilgi."
+    },
+    {
+      "de": "Das Paket wird an der Tür abgegeben.",
+      "tr": "Paket kapıda teslim ediliyor.",
+      "analysisTr": "Süreç."
+    },
+    {
+      "de": "Die Kartoffeln werden geschält und gekocht.",
+      "tr": "Patatesler soyulur ve haşlanır.",
+      "analysisTr": "Tarif dili."
+    },
+    {
+      "de": "Wann wird das Ergebnis bekannt gegeben?",
+      "tr": "Sonuç ne zaman açıklanıyor?",
+      "analysisTr": "Soru."
+    },
+    {
+      "de": "Hier wird nicht geraucht.",
+      "tr": "Burada sigara içilmez.",
+      "analysisTr": "Öznesiz edilgen."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Aktiv / Passiv",
+      "items": [
+        {
+          "de": "Der Bäcker backt das Brot.",
+          "tr": "Fırıncı ekmeği pişiriyor."
+        },
+        {
+          "de": "Das Brot wird gebacken.",
+          "tr": "Ekmek pişiriliyor."
+        }
+      ],
+      "explanationTr": "Passiv'de eylem öne çıkar."
+    },
+    {
+      "titleTr": "man / Passiv",
+      "items": [
+        {
+          "de": "Man trennt hier den Müll.",
+          "tr": "Burada çöp ayrılır."
+        },
+        {
+          "de": "Hier wird der Müll getrennt.",
+          "tr": "Burada çöp ayrılır."
+        }
+      ],
+      "explanationTr": "Anlam aynı; Passiv daha resmî."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Das Haus wird bauen.",
+      "correct": "Das Haus wird gebaut.",
+      "explanationTr": "Partizip II gerekir."
+    },
+    {
+      "wrong": "Die Briefe wird verschickt.",
+      "correct": "Die Briefe werden verschickt.",
+      "explanationTr": "Çoğul özne: werden."
+    },
+    {
+      "wrong": "Der Patient wird von dem Arzt untersuchen.",
+      "correct": "Der Patient wird vom Arzt untersucht.",
+      "explanationTr": "untersucht (Partizip)."
+    },
+    {
+      "wrong": "Den Patienten wird untersucht.",
+      "correct": "Der Patient wird untersucht.",
+      "explanationTr": "Edilgen özne Nominativ."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "werden + Partizip II = edilgen; werden + mastar = gelecek."
+    },
+    {
+      "type": "image",
+      "textTr": "Passiv'de sahne değişir: yapan perdenin arkasına geçer, nesne öne çıkar."
+    }
+  ],
+  "practice": [
+    {
+      "id": "B1-18-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das Haus ___ gebaut.",
+      "hintTr": "werden",
+      "acceptedAnswers": [
+        "wird"
+      ],
+      "explanationTr": "wird gebaut."
+    },
+    {
+      "id": "B1-18-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Briefe ___ morgen verschickt.",
+      "hintTr": "werden",
+      "acceptedAnswers": [
+        "werden"
+      ],
+      "explanationTr": "Çoğul: werden.",
+      "wrongAnswerFeedbackTr": {
+        "wird": "Özne çoğul: werden."
+      }
+    },
+    {
+      "id": "B1-18-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Der Müll wird jeden Dienstag ___. (abholen)",
+      "hintTr": "Partizip II",
+      "acceptedAnswers": [
+        "abgeholt"
+      ],
+      "explanationTr": "abgeholt."
+    },
+    {
+      "id": "B1-18-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Der Patient wird ___ Arzt untersucht.",
+      "hintTr": "von + dem",
+      "acceptedAnswers": [
+        "vom",
+        "von dem"
+      ],
+      "explanationTr": "vom Arzt."
+    },
+    {
+      "id": "B1-18-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Hier wird Deutsch ___. (sprechen)",
+      "hintTr": "Partizip II",
+      "acceptedAnswers": [
+        "gesprochen"
+      ],
+      "explanationTr": "gesprochen."
+    },
+    {
+      "id": "B1-18-Q06",
+      "type": "multiple_choice",
+      "promptTr": "Hangisi edilgen (Passiv)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Auto wird repariert."
+        },
+        {
+          "id": "b",
+          "text": "Das Auto wird alt."
+        },
+        {
+          "id": "c",
+          "text": "Er wird das Auto reparieren."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "werden + Partizip II.",
+      "optionFeedbackTr": {
+        "b": "werden + sıfat: olmak.",
+        "c": "werden + mastar: gelecek."
+      }
+    },
+    {
+      "id": "B1-18-Q07",
+      "type": "multiple_choice",
+      "promptTr": "'Burada sigara içilmez.' hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hier wird nicht geraucht."
+        },
+        {
+          "id": "b",
+          "text": "Hier wird nicht rauchen."
+        },
+        {
+          "id": "c",
+          "text": "Hier raucht nicht."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "wird … geraucht."
+    },
+    {
+      "id": "B1-18-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Patatesler soyulur ve haşlanır.",
+      "tokens": [
+        "die",
+        "Kartoffeln",
+        "werden",
+        "geschält",
+        "und",
+        "gekocht"
+      ],
+      "acceptedAnswers": [
+        "Die Kartoffeln werden geschält und gekocht."
+      ],
+      "explanationTr": "werden + iki Partizip."
+    },
+    {
+      "id": "B1-18-Q09",
+      "type": "transform",
+      "promptTr": "Passiv'e çevir.",
+      "sourceDe": "Der Mechaniker repariert das Auto.",
+      "acceptedAnswers": [
+        "Das Auto wird vom Mechaniker repariert.",
+        "Das Auto wird von dem Mechaniker repariert.",
+        "Das Auto wird repariert."
+      ],
+      "explanationTr": "Nesne → özne."
+    },
+    {
+      "id": "B1-18-Q10",
+      "type": "transform",
+      "promptTr": "Passiv'e çevir.",
+      "sourceDe": "Man trennt hier den Müll.",
+      "acceptedAnswers": [
+        "Hier wird der Müll getrennt.",
+        "Der Müll wird hier getrennt."
+      ],
+      "explanationTr": "man düşer."
+    },
+    {
+      "id": "B1-18-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Die Briefe wird verschickt.",
+      "acceptedAnswers": [
+        "Die Briefe werden verschickt."
+      ],
+      "explanationTr": "werden."
+    },
+    {
+      "id": "B1-18-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Das Haus wird bauen.",
+      "acceptedAnswers": [
+        "Das Haus wird gebaut."
+      ],
+      "explanationTr": "gebaut."
+    },
+    {
+      "id": "B1-18-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Sonuç ne zaman açıklanıyor?",
+      "acceptedAnswers": [
+        "Wann wird das Ergebnis bekannt gegeben?",
+        "Wann wird das Ergebnis bekanntgegeben?"
+      ],
+      "explanationTr": "wird … bekannt gegeben."
+    }
+  ],
+  "production": [
+    {
+      "id": "B1-18-P01",
+      "type": "writing",
+      "promptTr": "Sevdiğin bir yemeğin tarifini edilgen ile yaz (en az beş adım).",
+      "sampleDe": "Zuerst werden die Zwiebeln geschnitten. Dann wird das Hackfleisch in der Pfanne angebraten. Die Tomaten werden dazugegeben. Alles wird zehn Minuten gekocht. Zum Schluss wird das Gericht mit Petersilie serviert.",
+      "sampleTr": "Önce soğanlar doğranır. Sonra kıyma tavada kavrulur. Domatesler eklenir. Her şey on dakika pişirilir. En son yemek maydanozla servis edilir.",
+      "rubric": [
+        "werden + Partizip II",
+        "Tekil / çoğul uyumu",
+        "Sıra bildiren zarflar"
+      ]
+    },
+    {
+      "id": "B1-18-P02",
+      "type": "speaking",
+      "promptTr": "Senin şehrinde neler yapılıyor / inşa ediliyor? Edilgen ile anlat.",
+      "sampleDe": "In meiner Stadt wird gerade ein neuer Bahnhof gebaut. Die Straßen werden repariert, und im Park werden viele Bäume gepflanzt.",
+      "sampleTr": "Şehrimde şu an yeni bir istasyon inşa ediliyor. Yollar onarılıyor ve parkta birçok ağaç dikiliyor.",
+      "rubric": [
+        "Passiv Präsens",
+        "gerade / jetzt",
+        "Doğal anlatım"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "B1-18-R01",
+      "kind": "recall",
+      "frontTr": "Ev inşa ediliyor.",
+      "backDe": "Das Haus wird gebaut."
+    },
+    {
+      "id": "B1-18-R02",
+      "kind": "recognition",
+      "frontTr": "Burada Almanca konuşulur.",
+      "backDe": "Hier wird Deutsch gesprochen."
+    },
+    {
+      "id": "B1-18-R03",
+      "kind": "production",
+      "frontTr": "Çöp her salı toplanıyor.",
+      "backDe": "Der Müll wird jeden Dienstag abgeholt."
+    },
+    {
+      "id": "B1-18-R04",
+      "kind": "contrast",
+      "frontTr": "Doktor oluyor. / Muayene ediliyor.",
+      "backDe": "Er wird Arzt. / Er wird untersucht."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Passiv — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

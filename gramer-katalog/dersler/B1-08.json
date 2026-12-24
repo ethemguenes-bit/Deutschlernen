@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "id": "B1-08",
+  "level": "B1",
+  "order": 8,
+  "titleDe": "Relativsätze im Nominativ",
+  "titleTr": "Nominativ ilgi cümlesi",
+  "category": "clause",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A2-22",
+    "A1-11"
+  ],
+  "relatedTopicIds": [
+    "B1-09",
+    "B1-10",
+    "A2-22"
+  ],
+  "subtopics": [
+    "ilgi zamiri = artikel biçimi",
+    "cins ve sayı ismin kendisinden",
+    "fiil sonda",
+    "virgül iki yanda",
+    "Türkçe '-en / -an' sıfat-fiili"
+  ],
+  "objectivesTr": [
+    "Nominativ ilgi zamirleriyle (der, die, das, die) ilgi cümlesi kurar.",
+    "İlgi zamirinin cinsini ve sayısını önceki isimden alır.",
+    "İlgi cümlesinde çekimli fiili sona koyar ve virgülleri doğru yerleştirir."
+  ],
+  "rules": [
+    {
+      "titleTr": "Yapı",
+      "explanationTr": "İlgi cümlesi bir ismi açıklar. İlgi zamiri cins ve sayıyı isimden, hâli ilgi cümlesindeki görevinden alır. Nominativ'de zamir özne olur.",
+      "formula": "Der Mann, der dort steht, ist mein Onkel.",
+      "noteTr": "Nominativ ilgi zamirleri belirli artikelle aynıdır: der, die, das, die."
+    },
+    {
+      "titleTr": "Fiil sonda",
+      "explanationTr": "İlgi cümlesi bir yan cümledir; çekimli fiil sona gider.",
+      "formula": "…, die in Köln wohnt.",
+      "noteTr": "Ayrılabilen fiil birleşir: …, der um 8 Uhr abfährt."
+    },
+    {
+      "titleTr": "Virgül ve yer",
+      "explanationTr": "İlgi cümlesi virgülle ayrılır; ismin hemen arkasına gelir. Cümle ortadaysa iki tarafına virgül konur.",
+      "formula": "Die Frau, die mir geholfen hat, heißt Maria.",
+      "noteTr": "Türkçe karşılığı çoğu zaman '-en / -an': orada duran adam."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Nominativ ilgi zamiri",
+      "head": [
+        "İsim",
+        "Zamir",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "der Mann",
+          "der",
+          "der Mann, der dort steht"
+        ],
+        [
+          "die Frau",
+          "die",
+          "die Frau, die mir hilft"
+        ],
+        [
+          "das Kind",
+          "das",
+          "das Kind, das weint"
+        ],
+        [
+          "die Leute (çoğul)",
+          "die",
+          "die Leute, die hier wohnen"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Der Mann, der dort steht, ist mein Onkel.",
+      "tr": "Orada duran adam amcam.",
+      "analysisTr": "der: eril, özne."
+    },
+    {
+      "de": "Ich habe eine Freundin, die in Köln wohnt.",
+      "tr": "Köln'de oturan bir arkadaşım var.",
+      "analysisTr": "die: dişil."
+    },
+    {
+      "de": "Das Kind, das weint, heißt Can.",
+      "tr": "Ağlayan çocuğun adı Can.",
+      "analysisTr": "das: nötr."
+    },
+    {
+      "de": "Die Leute, die hier wohnen, sind sehr nett.",
+      "tr": "Burada oturan insanlar çok iyi.",
+      "analysisTr": "die: çoğul."
+    },
+    {
+      "de": "Wo ist der Zug, der nach Bonn fährt?",
+      "tr": "Bonn'a giden tren nerede?",
+      "analysisTr": "fährt sonda."
+    },
+    {
+      "de": "Ich suche eine Wohnung, die einen Balkon hat.",
+      "tr": "Balkonu olan bir daire arıyorum.",
+      "analysisTr": "hat sonda."
+    },
+    {
+      "de": "Das ist der Kollege, der mir immer hilft.",
+      "tr": "Bu bana hep yardım eden iş arkadaşı.",
+      "analysisTr": "der."
+    },
+    {
+      "de": "Der Bus, der um 8 Uhr abfährt, ist immer voll.",
+      "tr": "Saat 8'de kalkan otobüs hep dolu.",
+      "analysisTr": "abfährt birleşik."
+    },
+    {
+      "de": "Kennst du jemanden, der Türkisch spricht?",
+      "tr": "Türkçe konuşan birini tanıyor musun?",
+      "analysisTr": "jemand → der."
+    },
+    {
+      "de": "Das Buch, das auf dem Tisch liegt, gehört mir.",
+      "tr": "Masanın üstünde duran kitap benim.",
+      "analysisTr": "das."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "İki cümle / ilgi cümlesi",
+      "items": [
+        {
+          "de": "Ich habe einen Freund. Er wohnt in Izmir.",
+          "tr": "Bir arkadaşım var. İzmir'de oturuyor."
+        },
+        {
+          "de": "Ich habe einen Freund, der in Izmir wohnt.",
+          "tr": "İzmir'de oturan bir arkadaşım var."
+        }
+      ],
+      "explanationTr": "İkinci cümle ilgi cümlesi olur; er → der, fiil sona."
+    },
+    {
+      "titleTr": "Cins",
+      "items": [
+        {
+          "de": "der Film, der …",
+          "tr": "… olan film"
+        },
+        {
+          "de": "die Serie, die …",
+          "tr": "… olan dizi"
+        },
+        {
+          "de": "das Spiel, das …",
+          "tr": "… olan oyun"
+        }
+      ],
+      "explanationTr": "Zamir ismin cinsini alır."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Der Mann, der steht dort, ist mein Onkel.",
+      "correct": "Der Mann, der dort steht, ist mein Onkel.",
+      "explanationTr": "Fiil sona."
+    },
+    {
+      "wrong": "Ich habe eine Freundin, der in Köln wohnt.",
+      "correct": "Ich habe eine Freundin, die in Köln wohnt.",
+      "explanationTr": "die Freundin → die."
+    },
+    {
+      "wrong": "Das Kind das weint heißt Can.",
+      "correct": "Das Kind, das weint, heißt Can.",
+      "explanationTr": "Virgüller."
+    },
+    {
+      "wrong": "Ich kenne einen Mann, was Türkisch spricht.",
+      "correct": "Ich kenne einen Mann, der Türkisch spricht.",
+      "explanationTr": "İsimden sonra der/die/das."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Zamirin cinsi soldaki isimden, hâli sağdaki fiilden gelir."
+    },
+    {
+      "type": "image",
+      "textTr": "İlgi cümlesi bir etiket: ismin arkasına virgülle yapıştırılır."
+    }
+  ],
+  "practice": [
+    {
+      "id": "B1-08-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Der Mann, ___ dort steht, ist mein Onkel.",
+      "hintTr": "ilgi zamiri",
+      "acceptedAnswers": [
+        "der"
+      ],
+      "explanationTr": "der: eril özne."
+    },
+    {
+      "id": "B1-08-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich habe eine Freundin, ___ in Köln wohnt.",
+      "hintTr": "ilgi zamiri",
+      "acceptedAnswers": [
+        "die"
+      ],
+      "explanationTr": "die.",
+      "wrongAnswerFeedbackTr": {
+        "der": "die Freundin dişil: die."
+      }
+    },
+    {
+      "id": "B1-08-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das Kind, ___ weint, heißt Can.",
+      "hintTr": "ilgi zamiri",
+      "acceptedAnswers": [
+        "das"
+      ],
+      "explanationTr": "das.",
+      "wrongAnswerFeedbackTr": {
+        "dass": "İlgi zamiri: das (bir s)."
+      }
+    },
+    {
+      "id": "B1-08-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Leute, die hier ___, sind nett. (wohnen)",
+      "hintTr": "fiil",
+      "acceptedAnswers": [
+        "wohnen"
+      ],
+      "explanationTr": "Çoğul: wohnen sonda."
+    },
+    {
+      "id": "B1-08-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Der Bus, der um 8 Uhr ___, ist voll. (abfahren)",
+      "hintTr": "fiil",
+      "acceptedAnswers": [
+        "abfährt"
+      ],
+      "explanationTr": "abfährt birleşik."
+    },
+    {
+      "id": "B1-08-Q06",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wo ist der Zug, der nach Bonn fährt?"
+        },
+        {
+          "id": "b",
+          "text": "Wo ist der Zug, der fährt nach Bonn?"
+        },
+        {
+          "id": "c",
+          "text": "Wo ist der Zug, die nach Bonn fährt?"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "der + fiil sonda.",
+      "optionFeedbackTr": {
+        "b": "Fiil sona.",
+        "c": "der Zug eril: der."
+      }
+    },
+    {
+      "id": "B1-08-Q07",
+      "type": "multiple_choice",
+      "promptTr": "'Türkçe konuşan birini tanıyor musun?' hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kennst du jemanden, der Türkisch spricht?"
+        },
+        {
+          "id": "b",
+          "text": "Kennst du jemanden, was Türkisch spricht?"
+        },
+        {
+          "id": "c",
+          "text": "Kennst du jemanden, wer Türkisch spricht?"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "jemand → der."
+    },
+    {
+      "id": "B1-08-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Balkonu olan bir daire arıyorum.",
+      "prefixDe": "Ich suche eine Wohnung, ",
+      "tokens": [
+        "die",
+        "einen",
+        "Balkon",
+        "hat"
+      ],
+      "acceptedAnswers": [
+        "Ich suche eine Wohnung, die einen Balkon hat."
+      ],
+      "explanationTr": "hat sonda."
+    },
+    {
+      "id": "B1-08-Q09",
+      "type": "transform",
+      "promptTr": "İlgi cümlesiyle birleştir.",
+      "sourceDe": "Ich habe einen Freund. Er wohnt in Izmir.",
+      "acceptedAnswers": [
+        "Ich habe einen Freund, der in Izmir wohnt."
+      ],
+      "explanationTr": "er → der."
+    },
+    {
+      "id": "B1-08-Q10",
+      "type": "transform",
+      "promptTr": "İlgi cümlesiyle birleştir.",
+      "sourceDe": "Das Buch gehört mir. Es liegt auf dem Tisch.",
+      "acceptedAnswers": [
+        "Das Buch, das auf dem Tisch liegt, gehört mir."
+      ],
+      "explanationTr": "Ortada ilgi cümlesi."
+    },
+    {
+      "id": "B1-08-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Der Mann, der steht dort, ist mein Onkel.",
+      "acceptedAnswers": [
+        "Der Mann, der dort steht, ist mein Onkel."
+      ],
+      "explanationTr": "Fiil sonda."
+    },
+    {
+      "id": "B1-08-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich habe eine Freundin, der in Köln wohnt.",
+      "acceptedAnswers": [
+        "Ich habe eine Freundin, die in Köln wohnt."
+      ],
+      "explanationTr": "die."
+    },
+    {
+      "id": "B1-08-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bu bana hep yardım eden iş arkadaşı.",
+      "acceptedAnswers": [
+        "Das ist der Kollege, der mir immer hilft."
+      ],
+      "explanationTr": "der … hilft."
+    }
+  ],
+  "production": [
+    {
+      "id": "B1-08-P01",
+      "type": "writing",
+      "promptTr": "İdeal ev arkadaşını tarif et: en az dört Nominativ ilgi cümlesi.",
+      "sampleDe": "Ich suche eine Mitbewohnerin, die ordentlich ist und nicht raucht. Ein Mitbewohner, der gern kocht, wäre auch toll. Ich möchte mit Menschen wohnen, die ruhig sind. Und ein Haustier, das viel bellt, möchte ich nicht.",
+      "sampleTr": "Düzenli olan ve sigara içmeyen bir ev arkadaşı arıyorum. Yemek yapmayı seven bir ev arkadaşı da harika olurdu. Sakin insanlarla oturmak istiyorum. Çok havlayan bir evcil hayvan istemiyorum.",
+      "rubric": [
+        "der / die / das doğru",
+        "Fiil sonda",
+        "Virgüller"
+      ]
+    },
+    {
+      "id": "B1-08-P02",
+      "type": "speaking",
+      "promptTr": "Bir fotoğraftaki insanları ilgi cümleleriyle tanıt.",
+      "sampleDe": "Die Frau, die links steht, ist meine Schwester. Der Mann, der neben ihr sitzt, ist ihr Mann. Und das Mädchen, das lacht, ist meine Nichte.",
+      "sampleTr": "Solda duran kadın kız kardeşim. Yanında oturan adam eşi. Gülen kız da yeğenim.",
+      "rubric": [
+        "İlgi cümlesi ortada",
+        "Cins uyumu",
+        "Doğal tanıtım"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "B1-08-R01",
+      "kind": "recall",
+      "frontTr": "Orada duran adam amcam.",
+      "backDe": "Der Mann, der dort steht, ist mein Onkel."
+    },
+    {
+      "id": "B1-08-R02",
+      "kind": "recognition",
+      "frontTr": "Köln'de oturan bir arkadaşım var.",
+      "backDe": "Ich habe eine Freundin, die in Köln wohnt."
+    },
+    {
+      "id": "B1-08-R03",
+      "kind": "production",
+      "frontTr": "Balkonu olan bir daire arıyorum.",
+      "backDe": "Ich suche eine Wohnung, die einen Balkon hat."
+    },
+    {
+      "id": "B1-08-R04",
+      "kind": "contrast",
+      "frontTr": "Bir arkadaşım var. İzmir'de oturuyor. / İzmir'de oturan bir arkadaşım var.",
+      "backDe": "Ich habe einen Freund. Er wohnt in Izmir. / Ich habe einen Freund, der in Izmir wohnt."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Relativsätze — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}
