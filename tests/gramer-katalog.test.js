@@ -3,9 +3,11 @@
 // Not: Bu test yapıyı denetler; Almanca içeriğin dilbilgisel doğruluğunu tek başına kanıtlamaz.
 const fs = require('fs'), path = require('path'), vm = require('vm'), cp = require('child_process'), assert = require('assert');
 const ROOT = path.join(__dirname, '..'), FILE = path.join(ROOT, 'gramerkatalog.js');
-const before = fs.readFileSync(FILE, 'utf8');
+const LFILE = path.join(ROOT, 'gramerdersler.js');
+const before = fs.readFileSync(FILE, 'utf8'), lbefore = fs.readFileSync(LFILE, 'utf8');
 cp.execFileSync('node', [path.join(ROOT, 'tools', 'gramer_katalog_build.js')]);
 assert.strictEqual(fs.readFileSync(FILE, 'utf8'), before, 'gramerkatalog.js güncel değil: node tools/gramer_katalog_build.js çalıştır');
+assert.strictEqual(fs.readFileSync(LFILE, 'utf8'), lbefore, 'gramerdersler.js güncel değil: node tools/gramer_katalog_build.js çalıştır');
 const ctx = { window: {} }; vm.runInNewContext(before, ctx); const K = ctx.window.GRAMER_KATALOG, T = K.topics;
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
 const LV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], WANT = { A1: 28, A2: 28, B1: 34, B2: 29, C1: 25, C2: 14 };
@@ -23,7 +25,7 @@ for (const t of T) {
   ok(LV.includes(t.lv) && CATS.includes(t.cat) && ['intro', 'systematic', 'consolidation', 'mastery'].includes(t.stage), t.id + ' enum alanları');
   for (const k of ['de', 'tr', 'sub', 'exDe', 'exTr']) ok(t[k] && t[k].trim() && t[k] === t[k].normalize('NFC'), t.id + ' ' + k + ' dolu ve NFC');
   ok(t.pre.every(p => by[p] && p !== t.id && rank(by[p]) < rank(t)), t.id + ' ön koşullar geçerli ve önce');
-  ok(['draft', 'planned'].includes(t.status) && (t.status === 'draft') === (t.ders.length + t.rehber.length > 0), t.id + ' durum bağlantılarla tutarlı');
+  ok(['draft', 'planned'].includes(t.status) && (t.status === 'draft') === (!!t.tam || t.ders.length + t.rehber.length > 0), t.id + ' durum bağlantılarla tutarlı');
 }
 // döngü yok (ön koşullar hep önce olduğu için zaten garanti; ayrıca DFS ile)
 const seen = {}, visit = (id, st = new Set()) => { assert.ok(!st.has(id), 'ön koşul döngüsü: ' + id); if (seen[id]) return; st.add(id); by[id].pre.forEach(p => visit(p, st)); st.delete(id); seen[id] = 1; };

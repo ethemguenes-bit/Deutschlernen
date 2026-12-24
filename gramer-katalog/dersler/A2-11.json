@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "id": "A2-11",
+  "level": "A2",
+  "order": 11,
+  "titleDe": "Wechselpräpositionen",
+  "titleTr": "Dativ-Akkusativ değişken edatlar",
+  "category": "preposition",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": ["A2-07", "A1-12", "A1-24"],
+  "relatedTopicIds": ["A2-12", "A2-10", "B1-27"],
+  "subtopics": ["an, auf, hinter, in, neben, über, unter, vor, zwischen", "Wo? + Dativ", "Wohin? + Akkusativ", "stellen/stehen, legen/liegen, hängen, setzen/sitzen", "im, am, ins, ans"],
+  "objectivesTr": [
+    "Dokuz değişken edatı (an, auf, hinter, in, neben, über, unter, vor, zwischen) tanır.",
+    "Wo? (konum) → Dativ, Wohin? (hedef/yön) → Akkusativ ayrımını yapar.",
+    "stellen/stehen, legen/liegen, hängen, sich setzen/sitzen çiftlerini doğru hâlle kullanır."
+  ],
+  "rules": [
+    {
+      "titleTr": "Wo? → Dativ",
+      "explanationTr": "Bu dokuz edat bir yerin konumunu (Wo? nerede?) bildiriyorsa Dativ alır.",
+      "formula": "Wo? → Präposition + Dativ: Das Buch liegt auf dem Tisch.",
+      "noteTr": "Durum fiilleri: stehen, liegen, sitzen, hängen (asılı durmak), sein, wohnen, arbeiten."
+    },
+    {
+      "titleTr": "Wohin? → Akkusativ",
+      "explanationTr": "Aynı edat bir hedefe yönelişi (Wohin? nereye?) bildiriyorsa Akkusativ alır.",
+      "formula": "Wohin? → Präposition + Akkusativ: Ich lege das Buch auf den Tisch.",
+      "noteTr": "Belirleyici olan 'hareket var mı?' değil, 'bir hedefe mi gidiliyor?' sorusudur. Ich laufe im Park: parkın içinde koşuyorum (hareket var ama konum → Dativ). Ich laufe in den Park: parka doğru koşuyorum (hedef → Akkusativ)."
+    },
+    {
+      "titleTr": "Kaynaşmalar",
+      "explanationTr": "Edat ve artikel çoğu zaman birleşir: in dem → im, an dem → am, in das → ins, an das → ans.",
+      "formula": "im Kino (Wo?) · ins Kino (Wohin?)",
+      "noteTr": "auf das → aufs konuşma dilinde sık; yazıda auf das da doğrudur."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Yerleştirme ve durum fiilleri",
+      "head": ["", "Wohin? + Akkusativ (koymak)", "Wo? + Dativ (durmak)"],
+      "rows": [
+        ["dik", "stellen", "stehen"],
+        ["yatay", "legen", "liegen"],
+        ["asılı", "hängen (hängte, hat gehängt)", "hängen (hing, hat gehangen)"],
+        ["oturma", "sich setzen", "sitzen"]
+      ],
+      "noteTr": "Sol sütundaki fiiller nesne alır (bir şeyi bir yere koyarsın); sağdakiler almaz."
+    },
+    {
+      "titleTr": "Artikel: Wo? ve Wohin?",
+      "head": ["", "maskulin", "feminin", "neutral", "Plural"],
+      "rows": [
+        ["Wo? (Dativ)", "dem", "der", "dem", "den … -n"],
+        ["Wohin? (Akkusativ)", "den", "die", "das", "die"]
+      ],
+      "noteTr": "Dativ çoğulda isim de -n alır (in den Zimmern), -s ile bitenler hariç (in den Autos)."
+    }
+  ],
+  "examples": [
+    {"de": "Ich stelle die Tasche neben den Tisch.", "tr": "Çantayı masanın yanına koyuyorum.", "analysisTr": "Wohin? → neben + Akkusativ (der Tisch → den Tisch)."},
+    {"de": "Die Tasche steht neben dem Tisch.", "tr": "Çanta masanın yanında duruyor.", "analysisTr": "Wo? → neben + Dativ (dem Tisch)."},
+    {"de": "Ich lege das Handy auf den Schreibtisch.", "tr": "Telefonu çalışma masasının üstüne koyuyorum.", "analysisTr": "legen nesne alır ve hedef bildirir → Akkusativ."},
+    {"de": "Das Handy liegt auf dem Schreibtisch.", "tr": "Telefon çalışma masasının üstünde duruyor.", "analysisTr": "liegen konum bildirir → Dativ."},
+    {"de": "Wir gehen heute ins Kino.", "tr": "Bugün sinemaya gidiyoruz.", "analysisTr": "ins = in das: hedef."},
+    {"de": "Wir sind im Kino.", "tr": "Sinemadayız.", "analysisTr": "im = in dem: konum."},
+    {"de": "Ich hänge das Bild an die Wand.", "tr": "Resmi duvara asıyorum.", "analysisTr": "hängen burada nesne alıyor (das Bild): hedef → an die Wand."},
+    {"de": "Das Bild hängt an der Wand.", "tr": "Resim duvarda asılı.", "analysisTr": "hängen nesnesiz: konum → an der Wand."},
+    {"de": "Die Kinder laufen im Park.", "tr": "Çocuklar parkta koşuyor.", "analysisTr": "Hareket var ama hedef yok; park koşulan yer → Dativ."},
+    {"de": "Die Kinder laufen in den Park.", "tr": "Çocuklar parka koşuyor.", "analysisTr": "Park varılacak hedef → Akkusativ."},
+    {"de": "Das Paket liegt vor der Tür.", "tr": "Paket kapının önünde.", "analysisTr": "die Tür → vor der Tür (Dativ)."},
+    {"de": "Die Apotheke ist zwischen der Bank und dem Supermarkt.", "tr": "Eczane bankayla süpermarketin arasında.", "analysisTr": "zwischen + Dativ: der Bank (dişil), dem Supermarkt (eril)."}
+  ],
+  "contrasts": [
+    {
+      "titleTr": "'Hareket = Akkusativ' yanılgısı",
+      "items": [{"de": "Ich schwimme im See.", "tr": "Gölde yüzüyorum."}, {"de": "Ich springe in den See.", "tr": "Göle atlıyorum."}],
+      "explanationTr": "İkisinde de hareket var. Birincide göl yüzülen yer (Wo?), ikincide varılan hedef (Wohin?)."
+    },
+    {
+      "titleTr": "stellen / stehen",
+      "items": [{"de": "Ich stelle die Vase auf den Tisch.", "tr": "Vazoyu masaya koyuyorum."}, {"de": "Die Vase steht auf dem Tisch.", "tr": "Vazo masada duruyor."}],
+      "explanationTr": "stellen bir şeyi bir yere koymaktır (Akkusativ); stehen sonuçtaki durumdur (Dativ)."
+    },
+    {
+      "titleTr": "Değişken edat mı, sabit edat mı?",
+      "items": [{"de": "Ich gehe zum Arzt.", "tr": "Doktora gidiyorum."}, {"de": "Ich gehe in die Praxis.", "tr": "Muayenehaneye gidiyorum."}],
+      "explanationTr": "zu hedef bildirse de her zaman Dativ alır. Wo?/Wohin? seçimi yalnız bu dokuz değişken edatta yapılır."
+    }
+  ],
+  "commonErrors": [
+    {"wrong": "Ich lege das Buch auf dem Tisch.", "correct": "Ich lege das Buch auf den Tisch.", "explanationTr": "legen hedef bildirir (Wohin?) → Akkusativ."},
+    {"wrong": "Das Buch liegt auf den Tisch.", "correct": "Das Buch liegt auf dem Tisch.", "explanationTr": "liegen konum bildirir (Wo?) → Dativ."},
+    {"wrong": "Ich bin in die Schule.", "correct": "Ich bin in der Schule.", "explanationTr": "sein konum bildirir → Dativ."},
+    {"wrong": "Ich gehe in Kino.", "correct": "Ich gehe ins Kino.", "explanationTr": "Artikel unutulmaz: in das → ins."},
+    {"wrong": "Ich stehe die Flasche auf den Tisch.", "correct": "Ich stelle die Flasche auf den Tisch.", "explanationTr": "stehen nesne almaz; 'dik koymak' stellen'dir."}
+  ],
+  "memoryAids": [
+    {"type": "image", "textTr": "Wo-hin'deki 'hin' bir okun ucudur: ok bir hedefe uçar → Akkusativ (den/die/das). Wo? sorusunda ok yoktur, şey olduğu yerde durur → Dativ (dem/der)."},
+    {"type": "pair", "textTr": "Koyma fiilleri (stellen, legen, hängen, setzen) zayıf fiildir ve Akkusativ ister; durum fiilleri (stehen, liegen, hängen, sitzen) güçlü fiildir ve Dativ ister."}
+  ],
+  "practice": [
+    {
+      "id": "A2-11-Q01", "type": "multiple_choice",
+      "promptTr": "Boşluğa uygun olanı seç: Das Buch liegt ___ Tisch.",
+      "options": [{"id": "a", "text": "auf dem"}, {"id": "b", "text": "auf den"}, {"id": "c", "text": "auf der"}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "liegen konum bildirir (Wo?) → Dativ; der Tisch → dem Tisch.",
+      "optionFeedbackTr": {"b": "auf den, Wohin? sorusunun cevabıdır; liegen konum bildirir.", "c": "der Tisch eril; Dativ'de dem olur."}
+    },
+    {
+      "id": "A2-11-Q02", "type": "multiple_choice",
+      "promptTr": "Boşluğa uygun olanı seç: Ich lege das Buch ___ Tisch.",
+      "options": [{"id": "a", "text": "auf dem"}, {"id": "b", "text": "auf den"}, {"id": "c", "text": "auf das"}],
+      "correctOptionIds": ["b"],
+      "explanationTr": "legen hedef bildirir (Wohin?) → Akkusativ; der Tisch → den Tisch.",
+      "optionFeedbackTr": {"a": "auf dem konum bildirir; legen ile hedef sorulur.", "c": "das nötr içindir; der Tisch eril."}
+    },
+    {
+      "id": "A2-11-Q03", "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.", "stemDe": "Wir gehen heute ___ Kino.", "hintTr": "in + das",
+      "acceptedAnswers": ["ins", "in das"],
+      "explanationTr": "Hedef (Wohin?) → Akkusativ; in das genellikle ins olur."
+    },
+    {
+      "id": "A2-11-Q04", "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.", "stemDe": "Wir sind schon ___ Kino.", "hintTr": "in + dem",
+      "acceptedAnswers": ["im", "in dem"],
+      "explanationTr": "Konum (Wo?) → Dativ; in dem genellikle im olur.",
+      "wrongAnswerFeedbackTr": {"ins": "ins hedef bildirir; sein ile konum: im."}
+    },
+    {
+      "id": "A2-11-Q05", "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.", "stemDe": "Ich hänge die Jacke an ___ Haken.", "hintTr": "der Haken",
+      "acceptedAnswers": ["den"],
+      "explanationTr": "hängen burada nesne alıyor (die Jacke) ve hedef bildiriyor → Akkusativ: den Haken.",
+      "wrongAnswerFeedbackTr": {"dem": "Ceketi bir yere asıyorsun (Wohin?) → Akkusativ: den."}
+    },
+    {
+      "id": "A2-11-Q06", "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.", "stemDe": "Die Jacke hängt an ___ Haken.", "hintTr": "der Haken",
+      "acceptedAnswers": ["dem"],
+      "explanationTr": "hängen nesnesiz, konum bildiriyor → Dativ: dem Haken.",
+      "wrongAnswerFeedbackTr": {"den": "Ceket zaten asılı duruyor (Wo?) → Dativ: dem."}
+    },
+    {
+      "id": "A2-11-Q07", "type": "multiple_choice",
+      "promptTr": "'Parkın içinde koşuyorum' anlamına gelen cümle hangisi?",
+      "options": [{"id": "a", "text": "Ich laufe im Park."}, {"id": "b", "text": "Ich laufe in den Park."}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "Park koşulan yer (Wo?) → Dativ: im Park.",
+      "optionFeedbackTr": {"b": "Bu cümle parka doğru koştuğunu (hedef) anlatır."}
+    },
+    {
+      "id": "A2-11-Q08", "type": "multiple_choice",
+      "promptTr": "Boşluğa uygun fiili seç: Ich ___ die Flasche auf den Tisch.",
+      "options": [{"id": "a", "text": "stelle"}, {"id": "b", "text": "stehe"}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "Bir şeyi dik koymak: stellen + Akkusativ.",
+      "optionFeedbackTr": {"b": "stehen nesne almaz; 'şişeyi koymak' stellen'dir."}
+    },
+    {
+      "id": "A2-11-Q09", "type": "error_correction",
+      "promptTr": "Hatayı düzelt.", "sourceDe": "Das Paket liegt vor die Tür.",
+      "acceptedAnswers": ["Das Paket liegt vor der Tür."],
+      "explanationTr": "liegen konum bildirir → vor + Dativ; die Tür → der Tür."
+    },
+    {
+      "id": "A2-11-Q10", "type": "transform",
+      "promptTr": "Wohin? cümlesinden Wo? cümlesi yap: 'Die Vase …' ile başla.", "sourceDe": "Ich stelle die Vase auf den Tisch.",
+      "acceptedAnswers": ["Die Vase steht auf dem Tisch."],
+      "explanationTr": "stellen → stehen, Akkusativ → Dativ: auf dem Tisch."
+    },
+    {
+      "id": "A2-11-Q11", "type": "word_order",
+      "promptTr": "Kelimeleri sıraya koy: Arkadaşımın (kadın) yanına oturuyorum.",
+      "tokens": ["ich", "setze", "mich", "neben", "meine", "Freundin"],
+      "acceptedAnswers": ["Ich setze mich neben meine Freundin.", "Neben meine Freundin setze ich mich."],
+      "explanationTr": "sich setzen hedef bildirir → neben + Akkusativ (meine Freundin)."
+    },
+    {
+      "id": "A2-11-Q12", "type": "translation",
+      "promptTr": "Almancaya çevir.", "sourceTr": "Kedi kanepenin altında. (das Sofa)",
+      "acceptedAnswers": ["Die Katze ist unter dem Sofa.", "Die Katze liegt unter dem Sofa.", "Die Katze sitzt unter dem Sofa."],
+      "explanationTr": "Konum → unter + Dativ: unter dem Sofa.",
+      "wrongAnswerFeedbackTr": {"Die Katze ist unter das Sofa.": "Konum bildiriyor (Wo?) → Dativ: unter dem Sofa."}
+    },
+    {
+      "id": "A2-11-Q13", "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.", "stemDe": "Die Apotheke ist zwischen ___ Bank und dem Supermarkt.", "hintTr": "die Bank",
+      "acceptedAnswers": ["der"],
+      "explanationTr": "Konum → zwischen + Dativ; die Bank → der Bank.",
+      "wrongAnswerFeedbackTr": {"die": "Konum (Wo?) → Dativ: der Bank."}
+    }
+  ],
+  "production": [
+    {
+      "id": "A2-11-P01", "type": "writing",
+      "promptTr": "Yeni dairene taşınıyorsun. Eşyaları nereye koyduğunu 3 cümleyle yaz (stellen, legen, hängen).",
+      "sampleDe": "Ich stelle das Sofa an die Wand. Ich lege den Teppich vor das Sofa. Ich hänge die Lampe über den Tisch.",
+      "sampleTr": "Kanepeyi duvara dayıyorum. Halıyı kanepenin önüne seriyorum. Lambayı masanın üstüne asıyorum.",
+      "rubric": ["Koyma fiilleriyle Akkusativ", "Artikeller doğru (den, die, das)", "Üç farklı edat"]
+    },
+    {
+      "id": "A2-11-P02", "type": "speaking",
+      "promptTr": "Arkadaşın evinde eşyalarını arıyor. Nerede ne olduğunu 3 cümleyle söyle (liegen, stehen, hängen).",
+      "sampleDe": "Dein Schlüssel liegt auf dem Regal. Deine Tasche steht neben der Tür. Deine Jacke hängt an der Garderobe.",
+      "sampleTr": "Anahtarın rafın üstünde. Çantan kapının yanında. Ceketin portmantoda asılı.",
+      "rubric": ["Durum fiilleriyle Dativ", "dem / der doğru", "Anlaşılır yer tarifi"]
+    }
+  ],
+  "review": [
+    {"id": "A2-11-R01", "kind": "contrast", "frontTr": "Kitabı masaya koyuyorum. / Kitap masada duruyor.", "backDe": "Ich lege das Buch auf den Tisch. / Das Buch liegt auf dem Tisch."},
+    {"id": "A2-11-R02", "kind": "recall", "frontTr": "Bugün sinemaya gidiyoruz.", "backDe": "Wir gehen heute ins Kino."},
+    {"id": "A2-11-R03", "kind": "recognition", "frontTr": "Resim duvarda asılı.", "backDe": "Das Bild hängt an der Wand."},
+    {"id": "A2-11-R04", "kind": "contrast", "frontTr": "Parkta koşuyorum. / Parka koşuyorum.", "backDe": "Ich laufe im Park. / Ich laufe in den Park."},
+    {"id": "A2-11-R05", "kind": "production", "frontTr": "Paket kapının önünde.", "backDe": "Das Paket liegt vor der Tür."}
+  ],
+  "sourceRefs": [
+    {"sourceId": "IDS", "scope": "rule_reference_to_check", "locator": "grammis, Systematische Grammatik: Präpositionen mit Dativ oder Akkusativ — ilgili alt sayfa henüz açılıp kontrol edilmedi", "checkedOn": null},
+    {"sourceId": "GER", "scope": "framework", "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)", "checkedOn": null}
+  ],
+  "reviewStatus": {"automated": "pass", "linguistic": "self_review", "pedagogical": "self_review", "human": "none"}
+}

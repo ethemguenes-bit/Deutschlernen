@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "id": "C1-04",
+  "level": "C1",
+  "order": 4,
+  "titleDe": "Gerundiv",
+  "titleTr": "zu + Partizip I nitelemesi",
+  "category": "modality",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": ["B2-14", "B2-08"],
+  "relatedTopicIds": ["B2-16", "C1-05", "C1-01"],
+  "subtopics": ["zu + Partizip I", "zorunluluk / olanak", "edilgen ilişki", "ayrılabilir fiilde zu", "sein + zu + Infinitiv", "sıfat çekimi"],
+  "objectivesTr": [
+    "zu + Partizip I nitelemesini (Gerundiv) tanır ve edilgen zorunluluk ya da olanak anlamını çözer.",
+    "sein + zu + Infinitiv, Relativsatz (müssen/können + Passiv) ve Gerundiv arasında dönüşüm yapar.",
+    "Ayrılabilir fiillerde zu'nun yerini ve sıfat ekini doğru kullanır; yapıyı resmî üslupta yerinde kullanır."
+  ],
+  "rules": [
+    {
+      "titleTr": "Yapı",
+      "explanationTr": "Artikel ile isim arasında zu + Partizip I gelir ve normal sıfat eki alır. Önüne başka öğeler (zarf, edat öbeği) eklenebilir. Ayrılabilir fiilde zu ön ekle kök arasına girer.",
+      "formula": "Artikel + (Erweiterung) + zu + Partizip I + Endung + Nomen: die noch zu klärenden Fragen",
+      "noteTr": "Ayrılabilir fiil: die einzureichenden Unterlagen, die abzugebende Arbeit."
+    },
+    {
+      "titleTr": "Anlam: her zaman edilgen",
+      "explanationTr": "Nitelenen isim işi yapan değil, işe maruz kalandır. Anlam çoğunlukla zorunluluktur (müssen/sollen): der zu zahlende Betrag = ödenmesi gereken tutar. Bağlama göre olanak da olabilir (können), özellikle leicht, schwer, kaum ya da olumsuzlukla: ein leicht zu bedienendes Gerät = kolay kullanılabilen bir cihaz.",
+      "formula": "die zu klärenden Fragen = die Fragen, die geklärt werden müssen",
+      "noteTr": "Yalnız edilgen yapılabilen (genellikle geçişli) fiillerle kurulur: die zu lesenden Texte evet; *die zu schlafenden Kinder hayır."
+    },
+    {
+      "titleTr": "Kaynağı: sein + zu + Infinitiv",
+      "explanationTr": "Gerundiv, sein + zu + Infinitiv yapısının niteleme biçimidir: Die Fragen sind noch zu klären → die noch zu klärenden Fragen.",
+      "formula": "X ist zu + Infinitiv → der/die/das zu + Partizip I + Endung + X",
+      "noteTr": "Olumsuz biçim çoğu zaman 'yapılmamalı / yapılamaz' anlamı verir: nicht zu unterschätzende Risiken = hafife alınmaması gereken riskler."
+    },
+    {
+      "titleTr": "Üslup",
+      "explanationTr": "Gerundiv resmî ve yazılı dilde (idari metin, sözleşme, akademik yazı, rapor) yaygındır. Konuşmada Relativsatz ya da müssen + Passiv daha doğal duyulur.",
+      "formula": "yazı: die zu erledigenden Aufgaben · konuşma: die Sachen, die wir noch machen müssen",
+      "noteTr": "Türkçedeki '-ılacak / -ılması gereken' kalıbına benzer."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Üç biçim",
+      "head": ["sein + zu", "Relativsatz", "Gerundiv"],
+      "rows": [
+        ["Die Fragen sind noch zu klären.", "die Fragen, die noch geklärt werden müssen", "die noch zu klärenden Fragen"],
+        ["Die Unterlagen sind bis Freitag einzureichen.", "die Unterlagen, die bis Freitag eingereicht werden müssen", "die bis Freitag einzureichenden Unterlagen"],
+        ["Das Gerät ist leicht zu bedienen.", "ein Gerät, das leicht bedient werden kann", "ein leicht zu bedienendes Gerät"],
+        ["Die Risiken sind nicht zu unterschätzen.", "Risiken, die nicht unterschätzt werden dürfen", "nicht zu unterschätzende Risiken"]
+      ]
+    }
+  ],
+  "examples": [
+    {"de": "Die noch zu klärenden Fragen sind wichtig.", "tr": "Henüz açıklığa kavuşturulması gereken sorular önemli.", "analysisTr": "Sorular açıklığa kavuşturulacak: edilgen zorunluluk."},
+    {"de": "Die bis Freitag einzureichenden Unterlagen liegen im Büro.", "tr": "Cumaya kadar teslim edilmesi gereken belgeler büroda.", "analysisTr": "Ayrılabilir fiil: ein-zu-reichenden."},
+    {"de": "Das ist ein leicht zu bedienendes Gerät.", "tr": "Bu, kolay kullanılabilen bir cihaz.", "analysisTr": "leicht ile olanak anlamı."},
+    {"de": "Es gibt einige nicht zu unterschätzende Risiken.", "tr": "Hafife alınmaması gereken bazı riskler var.", "analysisTr": "Olumsuz: yapılmamalı."},
+    {"de": "Der zu zahlende Betrag steht auf der Rechnung.", "tr": "Ödenmesi gereken tutar faturada yazıyor.", "analysisTr": "der + eril Nominativ → zu zahlende."},
+    {"de": "Die im nächsten Jahr zu erwartenden Kosten sind hoch.", "tr": "Gelecek yıl beklenen maliyetler yüksek.", "analysisTr": "zu erwarten: beklenebilecek (olanak / tahmin)."},
+    {"de": "Wir sprechen über die bis Montag abzugebenden Hausarbeiten.", "tr": "Pazartesiye kadar teslim edilmesi gereken ödevlerden konuşuyoruz.", "analysisTr": "über + Akkusativ çoğul: die … abzugebenden."},
+    {"de": "Ein schwer zu lösendes Problem ist die Finanzierung.", "tr": "Çözülmesi zor bir sorun finansman.", "analysisTr": "schwer ile olanak: zor çözülebilen."},
+    {"de": "Die Liste der zu erledigenden Aufgaben wird immer länger.", "tr": "Yapılacak işler listesi gittikçe uzuyor.", "analysisTr": "Genitiv çoğul: der zu erledigenden."},
+    {"de": "Mit den zu erwartenden Änderungen beschäftigen wir uns später.", "tr": "Beklenen değişikliklerle daha sonra ilgileneceğiz.", "analysisTr": "Dativ çoğul: den … erwartenden."}
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Partizip I / Gerundiv",
+      "items": [{"de": "der unterschreibende Kunde", "tr": "imzalayan müşteri"}, {"de": "der zu unterschreibende Vertrag", "tr": "imzalanması gereken sözleşme"}],
+      "explanationTr": "Partizip I etkendir (müşteri imzalıyor); zu ile edilgen zorunluluk olur (sözleşme imzalanmalı)."
+    },
+    {
+      "titleTr": "Gerundiv / Partizip II",
+      "items": [{"de": "die zu prüfenden Anträge", "tr": "incelenecek başvurular"}, {"de": "die geprüften Anträge", "tr": "incelenmiş başvurular"}],
+      "explanationTr": "Gerundiv henüz yapılmamış ve yapılması gereken işi, Partizip II tamamlanmış işi anlatır."
+    },
+    {
+      "titleTr": "Zorunluluk / olanak",
+      "items": [{"de": "die zu zahlende Miete", "tr": "ödenmesi gereken kira"}, {"de": "ein leicht zu reparierendes Fahrrad", "tr": "kolay tamir edilebilen bir bisiklet"}],
+      "explanationTr": "Aynı yapı bağlama göre müssen ya da können anlamı taşır; leicht / schwer olanağa işaret eder."
+    }
+  ],
+  "commonErrors": [
+    {"wrong": "die zu klärende Fragen", "correct": "die zu klärenden Fragen", "explanationTr": "Çoğulda belirli artikelden sonra -en."},
+    {"wrong": "die zueinreichenden Unterlagen", "correct": "die einzureichenden Unterlagen", "explanationTr": "Ayrılabilir fiilde zu ön ekle kök arasına girer."},
+    {"wrong": "die zu geklärten Fragen", "correct": "die zu klärenden Fragen", "explanationTr": "Gerundiv Partizip I ile kurulur (klärend-), Partizip II ile değil."},
+    {"wrong": "die zu schlafenden Kinder", "correct": "die schlafenden Kinder", "explanationTr": "schlafen edilgen yapılamaz; Gerundiv kurulmaz. 'Uyuyan çocuklar' Partizip I."},
+    {"wrong": "der zu unterschreibende Kunde (kastedilen: imzalayan müşteri)", "correct": "der unterschreibende Kunde", "explanationTr": "Gerundiv edilgendir: 'imzalanacak müşteri' anlamına gelir."}
+  ],
+  "memoryAids": [
+    {"type": "translation", "textTr": "zu + -end- ≈ Türkçe '-ılacak / -ılması gereken': der zu zahlende Betrag → ödenecek tutar. İsim işi yapmaz, işe maruz kalır."},
+    {"type": "chain", "textTr": "Zincir: ist zu klären → zu klärend → die zu klärenden Fragen. sein + zu cümlesini biliyorsan Gerundiv'i kurabilirsin."}
+  ],
+  "practice": [
+    {
+      "id": "C1-04-Q01", "type": "multiple_choice",
+      "promptTr": "'die Fragen, die noch geklärt werden müssen' ifadesinin Gerundiv biçimi hangisi?",
+      "options": [{"id": "a", "text": "die noch zu klärenden Fragen"}, {"id": "b", "text": "die noch klärenden Fragen"}, {"id": "c", "text": "die noch geklärten Fragen"}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "Edilgen zorunluluk: zu + Partizip I + -en.",
+      "optionFeedbackTr": {"b": "zu olmadan anlam etken olur: 'açıklığa kavuşturan sorular'.", "c": "Partizip II tamamlanmış işi anlatır: 'açıklığa kavuşturulmuş'."}
+    },
+    {
+      "id": "C1-04-Q02", "type": "multiple_choice",
+      "promptTr": "'ein leicht zu bedienendes Gerät' ne demek?",
+      "options": [{"id": "a", "text": "kolay kullanılabilen bir cihaz"}, {"id": "b", "text": "kolayca kullanan bir cihaz"}, {"id": "c", "text": "kolayca kullanılmış bir cihaz"}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "leicht + Gerundiv: olanak (können + Passiv)."
+    },
+    {
+      "id": "C1-04-Q03", "type": "gap_fill",
+      "promptTr": "Gerundiv biçimini yaz.", "stemDe": "Der ___ Betrag steht auf der Rechnung.", "hintTr": "zahlen",
+      "acceptedAnswers": ["zu zahlende"],
+      "explanationTr": "der + eril Nominativ → zu zahlende.",
+      "wrongAnswerFeedbackTr": {"zahlende": "zu eksik: 'ödeyen tutar' anlamına gelir.", "zu zahlender": "Belirli artikelden (der) sonra -e."}
+    },
+    {
+      "id": "C1-04-Q04", "type": "gap_fill",
+      "promptTr": "Gerundiv biçimini yaz.", "stemDe": "Die bis Freitag ___ Unterlagen liegen im Büro.", "hintTr": "einreichen",
+      "acceptedAnswers": ["einzureichenden"],
+      "explanationTr": "Ayrılabilir fiil: ein-zu-reichenden; çoğul belirli → -en.",
+      "wrongAnswerFeedbackTr": {"zu einreichenden": "Ayrılabilir fiilde zu araya girer: einzureichenden.", "einzureichende": "Çoğulda belirli artikelden sonra -en."}
+    },
+    {
+      "id": "C1-04-Q05", "type": "transform",
+      "promptTr": "sein + zu cümlesini Gerundiv'li isim öbeğine çevir ('die …').", "sourceDe": "Die Rechnungen sind sofort zu bezahlen.",
+      "acceptedAnswers": ["die sofort zu bezahlenden Rechnungen"],
+      "explanationTr": "sind zu bezahlen → zu bezahlend- + -en."
+    },
+    {
+      "id": "C1-04-Q06", "type": "transform",
+      "promptTr": "Gerundiv'i Relativsatz'a çevir.", "sourceDe": "die bis Montag abzugebenden Hausarbeiten",
+      "acceptedAnswers": ["die Hausarbeiten, die bis Montag abgegeben werden müssen", "die Hausarbeiten, die bis Montag abgegeben werden sollen", "die Hausarbeiten, die bis Montag abzugeben sind"],
+      "explanationTr": "Gerundiv → müssen/sollen + Passiv ya da sein + zu."
+    },
+    {
+      "id": "C1-04-Q07", "type": "multiple_choice",
+      "promptTr": "Hangi ifade dilbilgisel olarak KURULAMAZ?",
+      "options": [{"id": "a", "text": "die zu schlafenden Kinder"}, {"id": "b", "text": "die zu lesenden Texte"}, {"id": "c", "text": "die zu beantwortenden Briefe"}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "schlafen edilgen yapılamaz; Gerundiv yalnız edilgen yapılabilen fiillerle kurulur."
+    },
+    {
+      "id": "C1-04-Q08", "type": "multiple_choice",
+      "promptTr": "'imzalayan müşteri' için doğru seçenek: der ___ Kunde",
+      "options": [{"id": "a", "text": "unterschreibende"}, {"id": "b", "text": "zu unterschreibende"}, {"id": "c", "text": "unterschriebene"}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "Müşteri işi yapan: etken Partizip I.",
+      "optionFeedbackTr": {"b": "Gerundiv edilgendir: 'imzalanacak müşteri'.", "c": "Partizip II edilgen ve tamamlanmış: 'imzalanmış müşteri'."}
+    },
+    {
+      "id": "C1-04-Q09", "type": "error_correction",
+      "promptTr": "Hatayı düzelt.", "sourceDe": "Die zu geklärten Fragen besprechen wir morgen.",
+      "acceptedAnswers": ["Die zu klärenden Fragen besprechen wir morgen."],
+      "explanationTr": "Gerundiv: zu + Partizip I (klärend-)."
+    },
+    {
+      "id": "C1-04-Q10", "type": "error_correction",
+      "promptTr": "Hatayı düzelt.", "sourceDe": "Die Liste der zu erledigende Aufgaben wird länger.",
+      "acceptedAnswers": ["Die Liste der zu erledigenden Aufgaben wird länger."],
+      "explanationTr": "Genitiv çoğul belirli → -en."
+    },
+    {
+      "id": "C1-04-Q11", "type": "word_order",
+      "promptTr": "Kelimeleri sıraya koy: Hafife alınmaması gereken bazı riskler var.",
+      "tokens": ["es", "gibt", "einige", "nicht", "zu", "unterschätzende", "Risiken"],
+      "acceptedAnswers": ["Es gibt einige nicht zu unterschätzende Risiken."],
+      "explanationTr": "einige … Risiken; arada nicht zu unterschätzende."
+    },
+    {
+      "id": "C1-04-Q12", "type": "translation",
+      "promptTr": "Gerundiv ile Almancaya çevir.", "sourceTr": "çözülmesi zor bir sorun",
+      "acceptedAnswers": ["ein schwer zu lösendes Problem"],
+      "explanationTr": "ein + nötr → -es; schwer olanağı sınırlar."
+    },
+    {
+      "id": "C1-04-Q13", "type": "gap_fill",
+      "promptTr": "Ortacı doğru biçimde yaz.", "stemDe": "Mit den zu ___ Änderungen beschäftigen wir uns später.", "hintTr": "erwarten",
+      "acceptedAnswers": ["erwartenden"],
+      "explanationTr": "Dativ çoğul belirli → -en: zu erwartenden."
+    }
+  ],
+  "production": [
+    {
+      "id": "C1-04-P01", "type": "writing",
+      "promptTr": "Yeni çalışanlar için resmî bir bilgilendirme notu yaz: İlk hafta yapılması gerekenleri üç Gerundiv ile sırala.",
+      "sampleDe": "Bitte beachten Sie die folgenden Punkte: Die bis Mittwoch einzureichenden Unterlagen geben Sie bitte im Personalbüro ab. Die zu unterschreibende Datenschutzerklärung liegt am Empfang. Offene, noch zu klärende Fragen besprechen wir am Freitag.",
+      "sampleTr": "Lütfen şu noktalara dikkat edin: Çarşambaya kadar teslim edilmesi gereken belgeleri personel bürosuna verin. İmzalanması gereken veri koruma beyanı resepsiyonda. Henüz netleşmemiş açık soruları cuma günü konuşacağız.",
+      "rubric": ["Üç doğru Gerundiv", "zu'nun yeri (ayrılabilir fiil)", "Sıfat ekleri", "Resmî üslup"]
+    },
+    {
+      "id": "C1-04-P02", "type": "writing",
+      "promptTr": "Konuşma dilindeki iki cümleyi resmî üsluba çevir ve Gerundiv kullan: 'Wir müssen noch ein paar Probleme lösen. Die sind wichtig.' / 'Die Kosten, mit denen wir rechnen müssen, sind hoch.'",
+      "sampleDe": "Die noch zu lösenden Probleme sind wichtig. Die zu erwartenden Kosten sind hoch.",
+      "sampleTr": "Henüz çözülmesi gereken sorunlar önemli. Beklenen maliyetler yüksek.",
+      "rubric": ["Anlam korunmuş", "Gerundiv doğru", "Resmî ton"]
+    }
+  ],
+  "review": [
+    {"id": "C1-04-R01", "kind": "recall", "frontTr": "henüz açıklığa kavuşturulması gereken sorular", "backDe": "die noch zu klärenden Fragen"},
+    {"id": "C1-04-R02", "kind": "recall", "frontTr": "cumaya kadar teslim edilmesi gereken belgeler", "backDe": "die bis Freitag einzureichenden Unterlagen"},
+    {"id": "C1-04-R03", "kind": "contrast", "frontTr": "imzalayan müşteri / imzalanması gereken sözleşme", "backDe": "der unterschreibende Kunde / der zu unterschreibende Vertrag"},
+    {"id": "C1-04-R04", "kind": "production", "frontTr": "kolay kullanılabilen bir cihaz", "backDe": "ein leicht zu bedienendes Gerät"},
+    {"id": "C1-04-R05", "kind": "recognition", "frontTr": "hafife alınmaması gereken riskler", "backDe": "nicht zu unterschätzende Risiken"}
+  ],
+  "sourceRefs": [
+    {"sourceId": "IDS", "scope": "rule_reference_to_check", "locator": "grammis, Systematische Grammatik: Gerundiv / modales Partizip — ilgili alt sayfa henüz açılıp kontrol edilmedi", "checkedOn": null},
+    {"sourceId": "GER", "scope": "framework", "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)", "checkedOn": null}
+  ],
+  "reviewStatus": {"automated": "pass", "linguistic": "self_review", "pedagogical": "self_review", "human": "none"}
+}

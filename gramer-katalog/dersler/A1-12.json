@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "id": "A1-12",
+  "level": "A1",
+  "order": 12,
+  "titleDe": "Akkusativ",
+  "titleTr": "Belirtme hâli",
+  "category": "case",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": ["A1-09", "A1-11"],
+  "relatedTopicIds": ["A1-13", "A1-14", "A1-23"],
+  "subtopics": ["den/einen/keinen", "doğrudan nesne", "artikel tablosu", "es gibt", "sein + Nominativ"],
+  "objectivesTr": [
+    "Cümlede doğrudan nesneyi (Wen? Was?) bulur ve Akkusativ'e koyar.",
+    "Eril tekil isimlerde der → den, ein → einen, kein → keinen değişimini uygular; die, das ve çoğulun değişmediğini bilir.",
+    "haben, kaufen, brauchen, suchen, sehen, möchte ve es gibt ile doğru cümle kurar."
+  ],
+  "rules": [
+    {
+      "titleTr": "Nesne Akkusativ'dedir",
+      "explanationTr": "Fiilin doğrudan etkilediği öğe (nesne) Akkusativ hâlindedir. Soru: Wen? (kimi?) / Was? (neyi?). Türkçede bu öğe bazen -ı/-i, bazen -a/-e ile çevrilir (Ich brauche einen Tisch = Bir masaya ihtiyacım var); Almancada hâli fiil belirler.",
+      "formula": "Subjekt (Nominativ) + Verb + Objekt (Akkusativ)",
+      "noteTr": "Özne Nominativ'de kalır: Der Mann kauft einen Tisch."
+    },
+    {
+      "titleTr": "Yalnız eril tekil değişir",
+      "explanationTr": "Akkusativ'de sadece eril (der) tekil isimlerin artikeli değişir: der → den, ein → einen, kein → keinen, mein → meinen. Dişil (die), nötr (das) ve çoğul (die) Nominativ'deki gibi kalır.",
+      "formula": "der → den · ein → einen · kein → keinen · mein → meinen",
+      "noteTr": "es gibt (… var) de Akkusativ ister: Es gibt hier einen Park."
+    },
+    {
+      "titleTr": "Sınır: sein ve heißen",
+      "explanationTr": "sein (olmak), werden ve heißen fiillerinden sonra gelen isim nesne değildir; Nominativ'de kalır.",
+      "formula": "Das ist ein Tisch. (Nominativ) — Ich kaufe einen Tisch. (Akkusativ)",
+      "noteTr": "Cümlenin başındaki öğe her zaman özne değildir: Den Film finde ich gut. (den Film = nesne, ich = özne)"
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Artikel: Nominativ ve Akkusativ",
+      "head": ["", "maskulin", "feminin", "neutral", "Plural"],
+      "rows": [
+        ["Nominativ", "der / ein / kein", "die / eine / keine", "das / ein / kein", "die / – / keine"],
+        ["Akkusativ", "den / einen / keinen", "die / eine / keine", "das / ein / kein", "die / – / keine"]
+      ],
+      "noteTr": "Değişen tek sütun eril (maskulin) sütunudur."
+    }
+  ],
+  "examples": [
+    {"de": "Ich kaufe einen Apfel.", "tr": "Bir elma satın alıyorum.", "analysisTr": "der Apfel → einen Apfel: eril isim nesne olunca ein → einen."},
+    {"de": "Wir brauchen einen Tisch.", "tr": "Bir masaya ihtiyacımız var.", "analysisTr": "brauchen Akkusativ ister; Türkçedeki -a ekine aldanma."},
+    {"de": "Siehst du den Bus?", "tr": "Otobüsü görüyor musun?", "analysisTr": "der Bus → den Bus."},
+    {"de": "Ich habe keinen Termin.", "tr": "Randevum yok.", "analysisTr": "haben + Akkusativ: der Termin → keinen Termin."},
+    {"de": "Sie liest die Zeitung.", "tr": "Gazeteyi okuyor.", "analysisTr": "die Zeitung dişil: Akkusativ'de de die."},
+    {"de": "Er sucht das Rathaus.", "tr": "Belediye binasını arıyor.", "analysisTr": "das Rathaus nötr: Akkusativ'de de das."},
+    {"de": "Ich möchte einen Kaffee und ein Wasser.", "tr": "Bir kahve ve bir su istiyorum.", "analysisTr": "der Kaffee → einen Kaffee; das Wasser → ein Wasser (değişmez)."},
+    {"de": "Hast du meinen Schlüssel?", "tr": "Anahtarım sende mi?", "analysisTr": "der Schlüssel → meinen Schlüssel: iyelik sözcüğü de -en alır."},
+    {"de": "Den Film finde ich gut.", "tr": "Filmi iyi buluyorum.", "analysisTr": "Nesne başta ama den onun nesne olduğunu gösteriyor; özne ich."},
+    {"de": "Es gibt hier einen Supermarkt.", "tr": "Burada bir süpermarket var.", "analysisTr": "es gibt + Akkusativ: einen Supermarkt."},
+    {"de": "Die Kinder essen die Äpfel.", "tr": "Çocuklar elmaları yiyor.", "analysisTr": "Çoğul: Nominativ ve Akkusativ'de die."}
+  ],
+  "contrasts": [
+    {
+      "titleTr": "sein mi, haben mi?",
+      "items": [{"de": "Das ist ein Hund.", "tr": "Bu bir köpek."}, {"de": "Ich habe einen Hund.", "tr": "Bir köpeğim var."}],
+      "explanationTr": "sein'den sonra Nominativ (ein Hund); haben'den sonra nesne olduğu için Akkusativ (einen Hund)."
+    },
+    {
+      "titleTr": "Eril değişir, diğerleri değişmez",
+      "items": [{"de": "Ich sehe den Mann.", "tr": "Adamı görüyorum."}, {"de": "Ich sehe die Frau und das Kind.", "tr": "Kadını ve çocuğu görüyorum."}],
+      "explanationTr": "Aynı fiil, aynı görev: yalnız eril der Mann → den Mann olur."
+    },
+    {
+      "titleTr": "Özne mi nesne mi?",
+      "items": [{"de": "Der Lehrer fragt den Schüler.", "tr": "Öğretmen öğrenciye soruyor."}, {"de": "Den Lehrer fragt der Schüler.", "tr": "Öğretmene öğrenci soruyor."}],
+      "explanationTr": "Kim soruyor? der ile gelen. Kime soruluyor? den ile gelen. Sıra değişse de artikel rolü gösterir. İkinci sıra vurgulu ve daha az yaygındır."
+    }
+  ],
+  "commonErrors": [
+    {"wrong": "Ich habe ein Bruder.", "correct": "Ich habe einen Bruder.", "explanationTr": "der Bruder eril; haben nesne ister: einen Bruder."},
+    {"wrong": "Ich kaufe der Tisch.", "correct": "Ich kaufe den Tisch.", "explanationTr": "Nesne olan eril isimde der → den."},
+    {"wrong": "Das ist einen Stuhl.", "correct": "Das ist ein Stuhl.", "explanationTr": "sein'den sonra Nominativ kalır."},
+    {"wrong": "Ich sehe einen Frau.", "correct": "Ich sehe eine Frau.", "explanationTr": "-en yalnız erilde; die Frau dişil: eine Frau."},
+    {"wrong": "Ich brauche keine Termin.", "correct": "Ich brauche keinen Termin.", "explanationTr": "der Termin eril: kein → keinen."}
+  ],
+  "memoryAids": [
+    {"type": "image", "textTr": "Akkusativ'de yalnız 'erkek' kelimeler kuyruk takar: der → den, ein → einen, kein → keinen. Kadın, nötr ve çoğul kelimeler kuyruksuz kalır."},
+    {"type": "question", "textTr": "Fiile 'neyi / kimi?' diye sor. Cevap eril bir isimse kuyruğu (-n) ekle."}
+  ],
+  "practice": [
+    {
+      "id": "A1-12-Q01", "type": "multiple_choice",
+      "promptTr": "Doğru cümleyi seç.",
+      "options": [{"id": "a", "text": "Ich kaufe einen Apfel."}, {"id": "b", "text": "Ich kaufe ein Apfel."}, {"id": "c", "text": "Ich kaufe einem Apfel."}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "der Apfel eril; kaufen'in nesnesi Akkusativ: einen Apfel.",
+      "optionFeedbackTr": {"b": "ein, Nominativ biçimi; nesne eril olunca einen olur.", "c": "einem Dativ biçimidir; kaufen'in nesnesi Akkusativ'dedir."}
+    },
+    {
+      "id": "A1-12-Q02", "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.", "stemDe": "Wir brauchen ___ Tisch.", "hintTr": "bir · der Tisch",
+      "acceptedAnswers": ["einen"],
+      "explanationTr": "brauchen Akkusativ ister; der Tisch → einen Tisch.",
+      "wrongAnswerFeedbackTr": {"ein": "der Tisch eril: nesne olunca ein → einen.", "einem": "einem Dativ'dir; brauchen Akkusativ ister."}
+    },
+    {
+      "id": "A1-12-Q03", "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.", "stemDe": "Siehst du ___ Bus?", "hintTr": "belirli artikel · der Bus",
+      "acceptedAnswers": ["den"],
+      "explanationTr": "der Bus nesne: den Bus.",
+      "wrongAnswerFeedbackTr": {"der": "der Bus burada nesne (neyi görüyorsun?): der → den.", "dem": "dem Dativ'dir; sehen Akkusativ ister."}
+    },
+    {
+      "id": "A1-12-Q04", "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.", "stemDe": "Ich lese ___ Zeitung.", "hintTr": "belirli artikel · die Zeitung",
+      "acceptedAnswers": ["die"],
+      "explanationTr": "Dişil isim Akkusativ'de değişmez: die Zeitung.",
+      "wrongAnswerFeedbackTr": {"den": "-n yalnız eril isimlerde; die Zeitung dişil."}
+    },
+    {
+      "id": "A1-12-Q05", "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.", "stemDe": "Er sucht ___ Rathaus.", "hintTr": "belirli artikel · das Rathaus",
+      "acceptedAnswers": ["das"],
+      "explanationTr": "Nötr isim Akkusativ'de değişmez: das Rathaus.",
+      "wrongAnswerFeedbackTr": {"den": "das Rathaus nötr; Akkusativ'de de das kalır."}
+    },
+    {
+      "id": "A1-12-Q06", "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.", "stemDe": "Ich habe ___ Termin.", "hintTr": "olumsuz · der Termin",
+      "acceptedAnswers": ["keinen"],
+      "explanationTr": "der Termin eril ve nesne: kein → keinen.",
+      "wrongAnswerFeedbackTr": {"kein": "Eril nesnede kein → keinen.", "keine": "keine dişil ve çoğul içindir; der Termin eril."}
+    },
+    {
+      "id": "A1-12-Q07", "type": "multiple_choice",
+      "promptTr": "Hangi cümlede Akkusativ YOK?",
+      "options": [{"id": "a", "text": "Das ist ein Hund."}, {"id": "b", "text": "Ich habe einen Hund."}, {"id": "c", "text": "Wir sehen den Hund."}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "sein'den sonra gelen isim nesne değildir; Nominativ'de kalır.",
+      "optionFeedbackTr": {"b": "haben nesne alır: einen Hund Akkusativ.", "c": "sehen nesne alır: den Hund Akkusativ."}
+    },
+    {
+      "id": "A1-12-Q08", "type": "word_order",
+      "promptTr": "Kelimeleri sıraya koy: Filmi iyi buluyorum.",
+      "tokens": ["den", "Film", "finde", "ich", "gut"],
+      "acceptedAnswers": ["Ich finde den Film gut.", "Den Film finde ich gut."],
+      "explanationTr": "Çekimli fiil (finde) ikinci sırada. Nesne başa da gelebilir; den onun nesne olduğunu gösterir."
+    },
+    {
+      "id": "A1-12-Q09", "type": "error_correction",
+      "promptTr": "Hatayı düzelt ve cümleyi doğru yaz.", "sourceDe": "Ich habe ein Bruder und eine Schwester.",
+      "acceptedAnswers": ["Ich habe einen Bruder und eine Schwester."],
+      "explanationTr": "der Bruder eril: einen Bruder. die Schwester dişil olduğu için eine doğru."
+    },
+    {
+      "id": "A1-12-Q10", "type": "transform",
+      "promptTr": "Cümleyi 'Ich brauche' ile yeniden yaz.", "sourceDe": "Das ist ein Stuhl.",
+      "acceptedAnswers": ["Ich brauche einen Stuhl."],
+      "explanationTr": "sein'den sonra Nominativ (ein Stuhl); brauchen'in nesnesi Akkusativ (einen Stuhl)."
+    },
+    {
+      "id": "A1-12-Q11", "type": "translation",
+      "promptTr": "Almancaya çevir.", "sourceTr": "Bir köpeğim var.",
+      "acceptedAnswers": ["Ich habe einen Hund."],
+      "explanationTr": "haben + Akkusativ; der Hund → einen Hund.",
+      "wrongAnswerFeedbackTr": {"Ich habe ein Hund.": "der Hund eril: einen Hund."}
+    },
+    {
+      "id": "A1-12-Q12", "type": "multiple_choice",
+      "promptTr": "Boşluğa uygun olanı seç: Es gibt hier ___ Supermarkt.",
+      "options": [{"id": "a", "text": "ein"}, {"id": "b", "text": "einen"}, {"id": "c", "text": "einem"}],
+      "correctOptionIds": ["b"],
+      "explanationTr": "es gibt Akkusativ ister; der Supermarkt → einen Supermarkt.",
+      "optionFeedbackTr": {"a": "es gibt'ten sonra isim Akkusativ'dedir: einen.", "c": "einem Dativ'dir."}
+    },
+    {
+      "id": "A1-12-Q13", "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.", "stemDe": "Die Kinder essen ___ Äpfel.", "hintTr": "belirli artikel · çoğul",
+      "acceptedAnswers": ["die"],
+      "explanationTr": "Çoğul Akkusativ'de değişmez: die Äpfel.",
+      "wrongAnswerFeedbackTr": {"den": "den çoğulda Dativ'dir; Akkusativ çoğul die."}
+    }
+  ],
+  "production": [
+    {
+      "id": "A1-12-P01", "type": "writing",
+      "promptTr": "Market listeni yaz: 'Ich brauche …' ile 4 şey say. En az ikisi eril olsun (der Salat, der Saft, der Kuchen …).",
+      "sampleDe": "Ich brauche einen Salat, einen Saft, eine Gurke und ein Brot.",
+      "sampleTr": "Bir marul, bir meyve suyu, bir salatalık ve bir ekmeğe ihtiyacım var.",
+      "rubric": ["Eril isimlerde einen", "Dişil ve nötr isimler değişmeden (eine, ein)", "brauche fiili doğru çekimli"]
+    },
+    {
+      "id": "A1-12-P02", "type": "speaking",
+      "promptTr": "Odanı anlat: Neler var, neler yok? 'Ich habe …' ve 'Ich habe keinen / keine / kein …' kullan.",
+      "sampleDe": "Ich habe einen Tisch, ein Bett und eine Lampe. Ich habe keinen Fernseher.",
+      "sampleTr": "Bir masam, bir yatağım ve bir lambam var. Televizyonum yok.",
+      "rubric": ["haben + Akkusativ", "olumsuzda keinen / keine / kein doğru", "en az üç eşya"]
+    }
+  ],
+  "review": [
+    {"id": "A1-12-R01", "kind": "recall", "frontTr": "Bir elma satın alıyorum.", "backDe": "Ich kaufe einen Apfel."},
+    {"id": "A1-12-R02", "kind": "recall", "frontTr": "Otobüsü görüyor musun?", "backDe": "Siehst du den Bus?"},
+    {"id": "A1-12-R03", "kind": "production", "frontTr": "Randevum yok. (kein-)", "backDe": "Ich habe keinen Termin."},
+    {"id": "A1-12-R04", "kind": "contrast", "frontTr": "Bu bir sandalye. / Bir sandalyeye ihtiyacım var.", "backDe": "Das ist ein Stuhl. / Ich brauche einen Stuhl."},
+    {"id": "A1-12-R05", "kind": "recognition", "frontTr": "Gazeteyi okuyor. (die Zeitung)", "backDe": "Sie liest die Zeitung."}
+  ],
+  "sourceRefs": [
+    {"sourceId": "IDS", "scope": "rule_reference_to_check", "locator": "grammis, Systematische Grammatik: Kasus / Akkusativobjekt — ilgili alt sayfa henüz açılıp kontrol edilmedi", "checkedOn": null},
+    {"sourceId": "GER", "scope": "framework", "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)", "checkedOn": null}
+  ],
+  "reviewStatus": {"automated": "pass", "linguistic": "self_review", "pedagogical": "self_review", "human": "none"}
+}
