@@ -7,13 +7,13 @@ Hedef: her müfredat konusunda en az 30 soru. Sayıya banka soruları ve tam gra
 | Parti | Durum | Yeni soru | Kalan (başlangıç → şimdi) |
 |---|---|---|---|
 | A1 | **tamam (v99)** | 164 | 164 → 0 |
-| A2 | bekliyor | — | 162 |
+| A2 | **tamam (v100)** | 162 | 162 → 0 |
 | B1 | bekliyor | — | 154 |
 | B2 | bekliyor (iki partide) | — | 627 |
 | C1 | bekliyor (iki partide) | — | 691 |
 | C2 | bekliyor | — | 406 |
 
-Toplamda hedefe kalan: 2204 → **2040**.
+Toplamda hedefe kalan: 2204 → 2040 (A1) → **1878** (A2).
 
 ## A1 partisi (v99)
 
@@ -37,6 +37,21 @@ Toplamda hedefe kalan: 2204 → **2040**.
   - Çoktan seçmelilerde doğru şık seçenekler arasında ve şıklar tekil.
   - Cümle kurma soruları tek bir doğru dizilime sahip ya da alternatif dizilim kabul ediliyor.
 - **Kaynak dosya:** `soru-bankasi/yeni/A1-parti1.txt` (okunur metin). `tools/soru_bankasi_ekle.js` bu dosyayı bankaya ekler; aynı dosya iki kez eklenemez.
+
+## A2 partisi (v100)
+
+- **Konular:** 22 A2 konusu 30 soruya tamamlandı. Kalan 6 konu (A2-01, 02, 11, 12, 15, 26) zaten 30'un üstündeydi.
+- **En çok soru eklenenler:**
+  - A2-14 edatlı fiiller: 17
+  - A2-27 orta alanda sözcük sırası: 17
+  - A2-28 zu'lu mastar: 17
+  - A2-07 Dativ artikel ve çoğul: 16
+  - A2-23 wenn yan cümlesi: 14
+  - A2-16 belirsiz artikelden sonra sıfat çekimi: 13
+- **Tipler:** 99 çoktan seçmeli, 38 boşluk doldurma, 25 cümle kurma
+- **Tekrar kontrolü:** Bankada birebir var olan 8 soru yakalandı ve değiştirildi.
+- **Doğrulama:** 162 sorunun hepsi uygulamada doğru cevapla çözüldü ve doğru sayıldı.
+- **Kaynak dosya:** `soru-bankasi/yeni/A2-parti1.txt`.
 
 ## Uygulamadaki değişiklikler
 
