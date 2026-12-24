@@ -162,7 +162,7 @@ window.SORU_RAW = `
 !Başa zaman ya da yer gelince özne fiilin arkasına geçer: Heute gehe ich … Sıra: zaman, sonra yer.
 ?Am Montag ___ zum Zahnarzt.|gehe ich|ich gehe|gehen ich|Başta zaman var: fiil 2., özne 3. sırada.
 ?Welcher Satz ist richtig?|Morgen fahre ich nach Köln.|Morgen ich fahre nach Köln.|Morgen nach Köln ich fahre.|Fiil 2. sırada olmalı.
-?Welcher Satz ist richtig?|Ich arbeite heute zu Hause.|Ich heute arbeite zu Hause.|Ich arbeite zu Hause heute.|Önce zaman (heute), sonra yer (zu Hause).
+?Welcher Satz ist richtig?|Ich arbeite heute zu Hause.|Ich heute arbeite zu Hause.|Heute ich arbeite zu Hause.|Fiil 2. sırada; zaman (heute) genellikle yerden (zu Hause) önce gelir.
 >Bazen parkta oturuyoruz.|Manchmal sitzen wir im Park.|Manchmal 1., fiil 2. sırada.
 >Yazın Türkiye'ye uçuyorum.|Im Sommer fliege ich in die Türkei.|Zaman başta, fiil 2. sırada.
 >Saat onda ofiste bir toplantım var.|Um zehn Uhr habe ich im Büro eine Besprechung. / Um zehn Uhr habe ich eine Besprechung im Büro.|Saat başta: fiil hemen arkasından gelir.
@@ -216,7 +216,7 @@ window.SORU_RAW = `
 >Toplantı saat üçte.|Die Besprechung ist um drei Uhr.|Saat: um.
 @İsim, artikel ve hâller
 #plural|A1|Plural|İsimlerin çoğulu|
-!Çoğul artikeli hep die. Ekler: -e, -er, -(e)n, -s ya da eksiz; bazen ünlüye umlaut gelir. İsmi çoğuluyla ezberle.
+!Nominativ ve Akkusativ çoğulda artikel die (Dativ çoğul: den Kindern, Genitiv çoğul: der Kinder). Ekler: -e, -er, -(e)n, -s ya da eksiz; bazen ünlüye umlaut gelir. İsmi çoğuluyla ezberle.
 ?ein Kind – zwei ___|Kinder|Kinds|Kinden|das Kind → die Kinder.
 ?ein Auto – drei ___|Autos|Autoen|Auto|Ünlüyle biten yabancı kelime → -s.
 ?ein Stuhl – vier ___|Stühle|Stuhls|Stühlen|der Stuhl → die Stühle.
@@ -230,10 +230,10 @@ window.SORU_RAW = `
 =ein Mann – zwei ___|Männer|der Mann → die Männer.
 =ein Zimmer – drei ___|Zimmer|-er ile biten erkek/nötr isimler çoğulda değişmez.
 #artikel|A1|Artikel|der / ein / kein|a1-artikel
-!İlk kez söz edilen → ein/eine, bilinen → der/die/das. Meslekte ve malzemede artikel yok: Ich bin Koch.
+!İlk kez söz edilen → ein/eine, bilinen → der/die/das. Meslek ve malzeme söylerken genellikle artikel yok: Ich bin Koch. Sıfat gelirse artikel gelir: Sie ist eine sehr gute Ärztin.
 ?Da steht ein Mann. ___ Mann wartet auf den Bus.|Der|Ein|Das|Artık biliniyor → belirli artikel.
 ?Das ist ___ Lampe.|eine|ein|einen|die Lampe → eine.
-?Meine Tante ist ___ .|Ärztin|eine Ärztin|die Ärztin|Meslek söylerken artikel kullanılmaz.
+?Meine Tante ist ___ .|Ärztin|einen Ärztin|der Ärztin|Meslek söylerken genellikle artikel kullanılmaz: Sie ist Ärztin. Sıfatla: eine gute Ärztin.
 ?Ist das ein Hotel? – Nein, das ist ___ Hotel, das ist eine Schule.|kein|nicht|keine|das Hotel → kein.
 ?Ich trinke morgens ___ .|Kaffee|einen der Kaffee|das Kaffee|Genel olarak içecek: artikelsiz.
 =Hier ist ein Brief. ___ Brief ist für dich.|Der/Dieser|der Brief, artık biliniyor.
@@ -548,7 +548,7 @@ window.SORU_RAW = `
 #pdat|A2|Präpositionen mit Dativ|aus, bei, mit, nach, seit, von, zu|a2-dativ
 !Bu yedi edat hep Dativ ister: aus, bei, mit, nach, seit, von, zu. zu + der → zur, zu + dem → zum, bei + dem → beim, von + dem → vom.
 ?Sie kommt ___ der Schweiz.|aus|von|nach|Ülke, köken → aus.
-?Ich wohne noch ___ meinen Eltern.|bei|mit|zu|Birinin yanında, evinde → bei.
+?Ich wohne noch ___ meinen Eltern. (anne babamın evinde)|bei|an|zu|Birinin yanında, evinde → bei.
 ?Er fährt ___ dem Auto zur Arbeit.|mit|bei|von|Araç → mit.
 ?Das Geschenk ist ___ meiner Tante.|von|aus|bei|Kimden → von.
 =Ich gehe ___ Arzt. (zu + dem)|zum|zu + dem = zum.
@@ -640,7 +640,7 @@ window.SORU_RAW = `
 =Bitte zahlen Sie ___ einer Woche! (içinde)|innerhalb/binnen|Bir süre içinde → innerhalb.
 >Kötü havaya rağmen dışarı çıktık.|Trotz des schlechten Wetters sind wir rausgegangen.|trotz + Genitiv; fiil 2. sırada.
 ?___ des Unfalls kam er zu spät.|Wegen|Trotz|Während|Neden: wegen.
-?___ der Ferien ist die Schule geschlossen.|Während|Wegen|Trotz|Süre: während.
+?___ der Ferien ist die Schule geschlossen. (tatil boyunca)|Während|Seit|Trotz|Süre: während + Genitiv.
 =___ der Kälte spielten die Kinder draußen. (rağmen)|Trotz|trotz + Genitiv.
 >Tatil sırasında çok okudum.|Während der Ferien habe ich viel gelesen.|während + Genitiv.
 #zeit2|B1|Zeitangaben: vor, in, seit, bei|zaman edatları, ileri|
@@ -844,7 +844,7 @@ window.SORU_RAW = `
 =Ärgere ___ nicht! (du)|dich|du → dich.
 >Spora ilgi duyuyor musun?|Interessierst du dich für Sport?|sich interessieren für + Akkusativ.
 #refldat|B1|Reflexiv im Dativ|Ich wasche mir die Hände|a2-reflexiv
-!Cümlede ayrı bir Akkusativ nesne varsa dönüşlü zamir Dativ olur: Ich wasche mich, ama: Ich wasche mir die Hände.
+!Fiil ayrıca bir Akkusativ nesne alıyorsa dönüşlü zamir çoğunlukla Dativ olur: Ich wasche mich, ama: Ich wasche mir die Hände. Her fiilde böyle değil (Ich frage mich das auch); fiilin kalıbını öğren.
 ?Ich putze ___ die Zähne.|mir|mich|sich|die Zähne Akkusativ → mir.
 ?Hast du ___ schon angezogen?|dich|dir|sich|Başka nesne yok → dich.
 ?Zieh ___ eine Jacke an!|dir|dich|sich|eine Jacke Akkusativ → dir.
@@ -898,9 +898,9 @@ window.SORU_RAW = `
 ?___ sprecht ihr? – Über den Urlaub.|Worüber|Über was|Wofür|Şey sorusu: wo(r) + edat → worüber.
 ?Mit wem gehst du ins Kino? – ___ Maria.|Mit|Damit|Womit|Kişide: edat + isim/zamir.
 =___ hast du Angst? – Vor der Prüfung.|Wovor|Angst vor → wovor.
->Bunu düşünüyor musun? – Evet, bunu düşünüyorum.|Ja, ich denke daran.|Şey için: da(r) + edat → daran.
+>(Soru: Denkst du daran?) Evet, onu düşünüyorum.|Ja, ich denke daran.|Şey için: da(r) + edat → daran.
 #kon2|B1|Konjunktiv II: Formen|wäre, hätte, würde, könnte|b1-konjunktiv2
-!sein → wäre, haben → hätte, können → könnte, müssen → müsste; öteki fiiller würde + mastar.
+!sein → wäre, haben → hätte, können → könnte, müssen → müsste. Çoğu fiilde günlük dilde würde + mastar kullanılır; bazı yaygın fiillerin kendi biçimi de vardır: gäbe, käme, ginge, wüsste.
 ?Ich ___ gern mehr Zeit.|hätte|hatte|wäre|Dilek → hätte, umlautlu.
 ?___ du mir bitte helfen?|Könntest|Konntest|Kannte|Kibar rica → könntest.
 ?Was ___ du an meiner Stelle machen?|würdest|wurdest|wirst|würde + mastar.
@@ -910,7 +910,7 @@ window.SORU_RAW = `
 =Du ___ mehr schlafen. (sollen, tavsiye)|solltest|Tavsiye → solltest.
 >Biraz daha yavaş konuşabilir misiniz?|Könnten Sie bitte etwas langsamer sprechen?|Kibar rica: könnten Sie … mastar sonda.
 ?Ich ___ gern reich.|wäre|würde|hätte|sein → wäre.
-?___ Sie mir bitte das Salz geben?|Könnten|Konnten|Können|Kibar rica: könnten.
+?___ Sie mir bitte das Salz geben? (Konjunktiv II)|Könnten|Konnten|Kann|Çok kibar rica: Konjunktiv II könnten. (Können Sie …? de kullanılır ama daha az kibar.)
 =An deiner Stelle ___ ich das nicht machen. (würde)|würde|Konjunktiv II: würde + mastar.
 >Biraz su rica ediyorum. (kibar: hätte gern)|Ich hätte gern etwas Wasser.|Kibar istek: hätte gern.
 #irreal|B1|Wenn ich … hätte|Gerçek dışı koşul ve dilek|b1-konjunktiv2
@@ -937,7 +937,7 @@ window.SORU_RAW = `
 =Die Fenster werden jede Woche ___ . (putzen)|geputzt|Partizip II.
 =Die Rechnung muss heute bezahlt ___ .|werden|Modal + Partizip II + werden.
 >Yemek şimdi pişiriliyor.|Das Essen wird jetzt gekocht. / Jetzt wird das Essen gekocht.|werden 2. sırada, Partizip sonda.
-?Die Tür ___ um acht geöffnet.|wird|ist|werden|Tekil özne: wird + Partizip.
+?Die Tür ___ jeden Morgen um acht geöffnet. (açılır: süreç)|wird|werden|wurden|Vorgangspassiv, Präsens, tekil özne: wird + Partizip II.
 ?Hier wird Deutsch ___ .|gesprochen|sprechen|spricht|werden + Partizip II.
 =Die Kinder ___ vom Vater abgeholt. (werden)|werden|Çoğul: werden.
 >Mektuplar her gün getiriliyor.|Die Briefe werden jeden Tag gebracht.|werden + gebracht.
@@ -951,7 +951,7 @@ window.SORU_RAW = `
 =Wir ___ nicht informiert. (geçmiş)|wurden|wir → wurden.
 =Die Stadt wurde im Krieg ___ . (zerstören)|zerstört|zer-: ge- yok.
 >Dün hırsız yakalandı.|Gestern wurde der Dieb gefasst. / Der Dieb wurde gestern gefasst.|wurde 2. sırada, Partizip sonda.
-?Der Dieb ___ von der Polizei gefasst.|wurde|wird|würde|Geçmiş edilgen: wurde.
+?Der Dieb ___ gestern von der Polizei gefasst.|wurde|wird|würde|gestern → geçmiş edilgen: wurde.
 ?Das Buch ist 1950 geschrieben ___ .|worden|geworden|werden|Perfekt Passiv: ist … worden.
 =Die Fenster ___ gestern geputzt. (werden, geçmiş)|wurden|Çoğul geçmiş: wurden.
 >Ev geçen yıl satıldı.|Das Haus wurde letztes Jahr verkauft.|wurde + Partizip II.
@@ -980,7 +980,7 @@ window.SORU_RAW = `
 =Im Herbst ___ die Blätter gelb. (şimdiki)|werden|Çoğul → werden.
 =Wann ___ du endlich gesund? (şimdiki)|wirst|du → wirst.
 ?Das Wetter ___ besser.|wird|werdet|würde|Değişim (oluyor): wird.
-?Er ___ nach dem Studium Lehrer.|wurde|wurdet|würde|Geçmişte oldu: wurde.
+?Er ___ nach dem Studium Lehrer. (oldu, Präteritum)|wurde|wurdet|würde|Geçmişte oldu: wurde. (würde = olurdu)
 =Ich ___ schnell müde. (şimdiki)|werde|ich → werde.
 >Hava soğuyor.|Es wird kalt.|werden = olmak, hâle gelmek.
 #lassen|B1|lassen|bırakmak, izin vermek, yaptırmak|
@@ -1038,7 +1038,7 @@ window.SORU_RAW = `
 ?Die Rechnung ___ bis Freitag bezahlt werden.|muss|wird|ist|Modal + Passiv: muss … bezahlt werden.
 ?Hier darf nicht geraucht ___ .|werden|worden|wird|Modal Passiv sonu: Partizip + werden.
 ?Das Auto konnte nicht mehr repariert ___ .|werden|worden|wurde|Geçmiş modal: konnte … repariert werden.
-?Ich weiß, dass das Formular unterschrieben werden ___ .|muss|müssen|wird|Yan cümlede modal en sonda.
+?Ich weiß, dass das Formular unterschrieben werden ___ . (imzalanması gerekiyor)|muss|müssen|soll|Zorunluluk: muss. Yan cümlede çekimli modal en sonda.
 ?Die Aufgabe ___ von allen gelöst werden.|kann|können|kannst|Tekil özne → kann.
 =Die Fenster ___ jeden Tag geöffnet werden. (sollen)|sollen|Çoğul özne → sollen.
 =Der Antrag muss online gestellt ___ .|werden|Modal Passiv: … werden.
@@ -1086,7 +1086,7 @@ window.SORU_RAW = `
 ?Bis morgen ___ ich den Bericht geschrieben haben.|werde|wurde|würde|Futur II: werde … geschrieben haben.
 ?Er ist nicht gekommen. Er wird den Termin vergessen ___ .|haben|sein|werden|Tahmin: wird vergessen haben.
 ?In einer Stunde werden wir in Berlin angekommen ___ .|sein|haben|werden|ankommen → sein.
-?Bis zum Sommer ___ sie das Haus verkauft haben.|werden|wird|würden|Çoğul özne → werden.
+?Bis zum Sommer ___ die beiden das Haus verkauft haben.|werden|wird|würden|die beiden çoğul → werden (Futur II).
 ?Sie ist so glücklich. Sie wird die Stelle ___ haben.|bekommen|bekam|zu bekommen|werden + Partizip II + haben.
 =Bis Freitag ___ ihr alles erledigt haben. (werden)|werdet|ihr → werdet.
 =Der Zug wird schon abgefahren ___ .|sein|abfahren → sein.
@@ -1142,7 +1142,7 @@ window.SORU_RAW = `
 ?Können Sie mir sagen, wo ___ ?|der Bahnhof ist|ist der Bahnhof|der Bahnhof|Dolaylı soruda fiil sonda.
 ?Sie fragt, ___ das Museum öffnet. – Um zehn.|wann|ob|dass|Cevap zaman → wann.
 ?Weißt du, ___ wir eingeladen sind? – Ja, das stimmt.|ob|was|wer|ja/nein cevabı → ob.
-=Ich möchte wissen, ___ das kostet. – 20 Euro.|was/wie viel/wieviel|Fiyat → was, wie viel.
+=Ich möchte wissen, ___ das kostet. – 20 Euro.|was/wie viel|Fiyat → was, wie viel (ayrı yazılır).
 =Er fragt, ___ ich Kinder habe. (var mı, yok mu)|ob|Evet/hayır sorusu → ob.
 >Doktorun ne zaman geldiğini biliyor musun?|Weißt du, wann der Arzt kommt?|wann … fiil sonda.
 >Bana burada park edip edemeyeceğimi söyleyebilir misiniz?|Können Sie mir sagen, ob ich hier parken darf?|ob … mastar, en sonda modal fiil.
@@ -1221,7 +1221,7 @@ window.SORU_RAW = `
 =Wir warten, ___ der Regen aufhört. (-e kadar)|bis|Süre sonu: bis.
 >Kahvaltı ettikten sonra işe gidiyorum.|Nachdem ich gefrühstückt habe, gehe ich zur Arbeit.|nachdem + daha önceki zaman.
 #umzu|B1|um … zu und damit|Amaç: -mek için|b1-zuinfinitiv
-!İki tarafta özne aynıysa um … zu, farklıysa damit. Amaç soran: Wozu?
+!Özne aynıysa genellikle um … zu (damit de olur: Ich lerne viel, damit ich die Prüfung bestehe). Özne farklıysa yalnız damit. Amaç soran: Wozu?
 ?Ich spare, ___ ein Auto zu kaufen.|um|damit|für|Özne aynı, sonda zu + mastar → um.
 ?Ich spreche langsam, ___ du mich verstehst.|damit|um|dass|Özneler farklı → damit.
 ?Er fährt früh los, um pünktlich ___ .|anzukommen|zu ankommen|ankommt|Ayrılabilen fiil: an-zu-kommen.
@@ -1325,7 +1325,7 @@ window.SORU_RAW = `
 #zumal|B2|zumal / da|Hele ki, madem|
 !da = çünkü (bilinen sebep, çoğu zaman başta). zumal = hele ki, üstelik (ek sebep). Fiil sonda.
 ?___ ich krank bin, bleibe ich heute zu Hause.|Da|Denn|Zumal|Başta sebep cümlesi: da.
-?Ich gehe nicht mit, ___ ich auch kein Geld habe.|zumal|da|denn|Ek sebep: zumal (hele ki).
+?Ich gehe nicht mit, ___ ich auch kein Geld habe. (üstelik / hele ki)|zumal|obwohl|denn|Ek sebep: zumal (hele ki, üstelik). denn olsaydı fiil sona gitmezdi.
 ?Da es spät ___ , gingen wir nach Hause.|war|wäre|sein|da → fiil sonda.
 ?Er sollte zum Arzt gehen, ___ er seit Tagen Fieber hat.|zumal|obwohl|damit|Ek ve güçlü sebep: zumal.
 ?___ der Laden geschlossen war, kauften wir nichts.|Da|Denn|Zumal|Başta: da.
@@ -1340,7 +1340,7 @@ window.SORU_RAW = `
 ?Ich gehe heute joggen, ___ es regnet.|auch wenn|falls|weil|-se bile: auch wenn.
 ?Selbst wenn du dich beeilst, ___ du den Zug nicht mehr.|erreichst|du erreichst|erreichen|Yan cümle başta → ana cümlede fiil önce.
 ?Das Essen war gut, ___ etwas teuer.|wenn auch|obwohl auch|selbst|Kısa: wenn auch = gerçi … ama.
-?___ sehr müde war, arbeitete sie weiter.|Obwohl sie|Trotzdem sie|Wenn auch sie|obwohl + özne + fiil sonda.
+?___ sehr müde war, arbeitete sie weiter.|Obwohl sie|Trotzdem sie|Deshalb sie|obwohl + özne + fiil sonda. trotzdem ve deshalb ana cümle zarfıdır.
 =___ wenn ich viel Geld hätte, würde ich hier wohnen bleiben. (bile)|Selbst/Auch|Selbst wenn / auch wenn.
 =Sie kam zur Arbeit, ___ sie krank war. (-diği hâlde)|obwohl|obwohl.
 =Er bestand die Prüfung, wenn ___ knapp. (gerçi)|auch|wenn auch: gerçi.
@@ -1493,9 +1493,11 @@ window.SORU_GRUP = []; window.SORU_KONU = [];
   }
 })();
 let SORU_MAP = null;
+/* Metni düzeltilen soruların eski kimliği: ilerleme kaybolmasın (yeni kimlik → eski kimlik). Denetim düzeltmeleri, Aralık 2026. */
+const SORU_ESKI = {"g11xk2yj":"g1co5ptn","g10zlzxp":"g1s0tu5","g11d3kjp":"g7trydx","gbaa8xk":"g12yl79e","g1jtyxhy":"guvnk2w","gryf23x":"g1eb6cmt","g5ywlhc":"g1880b33","gz4w4sg":"g18sce9s","g19nw9tt":"g1yscvyh","gzkfv0":"gxhqbjm"};
 /* Soru kimliği metinden üretilir: araya soru eklemek eski ilerlemeyi bozmaz */
 function soruMap() {
-  if (!SORU_MAP) { SORU_MAP = {}; for (const k of SORU_KONU) for (const q of k.q) { q.k = k; q.id = 'g' + hash(k.id + '|' + q.t + '|' + q.q + '|' + q.a[0]); SORU_MAP[q.id] = q; } }
+  if (!SORU_MAP) { SORU_MAP = {}; for (const k of SORU_KONU) for (const q of k.q) { q.k = k; const id = 'g' + hash(k.id + '|' + q.t + '|' + q.q + '|' + q.a[0]); q.id = SORU_ESKI[id] || id; SORU_MAP[q.id] = q; } }
   return SORU_MAP;
 }
 /* S.soru[id] = { k: doğru, w: yanlış, s: son cevap (1/0) } */
@@ -1529,19 +1531,37 @@ function soruBasla(w) {
   soruHazir(); tab = 'sorut'; render(); $('#main').scrollTop = 0;
 }
 function soruHazir() {
-  const T = soruT, q = soruMap()[T.ids[T.i]]; T.done = false; T.sel = null; T.built = []; T.txt = ''; T.opts = [];
+  const T = soruT, q = soruMap()[T.ids[T.i]]; T.done = false; T.not = ''; T.sel = null; T.built = []; T.txt = ''; T.opts = [];
   if (!q) return;
   if (q.t === 'sec') T.opts = shuffle(q.o.slice());
   if (q.t === 'kur') { const w = qWords(q.a[0]); let n = 0; do { T.opts = shuffle(w.slice()); } while (T.opts.join(' ') === q.a[0] && ++n < 8); T.built = [T.opts.indexOf(w[0])]; } // ilk kelime verilir: tek doğru dizilim kalsın
 }
 const soruNorm = x => x.normalize('NFC').replace(/[.,!?;:„“"…]/g, ' ').replace(/\s+/g, ' ').trim();
 const soruDuz = x => x.toLocaleLowerCase('de').replace(/ae|ä/g, 'a').replace(/oe|ö/g, 'o').replace(/ue|ü/g, 'u').replace(/ß/g, 'ss');
-/* Yazılan cevap: büyük/küçük harf yalnız Sie–sie gibi anlam değişince önemli; ae/oe/ue/ss yazımı kabul edilir */
-function soruYazDogru(q, v) {
+/* Yazılan cevap. Gramer ile yazım ayrı değerlendirilir:
+   - İsimler büyük harfle yazılır (viele Äpfel): küçük yazılırsa yanlış sayılır ve "yazım" notu verilir.
+   - Sie/sie gibi anlamı değiştiren büyük-küçük harf farkı yanlış sayılır.
+   - Almanca klavyesi olmayanlar için ae/oe/ue/ss kabul edilir ama doğru yazım gösterilir; eski yazım (wieviel) de kabul edilip düzeltilir. */
+const SORU_ESKI_YAZIM = { wieviel: 'wie viel' };
+function soruYazKontrol(q, v) {
   const n = soruNorm(v), ac = x => x.replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/Ä/g, 'Ae').replace(/Ö/g, 'Oe').replace(/Ü/g, 'Ue').replace(/ß/g, 'ss');
-  const sert = /^(Sie|sie|Ihr|ihr|Ihnen|ihnen)$/.test(q.a[0]) || /büyük harf/.test(q.n);
-  return q.a.some(a => { const x = ac(a), y = ac(n); return sert && !/^\s*___/.test(q.q) ? x === y : x.toLowerCase() === y.toLowerCase(); });
+  const bas = /^\s*___/.test(q.q), sert = (/^(Sie|sie|Ihr|ihr|Ihnen|ihnen)$/.test(q.a[0]) || /büyük harf/.test(q.n)) && !bas;
+  const eski = SORU_ESKI_YAZIM[n.toLowerCase()], y0 = eski || n;
+  for (const a of q.a) {
+    if (soruNorm(a) === y0) return { ok: true, not: eski ? `Eski yazım: güncel biçim „${eski}“.` : '' };
+    const x = ac(soruNorm(a)), y = ac(y0);
+    if (x === y) return { ok: true, not: `ae/oe/ue/ss kabul edildi; doğru yazım: „${a}“.` };
+    if (x.toLowerCase() !== y.toLowerCase()) continue;
+    if (sert) return { ok: false, not: 'Büyük/küçük harf burada anlamı değiştirir (Sie = siz, sie = o/onlar).' };
+    // İsim büyük harf kuralı: cevaptaki büyük harfli sözcük (cümle başı değilse) küçük yazılmışsa
+    const aw = soruNorm(a).split(' '), yw = y0.split(' ');
+    const isim = aw.some((w, i) => /^[A-ZÄÖÜ]/.test(w) && !(bas && i === 0) && yw[i] && /^[a-zäöü]/.test(yw[i]));
+    if (isim) return { ok: false, not: 'Gramer doğru, ama yazım yanlış: Almancada isimler büyük harfle başlar.' };
+    return { ok: true, not: '' };
+  }
+  return { ok: false, not: '' };
 }
+const soruYazDogru = (q, v) => soruYazKontrol(q, v).ok;
 function soruDolu(q) {
   if (q.t === 'kur' || !q.q.includes('___')) return q.a[0];
   const par = q.a[0].split(' … '); let i = 0;
@@ -1554,7 +1574,7 @@ function soruCevap(v) {
   const T = soruT; if (!T || T.done) return;
   const q = soruMap()[T.ids[T.i]]; let ok;
   if (q.t === 'sec') { T.sel = v; ok = T.opts[v] === q.a[0]; }
-  else if (q.t === 'yaz') { if (!v.trim()) return; T.txt = v; ok = soruYazDogru(q, v); }
+  else if (q.t === 'yaz') { if (!v.trim()) return; T.txt = v; const r = soruYazKontrol(q, v); ok = r.ok; T.not = r.not; }
   else { if (T.built.length < T.opts.length) return; const u = soruNorm(T.built.map(i => T.opts[i]).join(' ')).toLowerCase(); ok = q.a.some(a => soruNorm(a).toLowerCase() === u); }
   T.done = true; T.dogru = ok; if (ok) T.ok++; else T.wrong.push(q.id);
   if (!S.soru) S.soru = {}; const s = S.soru[q.id] || (S.soru[q.id] = { k: 0, w: 0, s: 0 }); s[ok ? 'k' : 'w']++; s.s = ok ? 1 : 0;
@@ -1585,15 +1605,15 @@ function viewSoruT() {
       ${T.done ? '' : `<button class="btn primary wide">Kontrol et</button>`}</form>`;
   } else {
     const used = new Set(T.built);
-    body = `<div class="lang">Cümleyi kur</div><div class="prompt">${esc(q.q)}</div>
+    body = `<div class="lang">Cümleyi kur · ilk sözcük verildi</div><div class="prompt">${esc(q.q)}</div>
       <div class="qline${T.done ? (T.dogru ? ' good' : ' bad') : ''}" aria-label="Senin cümlen">${T.built.map((k, j) => `<button class="qchip in" data-sorurm="${j}" ${T.done || !j ? 'disabled' : ''} lang="de">${esc(T.opts[k])}</button>`).join('')}</div>
       <div class="qbank">${T.opts.map((w, k) => `<button class="qchip" data-soruadd="${k}" ${used.has(k) || T.done ? 'disabled' : ''} lang="de">${esc(w)}</button>`).join('')}</div>
       ${T.done ? '' : `<button class="btn primary wide" data-sorukur="1" ${T.built.length < T.opts.length ? 'disabled' : ''}>Kontrol et</button>`}`;
   }
-  const umlaut = T.done && !T.dogru && q.t === 'yaz' && q.a.some(a => soruDuz(a) === soruDuz(soruNorm(T.txt)));
+  const umlaut = T.done && !T.dogru && !T.not && q.t === 'yaz' && q.a.some(a => soruDuz(a) === soruDuz(soruNorm(T.txt)));
   const fb = T.done ? `<div class="qfb ${T.dogru ? 'good' : 'bad'}"><b>${T.dogru ? 'Doğru!' : 'Doğrusu:'}</b> <span lang="de">${esc(T.dogru && q.t === 'sec' ? '' : soruDolu(q))}</span></div>
-      <p style="margin:0"><b>Neden?</b> ${esc(q.n)}${umlaut ? ' <b>Harfler doğru; büyük/küçük harfe ve ä, ö, ü, ß işaretlerine dikkat.</b>' : ''}</p>
-      <div class="row" style="gap:8px">${canSpeak() ? `<button class="btn" data-say="${esc(soruSes(q))}">${ICON.play} Dinle</button>` : ''}<button class="btn primary" id="soruNext" data-sorunext="1" style="flex:1">${T.i + 1 < n ? 'Sonraki' : 'Sonuç'}</button></div>` : '';
+      <p style="margin:0"><b>Neden?</b> ${esc(q.n)}${umlaut ? ' <b>Harfler doğru; büyük/küçük harfe ve ä, ö, ü, ß işaretlerine dikkat.</b>' : ''}${T.not ? ` <b>${esc(T.not)}</b>` : ''}</p>
+      <div class="row" style="gap:8px">${canSpeak() ? `<button class="btn" data-say="${esc(soruSes(q))}">${ICON.play} Dinle</button>` : ''}<button class="btn primary" id="soruNext" data-sorunext="1" style="flex:1">${T.i + 1 < n ? 'Sonraki' : 'Sonuç'}</button></div>${typeof hataBtn === 'function' ? hataBtn('soru', q.id, q.k.id + ' · ' + q.q + ' → ' + q.a[0]) : ''}` : '';
   return top + `<section class="sheet stack"><span class="chip" style="align-self:flex-start" lang="de">${esc(q.k.lvl)} · ${esc(q.k.ad)}</span>${body}${fb}</section>
     <details class="how"${tek && !T.i && !T.done ? ' open' : ''}><summary>Kural</summary><p style="margin:8px 0 0">${esc(q.k.kural)}</p></details>`;
 }

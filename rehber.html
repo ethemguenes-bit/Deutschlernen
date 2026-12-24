@@ -206,6 +206,7 @@ body.hide-tr .ph:not(.open) .t::after{content:'Türkçesi için dokun';display:b
 .ctab td.a{width:1%;padding:0 6px}
 .note{padding:12px 14px;border-radius:12px;background:var(--gold-bg);color:var(--ink);font-size:14px}
 .note b{color:var(--gold)}
+.note .auxex{margin:6px 0 4px;padding-left:18px}.note .auxex li{margin:2px 0}
 
 /* Lektion */
 .lesson h4{margin:8px 0 0;font-size:19px;letter-spacing:-.01em}
@@ -388,7 +389,7 @@ function mergeGroups(groups) { // aynı adlı kategorileri tek grupta toplar
   for (const g of groups) { const t = out.find(x => x.title === g.title); if (t) t.items.push(...g.items); else out.push(g); }
   return out;
 }
-const BRIEF_GROUPS = [['Einladung', 'Davet, tebrik ve cevap'], ['Bitte', 'Rica, yardım ve teşekkür'], ['Entschuldigung', 'Mazeret, hastalık ve erteleme'], ['Anfrage', 'Bilgi talebi ve başvuru'], ['Beschwerde', 'Şikâyet ve reklamasyon'], ['Mitteilung', 'Arıza ve bildirim'], ['Kündigung', 'Fesih ve iptal'], ['Prüfung', 'Sınav uzunluğunda örnekler']];
+const BRIEF_GROUPS = [['Einladung', 'Davet, tebrik ve cevap'], ['Bitte', 'Rica, yardım ve teşekkür'], ['Entschuldigung', 'Mazeret, hastalık ve erteleme'], ['Anfrage', 'Bilgi talebi ve başvuru'], ['Beschwerde', 'Şikâyet ve reklamasyon'], ['Mitteilung', 'Arıza ve bildirim'], ['Kündigung', 'Fesih ve iptal'], ['Prüfung', 'Goethe B1 Teil 1 tarzı (3 madde, ≈80 kelime). DTZ mektubu için DTZ deneme sınavına bak.']];
 function sortBriefe(list) { const o = g => { const k = BRIEF_GROUPS.findIndex(x => x[0] === g); return k < 0 ? 99 : k; }; return list.map((b, k) => [b, k]).sort((x, y) => o(x[0].g) - o(y[0].g) || x[1] - y[1]).map(x => x[0]); }
 function parseEntries(str) { // "=başlık|…" + "~bölüm" / "?noktalar" + satırlar
   const out = []; let e = null, sec = null;
@@ -601,7 +602,7 @@ const RENDER = {
       <a class="opt" href="#/s/bild/themes"><span class="em">🗂️</span><span><b>Themes</b><span>Resim anlatırken kullanılan kalıplar</span></span></a>
       <a class="opt" href="#/s/bild/mit"><span class="em">🖼️</span><span><b lang="de">Bildbeschreibungen</b><span>Resimli: önce sahneye bak, sonra anlat</span></span></a>
       <a class="opt" href="#/s/bild/ohne"><span class="em">📝</span><span><b lang="de">Bildbeschreibungen</b><span>Resimsiz: sadece örnek metinler</span></span></a>
-    </div><div class="tip">Sınavda (DTZ / B1) önce resmi anlat, sonra kendi deneyimini ve ülkendeki durumu anlat. Her konuda bu üç bölüm var.</div></main>`;
+    </div><div class="tip">DTZ Sprechen Teil 2'de önce fotoğrafı anlat, sonra kendi deneyimini ve ülkendeki durumu anlat; her konuda bu üç bölüm var. Goethe B1 Sprechen'de fotoğraf anlatımı yoktur: orada birlikte plan yapma, sunum ve soru/geri bildirim bölümleri var.</div></main>`;
   },
   planen(s, sub) {
     if (sub === 'kalip') return bar('Planen kalıpları', 'Birlikte plan yaparken', { tr: true }) + `<main class="wrap stack">${phraseGroups(D.planRed)}</main>`;
@@ -905,14 +906,14 @@ function fillVerbList() {
   let html = match.slice(0, 400).map(v => verbRowHtml(v.spec, v.tr, id !== 'wichtig')).join('');
   if (id === 'zeitformen' && q && /^[a-zäöüß·|\s]+$/i.test(UI.q.trim()) && !VMAP.has(UI.q.trim().toLowerCase())) {
     const raw = autoSpec(UI.q);
-    if (!VMAP.has(raw) && /(e?n)$/.test(UI.q.trim().toLowerCase())) html += `<li><a class="row" href="#/verb/${encodeURIComponent(raw)}"><span class="t"><b lang="de">${esc(E.parseSpec(raw).label)}</b><span>Otomatik çekim</span></span>${I.chev}</a></li>`;
+    if (!VMAP.has(raw) && /(e?n)$/.test(UI.q.trim().toLowerCase())) html += `<li><a class="row" href="#/verb/${encodeURIComponent(raw)}"><span class="t"><b lang="de">${esc(E.parseSpec(raw).label)}</b><span>Otomatik çekim · doğrulanmamış</span></span>${I.chev}</a></li>`;
   }
   el.hidden = false;
   el.innerHTML = html || '<li class="empty">Sonuç yok.</li>';
 }
 
 /* Fiil sayfası */
-const TENSE_TR = { 'Präsens': 'şimdiki / geniş zaman', 'Präteritum': 'geçmiş (yazı dili)', 'Perfekt': 'geçmiş (konuşma dili)', 'Plusquamperfekt': '-mıştı', 'Futur I': 'gelecek zaman', 'Konjunktiv II': 'dilek / varsayım (-erdi)', 'Imperativ': 'emir: du · ihr · Sie' };
+const TENSE_TR = { 'Präsens': 'şimdiki / geniş zaman', 'Präteritum': 'geçmiş (yazı dili)', 'Perfekt': 'geçmiş (konuşma dili)', 'Plusquamperfekt': '-mıştı', 'Futur I': 'gelecek zaman (günlük dilde çoğunlukla Präsens + zaman ifadesi)', 'Futur II': 'gelecekte tamamlanmış olacak (-mış olacak)', 'Konjunktiv II': 'dilek / varsayım (-erdi)', 'Imperativ': 'emir: du · ihr · Sie' };
 function renderVerb(spec) {
   if (!VMAP.has(spec)) spec = autoSpec(spec);
   const v = VMAP.get(spec) || { spec, tr: '', rek: '', ex: '', extr: '', auto: true };
@@ -920,21 +921,25 @@ function renderVerb(spec) {
   const irr = E.IRRMAP.get(c.base) || (c.forms.root && E.IRRMAP.get(c.forms.root));
   const tense = UI.tense && c.tenses[UI.tense] ? UI.tense : 'Präsens';
   const labelHtml = (c.refl ? '<span class="muted">sich </span>' : '') + (c.sep ? `<span class="sep">${esc(c.sep)}</span>` : '') + esc(c.base);
-  const chips = [c.forms.strong ? '<span class="tag gold">güçlü (düzensiz)</span>' : '<span class="tag">zayıf (düzenli)</span>', c.sep ? `<span class="tag acc">ayrılabilen: ${esc(c.sep)}-</span>` : '', c.refl ? `<span class="tag acc">dönüşlü (${c.refl === 'D' ? 'Dativ' : 'Akkusativ'})</span>` : '', `<span class="tag">Perfekt: ${c.aux === 's' ? 'sein' : 'haben'}${c.both ? ' / haben' : ''}</span>`].join('');
+  const KIND = { 'zayıf': '<span class="tag">zayıf (düzenli)</span>', 'güçlü': '<span class="tag gold">güçlü</span>', karma: '<span class="tag gold">karma (ünlü değişir + -te / -t)</span>', 'düzensiz': '<span class="tag gold">düzensiz</span>', modal: '<span class="tag gold">modal fiil</span>' };
+  const chips = [KIND[c.kind], c.phrase ? '<span class="tag acc">fiil kalıbı (iki sözcük)</span>' : c.sep ? `<span class="tag acc">ayrılabilen: ${esc(c.sep)}-</span>` : '', c.refl ? `<span class="tag acc">dönüşlü (${c.refl === 'D' ? 'Dativ' : 'Akkusativ'})</span>` : '', c.defect ? '' : `<span class="tag">Perfekt: ${c.aux === 's' ? 'sein' : 'haben'}${c.both ? (c.aux === 's' ? ' / haben' : ' / sein') : ''}</span>`].join('');
   const cardId = reg(c.label + ' – ' + c.stamm.join(', '), v.tr || (irr ? irr.tr : ''));
   const rows = c.tenses[tense];
   const pron = tense === 'Imperativ' ? ['du', 'ihr', 'Sie'] : c.pron;
   return bar(c.label, v.tr || (irr ? irr.tr : '')) + `<main class="wrap stack">
-    <section class="card"><div class="vhead"><div style="display:flex;gap:8px;align-items:flex-start"><h3 lang="de" style="flex:1">${labelHtml}</h3><div class="acts">${sayBtn(c.label)}${starBtn(cardId)}</div></div>
+    <section class="card"><div class="vhead"><div style="display:flex;gap:8px;align-items:flex-start"><h3 lang="de" style="flex:1">${labelHtml}</h3><div class="acts">${sayBtn(c.label)}${v.auto ? '' : starBtn(cardId)}</div></div>
       <p class="tr">${esc(v.tr || (irr ? irr.tr : ''))}</p><div class="chips">${chips}</div></div>
       <div class="stamm"><div><small>Präsens</small><b lang="de">${esc(c.stamm[0])}</b></div><div><small>Präteritum</small><b lang="de">${esc(c.stamm[1])}</b></div><div><small>Perfekt</small><b lang="de">${esc(c.stamm[2])}</b></div></div></section>
     ${v.rek ? `<div class="note"><b>Kullanım:</b> <span lang="de">${esc(v.rek)}</span></div>` : ''}
     ${v.ex ? `<ul class="list">${phrase(v.ex, v.extr)}</ul>` : ''}
-    ${v.auto ? '<div class="note"><b>Not:</b> Bu fiil listede yok; çekim otomatik üretildi, hatalı olabilir. Sözlükten kontrol et.</div>' : ''}
+    ${v.auto ? '<div class="note"><b>Doğrulanmamış çekim:</b> Bu fiil listede yok; biçimler kurala göre tahmin edildi ve hatalı olabilir. Bu yüzden kartlara eklenemez. Sözlükten kontrol et.</div>' : ''}
+    ${c.note ? `<div class="note"><b>Not:</b> ${esc(c.note)}</div>` : ''}
+    ${c.kind === 'modal' && !c.defect ? `<div class="note"><b>Perfekt:</b> Tek başına kullanılınca Partizip II: <i lang="de">Ich habe das nicht ${esc(c.pp)}.</i> Başka bir fiille kullanılınca mastar (Ersatzinfinitiv): <i lang="de">Ich habe arbeiten ${esc(c.inf)}.</i> Konuşmada çoğunlukla Präteritum: <i lang="de">Ich ${esc(c.tenses['Präteritum'][0])} arbeiten.</i></div>` : ''}
     <div class="tabs" role="group" aria-label="Zaman">${Object.keys(c.tenses).map(t => `<button data-tense="${t}" aria-pressed="${t === tense}">${t}</button>`).join('')}</div>
     <p class="muted small" style="margin:-6px 2px 0">${esc(TENSE_TR[tense] || '')}</p>
     <section class="card"><table class="ctab">${rows.map((f, i) => { const line = tense === 'Imperativ' ? f : `${pron[i].split('/')[0]} ${f}`; return `<tr><td class="p">${esc(pron[i])}</td><td class="f" lang="de">${esc(f)}</td><td class="a">${sayBtn(line)}</td></tr>`; }).join('')}</table></section>
-    ${c.both ? `<div class="note"><b>sein / haben:</b> Yer değiştirme anlamında <i>sein</i> (ich bin gefahren), nesneyle kullanıldığında <i>haben</i> (ich habe das Auto gefahren).</div>` : ''}
+    ${c.both ? `<div class="note"><b>sein / haben anlama göre değişir:</b>${c.auxEx ? `<ul class="auxex">${c.auxEx.map(x => `<li lang="de">${esc(x)}</li>`).join('')}</ul>` : ' Yer değiştirme anlamında <i>sein</i>, nesneyle kullanıldığında <i>haben</i>.'}<span class="muted small">Tablo ${c.aux === 's' ? 'sein' : 'haben'} ile gösteriliyor.</span></div>` : ''}
+    <a class="muted small" style="align-self:center;padding:8px" href="https://github.com/ethemguenes-bit/Deutschlernen/issues/new?title=${encodeURIComponent('[fiil] ' + v.spec)}&body=${encodeURIComponent(`İçerik türü: fiil\nKimlik: ${v.spec}\nZaman: ${tense}\nSürüm: v83\n\nSorun nedir?\n\nDoğrusu ne olmalı?\n`)}" target="_blank" rel="noopener">⚑ Hata bildir</a>
   </main>`;
 }
 

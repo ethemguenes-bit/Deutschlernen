@@ -3,7 +3,7 @@
 window.LESSONS = {};
 
 LESSONS.zeitformen = [
-  { p: 'Almancada altı zaman vardır. Günlük konuşmada en çok **Präsens**, **Perfekt** ve **Futur I** kullanılır. **Präteritum** yazılı dilde (hikâye, haber) ve *sein, haben* ile modal fiillerde konuşmada da yaygındır.' },
+  { p: 'Almancada altı zaman vardır. Günlük konuşmada en çok **Präsens** ve **Perfekt** kullanılır. Gelecek çoğu zaman **zaman ifadesi + Präsens** ile anlatılır (*Morgen arbeite ich.*); **Futur I** daha çok niyet, söz ve tahmin için kullanılır. **Präteritum** yazılı dilde (hikâye, haber) ve *sein, haben* ile modal fiillerde konuşmada da yaygındır.' },
   { h: 'Genel bakış' },
   { table: { head: ['Zaman', 'Yapı', 'Örnek', 'Türkçe'], rows: [
     ['Präsens', 'fiil çekimli', 'Ich arbeite.', 'Çalışıyorum / Çalışırım.'],
@@ -19,7 +19,7 @@ LESSONS.zeitformen = [
     ['ich', 'mache', 'arbeite', 'fahre', 'bin'], ['du', 'machst', 'arbeitest', 'fährst', 'bist'], ['er/sie/es', 'macht', 'arbeitet', 'fährt', 'ist'],
     ['wir', 'machen', 'arbeiten', 'fahren', 'sind'], ['ihr', 'macht', 'arbeitet', 'fahrt', 'seid'], ['sie/Sie', 'machen', 'arbeiten', 'fahren', 'sind'],
   ] } },
-  { tip: 'Güçlü fiillerde ünlü değişimi (a → ä, e → i/ie) sadece **du** ve **er/sie/es** ile olur: ich fahre – du fährst – er fährt – wir fahren.' },
+  { tip: 'Bazı güçlü fiillerde (hepsinde değil) Präsens\'te ünlü değişir: a → ä, e → i/ie. Değişim sadece **du** ve **er/sie/es** biçiminde olur: ich fahre – du fährst – er fährt – wir fahren. Değişmeyenler de var: kommen → du kommst, gehen → du gehst.' },
   { h: '2. Perfekt (konuşma dilinde geçmiş)' },
   { p: 'Yapı: **haben / sein** (çekimli, 2. sırada) + **Partizip II** (cümlenin sonunda).' },
   { p: '**sein** ile kullanılanlar: yer değiştirme (gehen, fahren, fliegen, kommen), durum değişimi (aufwachen, einschlafen, sterben, werden) ve *sein, bleiben, passieren*. Geri kalan fiillerin çoğu **haben** alır.' },
@@ -53,8 +53,8 @@ LESSONS.zeitformen = [
   { tip: 'Fiil sayfalarında her fiilin bu zamanlardaki tam çekimini görebilirsin: B1 wichtige Verben veya Unregelmäßige Verben listesinden bir fiile dokun.' },
   { h: 'Mini test' },
   { quiz: [
-    { q: 'Gestern ___ ich ins Kino gegangen.', opts: ['habe', 'bin', 'war', 'werde'], ok: 1 },
-    { q: 'Wir ___ gestern lange gearbeitet.', opts: ['sind', 'haben', 'hatten', 'werden'], ok: 1 },
+    { q: 'Gestern ___ ich ins Kino gegangen. (Perfekt)', opts: ['habe', 'bin', 'war', 'werde'], ok: 1 },
+    { q: 'Wir ___ gestern lange gearbeitet. (Perfekt)', opts: ['sind', 'haben', 'hatten', 'werden'], ok: 1 },
     { q: 'Partizip II von "verstehen":', opts: ['geversteht', 'verstanden', 'gestanden', 'verstehte'], ok: 1 },
     { q: 'Morgen ___ es regnen.', opts: ['wird', 'ist', 'hat', 'wurde'], ok: 0 },
     { q: 'Nachdem er gegessen ___, ging er schlafen.', opts: ['hat', 'hatte', 'war', 'ist'], ok: 1 },
@@ -84,7 +84,7 @@ LESSONS.relativ = [
   { p: 'Fiil bir edat istiyorsa, edat ilgi zamirinin **önüne** gelir ve hâli belirler: *warten auf + A → der Bus, **auf den** ich warte*.' },
   { ex: [['Das ist der Bus, auf den ich jeden Morgen warte.', 'Bu, her sabah beklediğim otobüs.'], ['Die Stadt, in der ich geboren bin, liegt am Meer.', 'Doğduğum şehir deniz kenarında.'], ['Der Freund, mit dem ich Fußball spiele, heißt Ali.', 'Birlikte futbol oynadığım arkadaşın adı Ali.']] },
   { h: 'wo, was, wer' },
-  { p: 'Yer bildiren isimlerden sonra **wo** kullanılabilir: *die Stadt, **wo** ich wohne*. **alles, etwas, nichts, das** ve en üstünlük sıfatlarından sonra **was** gelir: *Das ist alles, **was** ich weiß.* Genel kişiler için **wer**: *Wer zu spät kommt, muss warten.*' },
+  { p: 'Yer bildiren isimlerden sonra konuşmada **wo** da kullanılır: *die Stadt, **wo** ich wohne*. Yazılı dilde ve sınavda daha güvenli olan edatlı ilgi zamiridir: *die Stadt, **in der** ich wohne*. **alles, etwas, nichts, das** ve en üstünlük sıfatlarından sonra **was** gelir: *Das ist alles, **was** ich weiß.* Genel kişiler için **wer**: *Wer zu spät kommt, muss warten.*' },
   { ex: [['Das ist das Beste, was mir passiert ist.', 'Başıma gelen en güzel şey bu.'], ['Es gibt nichts, was er nicht isst.', 'Yemediği hiçbir şey yok.']] },
   { h: 'Mini test' },
   { quiz: [

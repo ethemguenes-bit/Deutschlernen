@@ -3,7 +3,7 @@
 // Kayıt: S.s3 = { cur: { dn, ph: 'h'|'l'|'s'|'p'|'r', brk, run, sc: { h, l }, s: { start, task, text, fin, ck }, p: { i, start, r } }, hist: [ … ], calc: { e, d: [hl, s, p], g: [h, l, s, p] }, gs: { … } }
 // DTZ puan sınırları (g.a.s.t., „Der DTZ auf einen Blick“): Hören+Lesen B1 33–45, A2 20–32 · Schreiben B1 15–20, A2 7–14 · Sprechen B1 75–100, A2 35–74,5.
 let S3REC = {}, S3MR = null, S3GS = null;
-const s3St = () => { const s = S.s3 || (S.s3 = {}); s.hist = s.hist || []; s.calc = s.calc || { e: 'd', d: [33, 15, 75], g: [60, 60, 60, 60] }; s.gs = s.gs || {}; return s; };
+const s3St = () => { const s = S.s3 || (S.s3 = {}); s.hist = s.hist || []; s.adv = s.adv || {}; s.calc = s.calc || { e: 'd', d: [33, 15, 75], g: [60, 60, 60, 60] }; s.gs = s.gs || {}; return s; };
 const S3_PH = [['h', '🎧', 'Hören', 25], ['l', '📰', 'Lesen', 45], ['s', '✍️', 'Schreiben', 30], ['p', '🗣️', 'Sprechen', 16]];
 const S3_LV = ['A2 altı', 'A2', 'B1'];
 const s3Lv = (x, b1, a2) => x >= b1 ? 2 : x >= a2 ? 1 : 0;
@@ -13,6 +13,7 @@ function dtzErgebnis(hl, s, p) {
   return { H, W, P, g };
 }
 const s3Cur = () => s3St().cur;
+let S3ADV = 'b2';
 const s3Dn = () => window.DTZ_DN || [];
 
 /* ---------- Schreiben: otomatik ve kendi kontrolleri ---------- */
@@ -21,12 +22,12 @@ function s3SAuto(text) {
   return [
     [/^(liebe[rs]?|sehr geehrte[rs]?|hallo|guten tag)\b/i.test(t), 'Hitap var (Liebe …, Sehr geehrte …)', 1],
     [/(viele grüße|liebe grüße|herzliche grüße|mit freundlichen grüßen|freundliche grüße|beste grüße|bis bald)/.test(low) && lines.length > 1 && /[A-Za-zÄÖÜäöüß]/.test(lines[lines.length - 1]), 'Selam ve isim var', 1],
-    [/\b(weil|denn|deshalb|darum|deswegen|dass|wenn|aber|trotzdem|damit|ob)\b/.test(low), 'Bağlaç kullandım (weil, deshalb …)', 2],
-    [w >= 40, `Yeterli uzunluk (${w} kelime · her maddeye 1–2 cümle)`, 2]];
+    [true, `${w} kelime · DTZ'de kelime sınırı yok; her maddeye 1–2 cümle yeter`, 0]];
 }
 function s3SScore(c) {
   const T = s3Dn()[c.dn].s[c.s.task], ck = c.s.ck || [];
-  return T.p.reduce((a, _, i) => a + (ck[i] ? 3 : 0), 0) + (ck[4] ? 2 : 0) + s3SAuto(c.s.text).reduce((a, [ok, , p]) => a + (ok ? p : 0), 0);
+  // Kaba tahmin: 4 madde × 3 + hitap 1 + selam 1 + anlaşılırlık 3 + bağlantılı metin 3 = 20. Resmî puanlama değildir.
+  return T.p.reduce((a, _, i) => a + (ck[i] ? 3 : 0), 0) + (ck[4] ? 3 : 0) + (ck[5] ? 3 : 0) + s3SAuto(c.s.text).reduce((a, [ok, , p]) => a + (ok ? p : 0), 0);
 }
 
 /* ---------- Sprechen adımları ---------- */
@@ -110,10 +111,11 @@ function viewS3Schreib(c) {
     + `<div class="a2tr mine" lang="de">${esc(s.text || '—')}</div>`
     + auto.slice(0, 2).map(([ok, l]) => `<div class="a3ck${ok ? ' on' : ''}"><span class="b">${ok ? '✓' : ''}</span>${esc(l)}<span class="p">otomatik</span></div>`).join('')
     + T.p.map((p, i) => `<button class="a3ck${ck[i] ? ' on' : ''}" data-s3ck="${i}"><span class="b">${ck[i] ? '✓' : ''}</span><span><span lang="de">${esc(p)}</span> işlendi</span></button>`).join('')
-    + auto.slice(2).map(([ok, l]) => `<div class="a3ck${ok ? ' on' : ''}"><span class="b">${ok ? '✓' : ''}</span>${esc(l)}<span class="p">otomatik</span></div>`).join('')
-    + `<button class="a3ck${ck[4] ? ' on' : ''}" data-s3ck="4"><span class="b">${ck[4] ? '✓' : ''}</span>Cümlelerim anlaşılır, büyük hata yok</button>`
+    + `<button class="a3ck${ck[4] ? ' on' : ''}" data-s3ck="4"><span class="b">${ck[4] ? '✓' : ''}</span>Cümlelerim anlaşılır, büyük dilbilgisi hatası yok</button>`
+    + `<button class="a3ck${ck[5] ? ' on' : ''}" data-s3ck="5"><span class="b">${ck[5] ? '✓' : ''}</span>Metin bağlantılı: maddeler sıralı, bağlaçlar anlama uygun</button>`
+    + auto.slice(2).map(([, l]) => `<p class="a2info">ℹ️ ${esc(l)}</p>`).join('')
     + `<div class="a3est${lv === 2 ? '' : lv ? ' a2' : ' u'}"><span>Tahmini puan</span><big>${sc} / 20 · ${S3_LV[lv]}</big></div>`
-    + `<p class="a2tip">💡 ${miss ? `İşlenmemiş ${miss} madde puanı düşürüyor. Sınavda her maddeye bir iki cümle yeter.` : lv === 2 ? 'Dört maddenin hepsi var. Gerçek sınavda dilbilgisi ve kelime de puanlanır; örnek mektupla karşılaştır.' : 'Hitap, selam ve bağlaçlar da puan getirir.'}</p>`
+    + `<p class="a2tip">💡 ${miss ? `İşlenmemiş ${miss} madde puanı düşürüyor. Sınavda her maddeye bir iki cümle yeter.` : 'Dört maddenin hepsi var. Örnek mektupla karşılaştırıp kelime ve dilbilgisi hatalarına bak.'} Bu kaba bir tahmindir: gerçek sınavda metni eğitimli değerlendiriciler puanlar.</p>`
     + (s.ex ? `<div class="a2ex"><b>Örnek mektup</b><p lang="de" style="white-space:pre-wrap">${esc(T.ex)}</p></div>` : '')
     + `<div class="a2row2"><button data-act="s3ex">${s.ex ? 'Örneği gizle' : '📄 Örnek mektup'}</button><button class="p" data-act="s3next">Sprechen'e geç →</button></div>`;
 }
@@ -230,6 +232,34 @@ function viewS3GS() {
     <div class="a2row2">${k < 2 ? `<button data-s3gk="${k + 1}">Sonraki görev →</button>` : '<span></span>'}<button class="p" data-act="s3gsfin">Bitir ve kontrol et</button></div>`;
 }
 
+/* ---------- Goethe B2 / C1 Schreiben modül denemesi (2 görev · 75 dk) ---------- */
+function s3AChecks(T, text) {
+  const t = (text || '').trim(), low = ' ' + t.toLowerCase() + ' ', w = s2Words(t).length, sents = t.split(/(?<=[.!?])\s+/).filter(Boolean), lastS = (sents[sents.length - 1] || '').toLowerCase();
+  const r = [[w >= T.goal * 0.85, `Uzunluk: ${w} kelime (hedef ≈${T.goal})`]];
+  if (T.kind === 'formal') r.push([/^sehr geehrte[rs]?\b/i.test(t), 'Resmî hitap (Sehr geehrte …)'], [/mit freundlichen grüßen|freundliche grüße/.test(low), 'Resmî selam (Mit freundlichen Grüßen)'],
+    [/(vorschlag|schlage|könnte|würde|alternativ|bitte)/.test(low), 'Öneri ya da rica var']);
+  else r.push([/(meiner meinung|ich bin der (meinung|ansicht|überzeugung)|ich halte|ich finde|meines erachtens|aus meiner sicht)/.test(low), 'Kendi görüşün açık'],
+    [/\b(weil|denn|da|deshalb|daher|zum einen|einerseits)\b/.test(low), 'Gerekçe'], [/\b(allerdings|jedoch|andererseits|zwar|dennoch|trotzdem)\b/.test(low), 'Karşı görüş / tartma'],
+    [sents.length > 3 && /(insgesamt|zusammenfassend|abschließend|alles in allem|deshalb|daher|also)/.test(lastS + ' ' + (sents[sents.length - 2] || '').toLowerCase()), 'Sonuç']);
+  return r;
+}
+function viewS3Adv() {
+  const A = (window.G_SMOD_ADV || {})[S3ADV]; if (!A) return '';
+  const g = s3St().adv[S3ADV] || {}, head = exHead('✍️', 'color-mix(in srgb,#d9622b 14%,var(--sheet))', A.ad + ' modül denemesi', `${A.tasks.length} görev · ${A.min} dk`);
+  const info = `<p class="a3rule">Resmî yapı: ${A.tasks.map(T => `${T.ad.replace(/^Teil \d · /, '')} ≈${T.goal} kelime`).join(' + ')}, toplam ${A.min} dk (önerilen dağılım ${A.tasks.map(T => T.min).join(' + ')} dk). <span class="muted">Kaynak: Goethe-Institut örnek görevleri. Görevler bu uygulama için yazıldı.</span></p>`;
+  if (!g.start) return head + info + A.tasks.map((T, i) => `<div class="a3part"><span class="e">${i ? '✉️' : '💬'}</span><div class="t"><b lang="de">${esc(T.ad)}</b><small>≈${T.goal} kelime · önerilen ${T.min} dk</small></div></div>`).join('') + `<button class="a2big" data-act="s3advgo">▶ Başla · ${A.min} dk</button>`;
+  if (g.fin) return head + A.tasks.map((T, i) => { const x = (g.t || [])[i] || '';
+    return `<div class="exlh">${esc(T.ad)} · ${s2Words(x).length} kelime</div><div class="a2tr mine" lang="de">${esc(x || '—')}</div><div class="a2chk">${s3AChecks(T, x).map(([ok, l]) => `<span class="${ok ? '' : 'x'}">${ok ? '✅' : '⭕'} ${esc(l)}</span>`).join('')}</div><details class="a2ex"><summary><b>Örnek cevap</b></summary><p lang="de" style="white-space:pre-wrap">${esc(T.ex)}</p></details>`; }).join('')
+    + `<p class="a3rule">Bu liste yalnız biçimi ve görevin ana parçalarını kontrol eder; puan değildir. Gerçek sınavda görevin yerine getirilmesi, metnin tutarlılığı, kelime ve dilbilgisi değerlendirilir.</p><button class="a2big" data-act="s3advredo">↻ Yeniden yaz</button>`;
+  const k = g.k || 0, T = A.tasks[k], txt = (g.t || [])[k] || '';
+  return head + `<div class="a3sticky"><small lang="de">${esc(T.ad)}</small><b class="tm" data-s2timer data-end="${g.start + A.min * 60000}">${s2TT(g.start + A.min * 60000)}</b></div>
+    <div class="exseg two" role="group" aria-label="Görev">${A.tasks.map((x, i) => `<button data-s3ak="${i}" aria-pressed="${i === k}">Teil ${i + 1}${s2Words((g.t || [])[i] || '').length ? ' ✓' : ''}</button>`).join('')}</div>
+    <div class="a3task on"><span class="h"><span lang="de">${esc(T.ad)}</span><span>≈${T.goal} kelime</span></span><p lang="de">${esc(T.t)}</p><ul lang="de">${T.p.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+    <div class="a2meta"><span id="s3an">${s2Words(txt).length} / ≈${T.goal} kelime</span></div>
+    <textarea id="s3atext" class="a2ed" lang="de" rows="11" spellcheck="false" autocomplete="off" autocorrect="off" placeholder="Buraya yaz …">${esc(txt)}</textarea>
+    <div class="a2row2">${k < A.tasks.length - 1 ? `<button data-s3ak="${k + 1}">Sonraki görev →</button>` : '<span></span>'}<button class="p" data-act="s3advfin">Bitir ve kontrol et</button></div>`;
+}
+
 /* ---------- tıklamalar ---------- */
 function s3Finish(c) {
   const s = s3St(), sc = c.sc, h = { d: Date.now(), dn: c.dn, h: sc.h.ok, l: sc.l.ok, hl: sc.h.ok + sc.l.ok, s: s3SScore(c), p: s3PScore(c), per: { h: sc.h.per, l: sc.l.per }, ans: { h: sc.h.ans, l: sc.l.ans } };
@@ -254,7 +284,11 @@ function s3Handle(t, a) {
   if (d.s3calc) { s3St().calc.e = d.s3calc; save(); render(); return true; }
   if (d.s3gs != null) { S3GS = +d.s3gs; s2Go('goetheschmodq'); return true; }
   if (d.s3gk != null) { const g = s3St().gs[S3GS]; if (g) { g.k = +d.s3gk; save(); render(); $('#main').scrollTop = 0; } return true; }
+  if (d.s3ak != null) { const g = s3St().adv[S3ADV]; if (g) { g.k = +d.s3ak; save(); render(); $('#main').scrollTop = 0; } return true; }
   if (!a) return false;
+  if (a === 's3advgo') { s3St().adv[S3ADV] = { start: Date.now(), k: 0, t: [] }; save(); render(); const x = $('#s3atext'); if (x) x.focus(); return true; }
+  if (a === 's3advfin') { const g = s3St().adv[S3ADV]; if (!g || !(g.t || []).some(x => s2Words(x || '').length)) { toast('Önce en az bir görevi yaz'); return true; } g.fin = 1; markAct(); save(); render(); $('#main').scrollTop = 0; window.scrollTo(0, 0); return true; }
+  if (a === 's3advredo') { delete s3St().adv[S3ADV]; save(); render(); return true; }
   if (a === 's3start') { const s = s3St(); s.cur = { dn: s.sel || 0, ph: 'h', brk: true, sc: {}, s: {}, p: { i: 0, r: {} } }; S2 = null; save(); s2Go('dtzdq'); return true; }
   if (a === 's3resume') { s2Go('dtzdq'); return true; }
   if (a === 's3go') { const c = s3Cur(); c.brk = false;
@@ -284,6 +318,7 @@ let s3SaveT = null;
 document.addEventListener('input', e => {
   const el = e.target;
   if (el.id === 's3text') { const c = s3Cur(); if (!c) return; c.s.text = el.value; const n = $('#s3n'); if (n) n.textContent = `${s2Words(el.value).length} kelime`; clearTimeout(s3SaveT); s3SaveT = setTimeout(save, 600); }
+  else if (el.id === 's3atext') { const g = s3St().adv[S3ADV]; if (!g) return; g.t[g.k || 0] = el.value; const T = G_SMOD_ADV[S3ADV].tasks[g.k || 0], n = $('#s3an'); if (n) n.textContent = `${s2Words(el.value).length} / ≈${T.goal} kelime`; clearTimeout(s3SaveT); s3SaveT = setTimeout(save, 600); }
   else if (el.id === 's3gtext') { const g = s3St().gs[S3GS]; if (!g) return; g.t[g.k || 0] = el.value; const n = $('#s3gn'); if (n) n.textContent = `${s2Words(el.value).length} / ≈${S3_GT[g.k || 0][2]} kelime`; clearTimeout(s3SaveT); s3SaveT = setTimeout(save, 600); }
   else if (el.dataset && el.dataset.s3sl != null) { const c = s3St().calc, i = +el.dataset.s3sl; (c.e === 'd' ? c.d : c.g)[i] = +el.value; const v = $('#s3v' + i), r = $('#s3cres'); if (v) v.innerHTML = s3SlLbl(i); if (r) r.innerHTML = s3CalcRes(); clearTimeout(s3SaveT); s3SaveT = setTimeout(save, 600); }
 });
