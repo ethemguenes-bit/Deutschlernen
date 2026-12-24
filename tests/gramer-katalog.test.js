@@ -33,7 +33,7 @@ const seen = {}, visit = (id, st = new Set()) => { assert.ok(!st.has(id), 'ön k
 T.forEach(t => visit(t.id)); ok(true, 'ön koşul grafiği döngüsüz');
 
 // Eşleştirme: index.html'deki bütün kısa dersler eşleşmiş, eşleşmeler gerçek
-const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+let html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 const lessonBlock = html.slice(html.indexOf('const LESSONS = ['), html.indexOf("LESSONS.forEach(l => { l.deck"));
 const lessonIds = [...lessonBlock.matchAll(/^\s*\{\s*id: '([a-z0-9-]+)'/gm)].map(m => m[1]);
 const map = JSON.parse(fs.readFileSync(path.join(ROOT, 'gramer-katalog', 'eslestirme.json'), 'utf8'));
@@ -46,10 +46,14 @@ for (const r of Object.keys(map.rehber)) ok(new RegExp(`\\['${r}',`).test(menu),
 ok(map.pilot.length === 9 && map.pilot.every(id => by[id] && by[id].pilot), '9 pilot konu işaretli');
 
 // §12 kontrol listesinden kısa ders düzeltmeleri (geri alınmasın)
+// Kısa ders mini testleri artık merkezî soru bankasında: index.html + banka kaynağı birlikte aranır
+const SBK = ['A1', 'A2', 'B1', 'B2', 'C1'].map(l => fs.readFileSync(path.join(__dirname, '..', 'soru-bankasi', 'kaynak', l + '.json'), 'utf8')).join('\n');
+html += SBK;
 ok(html.includes("Çoğul isimlerin Nominativ’deki belirli artikeli"), 'çoğul artikel sorusu hâli belirtiyor');
 ok(html.includes("Wir sind ausgezogen") && html.includes("Ich habe die Jacke ausgezogen"), 'Perfekt yardımcı fiil anlam farkı');
 ok(html.includes("es gäbe, ich wüsste, er käme"), 'Konjunktiv II tek kelimelik biçimler');
 ok(html.includes("(Konjunktiv II ile kibar rica)"), 'Können/Könnten hedef kip belirtilmiş');
 ok(!/repariert\. \(Präsens\)', o: \['wird', 'wurde', 'ist'\]/.test(html), 'Zustandspassiv ile çift doğru seçenek yok');
+ok(!/repariert\. \(Präsens[^"]*","o":\["wird","wurde","ist"\]/.test(html), 'Zustandspassiv ile çift doğru seçenek yok (banka)');
 ok(html.includes("möchtete diye bir biçim yoktur"), 'möchte için uydurma geçmiş biçim yok');
 console.log(n + ' kontrol · Bütün testler geçti');

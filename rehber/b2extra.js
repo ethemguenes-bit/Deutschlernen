@@ -302,13 +302,7 @@ LESSONS.konj1 = [
   { h: 'Soru ve emir aktarımı' },
   { p: 'Soru: **ob** veya soru kelimesiyle: *Sie fragte, **ob** ich Zeit **habe** / **wann** der Zug **komme**.* Emir: **sollen / mögen** ile: *Er sagte, ich **solle** pünktlich sein.*' },
   { h: 'Mini test' },
-  { quiz: [
-    { q: 'Der Sprecher sagte, die Verhandlungen ___ erfolgreich.', opts: ['sind', 'seien', 'wären gewesen', 'sein'], ok: 1 },
-    { q: 'Sie behauptet, sie ___ das nicht gewusst.', opts: ['hat', 'habe', 'sei', 'hätte gehabt'], ok: 1 },
-    { q: 'Er erklärte, er ___ nächste Woche zurückkommen.', opts: ['wird', 'werde', 'würde gehabt', 'wurde'], ok: 1 },
-    { q: 'Die Zeitung berichtet, der Täter ___ geflohen.', opts: ['habe', 'sei', 'ist gewesen', 'werde'], ok: 1 },
-    { q: 'Der Chef sagt, wir ___ das Projekt bis Freitag beenden. (müssen)', opts: ['müssen', 'müssten', 'musste', 'gemusst'], ok: 1 },
-  ] },
+  { quiz: ['SB-01370', 'SB-01371', 'SB-01372', 'SB-01373', 'SB-01374'] },
 ];
 
 LESSONS.alsob = [
@@ -337,12 +331,7 @@ LESSONS.alsob = [
     ['Er gibt Geld aus, als ob er Millionär wäre.', 'Milyonermiş gibi para harcıyor.'],
   ] },
   { h: 'Mini test' },
-  { quiz: [
-    { q: 'Er tut so, als ob er mich nicht ___.', opts: ['kennt', 'kennen würde', 'kennen wird', 'gekannt'], ok: 1 },
-    { q: 'Sie sieht aus, als ___ sie geweint.', opts: ['ob', 'hätte', 'habe', 'wäre'], ok: 1 },
-    { q: 'Es scheint, als ___ es bald regnen.', opts: ['würde', 'wird', 'wäre', 'hat'], ok: 0 },
-    { q: 'Er tut so, als wenn er reich ___.', opts: ['ist', 'wäre', 'war', 'sei gewesen'], ok: 1 },
-  ] },
+  { quiz: ['SB-01375', 'SB-01376', 'SB-01377', 'SB-01378'] },
 ];
 
 LESSONS.relgen = [
@@ -370,12 +359,7 @@ LESSONS.relgen = [
     ['Die Studierenden, deren Prüfung verschoben wurde, waren verärgert.', 'Sınavı ertelenen öğrenciler kızgındı.'],
   ] },
   { h: 'Mini test' },
-  { quiz: [
-    { q: 'Der Nachbar, ___ Hund immer bellt, ist umgezogen.', opts: ['der', 'dessen', 'deren', 'dem'], ok: 1 },
-    { q: 'Die Schülerin, ___ Eltern aus Ankara kommen, spricht drei Sprachen.', opts: ['deren', 'dessen', 'die', 'der'], ok: 0 },
-    { q: 'Das Restaurant, ___ Koch aus Italien kommt, ist sehr beliebt.', opts: ['deren', 'das', 'dessen', 'dem'], ok: 2 },
-    { q: 'Die Mieter, ___ Wohnungen renoviert werden, wohnen im Hotel.', opts: ['dessen', 'denen', 'deren', 'die'], ok: 2 },
-  ] },
+  { quiz: ['SB-01379', 'SB-01380', 'SB-01381', 'SB-01382'] },
 ];
 
 LESSONS.zweiteilig = [
@@ -403,11 +387,5 @@ LESSONS.zweiteilig = [
     ['Homeoffice hat sowohl Vorteile als auch Nachteile.', 'Evden çalışmanın hem avantajları hem dezavantajları var.'],
   ] },
   { h: 'Mini test' },
-  { quiz: [
-    { q: 'Ich trinke ___ Kaffee noch Tee.', opts: ['entweder', 'weder', 'sowohl', 'zwar'], ok: 1 },
-    { q: '___ mehr er verdient, desto mehr gibt er aus.', opts: ['Je', 'Desto', 'Zwar', 'Weder'], ok: 0 },
-    { q: 'Sie ist nicht nur intelligent, ___ auch fleißig.', opts: ['aber', 'oder', 'sondern', 'noch'], ok: 2 },
-    { q: 'Das Hotel war zwar teuer, ___ der Service war hervorragend.', opts: ['sondern', 'aber', 'oder', 'desto'], ok: 1 },
-    { q: '___ fahren wir ans Meer oder in die Berge.', opts: ['Weder', 'Sowohl', 'Entweder', 'Einerseits'], ok: 2 },
-  ] },
+  { quiz: ['SB-01383', 'SB-01384', 'SB-01385', 'SB-01386', 'SB-01387'] },
 ];

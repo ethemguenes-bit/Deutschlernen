@@ -6,6 +6,9 @@ const before = fs.readFileSync(FILE, 'utf8');
 cp.execFileSync('node', [path.join(ROOT, 'tools', 'pilot_build.js')]);
 assert.strictEqual(fs.readFileSync(FILE, 'utf8'), before, 'hikayepilot.js güncel değil: node tools/pilot_build.js çalıştır');
 const ctx = { window: {} }; vm.runInNewContext(before, ctx); const P = ctx.window.PILOT_STORIES;
+// Boşluk ve çeviri soruları merkezî soru bankasından okunur (sb kimliği)
+vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'sorubankasi.js'), 'utf8'), ctx); const B = ctx.window.SORU_BANKASI;
+for (const s of P) for (const e of s.x) if (e.ty === 'gap_fill' || e.ty === 'translation') { const b = B[e.sb]; Object.assign(e, { q: b.q, acc: b.a, model: b.a[0], guide: b.not }); }
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
 ok(P.length === 25, '25 hikâye');
 ok(new Set(P.map(s => s.id)).size === 25, 'benzersiz kimlik');

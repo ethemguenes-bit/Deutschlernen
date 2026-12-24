@@ -1,0 +1,60 @@
+// Merkezî soru bankası: üretilen dosyalar güncel mi, kimlikler kalıcı mı, bütün modüller bankaya bağlı mı?
+// Çalıştırma: node tests/soru-bankasi.test.js
+const fs = require('fs'), path = require('path'), vm = require('vm'), cp = require('child_process'), assert = require('assert');
+const ROOT = path.join(__dirname, '..'), rd = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
+let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
+
+// 1) Üretilen dosyalar kaynakla aynı (elle düzenlenmemiş)
+const before = ['sorubankasi.js', 'sorudizin.js', 'hikayepilot.js'].map(rd);
+cp.execFileSync('node', [path.join(ROOT, 'tools', 'soru_bankasi_build.js')]);
+cp.execFileSync('node', [path.join(ROOT, 'tools', 'pilot_build.js')]);
+['sorubankasi.js', 'sorudizin.js', 'hikayepilot.js'].forEach((f, i) => ok(rd(f) === before[i], f + ' güncel değil: node tools/soru_bankasi_build.js && node tools/pilot_build.js'));
+
+const ctx = { window: {} }; ctx.window = ctx;
+for (const f of ['gramerkatalog.js', 'sorudizin.js', 'sorubankasi.js', 'hikayepilot.js']) vm.runInNewContext(rd(f), ctx);
+const B = ctx.SORU_BANKASI, D = ctx.SORU_DIZIN, K = ctx.GRAMER_KATALOG, P = ctx.PILOT_STORIES;
+const GK = new Set(K.topics.map(t => t.id)), ids = Object.keys(B);
+
+// 2) Banka bütünlüğü
+ok(ids.length === 1502 && D.toplam === 1502, 'banka 1502 soru (' + ids.length + ')');
+ok(ids.every(id => /^SB-\d{5}$/.test(id)), 'kimlik biçimi SB-00000');
+for (const [id, e] of Object.entries(B)) {
+  ok(GK.has(e.gk) && ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].includes(e.lv) && [1, 2, 3].includes(e.zor), id + ' seviye, konu, zorluk');
+  ok(e.q && e.a.length && e.acik, id + ' soru, cevap, Türkçe açıklama');
+  if (e.tip === 'mc') ok(e.o.includes(e.a[0]) && new Set(e.o).size === e.o.length, id + ' doğru şık var, şıklar tekil');
+}
+// Kimlikler kalıcı: önceki sürümün bilinen birkaç sorusu aynı kimlikte
+ok(B['SB-01249'].q === 'Du ___ (kommen) aus der Türkei.', 'SB-01249 kısa ders a1-praesens 1. soru');
+ok(B['SB-01395'].q === 'Am Abend sieht er ___.', 'SB-01395 hikâye mini alıştırması');
+ok(B['SB-01453'].tip === 'gap' && /wartet/.test(B['SB-01453'].a.join()), 'SB-01453 pilot boşluk sorusu (A1-01-q04)');
+
+// 3) Konular ve müfredat dizini
+ok(D.konular.length === 109 && D.konular.every(k => k.q.length && k.q.every(id => B[id]) && GK.has(k.gk)), '109 alt konu, her biri bankaya ve müfredata bağlı');
+ok(Object.entries(D.gk).every(([g, v]) => GK.has(g) && v.sb.every(id => B[id] && B[id].gk === g && B[id].tip !== 'tr_de')), 'müfredat dizini tutarlı (çeviri otomatik teste girmez)');
+ok(Object.values(D.gk).reduce((a, v) => a + v.ders, 0) === 1223, 'tam ders alıştırmaları dizinde sayılı (1223)');
+ok(Object.values(D.eski).every(id => B[id]) && Object.keys(D.eski).length >= 1248, 'eski Soru bankası kimliklerinin hepsi taşınıyor');
+
+// 4) Modüller soru metni tutmuyor, bankaya bağlı
+const html = rd('index.html');
+const lq = [...html.matchAll(/quiz: \[([^\]]*)\]/g)].map(m => m[1]);
+ok(lq.length === 24 && lq.every(x => /^('SB-\d{5}'(, )?)+$/.test(x)), 'kısa derslerin 24 mini testi banka kimliği tutuyor');
+lq.flatMap(x => x.match(/SB-\d{5}/g)).forEach(id => ok(B[id] && B[id].tip === 'mc', id + ' kısa ders sorusu bankada'));
+const hq = rd('hikaye.js').split('\n').filter(l => l.startsWith('&q|'));
+ok(hq.length === 60 && hq.every(l => /^&q\|SB-\d{5}$/.test(l) && B[l.slice(3)]), 'hikâyelerin 60 mini alıştırması bankada');
+ok(hq.every(l => { const e = B[l.slice(3)]; return e.tip === 'mc' && e.tr; }), 'hikâye soruları çoktan seçmeli ve Türkçe çevirili');
+ok(new Set(hq.map(l => B[l.slice(3)].o.indexOf(B[l.slice(3)].a[0]))).size > 1, 'hikâye mini alıştırmasında doğru şık hep ilk sırada değil');
+let rq = 0;
+for (const f of ['grammatik', 'b2', 'b2extra', 'c1', 'c1extra']) for (const m of rd('rehber/' + f + '.js').matchAll(/\{ quiz: \[([^\]]*)\] \}/g)) { const l = m[1].match(/SB-\d{5}/g); rq += l.length; ok(l.every(id => B[id] && B[id].tip === 'mc'), f + ' mini testi bankada'); }
+ok(rq === 54, 'Wegweiser mini testleri 54 soru (' + rq + ')');
+const px = P.flatMap(s => s.x.filter(e => e.ty === 'gap_fill' || e.ty === 'translation'));
+ok(px.length === 50 && px.every(e => e.sb && B[e.sb] && !e.q && !e.acc && !e.model), 'pilot hikâyelerin 50 boşluk/çeviri sorusu bankadan okunuyor');
+ok(px.every(e => (e.ty === 'gap_fill') === (B[e.sb].tip === 'gap')), 'pilot soru tipleri uyuşuyor');
+ok(!/SORU_RAW/.test(rd('sorular.js')), 'sorular.js soru metni tutmuyor');
+
+// 5) Yükleme ve çevrimdışı
+const sw = rd('sw.js');
+ok(/'\.\/sorudizin\.js'/.test(sw) && /'\.\/sorubankasi\.js'/.test(sw), 'iki dosya da çevrimdışı önbellekte');
+ok(/<script src="sorudizin\.js\?v=\d+"><\/script>\s*<script src="sorular\.js/.test(html), 'sorudizin.js sorular.js\'ten önce yükleniyor');
+ok(!/<script src="sorubankasi\.js/.test(html) && !/<script src="sorubankasi\.js/.test(rd('rehber.html')), 'sorubankasi.js sayfa açılışında yüklenmiyor (ilk ihtiyaçta)');
+ok(fs.statSync(path.join(ROOT, 'sorudizin.js')).size < 120e3, 'dizin küçük (<120 KB)');
+console.log(n + ' kontrol · Bütün testler geçti');

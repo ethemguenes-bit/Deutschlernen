@@ -1,0 +1,215 @@
+# Soru bankası istatistiği
+
+Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
+
+- Bankadaki soru: **1502** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
+- Tam gramer derslerindeki alıştırma: **1223** (ders dosyalarında; konu kimliğiyle dizinde)
+- Toplam: **2725**
+
+## Seviyeye göre
+
+| Seviye | Banka | Ders alıştırması | Toplam |
+|---|---|---|---|
+| A1 | 311 | 364 | 675 |
+| A2 | 404 | 364 | 768 |
+| B1 | 441 | 442 | 883 |
+| B2 | 335 | 26 | 361 |
+| C1 | 11 | 13 | 24 |
+| C2 | 0 | 14 | 14 |
+
+## Kaynağa göre (banka)
+
+| Kaynak | Soru |
+|---|---|
+| Soru bankası | 1248 |
+| Kısa dersler | 94 |
+| Wegweiser mini testleri | 52 |
+| Hikâyeler (gramer alıştırması, pilot boşluk/çeviri) | 108 |
+
+## Tipe göre (banka)
+
+| Tip | Soru |
+|---|---|
+| çoktan seçmeli | 850 |
+| boşluk doldurma (yazarak) | 429 |
+| cümle kurma | 198 |
+| Türkçeden Almancaya çeviri | 25 |
+
+Tam ders alıştırmalarının tipleri: multiple_choice 226, gap_fill 415, word_order 105, error_correction 183, transform 162, translation 131, rewrite 1.
+
+## Zorluğa göre (banka)
+
+Zorluk otomatik atanır: çoktan seçmeli 1, boşluk ve cümle kurma 2, çeviri 3; B2 ve üstünde +1 (en çok 3).
+
+| Zorluk | Soru |
+|---|---|
+| kolay | 672 |
+| orta | 647 |
+| zor | 183 |
+
+## Müfredat konusuna göre
+
+Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması).
+
+| Konu | Başlık | Banka | Ders | Toplam | Hedefe kalan |
+|---|---|---|---|---|---|
+| A1-01 | Personalpronomen im Nominativ | 12 | 13 | 25 | 5 |
+| A1-02 | sein, haben | 16 | 13 | 29 | 1 |
+| A1-03 | Präsens: regelmäßige Verben | 18 | 13 | 31 | 0 |
+| A1-04 | Präsens: häufige unregelmäßige Verben | 26 | 13 | 39 | 0 |
+| A1-05 | Aussagesatz und Verbzweitstellung | 15 | 13 | 28 | 2 |
+| A1-06 | W-Fragen | 13 | 13 | 26 | 4 |
+| A1-07 | Ja-/Nein-Fragen | 13 | 13 | 26 | 4 |
+| A1-08 | Genus und bestimmter Artikel | 27 | 13 | 40 | 0 |
+| A1-09 | Unbestimmter Artikel und Nullartikel | 1 | 13 | 14 | 16 |
+| A1-10 | Pluralbildung | 12 | 13 | 25 | 5 |
+| A1-11 | Nominativ | 0 | 13 | 13 | 17 |
+| A1-12 | Akkusativ | 16 | 13 | 29 | 1 |
+| A1-13 | Personalpronomen im Akkusativ | 1 | 13 | 14 | 16 |
+| A1-14 | Possessivartikel im Nom./Akk. | 12 | 13 | 25 | 5 |
+| A1-15 | Negation mit kein | 9 | 13 | 22 | 8 |
+| A1-16 | Negation mit nicht | 9 | 13 | 22 | 8 |
+| A1-17 | Zahlen, Uhrzeit und Mengen | 12 | 13 | 25 | 5 |
+| A1-18 | Adjektive prädikativ und adverbial | 2 | 13 | 15 | 15 |
+| A1-19 | Modalverben: Einstieg | 37 | 13 | 50 | 0 |
+| A1-20 | Trennbare Verben | 21 | 13 | 34 | 0 |
+| A1-21 | Satzklammer im Hauptsatz | 1 | 13 | 14 | 16 |
+| A1-22 | Imperativ | 16 | 13 | 29 | 1 |
+| A1-23 | Dativ: Einstieg | 24 | 13 | 37 | 0 |
+| A1-24 | Lokale Präpositionen: Einstieg | 12 | 13 | 25 | 5 |
+| A1-25 | Temporale Präpositionen: Einstieg | 12 | 13 | 25 | 5 |
+| A1-26 | Konjunktionen im Hauptsatz | 13 | 13 | 26 | 4 |
+| A1-27 | es gibt und unpersönliches es | 13 | 13 | 26 | 4 |
+| A1-28 | Perfekt: Einstieg | 0 | 13 | 13 | 17 |
+| A2-01 | Partizip II | 20 | 13 | 33 | 0 |
+| A2-02 | Perfekt mit haben und sein | 34 | 13 | 47 | 0 |
+| A2-03 | Präteritum von sein und haben | 15 | 13 | 28 | 2 |
+| A2-04 | Präteritum der Modalverben | 14 | 13 | 27 | 3 |
+| A2-05 | Untrennbare Verben | 13 | 13 | 26 | 4 |
+| A2-06 | Personalpronomen im Dativ | 13 | 13 | 26 | 4 |
+| A2-07 | Dativartikel und Dativ Plural | 1 | 13 | 14 | 16 |
+| A2-08 | Verben mit Akkusativ und Dativ | 12 | 13 | 25 | 5 |
+| A2-09 | Akkusativpräpositionen | 12 | 13 | 25 | 5 |
+| A2-10 | Dativpräpositionen | 14 | 13 | 27 | 3 |
+| A2-11 | Wechselpräpositionen | 28 | 13 | 41 | 0 |
+| A2-12 | Temporale Präpositionen und Adverbien | 24 | 13 | 37 | 0 |
+| A2-13 | Reflexive Verben | 16 | 13 | 29 | 1 |
+| A2-14 | Verben mit Präpositionen: Einstieg | 0 | 13 | 13 | 17 |
+| A2-15 | Adjektivdeklination: bestimmter Artikel | 25 | 13 | 38 | 0 |
+| A2-16 | Adjektivdeklination: unbestimmter Artikel | 4 | 13 | 17 | 13 |
+| A2-17 | Komparativ und Vergleiche | 15 | 13 | 28 | 2 |
+| A2-18 | Superlativ | 13 | 13 | 26 | 4 |
+| A2-19 | Demonstrativ- und Frageartikel | 12 | 13 | 25 | 5 |
+| A2-20 | Indefinitpronomen | 10 | 13 | 23 | 7 |
+| A2-21 | Nebensatz mit weil | 10 | 13 | 23 | 7 |
+| A2-22 | Nebensatz mit dass | 8 | 13 | 21 | 9 |
+| A2-23 | Nebensatz mit wenn | 3 | 13 | 16 | 14 |
+| A2-24 | Indirekte Fragen | 13 | 13 | 26 | 4 |
+| A2-25 | Konjunktiv II: höfliche Bitten | 14 | 13 | 27 | 3 |
+| A2-26 | Satzverbindungen: deshalb, dann, sondern | 18 | 13 | 31 | 0 |
+| A2-27 | Wortstellung im Mittelfeld: Grundlagen | 0 | 13 | 13 | 17 |
+| A2-28 | Infinitiv mit zu: häufige Wendungen | 0 | 13 | 13 | 17 |
+| B1-01 | Präteritum: weitere Verben | 19 | 13 | 32 | 0 |
+| B1-02 | Plusquamperfekt | 13 | 13 | 26 | 4 |
+| B1-03 | Futur I und Zukunft mit Präsens | 24 | 13 | 37 | 0 |
+| B1-04 | Genitiv bei Nomen | 24 | 13 | 37 | 0 |
+| B1-05 | Genitivpräpositionen | 25 | 13 | 38 | 0 |
+| B1-06 | Adjektivdeklination vollständig | 26 | 13 | 39 | 0 |
+| B1-07 | N-Deklination | 22 | 13 | 35 | 0 |
+| B1-08 | Relativsätze im Nominativ | 14 | 13 | 27 | 3 |
+| B1-09 | Relativsätze im Akkusativ | 3 | 13 | 16 | 14 |
+| B1-10 | Relativsätze im Dativ | 1 | 13 | 14 | 16 |
+| B1-11 | Relativsätze mit Präposition | 16 | 13 | 29 | 1 |
+| B1-12 | Infinitiv mit zu: System | 31 | 13 | 44 | 0 |
+| B1-13 | Finalsätze mit um ... zu | 12 | 13 | 25 | 5 |
+| B1-14 | Finalsätze mit damit | 10 | 13 | 23 | 7 |
+| B1-15 | ohne ... zu und statt ... zu | 24 | 13 | 37 | 0 |
+| B1-16 | Konjunktiv II: würde und synthetische Formen | 15 | 13 | 28 | 2 |
+| B1-17 | Irreale Konditionalsätze und Wünsche | 15 | 13 | 28 | 2 |
+| B1-18 | Vorgangspassiv im Präsens | 15 | 13 | 28 | 2 |
+| B1-19 | Vorgangspassiv im Präteritum und Perfekt | 19 | 13 | 32 | 0 |
+| B1-20 | Passiv mit Modalverben | 13 | 13 | 26 | 4 |
+| B1-21 | Temporalsätze mit als und wenn | 15 | 13 | 28 | 2 |
+| B1-22 | Temporalsätze mit bevor und nachdem | 5 | 13 | 18 | 12 |
+| B1-23 | Temporalsätze mit während, seitdem, bis, sobald | 7 | 13 | 20 | 10 |
+| B1-24 | Kausal- und Konsekutivverbindungen | 10 | 13 | 23 | 7 |
+| B1-25 | Konzessivsätze mit obwohl und obgleich | 7 | 13 | 20 | 10 |
+| B1-26 | Zweiteilige Konnektoren | 18 | 13 | 31 | 0 |
+| B1-27 | Verben mit festen Präpositionen | 39 | 13 | 52 | 0 |
+| B1-28 | Pronominaladverbien | 13 | 13 | 26 | 4 |
+| B1-29 | Reflexive Verben: Akkusativ/Dativ | 12 | 13 | 25 | 5 |
+| B1-30 | Adverbien und Satzgliedstellung | 12 | 13 | 25 | 5 |
+| B1-31 | Negationsstellung und Fokus | 0 | 13 | 13 | 17 |
+| B1-32 | Wortbildung: Präfixe und Suffixe | 24 | 13 | 37 | 0 |
+| B1-33 | Partizipialadjektive: Einstieg | 12 | 13 | 25 | 5 |
+| B1-34 | Interpunktion in komplexen Sätzen | 0 | 13 | 13 | 17 |
+| B2-01 | Futur II | 10 | 0 | 10 | 20 |
+| B2-02 | Konjunktiv I | 12 | 0 | 12 | 18 |
+| B2-03 | Indirekte Rede: Tempus und Ersatzformen | 3 | 0 | 3 | 27 |
+| B2-04 | Konjunktiv II der Vergangenheit | 11 | 0 | 11 | 19 |
+| B2-05 | Irreale Vergleiche mit als ob | 5 | 0 | 5 | 25 |
+| B2-06 | Vorgangspassiv: alle relevanten Zeiten | 0 | 0 | 0 | 30 |
+| B2-07 | Zustandspassiv | 10 | 0 | 10 | 20 |
+| B2-08 | Passiversatzformen | 20 | 0 | 20 | 10 |
+| B2-09 | Modalverben: subjektive Bedeutung | 10 | 0 | 10 | 20 |
+| B2-10 | Modalverben im Perfekt und Ersatzinfinitiv | 10 | 0 | 10 | 20 |
+| B2-11 | Nebensatz mit Ersatzinfinitiv | 0 | 13 | 13 | 17 |
+| B2-12 | Nominalisierung | 10 | 0 | 10 | 20 |
+| B2-13 | Verbalisierung | 0 | 0 | 0 | 30 |
+| B2-14 | Partizip I als Attribut | 1 | 0 | 1 | 29 |
+| B2-15 | Partizip II als Attribut | 0 | 0 | 0 | 30 |
+| B2-16 | Erweiterte Partizipialattribute | 11 | 13 | 24 | 6 |
+| B2-17 | Relativsatz im Genitiv | 5 | 0 | 5 | 25 |
+| B2-18 | Relativsätze mit was und wo | 11 | 0 | 11 | 19 |
+| B2-19 | Modalsätze | 10 | 0 | 10 | 20 |
+| B2-20 | Konsekutivsätze | 10 | 0 | 10 | 20 |
+| B2-21 | Konditionalsätze: falls, sofern, vorausgesetzt | 10 | 0 | 10 | 20 |
+| B2-22 | Konzessivsätze: auch wenn, selbst wenn | 10 | 0 | 10 | 20 |
+| B2-23 | Je ... desto/umso | 17 | 0 | 17 | 13 |
+| B2-24 | Funktionsverbgefüge: Einstieg | 10 | 0 | 10 | 20 |
+| B2-25 | Präpositionen und Konnektoren: Umformungen | 10 | 0 | 10 | 20 |
+| B2-26 | Temporalsystem und Zeitbeziehungen | 0 | 0 | 0 | 30 |
+| B2-27 | Wortstellung: Mittelfeld und Nachfeld | 0 | 0 | 0 | 30 |
+| B2-28 | Textkonnektoren | 11 | 0 | 11 | 19 |
+| B2-29 | Wortbildung: komplexe Zusammensetzungen | 0 | 0 | 0 | 30 |
+| C1-01 | Nominalstil und Verbalstil | 0 | 0 | 0 | 30 |
+| C1-02 | Komplexe Nominalphrasen | 0 | 0 | 0 | 30 |
+| C1-03 | Partizipialkonstruktionen: Vertiefung | 0 | 0 | 0 | 30 |
+| C1-04 | Gerundiv | 11 | 13 | 24 | 6 |
+| C1-05 | Modale Infinitivkonstruktionen | 1 | 0 | 1 | 29 |
+| C1-06 | Komplexe indirekte Rede | 0 | 0 | 0 | 30 |
+| C1-07 | Konjunktiv II: differenzierte Funktionen | 0 | 0 | 0 | 30 |
+| C1-08 | Komplexe Verbalkomplexe | 0 | 0 | 0 | 30 |
+| C1-09 | Unpersönliches Passiv | 0 | 0 | 0 | 30 |
+| C1-10 | Subjektive Modalität: Differenzierung | 0 | 0 | 0 | 30 |
+| C1-11 | Modalpartikeln | 22 | 0 | 22 | 8 |
+| C1-12 | Fokuspartikeln und Skopus | 0 | 0 | 0 | 30 |
+| C1-13 | Funktionsverbgefüge: Vertiefung | 1 | 0 | 1 | 29 |
+| C1-14 | Komplexe Konnektoren | 0 | 0 | 0 | 30 |
+| C1-15 | Restriktion und Ausnahme | 0 | 0 | 0 | 30 |
+| C1-16 | Weiterführende Relativsätze | 0 | 0 | 0 | 30 |
+| C1-17 | Uneingeleitete Nebensätze | 1 | 0 | 1 | 29 |
+| C1-18 | Attributsätze und Appositionen | 0 | 0 | 0 | 30 |
+| C1-19 | Topologische Felder | 0 | 0 | 0 | 30 |
+| C1-20 | Informationsstruktur und Thema-Rhema | 0 | 0 | 0 | 30 |
+| C1-21 | Links- und Rechtsversetzung | 0 | 0 | 0 | 30 |
+| C1-22 | Ellipsen und Koordination | 0 | 0 | 0 | 30 |
+| C1-23 | Textkohäsion und Referenz | 0 | 0 | 0 | 30 |
+| C1-24 | Registergerechte Grammatik | 10 | 0 | 10 | 20 |
+| C1-25 | Grammatische Mehrdeutigkeit | 0 | 0 | 0 | 30 |
+| C2-01 | Präzise Tempus- und Aspektwahl | 0 | 0 | 0 | 30 |
+| C2-02 | Modus, Evidentialität und Distanzierung | 0 | 0 | 0 | 30 |
+| C2-03 | Valenz und Alternationsmuster | 0 | 0 | 0 | 30 |
+| C2-04 | Semantische Rollen und Perspektivierung | 0 | 0 | 0 | 30 |
+| C2-05 | Attributdichte und Lesbarkeit | 0 | 0 | 0 | 30 |
+| C2-06 | Komplexe hypotaktische und parataktische Strukturen | 0 | 0 | 0 | 30 |
+| C2-07 | Feinabstimmung von Konnektoren | 0 | 0 | 0 | 30 |
+| C2-08 | Fokus, Implikatur und Wortstellung | 0 | 0 | 0 | 30 |
+| C2-09 | Grammatische und stilistische Variation | 0 | 0 | 0 | 30 |
+| C2-10 | Textsortengerechte Umformulierungen | 0 | 14 | 14 | 16 |
+| C2-11 | Diskurskohärenz und Referenzkontrolle | 0 | 0 | 0 | 30 |
+| C2-12 | Fehlerdiagnose und Lektorat | 0 | 0 | 0 | 30 |
+| C2-13 | Integrierte Grammatikproduktion | 0 | 0 | 0 | 30 |
+| C2-14 | Selbstkorrektur und begründete Sprachwahl | 0 | 0 | 0 | 30 |
+
+Hedefe (158 × 30 = 4740) kalan: **2204** soru.

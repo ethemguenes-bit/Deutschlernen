@@ -176,13 +176,7 @@ LESSONS.passiv = [
     ['-bar / -lich', 'kann … werden', 'Das Wasser ist nicht trinkbar.'],
   ] } },
   { h: 'Mini test' },
-  { quiz: [
-    { q: 'Das Paket ___ morgen geliefert.', opts: ['ist', 'wird', 'hat', 'wurde'], ok: 1 },
-    { q: 'Der Patient ist gestern operiert ___.', opts: ['geworden', 'worden', 'werden', 'wurde'], ok: 1 },
-    { q: 'Die Formulare müssen bis Montag abgegeben ___.', opts: ['werden', 'worden', 'wird', 'sein'], ok: 0 },
-    { q: 'Das lässt sich leicht ___.', opts: ['erklärt', 'erklären', 'zu erklären', 'erklärbar'], ok: 1 },
-    { q: 'Die Rechnung ist sofort ___.', opts: ['bezahlt werden', 'zu bezahlen', 'bezahlen', 'bezahlbar zu'], ok: 1 },
-  ] },
+  { quiz: ['SB-01357', 'SB-01358', 'SB-01359', 'SB-01360', 'SB-01361'] },
 ];
 
 LESSONS.konjunktiv2 = [
@@ -202,12 +196,7 @@ LESSONS.konjunktiv2 = [
   { h: 'als ob / als wenn' },
   { ex: [['Er tut so, als ob er alles wüsste.', 'Her şeyi biliyormuş gibi yapıyor.'], ['Sie sieht aus, als hätte sie nicht geschlafen.', 'Uyumamış gibi görünüyor.']] },
   { h: 'Mini test' },
-  { quiz: [
-    { q: 'Wenn ich reich ___, würde ich ein Haus kaufen.', opts: ['bin', 'wäre', 'war', 'würde'], ok: 1 },
-    { q: '___ Sie mir bitte das Salz geben?', opts: ['Können', 'Könnten', 'Konnten', 'Kann'], ok: 1 },
-    { q: 'Wenn ich Zeit gehabt ___, wäre ich gekommen.', opts: ['hätte', 'wäre', 'würde', 'habe'], ok: 0 },
-    { q: 'An deiner Stelle ___ ich das nicht machen.', opts: ['werde', 'würde', 'wurde', 'wird'], ok: 1 },
-  ] },
+  { quiz: ['SB-01362', 'SB-01363', 'SB-01364', 'SB-01365'] },
 ];
 
 LESSONS.adjdekl = [
@@ -236,10 +225,5 @@ LESSONS.adjdekl = [
   ] } },
   { tip: 'Artikelsiz tabloda sıfat, belirli artikelin ekini taşır (der → -er, dem → -em). Tek istisna Genitiv eril/nötr: **-en**.' },
   { h: 'Mini test' },
-  { quiz: [
-    { q: 'Ich habe einen ___ Job gefunden.', opts: ['neue', 'neuen', 'neuer', 'neues'], ok: 1 },
-    { q: 'Das ist ein ___ Auto.', opts: ['schöne', 'schönen', 'schönes', 'schöner'], ok: 2 },
-    { q: 'Mit dem ___ Zug fahre ich nicht.', opts: ['alte', 'alten', 'alter', 'altem'], ok: 1 },
-    { q: 'Ich trinke gern ___ Kaffee.', opts: ['schwarzen', 'schwarze', 'schwarzer', 'schwarzes'], ok: 0 },
-  ] },
+  { quiz: ['SB-01366', 'SB-01367', 'SB-01368', 'SB-01369'] },
 ];

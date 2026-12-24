@@ -52,16 +52,7 @@ LESSONS.zeitformen = [
   { p: 'Gelecekte bir anda **tamamlanmış** olacak eylem ya da geçmişe dair tahmin: *Bis Freitag werde ich den Bericht geschrieben haben.* (Cumaya kadar raporu yazmış olacağım.) B1 seviyesinde tanımak yeterlidir.' },
   { tip: 'Fiil sayfalarında her fiilin bu zamanlardaki tam çekimini görebilirsin: B1 wichtige Verben veya Unregelmäßige Verben listesinden bir fiile dokun.' },
   { h: 'Mini test' },
-  { quiz: [
-    { q: 'Gestern ___ ich ins Kino gegangen. (Perfekt)', opts: ['habe', 'bin', 'war', 'werde'], ok: 1 },
-    { q: 'Wir ___ gestern lange gearbeitet. (Perfekt)', opts: ['sind', 'haben', 'hatten', 'werden'], ok: 1 },
-    { q: 'Partizip II von "verstehen":', opts: ['geversteht', 'verstanden', 'gestanden', 'verstehte'], ok: 1 },
-    { q: 'Morgen ___ es regnen.', opts: ['wird', 'ist', 'hat', 'wurde'], ok: 0 },
-    { q: 'Nachdem er gegessen ___, ging er schlafen.', opts: ['hat', 'hatte', 'war', 'ist'], ok: 1 },
-    { q: 'Präteritum von "gehen" (ich):', opts: ['gehte', 'ging', 'gang', 'gegangen'], ok: 1 },
-    { q: 'Partizip II von "einkaufen":', opts: ['geeinkauft', 'eingekauft', 'einkaufte', 'eingekaufen'], ok: 1 },
-    { q: 'Was ___ passiert?', opts: ['hat', 'ist', 'wird', 'habe'], ok: 1 },
-  ] },
+  { quiz: ['SB-01343', 'SB-01344', 'SB-01345', 'SB-00817', 'SB-01346', 'SB-01347', 'SB-01348', 'SB-00390'] },
 ];
 
 LESSONS.relativ = [
@@ -87,16 +78,7 @@ LESSONS.relativ = [
   { p: 'Yer bildiren isimlerden sonra konuşmada **wo** da kullanılır: *die Stadt, **wo** ich wohne*. Yazılı dilde ve sınavda daha güvenli olan edatlı ilgi zamiridir: *die Stadt, **in der** ich wohne*. **alles, etwas, nichts, das** ve en üstünlük sıfatlarından sonra **was** gelir: *Das ist alles, **was** ich weiß.* Genel kişiler için **wer**: *Wer zu spät kommt, muss warten.*' },
   { ex: [['Das ist das Beste, was mir passiert ist.', 'Başıma gelen en güzel şey bu.'], ['Es gibt nichts, was er nicht isst.', 'Yemediği hiçbir şey yok.']] },
   { h: 'Mini test' },
-  { quiz: [
-    { q: 'Der Mann, ___ dort steht, ist mein Lehrer.', opts: ['den', 'der', 'dem', 'dessen'], ok: 1 },
-    { q: 'Die Frau, ___ ich gestern getroffen habe, ist nett.', opts: ['der', 'die', 'deren', 'den'], ok: 1 },
-    { q: 'Das Buch, ___ du mir geschenkt hast, ist spannend.', opts: ['der', 'den', 'das', 'dem'], ok: 2 },
-    { q: 'Die Kinder, mit ___ er spielt, sind laut.', opts: ['die', 'denen', 'deren', 'den'], ok: 1 },
-    { q: 'Der Kollege, ___ Frau Ärztin ist, kommt aus Ankara.', opts: ['der', 'dessen', 'deren', 'dem'], ok: 1 },
-    { q: 'Das ist alles, ___ ich habe.', opts: ['das', 'was', 'wo', 'der'], ok: 1 },
-    { q: 'Die Stadt, in ___ ich wohne, ist klein.', opts: ['die', 'der', 'den', 'dem'], ok: 1 },
-    { q: 'Der Bus, auf ___ ich warte, kommt nicht.', opts: ['dem', 'den', 'der', 'dessen'], ok: 1 },
-  ] },
+  { quiz: ['SB-01349', 'SB-01350', 'SB-01351', 'SB-01352', 'SB-01353', 'SB-01354', 'SB-01355', 'SB-01356'] },
 ];
 
 LESSONS.konjunktionen = [

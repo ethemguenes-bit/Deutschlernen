@@ -1,7 +1,12 @@
 // hikaye-pilot/*.json dosyalarından uygulamanın yüklediği hikayepilot.js dosyasını üretir.
 // Çalıştırma: node tools/pilot_build.js  (JSON içeriği değiştirilmez; görsel promptları uygulamaya alınmaz)
+// Sıra: önce node tools/soru_bankasi_build.js (bankadaki kimlikler), sonra bu araç.
 const fs = require('fs'), path = require('path');
 const R = path.join(__dirname, '..', 'hikaye-pilot'), out = [];
+// Boşluk doldurma ve çeviri soruları merkezî soru bankasına bağlıdır (soru-bankasi/kaynak/*.json, "ithal" alanı):
+// uygulama metni sorubankasi.js'den okur; burada yalnız banka kimliği (sb) yazılır.
+const SBK = {};
+for (const f of fs.readdirSync(path.join(__dirname, '..', 'soru-bankasi', 'kaynak'))) for (const e of JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'soru-bankasi', 'kaynak', f), 'utf8'))) if (e.ithal) SBK[e.ithal.replace(/^hikaye-pilot:/, '')] = e.id;
 for (const lv of ['A1', 'A2', 'B1', 'B2', 'C1']) {
   const d = JSON.parse(fs.readFileSync(path.join(R, `stories_${lv}.json`), 'utf8'));
   for (const s of d.stories) {
@@ -15,8 +20,7 @@ for (const lv of ['A1', 'A2', 'B1', 'B2', 'C1']) {
       x: s.exercises.map(e => { const a = ak[e.id] || {}, o = { id: e.id, ty: e.type, q: e.prompt_de || e.prompt_tr };
         if (e.type === 'multiple_choice') { o.o = e.options.map(x => x.text_de); o.a = a.answer_de; }
         if (e.type === 'true_false') { o.b = a.correct_boolean; o.why = a.answer_de; }
-        if (e.type === 'gap_fill') o.acc = a.accepted_answers_de;
-        if (e.type === 'translation') { o.model = a.model_answer_de; o.guide = a.guidance_tr; }
+        if (e.type === 'gap_fill' || e.type === 'translation') { if (!SBK[e.id]) throw new Error(e.id + ': soru bankasında yok'); delete o.q; o.sb = SBK[e.id]; }
         if (a.evidence_sentence_ids) o.ev = a.evidence_sentence_ids.map(i => +i.slice(-2) - 1);
         return o; }),
       p: s.speaking.map(x => [x.prompt_de, x.prompt_tr, x.sample_answer_de]),
