@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 1,
+  "id": "A1-14",
+  "level": "A1",
+  "order": 14,
+  "titleDe": "Possessivartikel im Nom./Akk.",
+  "titleTr": "İyelik artikelleri",
+  "category": "noun",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A1-12"
+  ],
+  "relatedTopicIds": [
+    "A1-12",
+    "A1-15"
+  ],
+  "subtopics": [
+    "mein, dein, sein, ihr, unser, euer, ihr/Ihr",
+    "Nominativ ekleri",
+    "Akkusativ: meinen",
+    "sein / ihr ayrımı"
+  ],
+  "objectivesTr": [
+    "İyelik artikelini sahibine göre seçer (sein / ihr).",
+    "Eki ismin cinsiyetine ve hâline göre ekler (meine Mutter, meinen Bruder).",
+    "euer'in ekli biçimini (eure) ve resmî Ihr'i doğru yazar."
+  ],
+  "rules": [
+    {
+      "titleTr": "Kök: sahip",
+      "explanationTr": "Kök sahibi gösterir: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie → ihr, Sie → Ihr.",
+      "formula": "er → sein · sie → ihr",
+      "noteTr": "Türkçede 'onun' tek; Almancada sahip erkekse sein, kadınsa ihr."
+    },
+    {
+      "titleTr": "Ek: isim",
+      "explanationTr": "Ek, sahip olunan isme göre ein/eine gibi değişir: mein Vater, meine Mutter, mein Kind, meine Kinder. Akkusativ'de yalnız eril: meinen Vater.",
+      "formula": "mein- + ein-Ekleri",
+      "noteTr": "euer ek alınca -e- düşer: eure Kinder, euren Sohn."
+    },
+    {
+      "titleTr": "Resmî Ihr",
+      "explanationTr": "Resmî hitapta Ihr büyük harfle yazılır: Ist das Ihr Koffer?",
+      "formula": "Ihr · Ihre · Ihren"
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Ekler (mein)",
+      "head": [
+        "",
+        "Eril",
+        "Dişil",
+        "Nötr",
+        "Çoğul"
+      ],
+      "rows": [
+        [
+          "Nominativ",
+          "mein",
+          "meine",
+          "mein",
+          "meine"
+        ],
+        [
+          "Akkusativ",
+          "meinen",
+          "meine",
+          "mein",
+          "meine"
+        ]
+      ],
+      "noteTr": "Bütün iyelik artikelleri aynı ekleri alır: dein-, sein-, ihr-, unser-, eur-, Ihr-."
+    },
+    {
+      "titleTr": "Sahip → kök",
+      "head": [
+        "Sahip",
+        "Kök",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "ich",
+          "mein",
+          "mein Bruder"
+        ],
+        [
+          "du",
+          "dein",
+          "deine Schwester"
+        ],
+        [
+          "er / es",
+          "sein",
+          "sein Auto"
+        ],
+        [
+          "sie (o)",
+          "ihr",
+          "ihr Mann"
+        ],
+        [
+          "wir",
+          "unser",
+          "unsere Wohnung"
+        ],
+        [
+          "ihr",
+          "euer",
+          "eure Kinder"
+        ],
+        [
+          "sie (onlar)",
+          "ihr",
+          "ihr Haus"
+        ],
+        [
+          "Sie",
+          "Ihr",
+          "Ihr Name"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Das ist mein Bruder.",
+      "tr": "Bu benim erkek kardeşim.",
+      "analysisTr": "mein + eril Nom."
+    },
+    {
+      "de": "Meine Mutter wohnt in Izmir.",
+      "tr": "Annem İzmir'de oturuyor.",
+      "analysisTr": "meine + dişil."
+    },
+    {
+      "de": "Ich suche meinen Schlüssel.",
+      "tr": "Anahtarımı arıyorum.",
+      "analysisTr": "Akkusativ eril: meinen."
+    },
+    {
+      "de": "Wo ist dein Handy?",
+      "tr": "Telefonun nerede?",
+      "analysisTr": "dein + nötr."
+    },
+    {
+      "de": "Ali und seine Frau kommen.",
+      "tr": "Ali ve karısı geliyor.",
+      "analysisTr": "Sahip erkek: sein."
+    },
+    {
+      "de": "Maria und ihr Mann kommen.",
+      "tr": "Maria ve kocası geliyor.",
+      "analysisTr": "Sahip kadın: ihr."
+    },
+    {
+      "de": "Unsere Wohnung ist klein.",
+      "tr": "Dairemiz küçük.",
+      "analysisTr": "unser + -e."
+    },
+    {
+      "de": "Sind das eure Kinder?",
+      "tr": "Bunlar sizin çocuklarınız mı?",
+      "analysisTr": "euer → eure."
+    },
+    {
+      "de": "Wie ist Ihr Name?",
+      "tr": "Adınız nedir?",
+      "analysisTr": "Resmî Ihr."
+    },
+    {
+      "de": "Die Kinder besuchen ihre Großeltern.",
+      "tr": "Çocuklar büyükanne ve büyükbabalarını ziyaret ediyor.",
+      "analysisTr": "Sahip çoğul: ihr; ek çoğul: ihre."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "sein / ihr",
+      "items": [
+        {
+          "de": "Er besucht seine Mutter.",
+          "tr": "Annesini ziyaret ediyor. (erkeğin)"
+        },
+        {
+          "de": "Sie besucht ihre Mutter.",
+          "tr": "Annesini ziyaret ediyor. (kadının)"
+        }
+      ],
+      "explanationTr": "Kök sahibe göre (er → sein, sie → ihr); ek isme göre (Mutter → -e)."
+    },
+    {
+      "titleTr": "Nominativ / Akkusativ",
+      "items": [
+        {
+          "de": "Mein Bruder ist hier.",
+          "tr": "Kardeşim burada."
+        },
+        {
+          "de": "Ich besuche meinen Bruder.",
+          "tr": "Kardeşimi ziyaret ediyorum."
+        }
+      ],
+      "explanationTr": "Eril nesne -en alır."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Ali und ihre Frau",
+      "correct": "Ali und seine Frau",
+      "explanationTr": "Sahip Ali (erkek): sein."
+    },
+    {
+      "wrong": "Ich suche mein Schlüssel.",
+      "correct": "Ich suche meinen Schlüssel.",
+      "explanationTr": "Eril Akkusativ: meinen."
+    },
+    {
+      "wrong": "euere Kinder",
+      "correct": "eure Kinder",
+      "explanationTr": "euer ek alınca -e- düşer."
+    },
+    {
+      "wrong": "Wie ist ihr Name? (resmî)",
+      "correct": "Wie ist Ihr Name?",
+      "explanationTr": "Resmî hitap: Ihr büyük harf."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Önce sahibi sor (kimin? → sein/ihr), sonra ismin artikeline bak (der/die/das → ek)."
+    },
+    {
+      "type": "image",
+      "textTr": "mein = ein'in önüne m konmuş hali: ein → mein, eine → meine, einen → meinen."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A1-14-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das ist ___ Bruder. (ich)",
+      "hintTr": "eril, Nom.",
+      "acceptedAnswers": [
+        "mein"
+      ],
+      "explanationTr": "mein + eril Nom."
+    },
+    {
+      "id": "A1-14-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich suche ___ Schlüssel. (ich)",
+      "hintTr": "eril, Akk.",
+      "acceptedAnswers": [
+        "meinen"
+      ],
+      "explanationTr": "Akkusativ eril: meinen.",
+      "wrongAnswerFeedbackTr": {
+        "mein": "Schlüssel eril nesne: meinen."
+      }
+    },
+    {
+      "id": "A1-14-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ali besucht ___ Mutter.",
+      "hintTr": "sahip: Ali",
+      "acceptedAnswers": [
+        "seine"
+      ],
+      "explanationTr": "Sahip erkek: sein; Mutter dişil: -e.",
+      "wrongAnswerFeedbackTr": {
+        "ihre": "Sahip Ali (erkek): seine."
+      }
+    },
+    {
+      "id": "A1-14-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Maria und ___ Mann kommen.",
+      "hintTr": "sahip: Maria",
+      "acceptedAnswers": [
+        "ihr"
+      ],
+      "explanationTr": "Sahip kadın: ihr; Mann eril Nom.: ek yok.",
+      "wrongAnswerFeedbackTr": {
+        "sein": "Sahip Maria (kadın): ihr."
+      }
+    },
+    {
+      "id": "A1-14-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Sind das ___ Kinder? (ihr)",
+      "hintTr": "euer + çoğul",
+      "acceptedAnswers": [
+        "eure"
+      ],
+      "explanationTr": "euer → eure.",
+      "wrongAnswerFeedbackTr": {
+        "euere": "euer ek alınca -e- düşer: eure."
+      }
+    },
+    {
+      "id": "A1-14-Q06",
+      "type": "multiple_choice",
+      "promptTr": "Resmî: 'Adınız nedir?'",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wie ist Ihr Name?"
+        },
+        {
+          "id": "b",
+          "text": "Wie ist ihr Name?"
+        },
+        {
+          "id": "c",
+          "text": "Wie ist dein Name?"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Resmî Ihr.",
+      "optionFeedbackTr": {
+        "b": "Küçük harfle ihr 'onun / onların' demektir.",
+        "c": "dein samimidir."
+      }
+    },
+    {
+      "id": "A1-14-Q07",
+      "type": "multiple_choice",
+      "promptTr": "'Unser ___ ist klein.' (die Wohnung)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unsere Wohnung"
+        },
+        {
+          "id": "b",
+          "text": "Unser Wohnung"
+        },
+        {
+          "id": "c",
+          "text": "Unseren Wohnung"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Dişil: unsere."
+    },
+    {
+      "id": "A1-14-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Telefonun nerede?",
+      "tokens": [
+        "wo",
+        "ist",
+        "dein",
+        "Handy"
+      ],
+      "acceptedAnswers": [
+        "Wo ist dein Handy?"
+      ],
+      "explanationTr": "dein + nötr."
+    },
+    {
+      "id": "A1-14-Q09",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ali und ihre Frau kommen heute.",
+      "acceptedAnswers": [
+        "Ali und seine Frau kommen heute."
+      ],
+      "explanationTr": "Sahip erkek: seine."
+    },
+    {
+      "id": "A1-14-Q10",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich rufe mein Vater an.",
+      "acceptedAnswers": [
+        "Ich rufe meinen Vater an."
+      ],
+      "explanationTr": "Akkusativ eril: meinen."
+    },
+    {
+      "id": "A1-14-Q11",
+      "type": "transform",
+      "promptTr": "'sie' (Maria) için yeniden yaz.",
+      "sourceDe": "Er besucht seinen Bruder.",
+      "acceptedAnswers": [
+        "Sie besucht ihren Bruder."
+      ],
+      "explanationTr": "Sahip kadın: ihr; eril Akk.: ihren."
+    },
+    {
+      "id": "A1-14-Q12",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Dairemiz küçük.",
+      "acceptedAnswers": [
+        "Unsere Wohnung ist klein."
+      ],
+      "explanationTr": "unser + -e."
+    },
+    {
+      "id": "A1-14-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Annem İzmir'de oturuyor.",
+      "acceptedAnswers": [
+        "Meine Mutter wohnt in Izmir.",
+        "Meine Mutter lebt in Izmir."
+      ],
+      "explanationTr": "meine + dişil."
+    }
+  ],
+  "production": [
+    {
+      "id": "A1-14-P01",
+      "type": "writing",
+      "promptTr": "Aileni tanıt: en az beş kişi; mein-, sein-, ihr- kullan (Mein Bruder … Seine Frau …).",
+      "sampleDe": "Mein Bruder heißt Kemal. Seine Frau ist Lehrerin. Meine Schwester wohnt in Ankara. Ihr Mann arbeitet bei der Bahn. Unsere Eltern leben in Izmir.",
+      "sampleTr": "Kardeşimin adı Kemal. Karısı öğretmen. Kız kardeşim Ankara'da oturuyor. Kocası demiryolunda çalışıyor. Annemle babam İzmir'de yaşıyor.",
+      "rubric": [
+        "sein / ihr sahibe göre",
+        "Ekler isme göre",
+        "En az beş cümle"
+      ]
+    },
+    {
+      "id": "A1-14-P02",
+      "type": "speaking",
+      "promptTr": "Kayıp eşya bürosunda: neyini aradığını söyle (Akkusativ) ve tarif et.",
+      "sampleDe": "Ich suche meinen Rucksack. Er ist blau. Meine Papiere und mein Handy sind darin.",
+      "sampleTr": "Sırt çantamı arıyorum. Mavi. Belgelerim ve telefonum içinde.",
+      "rubric": [
+        "meinen (Akk.)",
+        "mein / meine (Nom.)",
+        "Anlaşılır tarif"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A1-14-R01",
+      "kind": "recall",
+      "frontTr": "Anahtarımı arıyorum.",
+      "backDe": "Ich suche meinen Schlüssel."
+    },
+    {
+      "id": "A1-14-R02",
+      "kind": "recognition",
+      "frontTr": "Maria ve kocası geliyor.",
+      "backDe": "Maria und ihr Mann kommen."
+    },
+    {
+      "id": "A1-14-R03",
+      "kind": "production",
+      "frontTr": "Bunlar sizin çocuklarınız mı? (ihr)",
+      "backDe": "Sind das eure Kinder?"
+    },
+    {
+      "id": "A1-14-R04",
+      "kind": "contrast",
+      "frontTr": "Annesini ziyaret ediyor (erkek / kadın).",
+      "backDe": "Er besucht seine Mutter. / Sie besucht ihre Mutter."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Possessivartikel — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

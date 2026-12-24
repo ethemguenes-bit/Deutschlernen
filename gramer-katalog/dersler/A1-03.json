@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "A1-03",
+  "level": "A1",
+  "order": 3,
+  "titleDe": "Präsens: regelmäßige Verben",
+  "titleTr": "Düzenli fiiller",
+  "category": "tense",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A1-01"
+  ],
+  "relatedTopicIds": [
+    "A1-04",
+    "A1-05"
+  ],
+  "subtopics": [
+    "kök + kişi eki",
+    "-t / -d köklerde -e-",
+    "-s / -ß / -z köklerde du",
+    "wir = mastar"
+  ],
+  "objectivesTr": [
+    "Düzenli fiilleri kök + kişi eki ile bütün kişilerde çekimler.",
+    "-t ya da -d ile biten köklerde araya -e- ekler (arbeitest, findet).",
+    "-s, -ß, -z ile biten köklerde du biçimini yalnız -t ile kurar (heißt, tanzt)."
+  ],
+  "rules": [
+    {
+      "titleTr": "Kök + ek",
+      "explanationTr": "Mastardan -en (ya da -n) atılır, köke kişi eki eklenir: lern-en → ich lerne, du lernst, er lernt, wir lernen, ihr lernt, sie/Sie lernen.",
+      "formula": "Stamm + -e · -st · -t · -en · -t · -en",
+      "noteTr": "wir ve sie/Sie biçimi mastarla aynıdır."
+    },
+    {
+      "titleTr": "-t / -d köklerde -e-",
+      "explanationTr": "Kök -t ya da -d ile bitiyorsa du, er ve ihr biçimlerinde araya -e- girer: arbeiten → du arbeitest, er arbeitet; finden → er findet.",
+      "formula": "arbeit-e-st · arbeit-e-t",
+      "noteTr": "Aynı şey öffnen, rechnen gibi bazı köklerde de olur: er öffnet."
+    },
+    {
+      "titleTr": "-s / -ß / -z köklerde du",
+      "explanationTr": "Kök -s, -ß, -z ya da -x ile bitiyorsa du biçimine yalnız -t eklenir: heißen → du heißt, tanzen → du tanzt.",
+      "formula": "du heiß-t (heißst değil)"
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Çekim",
+      "head": [
+        "",
+        "lernen",
+        "arbeiten",
+        "heißen"
+      ],
+      "rows": [
+        [
+          "ich",
+          "lerne",
+          "arbeite",
+          "heiße"
+        ],
+        [
+          "du",
+          "lernst",
+          "arbeitest",
+          "heißt"
+        ],
+        [
+          "er / sie / es",
+          "lernt",
+          "arbeitet",
+          "heißt"
+        ],
+        [
+          "wir",
+          "lernen",
+          "arbeiten",
+          "heißen"
+        ],
+        [
+          "ihr",
+          "lernt",
+          "arbeitet",
+          "heißt"
+        ],
+        [
+          "sie / Sie",
+          "lernen",
+          "arbeiten",
+          "heißen"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Ich lerne Deutsch.",
+      "tr": "Almanca öğreniyorum.",
+      "analysisTr": "lern-e."
+    },
+    {
+      "de": "Du wohnst in Hamburg.",
+      "tr": "Hamburg'da oturuyorsun.",
+      "analysisTr": "wohn-st."
+    },
+    {
+      "de": "Er arbeitet heute.",
+      "tr": "O bugün çalışıyor.",
+      "analysisTr": "arbeit-e-t: -t kökü."
+    },
+    {
+      "de": "Wir kaufen Brot.",
+      "tr": "Ekmek alıyoruz.",
+      "analysisTr": "wir = mastar biçimi."
+    },
+    {
+      "de": "Ihr spielt Fußball.",
+      "tr": "Futbol oynuyorsunuz.",
+      "analysisTr": "ihr: -t."
+    },
+    {
+      "de": "Sie machen eine Pause.",
+      "tr": "Mola veriyorlar.",
+      "analysisTr": "sie (çoğul): -en."
+    },
+    {
+      "de": "Wie heißt du?",
+      "tr": "Adın ne?",
+      "analysisTr": "heiß-t: -ß kökü."
+    },
+    {
+      "de": "Sie findet den Schlüssel nicht.",
+      "tr": "Anahtarı bulamıyor.",
+      "analysisTr": "find-e-t: -d kökü."
+    },
+    {
+      "de": "Was kochst du heute?",
+      "tr": "Bugün ne pişiriyorsun?",
+      "analysisTr": "koch-st."
+    },
+    {
+      "de": "Wartest du auf den Bus?",
+      "tr": "Otobüsü mü bekliyorsun?",
+      "analysisTr": "wart-e-st."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "lernt / arbeitet",
+      "items": [
+        {
+          "de": "Er lernt viel.",
+          "tr": "Çok ders çalışıyor."
+        },
+        {
+          "de": "Er arbeitet viel.",
+          "tr": "Çok çalışıyor (işte)."
+        }
+      ],
+      "explanationTr": "Kök -t ile bitince araya -e- girer: arbeitet."
+    },
+    {
+      "titleTr": "du lernst / du heißt",
+      "items": [
+        {
+          "de": "Du lernst schnell.",
+          "tr": "Hızlı öğreniyorsun."
+        },
+        {
+          "de": "Du heißt Can.",
+          "tr": "Adın Can."
+        }
+      ],
+      "explanationTr": "Kök -ß ile bitince du biçimi yalnız -t alır."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Er arbeit heute.",
+      "correct": "Er arbeitet heute.",
+      "explanationTr": "Kök -t ile bitiyor: arbeit-e-t."
+    },
+    {
+      "wrong": "Du heißst Ali.",
+      "correct": "Du heißt Ali.",
+      "explanationTr": "-ß kökünde du yalnız -t alır."
+    },
+    {
+      "wrong": "Wir lernt Deutsch.",
+      "correct": "Wir lernen Deutsch.",
+      "explanationTr": "wir biçimi mastarla aynı: lernen."
+    },
+    {
+      "wrong": "Ich wohnen in Köln.",
+      "correct": "Ich wohne in Köln.",
+      "explanationTr": "ich: kök + -e."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Ekleri tekerleme gibi say: ich -e, du -st, er -t, wir -en, ihr -t, sie -en."
+    },
+    {
+      "type": "image",
+      "textTr": "-t ile biten kök ikinci bir t ile yan yana gelince söylenemez; araya bir -e- koyarız: arbeit-e-t."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A1-03-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich ___ Deutsch.",
+      "hintTr": "lernen",
+      "acceptedAnswers": [
+        "lerne"
+      ],
+      "explanationTr": "ich: -e."
+    },
+    {
+      "id": "A1-03-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Er ___ heute.",
+      "hintTr": "arbeiten",
+      "acceptedAnswers": [
+        "arbeitet"
+      ],
+      "explanationTr": "-t kökü: arbeit-e-t.",
+      "wrongAnswerFeedbackTr": {
+        "arbeit": "Kök -t ile bitiyor: arbeitet.",
+        "arbeitt": "Araya -e- girer: arbeitet."
+      }
+    },
+    {
+      "id": "A1-03-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Wie ___ du?",
+      "hintTr": "heißen",
+      "acceptedAnswers": [
+        "heißt"
+      ],
+      "explanationTr": "-ß kökü: du heißt.",
+      "wrongAnswerFeedbackTr": {
+        "heißst": "-ß kökünde du yalnız -t alır: heißt."
+      }
+    },
+    {
+      "id": "A1-03-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Wir ___ Brot.",
+      "hintTr": "kaufen",
+      "acceptedAnswers": [
+        "kaufen"
+      ],
+      "explanationTr": "wir = mastar biçimi."
+    },
+    {
+      "id": "A1-03-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ du auf den Bus?",
+      "hintTr": "warten",
+      "acceptedAnswers": [
+        "Wartest"
+      ],
+      "explanationTr": "-t kökü: du wart-e-st; soru: fiil başta.",
+      "wrongAnswerFeedbackTr": {
+        "Wartst": "Araya -e- girer: wartest."
+      }
+    },
+    {
+      "id": "A1-03-Q06",
+      "type": "multiple_choice",
+      "promptTr": "Boşluk: Ihr ___ Fußball.",
+      "options": [
+        {
+          "id": "a",
+          "text": "spielt"
+        },
+        {
+          "id": "b",
+          "text": "spielen"
+        },
+        {
+          "id": "c",
+          "text": "spielst"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "ihr: -t.",
+      "optionFeedbackTr": {
+        "b": "spielen: wir ve sie/Sie.",
+        "c": "spielst: du."
+      }
+    },
+    {
+      "id": "A1-03-Q07",
+      "type": "multiple_choice",
+      "promptTr": "Hangi biçim doğru?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sie findet"
+        },
+        {
+          "id": "b",
+          "text": "sie findt"
+        },
+        {
+          "id": "c",
+          "text": "sie finden (o, kadın)"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "-d kökü: find-e-t.",
+      "optionFeedbackTr": {
+        "b": "Araya -e- gerekir.",
+        "c": "finden çoğul ya da Sie biçimidir."
+      }
+    },
+    {
+      "id": "A1-03-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Bugün ne pişiriyorsun?",
+      "tokens": [
+        "was",
+        "kochst",
+        "du",
+        "heute"
+      ],
+      "acceptedAnswers": [
+        "Was kochst du heute?"
+      ],
+      "explanationTr": "W-sorusu: soru sözcüğü + fiil + özne."
+    },
+    {
+      "id": "A1-03-Q09",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Wir lernt Deutsch.",
+      "acceptedAnswers": [
+        "Wir lernen Deutsch."
+      ],
+      "explanationTr": "wir: -en."
+    },
+    {
+      "id": "A1-03-Q10",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Du heißst Ali.",
+      "acceptedAnswers": [
+        "Du heißt Ali."
+      ],
+      "explanationTr": "du heißt."
+    },
+    {
+      "id": "A1-03-Q11",
+      "type": "transform",
+      "promptTr": "Özneyi 'er' yap.",
+      "sourceDe": "Ich arbeite in Köln.",
+      "acceptedAnswers": [
+        "Er arbeitet in Köln."
+      ],
+      "explanationTr": "er arbeitet."
+    },
+    {
+      "id": "A1-03-Q12",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Mola veriyorlar.",
+      "acceptedAnswers": [
+        "Sie machen eine Pause.",
+        "Sie machen Pause."
+      ],
+      "explanationTr": "sie (çoğul) + machen."
+    },
+    {
+      "id": "A1-03-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Hamburg'da oturuyorsun.",
+      "acceptedAnswers": [
+        "Du wohnst in Hamburg.",
+        "Du lebst in Hamburg."
+      ],
+      "explanationTr": "du: -st."
+    }
+  ],
+  "production": [
+    {
+      "id": "A1-03-P01",
+      "type": "writing",
+      "promptTr": "Bir gününü 4 cümleyle anlat; düzenli fiiller kullan (arbeiten, kochen, lernen, spielen …).",
+      "sampleDe": "Ich arbeite bis 16 Uhr. Dann koche ich. Am Abend lerne ich Deutsch. Meine Kinder spielen draußen.",
+      "sampleTr": "16'ya kadar çalışıyorum. Sonra yemek pişiriyorum. Akşam Almanca öğreniyorum. Çocuklarım dışarıda oynuyor.",
+      "rubric": [
+        "Doğru kişi ekleri",
+        "Fiil ikinci sırada",
+        "En az dört farklı fiil"
+      ]
+    },
+    {
+      "id": "A1-03-P02",
+      "type": "speaking",
+      "promptTr": "Bir arkadaşını tanı: nerede oturuyor, nerede çalışıyor, ne öğreniyor? du ile üç soru sor.",
+      "sampleDe": "Wo wohnst du? Wo arbeitest du? Was lernst du?",
+      "sampleTr": "Nerede oturuyorsun? Nerede çalışıyorsun? Ne öğreniyorsun?",
+      "rubric": [
+        "du biçimi (-st, -est)",
+        "Soru düzeni",
+        "Anlaşılır söyleyiş"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A1-03-R01",
+      "kind": "recall",
+      "frontTr": "O bugün çalışıyor.",
+      "backDe": "Er arbeitet heute."
+    },
+    {
+      "id": "A1-03-R02",
+      "kind": "recognition",
+      "frontTr": "Adın ne?",
+      "backDe": "Wie heißt du?"
+    },
+    {
+      "id": "A1-03-R03",
+      "kind": "production",
+      "frontTr": "Otobüsü mü bekliyorsun?",
+      "backDe": "Wartest du auf den Bus?"
+    },
+    {
+      "id": "A1-03-R04",
+      "kind": "contrast",
+      "frontTr": "Çok ders çalışıyor. / Çok çalışıyor (işte).",
+      "backDe": "Er lernt viel. / Er arbeitet viel."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Verbflexion im Präsens — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

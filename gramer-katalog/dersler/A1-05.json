@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 1,
+  "id": "A1-05",
+  "level": "A1",
+  "order": 5,
+  "titleDe": "Aussagesatz und Verbzweitstellung",
+  "titleTr": "Bildirme cümlesi, V2",
+  "category": "clause",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A1-03"
+  ],
+  "relatedTopicIds": [
+    "A1-06",
+    "A1-07",
+    "A1-26"
+  ],
+  "subtopics": [
+    "çekimli fiil ikinci öğe",
+    "özne fiilden sonra",
+    "öğe = kelime grubu",
+    "zaman–yer eğilimi"
+  ],
+  "objectivesTr": [
+    "Bildirme cümlesinde çekimli fiili ikinci öğeye koyar.",
+    "Zaman, yer ya da başka bir öğe başa gelince özneyi fiilden sonraya alır (Heute arbeite ich).",
+    "Kelime gruplarını tek öğe olarak sayar (Am Montag, mein Bruder)."
+  ],
+  "rules": [
+    {
+      "titleTr": "Fiil ikinci öğe",
+      "explanationTr": "Bildirme cümlesinde çekimli fiil her zaman ikinci öğedir. Birinci öğe özne, zaman, yer ya da nesne olabilir.",
+      "formula": "Position 1 + finites Verb + …",
+      "noteTr": "Öğe bir kelime grubu olabilir: Am Montag (1) arbeite (2) ich."
+    },
+    {
+      "titleTr": "Özne fiilden sonra",
+      "explanationTr": "Birinci yerde özne yoksa özne fiilin hemen arkasına geçer.",
+      "formula": "Heute + arbeite + ich",
+      "noteTr": "Türkçede yüklem sondadır; Almancada çekimli fiil ikinci yerdedir."
+    },
+    {
+      "titleTr": "Sıra eğilimi",
+      "explanationTr": "Özne başta olduğunda zaman bilgisi çoğunlukla yer bilgisinden önce gelir: Ich arbeite heute in Köln.",
+      "formula": "Subjekt + Verb + Zeit + Ort",
+      "noteTr": "Bu bir eğilimdir; başka sıralar vurgu için mümkündür ve hata sayılmaz."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Aynı cümle, farklı başlangıç",
+      "head": [
+        "1. öğe",
+        "2. öğe (fiil)",
+        "devamı"
+      ],
+      "rows": [
+        [
+          "Ich",
+          "arbeite",
+          "heute in Köln."
+        ],
+        [
+          "Heute",
+          "arbeite",
+          "ich in Köln."
+        ],
+        [
+          "In Köln",
+          "arbeite",
+          "ich heute."
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Ich arbeite heute.",
+      "tr": "Bugün çalışıyorum.",
+      "analysisTr": "ich (1) arbeite (2)."
+    },
+    {
+      "de": "Heute arbeite ich.",
+      "tr": "Bugün çalışıyorum.",
+      "analysisTr": "heute (1) arbeite (2) ich."
+    },
+    {
+      "de": "Am Montag beginnt der Kurs.",
+      "tr": "Kurs pazartesi başlıyor.",
+      "analysisTr": "Am Montag tek öğe."
+    },
+    {
+      "de": "Mein Bruder wohnt in Bremen.",
+      "tr": "Erkek kardeşim Bremen'de oturuyor.",
+      "analysisTr": "Mein Bruder tek öğe."
+    },
+    {
+      "de": "Jetzt trinken wir Tee.",
+      "tr": "Şimdi çay içiyoruz.",
+      "analysisTr": "jetzt (1) trinken (2) wir."
+    },
+    {
+      "de": "In Deutschland lebe ich seit zwei Jahren.",
+      "tr": "İki yıldır Almanya'da yaşıyorum.",
+      "analysisTr": "Yer öğesi başta."
+    },
+    {
+      "de": "Morgen hat sie frei.",
+      "tr": "Yarın izinli.",
+      "analysisTr": "morgen (1) hat (2) sie."
+    },
+    {
+      "de": "Den Kaffee trinke ich ohne Zucker.",
+      "tr": "Kahveyi şekersiz içiyorum.",
+      "analysisTr": "Nesne başta (vurgu); fiil yine ikinci."
+    },
+    {
+      "de": "Um acht Uhr frühstücken wir.",
+      "tr": "Saat sekizde kahvaltı yapıyoruz.",
+      "analysisTr": "Um acht Uhr tek öğe."
+    },
+    {
+      "de": "Leider habe ich keine Zeit.",
+      "tr": "Maalesef vaktim yok.",
+      "analysisTr": "leider (1) habe (2) ich."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Özne başta / zaman başta",
+      "items": [
+        {
+          "de": "Wir essen um sieben.",
+          "tr": "Saat yedide yemek yiyoruz."
+        },
+        {
+          "de": "Um sieben essen wir.",
+          "tr": "Saat yedide yemek yiyoruz."
+        }
+      ],
+      "explanationTr": "Anlam aynı; fiil hep ikinci, özne yer değiştirir."
+    },
+    {
+      "titleTr": "Türkçe / Almanca sıra",
+      "items": [
+        {
+          "de": "Ich lerne heute Deutsch.",
+          "tr": "Bugün Almanca öğreniyorum."
+        },
+        {
+          "de": "Heute lerne ich Deutsch.",
+          "tr": "Bugün Almanca öğreniyorum."
+        }
+      ],
+      "explanationTr": "Türkçede fiil sonda; Almancada iki sırada da çekimli fiil ikinci öğe."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Heute ich arbeite.",
+      "correct": "Heute arbeite ich.",
+      "explanationTr": "Fiil ikinci öğe; özne fiilden sonra."
+    },
+    {
+      "wrong": "Ich heute arbeite.",
+      "correct": "Ich arbeite heute.",
+      "explanationTr": "Fiil ikinci öğe."
+    },
+    {
+      "wrong": "Am Montag der Kurs beginnt.",
+      "correct": "Am Montag beginnt der Kurs.",
+      "explanationTr": "Am Montag tek öğe; fiil hemen sonra."
+    },
+    {
+      "wrong": "Leider ich habe keine Zeit.",
+      "correct": "Leider habe ich keine Zeit.",
+      "explanationTr": "leider birinci öğe; fiil ikinci."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "image",
+      "textTr": "Fiil cümlenin ikinci sandalyesinde oturur; birinci sandalyeye kim oturursa otursun, fiil yerini bırakmaz."
+    },
+    {
+      "type": "rule",
+      "textTr": "Kelimeleri değil öğeleri say: 'Am Montag' 1 öğe, 'mein Bruder' 1 öğe."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A1-05-Q01",
+      "type": "multiple_choice",
+      "promptTr": "Doğru cümleyi seç.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Heute arbeite ich."
+        },
+        {
+          "id": "b",
+          "text": "Heute ich arbeite."
+        },
+        {
+          "id": "c",
+          "text": "Ich heute arbeite."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Fiil ikinci öğe.",
+      "optionFeedbackTr": {
+        "b": "Özne fiilden sonra gelmeli.",
+        "c": "Fiil ikinci öğe olmalı."
+      }
+    },
+    {
+      "id": "A1-05-Q02",
+      "type": "word_order",
+      "promptTr": "Sıraya koy (morgen ile başla): Yarın izinli.",
+      "tokens": [
+        "morgen",
+        "hat",
+        "sie",
+        "frei"
+      ],
+      "acceptedAnswers": [
+        "Morgen hat sie frei."
+      ],
+      "explanationTr": "Morgen (1) hat (2) sie."
+    },
+    {
+      "id": "A1-05-Q03",
+      "type": "word_order",
+      "promptTr": "Sıraya koy (Am Montag ile başla): Kurs pazartesi başlıyor.",
+      "tokens": [
+        "am",
+        "Montag",
+        "beginnt",
+        "der",
+        "Kurs"
+      ],
+      "acceptedAnswers": [
+        "Am Montag beginnt der Kurs."
+      ],
+      "explanationTr": "Am Montag tek öğe; fiil ikinci."
+    },
+    {
+      "id": "A1-05-Q04",
+      "type": "transform",
+      "promptTr": "'Heute' ile başlat.",
+      "sourceDe": "Ich lerne heute Deutsch.",
+      "acceptedAnswers": [
+        "Heute lerne ich Deutsch."
+      ],
+      "explanationTr": "Heute (1) lerne (2) ich.",
+      "wrongAnswerFeedbackTr": {
+        "Heute ich lerne Deutsch.": "Fiil ikinci öğe: Heute lerne ich."
+      }
+    },
+    {
+      "id": "A1-05-Q05",
+      "type": "transform",
+      "promptTr": "'Um acht Uhr' ile başlat.",
+      "sourceDe": "Wir frühstücken um acht Uhr.",
+      "acceptedAnswers": [
+        "Um acht Uhr frühstücken wir."
+      ],
+      "explanationTr": "Zaman öğesi başta; fiil ikinci."
+    },
+    {
+      "id": "A1-05-Q06",
+      "type": "transform",
+      "promptTr": "'Leider' ile başlat.",
+      "sourceDe": "Ich habe leider keine Zeit.",
+      "acceptedAnswers": [
+        "Leider habe ich keine Zeit."
+      ],
+      "explanationTr": "leider (1) habe (2) ich."
+    },
+    {
+      "id": "A1-05-Q07",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Am Montag der Kurs beginnt.",
+      "acceptedAnswers": [
+        "Am Montag beginnt der Kurs."
+      ],
+      "explanationTr": "Fiil ikinci öğe."
+    },
+    {
+      "id": "A1-05-Q08",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Jetzt wir trinken Tee.",
+      "acceptedAnswers": [
+        "Jetzt trinken wir Tee."
+      ],
+      "explanationTr": "Jetzt (1) trinken (2) wir."
+    },
+    {
+      "id": "A1-05-Q09",
+      "type": "multiple_choice",
+      "promptTr": "Boşluk: In Deutschland ___ seit zwei Jahren.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lebe ich"
+        },
+        {
+          "id": "b",
+          "text": "ich lebe"
+        },
+        {
+          "id": "c",
+          "text": "leben ich"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Yer öğesi başta; fiil + özne.",
+      "optionFeedbackTr": {
+        "b": "Fiil ikinci öğe olmalı.",
+        "c": "ich ile lebe."
+      }
+    },
+    {
+      "id": "A1-05-Q10",
+      "type": "multiple_choice",
+      "promptTr": "'Mein Bruder wohnt in Bremen.' Birinci öğe hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mein Bruder"
+        },
+        {
+          "id": "b",
+          "text": "Mein"
+        },
+        {
+          "id": "c",
+          "text": "wohnt"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Mein Bruder birlikte tek öğedir."
+    },
+    {
+      "id": "A1-05-Q11",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Den Kaffee ___ ich ohne Zucker.",
+      "hintTr": "trinken",
+      "acceptedAnswers": [
+        "trinke"
+      ],
+      "explanationTr": "Nesne başta; fiil ikinci: trinke ich."
+    },
+    {
+      "id": "A1-05-Q12",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bugün çalışıyorum. (Heute ile başla)",
+      "acceptedAnswers": [
+        "Heute arbeite ich."
+      ],
+      "explanationTr": "Heute (1) arbeite (2) ich.",
+      "wrongAnswerFeedbackTr": {
+        "Heute ich arbeite.": "Fiil ikinci öğe: Heute arbeite ich."
+      }
+    },
+    {
+      "id": "A1-05-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Şimdi çay içiyoruz.",
+      "acceptedAnswers": [
+        "Jetzt trinken wir Tee.",
+        "Wir trinken jetzt Tee."
+      ],
+      "explanationTr": "Fiil ikinci öğe."
+    }
+  ],
+  "production": [
+    {
+      "id": "A1-05-P01",
+      "type": "writing",
+      "promptTr": "Bir gününü 4 cümleyle yaz; her cümleye farklı bir zaman ifadesiyle başla (Am Morgen, Dann, Am Nachmittag, Am Abend).",
+      "sampleDe": "Am Morgen trinke ich Tee. Dann fahre ich zur Arbeit. Am Nachmittag lerne ich Deutsch. Am Abend koche ich für meine Familie.",
+      "sampleTr": "Sabah çay içiyorum. Sonra işe gidiyorum. Öğleden sonra Almanca öğreniyorum. Akşam ailem için yemek pişiriyorum.",
+      "rubric": [
+        "Her cümlede fiil ikinci",
+        "Özne fiilden sonra",
+        "Dört farklı başlangıç"
+      ]
+    },
+    {
+      "id": "A1-05-P02",
+      "type": "speaking",
+      "promptTr": "Hafta sonu planını anlat: üç cümle, her biri bir zaman ifadesiyle başlasın (Am Samstag, Am Sonntag, Danach).",
+      "sampleDe": "Am Samstag kaufe ich ein. Am Sonntag besuche ich meine Eltern. Danach gehen wir spazieren.",
+      "sampleTr": "Cumartesi alışveriş yapıyorum. Pazar ailemi ziyaret ediyorum. Sonra yürüyüşe çıkıyoruz.",
+      "rubric": [
+        "Fiil ikinci öğe",
+        "Özne fiilden sonra",
+        "Anlaşılır plan"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A1-05-R01",
+      "kind": "recall",
+      "frontTr": "Bugün çalışıyorum. (Heute ile)",
+      "backDe": "Heute arbeite ich."
+    },
+    {
+      "id": "A1-05-R02",
+      "kind": "recognition",
+      "frontTr": "Kurs pazartesi başlıyor.",
+      "backDe": "Am Montag beginnt der Kurs."
+    },
+    {
+      "id": "A1-05-R03",
+      "kind": "production",
+      "frontTr": "Maalesef vaktim yok. (Leider ile)",
+      "backDe": "Leider habe ich keine Zeit."
+    },
+    {
+      "id": "A1-05-R04",
+      "kind": "contrast",
+      "frontTr": "Saat yedide yemek yiyoruz. (iki sıra)",
+      "backDe": "Wir essen um sieben. / Um sieben essen wir."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Verbzweitstellung im Aussagesatz — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

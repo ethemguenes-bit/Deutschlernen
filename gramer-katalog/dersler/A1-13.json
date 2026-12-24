@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 1,
+  "id": "A1-13",
+  "level": "A1",
+  "order": 13,
+  "titleDe": "Personalpronomen im Akkusativ",
+  "titleTr": "Akkusativ zamirleri",
+  "category": "pronoun",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A1-01",
+    "A1-12"
+  ],
+  "relatedTopicIds": [
+    "A1-01",
+    "A1-12",
+    "A1-23"
+  ],
+  "subtopics": [
+    "mich, dich, ihn, sie, es, uns, euch, sie/Sie",
+    "ihn ↔ den",
+    "Akkusativ fiilleri ve edatları",
+    "zamir konumu"
+  ],
+  "objectivesTr": [
+    "Akkusativ zamirlerini tanır ve kullanır.",
+    "Eril isim yerine ihn kullanır (den Mann → ihn).",
+    "Akkusativ isteyen fiil ve edatlardan sonra zamiri doğru seçer (für dich, ohne mich)."
+  ],
+  "rules": [
+    {
+      "titleTr": "Biçimler",
+      "explanationTr": "ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, sie/Sie → sie/Sie.",
+      "formula": "mich · dich · ihn · sie · es · uns · euch · sie/Sie",
+      "noteTr": "Yalnız er değişiminde artikel izine dikkat: den → ihn (ikisinde de -n)."
+    },
+    {
+      "titleTr": "Kullanım",
+      "explanationTr": "Doğrudan nesne zamiri Akkusativ'dedir: Ich sehe ihn. Akkusativ edatlarından (für, ohne, gegen, durch, um) sonra da: für dich.",
+      "formula": "Verb + Akkusativpronomen · für / ohne + Akk."
+    },
+    {
+      "titleTr": "Şeyler için",
+      "explanationTr": "Şeyler için de artikele göre: den Tisch → ihn, die Lampe → sie, das Buch → es.",
+      "formula": "Ich kaufe den Tisch. → Ich kaufe ihn.",
+      "noteTr": "Zamir genellikle fiile yakın durur: Ich sehe ihn heute."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Nominativ / Akkusativ",
+      "head": [
+        "Nominativ",
+        "Akkusativ",
+        "Türkçe"
+      ],
+      "rows": [
+        [
+          "ich",
+          "mich",
+          "beni"
+        ],
+        [
+          "du",
+          "dich",
+          "seni"
+        ],
+        [
+          "er",
+          "ihn",
+          "onu (eril)"
+        ],
+        [
+          "sie",
+          "sie",
+          "onu (dişil)"
+        ],
+        [
+          "es",
+          "es",
+          "onu (nötr)"
+        ],
+        [
+          "wir",
+          "uns",
+          "bizi"
+        ],
+        [
+          "ihr",
+          "euch",
+          "sizi"
+        ],
+        [
+          "sie / Sie",
+          "sie / Sie",
+          "onları / sizi"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Ich sehe ihn.",
+      "tr": "Onu görüyorum.",
+      "analysisTr": "er → ihn."
+    },
+    {
+      "de": "Liebst du mich?",
+      "tr": "Beni seviyor musun?",
+      "analysisTr": "ich → mich."
+    },
+    {
+      "de": "Ich rufe dich morgen an.",
+      "tr": "Yarın seni ararım.",
+      "analysisTr": "du → dich."
+    },
+    {
+      "de": "Wir besuchen euch am Sonntag.",
+      "tr": "Pazar sizi ziyaret ediyoruz.",
+      "analysisTr": "ihr → euch."
+    },
+    {
+      "de": "Der Kaffee ist kalt. Ich trinke ihn nicht.",
+      "tr": "Kahve soğuk. Onu içmiyorum.",
+      "analysisTr": "den Kaffee → ihn."
+    },
+    {
+      "de": "Die Jacke ist schön. Ich kaufe sie.",
+      "tr": "Ceket güzel. Onu alıyorum.",
+      "analysisTr": "die Jacke → sie."
+    },
+    {
+      "de": "Das Buch ist gut. Kennst du es?",
+      "tr": "Kitap iyi. Onu biliyor musun?",
+      "analysisTr": "das Buch → es."
+    },
+    {
+      "de": "Das Geschenk ist für dich.",
+      "tr": "Hediye senin için.",
+      "analysisTr": "für + Akk."
+    },
+    {
+      "de": "Ohne uns geht es nicht.",
+      "tr": "Bizsiz olmaz.",
+      "analysisTr": "ohne + Akk."
+    },
+    {
+      "de": "Kann ich Sie etwas fragen?",
+      "tr": "Size bir şey sorabilir miyim?",
+      "analysisTr": "fragen + Akk.: Sie."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "er / ihn",
+      "items": [
+        {
+          "de": "Er sieht mich.",
+          "tr": "O beni görüyor."
+        },
+        {
+          "de": "Ich sehe ihn.",
+          "tr": "Ben onu görüyorum."
+        }
+      ],
+      "explanationTr": "Özne er, nesne ihn."
+    },
+    {
+      "titleTr": "İsim / zamir",
+      "items": [
+        {
+          "de": "Ich kenne den Lehrer.",
+          "tr": "Öğretmeni tanıyorum."
+        },
+        {
+          "de": "Ich kenne ihn.",
+          "tr": "Onu tanıyorum."
+        }
+      ],
+      "explanationTr": "den Lehrer → ihn: iki biçimde de -n."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Ich sehe er.",
+      "correct": "Ich sehe ihn.",
+      "explanationTr": "Nesne: ihn."
+    },
+    {
+      "wrong": "Das ist für du.",
+      "correct": "Das ist für dich.",
+      "explanationTr": "für + Akkusativ: dich."
+    },
+    {
+      "wrong": "Der Tisch ist schön. Ich kaufe es.",
+      "correct": "Der Tisch ist schön. Ich kaufe ihn.",
+      "explanationTr": "der Tisch → ihn."
+    },
+    {
+      "wrong": "Wir besuchen ihr.",
+      "correct": "Wir besuchen euch.",
+      "explanationTr": "ihr'in Akkusativ'i euch."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "den ↔ ihn: ikisi de -n ile biter. Eril nesne her zaman bir -n taşır."
+    },
+    {
+      "type": "sound",
+      "textTr": "mich – dich: 'mih–dih' kafiyesi; uns – euch: 'biz–siz'."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A1-13-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich sehe ___. (er)",
+      "hintTr": "Akkusativ",
+      "acceptedAnswers": [
+        "ihn"
+      ],
+      "explanationTr": "er → ihn.",
+      "wrongAnswerFeedbackTr": {
+        "er": "Nesne Akkusativ'de: ihn."
+      }
+    },
+    {
+      "id": "A1-13-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das Geschenk ist für ___. (du)",
+      "hintTr": "für + Akk.",
+      "acceptedAnswers": [
+        "dich"
+      ],
+      "explanationTr": "für + dich.",
+      "wrongAnswerFeedbackTr": {
+        "du": "für Akkusativ ister: dich.",
+        "dir": "dir Dativ'dir; für + dich."
+      }
+    },
+    {
+      "id": "A1-13-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Wir besuchen ___ am Sonntag. (ihr)",
+      "hintTr": "Akkusativ",
+      "acceptedAnswers": [
+        "euch"
+      ],
+      "explanationTr": "ihr → euch."
+    },
+    {
+      "id": "A1-13-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Jacke ist schön. Ich kaufe ___.",
+      "hintTr": "die Jacke",
+      "acceptedAnswers": [
+        "sie"
+      ],
+      "explanationTr": "die → sie."
+    },
+    {
+      "id": "A1-13-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Der Kaffee ist kalt. Ich trinke ___ nicht.",
+      "hintTr": "der Kaffee",
+      "acceptedAnswers": [
+        "ihn"
+      ],
+      "explanationTr": "den Kaffee → ihn.",
+      "wrongAnswerFeedbackTr": {
+        "es": "Kaffee eril: ihn."
+      }
+    },
+    {
+      "id": "A1-13-Q06",
+      "type": "multiple_choice",
+      "promptTr": "'Beni seviyor musun?' hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Liebst du mich?"
+        },
+        {
+          "id": "b",
+          "text": "Liebst du ich?"
+        },
+        {
+          "id": "c",
+          "text": "Liebst du mir?"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "ich → mich.",
+      "optionFeedbackTr": {
+        "b": "Nesne Akkusativ: mich.",
+        "c": "mir Dativ'dir."
+      }
+    },
+    {
+      "id": "A1-13-Q07",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ohne uns geht es nicht."
+        },
+        {
+          "id": "b",
+          "text": "Ohne wir geht es nicht."
+        },
+        {
+          "id": "c",
+          "text": "Ohne unser geht es nicht."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "ohne + Akk.: uns."
+    },
+    {
+      "id": "A1-13-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Yarın seni ararım.",
+      "tokens": [
+        "ich",
+        "rufe",
+        "dich",
+        "morgen",
+        "an"
+      ],
+      "acceptedAnswers": [
+        "Ich rufe dich morgen an."
+      ],
+      "explanationTr": "Zamir fiile yakın; ön ek sonda."
+    },
+    {
+      "id": "A1-13-Q09",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Der Tisch ist schön. Ich kaufe es.",
+      "acceptedAnswers": [
+        "Der Tisch ist schön. Ich kaufe ihn."
+      ],
+      "explanationTr": "der Tisch → ihn."
+    },
+    {
+      "id": "A1-13-Q10",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich sehe er jeden Tag.",
+      "acceptedAnswers": [
+        "Ich sehe ihn jeden Tag."
+      ],
+      "explanationTr": "Nesne: ihn."
+    },
+    {
+      "id": "A1-13-Q11",
+      "type": "transform",
+      "promptTr": "İsmi zamirle değiştir.",
+      "sourceDe": "Ich kenne den Lehrer.",
+      "acceptedAnswers": [
+        "Ich kenne ihn."
+      ],
+      "explanationTr": "den Lehrer → ihn."
+    },
+    {
+      "id": "A1-13-Q12",
+      "type": "transform",
+      "promptTr": "İsmi zamirle değiştir.",
+      "sourceDe": "Ich lese das Buch.",
+      "acceptedAnswers": [
+        "Ich lese es."
+      ],
+      "explanationTr": "das Buch → es."
+    },
+    {
+      "id": "A1-13-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Size bir şey sorabilir miyim?",
+      "acceptedAnswers": [
+        "Kann ich Sie etwas fragen?",
+        "Darf ich Sie etwas fragen?"
+      ],
+      "explanationTr": "fragen + Akk.: Sie."
+    }
+  ],
+  "production": [
+    {
+      "id": "A1-13-P01",
+      "type": "writing",
+      "promptTr": "Bir arkadaşına mesaj yaz: onu davet et, birini getirmesini iste, onu bekleyeceğini söyle (dich, ihn/sie, euch).",
+      "sampleDe": "Hallo Tom, ich lade dich am Samstag zum Essen ein. Bring bitte auch Anna mit, ich kenne sie noch nicht. Ich warte um sieben auf euch.",
+      "sampleTr": "Merhaba Tom, seni cumartesi yemeğe davet ediyorum. Lütfen Anna'yı da getir, onu henüz tanımıyorum. Saat yedide sizi bekliyorum.",
+      "rubric": [
+        "dich / sie / euch doğru",
+        "Akkusativ edatları",
+        "Mesaj düzeni"
+      ]
+    },
+    {
+      "id": "A1-13-P02",
+      "type": "speaking",
+      "promptTr": "Mağazada: iki ürünü görüp karar ver; isim yerine zamir kullan (Den Pullover? Ich nehme ihn.).",
+      "sampleDe": "Der Pullover ist schön. Ich nehme ihn. Die Schuhe sind zu teuer. Ich kaufe sie nicht.",
+      "sampleTr": "Kazak güzel. Onu alıyorum. Ayakkabılar çok pahalı. Onları almıyorum.",
+      "rubric": [
+        "ihn / sie / es seçimi",
+        "Olumsuzda nicht",
+        "Akıcı söyleyiş"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A1-13-R01",
+      "kind": "recall",
+      "frontTr": "Onu görüyorum. (erkek)",
+      "backDe": "Ich sehe ihn."
+    },
+    {
+      "id": "A1-13-R02",
+      "kind": "recognition",
+      "frontTr": "Hediye senin için.",
+      "backDe": "Das Geschenk ist für dich."
+    },
+    {
+      "id": "A1-13-R03",
+      "kind": "production",
+      "frontTr": "Pazar sizi ziyaret ediyoruz.",
+      "backDe": "Wir besuchen euch am Sonntag."
+    },
+    {
+      "id": "A1-13-R04",
+      "kind": "contrast",
+      "frontTr": "O beni görüyor. / Ben onu görüyorum.",
+      "backDe": "Er sieht mich. / Ich sehe ihn."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Personalpronomen: Akkusativ — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

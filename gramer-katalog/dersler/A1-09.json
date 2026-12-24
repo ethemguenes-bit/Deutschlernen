@@ -1,0 +1,484 @@
+{
+  "schemaVersion": 1,
+  "id": "A1-09",
+  "level": "A1",
+  "order": 9,
+  "titleDe": "Unbestimmter Artikel und Nullartikel",
+  "titleTr": "Belirsiz ve artikelsiz kullanım",
+  "category": "noun",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A1-08"
+  ],
+  "relatedTopicIds": [
+    "A1-08",
+    "A1-15"
+  ],
+  "subtopics": [
+    "ein / eine",
+    "çoğulda artikel yok",
+    "meslek ve uyruk",
+    "madde adları"
+  ],
+  "objectivesTr": [
+    "ein / eine'yi yalın hâlde ismin cinsiyetine göre seçer.",
+    "Belirsiz çoğulda artikel kullanmaz.",
+    "Meslek, uyruk ve sayılamayan madde adlarında artikelsiz kullanımı uygular."
+  ],
+  "rules": [
+    {
+      "titleTr": "ein / eine",
+      "explanationTr": "Belirsiz artikel: eril ve nötr ein, dişil eine.",
+      "formula": "ein Tisch · eine Lampe · ein Buch",
+      "noteTr": "Yeni bir şeyden ilk kez söz edince ein/eine; bilinen şeyden der/die/das."
+    },
+    {
+      "titleTr": "Çoğulda yok",
+      "explanationTr": "Belirsiz çoğulda artikel kullanılmaz.",
+      "formula": "ein Kind → Kinder",
+      "noteTr": "Olumsuzu: keine Kinder."
+    },
+    {
+      "titleTr": "Artikelsiz (Nullartikel)",
+      "explanationTr": "Meslek ve uyruk sein/werden ile artikelsiz: Ich bin Lehrer. Sayılamayan madde adları genel anlamda artikelsiz: Ich trinke Wasser.",
+      "formula": "sein + Beruf · Stoffname",
+      "noteTr": "Sıfatla nitelenince artikel gelir: Er ist ein guter Lehrer."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Artikel seçimi (Nominativ)",
+      "head": [
+        "",
+        "Belirli",
+        "Belirsiz",
+        "Olumsuz"
+      ],
+      "rows": [
+        [
+          "Eril",
+          "der Tisch",
+          "ein Tisch",
+          "kein Tisch"
+        ],
+        [
+          "Dişil",
+          "die Lampe",
+          "eine Lampe",
+          "keine Lampe"
+        ],
+        [
+          "Nötr",
+          "das Buch",
+          "ein Buch",
+          "kein Buch"
+        ],
+        [
+          "Çoğul",
+          "die Bücher",
+          "Bücher",
+          "keine Bücher"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Das ist ein Stuhl.",
+      "tr": "Bu bir sandalye.",
+      "analysisTr": "ein + eril."
+    },
+    {
+      "de": "Das ist eine Tasche.",
+      "tr": "Bu bir çanta.",
+      "analysisTr": "eine + dişil."
+    },
+    {
+      "de": "Dort ist ein Café.",
+      "tr": "Orada bir kafe var.",
+      "analysisTr": "ein + nötr."
+    },
+    {
+      "de": "Das sind Äpfel.",
+      "tr": "Bunlar elma.",
+      "analysisTr": "Belirsiz çoğul: artikel yok."
+    },
+    {
+      "de": "Sie ist Lehrerin.",
+      "tr": "O öğretmen.",
+      "analysisTr": "Meslek: artikelsiz."
+    },
+    {
+      "de": "Er ist Türke.",
+      "tr": "O Türk.",
+      "analysisTr": "Uyruk: artikelsiz."
+    },
+    {
+      "de": "Ich trinke Wasser.",
+      "tr": "Su içiyorum.",
+      "analysisTr": "Madde adı: artikelsiz."
+    },
+    {
+      "de": "Da ist ein Hund. Der Hund ist groß.",
+      "tr": "Orada bir köpek var. Köpek büyük.",
+      "analysisTr": "İlk söz: ein; sonra: der."
+    },
+    {
+      "de": "Er ist ein guter Arzt.",
+      "tr": "O iyi bir doktor.",
+      "analysisTr": "Sıfat varsa artikel gelir."
+    },
+    {
+      "de": "Wir brauchen Milch und Eier.",
+      "tr": "Süt ve yumurtaya ihtiyacımız var.",
+      "analysisTr": "Madde adı ve belirsiz çoğul."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "ein / der",
+      "items": [
+        {
+          "de": "Da ist ein Mann.",
+          "tr": "Orada bir adam var."
+        },
+        {
+          "de": "Der Mann ist mein Nachbar.",
+          "tr": "Adam benim komşum."
+        }
+      ],
+      "explanationTr": "İlk kez söz edilince ein; artık bilinen kişi için der."
+    },
+    {
+      "titleTr": "Meslek: artikelsiz / sıfatlı",
+      "items": [
+        {
+          "de": "Er ist Arzt.",
+          "tr": "O doktor."
+        },
+        {
+          "de": "Er ist ein sehr guter Arzt.",
+          "tr": "O çok iyi bir doktor."
+        }
+      ],
+      "explanationTr": "Yalın meslek artikelsiz; sıfat eklenince ein gelir."
+    },
+    {
+      "titleTr": "Tekil / çoğul",
+      "items": [
+        {
+          "de": "Ich habe ein Kind.",
+          "tr": "Bir çocuğum var."
+        },
+        {
+          "de": "Ich habe Kinder.",
+          "tr": "Çocuklarım var."
+        }
+      ],
+      "explanationTr": "Çoğulda belirsiz artikel düşer."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Ich bin ein Lehrer. (yalnız meslek)",
+      "correct": "Ich bin Lehrer.",
+      "explanationTr": "Meslek artikelsiz; 'ein Lehrer' konuşmada duyulur ama standart değil."
+    },
+    {
+      "wrong": "Das sind eine Äpfel.",
+      "correct": "Das sind Äpfel.",
+      "explanationTr": "Belirsiz çoğulda artikel yok."
+    },
+    {
+      "wrong": "Das ist ein Tasche.",
+      "correct": "Das ist eine Tasche.",
+      "explanationTr": "Tasche dişil: eine."
+    },
+    {
+      "wrong": "Ich trinke ein Wasser. (genel olarak)",
+      "correct": "Ich trinke Wasser.",
+      "explanationTr": "Madde adı genel anlamda artikelsiz; 'ein Wasser' bir şişe/bardak sipariş anlamında olur."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "eine'deki -e dişil işaretidir: die → eine."
+    },
+    {
+      "type": "image",
+      "textTr": "Çoğul bir kalabalık: 'bir' sayılmaz, artikel kaybolur."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A1-09-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das ist ___ Tasche.",
+      "hintTr": "die Tasche",
+      "acceptedAnswers": [
+        "eine"
+      ],
+      "explanationTr": "Dişil: eine.",
+      "wrongAnswerFeedbackTr": {
+        "ein": "Tasche dişil: eine."
+      }
+    },
+    {
+      "id": "A1-09-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Dort ist ___ Café.",
+      "hintTr": "das Café",
+      "acceptedAnswers": [
+        "ein"
+      ],
+      "explanationTr": "Nötr: ein.",
+      "wrongAnswerFeedbackTr": {
+        "eine": "Café nötr: ein."
+      }
+    },
+    {
+      "id": "A1-09-Q03",
+      "type": "multiple_choice",
+      "promptTr": "'Bunlar elma.' hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das sind Äpfel."
+        },
+        {
+          "id": "b",
+          "text": "Das sind eine Äpfel."
+        },
+        {
+          "id": "c",
+          "text": "Das sind ein Äpfel."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Belirsiz çoğulda artikel yok.",
+      "optionFeedbackTr": {
+        "b": "Çoğulda belirsiz artikel kullanılmaz.",
+        "c": "Çoğulda belirsiz artikel kullanılmaz."
+      }
+    },
+    {
+      "id": "A1-09-Q04",
+      "type": "multiple_choice",
+      "promptTr": "'O öğretmen.' (kadın) hangisi standart?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie ist Lehrerin."
+        },
+        {
+          "id": "b",
+          "text": "Sie ist eine Lehrerin."
+        },
+        {
+          "id": "c",
+          "text": "Sie ist die Lehrerin."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Meslek artikelsiz.",
+      "optionFeedbackTr": {
+        "b": "Konuşmada duyulur ama standart değil.",
+        "c": "die Lehrerin belirli bir öğretmeni anlatır."
+      }
+    },
+    {
+      "id": "A1-09-Q05",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er ist ein guter Arzt."
+        },
+        {
+          "id": "b",
+          "text": "Er ist guter Arzt."
+        },
+        {
+          "id": "c",
+          "text": "Er ist eine gute Arzt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Sıfatla meslek: ein + sıfat.",
+      "optionFeedbackTr": {
+        "b": "Sıfat varsa artikel gerekir.",
+        "c": "Arzt eril: ein guter."
+      }
+    },
+    {
+      "id": "A1-09-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Da ist ein Hund. ___ Hund ist groß.",
+      "hintTr": "artık bilinen köpek",
+      "acceptedAnswers": [
+        "Der"
+      ],
+      "explanationTr": "İkinci söz: belirli artikel."
+    },
+    {
+      "id": "A1-09-Q07",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Su içiyorum.",
+      "tokens": [
+        "ich",
+        "trinke",
+        "Wasser"
+      ],
+      "acceptedAnswers": [
+        "Ich trinke Wasser."
+      ],
+      "explanationTr": "Madde adı artikelsiz."
+    },
+    {
+      "id": "A1-09-Q08",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Das ist ein Tasche.",
+      "acceptedAnswers": [
+        "Das ist eine Tasche."
+      ],
+      "explanationTr": "Dişil: eine."
+    },
+    {
+      "id": "A1-09-Q09",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Das sind eine Äpfel.",
+      "acceptedAnswers": [
+        "Das sind Äpfel."
+      ],
+      "explanationTr": "Çoğulda belirsiz artikel yok."
+    },
+    {
+      "id": "A1-09-Q10",
+      "type": "transform",
+      "promptTr": "Çoğula çevir.",
+      "sourceDe": "Ich habe ein Kind.",
+      "acceptedAnswers": [
+        "Ich habe Kinder."
+      ],
+      "explanationTr": "Çoğulda artikel düşer."
+    },
+    {
+      "id": "A1-09-Q11",
+      "type": "transform",
+      "promptTr": "Belirsiz artikelle yaz.",
+      "sourceDe": "Das ist der Stuhl.",
+      "acceptedAnswers": [
+        "Das ist ein Stuhl."
+      ],
+      "explanationTr": "der → ein."
+    },
+    {
+      "id": "A1-09-Q12",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "O Türk. (erkek)",
+      "acceptedAnswers": [
+        "Er ist Türke."
+      ],
+      "explanationTr": "Uyruk artikelsiz."
+    },
+    {
+      "id": "A1-09-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Süt ve yumurtaya ihtiyacımız var.",
+      "acceptedAnswers": [
+        "Wir brauchen Milch und Eier."
+      ],
+      "explanationTr": "Artikelsiz."
+    }
+  ],
+  "production": [
+    {
+      "id": "A1-09-P01",
+      "type": "writing",
+      "promptTr": "Mahallende neler var? 5 cümle yaz: ein / eine ve artikelsiz çoğul kullan (Hier gibt es … ya da Da ist …).",
+      "sampleDe": "Da ist ein Supermarkt. Da ist eine Apotheke. Da ist ein Café. Da sind Bäume. Da ist auch eine Schule.",
+      "sampleTr": "Orada bir süpermarket var. Bir eczane var. Bir kafe var. Ağaçlar var. Bir de okul var.",
+      "rubric": [
+        "ein / eine doğru",
+        "Çoğulda artikelsiz",
+        "Beş cümle"
+      ]
+    },
+    {
+      "id": "A1-09-P02",
+      "type": "speaking",
+      "promptTr": "Ailenden üç kişiyi meslekleriyle tanıt; birine sıfat ekle.",
+      "sampleDe": "Mein Vater ist Busfahrer. Meine Mutter ist Verkäuferin. Mein Bruder ist ein sehr guter Koch.",
+      "sampleTr": "Babam otobüs şoförü. Annem satış görevlisi. Kardeşim çok iyi bir aşçı.",
+      "rubric": [
+        "Meslek artikelsiz",
+        "Sıfatla ein",
+        "Kadın meslek adı (-in)"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A1-09-R01",
+      "kind": "recall",
+      "frontTr": "Bu bir çanta.",
+      "backDe": "Das ist eine Tasche."
+    },
+    {
+      "id": "A1-09-R02",
+      "kind": "recognition",
+      "frontTr": "Bunlar elma.",
+      "backDe": "Das sind Äpfel."
+    },
+    {
+      "id": "A1-09-R03",
+      "kind": "production",
+      "frontTr": "O iyi bir doktor.",
+      "backDe": "Er ist ein guter Arzt."
+    },
+    {
+      "id": "A1-09-R04",
+      "kind": "contrast",
+      "frontTr": "O doktor. / O çok iyi bir doktor.",
+      "backDe": "Er ist Arzt. / Er ist ein sehr guter Arzt."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Indefinitartikel und Nullartikel — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

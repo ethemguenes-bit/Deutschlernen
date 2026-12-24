@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 1,
+  "id": "A1-11",
+  "level": "A1",
+  "order": 11,
+  "titleDe": "Nominativ",
+  "titleTr": "Yalın hâl",
+  "category": "case",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A1-05",
+    "A1-08"
+  ],
+  "relatedTopicIds": [
+    "A1-12",
+    "A1-18"
+  ],
+  "subtopics": [
+    "özne Nominativ'de",
+    "wer? / was?",
+    "sein / werden / bleiben + Nominativ",
+    "Nominativ artikel tablosu"
+  ],
+  "objectivesTr": [
+    "Cümlenin öznesini bulur ve Nominativ'de olduğunu bilir.",
+    "wer? / was? sorusuyla özneyi sorar.",
+    "sein, werden, bleiben'den sonra gelen ismin de Nominativ olduğunu bilir (Das ist der Lehrer)."
+  ],
+  "rules": [
+    {
+      "titleTr": "Özne",
+      "explanationTr": "Fiili çekimleyen öğe öznedir ve Nominativ'dedir. Özne kişi için wer?, şey için was? sorusunun cevabıdır.",
+      "formula": "Wer kommt? – Der Lehrer. · Was kommt? – Der Bus.",
+      "noteTr": "Özne her zaman ilk sırada olmak zorunda değildir: Heute kommt der Bus."
+    },
+    {
+      "titleTr": "Nominativ biçimleri",
+      "explanationTr": "Belirli: der / die / das / die. Belirsiz: ein / eine / ein / –. Olumsuz: kein / keine / kein / keine.",
+      "formula": "der Mann · ein Mann · kein Mann",
+      "noteTr": "Akkusativ'de yalnız eril değişir (den / einen); bu yüzden özneyi doğru bulmak önemlidir."
+    },
+    {
+      "titleTr": "Yüklem adı",
+      "explanationTr": "sein, werden ve bleiben'den sonraki isim de Nominativ'dedir; öznenin kim/ne olduğunu söyler.",
+      "formula": "Das ist der Chef. · Er wird Arzt. · Er bleibt mein Freund.",
+      "noteTr": "Burada nesne yoktur; den kullanılmaz: Das ist der Chef (den Chef değil)."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Nominativ",
+      "head": [
+        "",
+        "Eril",
+        "Dişil",
+        "Nötr",
+        "Çoğul"
+      ],
+      "rows": [
+        [
+          "Belirli",
+          "der",
+          "die",
+          "das",
+          "die"
+        ],
+        [
+          "Belirsiz",
+          "ein",
+          "eine",
+          "ein",
+          "–"
+        ],
+        [
+          "Olumsuz",
+          "kein",
+          "keine",
+          "kein",
+          "keine"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Der Bus kommt.",
+      "tr": "Otobüs geliyor.",
+      "analysisTr": "Özne: der Bus."
+    },
+    {
+      "de": "Heute kommt der Bus spät.",
+      "tr": "Bugün otobüs geç geliyor.",
+      "analysisTr": "Özne fiilden sonra; yine Nominativ."
+    },
+    {
+      "de": "Ein Mann wartet vor der Tür.",
+      "tr": "Kapının önünde bir adam bekliyor.",
+      "analysisTr": "ein Mann: belirsiz Nominativ."
+    },
+    {
+      "de": "Das ist der Chef.",
+      "tr": "Bu şef.",
+      "analysisTr": "sein + Nominativ."
+    },
+    {
+      "de": "Er wird Arzt.",
+      "tr": "O doktor olacak.",
+      "analysisTr": "werden + Nominativ (artikelsiz meslek)."
+    },
+    {
+      "de": "Wer ist das? – Das ist mein Nachbar.",
+      "tr": "Bu kim? – Bu benim komşum.",
+      "analysisTr": "wer? → Nominativ."
+    },
+    {
+      "de": "Was liegt auf dem Tisch? – Das Buch.",
+      "tr": "Masanın üstünde ne var? – Kitap.",
+      "analysisTr": "was? → Nominativ."
+    },
+    {
+      "de": "Die Kinder sind in der Schule.",
+      "tr": "Çocuklar okulda.",
+      "analysisTr": "Çoğul özne."
+    },
+    {
+      "de": "Kein Zug fährt heute.",
+      "tr": "Bugün hiç tren gitmiyor.",
+      "analysisTr": "kein: olumsuz Nominativ."
+    },
+    {
+      "de": "Mein Bruder bleibt mein bester Freund.",
+      "tr": "Kardeşim en iyi arkadaşım olarak kalıyor.",
+      "analysisTr": "bleiben + Nominativ."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Nominativ / Akkusativ",
+      "items": [
+        {
+          "de": "Der Mann sieht den Hund.",
+          "tr": "Adam köpeği görüyor."
+        },
+        {
+          "de": "Den Mann sieht der Hund.",
+          "tr": "Adamı köpek görüyor."
+        }
+      ],
+      "explanationTr": "Sıra değil, artikel özneyi gösterir: der = özne."
+    },
+    {
+      "titleTr": "sein / haben",
+      "items": [
+        {
+          "de": "Das ist ein Garten.",
+          "tr": "Bu bir bahçe."
+        },
+        {
+          "de": "Wir haben einen Garten.",
+          "tr": "Bir bahçemiz var."
+        }
+      ],
+      "explanationTr": "sein'dan sonra Nominativ (ein); haben'den sonra Akkusativ (einen)."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Das ist den Chef.",
+      "correct": "Das ist der Chef.",
+      "explanationTr": "sein'dan sonra Nominativ."
+    },
+    {
+      "wrong": "Heute kommt den Bus.",
+      "correct": "Heute kommt der Bus.",
+      "explanationTr": "Bus öznedir: der."
+    },
+    {
+      "wrong": "Er wird einen Arzt.",
+      "correct": "Er wird Arzt.",
+      "explanationTr": "werden + Nominativ; meslek artikelsiz."
+    },
+    {
+      "wrong": "Wen ist das?",
+      "correct": "Wer ist das?",
+      "explanationTr": "Özne sorusu: wer."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Fiile 'kim/ne yapıyor?' diye sor: cevap öznedir, Nominativ'dir."
+    },
+    {
+      "type": "image",
+      "textTr": "sein bir eşittir işaretidir: Das = der Chef. İki tarafta da Nominativ."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A1-11-Q01",
+      "type": "multiple_choice",
+      "promptTr": "'Heute kommt der Bus spät.' Özne hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "der Bus"
+        },
+        {
+          "id": "b",
+          "text": "heute"
+        },
+        {
+          "id": "c",
+          "text": "spät"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Fiili çekimleyen öğe: der Bus."
+    },
+    {
+      "id": "A1-11-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das ist ___ Chef.",
+      "hintTr": "sein + eril",
+      "acceptedAnswers": [
+        "der"
+      ],
+      "explanationTr": "sein'dan sonra Nominativ.",
+      "wrongAnswerFeedbackTr": {
+        "den": "sein'dan sonra Nominativ: der."
+      }
+    },
+    {
+      "id": "A1-11-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Heute kommt ___ Zug spät.",
+      "hintTr": "der Zug · özne",
+      "acceptedAnswers": [
+        "der"
+      ],
+      "explanationTr": "Özne: Nominativ.",
+      "wrongAnswerFeedbackTr": {
+        "den": "Zug öznedir: der."
+      }
+    },
+    {
+      "id": "A1-11-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ ist das? – Meine Schwester.",
+      "hintTr": "kişi sorusu",
+      "acceptedAnswers": [
+        "Wer"
+      ],
+      "explanationTr": "Özne sorusu: wer.",
+      "wrongAnswerFeedbackTr": {
+        "Wen": "Özne sorusu wer'dir; wen Akkusativ'dir."
+      }
+    },
+    {
+      "id": "A1-11-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ Mann wartet vor der Tür.",
+      "hintTr": "belirsiz, eril",
+      "acceptedAnswers": [
+        "Ein"
+      ],
+      "explanationTr": "Belirsiz eril Nominativ: ein.",
+      "wrongAnswerFeedbackTr": {
+        "Einen": "Mann öznedir: ein."
+      }
+    },
+    {
+      "id": "A1-11-Q06",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er wird Arzt."
+        },
+        {
+          "id": "b",
+          "text": "Er wird einen Arzt."
+        },
+        {
+          "id": "c",
+          "text": "Er wird den Arzt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "werden + Nominativ; meslek artikelsiz."
+    },
+    {
+      "id": "A1-11-Q07",
+      "type": "multiple_choice",
+      "promptTr": "'Den Hund sieht der Mann.' Kim görüyor?",
+      "options": [
+        {
+          "id": "a",
+          "text": "der Mann"
+        },
+        {
+          "id": "b",
+          "text": "der Hund"
+        },
+        {
+          "id": "c",
+          "text": "belli değil"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "der = Nominativ = özne; den = nesne."
+    },
+    {
+      "id": "A1-11-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Bugün hiç tren gitmiyor.",
+      "tokens": [
+        "kein",
+        "Zug",
+        "fährt",
+        "heute"
+      ],
+      "acceptedAnswers": [
+        "Kein Zug fährt heute.",
+        "Heute fährt kein Zug."
+      ],
+      "explanationTr": "kein Zug: olumsuz Nominativ."
+    },
+    {
+      "id": "A1-11-Q09",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Das ist den Chef.",
+      "acceptedAnswers": [
+        "Das ist der Chef."
+      ],
+      "explanationTr": "sein + Nominativ."
+    },
+    {
+      "id": "A1-11-Q10",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Wen ist das?",
+      "acceptedAnswers": [
+        "Wer ist das?"
+      ],
+      "explanationTr": "Özne sorusu: wer."
+    },
+    {
+      "id": "A1-11-Q11",
+      "type": "transform",
+      "promptTr": "'Heute' ile başlat.",
+      "sourceDe": "Der Bus kommt heute spät.",
+      "acceptedAnswers": [
+        "Heute kommt der Bus spät."
+      ],
+      "explanationTr": "Özne fiilden sonra; artikel değişmez."
+    },
+    {
+      "id": "A1-11-Q12",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bu benim komşum.",
+      "acceptedAnswers": [
+        "Das ist mein Nachbar.",
+        "Das ist meine Nachbarin."
+      ],
+      "explanationTr": "sein + Nominativ."
+    },
+    {
+      "id": "A1-11-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Kapının önünde bir adam bekliyor.",
+      "acceptedAnswers": [
+        "Ein Mann wartet vor der Tür."
+      ],
+      "explanationTr": "ein Mann: Nominativ."
+    }
+  ],
+  "production": [
+    {
+      "id": "A1-11-P01",
+      "type": "writing",
+      "promptTr": "Bir aile fotoğrafını anlat: 'Das ist …' ile dört kişi, her birine bir cümle daha ekle.",
+      "sampleDe": "Das ist mein Vater. Er ist Busfahrer. Das ist meine Mutter. Sie ist Köchin. Das ist mein Bruder. Er wird Lehrer. Das sind meine Großeltern.",
+      "sampleTr": "Bu babam. Otobüs şoförü. Bu annem. Aşçı. Bu kardeşim. Öğretmen olacak. Bunlar büyükannem ve büyükbabam.",
+      "rubric": [
+        "Das ist + Nominativ",
+        "sein / werden + meslek",
+        "Çoğulda Das sind"
+      ]
+    },
+    {
+      "id": "A1-11-P02",
+      "type": "speaking",
+      "promptTr": "Sınıftaki birini tarif et, arkadaşın 'Wer ist das?' diye sorsun, sen cevap ver.",
+      "sampleDe": "Wer ist das? – Das ist Frau Klein. Sie ist unsere Lehrerin. Der Mann neben ihr ist ein neuer Student.",
+      "sampleTr": "Bu kim? – Bu Bayan Klein. Bizim öğretmenimiz. Yanındaki adam yeni bir öğrenci.",
+      "rubric": [
+        "wer? sorusu",
+        "Nominativ biçimleri",
+        "Doğal anlatım"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A1-11-R01",
+      "kind": "recall",
+      "frontTr": "Bu şef.",
+      "backDe": "Das ist der Chef."
+    },
+    {
+      "id": "A1-11-R02",
+      "kind": "recognition",
+      "frontTr": "Bugün otobüs geç geliyor.",
+      "backDe": "Heute kommt der Bus spät."
+    },
+    {
+      "id": "A1-11-R03",
+      "kind": "production",
+      "frontTr": "O doktor olacak.",
+      "backDe": "Er wird Arzt."
+    },
+    {
+      "id": "A1-11-R04",
+      "kind": "contrast",
+      "frontTr": "Bu bir bahçe. / Bir bahçemiz var.",
+      "backDe": "Das ist ein Garten. / Wir haben einen Garten."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Kasus: Nominativ — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}
