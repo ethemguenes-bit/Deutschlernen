@@ -479,6 +479,37 @@ a.btn{text-decoration:none}
 .lrow{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;padding:12px 14px;min-height:50px;background:var(--sheet);border:1px solid var(--line);border-radius:14px;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;text-align:left}
 .lrow svg{width:16px;height:16px;color:var(--ink-soft);flex:none;vertical-align:middle}
 .lrow:disabled{opacity:.55}
+/* Sınav hazırlık Aşama 3 (sinav3.js) */
+.a3step{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.a3step span{text-align:center;font-size:11px;font-weight:800;padding:6px 2px;border-radius:9px;background:var(--line);color:var(--ink-soft)}.a3step span.ok{background:var(--green-bg);color:var(--green)}.a3step span.cur{background:var(--accent);color:var(--accent-ink)}
+.a3sticky{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;border-radius:14px;background:var(--sheet);border:1px solid var(--line);font-weight:800}.a3sticky .tm{font-size:18px;color:var(--accent)}.a3sticky small{color:var(--ink-soft);font-weight:700}
+.a3part{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--sheet)}.a3part .e{font-size:22px}.a3part .t{flex:1}.a3part b{display:block;font-size:14.5px}.a3part small{font-size:12px;color:var(--ink-soft)}.a3part .d{font-weight:800;color:var(--ink-soft);font-size:13px}
+.a3rule{margin:0;padding:10px 12px;border-radius:12px;background:var(--accent-bg);font-size:12.5px;line-height:1.5}
+.a3task{display:flex;flex-direction:column;gap:6px;padding:14px;border:1.5px solid var(--line);border-radius:16px;background:var(--sheet)}.a3task.on{border-color:var(--accent);background:var(--accent-bg)}.a3task .h{display:flex;justify-content:space-between;font-weight:800}.a3task p{margin:0;font-size:14px;line-height:1.45;font-family:var(--f-sent)}.a3task ul{margin:0;padding-left:18px;font-size:13.5px;line-height:1.5}
+.a3ck{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--sheet);font-size:14px}.a3ck .b{width:24px;height:24px;border-radius:7px;display:grid;place-items:center;font-weight:800;flex:none;border:2px solid var(--line)}.a3ck.on .b{background:var(--green);border-color:var(--green);color:#fff}.a3ck .p{margin-left:auto;font-weight:800;color:var(--ink-soft);font-size:12.5px}
+.a3est{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;border-radius:14px;background:var(--green-bg);font-weight:800}.a3est big{font-size:24px;color:var(--green)}
+.a3rate{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.a3rate span{text-align:center;padding:9px 2px;border-radius:11px;border:1.5px solid var(--line);background:var(--sheet);font-size:12px;font-weight:700}.a3rate span.on{border-color:var(--accent);background:var(--accent-bg);color:var(--accent)}
+.a3rec{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:var(--red-bg);font-weight:700;font-size:13.5px}.a3rec .dot{width:12px;height:12px;border-radius:50%;background:var(--red)}.a3rec .r{margin-left:auto;color:var(--ink-soft)}
+.a3badge{display:flex;flex-direction:column;align-items:center;gap:2px;padding:18px;border-radius:20px;background:linear-gradient(135deg,var(--accent),color-mix(in srgb,var(--accent) 70%,#000));color:var(--accent-ink)}.a3badge big{font-size:44px;font-weight:800;line-height:1}.a3badge small{opacity:.85}
+.a3bar{display:flex;flex-direction:column;gap:5px;padding:12px 14px;border-radius:14px;background:var(--sheet);border:1px solid var(--line)}.a3bar .h{display:flex;justify-content:space-between;font-weight:800;font-size:14px}.a3bar .h span{color:var(--green)}.a3bar .h span.a2{color:var(--amber)}
+.a3bar .tr{position:relative;height:10px;border-radius:9px;background:var(--line)}.a3bar .tr i{position:absolute;left:0;top:0;bottom:0;border-radius:9px;background:var(--green)}.a3bar .tr i.a2{background:var(--amber)}.a3bar .tr b{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink)}.a3bar small{font-size:11.5px;color:var(--ink-soft)}
+.a3hist{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--sheet);font-size:13px}.a3hist b{padding:3px 8px;border-radius:7px;background:var(--green-bg);color:var(--green)}.a3hist b.a2{background:var(--amber-bg);color:var(--amber)}
+.a3sl{display:flex;flex-direction:column;gap:6px;padding:12px 14px;border-radius:14px;background:var(--sheet);border:1px solid var(--line)}.a3sl .h{display:flex;justify-content:space-between;font-weight:800;font-size:14px}.a3sl input{width:100%;accent-color:var(--accent)}
+.a3mod{display:flex;align-items:center;gap:10px;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:var(--sheet);font-size:14px}.a3mod .t{flex:1;font-weight:700}.a3mod .v{font-weight:800}.a3mod .ok{color:var(--green);font-weight:800}.a3mod .no{color:var(--red);font-weight:800}
+
+button.a3task{width:100%;font:inherit;color:var(--ink);text-align:left}button.a3ck{width:100%;font:inherit;color:var(--ink);text-align:left}
+.a3task .h{font-size:14px}.a3task .h span:last-child{color:var(--accent);font-size:12.5px}
+.a3ck .b{color:transparent}.a3ck.on .b{color:#fff}
+.a3est.a2{background:var(--amber-bg)}.a3est.a2 big{color:var(--amber)}.a3est.u{background:var(--red-bg)}.a3est.u big{color:var(--red)}.a3est big{font-size:20px}
+.a3rate button{text-align:center;padding:10px 2px;border-radius:11px;border:1.5px solid var(--line);background:var(--sheet);color:var(--ink);font:inherit;font-size:12.5px;font-weight:700}.a3rate button[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-bg);color:var(--accent)}
+.a3rec button{margin-left:auto;border:0;background:var(--sheet);color:var(--ink);font:inherit;font-weight:800;padding:6px 10px;border-radius:10px}.a3rec .dot{animation:a3p 1s ease-in-out infinite alternate}@keyframes a3p{from{opacity:.35}to{opacity:1}}
+.a3recrow{display:flex;flex-direction:column;gap:8px}.a3recrow audio{width:100%;height:40px}
+.a3badge.u{background:linear-gradient(135deg,#8a3a3a,#5a2424)}.a3bar .h span.u,.a3sl .h span.u{color:var(--red)}.a3bar .tr i.u{background:var(--red)}.a3sl .h span span{color:var(--green)}.a3sl .h .a2{color:var(--amber)}
+.a3hist{width:100%;font:inherit;color:var(--ink);text-align:left;gap:8px}.a3hist small{margin-left:auto;color:var(--ink-soft);font-size:11.5px;white-space:nowrap}.a3hist b.u{background:var(--red-bg);color:var(--red)}
+.a3brk{display:flex;flex-direction:column;align-items:center;gap:4px;padding:22px 16px;border-radius:20px;background:var(--sheet);border:1px solid var(--line);text-align:center}.a3brk .e{font-size:40px}.a3brk b{font-size:22px;font-family:var(--f-sent)}.a3brk small{color:var(--ink-soft);font-weight:700}.a3brk p{margin:8px 0 0;font-size:14px;line-height:1.5}
+.a3map{display:flex;flex-wrap:wrap;gap:6px}.a3map button{width:34px;height:34px;border-radius:10px;border:1.5px solid var(--line);background:var(--sheet);color:var(--ink-soft);font:inherit;font-size:12.5px;font-weight:800}.a3map button.ok{background:var(--green-bg);border-color:var(--green);color:var(--green)}.a3map button.cur{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.a3kw{padding:6px 10px;border-radius:999px;background:var(--accent-bg);color:var(--accent);font-weight:700;font-size:13px}
+.a3img{margin:0;display:flex;flex-direction:column;gap:4px}.a3img img{width:100%;border-radius:16px;display:block;aspect-ratio:3/2;object-fit:cover;background:var(--line)}.a3img figcaption{font-size:11px;color:var(--ink-soft)}
+.a3hint{font-size:12.5px;color:var(--ink-soft);align-self:center}
 /* Sınav hazırlık Aşama 2 (sinav2.js) */
 .a2wrap{display:flex;flex-direction:column;gap:12px}
 .a2info{margin:0;font-size:12.5px;line-height:1.45;color:var(--ink-soft)}
@@ -1070,6 +1101,8 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="bugun.js"></script>
 <script src="sinav2veri.js"></script>
 <script src="sinav2.js"></script>
+<script src="denemeveri.js"></script>
+<script src="sinav3.js"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5875,8 +5908,8 @@ function speak(text, slow) {
 }
 
 /* ---------- rendering ---------- */
-const TAB_PARENT = { bugun: 'study', dtzhoren: 'dtz', dtzlesen: 'dtz', dtzhq: 'dtzhoren', dtzlq: 'dtzlesen', dtzrueck: 'dtzsprech', dtzrueckq: 'dtzrueck', goethemein: 'goetheschreib', goethemeinq: 'goethemein', goethepraes: 'goethesprech', goethepraesq: 'goethepraes', goetherm: 'goethesprech', dtz: 'study', dtzschreib: 'dtz', dtzsprech: 'dtz', goethe: 'study', goetheschreib: 'goethe', goethesprech: 'goethe', gramer: 'study', sinavb2: 'study', sinavc1: 'study', besser: 'kelime', besserk: 'besser', bessert: 'besserk', bessers: 'besserk', onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', film: 'cumle', soru: 'study', sorut: 'soru', read: 'cumle', game: 'kelime' };
-const NAV_OF = { bugun: 'study', dtzhoren: 'study', dtzlesen: 'study', dtzhq: 'study', dtzlq: 'study', dtzrueck: 'study', dtzrueckq: 'study', goethemein: 'study', goethemeinq: 'study', goethepraes: 'study', goethepraesq: 'study', goetherm: 'study', dtz: 'study', dtzschreib: 'study', dtzsprech: 'study', goethe: 'study', goetheschreib: 'study', goethesprech: 'study', gramer: 'study', sinavb2: 'study', sinavc1: 'study', besser: 'study', besserk: 'study', bessert: 'study', bessers: 'study', onek: 'study', onekr: 'study', onekt: 'study', onekd: 'study', pol: 'study', polst: 'study', polc: 'study', polr: 'study', insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', film: 'study', soru: 'study', sorut: 'study', read: 'study', game: 'study', quiz: 'study' };
+const TAB_PARENT = { bugun: 'study', dtzdeneme: 'dtz', dtzdq: 'dtzdeneme', dtzdres: 'dtzdeneme', puanhesap: 'dtz', goetheschmod: 'goetheschreib', goetheschmodq: 'goetheschmod', dtzhoren: 'dtz', dtzlesen: 'dtz', dtzhq: 'dtzhoren', dtzlq: 'dtzlesen', dtzrueck: 'dtzsprech', dtzrueckq: 'dtzrueck', goethemein: 'goetheschreib', goethemeinq: 'goethemein', goethepraes: 'goethesprech', goethepraesq: 'goethepraes', goetherm: 'goethesprech', dtz: 'study', dtzschreib: 'dtz', dtzsprech: 'dtz', goethe: 'study', goetheschreib: 'goethe', goethesprech: 'goethe', gramer: 'study', sinavb2: 'study', sinavc1: 'study', besser: 'kelime', besserk: 'besser', bessert: 'besserk', bessers: 'besserk', onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', film: 'cumle', soru: 'study', sorut: 'soru', read: 'cumle', game: 'kelime' };
+const NAV_OF = { bugun: 'study', dtzdeneme: 'study', dtzdq: 'study', dtzdres: 'study', puanhesap: 'study', goetheschmod: 'study', goetheschmodq: 'study', dtzhoren: 'study', dtzlesen: 'study', dtzhq: 'study', dtzlq: 'study', dtzrueck: 'study', dtzrueckq: 'study', goethemein: 'study', goethemeinq: 'study', goethepraes: 'study', goethepraesq: 'study', goetherm: 'study', dtz: 'study', dtzschreib: 'study', dtzsprech: 'study', goethe: 'study', goetheschreib: 'study', goethesprech: 'study', gramer: 'study', sinavb2: 'study', sinavc1: 'study', besser: 'study', besserk: 'study', bessert: 'study', bessers: 'study', onek: 'study', onekr: 'study', onekt: 'study', onekd: 'study', pol: 'study', polst: 'study', polc: 'study', polr: 'study', insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', film: 'study', soru: 'study', sorut: 'study', read: 'study', game: 'study', quiz: 'study' };
 function renderHeader() {
   const hb = $('.hback'); if (hb) hb.hidden = !TAB_PARENT[tab];
   $('#hStreak').textContent = streak();
@@ -5915,6 +5948,12 @@ function render() {
   else if (tab === 'goethepraes') v.innerHTML = viewS2GPraes();
   else if (tab === 'goethepraesq') v.innerHTML = viewS2GPraesQ();
   else if (tab === 'goetherm') v.innerHTML = viewS2GRm();
+  else if (tab === 'dtzdeneme') v.innerHTML = viewS3Start();
+  else if (tab === 'dtzdq') v.innerHTML = viewS3Run();
+  else if (tab === 'dtzdres') { const s = s3St(); v.innerHTML = viewS3Res(s.view != null ? s.hist[s.view] : undefined); }
+  else if (tab === 'puanhesap') v.innerHTML = viewS3Calc();
+  else if (tab === 'goetheschmod') v.innerHTML = viewS3GSList();
+  else if (tab === 'goetheschmodq') v.innerHTML = viewS3GS();
   else if (tab === 'sinavb2') v.innerHTML = viewSinavFix('b2');
   else if (tab === 'sinavc1') v.innerHTML = viewSinavFix('c1');
   else if (tab === 'kelime') v.innerHTML = viewKelime();
@@ -6148,13 +6187,12 @@ function exCard([e, t, d, c, st, to]) {
 }
 const exRow = (e, t, to, sm = '') => { const [k, v] = (to || '').split(/:(.+)/); const inner = `<span class="e" aria-hidden="true">${e}</span><span class="l">${t}</span><small>${sm}</small>${to ? CHEV : ''}`;
   return !to ? `<div class="exrow off">${inner}</div>` : k === 'href' ? `<a class="exrow" href="${v}">${inner}</a>` : `<button class="exrow" data-${k}="${v}">${inner}</button>`; };
-const exMock = (t, sub, alt) => `<div class="exmock"><span class="e" aria-hidden="true">⏱️</span><div><b>${t}</b><small>${sub}</small></div><span class="extag soon">Aşama 3</span></div>${alt}`;
 function viewDtz() {
   return exHead('🇩🇪', 'var(--red-bg)', 'DTZ A2–B1', '<span lang="de">Deutsch-Test für Zuwanderer</span> · sonuç A2 ya da B1')
     + exTable([['🎧 Hören · 20 soru', '25 dk'], ['📰 Lesen · 25 soru', '45 dk'], ['✍️ Schreiben · 1 mektup (2 görevden 1)', '30 dk'], ['🗣️ Sprechen · iki kişi birlikte', '≈16 dk']])
     + `<div class="exskills">${[['🎧', 'Hören', 'Telefon mesajı, anons, konuşma, görüş · 2 set', 'exH', 'ok', 'go:dtzhoren'], ['📰', 'Lesen', 'Tabela, ilan, kısa metin, mektupta boşluk · 2 set', 'exL', 'ok', 'go:dtzlesen'],
       ['✍️', 'Schreiben', 'Mektuplar ve süreli mektup · 4 madde, kelime sınırı yok', 'exS', 'ok', 'go:dtzschreib'], ['🗣️', 'Sprechen', '1A–1B tanıtım · 2A–2B resim · 3 planlama', 'exP', 'ok', 'go:dtzsprech']].map(exCard).join('')}</div>`
-    + exMock('Deneme sınavı', 'Gerçek sürelerle, puan ve A2/B1 sonucu', exRow('📝', 'Şimdilik: kısa deneme (dinleme, okuma, yazma)', 'href:rehber.html#/sinav', 'Sınav modu'))
+    + `<div class="exlh">Deneme ve puan</div>` + exRow('⏱️', 'Deneme sınavı · 4 bölüm, gerçek süreler', 'go:dtzdeneme', '2 deneme') + exRow('🧮', 'Puan hesaplayıcı · A2 / B1', 'go:puanhesap')
     + `<p class="exnote">🏅 <b>B1 için:</b> Sprechen B1 olmalı; ayrıca Hören + Lesen ya da Schreiben bölümlerinden biri B1, kalan bölüm en az A2 olmalı. <span class="muted">B1 puanları: Hören + Lesen 33–45 / 45 · Schreiben 15–20 / 20 · Sprechen 75–100 / 100 (kaynak: g.a.s.t.)</span></p>`;
 }
 function viewDtzSchreib() {
@@ -6167,6 +6205,7 @@ function viewDtzSprech() {
     + `<div class="exlh" lang="de">Teil 1 · <span lang="tr">Kendini tanıt</span></div>` + exRow('🙋', '<span lang="de">1A · Sich vorstellen</span>', 'go:tanit', 'Kendimi tanıtıyorum') + exRow('❔', '<span lang="de">1B · Rückfragen</span>', 'go:dtzrueck', '5 konu')
     + `<div class="exlh" lang="de">Teil 2 · <span lang="tr">Resim ve deneyim</span></div>` + exRow('🖼️', '<span lang="de">2A · Bild und Erfahrungen</span>', 'href:rehber.html#/s/bild', 'Resimler') + exRow('❔', '<span lang="de">2B · Rückfragen</span>', 'go:dtzrueck', '5 konu')
     + `<div class="exlh" lang="de">Teil 3 · <span lang="tr">Birlikte planla</span></div>` + exRow('🤝', '<span lang="de">3 · Gemeinsam etwas planen</span>', 'href:rehber.html#/s/planen')
+    + `<div class="exlh">Deneme</div>` + exRow('⏱️', 'DTZ deneme sınavı · Sprechen dahil', 'go:dtzdeneme')
     + `<div class="exlh">Ek</div>` + exRow('💬', 'Alltagsdeutsch', 'href:rehber.html#/s/alltag') + exRow('🎭', 'Rol yapma (Sınav modu)', 'href:rehber.html#/sinav/rol');
 }
 function viewGoethe() {
@@ -6174,7 +6213,8 @@ function viewGoethe() {
     + exTable([['🎧 Hören · 4 bölüm', '40 dk'], ['📰 Lesen · 5 bölüm', '65 dk'], ['✍️ Schreiben · 3 görev', '60 dk'], ['🗣️ Sprechen · 3 görev (+15 dk hazırlık)', '≈15 dk']])
     + `<div class="exskills">${[['🎧', 'Hören', 'Kısa kayıt, sunum, diyalog, radyo', 'exH', 'soon'], ['📰', 'Lesen', 'Blog, gazete, ilan eşleştirme, görüşler, kurallar', 'exL', 'soon'],
       ['✍️', 'Schreiben', 'E-posta (≈80), görüş (≈80), resmî e-posta (≈40)', 'exS', 'ok', 'go:goetheschreib'], ['🗣️', 'Sprechen', 'Planen · Präsentation · Rückmeldung', 'exP', 'ok', 'go:goethesprech']].map(exCard).join('')}</div>`
-    + exMock('Modül denemesi', 'Her modül ayrı, 60/100 sınırı', '');
+    + `<div class="exlh">Deneme ve puan</div>` + exRow('✍️', 'Schreiben modül denemesi · 3 görev', 'go:goetheschmod', '60 dk') + exRow('🧮', 'Puan hesaplayıcı · 4 modül', 'go:puanhesap', '60/100')
+    + `<p class="a2info">Hören ve Lesen modül denemeleri, bu bölümler yazıldığında eklenecek.</p>`;
 }
 function viewGoetheSchreib() {
   return exHead('✍️', 'color-mix(in srgb,#d9622b 14%,var(--sheet))', 'Goethe B1 · Schreiben', '60 dk · 3 görev')
@@ -6182,7 +6222,7 @@ function viewGoetheSchreib() {
     + exRow('1️⃣', 'Kişisel e-posta · ≈80 kelime · 20 dk', 'href:rehber.html#/s/briefe', 'Örnekler')
     + exRow('2️⃣', 'Görüş yazısı (forum) · ≈80 kelime · 25 dk', 'go:goethemein', '8 konu')
     + exRow('3️⃣', 'Resmî e-posta · ≈40 kelime · 15 dk', 'href:rehber.html#/s/briefe', 'Örnekler')
-    + `<div class="exlh">Pratik</div>` + exRow('⏱️', 'Süreli mektup yaz ve kontrol et', 'href:rehber.html#/sinav');
+    + `<div class="exlh">Pratik</div>` + exRow('⏱️', 'Modül denemesi · 3 görev arka arkaya', 'go:goetheschmod', '60 dk') + exRow('📝', 'Süreli mektup yaz ve kontrol et', 'href:rehber.html#/sinav');
 }
 function viewGoetheSprech() {
   return exHead('🗣️', 'color-mix(in srgb,#7a3fb8 14%,var(--sheet))', 'Goethe B1 · Sprechen', '≈15 dk · 15 dk hazırlık · iki kişi birlikte')
@@ -7733,6 +7773,7 @@ document.addEventListener('click', e => {
   if (onekHandle(t, t.dataset.act)) return;
   if (hkHandle(t, t.dataset.act)) return;
   if (besHandle(t, t.dataset.act)) return;
+  if (s3Handle(t, t.dataset.act)) return;
   if (s2Handle(t, t.dataset.act)) return;
   if (t.dataset.gde || t.dataset.gtr) { gameTap(t); return; }
   if (t.classList.contains('w')) { showWord(t); return; }
