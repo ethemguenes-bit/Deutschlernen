@@ -155,8 +155,8 @@ def frame(t, src):
     if i in OV: OV[i](dr, t)                                           # bölüm grafikleri
     # bölüm başlığı
     a = ap(t, SCN[i][0] + (0.15 if i else 3.0), 0.5); al = int(255 * a); dx = -30 * (1 - a)
-    dr.text((64 + dx, 96), f'BÖLÜM {SCN[i][1]}', font=MS('Bold', 28), fill=GOLD + (al,)); dr.line([(64 + dx, 140), (64 + dx + 90 * a, 140)], fill=GOLD + (al,), width=3)
-    dr.text((64 + dx, 158), SCN[i][2], font=PF('Bold', 60), fill=WHITE + (al,))
+    dr.text((64 + dx, 100), SCN[i][2], font=PF('Bold', 60), fill=WHITE + (al,))
+    dr.line([(64 + dx, 186), (64 + dx + 90 * a, 186)], fill=GOLD + (al,), width=3)
     # konuşmacı
     hd = head(src, n).resize((HS, HS), Image.LANCZOS)
     sh = Image.new('L', (W, H), 0); ImageDraw.Draw(sh).ellipse([HX + 8, HY + 14, HX + HS + 2 * RING + 8, HY + HS + 2 * RING + 14], fill=150)
