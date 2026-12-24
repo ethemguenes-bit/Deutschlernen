@@ -36,7 +36,7 @@ ok(Object.values(D.eski).every(id => B[id]) && Object.keys(D.eski).length >= 124
 
 // Aşama 4: tamamlanan seviyelerde her müfredat konusu en az 30 soru (banka + tam ders alıştırması)
 const say = g => Object.values(B).filter(e => e.gk === g).length + ((D.gk[g] || {}).ders || 0);
-for (const lv of ['A1', 'A2']) for (const t of K.topics.filter(t => t.lv === lv)) ok(say(t.id) >= 30, t.id + ' en az 30 soru (' + say(t.id) + ')');
+for (const lv of ['A1', 'A2', 'B1']) for (const t of K.topics.filter(t => t.lv === lv)) ok(say(t.id) >= 30, t.id + ' en az 30 soru (' + say(t.id) + ')');
 ok(Object.values(B).filter(e => e.gk.startsWith('A1-') && e.zor && e.acik).length >= 475, 'A1 partisi bankada');
 
 // 4) Modüller soru metni tutmuyor, bankaya bağlı
