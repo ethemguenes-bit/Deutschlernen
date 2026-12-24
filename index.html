@@ -1119,25 +1119,25 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js?v=93"></script>
-<script src="kilavuz.js?v=93"></script>
-<script src="insa.js?v=93"></script>
-<script src="poliglot.js?v=93"></script>
-<script src="onek.js?v=93"></script>
-<script src="hikaye.js?v=93"></script>
-<script src="hikayepilot.js?v=93"></script>
-<script src="gramerkatalog.js?v=93"></script>
-<script src="tekrar.js?v=93"></script>
-<script src="besser.js?v=93"></script>
-<script src="kelimeek.js?v=93"></script>
-<script src="ileri.js?v=93"></script>
-<script src="film.js?v=93"></script>
-<script src="sorular.js?v=93"></script>
-<script src="bugun.js?v=93"></script>
-<script src="sinav2veri.js?v=93"></script>
-<script src="sinav2.js?v=93"></script>
-<script src="denemeveri.js?v=93"></script>
-<script src="sinav3.js?v=93"></script>
+<script src="blocks.js?v=94"></script>
+<script src="kilavuz.js?v=94"></script>
+<script src="insa.js?v=94"></script>
+<script src="poliglot.js?v=94"></script>
+<script src="onek.js?v=94"></script>
+<script src="hikaye.js?v=94"></script>
+<script src="hikayepilot.js?v=94"></script>
+<script src="gramerkatalog.js?v=94"></script>
+<script src="tekrar.js?v=94"></script>
+<script src="besser.js?v=94"></script>
+<script src="kelimeek.js?v=94"></script>
+<script src="ileri.js?v=94"></script>
+<script src="film.js?v=94"></script>
+<script src="sorular.js?v=94"></script>
+<script src="bugun.js?v=94"></script>
+<script src="sinav2veri.js?v=94"></script>
+<script src="sinav2.js?v=94"></script>
+<script src="denemeveri.js?v=94"></script>
+<script src="sinav3.js?v=94"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5659,7 +5659,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v93';
+const APP_VER = 'v94';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -5726,7 +5726,7 @@ function viewGkTopic(t) {
   const lessons = t.ders.map(id => LESSONS.find(l => l.id === id)).filter(Boolean);
   return `<div class="row"><button class="iconbtn" data-act="gkback" aria-label="Konu listesine dön">${ICON.back}</button><span class="chip">${t.lv}</span><span class="chip">${t.id}</span>${gkBadge(t)}</div>
     <div><h3 class="stitle" lang="de">${esc(t.de)}</h3><p class="muted" style="margin:0">${esc(t.tr)}</p></div>
-    ${t.tam ? (gkNeedL() ? gkLessonHtml(t, gkLes(t.id)) : `<section class="sheet gk-sec">${gkLoadErr ? `<p>Ders dosyası yüklenemedi. İnternet bağlantını kontrol edip yeniden dene.</p><button class="btn" data-act="gkretry">Yeniden dene</button>` : '<p class="muted">Ders yükleniyor…</p>'}</section>`) : `<section class="sheet gk-ex"><p class="de" lang="de">${esc(t.exDe)}</p><p class="tr">${esc(t.exTr)}</p>${canSpeak() ? `<button class="hk-say" data-say="${esc(t.exDe)}">🔊 Dinle</button>` : ''}</section>
+    ${t.tam ? (gkNeedL(t.lv) ? gkLessonHtml(t, gkLes(t.id)) : `<section class="sheet gk-sec">${gkLoadErr[t.lv] ? `<p>Ders dosyası yüklenemedi. İnternet bağlantını kontrol edip yeniden dene.</p><button class="btn" data-act="gkretry">Yeniden dene</button>` : '<p class="muted">Ders yükleniyor…</p>'}</section>`) : `<section class="sheet gk-ex"><p class="de" lang="de">${esc(t.exDe)}</p><p class="tr">${esc(t.exTr)}</p>${canSpeak() ? `<button class="hk-say" data-say="${esc(t.exDe)}">🔊 Dinle</button>` : ''}</section>
     <section class="sheet gk-sec"><h4>Bu konuda neler var?</h4><p>${esc(t.sub)}</p></section>`}
     ${lessons.length || t.rehber.length ? `<section class="sheet gk-sec"><h4>${t.tam ? 'Ek kaynaklar' : 'Çalış'}</h4>
       ${lessons.map(l => { const st = lessonStat(l.id), other = (GK_OF_LESSON[l.id] || []).filter(x => x !== t.id);
@@ -5739,16 +5739,18 @@ function viewGkTopic(t) {
     ${after.length ? `<section class="gk-sec"><h4>Bu konudan sonra</h4><div class="gk-pres">${chips(after.slice(0, 8))}</div></section>` : ''}
     <p class="muted small">Seviye ataması Satzheft'in önerisidir; resmî bir GER/BAMF ataması değildir.</p>${hataBtn('gramer', t.id, t.de)}`;
 }
-/* ---------- Tam gramer dersleri (gramerdersler.js; kaynak gramer-katalog/dersler/*.json) ----------
-   Dosya ilk açılan tam derste yüklenir (önbellekte, çevrimdışı çalışır). İlerleme: S.gkd[konuId] = { r: {soruId: 0|1}, done, best, at, p: {görevId: metin} }.
+/* ---------- Tam gramer dersleri (gramerdersler_<seviye>.js; kaynak gramer-katalog/dersler/*.json) ----------
+   Her seviyenin dersleri ayrı dosyadadır; dosya o seviyeden ilk tam ders açılınca yüklenir (önbellekte, çevrimdışı çalışır).
+   İlerleme: S.gkd[konuId] = { r: {soruId: 0|1}, done, best, at, p: {görevId: metin} }.
    Cevap denetimi: NFC, boşluk ve sondaki noktalama normalleştirilir. Büyük/küçük harf, ä/ae, ß/ss ve virgül farkı
    gramer hatası sayılmaz ama ayrı yazım geribildirimi verilir. Açık uçlu görevler (rewrite, production) otomatik puanlanmaz. */
-let gkPr = null, gkLoading = false, gkLoadErr = false;
+let gkPr = null;
+const gkLoaded = {}, gkLoadingLv = {}, gkLoadErr = {}; // seviye başına; hata olunca "Yeniden dene"ye kadar tekrar denenmez
 const gkLes = id => (window.GRAMER_DERSLER || {})[id] || null;
-function gkNeedL() {
-  if (window.GRAMER_DERSLER) return true;
-  if (!gkLoading) { gkLoading = true; gkLoadErr = false; const s = document.createElement('script'); s.src = 'gramerdersler.js?v=' + APP_VER.slice(1);
-    s.onload = () => { gkLoading = false; render(); }; s.onerror = () => { gkLoading = false; gkLoadErr = true; s.remove(); render(); }; document.head.appendChild(s); }
+function gkNeedL(lv) {
+  if (gkLoaded[lv]) return true;
+  if (!gkLoadingLv[lv] && !gkLoadErr[lv]) { gkLoadingLv[lv] = true; const s = document.createElement('script'); s.src = 'gramerdersler_' + lv.toLowerCase() + '.js?v=' + APP_VER.slice(1);
+    s.onload = () => { gkLoadingLv[lv] = false; gkLoaded[lv] = true; render(); }; s.onerror = () => { gkLoadingLv[lv] = false; gkLoadErr[lv] = true; s.remove(); render(); }; document.head.appendChild(s); }
   return false;
 }
 const gkSt = id => { S.gkd = S.gkd || {}; return S.gkd[id] = S.gkd[id] || { r: {} }; };
@@ -5860,7 +5862,7 @@ function gkHandle(t, a) {
   if (a === 'gktr') { S.settings.gkTr = !gkTrOn(); save(); render(); return true; }
   if (a === 'gkcards' && gkTopic) { const L = gkLes(gkTopic); const r = addSentences(L.review.map(x => [x.frontTr, x.backDe]), 'Gramer tekrar'); toast(r.added ? `${r.added} kart cümle ezberine eklendi` : 'Kartlar zaten cümle ezberinde'); render(); return true; }
   if (a === 'gkcardgo' && gkTopic) { const L = gkLes(gkTopic), want = new Set(L.review.map(x => x.backDe.toLowerCase())); startPractice(allSentences().filter(s => want.has(s.de.trim().toLowerCase())).map(s => s.id), gkTopic + ' tekrar kartları'); return true; }
-  if (a === 'gkretry') { gkLoadErr = false; render(); return true; }
+  if (a === 'gkretry') { for (const k in gkLoadErr) delete gkLoadErr[k]; render(); return true; }
   return false;
 }
 function viewLesson() {

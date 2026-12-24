@@ -1,5 +1,5 @@
 // gramer-katalog/MUFREDAT_TR.md (müfredat tabloları) + eslestirme.json → gramerkatalog.js
-// gramer-katalog/dersler/*.json (tam dersler, Aşama 2 pilotları) → gramerdersler.js
+// gramer-katalog/dersler/*.json (tam dersler) → gramerdersler_<seviye>.js
 // Çalıştırma: node tools/gramer_katalog_build.js
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..'), DIR = path.join(ROOT, 'gramer-katalog');
@@ -61,8 +61,16 @@ const out = { v: 1, src: 'Satzheft Grammatik Master Curriculum 1.0 (24.12.2026)'
   rehber: Object.fromEntries(Object.entries(map.rehber).map(([k, v]) => [k, v.baslik])), topics };
 const js = `// OTOMATİK ÜRETİLDİ: node tools/gramer_katalog_build.js — kaynak gramer-katalog/MUFREDAT_TR.md + eslestirme.json\nwindow.GRAMER_KATALOG = ${JSON.stringify(out)};\n`;
 fs.writeFileSync(path.join(ROOT, 'gramerkatalog.js'), js);
-const ljs = `// OTOMATİK ÜRETİLDİ: node tools/gramer_katalog_build.js — kaynak gramer-katalog/dersler/*.json\nwindow.GRAMER_DERSLER = ${JSON.stringify(lessons)};\n`;
-fs.writeFileSync(path.join(ROOT, 'gramerdersler.js'), ljs);
-console.log('gramerdersler.js', Object.keys(lessons).length, 'ders', Math.round(ljs.length / 1024) + ' KB');
+// Tam dersler seviye başına ayrı dosyada: gramerdersler_a1.js … gramerdersler_c2.js. Uygulama yalnız açılan seviyenin dosyasını yükler.
+const LVS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+for (const f of fs.readdirSync(ROOT).filter(f => /^gramerdersler(_[a-c][12])?\.js$/.test(f))) fs.unlinkSync(path.join(ROOT, f));
+for (const lv of LVS) {
+  const part = Object.fromEntries(Object.entries(lessons).filter(([id]) => id.startsWith(lv + '-')));
+  if (!Object.keys(part).length) continue;
+  const f = 'gramerdersler_' + lv.toLowerCase() + '.js';
+  const ljs = `// OTOMATİK ÜRETİLDİ: node tools/gramer_katalog_build.js — kaynak gramer-katalog/dersler/${lv}-*.json\nwindow.GRAMER_DERSLER = Object.assign(window.GRAMER_DERSLER || {}, ${JSON.stringify(part)});\n`;
+  fs.writeFileSync(path.join(ROOT, f), ljs);
+  console.log(f, Object.keys(part).length, 'ders', Math.round(ljs.length / 1024) + ' KB');
+}
 const st = {}; for (const t of topics) { st[t.lv] = st[t.lv] || { draft: 0, planned: 0 }; st[t.lv][t.status]++; }
 console.log('gramerkatalog.js', topics.length, 'konu', Math.round(js.length / 1024) + ' KB', JSON.stringify(st));

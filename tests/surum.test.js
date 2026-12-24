@@ -16,6 +16,9 @@ for (const [f, html] of [['index.html', idx], ['rehber.html', reh]]) {
     ok(shell.includes('./' + src.split('?')[0]), `${f}: ${src} sw.js SHELL listesinde olmalı`);
   }
 }
-ok(idx.includes("s.src = 'gramerdersler.js?v=' + APP_VER.slice(1);") && shell.includes('./gramerdersler.js'), 'gramerdersler.js sürüm numarasıyla yükleniyor');
+ok(idx.includes("s.src = 'gramerdersler_' + lv.toLowerCase() + '.js?v=' + APP_VER.slice(1);"), 'gramerdersler_<seviye>.js sürüm numarasıyla yükleniyor');
+ok(!shell.includes('gramerdersler'), 'seviye ders dosyaları SHELL listesinde değil (yalnız açılınca iner)');
+ok(!fs.existsSync(path.join(__dirname, '..', 'gramerdersler.js')), 'eski tek ders dosyası kaldırıldı');
+ok(sw.includes('carryLessons(c)'), 'SW kurulumda eski önbellekteki seviyeleri yeni sürüme taşıyor');
 ok(sw.includes('new Request(stampJs(u)'), 'SW önbelleğe aynı ?v= adresiyle alıyor');
 console.log(n + ' kontrol · Bütün testler geçti');
