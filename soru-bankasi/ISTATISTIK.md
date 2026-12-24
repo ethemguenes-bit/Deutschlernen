@@ -2,16 +2,16 @@
 
 Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
-- Bankadaki soru: **1666** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
+- Bankadaki soru: **1828** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
 - Tam gramer derslerindeki alıştırma: **1223** (ders dosyalarında; konu kimliğiyle dizinde)
-- Toplam: **2889**
+- Toplam: **3051**
 
 ## Seviyeye göre
 
 | Seviye | Banka | Ders alıştırması | Toplam |
 |---|---|---|---|
 | A1 | 475 | 364 | 839 |
-| A2 | 404 | 364 | 768 |
+| A2 | 566 | 364 | 930 |
 | B1 | 441 | 442 | 883 |
 | B2 | 335 | 26 | 361 |
 | C1 | 11 | 13 | 24 |
@@ -30,9 +30,9 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
 | Tip | Soru |
 |---|---|
-| çoktan seçmeli | 950 |
-| boşluk doldurma (yazarak) | 470 |
-| cümle kurma | 221 |
+| çoktan seçmeli | 1049 |
+| boşluk doldurma (yazarak) | 508 |
+| cümle kurma | 246 |
 | Türkçeden Almancaya çeviri | 25 |
 
 Tam ders alıştırmalarının tipleri: multiple_choice 226, gap_fill 415, word_order 105, error_correction 183, transform 162, translation 131, rewrite 1.
@@ -43,8 +43,8 @@ Zorluk otomatik atanır: çoktan seçmeli 1, boşluk ve cümle kurma 2, çeviri 
 
 | Zorluk | Soru |
 |---|---|
-| kolay | 772 |
-| orta | 711 |
+| kolay | 871 |
+| orta | 774 |
 | zor | 183 |
 
 ## Müfredat konusuna göre
@@ -83,32 +83,32 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | A1-28 | Perfekt: Einstieg | 17 | 13 | 30 | 0 |
 | A2-01 | Partizip II | 20 | 13 | 33 | 0 |
 | A2-02 | Perfekt mit haben und sein | 34 | 13 | 47 | 0 |
-| A2-03 | Präteritum von sein und haben | 15 | 13 | 28 | 2 |
-| A2-04 | Präteritum der Modalverben | 14 | 13 | 27 | 3 |
-| A2-05 | Untrennbare Verben | 13 | 13 | 26 | 4 |
-| A2-06 | Personalpronomen im Dativ | 13 | 13 | 26 | 4 |
-| A2-07 | Dativartikel und Dativ Plural | 1 | 13 | 14 | 16 |
-| A2-08 | Verben mit Akkusativ und Dativ | 12 | 13 | 25 | 5 |
-| A2-09 | Akkusativpräpositionen | 12 | 13 | 25 | 5 |
-| A2-10 | Dativpräpositionen | 14 | 13 | 27 | 3 |
+| A2-03 | Präteritum von sein und haben | 17 | 13 | 30 | 0 |
+| A2-04 | Präteritum der Modalverben | 17 | 13 | 30 | 0 |
+| A2-05 | Untrennbare Verben | 17 | 13 | 30 | 0 |
+| A2-06 | Personalpronomen im Dativ | 17 | 13 | 30 | 0 |
+| A2-07 | Dativartikel und Dativ Plural | 17 | 13 | 30 | 0 |
+| A2-08 | Verben mit Akkusativ und Dativ | 17 | 13 | 30 | 0 |
+| A2-09 | Akkusativpräpositionen | 17 | 13 | 30 | 0 |
+| A2-10 | Dativpräpositionen | 17 | 13 | 30 | 0 |
 | A2-11 | Wechselpräpositionen | 28 | 13 | 41 | 0 |
 | A2-12 | Temporale Präpositionen und Adverbien | 24 | 13 | 37 | 0 |
-| A2-13 | Reflexive Verben | 16 | 13 | 29 | 1 |
-| A2-14 | Verben mit Präpositionen: Einstieg | 0 | 13 | 13 | 17 |
+| A2-13 | Reflexive Verben | 17 | 13 | 30 | 0 |
+| A2-14 | Verben mit Präpositionen: Einstieg | 17 | 13 | 30 | 0 |
 | A2-15 | Adjektivdeklination: bestimmter Artikel | 25 | 13 | 38 | 0 |
-| A2-16 | Adjektivdeklination: unbestimmter Artikel | 4 | 13 | 17 | 13 |
-| A2-17 | Komparativ und Vergleiche | 15 | 13 | 28 | 2 |
-| A2-18 | Superlativ | 13 | 13 | 26 | 4 |
-| A2-19 | Demonstrativ- und Frageartikel | 12 | 13 | 25 | 5 |
-| A2-20 | Indefinitpronomen | 10 | 13 | 23 | 7 |
-| A2-21 | Nebensatz mit weil | 10 | 13 | 23 | 7 |
-| A2-22 | Nebensatz mit dass | 8 | 13 | 21 | 9 |
-| A2-23 | Nebensatz mit wenn | 3 | 13 | 16 | 14 |
-| A2-24 | Indirekte Fragen | 13 | 13 | 26 | 4 |
-| A2-25 | Konjunktiv II: höfliche Bitten | 14 | 13 | 27 | 3 |
+| A2-16 | Adjektivdeklination: unbestimmter Artikel | 17 | 13 | 30 | 0 |
+| A2-17 | Komparativ und Vergleiche | 17 | 13 | 30 | 0 |
+| A2-18 | Superlativ | 17 | 13 | 30 | 0 |
+| A2-19 | Demonstrativ- und Frageartikel | 17 | 13 | 30 | 0 |
+| A2-20 | Indefinitpronomen | 17 | 13 | 30 | 0 |
+| A2-21 | Nebensatz mit weil | 17 | 13 | 30 | 0 |
+| A2-22 | Nebensatz mit dass | 17 | 13 | 30 | 0 |
+| A2-23 | Nebensatz mit wenn | 17 | 13 | 30 | 0 |
+| A2-24 | Indirekte Fragen | 17 | 13 | 30 | 0 |
+| A2-25 | Konjunktiv II: höfliche Bitten | 17 | 13 | 30 | 0 |
 | A2-26 | Satzverbindungen: deshalb, dann, sondern | 18 | 13 | 31 | 0 |
-| A2-27 | Wortstellung im Mittelfeld: Grundlagen | 0 | 13 | 13 | 17 |
-| A2-28 | Infinitiv mit zu: häufige Wendungen | 0 | 13 | 13 | 17 |
+| A2-27 | Wortstellung im Mittelfeld: Grundlagen | 17 | 13 | 30 | 0 |
+| A2-28 | Infinitiv mit zu: häufige Wendungen | 17 | 13 | 30 | 0 |
 | B1-01 | Präteritum: weitere Verben | 19 | 13 | 32 | 0 |
 | B1-02 | Plusquamperfekt | 13 | 13 | 26 | 4 |
 | B1-03 | Futur I und Zukunft mit Präsens | 24 | 13 | 37 | 0 |
@@ -212,4 +212,4 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | C2-13 | Integrierte Grammatikproduktion | 0 | 0 | 0 | 30 |
 | C2-14 | Selbstkorrektur und begründete Sprachwahl | 0 | 0 | 0 | 30 |
 
-Hedefe (158 × 30 = 4740) kalan: **2040** soru.
+Hedefe (158 × 30 = 4740) kalan: **1878** soru.
