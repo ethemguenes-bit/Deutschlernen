@@ -38,30 +38,65 @@ function soruStat(list) { let n = 0, ok = 0, seen = 0; for (const k of list) for
 const soruYanlis = () => Object.keys(S.soru || {}).filter(id => SORU_TUM.has(id) && !S.soru[id].s);
 /* Müfredat konusundaki banka soruları (Gramer konu sayfasındaki "Bu konuda test") */
 const soruGk = gk => (SORU_DIZIN.gk[gk] || { sb: [] }).sb;
+const SB_GK = {}; for (const g in SORU_DIZIN.gk) for (const id of SORU_DIZIN.gk[g].sb) SB_GK[id] = g; // soru → müfredat konusu (banka yüklenmeden)
+
+/* ---------- Akıllı tekrar (Aşama 3) ----------
+   Ortak kayıt: Soru bankası, kısa ders testleri, hikâye mini alıştırmaları ve pilot boşluk soruları aynı soruyu
+   aynı kimlikle S.soru'ya yazar: { k: doğru, w: yanlış, s: son cevap 1/0, t: son gün, b: kutu, d: tekrar günü }.
+   Aralıklı tekrar: yanlış cevaplanan soru ertesi gün tekrara gelir; zamanı gelen tekrarda doğru cevaplandıkça
+   aralık 3 → 7 → 14 → 30 güne uzar, sonra öğrenildi sayılıp takvimden çıkar. Yeniden yanlış yapılırsa baştan başlar. */
+const SR_GUN = [1, 3, 7, 14, 30];
+const gunNo = (t = Date.now()) => Math.floor((t - new Date(t).getTimezoneOffset() * 60000) / 864e5); // yerel gün numarası
+function soruKaydet(id, ok) {
+  if (!S.soru) S.soru = {}; const s = S.soru[id] || (S.soru[id] = { k: 0, w: 0, s: 0 }), g = gunNo();
+  s[ok ? 'k' : 'w']++; s.s = ok ? 1 : 0; s.t = g;
+  if (!ok) { s.b = 0; s.d = g + SR_GUN[0]; }
+  else if (s.d && s.d <= g) { s.b = (s.b || 0) + 1; s.d = s.b < SR_GUN.length ? g + SR_GUN[s.b] : 0; } // zamanı gelmiş tekrar doğru: aralık uzar
+  return s;
+}
+/* Tekrar zamanı gelen sorular: önce en çok gecikenler */
+const soruTekrar = () => Object.keys(S.soru || {}).filter(id => SORU_TUM.has(id) && S.soru[id].d && S.soru[id].d <= gunNo()).sort((a, b) => S.soru[a].d - S.soru[b].d);
+const soruTakvim = () => Object.keys(S.soru || {}).filter(id => SORU_TUM.has(id) && S.soru[id].d).length;
+/* Konu durumu: banka cevapları + tam gramer dersi alıştırmaları (S.gkd) birlikte; son cevaba göre */
+function konuDurum() {
+  const m = {}, at = g => m[g] || (m[g] = { gk: g, n: 0, ok: 0, bw: 0, dw: 0 });
+  for (const [id, x] of Object.entries(S.soru || {})) { const g = SB_GK[id]; if (!g) continue; const o = at(g); o.n++; if (x.s) o.ok++; else o.bw++; }
+  for (const [g, d] of Object.entries(S.gkd || {})) for (const v of Object.values(d.r || {})) { const o = at(g); o.n++; if (v === 1) o.ok++; else o.dw++; }
+  return Object.values(m).map(o => ({ ...o, p: o.ok / o.n }));
+}
+/* Zayıf konu: en az 4 cevap ve başarı %70'in altında; en zayıf önce */
+const zayifKonular = () => konuDurum().filter(o => o.n >= 4 && o.p < 0.7).sort((a, b) => a.p - b.p || b.n - a.n);
+let soruZor = 0; // karışık testte zorluk: 0 hepsi, 1 kolay, 2 orta, 3 zor
 let soruLvl = '', soruT = null;
 const soruKonular = () => SORU_KONU.filter(k => k.lvl === soruLvl);
 
 function viewSoru() {
   if (!soruLvl) soruLvl = ['A1', 'A2', 'B1', 'B2'].includes(S.settings.level) ? S.settings.level : 'A1';
-  const all = soruStat(SORU_KONU), ks = soruKonular(), st = soruStat(ks), yan = soruYanlis().length;
+  const all = soruStat(SORU_KONU), ks = soruKonular(), st = soruStat(ks), yan = soruYanlis().length, tk = soruTekrar().length;
   return secHead('Soru bankası', `Gramer · ${SORU_KONU.length} konu, ${all.n} soru · ${all.ok} doğru`)
     + pills('data-sorulvl', ['A1', 'A2', 'B1', 'B2'].map(x => [x, x]), soruLvl)
     + `<section class="sheet stack" style="gap:10px"><div class="row" style="justify-content:space-between"><b>${soruLvl}</b><span class="muted small">${st.ok} / ${st.n} doğru</span></div><div class="meter" aria-hidden="true"><i style="width:${Math.round(100 * st.ok / (st.n || 1))}%"></i></div>
+      <div class="muted small">Karışık testte zorluk</div>${pills('data-soruzor', ['Hepsi', 'Kolay', 'Orta', 'Zor'].map((z, i) => [i, z]), soruZor)}
       <button class="btn primary wide" data-sorugo="mix">🎲 ${soruLvl} karışık test · 20 soru</button>
-      ${yan ? `<button class="btn wide" data-sorugo="wrong">↺ Yanlışlarım · ${yan} soru</button>` : ''}</section>`
+      <button class="btn wide" data-sorugo="mixall">🌐 Bütün seviyelerden karışık · 20 soru</button>
+      ${tk ? `<button class="btn wide" data-sorugo="tekrar">🔁 Tekrar zamanı gelenler · ${tk} soru</button>` : ''}
+      ${yan ? `<button class="btn wide" data-sorugo="wrong">↺ Yanlışlarım · ${yan} soru</button>` : ''}
+      <p class="muted small" style="margin:0">Zorluk soru tipine göre atanır: seçmeli kolay, yazma ve cümle kurma orta, B2'de bir basamak zor.</p></section>`
     + SORU_GRUP.map(g => { const l = ks.filter(k => k.g === g); return l.length ? `<div class="ssec">${esc(g)}</div><div class="lrows">${l.map(k => { const s = soruStat([k]); return `<button class="lrow" data-sorugo="${k.id}"><span><b lang="de">${esc(k.ad)}</b><br><span class="muted small">${esc(k.tr)}</span></span><span class="muted small" style="white-space:nowrap">${s.ok === s.n ? '✅' : `${s.ok} / ${s.n}`} ${CHEV}</span></button>`; }).join('')}</div>` : ''; }).join('');
 }
 function soruBasla(w) {
   if (!sbHazir()) { sbYukle().then(() => soruBasla(w), () => toast('Sorular yüklenemedi. İnternet bağlantını kontrol et.')); return; }
   let ids, ad, kural = '', ders = '';
-  if (w === 'mix') {
+  if (w === 'mix' || w === 'mixall') {
     // Az görülen ve yanlış yapılan sorular önce
     const p = id => { const s = soruSt(id); return !s ? 1 : s.s ? 2 : 0; };
-    const l = soruKonular().flatMap(k => k.ids); ids = shuffle(l).sort((a, b) => p(a) - p(b)).slice(0, 20); shuffle(ids); ad = soruLvl + ' karışık test';
+    const zf = id => !soruZor || (SORU_BANKASI[id] || {}).zor === soruZor, ZA = ['', ' · kolay', ' · orta', ' · zor'][soruZor];
+    const l = (w === 'mixall' ? SORU_KONU : soruKonular()).flatMap(k => k.ids).filter(zf); ids = shuffle(l).sort((a, b) => p(a) - p(b)).slice(0, 20); shuffle(ids); ad = (w === 'mixall' ? 'Bütün seviyeler' : soruLvl) + ' karışık test' + ZA;
   } else if (w === 'wrong') { ids = shuffle(soruYanlis()).slice(0, 20); ad = 'Yanlışlarım'; }
+  else if (w === 'tekrar') { ids = soruTekrar().slice(0, 20); ad = 'Tekrar zamanı gelenler'; }
   else if (w.startsWith('gk:')) { const g = GK_BY[w.slice(3)]; if (!g) return; ids = shuffle(soruGk(g.id).slice()).slice(0, 20); ad = g.id + ' · ' + g.de; kural = g.sub; }
   else { const k = SORU_KONU.find(x => x.id === w); if (!k) return; ids = shuffle(k.ids.slice()); ad = k.ad; kural = k.kural; ders = k.ders; }
-  if (!ids.length) { toast('Yanlış sorun kalmadı, tebrikler!'); tab = 'soru'; render(); return; }
+  if (!ids.length) { toast(w === 'tekrar' ? 'Bugün tekrar zamanı gelen soru yok.' : w === 'wrong' ? 'Yanlış sorun kalmadı, tebrikler!' : 'Bu seçimde soru yok.'); if (tab !== 'tekrarm') tab = 'soru'; render(); return; }
   sess = null; quiz = null;
   soruT = { w, ad, kural, ders, ids, i: 0, ok: 0, wrong: [] };
   soruHazir(); tab = 'sorut'; render(); $('#main').scrollTop = 0;
@@ -113,7 +148,7 @@ function soruCevap(v) {
   else if (q.t === 'yaz') { if (!v.trim()) return; T.txt = v; const r = soruYazKontrol(q, v); ok = r.ok; T.not = r.not; }
   else { if (T.built.length < T.opts.length) return; const u = soruNorm(T.built.map(i => T.opts[i]).join(' ')).toLowerCase(); ok = q.a.some(a => soruNorm(a).toLowerCase() === u); }
   T.done = true; T.dogru = ok; if (ok) T.ok++; else T.wrong.push(q.id);
-  if (!S.soru) S.soru = {}; const s = S.soru[q.id] || (S.soru[q.id] = { k: 0, w: 0, s: 0 }); s[ok ? 'k' : 'w']++; s.s = ok ? 1 : 0;
+  soruKaydet(q.id, ok);
   markAct(); save(); render();
   const b = $('#soruNext'); if (b) { b.focus({ preventScroll: true }); b.scrollIntoView({ block: 'nearest' }); }
 }
@@ -128,8 +163,9 @@ function viewSoruT() {
     const ki = SORU_KONU.findIndex(k => k.id === T.w), nx = ki < 0 ? null : SORU_KONU[ki + 1];
     return top + `<section class="sheet stack"><h3>${esc(T.ad)} · bitti</h3>
       <div class="today"><div class="${T.ok === n ? 'n-rev' : ''}"><strong>${T.ok} / ${n}</strong><span>doğru</span></div><div class="n-rev"><strong>%${Math.round(100 * T.ok / n)}</strong><span>başarı</span></div><div class="${T.wrong.length ? 'n-learn' : ''}"><strong>${T.wrong.length}</strong><span>yanlış</span></div></div>
+      ${T.wrong.length ? `<p class="muted small" style="margin:0">🔁 Yanlış yaptığın ${T.wrong.length} soru tekrar takvimine girdi: yarın yeniden sorulacak, doğru cevapladıkça aralık uzayacak (3, 7, 14, 30 gün).</p>` : ''}
       ${T.wrong.length ? `<div class="qwrong"><div class="lang">Tekrar bak</div>${T.wrong.map(id => `<div class="qwr"><b lang="de">${esc(soruDolu(m[id]))}</b><span>${esc(m[id].n)}</span></div>`).join('')}</div>` : '<p class="muted" style="margin:0">Hepsi doğru, tebrikler!</p>'}
-      ${T.wrong.length ? '<button class="btn primary wide" data-sorugo="wrong">Yanlışlarımı çöz</button>' : T.w !== 'mix' && T.w !== 'wrong' && nx ? `<button class="btn primary wide" data-sorugo="${nx.id}">Sıradaki: ${esc(nx.ad)}</button>` : ''}
+      ${T.wrong.length ? '<button class="btn primary wide" data-sorugo="wrong">Yanlışlarımı çöz</button>' : nx ? `<button class="btn primary wide" data-sorugo="${nx.id}">Sıradaki: ${esc(nx.ad)}</button>` : ''}
       <button class="btn wide" data-sorugo="${T.w}">Yeniden çöz</button>${dersBtn}<button class="btn wide" ${geri}>${gk ? 'Konuya dön' : 'Konulara dön'}</button></section>`;
   }
   const q = m[T.ids[T.i]], tek = T.w === q.k.id;
@@ -158,6 +194,7 @@ function viewSoruT() {
 function soruClick(t) {
   const d = t.dataset, T = soruT;
   if (d.sorulvl) { soruLvl = d.sorulvl; render(); return true; }
+  if (d.soruzor !== undefined) { soruZor = +d.soruzor; render(); return true; }
   if (d.sorugo) { soruBasla(d.sorugo); return true; }
   if (d.soruopt !== undefined) { soruCevap(+d.soruopt); return true; }
   if (d.soruadd !== undefined) { if (T && !T.done && !T.built.includes(+d.soruadd)) { T.built.push(+d.soruadd); render(); } return true; }

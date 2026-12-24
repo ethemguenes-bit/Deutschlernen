@@ -616,7 +616,8 @@ button.a3task{width:100%;font:inherit;color:var(--ink);text-align:left}button.a3
 .exlh{font-size:11.5px;font-weight:700;letter-spacing:.07em;color:var(--ink-soft);text-transform:uppercase;margin:4px 0 -6px}
 .exrow{display:flex;align-items:center;gap:10px;width:100%;padding:12px 14px;min-height:50px;border:1px solid var(--line);border-radius:14px;background:var(--sheet);color:var(--ink);font:inherit;font-size:14.5px;font-weight:600;text-align:left;text-decoration:none}
 .exrow .e{font-size:18px;flex:none}.exrow .l{flex:1;min-width:0}.exrow small{color:var(--ink-soft);font-size:12px;font-weight:600;text-align:right}.exrow svg{width:16px;height:16px;color:var(--ink-soft);flex:none}
-.exrow.off{opacity:.62}.exrow.off small{color:var(--amber);font-weight:700}
+.exrow.off{opacity:.62}
+.exrow.done .l{color:var(--ink-soft);font-weight:500}.exrow.off small{color:var(--amber);font-weight:700}
 .exseg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--line);padding:4px;border-radius:12px}.exseg button{border:0;border-radius:9px;padding:8px 4px;background:none;color:var(--ink-soft);font:inherit;font-size:13.5px;font-weight:700}.exseg button[aria-pressed="true"]{background:var(--sheet);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
 .exchips{display:flex;flex-wrap:wrap;gap:8px}.exchips button{border:1px solid var(--line);border-radius:999px;padding:8px 12px;background:var(--sheet);color:var(--ink);font:inherit;font-size:13.5px;font-weight:600}
 /* Yeni arayüz: kenar menüsü (telefonda ☰ çekmece, geniş ekranda sabit), ana sayfa hero, hedef kartı, hızlı erişim */
@@ -1125,26 +1126,26 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js?v=97"></script>
-<script src="kilavuz.js?v=97"></script>
-<script src="insa.js?v=97"></script>
-<script src="poliglot.js?v=97"></script>
-<script src="onek.js?v=97"></script>
-<script src="hikaye.js?v=97"></script>
-<script src="hikayepilot.js?v=97"></script>
-<script src="gramerkatalog.js?v=97"></script>
-<script src="tekrar.js?v=97"></script>
-<script src="besser.js?v=97"></script>
-<script src="kelimeek.js?v=97"></script>
-<script src="ileri.js?v=97"></script>
-<script src="film.js?v=97"></script>
-<script src="sorudizin.js?v=97"></script>
-<script src="sorular.js?v=97"></script>
-<script src="bugun.js?v=97"></script>
-<script src="sinav2veri.js?v=97"></script>
-<script src="sinav2.js?v=97"></script>
-<script src="denemeveri.js?v=97"></script>
-<script src="sinav3.js?v=97"></script>
+<script src="blocks.js?v=98"></script>
+<script src="kilavuz.js?v=98"></script>
+<script src="insa.js?v=98"></script>
+<script src="poliglot.js?v=98"></script>
+<script src="onek.js?v=98"></script>
+<script src="hikaye.js?v=98"></script>
+<script src="hikayepilot.js?v=98"></script>
+<script src="gramerkatalog.js?v=98"></script>
+<script src="tekrar.js?v=98"></script>
+<script src="besser.js?v=98"></script>
+<script src="kelimeek.js?v=98"></script>
+<script src="ileri.js?v=98"></script>
+<script src="film.js?v=98"></script>
+<script src="sorudizin.js?v=98"></script>
+<script src="sorular.js?v=98"></script>
+<script src="bugun.js?v=98"></script>
+<script src="sinav2veri.js?v=98"></script>
+<script src="sinav2.js?v=98"></script>
+<script src="denemeveri.js?v=98"></script>
+<script src="sinav3.js?v=98"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5249,7 +5250,7 @@ function hkHandle(t, a) {
   if (t.dataset.hkspk !== undefined) { (reader.spk = reader.spk || new Set()).add(+t.dataset.hkspk); render(); return true; }
   if (t.dataset.hkgans !== undefined) {
     const g = reader.g, q = sbHazir() && hkGram(hkOf(st).g).q[g.i]; if (!q || g.ans != null) return true;
-    g.ans = +t.dataset.hkgans; if (q.opts[g.ans] === q.a) g.ok++; render(); return true;
+    g.ans = +t.dataset.hkgans; if (q.opts[g.ans] === q.a) g.ok++; soruKaydet(hkOf(st).g.q[g.i], q.opts[g.ans] === q.a); save(); render(); return true; // ortak soru kaydı ve tekrar takvimi
   }
   if (t.dataset.hkadd !== undefined) {
     const w = hkOf(st).kw[+t.dataset.hkadd]; if (!w) return true;
@@ -5646,7 +5647,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v97';
+const APP_VER = 'v98';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -6460,6 +6461,7 @@ function uiHandle(t, a) {
   if (t.dataset.href) { sideClose(); if (/^rehber/.test(t.dataset.href)) rememberReturn(); location.replace(t.dataset.href); return true; }
   if (!a) return false;
   if (a === 'sbretry') { sbHata = false; render(); return true; }
+  if (a === 'sorutekrar') { soruBasla('tekrar'); return true; }
   if (a === 'side') { document.body.classList.contains('sopen') ? sideClose() : sideOpen(); return true; }
   if (a === 'sideclose') { sideClose(); return true; }
   if (a === 'remind') { openRemind(); return true; }
@@ -6610,16 +6612,39 @@ function viewKonus() {
     + H('B2') + R('🎤', 'Sunumlar', 'b2praes') + R('🛠️', 'Problem çözme', 'b2problem') + R('⚖️', 'Tartışmalar', 'b2disk')
     + H('C1') + R('🎤', 'Sunumlar', 'c1praes') + R('💭', 'Alıntılar ve görüşler', 'c1zitate');
 }
+/* Kişisel günlük plan: tekrar zamanı gelenler → en zayıf konu → sıradaki yeni konu → kart tekrarı → hikâye.
+   Plan cevaplardan ve Bugün çalış ayarından (seviye, dakika) her açılışta yeniden hesaplanır. */
+function kisiselPlan() {
+  const pl = bgPlan(), tk = soruTekrar().length, zk = zayifKonular()[0], bl = bgLeft(), nx = hkNextStory();
+  const yeni = GK.topics.find(t => t.lv === pl.lvl && gkAvail(t) && !gkDone(t));
+  const L = [];
+  L.push({ e: '🔁', ad: tk ? `Tekrar zamanı gelen ${Math.min(tk, 20)} soru` : 'Bugün tekrar zamanı gelen soru yok', ok: !tk, at: tk ? 'data-sorugo="tekrar"' : '' });
+  if (zk) L.push({ e: '🎯', ad: `Zayıf konu: ${zk.gk} · ${GK_BY[zk.gk] ? GK_BY[zk.gk].de : ''} (%${Math.round(100 * zk.p)})`, at: `data-gk="${zk.gk}"` });
+  if (yeni) L.push({ e: '📚', ad: `Yeni konu: ${yeni.id} · ${yeni.de}`, at: `data-gk="${yeni.id}"` });
+  L.push({ e: '📅', ad: bl ? `Bugün çalış · ${bl} kart` : 'Bugün çalış tamam', ok: !bl, at: 'data-act="bgstart"' });
+  if (nx && pl.min >= 15) L.push({ e: '📖', ad: `Hikâye: ${nx.title}`, at: 'data-act="shikaye"' });
+  return { pl, L };
+}
 function viewTekrarM() {
-  const st = sectionStats().kelime, bl = bgLeft(), bd = besDue().length, pd = polDueList().length, yan = soruYanlis().length;
+  const st = sectionStats().kelime, bd = besDue().length, pd = polDueList().length, yan = soruYanlis().length, tk = soruTekrar().length, tv = soruTakvim();
+  const { pl, L } = kisiselPlan(), zk = zayifKonular().slice(0, 5), kd = konuDurum().filter(o => o.n >= 4);
+  const row = x => `<button class="exrow${x.ok ? ' done' : ''}" ${x.at || 'disabled'}><span class="e" aria-hidden="true">${x.ok ? '✅' : x.e}</span><span class="l"${x.de ? ' lang="de"' : ''}>${esc(x.ad)}</span><small></small>${x.at ? CHEV : ''}</button>`;
   return exHead('🔁', 'var(--accent-bg)', 'Akıllı tekrar', 'Unutmak üzere olduklarını zamanında tekrar et')
-    + `<div class="exlh">Bugün bekleyenler</div>`
-    + exRow('📅', 'Bugün çalış · cümle ve kelime tekrarı', 'act:bgstart', bl ? bl + ' kart' : 'tamam')
+    + `<div class="exlh">Bugünkü planın · ${esc(pl.lvl)} · ${pl.min} dk</div>` + L.map(row).join('')
+    + `<p class="exnote">Plan cevaplarına ve <b>Bugün çalış</b> ayarına (seviye, günlük dakika) göre her gün yeniden hazırlanır. Seviyeyi ve süreyi Ayarlar › Çalışma'dan ya da Bugün çalış ekranından değiştirebilirsin.</p>`
+    + `<div class="exlh">Gramer soruları</div>`
+    + exRow('🔁', 'Tekrar zamanı gelenler', tk ? 'act:sorutekrar' : '', tk ? tk + ' soru' : 'bugün yok')
+    + exRow('❓', 'Yanlışlarım · son cevabı yanlış olanlar', yan ? 'act:soruwrong' : '', yan ? yan + ' soru' : 'yanlış yok')
+    + `<p class="exnote">Soru bankası, kısa ders testleri ve hikâye alıştırmalarındaki cevaplar tek kayıtta toplanır. Yanlış cevaplanan soru ertesi gün tekrara gelir; zamanında doğru cevapladıkça aralık 3, 7, 14 ve 30 güne uzar, sonra öğrenildi sayılır. Şu an takvimde ${tv} soru var.</p>`
+    + `<div class="exlh">Zayıf konuların</div>`
+    + (zk.length ? zk.map(o => { const t = GK_BY[o.gk]; return `<button class="exrow" data-gk="${o.gk}"><span class="e" aria-hidden="true">🎯</span><span class="l"><span lang="de">${esc(t ? t.de : o.gk)}</span><br><span class="muted small">${o.gk} · ${o.ok}/${o.n} doğru${o.dw ? ` · derste ${o.dw} yanlış alıştırma` : ''}</span></span><small>%${Math.round(100 * o.p)}</small>${CHEV}</button>`; }).join('')
+      : `<p class="exnote">${kd.length ? 'Şu an zayıf konun yok: en az 4 cevap verdiğin konuların hepsinde başarın %70 ya da üstünde.' : 'Henüz yeterli cevap yok. Bir konuda en az 4 soru çözünce başarı oranı burada görünür.'}</p>`)
+    + (zk.length ? `<p class="exnote">Zayıf konu: en az 4 cevap ve başarı %70'in altında (son cevaplara göre). Soru bankası ile tam gramer derslerinin alıştırmaları birlikte sayılır.</p>` : '')
+    + `<div class="exlh">Diğer tekrarlar</div>`
     + exRow('⭐', 'Kelime kartlarım', 'href:rehber.html#/karten/' + (st.cards ? 'start/mine' : ''), st.due ? st.due + ' tekrar' : st.cards ? st.cards + ' kart' : '')
     + exRow('🌍', 'Poliglot cümleleri', 'go:pol', pd ? pd + ' tekrar' : '')
     + exRow('✍️', 'Daha iyi söyle', 'go:besser', bd ? bd + ' tekrar' : '')
-    + exRow('❓', 'Soru bankası · yanlışlarım', yan ? 'act:soruwrong' : '', yan ? yan + ' soru' : 'yanlış yok')
-    + `<p class="exnote">Her bölüm kendi tekrar takvimini tutuyor. Bütün bölümlerdeki yanlışları tek listede toplayan ortak tekrar, zayıf konu analizi ve kişisel çalışma planı sonraki aşamada eklenecek.</p>`;
+    + `<p class="exnote">Kelime kartları, Poliglot ve Daha iyi söyle kendi tekrar takvimlerini tutar. Wegweiser sayfalarındaki mini testler henüz ortak kayda yazılmıyor.</p>`;
 }
 function viewGoetheH() {
   return exHead('🎓', 'var(--accent-bg)', 'Goethe-Zertifikat', 'B1 · B2 · C1 hazırlığı')
@@ -8240,7 +8265,7 @@ document.addEventListener('click', e => {
   else if (a === 'moretopics') { homeTopicsAll = !homeTopicsAll; render(); }
   else if (a === 'lback') { lesson = null; render(); $('#main').scrollTop = 0; }
   else if (a === 'lretry') { lesson.ans = {}; lesson.checked = false; render(); }
-  else if (a === 'lcheck') { if (!sbHazir()) return; markAct(); const L = curLesson(); lesson.checked = true; const sc = lessonQuiz(L).reduce((n, q, i) => n + (lesson.ans[i] === q.a ? 1 : 0), 0); S.lessons = S.lessons || {}; S.lessons[L.id] = { score: sc, total: L.quiz.length, at: Date.now() }; save(); render(); }
+  else if (a === 'lcheck') { if (!sbHazir()) return; markAct(); const L = curLesson(); lesson.checked = true; const LQ = lessonQuiz(L), sc = LQ.reduce((n, q, i) => n + (lesson.ans[i] === q.a ? 1 : 0), 0); LQ.forEach((q, i) => soruKaydet(q.id, lesson.ans[i] === q.a)); S.lessons = S.lessons || {}; S.lessons[L.id] = { score: sc, total: L.quiz.length, at: Date.now() }; save(); render(); }
   else if (a === 'lpractice') { const L = curLesson(); startPractice(lessonSentences(L).ids, 'Gramer: ' + L.title); }
   else if (a === 'sback') { stopStory(); hideWord(); reader = null; render(); $('#main').scrollTop = 0; }
   else if (a === 'sstop') stopStory();
@@ -8279,7 +8304,7 @@ document.addEventListener('submit', e => {
     if (!v.trim()) { toast(it.k === 'tr' ? 'Önce kendi çevirini yaz' : 'Boşluğa gelen sözcüğü yaz'); return; }
     it.txt = v;
     if (it.k === 'tr') it.ans = true;
-    else { it.ans = it.acc.some(a => hkNorm(a) === hkNorm(v)); if (it.ans) { if (!it.re) Q.ok++; } else { Q.items.push({ ...it, ans: null, txt: '', re: true }); if (!it.re) Q.wrong.push(it.id); } }
+    else { it.ans = it.acc.some(a => hkNorm(a) === hkNorm(v)); if (it.sb && !it.re) { soruKaydet(it.sb, it.ans); save(); } if (it.ans) { if (!it.re) Q.ok++; } else { Q.items.push({ ...it, ans: null, txt: '', re: true }); if (!it.re) Q.wrong.push(it.id); } }
     render(); return;
   }
   if (e.target.id === 'hsearch') { const q = $('#hq').value.trim(); location.replace('rehber.html#/suche' + (q ? '/' + encodeURIComponent(q) : '')); return; }
