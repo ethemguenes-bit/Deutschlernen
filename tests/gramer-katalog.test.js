@@ -3,11 +3,12 @@
 // Not: Bu test yapıyı denetler; Almanca içeriğin dilbilgisel doğruluğunu tek başına kanıtlamaz.
 const fs = require('fs'), path = require('path'), vm = require('vm'), cp = require('child_process'), assert = require('assert');
 const ROOT = path.join(__dirname, '..'), FILE = path.join(ROOT, 'gramerkatalog.js');
-const LFILE = path.join(ROOT, 'gramerdersler.js');
-const before = fs.readFileSync(FILE, 'utf8'), lbefore = fs.readFileSync(LFILE, 'utf8');
+const LFILES = () => fs.readdirSync(ROOT).filter(f => /^gramerdersler.*\.js$/.test(f)).sort();
+const lsnap = () => LFILES().map(f => f + '\n' + fs.readFileSync(path.join(ROOT, f), 'utf8')).join('\n');
+const before = fs.readFileSync(FILE, 'utf8'), lbefore = lsnap();
 cp.execFileSync('node', [path.join(ROOT, 'tools', 'gramer_katalog_build.js')]);
 assert.strictEqual(fs.readFileSync(FILE, 'utf8'), before, 'gramerkatalog.js güncel değil: node tools/gramer_katalog_build.js çalıştır');
-assert.strictEqual(fs.readFileSync(LFILE, 'utf8'), lbefore, 'gramerdersler.js güncel değil: node tools/gramer_katalog_build.js çalıştır');
+assert.strictEqual(lsnap(), lbefore, 'gramerdersler_<seviye>.js güncel değil: node tools/gramer_katalog_build.js çalıştır');
 const ctx = { window: {} }; vm.runInNewContext(before, ctx); const K = ctx.window.GRAMER_KATALOG, T = K.topics;
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
 const LV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], WANT = { A1: 28, A2: 28, B1: 34, B2: 29, C1: 25, C2: 14 };
