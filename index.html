@@ -237,6 +237,7 @@ nav.tabs .inner{display:grid;grid-template-columns:repeat(4,1fr)}
 .hk-note{margin:0;font-size:12.5px;color:var(--ink-soft);line-height:1.45}
 .hk-src,.hk-mn,.hk-spk{display:flex;flex-direction:column;gap:6px;font-size:13.5px;overflow-wrap:anywhere}.hk-src h4,.hk-mn h4,.hk-spk h4{margin:0;font-size:14px}.hk-src p,.hk-mn p,.hk-spk p{margin:0}
 .hk-spi{border-top:1px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:5px;align-items:flex-start}.hk-spx{font-family:var(--f-sent);font-size:16px;background:var(--green-bg);border-radius:10px;padding:8px 10px}
+.lvnote{margin:0 0 -4px}
 .hk-fin{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}.hk-fin p{margin:0}.hk-big{font-size:40px;line-height:1.1}
 .hk-row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .hk-wl{display:flex;flex-direction:column;gap:7px}
@@ -4466,7 +4467,7 @@ function wordStat(id) { return (S.words || {})[id] || null; }
 function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 // Weighted random pick: words you got wrong (and words never seen) come up more often.
 function pickWords(n) {
-  const pool = WORDS.filter(w => inLevel(w.deck)).map(w => {
+  const pool = WORDS.filter(w => inLevelOf(WORDS, w.deck)).map(w => {
     const s = wordStat(w.id); const wr = s ? s.w : 0, ok = s ? s.k : 0;
     const weight = 1 + 4 * wr / (wr + ok + 1) + (s ? 0 : 0.8);
     return { w, key: Math.pow(Math.random(), 1 / weight) };
@@ -5187,7 +5188,7 @@ function viewStories() {
       <div class="hk-sticky"><div class="hk-tabs" role="tablist">${tabs.map(([k, l, ok]) => `<button role="tab" data-hktab="${k}" aria-selected="${tb === k}">${l}${ok ? '<small> ✓</small>' : ''}</button>`).join('')}</div><div class="hk-gl" id="hkgl" role="status" hidden></div></div>
       ${body}${hataBtn('hikaye', st.id, st.title)}`;
   }
-  const list = STORIES.filter(s => inLevel(s.deck) && (!hkFavOnly || (storyStat(s.id) || {}).fav) && (!hkNewOnly || s.pilot));
+  const list = STORIES.filter(s => inLevelOf(STORIES, s.deck) && (!hkFavOnly || (storyStat(s.id) || {}).fav) && (!hkNewOnly || s.pilot));
   const readN = STORIES.filter(s => storyStat(s.id) && storyStat(s.id).read).length;
   return `<div><h3>Hikayeler</h3><p class="muted small">Her hikaye 4 adımda çalışılır: oku ve dinle → sınav → kelimeler → gramer. ${readN} / ${STORIES.length} okundu.</p></div>
     ${levelButtons(STORIES)}
@@ -5632,7 +5633,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v86';
+const APP_VER = 'v87';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -5654,7 +5655,7 @@ function startPractice(ids, label) {
   sess.cur = pickNext(); render(); $('#main').scrollTop = 0;
 }
 function viewGrammar() {
-  const list = LESSONS.filter(l => inLevel(l.deck));
+  const list = LESSONS.filter(l => inLevelOf(LESSONS, l.deck));
   const done = LESSONS.filter(l => lessonStat(l.id)).length;
   return `<div><h3>Gramer</h3><p class="muted small">Kısa dersler: kural, görsel özet, örnekler ve mini test. ${done} / ${LESSONS.length} ders tamamlandı.</p></div>
     <button class="lrow" data-tab="soru"><span>❓ <b>Soru bankası</b> · ${SORU_KONU.length} konu, ${soruStat(SORU_KONU).n} soru</span>${CHEV}</button>
@@ -5785,6 +5786,10 @@ function deckNames() {
 }
 function levelOfDeck(deck) { const m = /^(A1|A2|B1|B2|C1|C2)\b/i.exec(deck || ''); return m ? m[1].toUpperCase() : 'mine'; }
 function inLevel(deck) { const l = S.settings.level || 'all'; return l === 'all' || levelOfDeck(deck) === l; }
+/* Seviye seçimi bütün uygulamada ortaktır. Bir listede seçili seviyeden hiç öğe yoksa (ör. B2 seçili, gramer dersleri A1–B1)
+   o liste boş kalmasın: bütün seviyeler gösterilir, "Tümü" seçili görünür. Ortak ayar değişmez. */
+function lvOf(items) { const l = S.settings.level || 'all'; return l === 'all' || (items || []).some(x => levelOfDeck(x.deck) === l) ? l : 'all'; }
+function inLevelOf(items, deck) { const l = lvOf(items); return l === 'all' || levelOfDeck(deck) === l; }
 function deckOn(deck) { return !(S.settings.skipDecks || []).includes(deck); }
 function activeDeck(deck) { const tp = S.settings.topic; return inLevel(deck) && deckOn(deck) && (!tp || deck === tp); }
 const LEVEL_LABEL = { all: 'Tümü', A1: 'A1', A2: 'A2', B1: 'B1', B2: 'B2', C1: 'C1', C2: 'C2', mine: 'Benim' };
@@ -5792,8 +5797,8 @@ function levelButtons(items) {
   const per = { all: 0 };
   for (const s of (items || allSentences())) { const l = levelOfDeck(s.deck); per[l] = (per[l] || 0) + 1; per.all++; }
   const order = ['all', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'mine'].filter(l => l === 'all' || per[l]);
-  const cur = S.settings.level || 'all';
-  return `<div class="seg" role="group" aria-label="Seviye" style="grid-template-columns:repeat(${order.length},1fr)">${order.map(l => `<button data-level="${l}" aria-pressed="${cur === l}">${LEVEL_LABEL[l]}<br><span class="small muted">${per[l]}</span></button>`).join('')}</div>`;
+  const want = S.settings.level || 'all', cur = items ? lvOf(items) : want;
+  return `${cur !== want ? `<p class="muted small lvnote" role="status">${LEVEL_LABEL[want] || want} için burada içerik yok; bütün seviyeler gösteriliyor.</p>` : ''}<div class="seg" role="group" aria-label="Seviye" style="grid-template-columns:repeat(${order.length},1fr)">${order.map(l => `<button data-level="${l}" aria-pressed="${cur === l}">${LEVEL_LABEL[l]}<br><span class="small muted">${per[l]}</span></button>`).join('')}</div>`;
 }
 function findSentence(id) { return allSentences().find(s => s.id === id) || (typeof LESSON_EX !== 'undefined' ? LESSON_EX.get(id) : undefined); }
 
