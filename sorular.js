@@ -69,11 +69,16 @@ const zayifKonular = () => konuDurum().filter(o => o.n >= 4 && o.p < 0.7).sort((
 let soruZor = 0; // karışık testte zorluk: 0 hepsi, 1 kolay, 2 orta, 3 zor
 let soruLvl = '', soruT = null;
 const soruKonular = () => SORU_KONU.filter(k => k.lvl === soruLvl);
+/* Alt konusu olmayan sorular (Aşama 4'te eklenenlerin bir kısmı) müfredat konusu üzerinden çıkar */
+const SORU_ALTLI = new Set(SORU_KONU.flatMap(k => k.ids));
+const soruGkKonu = lv => new Set(SORU_DIZIN.konular.filter(k => k.lv === lv).flatMap(k => [k.gk, ...k.gk2])); // o seviyedeki alt konuların kapsadığı müfredat konuları
+const soruGkSerbest = lv => Object.keys(SORU_DIZIN.gk).filter(g => g.startsWith(lv + '-')).map(g => ({ g, ids: soruGk(g).filter(id => !SORU_ALTLI.has(id)) })).filter(x => x.ids.length);
+const soruSeviye = lv => [...(lv ? SORU_KONU.filter(k => k.lvl === lv) : SORU_KONU).flatMap(k => k.ids), ...(lv ? soruGkSerbest(lv) : ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].flatMap(soruGkSerbest)).flatMap(x => x.ids)];
 
 function viewSoru() {
   if (!soruLvl) soruLvl = ['A1', 'A2', 'B1', 'B2'].includes(S.settings.level) ? S.settings.level : 'A1';
   const all = soruStat(SORU_KONU), ks = soruKonular(), st = soruStat(ks), yan = soruYanlis().length, tk = soruTekrar().length;
-  return secHead('Soru bankası', `Gramer · ${SORU_KONU.length} konu, ${all.n} soru · ${all.ok} doğru`)
+  return secHead('Soru bankası', `Gramer · ${SORU_KONU.length} konu, ${SORU_TUM.size} soru · ${all.ok} doğru`)
     + pills('data-sorulvl', ['A1', 'A2', 'B1', 'B2'].map(x => [x, x]), soruLvl)
     + `<section class="sheet stack" style="gap:10px"><div class="row" style="justify-content:space-between"><b>${soruLvl}</b><span class="muted small">${st.ok} / ${st.n} doğru</span></div><div class="meter" aria-hidden="true"><i style="width:${Math.round(100 * st.ok / (st.n || 1))}%"></i></div>
       <div class="muted small">Karışık testte zorluk</div>${pills('data-soruzor', ['Hepsi', 'Kolay', 'Orta', 'Zor'].map((z, i) => [i, z]), soruZor)}
@@ -82,6 +87,7 @@ function viewSoru() {
       ${tk ? `<button class="btn wide" data-sorugo="tekrar">🔁 Tekrar zamanı gelenler · ${tk} soru</button>` : ''}
       ${yan ? `<button class="btn wide" data-sorugo="wrong">↺ Yanlışlarım · ${yan} soru</button>` : ''}
       <p class="muted small" style="margin:0">Zorluk soru tipine göre atanır: seçmeli kolay, yazma ve cümle kurma orta, B2'de bir basamak zor.</p></section>`
+    + (s => s.length ? `<div class="ssec">Diğer müfredat konuları</div><div class="lrows">${s.map(({ g }) => { const ids = soruGk(g); let ok = 0; for (const id of ids) if ((soruSt(id) || {}).s) ok++; const t = typeof GK_BY !== 'undefined' && GK_BY[g]; return `<button class="lrow" data-sorugo="gk:${g}"><span><b lang="de">${esc(t ? t.de : g)}</b><br><span class="muted small">${g}${t ? ' · ' + esc(t.tr) : ''}</span></span><span class="muted small" style="white-space:nowrap">${ok} / ${ids.length} ${CHEV}</span></button>`; }).join('')}</div>` : '')((c => soruGkSerbest(soruLvl).filter(x => !c.has(x.g)))(soruGkKonu(soruLvl)))
     + SORU_GRUP.map(g => { const l = ks.filter(k => k.g === g); return l.length ? `<div class="ssec">${esc(g)}</div><div class="lrows">${l.map(k => { const s = soruStat([k]); return `<button class="lrow" data-sorugo="${k.id}"><span><b lang="de">${esc(k.ad)}</b><br><span class="muted small">${esc(k.tr)}</span></span><span class="muted small" style="white-space:nowrap">${s.ok === s.n ? '✅' : `${s.ok} / ${s.n}`} ${CHEV}</span></button>`; }).join('')}</div>` : ''; }).join('');
 }
 function soruBasla(w) {
@@ -91,7 +97,7 @@ function soruBasla(w) {
     // Az görülen ve yanlış yapılan sorular önce
     const p = id => { const s = soruSt(id); return !s ? 1 : s.s ? 2 : 0; };
     const zf = id => !soruZor || (SORU_BANKASI[id] || {}).zor === soruZor, ZA = ['', ' · kolay', ' · orta', ' · zor'][soruZor];
-    const l = (w === 'mixall' ? SORU_KONU : soruKonular()).flatMap(k => k.ids).filter(zf); ids = shuffle(l).sort((a, b) => p(a) - p(b)).slice(0, 20); shuffle(ids); ad = (w === 'mixall' ? 'Bütün seviyeler' : soruLvl) + ' karışık test' + ZA;
+    const l = soruSeviye(w === 'mixall' ? '' : soruLvl).filter(zf); ids = shuffle(l).sort((a, b) => p(a) - p(b)).slice(0, 20); shuffle(ids); ad = (w === 'mixall' ? 'Bütün seviyeler' : soruLvl) + ' karışık test' + ZA;
   } else if (w === 'wrong') { ids = shuffle(soruYanlis()).slice(0, 20); ad = 'Yanlışlarım'; }
   else if (w === 'tekrar') { ids = soruTekrar().slice(0, 20); ad = 'Tekrar zamanı gelenler'; }
   else if (w.startsWith('gk:')) { const g = GK_BY[w.slice(3)]; if (!g) return; ids = shuffle(soruGk(g.id).slice()).slice(0, 20); ad = g.id + ' · ' + g.de; kural = g.sub; }
