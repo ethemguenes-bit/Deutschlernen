@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "id": "B2-11",
+  "level": "B2",
+  "order": 11,
+  "titleDe": "Nebensatz mit Ersatzinfinitiv",
+  "titleTr": "İkame mastarda yan cümle sırası",
+  "category": "clause",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": ["B2-10", "A2-22"],
+  "relatedTopicIds": ["A2-21", "B1-01", "B1-17"],
+  "subtopics": ["Ersatzinfinitiv", "hat arbeiten müssen", "yan cümlede yardımcı fiilin öne geçmesi", "lassen", "hätte … sollen"],
+  "objectivesTr": [
+    "Modal fiillerin başka bir fiille Perfekt'inde ikame mastarı (Ersatzinfinitiv) tanır: hat arbeiten müssen.",
+    "Yan cümlede çekimli yardımcı fiili (hat, habe, hatte, hätte) iki mastarlık fiil kümesinin önüne koyar.",
+    "lassen ile aynı dizimi uygular; modal fiil tek başına kullanıldığında Partizip II (gemusst, gewollt) seçer."
+  ],
+  "rules": [
+    {
+      "titleTr": "Ersatzinfinitiv",
+      "explanationTr": "Modal fiil (können, müssen, dürfen, sollen, wollen, mögen) başka bir fiille birlikte Perfekt'te kullanılırsa Partizip II (gemusst) yerine mastar biçimi (müssen) gelir. Buna ikame mastarı denir.",
+      "formula": "haben + … + Infinitiv + Modalverb (Infinitiv): Ich habe arbeiten müssen.",
+      "noteTr": "Modal fiil tek başınaysa normal Partizip II kullanılır: Ich habe das nicht gewollt."
+    },
+    {
+      "titleTr": "Yan cümlede istisna",
+      "explanationTr": "Yan cümlede çekimli fiil normalde en sondadır. Ersatzinfinitiv'li yapıda ise çekimli yardımcı fiil iki mastarın önüne geçer.",
+      "formula": "…, dass/weil + Subjekt + … + hat/habe/hatte + Infinitiv + Modalverb.",
+      "noteTr": "Konuşma dilinde bölgesel olarak '…, dass er arbeiten müssen hat' de duyulabilir; standart yazıda yardımcı fiil öne alınır."
+    },
+    {
+      "titleTr": "lassen ve Konjunktiv II geçmiş",
+      "explanationTr": "lassen de başka bir fiille Ersatzinfinitiv alır: Ich habe mein Fahrrad reparieren lassen → …, dass ich mein Fahrrad habe reparieren lassen. Konjunktiv II geçmişte de aynı dizim geçerlidir: …, dass du früher hättest kommen sollen.",
+      "formula": "…, dass + … + habe/hätte + Infinitiv + lassen/Modalverb.",
+      "noteTr": "sehen, hören, helfen ile hem Ersatzinfinitiv hem Partizip II görülür (Ich habe ihn kommen sehen / gesehen); bu derste modal fiiller ve lassen hedeflenir."
+    },
+    {
+      "titleTr": "Pratik seçenek: Präteritum",
+      "explanationTr": "Modal fiillerde geçmiş zaman için Präteritum çok yaygındır ve yan cümlede istisna gerektirmez: …, weil ich arbeiten musste. Hem Perfekt hem Präteritum doğrudur; bağlama göre seçilir.",
+      "formula": "…, weil ich arbeiten musste. = …, weil ich habe arbeiten müssen.",
+      "noteTr": "Sınav ve resmî metinlerde her iki yapıyı da tanıman beklenir."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Ana cümle ve yan cümle",
+      "head": ["Zaman", "Ana cümle", "Yan cümle"],
+      "rows": [
+        ["Präsens", "Er muss arbeiten.", "…, dass er arbeiten muss."],
+        ["Präteritum", "Er musste arbeiten.", "…, dass er arbeiten musste."],
+        ["Perfekt", "Er hat arbeiten müssen.", "…, dass er hat arbeiten müssen."],
+        ["Plusquamperfekt", "Er hatte arbeiten müssen.", "…, dass er hatte arbeiten müssen."],
+        ["Konjunktiv II geçmiş", "Er hätte arbeiten müssen.", "…, dass er hätte arbeiten müssen."],
+        ["lassen", "Er hat das Auto reparieren lassen.", "…, dass er das Auto hat reparieren lassen."]
+      ],
+      "noteTr": "Yalnız iki mastarın yan yana geldiği satırlarda yardımcı fiil öne geçer."
+    }
+  ],
+  "examples": [
+    {"de": "Er sagt, dass er gestern hat arbeiten müssen.", "tr": "Dün çalışmak zorunda kaldığını söylüyor.", "analysisTr": "hat, arbeiten müssen kümesinin önünde."},
+    {"de": "Ich bin zu spät gekommen, weil ich auf den Bus habe warten müssen.", "tr": "Otobüsü beklemek zorunda kaldığım için geç geldim.", "analysisTr": "habe + warten müssen."},
+    {"de": "Sie erzählt, dass sie den Vertrag nicht hat unterschreiben wollen.", "tr": "Sözleşmeyi imzalamak istemediğini anlatıyor.", "analysisTr": "nicht, yardımcı fiilden önce; hat + unterschreiben wollen."},
+    {"de": "Weißt du, ob er die Prüfung hat wiederholen dürfen?", "tr": "Sınavı tekrarlamasına izin verildi mi, biliyor musun?", "analysisTr": "ob-yan cümlesinde de aynı kural."},
+    {"de": "Ich habe mein Fahrrad reparieren lassen.", "tr": "Bisikletimi tamir ettirdim.", "analysisTr": "Ana cümlede lassen'in ikame mastarı."},
+    {"de": "Es ist gut, dass du dein Fahrrad hast reparieren lassen.", "tr": "Bisikletini tamir ettirmen iyi olmuş.", "analysisTr": "Yan cümlede hast öne geçiyor."},
+    {"de": "Als ich ankam, war klar, dass er schon hatte gehen müssen.", "tr": "Vardığımda onun çoktan gitmek zorunda kaldığı belliydi.", "analysisTr": "Plusquamperfekt: hatte + gehen müssen."},
+    {"de": "Es tut mir leid, dass ich dich nicht habe anrufen können.", "tr": "Seni arayamadığım için üzgünüm.", "analysisTr": "habe + anrufen können."},
+    {"de": "Der Chef meint, dass wir das Projekt früher hätten abschließen sollen.", "tr": "Şef, projeyi daha erken bitirmemiz gerektiğini düşünüyor.", "analysisTr": "Konjunktiv II geçmiş: hätten + abschließen sollen."},
+    {"de": "Ich weiß nicht, warum er das gewollt hat.", "tr": "Bunu neden istediğini bilmiyorum.", "analysisTr": "Modal tek başına: Partizip II gewollt, normal sıra (hat sonda)."},
+    {"de": "Weil er arbeiten musste, konnte er nicht kommen.", "tr": "Çalışmak zorunda olduğu için gelemedi.", "analysisTr": "Präteritum: istisna yok, musste sonda."}
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Modal + fiil / modal tek başına",
+      "items": [{"de": "…, weil ich habe arbeiten müssen.", "tr": "…, çalışmak zorunda kaldığım için."}, {"de": "…, weil ich es gemusst habe.", "tr": "…, zorunda kaldığım için."}],
+      "explanationTr": "İkinci bir fiil varsa Ersatzinfinitiv ve yardımcı fiil öne; yoksa Partizip II ve yardımcı fiil sonda."
+    },
+    {
+      "titleTr": "Perfekt / Präteritum",
+      "items": [{"de": "…, dass er hat arbeiten müssen.", "tr": "…, çalışmak zorunda kaldığını."}, {"de": "…, dass er arbeiten musste.", "tr": "…, çalışmak zorunda kaldığını."}],
+      "explanationTr": "Anlam aynı. Präteritum daha kısa ve yaygın; Perfekt'te istisna dizimine dikkat."
+    },
+    {
+      "titleTr": "Normal Perfekt / Ersatzinfinitiv",
+      "items": [{"de": "…, dass er gestern gearbeitet hat.", "tr": "…, dün çalıştığını."}, {"de": "…, dass er gestern hat arbeiten müssen.", "tr": "…, dün çalışmak zorunda kaldığını."}],
+      "explanationTr": "İstisna yalnız iki mastarlık kümede: tek Partizip II varsa yardımcı fiil yine sondadır."
+    }
+  ],
+  "commonErrors": [
+    {"wrong": "Er sagt, dass er arbeiten gemusst hat.", "correct": "Er sagt, dass er hat arbeiten müssen.", "explanationTr": "Modal + başka fiil → Ersatzinfinitiv (müssen); yardımcı fiil öne."},
+    {"wrong": "Ich glaube, dass sie gestern hat gearbeitet.", "correct": "Ich glaube, dass sie gestern gearbeitet hat.", "explanationTr": "İstisnayı her yere uygulama: tek Partizip II'de yardımcı fiil sonda kalır."},
+    {"wrong": "Es ist gut, dass ich mein Auto reparieren lassen habe.", "correct": "Es ist gut, dass ich mein Auto habe reparieren lassen.", "explanationTr": "lassen'li iki mastarlık kümede de yardımcı fiil öne geçer."},
+    {"wrong": "Ich habe gestern arbeiten gemusst.", "correct": "Ich habe gestern arbeiten müssen.", "explanationTr": "Ana cümlede de modal + fiil → ikame mastarı."}
+  ],
+  "memoryAids": [
+    {"type": "image", "textTr": "İki mastar birbirine kenetlenmiş iki vagondur (arbeiten müssen). Yardımcı fiil (hat) arkalarına bağlanamaz; lokomotif gibi öne geçer: hat arbeiten müssen."},
+    {"type": "rule", "textTr": "Sonda iki mastar görüyorsan yardımcı fiili onların önüne al. Bir mastar + bir Partizip görüyorsan normal sıra."}
+  ],
+  "practice": [
+    {
+      "id": "B2-11-Q01", "type": "multiple_choice",
+      "promptTr": "Standart yazıya uygun seçeneği seç: Er sagt, dass er gestern ___.",
+      "options": [{"id": "a", "text": "hat arbeiten müssen"}, {"id": "b", "text": "arbeiten müssen hat"}, {"id": "c", "text": "arbeiten gemusst hat"}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "İki mastarlık kümede yardımcı fiil öne geçer.",
+      "optionFeedbackTr": {"b": "Bu sıra bölgesel konuşmada duyulur; standart yazıda hat öne alınır.", "c": "Modal + başka fiil → Ersatzinfinitiv: müssen."}
+    },
+    {
+      "id": "B2-11-Q02", "type": "multiple_choice",
+      "promptTr": "Boşluğa uygun olanı seç: Ich habe gestern lange ___.",
+      "options": [{"id": "a", "text": "arbeiten müssen"}, {"id": "b", "text": "arbeiten gemusst"}, {"id": "c", "text": "gearbeitet müssen"}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "Ana cümlede Perfekt: haben + mastar + modal mastarı.",
+      "optionFeedbackTr": {"b": "gemusst yalnız modal tek başınayken kullanılır.", "c": "Ana fiil mastar kalır: arbeiten."}
+    },
+    {
+      "id": "B2-11-Q03", "type": "multiple_choice",
+      "promptTr": "Boşluğa uygun olanı seç: Ich weiß nicht, warum er das ___.",
+      "options": [{"id": "a", "text": "gewollt hat"}, {"id": "b", "text": "hat wollen"}, {"id": "c", "text": "wollen hat"}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "Modal tek başına (başka fiil yok) → Partizip II gewollt; yardımcı fiil normal olarak sonda.",
+      "optionFeedbackTr": {"b": "Ersatzinfinitiv yalnız ikinci bir fiil varken kullanılır.", "c": "Başka fiil olmadığı için Partizip II: gewollt hat."}
+    },
+    {
+      "id": "B2-11-Q04", "type": "transform",
+      "promptTr": "Cümleyi yan cümleye çevir ve Perfekt'i koru: 'Ich bin zu spät gekommen, weil …'", "sourceDe": "Ich habe auf den Bus warten müssen.",
+      "acceptedAnswers": ["Ich bin zu spät gekommen, weil ich auf den Bus habe warten müssen."],
+      "acceptedAlternatives": [{"answer": "Ich bin zu spät gekommen, weil ich auf den Bus warten musste.", "noteTr": "Dilbilgisel olarak doğru (Präteritum). Bu alıştırmada Perfekt hedefleniyor: habe warten müssen."}],
+      "explanationTr": "Yan cümlede habe, warten müssen kümesinin önüne geçer."
+    },
+    {
+      "id": "B2-11-Q05", "type": "transform",
+      "promptTr": "İki cümleyi 'Es ist gut, dass …' ile birleştir.", "sourceDe": "Es ist gut. Du hast dein Fahrrad reparieren lassen.",
+      "acceptedAnswers": ["Es ist gut, dass du dein Fahrrad hast reparieren lassen."],
+      "explanationTr": "lassen'li iki mastarlık kümede hast öne geçer.",
+      "wrongAnswerFeedbackTr": {"Es ist gut, dass du dein Fahrrad reparieren lassen hast.": "Standart yazıda yardımcı fiil iki mastarın önüne gelir: hast reparieren lassen."}
+    },
+    {
+      "id": "B2-11-Q06", "type": "gap_fill",
+      "promptTr": "Yardımcı fiili yaz.", "stemDe": "Es tut mir leid, dass ich dich nicht ___ anrufen können.", "hintTr": "haben · Perfekt · ich",
+      "acceptedAnswers": ["habe"],
+      "explanationTr": "Yardımcı fiil (habe) anrufen können kümesinin önünde."
+    },
+    {
+      "id": "B2-11-Q07", "type": "word_order",
+      "promptTr": "Yan cümleyi sıraya koy: Sözleşmeyi imzalamak istemediğini anlatıyor.",
+      "prefixDe": "Sie erzählt,",
+      "tokens": ["dass", "sie", "den", "Vertrag", "nicht", "hat", "unterschreiben", "wollen"],
+      "acceptedAnswers": ["Sie erzählt, dass sie den Vertrag nicht hat unterschreiben wollen."],
+      "explanationTr": "hat + unterschreiben wollen; nicht yardımcı fiilin önünde."
+    },
+    {
+      "id": "B2-11-Q08", "type": "error_correction",
+      "promptTr": "Hatayı düzelt (Perfekt kalsın).", "sourceDe": "Er sagt, dass er arbeiten gemusst hat.",
+      "acceptedAnswers": ["Er sagt, dass er hat arbeiten müssen."],
+      "acceptedAlternatives": [{"answer": "Er sagt, dass er arbeiten musste.", "noteTr": "Doğru (Präteritum), ama bu alıştırmada Perfekt hedefleniyor: hat arbeiten müssen."}],
+      "explanationTr": "Ersatzinfinitiv (müssen) ve yardımcı fiil öne."
+    },
+    {
+      "id": "B2-11-Q09", "type": "error_correction",
+      "promptTr": "Hatayı düzelt.", "sourceDe": "Ich glaube, dass sie gestern hat gearbeitet.",
+      "acceptedAnswers": ["Ich glaube, dass sie gestern gearbeitet hat."],
+      "explanationTr": "Tek Partizip II varsa istisna yok: hat sonda."
+    },
+    {
+      "id": "B2-11-Q10", "type": "gap_fill",
+      "promptTr": "Yardımcı fiili yaz.", "stemDe": "Der Chef meint, dass wir das Projekt früher ___ abschließen sollen.", "hintTr": "haben · Konjunktiv II · wir",
+      "acceptedAnswers": ["hätten"],
+      "explanationTr": "Konjunktiv II geçmiş: hätten + abschließen sollen.",
+      "wrongAnswerFeedbackTr": {"haben": "Gerçekleşmemiş geçmiş için Konjunktiv II: hätten.", "hatten": "hatten Indikativ'dir; burada 'yapmamız gerekirdi' anlamı: hätten."}
+    },
+    {
+      "id": "B2-11-Q11", "type": "translation",
+      "promptTr": "Almancaya çevir (dass-yan cümlesi, Perfekt).", "sourceTr": "Bisikletimi tamir ettirdiğimi söyledim.",
+      "acceptedAnswers": ["Ich habe gesagt, dass ich mein Fahrrad habe reparieren lassen.", "Ich sagte, dass ich mein Fahrrad habe reparieren lassen."],
+      "explanationTr": "Yan cümlede habe, reparieren lassen'in önünde."
+    },
+    {
+      "id": "B2-11-Q12", "type": "multiple_choice",
+      "promptTr": "Hangi cümlede Ersatzinfinitiv YOKTUR?",
+      "options": [{"id": "a", "text": "Er hat das Auto reparieren lassen."}, {"id": "b", "text": "Er hat das Auto gestern repariert."}, {"id": "c", "text": "Er hat das Auto nicht reparieren können."}],
+      "correctOptionIds": ["b"],
+      "explanationTr": "b'de tek bir Partizip II (repariert) var; modal ya da lassen yok."
+    },
+    {
+      "id": "B2-11-Q13", "type": "gap_fill",
+      "promptTr": "Yardımcı fiili yaz.", "stemDe": "Weißt du, ob er die Prüfung ___ wiederholen dürfen?", "hintTr": "haben · Perfekt · er",
+      "acceptedAnswers": ["hat"],
+      "explanationTr": "ob-yan cümlesinde de yardımcı fiil kümenin önüne geçer: hat wiederholen dürfen."
+    }
+  ],
+  "production": [
+    {
+      "id": "B2-11-P01", "type": "writing",
+      "promptTr": "Dünkü toplantıya neden katılamadığını açıklayan kısa bir iş e-postası yaz. En az bir 'weil … habe … müssen' ve bir 'dass … habe … können' kullan.",
+      "sampleDe": "Sehr geehrte Frau Schulz, es tut mir leid, dass ich gestern nicht an der Besprechung habe teilnehmen können. Ich bin nicht gekommen, weil ich mein Kind vom Kindergarten habe abholen müssen. Ich lese das Protokoll heute nach. Mit freundlichen Grüßen, Can Yılmaz",
+      "sampleTr": "Sayın Bayan Schulz, dün toplantıya katılamadığım için üzgünüm. Çocuğumu anaokulundan almak zorunda kaldığım için gelemedim. Tutanağı bugün okuyacağım. Saygılarımla, Can Yılmaz",
+      "rubric": ["İki doğru Ersatzinfinitiv yan cümlesi", "Yardımcı fiil kümenin önünde", "Resmî hitap ve kapanış"]
+    },
+    {
+      "id": "B2-11-P02", "type": "speaking",
+      "promptTr": "Geçen hafta yapmak zorunda kaldığın ve yapabildiğin birer şeyi bir arkadaşına anlat ('Ich habe dir ja erzählt, dass …' / 'Ich bin froh, dass …').",
+      "sampleDe": "Ich habe dir ja erzählt, dass ich letzte Woche viele Überstunden habe machen müssen. Deshalb bin ich froh, dass ich am Wochenende habe ausschlafen können.",
+      "sampleTr": "Sana anlatmıştım ya, geçen hafta çok fazla mesai yapmak zorunda kaldım. Bu yüzden hafta sonu uyuyabildiğim için mutluyum.",
+      "rubric": ["İki yan cümle, yardımcı fiil önde", "Doğru modal anlamı", "Akıcı anlatım"]
+    }
+  ],
+  "review": [
+    {"id": "B2-11-R01", "kind": "recall", "frontTr": "Dün çalışmak zorunda kaldığını söylüyor.", "backDe": "Er sagt, dass er gestern hat arbeiten müssen."},
+    {"id": "B2-11-R02", "kind": "recall", "frontTr": "Bisikletimi tamir ettirdim.", "backDe": "Ich habe mein Fahrrad reparieren lassen."},
+    {"id": "B2-11-R03", "kind": "production", "frontTr": "Seni arayamadığım için üzgünüm. (dass …)", "backDe": "Es tut mir leid, dass ich dich nicht habe anrufen können."},
+    {"id": "B2-11-R04", "kind": "contrast", "frontTr": "Bunu neden istediğini bilmiyorum. / Gelmek istemediğini biliyorum.", "backDe": "Ich weiß nicht, warum er das gewollt hat. / Ich weiß, dass er nicht hat kommen wollen."},
+    {"id": "B2-11-R05", "kind": "recognition", "frontTr": "Şef, projeyi daha erken bitirmemiz gerektiğini düşünüyor.", "backDe": "Der Chef meint, dass wir das Projekt früher hätten abschließen sollen."}
+  ],
+  "sourceRefs": [
+    {"sourceId": "IDS", "scope": "rule_reference_to_check", "locator": "grammis, Systematische Grammatik: Ersatzinfinitiv / Verbalkomplex im Nebensatz — ilgili alt sayfa henüz açılıp kontrol edilmedi", "checkedOn": null},
+    {"sourceId": "GER", "scope": "framework", "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)", "checkedOn": null}
+  ],
+  "reviewStatus": {"automated": "pass", "linguistic": "self_review", "pedagogical": "self_review", "human": "none"}
+}

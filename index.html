@@ -247,6 +247,20 @@ nav.tabs .inner{display:grid;grid-template-columns:repeat(4,1fr)}
 .gk-pres{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .gk-pre{border:1px solid var(--line);background:var(--sheet);border-radius:999px;padding:5px 11px;font-size:13px;color:var(--ink);text-align:left;max-width:100%;overflow-wrap:anywhere}
 .gk-pre small{font-weight:700;color:var(--ink-soft)}.gk-pre.ok{background:var(--green-bg);border-color:transparent}
+.chip.gk-full{background:var(--accent-bg);color:var(--accent);font-weight:700}
+.gk-sec h5{margin:8px 0 2px;font-size:15px}.gk-rule+.gk-rule,.gk-cmp+.gk-cmp,.gk-err+.gk-err,.gk-prod+.gk-prod{border-top:1px solid var(--line);margin-top:10px;padding-top:6px}
+.gk-f{font-family:var(--f-sent);background:var(--bg);border-radius:10px;padding:8px 10px;margin:6px 0;overflow-wrap:anywhere}
+.gk-an{font-size:13px;color:var(--ink-soft);margin:2px 0 0}.gk-err p{margin:3px 0}.gk-err .bad{color:var(--red,#b42318)}.gk-err .good{color:var(--green,#067647)}
+.gk-tw{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}.gk-tb{border-collapse:collapse;font-size:14px;min-width:100%}
+.gk-tb th,.gk-tb td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}.gk-tb td{min-width:8.5em}.gk-tb thead th{background:var(--bg);font-size:13px}
+.gk-ta{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:12px;padding:10px;font:inherit;background:var(--sheet);color:var(--ink);margin:6px 0}
+.gk-prod details,.gk-cards details{margin-top:4px}.gk-prod summary,.gk-cards summary{cursor:pointer;font-weight:600;padding:4px 0}
+.gk-cards{list-style:none;padding:0;margin:0}.gk-cards li{border-bottom:1px solid var(--line);padding:4px 0}.gk-cards .de{margin:2px 0 6px}
+.gk-note{background:var(--bg)}.gk-prog{height:6px;background:var(--line);border-radius:999px;overflow:hidden}.gk-prog span{display:block;height:100%;background:var(--accent,#2f4fd8)}
+.gk-src{font-size:17px;margin:2px 0}.gk-form{display:flex;gap:8px;flex-wrap:wrap}.gk-form input{flex:1 1 180px;min-width:0;border:1px solid var(--line);border-radius:12px;padding:10px;font:inherit;font-size:17px;background:var(--sheet);color:var(--ink)}
+.gk-toks,.gk-built{display:flex;flex-wrap:wrap;gap:6px}.gk-built{min-height:44px;border:1px dashed var(--line);border-radius:12px;padding:6px}
+.gk-tok{border:1px solid var(--line);background:var(--sheet);color:var(--ink);border-radius:10px;padding:8px 11px;font-size:16px}.gk-tok:disabled{opacity:.35}.gk-tok.on{background:var(--bg)}.gk-tok.on:disabled{opacity:1}
+.gk-fb{border-radius:12px;padding:10px 12px;background:var(--bg)}.gk-fb p{margin:4px 0}.gk-fb.ok{background:var(--green-bg)}.gk-fb.no{background:var(--red-bg,#fdecea)}
 .hk-fin{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}.hk-fin p{margin:0}.hk-big{font-size:40px;line-height:1.1}
 .hk-row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .hk-wl{display:flex;flex-direction:column;gap:7px}
@@ -5645,7 +5659,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v89';
+const APP_VER = 'v90';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -5676,9 +5690,10 @@ const GK_OF_LESSON = {}; GK.topics.forEach(t => t.ders.forEach(l => (GK_OF_LESSO
 let gkTopic = null, gkQ = '', gkReady = false;
 const gkLvl = () => { const l = S.settings.gk || S.settings.level; return GK_LV.includes(l) ? l : 'A1'; };
 const gkAvail = t => t.status !== 'planned';
-const gkDone = t => t.ders.some(id => lessonStat(id));
+const gkDone = t => t.ders.some(id => lessonStat(id)) || !!(S.gkd && S.gkd[t.id] && S.gkd[t.id].done);
 function gkBadge(t) {
   if (gkDone(t)) return '<span class="chip mature">✓ Tamam</span>';
+  if (t.tam) return '<span class="chip gk-full">Ders</span>';
   if (t.ders.length) return '<span class="chip young">Kısa ders</span>';
   if (t.rehber.length) return '<span class="chip">Wegweiser</span>';
   return '<span class="chip gk-soon">Hazırlanıyor</span>';
@@ -5692,9 +5707,10 @@ function gkListHtml() {
     <span class="de" lang="de"><small class="gk-id">${t.id}</small> ${esc(t.de)}</span><span class="tr">${esc(t.tr)}</span><span class="meta">${gkBadge(t)}</span></button></li>`).join('')}</ul>`;
 }
 function viewGrammar() {
+  if (gkPr && gkTopic === gkPr.id && gkLes(gkPr.id)) return viewGkPractice();
   if (gkTopic && GK_BY[gkTopic]) return viewGkTopic(GK_BY[gkTopic]);
   const lv = gkLvl(), avail = GK.topics.filter(gkAvail).length, done = GK.topics.filter(gkDone).length;
-  const next = GK.topics.find(t => t.lv === lv && t.ders.length && !gkDone(t));
+  const next = GK.topics.find(t => t.lv === lv && (t.tam || t.ders.length) && !gkDone(t));
   return `<div><h3>Gramer</h3><p class="muted small">A1–C2 müfredatı: ${GK.topics.length} konu, ${avail} konuda ders veya anlatım var, ${done} konu tamamlandı. Soluk konuların dersi hazırlanıyor.</p></div>
     <button class="lrow" data-tab="soru"><span>❓ <b>Soru bankası</b> · ${SORU_KONU.length} konu, ${soruStat(SORU_KONU).n} soru</span>${CHEV}</button>
     <form class="hsearch" id="gksearch" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="gkq" type="search" value="${esc(gkQ)}" placeholder="Konu ara: Dativ, weil, A2-11 …" autocomplete="off" spellcheck="false" aria-label="Gramer konusu ara"></form>
@@ -5710,18 +5726,142 @@ function viewGkTopic(t) {
   const lessons = t.ders.map(id => LESSONS.find(l => l.id === id)).filter(Boolean);
   return `<div class="row"><button class="iconbtn" data-act="gkback" aria-label="Konu listesine dön">${ICON.back}</button><span class="chip">${t.lv}</span><span class="chip">${t.id}</span>${gkBadge(t)}</div>
     <div><h3 class="stitle" lang="de">${esc(t.de)}</h3><p class="muted" style="margin:0">${esc(t.tr)}</p></div>
-    <section class="sheet gk-ex"><p class="de" lang="de">${esc(t.exDe)}</p><p class="tr">${esc(t.exTr)}</p>${canSpeak() ? `<button class="hk-say" data-say="${esc(t.exDe)}">🔊 Dinle</button>` : ''}</section>
-    <section class="sheet gk-sec"><h4>Bu konuda neler var?</h4><p>${esc(t.sub)}</p></section>
-    ${lessons.length || t.rehber.length ? `<section class="sheet gk-sec"><h4>Çalış</h4>
+    ${t.tam ? (gkNeedL() ? gkLessonHtml(t, gkLes(t.id)) : `<section class="sheet gk-sec">${gkLoadErr ? `<p>Ders dosyası yüklenemedi. İnternet bağlantını kontrol edip yeniden dene.</p><button class="btn" data-act="gkretry">Yeniden dene</button>` : '<p class="muted">Ders yükleniyor…</p>'}</section>`) : `<section class="sheet gk-ex"><p class="de" lang="de">${esc(t.exDe)}</p><p class="tr">${esc(t.exTr)}</p>${canSpeak() ? `<button class="hk-say" data-say="${esc(t.exDe)}">🔊 Dinle</button>` : ''}</section>
+    <section class="sheet gk-sec"><h4>Bu konuda neler var?</h4><p>${esc(t.sub)}</p></section>`}
+    ${lessons.length || t.rehber.length ? `<section class="sheet gk-sec"><h4>${t.tam ? 'Ek kaynaklar' : 'Çalış'}</h4>
       ${lessons.map(l => { const st = lessonStat(l.id), other = (GK_OF_LESSON[l.id] || []).filter(x => x !== t.id);
         return `<button class="lrow" data-lesson="${l.id}"><span>📘 <b>Kısa ders:</b> <span lang="de">${esc(l.title)}</span>${st ? ` <small class="muted">· test ${st.score}/${st.total}</small>` : ''}</span>${CHEV}</button>
         ${other.length ? `<p class="muted small">Bu kısa ders şu konuları da işler: ${other.join(', ')}.</p>` : ''}`; }).join('')}
       ${t.rehber.map(r => `<a class="lrow" href="rehber.html#/s/${r}"><span>🧭 <b>Wegweiser:</b> <span lang="de">${esc(GK.rehber[r] || r)}</span></span>${CHEV}</a>`).join('')}
-      <p class="muted small">Kısa dersler müfredatın tam ders standardına (en az 8 örnek, 12 alıştırma, tekrar kartları) göre aşamalı olarak genişletilecek.</p></section>`
-    : `<section class="sheet gk-sec gk-soonbox"><h4>Bu konunun dersi hazırlanıyor</h4><p>Şimdilik yukarıdaki örneğe ve alt konulara bakabilirsin.${pre.length ? ' Önce aşağıdaki konuları çalışmak işini kolaylaştırır.' : ''}</p></section>`}
+      ${t.tam ? '' : '<p class="muted small">Kısa dersler müfredatın tam ders standardına (en az 8 örnek, 12 alıştırma, tekrar kartları) göre aşamalı olarak genişletilecek.</p>'}</section>`
+    : t.tam ? '' : `<section class="sheet gk-sec gk-soonbox"><h4>Bu konunun dersi hazırlanıyor</h4><p>Şimdilik yukarıdaki örneğe ve alt konulara bakabilirsin.${pre.length ? ' Önce aşağıdaki konuları çalışmak işini kolaylaştırır.' : ''}</p></section>`}
     ${pre.length ? `<section class="gk-sec"><h4>Önerilen ön bilgi</h4><div class="gk-pres">${chips(pre)}</div></section>` : ''}
     ${after.length ? `<section class="gk-sec"><h4>Bu konudan sonra</h4><div class="gk-pres">${chips(after.slice(0, 8))}</div></section>` : ''}
     <p class="muted small">Seviye ataması Satzheft'in önerisidir; resmî bir GER/BAMF ataması değildir.</p>${hataBtn('gramer', t.id, t.de)}`;
+}
+/* ---------- Tam gramer dersleri (gramerdersler.js; kaynak gramer-katalog/dersler/*.json) ----------
+   Dosya ilk açılan tam derste yüklenir (önbellekte, çevrimdışı çalışır). İlerleme: S.gkd[konuId] = { r: {soruId: 0|1}, done, best, at, p: {görevId: metin} }.
+   Cevap denetimi: NFC, boşluk ve sondaki noktalama normalleştirilir. Büyük/küçük harf, ä/ae, ß/ss ve virgül farkı
+   gramer hatası sayılmaz ama ayrı yazım geribildirimi verilir. Açık uçlu görevler (rewrite, production) otomatik puanlanmaz. */
+let gkPr = null, gkLoading = false, gkLoadErr = false;
+const gkLes = id => (window.GRAMER_DERSLER || {})[id] || null;
+function gkNeedL() {
+  if (window.GRAMER_DERSLER) return true;
+  if (!gkLoading) { gkLoading = true; gkLoadErr = false; const s = document.createElement('script'); s.src = 'gramerdersler.js';
+    s.onload = () => { gkLoading = false; render(); }; s.onerror = () => { gkLoading = false; gkLoadErr = true; s.remove(); render(); }; document.head.appendChild(s); }
+  return false;
+}
+const gkSt = id => { S.gkd = S.gkd || {}; return S.gkd[id] = S.gkd[id] || { r: {} }; };
+const gkN1 = s => String(s || '').normalize('NFC').replace(/[„“”«»]/g, '"').replace(/[’‘`´]/g, "'").replace(/\s+/g, ' ').replace(/\s+([,.;:!?])/g, '$1').trim().replace(/[.!?]+$/, '').trim();
+const gkN2 = s => gkN1(s).toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^\p{L}\p{N} ]/gu, ' ').replace(/\s+/g, ' ').trim();
+const gkFull = (q, a) => q.type === 'gap_fill' ? q.stemDe.replace('___', a) : (q.prefixDe && !gkN1(a).startsWith(gkN1(q.prefixDe)) ? q.prefixDe + ' ' + a : a);
+function gkCheck(q, raw) {
+  const ans = gkFull(q, raw), acc = q.acceptedAnswers.map(a => gkFull(q, a)), alt = (q.acceptedAlternatives || []).map(x => ({ ...x, answer: gkFull(q, x.answer) }));
+  const n1 = gkN1(ans), n2 = gkN2(ans);
+  if (acc.some(a => gkN1(a) === n1)) return { ok: 1 };
+  const a1 = alt.find(x => gkN1(x.answer) === n1); if (a1) return { ok: 1, note: a1.noteTr };
+  const s2 = acc.find(a => gkN2(a) === n2);
+  if (s2) return { ok: 1, spell: q.type !== 'word_order', std: s2 };
+  const a2 = alt.find(x => gkN2(x.answer) === n2); if (a2) return { ok: 1, note: a2.noteTr, spell: true, std: a2.answer };
+  const wf = Object.entries(q.wrongAnswerFeedbackTr || {}).find(([k]) => gkN2(gkFull(q, k)) === n2);
+  return { ok: 0, fb: wf ? wf[1] : '' };
+}
+const GK_QT = { multiple_choice: 'Çoktan seçmeli', gap_fill: 'Boşluk doldurma', word_order: 'Cümle kurma', transform: 'Dönüştürme', error_correction: 'Hata düzeltme', translation: 'Çeviri', rewrite: 'Serbest yeniden yazım' };
+const gkTrOn = () => S.settings.gkTr !== false;
+function gkLessonHtml(t, L) {
+  const st = gkSt(t.id), n = L.practice.length, ans = Object.keys(st.r).filter(k => L.practice.some(q => q.id === k)).length, ok = L.practice.filter(q => st.r[q.id] === 1).length;
+  const tr = s => gkTrOn() ? `<p class="tr">${esc(s)}</p>` : '';
+  const known = new Set(allSentences().map(s => s.de.trim().toLowerCase())), inCards = L.review.filter(r => known.has(r.backDe.toLowerCase())).length;
+  return `<section class="sheet gk-sec gk-note"><p class="small"><b>Taslak ders.</b> Asgari içerik standardını karşılıyor (${L.examples.length} örnek, ${n} alıştırma, ${L.production.length} üretim görevi, ${L.review.length} tekrar kartı) ama henüz bağımsız dil incelemesinden geçmedi. Bir hata görürsen alttan bildirebilirsin.</p>
+      <div class="hk-flt"><button class="hk-chip${gkTrOn() ? ' on' : ''}" data-act="gktr" aria-pressed="${gkTrOn()}">Türkçe çeviriler ${gkTrOn() ? 'açık' : 'kapalı'}</button></div></section>
+    <section class="sheet gk-sec"><h4>Bu derste</h4><ul class="tips">${L.objectivesTr.map(o => `<li>${esc(o)}</li>`).join('')}</ul></section>
+    <section class="sheet gk-sec"><h4>Kural</h4>${L.rules.map(r => `<div class="gk-rule"><h5>${esc(r.titleTr || '')}</h5><p>${esc(r.explanationTr)}</p>${r.formula ? `<p class="gk-f" lang="de">${esc(r.formula)}</p>` : ''}${r.noteTr ? `<p class="muted small">${esc(r.noteTr)}</p>` : ''}</div>`).join('')}</section>
+    <section class="sheet gk-sec"><h4>Örnekler</h4><ul class="exlist">${L.examples.map(x => `<li><div><p class="de" lang="de">${esc(x.de)}</p>${tr(x.tr)}<p class="gk-an">${esc(x.analysisTr)}</p></div>${canSpeak() ? `<button class="iconbtn" data-say="${esc(x.de)}" aria-label="Dinle">${ICON.play}</button>` : ''}</li>`).join('')}</ul></section>
+    ${(L.tables || []).map(tb => `<section class="sheet gk-sec"><h4>${esc(tb.titleTr || 'Tablo')}</h4><div class="gk-tw" tabindex="0" role="region" aria-label="${esc(tb.titleTr || 'Tablo')}"><table class="gk-tb"><thead><tr>${tb.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${tb.rows.map(r => `<tr>${r.map((c, i) => i ? `<td lang="de">${esc(c)}</td>` : `<th scope="row">${esc(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>${tb.noteTr ? `<p class="muted small">${esc(tb.noteTr)}</p>` : ''}</section>`).join('')}
+    <section class="sheet gk-sec"><h4>Karşılaştır</h4>${L.contrasts.map(c => `<div class="gk-cmp"><h5>${esc(c.titleTr)}</h5>${c.items.map(x => `<p class="de" lang="de">${esc(x.de)}</p>${tr(x.tr)}`).join('')}<p class="muted small">${esc(c.explanationTr)}</p></div>`).join('')}</section>
+    <section class="sheet gk-sec"><h4>Sık yapılan hatalar</h4>${L.commonErrors.map(c => `<div class="gk-err"><p class="bad" lang="de"><span aria-label="Yanlış">✗</span> ${esc(c.wrong)}</p><p class="good" lang="de"><span aria-label="Doğru">✓</span> ${esc(c.correct)}</p><p class="muted small">${esc(c.explanationTr)}</p></div>`).join('')}</section>
+    <section class="sheet gk-sec"><h4>Akılda tut</h4><ul class="tips">${L.memoryAids.map(m => `<li>${esc(m.textTr)}</li>`).join('')}</ul></section>
+    <section class="sheet gk-sec stack"><h4 style="margin:0">Alıştırma</h4><p class="muted small">${n} soru: ${[...new Set(L.practice.map(q => GK_QT[q.type]))].join(', ')}. Her sorudan sonra açıklama görürsün.</p>
+      ${ans ? `<p class="small">Son durum: ${ans}/${n} soru cevaplandı, ${ok} doğru.${st.best != null ? ` En iyi sonuç: ${st.best}/${n}.` : ''}</p>` : ''}
+      <button class="btn primary wide" data-act="gkpstart">${ans ? 'Alıştırmayı baştan çöz' : 'Alıştırmaya başla'}</button>
+      ${ans && ok < ans ? `<button class="btn wide" data-act="gkpwrong">Yalnız yanlışlarımı çöz (${ans - ok})</button>` : ''}</section>
+    <section class="sheet gk-sec"><h4>Konuş ve yaz</h4><p class="muted small">Bu görevler otomatik puanlanmaz. Cevabını yaz ya da sesli söyle, sonra örnekle ve ölçütlerle karşılaştır.</p>${L.production.map(p => `<div class="gk-prod"><p><b>${p.type === 'speaking' ? '🗣 Konuşma' : '✍️ Yazma'}:</b> ${esc(p.promptTr)}</p>
+      <textarea class="gk-ta" data-gkp="${p.id}" rows="3" lang="de" spellcheck="false" aria-label="Cevabın">${esc((st.p || {})[p.id] || '')}</textarea>
+      <details><summary>Örnek cevap ve ölçütler</summary><p class="de" lang="de">${esc(p.sampleDe)}</p>${tr(p.sampleTr)}<ul class="tips">${p.rubric.map(r => `<li>${esc(r)}</li>`).join('')}</ul></details></div>`).join('')}</section>
+    <section class="sheet gk-sec"><h4>Tekrar kartları</h4><p class="muted small">Türkçe cümleyi gör, Almancasını hatırla. Kartları cümle ezberine eklersen aralıklı tekrar takvimine girer.</p>
+      <ul class="gk-cards">${L.review.map(r => `<li><details><summary>${esc(r.frontTr)}</summary><p class="de" lang="de">${esc(r.backDe)}</p></details></li>`).join('')}</ul>
+      ${inCards >= L.review.length ? `<p class="small">✓ Kartların hepsi cümle ezberinde.</p><button class="btn wide" data-act="gkcardgo">Bu kartları şimdi tekrar et</button>` : `<button class="btn wide" data-act="gkcards">Kartları cümle ezberine ekle (${L.review.length - inCards})</button>`}</section>
+    <section class="gk-sec"><h4>Kaynak ve inceleme</h4><ul class="tips small">${L.sourceRefs.map(s => `<li>${esc(s.sourceId)}: ${esc(s.locator)}${s.checkedOn ? ` · kontrol: ${esc(s.checkedOn)}` : ' · kaynak bölümü henüz doğrulanmadı'}</li>`).join('')}</ul>
+      <p class="muted small">İçerik sürümü ${L.contentVersion} · durum: taslak · insan incelemesi: yapılmadı.</p></section>`;
+}
+function gkPrStart(id, only) {
+  const L = gkLes(id); if (!L) return;
+  const st = gkSt(id), qs = only ? L.practice.filter(q => st.r[q.id] === 0).map(q => q.id) : L.practice.map(q => q.id);
+  gkPr = { id, qs, i: 0, res: {}, sel: null, ord: [], fb: null, txt: '' };
+  render(); $('#main').scrollTop = 0;
+}
+function gkShuffle(arr, seed) { const a = arr.map((x, i) => [x, i]); let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  for (let i = a.length - 1; i > 0; i--) { h = (h * 1103515245 + 12345) >>> 0; const j = h % (i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function viewGkPractice() {
+  const L = gkLes(gkPr.id), t = GK_BY[gkPr.id];
+  if (!L) { gkPr = null; return viewGrammar(); }
+  const head = `<div class="row"><button class="iconbtn" data-act="gkpquit" aria-label="Alıştırmadan çık, derse dön">${ICON.back}</button><span class="chip">${t.id}</span><span class="muted small">Alıştırma</span></div>`;
+  if (gkPr.i >= gkPr.qs.length) {
+    const ok = gkPr.qs.filter(id => gkPr.res[id] === 1).length, wrong = gkPr.qs.filter(id => gkPr.res[id] !== 1);
+    return `${head}<section class="sheet stack"><h3 style="margin:0">Alıştırma bitti</h3><p class="score ${ok === gkPr.qs.length ? 'good' : ok * 2 >= gkPr.qs.length ? 'mid' : 'bad'}" style="align-self:flex-start">${ok} / ${gkPr.qs.length} doğru</p>
+      <p class="muted small">Bu yüzde yalnız uygulama içi konu ustalığını gösterir; Goethe, telc, DTZ ya da GER puanı değildir.</p>
+      ${wrong.length ? `<h4 style="margin:0">Tekrar bakman gerekenler</h4><ul class="tips small">${wrong.map(id => { const q = L.practice.find(x => x.id === id); return `<li><b>${id}</b> · ${esc(q.promptTr)}${q.sourceDe ? ` <span lang="de">${esc(q.sourceDe)}</span>` : q.stemDe ? ` <span lang="de">${esc(q.stemDe)}</span>` : ''}</li>`; }).join('')}</ul>
+        <button class="btn primary wide" data-act="gkpwrong">Yanlışları tekrar çöz (${wrong.length})</button>` : ''}
+      <button class="btn wide" data-act="gkpquit">Derse dön</button></section>`;
+  }
+  const q = L.practice.find(x => x.id === gkPr.qs[gkPr.i]), fb = gkPr.fb, done = !!fb;
+  let body = '';
+  if (q.type === 'multiple_choice') body = `<div class="opts gk-opts">${q.options.map(o => { let cls = '';
+      if (done) cls = q.correctOptionIds.includes(o.id) ? ' right' : (gkPr.sel === o.id ? ' wrong' : '');
+      return `<button class="opt${cls}" data-gkopt="${o.id}" lang="de" ${done ? 'disabled' : ''}>${esc(o.text)}</button>`; }).join('')}</div>`;
+  else if (q.type === 'word_order') { const toks = gkShuffle(q.tokens, q.id), used = new Set(gkPr.ord);
+    body = `${q.prefixDe ? `<p class="de" lang="de">${esc(q.prefixDe)} …</p>` : ''}<div class="gk-built" aria-live="polite" lang="de">${gkPr.ord.length ? gkPr.ord.map((k, i) => `<button class="gk-tok on" data-gkun="${i}" ${done ? 'disabled' : ''}>${esc(q.tokens[k])}</button>`).join('') : '<span class="muted small">Kelimelere sırayla dokun.</span>'}</div>
+      <div class="gk-toks" lang="de">${toks.map(([w, k]) => `<button class="gk-tok" data-gktok="${k}" ${used.has(k) || done ? 'disabled' : ''}>${esc(w)}</button>`).join('')}</div>
+      ${done ? '' : `<button class="btn primary wide" data-act="gkpcheck" ${gkPr.ord.length ? '' : 'disabled'}>Kontrol et</button>`}`; }
+  else if (q.type === 'rewrite') body = `${q.sourceDe ? `<p class="de gk-src" lang="de">${esc(q.sourceDe)}</p>` : ''}<textarea id="gkin" class="gk-ta" rows="4" lang="de" spellcheck="false" aria-label="Cevabın" ${done ? 'readonly' : ''}>${esc(gkPr.txt)}</textarea>
+      ${done ? '' : `<button class="btn primary wide" data-act="gkpshow">Örnek cevabı göster</button>`}`;
+  else body = `${q.sourceDe ? `<p class="de gk-src" lang="de">${esc(q.sourceDe)}</p>` : ''}${q.sourceTr ? `<p class="gk-src">${esc(q.sourceTr)}</p>` : ''}${q.stemDe ? `<p class="de gk-src" lang="de">${esc(q.stemDe)}</p>` : ''}${q.hintTr ? `<p class="muted small">İpucu: ${esc(q.hintTr)}</p>` : ''}
+      <form id="gkform" class="gk-form"><input id="gkin" type="text" lang="de" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(gkPr.txt)}" aria-label="Cevabın" ${done ? 'readonly' : ''}>${done ? '' : '<button class="btn primary" type="submit">Kontrol et</button>'}</form>`;
+  let fbh = '';
+  if (done && q.type === 'rewrite') fbh = `<div class="gk-fb"><p><b>Örnek cevap:</b></p>${q.sampleAnswers.map(s => `<p class="de" lang="de">${esc(s)}</p>`).join('')}<p><b>Ölçütler:</b></p><ul class="tips small">${q.criteriaTr.map(c => `<li>${esc(c)}</li>`).join('')}</ul><p class="muted small">${esc(q.explanationTr)}</p>
+      ${fb.self == null ? `<div class="row"><button class="btn" data-gkself="1">Ölçütleri karşıladım</button><button class="btn" data-gkself="0">Tekrar çalışmalıyım</button></div>` : ''}</div>`;
+  else if (done) { const std = q.type === 'multiple_choice' ? q.options.filter(o => q.correctOptionIds.includes(o.id)).map(o => o.text).join(' / ') : gkFull(q, q.acceptedAnswers[0]);
+    const ofb = q.type === 'multiple_choice' && !fb.ok ? (q.optionFeedbackTr || {})[gkPr.sel] : '';
+    fbh = `<div class="gk-fb ${fb.ok ? 'ok' : 'no'}" role="status"><p><b>${fb.ok ? (fb.spell ? '✓ Doğru, yazıma dikkat' : '✓ Doğru') : '✗ Doğru değil'}</b></p>
+      ${fb.spell ? `<p class="small">Gramer doğru. Standart yazım (büyük/küçük harf, ä ö ü ß, virgül): <span lang="de">${esc(fb.std)}</span></p>` : ''}${fb.note ? `<p class="small">${esc(fb.note)}</p>` : ''}
+      ${ofb || fb.fb ? `<p class="small">${esc(ofb || fb.fb)}</p>` : ''}${!fb.ok || q.type === 'word_order' ? `<p class="small">Doğrusu: <span lang="de">${esc(std)}</span>${q.type !== 'multiple_choice' && q.acceptedAnswers.length > 1 ? ` <span class="muted">(başka doğru cevaplar da kabul edilir)</span>` : ''}</p>` : ''}
+      <p class="small">${esc(q.explanationTr)}</p></div>`; }
+  const last = gkPr.i === gkPr.qs.length - 1;
+  return `${head}<div class="gk-prog" role="progressbar" aria-valuemin="0" aria-valuemax="${gkPr.qs.length}" aria-valuenow="${gkPr.i + (done ? 1 : 0)}" aria-label="İlerleme"><span style="width:${Math.round((gkPr.i + (done ? 1 : 0)) / gkPr.qs.length * 100)}%"></span></div>
+    <section class="sheet stack gk-q"><p class="muted small">Soru ${gkPr.i + 1} / ${gkPr.qs.length} · ${GK_QT[q.type]} · <span>${q.id}</span></p><p><b>${esc(q.promptTr)}</b></p>${body}${fbh}
+      ${done && (q.type !== 'rewrite' || fb.self != null) ? `<button class="btn primary wide" data-act="gkpnext">${last ? 'Sonucu gör' : 'Sonraki soru'}</button>` : ''}</section>`;
+}
+function gkRecord(q, ok) {
+  const st = gkSt(gkPr.id), L = gkLes(gkPr.id); st.r[q.id] = ok ? 1 : 0; gkPr.res[q.id] = ok ? 1 : 0; st.at = Date.now();
+  if (L.practice.every(x => x.id in st.r)) { st.done = true; const sc = L.practice.filter(x => st.r[x.id] === 1).length; st.best = Math.max(st.best || 0, sc); }
+  markAct(); save();
+}
+function gkHandle(t, a) {
+  if (t.dataset.gkopt && gkPr && !gkPr.fb) { const L = gkLes(gkPr.id), q = L.practice.find(x => x.id === gkPr.qs[gkPr.i]); gkPr.sel = t.dataset.gkopt; const ok = q.correctOptionIds.includes(gkPr.sel) ? 1 : 0; gkPr.fb = { ok }; gkRecord(q, ok); render(); return true; }
+  if (t.dataset.gktok && gkPr && !gkPr.fb) { gkPr.ord.push(+t.dataset.gktok); render(); return true; }
+  if (t.dataset.gkun && gkPr && !gkPr.fb) { gkPr.ord.splice(+t.dataset.gkun, 1); render(); return true; }
+  if (t.dataset.gkself && gkPr && gkPr.fb) { const q = gkLes(gkPr.id).practice.find(x => x.id === gkPr.qs[gkPr.i]); gkPr.fb.self = +t.dataset.gkself; gkRecord(q, gkPr.fb.self); render(); return true; }
+  if (a === 'gkpcheck' && gkPr && !gkPr.fb) { const q = gkLes(gkPr.id).practice.find(x => x.id === gkPr.qs[gkPr.i]); const r = gkCheck(q, (t => q.prefixDe ? t : t.replace(/^./, c => c.toUpperCase()))(gkPr.ord.map(k => q.tokens[k]).join(' '))); gkPr.fb = r; gkRecord(q, r.ok); render(); return true; }
+  if (a === 'gkpshow' && gkPr && !gkPr.fb) { gkPr.txt = ($('#gkin') || {}).value || ''; gkPr.fb = { ok: null, self: null }; render(); return true; }
+  if (a === 'gkpnext' && gkPr) { gkPr.i++; gkPr.sel = null; gkPr.ord = []; gkPr.fb = null; gkPr.txt = ''; render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'gkpquit') { gkPr = null; render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'gkpstart' && gkTopic) { gkPrStart(gkTopic, false); return true; }
+  if (a === 'gkpwrong' && (gkTopic || gkPr)) { const id = gkPr ? gkPr.id : gkTopic, st = gkSt(id); if (gkPr) for (const [k, v] of Object.entries(gkPr.res)) st.r[k] = v; gkPrStart(id, true); return true; }
+  if (a === 'gktr') { S.settings.gkTr = !gkTrOn(); save(); render(); return true; }
+  if (a === 'gkcards' && gkTopic) { const L = gkLes(gkTopic); const r = addSentences(L.review.map(x => [x.frontTr, x.backDe]), 'Gramer tekrar'); toast(r.added ? `${r.added} kart cümle ezberine eklendi` : 'Kartlar zaten cümle ezberinde'); render(); return true; }
+  if (a === 'gkcardgo' && gkTopic) { const L = gkLes(gkTopic), want = new Set(L.review.map(x => x.backDe.toLowerCase())); startPractice(allSentences().filter(s => want.has(s.de.trim().toLowerCase())).map(s => s.id), gkTopic + ' tekrar kartları'); return true; }
+  if (a === 'gkretry') { gkLoadErr = false; render(); return true; }
+  return false;
 }
 function viewLesson() {
   const L = curLesson(); if (!L) { lesson = null; return viewLearn(); }
@@ -7943,6 +8083,7 @@ document.addEventListener('click', e => {
   if (tab === 'bugun') bgMicStop();
   if (blkHandle(t, t.dataset.act)) return;
   if (kilHandle(t, t.dataset.act)) return;
+  if (gkHandle(t, t.dataset.act)) return;
   if (insaHandle(t, t.dataset.act)) return;
   if (polHandle(t, t.dataset.act)) return;
   if (onekHandle(t, t.dataset.act)) return;
@@ -7954,7 +8095,7 @@ document.addEventListener('click', e => {
   if (t.classList.contains('w')) { showWord(t); return; }
   if (t.dataset.learn) { learnSub = t.dataset.learn; reader = null; lesson = null; render(); return; }
   if (t.dataset.lesson) { lesson = { id: t.dataset.lesson, ans: {}, checked: false }; render(); $('#main').scrollTop = 0; return; }
-  if (t.dataset.gk) { lesson = null; gkTopic = t.dataset.gk; render(); $('#main').scrollTop = 0; return; }
+  if (t.dataset.gk) { lesson = null; gkPr = null; gkTopic = t.dataset.gk; render(); $('#main').scrollTop = 0; return; }
   if (t.dataset.gklv) { S.settings.gk = t.dataset.gklv; gkQ = ''; save(); render(); return; }
   if (t.dataset.lq) { const [qi, oi] = t.dataset.lq.split(':').map(Number); lesson.ans[qi] = oi; render(); return; }
   if (t.dataset.story) { openStory(t.dataset.story); return; }
@@ -7990,6 +8131,7 @@ document.addEventListener('click', e => {
   else if (a === 'add') openAdd();
   else if (a === 'ifade') { S.settings.level = 'B1'; S.settings.topic = 'B1 · Almanca İfadeler'; const sk = S.settings.skipDecks || []; if (sk.includes(S.settings.topic)) S.settings.skipDecks = sk.filter(d => d !== S.settings.topic); const cc = counts(); if (!(cc.learn + cc.rev + cc.fresh) && cc.freshTotal) { addNew(10); toast('Bugünkü yeni kart sınırı dolmuştu: 10 yeni ifade daha açıldı'); } else toast('Konu: Almanca İfadeler'); save(); startSession('srs'); }
   else if (a === 'hback' && tab === 'read' && learnSub === 'stories' && reader) { stopStory(); hideWord(); reader = null; render(); $('#main').scrollTop = 0; }
+  else if (a === 'hback' && tab === 'read' && learnSub === 'grammar' && gkPr && !lesson) { gkPr = null; render(); $('#main').scrollTop = 0; }
   else if (a === 'hback' && tab === 'read' && learnSub === 'grammar' && lesson) { lesson = null; render(); $('#main').scrollTop = 0; }
   else if ((a === 'hback' && tab === 'read' && learnSub === 'grammar' && gkTopic) || a === 'gkback') { gkTopic = null; render(); $('#main').scrollTop = 0; }
   else if (a === 'gkready') { gkReady = !gkReady; render(); }
@@ -8032,6 +8174,10 @@ $('#overlay').addEventListener('click', e => { if (e.target.id === 'overlay') cl
 document.addEventListener('submit', e => {
   e.preventDefault();
   if (e.target.id === 'kelsearch' || e.target.id === 'ssearch' || e.target.id === 'gksearch') { const i = e.target.querySelector('input'); if (i) i.blur(); return; }
+  if (e.target.id === 'gkform' && gkPr && !gkPr.fb) {
+    const v = ($('#gkin') || {}).value || ''; if (!v.trim()) { toast('Önce cevabını yaz'); return; }
+    const q = gkLes(gkPr.id).practice.find(x => x.id === gkPr.qs[gkPr.i]); gkPr.txt = v; gkPr.fb = gkCheck(q, v); gkRecord(q, gkPr.fb.ok); render(); return;
+  }
   if (e.target.dataset.hkform && reader && reader.q) {
     const Q = reader.q, it = Q.items[Q.i], v = ($('#hktxt') || {}).value || '';
     if (!it || it.ans != null) return;
@@ -8072,6 +8218,7 @@ document.addEventListener('input', e => {
 });
 document.addEventListener('change', e => {
   const t = e.target;
+  if (t.dataset && t.dataset.gkp && gkTopic) { const st = gkSt(gkTopic); st.p = st.p || {}; st.p[t.dataset.gkp] = t.value.slice(0, 2000); save(); return; }
   if (t.id === 'deckSel') { listState.deck = t.value; render(); }
   else if (t.id === 'selLevel') { S.settings.level = t.value; S.settings.topic = ''; save(); render(); toast(t.value === 'all' ? 'Tüm seviyeler karışık' : 'Seviye: ' + LEVEL_LABEL[t.value]); }
   else if (t.id === 'selTopic') { S.settings.topic = t.value; save(); render(); }

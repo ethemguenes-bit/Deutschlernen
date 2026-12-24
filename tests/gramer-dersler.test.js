@@ -1,0 +1,85 @@
+// Tam gramer dersleri (gramer-katalog/dersler/*.json): asgari içerik eşikleri, soru bütünlüğü ve cevap denetimi politikası.
+// Çalıştırma: node tests/gramer-dersler.test.js
+// Not: Bu test yapıyı ve anahtar tutarlılığını denetler; Almanca içeriğin dilbilgisel doğruluğunu tek başına kanıtlamaz.
+const fs = require('fs'), path = require('path'), vm = require('vm'), assert = require('assert');
+const ROOT = path.join(__dirname, '..'), DIR = path.join(ROOT, 'gramer-katalog', 'dersler');
+const kctx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'gramerkatalog.js'), 'utf8'), kctx);
+const K = kctx.window.GRAMER_KATALOG, BY = Object.fromEntries(K.topics.map(t => [t.id, t]));
+const map = JSON.parse(fs.readFileSync(path.join(ROOT, 'gramer-katalog', 'eslestirme.json'), 'utf8'));
+let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
+
+// index.html'deki cevap denetimi fonksiyonlarını al (uygulamayla aynı kod)
+const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+const grab = name => { const i = html.indexOf('const ' + name + ' = '); assert.ok(i > 0, name + ' bulunamadı'); return html.slice(i, html.indexOf('\n', i)); };
+const fstart = html.indexOf('function gkCheck(q, raw) {'), fend = html.indexOf('\n}\n', fstart) + 3;
+const api = new Function(`${grab('gkN1')}\n${grab('gkN2')}\n${grab('gkFull')}\n${html.slice(fstart, fend)}\nreturn { gkN1, gkN2, gkFull, gkCheck };`)();
+
+const files = fs.readdirSync(DIR).filter(f => f.endsWith('.json')).sort();
+ok(files.length === 9 && files.every(f => map.pilot.includes(f.replace('.json', ''))), '9 pilot ders dosyası');
+const NFC = s => typeof s === 'string' && s.trim() !== '' && s === s.normalize('NFC');
+const TYPES = ['multiple_choice', 'gap_fill', 'word_order', 'transform', 'error_correction', 'translation', 'rewrite'];
+const allQ = new Set();
+for (const f of files) {
+  const raw = fs.readFileSync(path.join(DIR, f), 'utf8'), L = JSON.parse(raw), id = L.id, t = BY[id];
+  ok(raw === raw.normalize('NFC'), id + ' dosya NFC');
+  ok(t && f === id + '.json' && L.level === t.lv && L.order === t.o && L.titleDe === t.de, id + ' katalogla uyumlu');
+  ok(L.status === 'draft' && L.reviewStatus && L.reviewStatus.human === 'none', id + ' insan incelemesi yok → draft');
+  ok(JSON.stringify(L.prerequisiteIds) === JSON.stringify(t.pre), id + ' ön koşullar katalogla aynı');
+  ok(L.relatedTopicIds.every(r => BY[r] && r !== id), id + ' ilişkili konular geçerli');
+  // asgari içerik standardı (§10)
+  ok(L.objectivesTr.length >= 2 && L.objectivesTr.length <= 4 && L.objectivesTr.every(NFC), id + ' 2–4 hedef');
+  ok(L.rules.length >= 1 && L.rules.every(r => NFC(r.explanationTr) && NFC(r.formula)), id + ' kurallar');
+  ok(L.examples.length >= 8 && L.examples.every(x => NFC(x.de) && NFC(x.tr) && NFC(x.analysisTr)), id + ' en az 8 örnek (DE/TR/analiz)');
+  ok(new Set(L.examples.map(x => x.de)).size === L.examples.length, id + ' örnekler tekrarsız');
+  ok(L.contrasts.length >= 2 && L.contrasts.every(c => c.items.length >= 2 && c.items.every(x => NFC(x.de) && NFC(x.tr)) && NFC(c.explanationTr)), id + ' en az 2 karşılaştırma');
+  ok(L.commonErrors.length >= 3 && L.commonErrors.every(e => NFC(e.wrong) && NFC(e.correct) && NFC(e.explanationTr) && e.wrong !== e.correct), id + ' en az 3 sık hata');
+  ok(L.memoryAids.length >= 1 && L.memoryAids.every(m => NFC(m.textTr)), id + ' hafıza ipucu');
+  ok((L.tables || []).every(tb => tb.head.length >= 2 && tb.rows.every(r => r.length === tb.head.length && r.every(NFC))), id + ' tablolar düzgün');
+  ok(L.practice.length >= 12, id + ' en az 12 alıştırma');
+  ok(new Set(L.practice.map(q => q.type)).size >= 5, id + ' en az 5 farklı soru türü');
+  ok(L.production.length >= 2 && L.production.every(p => NFC(p.promptTr) && NFC(p.sampleDe) && NFC(p.sampleTr) && p.rubric.length >= 2 && ['speaking', 'writing'].includes(p.type)), id + ' en az 2 üretim görevi');
+  ok(L.review.length >= 4 && L.review.every(r => NFC(r.frontTr) && NFC(r.backDe)), id + ' en az 4 tekrar kartı');
+  ok(['recall', 'recognition', 'production', 'contrast'].every(k => L.review.some(r => r.kind === k)), id + ' tekrar: tanıma, hatırlama, üretim, karşılaştırma');
+  ok(L.sourceRefs.length >= 1 && L.sourceRefs.every(s => s.sourceId && NFC(s.locator) && (s.checkedOn === null || /^\d{4}-\d{2}-\d{2}$/.test(s.checkedOn))), id + ' kaynak kaydı');
+  ok(L.sourceRefs.every(s => s.checkedOn !== null || s.scope !== 'level_confirmed'), id + ' doğrulanmamış kaynak level_confirmed değil');
+  for (const g of ['practice', 'production', 'review']) ok(new Set(L[g].map(x => x.id)).size === L[g].length && L[g].every(x => x.id.startsWith(id + '-')), id + ' ' + g + ' kimlikleri benzersiz ve konuya bağlı');
+  for (const q of L.practice) {
+    ok(!allQ.has(q.id), q.id + ' genel olarak benzersiz'); allQ.add(q.id);
+    ok(TYPES.includes(q.type) && NFC(q.promptTr) && NFC(q.explanationTr), q.id + ' tür, soru ve açıklama');
+    if (q.type === 'multiple_choice') {
+      ok(q.options.length >= 2 && new Set(q.options.map(o => o.id)).size === q.options.length && new Set(q.options.map(o => o.text)).size === q.options.length, q.id + ' seçenek kimlikleri ve metinleri benzersiz');
+      ok(q.correctOptionIds.length === 1 && q.options.some(o => o.id === q.correctOptionIds[0]), q.id + ' tek doğru seçenek mevcut');
+      ok(Object.keys(q.optionFeedbackTr || {}).every(k => q.options.some(o => o.id === k) && !q.correctOptionIds.includes(k)), q.id + ' seçenek geribildirimleri yanlış seçeneklere');
+      continue;
+    }
+    if (q.type === 'rewrite') { ok(q.sampleAnswers.length >= 1 && q.criteriaTr.length >= 2, q.id + ' açık uçlu: örnek ve ölçüt'); continue; }
+    ok(Array.isArray(q.acceptedAnswers) && q.acceptedAnswers.length >= 1 && q.acceptedAnswers.every(NFC), q.id + ' acceptedAnswers boş değil');
+    ok(new Set(q.acceptedAnswers.map(api.gkN1)).size === q.acceptedAnswers.length, q.id + ' kabul edilen cevaplar tekrarsız');
+    if (q.type === 'gap_fill') ok((q.stemDe.match(/___/g) || []).length === 1, q.id + ' tek boşluk');
+    if (['transform', 'error_correction'].includes(q.type)) ok(NFC(q.sourceDe), q.id + ' kaynak cümle');
+    if (q.type === 'error_correction') ok(!q.acceptedAnswers.some(a => api.gkN1(a) === api.gkN1(q.sourceDe)), q.id + ' hatalı cümle doğru sayılmıyor');
+    if (q.type === 'translation') ok(NFC(q.sourceTr), q.id + ' Türkçe kaynak');
+    if (q.type === 'word_order') {
+      const bag = q.tokens.map(x => x.toLowerCase()).sort().join(' ');
+      ok(q.acceptedAnswers.every(a => { let s = a; if (q.prefixDe) { if (!s.startsWith(q.prefixDe)) return false; s = s.slice(q.prefixDe.length); } return s.replace(/[.,!?]/g, ' ').trim().split(/\s+/).map(x => x.toLowerCase()).sort().join(' ') === bag; }), q.id + ' kelime kartlarıyla her doğru cevap kurulabiliyor');
+    }
+    // Uygulamadaki denetim: her kabul edilen cevap ve alternatif doğru sayılır; geribildirim anahtarları yanlış sayılır
+    ok(q.acceptedAnswers.every(a => api.gkCheck(q, a).ok === 1 && !api.gkCheck(q, a).spell), q.id + ' anahtar cevaplar doğru');
+    ok((q.acceptedAlternatives || []).every(x => { const r = api.gkCheck(q, x.answer); return r.ok === 1 && r.note === x.noteTr; }), q.id + ' alternatifler notla kabul');
+    ok(Object.keys(q.wrongAnswerFeedbackTr || {}).every(k => { const r = api.gkCheck(q, k); return r.ok === 0 && r.fb === q.wrongAnswerFeedbackTr[k]; }), q.id + ' özel yanlış geribildirimi');
+  }
+}
+
+// Cevap denetimi politikası (§11): NFC, boşluk, sondaki nokta; harf/umlaut/virgül farkı yazım notu; gramer hatası yanlış
+const Q = { type: 'translation', acceptedAnswers: ['Ich koche zu Hause, um Geld zu sparen.'], wrongAnswerFeedbackTr: {} };
+const C = s => api.gkCheck(Q, s);
+ok(C('Ich koche zu Hause, um Geld zu sparen').ok === 1 && !C('Ich koche zu Hause, um Geld zu sparen').spell, 'sondaki nokta gerekmez');
+ok(C('  Ich  koche zu Hause ,  um Geld zu sparen. ').ok === 1 && !C('  Ich  koche zu Hause ,  um Geld zu sparen. ').spell, 'fazla boşluk normalleşir');
+ok(C('Ich koche zu Hause um Geld zu sparen.').spell === true, 'eksik virgül: doğru + yazım notu');
+ok(C('ich koche zu hause, um geld zu sparen').spell === true, 'küçük harf: doğru + yazım notu (otomatik küçültme sessizce yapılmaz)');
+ok(C('Ich koche zu Hause, um Geld sparen.').ok === 0, 'gramer hatası (zu eksik) yanlış');
+const U = { type: 'gap_fill', stemDe: 'Ich danke ___ Hilfe.', acceptedAnswers: ['für die'] };
+ok(api.gkCheck(U, 'fuer die').ok === 1 && api.gkCheck(U, 'fuer die').spell === true, 'ue klavye alternatifi kabul + standart yazım notu');
+ok(api.gkCheck(U, 'fu\u0308r die').ok === 1 && !api.gkCheck(U, 'fu\u0308r die').spell, 'ayrışık (NFD) ü, NFC ile aynı sayılır');
+ok(api.gkCheck({ type: 'gap_fill', stemDe: 'Das ist ___ Straße.', acceptedAnswers: ['die'] }, 'die').ok === 1, 'ß içeren cümlede boşluk doldurma');
+console.log(n + ' kontrol · Bütün testler geçti');

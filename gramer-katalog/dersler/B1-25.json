@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "B1-25",
+  "level": "B1",
+  "order": 25,
+  "titleDe": "Konzessivsätze mit obwohl und obgleich",
+  "titleTr": "Ödünleme yan cümleleri: obwohl ve obgleich",
+  "category": "clause",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": ["A2-21", "A2-26"],
+  "relatedTopicIds": ["B2-22", "B2-25"],
+  "subtopics": ["obwohl", "obgleich", "trotzdem", "Verbendstellung", "Verbzweitstellung"],
+  "objectivesTr": [
+    "Beklenene rağmen gerçekleşen durumu obwohl ile anlatır; yan cümlede fiili sona koyar.",
+    "Aynı anlamı trotzdem ile ana cümle düzeninde (fiil ikinci sırada) kurar.",
+    "obgleich'i yazılı ve resmî eş anlamlı olarak tanır; obwohl / weil / trotzdem / deshalb farkını ayırt eder."
+  ],
+  "rules": [
+    {
+      "titleTr": "obwohl: yan cümle",
+      "explanationTr": "obwohl bir yan cümle başlatır. Basit yapıda çekimli fiil yan cümlenin sonunda bulunur.",
+      "formula": "Obwohl + Subjekt + … + finites Verb, finites Verb + Subjekt + … .",
+      "noteTr": "Yan cümle önce gelirse ana cümlenin çekimli fiili virgülden hemen sonra gelir."
+    },
+    {
+      "titleTr": "trotzdem: bağlayıcı zarf",
+      "explanationTr": "trotzdem ana cümlede kullanılan bir bağlayıcı zarftır. Cümlenin ilk öğesiyse çekimli fiil ikinci öğedir. Cümlenin ortasında da durabilir: Ich bin müde, aber ich lerne trotzdem.",
+      "formula": "Hauptsatz. Trotzdem + finites Verb + Subjekt + … .",
+      "noteTr": "obwohl ile trotzdem aynı kelime dizimine sahip değildir."
+    },
+    {
+      "titleTr": "obgleich",
+      "explanationTr": "obgleich, obwohl ile aynı anlam ve dizimdedir; daha çok yazılı ve resmî metinlerde görülür. Konuşmada obwohl kullanmak yeterlidir.",
+      "formula": "Obgleich + … + finites Verb, …",
+      "noteTr": "Bazı konuşmalarda 'trotzdem' yan cümle bağlacı gibi (trotzdem es regnet …) kullanılır; bu bölgesel/konuşma dili kullanımıdır, standart yazıda obwohl tercih edilir."
+    },
+    {
+      "titleTr": "Beklenen / beklenmeyen sonuç",
+      "explanationTr": "weil beklenen sonucun nedenini, obwohl beklentiye aykırı sonucu bildirir. deshalb beklenen sonucu, trotzdem beklenmeyen sonucu başlatır.",
+      "formula": "weil ↔ obwohl · deshalb ↔ trotzdem",
+      "noteTr": "Es regnet. Deshalb bleibe ich zu Hause. / Es regnet. Trotzdem gehe ich raus."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Dört bağlayıcı",
+      "head": ["Bağlayıcı", "Tür", "Fiil yeri", "Örnek"],
+      "rows": [
+        ["obwohl", "yan cümle bağlacı", "sonda", "Obwohl es regnet, gehen wir spazieren."],
+        ["obgleich", "yan cümle bağlacı (resmî)", "sonda", "Obgleich die Kosten gestiegen sind, bleibt der Preis gleich."],
+        ["trotzdem", "bağlayıcı zarf", "ikinci sırada", "Es regnet. Trotzdem gehen wir spazieren."],
+        ["aber … trotzdem", "bağlaç + zarf", "ana cümle sırası", "Es regnet, aber wir gehen trotzdem spazieren."]
+      ]
+    }
+  ],
+  "examples": [
+    {"de": "Obwohl ich müde bin, lerne ich Deutsch.", "tr": "Yorgun olmama rağmen Almanca öğreniyorum.", "analysisTr": "bin yan cümlenin sonunda; lerne ana cümlenin çekimli fiilidir."},
+    {"de": "Ich bin müde. Trotzdem lerne ich Deutsch.", "tr": "Yorgunum. Buna rağmen Almanca öğreniyorum.", "analysisTr": "Trotzdem ilk öğe, lerne ikinci öğedir."},
+    {"de": "Sie geht spazieren, obwohl es regnet.", "tr": "Yağmur yağmasına rağmen yürüyüşe çıkıyor.", "analysisTr": "Yan cümle ana cümleden sonra geliyor; regnet yan cümleyi kapatıyor."},
+    {"de": "Obwohl er krank war, ist er zur Arbeit gegangen.", "tr": "Hasta olmasına rağmen işe gitti.", "analysisTr": "Yan cümlede war sonda; ana cümle ist ile başlıyor."},
+    {"de": "Ich habe den Job bekommen, obwohl ich wenig Erfahrung habe.", "tr": "Az deneyimim olmasına rağmen işi aldım.", "analysisTr": "habe yan cümlenin sonunda."},
+    {"de": "Die Wohnung ist teuer. Trotzdem wollen wir sie mieten.", "tr": "Daire pahalı. Buna rağmen onu kiralamak istiyoruz.", "analysisTr": "Trotzdem + wollen + wir."},
+    {"de": "Das Paket ist nicht angekommen, obwohl ich es vor einer Woche bestellt habe.", "tr": "Bir hafta önce sipariş etmeme rağmen paket gelmedi.", "analysisTr": "Perfekt: habe en sonda."},
+    {"de": "Es war spät, aber wir haben trotzdem noch gekocht.", "tr": "Geç olmuştu ama yine de yemek yaptık.", "analysisTr": "trotzdem cümlenin ortasında; dizim aber'li ana cümle düzeni."},
+    {"de": "Obgleich die Kosten gestiegen sind, bleibt der Preis gleich.", "tr": "Maliyetler artmasına rağmen fiyat aynı kalıyor.", "analysisTr": "obgleich = obwohl; resmî metin tonu."},
+    {"de": "Er hat die Prüfung bestanden, obwohl er nur wenig gelernt hat.", "tr": "Çok az çalışmasına rağmen sınavı geçti.", "analysisTr": "hat yan cümlenin sonunda."}
+  ],
+  "contrasts": [
+    {
+      "titleTr": "obwohl / trotzdem",
+      "items": [{"de": "Obwohl ich müde bin, lerne ich.", "tr": "Yorgun olmama rağmen çalışıyorum."}, {"de": "Ich bin müde. Trotzdem lerne ich.", "tr": "Yorgunum. Buna rağmen çalışıyorum."}],
+      "explanationTr": "Aynı anlam: obwohl yan cümleyi kurar (fiil sonda), trotzdem ana cümlede durur (fiil ikinci)."
+    },
+    {
+      "titleTr": "weil / obwohl",
+      "items": [{"de": "Ich bleibe zu Hause, weil es regnet.", "tr": "Yağmur yağdığı için evde kalıyorum."}, {"de": "Ich gehe raus, obwohl es regnet.", "tr": "Yağmur yağmasına rağmen dışarı çıkıyorum."}],
+      "explanationTr": "Dizim aynı (fiil sonda) ama anlam ters: beklenen sonuç / beklenmeyen sonuç."
+    },
+    {
+      "titleTr": "deshalb / trotzdem",
+      "items": [{"de": "Es regnet. Deshalb bleibe ich zu Hause.", "tr": "Yağmur yağıyor. Bu yüzden evde kalıyorum."}, {"de": "Es regnet. Trotzdem gehe ich raus.", "tr": "Yağmur yağıyor. Buna rağmen dışarı çıkıyorum."}],
+      "explanationTr": "İkisi de ana cümlede ve fiil ikinci sırada; deshalb beklenen, trotzdem beklenmeyen sonucu başlatır."
+    }
+  ],
+  "commonErrors": [
+    {"wrong": "Obwohl ich bin müde, lerne ich.", "correct": "Obwohl ich müde bin, lerne ich.", "explanationTr": "obwohl ile başlayan basit yan cümlede çekimli fiil sonda olmalıdır."},
+    {"wrong": "Obwohl ich müde bin, ich lerne.", "correct": "Obwohl ich müde bin, lerne ich.", "explanationTr": "Öne alınan yan cümle ana cümlenin ilk öğesidir; lerne hemen sonra gelir."},
+    {"wrong": "Trotzdem ich lerne Deutsch.", "correct": "Trotzdem lerne ich Deutsch.", "explanationTr": "trotzdem ilk öğe olduğunda bu bağımsız ana cümlede çekimli fiil ikinci öğedir."},
+    {"wrong": "Ich gehe raus, weil es regnet. (kastedilen: yağmura rağmen)", "correct": "Ich gehe raus, obwohl es regnet.", "explanationTr": "weil beklenen nedeni bildirir; beklentiye aykırılık için obwohl."}
+  ],
+  "memoryAids": [
+    {"type": "contrast", "textTr": "obwohl, fiili yan cümlenin arkasına götürür; trotzdem, ana cümlenin ikinci yerine çağırır. Bu, tipik basit örnekler için bir hatırlatıcıdır."},
+    {"type": "image", "textTr": "trotzdem inatçı bir kapı görevlisidir: 'Yağmur mu? Olsun!' der ve fiili hemen yanına çağırır: Trotzdem gehe ich."}
+  ],
+  "practice": [
+    {
+      "id": "B1-25-Q01", "type": "multiple_choice",
+      "promptTr": "obwohl ile kurulan standart cümleyi seç.",
+      "options": [{"id": "a", "text": "Obwohl es regnet, gehen wir raus."}, {"id": "b", "text": "Obwohl regnet es, gehen wir raus."}, {"id": "c", "text": "Obwohl es regnet, wir gehen raus."}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "regnet yan cümlede sonda, gehen ana cümlede çekimli fiil olarak hemen virgülden sonra gelir.",
+      "optionFeedbackTr": {"b": "Yan cümlede regnet sona gitmelidir.", "c": "Ana cümlede gehen öznenin önünde olmalıdır."}
+    },
+    {
+      "id": "B1-25-Q02", "type": "transform",
+      "promptTr": "İki cümleyi obwohl ile tek cümle yap.", "sourceDe": "Ich bin müde. Trotzdem lerne ich Deutsch.",
+      "acceptedAnswers": ["Obwohl ich müde bin, lerne ich Deutsch.", "Ich lerne Deutsch, obwohl ich müde bin."],
+      "explanationTr": "Her iki sıra da standart ve bu bağlamda aynı temel anlama sahiptir."
+    },
+    {
+      "id": "B1-25-Q03", "type": "gap_fill",
+      "promptTr": "Fiili doğru biçimde yaz.", "stemDe": "Obwohl es kalt ___, gehen wir schwimmen.", "hintTr": "sein",
+      "acceptedAnswers": ["ist"],
+      "explanationTr": "es ist; yan cümlede sonda."
+    },
+    {
+      "id": "B1-25-Q04", "type": "multiple_choice",
+      "promptTr": "Es ist kalt. ___ (Doğru devamı seç.)",
+      "options": [{"id": "a", "text": "Trotzdem gehen wir schwimmen."}, {"id": "b", "text": "Trotzdem wir gehen schwimmen."}, {"id": "c", "text": "Trotzdem wir schwimmen gehen."}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "trotzdem ilk öğe → çekimli fiil ikinci: gehen wir.",
+      "optionFeedbackTr": {"b": "trotzdem'den sonra önce fiil gelir.", "c": "trotzdem yan cümle bağlacı değildir; fiil sona gitmez."}
+    },
+    {
+      "id": "B1-25-Q05", "type": "multiple_choice",
+      "promptTr": "Boşluğa uygun olanı seç: Ich gehe zum Arzt, ___ ich Schmerzen habe.",
+      "options": [{"id": "a", "text": "weil"}, {"id": "b", "text": "obwohl"}, {"id": "c", "text": "trotzdem"}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "Ağrı, doktora gitmenin beklenen nedeni: weil.",
+      "optionFeedbackTr": {"b": "obwohl anlamı tersine çevirir: 'ağrım olmasına rağmen doktora gidiyorum' mantıksız.", "c": "trotzdem yan cümle başlatmaz; ayrıca anlam ters."}
+    },
+    {
+      "id": "B1-25-Q06", "type": "multiple_choice",
+      "promptTr": "Boşluğa uygun olanı seç: Er kommt zur Party, ___ er wenig Zeit hat.",
+      "options": [{"id": "a", "text": "weil"}, {"id": "b", "text": "obwohl"}, {"id": "c", "text": "deshalb"}],
+      "correctOptionIds": ["b"],
+      "explanationTr": "Az zamanı olması partiye gelmeyi beklenmedik kılar: obwohl.",
+      "optionFeedbackTr": {"a": "Az zaman, gelmenin nedeni olamaz.", "c": "deshalb'dan sonra fiil ikinci sırada olurdu ve anlam uymuyor."}
+    },
+    {
+      "id": "B1-25-Q07", "type": "word_order",
+      "promptTr": "Yan cümleyi sıraya koy: Az deneyimim olmasına rağmen işi aldım.",
+      "prefixDe": "Ich habe den Job bekommen,",
+      "tokens": ["obwohl", "ich", "wenig", "Erfahrung", "habe"],
+      "acceptedAnswers": ["Ich habe den Job bekommen, obwohl ich wenig Erfahrung habe."],
+      "explanationTr": "habe yan cümlenin sonunda."
+    },
+    {
+      "id": "B1-25-Q08", "type": "error_correction",
+      "promptTr": "Hatayı düzelt.", "sourceDe": "Obwohl er krank war, er ist zur Arbeit gegangen.",
+      "acceptedAnswers": ["Obwohl er krank war, ist er zur Arbeit gegangen."],
+      "explanationTr": "Yan cümle başta → ana cümle fiille başlar: ist er."
+    },
+    {
+      "id": "B1-25-Q09", "type": "error_correction",
+      "promptTr": "Hatayı düzelt.", "sourceDe": "Die Wohnung ist teuer. Trotzdem wir wollen sie mieten.",
+      "acceptedAnswers": ["Die Wohnung ist teuer. Trotzdem wollen wir sie mieten."],
+      "explanationTr": "trotzdem ilk öğe → fiil ikinci: wollen wir."
+    },
+    {
+      "id": "B1-25-Q10", "type": "transform",
+      "promptTr": "obwohl yerine trotzdem kullan (iki cümle ya da virgül).", "sourceDe": "Obwohl die Jacke teuer war, habe ich sie gekauft.",
+      "acceptedAnswers": ["Die Jacke war teuer. Trotzdem habe ich sie gekauft.", "Die Jacke war teuer, trotzdem habe ich sie gekauft.", "Die Jacke war teuer, aber ich habe sie trotzdem gekauft."],
+      "explanationTr": "trotzdem ana cümlede: ilk öğeyse fiil hemen sonra (habe ich)."
+    },
+    {
+      "id": "B1-25-Q11", "type": "translation",
+      "promptTr": "obwohl ile Almancaya çevir.", "sourceTr": "Yağmur yağmasına rağmen yürüyüşe çıkıyoruz.",
+      "acceptedAnswers": ["Obwohl es regnet, gehen wir spazieren.", "Wir gehen spazieren, obwohl es regnet."],
+      "explanationTr": "regnet yan cümlenin sonunda; spazieren gehen ana cümlede."
+    },
+    {
+      "id": "B1-25-Q12", "type": "multiple_choice",
+      "promptTr": "'Obgleich die Kosten gestiegen sind, bleibt der Preis gleich.' Burada obgleich ne anlama geliyor?",
+      "options": [{"id": "a", "text": "obwohl (… rağmen)"}, {"id": "b", "text": "weil (… için)"}, {"id": "c", "text": "damit (… diye)"}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "obgleich = obwohl; resmî ve yazılı metinlerde görülür."
+    },
+    {
+      "id": "B1-25-Q13", "type": "gap_fill",
+      "promptTr": "Yardımcı fiili yaz.", "stemDe": "Das Paket ist nicht angekommen, obwohl ich es vor einer Woche bestellt ___.", "hintTr": "Perfekt · ich",
+      "acceptedAnswers": ["habe"],
+      "explanationTr": "bestellen Perfekt'te haben; yan cümlede habe en sonda."
+    }
+  ],
+  "production": [
+    {
+      "id": "B1-25-P01", "type": "writing",
+      "promptTr": "Bir arkadaşına yorucu gününü anlatan 3–4 cümlelik mesaj yaz; obwohl ve trotzdem'i en az birer kez kullan.",
+      "sampleDe": "Heute war ein langer Tag. Obwohl ich sehr müde war, bin ich nach der Arbeit noch zum Deutschkurs gegangen. Der Bus hatte Verspätung. Trotzdem bin ich pünktlich angekommen.",
+      "sampleTr": "Bugün uzun bir gündü. Çok yorgun olmama rağmen işten sonra yine de Almanca kursuna gittim. Otobüs rötar yaptı. Buna rağmen zamanında vardım.",
+      "rubric": ["obwohl cümlesinde fiil sonda", "trotzdem'den sonra fiil ikinci", "Anlam: beklentiye aykırılık"]
+    },
+    {
+      "id": "B1-25-P02", "type": "speaking",
+      "promptTr": "Bir kararını açıkla: Olumsuz bir yanı olmasına rağmen bir şeyi neden seçtin? obwohl ve weil kullan.",
+      "sampleDe": "Ich habe die Wohnung genommen, obwohl sie klein ist, weil sie sehr nah an meinem Arbeitsplatz liegt.",
+      "sampleTr": "Daire küçük olmasına rağmen işime çok yakın olduğu için onu tuttum.",
+      "rubric": ["obwohl ve weil doğru anlamda", "Her iki yan cümlede fiil sonda", "Anlaşılır gerekçe"]
+    }
+  ],
+  "review": [
+    {"id": "B1-25-R01", "kind": "recall", "frontTr": "Yorgun olmama rağmen Almanca öğreniyorum.", "backDe": "Obwohl ich müde bin, lerne ich Deutsch."},
+    {"id": "B1-25-R02", "kind": "production", "frontTr": "Yorgunum. Buna rağmen Almanca öğreniyorum. (trotzdem)", "backDe": "Ich bin müde. Trotzdem lerne ich Deutsch."},
+    {"id": "B1-25-R03", "kind": "contrast", "frontTr": "Yağmur yağdığı için evde kalıyorum. / Yağmura rağmen dışarı çıkıyorum.", "backDe": "Ich bleibe zu Hause, weil es regnet. / Ich gehe raus, obwohl es regnet."},
+    {"id": "B1-25-R04", "kind": "recall", "frontTr": "Hasta olmasına rağmen işe gitti.", "backDe": "Obwohl er krank war, ist er zur Arbeit gegangen."},
+    {"id": "B1-25-R05", "kind": "recognition", "frontTr": "Maliyetler artmasına rağmen fiyat aynı kalıyor. (obgleich)", "backDe": "Obgleich die Kosten gestiegen sind, bleibt der Preis gleich."}
+  ],
+  "sourceRefs": [
+    {"sourceId": "IDS", "scope": "rule_reference_to_check", "locator": "grammis, Systematische Grammatik: Konzessivsätze — ilgili alt sayfa henüz açılıp kontrol edilmedi", "checkedOn": null},
+    {"sourceId": "GER", "scope": "framework", "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)", "checkedOn": null}
+  ],
+  "reviewStatus": {"automated": "pass", "linguistic": "self_review", "pedagogical": "self_review", "human": "none"}
+}

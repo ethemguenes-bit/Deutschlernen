@@ -1,4 +1,5 @@
 // gramer-katalog/MUFREDAT_TR.md (müfredat tabloları) + eslestirme.json → gramerkatalog.js
+// gramer-katalog/dersler/*.json (tam dersler, Aşama 2 pilotları) → gramerdersler.js
 // Çalıştırma: node tools/gramer_katalog_build.js
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..'), DIR = path.join(ROOT, 'gramer-katalog');
@@ -43,14 +44,25 @@ for (const line of md.split('\n')) {
 const byId = Object.fromEntries(topics.map(t => [t.id, t]));
 for (const [lid, v] of Object.entries(map.ders)) for (const t of v.konular) { if (!byId[t]) throw new Error('Bilinmeyen konu ' + t + ' (' + lid + ')'); byId[t].ders.push(lid); }
 for (const [rid, v] of Object.entries(map.rehber)) for (const t of v.konular) { if (!byId[t]) throw new Error('Bilinmeyen konu ' + t + ' (' + rid + ')'); byId[t].rehber.push(rid); }
+// Tam dersler: dosya adı = konu kimliği. Ayrıntılı eşik denetimi tests/gramer-dersler.test.js içinde.
+const LDIR = path.join(DIR, 'dersler'), lessons = {};
+for (const f of fs.readdirSync(LDIR).filter(f => f.endsWith('.json')).sort()) {
+  const L = JSON.parse(fs.readFileSync(path.join(LDIR, f), 'utf8')), id = f.replace(/\.json$/, '');
+  if (L.id !== id || !byId[id]) throw new Error('Ders kimliği uyuşmuyor: ' + f);
+  if (L.status === 'published' || L.status === 'reviewed') throw new Error(id + ': insan incelemesi olmadan ' + L.status + ' olamaz');
+  lessons[id] = L; byId[id].tam = 1;
+}
 for (const t of topics) {
-  // published: asgari standardı karşılayan tam ders (Aşama 1'de yok) · draft: kısa ders veya Wegweiser anlatımı var · planned: henüz yok
-  t.status = t.ders.length || t.rehber.length ? 'draft' : 'planned';
+  // published: incelenmiş tam ders (henüz yok) · draft: tam ders taslağı, kısa ders veya Wegweiser anlatımı var · planned: henüz yok
+  t.status = t.tam || t.ders.length || t.rehber.length ? 'draft' : 'planned';
   if (map.pilot.includes(t.id)) t.pilot = 1;
 }
 const out = { v: 1, src: 'Satzheft Grammatik Master Curriculum 1.0 (24.12.2026)', levelBasis: 'satzheft_proposed',
   rehber: Object.fromEntries(Object.entries(map.rehber).map(([k, v]) => [k, v.baslik])), topics };
 const js = `// OTOMATİK ÜRETİLDİ: node tools/gramer_katalog_build.js — kaynak gramer-katalog/MUFREDAT_TR.md + eslestirme.json\nwindow.GRAMER_KATALOG = ${JSON.stringify(out)};\n`;
 fs.writeFileSync(path.join(ROOT, 'gramerkatalog.js'), js);
+const ljs = `// OTOMATİK ÜRETİLDİ: node tools/gramer_katalog_build.js — kaynak gramer-katalog/dersler/*.json\nwindow.GRAMER_DERSLER = ${JSON.stringify(lessons)};\n`;
+fs.writeFileSync(path.join(ROOT, 'gramerdersler.js'), ljs);
+console.log('gramerdersler.js', Object.keys(lessons).length, 'ders', Math.round(ljs.length / 1024) + ' KB');
 const st = {}; for (const t of topics) { st[t.lv] = st[t.lv] || { draft: 0, planned: 0 }; st[t.lv][t.status]++; }
 console.log('gramerkatalog.js', topics.length, 'konu', Math.round(js.length / 1024) + ' KB', JSON.stringify(st));

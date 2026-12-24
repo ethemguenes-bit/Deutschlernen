@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "id": "B2-16",
+  "level": "B2",
+  "order": 16,
+  "titleDe": "Erweiterte Partizipialattribute",
+  "titleTr": "Genişletilmiş ortaç nitelemeleri",
+  "category": "adjective",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": ["B2-14", "B2-15", "B1-11"],
+  "relatedTopicIds": ["C1-03", "C1-04", "B1-08"],
+  "subtopics": ["Partizip I / Partizip II", "genişletme: nesne, zarf, edat öbeği", "Relativsatz ↔ Partizipialattribut", "sıfat çekimi", "okuma stratejisi"],
+  "objectivesTr": [
+    "Artikel ile isim arasındaki uzun nitelemeyi çözer (die in Berlin lebende Autorin).",
+    "Partizip I (eşzamanlı, etken) ile Partizip II (tamamlanmış ya da edilgen) anlamını ayırt eder.",
+    "Relativsatz ile ortaç nitelemesi arasında dönüşüm yapar ve sıfat çekim ekini doğru kullanır."
+  ],
+  "rules": [
+    {
+      "titleTr": "Yapı ve okuma",
+      "explanationTr": "Artikel ile isim arasına, ortacı genişleten öğeler (nesne, zarf, edat öbeği) girer. Okurken önce artikeli ve ait olduğu ismi bul; aradaki her şey o ismi niteler.",
+      "formula": "Artikel + [Erweiterung + Partizip + Endung] + Nomen: die [in Berlin lebende] Autorin",
+      "noteTr": "Genişletmeler, Relativsatz'taki sırayla ortacın önüne dizilir; ortaç en sonda, ismin hemen önündedir."
+    },
+    {
+      "titleTr": "Partizip I ve Partizip II",
+      "explanationTr": "Partizip I (mastar + d + ek) etken ve eşzamanlıdır: die schlafenden Kinder = die Kinder, die schlafen. Geçişli fiilin Partizip II'si edilgen ve tamamlanmış anlam taşır: das 1900 gebaute Haus = das Haus, das 1900 gebaut wurde. sein ile Perfekt yapan geçişsiz fiillerde Partizip II etken ve tamamlanmıştır: die gestern angekommenen Gäste = die Gäste, die gestern angekommen sind.",
+      "formula": "Partizip I: lebend-, kommend- · Partizip II: gebaut-, angekommen-",
+      "noteTr": "haben ile Perfekt yapan geçişsiz fiillerin Partizip II'si genellikle niteleme olmaz (*die geschlafenen Kinder)."
+    },
+    {
+      "titleTr": "Dönüşüm",
+      "explanationTr": "Relativsatz'tan nitelemeye: ilgi zamiri ve yardımcı fiil düşer, çekimli fiil ortaç olur ve ismin önüne geçer; diğer öğelerin sırası korunur.",
+      "formula": "der Zug, der aus München kommt → der aus München kommende Zug",
+      "noteTr": "Ters yönde, ortacın anlamına göre zaman ve çatı seçilir: Partizip I → Präsens etken, Partizip II (geçişli) → Passiv."
+    },
+    {
+      "titleTr": "Çekim ve üslup",
+      "explanationTr": "Ortaç normal sıfat ekleri alır: der … kommende Zug, ein … kommender Zug, mit dem … kommenden Zug. Bu yapı daha çok yazı dilinde (haber, rapor, akademik metin) kullanılır; konuşmada Relativsatz daha doğaldır.",
+      "formula": "der/die/das + -e · ein + -er/-e/-es · Dativ ve çoğul belirli + -en",
+      "noteTr": "Çok uzun nitelemeler okunurluğu düşürür; yazarken bir ya da iki genişletmeyle sınırlamak iyi bir üslup kararıdır."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Relativsatz ↔ ortaç nitelemesi",
+      "head": ["Relativsatz", "Partizipialattribut"],
+      "rows": [
+        ["die Autorin, die in Berlin lebt", "die in Berlin lebende Autorin"],
+        ["das Haus, das 1900 gebaut wurde", "das 1900 gebaute Haus"],
+        ["die Gäste, die gestern angekommen sind", "die gestern angekommenen Gäste"],
+        ["der Brief, der noch nicht beantwortet worden ist", "der noch nicht beantwortete Brief"],
+        ["ein Problem, das ständig wächst", "ein ständig wachsendes Problem"]
+      ]
+    }
+  ],
+  "examples": [
+    {"de": "Die in Berlin lebende Autorin kommt heute.", "tr": "Berlin'de yaşayan yazar bugün geliyor.", "analysisTr": "die … Autorin; arada in Berlin lebende (Partizip I, etken)."},
+    {"de": "Das 1900 gebaute Haus wird renoviert.", "tr": "1900'de inşa edilen ev yenileniyor.", "analysisTr": "Partizip II, edilgen: das Haus wurde gebaut."},
+    {"de": "Die gestern angekommenen Gäste wohnen im Hotel.", "tr": "Dün gelen misafirler otelde kalıyor.", "analysisTr": "ankommen sein alır: Partizip II etken ve tamamlanmış."},
+    {"de": "Der aus München kommende Zug hat zehn Minuten Verspätung.", "tr": "Münih'ten gelen trenin on dakika rötarı var.", "analysisTr": "aus München (edat öbeği) + kommende."},
+    {"de": "Wir suchen eine gut Deutsch sprechende Mitarbeiterin.", "tr": "İyi Almanca konuşan bir çalışan (kadın) arıyoruz.", "analysisTr": "eine … Mitarbeiterin; arada gut Deutsch sprechende."},
+    {"de": "Die von der Stadt geplanten Maßnahmen sind umstritten.", "tr": "Belediyenin planladığı önlemler tartışmalı.", "analysisTr": "von der Stadt = eylemi yapan (edilgen yapı)."},
+    {"de": "Bitte schicken Sie uns das vollständig ausgefüllte Formular zurück.", "tr": "Lütfen eksiksiz doldurulmuş formu bize geri gönderin.", "analysisTr": "Akkusativ: das … ausgefüllte Formular."},
+    {"de": "Ein ständig wachsendes Problem ist der Mangel an Wohnungen.", "tr": "Sürekli büyüyen bir sorun konut eksikliği.", "analysisTr": "ein + nötr → -es: wachsendes."},
+    {"de": "Mit dem seit Jahren erwarteten Gesetz ändert sich vieles.", "tr": "Yıllardır beklenen yasayla çok şey değişiyor.", "analysisTr": "Dativ: dem … erwarteten."},
+    {"de": "Die auf dem Tisch liegenden Unterlagen gehören Frau Weber.", "tr": "Masanın üstünde duran belgeler Bayan Weber'e ait.", "analysisTr": "Çoğul belirli: liegenden."}
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Partizip I / Partizip II",
+      "items": [{"de": "die kochende Suppe", "tr": "kaynayan çorba"}, {"de": "die gekochte Suppe", "tr": "pişirilmiş çorba"}],
+      "explanationTr": "Partizip I süren bir olayı (etken), Partizip II tamamlanmış ve edilgen bir sonucu anlatır."
+    },
+    {
+      "titleTr": "Konuşma / yazı",
+      "items": [{"de": "die Gäste, die gestern angekommen sind", "tr": "dün gelen misafirler"}, {"de": "die gestern angekommenen Gäste", "tr": "dün gelen misafirler"}],
+      "explanationTr": "Anlam aynı; Relativsatz konuşmada, ortaç nitelemesi yazı dilinde daha yaygındır."
+    },
+    {
+      "titleTr": "sein-fiili / geçişli fiil",
+      "items": [{"de": "der abgefahrene Zug", "tr": "kalkmış (gitmiş) tren"}, {"de": "der reparierte Zug", "tr": "tamir edilmiş tren"}],
+      "explanationTr": "abfahren sein alır: Partizip II etken (tren gitti). reparieren geçişli: Partizip II edilgen (tren tamir edildi)."
+    }
+  ],
+  "commonErrors": [
+    {"wrong": "die lebende in Berlin Autorin", "correct": "die in Berlin lebende Autorin", "explanationTr": "Genişletme ortacın önüne gelir; ortaç ismin hemen önündedir."},
+    {"wrong": "das 1900 bauende Haus", "correct": "das 1900 gebaute Haus", "explanationTr": "Ev inşa etmiyor, inşa edildi: edilgen anlam → Partizip II."},
+    {"wrong": "die gestern angekommene Gäste", "correct": "die gestern angekommenen Gäste", "explanationTr": "Çoğulda belirli artikelden sonra sıfat eki -en."},
+    {"wrong": "mit dem seit Jahren erwartete Gesetz", "correct": "mit dem seit Jahren erwarteten Gesetz", "explanationTr": "Dativ'de belirli artikelden sonra -en."},
+    {"wrong": "die gekommenden Gäste", "correct": "die gekommenen Gäste", "explanationTr": "Partizip II (gekommen) ile Partizip I eki (-d-) karıştırılmaz."}
+  ],
+  "memoryAids": [
+    {"type": "image", "textTr": "Kutu modeli: artikel kutunun kapağı, isim dibi. Önce kapağı ve dibi bul (die … Autorin), sonra kutunun içini oku: in Berlin lebende."},
+    {"type": "sound", "textTr": "Partizip I'deki -d- 'devam ediyor' der (lebend, kochend); Partizip II 'oldu bitti' der (gebaut, gekocht)."}
+  ],
+  "practice": [
+    {
+      "id": "B2-16-Q01", "type": "multiple_choice",
+      "promptTr": "'die Autorin, die in Berlin lebt' ifadesinin ortaç nitelemesi hangisi?",
+      "options": [{"id": "a", "text": "die in Berlin lebende Autorin"}, {"id": "b", "text": "die lebende in Berlin Autorin"}, {"id": "c", "text": "die in Berlin gelebte Autorin"}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "Genişletme (in Berlin) önce, Partizip I (lebende) ismin hemen önünde.",
+      "optionFeedbackTr": {"b": "Ortaç ismin hemen önünde olmalı.", "c": "Yazar hâlâ yaşıyor (etken, eşzamanlı): Partizip I."}
+    },
+    {
+      "id": "B2-16-Q02", "type": "multiple_choice",
+      "promptTr": "'das Haus, das 1900 gebaut wurde' ifadesinin ortaç nitelemesi hangisi?",
+      "options": [{"id": "a", "text": "das 1900 gebaute Haus"}, {"id": "b", "text": "das 1900 bauende Haus"}, {"id": "c", "text": "das gebaute 1900 Haus"}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "Edilgen ve tamamlanmış: Partizip II gebaute.",
+      "optionFeedbackTr": {"b": "Ev inşa etmiyor; edilgen anlam → Partizip II.", "c": "Genişletme (1900) ortacın önüne gelir."}
+    },
+    {
+      "id": "B2-16-Q03", "type": "gap_fill",
+      "promptTr": "Ortacı doğru biçimde yaz.", "stemDe": "Die gestern ___ Gäste wohnen im Hotel.", "hintTr": "ankommen",
+      "acceptedAnswers": ["angekommenen"],
+      "explanationTr": "Tamamlanmış (sein-fiili) → Partizip II; çoğul belirli → -en.",
+      "wrongAnswerFeedbackTr": {"angekommene": "Çoğulda belirli artikelden sonra -en: angekommenen.", "ankommenden": "Misafirler dün geldi (tamamlanmış): Partizip II."}
+    },
+    {
+      "id": "B2-16-Q04", "type": "gap_fill",
+      "promptTr": "Ortacı doğru biçimde yaz.", "stemDe": "Der aus München ___ Zug hat Verspätung.", "hintTr": "kommen",
+      "acceptedAnswers": ["kommende"],
+      "explanationTr": "Süren olay, etken → Partizip I; der + eril Nominativ → -e.",
+      "wrongAnswerFeedbackTr": {"kommender": "Belirli artikelden (der) sonra -e: kommende.", "gekommene": "Tren şu an geliyor: Partizip I."}
+    },
+    {
+      "id": "B2-16-Q05", "type": "transform",
+      "promptTr": "Relativsatz'ı ortaç nitelemesine çevir.", "sourceDe": "die Unterlagen, die auf dem Tisch liegen",
+      "acceptedAnswers": ["die auf dem Tisch liegenden Unterlagen"],
+      "explanationTr": "liegen → liegend-; çoğul belirli → -en."
+    },
+    {
+      "id": "B2-16-Q06", "type": "transform",
+      "promptTr": "Ortaç nitelemesini Relativsatz'a çevir.", "sourceDe": "die von der Stadt geplanten Maßnahmen",
+      "acceptedAnswers": ["die Maßnahmen, die von der Stadt geplant wurden", "die Maßnahmen, die von der Stadt geplant worden sind", "die Maßnahmen, die von der Stadt geplant sind", "die Maßnahmen, die die Stadt geplant hat"],
+      "explanationTr": "Geçişli fiilin Partizip II'si → Passiv (ya da etken: die die Stadt geplant hat)."
+    },
+    {
+      "id": "B2-16-Q07", "type": "multiple_choice",
+      "promptTr": "'die kochende Suppe' ne demek?",
+      "options": [{"id": "a", "text": "kaynayan çorba"}, {"id": "b", "text": "pişirilmiş çorba"}, {"id": "c", "text": "pişirilecek çorba"}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "Partizip I: süren olay.",
+      "optionFeedbackTr": {"b": "Bu, Partizip II'dir: die gekochte Suppe.", "c": "Bu anlam zu + Partizip I ile kurulur: die zu kochende Suppe (C1)."}
+    },
+    {
+      "id": "B2-16-Q08", "type": "word_order",
+      "promptTr": "Kelimeleri sıraya koy: İyi Almanca konuşan bir çalışan (kadın) arıyoruz.",
+      "tokens": ["wir", "suchen", "eine", "gut", "Deutsch", "sprechende", "Mitarbeiterin"],
+      "acceptedAnswers": ["Wir suchen eine gut Deutsch sprechende Mitarbeiterin."],
+      "explanationTr": "eine … Mitarbeiterin; genişletme (gut Deutsch) ortacın önünde."
+    },
+    {
+      "id": "B2-16-Q09", "type": "error_correction",
+      "promptTr": "Hatayı düzelt.", "sourceDe": "Mit dem seit Jahren erwartete Gesetz ändert sich vieles.",
+      "acceptedAnswers": ["Mit dem seit Jahren erwarteten Gesetz ändert sich vieles."],
+      "explanationTr": "Dativ + belirli artikel → -en."
+    },
+    {
+      "id": "B2-16-Q10", "type": "error_correction",
+      "promptTr": "Hatayı düzelt.", "sourceDe": "Die lebende in Berlin Autorin kommt heute.",
+      "acceptedAnswers": ["Die in Berlin lebende Autorin kommt heute."],
+      "explanationTr": "Genişletme ortacın önüne."
+    },
+    {
+      "id": "B2-16-Q11", "type": "gap_fill",
+      "promptTr": "Ortacı doğru biçimde yaz.", "stemDe": "Bitte schicken Sie das vollständig ___ Formular zurück.", "hintTr": "ausfüllen",
+      "acceptedAnswers": ["ausgefüllte"],
+      "explanationTr": "Form dolduruldu: Partizip II; das + nötr Akkusativ → -e.",
+      "wrongAnswerFeedbackTr": {"ausfüllende": "Form doldurmuyor, dolduruluyor: Partizip II.", "ausgefülltes": "Belirli artikelden (das) sonra -e."}
+    },
+    {
+      "id": "B2-16-Q12", "type": "multiple_choice",
+      "promptTr": "'der abgefahrene Zug' ne demek?",
+      "options": [{"id": "a", "text": "kalkmış (gitmiş) tren"}, {"id": "b", "text": "birinin kaldırdığı tren"}, {"id": "c", "text": "şu an kalkan tren"}],
+      "correctOptionIds": ["a"],
+      "explanationTr": "abfahren sein alır: Partizip II etken ve tamamlanmış.",
+      "optionFeedbackTr": {"b": "abfahren geçişsiz; edilgen anlam yok.", "c": "Bu, Partizip I'dir: der abfahrende Zug."}
+    },
+    {
+      "id": "B2-16-Q13", "type": "translation",
+      "promptTr": "Ortaç nitelemesiyle Almancaya çevir.", "sourceTr": "sürekli büyüyen bir sorun",
+      "acceptedAnswers": ["ein ständig wachsendes Problem", "ein immer größer werdendes Problem", "ein stetig wachsendes Problem"],
+      "explanationTr": "ein + nötr → -es: wachsendes."
+    }
+  ],
+  "production": [
+    {
+      "id": "B2-16-P01", "type": "writing",
+      "promptTr": "Haber diliyle yaz: 'Die Brücke wurde 1960 gebaut. Die Brücke wird ab Montag gesperrt.' cümlelerini ortaç nitelemesiyle birleştir ve bir cümle daha ekle.",
+      "sampleDe": "Die 1960 gebaute Brücke wird ab Montag gesperrt. Die seit Jahren geplanten Reparaturen dauern etwa sechs Monate.",
+      "sampleTr": "1960'ta inşa edilen köprü pazartesiden itibaren trafiğe kapatılıyor. Yıllardır planlanan onarımlar yaklaşık altı ay sürecek.",
+      "rubric": ["Doğru ortaç türü", "Genişletme ortacın önünde", "Sıfat ekleri", "Haber üslubu"]
+    },
+    {
+      "id": "B2-16-P02", "type": "writing",
+      "promptTr": "Kısa bir iş ilanı yaz ve en az iki ortaç nitelemesi kullan.",
+      "sampleDe": "Wir suchen ab sofort eine selbstständig arbeitende Bürokraft. Bitte schicken Sie Ihre vollständig ausgefüllten Bewerbungsunterlagen per E-Mail.",
+      "sampleTr": "Hemen başlamak üzere bağımsız çalışan bir büro elemanı arıyoruz. Lütfen eksiksiz doldurulmuş başvuru belgelerinizi e-postayla gönderin.",
+      "rubric": ["İki ortaç nitelemesi", "Partizip I / II anlamı doğru", "Sıfat ekleri"]
+    }
+  ],
+  "review": [
+    {"id": "B2-16-R01", "kind": "recall", "frontTr": "Berlin'de yaşayan yazar bugün geliyor.", "backDe": "Die in Berlin lebende Autorin kommt heute."},
+    {"id": "B2-16-R02", "kind": "recall", "frontTr": "1900'de inşa edilen ev yenileniyor.", "backDe": "Das 1900 gebaute Haus wird renoviert."},
+    {"id": "B2-16-R03", "kind": "contrast", "frontTr": "kaynayan çorba / pişirilmiş çorba", "backDe": "die kochende Suppe / die gekochte Suppe"},
+    {"id": "B2-16-R04", "kind": "production", "frontTr": "Dün gelen misafirler otelde kalıyor.", "backDe": "Die gestern angekommenen Gäste wohnen im Hotel."},
+    {"id": "B2-16-R05", "kind": "recognition", "frontTr": "masanın üstünde duran belgeler", "backDe": "die auf dem Tisch liegenden Unterlagen"}
+  ],
+  "sourceRefs": [
+    {"sourceId": "IDS", "scope": "rule_reference_to_check", "locator": "grammis, Systematische Grammatik: Partizipialattribute — ilgili alt sayfa henüz açılıp kontrol edilmedi", "checkedOn": null},
+    {"sourceId": "GER", "scope": "framework", "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)", "checkedOn": null}
+  ],
+  "reviewStatus": {"automated": "pass", "linguistic": "self_review", "pedagogical": "self_review", "human": "none"}
+}
