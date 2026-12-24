@@ -598,6 +598,58 @@ Kısa versiyon: 3 kutu + tek alıntı, 20 sn.
  notlar="Koyu petrol monitör ekranı, yeşil EKG, kırmızı/amber değer kutuları, aktarılan bilgi atfı. İlk kullanım: Asuman Birinci (Aralık 2026) – gonderi_asuman_birinci/asuman_monitor.py, 60 sn; kritik değerde alarm (kırmızı EKG + kenar parlaması), monitör bipleri sentezlenir."),
 ]
 
+# ---------- Tasarım 17 (Aralık 2026) ----------
+D += [
+dict(no="17", ad="Tasarım 17 – Kronik Tarzı", durum="Hazır", sure="76", etiketler="Kronik; belgesel; konuşmacı köşede; bölümler; AİHM; hukuk devleti; meclis konuşması",
+ ton="Belgesel, ağırbaşlı; uzun bir konuşmayı konu konu bölümlere ayırıp görsellerle anlatır.",
+ claude="""Kronik tarzında hazırla.
+Konuşmacı videosu: [dosya] – Ad, unvan: [Ad Soyad, parti/görev]
+Konuşmacı: sağ üst köşede yalnızca baş (yuvarlak, altın halka).
+Metni çözümle, konulara (6–8 bölüm) ayır; her bölüme görsel öner.
+Görseller: [üretilen görseller / yer tutucu]
+[İstersen: Önce yorum yap, onayımı bekle.]""",
+ video="""Kurgu talimatı (Kronik):
+- Format: 9:16, 1080x1920, 30 fps; kaynak ses korunur.
+- Konuşmacı: sağ üstte 290 px daire, altın (#D6B26E) halka + gölge; yalnızca baş. Kırpma yüz konumunu kare kare takip eder (yumuşatılmış); kaynak logo/altyazı daireye girmez.
+- İsim bandı dairenin altında baştan sona: AD SOYAD (Montserrat ExtraBold) + unvan.
+- Arka plan: her bölümde tam ekran sinematik görsel, yavaş yakınlaşma/uzaklaşma (Ken Burns), bölüm geçişinde 0,6 sn çapraz geçiş; üst ve alt koyu degrade.
+- Sol üst: yalnızca konu başlığı (Playfair Bold 60, beyaz) + altında kısa altın çizgi; "BÖLÜM" etiketi YOK.
+- 0. kare (hook): ortada koyu bant, "[Ad]:" + en güçlü cümle italik Playfair (ilk 3 sn).
+- Bölüme özel grafikler konuşmayla eşzamanlı: alıntı kartı, kısaltma kartı (ör. AİHS → AİHM), kritik ifade için kırmızı vurgu, tarih çizelgesi (yıllar söylendikçe belirir), terazi (iki taraf dengelenir).
+- Altyazı: altta cümlenin tamamı, söylenen kelimeler beyaza döner (henüz söylenmeyenler soluk), anahtar kelimeler altın; Montserrat SemiBold 54.
+- Altta bölüm ilerleme çubuğu (8 parça, altın dolar).
+- Kapanış: son 0,5 sn hafif karartma.""",
+ gorsel=KAPAK_N("Kronik", "Düzen: tam ekran sinematik görsel, sağ üstte altın halkalı yuvarlak konuşmacı (gerçek kare), sol üstte konu başlığı, altta güçlü alıntı.") + """
+Bölüm görselleri (ChatGPT/Gemini, 9:16): her konu için tek sahne; ortak ek: "Vertical 9:16, cinematic documentary photography, muted colors with warm gold highlights, deep navy shadows, soft volumetric light, shallow depth of field, ultra realistic, no people's faces, no text, no logos, no flags."
+Örnek sahneler: eğik terazi ve yağmurlu pencere (adalet) · bebek eli yetişkin parmağını tutuyor (fıtrat) · boş yüksek mahkeme kürsüsü (yargı) · Avrupa mahkeme binası, mavi saat (AİHM) · yan yana iki karar dosyası, mühür (eşitlik) · boş sandalye ve kürsü (karar).""",
+ negatif="faces, people looking at camera, text, letters, watermark, logo, flag, blood, gore, cartoon, illustration, oversaturated, distorted hands, extra fingers",
+ araclar="Claude Code (Python + PIL + OpenCV yüz takibi + ffmpeg); ChatGPT/Gemini (bölüm görselleri)",
+ aciklama="""[Parti]'li [Ad Soyad]: "[en güçlü cümle]"
+
+[Ad Soyad] konuşmasında [ana fikir] dedi.
+
+📌 [tarih/madde]
+📌 [tarih/madde]
+
+Yıldız'a göre / [Ad]'a göre [sonuç].
+
+"[kapanış alıntısı]"
+
+Sizce [soru]? Yorumlarda buluşalım.""",
+ x="""[Parti]'li [Ad Soyad]: "[alıntı]"
+
+[madde 1]
+[madde 2]
+
+"[ikinci alıntı]" """,
+ hashtag="#[konu] #HukukDevleti #Adalet #İnsanHakları #[AdSoyad] #AdaletTerazisi",
+ muzik="Sade, ağırbaşlı fon müziği (fon_muzigi.wav) -16 dB, konuşmaya sidechain ile kısılır; kaynakta müzik varsa ekleme. " + SES,
+ diger="""Kontrol listesi: konuşmacı adı/unvanı kullanıcıdan mı? · yüz takibi tüm karelerde başı ortalıyor mu? · kaynak logo/altyazı daireye girmiyor mu? · bölüm grafiği sonraki bölüme taşmıyor mu? · altyazı kaynak altyazıyla aynı mı? · görsellerde yüz/yazı yok mu? · "Temsili görsel" yazısı yok mu?
+Kısa versiyon: 4 bölüm (hook cümlesi, ana iddia, tarih/veri, sonuç), 35–40 sn.
+Üretici: gonderi_feti_yildiz/kronik.py (yuz_takip.json). Örnek kare: prompt_kutuphanesi/tasarim_17_kronik.png.""",
+ notlar="Belgesel bölümler, sinematik görseller, sağ üstte yüz takipli altın halkalı konuşmacı, kelime kelime aydınlanan altyazı, bölüm ilerleme çubuğu. İlk kullanım: MHP'li Feti Yıldız – AİHM kararları (Aralık 2026), 76 sn. Kullanıcı isteğiyle 'BÖLÜM I/II' etiketleri kaldırıldı, yalnız konu başlığı kalır."),
+]
+
 # ---------- Markdown ----------
 md = ["# Tasarım Talimatları", "", "Her tasarım için: **Claude**, **Video (kurgu)**, **Görsel**, **Negatif**, **Paylaşım** (Instagram/TikTok/YouTube + X), **Müzik/Ses** ve **Diğer**.", "", ORTAK_KURAL, ""]
 for d in D:

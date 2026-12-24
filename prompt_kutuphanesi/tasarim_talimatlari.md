@@ -984,3 +984,79 @@ Monitör bip sesi (konuşma altında çok kısık), gergin drone; kritik kutuda 
 Kontrol listesi: her bilgi aktarana atıflı mı? · tıbbi yorum eklenmedi mi? · gerçek rapor izlenimi yok mu? · ses 48 kHz mi?
 Kısa versiyon: 3 kutu + tek alıntı, 20 sn.
 Örnek kare: prompt_kutuphanesi/tasarim_16_monitor.png (üretici: ornek_tasarimlar/ornekler.py).
+
+---
+
+## Tasarım 17 – Kronik Tarzı
+*Belgesel, ağırbaşlı; uzun bir konuşmayı konu konu bölümlere ayırıp görsellerle anlatır.*
+
+### 1. Claude talimatı
+```
+Kronik tarzında hazırla.
+Konuşmacı videosu: [dosya] – Ad, unvan: [Ad Soyad, parti/görev]
+Konuşmacı: sağ üst köşede yalnızca baş (yuvarlak, altın halka).
+Metni çözümle, konulara (6–8 bölüm) ayır; her bölüme görsel öner.
+Görseller: [üretilen görseller / yer tutucu]
+[İstersen: Önce yorum yap, onayımı bekle.]
+```
+### 2. Video (kurgu) talimatı
+```
+Kurgu talimatı (Kronik):
+- Format: 9:16, 1080x1920, 30 fps; kaynak ses korunur.
+- Konuşmacı: sağ üstte 290 px daire, altın (#D6B26E) halka + gölge; yalnızca baş. Kırpma yüz konumunu kare kare takip eder (yumuşatılmış); kaynak logo/altyazı daireye girmez.
+- İsim bandı dairenin altında baştan sona: AD SOYAD (Montserrat ExtraBold) + unvan.
+- Arka plan: her bölümde tam ekran sinematik görsel, yavaş yakınlaşma/uzaklaşma (Ken Burns), bölüm geçişinde 0,6 sn çapraz geçiş; üst ve alt koyu degrade.
+- Sol üst: yalnızca konu başlığı (Playfair Bold 60, beyaz) + altında kısa altın çizgi; "BÖLÜM" etiketi YOK.
+- 0. kare (hook): ortada koyu bant, "[Ad]:" + en güçlü cümle italik Playfair (ilk 3 sn).
+- Bölüme özel grafikler konuşmayla eşzamanlı: alıntı kartı, kısaltma kartı (ör. AİHS → AİHM), kritik ifade için kırmızı vurgu, tarih çizelgesi (yıllar söylendikçe belirir), terazi (iki taraf dengelenir).
+- Altyazı: altta cümlenin tamamı, söylenen kelimeler beyaza döner (henüz söylenmeyenler soluk), anahtar kelimeler altın; Montserrat SemiBold 54.
+- Altta bölüm ilerleme çubuğu (8 parça, altın dolar).
+- Kapanış: son 0,5 sn hafif karartma.
+```
+### 3. Görsel talimatı
+```
+Kronik tarzında bu videonun kapak görselini hazırla.
+Boyut: 1080x1920 (dikey). Ayrıca X için 1600x900 yatay sürüm.
+Düzen: tam ekran sinematik görsel, sağ üstte altın halkalı yuvarlak konuşmacı (gerçek kare), sol üstte konu başlığı, altta güçlü alıntı.
+Konuşmacı varsa yalnızca videodan gerçek kare kullan; yapay zekâ ile yüz üretme; yüz yazıyla kapanmasın. "Temsili görsel" yazısı konmaz.
+Bölüm görselleri (ChatGPT/Gemini, 9:16): her konu için tek sahne; ortak ek: "Vertical 9:16, cinematic documentary photography, muted colors with warm gold highlights, deep navy shadows, soft volumetric light, shallow depth of field, ultra realistic, no people's faces, no text, no logos, no flags."
+Örnek sahneler: eğik terazi ve yağmurlu pencere (adalet) · bebek eli yetişkin parmağını tutuyor (fıtrat) · boş yüksek mahkeme kürsüsü (yargı) · Avrupa mahkeme binası, mavi saat (AİHM) · yan yana iki karar dosyası, mühür (eşitlik) · boş sandalye ve kürsü (karar).
+```
+### Negatif prompt
+```
+faces, people looking at camera, text, letters, watermark, logo, flag, blood, gore, cartoon, illustration, oversaturated, distorted hands, extra fingers
+```
+### 4. Paylaşım
+**Instagram / TikTok / YouTube açıklaması:**
+```
+[Parti]'li [Ad Soyad]: "[en güçlü cümle]"
+
+[Ad Soyad] konuşmasında [ana fikir] dedi.
+
+📌 [tarih/madde]
+📌 [tarih/madde]
+
+Yıldız'a göre / [Ad]'a göre [sonuç].
+
+"[kapanış alıntısı]"
+
+Sizce [soru]? Yorumlarda buluşalım.
+```
+**X (Twitter):**
+```
+[Parti]'li [Ad Soyad]: "[alıntı]"
+
+[madde 1]
+[madde 2]
+
+"[ikinci alıntı]" 
+```
+**Hashtag'ler (sadece açıklamada, videoda değil):** `#[konu] #HukukDevleti #Adalet #İnsanHakları #[AdSoyad] #AdaletTerazisi`
+
+### 5. Müzik / ses
+Sade, ağırbaşlı fon müziği (fon_muzigi.wav) -16 dB, konuşmaya sidechain ile kısılır; kaynakta müzik varsa ekleme. Konuşma: highpass + kompresör, -16 LUFS. Müzik: -16 dB, konuşma altında ducking (sidechain). Efekt: kesimlerde hafif whoosh, vurguda alçak boom. Toplam: -14 LUFS, tepe -1,5 dB, 48 kHz.
+
+### 6. Diğer
+Kontrol listesi: konuşmacı adı/unvanı kullanıcıdan mı? · yüz takibi tüm karelerde başı ortalıyor mu? · kaynak logo/altyazı daireye girmiyor mu? · bölüm grafiği sonraki bölüme taşmıyor mu? · altyazı kaynak altyazıyla aynı mı? · görsellerde yüz/yazı yok mu? · "Temsili görsel" yazısı yok mu?
+Kısa versiyon: 4 bölüm (hook cümlesi, ana iddia, tarih/veri, sonuç), 35–40 sn.
+Üretici: gonderi_feti_yildiz/kronik.py (yuz_takip.json). Örnek kare: prompt_kutuphanesi/tasarim_17_kronik.png.
