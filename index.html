@@ -230,6 +230,13 @@ nav.tabs .inner{display:grid;grid-template-columns:repeat(4,1fr)}
 .hk-opts button.wrong,.hk-mini .mo button.wrong{background:var(--red-bg);border-color:transparent;color:var(--red)}
 .hk-opts button:disabled,.hk-mini .mo button:disabled{opacity:1;cursor:default}
 .hk-fb{border-radius:12px;padding:10px 12px;font-size:13.5px;line-height:1.5}.hk-fb b{display:block}.hk-fb.ok{background:var(--green-bg)}.hk-fb.no{background:var(--red-bg)}
+.hk-ev{display:block;margin-top:6px;font-size:13px}.hk-ev i{font-style:normal;font-weight:700}.hk-ev span{font-family:var(--f-sent)}
+.hk-fb span{display:block}.hk-typed{display:flex;flex-direction:column;gap:8px}
+.hk-typed input,.hk-typed textarea{width:100%;box-sizing:border-box;border:1.5px solid var(--line);border-radius:13px;padding:12px;font:inherit;font-family:var(--f-sent);font-size:17px;background:var(--sheet);color:var(--ink)}
+.hk-an{margin:4px 0 0;font-size:12.5px;color:var(--ink-soft);line-height:1.45;overflow-wrap:anywhere}.hk-an a,.hk-src a{color:var(--hk)}
+.hk-note{margin:0;font-size:12.5px;color:var(--ink-soft);line-height:1.45}
+.hk-src,.hk-mn,.hk-spk{display:flex;flex-direction:column;gap:6px;font-size:13.5px;overflow-wrap:anywhere}.hk-src h4,.hk-mn h4,.hk-spk h4{margin:0;font-size:14px}.hk-src p,.hk-mn p,.hk-spk p{margin:0}
+.hk-spi{border-top:1px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:5px;align-items:flex-start}.hk-spx{font-family:var(--f-sent);font-size:16px;background:var(--green-bg);border-radius:10px;padding:8px 10px}
 .hk-fin{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}.hk-fin p{margin:0}.hk-big{font-size:40px;line-height:1.1}
 .hk-row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .hk-wl{display:flex;flex-direction:column;gap:7px}
@@ -1094,6 +1101,7 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="poliglot.js"></script>
 <script src="onek.js"></script>
 <script src="hikaye.js"></script>
+<script src="hikayepilot.js"></script>
 <script src="tekrar.js"></script>
 <script src="besser.js"></script>
 <script src="kelimeek.js"></script>
@@ -4905,6 +4913,19 @@ const STORIES = [];
       const i = line.indexOf('|'); st.sents.push([line.slice(0, i).trim(), line.slice(i + 1).trim()]);
     }
   }
+  // Pilot hikâyeler (hikayepilot.js, kaynak hikaye-pilot/*.json): kimlik pakettekiyle aynı (A1-01 …)
+  for (const p of (window.PILOT_STORIES || [])) {
+    const st = { id: p.id, level: p.lv, deck: p.lv, title: p.t, titleTr: p.tt, sents: p.s.map(x => [x[0], x[1]]), qs: [], gloss: {}, phrases: [], pilot: p };
+    for (const [head, forms, tr] of p.v) {
+      const k = head.replace(/^(der|die|das|sich) /, '').replace(/\s*\+\s*(Akk|Dat|Gen)\.?/g, '').replace(/\b(etwas|etw\.|jdm\.|jdn\.)\s*/g, '').trim().toLowerCase();
+      if (k.includes(' ')) st.phrases.push([k.split(' '), tr, k]); else if (!st.gloss[k]) st.gloss[k] = tr;
+      for (const w of forms.replace(/\([^)]*\)/g, '').split(/[,;]/).map(x => x.trim().split(/\s+/).pop().toLowerCase()))
+        if (w && w.length > 2 && /^\p{L}+$/u.test(w) && !['sg', 'pl', 'lemma'].includes(w) && !st.gloss[w]) st.gloss[w] = tr + ' (' + head + ')';
+    }
+    STORIES.push(st);
+  }
+  const LV_ORD = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+  STORIES.sort((a, b) => LV_ORD.indexOf(a.level) - LV_ORD.indexOf(b.level));
   for (const s of STORIES) s.words = s.sents.reduce((n, x) => n + x[0].split(/\s+/).length, 0);
 })();
 const WORD_INDEX = (() => {
@@ -4927,7 +4948,7 @@ function lookupWord(raw, story, sentence) {
   return null;
 }
 let reader = null; // {id, tab, open:Set, all, pi, hl, playing, rate, loop, tok, q, kc, g}
-let hkFavOnly = false;
+let hkFavOnly = false, hkNewOnly = false;
 const HK = (() => {
   const m = {}; let c = null;
   for (const raw of (window.HIKAYE_RAW || '').split('\n')) {
@@ -4944,7 +4965,11 @@ const HK = (() => {
   }
   return m;
 })();
-function hkOf(st) { return HK[st.title] || { cz: [], kw: [], g: { t: '', ex: '', tx: '', fm: [], q: [] } }; }
+const HK_PILOT = {};
+function hkOf(st) {
+  if (st.pilot) return HK_PILOT[st.id] || (HK_PILOT[st.id] = { cz: [], g: { t: '', q: [] }, kw: st.pilot.v.map(([de, fm, tr]) => ({ de, tr, lv: st.level, pp: '', fm,
+    ty: /^(der|die|das) /.test(de) ? 'isim' : /^sich /.test(de) || /(^|, )(hat|ist) /.test(fm) ? 'fiil' : de.includes(' ') ? 'ifade' : 'kelime' })) });
+  return HK[st.title] || { cz: [], kw: [], g: { t: '', ex: '', tx: '', fm: [], q: [] } }; }
 function storyStat(id) { return (S.stories || {})[id] || null; }
 function hkSet(id, patch) { S.stories = S.stories || {}; S.stories[id] = Object.assign({}, S.stories[id] || {}, patch); save(); }
 function hkKnownN(st) { const k = (storyStat(st.id) || {}).kw || {}; return hkOf(st).kw.filter(w => k[w.de]).length; }
@@ -5011,12 +5036,56 @@ function wordsHtml(de) { return de.split(/(\s+)/).map(t => /\p{L}/u.test(t) ? `<
 /* --- yardımcılar --- */
 function hkStar(s, tag) { return esc(s).replace(/\*([^*]+)\*/g, `<${tag}>$1</${tag}>`); }
 function hkArt(de) { const m = /^(der|die|das) (.+)$/.exec(de); return m ? `<span class="hk-${m[1]}">${m[1]}</span> ${esc(m[2])}` : esc(de); }
+const hkNorm = v => String(v || '').normalize('NFC').trim().replace(/\s+/gu, ' ');
+function hkPilotQuiz(st) {
+  const x = st.pilot.x, it = [];
+  for (const e of x) {
+    if (e.ty === 'multiple_choice') it.push({ k: 'q', id: e.id, s: e.q, a: e.a, opts: shuffle(e.o.slice()), ev: e.ev, ans: null });
+    else if (e.ty === 'true_false') it.push({ k: 'tf', id: e.id, s: e.q, a: e.b ? 'Richtig' : 'Falsch', opts: ['Richtig', 'Falsch'], why: e.why, ev: e.ev, ans: null });
+    else if (e.ty === 'gap_fill') it.push({ k: 'gap', id: e.id, s: e.q, acc: e.acc, a: e.acc[0], ans: null, txt: '' });
+  }
+  const tr = x.find(e => e.ty === 'translation'), n = it.length, items = shuffle(it.slice());
+  if (tr) items.push({ k: 'tr', id: tr.id, s: tr.q, a: tr.model, guide: tr.guide, ans: null, txt: '', free: true });
+  reader.q = { items, i: 0, ok: 0, n, wrong: [] }; reader.spk = new Set();
+}
 function hkStartQuiz() {
   const st = curStory(), H = hkOf(st);
+  if (st.pilot) return hkPilotQuiz(st);
   const cz = shuffle(H.cz.slice()).slice(0, 2).map(c => { const de = c.s.replace(/[{}]/g, ''), s = st.sents.find(x => x[0] === de); return { k: 'c', s: c.s, de, tr: s ? s[1] : '', a: c.a, opts: shuffle(c.opts.slice()), ans: null }; });
   const qs = shuffle(st.qs.slice()).slice(0, 4 - cz.length).map(q => ({ k: 'q', s: q.q, a: q.opts[q.ok], opts: shuffle(q.opts.slice()), ans: null }));
   const items = shuffle([...cz, ...qs]);
   reader.q = { items, i: 0, ok: 0, n: items.length };
+}
+function hkEvHtml(st, it) {
+  return (it.ev || []).length ? `<span class="hk-ev"><i>Hikâyede:</i> <span lang="de">${it.ev.map(i => st.sents[i] ? esc(st.sents[i][0]) : '').join(' ')}</span></span>` : '';
+}
+function hkTypedHtml(st, Q, it) {
+  const done = it.ans != null, tot = Q.items.length, no = Q.items.slice(0, Q.i + 1).filter(x => !x.re && !x.free).length;
+  const q = it.k === 'gap' ? esc(it.s).replace('___', `<span class="hk-gap">${done ? esc(it.a) : '&nbsp;'}</span>`) : esc(it.s);
+  const fb = !done ? '' : it.k === 'tr'
+    ? `<div class="hk-fb ok"><b>Örnek çeviri</b><span lang="de">${esc(it.a)}</span><span class="muted small">${esc(it.guide || '')} Kendi cevabını bununla karşılaştır; bu soru puana katılmaz.</span></div>`
+    : `<div class="hk-fb ${it.ans ? 'ok' : 'no'}"><b>${it.ans ? '✓ Doğru!' : '✗ Doğrusu: ' + esc(it.a)}</b>${it.ans ? '' : 'Bu soru sonda bir kez daha gelecek.'}</div>`;
+  return `<div class="hk-prog"><span>${it.re ? '↺ Tekrar' : it.free ? 'Çeviri · puansız' : `Soru ${no} / ${Q.n}`}</span><div class="hk-pbar"><i style="width:${Math.round(100 * Q.i / tot)}%"></i></div><span>✓ ${Q.ok}</span></div>
+    <section class="sheet hk-qs"><div class="hk-kind" lang="de">${it.k === 'gap' ? 'Ergänze die Lücke' : 'Übersetze ins Deutsche'}</div><p class="hk-q"${it.k === 'gap' ? ' lang="de"' : ''}>${q}</p></section>
+    <form class="hk-typed" data-hkform="1">${it.k === 'tr' ? `<textarea id="hktxt" lang="de" rows="3" spellcheck="false" autocomplete="off" placeholder="Almanca yaz …" ${done ? 'disabled' : ''}>${esc(it.txt)}</textarea>`
+      : `<input id="hktxt" lang="de" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Boşluğa gelen sözcük" value="${esc(it.txt)}" ${done ? 'disabled' : ''}>`}
+      ${done ? '' : `<button class="btn primary wide hk-btn">${it.k === 'tr' ? 'Örnek çeviriyi göster' : 'Kontrol et'}</button>`}</form>
+    ${done ? fb + `<button class="btn primary wide hk-btn" data-act="hkqnext">${Q.i + 1 < tot ? 'Sonraki soru →' : 'Sonucu gör →'}</button>` : ''}`;
+}
+function hkAnHtml(st, i) {
+  const p = st.pilot, an = p.s[i] && p.s[i][2], f = p.f.find(x => x.si.includes(i));
+  return (an ? `<p class="hk-an">🔎 ${esc(an)}</p>` : '') + (f ? `<p class="hk-an">📚 Kaynaklı bilgi: <a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.pub)}</a></p>` : '');
+}
+function hkSrcHtml(st) {
+  const F = st.pilot.f; if (!F.length) return '';
+  return `<section class="sheet hk-src"><h4>📚 Kaynaklar</h4>${F.map(f => `<p><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.pub)}: ${esc(f.title)}</a><br><span class="muted small">${esc(f.sec)} · kontrol: ${esc(f.on.split('-').reverse().join('.'))} · cümle ${f.si.map(i => i + 1).join(', ')}</span></p>`).join('')}
+    <p class="muted small">${esc(F[0].scope)}</p></section>`;
+}
+function hkSpeakHtml(st) {
+  const P = st.pilot.p; if (!P.length) return '';
+  return `<section class="sheet hk-spk"><h4>🗣 Konuşma alıştırması</h4><p class="muted small">Önce sesli cevap ver, sonra örneğe bak. Puan verilmez; kendin karşılaştır.</p>
+    ${P.map(([de, tr, ex], i) => `<div class="hk-spi"><p lang="de"><b>${esc(de)}</b></p><p class="muted small">${esc(tr)}</p>
+      ${reader.spk && reader.spk.has(i) ? `<p class="hk-spx" lang="de">${esc(ex)}</p>${canSpeak() ? `<button class="hk-say" data-say="${esc(ex)}">🔊 Dinle</button>` : ''}` : `<button class="btn hk-btn" data-hkspk="${i}">Söyledim · örneği göster</button>`}</div>`).join('')}</section>`;
 }
 function hkQuizHtml(st) {
   const Q = reader.q;
@@ -5024,17 +5093,19 @@ function hkQuizHtml(st) {
     const full = Q.ok === Q.n;
     return `<section class="sheet hk-fin"><p class="hk-big">${full ? '🎉' : Q.ok >= Q.n / 2 ? '👍' : '💪'}</p><b>${Q.ok} / ${Q.n} ilk denemede doğru</b>
       <p class="muted small">${full ? 'Harika! Hikayeyi çok iyi anladın.' : 'Yanlış cevapladığın soruları sonunda doğru yaptın. İstersen hikayeyi bir kez daha oku.'}</p></section>
-      <div class="hk-row2"><button class="btn hk-btn" data-act="hkqre">↺ Tekrar çöz</button><button class="btn primary hk-btn" data-hktab="k">Kelimeler →</button></div>`;
+      <div class="hk-row2"><button class="btn hk-btn" data-act="hkqre">↺ Tekrar çöz</button><button class="btn primary hk-btn" data-hktab="k">Kelimeler →</button></div>${st.pilot ? hkSpeakHtml(st) : ''}`;
   }
-  const it = Q.items[Q.i], done = it.ans != null, right = done && it.opts[it.ans] === it.a, tot = Q.items.length;
+  const it = Q.items[Q.i], done = it.ans != null, tot = Q.items.length;
+  if (it.k === 'gap' || it.k === 'tr') return hkTypedHtml(st, Q, it);
+  const right = done && it.opts[it.ans] === it.a;
   const q = it.k === 'c' ? esc(it.s).replace(/\{[^}]+\}/, `<span class="hk-gap">${done ? esc(it.a) : '&nbsp;'}</span>`) : esc(it.s);
   const no = Q.items.slice(0, Q.i + 1).filter(x => !x.re).length;
   return `<div class="hk-prog"><span>${it.re ? '↺ Tekrar' : `Soru ${no} / ${Q.n}`}</span><div class="hk-pbar"><i style="width:${Math.round(100 * Q.i / tot)}%"></i></div><span>✓ ${Q.ok}</span></div>
-    <section class="sheet hk-qs"><div class="hk-kind" lang="de">${it.k === 'c' ? 'Ergänze die Lücke' : 'Beantworte die Frage'}</div>
+    <section class="sheet hk-qs"><div class="hk-kind" lang="de">${it.k === 'c' ? 'Ergänze die Lücke' : it.k === 'tf' ? 'Richtig oder falsch?' : 'Beantworte die Frage'}</div>
       <p class="hk-q" lang="de">${q}</p>
       ${done && it.k === 'c' && canSpeak() ? `<button class="hk-say" data-say="${esc(it.de)}">🔊 Cümleyi dinle</button>` : ''}</section>
     <div class="hk-opts">${it.opts.map((o, k) => `<button data-hkans="${k}" class="${done ? (o === it.a ? 'right' : k === it.ans ? 'wrong' : '') : ''}" ${done ? 'disabled' : ''} lang="de">${esc(o)}</button>`).join('')}</div>
-    ${done ? `<div class="hk-fb ${right ? 'ok' : 'no'}"><b>${right ? '✓ Doğru!' : '✗ Doğru cevap: ' + esc(it.a)}</b>${it.k === 'c' && it.tr ? `„${esc(it.tr)}“` : right ? '' : 'Bu soru sonda bir kez daha gelecek.'}</div>
+    ${done ? `<div class="hk-fb ${right ? 'ok' : 'no'}"><b>${right ? '✓ Doğru!' : '✗ Doğru cevap: ' + esc(it.a)}</b>${it.k === 'c' && it.tr ? `„${esc(it.tr)}“` : right ? '' : 'Bu soru sonda bir kez daha gelecek.'}${it.why ? `<span lang="de">${esc(it.why)}</span>` : ''}${hkEvHtml(st, it)}</div>
       <button class="btn primary wide hk-btn" data-act="hkqnext">${Q.i + 1 < tot ? 'Sonraki soru →' : 'Sonucu gör →'}</button>` : ''}`;
 }
 function hkWordsHtml(st) {
@@ -5048,18 +5119,26 @@ function hkWordsHtml(st) {
     const w = H.kw[K.list[K.i]];
     return `<div class="hk-prog"><span>${K.i + 1} / ${K.list.length}</span><div class="hk-pbar"><i style="width:${Math.round(100 * K.i / K.list.length)}%"></i></div><button class="hk-x" data-act="hkkend" aria-label="Kart turunu bitir">✕</button></div>
       <section class="sheet hk-card"><span class="hk-lvb ${w.lv}">${w.lv}</span><b lang="de">${hkArt(w.de)}</b><small>${esc(w.ty)}</small>
-        ${K.show ? `<p class="hk-ctr">${esc(w.tr)}</p>${w.pp ? `<p class="muted small" lang="de">Perfekt: ${esc(w.pp)}</p>` : ''}` : '<p class="muted small">Anlamını hatırlamaya çalış, sonra kartı çevir.</p>'}
+        ${K.show ? `<p class="hk-ctr">${esc(w.tr)}</p>${w.pp ? `<p class="muted small" lang="de">Perfekt: ${esc(w.pp)}</p>` : w.fm ? `<p class="muted small" lang="de">${esc(w.fm)}</p>` : ''}` : '<p class="muted small">Anlamını hatırlamaya çalış, sonra kartı çevir.</p>'}
         ${canSpeak() ? `<button class="hk-say" data-say="${esc(w.de)}">🔊 Dinle</button>` : ''}</section>
       ${K.show ? `<div class="hk-row2"><button class="btn hk-btn" data-act="hkkno">↺ Tekrar sor</button><button class="btn primary hk-btn" data-act="hkkyes">✓ Biliyorum</button></div>` : `<button class="btn primary wide hk-btn" data-act="hkkshow">Kartı çevir</button>`}`;
   }
   const have = new Set(allSentences().map(s => s.de.trim().toLowerCase()));
   return `<button class="btn primary wide hk-btn" data-act="hkkc">🗂 Anahtar kelimeleri hatırla · ${H.kw.length} kart →</button>
     <div class="hk-wl">${H.kw.map((w, i) => { const has = have.has(w.de.toLowerCase());
-      return `<div class="hk-kw"><div class="m"><span class="hk-lvb ${w.lv}">${w.lv}</span><b lang="de">${hkArt(w.de)}</b> <small>· ${esc(w.ty)}${w.pp ? ` · <span lang="de">${esc(w.pp)}</span>` : ''}</small><p>${esc(w.tr)}${kn[w.de] ? ' <span class="hk-ok">✓ biliyorum</span>' : ''}</p></div>
+      return `<div class="hk-kw"><div class="m"><span class="hk-lvb ${w.lv}">${w.lv}</span><b lang="de">${hkArt(w.de)}</b> <small>· ${esc(w.ty)}${w.pp || w.fm ? ` · <span lang="de">${esc(w.pp || w.fm)}</span>` : ''}</small><p>${esc(w.tr)}${kn[w.de] ? ' <span class="hk-ok">✓ biliyorum</span>' : ''}</p></div>
         <div class="b">${canSpeak() ? `<button class="hk-ib" data-say="${esc(w.de)}" aria-label="Dinle">🔊</button>` : ''}<button class="hk-ib add${has ? ' on' : ''}" data-hkadd="${i}" aria-label="${has ? 'Kartlarında var' : 'Kartlarıma ekle'}">${has ? '✓' : '＋'}</button></div></div>`; }).join('')}</div>
-    <p class="muted small">＋ ile kelimeyi kendi kartlarına eklersin; tekrar listesinde çıkar.</p>`;
+    <p class="muted small">＋ ile kelimeyi kendi kartlarına eklersin; tekrar listesinde çıkar.</p>
+    ${st.pilot && st.pilot.m.length ? `<section class="sheet hk-mn"><h4>💡 Hafıza çağrışımları</h4>${st.pilot.m.map(([de, as]) => `<p><b lang="de">${esc(de)}</b> · ${esc(as)}</p>`).join('')}
+      <p class="muted small">${esc(st.pilot.m[0][2])}</p></section>` : ''}`;
 }
 function hkGramHtml(st) {
+  if (st.pilot) { const stt = storyStat(st.id) || {};
+    return st.pilot.g.map(([t, r, ex]) => `<section class="hk-gcard"><div class="gh">${esc(t)}</div>
+      <div class="gs"><p>${esc(r)}</p><p class="ex" lang="de">${esc(ex)}</p>${canSpeak() ? `<button class="hk-say" data-say="${esc(ex.replace(/…|\.\.\./g, ''))}">🔊 Örneği dinle</button>` : ''}</div></section>`).join('')
+      + `<p class="muted small">Örnekler kimi zaman hikâyeden sadeleştirilmiştir.</p>`
+      + (stt.gram ? `<div class="hk-mini done"><b>✓ Gramer kartları tamamlandı</b></div>` : `<button class="btn primary wide hk-btn" data-act="hkgram">✓ Gramer kartlarını okudum</button>`);
+  }
   const G = hkOf(st).g, g = reader.g, stt = storyStat(st.id) || {};
   if (!G || !G.t) return `<div class="sheet empty">Bu hikaye için gramer kartı yok.</div>`;
   const exPlain = G.ex.replace(/\*/g, '');
@@ -5092,10 +5171,11 @@ function viewStories() {
       const sents = st.sents.map(([de, tr], i) => {
         const open = reader.all || reader.open.has(i), cur = (reader.playing || reader.hl) && reader.pi === i;
         return `<div class="sent${cur ? ' cur' : ''}" data-si="${i}"><p class="de" lang="de">${wordsHtml(de)} <button class="tbtn" data-st="${i}" aria-expanded="${open}" aria-label="Çeviri">TR</button></p>
-          ${open ? `<div class="trow"><p class="tr">${esc(tr)}</p><div class="row">${canSpeak() ? `<button class="mini" data-say="${esc(de)}">${ICON.play} Dinle</button>` : ''}<button class="mini" data-sadd="${i}">${ICON.plus} Kartlarıma ekle</button></div></div>` : ''}</div>`;
+          ${open ? `<div class="trow"><p class="tr">${esc(tr)}</p>${st.pilot ? hkAnHtml(st, i) : ''}<div class="row">${canSpeak() ? `<button class="mini" data-say="${esc(de)}">${ICON.play} Dinle</button>` : ''}<button class="mini" data-sadd="${i}">${ICON.plus} Kartlarıma ekle</button></div></div>` : ''}</div>`;
       }).join('');
       body = `<div class="hk-hint"><span class="muted small">Bilmediğin kelimeye dokun. Önce kendin anlamaya çalış, sonra <b>TR</b>'ye dokun.</span><button class="mini" data-act="strall">${reader.all ? 'Çevirileri gizle' : 'Tüm çeviriler'}</button></div>
-        <section class="sheet story hk-read hk-fs${S.settings.hfs || 0}">${sents}</section>
+        ${st.pilot ? `<p class="hk-note">ℹ️ ${esc(st.pilot.note)}${st.pilot.cat ? ` · ${esc(st.pilot.cat)}` : ''}</p>` : ''}
+        <section class="sheet story hk-read hk-fs${S.settings.hfs || 0}">${sents}</section>${st.pilot ? hkSrcHtml(st) : ''}
         <button class="btn primary wide hk-btn" data-act="hkread">${stt.read ? '✓ Okundu · ' : 'Okudum · '}Sınava geç →</button>
         ${canSpeak() ? `<div class="hk-player" id="hkpl">${hkPlayerHtml()}</div>` : ''}`;
     } else if (tb === 's') { if (!reader.q) hkStartQuiz(); body = hkQuizHtml(st); }
@@ -5107,18 +5187,19 @@ function viewStories() {
       <div class="hk-sticky"><div class="hk-tabs" role="tablist">${tabs.map(([k, l, ok]) => `<button role="tab" data-hktab="${k}" aria-selected="${tb === k}">${l}${ok ? '<small> ✓</small>' : ''}</button>`).join('')}</div><div class="hk-gl" id="hkgl" role="status" hidden></div></div>
       ${body}${hataBtn('hikaye', st.id, st.title)}`;
   }
-  const list = STORIES.filter(s => inLevel(s.deck) && (!hkFavOnly || (storyStat(s.id) || {}).fav));
+  const list = STORIES.filter(s => inLevel(s.deck) && (!hkFavOnly || (storyStat(s.id) || {}).fav) && (!hkNewOnly || s.pilot));
   const readN = STORIES.filter(s => storyStat(s.id) && storyStat(s.id).read).length;
   return `<div><h3>Hikayeler</h3><p class="muted small">Her hikaye 4 adımda çalışılır: oku ve dinle → sınav → kelimeler → gramer. ${readN} / ${STORIES.length} okundu.</p></div>
     ${levelButtons(STORIES)}
-    <div class="hk-flt"><button class="hk-chip${hkFavOnly ? ' on' : ''}" data-act="hkfavf" aria-pressed="${hkFavOnly}">❤️ Favoriler</button></div>
+    <div class="hk-flt"><button class="hk-chip${hkFavOnly ? ' on' : ''}" data-act="hkfavf" aria-pressed="${hkFavOnly}">❤️ Favoriler</button><button class="hk-chip${hkNewOnly ? ' on' : ''}" data-act="hknewf" aria-pressed="${hkNewOnly}">✨ Yeni hikâyeler</button></div>
     ${list.length ? `<ul class="slist hk-list">${list.map(s => { const t = storyStat(s.id) || {};
-      return `<li><button data-story="${s.id}"><span class="de" lang="de">${esc(s.title)}</span><span class="tr">${esc(s.titleTr)} · ${s.words} kelime</span>
+      return `<li><button data-story="${s.id}"><span class="de" lang="de">${esc(s.title)}</span><span class="tr">${esc(s.titleTr)} · ${s.words} kelime${s.pilot ? ' · ' + esc(s.pilot.cat) : ''}</span>
         <span class="meta"><span class="chip">${s.level}</span>${t.fav ? '<span aria-label="Favori">❤️</span>' : ''}</span>${hkStepsHtml(s)}${t.learned ? '<span class="hk-lrn">✓ Öğrenildi</span>' : ''}</button></li>`; }).join('')}</ul>`
-      : `<div class="sheet empty">${hkFavOnly ? 'Bu seviyede favori hikaye yok. Hikayede 🤍 işaretine dokunarak favorilere ekleyebilirsin.' : 'Bu seviyede hikaye yok. Başka bir seviye seç.'}</div>`}`;
+      : `<div class="sheet empty">${hkNewOnly && !hkFavOnly ? 'Bu seviyede yeni hikâye yok.' : hkFavOnly ? 'Bu seviyede favori hikaye yok. Hikayede 🤍 işaretine dokunarak favorilere ekleyebilirsin.' : 'Bu seviyede hikaye yok. Başka bir seviye seç.'}</div>`}`;
 }
 function hkHandle(t, a) {
   if (a === 'hkfavf') { hkFavOnly = !hkFavOnly; render(); return true; }
+  if (a === 'hknewf') { hkNewOnly = !hkNewOnly; render(); return true; }
   if (!reader) return false;
   const st = curStory(); if (!st) return false;
   const top = () => { const h = $('.hk-sticky'); const m = $('#main'); if (h && m && m.scrollTop > h.offsetTop) m.scrollTop = h.offsetTop - 4; };
@@ -5126,9 +5207,10 @@ function hkHandle(t, a) {
   if (t.dataset.hkans !== undefined) {
     const Q = reader.q, it = Q && Q.items[Q.i]; if (!it || it.ans != null) return true;
     it.ans = +t.dataset.hkans;
-    if (it.opts[it.ans] === it.a) { if (!it.re) Q.ok++; } else Q.items.push({ ...it, ans: null, re: true, opts: shuffle(it.opts.slice()) });
+    if (it.opts[it.ans] === it.a) { if (!it.re) Q.ok++; } else { Q.items.push({ ...it, ans: null, re: true, opts: it.k === 'tf' ? it.opts : shuffle(it.opts.slice()) }); if (Q.wrong && !it.re) Q.wrong.push(it.id); }
     render(); return true;
   }
+  if (t.dataset.hkspk !== undefined) { (reader.spk = reader.spk || new Set()).add(+t.dataset.hkspk); render(); return true; }
   if (t.dataset.hkgans !== undefined) {
     const g = reader.g, q = hkOf(st).g.q[g.i]; if (!q || g.ans != null) return true;
     g.ans = +t.dataset.hkgans; if (q.opts[g.ans] === q.a) g.ok++; render(); return true;
@@ -5148,7 +5230,8 @@ function hkHandle(t, a) {
     case 'hkfs': S.settings.hfs = ((S.settings.hfs || 0) + 1) % 3; save(); render(); return true;
     case 'hkfav': { const f = !(storyStat(st.id) || {}).fav; hkSet(st.id, { fav: f ? 1 : 0 }); render(); toast(f ? 'Favorilere eklendi' : 'Favorilerden çıkarıldı'); return true; }
     case 'hklearn': { const f = !(storyStat(st.id) || {}).learned; hkSet(st.id, { learned: f ? 1 : 0 }); render(); toast(f ? 'Öğrenildi olarak işaretlendi' : 'İşaret kaldırıldı'); return true; }
-    case 'hkqnext': { const Q = R.q; Q.i++; if (Q.i >= Q.items.length) hkSet(st.id, { read: 1, score: Q.ok, total: Q.n, at: Date.now() }); render(); top(); return true; }
+    case 'hkqnext': { const Q = R.q; Q.i++; if (Q.i >= Q.items.length) hkSet(st.id, Object.assign({ read: 1, score: Q.ok, total: Q.n, at: Date.now() }, Q.wrong ? { wrong: Q.wrong } : {})); render(); top(); return true; }
+    case 'hkgram': hkSet(st.id, { gram: 1 }); render(); toast('Gramer kartları tamamlandı'); return true;
     case 'hkqre': hkStartQuiz(); render(); top(); return true;
     case 'hkkc': R.kc = { list: shuffle(hkOf(st).kw.map((_, i) => i)), i: 0, show: false }; render(); top(); return true;
     case 'hkkshow': { R.kc.show = true; const w = hkOf(st).kw[R.kc.list[R.kc.i]]; render(); if (w && canSpeak()) speak(w.de); return true; }
@@ -5549,7 +5632,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v83';
+const APP_VER = 'v84';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -7863,6 +7946,15 @@ $('#overlay').addEventListener('click', e => { if (e.target.id === 'overlay') cl
 document.addEventListener('submit', e => {
   e.preventDefault();
   if (e.target.id === 'kelsearch' || e.target.id === 'ssearch') { const i = e.target.querySelector('input'); if (i) i.blur(); return; }
+  if (e.target.dataset.hkform && reader && reader.q) {
+    const Q = reader.q, it = Q.items[Q.i], v = ($('#hktxt') || {}).value || '';
+    if (!it || it.ans != null) return;
+    if (!v.trim()) { toast(it.k === 'tr' ? 'Önce kendi çevirini yaz' : 'Boşluğa gelen sözcüğü yaz'); return; }
+    it.txt = v;
+    if (it.k === 'tr') it.ans = true;
+    else { it.ans = it.acc.some(a => hkNorm(a) === hkNorm(v)); if (it.ans) { if (!it.re) Q.ok++; } else { Q.items.push({ ...it, ans: null, txt: '', re: true }); if (!it.re) Q.wrong.push(it.id); } }
+    render(); return;
+  }
   if (e.target.id === 'hsearch') { const q = $('#hq').value.trim(); location.replace('rehber.html#/suche' + (q ? '/' + encodeURIComponent(q) : '')); return; }
   if (e.target.id === 'addForm') {
     const deck = ($('#fDeck').value || '').trim() || 'Benim cümlelerim';

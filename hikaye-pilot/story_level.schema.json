@@ -1,0 +1,646 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:satzheft:story-level:1.0.0",
+  "title": "Satzheft pilot story level data (proposed schema)",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "level": {
+      "enum": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ]
+    },
+    "stories": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/story"
+      },
+      "minItems": 5,
+      "maxItems": 5
+    }
+  },
+  "required": [
+    "schema_version",
+    "level",
+    "stories"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "sentence": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(A1|A2|B1|B2|C1)-0[1-5]-s[0-9]{2}$"
+        },
+        "de": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tr": {
+          "type": "string",
+          "minLength": 1
+        },
+        "analysis_tr": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "de",
+        "tr",
+        "analysis_tr"
+      ],
+      "additionalProperties": false
+    },
+    "vocabulary": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(A1|A2|B1|B2|C1)-0[1-5]-v[0-9]{2}$"
+        },
+        "headword_de": {
+          "type": "string",
+          "minLength": 1
+        },
+        "forms_de": {
+          "type": "string"
+        },
+        "meaning_tr": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "headword_de",
+        "forms_de",
+        "meaning_tr"
+      ],
+      "additionalProperties": false
+    },
+    "mnemonic": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(A1|A2|B1|B2|C1)-0[1-5]-m[0-9]{2}$"
+        },
+        "term_de": {
+          "type": "string",
+          "minLength": 1
+        },
+        "association_tr": {
+          "type": "string",
+          "minLength": 1
+        },
+        "image_prompt_en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "notice_tr": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "term_de",
+        "association_tr",
+        "image_prompt_en",
+        "notice_tr"
+      ],
+      "additionalProperties": false
+    },
+    "grammar": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(A1|A2|B1|B2|C1)-0[1-5]-g[0-9]{2}$"
+        },
+        "topic_tr": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rule_tr": {
+          "type": "string",
+          "minLength": 1
+        },
+        "example_de": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "topic_tr",
+        "rule_tr",
+        "example_de"
+      ],
+      "additionalProperties": false
+    },
+    "option": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "enum": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        "text_de": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "text_de"
+      ],
+      "additionalProperties": false
+    },
+    "exercise": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^(A1|A2|B1|B2|C1)-0[1-5]-q[0-9]{2}$"
+            },
+            "type": {
+              "const": "multiple_choice"
+            },
+            "prompt_de": {
+              "type": "string",
+              "minLength": 1
+            },
+            "options": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/option"
+              },
+              "minItems": 3,
+              "maxItems": 3
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "prompt_de",
+            "options"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^(A1|A2|B1|B2|C1)-0[1-5]-q[0-9]{2}$"
+            },
+            "type": {
+              "const": "true_false"
+            },
+            "prompt_de": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "prompt_de"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^(A1|A2|B1|B2|C1)-0[1-5]-q[0-9]{2}$"
+            },
+            "type": {
+              "const": "gap_fill"
+            },
+            "prompt_de": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "prompt_de"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^(A1|A2|B1|B2|C1)-0[1-5]-q[0-9]{2}$"
+            },
+            "type": {
+              "const": "translation"
+            },
+            "prompt_tr": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "prompt_tr"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "answer": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "exercise_id": {
+              "type": "string",
+              "pattern": "^(A1|A2|B1|B2|C1)-0[1-5]-q[0-9]{2}$"
+            },
+            "correct_option_id": {
+              "enum": [
+                "a",
+                "b",
+                "c"
+              ]
+            },
+            "answer_de": {
+              "type": "string",
+              "minLength": 1
+            },
+            "evidence_sentence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^(A1|A2|B1|B2|C1)-0[1-5]-s[0-9]{2}$"
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "exercise_id",
+            "correct_option_id",
+            "answer_de",
+            "evidence_sentence_ids"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "exercise_id": {
+              "type": "string",
+              "pattern": "^(A1|A2|B1|B2|C1)-0[1-5]-q[0-9]{2}$"
+            },
+            "correct_boolean": {
+              "type": "boolean"
+            },
+            "answer_de": {
+              "type": "string",
+              "minLength": 1
+            },
+            "evidence_sentence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^(A1|A2|B1|B2|C1)-0[1-5]-s[0-9]{2}$"
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "exercise_id",
+            "correct_boolean",
+            "answer_de",
+            "evidence_sentence_ids"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "exercise_id": {
+              "type": "string",
+              "pattern": "^(A1|A2|B1|B2|C1)-0[1-5]-q[0-9]{2}$"
+            },
+            "accepted_answers_de": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            },
+            "grading": {
+              "const": "normalized_exact"
+            }
+          },
+          "required": [
+            "exercise_id",
+            "accepted_answers_de",
+            "grading"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "exercise_id": {
+              "type": "string",
+              "pattern": "^(A1|A2|B1|B2|C1)-0[1-5]-q[0-9]{2}$"
+            },
+            "model_answer_de": {
+              "type": "string",
+              "minLength": 1
+            },
+            "grading": {
+              "const": "review_not_exact_match"
+            },
+            "guidance_tr": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "exercise_id",
+            "model_answer_de",
+            "grading",
+            "guidance_tr"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "speaking": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(A1|A2|B1|B2|C1)-0[1-5]-p[0-9]{2}$"
+        },
+        "prompt_de": {
+          "type": "string",
+          "minLength": 1
+        },
+        "prompt_tr": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sample_answer_de": {
+          "type": "string",
+          "minLength": 1
+        },
+        "grading": {
+          "const": "self_review_or_teacher"
+        }
+      },
+      "required": [
+        "id",
+        "prompt_de",
+        "prompt_tr",
+        "sample_answer_de",
+        "grading"
+      ],
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publisher": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "section": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verified_on": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "required": [
+        "id",
+        "publisher",
+        "title",
+        "url",
+        "section",
+        "verified_on"
+      ],
+      "additionalProperties": false
+    },
+    "fact_check": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "$ref": "#/$defs/source"
+        },
+        "sentence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(A1|A2|B1|B2|C1)-0[1-5]-s[0-9]{2}$"
+          },
+          "minItems": 1
+        },
+        "scope_tr": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "source",
+        "sentence_ids",
+        "scope_tr"
+      ],
+      "additionalProperties": false
+    },
+    "story": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(A1|A2|B1|B2|C1)-0[1-5]$"
+        },
+        "level": {
+          "enum": [
+            "A1",
+            "A2",
+            "B1",
+            "B2",
+            "C1"
+          ]
+        },
+        "title_de": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title_tr": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category_tr": {
+          "type": "string",
+          "minLength": 1
+        },
+        "content_type": {
+          "enum": [
+            "fiction",
+            "fiction_with_verified_facts"
+          ]
+        },
+        "content_notice_tr": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cover_prompt_en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sentences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sentence"
+          },
+          "minItems": 6
+        },
+        "vocabulary": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/vocabulary"
+          },
+          "minItems": 6
+        },
+        "mnemonics": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/mnemonic"
+          },
+          "minItems": 2
+        },
+        "grammar": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/grammar"
+          },
+          "minItems": 2
+        },
+        "exercises": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/exercise"
+          },
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "answer_key": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/answer"
+          },
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "speaking": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/speaking"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "fact_checks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fact_check"
+          },
+          "minItems": 0
+        },
+        "word_count_de": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "id",
+        "level",
+        "title_de",
+        "title_tr",
+        "category_tr",
+        "content_type",
+        "content_notice_tr",
+        "cover_prompt_en",
+        "sentences",
+        "vocabulary",
+        "mnemonics",
+        "grammar",
+        "exercises",
+        "answer_key",
+        "speaking",
+        "fact_checks",
+        "word_count_de"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "content_type": {
+                "const": "fiction_with_verified_facts"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "fact_checks": {
+                "minItems": 1
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "fact_checks": {
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
