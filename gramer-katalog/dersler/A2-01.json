@@ -1,0 +1,495 @@
+{
+  "schemaVersion": 1,
+  "id": "A2-01",
+  "level": "A2",
+  "order": 1,
+  "titleDe": "Partizip II",
+  "titleTr": "Geçmiş zaman ortacı",
+  "category": "verb",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A1-28",
+    "A1-20"
+  ],
+  "relatedTopicIds": [
+    "A1-28",
+    "A2-02",
+    "A2-05"
+  ],
+  "subtopics": [
+    "düzenli: ge-…-t",
+    "güçlü: ge-…-en (kök değişimi)",
+    "karma: ge-…-t + kök değişimi",
+    "ayrılabilen: ein-ge-kauft",
+    "ge- yok: be-/ver-/er-… ve -ieren"
+  ],
+  "objectivesTr": [
+    "Düzenli, güçlü ve karma fiillerin Partizip II'sini kurar.",
+    "Ayrılabilen fiillerde -ge-'yi ön ek ile kök arasına koyar (eingekauft, angerufen).",
+    "Ayrılmayan ön ekli ve -ieren ile biten fiillerde ge- kullanmaz (bezahlt, verstanden, telefoniert)."
+  ],
+  "rules": [
+    {
+      "titleTr": "Düzenli ve güçlü",
+      "explanationTr": "Düzenli fiil: ge + kök + t (machen → gemacht, arbeiten → gearbeitet). Güçlü fiil: ge + (çoğu zaman değişmiş) kök + en (schreiben → geschrieben, trinken → getrunken, gehen → gegangen).",
+      "formula": "ge-…-t · ge-…-en",
+      "noteTr": "Güçlü fiillerin Partizip'i ezberlenir; sözlükte üçüncü biçim olarak verilir."
+    },
+    {
+      "titleTr": "Karma fiiller",
+      "explanationTr": "Birkaç sık fiil kökünü değiştirir ama -t alır: bringen → gebracht, denken → gedacht, kennen → gekannt, wissen → gewusst.",
+      "formula": "ge-(değişik kök)-t"
+    },
+    {
+      "titleTr": "Ön ekler ve -ieren",
+      "explanationTr": "Ayrılabilen fiilde ge ön ekle kök arasına girer: einkaufen → eingekauft, anrufen → angerufen. Ayrılmayan ön ekler (be-, emp-, ent-, er-, ge-, miss-, ver-, zer-) ve -ieren fiilleri ge- almaz: bezahlt, vergessen, telefoniert, studiert.",
+      "formula": "ein-ge-kauft · bezahlt · studiert",
+      "noteTr": "Vurgu kuralı: ilk hece vurgusuzsa (beZAHlen, teleFOnieren) ge- yok."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Partizip II türleri",
+      "head": [
+        "Tür",
+        "Mastar",
+        "Partizip II"
+      ],
+      "rows": [
+        [
+          "düzenli",
+          "kaufen",
+          "gekauft"
+        ],
+        [
+          "düzenli (-t kök)",
+          "warten",
+          "gewartet"
+        ],
+        [
+          "güçlü",
+          "sehen",
+          "gesehen"
+        ],
+        [
+          "güçlü (kök değişir)",
+          "finden",
+          "gefunden"
+        ],
+        [
+          "karma",
+          "bringen",
+          "gebracht"
+        ],
+        [
+          "ayrılabilen",
+          "aufstehen",
+          "aufgestanden"
+        ],
+        [
+          "ayrılabilen",
+          "einkaufen",
+          "eingekauft"
+        ],
+        [
+          "ayrılmayan",
+          "bezahlen",
+          "bezahlt"
+        ],
+        [
+          "ayrılmayan",
+          "verstehen",
+          "verstanden"
+        ],
+        [
+          "-ieren",
+          "reparieren",
+          "repariert"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Ich habe eingekauft.",
+      "tr": "Alışveriş yaptım.",
+      "analysisTr": "ein-ge-kauft."
+    },
+    {
+      "de": "Hast du schon bezahlt?",
+      "tr": "Ödedin mi?",
+      "analysisTr": "be- ön eki: ge- yok."
+    },
+    {
+      "de": "Ich habe die Frage nicht verstanden.",
+      "tr": "Soruyu anlamadım.",
+      "analysisTr": "verstehen → verstanden."
+    },
+    {
+      "de": "Er hat seine Mutter angerufen.",
+      "tr": "Annesini aradı.",
+      "analysisTr": "an-ge-rufen."
+    },
+    {
+      "de": "Wir haben lange telefoniert.",
+      "tr": "Uzun süre telefonda konuştuk.",
+      "analysisTr": "-ieren: telefoniert."
+    },
+    {
+      "de": "Sie hat mir Blumen gebracht.",
+      "tr": "Bana çiçek getirdi.",
+      "analysisTr": "Karma: gebracht."
+    },
+    {
+      "de": "Ich habe den Schlüssel gefunden.",
+      "tr": "Anahtarı buldum.",
+      "analysisTr": "finden → gefunden."
+    },
+    {
+      "de": "Das habe ich nicht gewusst.",
+      "tr": "Bunu bilmiyordum.",
+      "analysisTr": "wissen → gewusst."
+    },
+    {
+      "de": "Der Mechaniker hat das Auto repariert.",
+      "tr": "Tamirci arabayı tamir etti.",
+      "analysisTr": "repariert."
+    },
+    {
+      "de": "Wir haben auf dich gewartet.",
+      "tr": "Seni bekledik.",
+      "analysisTr": "warten → gewartet (-e- eklenir)."
+    },
+    {
+      "de": "Hast du die E-Mail geschrieben?",
+      "tr": "E-postayı yazdın mı?",
+      "analysisTr": "schreiben → geschrieben."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Ayrılabilen / ayrılmayan",
+      "items": [
+        {
+          "de": "Ich habe die Tür aufgemacht.",
+          "tr": "Kapıyı açtım."
+        },
+        {
+          "de": "Ich habe das Geld bekommen.",
+          "tr": "Parayı aldım."
+        }
+      ],
+      "explanationTr": "auf- ayrılır: auf-ge-macht. be- ayrılmaz: bekommen (ge- yok)."
+    },
+    {
+      "titleTr": "Düzenli / karma",
+      "items": [
+        {
+          "de": "Ich habe an dich gedacht.",
+          "tr": "Seni düşündüm."
+        },
+        {
+          "de": "Ich habe ein Geschenk gekauft.",
+          "tr": "Bir hediye aldım."
+        }
+      ],
+      "explanationTr": "denken karma (gedacht); kaufen düzenli (gekauft)."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Ich habe gebezahlt.",
+      "correct": "Ich habe bezahlt.",
+      "explanationTr": "be- ön ekli fiilde ge- yok."
+    },
+    {
+      "wrong": "Ich habe geeinkauft.",
+      "correct": "Ich habe eingekauft.",
+      "explanationTr": "ge- ön ekle kök arasına girer."
+    },
+    {
+      "wrong": "Wir haben getelefoniert.",
+      "correct": "Wir haben telefoniert.",
+      "explanationTr": "-ieren fiillerinde ge- yok."
+    },
+    {
+      "wrong": "Ich habe das nicht gewisst.",
+      "correct": "Ich habe das nicht gewusst.",
+      "explanationTr": "wissen karma: gewusst."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Vurgu başta değilse ge- de yok: beZAHlen → bezahlt, teleFOnieren → telefoniert."
+    },
+    {
+      "type": "image",
+      "textTr": "Ayrılabilen fiilde ge- bir sandviçin peyniridir: ein-ge-kauft, an-ge-rufen."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A2-01-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich habe gestern ___. (einkaufen)",
+      "hintTr": "Partizip II",
+      "acceptedAnswers": [
+        "eingekauft"
+      ],
+      "explanationTr": "ein-ge-kauft.",
+      "wrongAnswerFeedbackTr": {
+        "geeinkauft": "ge- ön ekle kök arasına girer: eingekauft."
+      }
+    },
+    {
+      "id": "A2-01-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Hast du schon ___? (bezahlen)",
+      "hintTr": "Partizip II",
+      "acceptedAnswers": [
+        "bezahlt"
+      ],
+      "explanationTr": "be-: ge- yok.",
+      "wrongAnswerFeedbackTr": {
+        "gebezahlt": "be- ön ekli fiiller ge- almaz: bezahlt."
+      }
+    },
+    {
+      "id": "A2-01-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Wir haben lange ___. (telefonieren)",
+      "hintTr": "Partizip II",
+      "acceptedAnswers": [
+        "telefoniert"
+      ],
+      "explanationTr": "-ieren: ge- yok.",
+      "wrongAnswerFeedbackTr": {
+        "getelefoniert": "-ieren fiillerinde ge- yok."
+      }
+    },
+    {
+      "id": "A2-01-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Sie hat mir Blumen ___. (bringen)",
+      "hintTr": "Partizip II",
+      "acceptedAnswers": [
+        "gebracht"
+      ],
+      "explanationTr": "Karma: gebracht.",
+      "wrongAnswerFeedbackTr": {
+        "gebringt": "bringen karma: gebracht."
+      }
+    },
+    {
+      "id": "A2-01-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich habe den Schlüssel ___. (finden)",
+      "hintTr": "Partizip II",
+      "acceptedAnswers": [
+        "gefunden"
+      ],
+      "explanationTr": "finden → gefunden."
+    },
+    {
+      "id": "A2-01-Q06",
+      "type": "multiple_choice",
+      "promptTr": "'verstehen' Partizip II?",
+      "options": [
+        {
+          "id": "a",
+          "text": "verstanden"
+        },
+        {
+          "id": "b",
+          "text": "geverstanden"
+        },
+        {
+          "id": "c",
+          "text": "verstehet"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "ver-: ge- yok; güçlü: verstanden."
+    },
+    {
+      "id": "A2-01-Q07",
+      "type": "multiple_choice",
+      "promptTr": "'anrufen' Partizip II?",
+      "options": [
+        {
+          "id": "a",
+          "text": "angerufen"
+        },
+        {
+          "id": "b",
+          "text": "geanrufen"
+        },
+        {
+          "id": "c",
+          "text": "angeruft"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "an-ge-rufen; güçlü -en."
+    },
+    {
+      "id": "A2-01-Q08",
+      "type": "multiple_choice",
+      "promptTr": "Hangisi ge- ALMAZ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "studieren"
+        },
+        {
+          "id": "b",
+          "text": "spielen"
+        },
+        {
+          "id": "c",
+          "text": "spülen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "-ieren: studiert."
+    },
+    {
+      "id": "A2-01-Q09",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich habe das nicht gewisst.",
+      "acceptedAnswers": [
+        "Ich habe das nicht gewusst."
+      ],
+      "explanationTr": "gewusst."
+    },
+    {
+      "id": "A2-01-Q10",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Wir haben auf dich gewartt.",
+      "acceptedAnswers": [
+        "Wir haben auf dich gewartet."
+      ],
+      "explanationTr": "-t kökü: gewartet."
+    },
+    {
+      "id": "A2-01-Q11",
+      "type": "transform",
+      "promptTr": "Perfekt'e çevir.",
+      "sourceDe": "Er ruft seine Mutter an.",
+      "acceptedAnswers": [
+        "Er hat seine Mutter angerufen."
+      ],
+      "explanationTr": "an-ge-rufen."
+    },
+    {
+      "id": "A2-01-Q12",
+      "type": "transform",
+      "promptTr": "Perfekt'e çevir.",
+      "sourceDe": "Der Mechaniker repariert das Auto.",
+      "acceptedAnswers": [
+        "Der Mechaniker hat das Auto repariert."
+      ],
+      "explanationTr": "repariert."
+    },
+    {
+      "id": "A2-01-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bunu bilmiyordum.",
+      "acceptedAnswers": [
+        "Das habe ich nicht gewusst.",
+        "Ich habe das nicht gewusst."
+      ],
+      "explanationTr": "gewusst."
+    }
+  ],
+  "production": [
+    {
+      "id": "A2-01-P01",
+      "type": "writing",
+      "promptTr": "Taşınma gününü anlat: en az altı farklı Partizip (eingepackt, getragen, bezahlt, aufgebaut, telefoniert …).",
+      "sampleDe": "Am Samstag sind wir umgezogen. Wir haben alles eingepackt und die Kisten getragen. Mein Bruder hat die Möbel aufgebaut. Ich habe den Umzugswagen bezahlt und mit dem Vermieter telefoniert.",
+      "sampleTr": "Cumartesi taşındık. Her şeyi paketledik ve kutuları taşıdık. Kardeşim mobilyaları kurdu. Ben nakliye aracını ödedim ve ev sahibiyle telefonda konuştum.",
+      "rubric": [
+        "Altı Partizip doğru",
+        "En az bir ayrılabilen ve bir ayrılmayan fiil",
+        "haben / sein seçimi"
+      ]
+    },
+    {
+      "id": "A2-01-P02",
+      "type": "speaking",
+      "promptTr": "İşten sonra eşine bugün yaptığın üç şeyi ve yapmadığın bir şeyi anlat.",
+      "sampleDe": "Ich habe eingekauft und die Rechnung bezahlt. Ich habe auch den Arzt angerufen. Aber ich habe das Paket nicht abgeholt.",
+      "sampleTr": "Alışveriş yaptım ve faturayı ödedim. Doktoru da aradım. Ama paketi almadım.",
+      "rubric": [
+        "Ayrılabilen / ayrılmayan Partizip",
+        "Partizip sonda",
+        "Akıcı anlatım"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A2-01-R01",
+      "kind": "recall",
+      "frontTr": "Alışveriş yaptım.",
+      "backDe": "Ich habe eingekauft."
+    },
+    {
+      "id": "A2-01-R02",
+      "kind": "recognition",
+      "frontTr": "Soruyu anlamadım.",
+      "backDe": "Ich habe die Frage nicht verstanden."
+    },
+    {
+      "id": "A2-01-R03",
+      "kind": "production",
+      "frontTr": "Uzun süre telefonda konuştuk.",
+      "backDe": "Wir haben lange telefoniert."
+    },
+    {
+      "id": "A2-01-R04",
+      "kind": "contrast",
+      "frontTr": "Kapıyı açtım. / Parayı aldım.",
+      "backDe": "Ich habe die Tür aufgemacht. / Ich habe das Geld bekommen."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Partizip II — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

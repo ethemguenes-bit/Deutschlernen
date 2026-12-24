@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "id": "A2-23",
+  "level": "A2",
+  "order": 23,
+  "titleDe": "Nebensatz mit wenn",
+  "titleTr": "wenn yan cümlesi",
+  "category": "clause",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A2-21"
+  ],
+  "relatedTopicIds": [
+    "A2-21",
+    "A2-22",
+    "B1-15"
+  ],
+  "subtopics": [
+    "koşul: eğer",
+    "tekrarlanan zaman: -dığında, her … -dığında",
+    "wenn-cümlesi başta: fiil + fiil",
+    "wenn / als (B1)",
+    "wenn / ob"
+  ],
+  "objectivesTr": [
+    "wenn ile koşul ve tekrarlanan zaman yan cümlesi kurar; fiili sona koyar.",
+    "wenn-cümlesi başa gelince ana cümlenin çekimli fiille başladığını uygular (Wenn ich Zeit habe, komme ich).",
+    "wenn ile ob'u karıştırmaz (ob: -ıp -madığını)."
+  ],
+  "rules": [
+    {
+      "titleTr": "Anlam",
+      "explanationTr": "wenn: eğer (koşul) ya da -dığında / her … -dığında (tekrarlanan veya gelecekteki olay).",
+      "formula": "Wenn es regnet, bleibe ich zu Hause.",
+      "noteTr": "Geçmişte tek bir olay için als kullanılır (B1-15)."
+    },
+    {
+      "titleTr": "Fiil sonda",
+      "explanationTr": "wenn yan cümlesinde çekimli fiil sondadır.",
+      "formula": "…, wenn ich Zeit habe."
+    },
+    {
+      "titleTr": "Yan cümle başta",
+      "explanationTr": "wenn-cümlesi birinci öğe sayılır; ana cümle hemen çekimli fiille devam eder: fiil, fiil.",
+      "formula": "Wenn ich Zeit habe, komme ich.",
+      "noteTr": "Ana cümlede dann eklenebilir: Wenn du willst, dann helfe ich dir."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "İki sıra",
+      "head": [
+        "Sıra",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "Ana cümle önce",
+          "Ich komme, wenn ich Zeit habe."
+        ],
+        [
+          "wenn önce",
+          "Wenn ich Zeit habe, komme ich."
+        ],
+        [
+          "wenn önce + dann",
+          "Wenn ich Zeit habe, dann komme ich."
+        ]
+      ],
+      "noteTr": "wenn önce gelince virgülün iki yanında iki fiil buluşur: habe, komme."
+    }
+  ],
+  "examples": [
+    {
+      "de": "Wenn ich Zeit habe, komme ich.",
+      "tr": "Vaktim olursa gelirim.",
+      "analysisTr": "habe, komme."
+    },
+    {
+      "de": "Ich komme, wenn ich Zeit habe.",
+      "tr": "Vaktim olursa gelirim.",
+      "analysisTr": "Ana cümle önce."
+    },
+    {
+      "de": "Wenn es regnet, nehme ich den Bus.",
+      "tr": "Yağmur yağarsa otobüse binerim.",
+      "analysisTr": "Koşul."
+    },
+    {
+      "de": "Wenn ich nach Hause komme, koche ich.",
+      "tr": "Eve geldiğimde yemek yaparım.",
+      "analysisTr": "Tekrarlanan zaman."
+    },
+    {
+      "de": "Ruf mich an, wenn du angekommen bist.",
+      "tr": "Vardığında beni ara.",
+      "analysisTr": "Perfekt yan cümlede."
+    },
+    {
+      "de": "Wenn du Hilfe brauchst, sag Bescheid.",
+      "tr": "Yardıma ihtiyacın olursa haber ver.",
+      "analysisTr": "Emir ana cümlede."
+    },
+    {
+      "de": "Was machst du, wenn du frei hast?",
+      "tr": "Boş olduğunda ne yaparsın?",
+      "analysisTr": "W-soru + wenn."
+    },
+    {
+      "de": "Wenn man Fieber hat, soll man zu Hause bleiben.",
+      "tr": "Ateşi olan evde kalmalı.",
+      "analysisTr": "man."
+    },
+    {
+      "de": "Immer wenn ich ihn sehe, lacht er.",
+      "tr": "Onu her gördüğümde güler.",
+      "analysisTr": "immer wenn."
+    },
+    {
+      "de": "Wenn der Zug Verspätung hat, rufe ich dich an.",
+      "tr": "Tren gecikirse seni ararım.",
+      "analysisTr": "Koşul."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "wenn / weil",
+      "items": [
+        {
+          "de": "Wenn ich krank bin, bleibe ich zu Hause.",
+          "tr": "Hasta olursam evde kalırım."
+        },
+        {
+          "de": "Weil ich krank bin, bleibe ich zu Hause.",
+          "tr": "Hasta olduğum için evde kalıyorum."
+        }
+      ],
+      "explanationTr": "wenn koşul/zaman; weil neden (şu an hastayım)."
+    },
+    {
+      "titleTr": "wenn / ob",
+      "items": [
+        {
+          "de": "Ich komme, wenn ich Zeit habe.",
+          "tr": "Vaktim olursa gelirim."
+        },
+        {
+          "de": "Ich weiß nicht, ob ich Zeit habe.",
+          "tr": "Vaktim olup olmadığını bilmiyorum."
+        }
+      ],
+      "explanationTr": "ob 'olup olmadığı' (dolaylı soru); wenn 'eğer'."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Wenn ich Zeit habe, ich komme.",
+      "correct": "Wenn ich Zeit habe, komme ich.",
+      "explanationTr": "Yan cümle başta: ana cümle fiille başlar."
+    },
+    {
+      "wrong": "Ich komme, wenn ich habe Zeit.",
+      "correct": "Ich komme, wenn ich Zeit habe.",
+      "explanationTr": "Fiil sona."
+    },
+    {
+      "wrong": "Ich weiß nicht, wenn er kommt. (gelip gelmeyeceği)",
+      "correct": "Ich weiß nicht, ob er kommt.",
+      "explanationTr": "Olup olmadığı: ob."
+    },
+    {
+      "wrong": "Wenn ich gestern nach Hause kam, … (tek olay)",
+      "correct": "Als ich gestern nach Hause kam, …",
+      "explanationTr": "Geçmişte tek olay: als."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "wenn önde ise virgülde iki fiil el sıkışır: …, habe, komme …"
+    },
+    {
+      "type": "image",
+      "textTr": "wenn bir kapıdır: kapı açılırsa (koşul) içeri girersin."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A2-23-Q01",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Vaktim olursa gelirim.",
+      "prefixDe": "Wenn ich Zeit habe, ",
+      "tokens": [
+        "komme",
+        "ich"
+      ],
+      "acceptedAnswers": [
+        "Wenn ich Zeit habe, komme ich."
+      ],
+      "explanationTr": "Yan cümle başta: fiil + özne."
+    },
+    {
+      "id": "A2-23-Q02",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Yağmur yağarsa otobüse binerim.",
+      "prefixDe": "Ich nehme den Bus, ",
+      "tokens": [
+        "wenn",
+        "es",
+        "regnet"
+      ],
+      "acceptedAnswers": [
+        "Ich nehme den Bus, wenn es regnet."
+      ],
+      "explanationTr": "Fiil sonda."
+    },
+    {
+      "id": "A2-23-Q03",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wenn ich Zeit habe, komme ich."
+        },
+        {
+          "id": "b",
+          "text": "Wenn ich Zeit habe, ich komme."
+        },
+        {
+          "id": "c",
+          "text": "Wenn ich habe Zeit, komme ich."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "habe sonda; ana cümle fiille başlar.",
+      "optionFeedbackTr": {
+        "b": "Ana cümle fiille başlamalı.",
+        "c": "Yan cümlede fiil sonda."
+      }
+    },
+    {
+      "id": "A2-23-Q04",
+      "type": "multiple_choice",
+      "promptTr": "'Gelip gelmeyeceğini bilmiyorum.' hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich weiß nicht, ob er kommt."
+        },
+        {
+          "id": "b",
+          "text": "Ich weiß nicht, wenn er kommt."
+        },
+        {
+          "id": "c",
+          "text": "Ich weiß nicht, dass er kommt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "ob.",
+      "optionFeedbackTr": {
+        "b": "wenn 'eğer' demektir; burada ob."
+      }
+    },
+    {
+      "id": "A2-23-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ ich nach Hause komme, koche ich.",
+      "hintTr": "-dığında",
+      "acceptedAnswers": [
+        "Wenn"
+      ],
+      "explanationTr": "wenn: tekrarlanan zaman."
+    },
+    {
+      "id": "A2-23-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ruf mich an, wenn du angekommen ___.",
+      "hintTr": "Perfekt yardımcı",
+      "acceptedAnswers": [
+        "bist"
+      ],
+      "explanationTr": "ankommen: sein; sonda."
+    },
+    {
+      "id": "A2-23-Q07",
+      "type": "transform",
+      "promptTr": "wenn ile birleştir (wenn başta).",
+      "sourceDe": "Du brauchst Hilfe. Sag Bescheid.",
+      "acceptedAnswers": [
+        "Wenn du Hilfe brauchst, sag Bescheid."
+      ],
+      "explanationTr": "Emir ana cümlede."
+    },
+    {
+      "id": "A2-23-Q08",
+      "type": "transform",
+      "promptTr": "wenn ile birleştir (wenn başta).",
+      "sourceDe": "Der Zug hat Verspätung. Ich rufe dich an.",
+      "acceptedAnswers": [
+        "Wenn der Zug Verspätung hat, rufe ich dich an."
+      ],
+      "explanationTr": "hat, rufe."
+    },
+    {
+      "id": "A2-23-Q09",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Wenn ich Zeit habe, ich komme.",
+      "acceptedAnswers": [
+        "Wenn ich Zeit habe, komme ich."
+      ],
+      "explanationTr": "komme ich."
+    },
+    {
+      "id": "A2-23-Q10",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich komme, wenn ich habe Zeit.",
+      "acceptedAnswers": [
+        "Ich komme, wenn ich Zeit habe."
+      ],
+      "explanationTr": "habe sonda."
+    },
+    {
+      "id": "A2-23-Q11",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Immer ___ ich ihn sehe, lacht er.",
+      "hintTr": "her … -dığında",
+      "acceptedAnswers": [
+        "wenn"
+      ],
+      "explanationTr": "immer wenn."
+    },
+    {
+      "id": "A2-23-Q12",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Boş olduğunda ne yaparsın?",
+      "acceptedAnswers": [
+        "Was machst du, wenn du frei hast?",
+        "Was machst du, wenn du Zeit hast?"
+      ],
+      "explanationTr": "wenn + hast."
+    },
+    {
+      "id": "A2-23-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Eve geldiğimde yemek yaparım.",
+      "acceptedAnswers": [
+        "Wenn ich nach Hause komme, koche ich.",
+        "Ich koche, wenn ich nach Hause komme."
+      ],
+      "explanationTr": "wenn."
+    }
+  ],
+  "production": [
+    {
+      "id": "A2-23-P01",
+      "type": "writing",
+      "promptTr": "Kendi kurallarını yaz: dört wenn-cümlesi (Wenn ich müde bin, … / Wenn es regnet, …).",
+      "sampleDe": "Wenn ich müde bin, trinke ich einen Kaffee. Wenn es regnet, fahre ich mit dem Bus. Wenn meine Kinder krank sind, bleibe ich zu Hause. Wenn ich Zeit habe, lese ich ein Buch.",
+      "sampleTr": "Yorgun olduğumda bir kahve içerim. Yağmur yağarsa otobüsle giderim. Çocuklarım hasta olursa evde kalırım. Vaktim olursa kitap okurum.",
+      "rubric": [
+        "wenn + fiil sonda",
+        "Ana cümle fiille başlıyor",
+        "Dört cümle"
+      ]
+    },
+    {
+      "id": "A2-23-P02",
+      "type": "speaking",
+      "promptTr": "Bir arkadaşına hafta sonu için koşullu plan öner.",
+      "sampleDe": "Wenn das Wetter schön ist, gehen wir am Samstag an den See. Wenn es regnet, können wir ins Kino gehen. Ruf mich an, wenn du Lust hast!",
+      "sampleTr": "Hava güzel olursa cumartesi göle gideriz. Yağmur yağarsa sinemaya gidebiliriz. Canın isterse beni ara!",
+      "rubric": [
+        "wenn önde / arkada",
+        "Fiil sırası",
+        "Doğal öneri"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A2-23-R01",
+      "kind": "recall",
+      "frontTr": "Vaktim olursa gelirim.",
+      "backDe": "Wenn ich Zeit habe, komme ich."
+    },
+    {
+      "id": "A2-23-R02",
+      "kind": "recognition",
+      "frontTr": "Vardığında beni ara.",
+      "backDe": "Ruf mich an, wenn du angekommen bist."
+    },
+    {
+      "id": "A2-23-R03",
+      "kind": "production",
+      "frontTr": "Yağmur yağarsa otobüse binerim.",
+      "backDe": "Wenn es regnet, nehme ich den Bus."
+    },
+    {
+      "id": "A2-23-R04",
+      "kind": "contrast",
+      "frontTr": "Vaktim olursa gelirim. / Vaktim olup olmadığını bilmiyorum.",
+      "backDe": "Ich komme, wenn ich Zeit habe. / Ich weiß nicht, ob ich Zeit habe."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Subjunktion wenn — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

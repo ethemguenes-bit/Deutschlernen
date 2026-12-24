@@ -1,11 +1,11 @@
 // A1-20 … A1-24
-L({ id: "A1-20", related: ["A1-21", "A2-08"], src: "Trennbare Verben (Partikelverben)",
+L({ id: "A1-20", related: ["A1-21", "A2-05"], src: "Trennbare Verben (Partikelverben)",
   sub: ["ayrılabilen ön ekler (an, auf, aus, ein, mit, zu …)", "ön ek cümle sonunda", "vurgu ön ekte", "modal ile birleşik mastar"],
   goals: ["Ayrılabilen fiillerde ön eki cümle sonuna koyar (Ich stehe um sieben auf).", "Modal fiille kullanınca mastarı bitişik yazar (Ich muss früh aufstehen).", "Sık ayrılabilen fiilleri anlamlarıyla tanır (anrufen, einkaufen, mitkommen, fernsehen)."],
   rules: [
     ["Ön ek sonda", "Ana cümlede çekimli kök ikinci öğede, ön ek cümlenin sonundadır.", "auf|stehen → Ich stehe um sieben auf.", "Vurgu ön ektedir: AUFstehen, ANrufen."],
     ["Bitişik mastar", "Modal fiil ya da başka bir yapıyla mastar sonda kalınca ön ek ve kök bitişik yazılır.", "Ich muss morgen früh aufstehen.", "Soru ve emirde de ön ek sonda: Rufst du mich an? Ruf mich an!"],
-    ["Sık ön ekler", "an-, auf-, aus-, ein-, mit-, zu-, ab-, vor-, zurück-, fern-. Ayrılmayan ön ekler (be-, ver-, er-, ge-, ent-, zer-) ayrılmaz: Ich verstehe das.", "an · auf · aus · ein · mit · zu · ab · vor · zurück", "Ayrılan / ayrılmayan ayrımı A2-08'de ayrıntılı."]
+    ["Sık ön ekler", "an-, auf-, aus-, ein-, mit-, zu-, ab-, vor-, zurück-, fern-. Ayrılmayan ön ekler (be-, ver-, er-, ge-, ent-, zer-) ayrılmaz: Ich verstehe das.", "an · auf · aus · ein · mit · zu · ab · vor · zurück", "Ayrılan / ayrılmayan ayrımı A2-05'te ayrıntılı."]
   ],
   tables: [["Sık ayrılabilen fiiller", ["Mastar", "Cümle", "Türkçe"], [["aufstehen", "Ich stehe um sechs auf.", "kalkmak"], ["anrufen", "Ich rufe dich an.", "aramak (telefon)"], ["einkaufen", "Wir kaufen am Samstag ein.", "alışveriş yapmak"], ["mitkommen", "Kommst du mit?", "birlikte gelmek"], ["fernsehen", "Er sieht am Abend fern.", "televizyon izlemek"], ["anfangen", "Der Kurs fängt um neun an.", "başlamak"], ["aufräumen", "Ich räume das Zimmer auf.", "toplamak"], ["zumachen", "Mach bitte die Tür zu!", "kapatmak"]]]],
   ex: [
@@ -161,7 +161,7 @@ L({ id: "A1-22", related: ["A1-20", "A1-07"], src: "Imperativ",
   rev: [["recall", "Lütfen burada bekleyin.", "Warten Sie bitte hier."], ["recognition", "Metni oku!", "Lies den Text!"], ["production", "Yarın beni ara!", "Ruf mich morgen an!"], ["contrast", "Yavaş konuş! / İyi uykular!", "Sprich langsam! / Schlaf gut!"]]
 });
 
-L({ id: "A1-23", related: ["A1-12", "A2-01", "A2-02"], src: "Kasus: Dativ",
+L({ id: "A1-23", related: ["A1-12", "A2-06", "A2-07"], src: "Kasus: Dativ",
   sub: ["dem / der / dem / den (+n)", "einem / einer / einem", "alıcı: geben, schenken", "Dativ fiilleri: helfen, danken, gehören, gefallen", "mir / dir"],
   goals: ["Dativ artikellerini (dem, der, dem, den + -n) ve belirsiz biçimleri tanır.", "Alıcıyı (kime?) Dativ'de verir: Ich gebe dem Kind ein Buch.", "Sık Dativ fiillerini (helfen, danken, gehören, gefallen) ve mir / dir zamirlerini kullanır."],
   rules: [
@@ -215,7 +215,7 @@ L({ id: "A1-23", related: ["A1-12", "A2-01", "A2-02"], src: "Kasus: Dativ",
   rev: [["recall", "Adama yardım ediyorum.", "Ich helfe dem Mann."], ["recognition", "Ceketi beğeniyorum.", "Die Jacke gefällt mir."], ["production", "Çocuğa bir kitap veriyorum.", "Ich gebe dem Kind ein Buch."], ["contrast", "Adamı görüyorum. / Adama yardım ediyorum.", "Ich sehe den Mann. / Ich helfe dem Mann."]]
 });
 
-L({ id: "A1-24", related: ["A1-23", "A2-03", "A2-11"], src: "Lokale Präpositionen",
+L({ id: "A1-24", related: ["A1-23", "A2-10", "A2-11"], src: "Lokale Präpositionen",
   sub: ["aus / von (nereden)", "in / nach / zu (nereye)", "in / bei (nerede)", "birleşmeler: zum, zur, im, beim, vom", "Dativ edatları"],
   goals: ["Nereye sorusunda nach (şehir, ülke), zu (kişi, kurum) ve in (bina, kapalı alan) ayrımını yapar.", "Nerede sorusunda in ve bei; nereden sorusunda aus ve von kullanır.", "Sık birleşmeleri (zum, zur, im, beim, vom) doğru yazar."],
   rules: [

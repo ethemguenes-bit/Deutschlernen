@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "id": "A2-02",
+  "level": "A2",
+  "order": 2,
+  "titleDe": "Perfekt mit haben und sein",
+  "titleTr": "Perfekt yardımcı fiilleri",
+  "category": "tense",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A2-01",
+    "A1-02"
+  ],
+  "relatedTopicIds": [
+    "A2-01",
+    "A1-28"
+  ],
+  "subtopics": [
+    "haben: geçişli fiiller ve çoğu fiil",
+    "sein: yer değiştirme",
+    "sein: durum değişimi",
+    "sein, bleiben, werden, passieren",
+    "aynı fiil iki yardımcıyla (fahren)"
+  ],
+  "objectivesTr": [
+    "Yer değiştirme ve durum değişimi bildiren fiillerde sein seçer.",
+    "sein, bleiben, werden, passieren, begegnen'in sein aldığını bilir.",
+    "fahren gibi fiillerde nesne varsa haben seçer (Ich habe das Auto gefahren)."
+  ],
+  "rules": [
+    {
+      "titleTr": "Çoğu fiil haben",
+      "explanationTr": "Akkusativ nesne alan fiiller, dönüşlü fiiller ve çoğu diğer fiil haben ile kurulur.",
+      "formula": "haben + Partizip II",
+      "noteTr": "Dönüşlü fiiller her zaman haben: Ich habe mich gefreut."
+    },
+    {
+      "titleTr": "sein: hareket ve değişim",
+      "explanationTr": "A'dan B'ye yer değiştirme (gehen, fahren, fliegen, kommen, laufen) ve durum değişimi (aufstehen, einschlafen, aufwachen, sterben, wachsen) sein alır.",
+      "formula": "sein + Partizip II",
+      "noteTr": "Hareket yeri değil yönü önemli: Ich bin durch den Park gelaufen."
+    },
+    {
+      "titleTr": "Özel durumlar",
+      "explanationTr": "sein, bleiben, werden, passieren, gelingen, begegnen de sein alır. fahren, fliegen gibi fiiller Akkusativ nesneyle haben alır.",
+      "formula": "Ich bin gefahren. · Ich habe das Auto gefahren.",
+      "noteTr": "Güneyde sitzen, stehen, liegen sein ile de kullanılır: Ich bin gesessen (bölgesel)."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "sein alan sık fiiller",
+      "head": [
+        "Grup",
+        "Mastar",
+        "Perfekt"
+      ],
+      "rows": [
+        [
+          "hareket",
+          "gehen",
+          "ist gegangen"
+        ],
+        [
+          "hareket",
+          "fliegen",
+          "ist geflogen"
+        ],
+        [
+          "hareket",
+          "umziehen",
+          "ist umgezogen"
+        ],
+        [
+          "değişim",
+          "aufstehen",
+          "ist aufgestanden"
+        ],
+        [
+          "değişim",
+          "einschlafen",
+          "ist eingeschlafen"
+        ],
+        [
+          "değişim",
+          "werden",
+          "ist geworden"
+        ],
+        [
+          "özel",
+          "sein",
+          "ist gewesen"
+        ],
+        [
+          "özel",
+          "bleiben",
+          "ist geblieben"
+        ],
+        [
+          "özel",
+          "passieren",
+          "ist passiert"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Wir sind angekommen.",
+      "tr": "Vardık.",
+      "analysisTr": "ankommen: hareket → sein."
+    },
+    {
+      "de": "Ich bin um sechs aufgestanden.",
+      "tr": "Altıda kalktım.",
+      "analysisTr": "Durum değişimi."
+    },
+    {
+      "de": "Das Kind ist sofort eingeschlafen.",
+      "tr": "Çocuk hemen uyudu.",
+      "analysisTr": "einschlafen: değişim."
+    },
+    {
+      "de": "Was ist passiert?",
+      "tr": "Ne oldu?",
+      "analysisTr": "passieren: sein."
+    },
+    {
+      "de": "Er ist Vater geworden.",
+      "tr": "Baba oldu.",
+      "analysisTr": "werden: sein."
+    },
+    {
+      "de": "Wir sind zwei Wochen in Izmir geblieben.",
+      "tr": "İki hafta İzmir'de kaldık.",
+      "analysisTr": "bleiben: sein."
+    },
+    {
+      "de": "Ich habe den ganzen Tag gearbeitet.",
+      "tr": "Bütün gün çalıştım.",
+      "analysisTr": "arbeiten: haben."
+    },
+    {
+      "de": "Sie ist nach Hamburg gefahren.",
+      "tr": "Hamburg'a gitti.",
+      "analysisTr": "fahren (nesnesiz): sein."
+    },
+    {
+      "de": "Er hat das Auto in die Garage gefahren.",
+      "tr": "Arabayı garaja sürdü.",
+      "analysisTr": "fahren + Akk.: haben."
+    },
+    {
+      "de": "Wir haben uns sehr gefreut.",
+      "tr": "Çok sevindik.",
+      "analysisTr": "Dönüşlü: haben."
+    },
+    {
+      "de": "Bist du schon mal in Berlin gewesen?",
+      "tr": "Hiç Berlin'de bulundun mu?",
+      "analysisTr": "sein → ist gewesen."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "fahren: sein / haben",
+      "items": [
+        {
+          "de": "Ich bin nach Köln gefahren.",
+          "tr": "Köln'e gittim."
+        },
+        {
+          "de": "Ich habe den Bus gefahren.",
+          "tr": "Otobüsü sürdüm."
+        }
+      ],
+      "explanationTr": "Nesne (den Bus) varsa haben."
+    },
+    {
+      "titleTr": "Hareket / hareketsiz",
+      "items": [
+        {
+          "de": "Ich bin in die Stadt gegangen.",
+          "tr": "Şehre gittim."
+        },
+        {
+          "de": "Ich habe in der Stadt gearbeitet.",
+          "tr": "Şehirde çalıştım."
+        }
+      ],
+      "explanationTr": "Yer değiştirme sein; yalnız etkinlik haben."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Ich habe nach Hause gegangen.",
+      "correct": "Ich bin nach Hause gegangen.",
+      "explanationTr": "Hareket: sein."
+    },
+    {
+      "wrong": "Was hat passiert?",
+      "correct": "Was ist passiert?",
+      "explanationTr": "passieren: sein."
+    },
+    {
+      "wrong": "Ich bin mich gefreut.",
+      "correct": "Ich habe mich gefreut.",
+      "explanationTr": "Dönüşlü: haben."
+    },
+    {
+      "wrong": "Wir haben in Izmir geblieben.",
+      "correct": "Wir sind in Izmir geblieben.",
+      "explanationTr": "bleiben: sein."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Nereden nereye? Hangi durumdan hangisine? → sein. Ayrıca: sein, bleiben, werden, passieren."
+    },
+    {
+      "type": "image",
+      "textTr": "sein bir yolculuk biletidir: gitmek, gelmek, uyanmak, uyumak, olmak."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A2-02-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Wir ___ gestern spät angekommen.",
+      "hintTr": "haben / sein",
+      "acceptedAnswers": [
+        "sind"
+      ],
+      "explanationTr": "ankommen: sein.",
+      "wrongAnswerFeedbackTr": {
+        "haben": "ankommen yer değiştirme: sind."
+      }
+    },
+    {
+      "id": "A2-02-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Was ___ passiert?",
+      "hintTr": "haben / sein",
+      "acceptedAnswers": [
+        "ist"
+      ],
+      "explanationTr": "passieren: sein.",
+      "wrongAnswerFeedbackTr": {
+        "hat": "passieren sein ile kullanılır."
+      }
+    },
+    {
+      "id": "A2-02-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Wir ___ uns sehr gefreut.",
+      "hintTr": "haben / sein",
+      "acceptedAnswers": [
+        "haben"
+      ],
+      "explanationTr": "Dönüşlü: haben.",
+      "wrongAnswerFeedbackTr": {
+        "sind": "Dönüşlü fiiller haben alır."
+      }
+    },
+    {
+      "id": "A2-02-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Er ___ das Auto in die Garage gefahren.",
+      "hintTr": "haben / sein",
+      "acceptedAnswers": [
+        "hat"
+      ],
+      "explanationTr": "fahren + Akk.: haben.",
+      "wrongAnswerFeedbackTr": {
+        "ist": "Nesne var (das Auto): hat."
+      }
+    },
+    {
+      "id": "A2-02-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das Kind ___ sofort eingeschlafen.",
+      "hintTr": "haben / sein",
+      "acceptedAnswers": [
+        "ist"
+      ],
+      "explanationTr": "Durum değişimi."
+    },
+    {
+      "id": "A2-02-Q06",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wir sind zwei Wochen geblieben."
+        },
+        {
+          "id": "b",
+          "text": "Wir haben zwei Wochen geblieben."
+        },
+        {
+          "id": "c",
+          "text": "Wir sind zwei Wochen gebleibt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "bleiben: sein, geblieben."
+    },
+    {
+      "id": "A2-02-Q07",
+      "type": "multiple_choice",
+      "promptTr": "Hangisi sein ile kurulur?",
+      "options": [
+        {
+          "id": "a",
+          "text": "aufwachen"
+        },
+        {
+          "id": "b",
+          "text": "frühstücken"
+        },
+        {
+          "id": "c",
+          "text": "duschen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "aufwachen: durum değişimi."
+    },
+    {
+      "id": "A2-02-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Baba oldu.",
+      "tokens": [
+        "er",
+        "ist",
+        "Vater",
+        "geworden"
+      ],
+      "acceptedAnswers": [
+        "Er ist Vater geworden."
+      ],
+      "explanationTr": "werden: sein."
+    },
+    {
+      "id": "A2-02-Q09",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich habe nach Hause gegangen.",
+      "acceptedAnswers": [
+        "Ich bin nach Hause gegangen."
+      ],
+      "explanationTr": "sein."
+    },
+    {
+      "id": "A2-02-Q10",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Was hat passiert?",
+      "acceptedAnswers": [
+        "Was ist passiert?"
+      ],
+      "explanationTr": "ist passiert."
+    },
+    {
+      "id": "A2-02-Q11",
+      "type": "transform",
+      "promptTr": "Perfekt'e çevir.",
+      "sourceDe": "Sie fliegt in die Türkei.",
+      "acceptedAnswers": [
+        "Sie ist in die Türkei geflogen."
+      ],
+      "explanationTr": "fliegen: sein."
+    },
+    {
+      "id": "A2-02-Q12",
+      "type": "transform",
+      "promptTr": "Perfekt'e çevir.",
+      "sourceDe": "Ich stehe um sechs auf.",
+      "acceptedAnswers": [
+        "Ich bin um sechs aufgestanden."
+      ],
+      "explanationTr": "aufstehen: sein."
+    },
+    {
+      "id": "A2-02-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Hiç Berlin'de bulundun mu?",
+      "acceptedAnswers": [
+        "Bist du schon mal in Berlin gewesen?",
+        "Warst du schon mal in Berlin?",
+        "Bist du schon einmal in Berlin gewesen?"
+      ],
+      "explanationTr": "sein → ist gewesen."
+    }
+  ],
+  "production": [
+    {
+      "id": "A2-02-P01",
+      "type": "writing",
+      "promptTr": "Son tatilini anlat: en az üç sein ve üç haben fiili.",
+      "sampleDe": "Im Sommer sind wir in die Türkei geflogen. Wir sind drei Wochen bei meinen Eltern geblieben. Wir haben viel gegessen und oft im Meer gebadet. Einmal sind wir nach Ephesus gefahren und haben die Ruinen besichtigt.",
+      "sampleTr": "Yazın Türkiye'ye uçtuk. Üç hafta annemlerde kaldık. Çok yedik ve sık sık denize girdik. Bir kez Efes'e gittik ve kalıntıları gezdik.",
+      "rubric": [
+        "sein / haben seçimi doğru",
+        "Partizip sonda",
+        "En az altı fiil"
+      ]
+    },
+    {
+      "id": "A2-02-P02",
+      "type": "speaking",
+      "promptTr": "Bir kaza ya da sorunu anlat: Was ist passiert? sorusuna cevap ver.",
+      "sampleDe": "Ich bin mit dem Fahrrad zur Arbeit gefahren. Plötzlich ist ein Hund auf die Straße gelaufen. Ich bin gefallen, aber zum Glück ist nichts passiert.",
+      "sampleTr": "İşe bisikletle gidiyordum. Birden yola bir köpek fırladı. Düştüm ama neyse ki bir şey olmadı.",
+      "rubric": [
+        "sein ile hareket ve olay",
+        "Partizip doğru",
+        "Anlaşılır hikâye"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A2-02-R01",
+      "kind": "recall",
+      "frontTr": "Vardık.",
+      "backDe": "Wir sind angekommen."
+    },
+    {
+      "id": "A2-02-R02",
+      "kind": "recognition",
+      "frontTr": "Ne oldu?",
+      "backDe": "Was ist passiert?"
+    },
+    {
+      "id": "A2-02-R03",
+      "kind": "production",
+      "frontTr": "İki hafta İzmir'de kaldık.",
+      "backDe": "Wir sind zwei Wochen in Izmir geblieben."
+    },
+    {
+      "id": "A2-02-R04",
+      "kind": "contrast",
+      "frontTr": "Köln'e gittim. / Otobüsü sürdüm.",
+      "backDe": "Ich bin nach Köln gefahren. / Ich habe den Bus gefahren."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Perfekt: Hilfsverbselektion — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

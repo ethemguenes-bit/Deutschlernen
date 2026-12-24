@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 1,
+  "id": "A2-24",
+  "level": "A2",
+  "order": 24,
+  "titleDe": "Indirekte Fragen",
+  "titleTr": "Dolaylı sorular",
+  "category": "clause",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A2-22",
+    "A1-06",
+    "A1-07"
+  ],
+  "relatedTopicIds": [
+    "A2-22",
+    "A1-06",
+    "A1-07"
+  ],
+  "subtopics": [
+    "W-sözcüğü + fiil sonda",
+    "ob (evet-hayır soruları)",
+    "kibar giriş: Wissen Sie, …? Können Sie mir sagen, …?",
+    "soru işareti ana cümleye göre"
+  ],
+  "objectivesTr": [
+    "W-sorularını dolaylı soruya çevirir ve fiili sona koyar (…, wann der Zug kommt).",
+    "Evet-hayır sorularını ob ile dolaylı yapar (…, ob der Zug pünktlich ist).",
+    "Kibar sorular için Wissen Sie / Können Sie mir sagen girişlerini kullanır."
+  ],
+  "rules": [
+    {
+      "titleTr": "W-dolaylı soru",
+      "explanationTr": "Soru sözcüğü bağlaç gibi davranır; çekimli fiil sona gider.",
+      "formula": "Wissen Sie, wann der Zug kommt?",
+      "noteTr": "Wann kommt der Zug? → …, wann der Zug kommt."
+    },
+    {
+      "titleTr": "ob",
+      "explanationTr": "Evet-hayır sorusu dolaylı olunca ob gelir; fiil sonda.",
+      "formula": "Ich weiß nicht, ob er kommt.",
+      "noteTr": "ob = '-ıp -madığı'. wenn kullanılmaz."
+    },
+    {
+      "titleTr": "Noktalama",
+      "explanationTr": "Ana cümle soruysa sonda soru işareti, bildirmeyse nokta: Wissen Sie, wo …? / Ich weiß nicht, wo …",
+      "formula": "Können Sie mir sagen, wo die Post ist?",
+      "noteTr": "Dolaylı soru doğrudan sorudan daha kibardır."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Doğrudan → dolaylı",
+      "head": [
+        "Doğrudan soru",
+        "Dolaylı soru"
+      ],
+      "rows": [
+        [
+          "Wann kommt der Zug?",
+          "Wissen Sie, wann der Zug kommt?"
+        ],
+        [
+          "Wo ist die Post?",
+          "Können Sie mir sagen, wo die Post ist?"
+        ],
+        [
+          "Wie viel kostet das?",
+          "Ich möchte wissen, wie viel das kostet."
+        ],
+        [
+          "Ist der Arzt da?",
+          "Wissen Sie, ob der Arzt da ist?"
+        ],
+        [
+          "Hat er angerufen?",
+          "Ich weiß nicht, ob er angerufen hat."
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Wissen Sie, wann der Zug kommt?",
+      "tr": "Trenin ne zaman geleceğini biliyor musunuz?",
+      "analysisTr": "wann … kommt."
+    },
+    {
+      "de": "Können Sie mir sagen, wo die Post ist?",
+      "tr": "Postanenin nerede olduğunu söyleyebilir misiniz?",
+      "analysisTr": "wo … ist."
+    },
+    {
+      "de": "Ich weiß nicht, ob er kommt.",
+      "tr": "Gelip gelmeyeceğini bilmiyorum.",
+      "analysisTr": "ob."
+    },
+    {
+      "de": "Weißt du, wie spät es ist?",
+      "tr": "Saatin kaç olduğunu biliyor musun?",
+      "analysisTr": "wie spät … ist."
+    },
+    {
+      "de": "Ich möchte wissen, wie viel das kostet.",
+      "tr": "Bunun ne kadar olduğunu öğrenmek istiyorum.",
+      "analysisTr": "Bildirme: nokta."
+    },
+    {
+      "de": "Wissen Sie, ob die Apotheke heute offen ist?",
+      "tr": "Eczanenin bugün açık olup olmadığını biliyor musunuz?",
+      "analysisTr": "ob."
+    },
+    {
+      "de": "Kannst du mir sagen, warum du so spät bist?",
+      "tr": "Neden bu kadar geç kaldığını söyleyebilir misin?",
+      "analysisTr": "warum … bist."
+    },
+    {
+      "de": "Ich frage mich, wer das gemacht hat.",
+      "tr": "Bunu kimin yaptığını merak ediyorum.",
+      "analysisTr": "wer … gemacht hat."
+    },
+    {
+      "de": "Sie fragt, ob wir morgen Zeit haben.",
+      "tr": "Yarın vaktimiz olup olmadığını soruyor.",
+      "analysisTr": "ob."
+    },
+    {
+      "de": "Weißt du, wo man hier parken kann?",
+      "tr": "Burada nereye park edilebileceğini biliyor musun?",
+      "analysisTr": "Modal sonda."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Doğrudan / dolaylı",
+      "items": [
+        {
+          "de": "Wo ist der Bahnhof?",
+          "tr": "İstasyon nerede?"
+        },
+        {
+          "de": "Wissen Sie, wo der Bahnhof ist?",
+          "tr": "İstasyonun nerede olduğunu biliyor musunuz?"
+        }
+      ],
+      "explanationTr": "Dolaylıda fiil sona; daha kibar."
+    },
+    {
+      "titleTr": "ob / wenn",
+      "items": [
+        {
+          "de": "Ich weiß nicht, ob er Zeit hat.",
+          "tr": "Vakti olup olmadığını bilmiyorum."
+        },
+        {
+          "de": "Ich komme, wenn ich Zeit habe.",
+          "tr": "Vaktim olursa gelirim."
+        }
+      ],
+      "explanationTr": "Dolaylı evet-hayır sorusu: ob."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Wissen Sie, wann kommt der Zug?",
+      "correct": "Wissen Sie, wann der Zug kommt?",
+      "explanationTr": "Dolaylı soruda fiil sonda."
+    },
+    {
+      "wrong": "Ich weiß nicht, wenn er kommt. (gelip gelmeyeceği)",
+      "correct": "Ich weiß nicht, ob er kommt.",
+      "explanationTr": "ob."
+    },
+    {
+      "wrong": "Können Sie mir sagen, wo ist die Post?",
+      "correct": "Können Sie mir sagen, wo die Post ist?",
+      "explanationTr": "Fiil sonda."
+    },
+    {
+      "wrong": "Ich möchte wissen, ob kostet das viel.",
+      "correct": "Ich möchte wissen, ob das viel kostet.",
+      "explanationTr": "Fiil sonda."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Soruyu bir kutuya koy: kutunun içinde fiil en dibe düşer."
+    },
+    {
+      "type": "image",
+      "textTr": "ob bir terazi: evet mi hayır mı?"
+    }
+  ],
+  "practice": [
+    {
+      "id": "A2-24-Q01",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Trenin ne zaman geleceğini biliyor musunuz?",
+      "prefixDe": "Wissen Sie, ",
+      "tokens": [
+        "wann",
+        "der",
+        "Zug",
+        "kommt"
+      ],
+      "acceptedAnswers": [
+        "Wissen Sie, wann der Zug kommt?"
+      ],
+      "explanationTr": "Fiil sonda."
+    },
+    {
+      "id": "A2-24-Q02",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Gelip gelmeyeceğini bilmiyorum.",
+      "prefixDe": "Ich weiß nicht, ",
+      "tokens": [
+        "ob",
+        "er",
+        "kommt"
+      ],
+      "acceptedAnswers": [
+        "Ich weiß nicht, ob er kommt."
+      ],
+      "explanationTr": "ob + fiil sonda."
+    },
+    {
+      "id": "A2-24-Q03",
+      "type": "transform",
+      "promptTr": "Kibar dolaylı soruya çevir: Können Sie mir sagen …?",
+      "sourceDe": "Wo ist die Post?",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wo die Post ist?"
+      ],
+      "explanationTr": "wo … ist."
+    },
+    {
+      "id": "A2-24-Q04",
+      "type": "transform",
+      "promptTr": "Dolaylı soruya çevir: Wissen Sie …?",
+      "sourceDe": "Ist die Apotheke heute offen?",
+      "acceptedAnswers": [
+        "Wissen Sie, ob die Apotheke heute offen ist?"
+      ],
+      "explanationTr": "ob."
+    },
+    {
+      "id": "A2-24-Q05",
+      "type": "transform",
+      "promptTr": "Dolaylı soruya çevir: Ich möchte wissen …",
+      "sourceDe": "Wie viel kostet das?",
+      "acceptedAnswers": [
+        "Ich möchte wissen, wie viel das kostet."
+      ],
+      "explanationTr": "Bildirme: nokta."
+    },
+    {
+      "id": "A2-24-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich weiß nicht, ___ er Zeit hat.",
+      "hintTr": "-ıp -madığı",
+      "acceptedAnswers": [
+        "ob"
+      ],
+      "explanationTr": "ob.",
+      "wrongAnswerFeedbackTr": {
+        "wenn": "Dolaylı evet-hayır sorusu: ob.",
+        "dass": "Belirsizlik var: ob."
+      }
+    },
+    {
+      "id": "A2-24-Q07",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Weißt du, wie spät es ___?",
+      "hintTr": "fiil",
+      "acceptedAnswers": [
+        "ist"
+      ],
+      "explanationTr": "Fiil sonda."
+    },
+    {
+      "id": "A2-24-Q08",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Können Sie mir sagen, wo die Post ist?"
+        },
+        {
+          "id": "b",
+          "text": "Können Sie mir sagen, wo ist die Post?"
+        },
+        {
+          "id": "c",
+          "text": "Können Sie mir sagen, ob wo die Post ist?"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Fiil sonda."
+    },
+    {
+      "id": "A2-24-Q09",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie fragt, ob wir morgen Zeit haben."
+        },
+        {
+          "id": "b",
+          "text": "Sie fragt, wenn wir morgen Zeit haben."
+        },
+        {
+          "id": "c",
+          "text": "Sie fragt, haben wir morgen Zeit."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "ob + fiil sonda."
+    },
+    {
+      "id": "A2-24-Q10",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Wissen Sie, wann kommt der Zug?",
+      "acceptedAnswers": [
+        "Wissen Sie, wann der Zug kommt?"
+      ],
+      "explanationTr": "Fiil sonda."
+    },
+    {
+      "id": "A2-24-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich weiß nicht, wenn er kommt.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, ob er kommt."
+      ],
+      "explanationTr": "ob."
+    },
+    {
+      "id": "A2-24-Q12",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Burada nereye park edilebileceğini biliyor musun?",
+      "acceptedAnswers": [
+        "Weißt du, wo man hier parken kann?"
+      ],
+      "explanationTr": "kann sonda."
+    },
+    {
+      "id": "A2-24-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bunu kimin yaptığını merak ediyorum.",
+      "acceptedAnswers": [
+        "Ich frage mich, wer das gemacht hat."
+      ],
+      "explanationTr": "wer … hat."
+    }
+  ],
+  "production": [
+    {
+      "id": "A2-24-P01",
+      "type": "writing",
+      "promptTr": "Bir dil kursuna e-posta: dört dolaylı soru sor (wann, wie viel, ob …).",
+      "sampleDe": "Sehr geehrte Damen und Herren, ich möchte wissen, wann der nächste B1-Kurs beginnt. Können Sie mir sagen, wie viel der Kurs kostet? Ich möchte auch wissen, ob es einen Abendkurs gibt und wo der Kurs stattfindet.",
+      "sampleTr": "Sayın ilgililer, bir sonraki B1 kursunun ne zaman başladığını öğrenmek istiyorum. Kursun ne kadar olduğunu söyleyebilir misiniz? Akşam kursu olup olmadığını ve kursun nerede yapıldığını da öğrenmek istiyorum.",
+      "rubric": [
+        "Fiil sonda",
+        "ob doğru yerde",
+        "Resmî ton"
+      ]
+    },
+    {
+      "id": "A2-24-P02",
+      "type": "speaking",
+      "promptTr": "İstasyonda birine kibarca üç şey sor: tren saati, peron ve gecikme.",
+      "sampleDe": "Entschuldigung, wissen Sie, wann der nächste Zug nach Bonn fährt? Und können Sie mir sagen, auf welchem Gleis er abfährt? Wissen Sie auch, ob er Verspätung hat?",
+      "sampleTr": "Affedersiniz, Bonn'a bir sonraki trenin ne zaman kalktığını biliyor musunuz? Hangi perondan kalktığını söyleyebilir misiniz? Gecikmesi olup olmadığını da biliyor musunuz?",
+      "rubric": [
+        "Dolaylı soru düzeni",
+        "ob",
+        "Kibar ton"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A2-24-R01",
+      "kind": "recall",
+      "frontTr": "Trenin ne zaman geleceğini biliyor musunuz?",
+      "backDe": "Wissen Sie, wann der Zug kommt?"
+    },
+    {
+      "id": "A2-24-R02",
+      "kind": "recognition",
+      "frontTr": "Gelip gelmeyeceğini bilmiyorum.",
+      "backDe": "Ich weiß nicht, ob er kommt."
+    },
+    {
+      "id": "A2-24-R03",
+      "kind": "production",
+      "frontTr": "Postanenin nerede olduğunu söyleyebilir misiniz?",
+      "backDe": "Können Sie mir sagen, wo die Post ist?"
+    },
+    {
+      "id": "A2-24-R04",
+      "kind": "contrast",
+      "frontTr": "İstasyon nerede? / İstasyonun nerede olduğunu biliyor musunuz?",
+      "backDe": "Wo ist der Bahnhof? / Wissen Sie, wo der Bahnhof ist?"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Indirekte Fragesätze — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}
