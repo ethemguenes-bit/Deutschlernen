@@ -2,6 +2,7 @@
 // Bu dosya rehber.html'deki ana koddan önce yüklenir; D, bar, say, store … yalnız işlevlerin içinde kullanılır.
 const SNV_SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
 const SNV_KEYS = { a: ['briefe'], b2: ['b2briefe', 'beruf'], c1: ['c1briefe'] };
+// Serbest tek görev alıştırması: süre ve kelime hedefi pratik içindir, resmî modül yapısı değildir (resmî B2/C1 iki görevli deneme ana uygulamada).
 const SNV_LVL = { a: { ad: 'A1–B1 · DTZ', min: 30, w: 0 }, b2: { ad: 'B2', min: 30, w: 150 }, c1: { ad: 'C1', min: 60, w: 200 } };
 const SNV_TESTS = (() => { const out = []; let t = null, x = null;
   for (const raw of (window.SINAV_B1 || '').split('\n')) { const l = raw.trim(); if (!l) continue;
@@ -30,6 +31,7 @@ function renderSinav(r) {
     <div class="grp">✍️ Mektup yaz<span>süreli</span></div>
     <div class="chips" role="group" aria-label="Seviye">${Object.entries(SNV_LVL).map(([k, v]) => `<button class="chip" data-snv="lvl:${k}" aria-pressed="${k === lvl}">${v.ad}</button>`).join('')}</div>
     ${snvBtn('rastgele', `Rastgele görev al · ${L.min} dk`, 'pri')}
+    <p class="muted" style="margin:0;font-size:13px">Serbest alıştırma: tek görev, ${L.min} dk${L.w ? ` · ≈${L.w} kelime` : ''}. Resmî sınav yapısı değildir${lvl === 'a' ? '' : `; Goethe ${L.ad} Schreiben 2 görev ve 75 dakikadır (ana uygulamada modül denemesi)`}.</p>
     <div class="grp">📝 B1 mini deneme<span>yaklaşık 45 dk</span></div>
     <ul class="list">${SNV_TESTS.map(t => row('#/sinav/deneme/' + t.id, '📝', t.ad, dn && dn.id === t.id ? 'Yarım kaldı, devam et' : res[t.id] ? `Son sonuç: dinleme ${res[t.id].h}/6 · okuma ${res[t.id].l}/6` : 'Dinleme · okuma · yazma · konuşma')).join('')}</ul>
     <div class="grp">🗣️ Konuşma</div>
@@ -62,8 +64,8 @@ function snvCheck(text, kind, target) {
     add(kind === 'formell' ? !du : !/Sehr geehrte/.test(text) && !(du && sie) && (!sie || /Frau|Herr/.test(first)), kind === 'formell' ? 'Resmî dil (Sie)' : 'Samimi dil (du)', kind === 'formell' ? 'Resmî mektupta yalnız Sie / Ihnen / Ihr kullan; du, dir, dein kullanma.' : 'Arkadaşına du / dir / dein ile yaz.');
   }
   const CON = ['weil', 'dass', 'wenn', 'ob', 'obwohl', 'damit', 'denn', 'deshalb', 'deswegen', 'trotzdem', 'außerdem', 'aber', 'danach', 'zuerst', 'dann', 'jedoch', 'sondern', 'einerseits', 'andererseits', 'nachdem', 'bevor', 'während', 'daher', 'zudem', 'schließlich'], used = CON.filter(c => low.includes(c));
-  add(used.length >= 2, `Bağlaçlar: ${used.length ? used.join(', ') : 'yok'}`, 'Daha akıcı olması için en az 2 farklı bağlaç kullan: weil, deshalb, außerdem, aber …');
-  add(has(['weil', 'dass', 'wenn', 'ob', 'obwohl', 'damit', 'nachdem', 'bevor', 'während']), 'Yan cümle var', 'Daha iyi puan için weil, dass veya wenn ile bir yan cümle kur; fiil en sona gider.');
+  add(used.length >= 2, `Bağlaçlar: ${used.length ? used.join(', ') : 'yok'}`, 'Cümleleri bağla: neden için weil/denn, sonuç için deshalb, ek bilgi için außerdem, karşıtlık için aber. Bağlaç sayısı tek başına puan getirmez; anlama uygun olsun.');
+  add(has(['weil', 'dass', 'wenn', 'ob', 'obwohl', 'damit', 'nachdem', 'bevor', 'während']), 'Yan cümle var', 'Uygun yerde bir yan cümle kur, örneğin bir nedeni weil ile açıkla; fiil en sona gider.');
   add(lines.length >= 4, 'Bölümlere ayrılmış', 'Hitap, giriş, asıl konu ve selamı ayrı satırlara yaz.');
   if (/[\p{L}]{3,}[.!?] +[a-zäöü]/u.test(text.replace(/(bzw|usw|evtl|inkl)\./g, ''))) add(false, 'Cümle başında küçük harf', 'Noktadan sonra büyük harfle başla.');
   if (/[a-zäöüß,] Ich\s/.test(text)) add(false, 'Cümle içinde "Ich"', 'Cümlenin ortasında ich küçük yazılır.');
@@ -96,7 +98,7 @@ function snvMektupDetay(n) {
   return bar(b.title, `${h.n} kelime · ${h.dk} dakika`, { tr: true }) + `<main class="wrap stack">
     <div class="task"><b>Görev</b>${esc(b.b)}</div>
     <div class="grp">Kontrol<span>${c.filter(x => x.ok).length} / ${c.length}</span></div>${snvCheckHtml(c)}
-    <p class="note" style="margin:0"><b>Not:</b> Bu kontrol yalnız biçime bakar. Dil bilgisi hatalarını bulmaz.</p>
+    <p class="note" style="margin:0"><b>Not:</b> Bu bir biçim kontrolüdür, sınav puanı değildir. Görev maddelerinin yerine getirilmesini, kelime seçimini, dil bilgisini ve metnin bütünlüğünü ölçmez.</p>
     <div class="grp">Görevdeki her noktayı yazdın mı?</div><div class="card pad">${snvPoints(b.b).map(p => `<label class="snvpt"><input type="checkbox"> ${esc(p)}</label>`).join('')}</div>
     <div class="grp">Senin mektubun</div><div class="card pad snvmine" lang="de">${esc(h.text)}</div>
     ${snvBtn('kopya:' + n, '📋 Düzeltme isteğiyle kopyala')}<p class="muted small" style="margin:-4px 2px 0">Öğretmenine ya da bir yapay zekâ sohbetine yapıştırıp hatalarını sorabilirsin.</p>
@@ -131,9 +133,9 @@ function snvDeneme(id) {
   if (d.st === 3) return head + `${fotoFig(f)}<p class="muted" style="margin:0">Fotoğrafı 1 dakika anlat. İstersen sesini kaydet, sonra örnek metinle karşılaştır.</p><div class="selfbox" data-selfbox><button class="btn pri" data-self="${d.foto}">🎤 Anlatmaya başla</button></div>
     <div class="bsec stack"><details class="card pad"><summary>Örnek metin</summary>${f.secs.map(sc => `<ul class="list" style="margin-top:8px">${sc.lines.map(([de, tr]) => phrase(de, tr)).join('')}</ul>`).join('')}</details>
     <div class="grp">Nasıl geçti?</div><div class="chips">${['Zorlandım', 'İdare eder', 'İyi', 'Çok iyi'].map((x, n) => `<button class="chip" data-snv="self:${n + 1}" aria-pressed="${d.self === n + 1}">${x}</button>`).join('')}</div>${snvBtn('ileri', 'Sonucu gör', 'pri')}</div></main>`;
-  const h = snvScore(d, 'h'), l = snvScore(d, 'l'), wrote = !!d.text.trim(), c = snvCheck(d.text, D.briefe[d.bi].a, 0), low = [['Dinleme', h / 6], ['Okuma', l / 6], ['Yazma', wrote ? c.filter(x => x.ok).length / c.length : 0], ['Konuşma', d.self / 4]].sort((a, b) => a[1] - b[1])[0];
+  const h = snvScore(d, 'h'), l = snvScore(d, 'l'), wrote = !!d.text.trim(), c = snvCheck(d.text, D.briefe[d.bi].a, 0), low = [['Dinleme', h / 6], ['Okuma', l / 6]].sort((a, b) => a[1] - b[1])[0]; // yalnız ölçülen iki beceri karşılaştırılır; yazma biçim kontrolü, konuşma öz değerlendirmedir
   return head + `<div class="stats snvres"><div class="stat"><b>${h}/6</b><span>Dinleme</span></div><div class="stat"><b>${l}/6</b><span>Okuma</span></div><div class="stat"><b>${wrote ? c.filter(x => x.ok).length + '/' + c.length : '–'}</b><span>Yazma (biçim)</span></div><div class="stat"><b>${d.self ? d.self + '/4' : '–'}</b><span>Konuşma (senin puanın)</span></div></div>
-    <div class="note"><b>Öneri:</b> ${low[1] >= 0.99 ? 'Her bölüm çok iyi. Sıradaki denemeye geç.' : `Önce <b>${low[0]}</b> çalış.`}</div>
+    <div class="note"><b>Öneri:</b> ${low[1] >= 0.99 ? 'Dinleme ve okuma çok iyi.' : `Dinleme ve okuma arasında önce <b>${low[0]}</b> çalış.`} Yazma satırı yalnız biçim kontrolüdür, konuşma ise kendi değerlendirmendir; bunlar sınav puanı değildir. Mektubunu örnekle karşılaştır.</div>
     ${['h', 'l'].map(k => t[k].map((x, i) => `<details class="card pad"><summary>${k === 'h' ? 'Dinleme' : 'Okuma'}: ${esc(x.title)}</summary><div class="snvtxt" lang="de" style="margin-top:10px">${x.text.map(p => `<p>${esc(p)}</p>`).join('')}</div>${snvQs(x, k, i, d, true)}</details>`).join('')).join('')}
     <details class="card pad"><summary>Yazma: ${esc(D.briefe[d.bi].tr)}</summary>${wrote ? `<p class="snvmine" lang="de">${esc(d.text)}</p>${snvCheckHtml(c)}` : '<p class="muted">Mektup yazmadın.</p>'}<p><b>Örnek</b></p>${snvSample(D.briefe[d.bi])}</details>
     ${snvBtn('dbitir', 'Denemeyi kapat', 'pri')}</main>`;

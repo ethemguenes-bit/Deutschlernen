@@ -21,19 +21,44 @@
   const KONJ2 = { sein: 'wäre', haben: 'hätte', werden: 'würde', können: 'könnte', dürfen: 'dürfte', müssen: 'müsste', sollen: 'sollte', wollen: 'wollte', mögen: 'möchte', möchten: 'möchte', wissen: 'wüsste', kommen: 'käme', gehen: 'ginge', geben: 'gäbe', finden: 'fände', bleiben: 'bliebe', tun: 'täte', lassen: 'ließe', brauchen: 'bräuchte' };
   const IMP_OVR = { sein: ['sei', 'seid', 'seien Sie'], haben: ['hab(e)', 'habt', 'haben Sie'], werden: ['werde', 'werdet', 'werden Sie'], wissen: ['wisse', 'wisst', 'wissen Sie'] };
   const MODALS = new Set(['können', 'dürfen', 'müssen', 'sollen', 'wollen', 'mögen', 'möchten']);
+  // Fiil türü: modal / karma (ünlü değişir + -te / -t) / düzensiz / güçlü. Karma: bringen, denken, kennen, nennen, brennen, rennen, wissen …
+  const IRREG = new Set(['sein', 'haben', 'werden', 'tun']);
+  // Sadece "es" ile kullanılan hava fiilleri.
+  const IMPERS = new Set(['regnen', 'schneien', 'hageln', 'donnern', 'blitzen', 'nieseln', 'dämmern']);
+  // Anlama göre haben ya da sein alan fiiller: örnek cümleler fiil sayfasında gösterilir.
+  const AUX_NOTE = {
+    fahren: ['Wir sind nach Berlin gefahren. (yer değiştirme → sein)', 'Ich habe das Auto gefahren. (nesne → haben)'],
+    fliegen: ['Wir sind nach Izmir geflogen. (sein)', 'Die Pilotin hat das Flugzeug geflogen. (nesne → haben)'],
+    ziehen: ['Wir sind nach Köln gezogen. (taşınmak → sein)', 'Er hat den Wagen gezogen. (çekmek → haben)'],
+    schwimmen: ['Er ist ans Ufer geschwommen. (bir yere → sein)', 'Ich habe / bin eine Stunde geschwommen. (süre: kuzeyde çoğunlukla haben, güneyde sein)'],
+    brechen: ['Das Glas ist gebrochen. (kırıldı → sein)', 'Er hat sein Versprechen gebrochen. (nesne → haben)'],
+    biegen: ['Das Auto ist um die Ecke gebogen. (dönmek → sein)', 'Er hat den Draht gebogen. (bükmek → haben)'],
+    frieren: ['Ich habe heute sehr gefroren. (üşümek → haben)', 'Das Wasser ist gefroren. (donmak → sein)'],
+    ausziehen: ['Wir sind letzten Monat ausgezogen. (evden taşınmak → sein)', 'Ich habe die Jacke ausgezogen. (giysi çıkarmak → haben)', 'Ich habe mich ausgezogen. (soyunmak → haben)'],
+    umziehen: ['Wir sind nach Hamburg umgezogen. (taşınmak → sein)', 'Ich habe mich umgezogen. (üstünü değiştirmek → haben)'],
+    reiten: ['Wir sind durch den Wald geritten. (sein)', 'Sie hat das Pferd geritten. (nesne → haben)'],
+  };
+  const DEFECT = {
+    // möchten mögen'in istek kipidir; kendi geçmiş ya da gelecek zamanı yoktur.
+    möchten: { tenses: ['Präsens'], stamm: ['möchte', '→ wollte (wollen)', '→ hat … gewollt (wollen)'],
+      note: 'möchten yalnız bu çekimli biçimlerde kullanılır. Geçmişte istek için wollen: Ich wollte einen Kaffee. Gelecek için Präsens + zaman ifadesi: Morgen möchte ich ausschlafen. "ich werde möchten" denmez.' },
+  };
 
   function parseSpec(spec) {
     let s = spec.trim(), refl = null, aux = null, sep = '';
+    // "Fußball ·spielen", "spazieren ·gehen": iki sözcüklü fiil kalıbı (ön ek değil).
     if (s.startsWith('sich(D) ')) { refl = 'D'; s = s.slice(8); } else if (s.startsWith('sich ')) { refl = 'A'; s = s.slice(5); }
     const m = /\[(s|h)\]$/.exec(s); if (m) { aux = m[1]; s = s.slice(0, -3); }
     if (s.includes('·')) { const i = s.indexOf('·'); sep = s.slice(0, i); s = s.slice(i + 1); }
-    return { refl, aux, sep, base: s, inf: sep + s, label: (refl ? 'sich ' : '') + sep + s };
+    const phrase = /\s$/.test(sep);
+    return { refl, aux, sep, base: s, inf: sep + s, label: (refl ? 'sich ' : '') + sep + s, phrase };
   }
   function stemOf(b) { if (/e[lr]n$/.test(b) || !b.endsWith('en')) return b.endsWith('n') ? b.slice(0, -1) : b; return b.slice(0, -2); }
   function needE(st) { return /[td]$/.test(st) || (/[^aeiouäöüylrmn][mn]$/.test(st) && !/[aeiouäöü]h[mn]$/.test(st)); }
   const sib = st => /[sßzx]$/.test(st);
 
   function baseForms(base) {
+    if (base === 'möchten') return { er: 'möchte', praet: 'möchte', pp: '', aux: 'h', strong: true, root: 'möchten' };
     if (IRRMAP.has(base)) { const e = IRRMAP.get(base); return { er: e.er, praet: e.praet, pp: e.pp, aux: e.aux, strong: true, root: base, du: DU_OVR[base] }; }
     for (const p of INSEP) {
       const rest = base.slice(p.length);
@@ -74,6 +99,16 @@
     return [du, ps[4], base + ' Sie'];
   }
 
+  function kindOf(f) {
+    const r = f.root;
+    if (MODALS.has(r)) return 'modal';
+    if (!f.strong) return 'zayıf';
+    const e = IRRMAP.get(r) || {};
+    if (IRREG.has(r)) return 'düzensiz';
+    if (/te$/.test(e.praet || '') && /t$/.test(e.pp || '')) return 'karma';
+    if (/te$/.test(e.praet || '')) return 'düzensiz';
+    return 'güçlü';
+  }
   function conjugate(spec) {
     const v = parseSpec(spec), f = baseForms(v.base);
     let aux = v.aux || (f.aux === 'hs' ? 's' : f.aux);
@@ -91,6 +126,7 @@
       'Perfekt': auxP.map((x, i) => line(i, x, ' ' + pp)),
       'Plusquamperfekt': auxT.map((x, i) => line(i, x, ' ' + pp)),
       'Futur I': WER.map((x, i) => line(i, x, ' ' + v.inf)),
+      'Futur II': WER.map((x, i) => line(i, x, ' ' + pp + (aux === 's' ? ' sein' : ' haben'))),
       'Konjunktiv II': k2 ? [k2, k2 + 'st', k2, k2 + 'n', k2 + 't', k2 + 'n'].map((x, i) => line(i, x, sepT)) : praeteritum('würde').map((x, i) => line(i, x, ' ' + v.inf)),
     };
     const imp = imperativ(v.base, f, P);
@@ -98,11 +134,19 @@
       const r = v.refl ? [' ' + REFL[v.refl][1], ' ' + REFL[v.refl][4], ' sich'] : ['', '', ''];
       tenses['Imperativ'] = imp.map((x, i) => x + r[i] + sepT + '!');
     }
-    const auxWord = aux === 's' ? 'ist' : 'hat';
+    const auxWord = aux === 's' ? 'ist' : 'hat', r3 = R ? ' ' + R[2] : '';
+    // Özet: er/sie/es biçimi; dönüşlü fiilde zamirle: freut sich · freute sich · hat sich gefreut
+    let stamm = [P[2] + r3 + sepT, f.praet + r3 + sepT, auxWord + r3 + ' ' + pp], pron = PRON, note = '';
+    const auxEx = (!f.prefix && AUX_NOTE[v.inf]) || null;
+    if (DEFECT[v.inf]) { const d = DEFECT[v.inf]; for (const k of Object.keys(tenses)) if (!d.tenses.includes(k)) delete tenses[k]; stamm = d.stamm.slice(); note = d.note; }
+    if (IMPERS.has(v.inf)) {
+      for (const k of Object.keys(tenses)) { if (k === 'Imperativ') delete tenses[k]; else tenses[k] = [tenses[k][2]]; }
+      pron = ['es']; stamm = stamm.map(x => 'es ' + x); note = 'Hava durumu fiili: yalnız "es" ile kullanılır (Es regnet. Es hat geregnet.).';
+    }
     return {
-      ...v, forms: f, aux, both: !v.aux && f.aux === 'hs' && !v.refl,
-      stamm: [P[2] + sepT, f.praet + sepT, auxWord + ' ' + pp], pp, tenses, pron: PRON,
+      ...v, forms: f, aux, both: !!auxEx || (!v.aux && f.aux === 'hs' && !v.refl), auxEx, kind: kindOf(f), note, impers: IMPERS.has(v.inf), defect: !!DEFECT[v.inf],
+      stamm, pp, tenses, pron,
     };
   }
-  W.VERB_ENGINE = { conjugate, parseSpec, IRRMAP, PRON };
+  W.VERB_ENGINE = { conjugate, parseSpec, IRRMAP, PRON, MODALS };
 })(typeof window !== 'undefined' ? window : globalThis);

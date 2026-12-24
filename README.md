@@ -41,12 +41,22 @@ Satzheft'in üst kısmındaki **Rehber** düğmesiyle açılır. A1–B1, B2, C1
   - **DTZ deneme sınavı** (DTZ › Deneme sınavı): 2 yeni tam deneme, gerçek sırayla ve sürelerle (Hören 1 dinleme · Lesen 45 dk, soru haritası ve geri dönme · Schreiben 30 dk, A/B görevi, otomatik + kendi kontrolün, tahmini puan · Sprechen: uygulama sınav görevlisi ve partner olur, resim, isteğe bağlı ses kaydı yalnız telefonda kalır, her bölümü kendin puanlarsın). Yarıda bırakılınca kaldığı yerden devam eder. Sonuç g.a.s.t. kuralıyla A2 / B1 / A2 altı, çalışma önerisi, yanlışlar ve geçmiş denemeler. Kod `sinav3.js`, içerik `denemeveri.js`.
   - **Puan hesaplayıcı:** DTZ (Hören+Lesen 45, Schreiben 20, Sprechen 100; B1 33/15/75, A2 20/7/35 · g.a.s.t.) ve Goethe B1 (4 modül, her biri 60/100).
   - **Goethe B1 Schreiben modül denemesi:** 3 görev arka arkaya, 60 dk, 2 deneme; sonunda kontrol listesi ve örnek cevaplar.
+  - **Goethe B2 / C1 Schreiben modül denemesi** (B2 / C1 sınav sayfası): resmî yapıda 2 görev, 75 dk (B2: forum ≈150 + mesaj ≈100 kelime; C1: forum ≈230 + mesaj ≈120 kelime). Sonunda biçim kontrol listesi (puan değil) ve örnek cevaplar. Veri: `denemeveri.js` (`G_SMOD_ADV`).
+  - DTZ deneme Schreiben tahmini kaba bir öz değerlendirmedir: 4 madde × 3, hitap 1, selam 1, anlaşılırlık 3, bağlantılı metin 3. Bağlaç sayısı ve kelime sayısı tek başına puan getirmez.
   - Bütün metin ve sorular bu uygulama için yazıldı; resmî sınav sorusu değildir.
 - **Gramer ve fiiller** (menü › Öğren): bütün sınavlar için ortak gramer, fiil listeleri (güçlü/düzensiz fiil notu) ve kelime; A1–B1 / B2 / C1 seçimi.
 - **Sınav modu** (`rehber.html#/sinav`, kod `rehber/sinav.js`, metinler `rehber/sinavveri.js`): süreli mektup yazma (biçim kontrolü + örnek mektup; A1–B1/DTZ'de kelime sınırı yok), 3 B1 mini denemesi (dinleme, okuma, yazma, konuşma), rol yapma (14 diyalog), der/die/das oyunu
 - **Kartlar:** yıldızlanan her cümle/kelime/fiil bir kart olur; aralıklı tekrarla ve hazır destelerle çalışılır
 - Her fiil sayfasında Präsens, Präteritum, Perfekt, Plusquamperfekt, Futur I, Konjunktiv II ve Imperativ çekimleri (`rehber/engine.js` üretir)
 - Almanca seslendirme, Türkçeyi gizleyip kendini sınama, tüm bölümlerde arama
+
+## İçerik denetimi ve testler
+
+- `tests/fiil-motoru.test.js`: fiil çekim motoru (Futur II, dönüşlü fiiller, möchten, hava durumu fiilleri, sein/haben ikiliği, iki sözcüklü fiil kalıpları). Çalıştırma: `node tests/fiil-motoru.test.js`.
+- `tests/soru-kontrol.test.js`: soru bankası (1.248 benzersiz kimlik, bütün yazılı cevapların kabulü, büyük/küçük harf ve umlaut kuralları, eski kimliklerin korunması). Çalıştırma: `node tests/soru-kontrol.test.js`.
+- Metni değişen sorular eski kimliğini korur (`SORU_ESKI` eşlemesi); ilerleme kaybolmaz.
+- Her soru, gramer dersi, hikâye ve fiil sayfasında **⚑ Hata bildir** bağlantısı vardır: GitHub'da içerik kimliği, kısa metin ve sürümle doldurulmuş bir kayıt açar. Kişisel veri gönderilmez.
+- Otomatik çekilen (listede olmayan) fiiller "doğrulanmamış" olarak işaretlenir ve karta eklenemez.
 
 İçerik `rehber/` klasöründeki veri dosyalarındadır (düz metin satırları; yeni cümle eklemek için ilgili dosyaya satır eklemek yeterli).
 

@@ -126,7 +126,7 @@ window.HIKAYE_RAW = `
 #abfahren|fiil|A2|(araç) kalkmak|ist abgefahren
 #der Feierabend|isim|A2|mesai bitimi
 #die Verspätung|isim|A2|gecikme, rötar
-#ärgerlich|sıfat|B1|sinirli, kızgın
+#verärgert|sıfat|B1|kızgın, sinirli
 #sich freuen auf|deyiş|B1|dört gözle beklemek
 #der Schalter|isim|A2|gişe
 #die Fahrkarte|isim|A1|bilet

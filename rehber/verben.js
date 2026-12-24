@@ -50,7 +50,6 @@ kennen|kennt|kannte|gekannt|h|tanımak, bilmek|*
 klingen|klingt|klang|geklungen|h|kulağa … gelmek; çınlamak
 kommen|kommt|kam|gekommen|s|gelmek|*
 können|kann|konnte|gekonnt|h|-ebilmek|*
-möchten|möchte|wollte|gewollt|h|istemek (kibar), -mek istemek
 kriechen|kriecht|kroch|gekrochen|s|sürünmek
 laden|lädt|lud|geladen|h|yüklemek; şarj etmek
 lassen|lässt|ließ|gelassen|h|bırakmak; -tırmak|*
@@ -294,7 +293,7 @@ singen|şarkı söylemek||Meine Tochter singt im Chor.|Kızım koroda şarkı s�
 sitzen|oturmak|auf + D / in + D|Wir sitzen im Wartezimmer.|Bekleme odasında oturuyoruz.
 sollen|-meli, -mesi gerekmek||Der Arzt sagt, ich soll mehr schlafen.|Doktor daha çok uyumam gerektiğini söylüyor.
 sparen|tasarruf etmek, biriktirmek|für + A / auf + A|Wir sparen für ein neues Auto.|Yeni bir araba için para biriktiriyoruz.
-spazieren·gehen[s]|yürüyüşe çıkmak||Sonntags gehen wir im Park spazieren.|Pazar günleri parkta yürüyüş yaparız.
+spazieren ·gehen[s]|yürüyüşe çıkmak||Sonntags gehen wir im Park spazieren.|Pazar günleri parkta yürüyüş yaparız.
 spielen|oynamak; çalmak (enstrüman)|etw. (A) spielen|Die Kinder spielen im Garten.|Çocuklar bahçede oynuyor.
 sprechen|konuşmak|mit + D über + A|Ich möchte mit dem Chef sprechen.|Şefle konuşmak istiyorum.
 statt·finden|gerçekleşmek, yapılmak||Das Fest findet im Park statt.|Şenlik parkta yapılıyor.
