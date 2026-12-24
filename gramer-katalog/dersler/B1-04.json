@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "id": "B1-04",
+  "level": "B1",
+  "order": 4,
+  "titleDe": "Genitiv bei Nomen",
+  "titleTr": "İsimlerde Genitiv",
+  "category": "case",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A2-07",
+    "A1-08"
+  ],
+  "relatedTopicIds": [
+    "A2-07",
+    "B1-05",
+    "B1-06"
+  ],
+  "subtopics": [
+    "des / der / des / der",
+    "eril ve nötr: -s / -es",
+    "özel isimler: Annas Auto",
+    "von + Dativ (konuşma)",
+    "wessen?"
+  ],
+  "objectivesTr": [
+    "Genitiv artikellerini (des, der, eines, einer) ve eril/nötr isimlerdeki -(e)s ekini kullanır.",
+    "Özel isimlerde Genitiv -s ile aitlik kurar (Peters Bruder).",
+    "Konuşmada sık görülen von + Dativ alternatifini tanır."
+  ],
+  "rules": [
+    {
+      "titleTr": "Artikel",
+      "explanationTr": "Eril ve nötr: des / eines + isim-(e)s. Dişil ve çoğul: der / einer + isim (eksiz).",
+      "formula": "das Auto des Vaters · die Tasche der Frau",
+      "noteTr": "Tek heceli isimler genellikle -es alır: des Mannes, des Kindes; çok heceliler -s: des Lehrers."
+    },
+    {
+      "titleTr": "Özel isimler",
+      "explanationTr": "İsme -s eklenir ve isim öne gelir; kesme işareti yok. -s/-x/-z ile biten isimlerde kesme işareti.",
+      "formula": "Annas Auto · Peters Bruder · Hans' Hund",
+      "noteTr": "Türkçe 'Anna'nın arabası' gibi."
+    },
+    {
+      "titleTr": "Kullanım",
+      "explanationTr": "Genitiv yazı dilinde ve resmî dilde yaygındır. Konuşmada çoğu zaman von + Dativ kullanılır.",
+      "formula": "das Auto von meinem Vater",
+      "noteTr": "Soru: Wessen Auto ist das? (Kimin arabası?)"
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Genitiv",
+      "head": [
+        "",
+        "Eril",
+        "Dişil",
+        "Nötr",
+        "Çoğul"
+      ],
+      "rows": [
+        [
+          "belirli",
+          "des Mannes",
+          "der Frau",
+          "des Kindes",
+          "der Kinder"
+        ],
+        [
+          "belirsiz",
+          "eines Mannes",
+          "einer Frau",
+          "eines Kindes",
+          "—"
+        ],
+        [
+          "iyelik",
+          "meines Vaters",
+          "meiner Mutter",
+          "meines Kindes",
+          "meiner Eltern"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Das ist das Auto meines Vaters.",
+      "tr": "Bu babamın arabası.",
+      "analysisTr": "meines Vaters."
+    },
+    {
+      "de": "Die Tasche der Frau ist rot.",
+      "tr": "Kadının çantası kırmızı.",
+      "analysisTr": "der Frau."
+    },
+    {
+      "de": "Der Name des Kindes ist Elif.",
+      "tr": "Çocuğun adı Elif.",
+      "analysisTr": "des Kindes."
+    },
+    {
+      "de": "Annas Bruder wohnt in Hamburg.",
+      "tr": "Anna'nın kardeşi Hamburg'da oturuyor.",
+      "analysisTr": "Özel isim + s."
+    },
+    {
+      "de": "Die Zimmer der Wohnung sind hell.",
+      "tr": "Dairenin odaları aydınlık.",
+      "analysisTr": "der Wohnung."
+    },
+    {
+      "de": "Das ist die Meinung des Lehrers.",
+      "tr": "Bu öğretmenin görüşü.",
+      "analysisTr": "des Lehrers."
+    },
+    {
+      "de": "Wessen Schlüssel ist das?",
+      "tr": "Bu kimin anahtarı?",
+      "analysisTr": "wessen."
+    },
+    {
+      "de": "Am Ende des Tages war ich müde.",
+      "tr": "Günün sonunda yorgundum.",
+      "analysisTr": "des Tages."
+    },
+    {
+      "de": "Die Eltern meiner Freundin kommen aus Ankara.",
+      "tr": "Kız arkadaşımın ailesi Ankara'dan.",
+      "analysisTr": "meiner Freundin."
+    },
+    {
+      "de": "Das ist das Haus von meinem Onkel.",
+      "tr": "Bu amcamın evi. (konuşma)",
+      "analysisTr": "von + Dativ."
+    },
+    {
+      "de": "Die Kosten des Kurses sind gestiegen.",
+      "tr": "Kursun maliyeti arttı.",
+      "analysisTr": "des Kurses."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Genitiv / von + Dativ",
+      "items": [
+        {
+          "de": "das Auto meines Bruders",
+          "tr": "kardeşimin arabası (yazı)"
+        },
+        {
+          "de": "das Auto von meinem Bruder",
+          "tr": "kardeşimin arabası (konuşma)"
+        }
+      ],
+      "explanationTr": "Anlam aynı; Genitiv daha resmî."
+    },
+    {
+      "titleTr": "Eril / dişil",
+      "items": [
+        {
+          "de": "das Büro des Chefs",
+          "tr": "patronun ofisi"
+        },
+        {
+          "de": "das Büro der Chefin",
+          "tr": "patron hanımın ofisi"
+        }
+      ],
+      "explanationTr": "Eril: des + -s; dişil: der, eksiz."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "das Auto des Vater",
+      "correct": "das Auto des Vaters",
+      "explanationTr": "Eril Genitiv: -s eki."
+    },
+    {
+      "wrong": "die Tasche des Frau",
+      "correct": "die Tasche der Frau",
+      "explanationTr": "Dişil: der."
+    },
+    {
+      "wrong": "Anna's Auto",
+      "correct": "Annas Auto",
+      "explanationTr": "Almancada kesme işareti yok."
+    },
+    {
+      "wrong": "die Tasche der Fraus",
+      "correct": "die Tasche der Frau",
+      "explanationTr": "Dişil isim ek almaz."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Eril ve nötr çift işaret: des … -s. Dişil ve çoğul tek işaret: der."
+    },
+    {
+      "type": "image",
+      "textTr": "Genitiv bir ip: das Auto ← des Vaters (arkadaki sahibi gösterir)."
+    }
+  ],
+  "practice": [
+    {
+      "id": "B1-04-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das ist das Auto meines ___. (Vater)",
+      "hintTr": "Genitiv",
+      "acceptedAnswers": [
+        "Vaters"
+      ],
+      "explanationTr": "meines Vaters.",
+      "wrongAnswerFeedbackTr": {
+        "Vater": "Eril Genitiv: -s."
+      }
+    },
+    {
+      "id": "B1-04-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Tasche ___ Frau ist rot.",
+      "hintTr": "artikel",
+      "acceptedAnswers": [
+        "der"
+      ],
+      "explanationTr": "Dişil: der.",
+      "wrongAnswerFeedbackTr": {
+        "des": "Frau dişil: der."
+      }
+    },
+    {
+      "id": "B1-04-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Der Name ___ Kindes ist Elif.",
+      "hintTr": "artikel",
+      "acceptedAnswers": [
+        "des"
+      ],
+      "explanationTr": "Nötr: des."
+    },
+    {
+      "id": "B1-04-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Am Ende des ___ war ich müde. (Tag)",
+      "hintTr": "Genitiv",
+      "acceptedAnswers": [
+        "Tages"
+      ],
+      "explanationTr": "Tek heceli: -es."
+    },
+    {
+      "id": "B1-04-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ Schlüssel ist das?",
+      "hintTr": "kimin",
+      "acceptedAnswers": [
+        "Wessen"
+      ],
+      "explanationTr": "wessen."
+    },
+    {
+      "id": "B1-04-Q06",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Annas Bruder"
+        },
+        {
+          "id": "b",
+          "text": "Anna's Bruder"
+        },
+        {
+          "id": "c",
+          "text": "Bruder Annas'"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Kesme işareti yok."
+    },
+    {
+      "id": "B1-04-Q07",
+      "type": "multiple_choice",
+      "promptTr": "'öğretmenin görüşü' hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "die Meinung des Lehrers"
+        },
+        {
+          "id": "b",
+          "text": "die Meinung der Lehrer"
+        },
+        {
+          "id": "c",
+          "text": "die Meinung des Lehrer"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "des Lehrers.",
+      "optionFeedbackTr": {
+        "b": "der Lehrer çoğul 'öğretmenlerin' demek."
+      }
+    },
+    {
+      "id": "B1-04-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Kız arkadaşımın ailesi Ankara'dan.",
+      "tokens": [
+        "die",
+        "Eltern",
+        "meiner",
+        "Freundin",
+        "kommen",
+        "aus",
+        "Ankara"
+      ],
+      "acceptedAnswers": [
+        "Die Eltern meiner Freundin kommen aus Ankara."
+      ],
+      "explanationTr": "meiner Freundin."
+    },
+    {
+      "id": "B1-04-Q09",
+      "type": "transform",
+      "promptTr": "Genitiv'e çevir.",
+      "sourceDe": "das Haus von meinem Onkel",
+      "acceptedAnswers": [
+        "das Haus meines Onkels"
+      ],
+      "explanationTr": "meines Onkels."
+    },
+    {
+      "id": "B1-04-Q10",
+      "type": "transform",
+      "promptTr": "Genitiv'e çevir.",
+      "sourceDe": "die Zimmer von der Wohnung",
+      "acceptedAnswers": [
+        "die Zimmer der Wohnung"
+      ],
+      "explanationTr": "der Wohnung."
+    },
+    {
+      "id": "B1-04-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Das ist das Auto des Vater.",
+      "acceptedAnswers": [
+        "Das ist das Auto des Vaters."
+      ],
+      "explanationTr": "Vaters."
+    },
+    {
+      "id": "B1-04-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Die Tasche des Frau ist rot.",
+      "acceptedAnswers": [
+        "Die Tasche der Frau ist rot."
+      ],
+      "explanationTr": "der Frau."
+    },
+    {
+      "id": "B1-04-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Kursun maliyeti arttı.",
+      "acceptedAnswers": [
+        "Die Kosten des Kurses sind gestiegen."
+      ],
+      "explanationTr": "des Kurses."
+    }
+  ],
+  "production": [
+    {
+      "id": "B1-04-P01",
+      "type": "writing",
+      "promptTr": "Aile fotoğrafını anlat: Genitiv ile en az dört aitlik ilişkisi.",
+      "sampleDe": "Links steht der Bruder meines Mannes. Neben ihm sitzt die Frau meines Schwagers. Das Kind meiner Schwester hält den Hund unseres Nachbarn. Im Hintergrund sieht man das Haus meiner Eltern.",
+      "sampleTr": "Solda eşimin kardeşi duruyor. Yanında eniştemin karısı oturuyor. Kız kardeşimin çocuğu komşumuzun köpeğini tutuyor. Arkada annemlerin evi görünüyor.",
+      "rubric": [
+        "des / der doğru",
+        "-s eki",
+        "Dört Genitiv"
+      ]
+    },
+    {
+      "id": "B1-04-P02",
+      "type": "speaking",
+      "promptTr": "Kayıp eşya bürosunda bir şeyin kime ait olduğunu açıkla.",
+      "sampleDe": "Das ist nicht meine Jacke, das ist die Jacke meines Sohnes. Und der Regenschirm gehört meiner Frau – also, das ist der Schirm meiner Frau.",
+      "sampleTr": "Bu benim ceketim değil, oğlumun ceketi. Şemsiye de karımın, yani karımın şemsiyesi.",
+      "rubric": [
+        "Genitiv",
+        "von + Dativ da kabul",
+        "Açık ifade"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "B1-04-R01",
+      "kind": "recall",
+      "frontTr": "Bu babamın arabası.",
+      "backDe": "Das ist das Auto meines Vaters."
+    },
+    {
+      "id": "B1-04-R02",
+      "kind": "recognition",
+      "frontTr": "Kadının çantası kırmızı.",
+      "backDe": "Die Tasche der Frau ist rot."
+    },
+    {
+      "id": "B1-04-R03",
+      "kind": "production",
+      "frontTr": "Bu kimin anahtarı?",
+      "backDe": "Wessen Schlüssel ist das?"
+    },
+    {
+      "id": "B1-04-R04",
+      "kind": "contrast",
+      "frontTr": "kardeşimin arabası (yazı / konuşma)",
+      "backDe": "das Auto meines Bruders / das Auto von meinem Bruder"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Genitiv — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

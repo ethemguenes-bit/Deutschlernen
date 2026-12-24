@@ -1,0 +1,458 @@
+{
+  "schemaVersion": 1,
+  "id": "B1-30",
+  "level": "B1",
+  "order": 30,
+  "titleDe": "Adverbien und Satzgliedstellung",
+  "titleTr": "Zarf ve cümle öğeleri",
+  "category": "syntax",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A2-27",
+    "A2-12"
+  ],
+  "relatedTopicIds": [
+    "A2-27",
+    "A2-12",
+    "B1-31"
+  ],
+  "subtopics": [
+    "zarf türleri: zaman, yer, tarz, neden",
+    "cümle zarfları: leider, vielleicht, zum Glück, wahrscheinlich",
+    "1. konum (Vorfeld): vurgu ve bağlantı",
+    "orta alanda sıra",
+    "gern / lieber / am liebsten"
+  ],
+  "objectivesTr": [
+    "Zarfları türlerine göre tanır ve orta alanda doğal sıraya koyar.",
+    "Cümle zarflarını (leider, vielleicht, zum Glück) orta alanın başında ya da 1. konumda kullanır.",
+    "Bir öğeyi vurgulamak veya önceki cümleye bağlamak için 1. konuma taşır; fiilin ikinci kaldığını korur."
+  ],
+  "rules": [
+    {
+      "titleTr": "Zarf türleri",
+      "explanationTr": "Zaman (heute, bald, oft), yer (hier, oben, draußen), tarz (gern, schnell, allein), neden (deshalb, trotzdem). Orta alanda eğilim: zaman – neden – tarz – yer (A2-27).",
+      "formula": "Ich fahre morgen deshalb allein dorthin.",
+      "noteTr": "Bu bir eğilimdir; vurgu sırayı değiştirebilir."
+    },
+    {
+      "titleTr": "Cümle zarfları",
+      "explanationTr": "Bütün cümle hakkında konuşanın görüşü: leider, vielleicht, wahrscheinlich, zum Glück, hoffentlich, natürlich. Orta alanın başına yakın ya da 1. konumda durur.",
+      "formula": "Ich kann leider nicht kommen. · Leider kann ich nicht kommen.",
+      "noteTr": "hoffentlich: umarım (Hoffentlich regnet es nicht)."
+    },
+    {
+      "titleTr": "1. konum",
+      "explanationTr": "Herhangi bir öğe 1. konuma gelebilir: vurgu ya da bağlantı için. Fiil her zaman ikinci kalır, özne fiilin arkasına geçer.",
+      "formula": "Am Wochenende arbeite ich nicht. · Das weiß ich nicht.",
+      "noteTr": "Bilinen bilgi (das, dort, dann) 1. konumda bağlantı kurar."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "1. konum değişimi",
+      "head": [
+        "1. konum",
+        "Fiil",
+        "Geri kalan"
+      ],
+      "rows": [
+        [
+          "Ich",
+          "fahre",
+          "morgen leider allein nach Köln."
+        ],
+        [
+          "Morgen",
+          "fahre",
+          "ich leider allein nach Köln."
+        ],
+        [
+          "Leider",
+          "fahre",
+          "ich morgen allein nach Köln."
+        ],
+        [
+          "Nach Köln",
+          "fahre",
+          "ich morgen leider allein."
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Ich kann leider nicht kommen.",
+      "tr": "Maalesef gelemiyorum.",
+      "analysisTr": "Cümle zarfı orta alanda."
+    },
+    {
+      "de": "Leider kann ich nicht kommen.",
+      "tr": "Maalesef gelemiyorum.",
+      "analysisTr": "1. konumda: fiil + özne."
+    },
+    {
+      "de": "Hoffentlich regnet es morgen nicht.",
+      "tr": "Umarım yarın yağmur yağmaz.",
+      "analysisTr": "hoffentlich."
+    },
+    {
+      "de": "Zum Glück hat niemand etwas gemerkt.",
+      "tr": "Neyse ki kimse bir şey fark etmedi.",
+      "analysisTr": "zum Glück."
+    },
+    {
+      "de": "Am Wochenende arbeite ich nicht.",
+      "tr": "Hafta sonu çalışmam.",
+      "analysisTr": "Zaman vurgusu."
+    },
+    {
+      "de": "Das weiß ich nicht.",
+      "tr": "Bunu bilmiyorum.",
+      "analysisTr": "Nesne 1. konumda."
+    },
+    {
+      "de": "Ich gehe heute wahrscheinlich früher nach Hause.",
+      "tr": "Bugün muhtemelen daha erken eve gideceğim.",
+      "analysisTr": "wahrscheinlich."
+    },
+    {
+      "de": "Draußen spielen die Kinder.",
+      "tr": "Çocuklar dışarıda oynuyor.",
+      "analysisTr": "Yer 1. konumda."
+    },
+    {
+      "de": "Ich trinke lieber Tee als Kaffee.",
+      "tr": "Çayı kahveye tercih ederim.",
+      "analysisTr": "lieber."
+    },
+    {
+      "de": "Am liebsten esse ich Döner.",
+      "tr": "En çok döner yemeyi severim.",
+      "analysisTr": "am liebsten."
+    },
+    {
+      "de": "Dort habe ich meine Frau kennengelernt.",
+      "tr": "Eşimle orada tanıştım.",
+      "analysisTr": "dort: bağlantı."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Nötr / vurgulu",
+      "items": [
+        {
+          "de": "Ich habe meine Frau in Izmir kennengelernt.",
+          "tr": "Eşimle İzmir'de tanıştım."
+        },
+        {
+          "de": "In Izmir habe ich meine Frau kennengelernt.",
+          "tr": "İzmir'de (başka yerde değil) tanıştım."
+        }
+      ],
+      "explanationTr": "1. konum vurgu veya bağlantı verir."
+    },
+    {
+      "titleTr": "gern / lieber / am liebsten",
+      "items": [
+        {
+          "de": "Ich trinke gern Tee.",
+          "tr": "Çay içmeyi severim."
+        },
+        {
+          "de": "Ich trinke lieber Tee.",
+          "tr": "Çayı tercih ederim."
+        },
+        {
+          "de": "Am liebsten trinke ich Tee.",
+          "tr": "En çok çay içmeyi severim."
+        }
+      ],
+      "explanationTr": "gern'in karşılaştırma biçimleri."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Leider ich kann nicht kommen.",
+      "correct": "Leider kann ich nicht kommen.",
+      "explanationTr": "Fiil ikinci."
+    },
+    {
+      "wrong": "Ich kann nicht leider kommen.",
+      "correct": "Ich kann leider nicht kommen.",
+      "explanationTr": "Cümle zarfı nicht'ten önce."
+    },
+    {
+      "wrong": "Am Wochenende ich arbeite nicht.",
+      "correct": "Am Wochenende arbeite ich nicht.",
+      "explanationTr": "Fiil ikinci."
+    },
+    {
+      "wrong": "Ich trinke mehr gern Tee.",
+      "correct": "Ich trinke lieber Tee.",
+      "explanationTr": "gern → lieber."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "1. sandalyeye kim oturursa otursun, fiil ikinci sandalyeden kalkmaz."
+    },
+    {
+      "type": "image",
+      "textTr": "leider bir iç çekiş: cümlenin başında ya da hemen başlangıcında duyulur."
+    }
+  ],
+  "practice": [
+    {
+      "id": "B1-30-Q01",
+      "type": "word_order",
+      "promptTr": "Sıraya koy (Leider ile başla): Maalesef gelemiyorum.",
+      "prefixDe": "Leider ",
+      "tokens": [
+        "kann",
+        "ich",
+        "nicht",
+        "kommen"
+      ],
+      "acceptedAnswers": [
+        "Leider kann ich nicht kommen."
+      ],
+      "explanationTr": "Fiil + özne."
+    },
+    {
+      "id": "B1-30-Q02",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Hafta sonu çalışmam.",
+      "tokens": [
+        "am",
+        "Wochenende",
+        "arbeite",
+        "ich",
+        "nicht"
+      ],
+      "acceptedAnswers": [
+        "Am Wochenende arbeite ich nicht."
+      ],
+      "explanationTr": "Fiil ikinci."
+    },
+    {
+      "id": "B1-30-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich kann ___ nicht kommen.",
+      "hintTr": "maalesef",
+      "acceptedAnswers": [
+        "leider"
+      ],
+      "explanationTr": "leider."
+    },
+    {
+      "id": "B1-30-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ regnet es morgen nicht.",
+      "hintTr": "umarım",
+      "acceptedAnswers": [
+        "Hoffentlich"
+      ],
+      "explanationTr": "hoffentlich."
+    },
+    {
+      "id": "B1-30-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich trinke ___ Tee als Kaffee.",
+      "hintTr": "tercih",
+      "acceptedAnswers": [
+        "lieber"
+      ],
+      "explanationTr": "gern → lieber."
+    },
+    {
+      "id": "B1-30-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Am ___ esse ich Döner.",
+      "hintTr": "en çok",
+      "acceptedAnswers": [
+        "liebsten"
+      ],
+      "explanationTr": "am liebsten."
+    },
+    {
+      "id": "B1-30-Q07",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zum Glück hat niemand etwas gemerkt."
+        },
+        {
+          "id": "b",
+          "text": "Zum Glück niemand hat etwas gemerkt."
+        },
+        {
+          "id": "c",
+          "text": "Zum Glück niemand etwas gemerkt hat."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Fiil ikinci."
+    },
+    {
+      "id": "B1-30-Q08",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich kann leider nicht kommen."
+        },
+        {
+          "id": "b",
+          "text": "Ich kann nicht leider kommen."
+        },
+        {
+          "id": "c",
+          "text": "Ich leider kann nicht kommen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "leider nicht'ten önce; fiil ikinci."
+    },
+    {
+      "id": "B1-30-Q09",
+      "type": "transform",
+      "promptTr": "Altı çizili öğeyi başa al: 'dort'.",
+      "sourceDe": "Ich habe dort meine Frau kennengelernt.",
+      "acceptedAnswers": [
+        "Dort habe ich meine Frau kennengelernt."
+      ],
+      "explanationTr": "Fiil + özne."
+    },
+    {
+      "id": "B1-30-Q10",
+      "type": "transform",
+      "promptTr": "wahrscheinlich ekle.",
+      "sourceDe": "Ich gehe heute früher nach Hause.",
+      "acceptedAnswers": [
+        "Ich gehe heute wahrscheinlich früher nach Hause.",
+        "Wahrscheinlich gehe ich heute früher nach Hause.",
+        "Ich gehe wahrscheinlich heute früher nach Hause."
+      ],
+      "explanationTr": "Cümle zarfı."
+    },
+    {
+      "id": "B1-30-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Leider ich kann nicht kommen.",
+      "acceptedAnswers": [
+        "Leider kann ich nicht kommen."
+      ],
+      "explanationTr": "kann ich."
+    },
+    {
+      "id": "B1-30-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich trinke mehr gern Tee.",
+      "acceptedAnswers": [
+        "Ich trinke lieber Tee."
+      ],
+      "explanationTr": "lieber."
+    },
+    {
+      "id": "B1-30-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bunu bilmiyorum.",
+      "acceptedAnswers": [
+        "Das weiß ich nicht.",
+        "Ich weiß das nicht."
+      ],
+      "explanationTr": "Nesne 1. konumda."
+    }
+  ],
+  "production": [
+    {
+      "id": "B1-30-P01",
+      "type": "writing",
+      "promptTr": "Bir davete kibar bir ret yaz: leider, vielleicht, hoffentlich, zum Glück ve farklı 1. konumlar.",
+      "sampleDe": "Liebe Sabine, vielen Dank für die Einladung! Leider kann ich am Samstag nicht kommen, ich muss arbeiten. Vielleicht können wir uns nächste Woche treffen? Zum Glück habe ich am Mittwoch frei. Hoffentlich habt ihr eine schöne Party!",
+      "sampleTr": "Sevgili Sabine, davet için çok teşekkürler! Maalesef cumartesi gelemiyorum, çalışmam gerekiyor. Belki gelecek hafta buluşabiliriz? Neyse ki çarşamba boşum. Umarım güzel bir parti olur!",
+      "rubric": [
+        "Cümle zarfları",
+        "Fiil ikinci",
+        "Kibar ton"
+      ]
+    },
+    {
+      "id": "B1-30-P02",
+      "type": "speaking",
+      "promptTr": "Yemek tercihlerini anlat: gern, lieber, am liebsten.",
+      "sampleDe": "Ich esse gern Fisch, aber noch lieber esse ich Gemüse. Am liebsten esse ich die Gerichte meiner Mutter.",
+      "sampleTr": "Balık yemeyi severim ama sebzeyi daha çok severim. En çok annemin yemeklerini severim.",
+      "rubric": [
+        "gern / lieber / am liebsten",
+        "1. konum",
+        "Doğal konuşma"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "B1-30-R01",
+      "kind": "recall",
+      "frontTr": "Maalesef gelemiyorum.",
+      "backDe": "Leider kann ich nicht kommen."
+    },
+    {
+      "id": "B1-30-R02",
+      "kind": "recognition",
+      "frontTr": "Umarım yarın yağmur yağmaz.",
+      "backDe": "Hoffentlich regnet es morgen nicht."
+    },
+    {
+      "id": "B1-30-R03",
+      "kind": "production",
+      "frontTr": "En çok döner yemeyi severim.",
+      "backDe": "Am liebsten esse ich Döner."
+    },
+    {
+      "id": "B1-30-R04",
+      "kind": "contrast",
+      "frontTr": "Çay içmeyi severim. / Çayı tercih ederim.",
+      "backDe": "Ich trinke gern Tee. / Ich trinke lieber Tee."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Adverbien und Stellung der Satzglieder — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

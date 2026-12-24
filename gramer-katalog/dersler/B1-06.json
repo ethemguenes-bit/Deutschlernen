@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "id": "B1-06",
+  "level": "B1",
+  "order": 6,
+  "titleDe": "Adjektivdeklination vollständig",
+  "titleTr": "Sıfat çekimi: bütün sistem",
+  "category": "adjective",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "consolidation",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A2-15",
+    "A2-16",
+    "B1-04"
+  ],
+  "relatedTopicIds": [
+    "A2-15",
+    "A2-16",
+    "B1-33"
+  ],
+  "subtopics": [
+    "belirli artikel sonrası (zayıf)",
+    "belirsiz artikel sonrası (karışık)",
+    "artikelsiz (güçlü)",
+    "Genitiv biçimleri",
+    "artikelin göstermediğini sıfat gösterir"
+  ],
+  "objectivesTr": [
+    "Üç çekim türünü (der-, ein-, artikelsiz) dört hâlde ayırt eder.",
+    "Artikelsiz isim öbeklerinde sıfatın artikel ekini aldığını uygular (kalter Kaffee, frische Milch).",
+    "Genitiv'de sıfat ekini (-en) doğru kullanır."
+  ],
+  "rules": [
+    {
+      "titleTr": "Temel ilke",
+      "explanationTr": "Hâl ve cins bilgisi bir kez açıkça görünmelidir. Artikel gösteriyorsa sıfat -e / -en alır; artikel göstermiyorsa sıfat gösterir.",
+      "formula": "der alte Mann · ein alter Mann · alter Wein",
+      "noteTr": "ein'in eksiz olduğu üç yerde (eril Nom., nötr Nom./Akk.) sıfat güçlü ek alır: -er, -es."
+    },
+    {
+      "titleTr": "Artikelsiz (güçlü)",
+      "explanationTr": "Sıfat belirli artikelin son harfini alır: der → -er, die → -e, das → -es, dem → -em, den → -en. İstisna: Genitiv eril/nötr -en (wegen schlechten Wetters).",
+      "formula": "mit frischem Brot · bei gutem Wetter",
+      "noteTr": "Çoğul artikelsiz: neue Bücher, mit neuen Büchern."
+    },
+    {
+      "titleTr": "Genitiv",
+      "explanationTr": "der- ve ein- sonrası Genitiv'de sıfat her zaman -en alır.",
+      "formula": "des alten Mannes · einer guten Freundin",
+      "noteTr": "Artikelsiz dişil/çoğul Genitiv -er: trotz großer Probleme."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Artikelsiz (güçlü) çekim",
+      "head": [
+        "",
+        "Eril",
+        "Dişil",
+        "Nötr",
+        "Çoğul"
+      ],
+      "rows": [
+        [
+          "Nom.",
+          "kalter Kaffee",
+          "frische Milch",
+          "kaltes Wasser",
+          "neue Bücher"
+        ],
+        [
+          "Akk.",
+          "kalten Kaffee",
+          "frische Milch",
+          "kaltes Wasser",
+          "neue Bücher"
+        ],
+        [
+          "Dat.",
+          "kaltem Kaffee",
+          "frischer Milch",
+          "kaltem Wasser",
+          "neuen Büchern"
+        ],
+        [
+          "Gen.",
+          "kalten Kaffees",
+          "frischer Milch",
+          "kalten Wassers",
+          "neuer Bücher"
+        ]
+      ]
+    },
+    {
+      "titleTr": "Genitiv (der / ein)",
+      "head": [
+        "",
+        "Eril",
+        "Dişil",
+        "Nötr",
+        "Çoğul"
+      ],
+      "rows": [
+        [
+          "der-",
+          "des alten Mannes",
+          "der alten Frau",
+          "des alten Hauses",
+          "der alten Häuser"
+        ],
+        [
+          "ein-",
+          "eines alten Mannes",
+          "einer alten Frau",
+          "eines alten Hauses",
+          "meiner alten Freunde"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Ich trinke gern kalten Kaffee.",
+      "tr": "Soğuk kahve içmeyi severim.",
+      "analysisTr": "Artikelsiz eril Akk.: -en."
+    },
+    {
+      "de": "Frische Milch ist gesund.",
+      "tr": "Taze süt sağlıklıdır.",
+      "analysisTr": "Artikelsiz dişil: -e."
+    },
+    {
+      "de": "Bei gutem Wetter grillen wir.",
+      "tr": "Hava iyi olunca mangal yaparız.",
+      "analysisTr": "bei + Dativ nötr: -em."
+    },
+    {
+      "de": "Mit freundlichen Grüßen",
+      "tr": "Saygılarımla",
+      "analysisTr": "Çoğul Dativ: -en."
+    },
+    {
+      "de": "Das ist das Auto des neuen Kollegen.",
+      "tr": "Bu yeni iş arkadaşının arabası.",
+      "analysisTr": "Genitiv: -en."
+    },
+    {
+      "de": "Ich suche eine Wohnung mit großem Balkon.",
+      "tr": "Büyük balkonlu bir daire arıyorum.",
+      "analysisTr": "mit + Dativ eril: -em."
+    },
+    {
+      "de": "Alter Wein ist teuer.",
+      "tr": "Eski şarap pahalıdır.",
+      "analysisTr": "Artikelsiz eril Nom.: -er."
+    },
+    {
+      "de": "Trotz schlechten Wetters fuhren wir los.",
+      "tr": "Kötü havaya rağmen yola çıktık.",
+      "analysisTr": "Genitiv nötr artikelsiz: -en."
+    },
+    {
+      "de": "Sie hat ein kleines Kind und einen großen Hund.",
+      "tr": "Küçük bir çocuğu ve büyük bir köpeği var.",
+      "analysisTr": "ein-: -es / -en."
+    },
+    {
+      "de": "Wir haben nette Nachbarn.",
+      "tr": "İyi komşularımız var.",
+      "analysisTr": "Çoğul artikelsiz Akk.: -e."
+    },
+    {
+      "de": "Er wohnt in einem schönen alten Haus.",
+      "tr": "Güzel eski bir evde oturuyor.",
+      "analysisTr": "İki sıfat aynı eki alır."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Üç tür",
+      "items": [
+        {
+          "de": "der kalte Kaffee",
+          "tr": "soğuk kahve (belirli)"
+        },
+        {
+          "de": "ein kalter Kaffee",
+          "tr": "soğuk bir kahve"
+        },
+        {
+          "de": "kalter Kaffee",
+          "tr": "soğuk kahve (genel)"
+        }
+      ],
+      "explanationTr": "Artikel bilgiyi verdiyse -e; vermediyse -er."
+    },
+    {
+      "titleTr": "Dativ",
+      "items": [
+        {
+          "de": "mit dem frischen Brot",
+          "tr": "taze ekmekle (belirli)"
+        },
+        {
+          "de": "mit frischem Brot",
+          "tr": "taze ekmekle"
+        }
+      ],
+      "explanationTr": "Artikelsiz: sıfat dem'in -m'sini alır."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Ich trinke gern kalte Kaffee.",
+      "correct": "Ich trinke gern kalten Kaffee.",
+      "explanationTr": "der Kaffee, Akk. artikelsiz: -en."
+    },
+    {
+      "wrong": "bei guten Wetter",
+      "correct": "bei gutem Wetter",
+      "explanationTr": "Artikelsiz Dativ nötr: -em."
+    },
+    {
+      "wrong": "das Auto des neuen Kollege",
+      "correct": "das Auto des neuen Kollegen",
+      "explanationTr": "Kollege n-çekimli (B1-07)."
+    },
+    {
+      "wrong": "Mit freundliche Grüße",
+      "correct": "Mit freundlichen Grüßen",
+      "explanationTr": "Çoğul Dativ: -en / -n."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Artikel sustuysa sıfat konuşur: der → -er, das → -es, dem → -em."
+    },
+    {
+      "type": "image",
+      "textTr": "Genitiv'de sıfat hep '-en' paltosunu giyer: des alten, der alten, eines alten."
+    }
+  ],
+  "practice": [
+    {
+      "id": "B1-06-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich trinke gern kalt___ Kaffee.",
+      "hintTr": "ek",
+      "acceptedAnswers": [
+        "en"
+      ],
+      "explanationTr": "Artikelsiz eril Akk.: -en."
+    },
+    {
+      "id": "B1-06-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Frisch___ Milch ist gesund.",
+      "hintTr": "ek",
+      "acceptedAnswers": [
+        "e"
+      ],
+      "explanationTr": "Dişil Nom.: -e."
+    },
+    {
+      "id": "B1-06-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Bei gut___ Wetter grillen wir.",
+      "hintTr": "ek",
+      "acceptedAnswers": [
+        "em"
+      ],
+      "explanationTr": "Dativ nötr artikelsiz: -em.",
+      "wrongAnswerFeedbackTr": {
+        "en": "Artikel yok: sıfat dem'in -m'sini alır."
+      }
+    },
+    {
+      "id": "B1-06-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das ist das Auto des neu___ Kollegen.",
+      "hintTr": "ek",
+      "acceptedAnswers": [
+        "en"
+      ],
+      "explanationTr": "Genitiv: -en."
+    },
+    {
+      "id": "B1-06-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Alt___ Wein ist teuer.",
+      "hintTr": "ek",
+      "acceptedAnswers": [
+        "er"
+      ],
+      "explanationTr": "Eril Nom. artikelsiz: -er."
+    },
+    {
+      "id": "B1-06-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich suche eine Wohnung mit groß___ Balkon.",
+      "hintTr": "ek",
+      "acceptedAnswers": [
+        "em"
+      ],
+      "explanationTr": "mit + eril Dativ artikelsiz: -em."
+    },
+    {
+      "id": "B1-06-Q07",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mit freundlichen Grüßen"
+        },
+        {
+          "id": "b",
+          "text": "Mit freundliche Grüße"
+        },
+        {
+          "id": "c",
+          "text": "Mit freundlicher Grüßen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Çoğul Dativ: -en."
+    },
+    {
+      "id": "B1-06-Q08",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "trotz schlechten Wetters"
+        },
+        {
+          "id": "b",
+          "text": "trotz schlechtes Wetters"
+        },
+        {
+          "id": "c",
+          "text": "trotz schlechtem Wetter"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Genitiv nötr artikelsiz: -en.",
+      "optionFeedbackTr": {
+        "c": "Konuşmada duyulur ama Genitiv biçimi trotz schlechten Wetters."
+      }
+    },
+    {
+      "id": "B1-06-Q09",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Güzel eski bir evde oturuyor.",
+      "tokens": [
+        "er",
+        "wohnt",
+        "in",
+        "einem",
+        "schönen",
+        "alten",
+        "Haus"
+      ],
+      "acceptedAnswers": [
+        "Er wohnt in einem schönen alten Haus."
+      ],
+      "explanationTr": "İki sıfat: -en -en."
+    },
+    {
+      "id": "B1-06-Q10",
+      "type": "transform",
+      "promptTr": "Artikeli kaldır.",
+      "sourceDe": "Ich trinke den kalten Kaffee.",
+      "acceptedAnswers": [
+        "Ich trinke kalten Kaffee."
+      ],
+      "explanationTr": "Artikelsiz Akk.: kalten."
+    },
+    {
+      "id": "B1-06-Q11",
+      "type": "transform",
+      "promptTr": "Artikeli kaldır.",
+      "sourceDe": "Wir haben die netten Nachbarn.",
+      "acceptedAnswers": [
+        "Wir haben nette Nachbarn."
+      ],
+      "explanationTr": "Çoğul artikelsiz: -e."
+    },
+    {
+      "id": "B1-06-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Bei guten Wetter grillen wir.",
+      "acceptedAnswers": [
+        "Bei gutem Wetter grillen wir."
+      ],
+      "explanationTr": "gutem."
+    },
+    {
+      "id": "B1-06-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Taze süt sağlıklıdır.",
+      "acceptedAnswers": [
+        "Frische Milch ist gesund."
+      ],
+      "explanationTr": "frische."
+    }
+  ],
+  "production": [
+    {
+      "id": "B1-06-P01",
+      "type": "writing",
+      "promptTr": "Bir ev ilanı yaz: artikelsiz sıfatlarla (große Küche, mit schönem Garten …).",
+      "sampleDe": "Schöne 3-Zimmer-Wohnung mit großem Balkon und moderner Küche. Ruhige Lage, guter Anschluss an öffentliche Verkehrsmittel. Ideal für kleine Familien. Haustiere nach kurzer Absprache möglich.",
+      "sampleTr": "Büyük balkonlu ve modern mutfaklı güzel 3 odalı daire. Sakin konum, toplu taşımaya iyi bağlantı. Küçük aileler için ideal. Evcil hayvan kısa bir görüşmeden sonra mümkün.",
+      "rubric": [
+        "Artikelsiz ekler",
+        "mit + Dativ",
+        "İlan dili"
+      ]
+    },
+    {
+      "id": "B1-06-P02",
+      "type": "speaking",
+      "promptTr": "Bir lokantada ne istediğini sıfatlarla anlat.",
+      "sampleDe": "Ich hätte gern frischen Salat mit gegrilltem Hähnchen und ein Glas kaltes Wasser. Und zum Nachtisch warmen Apfelstrudel mit Vanilleeis.",
+      "sampleTr": "Izgara tavuklu taze salata ve bir bardak soğuk su rica ediyorum. Tatlı olarak da vanilyalı dondurmayla sıcak elmalı strudel.",
+      "rubric": [
+        "Akk. artikelsiz: -en / -e / -es",
+        "mit + Dativ: -em",
+        "Doğal sipariş"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "B1-06-R01",
+      "kind": "recall",
+      "frontTr": "Soğuk kahve içmeyi severim.",
+      "backDe": "Ich trinke gern kalten Kaffee."
+    },
+    {
+      "id": "B1-06-R02",
+      "kind": "recognition",
+      "frontTr": "Hava iyi olunca mangal yaparız.",
+      "backDe": "Bei gutem Wetter grillen wir."
+    },
+    {
+      "id": "B1-06-R03",
+      "kind": "production",
+      "frontTr": "Saygılarımla",
+      "backDe": "Mit freundlichen Grüßen"
+    },
+    {
+      "id": "B1-06-R04",
+      "kind": "contrast",
+      "frontTr": "soğuk bir kahve / soğuk kahve",
+      "backDe": "ein kalter Kaffee / kalter Kaffee"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Adjektivdeklination — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

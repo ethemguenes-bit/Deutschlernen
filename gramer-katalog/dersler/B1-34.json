@@ -1,0 +1,502 @@
+{
+  "schemaVersion": 1,
+  "id": "B1-34",
+  "level": "B1",
+  "order": 34,
+  "titleDe": "Interpunktion in komplexen Sätzen",
+  "titleTr": "Karmaşık cümlede noktalama",
+  "category": "syntax",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B1-12",
+    "B1-11",
+    "B1-25"
+  ],
+  "relatedTopicIds": [
+    "B1-12",
+    "B1-11",
+    "B1-25"
+  ],
+  "subtopics": [
+    "yan cümle önce ve sonra virgül",
+    "ilgi cümlesi iki yanda",
+    "zu-mastarda zorunlu virgül: um, ohne, statt; isme ve işaret sözcüğüne bağlı",
+    "und / oder önünde virgül yok (sayımda)",
+    "doğrudan konuşma: „…“"
+  ],
+  "objectivesTr": [
+    "Ana ve yan cümle arasına virgül koyar; ortadaki yan ve ilgi cümlesini iki virgülle ayırır.",
+    "zu-mastarda virgülün zorunlu olduğu durumları uygular (um/ohne/statt, isme bağlı, işaret sözcüğü).",
+    "Sayımda und/oder önüne virgül koymaz; doğrudan konuşmayı Almanca tırnak ve noktalama ile yazar."
+  ],
+  "rules": [
+    {
+      "titleTr": "Yan cümleler",
+      "explanationTr": "Her yan cümle (dass, weil, wenn, ob, ilgi cümlesi …) virgülle ayrılır; ortadaysa iki yanında virgül.",
+      "formula": "Ich glaube, dass er kommt. · Der Mann, der dort steht, ist mein Onkel.",
+      "noteTr": "Türkçede bu virgüller çoğu zaman yoktur; Almancada zorunludur."
+    },
+    {
+      "titleTr": "zu-mastar",
+      "explanationTr": "Virgül zorunlu: um, ohne, statt, anstatt, außer, als ile başlıyorsa; bir isme bağlıysa (die Möglichkeit, … zu); işaret sözcüğü varsa (es, daran, darauf). Diğer durumlarda isteğe bağlı.",
+      "formula": "Ich lerne, um die Prüfung zu bestehen. · Ich denke daran, dich anzurufen.",
+      "noteTr": "Ich versuche(,) pünktlich zu sein. — virgül isteğe bağlı."
+    },
+    {
+      "titleTr": "Sayım ve konuşma",
+      "explanationTr": "Sayımda öğeler virgülle ayrılır, son öğenin önündeki und/oder önüne virgül konmaz. Doğrudan konuşma: „…“, sonra virgül: „Ich komme“, sagte er.",
+      "formula": "Ich kaufe Brot, Käse und Milch.",
+      "noteTr": "aber, sondern, doch önünde virgül zorunlu: Er ist klein, aber stark."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Virgül kuralları",
+      "head": [
+        "Durum",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "Ana + yan",
+          "Ich bleibe zu Hause, weil ich krank bin."
+        ],
+        [
+          "Yan + ana",
+          "Wenn ich Zeit habe, komme ich."
+        ],
+        [
+          "Ortada ilgi cümlesi",
+          "Das Buch, das ich lese, ist spannend."
+        ],
+        [
+          "um / ohne / statt + zu",
+          "Er ging, ohne zu bezahlen."
+        ],
+        [
+          "Sayım",
+          "Ich spreche Türkisch, Deutsch und Englisch."
+        ],
+        [
+          "aber / sondern",
+          "Nicht heute, sondern morgen."
+        ],
+        [
+          "Doğrudan konuşma",
+          "„Ich bin müde“, sagte sie."
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Ich glaube, dass er morgen kommt.",
+      "tr": "Yarın geleceğini düşünüyorum.",
+      "analysisTr": "dass önünde virgül."
+    },
+    {
+      "de": "Wenn ich Zeit habe, rufe ich dich an.",
+      "tr": "Vaktim olursa seni ararım.",
+      "analysisTr": "Yan cümleden sonra virgül."
+    },
+    {
+      "de": "Das Buch, das ich lese, ist spannend.",
+      "tr": "Okuduğum kitap heyecanlı.",
+      "analysisTr": "İki virgül."
+    },
+    {
+      "de": "Ich lerne viel, um die Prüfung zu bestehen.",
+      "tr": "Sınavı geçmek için çok çalışıyorum.",
+      "analysisTr": "um … zu: zorunlu virgül."
+    },
+    {
+      "de": "Er ging, ohne sich zu verabschieden.",
+      "tr": "Vedalaşmadan gitti.",
+      "analysisTr": "ohne … zu."
+    },
+    {
+      "de": "Ich habe keine Lust, heute einkaufen zu gehen.",
+      "tr": "Bugün alışverişe gitmeye hevesim yok.",
+      "analysisTr": "İsme bağlı: zorunlu."
+    },
+    {
+      "de": "Ich kaufe Brot, Käse und Milch.",
+      "tr": "Ekmek, peynir ve süt alıyorum.",
+      "analysisTr": "und önünde virgül yok."
+    },
+    {
+      "de": "Sie ist nicht reich, aber glücklich.",
+      "tr": "Zengin değil ama mutlu.",
+      "analysisTr": "aber önünde virgül."
+    },
+    {
+      "de": "„Ich komme gleich“, sagte er.",
+      "tr": "\"Hemen geliyorum\" dedi.",
+      "analysisTr": "Alıntıdan sonra virgül."
+    },
+    {
+      "de": "Er sagte: „Ich bin müde.“",
+      "tr": "\"Yorgunum\" dedi.",
+      "analysisTr": "İki nokta + tırnak."
+    },
+    {
+      "de": "Ich weiß nicht, ob er Zeit hat, aber ich frage ihn.",
+      "tr": "Vakti var mı bilmiyorum ama ona soracağım.",
+      "analysisTr": "İki virgül."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Sayım / iki ana cümle",
+      "items": [
+        {
+          "de": "Ich kaufe Brot, Käse und Milch.",
+          "tr": "Ekmek, peynir ve süt alıyorum."
+        },
+        {
+          "de": "Ich koche(,) und mein Mann deckt den Tisch.",
+          "tr": "Ben yemek yapıyorum, eşim sofrayı kuruyor."
+        }
+      ],
+      "explanationTr": "Sayımda virgül yok; iki ana cümlede und önündeki virgül isteğe bağlı."
+    },
+    {
+      "titleTr": "Zorunlu / isteğe bağlı (zu)",
+      "items": [
+        {
+          "de": "Ich lerne, um die Prüfung zu bestehen.",
+          "tr": "um … zu: zorunlu"
+        },
+        {
+          "de": "Ich versuche(,) pünktlich zu sein.",
+          "tr": "isteğe bağlı"
+        }
+      ],
+      "explanationTr": "um/ohne/statt, isim ve işaret sözcüğünde zorunlu."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Ich glaube dass er kommt.",
+      "correct": "Ich glaube, dass er kommt.",
+      "explanationTr": "dass önünde virgül."
+    },
+    {
+      "wrong": "Das Buch, das ich lese ist spannend.",
+      "correct": "Das Buch, das ich lese, ist spannend.",
+      "explanationTr": "İlgi cümlesinden sonra da virgül."
+    },
+    {
+      "wrong": "Ich kaufe Brot, Käse, und Milch.",
+      "correct": "Ich kaufe Brot, Käse und Milch.",
+      "explanationTr": "und önünde virgül yok."
+    },
+    {
+      "wrong": "Er ging ohne zu bezahlen.",
+      "correct": "Er ging, ohne zu bezahlen.",
+      "explanationTr": "ohne … zu: zorunlu virgül."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Fiil sona gidiyorsa virgül kapıyı açar: …, dass … / …, weil … / …, der …"
+    },
+    {
+      "type": "image",
+      "textTr": "Ortadaki yan cümle iki virgül arasında bir sandviç."
+    }
+  ],
+  "practice": [
+    {
+      "id": "B1-34-Q01",
+      "type": "multiple_choice",
+      "promptTr": "Doğru noktalama hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich glaube, dass er morgen kommt."
+        },
+        {
+          "id": "b",
+          "text": "Ich glaube dass er morgen kommt."
+        },
+        {
+          "id": "c",
+          "text": "Ich glaube, dass, er morgen kommt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "dass önünde virgül."
+    },
+    {
+      "id": "B1-34-Q02",
+      "type": "multiple_choice",
+      "promptTr": "Doğru noktalama hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Buch, das ich lese, ist spannend."
+        },
+        {
+          "id": "b",
+          "text": "Das Buch, das ich lese ist spannend."
+        },
+        {
+          "id": "c",
+          "text": "Das Buch das ich lese, ist spannend."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "İki virgül."
+    },
+    {
+      "id": "B1-34-Q03",
+      "type": "multiple_choice",
+      "promptTr": "Doğru noktalama hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich kaufe Brot, Käse und Milch."
+        },
+        {
+          "id": "b",
+          "text": "Ich kaufe Brot, Käse, und Milch."
+        },
+        {
+          "id": "c",
+          "text": "Ich kaufe Brot Käse und Milch."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "und önünde virgül yok."
+    },
+    {
+      "id": "B1-34-Q04",
+      "type": "multiple_choice",
+      "promptTr": "Hangisinde virgül ZORUNLU?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er ging, ohne zu bezahlen."
+        },
+        {
+          "id": "b",
+          "text": "Ich versuche, pünktlich zu sein."
+        },
+        {
+          "id": "c",
+          "text": "Er hofft, bald zu kommen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "ohne … zu: zorunlu; diğerlerinde isteğe bağlı."
+    },
+    {
+      "id": "B1-34-Q05",
+      "type": "multiple_choice",
+      "promptTr": "Doğru doğrudan konuşma hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "„Ich komme gleich“, sagte er."
+        },
+        {
+          "id": "b",
+          "text": "„Ich komme gleich.“ sagte er."
+        },
+        {
+          "id": "c",
+          "text": "\"Ich komme gleich\" sagte er."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Alıntıdan sonra virgül, nokta yok."
+    },
+    {
+      "id": "B1-34-Q06",
+      "type": "multiple_choice",
+      "promptTr": "Doğru noktalama hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie ist nicht reich, aber glücklich."
+        },
+        {
+          "id": "b",
+          "text": "Sie ist nicht reich aber glücklich."
+        },
+        {
+          "id": "c",
+          "text": "Sie ist nicht reich, aber, glücklich."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "aber önünde virgül."
+    },
+    {
+      "id": "B1-34-Q07",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich glaube dass er kommt.",
+      "acceptedAnswers": [
+        "Ich glaube, dass er kommt."
+      ],
+      "explanationTr": "Virgül."
+    },
+    {
+      "id": "B1-34-Q08",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Das Buch, das ich lese ist spannend.",
+      "acceptedAnswers": [
+        "Das Buch, das ich lese, ist spannend."
+      ],
+      "explanationTr": "İkinci virgül."
+    },
+    {
+      "id": "B1-34-Q09",
+      "type": "transform",
+      "promptTr": "wenn ile birleştir ve virgülü koy.",
+      "sourceDe": "Ich habe Zeit. Ich rufe dich an.",
+      "acceptedAnswers": [
+        "Wenn ich Zeit habe, rufe ich dich an.",
+        "Ich rufe dich an, wenn ich Zeit habe."
+      ],
+      "explanationTr": "Yan cümle ile ana cümle arasında virgül."
+    },
+    {
+      "id": "B1-34-Q10",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich kaufe Brot, Käse, und Milch.",
+      "acceptedAnswers": [
+        "Ich kaufe Brot, Käse und Milch."
+      ],
+      "explanationTr": "und önünde virgül yok."
+    },
+    {
+      "id": "B1-34-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Er ging ohne sich zu verabschieden.",
+      "acceptedAnswers": [
+        "Er ging, ohne sich zu verabschieden."
+      ],
+      "explanationTr": "ohne … zu: virgül."
+    },
+    {
+      "id": "B1-34-Q12",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bugün alışverişe gitmeye hevesim yok.",
+      "acceptedAnswers": [
+        "Ich habe keine Lust, heute einkaufen zu gehen."
+      ],
+      "explanationTr": "İsme bağlı zu-mastar: virgül zorunlu."
+    },
+    {
+      "id": "B1-34-Q13",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Vakti olup olmadığını bilmiyorum.",
+      "prefixDe": "Ich weiß nicht, ",
+      "tokens": [
+        "ob",
+        "er",
+        "Zeit",
+        "hat"
+      ],
+      "acceptedAnswers": [
+        "Ich weiß nicht, ob er Zeit hat."
+      ],
+      "explanationTr": "ob önünde virgül; fiil sonda."
+    }
+  ],
+  "production": [
+    {
+      "id": "B1-34-P01",
+      "type": "writing",
+      "promptTr": "Bir hafta sonunu anlatan 5–6 cümlelik bir metin yaz: en az bir dass-, bir ilgi-, bir wenn-cümlesi, bir um … zu ve bir doğrudan konuşma.",
+      "sampleDe": "Am Samstag bin ich früh aufgestanden, um auf den Markt zu gehen. Der Händler, bei dem ich immer Obst kaufe, war nicht da. Ich glaube, dass er Urlaub macht. Seine Frau sagte: „Er kommt nächste Woche wieder.“ Wenn das Wetter schön ist, fahren wir am Sonntag an den See.",
+      "sampleTr": "Cumartesi pazara gitmek için erken kalktım. Hep meyve aldığım satıcı yoktu. Tatilde olduğunu düşünüyorum. Karısı: \"Gelecek hafta dönüyor\" dedi. Hava güzel olursa pazar göle gideceğiz.",
+      "rubric": [
+        "Yan cümle virgülleri",
+        "Zorunlu zu-virgülü",
+        "Doğrudan konuşma noktalaması"
+      ]
+    },
+    {
+      "id": "B1-34-P02",
+      "type": "speaking",
+      "promptTr": "Bir metni yüksek sesle oku ve virgüllerde kısa durakla (okuma ve yazım bilinci).",
+      "sampleDe": "Ich hoffe, dass du kommst. Der Film, den wir sehen wollen, beginnt um acht. Wenn du willst, können wir vorher essen.",
+      "sampleTr": "Gelmeni umuyorum. İzlemek istediğimiz film sekizde başlıyor. İstersen önce yemek yiyebiliriz.",
+      "rubric": [
+        "Virgülde durak",
+        "Yan cümle tonlaması",
+        "Akıcı okuma"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "B1-34-R01",
+      "kind": "recall",
+      "frontTr": "Okuduğum kitap heyecanlı.",
+      "backDe": "Das Buch, das ich lese, ist spannend."
+    },
+    {
+      "id": "B1-34-R02",
+      "kind": "recognition",
+      "frontTr": "Vedalaşmadan gitti.",
+      "backDe": "Er ging, ohne sich zu verabschieden."
+    },
+    {
+      "id": "B1-34-R03",
+      "kind": "production",
+      "frontTr": "Ekmek, peynir ve süt alıyorum.",
+      "backDe": "Ich kaufe Brot, Käse und Milch."
+    },
+    {
+      "id": "B1-34-R04",
+      "kind": "contrast",
+      "frontTr": "\"Hemen geliyorum\" dedi. (iki biçim)",
+      "backDe": "„Ich komme gleich“, sagte er. / Er sagte: „Ich komme gleich.“"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Zeichensetzung: Komma — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}
