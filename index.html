@@ -5632,7 +5632,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v85';
+const APP_VER = 'v86';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -6236,7 +6236,7 @@ function hkNextStory() {
   return (pool.length ? pool : STORIES).find(s => !(storyStat(s.id) || {}).read) || null;
 }
 function uiHandle(t, a) {
-  if (t.dataset.href) { sideClose(); location.replace(t.dataset.href); return true; }
+  if (t.dataset.href) { sideClose(); if (/^rehber/.test(t.dataset.href)) rememberReturn(); location.replace(t.dataset.href); return true; }
   if (!a) return false;
   if (a === 'side') { document.body.classList.contains('sopen') ? sideClose() : sideOpen(); return true; }
   if (a === 'sideclose') { sideClose(); return true; }
@@ -7833,6 +7833,20 @@ function openImport() {
   };
 }
 
+/* Wegweiser (rehber.html) sayfasına geçerken bulunulan ekran saklanır; oradaki geri tuşu buraya o ekranla döner.
+   Yalnız geri tuşu "satzheft.back" işaretini koyar; 🏠 düğmesi ve normal açılış ana sayfadan başlar. */
+const RET_TABS = ['study', 'read', 'kelime', 'gramer', 'onek', 'soru', 'cumle', 'blok', 'kilavuz', 'pol', 'dtz', 'goethe', 'sinavb2', 'sinavc1', 'dtzschreib', 'goetheschreib', 'search', 'stats', 'settings'];
+function rememberReturn() {
+  try { sessionStorage.setItem('satzheft.ret', JSON.stringify({ tab: tab === 'bugun' ? 'study' : tab, learnSub, at: Date.now() })); } catch (e) {}
+}
+function restoreReturn() {
+  try {
+    const back = sessionStorage.getItem('satzheft.back'), r = JSON.parse(sessionStorage.getItem('satzheft.ret') || 'null');
+    sessionStorage.removeItem('satzheft.back'); sessionStorage.removeItem('satzheft.ret');
+    if (!back || !r || Date.now() - r.at > 6 * 3600e3 || !RET_TABS.includes(r.tab)) return;
+    tab = r.tab; if (r.learnSub === 'stories' || r.learnSub === 'grammar') learnSub = r.learnSub;
+  } catch (e) {}
+}
 /* Telefonun geri tuşu uygulamayı etkilemesin: koruma kaydı + sayfa geçişleri geçmişe yazılmaz */
 const NAV = { cur: location.href, fresh: false };
 /* Chrome, kullanıcı etkileşimi olmadan eklenen geçmiş kayıtlarını geri tuşunda atlar; dokunmatik ekranda etkileşim
@@ -7848,7 +7862,7 @@ document.addEventListener('click', e => {
   if (e.defaultPrevented) return;
   const a = e.target.closest('a[href]'); if (!a || a.target === '_blank') return;
   const h = a.getAttribute('href');
-  if (/^(index|rehber)\.html/.test(h)) { e.preventDefault(); location.replace(h); }
+  if (/^(index|rehber)\.html/.test(h)) { e.preventDefault(); if (/^rehber/.test(h)) rememberReturn(); location.replace(h); }
 });
 /* ---------- events ---------- */
 document.addEventListener('click', e => {
@@ -8012,6 +8026,7 @@ document.addEventListener('keydown', e => {
 
 /* ---------- boot ---------- */
 S = loadLocal() || defaultState();
+restoreReturn();
 render();
 initCloud();
 // Installed app: work offline and ask the browser not to clear saved progress.
