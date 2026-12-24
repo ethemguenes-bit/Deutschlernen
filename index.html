@@ -5633,7 +5633,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v87';
+const APP_VER = 'v88';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -7842,7 +7842,7 @@ function openImport() {
    Yalnız geri tuşu "satzheft.back" işaretini koyar; 🏠 düğmesi ve normal açılış ana sayfadan başlar. */
 const RET_TABS = ['study', 'read', 'kelime', 'gramer', 'onek', 'soru', 'cumle', 'blok', 'kilavuz', 'pol', 'dtz', 'goethe', 'sinavb2', 'sinavc1', 'dtzschreib', 'goetheschreib', 'search', 'stats', 'settings'];
 function rememberReturn() {
-  try { sessionStorage.setItem('satzheft.ret', JSON.stringify({ tab: tab === 'bugun' ? 'study' : tab, learnSub, at: Date.now() })); } catch (e) {}
+  try { sessionStorage.setItem('satzheft.ret', JSON.stringify({ tab: tab === 'bugun' ? 'study' : tab, learnSub, rlvl: rehberLvl, at: Date.now() })); } catch (e) {}
 }
 function restoreReturn() {
   try {
@@ -7850,6 +7850,7 @@ function restoreReturn() {
     sessionStorage.removeItem('satzheft.back'); sessionStorage.removeItem('satzheft.ret');
     if (!back || !r || Date.now() - r.at > 6 * 3600e3 || !RET_TABS.includes(r.tab)) return;
     tab = r.tab; if (r.learnSub === 'stories' || r.learnSub === 'grammar') learnSub = r.learnSub;
+    if (r.rlvl && REHBER_MENU[r.rlvl]) rehberLvl = r.rlvl;
   } catch (e) {}
 }
 /* Telefonun geri tuşu uygulamayı etkilemesin: koruma kaydı + sayfa geçişleri geçmişe yazılmaz */
