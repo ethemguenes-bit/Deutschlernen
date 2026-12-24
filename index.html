@@ -1125,25 +1125,26 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js?v=96"></script>
-<script src="kilavuz.js?v=96"></script>
-<script src="insa.js?v=96"></script>
-<script src="poliglot.js?v=96"></script>
-<script src="onek.js?v=96"></script>
-<script src="hikaye.js?v=96"></script>
-<script src="hikayepilot.js?v=96"></script>
-<script src="gramerkatalog.js?v=96"></script>
-<script src="tekrar.js?v=96"></script>
-<script src="besser.js?v=96"></script>
-<script src="kelimeek.js?v=96"></script>
-<script src="ileri.js?v=96"></script>
-<script src="film.js?v=96"></script>
-<script src="sorular.js?v=96"></script>
-<script src="bugun.js?v=96"></script>
-<script src="sinav2veri.js?v=96"></script>
-<script src="sinav2.js?v=96"></script>
-<script src="denemeveri.js?v=96"></script>
-<script src="sinav3.js?v=96"></script>
+<script src="blocks.js?v=97"></script>
+<script src="kilavuz.js?v=97"></script>
+<script src="insa.js?v=97"></script>
+<script src="poliglot.js?v=97"></script>
+<script src="onek.js?v=97"></script>
+<script src="hikaye.js?v=97"></script>
+<script src="hikayepilot.js?v=97"></script>
+<script src="gramerkatalog.js?v=97"></script>
+<script src="tekrar.js?v=97"></script>
+<script src="besser.js?v=97"></script>
+<script src="kelimeek.js?v=97"></script>
+<script src="ileri.js?v=97"></script>
+<script src="film.js?v=97"></script>
+<script src="sorudizin.js?v=97"></script>
+<script src="sorular.js?v=97"></script>
+<script src="bugun.js?v=97"></script>
+<script src="sinav2veri.js?v=97"></script>
+<script src="sinav2.js?v=97"></script>
+<script src="denemeveri.js?v=97"></script>
+<script src="sinav3.js?v=97"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -4991,7 +4992,7 @@ const HK = (() => {
     else if (l.startsWith('&ex|')) c.g.ex = l.slice(4);
     else if (l.startsWith('&tx|')) c.g.tx = l.slice(4);
     else if (l.startsWith('&fm|')) c.g.fm = l.slice(4).split('|');
-    else if (l.startsWith('&q|')) { const p = l.slice(3).split('|'), o = p.slice(1, -1); c.g.q.push({ s: p[0], a: (o.find(x => x[0] === '*') || '*').slice(1), opts: o.map(x => x.replace(/^\*/, '')), tr: p[p.length - 1] }); }
+    else if (l.startsWith('&q|')) c.g.q.push(l.slice(3).trim()); // soru bankası kimliği (SB-00000); metin sorubankasi.js'de
     else if (l[0] === '&') c.g.t = l.slice(1);
   }
   return m;
@@ -5073,10 +5074,10 @@ function hkPilotQuiz(st) {
   for (const e of x) {
     if (e.ty === 'multiple_choice') it.push({ k: 'q', id: e.id, s: e.q, a: e.a, opts: shuffle(e.o.slice()), ev: e.ev, ans: null });
     else if (e.ty === 'true_false') it.push({ k: 'tf', id: e.id, s: e.q, a: e.b ? 'Richtig' : 'Falsch', opts: ['Richtig', 'Falsch'], why: e.why, ev: e.ev, ans: null });
-    else if (e.ty === 'gap_fill') it.push({ k: 'gap', id: e.id, s: e.q, acc: e.acc, a: e.acc[0], ans: null, txt: '' });
+    else if (e.ty === 'gap_fill') { const b = sbSoru(e.sb); it.push({ k: 'gap', id: e.id, sb: e.sb, s: b.q, acc: b.a, a: b.a[0], why: b.acik, ans: null, txt: '' }); }
   }
   const tr = x.find(e => e.ty === 'translation'), n = it.length, items = shuffle(it.slice());
-  if (tr) items.push({ k: 'tr', id: tr.id, s: tr.q, a: tr.model, guide: tr.guide, ans: null, txt: '', free: true });
+  if (tr) { const b = sbSoru(tr.sb); items.push({ k: 'tr', id: tr.id, sb: tr.sb, s: b.q, a: b.a[0], guide: b.not, ans: null, txt: '', free: true }); }
   reader.q = { items, i: 0, ok: 0, n, wrong: [] }; reader.spk = new Set();
 }
 function hkStartQuiz() {
@@ -5163,6 +5164,8 @@ function hkWordsHtml(st) {
     ${st.pilot && st.pilot.m.length ? `<section class="sheet hk-mn"><h4>💡 Hafıza çağrışımları</h4>${st.pilot.m.map(([de, as]) => `<p><b lang="de">${esc(de)}</b> · ${esc(as)}</p>`).join('')}
       <p class="muted small">${esc(st.pilot.m[0][2])}</p></section>` : ''}`;
 }
+/* Hikâye mini alıştırması: soru metinleri merkezî bankadan (sorubankasi.js) */
+const hkGram = G => ({ ...G, q: G.q.map(id => { const e = sbSoru(id); return { s: e.q, a: e.a[0], opts: e.o, tr: e.tr || '', acik: e.acik }; }) });
 function hkGramHtml(st) {
   if (st.pilot) { const stt = storyStat(st.id) || {};
     return st.pilot.g.map(([t, r, ex]) => `<section class="hk-gcard"><div class="gh">${esc(t)}</div>
@@ -5170,8 +5173,10 @@ function hkGramHtml(st) {
       + `<p class="muted small">Örnekler kimi zaman hikâyeden sadeleştirilmiştir.</p>`
       + (stt.gram ? `<div class="hk-mini done"><b>✓ Gramer kartları tamamlandı</b></div>` : `<button class="btn primary wide hk-btn" data-act="hkgram">✓ Gramer kartlarını okudum</button>`);
   }
-  const G = hkOf(st).g, g = reader.g, stt = storyStat(st.id) || {};
-  if (!G || !G.t) return `<div class="sheet empty">Bu hikaye için gramer kartı yok.</div>`;
+  const G0 = hkOf(st).g, g = reader.g, stt = storyStat(st.id) || {};
+  if (!G0 || !G0.t) return `<div class="sheet empty">Bu hikaye için gramer kartı yok.</div>`;
+  if (!sbIste()) return `<section class="sheet stack">${sbBekle()}</section>`;
+  const G = hkGram(G0);
   const exPlain = G.ex.replace(/\*/g, '');
   let mini;
   if (g.i >= G.q.length) mini = `<div class="hk-mini done"><b>✓ Mini alıştırma bitti · ${g.ok} / ${G.q.length} doğru</b><button class="btn hk-btn" data-act="hkgre">↺ Tekrar</button></div>`;
@@ -5180,7 +5185,7 @@ function hkGramHtml(st) {
     mini = `<div class="hk-mini"><b>Mini alıştırma · ${g.i + 1}/${G.q.length}</b><small class="hk-adapt">Cümleler hikâyeden uyarlandı; zaman ya da kelime değişmiş olabilir.</small>
       <p class="ms" lang="de">${esc(q.s).replace('___', `<span class="hk-gap">${done ? esc(q.a) : '&nbsp;'}</span>`)}</p>
       <div class="mo">${q.opts.map((o, k) => `<button data-hkgans="${k}" lang="de" class="${done ? (o === q.a ? 'right' : k === g.ans ? 'wrong' : '') : ''}" ${done ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>
-      ${done ? `<p class="hk-mfb ${right ? 'ok' : 'no'}"><b>${right ? '✓ Doğru!' : '✗ Doğrusu: ' + esc(q.a)}</b> ${esc(q.tr)}</p><button class="btn primary wide hk-btn" data-act="hkgnext">${g.i + 1 < G.q.length ? 'Sonraki →' : 'Bitir ✓'}</button>` : ''}</div>`;
+      ${done ? `<p class="hk-mfb ${right ? 'ok' : 'no'}"><b>${right ? '✓ Doğru!' : '✗ Doğrusu: ' + esc(q.a)}</b> ${esc(q.tr)}${right ? '' : `<br><span class="muted small">${esc(q.acik)}</span>`}</p><button class="btn primary wide hk-btn" data-act="hkgnext">${g.i + 1 < G.q.length ? 'Sonraki →' : 'Bitir ✓'}</button>` : ''}</div>`;
   }
   return `<section class="hk-gcard"><div class="gh">${esc(G.t)}${stt.gram ? ' <span>✓</span>' : ''}</div>
       <div class="gs"><h4>Hikayeden örnek</h4><p class="ex" lang="de">${hkStar(G.ex, 'u')}</p>${canSpeak() ? `<button class="hk-say" data-say="${esc(exPlain)}">🔊 Örneği dinle</button>` : ''}</div>
@@ -5209,7 +5214,7 @@ function viewStories() {
         <section class="sheet story hk-read hk-fs${S.settings.hfs || 0}">${sents}</section>${st.pilot ? hkSrcHtml(st) : ''}
         <button class="btn primary wide hk-btn" data-act="hkread">${stt.read ? '✓ Okundu · ' : 'Okudum · '}Sınava geç →</button>
         ${canSpeak() ? `<div class="hk-player" id="hkpl">${hkPlayerHtml()}</div>` : ''}`;
-    } else if (tb === 's') { if (!reader.q) hkStartQuiz(); body = hkQuizHtml(st); }
+    } else if (tb === 's') { if (!reader.q && st.pilot && !sbIste()) body = `<section class="sheet stack">${sbBekle()}</section>`; else { if (!reader.q) hkStartQuiz(); body = hkQuizHtml(st); } }
     else if (tb === 'k') body = hkWordsHtml(st);
     else body = hkGramHtml(st);
     return `<div class="hk-top"><button class="iconbtn" data-act="sback" aria-label="Hikaye listesine dön">${ICON.back}</button><span class="chip">${st.level}</span>
@@ -5243,7 +5248,7 @@ function hkHandle(t, a) {
   }
   if (t.dataset.hkspk !== undefined) { (reader.spk = reader.spk || new Set()).add(+t.dataset.hkspk); render(); return true; }
   if (t.dataset.hkgans !== undefined) {
-    const g = reader.g, q = hkOf(st).g.q[g.i]; if (!q || g.ans != null) return true;
+    const g = reader.g, q = sbHazir() && hkGram(hkOf(st).g).q[g.i]; if (!q || g.ans != null) return true;
     g.ans = +t.dataset.hkgans; if (q.opts[g.ans] === q.a) g.ok++; render(); return true;
   }
   if (t.dataset.hkadd !== undefined) {
@@ -5263,7 +5268,7 @@ function hkHandle(t, a) {
     case 'hklearn': { const f = !(storyStat(st.id) || {}).learned; hkSet(st.id, { learned: f ? 1 : 0 }); render(); toast(f ? 'Öğrenildi olarak işaretlendi' : 'İşaret kaldırıldı'); return true; }
     case 'hkqnext': { const Q = R.q; Q.i++; if (Q.i >= Q.items.length) hkSet(st.id, Object.assign({ read: 1, score: Q.ok, total: Q.n, at: Date.now() }, Q.wrong ? { wrong: Q.wrong } : {})); render(); top(); return true; }
     case 'hkgram': hkSet(st.id, { gram: 1 }); render(); toast('Gramer kartları tamamlandı'); return true;
-    case 'hkqre': hkStartQuiz(); render(); top(); return true;
+    case 'hkqre': if (st.pilot && !sbHazir()) return true; hkStartQuiz(); render(); top(); return true;
     case 'hkkc': R.kc = { list: shuffle(hkOf(st).kw.map((_, i) => i)), i: 0, show: false }; render(); top(); return true;
     case 'hkkshow': { R.kc.show = true; const w = hkOf(st).kw[R.kc.list[R.kc.i]]; render(); if (w && canSpeak()) speak(w.de); return true; }
     case 'hkkyes': { const w = hkOf(st).kw[R.kc.list[R.kc.i]]; const kw = Object.assign({}, (storyStat(st.id) || {}).kw || {}); kw[w.de] = 1; hkSet(st.id, { kw }); R.kc.i++; R.kc.show = false; render(); return true; }
@@ -5289,8 +5294,7 @@ const LESSONS = [
     'Präsens hem "şimdi yapıyorum" hem "genelde yaparım" anlamına gelir. Ayrı bir "-yor" eki yoktur.',
     'Kökü -t veya -d ile bitenlerde araya -e- girer: du arbeitest, er findet.',
     'Bazı fiillerde du ve er/sie/es biçiminde ünlü değişir: fahren → du fährst, sprechen → er spricht, sehen → er sieht.'],
-  quiz: [{ q: 'Du ___ (kommen) aus der Türkei.', o: ['komme', 'kommst', 'kommt'], a: 1 }, { q: 'Wir ___ (wohnen) in Köln.', o: ['wohnen', 'wohnt', 'wohnst'], a: 0 },
-    { q: 'Sie (o, kadın) ___ (arbeiten) viel.', o: ['arbeitt', 'arbeiten', 'arbeitet'], a: 2 }, { q: 'Er ___ (fahren) mit dem Bus.', o: ['fahrt', 'fährt', 'fahren'], a: 1 }],
+  quiz: ['SB-01249', 'SB-01250', 'SB-01251', 'SB-01252'],
   link: /\b(ich|du|er|sie|wir|ihr)\s+\p{Ll}+(e|st|t|en)\b/iu },
 { id: 'a1-sein-haben', level: 'A1', title: 'sein und haben', sub: 'olmak ve sahip olmak',
   rule: '"sein" (olmak) ve "haben" (sahip olmak) en sık kullanılan iki fiil ve ikisi de düzensiz. Ezberlemek gerekir.',
@@ -5303,8 +5307,7 @@ const LESSONS = [
     'Yaş "sein" ile söylenir: Ich bin 30 (Jahre alt). "Ich habe 30 Jahre" yanlıştır.',
     'Açlık, susuzluk, korku ve vakit "haben" ile söylenir: Ich habe Hunger / Durst / Angst / Zeit.',
     'Meslek söylerken genellikle artikel kullanılmaz: Ich bin Lehrer. Sıfat gelirse artikel gelir: Sie ist eine sehr gute Ärztin.'],
-  quiz: [{ q: 'Wir ___ müde.', o: ['sind', 'seid', 'haben'], a: 0 }, { q: 'Er ___ zwei Brüder.', o: ['ist', 'hat', 'habt'], a: 1 },
-    { q: '"30 yaşındayım" Almancada nasıl söylenir?', o: ['Ich habe 30 Jahre.', 'Ich bin 30 Jahre alt.', 'Ich habe 30 Jahre alt.'], a: 1 }, { q: 'Ihr ___ heute frei.', o: ['habt', 'hat', 'seid'], a: 0 }],
+  quiz: ['SB-01253', 'SB-01254', 'SB-01255', 'SB-01256'],
   link: /\b(bin|bist|ist|sind|seid|habe|hast|hat|haben|habt)\b/u },
 { id: 'a1-artikel', level: 'A1', title: 'Artikel: der, die, das', sub: 'Belirli ve belirsiz artikel, kein',
   rule: 'Her ismin bir cinsiyeti vardır: der (eril), die (dişil), das (nötr). Çoğulda Nominativ\'de (bu tabloda) artikel die; Dativ çoğulda den, Genitiv çoğulda der olur.',
@@ -5318,8 +5321,7 @@ const LESSONS = [
     'Oyundaki renkler burada da geçerli: der mavi, die pembe, das yeşil. Rengi hatırlamak artikeli hatırlamayı kolaylaştırır.',
     'Cinsiyet çoğu zaman mantıkla bulunmaz: das Mädchen (kız) nötrdür. Ekler (-ung, -chen gibi) en güvenilir ipucudur.',
     '"kein" = "ein"in olumsuzu: Ich habe ein Auto → Ich habe kein Auto.'],
-  quiz: [{ q: '___ Zeitung liegt auf dem Tisch.', o: ['Der', 'Die', 'Das'], a: 1 }, { q: '___ Brötchen ist frisch.', o: ['Der', 'Die', 'Das'], a: 2 },
-    { q: 'Ich habe ___ Hund. (bir köpeğim var, der Hund)', o: ['eine', 'ein', 'einen'], a: 2 }, { q: 'Çoğul isimlerin Nominativ’deki belirli artikeli hangisidir?', o: ['der', 'die', 'das'], a: 1 }],
+  quiz: ['SB-01257', 'SB-01258', 'SB-01259', 'SB-01260'],
   link: /\b(der|die|das|ein|eine|kein|keine)\s+\p{Lu}/u },
 { id: 'a1-satzbau', level: 'A1', title: 'Satzbau: Fiil 2. sırada', sub: 'Cümle düzeni ve soru cümleleri',
   rule: 'Ana cümlede çekimli fiil her zaman 2. sıradadır. Evet/hayır sorularında fiil 1. sıraya geçer.',
@@ -5336,8 +5338,7 @@ const LESSONS = [
     'Cümleye zamanla (Heute, Morgen, Am Montag) başlarsan özne fiilin ARKASINA geçer: "Heute ich lerne" yanlış, "Heute lerne ich" doğru.',
     '"Sıra" kelime sayısı değil, öbek sayısıdır: "Am Wochenende" iki kelime ama tek öbek (1. sıra).',
     'Evet/hayır sorusunda Türkçedeki "mi" ekinin yerini fiilin başa geçmesi alır: Kommst du?'],
-  quiz: [{ q: 'Hangisi doğru?', o: ['Heute ich gehe ins Kino.', 'Heute gehe ich ins Kino.', 'Heute ins Kino ich gehe.'], a: 1 }, { q: 'Hangisi doğru bir evet/hayır sorusu?', o: ['Du kommst morgen?', 'Kommst du morgen?', 'Morgen du kommst?'], a: 1 },
-    { q: 'Am Montag ___ ich zum Arzt.', o: ['gehe', 'ich gehe', 'gehen'], a: 0 }, { q: '___ wohnst du? – In Berlin.', o: ['Wann', 'Wo', 'Wer'], a: 1 }],
+  quiz: ['SB-01261', 'SB-01262', 'SB-01263', 'SB-01264'],
   link: /\?\s*$/u },
 { id: 'a1-akkusativ', level: 'A1', title: 'Akkusativ', sub: 'Belirtme hâli (-i hâli)',
   rule: 'Fiilin etkilediği nesne Akkusativ olur. Sadece eril artikel değişir: der → den, ein → einen, kein → keinen.',
@@ -5351,8 +5352,7 @@ const LESSONS = [
     'İyi haber: sadece eril (der) kelimeler değişir. die, das ve çoğul aynı kalır.',
     '"haben", "kaufen", "brauchen", "sehen", "trinken", "essen", "möchten" hep Akkusativ ister.',
     'Zamirler de değişir: ich → mich, du → dich, er → ihn, wir → uns.'],
-  quiz: [{ q: 'Ich habe ___ Bruder. (der Bruder)', o: ['ein', 'einen', 'einem'], a: 1 }, { q: 'Siehst du ___ Frau dort? (die Frau)', o: ['die', 'den', 'der'], a: 0 },
-    { q: 'Wir kaufen ___ Auto. (das Auto)', o: ['einen', 'ein', 'eine'], a: 1 }, { q: 'Ich liebe ___. (o, erkek)', o: ['er', 'ihn', 'ihm'], a: 1 }],
+  quiz: ['SB-01265', 'SB-01266', 'SB-01267', 'SB-01268'],
   link: /\b(den|einen|keinen|meinen|deinen|ihn|mich|dich)\b/u },
 { id: 'a1-modal', level: 'A1', title: 'Modalverben', sub: 'können, müssen, wollen, möchten…',
   rule: 'Modal fiil 2. sırada çekilir, asıl fiil cümlenin SONUNA mastar olarak gider.',
@@ -5366,8 +5366,7 @@ const LESSONS = [
     'ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann (er kannt değil!).',
     '"möchte" kibar istek içindir, alışverişte ve restoranda en çok bu kullanılır. Aslında mögen fiilinin Konjunktiv II biçimidir; geçmiş için wollen kullanılır: Ich wollte ins Kino gehen (möchtete diye bir biçim yoktur).',
     '"müssen nicht" = gerek yok (yasak değil!). Yasak için "nicht dürfen" kullanılır.'],
-  quiz: [{ q: 'Ich ___ heute lange arbeiten.', o: ['muss', 'musst', 'müssen'], a: 0 }, { q: 'Hangisi doğru?', o: ['Er kann sprechen gut Deutsch.', 'Er kann gut Deutsch sprechen.', 'Er kannt gut Deutsch sprechen.'], a: 1 },
-    { q: '"Burada sigara içmek yasak" için hangi fiil?', o: ['nicht müssen', 'nicht dürfen', 'nicht möchten'], a: 1 }, { q: '___ du mir helfen?', o: ['Kann', 'Kannst', 'Können'], a: 1 }],
+  quiz: ['SB-00061', 'SB-01269', 'SB-01270', 'SB-01271'],
   link: /\b(kann|kannst|können|muss|musst|müssen|will|willst|wollen|möchte|möchtest|möchten|darf|darfst|dürfen|soll|sollst|sollen)\b/u },
 { id: 'a1-trennbar', level: 'A1', title: 'Trennbare Verben', sub: 'Ayrılabilen fiiller',
   rule: 'Bazı fiillerin ön eki cümlede ayrılır ve en SONA gider: aufstehen → Ich stehe um 7 Uhr auf.',
@@ -5380,8 +5379,7 @@ const LESSONS = [
     'Modal fiille birlikte ayrılmaz, bitişik ve sonda kalır: Ich muss früh aufstehen.',
     'Sözlükte ve kelime oyununda hep bitişik (mastar) hâli görürsün: aufstehen.',
     'Cümlenin sonunu dinlemeden anlamı tahmin etme: "Ich mache…" sonra "…zu" gelince anlam "kapatmak" olur.'],
-  quiz: [{ q: 'einkaufen: Ich ___ am Montag ___.', o: ['einkaufe / —', 'kaufe / ein', 'kaufe ein / —'], a: 1 }, { q: 'Hangisi doğru?', o: ['Ich anrufe dich.', 'Ich rufe dich an.', 'Ich rufe an dich.'], a: 1 },
-    { q: 'Hangi fiil ayrılmaz?', o: ['aufstehen', 'bezahlen', 'mitkommen'], a: 1 }, { q: 'Ich muss morgen früh ___.', o: ['stehe auf', 'aufstehen', 'auf stehen'], a: 1 }],
+  quiz: ['SB-01272', 'SB-01273', 'SB-01274', 'SB-01275'],
   link: /\b(auf|an|aus|ein|mit|zu|fern|vor|ab|zurück)[.!?]\s*$/u },
 { id: 'a1-negation', level: 'A1', title: 'Verneinung: nicht oder kein?', sub: 'Olumsuzluk',
   rule: 'İsim "ein"li veya artikelsizse "kein" kullanılır. Diğer her şey (fiil, sıfat, "der/die/das"lı isim) "nicht" ile olumsuz yapılır.',
@@ -5394,8 +5392,7 @@ const LESSONS = [
     '"-me/-ma" ve "değil" çoğu zaman "nicht" olur: Gelmiyorum = Ich komme nicht. Pahalı değil = Nicht teuer.',
     '"nicht" genelde olumsuz yapılan kelimenin hemen önüne, fiili olumsuz yapıyorsa cümlenin sonuna gider.',
     '"kein" ein gibi çekilir: keinen Hunger (der), keine Zeit (die), kein Auto (das).'],
-  quiz: [{ q: 'Ich habe ___ Auto.', o: ['nicht', 'kein', 'keine'], a: 1 }, { q: 'Das Essen ist ___ lecker.', o: ['kein', 'keine', 'nicht'], a: 2 },
-    { q: 'Wir haben ___ Zeit. (die Zeit)', o: ['keine', 'keinen', 'nicht'], a: 0 }, { q: 'Er kommt heute ___.', o: ['kein', 'nicht', 'keinen'], a: 1 }],
+  quiz: ['SB-01276', 'SB-01277', 'SB-01278', 'SB-01279'],
   link: /\b(nicht|kein|keine|keinen)\b/u },
 { id: 'a2-perfekt', level: 'A2', title: 'Perfekt', sub: 'Konuşmada geçmiş zaman',
   rule: 'Perfekt = haben veya sein (2. sırada) + Partizip II (sonda). Konuşmada geçmiş zaman en çok böyle anlatılır.',
@@ -5410,8 +5407,7 @@ const LESSONS = [
     'Geri kalan fiillerin büyük çoğunluğu "haben" ile kurulur.',
     'be-, ver-, er-, ent- ile başlayan ve -ieren ile biten fiiller "ge-" almaz: bezahlt, vergessen, studiert.',
     'Ayrılabilen fiillerde "ge" ortaya girer: einkaufen → eingekauft, anrufen → angerufen.'],
-  quiz: [{ q: 'Ich ___ gestern nach Hause gegangen.', o: ['habe', 'bin', 'hat'], a: 1 }, { q: 'Wir haben eine Pizza ___.', o: ['gegesst', 'gegessen', 'essen'], a: 1 },
-    { q: 'kaufen → Partizip II?', o: ['gekauft', 'gekaufen', 'kaufte'], a: 0 }, { q: 'Hast du die Rechnung schon ___?', o: ['gebezahlt', 'bezahlt', 'bezahlen'], a: 1 }],
+  quiz: ['SB-01280', 'SB-01281', 'SB-01282', 'SB-01283'],
   link: /\b(habe|hast|hat|haben|habt|bin|bist|ist|sind|seid)\b.*\b(ge\p{Ll}+(t|en)|\p{Ll}+ge\p{Ll}+(t|en)|\p{Ll}+iert)[.!?]\s*$/u },
 { id: 'a2-dativ', level: 'A2', title: 'Dativ', sub: 'Yönelme / bulunma hâli (-e hâli)',
   rule: 'Dolaylı nesne (kime?) ve bazı edatlardan sonra Dativ gelir. Bütün artikeller değişir.',
@@ -5424,8 +5420,7 @@ const LESSONS = [
     'Ama "ile" de Dativ ister: mit dem Bus (otobüsle). Türkçede bu ayrı bir ek, Almancada edat + Dativ.',
     '"helfen" Dativ ister: Ich helfe dir. "Ich helfe dich" yanlıştır.',
     'Çoğul Dativ\'de isim genellikle -n alır: mit den Kindern. Çoğulu zaten -n ya da -s ile bitiyorsa ek gelmez: mit den Frauen, mit den Autos.'],
-  quiz: [{ q: 'Ich fahre mit ___ Zug. (der Zug)', o: ['den', 'dem', 'der'], a: 1 }, { q: 'Ich helfe ___. (sen)', o: ['dich', 'dir', 'du'], a: 1 },
-    { q: 'Er wohnt bei ___ Eltern. (seine Eltern, çoğul)', o: ['seinen', 'seine', 'seinem'], a: 0 }, { q: 'Ich gehe ___ Apotheke. (zu + die)', o: ['zum', 'zur', 'zu die'], a: 1 }],
+  quiz: ['SB-01284', 'SB-01285', 'SB-01286', 'SB-01287'],
   link: /\b(dem|einem|meinem|deinem|mir|dir|ihm|zum|zur|vom|beim)\b/u },
 { id: 'a2-wechsel', level: 'A2', title: 'Wechselpräpositionen', sub: 'Wo? Dativ – Wohin? Akkusativ',
   rule: 'in, an, auf, über, unter, vor, hinter, neben, zwischen: "Nerede?" (konum) → Dativ, "Nereye?" (yön, hedef) → Akkusativ. Ölçüt hareket değil hedeftir: Ich laufe im Park (parkın içinde koşuyorum, Dativ) / Ich laufe in den Park (parka koşuyorum, Akkusativ).',
@@ -5438,8 +5433,7 @@ const LESSONS = [
     'Soruyu kendine sor: Wo? (nerede) mi, Wohin? (nereye) mi?',
     'Fiil çiftlerini birlikte öğren: legen/liegen, stellen/stehen, setzen/sitzen.',
     'in + dem = im, in + das = ins, an + dem = am.'],
-  quiz: [{ q: 'Ich gehe in ___ Supermarkt. (der)', o: ['den', 'dem', 'der'], a: 0 }, { q: 'Ich bin in ___ Supermarkt.', o: ['den', 'dem', 'die'], a: 1 },
-    { q: 'Das Bild hängt an ___ Wand. (die)', o: ['die', 'der', 'den'], a: 1 }, { q: 'Ich lege das Handy auf ___ Tisch.', o: ['den', 'dem', 'der'], a: 0 }],
+  quiz: ['SB-01288', 'SB-01289', 'SB-01290', 'SB-01291'],
   link: /\b(im|ins|am|ans)\b|\b(auf|in|an|unter|über|neben|vor|hinter|zwischen) (dem|den|der|die|das)\b/u },
 { id: 'a2-nebensatz', level: 'A2', title: 'Nebensätze: weil, dass, wenn', sub: 'Yan cümlede fiil sona gider',
   rule: 'weil, dass, wenn, ob ile başlayan yan cümlede çekimli fiil EN SONA gider.',
@@ -5453,8 +5447,7 @@ const LESSONS = [
     'Konuşmada "denn" de "çünkü" demektir ama fiil sona gitmez: Ich bleibe zu Hause, denn ich bin krank.',
     'Modal fiilli yan cümlede modal en sonda: …, weil ich arbeiten muss.',
     'B2 notu: Perfekt\'te iki mastar varsa (Ersatzinfinitiv) çekimli fiil mastarların önüne geçer: …, weil ich habe arbeiten müssen.'],
-  quiz: [{ q: 'Ich komme nicht, weil ich ___.', o: ['bin krank', 'krank bin', 'krank ich bin'], a: 1 }, { q: 'Wenn ich Zeit habe, ___ ich dich.', o: ['besuche', 'ich besuche', 'besuchen'], a: 0 },
-    { q: 'Ich weiß nicht, ___ er kommt. (gelip gelmeyeceğini)', o: ['dass', 'ob', 'wenn'], a: 1 }, { q: 'Er sagt, dass er keine Zeit ___.', o: ['hat', 'haben', 'hat er'], a: 0 }],
+  quiz: ['SB-01292', 'SB-01293', 'SB-01294', 'SB-01295'],
   link: /\b(weil|dass|wenn|ob)\b/u },
 { id: 'a2-komparativ', level: 'A2', title: 'Komparativ und Superlativ', sub: 'Karşılaştırma',
   rule: 'Daha: sıfat + -er (+ als). En: am + sıfat + -sten.',
@@ -5467,8 +5460,7 @@ const LESSONS = [
     'Tek heceli sıfatların çoğu umlaut alır: alt → älter, jung → jünger, warm → wärmer.',
     '"Daha çok severim" = lieber: Ich spiele lieber Fußball.',
     'İsimden önce sıfat eki de gelir: das beste Restaurant, der schnellste Zug.'],
-  quiz: [{ q: 'Der Zug ist schneller ___ der Bus.', o: ['wie', 'als', 'dann'], a: 1 }, { q: 'gut → daha iyi?', o: ['guter', 'besser', 'gutter'], a: 1 },
-    { q: 'Ich trinke ___ Tee als Kaffee.', o: ['gerner', 'lieber', 'mehr gern'], a: 1 }, { q: 'Im Winter ist es am ___.', o: ['kältesten', 'kalter', 'kaltsten'], a: 0 }],
+  quiz: ['SB-01296', 'SB-01297', 'SB-01298', 'SB-01299'],
   link: /\b\p{Ll}+er als\b|\bam \p{Ll}+(sten|ten)\b|\b(lieber|besser|mehr)\b/u },
 { id: 'a2-reflexiv', level: 'A2', title: 'Reflexive Verben', sub: 'Dönüşlü fiiller (sich)',
   rule: 'Bazı fiiller öznenin kendisine dönen bir zamirle kullanılır: sich freuen → Ich freue mich.',
@@ -5481,8 +5473,7 @@ const LESSONS = [
     'Sadece "sich" üçüncü şahıs ve "Sie" için. Diğerlerinde normal zamir: mich, dich, uns, euch.',
     'Başka bir nesne varsa Dativ zamir gelir: Ich wasche mir die Hände (mich değil).',
     'Sözlükte ve kartlarda "sich" görürsen fiilin dönüşlü olduğunu bil: sich erinnern, sich gewöhnen.'],
-  quiz: [{ q: 'Ich freue ___ sehr.', o: ['mich', 'mir', 'sich'], a: 0 }, { q: 'Wir treffen ___ morgen.', o: ['sich', 'uns', 'euch'], a: 1 },
-    { q: 'Er beeilt ___.', o: ['ihn', 'sich', 'ihm'], a: 1 }, { q: 'Ich putze ___ die Zähne.', o: ['mich', 'mir', 'sich'], a: 1 }],
+  quiz: ['SB-01300', 'SB-01301', 'SB-01302', 'SB-00713'],
   link: /\b(mich|dich|sich|uns|euch)\b/u },
 { id: 'a2-imperativ', level: 'A2', title: 'Imperativ', sub: 'Emir kipi ve rica',
   rule: 'du: fiil kökü (Komm!), ihr: -t (Kommt!), Sie: mastar + Sie (Kommen Sie!).',
@@ -5494,8 +5485,7 @@ const LESSONS = [
     'e → i değişen fiiller emirde de değişir: nehmen → Nimm!, geben → Gib!, essen → Iss! Ama a → ä değişmez: fahren → Fahr!',
     '"bitte" emri kibar bir ricaya çevirir. Almanya\'da neredeyse her zaman kullanılır.',
     'Daha kibarı Konjunktiv II ile: Könnten Sie bitte warten?'],
-  quiz: [{ q: 'du + kommen → ?', o: ['Kommst!', 'Komm!', 'Kommen!'], a: 1 }, { q: 'du + nehmen → ?', o: ['Nehm!', 'Nimm!', 'Nimmst!'], a: 1 },
-    { q: 'Sie + warten → ?', o: ['Warten Sie!', 'Wartet!', 'Sie warten!'], a: 0 }, { q: 'du + sein → ___ ruhig!', o: ['Bist', 'Sei', 'Seid'], a: 1 }],
+  quiz: ['SB-01303', 'SB-01304', 'SB-01305', 'SB-01306'],
   link: /!\s*$/u },
 { id: 'a2-adjektiv', level: 'A2', title: 'Adjektivendungen (Grundlagen)', sub: 'İsimden önce sıfat eki',
   rule: 'Sıfat ismin önündeyse ek alır. der/die/das\'tan sonra çoğunlukla -e, ein\'dan sonra artikelin eksik bilgisi sıfata geçer.',
@@ -5508,8 +5498,7 @@ const LESSONS = [
     'Kısa kural: ein\'dan sonra sıfat, artikelin söylemediği cinsiyeti gösterir: ein neuER (der), ein neuES (das).',
     'Dativ ve çoğulda (der/die/das\'tan sonra) neredeyse her zaman -en.',
     'Sıfat yüklemde (ist, sind) ise ek yok: Das Haus ist schön.'],
-  quiz: [{ q: 'Das ist ein ___ Auto. (neu, das Auto)', o: ['neue', 'neuer', 'neues'], a: 2 }, { q: 'Der ___ Mann ist mein Vater. (alt)', o: ['alte', 'alter', 'alten'], a: 0 },
-    { q: 'Ich habe einen ___ Bruder. (klein)', o: ['kleiner', 'kleinen', 'kleine'], a: 1 }, { q: 'Das Wetter ist ___.', o: ['schön', 'schöne', 'schönes'], a: 0 }],
+  quiz: ['SB-01307', 'SB-01308', 'SB-01309', 'SB-01310'],
   link: /\b(ein|eine|einen|einem|der|die|das|den|dem)\s+\p{Ll}+(e|en|er|es|em)\s+\p{Lu}/u },
 { id: 'b1-praeteritum', level: 'B1', title: 'Präteritum', sub: 'Yazıda ve anlatımda geçmiş zaman',
   rule: 'Präteritum hikaye, haber ve yazılarda kullanılır. Konuşmada genelde Perfekt tercih edilir; ama sein, haben ve modal fiiller konuşmada da Präteritum ile söylenir.',
@@ -5523,8 +5512,7 @@ const LESSONS = [
     'Okuduğun hikayeler (B1) çoğunlukla Präteritum ile yazıldı. Bu fiilleri orada tanımaya çalış.',
     'Konuşurken "Ich ging gestern ins Kino" kulağa resmî gelir; "Ich bin gestern ins Kino gegangen" daha doğal.',
     'Düzensiz fiillerin Präteritum ve Partizip biçimlerini birlikte öğren: gehen – ging – gegangen.'],
-  quiz: [{ q: 'Gestern ___ ich keine Zeit. (haben)', o: ['hatte', 'habte', 'hat'], a: 0 }, { q: 'Wir ___ zu Hause. (sein)', o: ['waren', 'warten', 'sind gewesen'], a: 0 },
-    { q: 'kommen → Präteritum (er)?', o: ['kommte', 'kam', 'kamm'], a: 1 }, { q: 'Ich ___ nicht schlafen. (können)', o: ['konnte', 'könnte', 'kannte'], a: 0 }],
+  quiz: ['SB-01311', 'SB-01312', 'SB-01313', 'SB-01314'],
   link: /\b(war|waren|warst|hatte|hatten|konnte|musste|wollte|sollte|durfte|ging|kam|sah|fand|schrieb|gab|bekam|rief|schlief|blieb|nahm|fuhr|lief|saß|stand|dachte|wusste|brachte|suchte|machte|sagte)\b/u },
 { id: 'b1-passiv', level: 'B1', title: 'Passiv', sub: 'Edilgen yapı',
   rule: 'Passiv = werden (2. sırada) + Partizip II (sonda). İşi kimin yaptığı önemsizse kullanılır.',
@@ -5538,8 +5526,7 @@ const LESSONS = [
     '"werden" burada "olmak" değil, edilgen yardımcı fiilidir. Partizip II ile birlikte görünce Passiv olduğunu anla.',
     'Resmî yazılarda, kullanım kılavuzlarında ve haberlerde çok sık geçer.',
     'İşi yapanı söylemek gerekirse "von + Dativ": von der Polizei, vom Arzt.'],
-  quiz: [{ q: 'Das Auto ___ gerade repariert. (Präsens, şu an süren işlem)', o: ['wird', 'wurde', 'werden'], a: 0 }, { q: 'Das Haus wurde 1950 ___.', o: ['bauen', 'gebaut', 'baute'], a: 1 },
-    { q: '"Mektup yazıldı" hangisi?', o: ['Der Brief schrieb.', 'Der Brief wurde geschrieben.', 'Der Brief wird schreiben.'], a: 1 }, { q: 'Die Rechnung muss bezahlt ___.', o: ['werden', 'wird', 'worden'], a: 0 }],
+  quiz: ['SB-01315', 'SB-01316', 'SB-01317', 'SB-01318'],
   link: /\b(wird|werden|wurde|wurden)\b.*\b(ge\p{Ll}+(t|en)|\p{Ll}+ge\p{Ll}+(t|en)|\p{Ll}+iert|bezahlt|verschoben|übersetzt|abgesagt)\b/u },
 { id: 'b1-konjunktiv2', level: 'B1', title: 'Konjunktiv II', sub: 'Dilek, varsayım ve kibar rica',
   rule: 'Gerçek olmayan durumlar ve kibar ricalar için: würde + mastar. sein, haben ve modal fiillerde: wäre, hätte, könnte…',
@@ -5553,8 +5540,7 @@ const LESSONS = [
     '"sollte" tavsiye için çok kullanışlıdır: Du solltest zum Arzt gehen.',
     'Geçmişte gerçekleşmemiş olaylar için: hätte/wäre + Partizip II → Wenn du früher gekommen wärst, hättest du ihn gesehen.',
     'Konjunktiv II yalnız würde + mastar değildir. Sık fiillerde tek kelimelik biçim kullanılır: es gäbe, ich wüsste, er käme, sie bräuchte.'],
-  quiz: [{ q: 'Wenn ich Zeit ___, würde ich kommen.', o: ['habe', 'hätte', 'hatte'], a: 1 }, { q: '___ Sie mir bitte helfen? (Konjunktiv II ile kibar rica)', o: ['Können', 'Könnten', 'Konnten'], a: 1 },
-    { q: 'An deiner Stelle ___ ich zum Arzt gehen.', o: ['würde', 'werde', 'wurde'], a: 0 }, { q: 'Keşke burada olsan: Wenn du doch hier ___!', o: ['bist', 'wärst', 'warst'], a: 1 }],
+  quiz: ['SB-01319', 'SB-01320', 'SB-01321', 'SB-01322'],
   link: /\b(würde|würdest|würden|hätte|hättest|hätten|wäre|wärst|wären|könnte|könntest|könnten|sollte|solltest|sollten)\b/u },
 { id: 'b1-relativsatz', level: 'B1', title: 'Relativsätze', sub: 'İlgi cümleleri (der, die, das)',
   rule: 'Bir ismi açıklayan yan cümle. İlgi zamiri ismin cinsiyetini alır, hâli ise yan cümledeki görevine göre değişir. Fiil sona gider.',
@@ -5567,8 +5553,7 @@ const LESSONS = [
     'Önce cinsiyete bak (der Film → eril), sonra yan cümledeki göreve (ich sehe den Film → Akkusativ) → den.',
     'Edat varsa önce gelir: die Frau, mit der ich arbeite.',
     'Virgül zorunludur ve yan cümledeki fiil hep sondadır.'],
-  quiz: [{ q: 'Der Mann, ___ dort wohnt, ist Arzt.', o: ['der', 'den', 'dem'], a: 0 }, { q: 'Das Auto, ___ ich gekauft habe, ist rot.', o: ['der', 'das', 'dem'], a: 1 },
-    { q: 'Der Freund, ___ ich geholfen habe, … (helfen + Dativ)', o: ['den', 'dem', 'der'], a: 1 }, { q: 'Die Leute, mit ___ ich arbeite, … (çoğul, Dativ)', o: ['die', 'denen', 'den'], a: 1 }],
+  quiz: ['SB-01323', 'SB-01324', 'SB-01325', 'SB-01326'],
   link: /, (der|die|das|den|dem|denen|deren|dessen) |, (mit|von|bei|zu|für|an|auf|in) (dem|der|den|denen) /u },
 { id: 'b1-genitiv', level: 'B1', title: 'Genitiv', sub: 'Tamlama (-in hâli)',
   rule: 'Sahiplik ve bazı edatlar (wegen, trotz, während, statt) için Genitiv kullanılır: des + -(e)s, der.',
@@ -5581,8 +5566,7 @@ const LESSONS = [
     'Özel isimlerde sadece -s eklenir, kesme işareti yok: Annas Buch.',
     'Eril ve nötr isim de -s / -es eki alır: des Vaters, des Kindes.',
     'Konuşmada Genitiv giderek azalıyor, "von + Dativ" daha yaygın. Ama resmî yazılarda ve B1 sınavında bilinmesi gerekir.'],
-  quiz: [{ q: 'Das Auto ___ Vaters ist neu.', o: ['meinem', 'meines', 'meiner'], a: 1 }, { q: 'Wegen ___ Regens bleiben wir zu Hause.', o: ['dem', 'des', 'der'], a: 1 },
-    { q: 'Hangisi Genitiv alır?', o: ['mit', 'trotz', 'für'], a: 1 }, { q: '"Ali\'nin kitabı" hangisi?', o: ['Ali\'s Buch', 'Alis Buch', 'das Buch Ali'], a: 1 }],
+  quiz: ['SB-01327', 'SB-01328', 'SB-01329', 'SB-01330'],
   link: /\b(des|eines|meines|deines|trotz|wegen|während|statt)\b/u },
 { id: 'b1-zuinfinitiv', level: 'B1', title: 'zu + Infinitiv, um … zu', sub: 'Mastar cümleleri',
   rule: 'Bazı fiil ve kalıplardan sonra "zu + mastar" gelir ve sona gider. Amaç için: um … zu (özne aynıyken; ana cümlenin öznesi geçerlidir), damit (özne farklıyken zorunlu, aynıyken de olur).',
@@ -5595,8 +5579,7 @@ const LESSONS = [
     'Özne farklıysa "um … zu" olmaz, "damit" + yan cümle gelir: Ich erkläre es, damit du es verstehst. Özne aynıyken damit de doğrudur: Ich lerne viel, damit ich die Prüfung bestehe.',
     'Ayrılabilen fiillerde "zu" ortaya girer: aufstehen → aufzustehen, anrufen → anzurufen.',
     'Modal fiillerden sonra "zu" kullanılmaz: Ich kann schwimmen (zu schwimmen değil).'],
-  quiz: [{ q: 'Ich habe keine Zeit, dich ___.', o: ['anrufen', 'anzurufen', 'zu anrufen'], a: 1 }, { q: 'Ich lerne, ___ die Prüfung zu bestehen.', o: ['damit', 'um', 'dass'], a: 1 },
-    { q: 'Ich erkläre es dir, ___ du es verstehst.', o: ['um', 'damit', 'zu'], a: 1 }, { q: 'Hangisi doğru?', o: ['Ich kann zu schwimmen.', 'Ich kann schwimmen.', 'Ich kann schwimmen zu.'], a: 1 }],
+  quiz: ['SB-01331', 'SB-01332', 'SB-01333', 'SB-01334'],
   link: /\bzu \p{Ll}+en\b|\b\p{Ll}+zu\p{Ll}+en\b|\bdamit\b/u },
 { id: 'b1-praepverben', level: 'B1', title: 'Verben mit Präpositionen', sub: 'Edatlı fiiller',
   rule: 'Birçok fiil sabit bir edatla kullanılır ve edat da kendi hâlini ister. Fiili edatıyla birlikte ezberle.',
@@ -5609,8 +5592,7 @@ const LESSONS = [
     'Kelime oyununun B1 bölümünde bu fiiller edatlarıyla birlikte var. Oyunla pekiştirebilirsin.',
     'freuen auf (gelecek) ile freuen über (olmuş bir şey) farklıdır.',
     'Soru sorarken nesne için "Worauf…?", kişi için "Auf wen…?" kullanılır.'],
-  quiz: [{ q: 'Ich warte ___ dich.', o: ['für', 'auf', 'an'], a: 1 }, { q: 'Er interessiert sich ___ Politik.', o: ['für', 'über', 'an'], a: 0 },
-    { q: 'Wir nehmen ___ dem Kurs teil.', o: ['auf', 'an', 'zu'], a: 1 }, { q: '___ freust du dich? – Auf das Wochenende.', o: ['Worauf', 'Wofür', 'Auf was für'], a: 0 }],
+  quiz: ['SB-01335', 'SB-01336', 'SB-01337', 'SB-01338'],
   link: /\b(warte|wartest|wartet|warten)\b.*\bauf\b|\bdenke\b.*\ban\b|\b(freue|freust|freut|freuen)\b|\b(interessier|kümmer|erinner|gewöhn|träum|verlass|bewerb|beschwer)\p{Ll}*\b|\bteil(zu)?nehmen\b|\bnimmt\b.*\bteil\b|\bAngst vor\b/u },
 { id: 'b1-konnektoren', level: 'B1', title: 'Konnektoren', sub: 'Bağlaçlar ve iki parçalı bağlaçlar',
   rule: 'deshalb, trotzdem gibi bağlaç-zarflar 1. sırayı alır, fiil hemen arkasından gelir. İki parçalı bağlaçlar iki şeyi birbirine bağlar.',
@@ -5623,8 +5605,7 @@ const LESSONS = [
     'deshalb, trotzdem, außerdem, dann gibi kelimelerden sonra özne fiilin arkasına geçer (fiil hep 2. sırada!).',
     '"aber, und, oder, denn, sondern" dizilimi değiştirmez: Ich bin müde, aber ich komme.',
     'Yazılı sınavda bağlaç sayısı tek başına puan getirmez; görevi karşılayan, anlamca uygun bağlaçlar metni daha bağlantılı yapar. einerseits/andererseits iki tarafı tartarken, zwar/aber bir şeyi kabul edip itiraz ederken işe yarar.'],
-  quiz: [{ q: 'Es regnet, deshalb ___ zu Hause.', o: ['ich bleibe', 'bleibe ich', 'ich bleiben'], a: 1 }, { q: 'Ich trinke ___ Tee noch Kaffee.', o: ['weder', 'entweder', 'sowohl'], a: 0 },
-    { q: 'Er spricht nicht nur Deutsch, ___ auch Französisch.', o: ['aber', 'sondern', 'oder'], a: 1 }, { q: 'Je mehr ich lese, ___ mehr Wörter lerne ich.', o: ['desto', 'als', 'so'], a: 0 }],
+  quiz: ['SB-01339', 'SB-01340', 'SB-01341', 'SB-01342'],
   link: /\b(sowohl|weder|entweder|nicht nur|zwar|desto|deshalb|trotzdem|deswegen|darum|außerdem|einerseits|andererseits)\b/u },
 ];
 LESSONS.forEach(l => { l.deck = l.level; });
@@ -5665,13 +5646,15 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v96';
+const APP_VER = 'v97';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
 }
 const hataBtn = (tur, id, metin) => `<a class="hata-link" href="${hataUrl(tur, id, metin)}" target="_blank" rel="noopener">⚑ Hata bildir</a>`;
 function curLesson() { return lesson && LESSONS.find(l => l.id === lesson.id); }
+/* Kısa dersin mini testi: LESSONS[].quiz banka kimlikleri tutar; metin sorubankasi.js'den gelir */
+const lessonQuiz = L => L.quiz.map(id => { const e = sbSoru(id); return { id, q: e.q, o: e.o, a: e.o.indexOf(e.a[0]), acik: e.acik }; });
 function lessonSentences(L) {
   const rank = LEVEL_RANK[L.level] || 9;
   const pool = allSentences().filter(s => (LEVEL_RANK[levelOfDeck(s.deck)] || 9) <= rank && L.link.test(s.de));
@@ -5727,6 +5710,13 @@ function viewGrammar() {
     <div id="gklist">${gkListHtml()}</div>
     <details class="how"><summary>📒 Wegweiser gramer anlatımları</summary>${Object.values(REHBER_MENU).map(m => `<div class="exlh">${m.title}</div><div class="rd-chips">${((m.groups.find(g => g[0].startsWith('Grammatik')) || [0, []])[1]).map(([id, n]) => `<a href="rehber.html#/s/${id}" lang="de">${esc(n)}</a>`).join('')}</div>`).join('')}</details>`;
 }
+/* Merkezî soru bankasında bu müfredat konusuna bağlı sorular (tam ders alıştırmaları ayrıca derste) */
+function gkSoruHtml(t) {
+  const ids = soruGk(t.id), d = (SORU_DIZIN.gk[t.id] || {}).ders || 0; if (!ids.length) return '';
+  let ok = 0, seen = 0; for (const id of ids) { const x = soruSt(id); if (x) { seen++; if (x.s) ok++; } }
+  return `<section class="sheet gk-sec stack" style="gap:8px"><h4 style="margin:0">Soru bankası</h4><p class="small" style="margin:0">Bu konuya bağlı <b>${ids.length}</b> soru${d ? ` (derste ayrıca ${d} alıştırma)` : ''}.${seen ? ` Çözdüğün: ${seen} · doğru: ${ok}.` : ''}</p>
+    <button class="btn primary wide" data-sorugo="gk:${t.id}">Bu konuda test çöz · ${Math.min(20, ids.length)} soru</button></section>`;
+}
 function viewGkTopic(t) {
   const pre = t.pre.map(id => GK_BY[id]).filter(Boolean), after = GK.topics.filter(x => x.pre.includes(t.id));
   const chips = arr => arr.map(x => `<button class="gk-pre${gkDone(x) ? ' ok' : ''}" data-gk="${x.id}"><small>${x.id}</small> <span lang="de">${esc(x.de)}</span>${gkDone(x) ? ' ✓' : ''}</button>`).join('');
@@ -5742,6 +5732,7 @@ function viewGkTopic(t) {
       ${t.rehber.map(r => `<a class="lrow" href="rehber.html#/s/${r}"><span>🧭 <b>Wegweiser:</b> <span lang="de">${esc(GK.rehber[r] || r)}</span></span>${CHEV}</a>`).join('')}
       ${t.tam ? '' : '<p class="muted small">Kısa dersler müfredatın tam ders standardına (en az 8 örnek, 12 alıştırma, tekrar kartları) göre aşamalı olarak genişletilecek.</p>'}</section>`
     : t.tam ? '' : `<section class="sheet gk-sec gk-soonbox"><h4>Bu konunun dersi hazırlanıyor</h4><p>Şimdilik yukarıdaki örneğe ve alt konulara bakabilirsin.${pre.length ? ' Önce aşağıdaki konuları çalışmak işini kolaylaştırır.' : ''}</p></section>`}
+    ${gkSoruHtml(t)}
     ${pre.length ? `<section class="gk-sec"><h4>Önerilen ön bilgi</h4><div class="gk-pres">${chips(pre)}</div></section>` : ''}
     ${after.length ? `<section class="gk-sec"><h4>Bu konudan sonra</h4><div class="gk-pres">${chips(after.slice(0, 8))}</div></section>` : ''}
     <p class="muted small">Seviye ataması Satzheft'in önerisidir; resmî bir GER/BAMF ataması değildir.</p>${hataBtn('gramer', t.id, t.de)}`;
@@ -5874,13 +5865,13 @@ function gkHandle(t, a) {
 }
 function viewLesson() {
   const L = curLesson(); if (!L) { lesson = null; return viewLearn(); }
-  const st = lessonStat(L.id);
-  const qs = L.quiz.map((q, qi) => `<div class="q"><p><b>${qi + 1}.</b> <span lang="de">${esc(q.q)}</span></p><div class="opts">${q.o.map((o, oi) => {
+  const st = lessonStat(L.id), hazir = sbIste(), Q = hazir ? lessonQuiz(L) : [];
+  const qs = !hazir ? sbBekle() : Q.map((q, qi) => `<div class="q"><p><b>${qi + 1}.</b> <span lang="de">${esc(q.q)}</span></p><div class="opts">${q.o.map((o, oi) => {
     let cls = lesson.ans[qi] === oi ? ' sel' : '';
     if (lesson.checked) cls = oi === q.a ? ' right' : (lesson.ans[qi] === oi ? ' wrong' : '');
     return `<button class="opt${cls}" data-lq="${qi}:${oi}" lang="de" ${lesson.checked ? 'disabled' : ''}>${esc(o)}</button>`;
-  }).join('')}</div></div>`).join('');
-  const score = L.quiz.reduce((n, q, i) => n + (lesson.ans[i] === q.a ? 1 : 0), 0);
+  }).join('')}</div>${lesson.checked && lesson.ans[qi] !== q.a ? `<p class="muted small" style="margin:6px 0 0">${esc(q.acik)}</p>` : ''}</div>`).join('');
+  const score = Q.reduce((n, q, i) => n + (lesson.ans[i] === q.a ? 1 : 0), 0);
   const prac = lessonSentences(L);
   return `<div class="row"><button class="iconbtn" data-act="lback" aria-label="Ders listesine dön">${ICON.back}</button><span class="chip">${L.level}</span><span class="muted small">Gramer dersi</span></div>
     <div><h3 class="stitle" lang="de">${esc(L.title)}</h3><p class="muted">${esc(L.sub)}</p></div>
@@ -5890,7 +5881,7 @@ function viewLesson() {
     <section class="sheet"><h2>Örnekler</h2><ul class="exlist">${L.ex.map(([de, tr]) => `<li><div><p class="de" lang="de">${esc(de)}</p><p class="tr">${esc(tr)}</p></div>${canSpeak() ? `<button class="iconbtn" data-say="${esc(de)}" aria-label="Dinle">${ICON.play}</button>` : ''}</li>`).join('')}</ul></section>
     <section class="sheet"><h2>Türkçe konuşanlar için ipuçları</h2><ul class="tips">${L.tips.map(t => `<li>${markup(t)}</li>`).join('')}</ul></section>
     <section class="sheet stack"><h2 style="margin:0">Mini test</h2>${qs}
-      ${lesson.checked ? `<p class="score ${score === L.quiz.length ? 'good' : score ? 'mid' : 'bad'}" style="align-self:flex-start">${score} / ${L.quiz.length} doğru</p><button class="btn" data-act="lretry">Tekrar dene</button>`
+      ${!hazir ? '' : lesson.checked ? `<p class="score ${score === L.quiz.length ? 'good' : score ? 'mid' : 'bad'}" style="align-self:flex-start">${score} / ${L.quiz.length} doğru</p><button class="btn" data-act="lretry">Tekrar dene</button>`
         : `<button class="btn primary wide" data-act="lcheck" ${Object.keys(lesson.ans).length < L.quiz.length ? 'disabled' : ''}>Cevapları kontrol et</button>${st ? `<p class="muted small">Önceki sonucun: ${st.score}/${st.total} doğru.</p>` : ''}`}
     </section>
     <section class="sheet stack"><h2 style="margin:0">Cümlelerle çalış</h2>
@@ -5935,6 +5926,7 @@ function normalize(o) {
   // Old versions kept a list of *included* decks that the level filter could empty by mistake; start over with all decks on.
   if ('decks' in st) { delete st.decks; st.skipDecks = []; }
   if (!Array.isArray(st.skipDecks)) st.skipDecks = [];
+  if (typeof soruTasi === 'function') soruTasi(o); // eski Soru bankası kimlikleri → SB-00000
   return { ...d, ...o, settings: st, cards: o.cards || {}, custom: o.custom || [], edits: o.edits || {}, hidden: o.hidden || {}, days: o.days || {}, words: o.words || {}, stories: o.stories || {}, lessons: o.lessons || {}, game: { best: {}, rounds: 0, ...(o.game || {}) } };
 }
 const cloud = { db: null, ref: null, status: 'local', writing: Promise.resolve(), timer: null };
@@ -6467,6 +6459,7 @@ function hkNextStory() {
 function uiHandle(t, a) {
   if (t.dataset.href) { sideClose(); if (/^rehber/.test(t.dataset.href)) rememberReturn(); location.replace(t.dataset.href); return true; }
   if (!a) return false;
+  if (a === 'sbretry') { sbHata = false; render(); return true; }
   if (a === 'side') { document.body.classList.contains('sopen') ? sideClose() : sideOpen(); return true; }
   if (a === 'sideclose') { sideClose(); return true; }
   if (a === 'remind') { openRemind(); return true; }
@@ -8196,7 +8189,7 @@ document.addEventListener('click', e => {
   if (t.classList.contains('w')) { showWord(t); return; }
   if (t.dataset.learn) { learnSub = t.dataset.learn; reader = null; lesson = null; render(); return; }
   if (t.dataset.lesson) { lesson = { id: t.dataset.lesson, ans: {}, checked: false }; render(); $('#main').scrollTop = 0; return; }
-  if (t.dataset.gk) { if (tab !== 'read') gkFromT = tab; tab = 'read'; learnSub = 'grammar'; lesson = null; gkPr = null; gkTopic = t.dataset.gk; render(); $('#main').scrollTop = 0; return; }
+  if (t.dataset.gk) { if (tab !== 'read' && tab !== 'sorut') gkFromT = tab; tab = 'read'; learnSub = 'grammar'; lesson = null; gkPr = null; gkTopic = t.dataset.gk; render(); $('#main').scrollTop = 0; return; }
   if (t.dataset.gklv) { S.settings.gk = t.dataset.gklv; gkQ = ''; save(); render(); return; }
   if (t.dataset.lq) { const [qi, oi] = t.dataset.lq.split(':').map(Number); lesson.ans[qi] = oi; render(); return; }
   if (t.dataset.story) { openStory(t.dataset.story); return; }
@@ -8247,7 +8240,7 @@ document.addEventListener('click', e => {
   else if (a === 'moretopics') { homeTopicsAll = !homeTopicsAll; render(); }
   else if (a === 'lback') { lesson = null; render(); $('#main').scrollTop = 0; }
   else if (a === 'lretry') { lesson.ans = {}; lesson.checked = false; render(); }
-  else if (a === 'lcheck') { markAct(); const L = curLesson(); lesson.checked = true; const sc = L.quiz.reduce((n, q, i) => n + (lesson.ans[i] === q.a ? 1 : 0), 0); S.lessons = S.lessons || {}; S.lessons[L.id] = { score: sc, total: L.quiz.length, at: Date.now() }; save(); render(); }
+  else if (a === 'lcheck') { if (!sbHazir()) return; markAct(); const L = curLesson(); lesson.checked = true; const sc = lessonQuiz(L).reduce((n, q, i) => n + (lesson.ans[i] === q.a ? 1 : 0), 0); S.lessons = S.lessons || {}; S.lessons[L.id] = { score: sc, total: L.quiz.length, at: Date.now() }; save(); render(); }
   else if (a === 'lpractice') { const L = curLesson(); startPractice(lessonSentences(L).ids, 'Gramer: ' + L.title); }
   else if (a === 'sback') { stopStory(); hideWord(); reader = null; render(); $('#main').scrollTop = 0; }
   else if (a === 'sstop') stopStory();

@@ -332,8 +332,8 @@ body.hide-tr .ph:not(.open) .t::after{content:'Türkçesi için dokun';display:b
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="tekrar.js?v=96"></script>
-<script src="kelimeek.js?v=96"></script>
+<script src="tekrar.js?v=97"></script>
+<script src="kelimeek.js?v=97"></script>
 <script src="rehber/sinavveri.js"></script>
 <script src="rehber/sinav.js"></script>
 <script>
@@ -973,7 +973,7 @@ function renderVerb(spec) {
     <p class="muted small" style="margin:-6px 2px 0">${esc(TENSE_TR[tense] || '')}</p>
     <section class="card"><table class="ctab">${rows.map((f, i) => { const line = tense === 'Imperativ' ? f : `${pron[i].split('/')[0]} ${f}`; return `<tr><td class="p">${esc(pron[i])}</td><td class="f" lang="de">${esc(f)}</td><td class="a">${sayBtn(line)}</td></tr>`; }).join('')}</table></section>
     ${c.both ? `<div class="note"><b>sein / haben anlama göre değişir:</b>${c.auxEx ? `<ul class="auxex">${c.auxEx.map(x => `<li lang="de">${esc(x)}</li>`).join('')}</ul>` : ' Yer değiştirme anlamında <i>sein</i>, nesneyle kullanıldığında <i>haben</i>.'}<span class="muted small">Tablo ${c.aux === 's' ? 'sein' : 'haben'} ile gösteriliyor.</span></div>` : ''}
-    <a class="muted small" style="align-self:center;padding:8px" href="https://github.com/ethemguenes-bit/Deutschlernen/issues/new?title=${encodeURIComponent('[fiil] ' + v.spec)}&body=${encodeURIComponent(`İçerik türü: fiil\nKimlik: ${v.spec}\nZaman: ${tense}\nSürüm: v96\n\nSorun nedir?\n\nDoğrusu ne olmalı?\n`)}" target="_blank" rel="noopener">⚑ Hata bildir</a>
+    <a class="muted small" style="align-self:center;padding:8px" href="https://github.com/ethemguenes-bit/Deutschlernen/issues/new?title=${encodeURIComponent('[fiil] ' + v.spec)}&body=${encodeURIComponent(`İçerik türü: fiil\nKimlik: ${v.spec}\nZaman: ${tense}\nSürüm: v97\n\nSorun nedir?\n\nDoğrusu ne olmalı?\n`)}" target="_blank" rel="noopener">⚑ Hata bildir</a>
   </main>`;
 }
 
@@ -994,16 +994,27 @@ function lessonHtml(blocks) {
     if (b.tip) return `<div class="tip">${md(b.tip)}</div>`;
     if (b.table) return `<div class="tbl"><table><thead><tr>${b.table.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${b.table.rows.map(r => `<tr>${r.map(c => `<td>${md(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
     if (b.ex) return `<ul class="list">${b.ex.map(([de, tr]) => phrase(de, tr)).join('')}</ul>`;
-    if (b.quiz) return `<div class="stack" data-quiz>${b.quiz.map(q => quizQ(q, qi++)).join('')}<div class="score" hidden></div></div>`;
+    if (b.quiz) { if (!sbIste()) return `<div class="tip">${sbHata ? 'Sorular yüklenemedi. İnternet bağlantını kontrol edip sayfayı yenile.' : 'Sorular yükleniyor…'}</div>`;
+      return `<div class="stack" data-quiz>${b.quiz.map(id => { const e = SORU_BANKASI[id]; return quizQ({ q: e.q, opts: e.o, ok: e.o.indexOf(e.a[0]), why: e.acik }, qi++); }).join('')}<div class="score" hidden></div></div>`; }
     return '';
   }).join('');
 }
-function quizQ(q, i) { return `<div class="q" data-ok="${q.ok}"><p lang="de">${i + 1}. ${esc(q.q)}</p><div class="qopts">${q.opts.map((o, k) => `<button data-qa="${k}" lang="de">${esc(o)}</button>`).join('')}</div></div>`; }
+function quizQ(q, i) { return `<div class="q" data-ok="${q.ok}"><p lang="de">${i + 1}. ${esc(q.q)}</p><div class="qopts">${q.opts.map((o, k) => `<button data-qa="${k}" lang="de">${esc(o)}</button>`).join('')}</div>${q.why ? `<p class="muted small" data-why hidden>${esc(q.why)}</p>` : ''}</div>`; }
+/* Gramer anlatımlarının mini testleri merkezî soru bankasındadır (sorubankasi.js); dosya ilk testte yüklenir, önbellekte durur */
+let SB_P = null, sbHata = false;
+function sbIste() {
+  if (window.SORU_BANKASI) return true; if (sbHata || SB_P) return false;
+  const v = ((document.querySelector('script[src*="tekrar.js?v="]') || {}).src || '').split('?v=')[1] || '';
+  SB_P = new Promise((res, rej) => { const s = document.createElement('script'); s.src = 'sorubankasi.js' + (v ? '?v=' + v : ''); s.onload = res; s.onerror = rej; document.head.appendChild(s); })
+    .then(() => { const w = window.scrollY; render(); window.scrollTo(0, w); }, () => { sbHata = true; render(); });
+  return false;
+}
 function answerQuiz(btn) {
   const q = btn.closest('.q'); if (q.dataset.done) return; q.dataset.done = '1';
   const ok = +q.dataset.ok, k = +btn.dataset.qa;
   q.querySelectorAll('[data-qa]').forEach(b => { if (+b.dataset.qa === ok) b.classList.add('ok'); });
   if (k !== ok) btn.classList.add('no');
+  const why = q.querySelector('[data-why]'); if (why) why.hidden = false;
   q.dataset.right = k === ok ? '1' : '0';
   const box = q.closest('[data-quiz]'); const all = box.querySelectorAll('.q'), done = box.querySelectorAll('.q[data-done]');
   if (all.length === done.length) { const r = box.querySelectorAll('.q[data-right="1"]').length; const sc = box.querySelector('.score'); sc.hidden = false; goalMark('q', 1); sc.innerHTML = `${r} / ${all.length} doğru ${r === all.length ? '🎉' : ''} <button class="btn" data-retry style="margin:10px auto 0">Tekrar dene</button>`; }
@@ -1278,7 +1289,7 @@ document.addEventListener('click', e => {
   if (d.wl) { UI.wl = d.wl; store.set('wl', d.wl); document.querySelectorAll('[data-wl]').forEach(b => b.setAttribute('aria-pressed', b.dataset.wl === d.wl)); fillWords(); saveLast(); return; }
   if (d.tense) { UI.tense = d.tense; const y = window.scrollY; render(); window.scrollTo(0, y); return; }
   if (d.qa) return answerQuiz(t);
-  if (d.retry !== undefined) { const box = t.closest('[data-quiz]'); box.querySelectorAll('.q').forEach(q => { delete q.dataset.done; delete q.dataset.right; q.querySelectorAll('button').forEach(b => b.classList.remove('ok', 'no')); }); box.querySelector('.score').hidden = true; return; }
+  if (d.retry !== undefined) { const box = t.closest('[data-quiz]'); box.querySelectorAll('.q').forEach(q => { delete q.dataset.done; delete q.dataset.right; q.querySelectorAll('button').forEach(b => b.classList.remove('ok', 'no')); const w = q.querySelector('[data-why]'); if (w) w.hidden = true; }); box.querySelector('.score').hidden = true; return; }
   if (d.newtest !== undefined) { e.preventDefault(); render(); window.scrollTo(0, 0); return; }
   if (d.dir) { store.set('dir', d.dir); document.querySelectorAll('[data-dir]').forEach(b => b.setAttribute('aria-pressed', b.dataset.dir === d.dir)); return; }
   if (d.study) { e.preventDefault(); return startStudy(d.study); }

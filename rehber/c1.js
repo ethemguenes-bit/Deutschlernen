@@ -116,11 +116,7 @@ LESSONS.partizip = [
   { ex: [['die zu erledigenden Aufgaben (= die Aufgaben, die erledigt werden müssen)', 'yapılması gereken görevler'], ['ein nicht zu unterschätzendes Problem', 'küçümsenmemesi gereken bir sorun']] },
   { tip: 'Çözümleme tekniği: Artikeli bul, sonra ismi bul. Aradaki her şey ismi tanımlar. Sondaki sıfat fiili ilgi cümlesinin fiiline çevir: *die von der Regierung geplante Reform* → *die Reform, die von der Regierung geplant wurde*.' },
   { h: 'Mini test' },
-  { quiz: [
-    { q: '"das Kind, das schläft" =', opts: ['das geschlafene Kind', 'das schlafende Kind', 'das zu schlafende Kind', 'das schlafte Kind'], ok: 1 },
-    { q: '"der Brief, der gestern geschrieben wurde" =', opts: ['der gestern schreibende Brief', 'der gestern geschriebene Brief', 'der gestern zu schreibende Brief', 'der geschriebte Brief'], ok: 1 },
-    { q: '"die Fragen, die geklärt werden müssen" =', opts: ['die geklärten Fragen', 'die klärenden Fragen', 'die zu klärenden Fragen', 'die klärten Fragen'], ok: 2 },
-  ] },
+  { quiz: ['SB-01388', 'SB-01389', 'SB-01390'] },
 ];
 
 LESSONS.modalsubj = [

@@ -6,7 +6,7 @@
    &ex|Hikayeden örnek, *vurgulu* kısımlar
    &tx|Türkçe açıklama, *kalın* kısımlar
    &fm|cümle|dizilişi|*vurgulu|parçalar
-   &q|___ boşluklu cümle|*doğru|yanlış|yanlış|Türkçe çeviri  (mini alıştırma, 4 soru) */
+   &q|SB-00000  (mini alıştırma, 4 soru: merkezî soru bankasının kimliği; metin soru-bankasi/kaynak/*.json) */
 window.HIKAYE_RAW = `
 =Ein Tag mit Tom
 !Um sieben Uhr fährt er mit dem {Bus} zur Arbeit.|Zug|Fahrrad
@@ -25,10 +25,10 @@ window.HIKAYE_RAW = `
 &ex|Jeden Morgen *steht* er um sechs Uhr *auf*.
 &tx|*aufstehen*, *fernsehen* gibi fiillerde ön ek cümlede ayrılır: çekimli fiil *2. sıraya*, ön ek cümlenin *en sonuna* gider.
 &fm|Jeden Morgen|*steht|er|um sechs Uhr|*auf
-&q|Am Abend sieht er ___.|*fern|an|aus|Akşam televizyon izliyor.
-&q|Ich ___ um sieben Uhr auf.|*stehe|steht|stehen|Saat yedide kalkıyorum.
-&q|Der Zug fährt um acht Uhr ___.|*ab|an|zu|Tren saat sekizde kalkıyor.
-&q|Wann ___ du morgens auf?|*stehst|steht|stehe|Sabahları ne zaman kalkıyorsun?
+&q|SB-01395
+&q|SB-01396
+&q|SB-01397
+&q|SB-01398
 
 =Im Café
 !Maria möchte einen Tee mit {Zitrone}.|Milch|Zucker
@@ -47,10 +47,10 @@ window.HIKAYE_RAW = `
 &ex|Maria *möchte* einen Tee mit Zitrone.
 &tx|*möchten* (istemek) kibarca bir şey isterken kullanılır; kafede, restoranda, dükkânda çok sık geçer. Arkasından gelen nesne *Akkusativ* olur: einen Tee, ein Stück Kuchen.
 &fm|Maria|*möchte|einen Tee|mit Zitrone
-&q|Was ___ Sie trinken?|*möchten|möchte|möchtest|Ne içmek istersiniz?
-&q|Ich ___ einen Kaffee, bitte.|*möchte|möchten|möchtet|Bir kahve istiyorum, lütfen.
-&q|___ du auch ein Stück Kuchen?|*Möchtest|Möchte|Möchten|Sen de bir dilim pasta ister misin?
-&q|Wir ___ bitte bezahlen.|*möchten|möchtest|möchte|Ödemek istiyoruz, lütfen.
+&q|SB-01399
+&q|SB-01400
+&q|SB-01401
+&q|SB-01402
 
 =Meine neue Wohnung
 !Das Wohnzimmer ist groß und {hell}.|dunkel|alt
@@ -69,10 +69,10 @@ window.HIKAYE_RAW = `
 &ex|Leider *gibt es keinen* Balkon.
 &tx|*es gibt* bir şeyin var olduğunu söyler (… var). Arkasından *Akkusativ* gelir. Olumsuzu *kein* ile yapılır: der Balkon → keinen Balkon, die Küche → keine Küche, das Bad → kein Bad.
 &fm|Leider|*gibt|es|*keinen|Balkon
-&q|In der Wohnung gibt es ___ Bad.|*ein|einen|eine|Dairede bir banyo var.
-&q|Es gibt ___ Aufzug.|*keinen|kein|keine|Asansör yok.
-&q|Gibt es hier ___ Supermarkt?|*einen|ein|eine|Burada bir süpermarket var mı?
-&q|Leider gibt es ___ Küche.|*keine|keinen|kein|Maalesef mutfak yok.
+&q|SB-01403
+&q|SB-01404
+&q|SB-00219
+&q|SB-01405
 
 =Einkaufen am Samstag
 !Er braucht Äpfel, Tomaten, Kartoffeln und {Eier}.|Milch|Käse
@@ -91,10 +91,10 @@ window.HIKAYE_RAW = `
 &ex|Oh nein, er *hat* die Eier *vergessen*!
 &tx|Geçmişte olanı konuşurken çoğunlukla *Perfekt* kullanılır: *haben* (veya sein) çekimlenip 2. sıraya gelir, *Partizip II* cümlenin sonuna gider.
 &fm|Er|*hat|die Eier|*vergessen
-&q|Ich ___ ein Kilo Äpfel gekauft.|*habe|hat|bin|Bir kilo elma aldım.
-&q|Er hat sechs Brötchen ___.|*gekauft|kaufen|kauft|Altı küçük ekmek aldı.
-&q|___ du die Liste vergessen?|*Hast|Hat|Bist|Listeyi unuttun mu?
-&q|Wir haben auf dem Markt Tomaten ___.|*gekauft|gekaufen|kaufte|Pazardan domates aldık.
+&q|SB-01406
+&q|SB-01407
+&q|SB-01408
+&q|SB-01409
 
 =Der Hund von Frau Weber
 !Bruno ist groß und {braun}.|schwarz|klein
@@ -113,10 +113,10 @@ window.HIKAYE_RAW = `
 &ex|Sie *kann* nicht spazieren *gehen*.
 &tx|*können* (-ebilmek) gibi modal fiiller çekimlenip *2. sıraya* gelir; asıl fiil *mastar* hâlinde cümlenin sonuna gider. ich/er/sie kann · du kannst · wir/Sie können.
 &fm|Sie|*kann|nicht|spazieren|*gehen
-&q|Ich ___ heute nicht kommen.|*kann|kannst|können|Bugün gelemiyorum.
-&q|___ du mir helfen?|*Kannst|Kann|Können|Bana yardım edebilir misin?
-&q|Bruno kann sehr schnell ___.|*laufen|läuft|gelaufen|Bruno çok hızlı koşabiliyor.
-&q|Wir ___ zusammen Tee trinken.|*können|kann|kannst|Birlikte çay içebiliriz.
+&q|SB-01410
+&q|SB-01271
+&q|SB-01411
+&q|SB-01412
 
 =Der verpasste Zug
 !Leider hatte die U-Bahn zehn Minuten {Verspätung}.|Fahrkarte|Feierabend
@@ -135,10 +135,10 @@ window.HIKAYE_RAW = `
 &ex|*Als* Jonas am Bahnhof *ankam*, war es schon 17:35 Uhr.
 &tx|Geçmişte *bir kez* olan bir anı anlatırken *als* (-dığında) kullanılır. Çekimli fiil yan cümlenin *sonuna* gider. Tekrar eden olaylar ve şimdiki zaman için *wenn* kullanılır.
 &fm|*Als|Jonas|am Bahnhof|*ankam|,|*war|es schon 17:35 Uhr
-&q|___ ich ein Kind war, wohnten wir in Izmir.|*Als|Wenn|Wann|Çocukken İzmir'de oturuyorduk.
-&q|___ ich nach Hause komme, koche ich immer Tee.|*Wenn|Als|Wann|Eve geldiğimde hep çay demlerim.
-&q|Als Jonas anrief, ___ seine Mutter sehr froh.|*war|ist|sein|Jonas aradığında annesi çok sevindi.
-&q|Als der Zug ___, war Jonas glücklich.|*kam|kommt|gekommen|Tren geldiğinde Jonas mutluydu.
+&q|SB-01413
+&q|SB-01414
+&q|SB-01415
+&q|SB-01416
 
 =Beim Arzt
 !Sie hat einen {Termin} für zehn Uhr bekommen.|Brief|Platz
@@ -157,10 +157,10 @@ window.HIKAYE_RAW = `
 &ex|Die Ärztin hat gesagt, *dass* sie eine Grippe *hat*.
 &tx|*dass* (-dığını, ki) ile kurulan yan cümlede çekimli fiil *en sona* gider. Çoğunlukla sagen, denken, glauben, wissen gibi fiillerden sonra gelir. dass'tan önce virgül konur.
 &fm|Die Ärztin hat gesagt|,|*dass|sie|eine Grippe|*hat
-&q|Ich glaube, dass sie krank ___.|*ist|sind|bist|Bence o hasta.
-&q|Er sagt, ___ er Fieber hat.|*dass|das|was|Ateşi olduğunu söylüyor.
-&q|Ich weiß, dass du morgen einen Termin ___.|*hast|hat|habt|Yarın randevun olduğunu biliyorum.
-&q|Die Ärztin sagt, dass Selin im Bett ___ soll.|*bleiben|bleibt|geblieben|Doktor, Selin'in yatakta kalması gerektiğini söylüyor.
+&q|SB-01417
+&q|SB-01418
+&q|SB-01419
+&q|SB-01420
 
 =Ein Wochenende in Hamburg
 !Ihr Hotel war klein, aber sehr {zentral}.|teuer|laut
@@ -179,10 +179,10 @@ window.HIKAYE_RAW = `
 &ex|Sie sind mit dem Bus gefahren, *weil* das billiger als der Zug *war*.
 &tx|*weil* (çünkü) bir yan cümle başlatır: çekimli fiil *sona* gider. *deshalb* (bu yüzden) ise ilk sıraya gelir ve hemen ardından *çekimli fiil* gelir: Deshalb haben sie ein Museum besucht.
 &fm|Sie sind mit dem Bus gefahren|,|*weil|das|billiger als der Zug|*war
-&q|Wir bleiben zu Hause, weil es ___.|*regnet|regnen|geregnet|Yağmur yağdığı için evde kalıyoruz.
-&q|Es regnet. ___ gehen wir ins Museum.|*Deshalb|Weil|Aber|Yağmur yağıyor. Bu yüzden müzeye gidiyoruz.
-&q|Ich fahre mit dem Bus, weil das billiger ___.|*ist|sind|bin|Otobüsle gidiyorum, çünkü daha ucuz.
-&q|Das Wetter war schön. Deshalb ___ wir eine Hafenrundfahrt gemacht.|*haben|hat|sind|Hava güzeldi. Bu yüzden liman turu yaptık.
+&q|SB-01421
+&q|SB-01422
+&q|SB-01423
+&q|SB-01424
 
 =Die Geburtstagsparty
 !Sie hat heimlich alle {Freunde} eingeladen.|Kollegen|Nachbarn
@@ -201,10 +201,10 @@ window.HIKAYE_RAW = `
 &ex|Sie gibt ihm eine lange Liste, *damit* er lange unterwegs *ist*.
 &tx|*damit* (-sın diye, -mesi için) bir amacı anlatır. Yan cümlede çekimli fiil *sona* gider. İki cümlenin öznesi aynıysa genelde *um … zu* kullanılır.
 &fm|Sie gibt ihm eine lange Liste|,|*damit|er|lange unterwegs|*ist
-&q|Ich spreche langsam, damit du mich ___.|*verstehst|versteht|verstehen|Beni anlayasın diye yavaş konuşuyorum.
-&q|Sie ist ganz leise, ___ Murat nichts hört.|*damit|denn|deshalb|Murat bir şey duymasın diye çok sessiz.
-&q|Ayşe ruft die Gäste an, damit sie pünktlich ___.|*kommen|kommt|kommst|Ayşe, misafirler zamanında gelsin diye onları arıyor.
-&q|Wir kaufen einen Kuchen, damit alle etwas essen ___.|*können|kann|kannst|Herkes bir şey yiyebilsin diye pasta alıyoruz.
+&q|SB-01425
+&q|SB-01426
+&q|SB-01427
+&q|SB-01428
 
 =Der erste Arbeitstag
 !Am {Empfang} hat ihn seine neue Chefin, Frau Schmidt, begrüßt.|Bahnhof|Telefon
@@ -223,10 +223,10 @@ window.HIKAYE_RAW = `
 &ex|In der Mittagspause *sind* sie zusammen in die Kantine *gegangen*.
 &tx|Perfekt çoğu fiilde *haben* ile kurulur. Bir yerden bir yere *hareket* (gehen, fahren, kommen) veya *durum değişikliği* (einschlafen, aufstehen) bildiren fiiller *sein* ile kurulur.
 &fm|In der Mittagspause|*sind|sie|in die Kantine|*gegangen
-&q|Daniel ___ viele Notizen gemacht.|*hat|ist|haben|Daniel çok not aldı.
-&q|Zu Hause ___ er sofort eingeschlafen.|*ist|hat|sind|Evde hemen uyuyakaldı.
-&q|Wir ___ mit dem Bus zur Arbeit gefahren.|*sind|haben|ist|İşe otobüsle gittik.
-&q|Herr Lang ___ ihm den Computer erklärt.|*hat|ist|sind|Bay Lang ona bilgisayarı anlattı.
+&q|SB-01429
+&q|SB-01430
+&q|SB-01431
+&q|SB-01432
 
 =Die Bewerbung
 !Allmählich verlor sie die {Hoffnung}.|Arbeit|Geduld
@@ -245,10 +245,10 @@ window.HIKAYE_RAW = `
 &ex|Eines Tages *entdeckte* sie im Internet eine Anzeige.
 &tx|Hikaye, haber ve yazılarda geçmiş zaman için genelde *Präteritum* kullanılır. Düzenli fiillerde köke *-te* eklenir (suchen → suchte). Düzensiz fiillerde kök değişir (schreiben → schrieb, nehmen → nahm).
 &fm|Eines Tages|*entdeckte|sie|im Internet|eine Anzeige
-&q|Leyla ___ fast ein halbes Jahr lang eine Stelle. (suchen)|*suchte|suchtet|gesucht|Leyla neredeyse yarım yıl iş aradı.
-&q|Sie ___ über zwanzig Bewerbungen. (schreiben)|*schrieb|schreibte|geschrieben|Yirmiden fazla başvuru yazdı.
-&q|Eine Woche später ___ ihr Handy. (klingeln)|*klingelte|klang|geklingelt|Bir hafta sonra telefonu çaldı.
-&q|Leyla ___ das Angebot sofort an. (nehmen)|*nahm|nehmte|genommen|Leyla teklifi hemen kabul etti.
+&q|SB-01433
+&q|SB-01434
+&q|SB-01435
+&q|SB-01436
 
 =Ärger mit dem Vermieter
 !Im Januar, mitten im kältesten Monat des Jahres, fiel in Peters Wohnung die {Heizung} aus.|Dusche|Lampe
@@ -267,10 +267,10 @@ window.HIKAYE_RAW = `
 &ex|Er bat ihn, so schnell wie möglich einen Handwerker *zu schicken*.
 &tx|*bitten, versuchen, vergessen, das Recht haben* gibi ifadelerden sonra mastar *zu* ile gelir ve cümlenin sonuna gider. Ayrılabilen fiillerde zu araya girer: einladen → *einzuladen*.
 &fm|Er bat ihn|,|einen Handwerker|*zu|*schicken
-&q|Peter versuchte, den Vermieter ___.|*zu erreichen|erreichen|erreicht|Peter ev sahibine ulaşmaya çalıştı.
-&q|Er hat vergessen, die Miete ___.|*zu bezahlen|bezahlen|bezahlt|Kirayı ödemeyi unuttu.
-&q|Er hat sich vorgenommen, die Nachbarin ___.|*einzuladen|zu einladen|eingeladen|Komşusunu davet etmeye karar verdi.
-&q|Ich habe heute keine Zeit, ___.|*zu kochen|kochen|gekocht|Bugün yemek yapmaya vaktim yok.
+&q|SB-01437
+&q|SB-01438
+&q|SB-01439
+&q|SB-01440
 
 =Eine Woche ohne Handy
 !Ohne {Navigation} verlief sie sich in einem Stadtteil, den sie nicht kannte.|Freunde|Geld
@@ -289,10 +289,10 @@ window.HIKAYE_RAW = `
 &ex|Immer wieder griff sie in ihre Tasche, *obwohl* das Handy zu Hause in der Schublade *lag*.
 &tx|*obwohl* (-e rağmen, -diği hâlde) beklenenin tersi bir durumu anlatır. Yan cümlede çekimli fiil *sona* gider. Aynı anlamı ana cümlede *trotzdem* (yine de) ile de verebilirsin.
 &fm|Sie griff in ihre Tasche|,|*obwohl|das Handy|zu Hause|*lag
-&q|Sarah war müde, ___ sie früh ins Bett gegangen war.|*obwohl|weil|damit|Sarah erken yatmasına rağmen yorgundu.
-&q|Obwohl es schwierig ___, hielt sie durch.|*war|waren|gewesen|Zor olmasına rağmen dayandı.
-&q|Es regnete. ___ ging sie zu Fuß.|*Trotzdem|Obwohl|Weil|Yağmur yağıyordu. Yine de yürüyerek gitti.
-&q|Obwohl sie kein Handy hatte, ___ sie den Weg.|*fand|finden|gefunden|Telefonu olmadığı hâlde yolu buldu.
+&q|SB-01441
+&q|SB-01442
+&q|SB-01443
+&q|SB-01444
 
 =Das gestohlene Fahrrad
 !Nur das aufgeschnittene {Schloss} lag noch auf dem Boden.|Rad|Licht
@@ -311,10 +311,10 @@ window.HIKAYE_RAW = `
 &ex|Als der Mann erschien, *wurde* er *festgenommen*.
 &tx|*Passiv*'de işi yapan değil, yapılan iş önemlidir. *werden* çekimlenir, *Partizip II* sona gider. Geçmişte: *wurde/wurden* + Partizip II.
 &fm|Als der Mann erschien|,|*wurde|er|*festgenommen
-&q|Das Fahrrad ___ gestern gestohlen.|*wurde|wurden|würde|Bisiklet dün çalındı.
-&q|Seine Daten wurden ___.|*aufgenommen|aufnehmen|aufnahm|Bilgileri kaydedildi.
-&q|Gestohlene Fahrräder ___ nur selten gefunden.|*werden|wird|werdet|Çalınan bisikletler nadiren bulunur.
-&q|Der Dieb wurde von der Polizei ___.|*festgenommen|festnehmen|festnahm|Hırsız polis tarafından gözaltına alındı.
+&q|SB-01445
+&q|SB-01446
+&q|SB-01447
+&q|SB-01448
 
 =Zwei Städte, ein Zuhause
 !Die Menschen wirkten {distanziert}, das Wetter war grau, und das Essen schmeckte ihm nicht besonders.|freundlich|laut
@@ -333,8 +333,8 @@ window.HIKAYE_RAW = `
 &ex|„Ich habe *nicht* eine Heimat verloren, *sondern* eine zweite gewonnen.“
 &tx|*sondern* (aksine, bilakis) olumsuz bir ifadeden sonra doğru bilgiyi verir: *nicht/kein …, sondern …* *aber* ise iki bilgiyi karşılaştırır (ama).
 &fm|Ich habe|*nicht|eine Heimat verloren|,|*sondern|eine zweite gewonnen
-&q|Emre kommt nicht aus Ankara, ___ aus Izmir.|*sondern|aber|oder|Emre Ankaralı değil, İzmirli.
-&q|Das Wetter war grau, ___ die Wälder waren schön.|*aber|sondern|dass|Hava griydi ama ormanlar güzeldi.
-&q|Er trinkt keinen Tee, ___ Kaffee.|*sondern|aber|und|Çay değil, kahve içiyor.
-&q|Emre ist nicht traurig, ___ glücklich.|*sondern|aber|denn|Emre üzgün değil, aksine mutlu.
+&q|SB-01449
+&q|SB-01450
+&q|SB-01451
+&q|SB-01452
 `;

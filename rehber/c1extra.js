@@ -227,12 +227,7 @@ LESSONS.passers = [
   ] } },
   { tip: '**sein + zu** bağlama göre iki anlam taşır: *Die Rechnung ist sofort zu bezahlen* (ödenmeli = **müssen**) ↔ *Das ist leicht zu verstehen* (anlaşılabilir = **können**).' },
   { h: 'Mini test' },
-  { quiz: [
-    { q: 'Das Gerät kann nicht repariert werden. → Das Gerät ist ___.', opts: ['reparierbar', 'irreparabel', 'zu reparieren', 'repariert'], ok: 1 },
-    { q: 'Man kann die Folgen kaum abschätzen. → Die Folgen ___ kaum abschätzen.', opts: ['sind', 'lassen sich', 'werden', 'haben'], ok: 1 },
-    { q: 'Der Antrag muss schriftlich gestellt werden. → Der Antrag ist schriftlich ___.', opts: ['stellen', 'zu stellen', 'gestellt', 'stellbar'], ok: 1 },
-    { q: 'Man kann das Wasser trinken. → Das Wasser ist ___.', opts: ['trinkbar', 'trinklich', 'zu trinken werden', 'getrunken'], ok: 0 },
-  ] },
+  { quiz: ['SB-01391', 'SB-01392', 'SB-01393', 'SB-01394'] },
 ];
 
 window.C1_GRAFIK = `#1. Einleitung|Giriş
