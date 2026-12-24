@@ -560,6 +560,7 @@ function renderHome(lvl) {
   const L = LEVELS.find(l => l.id === lvl) || LEVELS[0];
   const secs = SECTIONS.filter(s => s.lvl === L.id);
   return `<header class="head"><div class="wrap">
+      <button class="hbtn" data-back aria-label="Geri" title="Geri">${I.back}</button>
       <div class="brand"><h1><span class="flag" aria-hidden="true"><i style="background:#1a1a1a"></i><i style="background:#dd0000"></i><i style="background:#ffce00"></i></span>Wegweiser</h1><p>Almanca rehber · A1 – C1</p></div>
       <a class="hbtn" href="index.html" aria-label="Satzheft ana sayfa" title="Ana sayfa">${I.home}</a>
       <a class="hbtn" href="#/suche" aria-label="Ara">${I.search}</a>
@@ -939,7 +940,7 @@ function renderVerb(spec) {
     <p class="muted small" style="margin:-6px 2px 0">${esc(TENSE_TR[tense] || '')}</p>
     <section class="card"><table class="ctab">${rows.map((f, i) => { const line = tense === 'Imperativ' ? f : `${pron[i].split('/')[0]} ${f}`; return `<tr><td class="p">${esc(pron[i])}</td><td class="f" lang="de">${esc(f)}</td><td class="a">${sayBtn(line)}</td></tr>`; }).join('')}</table></section>
     ${c.both ? `<div class="note"><b>sein / haben anlama göre değişir:</b>${c.auxEx ? `<ul class="auxex">${c.auxEx.map(x => `<li lang="de">${esc(x)}</li>`).join('')}</ul>` : ' Yer değiştirme anlamında <i>sein</i>, nesneyle kullanıldığında <i>haben</i>.'}<span class="muted small">Tablo ${c.aux === 's' ? 'sein' : 'haben'} ile gösteriliyor.</span></div>` : ''}
-    <a class="muted small" style="align-self:center;padding:8px" href="https://github.com/ethemguenes-bit/Deutschlernen/issues/new?title=${encodeURIComponent('[fiil] ' + v.spec)}&body=${encodeURIComponent(`İçerik türü: fiil\nKimlik: ${v.spec}\nZaman: ${tense}\nSürüm: v85\n\nSorun nedir?\n\nDoğrusu ne olmalı?\n`)}" target="_blank" rel="noopener">⚑ Hata bildir</a>
+    <a class="muted small" style="align-self:center;padding:8px" href="https://github.com/ethemguenes-bit/Deutschlernen/issues/new?title=${encodeURIComponent('[fiil] ' + v.spec)}&body=${encodeURIComponent(`İçerik türü: fiil\nKimlik: ${v.spec}\nZaman: ${tense}\nSürüm: v86\n\nSorun nedir?\n\nDoğrusu ne olmalı?\n`)}" target="_blank" rel="noopener">⚑ Hata bildir</a>
   </main>`;
 }
 
@@ -1043,7 +1044,7 @@ function renderKarten() {
   const all = Object.entries(CARDS), now = Date.now();
   const due = all.filter(([, c]) => (c.due || 0) <= now).length, learned = all.filter(([, c]) => (c.box || 0) >= 3).length;
   const dir = store.get('dir', 'de');
-  return `<header class="head"><div class="wrap"><div class="brand"><h1><span class="flag" aria-hidden="true"><i style="background:#1a1a1a"></i><i style="background:#dd0000"></i><i style="background:#ffce00"></i></span>Wegweiser</h1><p>Kartlar ve tekrar</p></div><a class="hbtn" href="index.html" aria-label="Satzheft ana sayfa" title="Ana sayfa">${I.home}</a><a class="hbtn" href="#/suche" aria-label="Ara">${I.search}</a></div></header>
+  return `<header class="head"><div class="wrap"><button class="hbtn" data-back aria-label="Geri" title="Geri">${I.back}</button><div class="brand"><h1><span class="flag" aria-hidden="true"><i style="background:#1a1a1a"></i><i style="background:#dd0000"></i><i style="background:#ffce00"></i></span>Wegweiser</h1><p>Kartlar ve tekrar</p></div><a class="hbtn" href="index.html" aria-label="Satzheft ana sayfa" title="Ana sayfa">${I.home}</a><a class="hbtn" href="#/suche" aria-label="Ara">${I.search}</a></div></header>
   ${levelSeg('karten')}
   <main class="wrap stack">
     <div class="stats"><div class="stat"><b>${all.length}</b><span>kartım</span></div><div class="stat"><b>${due}</b><span>tekrar zamanı</span></div><div class="stat"><b>${learned}</b><span>öğrenildi</span></div></div>
@@ -1225,7 +1226,7 @@ function parentOf(r) {
   if (r.v === 'study') return '#/karten';
   return '#/';
 }
-function goBack() { if (navStack.length > 1) go(navStack[navStack.length - 2], true); else location.replace('index.html'); }
+function goBack() { if (navStack.length > 1) go(navStack[navStack.length - 2], true); else { try { sessionStorage.setItem('satzheft.back', '1'); } catch (e) {} location.replace('index.html'); } }
 
 document.addEventListener('click', e => {
   const t = e.target.closest('button, a, [data-reveal], [data-flip]'); if (!t) return;
