@@ -238,6 +238,15 @@ nav.tabs .inner{display:grid;grid-template-columns:repeat(4,1fr)}
 .hk-src,.hk-mn,.hk-spk{display:flex;flex-direction:column;gap:6px;font-size:13.5px;overflow-wrap:anywhere}.hk-src h4,.hk-mn h4,.hk-spk h4{margin:0;font-size:14px}.hk-src p,.hk-mn p,.hk-spk p{margin:0}
 .hk-spi{border-top:1px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:5px;align-items:flex-start}.hk-spx{font-family:var(--f-sent);font-size:16px;background:var(--green-bg);border-radius:10px;padding:8px 10px}
 .lvnote{margin:0 0 -4px}
+.gk-seg{grid-template-columns:repeat(6,1fr)}.gk-seg button{padding-left:2px;padding-right:2px}
+.gk-id{font-family:var(--f-ui,inherit);font-size:11px;font-weight:700;color:var(--ink-soft);margin-right:4px;letter-spacing:.02em}
+.gk-pl button .de,.gk-pl button .tr{opacity:.55}.chip.gk-soon{border-style:dashed}
+.gk-ex{display:flex;flex-direction:column;gap:4px;align-items:flex-start}.gk-ex .de{margin:0;font-family:var(--f-sent);font-size:18px}.gk-ex .tr{margin:0;color:var(--ink-soft);font-size:14px}
+.gk-sec{display:flex;flex-direction:column;gap:8px}.gk-sec h4{margin:0;font-size:14px}.gk-sec p{margin:0;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+.gk-soonbox{border-style:dashed}
+.gk-pres{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.gk-pre{border:1px solid var(--line);background:var(--sheet);border-radius:999px;padding:5px 11px;font-size:13px;color:var(--ink);text-align:left;max-width:100%;overflow-wrap:anywhere}
+.gk-pre small{font-weight:700;color:var(--ink-soft)}.gk-pre.ok{background:var(--green-bg);border-color:transparent}
 .hk-fin{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}.hk-fin p{margin:0}.hk-big{font-size:40px;line-height:1.1}
 .hk-row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .hk-wl{display:flex;flex-direction:column;gap:7px}
@@ -1103,6 +1112,7 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="onek.js"></script>
 <script src="hikaye.js"></script>
 <script src="hikayepilot.js"></script>
+<script src="gramerkatalog.js"></script>
 <script src="tekrar.js"></script>
 <script src="besser.js"></script>
 <script src="kelimeek.js"></script>
@@ -5289,7 +5299,7 @@ const LESSONS = [
     'Cinsiyet çoğu zaman mantıkla bulunmaz: das Mädchen (kız) nötrdür. Ekler (-ung, -chen gibi) en güvenilir ipucudur.',
     '"kein" = "ein"in olumsuzu: Ich habe ein Auto → Ich habe kein Auto.'],
   quiz: [{ q: '___ Zeitung liegt auf dem Tisch.', o: ['Der', 'Die', 'Das'], a: 1 }, { q: '___ Brötchen ist frisch.', o: ['Der', 'Die', 'Das'], a: 2 },
-    { q: 'Ich habe ___ Hund. (bir köpeğim var, der Hund)', o: ['eine', 'ein', 'einen'], a: 2 }, { q: 'Çoğul isimlerin belirli artikeli hangisidir?', o: ['der', 'die', 'das'], a: 1 }],
+    { q: 'Ich habe ___ Hund. (bir köpeğim var, der Hund)', o: ['eine', 'ein', 'einen'], a: 2 }, { q: 'Çoğul isimlerin Nominativ’deki belirli artikeli hangisidir?', o: ['der', 'die', 'das'], a: 1 }],
   link: /\b(der|die|das|ein|eine|kein|keine)\s+\p{Lu}/u },
 { id: 'a1-satzbau', level: 'A1', title: 'Satzbau: Fiil 2. sırada', sub: 'Cümle düzeni ve soru cümleleri',
   rule: 'Ana cümlede çekimli fiil her zaman 2. sıradadır. Evet/hayır sorularında fiil 1. sıraya geçer.',
@@ -5328,13 +5338,13 @@ const LESSONS = [
   rule: 'Modal fiil 2. sırada çekilir, asıl fiil cümlenin SONUNA mastar olarak gider.',
   info: [
     { t: 'slots', rows: [['Örnek', [['Ich', 's'], ['kann', 'v'], ['heute nicht', 'o'], ['kommen.', 'v2']]], ['Soru', [['Musst', 'v'], ['du', 's'], ['morgen', 'o'], ['arbeiten?', 'v2']]]] },
-    { t: 'table', head: ['', 'können', 'müssen', 'wollen', 'möchten'], rows: [['ich', 'kann', 'muss', 'will', 'möchte'], ['du', 'kannst', 'musst', 'willst', 'möchtest'], ['er / sie', 'kann', 'muss', 'will', 'möchte'], ['wir / sie / Sie', 'können', 'müssen', 'wollen', 'möchten']] },
+    { t: 'table', head: ['', 'können', 'müssen', 'wollen', 'möchte (mögen)'], rows: [['ich', 'kann', 'muss', 'will', 'möchte'], ['du', 'kannst', 'musst', 'willst', 'möchtest'], ['er / sie', 'kann', 'muss', 'will', 'möchte'], ['wir / sie / Sie', 'können', 'müssen', 'wollen', 'möchten']] },
     { t: 'pairs', rows: [['können', '-ebilmek'], ['müssen', 'zorunda olmak'], ['wollen / möchten', 'istemek / istemek (kibar)'], ['dürfen', 'izni olmak'], ['sollen', '-meli (başkası istiyor)']] }
   ],
   ex: [['Ich kann gut schwimmen.', 'İyi yüzebilirim.'], ['Du musst mehr schlafen.', 'Daha çok uyumalısın.'], ['Wir wollen nach Spanien fahren.', 'İspanya\'ya gitmek istiyoruz.'], ['Hier darf man nicht parken.', 'Buraya park edilmez.'], ['Ich möchte einen Tee.', 'Bir çay istiyorum.']],
   tips: ['Asıl fiilin sona gitmesi Türkçeye benzer: "Bugün gel-emem" → Ich kann heute nicht kommen.',
     'ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann (er kannt değil!).',
-    '"möchten" kibar istek içindir, alışverişte ve restoranda en çok bu kullanılır.',
+    '"möchte" kibar istek içindir, alışverişte ve restoranda en çok bu kullanılır. Aslında mögen fiilinin Konjunktiv II biçimidir; geçmiş için wollen kullanılır: Ich wollte ins Kino gehen (möchtete diye bir biçim yoktur).',
     '"müssen nicht" = gerek yok (yasak değil!). Yasak için "nicht dürfen" kullanılır.'],
   quiz: [{ q: 'Ich ___ heute lange arbeiten.', o: ['muss', 'musst', 'müssen'], a: 0 }, { q: 'Hangisi doğru?', o: ['Er kann sprechen gut Deutsch.', 'Er kann gut Deutsch sprechen.', 'Er kannt gut Deutsch sprechen.'], a: 1 },
     { q: '"Burada sigara içmek yasak" için hangi fiil?', o: ['nicht müssen', 'nicht dürfen', 'nicht möchten'], a: 1 }, { q: '___ du mir helfen?', o: ['Kann', 'Kannst', 'Können'], a: 1 }],
@@ -5376,6 +5386,7 @@ const LESSONS = [
   ],
   ex: [['Ich habe gestern lange gearbeitet.', 'Dün uzun süre çalıştım.'], ['Hast du schon gegessen?', 'Yemek yedin mi?'], ['Wir sind ins Kino gegangen.', 'Sinemaya gittik.'], ['Sie ist um 7 Uhr aufgestanden.', 'Saat 7\'de kalktı.'], ['Ich habe die Rechnung bezahlt.', 'Faturayı ödedim.']],
   tips: ['"sein" ile kurulanlar: bir yerden bir yere hareket (gehen, fahren, fliegen, kommen) ve durum değişimi (aufstehen, einschlafen, sterben). Ayrıca sein, bleiben ve passieren.',
+    'Yardımcı fiil anlama göre değişebilir: Wir sind ausgezogen (taşındık, hareket) ama Ich habe die Jacke ausgezogen (ceketi çıkardım, nesne var). Ich bin nach Köln gefahren / Ich habe das Auto gefahren.',
     'Geri kalan fiillerin büyük çoğunluğu "haben" ile kurulur.',
     'be-, ver-, er-, ent- ile başlayan ve -ieren ile biten fiiller "ge-" almaz: bezahlt, vergessen, studiert.',
     'Ayrılabilen fiillerde "ge" ortaya girer: einkaufen → eingekauft, anrufen → angerufen.'],
@@ -5502,12 +5513,12 @@ const LESSONS = [
     { t: 'slots', rows: [['Präsens', [['Das Büro', 's'], ['wird', 'v'], ['jeden Abend', 'o'], ['geputzt.', 'v2']]], ['Präteritum', [['Das Haus', 's'], ['wurde', 'v'], ['1900', 'o'], ['gebaut.', 'v2']]], ['Modal', [['Das Formular', 's'], ['muss', 'v'], ['heute', 'o'], ['ausgefüllt werden.', 'v2']]]] },
     { t: 'pairs', rows: [['Aktiv: Der Mechaniker repariert das Auto.', 'Tamirci arabayı tamir ediyor.'], ['Passiv: Das Auto wird (vom Mechaniker) repariert.', 'Araba (tamirci tarafından) tamir ediliyor.']] }
   ],
-  ex: [['Hier wird Deutsch gesprochen.', 'Burada Almanca konuşulur.'], ['Die Fenster werden morgen geputzt.', 'Pencereler yarın temizlenecek.'], ['Das Paket wurde gestern geliefert.', 'Paket dün teslim edildi.'], ['Der Termin wurde abgesagt.', 'Randevu iptal edildi.'], ['Hier darf nicht geraucht werden.', 'Burada sigara içilmemeli.']],
+  ex: [['Hier wird Deutsch gesprochen.', 'Burada Almanca konuşulur.'], ['Die Fenster werden morgen geputzt.', 'Pencereler yarın temizlenecek.'], ['Das Paket wurde gestern geliefert.', 'Paket dün teslim edildi.'], ['Der Termin wurde abgesagt.', 'Randevu iptal edildi.'], ['Hier darf nicht geraucht werden.', 'Burada sigara içilmesine izin verilmiyor.']],
   tips: ['Türkçedeki "-il / -in" edilgen ekine karşılık gelir: yapılır = wird gemacht, yapıldı = wurde gemacht.',
     '"werden" burada "olmak" değil, edilgen yardımcı fiilidir. Partizip II ile birlikte görünce Passiv olduğunu anla.',
     'Resmî yazılarda, kullanım kılavuzlarında ve haberlerde çok sık geçer.',
     'İşi yapanı söylemek gerekirse "von + Dativ": von der Polizei, vom Arzt.'],
-  quiz: [{ q: 'Das Auto ___ repariert. (Präsens)', o: ['wird', 'wurde', 'ist'], a: 0 }, { q: 'Das Haus wurde 1950 ___.', o: ['bauen', 'gebaut', 'baute'], a: 1 },
+  quiz: [{ q: 'Das Auto ___ gerade repariert. (Präsens, şu an süren işlem)', o: ['wird', 'wurde', 'werden'], a: 0 }, { q: 'Das Haus wurde 1950 ___.', o: ['bauen', 'gebaut', 'baute'], a: 1 },
     { q: '"Mektup yazıldı" hangisi?', o: ['Der Brief schrieb.', 'Der Brief wurde geschrieben.', 'Der Brief wird schreiben.'], a: 1 }, { q: 'Die Rechnung muss bezahlt ___.', o: ['werden', 'wird', 'worden'], a: 0 }],
   link: /\b(wird|werden|wurde|wurden)\b.*\b(ge\p{Ll}+(t|en)|\p{Ll}+ge\p{Ll}+(t|en)|\p{Ll}+iert|bezahlt|verschoben|übersetzt|abgesagt)\b/u },
 { id: 'b1-konjunktiv2', level: 'B1', title: 'Konjunktiv II', sub: 'Dilek, varsayım ve kibar rica',
@@ -5520,9 +5531,10 @@ const LESSONS = [
   tips: ['Türkçedeki "-se / -sa" ve "-irdi" yapısına karşılık gelir: olsa = wäre, olurdu = würde … sein.',
     'İki hâlde de "wenn"li yan cümlede fiil sona gider: Wenn ich Zeit hätte, …',
     '"sollte" tavsiye için çok kullanışlıdır: Du solltest zum Arzt gehen.',
-    'Geçmişte gerçekleşmemiş olaylar için: hätte/wäre + Partizip II → Wenn du früher gekommen wärst, hättest du ihn gesehen.'],
-  quiz: [{ q: 'Wenn ich Zeit ___, würde ich kommen.', o: ['habe', 'hätte', 'hatte'], a: 1 }, { q: '___ Sie mir bitte helfen? (kibar)', o: ['Können', 'Könnten', 'Konnten'], a: 1 },
-    { q: 'An deiner Stelle ___ ich zum Arzt gehen.', o: ['würde', 'werde', 'wurde'], a: 0 }, { q: 'Keşke burada olsaydın: Wenn du doch hier ___!', o: ['bist', 'wärst', 'warst'], a: 1 }],
+    'Geçmişte gerçekleşmemiş olaylar için: hätte/wäre + Partizip II → Wenn du früher gekommen wärst, hättest du ihn gesehen.',
+    'Konjunktiv II yalnız würde + mastar değildir. Sık fiillerde tek kelimelik biçim kullanılır: es gäbe, ich wüsste, er käme, sie bräuchte.'],
+  quiz: [{ q: 'Wenn ich Zeit ___, würde ich kommen.', o: ['habe', 'hätte', 'hatte'], a: 1 }, { q: '___ Sie mir bitte helfen? (Konjunktiv II ile kibar rica)', o: ['Können', 'Könnten', 'Konnten'], a: 1 },
+    { q: 'An deiner Stelle ___ ich zum Arzt gehen.', o: ['würde', 'werde', 'wurde'], a: 0 }, { q: 'Keşke burada olsan: Wenn du doch hier ___!', o: ['bist', 'wärst', 'warst'], a: 1 }],
   link: /\b(würde|würdest|würden|hätte|hättest|hätten|wäre|wärst|wären|könnte|könntest|könnten|sollte|solltest|sollten)\b/u },
 { id: 'b1-relativsatz', level: 'B1', title: 'Relativsätze', sub: 'İlgi cümleleri (der, die, das)',
   rule: 'Bir ismi açıklayan yan cümle. İlgi zamiri ismin cinsiyetini alır, hâli ise yan cümledeki görevine göre değişir. Fiil sona gider.',
@@ -5633,7 +5645,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v88';
+const APP_VER = 'v89';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -5654,16 +5666,62 @@ function startPractice(ids, label) {
   sess = { mode: 'weak', label, done: 0, ok: 0, lastId: null, cur: null, revealed: false, typed: '', start: Date.now(), weakQueue: ids.slice() };
   sess.cur = pickNext(); render(); $('#main').scrollTop = 0;
 }
+/* ---------- Gramer müfredatı (gramerkatalog.js; kaynak gramer-katalog/) ----------
+   Konu kimlikleri kalıcıdır (A1-01 … C2-14). Durum: draft = kısa ders veya Wegweiser anlatımı var, planned = hazırlanıyor.
+   Eski ders kimlikleri ve S.lessons ilerlemesi değişmez; konu, bağlı kısa ders tamamlanınca tamam sayılır. */
+const GK = window.GRAMER_KATALOG || { topics: [], rehber: {} };
+const GK_LV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const GK_BY = Object.fromEntries(GK.topics.map(t => [t.id, t]));
+const GK_OF_LESSON = {}; GK.topics.forEach(t => t.ders.forEach(l => (GK_OF_LESSON[l] = GK_OF_LESSON[l] || []).push(t.id)));
+let gkTopic = null, gkQ = '', gkReady = false;
+const gkLvl = () => { const l = S.settings.gk || S.settings.level; return GK_LV.includes(l) ? l : 'A1'; };
+const gkAvail = t => t.status !== 'planned';
+const gkDone = t => t.ders.some(id => lessonStat(id));
+function gkBadge(t) {
+  if (gkDone(t)) return '<span class="chip mature">✓ Tamam</span>';
+  if (t.ders.length) return '<span class="chip young">Kısa ders</span>';
+  if (t.rehber.length) return '<span class="chip">Wegweiser</span>';
+  return '<span class="chip gk-soon">Hazırlanıyor</span>';
+}
+function gkListHtml() {
+  const q = gkQ.trim().toLocaleLowerCase('tr');
+  let list = q ? GK.topics.filter(t => (t.id + ' ' + t.de + ' ' + t.tr + ' ' + t.sub).toLocaleLowerCase('tr').includes(q)) : GK.topics.filter(t => t.lv === gkLvl());
+  if (gkReady) list = list.filter(gkAvail);
+  if (!list.length) return `<div class="sheet empty">${q ? 'Bu aramayla eşleşen konu yok.' : 'Bu seviyede hazır konu yok. "Yalnız hazır olanlar" filtresini kapatırsan bütün konuları görürsün.'}</div>`;
+  return `${q ? `<p class="muted small">${list.length} konu bulundu.</p>` : ''}<ul class="slist gk-list">${list.map(t => `<li${gkAvail(t) ? '' : ' class="gk-pl"'}><button data-gk="${t.id}">
+    <span class="de" lang="de"><small class="gk-id">${t.id}</small> ${esc(t.de)}</span><span class="tr">${esc(t.tr)}</span><span class="meta">${gkBadge(t)}</span></button></li>`).join('')}</ul>`;
+}
 function viewGrammar() {
-  const list = LESSONS.filter(l => inLevelOf(LESSONS, l.deck));
-  const done = LESSONS.filter(l => lessonStat(l.id)).length;
-  return `<div><h3>Gramer</h3><p class="muted small">Kısa dersler: kural, görsel özet, örnekler ve mini test. ${done} / ${LESSONS.length} ders tamamlandı.</p></div>
+  if (gkTopic && GK_BY[gkTopic]) return viewGkTopic(GK_BY[gkTopic]);
+  const lv = gkLvl(), avail = GK.topics.filter(gkAvail).length, done = GK.topics.filter(gkDone).length;
+  const next = GK.topics.find(t => t.lv === lv && t.ders.length && !gkDone(t));
+  return `<div><h3>Gramer</h3><p class="muted small">A1–C2 müfredatı: ${GK.topics.length} konu, ${avail} konuda ders veya anlatım var, ${done} konu tamamlandı. Soluk konuların dersi hazırlanıyor.</p></div>
     <button class="lrow" data-tab="soru"><span>❓ <b>Soru bankası</b> · ${SORU_KONU.length} konu, ${soruStat(SORU_KONU).n} soru</span>${CHEV}</button>
-    ${levelButtons(LESSONS)}
-    ${list.length ? `<ul class="slist">${list.map((l, i) => { const st = lessonStat(l.id);
-      return `<li><button data-lesson="${l.id}"><span class="de" lang="de">${esc(l.title)}</span><span class="tr">${esc(l.sub)}</span>
-        <span class="meta"><span class="chip">${l.level}</span>${st ? `<span class="chip ${st.score === st.total ? 'mature' : 'young'}">Test ${st.score}/${st.total}</span>` : '<span class="chip new">Yeni</span>'}</span></button></li>`; }).join('')}</ul>`
-      : `<div class="sheet empty">Bu seviyede ders yok. Başka bir seviye seç.</div>`}`;
+    <form class="hsearch" id="gksearch" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="gkq" type="search" value="${esc(gkQ)}" placeholder="Konu ara: Dativ, weil, A2-11 …" autocomplete="off" spellcheck="false" aria-label="Gramer konusu ara"></form>
+    <div class="seg gk-seg" role="group" aria-label="Gramer seviyesi">${GK_LV.map(l => { const T = GK.topics.filter(t => t.lv === l);
+      return `<button data-gklv="${l}" aria-pressed="${l === lv}">${l}<br><span class="small muted">${T.filter(gkAvail).length}/${T.length}</span></button>`; }).join('')}</div>
+    <div class="hk-flt"><button class="hk-chip${gkReady ? ' on' : ''}" data-act="gkready" aria-pressed="${gkReady}">Yalnız hazır olanlar</button></div>
+    ${next && !gkQ ? `<button class="lrow gk-next" data-gk="${next.id}"><span>▶ <b>Sıradaki:</b> <span lang="de">${esc(next.de)}</span> <small class="muted">${next.id}</small></span>${CHEV}</button>` : ''}
+    <div id="gklist">${gkListHtml()}</div>`;
+}
+function viewGkTopic(t) {
+  const pre = t.pre.map(id => GK_BY[id]).filter(Boolean), after = GK.topics.filter(x => x.pre.includes(t.id));
+  const chips = arr => arr.map(x => `<button class="gk-pre${gkDone(x) ? ' ok' : ''}" data-gk="${x.id}"><small>${x.id}</small> <span lang="de">${esc(x.de)}</span>${gkDone(x) ? ' ✓' : ''}</button>`).join('');
+  const lessons = t.ders.map(id => LESSONS.find(l => l.id === id)).filter(Boolean);
+  return `<div class="row"><button class="iconbtn" data-act="gkback" aria-label="Konu listesine dön">${ICON.back}</button><span class="chip">${t.lv}</span><span class="chip">${t.id}</span>${gkBadge(t)}</div>
+    <div><h3 class="stitle" lang="de">${esc(t.de)}</h3><p class="muted" style="margin:0">${esc(t.tr)}</p></div>
+    <section class="sheet gk-ex"><p class="de" lang="de">${esc(t.exDe)}</p><p class="tr">${esc(t.exTr)}</p>${canSpeak() ? `<button class="hk-say" data-say="${esc(t.exDe)}">🔊 Dinle</button>` : ''}</section>
+    <section class="sheet gk-sec"><h4>Bu konuda neler var?</h4><p>${esc(t.sub)}</p></section>
+    ${lessons.length || t.rehber.length ? `<section class="sheet gk-sec"><h4>Çalış</h4>
+      ${lessons.map(l => { const st = lessonStat(l.id), other = (GK_OF_LESSON[l.id] || []).filter(x => x !== t.id);
+        return `<button class="lrow" data-lesson="${l.id}"><span>📘 <b>Kısa ders:</b> <span lang="de">${esc(l.title)}</span>${st ? ` <small class="muted">· test ${st.score}/${st.total}</small>` : ''}</span>${CHEV}</button>
+        ${other.length ? `<p class="muted small">Bu kısa ders şu konuları da işler: ${other.join(', ')}.</p>` : ''}`; }).join('')}
+      ${t.rehber.map(r => `<a class="lrow" href="rehber.html#/s/${r}"><span>🧭 <b>Wegweiser:</b> <span lang="de">${esc(GK.rehber[r] || r)}</span></span>${CHEV}</a>`).join('')}
+      <p class="muted small">Kısa dersler müfredatın tam ders standardına (en az 8 örnek, 12 alıştırma, tekrar kartları) göre aşamalı olarak genişletilecek.</p></section>`
+    : `<section class="sheet gk-sec gk-soonbox"><h4>Bu konunun dersi hazırlanıyor</h4><p>Şimdilik yukarıdaki örneğe ve alt konulara bakabilirsin.${pre.length ? ' Önce aşağıdaki konuları çalışmak işini kolaylaştırır.' : ''}</p></section>`}
+    ${pre.length ? `<section class="gk-sec"><h4>Önerilen ön bilgi</h4><div class="gk-pres">${chips(pre)}</div></section>` : ''}
+    ${after.length ? `<section class="gk-sec"><h4>Bu konudan sonra</h4><div class="gk-pres">${chips(after.slice(0, 8))}</div></section>` : ''}
+    <p class="muted small">Seviye ataması Satzheft'in önerisidir; resmî bir GER/BAMF ataması değildir.</p>${hataBtn('gramer', t.id, t.de)}`;
 }
 function viewLesson() {
   const L = curLesson(); if (!L) { lesson = null; return viewLearn(); }
@@ -5677,6 +5735,7 @@ function viewLesson() {
   const prac = lessonSentences(L);
   return `<div class="row"><button class="iconbtn" data-act="lback" aria-label="Ders listesine dön">${ICON.back}</button><span class="chip">${L.level}</span><span class="muted small">Gramer dersi</span></div>
     <div><h3 class="stitle" lang="de">${esc(L.title)}</h3><p class="muted">${esc(L.sub)}</p></div>
+    ${(GK_OF_LESSON[L.id] || []).length ? `<div class="gk-pres"><span class="muted small">Müfredatta:</span>${GK_OF_LESSON[L.id].map(id => `<button class="gk-pre${gkDone(GK_BY[id]) ? ' ok' : ''}" data-gk="${id}"><small>${id}</small> <span lang="de">${esc(GK_BY[id].de)}</span></button>`).join('')}</div>` : ''}
     <section class="sheet rulebox"><h2>Kural</h2><p class="rule">${markup(L.rule)}</p></section>
     <section class="sheet stack"><h2 style="margin:0">Görsel özet</h2>${L.info.map(igHtml).join('')}</section>
     <section class="sheet"><h2>Örnekler</h2><ul class="exlist">${L.ex.map(([de, tr]) => `<li><div><p class="de" lang="de">${esc(de)}</p><p class="tr">${esc(tr)}</p></div>${canSpeak() ? `<button class="iconbtn" data-say="${esc(de)}" aria-label="Dinle">${ICON.play}</button>` : ''}</li>`).join('')}</ul></section>
@@ -7842,7 +7901,7 @@ function openImport() {
    Yalnız geri tuşu "satzheft.back" işaretini koyar; 🏠 düğmesi ve normal açılış ana sayfadan başlar. */
 const RET_TABS = ['study', 'read', 'kelime', 'gramer', 'onek', 'soru', 'cumle', 'blok', 'kilavuz', 'pol', 'dtz', 'goethe', 'sinavb2', 'sinavc1', 'dtzschreib', 'goetheschreib', 'search', 'stats', 'settings'];
 function rememberReturn() {
-  try { sessionStorage.setItem('satzheft.ret', JSON.stringify({ tab: tab === 'bugun' ? 'study' : tab, learnSub, rlvl: rehberLvl, at: Date.now() })); } catch (e) {}
+  try { sessionStorage.setItem('satzheft.ret', JSON.stringify({ tab: tab === 'bugun' ? 'study' : tab, learnSub, rlvl: rehberLvl, gk: gkTopic, at: Date.now() })); } catch (e) {}
 }
 function restoreReturn() {
   try {
@@ -7851,6 +7910,7 @@ function restoreReturn() {
     if (!back || !r || Date.now() - r.at > 6 * 3600e3 || !RET_TABS.includes(r.tab)) return;
     tab = r.tab; if (r.learnSub === 'stories' || r.learnSub === 'grammar') learnSub = r.learnSub;
     if (r.rlvl && REHBER_MENU[r.rlvl]) rehberLvl = r.rlvl;
+    if (r.gk && GK_BY[r.gk]) gkTopic = r.gk;
   } catch (e) {}
 }
 /* Telefonun geri tuşu uygulamayı etkilemesin: koruma kaydı + sayfa geçişleri geçmişe yazılmaz */
@@ -7894,6 +7954,8 @@ document.addEventListener('click', e => {
   if (t.classList.contains('w')) { showWord(t); return; }
   if (t.dataset.learn) { learnSub = t.dataset.learn; reader = null; lesson = null; render(); return; }
   if (t.dataset.lesson) { lesson = { id: t.dataset.lesson, ans: {}, checked: false }; render(); $('#main').scrollTop = 0; return; }
+  if (t.dataset.gk) { lesson = null; gkTopic = t.dataset.gk; render(); $('#main').scrollTop = 0; return; }
+  if (t.dataset.gklv) { S.settings.gk = t.dataset.gklv; gkQ = ''; save(); render(); return; }
   if (t.dataset.lq) { const [qi, oi] = t.dataset.lq.split(':').map(Number); lesson.ans[qi] = oi; render(); return; }
   if (t.dataset.story) { openStory(t.dataset.story); return; }
   if (t.dataset.st) { const i = +t.dataset.st; reader.open.has(i) ? reader.open.delete(i) : reader.open.add(i); if (reader.all) { reader.all = false; curStory().sents.forEach((_, k) => k !== i && reader.open.add(k)); reader.open.delete(i); } render(); return; }
@@ -7929,6 +7991,8 @@ document.addEventListener('click', e => {
   else if (a === 'ifade') { S.settings.level = 'B1'; S.settings.topic = 'B1 · Almanca İfadeler'; const sk = S.settings.skipDecks || []; if (sk.includes(S.settings.topic)) S.settings.skipDecks = sk.filter(d => d !== S.settings.topic); const cc = counts(); if (!(cc.learn + cc.rev + cc.fresh) && cc.freshTotal) { addNew(10); toast('Bugünkü yeni kart sınırı dolmuştu: 10 yeni ifade daha açıldı'); } else toast('Konu: Almanca İfadeler'); save(); startSession('srs'); }
   else if (a === 'hback' && tab === 'read' && learnSub === 'stories' && reader) { stopStory(); hideWord(); reader = null; render(); $('#main').scrollTop = 0; }
   else if (a === 'hback' && tab === 'read' && learnSub === 'grammar' && lesson) { lesson = null; render(); $('#main').scrollTop = 0; }
+  else if ((a === 'hback' && tab === 'read' && learnSub === 'grammar' && gkTopic) || a === 'gkback') { gkTopic = null; render(); $('#main').scrollTop = 0; }
+  else if (a === 'gkready') { gkReady = !gkReady; render(); }
   else if (a === 'hback') { const pt = TAB_PARENT[tab] || 'study'; tab = pt; hideWord(); stopStory(); render(); $('#main').scrollTop = 0; }
   else if (a === 'kelmore') { kelMore = true; const k = $('#klist'); if (k) k.innerHTML = kelList(); }
   else if (a === 'qquit') { quiz = null; tab = 'study'; render(); $('#main').scrollTop = 0; }
@@ -7967,7 +8031,7 @@ document.addEventListener('click', e => {
 $('#overlay').addEventListener('click', e => { if (e.target.id === 'overlay') closeModal(); });
 document.addEventListener('submit', e => {
   e.preventDefault();
-  if (e.target.id === 'kelsearch' || e.target.id === 'ssearch') { const i = e.target.querySelector('input'); if (i) i.blur(); return; }
+  if (e.target.id === 'kelsearch' || e.target.id === 'ssearch' || e.target.id === 'gksearch') { const i = e.target.querySelector('input'); if (i) i.blur(); return; }
   if (e.target.dataset.hkform && reader && reader.q) {
     const Q = reader.q, it = Q.items[Q.i], v = ($('#hktxt') || {}).value || '';
     if (!it || it.ans != null) return;
@@ -7999,6 +8063,7 @@ document.addEventListener('submit', e => {
 document.addEventListener('input', e => {
   if (e.target.id === 'ans' && /\n/.test(e.target.value)) { e.target.value = e.target.value.replace(/\n/g, ' ').trim(); reveal(); return; }
   if (e.target.id === 'hq') { homeSuggest(e.target.value); return; }
+  if (e.target.id === 'gkq') { gkQ = e.target.value; const k = $('#gklist'); if (k) k.innerHTML = gkListHtml(); return; }
   if (e.target.id === 'kq') { kelQ = e.target.value; const k = $('#klist'); if (k) k.innerHTML = kelList(); return; }
   if (e.target.id === 'kilq') { kilQ = e.target.value; const r = $('#kres'); if (r) r.innerHTML = kilSearch(); return; }
   if (e.target.id === 'sq') { searchQ = e.target.value; const r = $('#sres'); if (r) r.innerHTML = searchResults(); return; }
