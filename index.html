@@ -479,6 +479,62 @@ a.btn{text-decoration:none}
 .lrow{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;padding:12px 14px;min-height:50px;background:var(--sheet);border:1px solid var(--line);border-radius:14px;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;text-align:left}
 .lrow svg{width:16px;height:16px;color:var(--ink-soft);flex:none;vertical-align:middle}
 .lrow:disabled{opacity:.55}
+/* Sınav hazırlık Aşama 2 (sinav2.js) */
+.a2wrap{display:flex;flex-direction:column;gap:12px}
+.a2info{margin:0;font-size:12.5px;line-height:1.45;color:var(--ink-soft)}
+.a2intro{margin:0;padding:9px 12px;border-radius:12px;background:var(--accent-bg);font-weight:700;font-size:14px}
+.exseg.two{grid-template-columns:1fr 1fr}
+.a2sets{display:flex;gap:8px}.a2sets button{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font:inherit;font-size:13px;font-weight:700;background:var(--sheet);color:var(--ink)}.a2sets button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.a2teil{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--sheet);color:var(--ink);font:inherit;text-align:left}
+.a2teil .n{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:14px;background:var(--accent-bg);color:var(--accent);flex:none}
+.a2teil .t{flex:1;min-width:0}.a2teil b{display:block;font-size:14.5px}.a2teil small{font-size:12px;color:var(--ink-soft)}
+.a2teil .st{font-size:12px;font-weight:800;color:var(--green);white-space:nowrap}.a2teil .st.no{color:var(--ink-soft);font-weight:600}
+.a2big{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:50px;padding:12px;border:0;border-radius:14px;background:var(--accent);color:var(--accent-ink);font:inherit;font-weight:800;font-size:15px}.a2big:disabled{opacity:.45}
+.a2top{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;font-weight:700;color:var(--ink-soft)}.a2top span:last-child{white-space:nowrap}
+.a2bar{height:6px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:-6px}.a2bar i{display:block;height:100%;background:var(--accent);border-radius:9px;transition:width .3s}
+.a2aud{display:flex;align-items:center;gap:14px;padding:14px;border-radius:18px;background:linear-gradient(135deg,var(--accent),color-mix(in srgb,var(--accent) 70%,#000));color:var(--accent-ink)}
+.a2aud .pl{width:54px;height:54px;border-radius:50%;border:0;background:rgba(255,255,255,.95);color:var(--accent);display:grid;place-items:center;font-size:22px;flex:none;font-family:inherit}.a2aud .pl:disabled{opacity:.5}
+.a2aud .wv{display:flex;align-items:center;gap:3px;height:30px}.a2aud .wv i{width:4px;border-radius:3px;background:rgba(255,255,255,.55)}
+.a2aud.on .wv i{background:#fff;animation:a2w .9s ease-in-out infinite alternate}.a2aud.on .wv i:nth-child(3n){animation-delay:.3s}.a2aud.on .wv i:nth-child(3n+1){animation-delay:.6s}
+@keyframes a2w{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+.a2aud small{display:block;font-size:12px;opacity:.9;margin-top:4px}.a2aud .sp{margin-left:auto;font:inherit;font-size:12px;font-weight:800;border:0;color:inherit;background:rgba(255,255,255,.2);padding:6px 9px;border-radius:8px}
+.a2qq{display:flex;flex-direction:column;gap:8px}
+.a2q{margin:0;font-family:var(--f-sent);font-size:17.5px;line-height:1.35;font-weight:600;color:var(--ink)}
+.a2opt{display:flex;align-items:center;gap:10px;width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:14px;background:var(--sheet);color:var(--ink);font:inherit;font-size:15px;text-align:left}
+.a2opt.ad{font-size:13.5px;line-height:1.45;align-items:flex-start}
+.a2opt .l{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-weight:800;background:var(--line);flex:none;font-size:13px}
+.a2opt.ok{border-color:var(--green);background:var(--green-bg)}.a2opt.ok .l{background:var(--green);color:#fff}
+.a2opt.bad{border-color:var(--red);background:var(--red-bg)}.a2opt.bad .l{background:var(--red);color:#fff}
+.a2opt.sel{border-color:var(--accent);background:var(--accent-bg)}.a2opt.sel .l{background:var(--accent);color:#fff}.a2opt:disabled{opacity:1}
+.a2tr{padding:12px 14px;border-radius:14px;background:var(--sheet);border:1px solid var(--line);font-family:var(--f-sent);font-size:15px;line-height:1.6;color:var(--ink)}.a2tr p{margin:0 0 6px}.a2tr p:last-child{margin:0}
+.a2tr.cm{border-left:4px solid var(--gold);font-style:italic}.a2tr.mine{white-space:pre-wrap}
+.a2tr mark{background:color-mix(in srgb,var(--green) 24%,transparent);color:inherit;border-radius:4px;padding:0 2px}.a2tr s{text-decoration:none;background:color-mix(in srgb,var(--red) 18%,transparent);border-radius:4px;padding:0 2px}
+.a2tr .who{display:inline-block;font-family:var(--f-ui,inherit);font-style:normal;font-size:11px;font-weight:800;padding:1px 6px;border-radius:6px;margin-right:6px;background:var(--accent-bg);color:var(--accent)}.a2tr .who.B{background:var(--gold-bg);color:var(--amber)}
+.a2tip{margin:0;padding:10px 12px;border-radius:12px;background:var(--amber-bg);font-size:13px;line-height:1.5;color:var(--ink)}.a2tip.sm{padding:7px 10px;font-size:12.5px}
+.a2board{border-radius:14px;overflow:hidden;background:#20263d;color:#eef1ff;font-size:13px}.a2board .h{padding:9px 12px;font-weight:800;letter-spacing:.06em;background:#2f4fd8;color:#fff;font-size:12px}
+.a2board .r{display:flex;gap:10px;padding:7px 12px;border-top:1px solid rgba(255,255,255,.08)}.a2board .r b{width:62px;flex:none;color:#f2c14e}.a2board .r.hl{background:rgba(98,211,161,.28);color:#fff;font-weight:700}
+.a2let{padding:14px;border-radius:14px;background:var(--sheet);border:1px solid var(--line);font-family:var(--f-sent);font-size:15px;line-height:1.95;color:var(--ink)}
+.a2gap{display:inline-block;min-width:44px;padding:0 8px;border-radius:8px;border:1.5px dashed var(--accent);color:var(--accent);font-family:var(--f-ui,inherit);font-weight:800;font-size:13px;line-height:24px;text-align:center}
+.a2gap.ok{border:1.5px solid var(--green);background:var(--green-bg);color:var(--green)}.a2gap.bad{border:1.5px solid var(--red);background:var(--red-bg);color:var(--red)}.a2gap.sel{border-style:solid;background:var(--accent-bg)}
+.a2gq{display:flex;flex-direction:column;gap:6px}.a2gq>b{font-size:12.5px;color:var(--ink-soft)}
+.a2gopt{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.a2gopt button{padding:10px 4px;border-radius:12px;border:1.5px solid var(--line);background:var(--sheet);color:var(--ink);font:inherit;font-weight:700;font-size:14px}
+.a2gopt button.ok{border-color:var(--green);background:var(--green-bg);color:var(--green)}.a2gopt button.bad{border-color:var(--red);background:var(--red-bg);color:var(--red)}.a2gopt button.sel{border-color:var(--accent);background:var(--accent-bg)}.a2gopt button:disabled{opacity:1}
+.a2res{display:flex;flex-direction:column;align-items:center;gap:4px;padding:18px;border-radius:18px;background:var(--sheet);border:1px solid var(--line);text-align:center}.a2res .big{font-size:34px;font-weight:800;color:var(--accent)}.a2res small{color:var(--ink-soft);font-size:12.5px}
+.a2rv{display:flex;flex-direction:column;gap:4px;padding:12px;border-radius:14px;background:var(--sheet);border:1px solid var(--line)}.a2rv small{color:var(--ink-soft);font-size:11.5px;font-weight:700}.a2rv p{margin:0;font-weight:600}.a2rv .bad{color:var(--red);font-size:14px}.a2rv .ok{color:var(--green);font-size:14px;font-weight:700}
+.a2bub{display:block;width:100%;text-align:left;padding:14px;border:0;border-radius:18px 18px 18px 6px;background:var(--accent-bg);color:var(--ink);font:inherit}.a2bub b.w{display:block;font-size:11.5px;color:var(--accent);margin-bottom:4px}.a2bub .trq{display:block;margin-top:6px;font-size:13.5px;color:var(--ink-soft)}
+.a2mic{display:flex;flex-direction:column;align-items:center;gap:6px;padding:4px 0}.a2mic button{width:72px;height:72px;border-radius:50%;border:0;display:grid;place-items:center;font-size:30px;background:var(--red);color:#fff;box-shadow:0 0 0 8px color-mix(in srgb,var(--red) 18%,transparent)}.a2mic button.on{animation:a2p 1s ease-in-out infinite}.a2mic small{font-size:12.5px;color:var(--ink-soft);font-weight:600}
+@keyframes a2p{50%{box-shadow:0 0 0 16px color-mix(in srgb,var(--red) 10%,transparent)}}
+.a2link{align-self:center;border:0;background:none;color:var(--accent);font:inherit;font-size:13.5px;font-weight:700;padding:6px}
+.a2heard{padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--sheet);font-size:14.5px;line-height:1.5}.a2heard small{display:block;color:var(--ink-soft);font-size:11.5px;font-weight:700;margin-bottom:4px}
+.a2chk{display:flex;flex-direction:column;gap:5px;font-size:13px}.a2chk .x{color:var(--ink-soft)}
+.a2ex{padding:12px 14px;border-radius:14px;background:var(--green-bg);display:flex;flex-direction:column;gap:8px}.a2ex p{margin:0;font-family:var(--f-sent);font-size:15px;line-height:1.55}.a2ex summary{cursor:pointer}.a2ex .btn{align-self:flex-start}
+#s2rtext,.a2ed{width:100%;box-sizing:border-box;padding:12px;border-radius:14px;border:1.5px solid var(--accent);background:var(--sheet);color:var(--ink);font:inherit;font-size:15px;line-height:1.55;resize:vertical}
+.a2meta{display:flex;justify-content:space-between;font-weight:800;font-size:14px}.a2meta span{color:var(--ink-soft)}.late{color:var(--red)}
+.a2quote{margin:0;padding:10px 12px;border-left:4px solid var(--gold);background:var(--gold-bg);border-radius:0 12px 12px 0;font-family:var(--f-sent);font-size:15px;line-height:1.5}.a2quote small{color:var(--ink-soft)}
+.a2sl{display:flex;gap:10px;width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:14px;background:var(--sheet);color:var(--ink);font:inherit;text-align:left}.a2sl .n{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-weight:800;background:var(--gold-bg);color:var(--amber);flex:none}
+.a2sl b{display:block;font-size:14px}.a2sl small{display:block;font-size:13.5px;color:var(--ink-soft);font-family:var(--f-sent);font-style:italic;margin-top:2px;line-height:1.45}.a2sl.rm b{font-family:var(--f-sent);font-size:15px}.a2sl.rm small{font-family:inherit;font-style:normal;font-size:12.5px}
+.a2slide{display:flex;flex-direction:column;align-items:center;gap:8px;padding:26px 18px;border-radius:18px;background:var(--sheet);border:1px solid var(--line);text-align:center}.a2slide .n{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:20px;background:var(--gold-bg);color:var(--amber)}.a2slide b{font-size:18px}.a2slide p{margin:0;font-family:var(--f-sent);font-size:15px;line-height:1.5;color:var(--ink-soft)}
+.a2row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.a2row2 button{padding:12px 6px;border-radius:14px;font:inherit;font-weight:800;font-size:14px;border:1px solid var(--line);background:var(--sheet);color:var(--ink)}.a2row2 button.p{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 /* Sınav hazırlık sayfaları (DTZ, Goethe B1, Gramer ve fiiller) */
 .exttl{display:flex;align-items:center;gap:12px}.exttl .bd{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:25px;flex:none}
 .exttl h2{margin:0;font-family:var(--f-sent);font-size:22px;line-height:1.2;text-transform:none;letter-spacing:0;color:var(--ink)}.exttl p{margin:2px 0 0;font-size:12.5px;color:var(--ink-soft)}
@@ -1012,6 +1068,8 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="film.js"></script>
 <script src="sorular.js"></script>
 <script src="bugun.js"></script>
+<script src="sinav2veri.js"></script>
+<script src="sinav2.js"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5817,8 +5875,8 @@ function speak(text, slow) {
 }
 
 /* ---------- rendering ---------- */
-const TAB_PARENT = { bugun: 'study', dtz: 'study', dtzschreib: 'dtz', dtzsprech: 'dtz', goethe: 'study', goetheschreib: 'goethe', goethesprech: 'goethe', gramer: 'study', sinavb2: 'study', sinavc1: 'study', besser: 'kelime', besserk: 'besser', bessert: 'besserk', bessers: 'besserk', onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', film: 'cumle', soru: 'study', sorut: 'soru', read: 'cumle', game: 'kelime' };
-const NAV_OF = { bugun: 'study', dtz: 'study', dtzschreib: 'study', dtzsprech: 'study', goethe: 'study', goetheschreib: 'study', goethesprech: 'study', gramer: 'study', sinavb2: 'study', sinavc1: 'study', besser: 'study', besserk: 'study', bessert: 'study', bessers: 'study', onek: 'study', onekr: 'study', onekt: 'study', onekd: 'study', pol: 'study', polst: 'study', polc: 'study', polr: 'study', insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', film: 'study', soru: 'study', sorut: 'study', read: 'study', game: 'study', quiz: 'study' };
+const TAB_PARENT = { bugun: 'study', dtzhoren: 'dtz', dtzlesen: 'dtz', dtzhq: 'dtzhoren', dtzlq: 'dtzlesen', dtzrueck: 'dtzsprech', dtzrueckq: 'dtzrueck', goethemein: 'goetheschreib', goethemeinq: 'goethemein', goethepraes: 'goethesprech', goethepraesq: 'goethepraes', goetherm: 'goethesprech', dtz: 'study', dtzschreib: 'dtz', dtzsprech: 'dtz', goethe: 'study', goetheschreib: 'goethe', goethesprech: 'goethe', gramer: 'study', sinavb2: 'study', sinavc1: 'study', besser: 'kelime', besserk: 'besser', bessert: 'besserk', bessers: 'besserk', onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', film: 'cumle', soru: 'study', sorut: 'soru', read: 'cumle', game: 'kelime' };
+const NAV_OF = { bugun: 'study', dtzhoren: 'study', dtzlesen: 'study', dtzhq: 'study', dtzlq: 'study', dtzrueck: 'study', dtzrueckq: 'study', goethemein: 'study', goethemeinq: 'study', goethepraes: 'study', goethepraesq: 'study', goetherm: 'study', dtz: 'study', dtzschreib: 'study', dtzsprech: 'study', goethe: 'study', goetheschreib: 'study', goethesprech: 'study', gramer: 'study', sinavb2: 'study', sinavc1: 'study', besser: 'study', besserk: 'study', bessert: 'study', bessers: 'study', onek: 'study', onekr: 'study', onekt: 'study', onekd: 'study', pol: 'study', polst: 'study', polc: 'study', polr: 'study', insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', film: 'study', soru: 'study', sorut: 'study', read: 'study', game: 'study', quiz: 'study' };
 function renderHeader() {
   const hb = $('.hback'); if (hb) hb.hidden = !TAB_PARENT[tab];
   $('#hStreak').textContent = streak();
@@ -5847,6 +5905,16 @@ function render() {
   else if (tab === 'goetheschreib') v.innerHTML = viewGoetheSchreib();
   else if (tab === 'goethesprech') v.innerHTML = viewGoetheSprech();
   else if (tab === 'gramer') v.innerHTML = viewGramer();
+  else if (tab === 'dtzhoren') v.innerHTML = viewS2List('h');
+  else if (tab === 'dtzlesen') v.innerHTML = viewS2List('l');
+  else if (tab === 'dtzhq' || tab === 'dtzlq') v.innerHTML = viewS2Task();
+  else if (tab === 'dtzrueck') v.innerHTML = viewS2Rueck();
+  else if (tab === 'dtzrueckq') v.innerHTML = viewS2RueckQ();
+  else if (tab === 'goethemein') v.innerHTML = viewS2GMein();
+  else if (tab === 'goethemeinq') v.innerHTML = viewS2GMeinQ();
+  else if (tab === 'goethepraes') v.innerHTML = viewS2GPraes();
+  else if (tab === 'goethepraesq') v.innerHTML = viewS2GPraesQ();
+  else if (tab === 'goetherm') v.innerHTML = viewS2GRm();
   else if (tab === 'sinavb2') v.innerHTML = viewSinavFix('b2');
   else if (tab === 'sinavc1') v.innerHTML = viewSinavFix('c1');
   else if (tab === 'kelime') v.innerHTML = viewKelime();
@@ -6067,12 +6135,12 @@ const secHead = (title, sub) => `<div class="shead"><h2>${title}</h2>${sub ? `<p
 const pills = (attr, list, cur) => `<div class="lpills" role="group">${list.map(([v, l]) => `<button ${attr}="${v}" aria-pressed="${v === cur}">${l}</button>`).join('')}</div>`;
 const SINAV_H = { 'Schreiben · Yazma': '✍️ Yazma', 'Sprechen · Konuşma': '🗣️ Konuşma', 'Grammatik · Gramer': '📚 Gramer', 'Wortschatz · Kelime': '🔤 Kelime ve fiiller' };
 /* ============ Sınav hazırlık: DTZ A2–B1 ve Goethe B1 ayrı girişler; ortak gramer ve kelime "Öğren"de ============ */
-const EX_SOON = 'Bu bölüm Aşama 2\'de gelecek.';
+const EX_SOON = 'Bu bölüm sonraki aşamada gelecek.';
 const exHead = (icon, bg, title, sub) => `<div class="exttl"><span class="bd" style="background:${bg}" aria-hidden="true">${icon}</span><div><h2>${title}</h2><p>${sub}</p></div></div>`;
 const exTable = rows => `<section class="sheet extbl"><h3>Sınavın yapısı</h3><table>${rows.map(([a, b]) => `<tr><td>${a}</td><td>${b}</td></tr>`).join('')}</table></section>`;
 /* kart: [ikon, başlık, açıklama, renk sınıfı, durum ('ok' | 'part' | 'soon'), hedef ('tab:x' | 'go:x' | 'href:url')] */
 function exCard([e, t, d, c, st, to]) {
-  const tag = st === 'ok' ? '<span class="extag ok">Hazır</span>' : st === 'part' ? '<span class="extag ok">Kısmen</span>' : '<span class="extag soon">Aşama 2</span>';
+  const tag = st === 'ok' ? '<span class="extag ok">Hazır</span>' : st === 'part' ? '<span class="extag ok">Kısmen</span>' : '<span class="extag soon">Yakında</span>';
   const inner = `${tag}<span class="e" aria-hidden="true">${e}</span><b>${t}</b><small>${d}</small>`;
   if (st === 'soon') return `<button class="exsk ${c}" data-act="exsoon">${inner}</button>`;
   const [k, v] = to.split(/:(.+)/);
@@ -6084,7 +6152,7 @@ const exMock = (t, sub, alt) => `<div class="exmock"><span class="e" aria-hidden
 function viewDtz() {
   return exHead('🇩🇪', 'var(--red-bg)', 'DTZ A2–B1', '<span lang="de">Deutsch-Test für Zuwanderer</span> · sonuç A2 ya da B1')
     + exTable([['🎧 Hören · 20 soru', '25 dk'], ['📰 Lesen · 25 soru', '45 dk'], ['✍️ Schreiben · 1 mektup (2 görevden 1)', '30 dk'], ['🗣️ Sprechen · iki kişi birlikte', '≈16 dk']])
-    + `<div class="exskills">${[['🎧', 'Hören', 'Anons, telefon mesajı, radyo, günlük konuşma', 'exH', 'soon'], ['📰', 'Lesen', 'Rehber, ilan, haber, mektupta boşluk', 'exL', 'soon'],
+    + `<div class="exskills">${[['🎧', 'Hören', 'Telefon mesajı, anons, konuşma, görüş · 2 set', 'exH', 'ok', 'go:dtzhoren'], ['📰', 'Lesen', 'Tabela, ilan, kısa metin, mektupta boşluk · 2 set', 'exL', 'ok', 'go:dtzlesen'],
       ['✍️', 'Schreiben', 'Mektuplar ve süreli mektup · 4 madde, kelime sınırı yok', 'exS', 'ok', 'go:dtzschreib'], ['🗣️', 'Sprechen', '1A–1B tanıtım · 2A–2B resim · 3 planlama', 'exP', 'ok', 'go:dtzsprech']].map(exCard).join('')}</div>`
     + exMock('Deneme sınavı', 'Gerçek sürelerle, puan ve A2/B1 sonucu', exRow('📝', 'Şimdilik: kısa deneme (dinleme, okuma, yazma)', 'href:rehber.html#/sinav', 'Sınav modu'))
     + `<p class="exnote">🏅 <b>B1 için:</b> Sprechen B1 olmalı; ayrıca Hören + Lesen ya da Schreiben bölümlerinden biri B1, kalan bölüm en az A2 olmalı. <span class="muted">B1 puanları: Hören + Lesen 33–45 / 45 · Schreiben 15–20 / 20 · Sprechen 75–100 / 100 (kaynak: g.a.s.t.)</span></p>`;
@@ -6096,8 +6164,8 @@ function viewDtzSchreib() {
 }
 function viewDtzSprech() {
   return exHead('🗣️', 'color-mix(in srgb,#7a3fb8 14%,var(--sheet))', 'DTZ · Sprechen', '≈16 dk · iki kişi birlikte · 100 puan')
-    + `<div class="exlh" lang="de">Teil 1 · <span lang="tr">Kendini tanıt</span></div>` + exRow('🙋', '<span lang="de">1A · Sich vorstellen</span>', 'go:tanit', 'Kendimi tanıtıyorum') + exRow('❔', '<span lang="de">1B · Rückfragen</span>', '', 'Aşama 2')
-    + `<div class="exlh" lang="de">Teil 2 · <span lang="tr">Resim ve deneyim</span></div>` + exRow('🖼️', '<span lang="de">2A · Bild und Erfahrungen</span>', 'href:rehber.html#/s/bild', 'Resimler') + exRow('❔', '<span lang="de">2B · Rückfragen</span>', '', 'Aşama 2')
+    + `<div class="exlh" lang="de">Teil 1 · <span lang="tr">Kendini tanıt</span></div>` + exRow('🙋', '<span lang="de">1A · Sich vorstellen</span>', 'go:tanit', 'Kendimi tanıtıyorum') + exRow('❔', '<span lang="de">1B · Rückfragen</span>', 'go:dtzrueck', '5 konu')
+    + `<div class="exlh" lang="de">Teil 2 · <span lang="tr">Resim ve deneyim</span></div>` + exRow('🖼️', '<span lang="de">2A · Bild und Erfahrungen</span>', 'href:rehber.html#/s/bild', 'Resimler') + exRow('❔', '<span lang="de">2B · Rückfragen</span>', 'go:dtzrueck', '5 konu')
     + `<div class="exlh" lang="de">Teil 3 · <span lang="tr">Birlikte planla</span></div>` + exRow('🤝', '<span lang="de">3 · Gemeinsam etwas planen</span>', 'href:rehber.html#/s/planen')
     + `<div class="exlh">Ek</div>` + exRow('💬', 'Alltagsdeutsch', 'href:rehber.html#/s/alltag') + exRow('🎭', 'Rol yapma (Sınav modu)', 'href:rehber.html#/sinav/rol');
 }
@@ -6105,14 +6173,14 @@ function viewGoethe() {
   return exHead('🎓', 'var(--accent-bg)', 'Goethe-Zertifikat B1', 'Modüller ayrı ayrı alınabilir · her modülde geçme 60/100')
     + exTable([['🎧 Hören · 4 bölüm', '40 dk'], ['📰 Lesen · 5 bölüm', '65 dk'], ['✍️ Schreiben · 3 görev', '60 dk'], ['🗣️ Sprechen · 3 görev (+15 dk hazırlık)', '≈15 dk']])
     + `<div class="exskills">${[['🎧', 'Hören', 'Kısa kayıt, sunum, diyalog, radyo', 'exH', 'soon'], ['📰', 'Lesen', 'Blog, gazete, ilan eşleştirme, görüşler, kurallar', 'exL', 'soon'],
-      ['✍️', 'Schreiben', 'E-posta (≈80), görüş (≈80), resmî e-posta (≈40)', 'exS', 'part', 'go:goetheschreib'], ['🗣️', 'Sprechen', 'Planen hazır · Präsentation, Rückmeldung', 'exP', 'part', 'go:goethesprech']].map(exCard).join('')}</div>`
+      ['✍️', 'Schreiben', 'E-posta (≈80), görüş (≈80), resmî e-posta (≈40)', 'exS', 'ok', 'go:goetheschreib'], ['🗣️', 'Sprechen', 'Planen · Präsentation · Rückmeldung', 'exP', 'ok', 'go:goethesprech']].map(exCard).join('')}</div>`
     + exMock('Modül denemesi', 'Her modül ayrı, 60/100 sınırı', '');
 }
 function viewGoetheSchreib() {
   return exHead('✍️', 'color-mix(in srgb,#d9622b 14%,var(--sheet))', 'Goethe B1 · Schreiben', '60 dk · 3 görev')
     + `<div class="exlh">Görevler</div>`
     + exRow('1️⃣', 'Kişisel e-posta · ≈80 kelime · 20 dk', 'href:rehber.html#/s/briefe', 'Örnekler')
-    + exRow('2️⃣', 'Görüş yazısı (forum) · ≈80 kelime · 25 dk', '', 'Aşama 2')
+    + exRow('2️⃣', 'Görüş yazısı (forum) · ≈80 kelime · 25 dk', 'go:goethemein', '8 konu')
     + exRow('3️⃣', 'Resmî e-posta · ≈40 kelime · 15 dk', 'href:rehber.html#/s/briefe', 'Örnekler')
     + `<div class="exlh">Pratik</div>` + exRow('⏱️', 'Süreli mektup yaz ve kontrol et', 'href:rehber.html#/sinav');
 }
@@ -6120,8 +6188,8 @@ function viewGoetheSprech() {
   return exHead('🗣️', 'color-mix(in srgb,#7a3fb8 14%,var(--sheet))', 'Goethe B1 · Sprechen', '≈15 dk · 15 dk hazırlık · iki kişi birlikte')
     + `<div class="exlh">Görevler</div>`
     + exRow('🤝', '<span lang="de">1 · Gemeinsam etwas planen</span>', 'href:rehber.html#/s/planen')
-    + exRow('🎤', '<span lang="de">2 · Ein Thema präsentieren</span>', '', 'Aşama 2')
-    + exRow('💬', '<span lang="de">3 · Rückmeldung und Fragen</span>', '', 'Aşama 2')
+    + exRow('🎤', '<span lang="de">2 · Ein Thema präsentieren</span>', 'go:goethepraes', '8 konu')
+    + exRow('💬', '<span lang="de">3 · Rückmeldung und Fragen</span>', 'go:goetherm', 'Kalıplar')
     + `<div class="exlh">Ek</div>` + exRow('🎭', 'Rol yapma (Sınav modu)', 'href:rehber.html#/sinav/rol');
 }
 function viewGramer() {
@@ -7665,6 +7733,7 @@ document.addEventListener('click', e => {
   if (onekHandle(t, t.dataset.act)) return;
   if (hkHandle(t, t.dataset.act)) return;
   if (besHandle(t, t.dataset.act)) return;
+  if (s2Handle(t, t.dataset.act)) return;
   if (t.dataset.gde || t.dataset.gtr) { gameTap(t); return; }
   if (t.classList.contains('w')) { showWord(t); return; }
   if (t.dataset.learn) { learnSub = t.dataset.learn; reader = null; lesson = null; render(); return; }
