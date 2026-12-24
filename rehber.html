@@ -332,8 +332,8 @@ body.hide-tr .ph:not(.open) .t::after{content:'Türkçesi için dokun';display:b
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="tekrar.js?v=95"></script>
-<script src="kelimeek.js?v=95"></script>
+<script src="tekrar.js?v=96"></script>
+<script src="kelimeek.js?v=96"></script>
 <script src="rehber/sinavveri.js"></script>
 <script src="rehber/sinav.js"></script>
 <script>
@@ -435,6 +435,18 @@ for (const raw of WICHTIG.split('\n')) {
 const WICHTIG_LIST = [...VMAP.values()].sort((a, b) => { const k = v => E.parseSpec(v.spec).label.replace(/^sich /, ''); return k(a).localeCompare(k(b), 'de') || a.spec.length - b.spec.length; });
 for (const [inf, e] of E.IRRMAP) if (!VMAP.has(inf)) VMAP.set(inf, { spec: inf, tr: e.tr, rek: '', ex: '', extr: '' });
 const IRR_LIST = [...E.IRRMAP.values()];
+/* Fiiller bölümünün alt listeleri: "önemli fiiller" listesinden, fiil motorunun çıkardığı türe göre ayrılır. */
+const VKIND = (() => {
+  const o = { regel: [], reflex: [], trenn: [], untrenn: [] };
+  for (const v of WICHTIG_LIST) {
+    const c = E.conjugate(v.spec);
+    if (c.kind === 'zayıf') o.regel.push(v);
+    if (c.refl) o.reflex.push(v);
+    if (c.sep) { if (!v.spec.includes(' ·')) o.trenn.push(v); } // "Rad ·fahren" gibi ayrı yazılan kalıplar ön ekli fiil değildir
+    else if (c.kind !== 'modal' && c.pp && !c.pp.startsWith('ge') && !/ieren$/.test(c.base)) o.untrenn.push(v);
+  }
+  return o;
+})();
 
 /* ---------- Kartlar (yıldızlananlar) ---------- */
 let CARDS = store.get('cards', {});
@@ -513,6 +525,10 @@ const SECTIONS = [
   { id: 'wortschatz', lvl: 'a', de: 'B1 Wortschatz', tr: 'Konulara göre kelimeler', icon: '📖', hue: '#15803d', n: () => D.words.filter(g => g.lvl === 'B1').reduce((n, g) => n + g.items.length, 0) + ' kelime' },
   { id: 'briefe', lvl: 'a', de: 'B1 Briefe', tr: 'Mektup ve e-posta', icon: '✉️', hue: '#a16207', n: () => D.briefe.length + ' mektup' },
   { id: 'unreg', lvl: 'a', de: 'Unregelmäßige Verben', tr: 'Düzensiz fiiller listesi', icon: '🔀', hue: '#9333ea', n: () => IRR_LIST.length + ' fiil' },
+  { id: 'regel', lvl: 'a', de: 'Regelmäßige Verben', tr: 'Düzenli (zayıf) fiiller', icon: '📏', hue: '#0e7490', n: () => VKIND.regel.length + ' fiil' },
+  { id: 'reflex', lvl: 'a', de: 'Reflexive Verben', tr: 'Dönüşlü fiiller', icon: '🔁', hue: '#4d7c0f', n: () => VKIND.reflex.length + ' fiil' },
+  { id: 'trenn', lvl: 'a', de: 'Trennbare Verben', tr: 'Ayrılabilen fiiller', icon: '✂️', hue: '#c2410c', n: () => VKIND.trenn.length + ' fiil' },
+  { id: 'untrenn', lvl: 'a', de: 'Untrennbare Verben', tr: 'Ayrılmayan ön ekli fiiller', icon: '🔗', hue: '#7c3aed', n: () => VKIND.untrenn.length + ' fiil' },
   { id: 'zeitformen', lvl: 'a', de: 'Zeitformen', tr: 'Zamanlar + fiil çekimi', icon: '⏳', hue: '#0e7490', n: () => '6 zaman' },
   { id: 'relativ', lvl: 'a', de: 'Relativsätze', tr: 'İlgi cümleleri', icon: '🔗', hue: '#4d7c0f', n: () => 'ders + test' },
   { id: 'konj', lvl: 'a', de: 'Konjunktionen', tr: 'Bağlaçlar ve cümle yapısı', icon: '➕', hue: '#c2410c', n: () => D.konj.reduce((n, g) => n + g.items.length, 0) + ' bağlaç' },
@@ -623,6 +639,22 @@ const RENDER = {
   stark(s, sub) {
     if (sub === 'test') return stammTest();
     return bar(s.de, s.tr) + `<main class="wrap stack"><a class="banner" href="#/s/stark/test"><span>Stammformen testi<small>Präteritum ve Perfekt biçimini seç</small></span>${I.chev}</a>
+      ${searchBox('Verb suchen… / Fiil ara…', UI.q)}<ul class="list" id="vlist"></ul></main>`;
+  },
+  regel(s) {
+    return bar(s.de, s.tr) + `<main class="wrap stack"><div class="note">Düzenli fiillerde kök değişmez: Präteritum <b>-te</b>, Partizip II <b>ge-…-t</b> (machen – machte – gemacht).</div>
+      ${searchBox('Verb suchen… / Fiil ara…', UI.q)}<ul class="list" id="vlist"></ul></main>`;
+  },
+  reflex(s) {
+    return bar(s.de, s.tr) + `<main class="wrap stack"><div class="note">Dönüşlü fiil, özneyle aynı kişiyi gösteren bir zamirle kullanılır: <i>ich freue mich, du freust dich</i>. Bir fiile dokun, zamirli bütün çekimini gör.</div>
+      ${searchBox('Verb suchen… / Fiil ara…', UI.q)}<ul class="list" id="vlist"></ul></main>`;
+  },
+  trenn(s) {
+    return bar(s.de, s.tr) + `<main class="wrap stack"><div class="note">Ayrılabilen ön ek, çekimli fiilde cümlenin sonuna gider: <i>Ich hole dich ab.</i> Partizip II'de <b>ge</b> ön ekle kökün arasına girer: <i>abgeholt</i>.</div>
+      ${searchBox('Verb suchen… / Fiil ara…', UI.q)}<ul class="list" id="vlist"></ul></main>`;
+  },
+  untrenn(s) {
+    return bar(s.de, s.tr) + `<main class="wrap stack"><div class="note"><b>be-, emp-, ent-, er-, ge-, miss-, ver-, zer-</b> ön ekleri ayrılmaz ve Partizip II'de <b>ge-</b> almaz: <i>verstehen – verstanden</i>. Bazı <b>über-, unter-, wieder-</b> fiilleri de ayrılmaz: <i>überweisen, unterschreiben, wiederholen</i>.</div>
       ${searchBox('Verb suchen… / Fiil ara…', UI.q)}<ul class="list" id="vlist"></ul></main>`;
   },
   unreg(s) {
@@ -899,6 +931,7 @@ function fillVerbList() {
   if (id === 'wichtig') items = WICHTIG_LIST.map(v => ({ spec: v.spec, tr: v.tr }));
   else if (id === 'stark') items = IRR_LIST.filter(v => v.star).map(v => ({ spec: v.inf, tr: v.tr }));
   else if (id === 'unreg') items = IRR_LIST.map(v => ({ spec: v.inf, tr: v.tr }));
+  else if (VKIND[id]) items = VKIND[id].map(v => ({ spec: v.spec, tr: v.tr }));
   else if (id === 'zeitformen') {
     if (!q) { el.innerHTML = ''; el.hidden = true; return; }
     items = [...VMAP.values()].map(v => ({ spec: v.spec, tr: v.tr }));
@@ -940,7 +973,7 @@ function renderVerb(spec) {
     <p class="muted small" style="margin:-6px 2px 0">${esc(TENSE_TR[tense] || '')}</p>
     <section class="card"><table class="ctab">${rows.map((f, i) => { const line = tense === 'Imperativ' ? f : `${pron[i].split('/')[0]} ${f}`; return `<tr><td class="p">${esc(pron[i])}</td><td class="f" lang="de">${esc(f)}</td><td class="a">${sayBtn(line)}</td></tr>`; }).join('')}</table></section>
     ${c.both ? `<div class="note"><b>sein / haben anlama göre değişir:</b>${c.auxEx ? `<ul class="auxex">${c.auxEx.map(x => `<li lang="de">${esc(x)}</li>`).join('')}</ul>` : ' Yer değiştirme anlamında <i>sein</i>, nesneyle kullanıldığında <i>haben</i>.'}<span class="muted small">Tablo ${c.aux === 's' ? 'sein' : 'haben'} ile gösteriliyor.</span></div>` : ''}
-    <a class="muted small" style="align-self:center;padding:8px" href="https://github.com/ethemguenes-bit/Deutschlernen/issues/new?title=${encodeURIComponent('[fiil] ' + v.spec)}&body=${encodeURIComponent(`İçerik türü: fiil\nKimlik: ${v.spec}\nZaman: ${tense}\nSürüm: v95\n\nSorun nedir?\n\nDoğrusu ne olmalı?\n`)}" target="_blank" rel="noopener">⚑ Hata bildir</a>
+    <a class="muted small" style="align-self:center;padding:8px" href="https://github.com/ethemguenes-bit/Deutschlernen/issues/new?title=${encodeURIComponent('[fiil] ' + v.spec)}&body=${encodeURIComponent(`İçerik türü: fiil\nKimlik: ${v.spec}\nZaman: ${tense}\nSürüm: v96\n\nSorun nedir?\n\nDoğrusu ne olmalı?\n`)}" target="_blank" rel="noopener">⚑ Hata bildir</a>
   </main>`;
 }
 
