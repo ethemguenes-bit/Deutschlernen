@@ -1,5 +1,5 @@
 // A1-25 … A1-28
-L({ id: "A1-25", related: ["A1-17", "A2-04"], src: "Temporale Präpositionen",
+L({ id: "A1-25", related: ["A1-17", "A2-12"], src: "Temporale Präpositionen",
   sub: ["um + saat", "am + gün / gün bölümü", "im + ay / mevsim", "von … bis", "ab"],
   goals: ["Saat için um, gün ve gün bölümü için am, ay ve mevsim için im kullanır.", "Zaman aralığını von … bis ile, başlangıcı ab ile verir.", "Sık istisnaları bilir (in der Nacht, am Wochenende, zu Weihnachten)."],
   rules: [
@@ -53,7 +53,7 @@ L({ id: "A1-25", related: ["A1-17", "A2-04"], src: "Temporale Präpositionen",
   rev: [["recall", "Kurs sekizde başlıyor.", "Der Kurs beginnt um acht."], ["recognition", "Temmuzda Türkiye'ye gidiyoruz.", "Im Juli fahren wir in die Türkei."], ["production", "Dokuzdan beşe kadar çalışıyorum.", "Ich arbeite von neun bis fünf."], ["contrast", "Akşam okuyorum. / Gece uyuyorum.", "Am Abend lese ich. / In der Nacht schlafe ich."]]
 });
 
-L({ id: "A1-26", related: ["A1-05", "A2-19", "A2-21"], src: "Koordinierende Konjunktionen",
+L({ id: "A1-26", related: ["A1-05", "A2-21", "A2-26"], src: "Koordinierende Konjunktionen",
   sub: ["und, oder, aber, denn, sondern", "sıfır konum: V2 korunur", "virgül kuralı", "denn / weil"],
   goals: ["und, oder, aber, denn, sondern ile iki ana cümleyi bağlar.", "Bu bağlaçlardan sonra fiilin yine ikinci öğede kaldığını bilir (…, denn ich bin müde).", "aber ve denn'den önce virgül koyar; und / oder ile çoğu zaman koymaz."],
   rules: [
@@ -107,7 +107,7 @@ L({ id: "A1-26", related: ["A1-05", "A2-19", "A2-21"], src: "Koordinierende Konj
   rev: [["recall", "Yorgunum ama çalışıyorum.", "Ich bin müde, aber ich arbeite."], ["recognition", "Evde kalıyorum çünkü hastayım.", "Ich bleibe zu Hause, denn ich bin krank."], ["production", "Kahve değil, çay içiyorum.", "Ich trinke keinen Kaffee, sondern Tee."], ["contrast", "denn / weil: Gelmiyorum çünkü hastayım.", "Ich komme nicht, denn ich bin krank. / Ich komme nicht, weil ich krank bin."]]
 });
 
-L({ id: "A1-27", related: ["A1-12", "A1-02", "B1-10"], src: "Das Pronomen es",
+L({ id: "A1-27", related: ["A1-12", "A1-02"], src: "Das Pronomen es",
   sub: ["es gibt + Akkusativ", "hava: es regnet", "saat: es ist acht", "Wie geht es dir?", "es gibt / sein farkı"],
   goals: ["Bir yerde bir şeyin var olduğunu es gibt + Akkusativ ile söyler.", "Hava ve saat ifadelerinde kişisiz es kullanır (Es regnet. Es ist acht.).", "Wie geht es dir? kalıbını ve cevaplarını kullanır."],
   rules: [
@@ -161,12 +161,12 @@ L({ id: "A1-27", related: ["A1-12", "A1-02", "B1-10"], src: "Das Pronomen es",
   rev: [["recall", "Burada bir süpermarket var.", "Hier gibt es einen Supermarkt."], ["recognition", "Bugün hava çok soğuk.", "Heute ist es sehr kalt."], ["production", "Burada eczane var mı?", "Gibt es hier eine Apotheke?"], ["contrast", "Burada bir park var. / Park evin arkasında.", "Hier gibt es einen Park. / Der Park ist hinter dem Haus."]]
 });
 
-L({ id: "A1-28", related: ["A1-21", "A2-06", "A2-07"], src: "Perfekt",
+L({ id: "A1-28", related: ["A1-21", "A2-01", "A2-02"], src: "Perfekt",
   sub: ["haben / sein + Partizip II", "ge-…-t (düzenli)", "ge-…-en (sık düzensiz)", "sein ile hareket ve değişim", "Partizip sonda"],
   goals: ["Günlük geçmiş olayları haben / sein + Partizip II ile anlatır.", "Düzenli fiillerin Partizip'ini (gemacht, gearbeitet) ve sık düzensiz fiilleri (gegessen, gefahren) kullanır.", "Hareket ve durum değişimi fiillerinde sein seçer (Ich bin gefahren)."],
   rules: [
     ["Yapı", "Perfekt = haben / sein (çekimli, ikinci öğe) + Partizip II (cümle sonunda). Konuşma dilinde geçmiş genellikle Perfekt ile anlatılır.", "Ich habe heute gearbeitet.", "Fiil parantezi: hat … gemacht."],
-    ["Partizip II", "Düzenli: ge + kök + t (machen → gemacht, kaufen → gekauft, arbeiten → gearbeitet). Sık düzensiz: ge + … + en (essen → gegessen, sehen → gesehen, fahren → gefahren, schreiben → geschrieben).", "ge-…-t · ge-…-en", "-ieren fiillerinde ve be-/ver-/er- ön eklilerde ge- yok: telefoniert, bezahlt, verstanden (A2-06)."],
+    ["Partizip II", "Düzenli: ge + kök + t (machen → gemacht, kaufen → gekauft, arbeiten → gearbeitet). Sık düzensiz: ge + … + en (essen → gegessen, sehen → gesehen, fahren → gefahren, schreiben → geschrieben).", "ge-…-t · ge-…-en", "-ieren fiillerinde ve be-/ver-/er- ön eklilerde ge- yok: telefoniert, bezahlt, verstanden (A2-01)."],
     ["haben / sein", "Çoğu fiil haben alır. Yer değiştirme (gehen, fahren, kommen, fliegen) ve durum değişimi (aufstehen, einschlafen) sein alır. sein ve bleiben de sein ile: ich bin gewesen, ich bin geblieben.", "Ich bin nach Köln gefahren.", "Güney Almanca'da sitzen, stehen, liegen de sein ile kullanılır; standartta haben de doğrudur."]
   ],
   tables: [["Sık Partizip II", ["Mastar", "Partizip II", "Yardımcı"], [["machen", "gemacht", "haben"], ["arbeiten", "gearbeitet", "haben"], ["kaufen", "gekauft", "haben"], ["essen", "gegessen", "haben"], ["trinken", "getrunken", "haben"], ["sehen", "gesehen", "haben"], ["schreiben", "geschrieben", "haben"], ["gehen", "gegangen", "sein"], ["fahren", "gefahren", "sein"], ["kommen", "gekommen", "sein"], ["aufstehen", "aufgestanden", "sein"], ["sein", "gewesen", "sein"]]]],

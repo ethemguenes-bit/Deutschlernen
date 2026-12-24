@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "id": "A2-26",
+  "level": "A2",
+  "order": 26,
+  "titleDe": "Satzverbindungen: deshalb, dann, sondern",
+  "titleTr": "Cümle bağlantıları",
+  "category": "cohesion",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A2-21",
+    "A1-26",
+    "A1-05"
+  ],
+  "relatedTopicIds": [
+    "A2-21",
+    "A1-26",
+    "A1-05"
+  ],
+  "subtopics": [
+    "deshalb / deswegen / darum (bu yüzden)",
+    "trotzdem (yine de)",
+    "dann / danach (sonra)",
+    "zarf = 1. öğe: fiil + özne",
+    "sondern tekrar"
+  ],
+  "objectivesTr": [
+    "deshalb, trotzdem, dann gibi bağlaç zarflarını kullanır ve sonrasında fiil + özne sırasını uygular.",
+    "weil (neden) ile deshalb (sonuç) arasındaki yön farkını kurar.",
+    "sondern ile olumsuz bir öğeyi düzeltir."
+  ],
+  "rules": [
+    {
+      "titleTr": "Zarf birinci öğe",
+      "explanationTr": "deshalb, deswegen, darum, trotzdem, dann, danach birinci öğe sayılır; ardından çekimli fiil, sonra özne gelir.",
+      "formula": "…, deshalb bleibe ich zu Hause.",
+      "noteTr": "und, aber, denn ise sıfır konumdadır: …, denn ich bin krank."
+    },
+    {
+      "titleTr": "Anlam",
+      "explanationTr": "deshalb / deswegen / darum: bu yüzden (sonuç). trotzdem: yine de (beklenmeyen sonuç). dann / danach: sonra (sıra).",
+      "formula": "Ich bin krank, deshalb bleibe ich zu Hause.",
+      "noteTr": "Zarf orta alanda da olabilir: Ich bleibe deshalb zu Hause."
+    },
+    {
+      "titleTr": "weil / deshalb",
+      "explanationTr": "weil nedeni verir (yan cümle, fiil sonda); deshalb sonucu verir (ana cümle, V2).",
+      "formula": "Weil ich krank bin, … · Ich bin krank, deshalb …",
+      "noteTr": "sondern: nicht / kein'den sonra düzeltme (A1-26)."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Bağlantı türleri",
+      "head": [
+        "Tür",
+        "Sözcük",
+        "Sıra",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "Sıfır konum",
+          "und, aber, denn, oder, sondern",
+          "özne + fiil",
+          "…, denn ich bin müde."
+        ],
+        [
+          "Zarf",
+          "deshalb, trotzdem, dann",
+          "fiil + özne",
+          "…, deshalb bin ich müde."
+        ],
+        [
+          "Yan cümle",
+          "weil, dass, wenn",
+          "fiil sonda",
+          "…, weil ich müde bin."
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Ich bin krank, deshalb bleibe ich zu Hause.",
+      "tr": "Hastayım, bu yüzden evde kalıyorum.",
+      "analysisTr": "deshalb + fiil + özne."
+    },
+    {
+      "de": "Es regnet, trotzdem gehen wir spazieren.",
+      "tr": "Yağmur yağıyor, yine de yürüyüşe çıkıyoruz.",
+      "analysisTr": "trotzdem."
+    },
+    {
+      "de": "Zuerst kaufe ich ein, dann koche ich.",
+      "tr": "Önce alışveriş yapıyorum, sonra yemek pişiriyorum.",
+      "analysisTr": "dann."
+    },
+    {
+      "de": "Der Bus kam nicht, deswegen bin ich zu spät.",
+      "tr": "Otobüs gelmedi, bu yüzden geç kaldım.",
+      "analysisTr": "deswegen."
+    },
+    {
+      "de": "Ich habe wenig Geld, trotzdem mache ich Urlaub.",
+      "tr": "Az param var, yine de tatile çıkıyorum.",
+      "analysisTr": "trotzdem."
+    },
+    {
+      "de": "Er hat Prüfung, darum lernt er viel.",
+      "tr": "Sınavı var, bu yüzden çok çalışıyor.",
+      "analysisTr": "darum."
+    },
+    {
+      "de": "Wir essen zu Abend, danach sehen wir fern.",
+      "tr": "Akşam yemeği yiyoruz, sonra televizyon izliyoruz.",
+      "analysisTr": "danach."
+    },
+    {
+      "de": "Ich trinke keinen Kaffee, sondern Tee.",
+      "tr": "Kahve değil, çay içiyorum.",
+      "analysisTr": "sondern."
+    },
+    {
+      "de": "Das Wetter war schlecht. Deshalb sind wir zu Hause geblieben.",
+      "tr": "Hava kötüydü. Bu yüzden evde kaldık.",
+      "analysisTr": "Yeni cümle de olabilir."
+    },
+    {
+      "de": "Ich war müde. Ich bin trotzdem zur Party gegangen.",
+      "tr": "Yorgundum. Yine de partiye gittim.",
+      "analysisTr": "trotzdem orta alanda."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "weil / deshalb",
+      "items": [
+        {
+          "de": "Ich bleibe zu Hause, weil ich krank bin.",
+          "tr": "Hasta olduğum için evde kalıyorum."
+        },
+        {
+          "de": "Ich bin krank, deshalb bleibe ich zu Hause.",
+          "tr": "Hastayım, bu yüzden evde kalıyorum."
+        }
+      ],
+      "explanationTr": "weil nedenin önüne, deshalb sonucun önüne gelir."
+    },
+    {
+      "titleTr": "deshalb / trotzdem",
+      "items": [
+        {
+          "de": "Es regnet, deshalb bleiben wir drinnen.",
+          "tr": "Yağmur yağıyor, bu yüzden içeride kalıyoruz."
+        },
+        {
+          "de": "Es regnet, trotzdem gehen wir raus.",
+          "tr": "Yağmur yağıyor, yine de dışarı çıkıyoruz."
+        }
+      ],
+      "explanationTr": "deshalb beklenen sonuç; trotzdem beklenmeyen."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Ich bin krank, deshalb ich bleibe zu Hause.",
+      "correct": "Ich bin krank, deshalb bleibe ich zu Hause.",
+      "explanationTr": "deshalb + fiil + özne."
+    },
+    {
+      "wrong": "Es regnet, trotzdem wir gehen raus.",
+      "correct": "Es regnet, trotzdem gehen wir raus.",
+      "explanationTr": "trotzdem + fiil."
+    },
+    {
+      "wrong": "Ich bin krank, deshalb ich zu Hause bleibe.",
+      "correct": "Ich bin krank, deshalb bleibe ich zu Hause.",
+      "explanationTr": "deshalb yan cümle bağlacı değil."
+    },
+    {
+      "wrong": "Ich bin krank, weil bleibe ich zu Hause.",
+      "correct": "Ich bin krank, deshalb bleibe ich zu Hause.",
+      "explanationTr": "Sonuç için deshalb."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "deshalb ve trotzdem birinci sandalyeye oturur: fiil hemen ikinci sandalyeye."
+    },
+    {
+      "type": "image",
+      "textTr": "weil geriye (nedene), deshalb ileriye (sonuca) bakar."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A2-26-Q01",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Hastayım, bu yüzden evde kalıyorum.",
+      "prefixDe": "Ich bin krank, ",
+      "tokens": [
+        "deshalb",
+        "bleibe",
+        "ich",
+        "zu",
+        "Hause"
+      ],
+      "acceptedAnswers": [
+        "Ich bin krank, deshalb bleibe ich zu Hause."
+      ],
+      "explanationTr": "deshalb + fiil + özne."
+    },
+    {
+      "id": "A2-26-Q02",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Yağmur yağıyor, yine de yürüyüşe çıkıyoruz.",
+      "prefixDe": "Es regnet, ",
+      "tokens": [
+        "trotzdem",
+        "gehen",
+        "wir",
+        "spazieren"
+      ],
+      "acceptedAnswers": [
+        "Es regnet, trotzdem gehen wir spazieren."
+      ],
+      "explanationTr": "trotzdem + fiil."
+    },
+    {
+      "id": "A2-26-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Es regnet, ___ gehen wir spazieren.",
+      "hintTr": "yine de",
+      "acceptedAnswers": [
+        "trotzdem"
+      ],
+      "explanationTr": "trotzdem.",
+      "wrongAnswerFeedbackTr": {
+        "deshalb": "Beklenmeyen sonuç: trotzdem."
+      }
+    },
+    {
+      "id": "A2-26-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Der Bus kam nicht, ___ bin ich zu spät.",
+      "hintTr": "bu yüzden",
+      "acceptedAnswers": [
+        "deshalb",
+        "deswegen",
+        "darum"
+      ],
+      "explanationTr": "deshalb.",
+      "wrongAnswerFeedbackTr": {
+        "trotzdem": "Beklenen sonuç: deshalb."
+      }
+    },
+    {
+      "id": "A2-26-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Zuerst kaufe ich ein, ___ koche ich.",
+      "hintTr": "sonra",
+      "acceptedAnswers": [
+        "dann",
+        "danach"
+      ],
+      "explanationTr": "dann."
+    },
+    {
+      "id": "A2-26-Q06",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich bin krank, deshalb bleibe ich zu Hause."
+        },
+        {
+          "id": "b",
+          "text": "Ich bin krank, deshalb ich bleibe zu Hause."
+        },
+        {
+          "id": "c",
+          "text": "Ich bin krank, deshalb ich zu Hause bleibe."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "deshalb + fiil + özne.",
+      "optionFeedbackTr": {
+        "b": "deshalb'dan sonra fiil gelir.",
+        "c": "deshalb fiili sona itmez."
+      }
+    },
+    {
+      "id": "A2-26-Q07",
+      "type": "multiple_choice",
+      "promptTr": "Hangisi aynı anlamı verir? 'Ich bleibe zu Hause, weil ich krank bin.'",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich bin krank, deshalb bleibe ich zu Hause."
+        },
+        {
+          "id": "b",
+          "text": "Ich bin krank, trotzdem bleibe ich zu Hause."
+        },
+        {
+          "id": "c",
+          "text": "Ich bleibe zu Hause, deshalb bin ich krank."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Neden → sonuç: deshalb.",
+      "optionFeedbackTr": {
+        "c": "Bu, neden ile sonucu ters çevirir."
+      }
+    },
+    {
+      "id": "A2-26-Q08",
+      "type": "transform",
+      "promptTr": "deshalb ile birleştir.",
+      "sourceDe": "Er hat morgen eine Prüfung. Er lernt viel.",
+      "acceptedAnswers": [
+        "Er hat morgen eine Prüfung, deshalb lernt er viel."
+      ],
+      "explanationTr": "deshalb + lernt er."
+    },
+    {
+      "id": "A2-26-Q09",
+      "type": "transform",
+      "promptTr": "trotzdem ile birleştir.",
+      "sourceDe": "Ich habe wenig Geld. Ich mache Urlaub.",
+      "acceptedAnswers": [
+        "Ich habe wenig Geld, trotzdem mache ich Urlaub."
+      ],
+      "explanationTr": "trotzdem + mache ich."
+    },
+    {
+      "id": "A2-26-Q10",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich bin krank, deshalb ich bleibe zu Hause.",
+      "acceptedAnswers": [
+        "Ich bin krank, deshalb bleibe ich zu Hause."
+      ],
+      "explanationTr": "bleibe ich."
+    },
+    {
+      "id": "A2-26-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Es regnet, trotzdem wir gehen raus.",
+      "acceptedAnswers": [
+        "Es regnet, trotzdem gehen wir raus."
+      ],
+      "explanationTr": "gehen wir."
+    },
+    {
+      "id": "A2-26-Q12",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Akşam yemeği yiyoruz, sonra televizyon izliyoruz.",
+      "acceptedAnswers": [
+        "Wir essen zu Abend, danach sehen wir fern.",
+        "Wir essen zu Abend, dann sehen wir fern."
+      ],
+      "explanationTr": "danach + sehen wir."
+    },
+    {
+      "id": "A2-26-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Otobüs gelmedi, bu yüzden geç kaldım.",
+      "acceptedAnswers": [
+        "Der Bus kam nicht, deshalb bin ich zu spät.",
+        "Der Bus ist nicht gekommen, deshalb bin ich zu spät gekommen.",
+        "Der Bus kam nicht, deswegen bin ich zu spät."
+      ],
+      "explanationTr": "deshalb."
+    }
+  ],
+  "production": [
+    {
+      "id": "A2-26-P01",
+      "type": "writing",
+      "promptTr": "Zor bir haftayı anlat: deshalb, trotzdem ve dann'i en az birer kez kullan.",
+      "sampleDe": "Diese Woche hatte ich viel Arbeit, deshalb war ich jeden Abend müde. Trotzdem bin ich zum Deutschkurs gegangen. Am Freitag habe ich zuerst eingekauft, dann habe ich mit meiner Familie gegessen.",
+      "sampleTr": "Bu hafta çok işim vardı, bu yüzden her akşam yorgundum. Yine de Almanca kursuna gittim. Cuma önce alışveriş yaptım, sonra ailemle yemek yedim.",
+      "rubric": [
+        "Zarftan sonra fiil + özne",
+        "deshalb / trotzdem anlamı",
+        "Perfekt ile"
+      ]
+    },
+    {
+      "id": "A2-26-P02",
+      "type": "speaking",
+      "promptTr": "Bir arkadaşına neden geç kaldığını ve yine de ne yaptığını anlat.",
+      "sampleDe": "Mein Wecker hat nicht geklingelt, deshalb bin ich zu spät aufgestanden. Ich hatte keine Zeit für Frühstück, trotzdem war ich pünktlich im Büro.",
+      "sampleTr": "Alarmım çalmadı, bu yüzden geç kalktım. Kahvaltıya vaktim olmadı, yine de ofise zamanında vardım.",
+      "rubric": [
+        "deshalb / trotzdem",
+        "Fiil sırası",
+        "Doğal anlatım"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A2-26-R01",
+      "kind": "recall",
+      "frontTr": "Hastayım, bu yüzden evde kalıyorum.",
+      "backDe": "Ich bin krank, deshalb bleibe ich zu Hause."
+    },
+    {
+      "id": "A2-26-R02",
+      "kind": "recognition",
+      "frontTr": "Yağmur yağıyor, yine de yürüyüşe çıkıyoruz.",
+      "backDe": "Es regnet, trotzdem gehen wir spazieren."
+    },
+    {
+      "id": "A2-26-R03",
+      "kind": "production",
+      "frontTr": "Önce alışveriş yapıyorum, sonra yemek pişiriyorum.",
+      "backDe": "Zuerst kaufe ich ein, dann koche ich."
+    },
+    {
+      "id": "A2-26-R04",
+      "kind": "contrast",
+      "frontTr": "Hasta olduğum için … / Hastayım, bu yüzden …",
+      "backDe": "Ich bleibe zu Hause, weil ich krank bin. / Ich bin krank, deshalb bleibe ich zu Hause."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Konjunktionaladverbien: deshalb, trotzdem, dann — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

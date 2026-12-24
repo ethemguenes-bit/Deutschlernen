@@ -1,0 +1,462 @@
+{
+  "schemaVersion": 1,
+  "id": "A2-16",
+  "level": "A2",
+  "order": 16,
+  "titleDe": "Adjektivdeklination: unbestimmter Artikel",
+  "titleTr": "Belirsiz artikelle sıfat",
+  "category": "adjective",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A2-15",
+    "A1-14"
+  ],
+  "relatedTopicIds": [
+    "A2-15",
+    "A1-14",
+    "B1-06"
+  ],
+  "subtopics": [
+    "ein/kein/mein + sıfat",
+    "ein roter Mantel (-er)",
+    "ein rotes Hemd (-es)",
+    "eine rote Jacke (-e)",
+    "Dativ ve çoğul -en"
+  ],
+  "objectivesTr": [
+    "ein, kein ve iyelik artikelinden sonra sıfat eklerini seçer.",
+    "Artikel cinsiyeti göstermeyince sıfatın -er (eril) ve -es (nötr) ile gösterdiğini bilir.",
+    "Dativ ve çoğulda (meine neuen Schuhe) -en kullanır."
+  ],
+  "rules": [
+    {
+      "titleTr": "Mantık",
+      "explanationTr": "ein eril ve nötrde hâli göstermez; bu yüzden sıfat görevi üstlenir: ein roter Mantel (der → -er), ein rotes Hemd (das → -es).",
+      "formula": "ein + Adj-er (m) · ein + Adj-es (n)",
+      "noteTr": "der → -er, das → -es: artikelin son harfi sıfata geçer."
+    },
+    {
+      "titleTr": "Diğer durumlar",
+      "explanationTr": "Dişilde -e (eine rote Jacke). Eril Akkusativ -en (einen roten Mantel). Bütün Dativ -en. Çoğulda (keine, meine) -en.",
+      "formula": "eine rote · einen roten · einem roten"
+    },
+    {
+      "titleTr": "Artikelsiz çoğul",
+      "explanationTr": "Artikel yoksa sıfat güçlü ek alır: rote Äpfel, frische Brötchen (ayrıntı B1-06).",
+      "formula": "Ich kaufe frische Brötchen.",
+      "noteTr": "Belirsiz çoğul artikeli olmadığı için 'ein' çoğul tablosu boştur."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "ein / kein / mein'den sonra",
+      "head": [
+        "",
+        "Eril",
+        "Dişil",
+        "Nötr",
+        "Çoğul (kein/mein)"
+      ],
+      "rows": [
+        [
+          "Nom.",
+          "ein roter Mantel",
+          "eine rote Jacke",
+          "ein rotes Hemd",
+          "keine roten Schuhe"
+        ],
+        [
+          "Akk.",
+          "einen roten Mantel",
+          "eine rote Jacke",
+          "ein rotes Hemd",
+          "keine roten Schuhe"
+        ],
+        [
+          "Dat.",
+          "einem roten Mantel",
+          "einer roten Jacke",
+          "einem roten Hemd",
+          "keinen roten Schuhen"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Ich suche eine kleine Wohnung.",
+      "tr": "Küçük bir daire arıyorum.",
+      "analysisTr": "Akk. dişil: -e."
+    },
+    {
+      "de": "Das ist ein guter Film.",
+      "tr": "Bu iyi bir film.",
+      "analysisTr": "Nom. eril: -er."
+    },
+    {
+      "de": "Er hat ein neues Auto.",
+      "tr": "Yeni bir arabası var.",
+      "analysisTr": "Akk. nötr: -es."
+    },
+    {
+      "de": "Ich habe einen neuen Job.",
+      "tr": "Yeni bir işim var.",
+      "analysisTr": "Akk. eril: -en."
+    },
+    {
+      "de": "Sie wohnt in einer großen Stadt.",
+      "tr": "Büyük bir şehirde oturuyor.",
+      "analysisTr": "Dativ: -en."
+    },
+    {
+      "de": "Das ist mein bester Freund.",
+      "tr": "Bu benim en iyi arkadaşım.",
+      "analysisTr": "mein + -er."
+    },
+    {
+      "de": "Wir haben keine großen Probleme.",
+      "tr": "Büyük sorunlarımız yok.",
+      "analysisTr": "Çoğul: -en."
+    },
+    {
+      "de": "Ich fahre mit meinem alten Fahrrad.",
+      "tr": "Eski bisikletimle gidiyorum.",
+      "analysisTr": "Dat.: -en."
+    },
+    {
+      "de": "Ein kleines Kind weint.",
+      "tr": "Küçük bir çocuk ağlıyor.",
+      "analysisTr": "Nom. nötr: -es."
+    },
+    {
+      "de": "Hast du einen warmen Pullover für mich?",
+      "tr": "Bana sıcak bir kazağın var mı?",
+      "analysisTr": "Akk. eril: -en."
+    },
+    {
+      "de": "Ich kaufe frische Brötchen.",
+      "tr": "Taze küçük ekmek alıyorum.",
+      "analysisTr": "Artikelsiz çoğul: -e."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "der / ein (eril Nominativ)",
+      "items": [
+        {
+          "de": "Der neue Kollege ist nett.",
+          "tr": "Yeni iş arkadaşı iyi biri."
+        },
+        {
+          "de": "Ein neuer Kollege kommt morgen.",
+          "tr": "Yarın yeni bir iş arkadaşı geliyor."
+        }
+      ],
+      "explanationTr": "der hâli gösterir → -e; ein göstermez → sıfat -er alır."
+    },
+    {
+      "titleTr": "das / ein (nötr)",
+      "items": [
+        {
+          "de": "Das neue Auto ist rot.",
+          "tr": "Yeni araba kırmızı."
+        },
+        {
+          "de": "Er hat ein neues Auto.",
+          "tr": "Yeni bir arabası var."
+        }
+      ],
+      "explanationTr": "ein'den sonra nötrde -es."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "ein gute Film",
+      "correct": "ein guter Film",
+      "explanationTr": "ein + eril Nom.: -er."
+    },
+    {
+      "wrong": "ein neue Auto",
+      "correct": "ein neues Auto",
+      "explanationTr": "ein + nötr: -es."
+    },
+    {
+      "wrong": "Ich habe einen neue Job.",
+      "correct": "Ich habe einen neuen Job.",
+      "explanationTr": "Akk. eril: -en."
+    },
+    {
+      "wrong": "in einer große Stadt",
+      "correct": "in einer großen Stadt",
+      "explanationTr": "Dativ: -en."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "ein suskun kalınca sıfat konuşur: deR → eiN gutER; daS → eiN gutES."
+    },
+    {
+      "type": "image",
+      "textTr": "Dativ ve çoğul yine kolay: -en."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A2-16-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das ist ein ___ Film. (gut)",
+      "hintTr": "Nom. eril",
+      "acceptedAnswers": [
+        "guter"
+      ],
+      "explanationTr": "-er.",
+      "wrongAnswerFeedbackTr": {
+        "gute": "ein + eril Nominativ: guter."
+      }
+    },
+    {
+      "id": "A2-16-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Er hat ein ___ Auto. (neu)",
+      "hintTr": "Akk. nötr",
+      "acceptedAnswers": [
+        "neues"
+      ],
+      "explanationTr": "-es.",
+      "wrongAnswerFeedbackTr": {
+        "neue": "ein + nötr: neues."
+      }
+    },
+    {
+      "id": "A2-16-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich suche eine ___ Wohnung. (klein)",
+      "hintTr": "Akk. dişil",
+      "acceptedAnswers": [
+        "kleine"
+      ],
+      "explanationTr": "-e."
+    },
+    {
+      "id": "A2-16-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich habe einen ___ Job. (neu)",
+      "hintTr": "Akk. eril",
+      "acceptedAnswers": [
+        "neuen"
+      ],
+      "explanationTr": "-en.",
+      "wrongAnswerFeedbackTr": {
+        "neuer": "Eril Akkusativ: einen neuen."
+      }
+    },
+    {
+      "id": "A2-16-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Sie wohnt in einer ___ Stadt. (groß)",
+      "hintTr": "Dativ",
+      "acceptedAnswers": [
+        "großen"
+      ],
+      "explanationTr": "-en.",
+      "wrongAnswerFeedbackTr": {
+        "große": "Dativ: -en."
+      }
+    },
+    {
+      "id": "A2-16-Q06",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ein kleines Kind weint."
+        },
+        {
+          "id": "b",
+          "text": "Ein kleine Kind weint."
+        },
+        {
+          "id": "c",
+          "text": "Ein kleiner Kind weint."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "ein + nötr Nom.: -es."
+    },
+    {
+      "id": "A2-16-Q07",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wir haben keine großen Probleme."
+        },
+        {
+          "id": "b",
+          "text": "Wir haben keine große Probleme."
+        },
+        {
+          "id": "c",
+          "text": "Wir haben keine großer Probleme."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Çoğul: -en."
+    },
+    {
+      "id": "A2-16-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Eski bisikletimle gidiyorum.",
+      "tokens": [
+        "ich",
+        "fahre",
+        "mit",
+        "meinem",
+        "alten",
+        "Fahrrad"
+      ],
+      "acceptedAnswers": [
+        "Ich fahre mit meinem alten Fahrrad."
+      ],
+      "explanationTr": "Dat.: -en."
+    },
+    {
+      "id": "A2-16-Q09",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Das ist ein gute Film.",
+      "acceptedAnswers": [
+        "Das ist ein guter Film."
+      ],
+      "explanationTr": "-er."
+    },
+    {
+      "id": "A2-16-Q10",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Er hat ein neue Auto.",
+      "acceptedAnswers": [
+        "Er hat ein neues Auto."
+      ],
+      "explanationTr": "-es."
+    },
+    {
+      "id": "A2-16-Q11",
+      "type": "transform",
+      "promptTr": "Belirsiz artikelle yaz.",
+      "sourceDe": "Der neue Kollege kommt morgen.",
+      "acceptedAnswers": [
+        "Ein neuer Kollege kommt morgen."
+      ],
+      "explanationTr": "ein + -er."
+    },
+    {
+      "id": "A2-16-Q12",
+      "type": "transform",
+      "promptTr": "Sıfatı isimden önceye al.",
+      "sourceDe": "Ich habe einen Pullover. Er ist warm.",
+      "acceptedAnswers": [
+        "Ich habe einen warmen Pullover."
+      ],
+      "explanationTr": "einen + -en."
+    },
+    {
+      "id": "A2-16-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bu benim en iyi arkadaşım.",
+      "acceptedAnswers": [
+        "Das ist mein bester Freund.",
+        "Das ist meine beste Freundin."
+      ],
+      "explanationTr": "mein + -er / meine + -e."
+    }
+  ],
+  "production": [
+    {
+      "id": "A2-16-P01",
+      "type": "writing",
+      "promptTr": "Bir ilan için daireni tarif et: ein/eine + sıfat ile dört özellik.",
+      "sampleDe": "Wir vermieten eine helle Wohnung mit einem großen Balkon. Die Wohnung hat ein modernes Bad und eine neue Küche. Sie liegt in einer ruhigen Straße.",
+      "sampleTr": "Büyük balkonlu aydınlık bir daire kiraya veriyoruz. Dairenin modern bir banyosu ve yeni bir mutfağı var. Sakin bir sokakta.",
+      "rubric": [
+        "-er / -es / -e / -en doğru",
+        "Dativ -en",
+        "İlan dili"
+      ]
+    },
+    {
+      "id": "A2-16-P02",
+      "type": "speaking",
+      "promptTr": "Kayıp eşya bürosunda kaybettiğin şeyi tarif et.",
+      "sampleDe": "Ich habe einen schwarzen Rucksack verloren. Darin sind ein blaues Heft und eine kleine Brieftasche. Er hat einen roten Anhänger.",
+      "sampleTr": "Siyah bir sırt çantası kaybettim. İçinde mavi bir defter ve küçük bir cüzdan var. Kırmızı bir anahtarlığı var.",
+      "rubric": [
+        "Akk. -en / -es / -e",
+        "ein-ekleri",
+        "Anlaşılır tarif"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A2-16-R01",
+      "kind": "recall",
+      "frontTr": "Küçük bir daire arıyorum.",
+      "backDe": "Ich suche eine kleine Wohnung."
+    },
+    {
+      "id": "A2-16-R02",
+      "kind": "recognition",
+      "frontTr": "Bu iyi bir film.",
+      "backDe": "Das ist ein guter Film."
+    },
+    {
+      "id": "A2-16-R03",
+      "kind": "production",
+      "frontTr": "Yeni bir arabası var.",
+      "backDe": "Er hat ein neues Auto."
+    },
+    {
+      "id": "A2-16-R04",
+      "kind": "contrast",
+      "frontTr": "Yeni iş arkadaşı iyi biri. / Yarın yeni bir iş arkadaşı geliyor.",
+      "backDe": "Der neue Kollege ist nett. / Ein neuer Kollege kommt morgen."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Adjektivdeklination: gemischte Flexion — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

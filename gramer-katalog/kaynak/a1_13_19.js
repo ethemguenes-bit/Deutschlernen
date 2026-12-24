@@ -269,7 +269,7 @@ L({ id: "A1-17", related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitangaben",
   rev: [["recall", "Saat yedi buçuk.", "Es ist halb acht."], ["recognition", "Bir kilo domates alıyorum.", "Ich kaufe ein Kilo Tomaten."], ["production", "Bu otuz beş avro.", "Das kostet fünfunddreißig Euro."], ["contrast", "7.30 / 8.30", "halb acht / halb neun"]]
 });
 
-L({ id: "A1-18", related: ["A1-02", "B1-01"], src: "Adjektiv: prädikativer und adverbialer Gebrauch",
+L({ id: "A1-18", related: ["A1-02", "A2-15"], src: "Adjektiv: prädikativer und adverbialer Gebrauch",
   sub: ["sein + sıfat", "fiil + sıfat (zarf görevi)", "ek almayan sıfat", "sehr / zu / nicht"],
   goals: ["sein ve werden'den sonra sıfatı eksiz kullanır (Das Zimmer ist klein).", "Sıfatı eksiz olarak fiili nitelemek için kullanır (Er fährt schnell).", "sehr, zu ve nicht ile sıfatın derecesini ayarlar."],
   rules: [
@@ -323,7 +323,7 @@ L({ id: "A1-18", related: ["A1-02", "B1-01"], src: "Adjektiv: prädikativer und 
   rev: [["recall", "Oda küçük.", "Das Zimmer ist klein."], ["recognition", "İyi Almanca konuşuyor.", "Sie spricht gut Deutsch."], ["production", "Bu fazla pahalı.", "Das ist zu teuer."], ["contrast", "Ceket çok büyük. / Ceket fazla büyük.", "Die Jacke ist sehr groß. / Die Jacke ist zu groß."]]
 });
 
-L({ id: "A1-19", related: ["A1-21", "A2-05"], src: "Modalverben",
+L({ id: "A1-19", related: ["A1-21", "A2-04"], src: "Modalverben",
   sub: ["können, müssen, dürfen, wollen, sollen, mögen", "möchten (istek)", "ich/er biçimi eksiz", "mastar sonda"],
   goals: ["Modal fiilleri Präsens'te çekimler; ich ve er biçiminin eksiz olduğunu bilir (ich kann, er muss).", "Modal fiil + sonda mastar yapısını kurar.", "Altı modalın temel anlamlarını ve kibar istek için möchte'yi kullanır."],
   rules: [
