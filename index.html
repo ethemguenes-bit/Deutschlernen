@@ -1119,25 +1119,25 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js"></script>
-<script src="kilavuz.js"></script>
-<script src="insa.js"></script>
-<script src="poliglot.js"></script>
-<script src="onek.js"></script>
-<script src="hikaye.js"></script>
-<script src="hikayepilot.js"></script>
-<script src="gramerkatalog.js"></script>
-<script src="tekrar.js"></script>
-<script src="besser.js"></script>
-<script src="kelimeek.js"></script>
-<script src="ileri.js"></script>
-<script src="film.js"></script>
-<script src="sorular.js"></script>
-<script src="bugun.js"></script>
-<script src="sinav2veri.js"></script>
-<script src="sinav2.js"></script>
-<script src="denemeveri.js"></script>
-<script src="sinav3.js"></script>
+<script src="blocks.js?v=91"></script>
+<script src="kilavuz.js?v=91"></script>
+<script src="insa.js?v=91"></script>
+<script src="poliglot.js?v=91"></script>
+<script src="onek.js?v=91"></script>
+<script src="hikaye.js?v=91"></script>
+<script src="hikayepilot.js?v=91"></script>
+<script src="gramerkatalog.js?v=91"></script>
+<script src="tekrar.js?v=91"></script>
+<script src="besser.js?v=91"></script>
+<script src="kelimeek.js?v=91"></script>
+<script src="ileri.js?v=91"></script>
+<script src="film.js?v=91"></script>
+<script src="sorular.js?v=91"></script>
+<script src="bugun.js?v=91"></script>
+<script src="sinav2veri.js?v=91"></script>
+<script src="sinav2.js?v=91"></script>
+<script src="denemeveri.js?v=91"></script>
+<script src="sinav3.js?v=91"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5659,7 +5659,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v90';
+const APP_VER = 'v91';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -5747,7 +5747,7 @@ let gkPr = null, gkLoading = false, gkLoadErr = false;
 const gkLes = id => (window.GRAMER_DERSLER || {})[id] || null;
 function gkNeedL() {
   if (window.GRAMER_DERSLER) return true;
-  if (!gkLoading) { gkLoading = true; gkLoadErr = false; const s = document.createElement('script'); s.src = 'gramerdersler.js';
+  if (!gkLoading) { gkLoading = true; gkLoadErr = false; const s = document.createElement('script'); s.src = 'gramerdersler.js?v=' + APP_VER.slice(1);
     s.onload = () => { gkLoading = false; render(); }; s.onerror = () => { gkLoading = false; gkLoadErr = true; s.remove(); render(); }; document.head.appendChild(s); }
   return false;
 }
