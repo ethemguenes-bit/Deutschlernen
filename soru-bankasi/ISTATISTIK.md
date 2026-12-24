@@ -2,15 +2,15 @@
 
 Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
-- Bankadaki soru: **1502** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
+- Bankadaki soru: **1666** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
 - Tam gramer derslerindeki alıştırma: **1223** (ders dosyalarında; konu kimliğiyle dizinde)
-- Toplam: **2725**
+- Toplam: **2889**
 
 ## Seviyeye göre
 
 | Seviye | Banka | Ders alıştırması | Toplam |
 |---|---|---|---|
-| A1 | 311 | 364 | 675 |
+| A1 | 475 | 364 | 839 |
 | A2 | 404 | 364 | 768 |
 | B1 | 441 | 442 | 883 |
 | B2 | 335 | 26 | 361 |
@@ -30,9 +30,9 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
 | Tip | Soru |
 |---|---|
-| çoktan seçmeli | 850 |
-| boşluk doldurma (yazarak) | 429 |
-| cümle kurma | 198 |
+| çoktan seçmeli | 950 |
+| boşluk doldurma (yazarak) | 470 |
+| cümle kurma | 221 |
 | Türkçeden Almancaya çeviri | 25 |
 
 Tam ders alıştırmalarının tipleri: multiple_choice 226, gap_fill 415, word_order 105, error_correction 183, transform 162, translation 131, rewrite 1.
@@ -43,8 +43,8 @@ Zorluk otomatik atanır: çoktan seçmeli 1, boşluk ve cümle kurma 2, çeviri 
 
 | Zorluk | Soru |
 |---|---|
-| kolay | 672 |
-| orta | 647 |
+| kolay | 772 |
+| orta | 711 |
 | zor | 183 |
 
 ## Müfredat konusuna göre
@@ -53,34 +53,34 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 
 | Konu | Başlık | Banka | Ders | Toplam | Hedefe kalan |
 |---|---|---|---|---|---|
-| A1-01 | Personalpronomen im Nominativ | 12 | 13 | 25 | 5 |
-| A1-02 | sein, haben | 16 | 13 | 29 | 1 |
+| A1-01 | Personalpronomen im Nominativ | 17 | 13 | 30 | 0 |
+| A1-02 | sein, haben | 17 | 13 | 30 | 0 |
 | A1-03 | Präsens: regelmäßige Verben | 18 | 13 | 31 | 0 |
 | A1-04 | Präsens: häufige unregelmäßige Verben | 26 | 13 | 39 | 0 |
-| A1-05 | Aussagesatz und Verbzweitstellung | 15 | 13 | 28 | 2 |
-| A1-06 | W-Fragen | 13 | 13 | 26 | 4 |
-| A1-07 | Ja-/Nein-Fragen | 13 | 13 | 26 | 4 |
+| A1-05 | Aussagesatz und Verbzweitstellung | 17 | 13 | 30 | 0 |
+| A1-06 | W-Fragen | 17 | 13 | 30 | 0 |
+| A1-07 | Ja-/Nein-Fragen | 17 | 13 | 30 | 0 |
 | A1-08 | Genus und bestimmter Artikel | 27 | 13 | 40 | 0 |
-| A1-09 | Unbestimmter Artikel und Nullartikel | 1 | 13 | 14 | 16 |
-| A1-10 | Pluralbildung | 12 | 13 | 25 | 5 |
-| A1-11 | Nominativ | 0 | 13 | 13 | 17 |
-| A1-12 | Akkusativ | 16 | 13 | 29 | 1 |
-| A1-13 | Personalpronomen im Akkusativ | 1 | 13 | 14 | 16 |
-| A1-14 | Possessivartikel im Nom./Akk. | 12 | 13 | 25 | 5 |
-| A1-15 | Negation mit kein | 9 | 13 | 22 | 8 |
-| A1-16 | Negation mit nicht | 9 | 13 | 22 | 8 |
-| A1-17 | Zahlen, Uhrzeit und Mengen | 12 | 13 | 25 | 5 |
-| A1-18 | Adjektive prädikativ und adverbial | 2 | 13 | 15 | 15 |
+| A1-09 | Unbestimmter Artikel und Nullartikel | 17 | 13 | 30 | 0 |
+| A1-10 | Pluralbildung | 17 | 13 | 30 | 0 |
+| A1-11 | Nominativ | 17 | 13 | 30 | 0 |
+| A1-12 | Akkusativ | 17 | 13 | 30 | 0 |
+| A1-13 | Personalpronomen im Akkusativ | 17 | 13 | 30 | 0 |
+| A1-14 | Possessivartikel im Nom./Akk. | 17 | 13 | 30 | 0 |
+| A1-15 | Negation mit kein | 17 | 13 | 30 | 0 |
+| A1-16 | Negation mit nicht | 17 | 13 | 30 | 0 |
+| A1-17 | Zahlen, Uhrzeit und Mengen | 17 | 13 | 30 | 0 |
+| A1-18 | Adjektive prädikativ und adverbial | 17 | 13 | 30 | 0 |
 | A1-19 | Modalverben: Einstieg | 37 | 13 | 50 | 0 |
 | A1-20 | Trennbare Verben | 21 | 13 | 34 | 0 |
-| A1-21 | Satzklammer im Hauptsatz | 1 | 13 | 14 | 16 |
-| A1-22 | Imperativ | 16 | 13 | 29 | 1 |
+| A1-21 | Satzklammer im Hauptsatz | 17 | 13 | 30 | 0 |
+| A1-22 | Imperativ | 17 | 13 | 30 | 0 |
 | A1-23 | Dativ: Einstieg | 24 | 13 | 37 | 0 |
-| A1-24 | Lokale Präpositionen: Einstieg | 12 | 13 | 25 | 5 |
-| A1-25 | Temporale Präpositionen: Einstieg | 12 | 13 | 25 | 5 |
-| A1-26 | Konjunktionen im Hauptsatz | 13 | 13 | 26 | 4 |
-| A1-27 | es gibt und unpersönliches es | 13 | 13 | 26 | 4 |
-| A1-28 | Perfekt: Einstieg | 0 | 13 | 13 | 17 |
+| A1-24 | Lokale Präpositionen: Einstieg | 17 | 13 | 30 | 0 |
+| A1-25 | Temporale Präpositionen: Einstieg | 17 | 13 | 30 | 0 |
+| A1-26 | Konjunktionen im Hauptsatz | 17 | 13 | 30 | 0 |
+| A1-27 | es gibt und unpersönliches es | 17 | 13 | 30 | 0 |
+| A1-28 | Perfekt: Einstieg | 17 | 13 | 30 | 0 |
 | A2-01 | Partizip II | 20 | 13 | 33 | 0 |
 | A2-02 | Perfekt mit haben und sein | 34 | 13 | 47 | 0 |
 | A2-03 | Präteritum von sein und haben | 15 | 13 | 28 | 2 |
@@ -212,4 +212,4 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | C2-13 | Integrierte Grammatikproduktion | 0 | 0 | 0 | 30 |
 | C2-14 | Selbstkorrektur und begründete Sprachwahl | 0 | 0 | 0 | 30 |
 
-Hedefe (158 × 30 = 4740) kalan: **2204** soru.
+Hedefe (158 × 30 = 4740) kalan: **2040** soru.

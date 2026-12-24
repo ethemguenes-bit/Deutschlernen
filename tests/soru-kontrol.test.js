@@ -24,8 +24,8 @@ eq('cümle başı küçük kabul', k(bas, 'können').ok, true);
 const m = ctx.soruMap(); let bad = 0, n = 0, ids = new Set();
 for (const q of Object.values(m)) { n++; if (q.t === 'yaz') for (const a of q.a) if (!k(q, a).ok) { bad++; console.log('  kabul edilmeyen cevap:', q.q, a); } }
 eq('bütün yazılı cevaplar kabul ediliyor', bad, 0);
-// Otomatik puanlanan banka soruları (serbest çeviri hariç): 1502 − 25 çeviri
-eq('otomatik test soru sayısı', n, 1477);
+// Otomatik puanlanan banka soruları (serbest çeviri hariç)
+eq('otomatik test soru sayısı', n, Object.values(ctx.SORU_BANKASI).filter(e => e.tip !== 'tr_de').length);
 eq('kimlik biçimi', Object.keys(m).every(id => /^SB-\d{5}$/.test(id)), true);
 const salz = ctx.SORU_KONU.flatMap(k => k.ids).map(id => m[id]).find(q => q.q.startsWith('___ Sie mir bitte das Salz'));
 eq('Salz sorusu eski kimlikten taşınır', ctx.SORU_DIZIN.eski.g12yl79e, salz.id);

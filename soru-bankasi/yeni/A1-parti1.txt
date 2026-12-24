@@ -1,0 +1,192 @@
+# Aşama 4 · A1 partisi (164 soru). Biçim:
+#   konu|altkonu|mc|soru|*doğru|yanlış|yanlış|Türkçe açıklama
+#   konu|altkonu|gap|___ boşluklu soru|cevap/diğer kabul|Türkçe açıklama
+#   konu|altkonu|order|Türkçe cümle|Almanca cümle / diğer doğru dizilim|Türkçe açıklama
+# altkonu boş olabilir (yalnız müfredat konusunun testinde çıkar).
+# Kaynak: tools/soru_bankasi_ekle.js bu dosyayı soru-bankasi/kaynak/A1.json'a ekler (kimlikler SB-01503'ten).
+
+A1-01|pron|mc|___ bist sehr nett. (sen)|*Du|Er|Ihr|du (sen) ile fiil -st alır: du bist.
+A1-01|pron|mc|Maria und ich, ___ lernen Deutsch.|*wir|ihr|sie|Maria ve ben = biz: wir lernen.
+A1-01|pron|gap|Das ist Herr Kaya. ___ kommt aus Izmir.|Er|Herr Kaya erkek: er (o).
+A1-01|pron|gap|Das ist Frau Schmidt. Heute arbeitet ___ hier.|sie|Frau Schmidt kadın: sie (o). Büyük harfle Sie „siz“ olur.
+A1-01|pron|mc|Anna und Tom, woher kommt ___?|*ihr|du|sie|İki kişiye samimi hitap: ihr (siz) ve fiil -t: kommt ihr.
+
+A1-02|seinhaben|mc|Wir ___ heute keine Zeit.|*haben|sind|hat|Zamanı olmak: Zeit haben; wir ile haben.
+
+A1-05|satz|order|Bugün çok çalışıyorum.|Heute arbeite ich viel.|Cümle zamanla başlarsa çekimli fiil yine 2. sırada, özne ondan sonra gelir.
+A1-05|satz|mc|Hangisi doğru?|*Am Sonntag schlafen wir lange.|Am Sonntag wir schlafen lange.|Am Sonntag lange wir schlafen.|Fiil hep 2. sırada: Am Sonntag (1) schlafen (2) wir.
+
+A1-06|wfrage|mc|___ fährst du im Urlaub? – Nach Italien.|*Wohin|Wo|Woher|Yön (nereye) sorusu: wohin.
+A1-06|wfrage|mc|___ heißt du? – Ich heiße Ali.|*Wie|Was|Wo|İsim sorarken wie: Wie heißt du?
+A1-06|wfrage|gap|___ kostet das Brot? – 2 Euro.|Wie viel|Fiyat sorusu: Wie viel kostet …? (wie viel ayrı yazılır)
+A1-06|wfrage|order|Ne zaman geliyorsun?|Wann kommst du?|W-sorusunda soru sözcüğü 1., fiil 2., özne 3. sırada.
+
+A1-07|janein|mc|___ du Kaffee?|*Trinkst|Du trinkst|Trinken|Evet/hayır sorusunda çekimli fiil başa gelir: Trinkst du …?
+A1-07|janein|order|Almanca konuşuyor musunuz? (kibar)|Sprechen Sie Deutsch?|Evet/hayır sorusu: fiil başta, sonra özne.
+A1-07|janein|mc|Bist du müde? – Nein, ___.|*ich bin nicht müde|ich nicht bin müde|ich bin müde nicht|Cevapta fiil 2. sırada, nicht sıfatın önünde: ich bin nicht müde.
+A1-07|janein|mc|Hast du keinen Hunger? – ___, ich habe Hunger.|*Doch|Ja|Nein|Olumsuz soruya olumlu cevap doch ile verilir.
+
+A1-09|artikel|mc|Das ist ___ Tisch.|*ein|eine|einen|der Tisch → ein Tisch (Nominativ, eril).
+A1-09|artikel|mc|Das ist ___ Brille.|*eine|ein|einen|die Brille → eine Brille (dişil).
+A1-09|artikel|mc|Ich habe ___ Bruder.|*einen|ein|eine|haben + Akkusativ; eril ein → einen.
+A1-09|artikel|mc|Ich kaufe ___ Buch.|*ein|einen|eine|das Buch nötr: Akkusativ'de de ein.
+A1-09|artikel|mc|Wir brauchen ___ Wohnung.|*eine|einen|ein|die Wohnung dişil: eine.
+A1-09|artikel|gap|Das ist ___ Handy. (das Handy)|ein|Nötr isim, Nominativ: ein.
+A1-09|artikel|gap|Ich suche ___ Job. (der Job)|einen|suchen + Akkusativ; eril: einen.
+A1-09|artikel|gap|Hier ist ___ Apotheke. (die Apotheke)|eine|Dişil isim: eine.
+A1-09|artikel|mc|Ich trinke ___. (genel: su)|*Wasser|ein Wasser|einen Wasser|Sayılamayan madde genel anlamda artikelsiz: Ich trinke Wasser.
+A1-09|artikel|mc|Er ist ___ von Beruf.|*Lehrer|ein Lehrer|der Lehrer|Meslek söylerken artikel kullanılmaz: Er ist Lehrer.
+A1-09|artikel|mc|Sie kommt aus ___.|*Spanien|der Spanien|einem Spanien|Ülke adlarının çoğu artikelsizdir: aus Spanien.
+A1-09|artikel|mc|Sie kommt aus ___ Türkei.|*der|—|die|die Türkei artikelli ülkedir; aus + Dativ: aus der Türkei.
+A1-09|artikel|mc|Hangisi doğru? (Vaktim var.)|*Ich habe Zeit.|Ich habe eine Zeit.|Ich habe einen Zeit.|Zeit haben deyiminde artikel yok: Ich habe Zeit.
+A1-09|artikel|mc|Das ist ein Hund. ___ Hund heißt Bello.|*Der|Ein|Einen|İlk anışta ein, sonra bilinen şey olarak der.
+A1-09|artikel|order|Bir arabam var.|Ich habe ein Auto.|das Auto → ein Auto; haben + Akkusativ, nötr değişmez.
+A1-09|artikel|order|Burada bir süpermarket var mı?|Gibt es hier einen Supermarkt?|es gibt + Akkusativ; der Supermarkt → einen.
+
+A1-10|plural|mc|ein Tisch – zwei ___|*Tische|Tischen|Tischs|der Tisch → die Tische (-e).
+A1-10|plural|mc|ein Auto – zwei ___|*Autos|Auten|Autoe|Yabancı kökenli birçok isim -s alır: die Autos.
+A1-10|plural|mc|eine Tasche – zwei ___|*Taschen|Tasches|Taschee|-e ile biten dişil isimler çoğulda -n alır: die Taschen.
+A1-10|plural|gap|ein Buch – drei ___|Bücher|das Buch → die Bücher (u → ü, -er); isim büyük harfle.
+A1-10|plural|gap|ein Stuhl – vier ___|Stühle|der Stuhl → die Stühle (u → ü, -e).
+
+A1-11||mc|___ Mann heißt Peter.|*Der|Den|Dem|Özne Nominativ'de: der Mann.
+A1-11||mc|___ Kind spielt im Garten.|*Das|Den|Dem|Özne nötr: das Kind.
+A1-11||mc|___ Lehrerin ist nett.|*Die|Der|Den|Özne dişil: die Lehrerin.
+A1-11||mc|Hier ist ___ Bus.|*der|den|dem|sein fiilinden sonra Nominativ: Hier ist der Bus.
+A1-11||mc|Das ist ___ Freund.|*mein|meinen|meinem|sein ile Nominativ: Das ist mein Freund.
+A1-11||mc|Wer ist das? – Das ist ___ Kollege.|*unser|unseren|unserem|Das ist … Nominativ ister; eril: unser.
+A1-11||mc|Hangi sözcük özne (Nominativ)? „Den Film sieht der Junge.“|*der Junge|den Film|sieht|Özne der ile duruyor; den Film nesnedir, cümle başında olsa da.
+A1-11||mc|Hangi sözcük özne? „Heute kauft meine Mutter Brot.“|*meine Mutter|Brot|heute|Kim alıyor? meine Mutter → Nominativ.
+A1-11||gap|___ Zug kommt um acht. (der Zug)|Der|Özne Nominativ: der; cümle başında büyük harf.
+A1-11||gap|___ Wohnung ist groß. (die Wohnung)|Die|Dişil özne: die.
+A1-11||gap|Das ist ___ Schwester. (benim)|meine|Nominativ dişil: meine.
+A1-11||gap|Wo ist ___ Schlüssel? (der, benim)|mein|Özne eril Nominativ: mein.
+A1-11||mc|Wer ___ das? – Das ist Herr Ali.|*ist|sind|bist|Wer tekil fiil alır: Wer ist das?
+A1-11||mc|___ Kinder sind laut.|*Die|Der|Den|Çoğulda Nominativ artikel die.
+A1-11||order|Otobüs geç geliyor.|Der Bus kommt spät.|Özne der Bus Nominativ'de, fiil 2. sırada.
+A1-11||order|Benim adım Leyla.|Mein Name ist Leyla.|der Name eril: mein Name (Nominativ).
+A1-11||mc|Ein Tee ___ 2 Euro.|*kostet|kosten|kostest|Özne ein Tee (tekil 3. şahıs): kostet.
+
+A1-12|akk|mc|Ich sehe ___ Mann.|*den|der|dem|sehen + Akkusativ; der → den.
+
+A1-13|akk|mc|Ich liebe ___. (seni)|*dich|du|dir|du'nun Akkusativ'i: dich.
+A1-13|akk|mc|Kennst du ___? (beni)|*mich|ich|mir|ich → mich (Akkusativ).
+A1-13|akk|mc|Wo ist Peter? Ich sehe ___ nicht.|*ihn|er|ihm|er → ihn (Akkusativ).
+A1-13|akk|mc|Wo ist die Tasche? Ich finde ___ nicht.|*sie|ihr|ihn|die Tasche → sie; dişilde Nominativ ve Akkusativ aynı.
+A1-13|akk|mc|Das Buch ist gut. Ich kaufe ___.|*es|ihn|sie|das Buch → es.
+A1-13|akk|mc|Wir besuchen ___ morgen. (sizi, samimi)|*euch|ihr|uns|ihr → euch (Akkusativ).
+A1-13|akk|mc|Frau Lang, ich rufe ___ morgen an.|*Sie|Ihnen|ihr|Kibar Sie'nin Akkusativ'i de Sie.
+A1-13|akk|mc|Kannst du ___ abholen? (bizi)|*uns|wir|unser|wir → uns.
+A1-13|akk|gap|Der Kaffee ist kalt. Ich trinke ___ nicht.|ihn|der Kaffee → ihn.
+A1-13|akk|gap|Ich mag die Kinder. Ich besuche ___ oft.|sie|Çoğul die Kinder → sie.
+A1-13|akk|gap|Hörst du ___? (beni)|mich|ich → mich.
+A1-13|akk|gap|Ich verstehe ___ nicht. (seni)|dich|du → dich.
+A1-13|akk|order|Onu (erkek) tanıyorum.|Ich kenne ihn.|kennen + Akkusativ: er → ihn.
+A1-13|akk|order|Seni yarın arıyorum.|Ich rufe dich morgen an.|anrufen + Akkusativ: dich; an cümle sonunda.
+A1-13|akk|mc|Der Film ist super. Hast du ___ gesehen?|*ihn|es|sie|der Film eril → ihn.
+A1-13|akk|mc|Die Suppe ist lecker. Ich esse ___ gern.|*sie|ihn|es|die Suppe → sie.
+
+A1-14|poss|mc|Das ist ___ Bruder. (benim)|*mein|meine|meinen|der Bruder eril, Nominativ: mein.
+A1-14|poss|mc|Wo ist ___ Tasche? (senin)|*deine|dein|deinen|die Tasche dişil: deine.
+A1-14|poss|mc|Ich suche ___ Schlüssel. (benim)|*meinen|mein|meine|suchen + Akkusativ, eril: meinen.
+A1-14|poss|gap|Das ist Peter und das ist ___ Frau. (onun, Peter'in)|seine|Erkeğe ait: sein; die Frau → seine.
+A1-14|poss|gap|Das ist Anna und das ist ___ Mann. (onun, Anna'nın)|ihr|Kadına ait: ihr; der Mann Nominativ → ihr.
+
+A1-15|neg|mc|Das ist ___ Problem.|*kein|keine|nicht|ein Problem'in olumsuzu: kein Problem.
+A1-15|neg|mc|Er hat ___ Zeit.|*keine|kein|nicht|Artikelsiz isim kein ile olumsuz olur; die Zeit → keine.
+A1-15|neg|mc|Wir haben ___ Kinder.|*keine|kein|keinen|Çoğulda keine.
+A1-15|neg|mc|Ich habe ___ Hunger.|*keinen|kein|nicht|der Hunger, Akkusativ: keinen Hunger.
+A1-15|neg|gap|Das ist ___ Hund, das ist eine Katze.|kein|ein Hund → kein Hund (Nominativ).
+A1-15|neg|gap|Ich trinke ___ Kaffee. (der Kaffee)|keinen|Akkusativ eril: keinen.
+A1-15|neg|order|Hiç parası yok.|Er hat kein Geld.|Artikelsiz isim (Geld) kein ile olumsuz olur.
+A1-15|neg|mc|Hast du einen Stift? – Nein, ich habe ___.|*keinen|keine|nicht|Tekrarlanan isim yerine keinen (der Stift, Akkusativ).
+
+A1-16|neg|mc|Das Wetter ist ___ gut.|*nicht|kein|keine|Sıfat nicht ile olumsuz olur.
+A1-16|neg|mc|Ich komme heute ___.|*nicht|kein|keine|Fiil nicht ile olumsuz; burada sonda.
+A1-16|neg|mc|Hangisi doğru?|*Ich verstehe das nicht.|Ich nicht verstehe das.|Ich verstehe nicht das.|nicht, nesneden (das) sonra, cümle sonunda.
+A1-16|neg|mc|Hangisi doğru?|*Er wohnt nicht in Berlin.|Er wohnt in Berlin nicht.|Er nicht wohnt in Berlin.|nicht, yer bildiren öğenin önüne gelir.
+A1-16|neg|gap|Ich mag den Film ___.|nicht|Belirli artikelli isim (den Film) nicht ile olumsuz olur.
+A1-16|neg|gap|Das ist ___ mein Handy.|nicht|İyelikli isim nicht ile olumsuz olur.
+A1-16|neg|order|Bu akşam gelmiyor.|Er kommt heute Abend nicht.|nicht cümle sonunda, zaman bildiren öğeden sonra.
+A1-16|neg|order|Yüzemem.|Ich kann nicht schwimmen.|Modal fiilli cümlede nicht, sondaki mastarın önünde.
+
+A1-17|uhr|mc|Wie spät ist es? (14:30)|*Es ist halb drei.|Es ist halb zwei.|Es ist drei Uhr dreißig.|halb drei = 2:30 (üçe yarım var). Gündelik dilde 14:30.
+A1-17|uhr|mc|Es ist Viertel nach acht. Wie spät ist es?|*8:15|7:45|8:45|Viertel nach = çeyrek geçiyor: 8:15.
+A1-17|uhr|mc|Es ist Viertel vor neun.|*8:45|9:15|9:45|Viertel vor neun = dokuza çeyrek var: 8:45.
+A1-17|uhr|gap|23 + 4 = ___ (yazıyla)|siebenundzwanzig|Birler önce gelir: sieben-und-zwanzig, bitişik yazılır.
+A1-17|uhr|mc|Ich möchte ein ___ Äpfel.|*Kilo|Kilos|Kilogramme|Ölçü birimi sayıdan sonra tekil kalır: ein Kilo, zwei Kilo Äpfel.
+
+A1-18||mc|Das Haus ist ___.|*groß|große|großes|Fiil sein'den sonra sıfat çekimsiz: Das Haus ist groß.
+A1-18||mc|Sie singt sehr ___.|*schön|schöne|schönen|Fiili niteleyen sıfat (zarf) çekimsiz: schön singen.
+A1-18||mc|Das Essen ist ___ lecker.|*sehr|viel|viele|Sıfatı güçlendiren: sehr lecker.
+A1-18||mc|Der Kaffee ist ___ heiß. Ich kann ihn nicht trinken.|*zu|sehr|viel|zu = gereğinden fazla (olumsuz sonuç): zu heiß.
+A1-18||gap|Mein Zimmer ist nicht groß, es ist ___. (küçük)|klein|groß ↔ klein; sein'den sonra çekimsiz.
+A1-18||gap|Der Zug ist nicht schnell, er ist ___. (yavaş)|langsam|schnell ↔ langsam.
+A1-18||gap|Er fährt sehr ___. (hızlı)|schnell|Fiili niteleyen sıfat çekimsiz: schnell fahren.
+A1-18||mc|Wie ist das Wetter? – Es ist ___.|*kalt|kalte|kalter|sein ile sıfat çekimsiz.
+A1-18||mc|Die Schuhe sind ___.|*neu|neue|neuen|Çoğul özne olsa da sein'den sonra sıfat çekim almaz.
+A1-18||order|Film çok ilginç.|Der Film ist sehr interessant.|sein + sehr + çekimsiz sıfat.
+A1-18||order|O iyi Almanca konuşuyor.|Er spricht gut Deutsch.|gut fiili niteler, çekimsiz.
+A1-18||mc|Die Wohnung ist teuer. Das Zimmer ist ___. (ucuz)|*billig|teuer|alt|teuer ↔ billig (günlük dilde günstig da olur).
+A1-18||gap|Bist du ___? Du gähnst so viel. (yorgun)|müde|sein + müde (çekimsiz).
+A1-18||mc|Das ist ___ gut! (gerçekten)|*wirklich|wirkliche|wirklichen|Zarf olarak çekimsiz: wirklich gut.
+A1-18||mc|Hangisi doğru?|*Das Auto ist alt.|Das Auto ist altes.|Das Auto ist alte.|Yüklemdeki sıfat çekimsiz.
+
+A1-21|satz|mc|Ich ___ am Samstag ___.|*stehe … spät auf|aufstehe … spät|stehe auf … spät|Ayrılabilen fiil: çekimli kısım 2. sırada, ön ek sonda (çerçeve).
+A1-21|satz|mc|Wir ___ heute Fußball ___.|*wollen … spielen|spielen … wollen|wollen … spielt|Modal 2. sırada, mastar sonda.
+A1-21|satz|order|Annemi arıyorum.|Ich rufe meine Mutter an.|anrufen: rufe 2. sırada, an sonda.
+A1-21|satz|order|Bugün akşam yemeği pişirmek istiyorum.|Heute möchte ich Abendessen kochen. / Ich möchte heute Abendessen kochen.|möchte 2. sırada, kochen sonda; çerçevenin içinde diğer öğeler.
+A1-21|satz|order|Treni saat sekizde kalkıyor.|Der Zug fährt um acht Uhr ab.|abfahren: fährt 2. sırada, ab sonda.
+A1-21|satz|gap|Ich kaufe im Supermarkt ___. (einkaufen)|ein|einkaufen ayrılır: kaufe … ein.
+A1-21|satz|gap|Er ___ heute nicht kommen. (können)|kann|Modal 2. sırada, mastar sonda: kann … kommen.
+A1-21|satz|gap|Machst du bitte das Fenster ___? (aufmachen)|auf|aufmachen: machst … auf.
+A1-21|satz|mc|Hangisi doğru?|*Ich sehe heute Abend fern.|Ich fernsehe heute Abend.|Ich sehe fern heute Abend.|fernsehen: sehe 2. sırada, fern sonda.
+A1-21|satz|mc|Hangisi doğru?|*Du musst jetzt nach Hause gehen.|Du musst gehen jetzt nach Hause.|Du jetzt musst nach Hause gehen.|Modal çerçeve: musst … gehen.
+A1-21|satz|order|Seni istasyondan alıyorum.|Ich hole dich vom Bahnhof ab.|abholen: hole 2. sırada, ab sonda.
+A1-21|satz|gap|Wann ___ der Film an? (anfangen)|fängt|anfangen: fängt … an (a → ä).
+A1-21|satz|mc|Kannst du mir ___?|*helfen|hilfst|hilft|Modal fiille asıl fiil mastar hâlinde sonda.
+A1-21|satz|order|Bu akşam televizyon izlemiyorum.|Ich sehe heute Abend nicht fern.|nicht ön ekin (fern) önünde, sonda.
+A1-21|satz|gap|Wir möchten am Wochenende Freunde ___. (treffen)|treffen|Modal (möchten) 2. sırada, asıl fiil mastar hâlinde sonda.
+A1-21|satz|mc|Wann stehst du ___?|*auf|an|ab|aufstehen: stehst … auf.
+
+A1-22|imp|mc|(du) ___ bitte langsam!|*Sprich|Sprechst|Sprecht|Emir kipi du: e → i değişir, -st yok: Sprich!
+
+A1-24|ort|mc|Ich wohne ___ Berlin.|*in|auf|an|Şehir adıyla in: in Berlin.
+A1-24|ort|mc|Das Buch liegt ___ dem Tisch.|*auf|in|unter|Yüzeyin üstünde: auf dem Tisch.
+A1-24|ort|mc|Ich bin ___ Arzt.|*beim|im|am|Kişinin yanında (doktorda): bei + dem = beim Arzt.
+A1-24|ort|gap|Wir sind heute ___ Hause.|zu|Evde olmak kalıbı: zu Hause.
+A1-24|ort|gap|Ich gehe ___ Hause.|nach|Eve gitmek kalıbı: nach Hause.
+
+A1-25|temp|mc|Der Film beginnt ___ halb acht.|*um|am|im|Saatle um: um halb acht.
+A1-25|temp|mc|Ich habe ___ Montag frei.|*am|um|im|Günlerle am: am Montag.
+A1-25|temp|mc|___ Sommer fahren wir ans Meer.|*Im|Am|Um|Mevsim ve aylarla im: im Sommer.
+A1-25|temp|gap|Mein Geburtstag ist ___ Mai.|im|Aylarla im: im Mai.
+A1-25|temp|gap|Wir essen ___ Abend zusammen.|am|Gün bölümleriyle am: am Abend (ama: in der Nacht).
+
+A1-26|und|mc|Ich trinke Tee, ___ mein Mann trinkt Kaffee.|*aber|oder|denn|Karşıtlık: aber (ama).
+A1-26|und|mc|Möchtest du Wasser ___ Saft?|*oder|aber|denn|Seçenek: oder (veya).
+A1-26|und|mc|Ich bleibe zu Hause, ___ ich bin krank.|*denn|aber|oder|Sebep: denn; denn'den sonra fiil 2. sırada (ich bin).
+A1-26|und|order|Yorgunum ama mutluyum.|Ich bin müde, aber ich bin glücklich. / Ich bin müde, aber glücklich.|aber sırayı değiştirmez: aber + özne + fiil.
+
+A1-27|esgibt|mc|___ gibt hier ein Café.|*Es|Er|Das|Varlık bildirmek: es gibt.
+A1-27|esgibt|mc|Es gibt hier keinen ___.|*Parkplatz|Parkplätze|Parkplatzes|keinen eril tekil ister: keinen Parkplatz.
+A1-27|esgibt|mc|Wie spät ___? – Es ist zehn Uhr.|*ist es|es ist|gibt es|Saat sorusu: Wie spät ist es? (unpersönliches es).
+A1-27|esgibt|gap|___ regnet heute.|Es|Hava olaylarında kişisiz es: Es regnet.
+
+A1-28||mc|Ich ___ gestern Pizza gegessen.|*habe|bin|hat|essen Perfekt'i haben ile: ich habe gegessen.
+A1-28||mc|Wir ___ nach Berlin gefahren.|*sind|haben|seid|Hareket (yer değiştirme) bildiren fahren sein ile: wir sind gefahren.
+A1-28||mc|Er hat Deutsch ___.|*gelernt|gelernen|lernte|Düzenli fiil: ge- + kök + -t: gelernt.
+A1-28||mc|Ich habe dich gestern ___.|*gesehen|gesieht|gesah|Düzensiz fiil: ge- + sehen → gesehen.
+A1-28||mc|Sie ___ um sieben Uhr aufgestanden.|*ist|hat|sind|aufstehen durum değişimi/hareket: sein ile.
+A1-28||mc|Was hast du am Wochenende ___?|*gemacht|machte|gemachen|machen → gemacht (düzenli).
+A1-28||gap|Ich habe eine E-Mail ___. (schreiben)|geschrieben|schreiben düzensiz: geschrieben.
+A1-28||gap|Wir haben Musik ___. (hören)|gehört|hören düzenli: gehört.
+A1-28||gap|Er ___ nach Hause gegangen.|ist|gehen yer değiştirme: sein ile → ist gegangen.
+A1-28||gap|Ich ___ lange geschlafen.|habe|schlafen haben ile: habe geschlafen.
+A1-28||mc|Hast du schon ___? (einkaufen)|*eingekauft|geeinkauft|einkauft|Ayrılabilen fiilde ge- ön ekle kökün arasına girer: ein-ge-kauft.
+A1-28||mc|Wann ___ du gekommen?|*bist|hast|ist|kommen sein ile: du bist gekommen.
+A1-28||order|Dün çok çalıştım.|Gestern habe ich viel gearbeitet. / Ich habe gestern viel gearbeitet.|Perfekt çerçevesi: habe 2. sırada, gearbeitet sonda.
+A1-28||order|Hafta sonu Hamburg'a gittik.|Am Wochenende sind wir nach Hamburg gefahren. / Wir sind am Wochenende nach Hamburg gefahren.|fahren sein ile; gefahren sonda.
+A1-28||order|Kitabı okudun mu?|Hast du das Buch gelesen?|Soru: hast başta, gelesen sonda.
+A1-28||mc|Er hat seine Oma ___.|*besucht|gebesucht|besuchen|be- ile başlayan fiiller ge- almaz: besucht.
+A1-28||mc|Das Kind ___ viel gespielt.|*hat|ist|sind|spielen haben ile: hat gespielt.
