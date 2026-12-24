@@ -1,0 +1,452 @@
+{
+  "schemaVersion": 1,
+  "id": "A1-16",
+  "level": "A1",
+  "order": 16,
+  "titleDe": "Negation mit nicht",
+  "titleTr": "nicht ile olumsuzluk",
+  "category": "syntax",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A1-05",
+    "A1-15"
+  ],
+  "relatedTopicIds": [
+    "A1-15",
+    "A1-21"
+  ],
+  "subtopics": [
+    "cümle olumsuzluğu",
+    "nicht'in konumu",
+    "sıfat / zarf / edat öbeği önünde",
+    "öğe olumsuzluğu (sondern)"
+  ],
+  "objectivesTr": [
+    "Fiil, sıfat ve belirli isimli cümleleri nicht ile olumsuz yapar.",
+    "nicht'i temel konumlara yerleştirir: sonda, sıfat ve edat öbeğinin önünde, sağ parantezin önünde.",
+    "Bir öğeyi nicht … sondern ile düzeltir."
+  ],
+  "rules": [
+    {
+      "titleTr": "Ne zaman nicht?",
+      "explanationTr": "Fiil, sıfat, zarf, belirli artikelli ya da iyelikli isim ve özel adlar nicht ile olumsuz yapılır.",
+      "formula": "Ich komme nicht. · Das ist nicht mein Auto.",
+      "noteTr": "ein/eine'li ya da artikelsiz isim: kein."
+    },
+    {
+      "titleTr": "Konum",
+      "explanationTr": "Bütün cümle olumsuzsa nicht çoğu zaman sona yakın durur: Nesne ve zaman ifadelerinden sonra; sıfat, edat öbeği ve sağ parantezdeki mastar/ön ekten önce.",
+      "formula": "Ich komme heute nicht. · Er wohnt nicht in Köln. · Ich kann nicht kommen.",
+      "noteTr": "Konum vurguya göre değişebilir; bu temel konumlar en güvenlisidir."
+    },
+    {
+      "titleTr": "Öğe olumsuzluğu",
+      "explanationTr": "Yalnız bir öğe olumsuzsa nicht o öğenin önüne gelir; doğrusu sondern ile verilir.",
+      "formula": "Nicht ich, sondern mein Bruder fährt."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "nicht'in konumu",
+      "head": [
+        "Durum",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "Fiil (sonda)",
+          "Ich arbeite heute nicht."
+        ],
+        [
+          "Sıfat",
+          "Das Zimmer ist nicht groß."
+        ],
+        [
+          "Edat öbeği",
+          "Er wohnt nicht in Köln."
+        ],
+        [
+          "Mastar / ön ek",
+          "Ich kann nicht kommen. · Ich rufe ihn nicht an."
+        ],
+        [
+          "Belirli nesneden sonra",
+          "Ich kenne den Mann nicht."
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Ich komme heute nicht.",
+      "tr": "Bugün gelmiyorum.",
+      "analysisTr": "Zamandan sonra, sonda."
+    },
+    {
+      "de": "Das Zimmer ist nicht groß.",
+      "tr": "Oda büyük değil.",
+      "analysisTr": "Sıfatın önünde."
+    },
+    {
+      "de": "Er wohnt nicht in Köln.",
+      "tr": "Köln'de oturmuyor.",
+      "analysisTr": "Edat öbeğinin önünde."
+    },
+    {
+      "de": "Ich kenne den Mann nicht.",
+      "tr": "Adamı tanımıyorum.",
+      "analysisTr": "Belirli nesneden sonra."
+    },
+    {
+      "de": "Das ist nicht mein Auto.",
+      "tr": "Bu benim arabam değil.",
+      "analysisTr": "İyelikli isim: nicht."
+    },
+    {
+      "de": "Ich kann heute nicht kommen.",
+      "tr": "Bugün gelemem.",
+      "analysisTr": "Mastarın önünde."
+    },
+    {
+      "de": "Wir rufen ihn nicht an.",
+      "tr": "Onu aramıyoruz.",
+      "analysisTr": "Ön ekin önünde."
+    },
+    {
+      "de": "Sie spricht nicht gut Deutsch.",
+      "tr": "İyi Almanca konuşmuyor.",
+      "analysisTr": "Zarfın önünde."
+    },
+    {
+      "de": "Nicht ich, sondern mein Bruder fährt.",
+      "tr": "Ben değil, kardeşim sürüyor.",
+      "analysisTr": "Öğe olumsuzluğu."
+    },
+    {
+      "de": "Der Bus kommt nicht pünktlich.",
+      "tr": "Otobüs zamanında gelmiyor.",
+      "analysisTr": "Zarfın önünde."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "nicht / kein",
+      "items": [
+        {
+          "de": "Das ist nicht mein Handy.",
+          "tr": "Bu benim telefonum değil."
+        },
+        {
+          "de": "Das ist kein Handy.",
+          "tr": "Bu telefon değil."
+        }
+      ],
+      "explanationTr": "İyelikli isim: nicht; belirsiz isim: kein."
+    },
+    {
+      "titleTr": "Cümle / öğe olumsuzluğu",
+      "items": [
+        {
+          "de": "Ich fahre morgen nicht nach Berlin.",
+          "tr": "Yarın Berlin'e gitmiyorum."
+        },
+        {
+          "de": "Ich fahre nicht morgen, sondern übermorgen.",
+          "tr": "Yarın değil, öbür gün gidiyorum."
+        }
+      ],
+      "explanationTr": "Öğe olumsuzluğunda nicht o öğenin önünde ve sondern gelir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Ich nicht komme heute.",
+      "correct": "Ich komme heute nicht.",
+      "explanationTr": "Fiil ikinci öğe; nicht sona yakın."
+    },
+    {
+      "wrong": "Ich kann kommen nicht.",
+      "correct": "Ich kann nicht kommen.",
+      "explanationTr": "nicht mastarın önünde."
+    },
+    {
+      "wrong": "Er wohnt in Köln nicht.",
+      "correct": "Er wohnt nicht in Köln.",
+      "explanationTr": "nicht edat öbeğinin önünde."
+    },
+    {
+      "wrong": "Das ist kein mein Auto.",
+      "correct": "Das ist nicht mein Auto.",
+      "explanationTr": "İyelikli isim: nicht."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "nicht sona doğru yürür ama sıfat, yer ve mastar duvarlarının önünde durur."
+    },
+    {
+      "type": "image",
+      "textTr": "nicht ve sondern bir çift: 'şu değil, bu'."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A1-16-Q01",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich komme heute nicht."
+        },
+        {
+          "id": "b",
+          "text": "Ich nicht komme heute."
+        },
+        {
+          "id": "c",
+          "text": "Ich komme nicht heute. (cümle olumsuzluğu)"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Cümle olumsuzluğu: nicht zamandan sonra.",
+      "optionFeedbackTr": {
+        "b": "Fiil ikinci öğe olmalı.",
+        "c": "Bu 'bugün değil (başka gün)' vurgusudur; genel olumsuzluk değil."
+      }
+    },
+    {
+      "id": "A1-16-Q02",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich kann nicht kommen."
+        },
+        {
+          "id": "b",
+          "text": "Ich kann kommen nicht."
+        },
+        {
+          "id": "c",
+          "text": "Ich nicht kann kommen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "nicht mastarın önünde.",
+      "optionFeedbackTr": {
+        "b": "nicht mastarın önüne gelir.",
+        "c": "Fiil ikinci öğe olmalı."
+      }
+    },
+    {
+      "id": "A1-16-Q03",
+      "type": "transform",
+      "promptTr": "Olumsuz yap.",
+      "sourceDe": "Er wohnt in Köln.",
+      "acceptedAnswers": [
+        "Er wohnt nicht in Köln."
+      ],
+      "explanationTr": "Edat öbeğinin önünde."
+    },
+    {
+      "id": "A1-16-Q04",
+      "type": "transform",
+      "promptTr": "Olumsuz yap.",
+      "sourceDe": "Das Zimmer ist groß.",
+      "acceptedAnswers": [
+        "Das Zimmer ist nicht groß."
+      ],
+      "explanationTr": "Sıfatın önünde."
+    },
+    {
+      "id": "A1-16-Q05",
+      "type": "transform",
+      "promptTr": "Olumsuz yap.",
+      "sourceDe": "Ich kenne den Mann.",
+      "acceptedAnswers": [
+        "Ich kenne den Mann nicht."
+      ],
+      "explanationTr": "Belirli nesneden sonra.",
+      "wrongAnswerFeedbackTr": {
+        "Ich kenne keinen Mann.": "Belirli isim (den Mann) nicht ile olumsuz olur."
+      }
+    },
+    {
+      "id": "A1-16-Q06",
+      "type": "transform",
+      "promptTr": "Olumsuz yap.",
+      "sourceDe": "Wir rufen ihn an.",
+      "acceptedAnswers": [
+        "Wir rufen ihn nicht an."
+      ],
+      "explanationTr": "Ön ekin önünde."
+    },
+    {
+      "id": "A1-16-Q07",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das ist ___ mein Auto.",
+      "hintTr": "iyelikli isim",
+      "acceptedAnswers": [
+        "nicht"
+      ],
+      "explanationTr": "İyelikli isim: nicht.",
+      "wrongAnswerFeedbackTr": {
+        "kein": "mein'li isim nicht ile olumsuz olur."
+      }
+    },
+    {
+      "id": "A1-16-Q08",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Nicht ich, ___ mein Bruder fährt.",
+      "hintTr": "düzeltme",
+      "acceptedAnswers": [
+        "sondern"
+      ],
+      "explanationTr": "nicht … sondern.",
+      "wrongAnswerFeedbackTr": {
+        "aber": "Düzeltmede sondern kullanılır."
+      }
+    },
+    {
+      "id": "A1-16-Q09",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: İyi Almanca konuşmuyor.",
+      "tokens": [
+        "sie",
+        "spricht",
+        "nicht",
+        "gut",
+        "Deutsch"
+      ],
+      "acceptedAnswers": [
+        "Sie spricht nicht gut Deutsch."
+      ],
+      "explanationTr": "nicht zarfın önünde."
+    },
+    {
+      "id": "A1-16-Q10",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Er wohnt in Köln nicht.",
+      "acceptedAnswers": [
+        "Er wohnt nicht in Köln."
+      ],
+      "explanationTr": "Edat öbeğinin önünde."
+    },
+    {
+      "id": "A1-16-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Das ist kein mein Auto.",
+      "acceptedAnswers": [
+        "Das ist nicht mein Auto."
+      ],
+      "explanationTr": "İyelikli isim: nicht."
+    },
+    {
+      "id": "A1-16-Q12",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bugün gelemem.",
+      "acceptedAnswers": [
+        "Ich kann heute nicht kommen.",
+        "Heute kann ich nicht kommen."
+      ],
+      "explanationTr": "nicht mastarın önünde."
+    },
+    {
+      "id": "A1-16-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Otobüs zamanında gelmiyor.",
+      "acceptedAnswers": [
+        "Der Bus kommt nicht pünktlich."
+      ],
+      "explanationTr": "nicht zarfın önünde."
+    }
+  ],
+  "production": [
+    {
+      "id": "A1-16-P01",
+      "type": "writing",
+      "promptTr": "Bir yanlış anlamayı düzelt: arkadaşın seni karıştırıyor. Üç cümlede nicht … sondern kullan.",
+      "sampleDe": "Ich wohne nicht in Köln, sondern in Bonn. Ich bin nicht Lehrer, sondern Ingenieur. Und mein Auto ist nicht rot, sondern blau.",
+      "sampleTr": "Köln'de değil, Bonn'da oturuyorum. Öğretmen değilim, mühendisim. Arabam da kırmızı değil, mavi.",
+      "rubric": [
+        "nicht doğru konumda",
+        "sondern ile düzeltme",
+        "Üç cümle"
+      ]
+    },
+    {
+      "id": "A1-16-P02",
+      "type": "speaking",
+      "promptTr": "Bir randevuyu iptal et: gelemediğini ve nedenini nicht ile söyle.",
+      "sampleDe": "Leider kann ich morgen nicht kommen. Ich fühle mich nicht gut. Können wir den Termin verschieben?",
+      "sampleTr": "Maalesef yarın gelemem. Kendimi iyi hissetmiyorum. Randevuyu erteleyebilir miyiz?",
+      "rubric": [
+        "nicht + mastar",
+        "nicht + zarf",
+        "Nazik ton"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A1-16-R01",
+      "kind": "recall",
+      "frontTr": "Bugün gelmiyorum.",
+      "backDe": "Ich komme heute nicht."
+    },
+    {
+      "id": "A1-16-R02",
+      "kind": "recognition",
+      "frontTr": "Köln'de oturmuyor.",
+      "backDe": "Er wohnt nicht in Köln."
+    },
+    {
+      "id": "A1-16-R03",
+      "kind": "production",
+      "frontTr": "Bugün gelemem.",
+      "backDe": "Ich kann heute nicht kommen."
+    },
+    {
+      "id": "A1-16-R04",
+      "kind": "contrast",
+      "frontTr": "Bu benim telefonum değil. / Bu telefon değil.",
+      "backDe": "Das ist nicht mein Handy. / Das ist kein Handy."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Negation: nicht — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

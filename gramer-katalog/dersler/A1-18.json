@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "id": "A1-18",
+  "level": "A1",
+  "order": 18,
+  "titleDe": "Adjektive prädikativ und adverbial",
+  "titleTr": "Yüklem ve zarf görevinde sıfat",
+  "category": "adjective",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A1-02"
+  ],
+  "relatedTopicIds": [
+    "A1-02",
+    "B1-01"
+  ],
+  "subtopics": [
+    "sein + sıfat",
+    "fiil + sıfat (zarf görevi)",
+    "ek almayan sıfat",
+    "sehr / zu / nicht"
+  ],
+  "objectivesTr": [
+    "sein ve werden'den sonra sıfatı eksiz kullanır (Das Zimmer ist klein).",
+    "Sıfatı eksiz olarak fiili nitelemek için kullanır (Er fährt schnell).",
+    "sehr, zu ve nicht ile sıfatın derecesini ayarlar."
+  ],
+  "rules": [
+    {
+      "titleTr": "Yüklem görevi",
+      "explanationTr": "sein, werden ve bleiben ile sıfat ek almaz.",
+      "formula": "Subjekt + sein + Adjektiv",
+      "noteTr": "Ek yalnız ismin önündeyken gelir (B1): ein kleines Zimmer."
+    },
+    {
+      "titleTr": "Zarf görevi",
+      "explanationTr": "Aynı sıfat, fiilin nasıl yapıldığını eksiz olarak anlatır.",
+      "formula": "Er fährt schnell. · Sie spricht gut Deutsch.",
+      "noteTr": "Türkçedeki '-ca / -ce' gibi ayrı bir ek yok: schnell hem 'hızlı' hem 'hızlıca'."
+    },
+    {
+      "titleTr": "Derece",
+      "explanationTr": "sehr (çok), ziemlich (oldukça), zu (fazla, olumsuz anlam), nicht (değil).",
+      "formula": "Das ist zu teuer.",
+      "noteTr": "zu 'gereğinden fazla'dır: Die Jacke ist zu groß = bana olmuyor."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Derece sözcükleri",
+      "head": [
+        "Almanca",
+        "Anlam",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "sehr",
+          "çok",
+          "Das Essen ist sehr gut."
+        ],
+        [
+          "ziemlich",
+          "oldukça",
+          "Es ist ziemlich kalt."
+        ],
+        [
+          "zu",
+          "fazla (olumsuz)",
+          "Die Schuhe sind zu klein."
+        ],
+        [
+          "nicht",
+          "değil",
+          "Das ist nicht teuer."
+        ],
+        [
+          "ganz",
+          "epey / tamamen",
+          "Das ist ganz einfach."
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Das Zimmer ist klein.",
+      "tr": "Oda küçük.",
+      "analysisTr": "sein + sıfat."
+    },
+    {
+      "de": "Die Suppe ist heiß.",
+      "tr": "Çorba sıcak.",
+      "analysisTr": "Eksiz."
+    },
+    {
+      "de": "Er fährt schnell.",
+      "tr": "Hızlı sürüyor.",
+      "analysisTr": "Fiili niteliyor."
+    },
+    {
+      "de": "Sie spricht gut Deutsch.",
+      "tr": "İyi Almanca konuşuyor.",
+      "analysisTr": "gut: zarf."
+    },
+    {
+      "de": "Das ist zu teuer.",
+      "tr": "Bu çok pahalı (alamam).",
+      "analysisTr": "zu: fazla."
+    },
+    {
+      "de": "Das Wetter ist sehr schön.",
+      "tr": "Hava çok güzel.",
+      "analysisTr": "sehr + sıfat."
+    },
+    {
+      "de": "Die Kinder werden müde.",
+      "tr": "Çocuklar yoruluyor.",
+      "analysisTr": "werden + sıfat."
+    },
+    {
+      "de": "Bitte sprechen Sie langsam.",
+      "tr": "Lütfen yavaş konuşun.",
+      "analysisTr": "langsam: zarf."
+    },
+    {
+      "de": "Es ist ziemlich kalt heute.",
+      "tr": "Bugün oldukça soğuk.",
+      "analysisTr": "ziemlich."
+    },
+    {
+      "de": "Der Test war ganz einfach.",
+      "tr": "Sınav epey kolaydı.",
+      "analysisTr": "ganz + sıfat."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "sehr / zu",
+      "items": [
+        {
+          "de": "Die Jacke ist sehr groß.",
+          "tr": "Ceket çok büyük."
+        },
+        {
+          "de": "Die Jacke ist zu groß.",
+          "tr": "Ceket fazla büyük (olmuyor)."
+        }
+      ],
+      "explanationTr": "sehr yalnız dereceyi artırır; zu bir sorunu anlatır."
+    },
+    {
+      "titleTr": "Yüklem / zarf",
+      "items": [
+        {
+          "de": "Der Zug ist schnell.",
+          "tr": "Tren hızlı."
+        },
+        {
+          "de": "Der Zug fährt schnell.",
+          "tr": "Tren hızlı gidiyor."
+        }
+      ],
+      "explanationTr": "İkisinde de sıfat eksiz."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Das Zimmer ist kleines.",
+      "correct": "Das Zimmer ist klein.",
+      "explanationTr": "sein'dan sonra sıfat eksiz."
+    },
+    {
+      "wrong": "Er fährt schnelle.",
+      "correct": "Er fährt schnell.",
+      "explanationTr": "Zarf görevinde ek yok."
+    },
+    {
+      "wrong": "Das Wetter ist zu schön, wir gehen spazieren.",
+      "correct": "Das Wetter ist sehr schön, wir gehen spazieren.",
+      "explanationTr": "Övgüde zu değil sehr: zu bir sorun anlatır."
+    },
+    {
+      "wrong": "Sie spricht Deutsch gute.",
+      "correct": "Sie spricht gut Deutsch.",
+      "explanationTr": "gut eksiz."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Sıfat ismin önünde değilse ek almaz."
+    },
+    {
+      "type": "image",
+      "textTr": "zu bir uyarı ışığı: zu teuer, zu groß, zu spät = bir sorun var."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A1-18-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das Zimmer ist ___. (küçük)",
+      "hintTr": "sıfat",
+      "acceptedAnswers": [
+        "klein"
+      ],
+      "explanationTr": "sein + eksiz sıfat.",
+      "wrongAnswerFeedbackTr": {
+        "kleines": "sein'dan sonra sıfat ek almaz."
+      }
+    },
+    {
+      "id": "A1-18-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Er fährt ___. (hızlı)",
+      "hintTr": "zarf",
+      "acceptedAnswers": [
+        "schnell"
+      ],
+      "explanationTr": "Zarf görevinde eksiz."
+    },
+    {
+      "id": "A1-18-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Schuhe sind ___ klein. Ich brauche Größe 42.",
+      "hintTr": "fazla",
+      "acceptedAnswers": [
+        "zu"
+      ],
+      "explanationTr": "Sorun: zu.",
+      "wrongAnswerFeedbackTr": {
+        "sehr": "Sorun anlatılıyor: zu."
+      }
+    },
+    {
+      "id": "A1-18-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das Wetter ist ___ schön. Wir gehen spazieren.",
+      "hintTr": "çok (olumlu)",
+      "acceptedAnswers": [
+        "sehr"
+      ],
+      "explanationTr": "Olumlu derece: sehr.",
+      "wrongAnswerFeedbackTr": {
+        "zu": "zu olumsuz anlam taşır; burada sehr."
+      }
+    },
+    {
+      "id": "A1-18-Q05",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie spricht gut Deutsch."
+        },
+        {
+          "id": "b",
+          "text": "Sie spricht gute Deutsch."
+        },
+        {
+          "id": "c",
+          "text": "Sie spricht Deutsch guter."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "gut eksiz."
+    },
+    {
+      "id": "A1-18-Q06",
+      "type": "multiple_choice",
+      "promptTr": "'Die Jacke ist zu groß.' ne demek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ceket fazla büyük, olmuyor."
+        },
+        {
+          "id": "b",
+          "text": "Ceket çok güzel ve büyük."
+        },
+        {
+          "id": "c",
+          "text": "Ceket de büyük."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "zu = gereğinden fazla."
+    },
+    {
+      "id": "A1-18-Q07",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Lütfen yavaş konuşun.",
+      "tokens": [
+        "bitte",
+        "sprechen",
+        "Sie",
+        "langsam"
+      ],
+      "acceptedAnswers": [
+        "Bitte sprechen Sie langsam.",
+        "Sprechen Sie bitte langsam."
+      ],
+      "explanationTr": "Emir + zarf."
+    },
+    {
+      "id": "A1-18-Q08",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Das Zimmer ist kleines.",
+      "acceptedAnswers": [
+        "Das Zimmer ist klein."
+      ],
+      "explanationTr": "Eksiz."
+    },
+    {
+      "id": "A1-18-Q09",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Er fährt schnelle.",
+      "acceptedAnswers": [
+        "Er fährt schnell."
+      ],
+      "explanationTr": "Eksiz."
+    },
+    {
+      "id": "A1-18-Q10",
+      "type": "transform",
+      "promptTr": "Olumsuz yap.",
+      "sourceDe": "Das ist teuer.",
+      "acceptedAnswers": [
+        "Das ist nicht teuer."
+      ],
+      "explanationTr": "nicht + sıfat."
+    },
+    {
+      "id": "A1-18-Q11",
+      "type": "transform",
+      "promptTr": "'werden' ile yaz: (Çocuklar yoruluyor.)",
+      "sourceDe": "Die Kinder sind müde.",
+      "acceptedAnswers": [
+        "Die Kinder werden müde."
+      ],
+      "explanationTr": "werden + sıfat."
+    },
+    {
+      "id": "A1-18-Q12",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Çorba sıcak.",
+      "acceptedAnswers": [
+        "Die Suppe ist heiß.",
+        "Die Suppe ist warm."
+      ],
+      "explanationTr": "sein + sıfat."
+    },
+    {
+      "id": "A1-18-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bugün oldukça soğuk.",
+      "acceptedAnswers": [
+        "Es ist ziemlich kalt heute.",
+        "Heute ist es ziemlich kalt."
+      ],
+      "explanationTr": "ziemlich + sıfat."
+    }
+  ],
+  "production": [
+    {
+      "id": "A1-18-P01",
+      "type": "writing",
+      "promptTr": "Yeni daireni anlat: dört sıfat kullan, bir tanesinde zu ile bir sorun söyle.",
+      "sampleDe": "Die Wohnung ist hell und ruhig. Die Küche ist sehr modern. Aber das Bad ist zu klein.",
+      "sampleTr": "Daire aydınlık ve sessiz. Mutfak çok modern. Ama banyo fazla küçük.",
+      "rubric": [
+        "Sıfatlar eksiz",
+        "sehr / zu doğru",
+        "Dört sıfat"
+      ]
+    },
+    {
+      "id": "A1-18-P02",
+      "type": "speaking",
+      "promptTr": "Bir mağazada kıyafet dene ve satıcıya ne olduğunu söyle (zu klein / zu teuer / sehr schön).",
+      "sampleDe": "Die Hose ist schön, aber zu lang. Haben Sie sie kürzer? Und die Jacke ist leider zu teuer.",
+      "sampleTr": "Pantolon güzel ama fazla uzun. Daha kısası var mı? Ceket de maalesef fazla pahalı.",
+      "rubric": [
+        "zu ile sorun",
+        "Eksiz sıfat",
+        "Nazik konuşma"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A1-18-R01",
+      "kind": "recall",
+      "frontTr": "Oda küçük.",
+      "backDe": "Das Zimmer ist klein."
+    },
+    {
+      "id": "A1-18-R02",
+      "kind": "recognition",
+      "frontTr": "İyi Almanca konuşuyor.",
+      "backDe": "Sie spricht gut Deutsch."
+    },
+    {
+      "id": "A1-18-R03",
+      "kind": "production",
+      "frontTr": "Bu fazla pahalı.",
+      "backDe": "Das ist zu teuer."
+    },
+    {
+      "id": "A1-18-R04",
+      "kind": "contrast",
+      "frontTr": "Ceket çok büyük. / Ceket fazla büyük.",
+      "backDe": "Die Jacke ist sehr groß. / Die Jacke ist zu groß."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Adjektiv: prädikativer und adverbialer Gebrauch — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

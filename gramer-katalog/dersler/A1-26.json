@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "id": "A1-26",
+  "level": "A1",
+  "order": 26,
+  "titleDe": "Konjunktionen im Hauptsatz",
+  "titleTr": "Temel bağlaçlar",
+  "category": "cohesion",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A1-05",
+    "A1-16"
+  ],
+  "relatedTopicIds": [
+    "A1-05",
+    "A2-19",
+    "A2-21"
+  ],
+  "subtopics": [
+    "und, oder, aber, denn, sondern",
+    "sıfır konum: V2 korunur",
+    "virgül kuralı",
+    "denn / weil"
+  ],
+  "objectivesTr": [
+    "und, oder, aber, denn, sondern ile iki ana cümleyi bağlar.",
+    "Bu bağlaçlardan sonra fiilin yine ikinci öğede kaldığını bilir (…, denn ich bin müde).",
+    "aber ve denn'den önce virgül koyar; und / oder ile çoğu zaman koymaz."
+  ],
+  "rules": [
+    {
+      "titleTr": "Sıfır konum",
+      "explanationTr": "und, oder, aber, denn, sondern öğe sayılmaz (sıfır konum). Sonrasındaki cümle normal V2 düzenindedir.",
+      "formula": "…, denn + Subjekt + Verb",
+      "noteTr": "Hafıza: ADUSO (aber, denn, und, sondern, oder)."
+    },
+    {
+      "titleTr": "Anlamlar",
+      "explanationTr": "und: ve. oder: veya. aber: ama. denn: çünkü (neden, ana cümle düzeni). sondern: aksine, … değil … (olumsuzdan sonra).",
+      "formula": "aber · denn · und · sondern · oder",
+      "noteTr": "denn ile weil aynı anlam ama weil'den sonra fiil sona gider (A2-21)."
+    },
+    {
+      "titleTr": "Virgül",
+      "explanationTr": "aber, denn, sondern'den önce virgül konur. und / oder ile iki tam cümle bağlanırken virgül isteğe bağlıdır.",
+      "formula": "Ich komme, aber ich bin spät."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Bağlaçlar",
+      "head": [
+        "Bağlaç",
+        "Anlam",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "und",
+          "ve",
+          "Ich koche und du spülst."
+        ],
+        [
+          "oder",
+          "veya",
+          "Kommst du heute oder morgen?"
+        ],
+        [
+          "aber",
+          "ama",
+          "Ich bin müde, aber ich arbeite."
+        ],
+        [
+          "denn",
+          "çünkü",
+          "Ich bleibe zu Hause, denn ich bin krank."
+        ],
+        [
+          "sondern",
+          "değil … ",
+          "Ich trinke keinen Kaffee, sondern Tee."
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Ich bin müde, aber ich arbeite.",
+      "tr": "Yorgunum ama çalışıyorum.",
+      "analysisTr": "aber + V2."
+    },
+    {
+      "de": "Ich bleibe zu Hause, denn ich bin krank.",
+      "tr": "Evde kalıyorum çünkü hastayım.",
+      "analysisTr": "denn + V2."
+    },
+    {
+      "de": "Ich koche und mein Mann spült.",
+      "tr": "Ben yemek yapıyorum, kocam bulaşık yıkıyor.",
+      "analysisTr": "und."
+    },
+    {
+      "de": "Kommst du heute oder morgen?",
+      "tr": "Bugün mü yarın mı geliyorsun?",
+      "analysisTr": "oder."
+    },
+    {
+      "de": "Ich trinke keinen Kaffee, sondern Tee.",
+      "tr": "Kahve değil, çay içiyorum.",
+      "analysisTr": "sondern: olumsuzdan sonra."
+    },
+    {
+      "de": "Das Zimmer ist klein, aber es ist billig.",
+      "tr": "Oda küçük ama ucuz.",
+      "analysisTr": "aber."
+    },
+    {
+      "de": "Wir fahren mit dem Zug, denn das Auto ist kaputt.",
+      "tr": "Trenle gidiyoruz çünkü araba bozuk.",
+      "analysisTr": "denn + özne + fiil."
+    },
+    {
+      "de": "Er wohnt nicht in Köln, sondern in Bonn.",
+      "tr": "Köln'de değil, Bonn'da oturuyor.",
+      "analysisTr": "nicht … sondern."
+    },
+    {
+      "de": "Heute regnet es, aber morgen scheint die Sonne.",
+      "tr": "Bugün yağmur yağıyor ama yarın güneş açacak.",
+      "analysisTr": "aber + morgen + fiil."
+    },
+    {
+      "de": "Möchtest du Tee oder Kaffee?",
+      "tr": "Çay mı kahve mi istersin?",
+      "analysisTr": "oder: seçim."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "denn / weil",
+      "items": [
+        {
+          "de": "Ich komme nicht, denn ich bin krank.",
+          "tr": "Gelmiyorum çünkü hastayım."
+        },
+        {
+          "de": "Ich komme nicht, weil ich krank bin.",
+          "tr": "Hasta olduğum için gelmiyorum."
+        }
+      ],
+      "explanationTr": "denn: fiil ikinci; weil: fiil sonda."
+    },
+    {
+      "titleTr": "aber / sondern",
+      "items": [
+        {
+          "de": "Ich trinke keinen Kaffee, aber Tee mag ich.",
+          "tr": "Kahve içmem ama çay severim."
+        },
+        {
+          "de": "Ich trinke keinen Kaffee, sondern Tee.",
+          "tr": "Kahve değil, çay içerim."
+        }
+      ],
+      "explanationTr": "sondern ilk kısmı düzeltir; aber bir karşıtlık ekler."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Ich bleibe zu Hause, denn ich krank bin.",
+      "correct": "Ich bleibe zu Hause, denn ich bin krank.",
+      "explanationTr": "denn'den sonra V2."
+    },
+    {
+      "wrong": "Ich bin müde, aber arbeite ich.",
+      "correct": "Ich bin müde, aber ich arbeite.",
+      "explanationTr": "aber öğe sayılmaz; özne + fiil."
+    },
+    {
+      "wrong": "Er wohnt nicht in Köln, aber in Bonn.",
+      "correct": "Er wohnt nicht in Köln, sondern in Bonn.",
+      "explanationTr": "Düzeltme: sondern."
+    },
+    {
+      "wrong": "Ich komme aber ich bin spät.",
+      "correct": "Ich komme, aber ich bin spät.",
+      "explanationTr": "aber'den önce virgül."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "ADUSO: aber, denn, und, sondern, oder: sıfır konumdadır, cümleyi değiştirmez."
+    },
+    {
+      "type": "image",
+      "textTr": "Bu bağlaçlar iki vagonu bağlayan kancadır; vagonların içi değişmez."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A1-26-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich bin müde, ___ ich arbeite.",
+      "hintTr": "ama",
+      "acceptedAnswers": [
+        "aber"
+      ],
+      "explanationTr": "aber + V2."
+    },
+    {
+      "id": "A1-26-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich bleibe zu Hause, ___ ich bin krank.",
+      "hintTr": "çünkü (V2)",
+      "acceptedAnswers": [
+        "denn"
+      ],
+      "explanationTr": "denn + V2.",
+      "wrongAnswerFeedbackTr": {
+        "weil": "weil'den sonra fiil sona gider; burada fiil ikinci: denn."
+      }
+    },
+    {
+      "id": "A1-26-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich trinke keinen Kaffee, ___ Tee.",
+      "hintTr": "düzeltme",
+      "acceptedAnswers": [
+        "sondern"
+      ],
+      "explanationTr": "Olumsuzdan sonra düzeltme: sondern.",
+      "wrongAnswerFeedbackTr": {
+        "aber": "İlk kısım düzeltiliyor: sondern."
+      }
+    },
+    {
+      "id": "A1-26-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Möchtest du Tee ___ Kaffee?",
+      "hintTr": "veya",
+      "acceptedAnswers": [
+        "oder"
+      ],
+      "explanationTr": "oder."
+    },
+    {
+      "id": "A1-26-Q05",
+      "type": "multiple_choice",
+      "promptTr": "Doğru cümle hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wir fahren mit dem Zug, denn das Auto ist kaputt."
+        },
+        {
+          "id": "b",
+          "text": "Wir fahren mit dem Zug, denn das Auto kaputt ist."
+        },
+        {
+          "id": "c",
+          "text": "Wir fahren mit dem Zug, denn ist das Auto kaputt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "denn + özne + fiil.",
+      "optionFeedbackTr": {
+        "b": "denn'den sonra fiil sona gitmez.",
+        "c": "denn öğe sayılmaz; önce özne."
+      }
+    },
+    {
+      "id": "A1-26-Q06",
+      "type": "multiple_choice",
+      "promptTr": "Doğru cümle hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Heute regnet es, aber morgen scheint die Sonne."
+        },
+        {
+          "id": "b",
+          "text": "Heute regnet es, aber morgen die Sonne scheint."
+        },
+        {
+          "id": "c",
+          "text": "Heute regnet es, aber scheint morgen die Sonne."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "aber + morgen (1) + scheint (2)."
+    },
+    {
+      "id": "A1-26-Q07",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Oda küçük ama ucuz.",
+      "tokens": [
+        "das",
+        "Zimmer",
+        "ist",
+        "klein",
+        "aber",
+        "es",
+        "ist",
+        "billig"
+      ],
+      "acceptedAnswers": [
+        "Das Zimmer ist klein, aber es ist billig."
+      ],
+      "explanationTr": "aber + V2."
+    },
+    {
+      "id": "A1-26-Q08",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich bleibe zu Hause, denn ich krank bin.",
+      "acceptedAnswers": [
+        "Ich bleibe zu Hause, denn ich bin krank."
+      ],
+      "explanationTr": "denn + V2."
+    },
+    {
+      "id": "A1-26-Q09",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Er wohnt nicht in Köln, aber in Bonn.",
+      "acceptedAnswers": [
+        "Er wohnt nicht in Köln, sondern in Bonn."
+      ],
+      "explanationTr": "sondern."
+    },
+    {
+      "id": "A1-26-Q10",
+      "type": "transform",
+      "promptTr": "İki cümleyi denn ile birleştir.",
+      "sourceDe": "Ich komme nicht. Ich habe keine Zeit.",
+      "acceptedAnswers": [
+        "Ich komme nicht, denn ich habe keine Zeit."
+      ],
+      "explanationTr": "denn + V2."
+    },
+    {
+      "id": "A1-26-Q11",
+      "type": "transform",
+      "promptTr": "İki cümleyi aber ile birleştir.",
+      "sourceDe": "Die Wohnung ist schön. Sie ist teuer.",
+      "acceptedAnswers": [
+        "Die Wohnung ist schön, aber sie ist teuer.",
+        "Die Wohnung ist schön, aber teuer."
+      ],
+      "explanationTr": "aber."
+    },
+    {
+      "id": "A1-26-Q12",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bugün mü yarın mı geliyorsun?",
+      "acceptedAnswers": [
+        "Kommst du heute oder morgen?"
+      ],
+      "explanationTr": "oder."
+    },
+    {
+      "id": "A1-26-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Yorgunum ama çalışıyorum.",
+      "acceptedAnswers": [
+        "Ich bin müde, aber ich arbeite."
+      ],
+      "explanationTr": "aber + V2."
+    }
+  ],
+  "production": [
+    {
+      "id": "A1-26-P01",
+      "type": "writing",
+      "promptTr": "Yaşadığın şehri anlat: dört cümle; und, aber, denn ve sondern'in her birini bir kez kullan.",
+      "sampleDe": "Ich wohne in Duisburg, und ich arbeite in Essen. Die Stadt ist nicht groß, sondern mittelgroß. Ich mag die Stadt, denn die Leute sind nett. Aber die Mieten sind hoch.",
+      "sampleTr": "Duisburg'da oturuyorum ve Essen'de çalışıyorum. Şehir büyük değil, orta büyüklükte. Şehri seviyorum çünkü insanlar iyi. Ama kiralar yüksek.",
+      "rubric": [
+        "Dört bağlaç",
+        "Bağlaçtan sonra V2",
+        "Virgül"
+      ]
+    },
+    {
+      "id": "A1-26-P02",
+      "type": "speaking",
+      "promptTr": "Bir daveti reddet ve başka bir öneri yap: aber, denn ve oder kullan.",
+      "sampleDe": "Heute kann ich nicht, denn ich muss arbeiten. Aber am Samstag habe ich Zeit. Gehen wir ins Kino oder essen wir zusammen?",
+      "sampleTr": "Bugün olmaz çünkü çalışmam lazım. Ama cumartesi vaktim var. Sinemaya mı gidelim, birlikte yemek mi yiyelim?",
+      "rubric": [
+        "denn + V2",
+        "aber ile öneri",
+        "oder ile seçim"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A1-26-R01",
+      "kind": "recall",
+      "frontTr": "Yorgunum ama çalışıyorum.",
+      "backDe": "Ich bin müde, aber ich arbeite."
+    },
+    {
+      "id": "A1-26-R02",
+      "kind": "recognition",
+      "frontTr": "Evde kalıyorum çünkü hastayım.",
+      "backDe": "Ich bleibe zu Hause, denn ich bin krank."
+    },
+    {
+      "id": "A1-26-R03",
+      "kind": "production",
+      "frontTr": "Kahve değil, çay içiyorum.",
+      "backDe": "Ich trinke keinen Kaffee, sondern Tee."
+    },
+    {
+      "id": "A1-26-R04",
+      "kind": "contrast",
+      "frontTr": "denn / weil: Gelmiyorum çünkü hastayım.",
+      "backDe": "Ich komme nicht, denn ich bin krank. / Ich komme nicht, weil ich krank bin."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Koordinierende Konjunktionen — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

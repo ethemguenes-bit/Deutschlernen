@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "id": "A1-08",
+  "level": "A1",
+  "order": 8,
+  "titleDe": "Genus und bestimmter Artikel",
+  "titleTr": "Cinsiyet ve belirli artikel",
+  "category": "noun",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [],
+  "relatedTopicIds": [
+    "A1-09",
+    "A1-10"
+  ],
+  "subtopics": [
+    "der / die / das",
+    "artikelle öğrenme",
+    "bazı ipuçları (-ung, -chen …)",
+    "çoğulda die"
+  ],
+  "objectivesTr": [
+    "İsimleri artikelleriyle birlikte öğrenmenin gerekliliğini anlar.",
+    "der, die, das'ı yalın hâlde doğru kullanır; çoğulda die'yi seçer.",
+    "Güvenilir birkaç ipucunu (-ung, -heit, -keit → die; -chen, -lein → das) uygular."
+  ],
+  "rules": [
+    {
+      "titleTr": "Üç cinsiyet",
+      "explanationTr": "Almancada her ismin dilbilgisel cinsiyeti vardır: eril (der), dişil (die), nötr (das). Cinsiyet çoğu zaman anlamdan tahmin edilemez.",
+      "formula": "der Tisch · die Lampe · das Buch",
+      "noteTr": "Türkçede artikel yok; her ismi artikeliyle birlikte ezberle: 'der Tisch', yalnız 'Tisch' değil."
+    },
+    {
+      "titleTr": "Çoğul",
+      "explanationTr": "Yalın hâlde bütün çoğulların artikeli die'dir.",
+      "formula": "der Tisch → die Tische · das Buch → die Bücher",
+      "noteTr": "Çoğul die ile dişil die karıştırılmasın: isim biçimine bak."
+    },
+    {
+      "titleTr": "İpuçları",
+      "explanationTr": "Güvenilir sonekler: -ung, -heit, -keit, -schaft, -ion → die; -chen, -lein → das. Haftanın günleri, aylar ve mevsimler genellikle der.",
+      "formula": "die Wohnung · das Mädchen · der Montag",
+      "noteTr": "Bunlar yardımcıdır; istisnaları olan ipuçlarını (ör. -e → çoğu zaman die) kesin kural sanma."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Belirli artikel (Nominativ)",
+      "head": [
+        "Eril",
+        "Dişil",
+        "Nötr",
+        "Çoğul"
+      ],
+      "rows": [
+        [
+          "der Mann",
+          "die Frau",
+          "das Kind",
+          "die Kinder"
+        ],
+        [
+          "der Tisch",
+          "die Lampe",
+          "das Buch",
+          "die Bücher"
+        ],
+        [
+          "der Montag",
+          "die Wohnung",
+          "das Mädchen",
+          "die Wohnungen"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Das ist der Schlüssel.",
+      "tr": "Bu anahtar.",
+      "analysisTr": "der Schlüssel: eril."
+    },
+    {
+      "de": "Die Tür ist offen.",
+      "tr": "Kapı açık.",
+      "analysisTr": "die Tür: dişil."
+    },
+    {
+      "de": "Das Auto ist neu.",
+      "tr": "Araba yeni.",
+      "analysisTr": "das Auto: nötr."
+    },
+    {
+      "de": "Die Kinder spielen.",
+      "tr": "Çocuklar oynuyor.",
+      "analysisTr": "Çoğul: die."
+    },
+    {
+      "de": "Die Wohnung ist groß.",
+      "tr": "Daire büyük.",
+      "analysisTr": "-ung → die."
+    },
+    {
+      "de": "Das Mädchen heißt Lea.",
+      "tr": "Kızın adı Lea.",
+      "analysisTr": "-chen → das (anlam dişil olsa da)."
+    },
+    {
+      "de": "Der Montag ist mein Lieblingstag.",
+      "tr": "Pazartesi en sevdiğim gün.",
+      "analysisTr": "Günler: der."
+    },
+    {
+      "de": "Die Zeitung liegt auf dem Tisch.",
+      "tr": "Gazete masanın üstünde.",
+      "analysisTr": "-ung → die."
+    },
+    {
+      "de": "Der Kaffee ist heiß.",
+      "tr": "Kahve sıcak.",
+      "analysisTr": "der Kaffee."
+    },
+    {
+      "de": "Die Bücher sind teuer.",
+      "tr": "Kitaplar pahalı.",
+      "analysisTr": "das Buch → die Bücher."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Dişil die / çoğul die",
+      "items": [
+        {
+          "de": "Die Lampe ist neu.",
+          "tr": "Lamba yeni."
+        },
+        {
+          "de": "Die Lampen sind neu.",
+          "tr": "Lambalar yeni."
+        }
+      ],
+      "explanationTr": "Artikel aynı; ismin biçimi ve fiil (ist / sind) farkı gösterir."
+    },
+    {
+      "titleTr": "Anlam / dilbilgisi",
+      "items": [
+        {
+          "de": "Die Frau ist hier.",
+          "tr": "Kadın burada."
+        },
+        {
+          "de": "Das Mädchen ist hier.",
+          "tr": "Kız burada."
+        }
+      ],
+      "explanationTr": "Mädchen anlamca dişil ama -chen yüzünden dilbilgisel olarak nötr."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Die Tisch ist alt.",
+      "correct": "Der Tisch ist alt.",
+      "explanationTr": "Tisch eril: der."
+    },
+    {
+      "wrong": "Der Mädchen spielt.",
+      "correct": "Das Mädchen spielt.",
+      "explanationTr": "-chen → das."
+    },
+    {
+      "wrong": "Das Kinder spielen.",
+      "correct": "Die Kinder spielen.",
+      "explanationTr": "Çoğul: die."
+    },
+    {
+      "wrong": "Der Wohnung ist klein.",
+      "correct": "Die Wohnung ist klein.",
+      "explanationTr": "-ung → die."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "image",
+      "textTr": "Renk kodu kullan: der mavi, die kırmızı, das yeşil. Kartlarına isimleri bu renklerle yaz."
+    },
+    {
+      "type": "rule",
+      "textTr": "-ung, -heit, -keit, -schaft, -ion: hep die. -chen, -lein: hep das."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A1-08-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ Wohnung ist groß.",
+      "hintTr": "-ung",
+      "acceptedAnswers": [
+        "Die"
+      ],
+      "explanationTr": "-ung → die.",
+      "wrongAnswerFeedbackTr": {
+        "Der": "-ung ile biten isimler dişildir: die.",
+        "Das": "-ung ile biten isimler dişildir: die."
+      }
+    },
+    {
+      "id": "A1-08-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ Mädchen heißt Lea.",
+      "hintTr": "-chen",
+      "acceptedAnswers": [
+        "Das"
+      ],
+      "explanationTr": "-chen → das.",
+      "wrongAnswerFeedbackTr": {
+        "Die": "-chen ile biten isimler nötrdür: das."
+      }
+    },
+    {
+      "id": "A1-08-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ Kinder spielen im Park.",
+      "hintTr": "çoğul",
+      "acceptedAnswers": [
+        "Die"
+      ],
+      "explanationTr": "Çoğul: die.",
+      "wrongAnswerFeedbackTr": {
+        "Das": "Kinder çoğul: die."
+      }
+    },
+    {
+      "id": "A1-08-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ Montag ist mein Lieblingstag.",
+      "hintTr": "gün",
+      "acceptedAnswers": [
+        "Der"
+      ],
+      "explanationTr": "Günler: der."
+    },
+    {
+      "id": "A1-08-Q05",
+      "type": "multiple_choice",
+      "promptTr": "Hangi artikel doğru? ___ Zeitung",
+      "options": [
+        {
+          "id": "a",
+          "text": "die"
+        },
+        {
+          "id": "b",
+          "text": "der"
+        },
+        {
+          "id": "c",
+          "text": "das"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "-ung → die."
+    },
+    {
+      "id": "A1-08-Q06",
+      "type": "multiple_choice",
+      "promptTr": "Hangi artikel doğru? ___ Brötchen",
+      "options": [
+        {
+          "id": "a",
+          "text": "das"
+        },
+        {
+          "id": "b",
+          "text": "der"
+        },
+        {
+          "id": "c",
+          "text": "die"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "-chen → das."
+    },
+    {
+      "id": "A1-08-Q07",
+      "type": "multiple_choice",
+      "promptTr": "'Die Lampen sind neu.' Burada die neden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Çoğul olduğu için"
+        },
+        {
+          "id": "b",
+          "text": "Lampe eril olduğu için"
+        },
+        {
+          "id": "c",
+          "text": "Lampe nötr olduğu için"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Lampen çoğul; yalın çoğulda die."
+    },
+    {
+      "id": "A1-08-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Bu anahtar.",
+      "tokens": [
+        "das",
+        "ist",
+        "der",
+        "Schlüssel"
+      ],
+      "acceptedAnswers": [
+        "Das ist der Schlüssel."
+      ],
+      "explanationTr": "Das ist + artikel + isim."
+    },
+    {
+      "id": "A1-08-Q09",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Der Mädchen spielt.",
+      "acceptedAnswers": [
+        "Das Mädchen spielt."
+      ],
+      "explanationTr": "-chen → das."
+    },
+    {
+      "id": "A1-08-Q10",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Das Kinder spielen.",
+      "acceptedAnswers": [
+        "Die Kinder spielen."
+      ],
+      "explanationTr": "Çoğul: die."
+    },
+    {
+      "id": "A1-08-Q11",
+      "type": "transform",
+      "promptTr": "Çoğula çevir.",
+      "sourceDe": "Das Buch ist teuer.",
+      "acceptedAnswers": [
+        "Die Bücher sind teuer."
+      ],
+      "explanationTr": "Çoğul: die Bücher sind."
+    },
+    {
+      "id": "A1-08-Q12",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Kapı açık.",
+      "acceptedAnswers": [
+        "Die Tür ist offen.",
+        "Die Tür ist auf."
+      ],
+      "explanationTr": "die Tür."
+    },
+    {
+      "id": "A1-08-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Araba yeni.",
+      "acceptedAnswers": [
+        "Das Auto ist neu."
+      ],
+      "explanationTr": "das Auto."
+    }
+  ],
+  "production": [
+    {
+      "id": "A1-08-P01",
+      "type": "writing",
+      "promptTr": "Odandaki altı eşyayı artikeliyle yaz ve her birine bir sıfat ekle (Der Tisch ist alt.).",
+      "sampleDe": "Der Tisch ist alt. Die Lampe ist neu. Das Bett ist groß. Der Stuhl ist klein. Die Tür ist weiß. Das Fenster ist offen.",
+      "sampleTr": "Masa eski. Lamba yeni. Yatak büyük. Sandalye küçük. Kapı beyaz. Pencere açık.",
+      "rubric": [
+        "Altı isim, artikelleri doğru",
+        "sein + sıfat",
+        "En az iki der, iki die, iki das"
+      ]
+    },
+    {
+      "id": "A1-08-P02",
+      "type": "speaking",
+      "promptTr": "Mutfağı göster: 'Das ist der/die/das …' ile beş eşya say, bir tanesini çoğul söyle.",
+      "sampleDe": "Das ist der Kühlschrank. Das ist die Mikrowelle. Das ist das Glas. Das sind die Teller. Das ist der Herd.",
+      "sampleTr": "Bu buzdolabı. Bu mikrodalga. Bu bardak. Bunlar tabaklar. Bu ocak.",
+      "rubric": [
+        "Artikeller",
+        "Çoğulda Das sind die …",
+        "Akıcı söyleyiş"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A1-08-R01",
+      "kind": "recall",
+      "frontTr": "Daire büyük.",
+      "backDe": "Die Wohnung ist groß."
+    },
+    {
+      "id": "A1-08-R02",
+      "kind": "recognition",
+      "frontTr": "Kızın adı Lea.",
+      "backDe": "Das Mädchen heißt Lea."
+    },
+    {
+      "id": "A1-08-R03",
+      "kind": "production",
+      "frontTr": "Kitaplar pahalı.",
+      "backDe": "Die Bücher sind teuer."
+    },
+    {
+      "id": "A1-08-R04",
+      "kind": "contrast",
+      "frontTr": "Lamba yeni. / Lambalar yeni.",
+      "backDe": "Die Lampe ist neu. / Die Lampen sind neu."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Genus des Substantivs; Definitartikel — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

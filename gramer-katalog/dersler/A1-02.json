@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "id": "A1-02",
+  "level": "A1",
+  "order": 2,
+  "titleDe": "sein, haben",
+  "titleTr": "Olmak, sahip olmak",
+  "category": "verb",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A1-01"
+  ],
+  "relatedTopicIds": [
+    "A1-01",
+    "A1-18"
+  ],
+  "subtopics": [
+    "sein çekimi",
+    "haben çekimi",
+    "kimlik ve sahiplik",
+    "yaş, açlık, zaman kalıpları"
+  ],
+  "objectivesTr": [
+    "sein ve haben fiillerini bütün kişilerde çekimler.",
+    "Kimlik, meslek ve durum için sein; sahiplik için haben kullanır.",
+    "Türkçedeki '-im var' ve yaş, açlık, zaman kalıplarını doğru fiille kurar."
+  ],
+  "rules": [
+    {
+      "titleTr": "sein",
+      "explanationTr": "sein düzensizdir: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+      "formula": "Subjekt + sein + Name / Beruf / Adjektiv / Ort",
+      "noteTr": "Kimlik, meslek, nereli olma, durum: Ich bin Lehrer. Er ist müde. Wir sind in Köln."
+    },
+    {
+      "titleTr": "haben",
+      "explanationTr": "haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.",
+      "formula": "Subjekt + haben + Akkusativ",
+      "noteTr": "Türkçedeki '-im var' yapısı: Arabam var → Ich habe ein Auto. Nesne Akkusativ'dedir (einen Bruder)."
+    },
+    {
+      "titleTr": "Kalıplar",
+      "explanationTr": "Yaş sein ile; açlık, susuzluk ve zaman haben ile söylenir: Ich bin 30 (Jahre alt). Ich habe Hunger. Hast du Zeit?",
+      "formula": "sein + Alter · haben + Hunger / Durst / Zeit",
+      "noteTr": "Türkçede 'acıktım' bir fiildir; Almancada Ich habe Hunger (ya da Ich bin hungrig)."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Çekim",
+      "head": [
+        "",
+        "sein",
+        "haben"
+      ],
+      "rows": [
+        [
+          "ich",
+          "bin",
+          "habe"
+        ],
+        [
+          "du",
+          "bist",
+          "hast"
+        ],
+        [
+          "er / sie / es",
+          "ist",
+          "hat"
+        ],
+        [
+          "wir",
+          "sind",
+          "haben"
+        ],
+        [
+          "ihr",
+          "seid",
+          "habt"
+        ],
+        [
+          "sie / Sie",
+          "sind",
+          "haben"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Ich bin Ali.",
+      "tr": "Ben Ali'yim.",
+      "analysisTr": "sein: kimlik."
+    },
+    {
+      "de": "Sie ist Krankenschwester.",
+      "tr": "O hemşire.",
+      "analysisTr": "Meslek: sein, artikelsiz."
+    },
+    {
+      "de": "Wir sind aus der Türkei.",
+      "tr": "Türkiyeliyiz.",
+      "analysisTr": "sein + aus: nereli olma."
+    },
+    {
+      "de": "Bist du müde?",
+      "tr": "Yorgun musun?",
+      "analysisTr": "Soru: fiil başta."
+    },
+    {
+      "de": "Wir haben zwei Kinder.",
+      "tr": "İki çocuğumuz var.",
+      "analysisTr": "haben: sahiplik."
+    },
+    {
+      "de": "Hast du ein Auto?",
+      "tr": "Araban var mı?",
+      "analysisTr": "du hast."
+    },
+    {
+      "de": "Er hat heute keine Zeit.",
+      "tr": "Bugün vakti yok.",
+      "analysisTr": "er hat."
+    },
+    {
+      "de": "Ich bin 35 Jahre alt.",
+      "tr": "35 yaşındayım.",
+      "analysisTr": "Yaş: sein."
+    },
+    {
+      "de": "Habt ihr Hunger?",
+      "tr": "Acıktınız mı?",
+      "analysisTr": "ihr habt."
+    },
+    {
+      "de": "Seid ihr zu Hause?",
+      "tr": "Evde misiniz?",
+      "analysisTr": "ihr seid."
+    },
+    {
+      "de": "Das ist mein Bruder. Er hat eine Wohnung in Köln.",
+      "tr": "Bu benim kardeşim. Köln'de bir dairesi var.",
+      "analysisTr": "sein (Das ist) ve haben (Er hat) yan yana."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "sein / haben: durum",
+      "items": [
+        {
+          "de": "Ich bin müde.",
+          "tr": "Yorgunum."
+        },
+        {
+          "de": "Ich habe Hunger.",
+          "tr": "Acıktım."
+        }
+      ],
+      "explanationTr": "Durum sıfatla anlatılınca sein, isimle (Hunger, Durst, Zeit) anlatılınca haben."
+    },
+    {
+      "titleTr": "Kimlik / sahiplik",
+      "items": [
+        {
+          "de": "Er ist Arzt.",
+          "tr": "O doktor."
+        },
+        {
+          "de": "Er hat einen Arzt.",
+          "tr": "Onun bir doktoru var."
+        }
+      ],
+      "explanationTr": "sein kimliği ya da mesleği, haben sahipliği bildirir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Ich habe 30 Jahre alt.",
+      "correct": "Ich bin 30 Jahre alt.",
+      "explanationTr": "Yaş sein ile söylenir."
+    },
+    {
+      "wrong": "Ich bin Hunger.",
+      "correct": "Ich habe Hunger.",
+      "explanationTr": "Hunger bir isimdir: haben."
+    },
+    {
+      "wrong": "Er habt zwei Kinder.",
+      "correct": "Er hat zwei Kinder.",
+      "explanationTr": "er ile hat."
+    },
+    {
+      "wrong": "Wir seid aus Syrien.",
+      "correct": "Wir sind aus Syrien.",
+      "explanationTr": "wir ile sind; seid yalnız ihr ile."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Türkçede 'var' diyorsan çoğu zaman haben: Param var → Ich habe Geld. '-im / -sın' diyorsan (kimlik, durum) sein: Öğretmenim → Ich bin Lehrer."
+    },
+    {
+      "type": "image",
+      "textTr": "sein bir aile fotoğrafıdır, herkesin yüzü farklı: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A1-02-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich ___ müde.",
+      "hintTr": "sein",
+      "acceptedAnswers": [
+        "bin"
+      ],
+      "explanationTr": "ich bin."
+    },
+    {
+      "id": "A1-02-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Wir ___ zwei Kinder.",
+      "hintTr": "haben",
+      "acceptedAnswers": [
+        "haben"
+      ],
+      "explanationTr": "wir haben."
+    },
+    {
+      "id": "A1-02-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ du Zeit?",
+      "hintTr": "haben",
+      "acceptedAnswers": [
+        "Hast"
+      ],
+      "explanationTr": "du hast; soru: fiil başta.",
+      "wrongAnswerFeedbackTr": {
+        "Habst": "Düzensiz: du hast."
+      }
+    },
+    {
+      "id": "A1-02-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Er ___ Lehrer.",
+      "hintTr": "sein",
+      "acceptedAnswers": [
+        "ist"
+      ],
+      "explanationTr": "er ist."
+    },
+    {
+      "id": "A1-02-Q05",
+      "type": "multiple_choice",
+      "promptTr": "Boşluk: ___ ihr zu Hause?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seid"
+        },
+        {
+          "id": "b",
+          "text": "Sind"
+        },
+        {
+          "id": "c",
+          "text": "Ist"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "ihr seid.",
+      "optionFeedbackTr": {
+        "b": "sind: wir ve sie/Sie ile.",
+        "c": "ist: er/sie/es ile."
+      }
+    },
+    {
+      "id": "A1-02-Q06",
+      "type": "multiple_choice",
+      "promptTr": "'35 yaşındayım.' doğru çeviri hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich bin 35 Jahre alt."
+        },
+        {
+          "id": "b",
+          "text": "Ich habe 35 Jahre alt."
+        },
+        {
+          "id": "c",
+          "text": "Ich habe 35 Jahre."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Yaş: sein + Jahre alt.",
+      "optionFeedbackTr": {
+        "b": "Yaş haben ile söylenmez.",
+        "c": "Yaş için sein kullanılır."
+      }
+    },
+    {
+      "id": "A1-02-Q07",
+      "type": "multiple_choice",
+      "promptTr": "'Acıktım.' doğru çeviri hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich habe Hunger."
+        },
+        {
+          "id": "b",
+          "text": "Ich bin Hunger."
+        },
+        {
+          "id": "c",
+          "text": "Ich hat Hunger."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Hunger isim: haben.",
+      "optionFeedbackTr": {
+        "b": "Hunger bir isimdir; sein ile kullanılmaz.",
+        "c": "ich ile habe."
+      }
+    },
+    {
+      "id": "A1-02-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Araban var mı?",
+      "tokens": [
+        "hast",
+        "du",
+        "ein",
+        "Auto"
+      ],
+      "acceptedAnswers": [
+        "Hast du ein Auto?"
+      ],
+      "explanationTr": "Evet-hayır sorusu: fiil başta."
+    },
+    {
+      "id": "A1-02-Q09",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Wir seid aus Syrien.",
+      "acceptedAnswers": [
+        "Wir sind aus Syrien."
+      ],
+      "explanationTr": "wir sind."
+    },
+    {
+      "id": "A1-02-Q10",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Er habt keine Zeit.",
+      "acceptedAnswers": [
+        "Er hat keine Zeit."
+      ],
+      "explanationTr": "er hat."
+    },
+    {
+      "id": "A1-02-Q11",
+      "type": "transform",
+      "promptTr": "Cümleyi 'wir' ile yeniden yaz.",
+      "sourceDe": "Ich bin müde und habe Hunger.",
+      "acceptedAnswers": [
+        "Wir sind müde und haben Hunger."
+      ],
+      "explanationTr": "wir sind, wir haben."
+    },
+    {
+      "id": "A1-02-Q12",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "İki çocuğumuz var.",
+      "acceptedAnswers": [
+        "Wir haben zwei Kinder."
+      ],
+      "explanationTr": "Sahiplik: haben."
+    },
+    {
+      "id": "A1-02-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "O (kadın) hemşire.",
+      "acceptedAnswers": [
+        "Sie ist Krankenschwester.",
+        "Sie ist Pflegerin.",
+        "Sie ist Pflegefachfrau."
+      ],
+      "explanationTr": "Meslek: sein, artikelsiz."
+    }
+  ],
+  "production": [
+    {
+      "id": "A1-02-P01",
+      "type": "writing",
+      "promptTr": "Kendini 4 cümleyle tanıt: ad, yaş, meslek, aile (sein ve haben).",
+      "sampleDe": "Ich bin Emre. Ich bin 28 Jahre alt. Ich bin Koch. Ich habe eine Schwester und einen Bruder.",
+      "sampleTr": "Ben Emre. 28 yaşındayım. Aşçıyım. Bir kız kardeşim ve bir erkek kardeşim var.",
+      "rubric": [
+        "sein ve haben doğru yerde",
+        "Çekim",
+        "Yaş sein ile"
+      ]
+    },
+    {
+      "id": "A1-02-P02",
+      "type": "speaking",
+      "promptTr": "Bir arkadaşına sor: Yorgun musun? Vaktin var mı? Acıktın mı? Sonra kendi cevabını ver.",
+      "sampleDe": "Bist du müde? Hast du Zeit? Hast du Hunger? – Ich bin nicht müde, aber ich habe Hunger.",
+      "sampleTr": "Yorgun musun? Vaktin var mı? Acıktın mı? – Yorgun değilim ama acıktım.",
+      "rubric": [
+        "du bist / du hast",
+        "Soru düzeni",
+        "Cevapta ich bin / ich habe"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A1-02-R01",
+      "kind": "recall",
+      "frontTr": "Yorgun musun?",
+      "backDe": "Bist du müde?"
+    },
+    {
+      "id": "A1-02-R02",
+      "kind": "recognition",
+      "frontTr": "İki çocuğumuz var.",
+      "backDe": "Wir haben zwei Kinder."
+    },
+    {
+      "id": "A1-02-R03",
+      "kind": "production",
+      "frontTr": "35 yaşındayım.",
+      "backDe": "Ich bin 35 Jahre alt."
+    },
+    {
+      "id": "A1-02-R04",
+      "kind": "contrast",
+      "frontTr": "Yorgunum. / Acıktım.",
+      "backDe": "Ich bin müde. / Ich habe Hunger."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Verbflexion: sein und haben — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

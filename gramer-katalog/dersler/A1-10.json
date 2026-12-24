@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 1,
+  "id": "A1-10",
+  "level": "A1",
+  "order": 10,
+  "titleDe": "Pluralbildung",
+  "titleTr": "Çoğul yapımı",
+  "category": "noun",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A1-08"
+  ],
+  "relatedTopicIds": [
+    "A1-08",
+    "A1-17"
+  ],
+  "subtopics": [
+    "-e / ¨-e",
+    "-er / ¨-er",
+    "-(e)n",
+    "-s",
+    "eksiz / ¨"
+  ],
+  "objectivesTr": [
+    "Almancadaki beş temel çoğul yapısını tanır.",
+    "Sözlükteki çoğul bilgisini (der Tisch, -e) okur.",
+    "Bazı güvenilir eğilimleri uygular: -ung → -en, dişil -e → -n, -er/-el ile biten eril/nötr → çoğu zaman eksiz."
+  ],
+  "rules": [
+    {
+      "titleTr": "Beş tip",
+      "explanationTr": "Çoğul ekleri: -e (Tische), ¨-e (Stühle), -er / ¨-er (Kinder, Bücher), -(e)n (Lampen, Frauen), -s (Autos), eksiz ya da yalnız Umlaut (Lehrer, Väter).",
+      "formula": "-e · -er · -(e)n · -s · –",
+      "noteTr": "Çoğul her zaman ismin kendisiyle ezberlenir: der Tisch, die Tische."
+    },
+    {
+      "titleTr": "Sözlük biçimi",
+      "explanationTr": "Sözlükte çoğul kısaltılır: der Tisch, -e → die Tische; das Buch, ¨-er → die Bücher; der Lehrer, - → die Lehrer.",
+      "formula": "Tisch, -e · Buch, ¨-er · Lehrer, -"
+    },
+    {
+      "titleTr": "Eğilimler",
+      "explanationTr": "-ung, -heit, -keit, -ion → -en (Wohnungen). -e ile biten dişil isimler → -n (Lampen). -er, -el, -en ile biten eril/nötr isimler → çoğu zaman eksiz (Lehrer, Zimmer). Yabancı kökenli ve kısaltmalar → -s (Autos, Handys).",
+      "formula": "Wohnung → Wohnungen · Zimmer → Zimmer",
+      "noteTr": "Bunlar eğilimdir; istisnalar vardır (die Mutter → die Mütter)."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Çoğul tipleri",
+      "head": [
+        "Tip",
+        "Tekil",
+        "Çoğul"
+      ],
+      "rows": [
+        [
+          "-e",
+          "der Tag",
+          "die Tage"
+        ],
+        [
+          "¨-e",
+          "der Stuhl",
+          "die Stühle"
+        ],
+        [
+          "-er",
+          "das Kind",
+          "die Kinder"
+        ],
+        [
+          "¨-er",
+          "das Buch",
+          "die Bücher"
+        ],
+        [
+          "-n",
+          "die Lampe",
+          "die Lampen"
+        ],
+        [
+          "-en",
+          "die Wohnung",
+          "die Wohnungen"
+        ],
+        [
+          "-s",
+          "das Auto",
+          "die Autos"
+        ],
+        [
+          "eksiz",
+          "der Lehrer",
+          "die Lehrer"
+        ],
+        [
+          "¨",
+          "der Vater",
+          "die Väter"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Zwei Kinder spielen.",
+      "tr": "İki çocuk oynuyor.",
+      "analysisTr": "das Kind → die Kinder."
+    },
+    {
+      "de": "Die Stühle sind neu.",
+      "tr": "Sandalyeler yeni.",
+      "analysisTr": "Stuhl → Stühle."
+    },
+    {
+      "de": "Wir haben drei Zimmer.",
+      "tr": "Üç odamız var.",
+      "analysisTr": "Zimmer: eksiz."
+    },
+    {
+      "de": "Die Wohnungen sind teuer.",
+      "tr": "Daireler pahalı.",
+      "analysisTr": "-ung → -en."
+    },
+    {
+      "de": "Ich habe zwei Brüder.",
+      "tr": "İki erkek kardeşim var.",
+      "analysisTr": "Bruder → Brüder (yalnız Umlaut)."
+    },
+    {
+      "de": "Die Autos stehen vor dem Haus.",
+      "tr": "Arabalar evin önünde duruyor.",
+      "analysisTr": "Auto → Autos."
+    },
+    {
+      "de": "Die Bücher liegen auf dem Tisch.",
+      "tr": "Kitaplar masanın üstünde.",
+      "analysisTr": "Buch → Bücher."
+    },
+    {
+      "de": "Die Frauen arbeiten im Krankenhaus.",
+      "tr": "Kadınlar hastanede çalışıyor.",
+      "analysisTr": "Frau → Frauen."
+    },
+    {
+      "de": "Ich kaufe fünf Äpfel.",
+      "tr": "Beş elma alıyorum.",
+      "analysisTr": "Apfel → Äpfel."
+    },
+    {
+      "de": "Die Handys sind kaputt.",
+      "tr": "Cep telefonları bozuk.",
+      "analysisTr": "Handy → Handys."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Tekil / çoğul: fiil",
+      "items": [
+        {
+          "de": "Das Kind spielt.",
+          "tr": "Çocuk oynuyor."
+        },
+        {
+          "de": "Die Kinder spielen.",
+          "tr": "Çocuklar oynuyor."
+        }
+      ],
+      "explanationTr": "Çoğulda artikel die ve fiil -en."
+    },
+    {
+      "titleTr": "Eksiz çoğul",
+      "items": [
+        {
+          "de": "Der Lehrer kommt.",
+          "tr": "Öğretmen geliyor."
+        },
+        {
+          "de": "Die Lehrer kommen.",
+          "tr": "Öğretmenler geliyor."
+        }
+      ],
+      "explanationTr": "İsim değişmiyor; artikel ve fiil çoğulu gösteriyor."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "zwei Kinds",
+      "correct": "zwei Kinder",
+      "explanationTr": "Almancada genel çoğul eki -s değildir; Kind → Kinder."
+    },
+    {
+      "wrong": "die Bruders",
+      "correct": "die Brüder",
+      "explanationTr": "Bruder → Brüder."
+    },
+    {
+      "wrong": "Die Wohnung sind teuer. (çoğul anlam)",
+      "correct": "Die Wohnungen sind teuer.",
+      "explanationTr": "Çoğulda isim de değişir: Wohnungen."
+    },
+    {
+      "wrong": "drei Zimmers",
+      "correct": "drei Zimmer",
+      "explanationTr": "-er ile biten nötr isim: eksiz."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Her yeni ismi üçlü kartla öğren: der Tisch – die Tische."
+    },
+    {
+      "type": "image",
+      "textTr": "-ung'ların hepsi -en kuyruğu takar: Wohnungen, Zeitungen, Rechnungen."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A1-10-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Zwei ___ spielen. (Kind)",
+      "hintTr": "çoğul",
+      "acceptedAnswers": [
+        "Kinder"
+      ],
+      "explanationTr": "Kind → Kinder.",
+      "wrongAnswerFeedbackTr": {
+        "Kinds": "Kind'in çoğulu Kinder."
+      }
+    },
+    {
+      "id": "A1-10-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die ___ sind teuer. (Wohnung)",
+      "hintTr": "çoğul",
+      "acceptedAnswers": [
+        "Wohnungen"
+      ],
+      "explanationTr": "-ung → -en."
+    },
+    {
+      "id": "A1-10-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich habe zwei ___. (Bruder)",
+      "hintTr": "çoğul",
+      "acceptedAnswers": [
+        "Brüder"
+      ],
+      "explanationTr": "Bruder → Brüder.",
+      "wrongAnswerFeedbackTr": {
+        "Bruders": "Bruder → Brüder (Umlaut, ek yok)."
+      }
+    },
+    {
+      "id": "A1-10-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Wir haben drei ___. (Zimmer)",
+      "hintTr": "çoğul",
+      "acceptedAnswers": [
+        "Zimmer"
+      ],
+      "explanationTr": "Eksiz çoğul.",
+      "wrongAnswerFeedbackTr": {
+        "Zimmers": "Zimmer'in çoğulu değişmez: Zimmer."
+      }
+    },
+    {
+      "id": "A1-10-Q05",
+      "type": "multiple_choice",
+      "promptTr": "'die Lampe' çoğulu hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "die Lampen"
+        },
+        {
+          "id": "b",
+          "text": "die Lampes"
+        },
+        {
+          "id": "c",
+          "text": "die Lämpe"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Dişil -e → -n."
+    },
+    {
+      "id": "A1-10-Q06",
+      "type": "multiple_choice",
+      "promptTr": "'das Buch' çoğulu hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "die Bücher"
+        },
+        {
+          "id": "b",
+          "text": "die Buchs"
+        },
+        {
+          "id": "c",
+          "text": "die Buche"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Buch → Bücher."
+    },
+    {
+      "id": "A1-10-Q07",
+      "type": "multiple_choice",
+      "promptTr": "Sözlükte 'der Stuhl, ¨-e' yazıyor. Çoğul hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "die Stühle"
+        },
+        {
+          "id": "b",
+          "text": "die Stuhle"
+        },
+        {
+          "id": "c",
+          "text": "die Stühler"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "¨-e: Umlaut + -e."
+    },
+    {
+      "id": "A1-10-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Kitaplar masanın üstünde.",
+      "tokens": [
+        "die",
+        "Bücher",
+        "liegen",
+        "auf",
+        "dem",
+        "Tisch"
+      ],
+      "acceptedAnswers": [
+        "Die Bücher liegen auf dem Tisch."
+      ],
+      "explanationTr": "Çoğul özne + liegen."
+    },
+    {
+      "id": "A1-10-Q09",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich kaufe fünf Apfel.",
+      "acceptedAnswers": [
+        "Ich kaufe fünf Äpfel."
+      ],
+      "explanationTr": "Apfel → Äpfel."
+    },
+    {
+      "id": "A1-10-Q10",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Die Lehrers kommen.",
+      "acceptedAnswers": [
+        "Die Lehrer kommen."
+      ],
+      "explanationTr": "Lehrer: eksiz çoğul."
+    },
+    {
+      "id": "A1-10-Q11",
+      "type": "transform",
+      "promptTr": "Çoğula çevir.",
+      "sourceDe": "Das Kind spielt im Garten.",
+      "acceptedAnswers": [
+        "Die Kinder spielen im Garten."
+      ],
+      "explanationTr": "die Kinder spielen."
+    },
+    {
+      "id": "A1-10-Q12",
+      "type": "transform",
+      "promptTr": "Çoğula çevir.",
+      "sourceDe": "Die Frau arbeitet im Krankenhaus.",
+      "acceptedAnswers": [
+        "Die Frauen arbeiten im Krankenhaus."
+      ],
+      "explanationTr": "Frau → Frauen; fiil -en."
+    },
+    {
+      "id": "A1-10-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Arabalar evin önünde duruyor.",
+      "acceptedAnswers": [
+        "Die Autos stehen vor dem Haus."
+      ],
+      "explanationTr": "Auto → Autos."
+    }
+  ],
+  "production": [
+    {
+      "id": "A1-10-P01",
+      "type": "writing",
+      "promptTr": "Alışveriş listesi yaz: en az altı ürün, sayılarıyla ve çoğul biçimleriyle (zwei Äpfel, drei Tomaten …).",
+      "sampleDe": "zwei Äpfel, drei Tomaten, sechs Eier, zwei Flaschen Wasser, vier Brötchen, zwei Zwiebeln",
+      "sampleTr": "iki elma, üç domates, altı yumurta, iki şişe su, dört küçük ekmek, iki soğan",
+      "rubric": [
+        "Altı doğru çoğul",
+        "En az üç farklı çoğul tipi",
+        "Sayı + çoğul"
+      ]
+    },
+    {
+      "id": "A1-10-P02",
+      "type": "speaking",
+      "promptTr": "Evini anlat: kaç oda, kaç pencere, kaç kişi var? Çoğul isimler kullan.",
+      "sampleDe": "Unsere Wohnung hat drei Zimmer und zwei Balkone. Die Fenster sind groß. Wir sind vier Personen: zwei Erwachsene und zwei Kinder.",
+      "sampleTr": "Dairemizin üç odası ve iki balkonu var. Pencereler büyük. Dört kişiyiz: iki yetişkin ve iki çocuk.",
+      "rubric": [
+        "Çoğullar doğru",
+        "Fiil çoğulla uyumlu",
+        "Anlaşılır anlatım"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A1-10-R01",
+      "kind": "recall",
+      "frontTr": "İki çocuk oynuyor.",
+      "backDe": "Zwei Kinder spielen."
+    },
+    {
+      "id": "A1-10-R02",
+      "kind": "recognition",
+      "frontTr": "Daireler pahalı.",
+      "backDe": "Die Wohnungen sind teuer."
+    },
+    {
+      "id": "A1-10-R03",
+      "kind": "production",
+      "frontTr": "İki erkek kardeşim var.",
+      "backDe": "Ich habe zwei Brüder."
+    },
+    {
+      "id": "A1-10-R04",
+      "kind": "contrast",
+      "frontTr": "Öğretmen geliyor. / Öğretmenler geliyor.",
+      "backDe": "Der Lehrer kommt. / Die Lehrer kommen."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Pluralbildung des Substantivs — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

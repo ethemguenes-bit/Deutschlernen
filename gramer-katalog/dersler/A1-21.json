@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "id": "A1-21",
+  "level": "A1",
+  "order": 21,
+  "titleDe": "Satzklammer im Hauptsatz",
+  "titleTr": "Ana cümlede fiil parantezi",
+  "category": "clause",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A1-19",
+    "A1-20"
+  ],
+  "relatedTopicIds": [
+    "A1-19",
+    "A1-20",
+    "A1-28"
+  ],
+  "subtopics": [
+    "sol parantez: çekimli fiil",
+    "sağ parantez: mastar / ön ek / Partizip",
+    "orta alan",
+    "soru ve emirde parantez"
+  ],
+  "objectivesTr": [
+    "Ana cümlede iki parçalı fiilleri parantez biçiminde kurar.",
+    "Diğer öğeleri iki parça arasına (orta alana) yerleştirir.",
+    "Modal, ayrılabilen fiil ve Perfekt'te aynı düzeni tanır."
+  ],
+  "rules": [
+    {
+      "titleTr": "Parantez",
+      "explanationTr": "Çekimli fiil ikinci öğede (sol parantez), fiilin ikinci parçası cümle sonunda (sağ parantez) durur.",
+      "formula": "… + finites Verb + Mittelfeld + Verbteil",
+      "noteTr": "Sağ parantez: modalda mastar (kommen), ayrılabilen fiilde ön ek (an), Perfekt'te Partizip (gearbeitet)."
+    },
+    {
+      "titleTr": "Orta alan",
+      "explanationTr": "Özne (başta değilse), nesne, zaman, yer gibi öğeler iki parantez arasına girer.",
+      "formula": "Ich kann [morgen um acht] kommen.",
+      "noteTr": "Türkçede fiil hep sonda; Almancada fiilin yalnız ikinci parçası sonda."
+    },
+    {
+      "titleTr": "Soru ve emir",
+      "explanationTr": "Evet-hayır sorusunda ve emirde sol parantez başa gelir; sağ parantez yine sondadır.",
+      "formula": "Kannst du morgen kommen? · Ruf mich morgen an!"
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Fiil parantezi",
+      "head": [
+        "1. öğe",
+        "Sol parantez",
+        "Orta alan",
+        "Sağ parantez"
+      ],
+      "rows": [
+        [
+          "Ich",
+          "kann",
+          "morgen nicht",
+          "kommen."
+        ],
+        [
+          "Wir",
+          "rufen",
+          "dich heute Abend",
+          "an."
+        ],
+        [
+          "Er",
+          "hat",
+          "gestern lange",
+          "gearbeitet."
+        ],
+        [
+          "Morgen",
+          "muss",
+          "ich früh",
+          "aufstehen."
+        ],
+        [
+          "–",
+          "Kannst",
+          "du mir",
+          "helfen?"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Ich kann morgen kommen.",
+      "tr": "Yarın gelebilirim.",
+      "analysisTr": "kann … kommen."
+    },
+    {
+      "de": "Wir rufen dich heute Abend an.",
+      "tr": "Bu akşam seni ararız.",
+      "analysisTr": "rufen … an."
+    },
+    {
+      "de": "Er hat gestern lange gearbeitet.",
+      "tr": "Dün uzun süre çalıştı.",
+      "analysisTr": "hat … gearbeitet."
+    },
+    {
+      "de": "Morgen muss ich früh aufstehen.",
+      "tr": "Yarın erken kalkmam lazım.",
+      "analysisTr": "muss … aufstehen."
+    },
+    {
+      "de": "Kannst du mir bitte helfen?",
+      "tr": "Bana yardım edebilir misin lütfen?",
+      "analysisTr": "Soru: Kannst … helfen."
+    },
+    {
+      "de": "Ich möchte am Wochenende meine Eltern besuchen.",
+      "tr": "Hafta sonu ailemi ziyaret etmek istiyorum.",
+      "analysisTr": "Uzun orta alan."
+    },
+    {
+      "de": "Der Zug kommt um 10 Uhr in Köln an.",
+      "tr": "Tren saat 10'da Köln'e varıyor.",
+      "analysisTr": "kommt … an."
+    },
+    {
+      "de": "Mach bitte das Licht aus!",
+      "tr": "Lütfen ışığı kapat!",
+      "analysisTr": "Emir: Mach … aus."
+    },
+    {
+      "de": "Sie hat ihre Tasche im Bus vergessen.",
+      "tr": "Çantasını otobüste unuttu.",
+      "analysisTr": "hat … vergessen."
+    },
+    {
+      "de": "Darf ich hier mein Fahrrad abstellen?",
+      "tr": "Bisikletimi buraya bırakabilir miyim?",
+      "analysisTr": "Darf … abstellen."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Türkçe / Almanca",
+      "items": [
+        {
+          "de": "Ich kann morgen kommen.",
+          "tr": "Yarın gelebilirim."
+        },
+        {
+          "de": "Ich komme morgen.",
+          "tr": "Yarın geliyorum."
+        }
+      ],
+      "explanationTr": "Tek parçalı fiilde parantez yok; modal eklenince ikinci parça sona gider."
+    },
+    {
+      "titleTr": "Üç parantez türü",
+      "items": [
+        {
+          "de": "Ich muss heute arbeiten.",
+          "tr": "Bugün çalışmalıyım."
+        },
+        {
+          "de": "Ich habe heute gearbeitet.",
+          "tr": "Bugün çalıştım."
+        }
+      ],
+      "explanationTr": "Modal + mastar ve haben + Partizip aynı düzeni kullanır."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Ich kann kommen morgen.",
+      "correct": "Ich kann morgen kommen.",
+      "explanationTr": "Mastar sağ parantezde, en sonda."
+    },
+    {
+      "wrong": "Er hat gearbeitet gestern lange.",
+      "correct": "Er hat gestern lange gearbeitet.",
+      "explanationTr": "Partizip en sonda."
+    },
+    {
+      "wrong": "Wir rufen an dich heute.",
+      "correct": "Wir rufen dich heute an.",
+      "explanationTr": "Ön ek en sonda."
+    },
+    {
+      "wrong": "Morgen ich muss früh aufstehen.",
+      "correct": "Morgen muss ich früh aufstehen.",
+      "explanationTr": "Sol parantez ikinci öğe."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "image",
+      "textTr": "Cümle bir sandviç: iki ekmek dilimi fiilin iki parçası, arası iç malzemesi."
+    },
+    {
+      "type": "rule",
+      "textTr": "Fiilin iki parçası varsa ikinci parça hep sona."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A1-21-Q01",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Yarın gelebilirim.",
+      "tokens": [
+        "ich",
+        "kann",
+        "morgen",
+        "kommen"
+      ],
+      "acceptedAnswers": [
+        "Ich kann morgen kommen.",
+        "Morgen kann ich kommen."
+      ],
+      "explanationTr": "kann … kommen."
+    },
+    {
+      "id": "A1-21-Q02",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Bu akşam seni ararız.",
+      "tokens": [
+        "wir",
+        "rufen",
+        "dich",
+        "heute",
+        "Abend",
+        "an"
+      ],
+      "acceptedAnswers": [
+        "Wir rufen dich heute Abend an."
+      ],
+      "explanationTr": "rufen … an."
+    },
+    {
+      "id": "A1-21-Q03",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Dün uzun süre çalıştı.",
+      "tokens": [
+        "er",
+        "hat",
+        "gestern",
+        "lange",
+        "gearbeitet"
+      ],
+      "acceptedAnswers": [
+        "Er hat gestern lange gearbeitet.",
+        "Gestern hat er lange gearbeitet."
+      ],
+      "explanationTr": "hat … gearbeitet."
+    },
+    {
+      "id": "A1-21-Q04",
+      "type": "multiple_choice",
+      "promptTr": "Doğru cümle hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Morgen muss ich früh aufstehen."
+        },
+        {
+          "id": "b",
+          "text": "Morgen ich muss früh aufstehen."
+        },
+        {
+          "id": "c",
+          "text": "Morgen muss ich aufstehen früh."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Sol parantez ikinci, sağ parantez sonda.",
+      "optionFeedbackTr": {
+        "b": "Çekimli fiil ikinci öğe olmalı.",
+        "c": "aufstehen en sona gider."
+      }
+    },
+    {
+      "id": "A1-21-Q05",
+      "type": "multiple_choice",
+      "promptTr": "'Sie hat ihre Tasche im Bus vergessen.' Sağ parantez hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vergessen"
+        },
+        {
+          "id": "b",
+          "text": "hat"
+        },
+        {
+          "id": "c",
+          "text": "im Bus"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Partizip II sağ parantezde."
+    },
+    {
+      "id": "A1-21-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Kannst du mir bitte ___?",
+      "hintTr": "helfen",
+      "acceptedAnswers": [
+        "helfen"
+      ],
+      "explanationTr": "Mastar sonda."
+    },
+    {
+      "id": "A1-21-Q07",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Der Zug kommt um 10 Uhr in Köln ___.",
+      "hintTr": "ankommen",
+      "acceptedAnswers": [
+        "an"
+      ],
+      "explanationTr": "Ön ek sonda."
+    },
+    {
+      "id": "A1-21-Q08",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich kann kommen morgen.",
+      "acceptedAnswers": [
+        "Ich kann morgen kommen."
+      ],
+      "explanationTr": "Mastar en sonda."
+    },
+    {
+      "id": "A1-21-Q09",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Wir rufen an dich heute.",
+      "acceptedAnswers": [
+        "Wir rufen dich heute an."
+      ],
+      "explanationTr": "Ön ek en sonda."
+    },
+    {
+      "id": "A1-21-Q10",
+      "type": "transform",
+      "promptTr": "'möchten' ekle.",
+      "sourceDe": "Ich besuche am Wochenende meine Eltern.",
+      "acceptedAnswers": [
+        "Ich möchte am Wochenende meine Eltern besuchen."
+      ],
+      "explanationTr": "möchte … besuchen."
+    },
+    {
+      "id": "A1-21-Q11",
+      "type": "transform",
+      "promptTr": "Soruya çevir.",
+      "sourceDe": "Du kannst mir helfen.",
+      "acceptedAnswers": [
+        "Kannst du mir helfen?"
+      ],
+      "explanationTr": "Sol parantez başta."
+    },
+    {
+      "id": "A1-21-Q12",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bisikletimi buraya bırakabilir miyim?",
+      "acceptedAnswers": [
+        "Darf ich hier mein Fahrrad abstellen?",
+        "Kann ich hier mein Fahrrad abstellen?",
+        "Darf ich mein Fahrrad hier abstellen?"
+      ],
+      "explanationTr": "Darf … abstellen."
+    },
+    {
+      "id": "A1-21-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Lütfen ışığı kapat!",
+      "acceptedAnswers": [
+        "Mach bitte das Licht aus!",
+        "Mach das Licht bitte aus!"
+      ],
+      "explanationTr": "Mach … aus."
+    }
+  ],
+  "production": [
+    {
+      "id": "A1-21-P01",
+      "type": "writing",
+      "promptTr": "Yarın için planını yaz: her cümlede iki parçalı bir fiil (müssen, wollen, anrufen, einkaufen …).",
+      "sampleDe": "Morgen muss ich früh aufstehen. Ich will um acht zum Arzt gehen. Danach kaufe ich im Supermarkt ein. Am Abend rufe ich meine Schwester an.",
+      "sampleTr": "Yarın erken kalkmam lazım. Saat sekizde doktora gitmek istiyorum. Sonra süpermarkette alışveriş yaparım. Akşam kız kardeşimi ararım.",
+      "rubric": [
+        "Sağ parantez sonda",
+        "Orta alan doğru",
+        "Dört cümle"
+      ]
+    },
+    {
+      "id": "A1-21-P02",
+      "type": "speaking",
+      "promptTr": "Komşundan bir iyilik iste: iki soru ve bir emir cümlesi.",
+      "sampleDe": "Können Sie bitte mein Paket annehmen? Darf ich mein Fahrrad hier abstellen? Rufen Sie mich bitte an, wenn das Paket kommt.",
+      "sampleTr": "Lütfen paketimi teslim alabilir misiniz? Bisikletimi buraya bırakabilir miyim? Paket gelince lütfen beni arayın.",
+      "rubric": [
+        "Soru: fiil başta, mastar sonda",
+        "Emirde ön ek sonda",
+        "Nazik ton"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A1-21-R01",
+      "kind": "recall",
+      "frontTr": "Yarın gelebilirim.",
+      "backDe": "Ich kann morgen kommen."
+    },
+    {
+      "id": "A1-21-R02",
+      "kind": "recognition",
+      "frontTr": "Dün uzun süre çalıştı.",
+      "backDe": "Er hat gestern lange gearbeitet."
+    },
+    {
+      "id": "A1-21-R03",
+      "kind": "production",
+      "frontTr": "Bu akşam seni ararız.",
+      "backDe": "Wir rufen dich heute Abend an."
+    },
+    {
+      "id": "A1-21-R04",
+      "kind": "contrast",
+      "frontTr": "Bugün çalışmalıyım. / Bugün çalıştım.",
+      "backDe": "Ich muss heute arbeiten. / Ich habe heute gearbeitet."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Satzklammer (Verbalklammer) — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

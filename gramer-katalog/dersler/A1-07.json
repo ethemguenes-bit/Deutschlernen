@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "A1-07",
+  "level": "A1",
+  "order": 7,
+  "titleDe": "Ja-/Nein-Fragen",
+  "titleTr": "Evet-hayır soruları",
+  "category": "clause",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A1-05"
+  ],
+  "relatedTopicIds": [
+    "A1-06",
+    "A1-16"
+  ],
+  "subtopics": [
+    "çekimli fiil başta",
+    "ja / nein",
+    "doch",
+    "kısa cevaplar"
+  ],
+  "objectivesTr": [
+    "Evet-hayır sorusunu çekimli fiil başta olacak şekilde kurar.",
+    "ja, nein ve kısa cevaplarla yanıt verir.",
+    "Olumsuz soruya olumlu cevapta doch kullanır."
+  ],
+  "rules": [
+    {
+      "titleTr": "Fiil başta",
+      "explanationTr": "Evet-hayır sorusunda çekimli fiil birinci sıradadır; özne hemen arkasından gelir.",
+      "formula": "Verb + Subjekt + …?",
+      "noteTr": "Türkçedeki mi/mı ekinin karşılığı fiili başa almaktır: Geliyor musun? → Kommst du?"
+    },
+    {
+      "titleTr": "ja / nein",
+      "explanationTr": "Olumlu soruya: Ja, … / Nein, … Cevap tam cümle ya da kısa olabilir.",
+      "formula": "Hast du Zeit? – Ja. / Nein, leider nicht."
+    },
+    {
+      "titleTr": "doch",
+      "explanationTr": "Olumsuz soruya (nicht / kein içeren) olumlu cevap doch ile verilir.",
+      "formula": "Hast du keine Zeit? – Doch!",
+      "noteTr": "Türkçede 'Var, var!' gibi; ja burada yanlış anlaşılır."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Cevaplar",
+      "head": [
+        "Soru",
+        "Olumlu",
+        "Olumsuz"
+      ],
+      "rows": [
+        [
+          "Kommst du?",
+          "Ja, ich komme.",
+          "Nein, ich komme nicht."
+        ],
+        [
+          "Hast du ein Auto?",
+          "Ja, ich habe ein Auto.",
+          "Nein, ich habe kein Auto."
+        ],
+        [
+          "Kommst du nicht?",
+          "Doch, ich komme.",
+          "Nein, ich komme nicht."
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Hast du Zeit?",
+      "tr": "Vaktin var mı?",
+      "analysisTr": "Fiil başta."
+    },
+    {
+      "de": "Kommst du mit?",
+      "tr": "Sen de geliyor musun?",
+      "analysisTr": "mitkommen: ön ek sonda."
+    },
+    {
+      "de": "Sprechen Sie Englisch?",
+      "tr": "İngilizce konuşuyor musunuz?",
+      "analysisTr": "Resmî soru."
+    },
+    {
+      "de": "Ist das Ihr Koffer?",
+      "tr": "Bu sizin bavulunuz mu?",
+      "analysisTr": "sein başta."
+    },
+    {
+      "de": "Wohnt er in Köln? – Ja, er wohnt in Köln.",
+      "tr": "Köln'de mi oturuyor? – Evet.",
+      "analysisTr": "Kısa ya da tam cevap."
+    },
+    {
+      "de": "Arbeitest du heute? – Nein, heute habe ich frei.",
+      "tr": "Bugün çalışıyor musun? – Hayır, bugün izinliyim.",
+      "analysisTr": "nein + açıklama."
+    },
+    {
+      "de": "Hast du keinen Hunger? – Doch!",
+      "tr": "Aç değil misin? – Açım tabii!",
+      "analysisTr": "Olumsuz soruya olumlu cevap: doch."
+    },
+    {
+      "de": "Kannst du mir helfen?",
+      "tr": "Bana yardım edebilir misin?",
+      "analysisTr": "Modal fiil başta, mastar sonda."
+    },
+    {
+      "de": "Ist der Supermarkt heute offen?",
+      "tr": "Süpermarket bugün açık mı?",
+      "analysisTr": "sein + sıfat."
+    },
+    {
+      "de": "Trinken Sie Kaffee oder Tee?",
+      "tr": "Kahve mi çay mı içersiniz?",
+      "analysisTr": "oder ile seçim sorusu."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Bildirme / soru",
+      "items": [
+        {
+          "de": "Du hast Zeit.",
+          "tr": "Vaktin var."
+        },
+        {
+          "de": "Hast du Zeit?",
+          "tr": "Vaktin var mı?"
+        }
+      ],
+      "explanationTr": "Aynı kelimeler; fiil başa gelince soru olur."
+    },
+    {
+      "titleTr": "ja / doch",
+      "items": [
+        {
+          "de": "Kommst du? – Ja.",
+          "tr": "Geliyor musun? – Evet."
+        },
+        {
+          "de": "Kommst du nicht? – Doch.",
+          "tr": "Gelmiyor musun? – Geliyorum."
+        }
+      ],
+      "explanationTr": "Olumsuz soruya olumlu cevap ja değil doch."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Du hast Zeit? (yazıda soru)",
+      "correct": "Hast du Zeit?",
+      "explanationTr": "Konuşmada tonlamayla mümkün ama standart soru fiille başlar."
+    },
+    {
+      "wrong": "Hast du kein Auto? – Ja, ich habe ein Auto.",
+      "correct": "Doch, ich habe ein Auto.",
+      "explanationTr": "Olumsuz soruya olumlu cevap: doch."
+    },
+    {
+      "wrong": "Kommt ihr morgen? – Ja, wir kommt.",
+      "correct": "Ja, wir kommen.",
+      "explanationTr": "wir ile kommen."
+    },
+    {
+      "wrong": "Kann du helfen?",
+      "correct": "Kannst du helfen?",
+      "explanationTr": "du ile kannst."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Türkçedeki 'mi' ekini fiilin başa zıplaması olarak düşün: Kommst du?"
+    },
+    {
+      "type": "image",
+      "textTr": "doch bir 'tersine!' düğmesi: olumsuz soruyu olumlu cevapla tersine çevirir."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A1-07-Q01",
+      "type": "multiple_choice",
+      "promptTr": "'Vaktin var mı?' hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hast du Zeit?"
+        },
+        {
+          "id": "b",
+          "text": "Du hast Zeit?"
+        },
+        {
+          "id": "c",
+          "text": "Zeit hast du?"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Evet-hayır sorusunda fiil başta.",
+      "optionFeedbackTr": {
+        "b": "Bu bildirme cümlesidir; standart soru fiille başlar.",
+        "c": "Bu vurgulu bildirme cümlesidir."
+      }
+    },
+    {
+      "id": "A1-07-Q02",
+      "type": "multiple_choice",
+      "promptTr": "'Hast du keinen Hunger?' Açsan ne dersin?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Doch!"
+        },
+        {
+          "id": "b",
+          "text": "Ja!"
+        },
+        {
+          "id": "c",
+          "text": "Nein!"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Olumsuz soruya olumlu cevap: doch.",
+      "optionFeedbackTr": {
+        "b": "ja burada belirsizdir; doch kullanılır.",
+        "c": "nein 'aç değilim' anlamına gelir."
+      }
+    },
+    {
+      "id": "A1-07-Q03",
+      "type": "transform",
+      "promptTr": "Soruya çevir.",
+      "sourceDe": "Du wohnst in Berlin.",
+      "acceptedAnswers": [
+        "Wohnst du in Berlin?"
+      ],
+      "explanationTr": "Fiil başa."
+    },
+    {
+      "id": "A1-07-Q04",
+      "type": "transform",
+      "promptTr": "Soruya çevir.",
+      "sourceDe": "Sie sprechen Englisch.",
+      "acceptedAnswers": [
+        "Sprechen Sie Englisch?"
+      ],
+      "explanationTr": "Fiil başa."
+    },
+    {
+      "id": "A1-07-Q05",
+      "type": "transform",
+      "promptTr": "Soruya çevir.",
+      "sourceDe": "Das ist dein Koffer.",
+      "acceptedAnswers": [
+        "Ist das dein Koffer?"
+      ],
+      "explanationTr": "sein başa."
+    },
+    {
+      "id": "A1-07-Q06",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Bana yardım edebilir misin?",
+      "tokens": [
+        "kannst",
+        "du",
+        "mir",
+        "helfen"
+      ],
+      "acceptedAnswers": [
+        "Kannst du mir helfen?"
+      ],
+      "explanationTr": "Modal fiil başta, mastar sonda."
+    },
+    {
+      "id": "A1-07-Q07",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Süpermarket bugün açık mı?",
+      "tokens": [
+        "ist",
+        "der",
+        "Supermarkt",
+        "heute",
+        "offen"
+      ],
+      "acceptedAnswers": [
+        "Ist der Supermarkt heute offen?"
+      ],
+      "explanationTr": "sein başta."
+    },
+    {
+      "id": "A1-07-Q08",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ du heute? – Nein, heute habe ich frei.",
+      "hintTr": "arbeiten",
+      "acceptedAnswers": [
+        "Arbeitest"
+      ],
+      "explanationTr": "du arbeitest; fiil başta."
+    },
+    {
+      "id": "A1-07-Q09",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Kommst du nicht? – ___, ich komme.",
+      "hintTr": "olumlu cevap",
+      "acceptedAnswers": [
+        "Doch"
+      ],
+      "explanationTr": "Olumsuz soru + olumlu cevap.",
+      "wrongAnswerFeedbackTr": {
+        "Ja": "Olumsuz soruya olumlu cevap: doch."
+      }
+    },
+    {
+      "id": "A1-07-Q10",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Kann du mir helfen?",
+      "acceptedAnswers": [
+        "Kannst du mir helfen?"
+      ],
+      "explanationTr": "du kannst."
+    },
+    {
+      "id": "A1-07-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Hast du kein Auto? – Ja, ich habe ein Auto.",
+      "acceptedAnswers": [
+        "Hast du kein Auto? – Doch, ich habe ein Auto."
+      ],
+      "explanationTr": "doch."
+    },
+    {
+      "id": "A1-07-Q12",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bu sizin bavulunuz mu?",
+      "acceptedAnswers": [
+        "Ist das Ihr Koffer?"
+      ],
+      "explanationTr": "sein başta; Ihr büyük harf."
+    },
+    {
+      "id": "A1-07-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "İngilizce konuşuyor musunuz?",
+      "acceptedAnswers": [
+        "Sprechen Sie Englisch?"
+      ],
+      "explanationTr": "Fiil başta; Sie."
+    }
+  ],
+  "production": [
+    {
+      "id": "A1-07-P01",
+      "type": "speaking",
+      "promptTr": "Bir arkadaşını hafta sonu bir şeye davet et: en az üç evet-hayır sorusu sor ve gelen 'nein' cevabına bir öneriyle karşılık ver.",
+      "sampleDe": "Hast du am Samstag Zeit? Kommst du mit ins Kino? Magst du Komödien? – Nein? Dann gehen wir vielleicht am Sonntag?",
+      "sampleTr": "Cumartesi vaktin var mı? Sinemaya geliyor musun? Komedi sever misin? – Hayır mı? O zaman belki pazar gideriz?",
+      "rubric": [
+        "Fiil başta",
+        "ja/nein/doch doğru",
+        "Doğal konuşma"
+      ]
+    },
+    {
+      "id": "A1-07-P02",
+      "type": "writing",
+      "promptTr": "Bir ev sahibine kısa mesaj yaz: daire hakkında dört evet-hayır sorusu sor.",
+      "sampleDe": "Ist die Wohnung noch frei? Hat sie einen Balkon? Sind Haustiere erlaubt? Kann ich die Wohnung am Freitag sehen?",
+      "sampleTr": "Daire hâlâ boş mu? Balkonu var mı? Evcil hayvan serbest mi? Daireyi cuma görebilir miyim?",
+      "rubric": [
+        "Dört soru, fiil başta",
+        "Resmî ton",
+        "Soru işaretleri"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A1-07-R01",
+      "kind": "recall",
+      "frontTr": "Vaktin var mı?",
+      "backDe": "Hast du Zeit?"
+    },
+    {
+      "id": "A1-07-R02",
+      "kind": "recognition",
+      "frontTr": "Bana yardım edebilir misin?",
+      "backDe": "Kannst du mir helfen?"
+    },
+    {
+      "id": "A1-07-R03",
+      "kind": "production",
+      "frontTr": "Aç değil misin? – Açım tabii!",
+      "backDe": "Hast du keinen Hunger? – Doch!"
+    },
+    {
+      "id": "A1-07-R04",
+      "kind": "contrast",
+      "frontTr": "Vaktin var. / Vaktin var mı?",
+      "backDe": "Du hast Zeit. / Hast du Zeit?"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Interrogativsätze: Entscheidungsfragen — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

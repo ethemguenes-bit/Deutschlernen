@@ -1,9 +1,14 @@
 // Satzheft service worker: works offline after the first visit.
 // Bump VERSION whenever app files change so phones pick up the new version.
-const VERSION = 'satzheft-v90';
+const VERSION = 'satzheft-v92';
 const SHELL = ['./', './index.html', './blocks.js', './kilavuz.js', './insa.js', './poliglot.js', './onek.js', './hikaye.js', './hikayepilot.js', './gramerkatalog.js', './gramerdersler.js', './tekrar.js', './besser.js', './fonts/caveat.woff2', './kelimeek.js', './ileri.js', './film.js', './sorular.js', './bugun.js', './sinav2veri.js', './sinav2.js', './denemeveri.js', './sinav3.js', './rehber.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',
   './rehber/pruefung.js', './rehber/sinavveri.js', './rehber/sinav.js', './rehber/verben.js', './rehber/engine.js', './rehber/alltag.js', './rehber/bild.js', './rehber/bilder.js', './rehber/bild2.js', './rehber/bild3.js', './rehber/bildwort.js', './rehber/planen.js', './rehber/briefe.js', './rehber/briefe2.js', './rehber/briefe3.js',
   './rehber/grammatik.js', './rehber/b2.js', './rehber/b2briefe.js', './rehber/b2sprechen.js', './rehber/b2extra.js', './rehber/c1.js', './rehber/c1texte.js', './rehber/c1extra.js', './rehber/c1wort2.js', './rehber/c1wort3.js', './rehber/c1nominal.js', './rehber/woerter.js', './rehber/kelimebild.js', './rehber/kelimebild2.js'];
+
+// Kök dizindeki .js dosyaları sayfada ?v=<sürüm> ile istenir (tools/surum_yukselt.js); önbelleğe de aynı adresle girer.
+// Böylece yeni index.html, eski sürümün önbellekteki veri dosyasını kullanamaz.
+const VNUM = VERSION.slice('satzheft-v'.length);
+const stampJs = u => /^\.\/[^/]+\.js$/.test(u) ? u + '?v=' + VNUM : u;
 
 // Resimler sürümden bağımsız ayrı önbellekte durur; yeni sürüm onları silmez. Yeni resim eklenince bu listeye de ekle.
 const IMG_CACHE = 'satzheft-img-v1';
@@ -30,7 +35,7 @@ self.addEventListener('message', e => {
 });
 self.addEventListener('install', e => {
   // cache: 'reload' skips the phone's HTTP cache so a new version never stores an old copy of the page.
-  e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL.map(u => new Request(stampJs(u), { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('satzheft-') && k !== VERSION && k !== IMG_CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));

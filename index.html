@@ -252,7 +252,7 @@ nav.tabs .inner{display:grid;grid-template-columns:repeat(4,1fr)}
 .gk-f{font-family:var(--f-sent);background:var(--bg);border-radius:10px;padding:8px 10px;margin:6px 0;overflow-wrap:anywhere}
 .gk-an{font-size:13px;color:var(--ink-soft);margin:2px 0 0}.gk-err p{margin:3px 0}.gk-err .bad{color:var(--red,#b42318)}.gk-err .good{color:var(--green,#067647)}
 .gk-tw{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}.gk-tb{border-collapse:collapse;font-size:14px;min-width:100%}
-.gk-tb th,.gk-tb td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}.gk-tb td{min-width:8.5em}.gk-tb thead th{background:var(--bg);font-size:13px}
+.gk-tb th,.gk-tb td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}.gk-tb td{min-width:8.5em}.gk-tb tbody th{white-space:nowrap}.gk-tb thead th{background:var(--bg);font-size:13px}
 .gk-ta{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:12px;padding:10px;font:inherit;background:var(--sheet);color:var(--ink);margin:6px 0}
 .gk-prod details,.gk-cards details{margin-top:4px}.gk-prod summary,.gk-cards summary{cursor:pointer;font-weight:600;padding:4px 0}
 .gk-cards{list-style:none;padding:0;margin:0}.gk-cards li{border-bottom:1px solid var(--line);padding:4px 0}.gk-cards .de{margin:2px 0 6px}
@@ -1119,25 +1119,25 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js"></script>
-<script src="kilavuz.js"></script>
-<script src="insa.js"></script>
-<script src="poliglot.js"></script>
-<script src="onek.js"></script>
-<script src="hikaye.js"></script>
-<script src="hikayepilot.js"></script>
-<script src="gramerkatalog.js"></script>
-<script src="tekrar.js"></script>
-<script src="besser.js"></script>
-<script src="kelimeek.js"></script>
-<script src="ileri.js"></script>
-<script src="film.js"></script>
-<script src="sorular.js"></script>
-<script src="bugun.js"></script>
-<script src="sinav2veri.js"></script>
-<script src="sinav2.js"></script>
-<script src="denemeveri.js"></script>
-<script src="sinav3.js"></script>
+<script src="blocks.js?v=92"></script>
+<script src="kilavuz.js?v=92"></script>
+<script src="insa.js?v=92"></script>
+<script src="poliglot.js?v=92"></script>
+<script src="onek.js?v=92"></script>
+<script src="hikaye.js?v=92"></script>
+<script src="hikayepilot.js?v=92"></script>
+<script src="gramerkatalog.js?v=92"></script>
+<script src="tekrar.js?v=92"></script>
+<script src="besser.js?v=92"></script>
+<script src="kelimeek.js?v=92"></script>
+<script src="ileri.js?v=92"></script>
+<script src="film.js?v=92"></script>
+<script src="sorular.js?v=92"></script>
+<script src="bugun.js?v=92"></script>
+<script src="sinav2veri.js?v=92"></script>
+<script src="sinav2.js?v=92"></script>
+<script src="denemeveri.js?v=92"></script>
+<script src="sinav3.js?v=92"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5659,7 +5659,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v90';
+const APP_VER = 'v92';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -5747,7 +5747,7 @@ let gkPr = null, gkLoading = false, gkLoadErr = false;
 const gkLes = id => (window.GRAMER_DERSLER || {})[id] || null;
 function gkNeedL() {
   if (window.GRAMER_DERSLER) return true;
-  if (!gkLoading) { gkLoading = true; gkLoadErr = false; const s = document.createElement('script'); s.src = 'gramerdersler.js';
+  if (!gkLoading) { gkLoading = true; gkLoadErr = false; const s = document.createElement('script'); s.src = 'gramerdersler.js?v=' + APP_VER.slice(1);
     s.onload = () => { gkLoading = false; render(); }; s.onerror = () => { gkLoading = false; gkLoadErr = true; s.remove(); render(); }; document.head.appendChild(s); }
   return false;
 }

@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "id": "A1-15",
+  "level": "A1",
+  "order": 15,
+  "titleDe": "Negation mit kein",
+  "titleTr": "kein ile olumsuzluk",
+  "category": "syntax",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "A1-09",
+    "A1-12"
+  ],
+  "relatedTopicIds": [
+    "A1-09",
+    "A1-16"
+  ],
+  "subtopics": [
+    "kein = nicht + ein",
+    "kein-ekleri",
+    "artikelsiz isimler",
+    "keinen / keine / kein"
+  ],
+  "objectivesTr": [
+    "Belirsiz ya da artikelsiz bir ismi kein ile olumsuz yapar.",
+    "kein'i Nominativ ve Akkusativ'de doğru ekle kullanır.",
+    "kein ile nicht'in hangi durumda kullanıldığını ayırt eder."
+  ],
+  "rules": [
+    {
+      "titleTr": "Ne zaman kein?",
+      "explanationTr": "ein/eine'li ya da artikelsiz bir isim olumsuz yapılırken kein kullanılır.",
+      "formula": "ein Auto → kein Auto · Zeit → keine Zeit",
+      "noteTr": "Belirli artikelli (der/die/das) ya da iyelikli isimler nicht ile olumsuz yapılır."
+    },
+    {
+      "titleTr": "Ekler",
+      "explanationTr": "kein, ein gibi ek alır; çoğulda da kullanılır: kein Tisch, keine Lampe, kein Buch, keine Bücher. Akkusativ eril: keinen.",
+      "formula": "Ich habe keinen Bruder."
+    },
+    {
+      "titleTr": "Kalıplar",
+      "explanationTr": "Sık kalıplar: keine Zeit, keine Ahnung, kein Problem, keine Lust, kein Geld.",
+      "formula": "Ich habe keine Lust.",
+      "noteTr": "Türkçedeki 'yok' çoğu zaman kein'dir: Vaktim yok → Ich habe keine Zeit."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "kein",
+      "head": [
+        "",
+        "Eril",
+        "Dişil",
+        "Nötr",
+        "Çoğul"
+      ],
+      "rows": [
+        [
+          "Nominativ",
+          "kein",
+          "keine",
+          "kein",
+          "keine"
+        ],
+        [
+          "Akkusativ",
+          "keinen",
+          "keine",
+          "kein",
+          "keine"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Ich habe kein Auto.",
+      "tr": "Arabam yok.",
+      "analysisTr": "ein Auto → kein Auto."
+    },
+    {
+      "de": "Wir haben keine Zeit.",
+      "tr": "Vaktimiz yok.",
+      "analysisTr": "Artikelsiz Zeit → keine."
+    },
+    {
+      "de": "Er hat keinen Bruder.",
+      "tr": "Erkek kardeşi yok.",
+      "analysisTr": "Akkusativ eril: keinen."
+    },
+    {
+      "de": "Das ist kein Problem.",
+      "tr": "Sorun değil.",
+      "analysisTr": "Nominativ: kein."
+    },
+    {
+      "de": "Hier gibt es keine Parkplätze.",
+      "tr": "Burada park yeri yok.",
+      "analysisTr": "Çoğul: keine."
+    },
+    {
+      "de": "Ich habe keine Ahnung.",
+      "tr": "Hiç bilmiyorum.",
+      "analysisTr": "Kalıp."
+    },
+    {
+      "de": "Sie trinkt keinen Kaffee.",
+      "tr": "Kahve içmiyor.",
+      "analysisTr": "Kaffee eril Akk.: keinen."
+    },
+    {
+      "de": "Heute habe ich keine Lust.",
+      "tr": "Bugün canım istemiyor.",
+      "analysisTr": "Kalıp: keine Lust."
+    },
+    {
+      "de": "Das ist keine Apotheke, das ist ein Arzt.",
+      "tr": "Bu eczane değil, doktor.",
+      "analysisTr": "Nominativ dişil: keine."
+    },
+    {
+      "de": "Wir haben keine Kinder.",
+      "tr": "Çocuğumuz yok.",
+      "analysisTr": "Çoğul Akk.: keine."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "kein / nicht",
+      "items": [
+        {
+          "de": "Ich habe kein Auto.",
+          "tr": "Arabam yok."
+        },
+        {
+          "de": "Das Auto ist nicht neu.",
+          "tr": "Araba yeni değil."
+        }
+      ],
+      "explanationTr": "İsim olumsuzsa kein; sıfat, fiil ya da belirli isim olumsuzsa nicht."
+    },
+    {
+      "titleTr": "ein / kein",
+      "items": [
+        {
+          "de": "Ich habe einen Hund.",
+          "tr": "Bir köpeğim var."
+        },
+        {
+          "de": "Ich habe keinen Hund.",
+          "tr": "Köpeğim yok."
+        }
+      ],
+      "explanationTr": "einen → keinen: aynı ek."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Ich habe nicht Zeit.",
+      "correct": "Ich habe keine Zeit.",
+      "explanationTr": "Artikelsiz isim: kein."
+    },
+    {
+      "wrong": "Er hat kein Bruder.",
+      "correct": "Er hat keinen Bruder.",
+      "explanationTr": "Eril Akkusativ: keinen."
+    },
+    {
+      "wrong": "Ich habe nicht ein Auto.",
+      "correct": "Ich habe kein Auto.",
+      "explanationTr": "nicht + ein yerine kein."
+    },
+    {
+      "wrong": "Das ist nicht Problem.",
+      "correct": "Das ist kein Problem.",
+      "explanationTr": "İsim olumsuz: kein."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "kein = k + ein: ein ne ek alıyorsa kein de aynısını alır."
+    },
+    {
+      "type": "image",
+      "textTr": "Türkçedeki 'yok' kelimesini duyunca ismin önüne kein koy: Param yok → kein Geld."
+    }
+  ],
+  "practice": [
+    {
+      "id": "A1-15-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich habe ___ Auto.",
+      "hintTr": "das Auto",
+      "acceptedAnswers": [
+        "kein"
+      ],
+      "explanationTr": "Nötr Akk.: kein."
+    },
+    {
+      "id": "A1-15-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Er hat ___ Bruder.",
+      "hintTr": "der Bruder, Akk.",
+      "acceptedAnswers": [
+        "keinen"
+      ],
+      "explanationTr": "Eril Akk.: keinen.",
+      "wrongAnswerFeedbackTr": {
+        "kein": "Bruder eril nesne: keinen."
+      }
+    },
+    {
+      "id": "A1-15-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Wir haben ___ Zeit.",
+      "hintTr": "die Zeit",
+      "acceptedAnswers": [
+        "keine"
+      ],
+      "explanationTr": "Dişil: keine.",
+      "wrongAnswerFeedbackTr": {
+        "nicht": "Artikelsiz isim kein ile olumsuz olur: keine Zeit."
+      }
+    },
+    {
+      "id": "A1-15-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das ist ___ Problem.",
+      "hintTr": "das Problem, Nom.",
+      "acceptedAnswers": [
+        "kein"
+      ],
+      "explanationTr": "Nominativ nötr: kein."
+    },
+    {
+      "id": "A1-15-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Hier gibt es ___ Parkplätze.",
+      "hintTr": "çoğul",
+      "acceptedAnswers": [
+        "keine"
+      ],
+      "explanationTr": "Çoğul: keine."
+    },
+    {
+      "id": "A1-15-Q06",
+      "type": "multiple_choice",
+      "promptTr": "'Vaktim yok.' hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich habe keine Zeit."
+        },
+        {
+          "id": "b",
+          "text": "Ich habe nicht Zeit."
+        },
+        {
+          "id": "c",
+          "text": "Ich habe kein Zeit."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "keine Zeit.",
+      "optionFeedbackTr": {
+        "b": "İsim olumsuzluğu kein ile yapılır.",
+        "c": "Zeit dişil: keine."
+      }
+    },
+    {
+      "id": "A1-15-Q07",
+      "type": "multiple_choice",
+      "promptTr": "Hangisinde kein DEĞİL nicht gerekir?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Auto ist ___ neu."
+        },
+        {
+          "id": "b",
+          "text": "Ich habe ___ Auto."
+        },
+        {
+          "id": "c",
+          "text": "Das ist ___ Auto."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Sıfat olumsuz: nicht neu."
+    },
+    {
+      "id": "A1-15-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Kahve içmiyor.",
+      "tokens": [
+        "sie",
+        "trinkt",
+        "keinen",
+        "Kaffee"
+      ],
+      "acceptedAnswers": [
+        "Sie trinkt keinen Kaffee."
+      ],
+      "explanationTr": "Eril Akk.: keinen."
+    },
+    {
+      "id": "A1-15-Q09",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich habe nicht ein Auto.",
+      "acceptedAnswers": [
+        "Ich habe kein Auto."
+      ],
+      "explanationTr": "nicht ein → kein."
+    },
+    {
+      "id": "A1-15-Q10",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Er hat kein Bruder.",
+      "acceptedAnswers": [
+        "Er hat keinen Bruder."
+      ],
+      "explanationTr": "keinen."
+    },
+    {
+      "id": "A1-15-Q11",
+      "type": "transform",
+      "promptTr": "Olumsuz yap.",
+      "sourceDe": "Ich habe einen Hund.",
+      "acceptedAnswers": [
+        "Ich habe keinen Hund."
+      ],
+      "explanationTr": "einen → keinen."
+    },
+    {
+      "id": "A1-15-Q12",
+      "type": "transform",
+      "promptTr": "Olumsuz yap.",
+      "sourceDe": "Wir haben Kinder.",
+      "acceptedAnswers": [
+        "Wir haben keine Kinder."
+      ],
+      "explanationTr": "Çoğul: keine."
+    },
+    {
+      "id": "A1-15-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bugün canım istemiyor.",
+      "acceptedAnswers": [
+        "Heute habe ich keine Lust.",
+        "Ich habe heute keine Lust."
+      ],
+      "explanationTr": "keine Lust."
+    }
+  ],
+  "production": [
+    {
+      "id": "A1-15-P01",
+      "type": "writing",
+      "promptTr": "Evini bir arkadaşına anlat: evde olmayan dört şeyi kein ile yaz.",
+      "sampleDe": "Meine Wohnung ist klein. Ich habe keinen Balkon und keinen Garten. Es gibt keine Spülmaschine, und ich habe auch kein Auto.",
+      "sampleTr": "Dairem küçük. Balkonum da bahçem de yok. Bulaşık makinesi yok, arabam da yok.",
+      "rubric": [
+        "kein-ekleri doğru",
+        "Dört olumsuz",
+        "Akkusativ eril keinen"
+      ]
+    },
+    {
+      "id": "A1-15-P02",
+      "type": "speaking",
+      "promptTr": "Bir davete nazikçe hayır de: neden olmadığını kein ile iki şekilde söyle.",
+      "sampleDe": "Tut mir leid, ich habe heute keine Zeit. Und ich habe leider auch kein Auto.",
+      "sampleTr": "Kusura bakma, bugün vaktim yok. Maalesef arabam da yok.",
+      "rubric": [
+        "keine Zeit / kein Auto",
+        "Nazik ton",
+        "Doğru ekler"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "A1-15-R01",
+      "kind": "recall",
+      "frontTr": "Arabam yok.",
+      "backDe": "Ich habe kein Auto."
+    },
+    {
+      "id": "A1-15-R02",
+      "kind": "recognition",
+      "frontTr": "Erkek kardeşi yok.",
+      "backDe": "Er hat keinen Bruder."
+    },
+    {
+      "id": "A1-15-R03",
+      "kind": "production",
+      "frontTr": "Vaktimiz yok.",
+      "backDe": "Wir haben keine Zeit."
+    },
+    {
+      "id": "A1-15-R04",
+      "kind": "contrast",
+      "frontTr": "Arabam yok. / Araba yeni değil.",
+      "backDe": "Ich habe kein Auto. / Das Auto ist nicht neu."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Negation: kein — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}
