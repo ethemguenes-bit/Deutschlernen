@@ -142,3 +142,50 @@ Hemoglobini 6'ya düşmüş, mide kanaması sürüyor. 🔴 Eşi Eyüp Birinci, 
 ## Instagram Story
 
 🔴 HEMOGLOBİN: 6 · Asuman Birinci için acil tedavi çağrısı. Eşi Eyüp Birinci: "Tedavinin tamamlanmasını istiyoruz." Videonun tamamı profilde 👆
+
+---
+
+# Monitör · 23 Aralık görüşü (36 sn) – asuman_birinci_monitor_son30.mp4
+
+## Instagram / Facebook
+"İyice erimiş, bitmiş durumda. Kemikleri çıkmış."
+
+Antalya L Tipi Ceza İnfaz Kurumu'nda bulunan Asuman Birinci'nin eşi Eyüp Birinci, 23 Aralık'taki görüşü anlattı.
+
+Eyüp Birinci'nin aktardığına göre:
+🔴 Asuman Birinci bir şey yiyip içemiyor
+🔴 İstediği haşlanmış patates bile verilmiyor
+🔴 Tedavisi tamamlanmadan cezaevine geri gönderildi
+
+"Eşimin yaşaması için ne gerekiyorsa yapılsın. Adam gibi tedavinin tamamlanmasını istiyoruz."
+
+"Hastaneye ulaşmak bir dert, doktora ulaşmak bir dert, ilaçlara ulaşmak bir dert."
+
+Video: X / @avhaticeyldz
+
+#AsumanBirinci #AcilTedavi #HastaMahpuslar #YaşamHakkı #AdaletTerazisi
+
+## TikTok
+Eşi Eyüp Birinci, 23 Aralık'taki görüşü anlattı: "İyice erimiş, bitmiş durumda. Haşlanmış patates bile vermiyorlar." Asuman Birinci için tedavinin tamamlanması isteniyor.
+
+#AsumanBirinci #AcilTedavi #HastaMahpuslar #YaşamHakkı
+
+## YouTube Shorts
+**Başlık:** Eşi anlattı: "İyice erimiş, bitmiş durumda" – Asuman Birinci #shorts
+
+**Açıklama:**
+Antalya L Tipi Ceza İnfaz Kurumu'ndaki Asuman Birinci'nin eşi Eyüp Birinci, 23 Aralık'taki görüşte eşinin çok zayıfladığını ve bir şey yiyip içemediğini anlattı. Eyüp Birinci, tedavinin tamamlanmasını istiyor.
+
+#AsumanBirinci #AcilTedavi #HastaMahpuslar #shorts
+
+## X (Twitter)
+Eyüp Birinci, Antalya L Tipi'ndeki eşi Asuman Birinci'yi 23 Aralık'ta görüşte gördü:
+
+"İyice erimiş, bitmiş durumda. Kemikleri çıkmış. Haşlanmış patates bile vermiyorlar."
+
+"Eşimin yaşaması için ne gerekiyorsa yapılsın."
+
+@avhaticeyldz
+
+## Kısa (hikâye)
+"İyice erimiş, bitmiş durumda." – Eyüp Birinci, eşi Asuman Birinci'yi anlatıyor.
