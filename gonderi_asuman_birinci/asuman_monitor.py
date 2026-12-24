@@ -36,7 +36,7 @@ BY0 = 1300; BW, BH, BG_ = 306, 128, 21          # değer kutuları 3x2
 def at(src):                                   # kaynak zamanı → kurgu zamanı
     v = C.to_edit(src); assert v is not None, src; return v
 if C.GORUS:                                    # kısa kesit: tablo, kancadan sonra hızlıca dolar
-    BT = [3.1, 3.4, 3.7, at(31.1), at(35.4), at(162.8)]   # özet + konuşmada geçtikçe
+    BT = [3.1, 3.4, 3.7, 4.0, 4.3, at(162.8)] if os.environ.get('KESIT') == 'son30' else [3.1, 3.4, 3.7, at(31.1), at(35.4), at(162.8)]   # özet + konuşmada geçtikçe
 else:
     BT = [at(23.6), at(25.4), at(29.1), at(31.3), at(35.4), at(39.3)]
 BOX = [('YEMEK BORUSU', 'YIRTIK', AM, BT[0]), ('BÖBREK', 'YETMEZLİK', AM, BT[1]), ('KARACİĞER', 'SORUNLAR', AM, BT[2]),

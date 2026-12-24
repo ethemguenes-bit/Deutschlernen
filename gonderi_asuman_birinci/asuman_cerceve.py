@@ -13,9 +13,10 @@ W, H, FPS = 1080, 1920, 30
 CREAM = (238, 231, 218); INK = (24, 22, 28); RED = (196, 36, 44); WHITE = (248, 246, 242); GREY = (196, 190, 182); AMBER = (236, 188, 112)
 END_HOLD = 3.2
 
-GORUS = os.environ.get('KESIT') in ('gorus', 'gorus40')      # "Bugün 23 Aralık" cümlesinden başlayan kısa kesit
+GORUS = os.environ.get('KESIT') in ('gorus', 'gorus40', 'son30')      # "Bugün 23 Aralık" cümlesinden başlayan kısa kesit
 CUTS = [(0.0, 5.49), (23.55, 36.94), (37.49, 46.47), (99.87, 115.31), (149.2, 152.13), (162.71, 164.56), (166.77, 175.96)]
 if GORUS: CUTS = [(0.0, 5.49), (31.0, 36.94), (102.4, 118.3), (149.2, 152.13), (158.08, 164.56), (166.77, 175.96)]
+if os.environ.get('KESIT') == 'son30': CUTS = [(0.0, 5.49), (102.4, 115.31), (149.2, 152.13), (162.71, 164.56), (166.77, 175.96)]   # 60 sn videonun 30. sn sonrası + tanıtım
 if os.environ.get('KESIT') == 'gorus40': CUTS = [(0.0, 5.49), (31.0, 36.94), (102.4, 118.3), (149.2, 152.13), (162.71, 164.56), (166.77, 168.4), (171.4, 175.96)]
 GSUB = [(0.0, 1.6, 'Ben Eyüp Birinci.'), (1.6, 5.49, 'Antalya L Tipi Ceza İnfaz Kurumu’nda bulunan Asuman Birinci’nin eşiyim.'),
         (31.0, 33.0, 'Mide kanaması devam ediyor.'), (33.3, 35.3, 'O günkü kan değerlerine bakıyoruz,'), (35.3, 36.94, 'hemoglobini 6’ya düşmüş.'),
