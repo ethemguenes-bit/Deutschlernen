@@ -1163,6 +1163,7 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="besser.js?v=135"></script>
 <script src="kelimeek.js?v=135"></script>
 <script src="kelimeses.js?v=135"></script>
+<script src="cumleses.js?v=135"></script>
 <script src="ileri.js?v=135"></script>
 <script src="film.js?v=135"></script>
 <script src="sorudizin.js?v=135"></script>
@@ -5073,6 +5074,20 @@ function hkPaint() {
 function hkSpeakAt(i, chain, cont) {
   const st = curStory(); if (!st) return;
   reader.pi = i; reader.hl = true; const tok = ++reader.tok;
+  const basla = () => { if (!reader || reader.tok !== tok) return; hkPaint(); const e = document.querySelector(`.sent[data-si="${i}"]`); if (e) e.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); };
+  const bitti = () => {
+    if (!reader || reader.tok !== tok) return;
+    if (!chain || !reader.playing) { reader.playing = false; hkPaint(); return; }
+    if (i + 1 < st.sents.length) hkSpeakAt(i + 1, true, true);
+    else if (reader.loop) hkSpeakAt(0, true, true);
+    else { reader.playing = false; reader.hl = false; reader.pi = 0; hkSet(st.id, { read: 1 }); hkPaint(); }
+  };
+  const yol = sesYolu(st.sents[i][0]);
+  if (yol) { sesCal(yol, hkRate(), { onstart: basla, onend: bitti, onfail: () => { if (reader && reader.tok === tok) hkSpeakTts(st, i, chain, cont, basla, bitti); } }); hkPaint(); return; }
+  hkSpeakTts(st, i, chain, cont, basla, bitti);
+}
+function hkSpeakTts(st, i, chain, cont, basla, bitti) {
+  sesDur();
   if (!speech.synth) {
     if (speech.tts) speech.tts.speak(chain ? st.sents.slice(i).map(x => x[0]).join(' ') : st.sents[i][0], { language: 'de', rate: Math.min(1.5, Math.max(0.7, hkRate())) }).catch(() => {});
     else toast('Bu cihazda seslendirme yok. Sayfayı Chrome veya Safari ile açmayı deneyin.');
@@ -5080,17 +5095,10 @@ function hkSpeakAt(i, chain, cont) {
   }
   if (!cont) speech.synth.cancel();
   const u = new SpeechSynthesisUtterance(st.sents[i][0]); u.lang = 'de-DE'; if (speech.voice) u.voice = speech.voice; u.rate = hkRate();
-  u.onstart = () => { if (!reader || reader.tok !== tok) return; hkPaint(); const e = document.querySelector(`.sent[data-si="${i}"]`); if (e) e.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); };
-  u.onend = () => {
-    if (!reader || reader.tok !== tok) return;
-    if (!chain || !reader.playing) { reader.playing = false; hkPaint(); return; }
-    if (i + 1 < st.sents.length) hkSpeakAt(i + 1, true, true);
-    else if (reader.loop) hkSpeakAt(0, true, true);
-    else { reader.playing = false; reader.hl = false; reader.pi = 0; hkSet(st.id, { read: 1 }); hkPaint(); }
-  };
+  u.onstart = basla; u.onend = bitti;
   speech.synth.speak(u); hkPaint();
 }
-function stopStory() { if (reader) { reader.playing = false; reader.hl = false; reader.tok++; } if (speech.synth) speech.synth.cancel(); if (speech.tts) try { speech.tts.stop(); } catch (e) {} document.querySelectorAll('.sent.cur').forEach(x => x.classList.remove('cur')); }
+function stopStory() { if (reader) { reader.playing = false; reader.hl = false; reader.tok++; } sesDur(); if (speech.synth) speech.synth.cancel(); if (speech.tts) try { speech.tts.stop(); } catch (e) {} document.querySelectorAll('.sent.cur').forEach(x => x.classList.remove('cur')); }
 function wordsHtml(de) { return de.split(/(\s+)/).map(t => /\p{L}/u.test(t) ? `<button class="w">${esc(t)}</button>` : t).join(''); }
 /* --- yardımcılar --- */
 function hkStar(s, tag) { return esc(s).replace(/\*([^*]+)\*/g, `<${tag}>$1</${tag}>`); }
@@ -6269,18 +6277,42 @@ function pickVoice() {
 }
 if (speech.synth) { pickVoice(); speech.synth.onvoiceschanged = pickVoice; }
 function canSpeak() { return !!(speech.synth || speech.tts); }
-/* Kayıtlı kelime sesleri (kelimeses.js → KELIME_SES_DIR/NNNN.mp3, şu an ses/conrad): kelime listede varsa kayıt çalar, yoksa ya da çalınamazsa tarayıcı sesi.
+/* Kayıtlı sesler: kelimeler (kelimeses.js → KELIME_SES_DIR/NNNN.mp3, şu an ses/conrad) ve cümleler (cumleses.js → ses/cumle/<hash>.mp3).
+   Metnin kaydı varsa o çalar, yoksa ya da çalınamazsa tarayıcı sesi.
    Dosya fetch ile alınır (Range isteği yok), böylece service worker onu ayrı ses önbelleğine bütün olarak koyar. */
-const kSes = { a: null, url: {} };
-function kelimeSesi(text, rate) {
+const kSes = { a: null, url: {}, tok: 0 };
+/* Cümle anahtarı ve hash tools/cumle_ses_uret.py ile aynı olmalı (NFC, kırpma, tek boşluk; FNV-1a 64 bit, UTF-8). */
+const cumleAnahtar = t => String(t).normalize('NFC').trim().replace(/\s+/gu, ' ');
+function cumleHash(s) {
+  let h = 0xcbf29ce484222325n;
+  for (const b of new TextEncoder().encode(s)) { h ^= BigInt(b); h = (h * 0x100000001b3n) & 0xffffffffffffffffn; }
+  return h.toString(16).padStart(16, '0');
+}
+function sesYolu(text) {
   const n = typeof KELIME_SES !== 'undefined' && KELIME_SES[String(text).normalize('NFC').trim().replace(/[.!?]+$/, '')];
-  if (!n) return false;
+  if (n) return `${window.KELIME_SES_DIR || 'ses/kelime'}/${n}.mp3`;
+  if (typeof CUMLE_SES !== 'undefined') { const h = cumleHash(cumleAnahtar(text)); if (CUMLE_SES.has(h)) return `ses/cumle/${h}.mp3`; }
+  return null;
+}
+function sesDur() { kSes.tok++; if (kSes.a) { kSes.a.onended = null; kSes.a.pause(); kSes.a = null; } }
+/* o: { onstart, onend, onfail } */
+function sesCal(yol, rate, o = {}) {
   if (speech.synth) try { speech.synth.cancel(); } catch (e) {}
-  if (kSes.a) { kSes.a.pause(); kSes.a = null; }
-  const yedek = () => speakTts(text, rate);
-  const cal = u => { const a = new Audio(u); a.playbackRate = Math.min(1.3, Math.max(0.5, rate / 0.9)); a.preservesPitch = true; kSes.a = a; a.play().catch(yedek); };
-  if (kSes.url[n]) cal(kSes.url[n]);
-  else fetch(`${window.KELIME_SES_DIR || 'ses/kelime'}/${n}.mp3`).then(r => { if (!r.ok) throw 0; return r.blob(); }).then(b => { kSes.url[n] = URL.createObjectURL(b); cal(kSes.url[n]); }).catch(yedek);
+  sesDur(); const tok = kSes.tok;
+  const fail = () => { if (kSes.tok === tok && o.onfail) o.onfail(); };
+  const cal = u => {
+    if (kSes.tok !== tok) return;
+    const a = new Audio(u); a.playbackRate = Math.min(1.3, Math.max(0.5, rate / 0.9)); a.preservesPitch = true;
+    a.onplaying = () => { if (kSes.a === a && o.onstart) o.onstart(); };
+    a.onended = () => { if (kSes.a !== a) return; kSes.a = null; if (o.onend) o.onend(); };
+    kSes.a = a; a.play().catch(fail);
+  };
+  if (kSes.url[yol]) cal(kSes.url[yol]);
+  else fetch(yol).then(r => { if (!r.ok) throw 0; return r.blob(); }).then(b => { kSes.url[yol] = URL.createObjectURL(b); cal(kSes.url[yol]); }).catch(fail);
+}
+function kelimeSesi(text, rate) {
+  const yol = sesYolu(text); if (!yol) return false;
+  sesCal(yol, rate, { onfail: () => speakTts(text, rate) });
   return true;
 }
 function speak(text, slow) {
@@ -6289,6 +6321,7 @@ function speak(text, slow) {
   speakTts(text, rate);
 }
 function speakTts(text, rate) {
+  sesDur();
   if (speech.synth) {
     try {
       speech.synth.cancel();
