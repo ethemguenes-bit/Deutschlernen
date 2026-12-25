@@ -797,3 +797,41 @@ Sizce [kapanış sorusu]? Yorumlara yazın.
 İfadeler konuşmacılara aittir. Kaynaklar ilk yorumda.",#Adalet #İnsanHakları #HukukDevleti #[konu] #Vicdan #AdaletTerazisi,"Fon müziği -17 dB, konuşmalar altında %60 ducking; kapanışta yükselip söner. Kesit geçişlerinde sentez darbe sesi (55 Hz düşen ton + çatırtı), kapanış sorusunda güçlü darbe. Her kesit: highpass 80 Hz + gürültü azaltma + kompresör + -16 LUFS. Konuşma: highpass + kompresör, -16 LUFS. Müzik: -16 dB, konuşma altında ducking (sidechain). Efekt: kesimlerde hafif whoosh, vurguda alçak boom. Toplam: -14 LUFS, tepe -1,5 dB, 48 kHz.","Ağırbaşlı ve birleştirici; farklı videolardaki gerçek konuşmalardan alınan birer ikişer cümleyi arka arkaya dizerek tek bir mesaj kurar.
 Farklı videolardan gerçek cümlelerle tek mesaj: bulanık zemin, çerçeveli pencere, konu etiketi, sabit isim bandı, karaoke altyazı, alt zincir göstergesi, kapanış sorusu. İlk kullanım: Ayrı Sesler, Aynı Soru (8 konuşmacı, 56,5 sn), Aralık 2026.
 Her zaman: ilk karede hook · hızlı akış · ses 48 kHz · videoda hashtag yok · isim bandı baştan sona ekranda · yazılar yüzü kapatmaz · iddialar konuşmacıya atfedilir · açık muhalif hesap değilse başlıklar tarafsız · netleşmeyen kelimeler sorulur · eski kayıtta SON DAKİKA/CANLI yazılmaz."
+Tasarım 22 – Nabız Tarzı,Hazır,Instagram Reels; TikTok; YouTube Shorts,9:16,Dikey,45-55,,,Nabız; derleme; mozaik; EKG; kalp monitörü; gerilim eğrisi; gerçek konuşmalar; sessizlik; final dalgası,"Nabız tarzında bu videonun kapak görselini hazırla.
+Boyut: 1080x1920 (dikey). Ayrıca X için 1600x900 yatay sürüm.
+Düzen: koyu mozaik zemin, ortada büyümüş gerçek bir konuşmacı karesi, altta dev Anton doruk cümlesi, en altta EKG çizgisi tepe yapmış hâlde, üstte NABIZ + HR değeri.
+Konuşmacı varsa yalnızca videodan gerçek kare kullan; yapay zekâ ile yüz üretme; yüz yazıyla kapanmasın. ""Temsili görsel"" yazısı konmaz.","Kurgu talimatı (Nabız):
+- Format: 9:16, 1080x1920, 30 fps; 45–55 sn. Seslendirme yok, yalnızca gerçek konuşmalar; her kesit otomatik dökümle kontrol edilir (kırpık kelime yok).
+- Zemin: 5 kolon 200 px kare mozaik (yüz merkezli kırpılmış video kareleri + gerçek fotoğraflar + atmosfer görselleri), kolonlar zıt yönlerde akar; hız nabza bağlı (başta 70 px/sn → yükselişte 120 → alarmda 125 + vuruşta sıçrama). Doygunluk gerilimle artar.
+- Zaman çizelgesi (51 sn örneği): hook 0–4,7 (konuşma ilk karede) · yükseliş 4,8–26 (nabız 92→126, her vuruşta 1–2 kare büyüyüp küçülür, kırmızı sembolik çizgi tırmanır) · alarm 26–36 (nabız 140+, ekran kırmızı nabız atar, vuruşta sarsıntı, ALARM yazısı) · 36–37 siyah tam sessizlik · dinginlik 37–47 (nabız 52–60, sıcak ton, kapanış cümlesi) · final dalgası 47–51 (EKG canlanır, tepe ekranın üstüne kadar çıkar, kareler renklenir, beyaz parlama → siyah).
+- Konuşma kesitleri: mozaikteki bir karenin büyüyüp ortaya gelmesiyle başlar (0,45 sn), konuşma boyunca 760–860 px pencerede oynar, bitince yerine döner. Pencere üstünde kırmızı etiket: konuşmacı · yer. Altında karaoke altyazı (Montserrat ExtraBold 58, anahtar kelime kırmızı kutu); doruk cümlesi dev Anton iki satır.
+- Konuşmalar arası boşluk 1,5–2 sn (izleyici geri bildirimi: boşluklar kısa, baş kısım hızlı).
+- Üst bant: kırmızı kare + NABIZ (Montserrat Black 54) + ""Mağduriyetlerin kalp atışı""; sağda yanıp sönen nokta + HR + nabız değeri (Courier, yeşil; alarmda kırmızı).
+- Alt bant: kayan EKG çizgisi (PQRST şablonu, parlama izi), yeşil → alarmda kırmızı → finalde açık yeşil.
+- Sembolik grafik rakamsızdır; yazılar yüzü kapatmaz; videoda hashtag yok.",,"CLAUDE TALİMATI:
+Nabız tarzında bir derleme hazırla.
+Kare havuzu: [klasörler / videolar] – yalnızca mağdurlar ve aileleri; siyasetçi kareleri çıkarılsın.
+Gerçek konuşmalar (5–6 kesit): [dosya + kabaca saniye] – seslendirme yok.
+Süre: [ör. 50 sn] – konuşmalar arası boşluk en fazla 2 sn.
+Sembolik grafik: [ör. ekonomi çizgisi, rakamsız]
+Kapanış cümlesi: [ör. Her karenin arkasında bir hayat var.]
+[İstersen: Önce yorum yap, onayımı bekle.]
+
+X (TWITTER) METNİ:
+Bir nabız gibi: önce yavaş, sonra alarm, sonra sessizlik.
+Her karenin arkasında bir hayat var.
+
+""[doruk cümlesi]"" 
+
+DİĞER:
+Kontrol listesi: mozaikte siyasetçi karesi yok mu? · konuşmalar arası boşluk ≤2 sn mi? · ilk 5 sn hızlı mı? · her kesit tam cümle mi (otomatik döküm)? · grafik rakamsız mı? · sessizlik gerçekten sessiz mi? · EKG finalde tavan yapıyor mu? · −14 LUFS, tepe −1,5 dB?
+Kısa versiyon: hook + 2 konuşma + alarm + sessizlik + final, 25–30 sn.
+Üretici: gonderi_nabiz/nabiz.py (A2/A3/S0/S1/SG zaman sabitleri, Q konuşma listesi). Örnek kare: prompt_kutuphanesi/tasarim_22_nabiz.png.","Claude Code (Python + PIL + ffmpeg; kalp atışı, drone, alarm, piyano ve darbe sesleri numpy ile sentezlenir; yerel otomatik döküm ile kesim kontrolü)","Her karenin arkasında bir hayat var. 🫀
+
+Bu videoda yıllardır anlattığımız mağduriyetlerin yüzleri ve sesleri var: [kısa liste].
+
+""[doruk cümlesi]"" ([konuşmacı])
+
+İfadeler konuşmacılara aittir.",#Adalet #İnsanHakları #[konu] #AdaletNöbeti #Vicdan #AdaletTerazisi,"Tamamen sentez ses: nabız eğrisine bağlı kalp atışı (lub-dub) + monitör bipi, gerilimle artan drone, alarm bölümünde üçlü bip ve yükselen gürültü, sessizlikten sonra yumuşak piyano akorları, finalde güçlü darbe. Konuşmalar altında %55 ducking. Son: iki geçişli loudnorm + limiter. Konuşma: highpass + kompresör, -16 LUFS. Müzik: -16 dB, konuşma altında ducking (sidechain). Efekt: kesimlerde hafif whoosh, vurguda alçak boom. Toplam: -14 LUFS, tepe -1,5 dB, 48 kHz.","Gerilimi kalp atışıyla kuran derleme: arşivdeki yüzlerden oluşan mozaik nabızla hızlanır, alarmla doruğa çıkar, bir saniyelik sessizlikten sonra dinginleşir ve EKG'nin tavan yapmasıyla biter.
+Mozaik + büyüyüp küçülen kareler + kalp monitörü EKG + nabız eğrisine bağlı gerilim + 1 sn sessizlik + tavan yapan final. İlk kullanım: NABIZ – mağduriyetlerin kalp atışı (75 sn → izleyici yorumuyla 51 sn sıkı sürüm), Aralık 2026.
+Her zaman: ilk karede hook · hızlı akış · ses 48 kHz · videoda hashtag yok · isim bandı baştan sona ekranda · yazılar yüzü kapatmaz · iddialar konuşmacıya atfedilir · açık muhalif hesap değilse başlıklar tarafsız · netleşmeyen kelimeler sorulur · eski kayıtta SON DAKİKA/CANLI yazılmaz."

@@ -1329,3 +1329,65 @@ Fon müziği -17 dB, konuşmalar altında %60 ducking; kapanışta yükselip sö
 Kontrol listesi: her kesit tam cümle mi (otomatik dökümle kontrol)? · sıra anlamlı bir hikâye kuruyor mu? · her ad doğru kaynaktan mı (yüzden tanımlama yok)? · kaynak videonun bantları/altyazıları kırpıldı mı? · net olmayan kelimeler işaretlendi mi? · yazılar yüzü kapatmıyor mu? · hashtag/SON DAKİKA yok mu?
 Kısa versiyon: 4 kesit (hook + 2 mağduriyet + susmayan ses) + kapanış, 25–30 sn.
 Üretici: gonderi_adalet_zinciri/zincir.py (kesit listesi C, kırpma CROP). Örnek kare: prompt_kutuphanesi/tasarim_21_konusma_zinciri.png.
+
+---
+
+## Tasarım 22 – Nabız Tarzı
+*Gerilimi kalp atışıyla kuran derleme: arşivdeki yüzlerden oluşan mozaik nabızla hızlanır, alarmla doruğa çıkar, bir saniyelik sessizlikten sonra dinginleşir ve EKG'nin tavan yapmasıyla biter.*
+
+### 1. Claude talimatı
+```
+Nabız tarzında bir derleme hazırla.
+Kare havuzu: [klasörler / videolar] – yalnızca mağdurlar ve aileleri; siyasetçi kareleri çıkarılsın.
+Gerçek konuşmalar (5–6 kesit): [dosya + kabaca saniye] – seslendirme yok.
+Süre: [ör. 50 sn] – konuşmalar arası boşluk en fazla 2 sn.
+Sembolik grafik: [ör. ekonomi çizgisi, rakamsız]
+Kapanış cümlesi: [ör. Her karenin arkasında bir hayat var.]
+[İstersen: Önce yorum yap, onayımı bekle.]
+```
+### 2. Video (kurgu) talimatı
+```
+Kurgu talimatı (Nabız):
+- Format: 9:16, 1080x1920, 30 fps; 45–55 sn. Seslendirme yok, yalnızca gerçek konuşmalar; her kesit otomatik dökümle kontrol edilir (kırpık kelime yok).
+- Zemin: 5 kolon 200 px kare mozaik (yüz merkezli kırpılmış video kareleri + gerçek fotoğraflar + atmosfer görselleri), kolonlar zıt yönlerde akar; hız nabza bağlı (başta 70 px/sn → yükselişte 120 → alarmda 125 + vuruşta sıçrama). Doygunluk gerilimle artar.
+- Zaman çizelgesi (51 sn örneği): hook 0–4,7 (konuşma ilk karede) · yükseliş 4,8–26 (nabız 92→126, her vuruşta 1–2 kare büyüyüp küçülür, kırmızı sembolik çizgi tırmanır) · alarm 26–36 (nabız 140+, ekran kırmızı nabız atar, vuruşta sarsıntı, ALARM yazısı) · 36–37 siyah tam sessizlik · dinginlik 37–47 (nabız 52–60, sıcak ton, kapanış cümlesi) · final dalgası 47–51 (EKG canlanır, tepe ekranın üstüne kadar çıkar, kareler renklenir, beyaz parlama → siyah).
+- Konuşma kesitleri: mozaikteki bir karenin büyüyüp ortaya gelmesiyle başlar (0,45 sn), konuşma boyunca 760–860 px pencerede oynar, bitince yerine döner. Pencere üstünde kırmızı etiket: konuşmacı · yer. Altında karaoke altyazı (Montserrat ExtraBold 58, anahtar kelime kırmızı kutu); doruk cümlesi dev Anton iki satır.
+- Konuşmalar arası boşluk 1,5–2 sn (izleyici geri bildirimi: boşluklar kısa, baş kısım hızlı).
+- Üst bant: kırmızı kare + NABIZ (Montserrat Black 54) + "Mağduriyetlerin kalp atışı"; sağda yanıp sönen nokta + HR + nabız değeri (Courier, yeşil; alarmda kırmızı).
+- Alt bant: kayan EKG çizgisi (PQRST şablonu, parlama izi), yeşil → alarmda kırmızı → finalde açık yeşil.
+- Sembolik grafik rakamsızdır; yazılar yüzü kapatmaz; videoda hashtag yok.
+```
+### 3. Görsel talimatı
+```
+Nabız tarzında bu videonun kapak görselini hazırla.
+Boyut: 1080x1920 (dikey). Ayrıca X için 1600x900 yatay sürüm.
+Düzen: koyu mozaik zemin, ortada büyümüş gerçek bir konuşmacı karesi, altta dev Anton doruk cümlesi, en altta EKG çizgisi tepe yapmış hâlde, üstte NABIZ + HR değeri.
+Konuşmacı varsa yalnızca videodan gerçek kare kullan; yapay zekâ ile yüz üretme; yüz yazıyla kapanmasın. "Temsili görsel" yazısı konmaz.
+```
+### 4. Paylaşım
+**Instagram / TikTok / YouTube açıklaması:**
+```
+Her karenin arkasında bir hayat var. 🫀
+
+Bu videoda yıllardır anlattığımız mağduriyetlerin yüzleri ve sesleri var: [kısa liste].
+
+"[doruk cümlesi]" ([konuşmacı])
+
+İfadeler konuşmacılara aittir.
+```
+**X (Twitter):**
+```
+Bir nabız gibi: önce yavaş, sonra alarm, sonra sessizlik.
+Her karenin arkasında bir hayat var.
+
+"[doruk cümlesi]" 
+```
+**Hashtag'ler (sadece açıklamada, videoda değil):** `#Adalet #İnsanHakları #[konu] #AdaletNöbeti #Vicdan #AdaletTerazisi`
+
+### 5. Müzik / ses
+Tamamen sentez ses: nabız eğrisine bağlı kalp atışı (lub-dub) + monitör bipi, gerilimle artan drone, alarm bölümünde üçlü bip ve yükselen gürültü, sessizlikten sonra yumuşak piyano akorları, finalde güçlü darbe. Konuşmalar altında %55 ducking. Son: iki geçişli loudnorm + limiter. Konuşma: highpass + kompresör, -16 LUFS. Müzik: -16 dB, konuşma altında ducking (sidechain). Efekt: kesimlerde hafif whoosh, vurguda alçak boom. Toplam: -14 LUFS, tepe -1,5 dB, 48 kHz.
+
+### 6. Diğer
+Kontrol listesi: mozaikte siyasetçi karesi yok mu? · konuşmalar arası boşluk ≤2 sn mi? · ilk 5 sn hızlı mı? · her kesit tam cümle mi (otomatik döküm)? · grafik rakamsız mı? · sessizlik gerçekten sessiz mi? · EKG finalde tavan yapıyor mu? · −14 LUFS, tepe −1,5 dB?
+Kısa versiyon: hook + 2 konuşma + alarm + sessizlik + final, 25–30 sn.
+Üretici: gonderi_nabiz/nabiz.py (A2/A3/S0/S1/SG zaman sabitleri, Q konuşma listesi). Örnek kare: prompt_kutuphanesi/tasarim_22_nabiz.png.
