@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "id": "C1-14",
+  "level": "C1",
+  "order": 14,
+  "titleDe": "Komplexe Konnektoren",
+  "titleTr": "Karmaşık bağlayıcılar",
+  "category": "cohesion",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B2-28",
+    "B2-25"
+  ],
+  "relatedTopicIds": [
+    "B2-28",
+    "B2-25",
+    "C1-15"
+  ],
+  "subtopics": [
+    "zumal: ek ve güçlendirici neden",
+    "insofern / insofern als: sınırlayıcı onay",
+    "indessen / indes: oysa, bu arada",
+    "demgegenüber / hingegen: karşıtlık",
+    "mithin / folglich / somit: sonuç",
+    "zwar … aber / doch: ödünleme"
+  ],
+  "objectivesTr": [
+    "İleri bağlayıcıları mantıksal ilişkilerine göre seçer.",
+    "Bağlaç (fiil sonda) ile bağlayıcı zarf (V2) ayrımını uygular.",
+    "Yakın anlamlı bağlayıcılar arasındaki nüansı (zumal ↔ weil, mithin ↔ deshalb) açıklar."
+  ],
+  "rules": [
+    {
+      "titleTr": "Söz dizimi",
+      "explanationTr": "zumal, insofern als: yan cümle bağlacı (fiil sonda). indessen, demgegenüber, mithin, insofern: zarf (V2).",
+      "formula": "…, zumal es spät ist. · Mithin ist der Vertrag ungültig.",
+      "noteTr": "indessen yan cümle bağlacı olarak da kullanılabilir (eski/resmî)."
+    },
+    {
+      "titleTr": "Nüans",
+      "explanationTr": "zumal: zaten var olan bir nedene ek, güçlendirici neden. insofern: ‘bu açıdan’. demgegenüber: iki durum karşılaştırması. mithin: mantıksal sonuç (resmî).",
+      "formula": "Wir sollten gehen, zumal es schon spät ist.",
+      "noteTr": "zumal ≈ vor allem weil."
+    },
+    {
+      "titleTr": "Ödünleme",
+      "explanationTr": "zwar … aber/doch: karşı görüşü kısmen kabul edip asıl görüşe geçmek.",
+      "formula": "Das Angebot ist zwar günstig, aber die Qualität ist schlecht.",
+      "noteTr": "Tartışma metinlerinde temel kalıp."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Bağlayıcı ve ilişki",
+      "head": [
+        "Bağlayıcı",
+        "Tür",
+        "İlişki",
+        "Türkçe"
+      ],
+      "rows": [
+        [
+          "zumal",
+          "bağlaç",
+          "ek neden",
+          "hele ki, üstelik … olduğu için"
+        ],
+        [
+          "insofern als",
+          "bağlaç",
+          "sınırlama",
+          "… olduğu ölçüde"
+        ],
+        [
+          "insofern",
+          "zarf",
+          "sınırlı onay",
+          "bu açıdan"
+        ],
+        [
+          "indessen",
+          "zarf",
+          "karşıtlık/zaman",
+          "oysa, bu arada"
+        ],
+        [
+          "demgegenüber",
+          "zarf",
+          "karşılaştırma",
+          "buna karşılık"
+        ],
+        [
+          "mithin",
+          "zarf",
+          "sonuç",
+          "dolayısıyla"
+        ],
+        [
+          "gleichwohl",
+          "zarf",
+          "ödünleme",
+          "buna rağmen"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Wir sollten gehen, zumal es schon spät ist.",
+      "tr": "Üstelik geç olduğu için gitmeliyiz.",
+      "analysisTr": "zumal: ek neden."
+    },
+    {
+      "de": "Insofern hast du recht.",
+      "tr": "Bu açıdan haklısın.",
+      "analysisTr": "insofern: sınırlı onay."
+    },
+    {
+      "de": "Der Plan ist insofern problematisch, als er zu teuer ist.",
+      "tr": "Plan, çok pahalı olduğu ölçüde sorunlu.",
+      "analysisTr": "insofern … als."
+    },
+    {
+      "de": "Die Mieten steigen. Die Löhne bleiben indessen gleich.",
+      "tr": "Kiralar artıyor. Ücretler ise aynı kalıyor.",
+      "analysisTr": "indessen: karşıtlık."
+    },
+    {
+      "de": "In der Stadt ist es laut, demgegenüber ist es auf dem Land ruhig.",
+      "tr": "Şehir gürültülü; buna karşılık kırsal sakin.",
+      "analysisTr": "demgegenüber."
+    },
+    {
+      "de": "Die Frist ist abgelaufen; mithin ist der Antrag ungültig.",
+      "tr": "Süre doldu; dolayısıyla başvuru geçersiz.",
+      "analysisTr": "mithin: sonuç."
+    },
+    {
+      "de": "Das Angebot ist zwar günstig, aber die Qualität ist schlecht.",
+      "tr": "Teklif ucuz ama kalite kötü.",
+      "analysisTr": "zwar … aber."
+    },
+    {
+      "de": "Der Einwand ist berechtigt; gleichwohl halten wir an dem Plan fest.",
+      "tr": "İtiraz haklı; buna rağmen plana bağlı kalıyoruz.",
+      "analysisTr": "gleichwohl."
+    },
+    {
+      "de": "Sie arbeitet viel, wohingegen er kaum etwas tut.",
+      "tr": "O çok çalışıyor, oysa o neredeyse hiçbir şey yapmıyor.",
+      "analysisTr": "wohingegen: bağlaç."
+    },
+    {
+      "de": "Es regnete; folglich wurde das Spiel abgesagt.",
+      "tr": "Yağmur yağdı; bu yüzden maç iptal edildi.",
+      "analysisTr": "folglich."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "zumal / weil",
+      "items": [
+        {
+          "de": "Ich bleibe zu Hause, weil ich krank bin.",
+          "tr": "Hasta olduğum için evde kalıyorum."
+        },
+        {
+          "de": "Ich bleibe zu Hause, zumal ich auch noch krank bin.",
+          "tr": "Üstelik bir de hasta olduğum için evde kalıyorum."
+        }
+      ],
+      "explanationTr": "zumal ek ve güçlendirici neden."
+    },
+    {
+      "titleTr": "mithin / deshalb",
+      "items": [
+        {
+          "de": "Es war spät, deshalb gingen wir.",
+          "tr": "Geçti, bu yüzden gittik."
+        },
+        {
+          "de": "Die Bedingung ist erfüllt; mithin gilt der Vertrag.",
+          "tr": "Koşul yerine geldi; dolayısıyla sözleşme geçerli."
+        }
+      ],
+      "explanationTr": "mithin resmî ve mantıksal çıkarım."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Wir sollten gehen, zumal es ist schon spät.",
+      "correct": "Wir sollten gehen, zumal es schon spät ist.",
+      "explanationTr": "zumal: fiil sonda."
+    },
+    {
+      "wrong": "Mithin der Vertrag ist ungültig.",
+      "correct": "Mithin ist der Vertrag ungültig.",
+      "explanationTr": "Zarf + V2."
+    },
+    {
+      "wrong": "Das ist zwar gut, und es ist teuer.",
+      "correct": "Das ist zwar gut, aber es ist teuer.",
+      "explanationTr": "zwar … aber/doch."
+    },
+    {
+      "wrong": "Der Plan ist problematisch insofern, als er teuer ist.",
+      "correct": "Der Plan ist insofern problematisch, als er teuer ist.",
+      "explanationTr": "insofern Mittelfeld'de, als Nachfeld'de."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Bağlaç (fiil sonda): zumal, wohingegen, insofern als. Zarf (V2): mithin, demgegenüber, gleichwohl, indessen."
+    },
+    {
+      "type": "tip",
+      "textTr": "zumal'ı 'üstelik … olduğu için' diye çevir."
+    }
+  ],
+  "practice": [
+    {
+      "id": "C1-14-Q01",
+      "type": "multiple_choice",
+      "promptTr": "„Wir bleiben hier, ___ es draußen stürmt.“ (üstelik … olduğu için)",
+      "options": [
+        {
+          "id": "a",
+          "text": "zumal"
+        },
+        {
+          "id": "b",
+          "text": "mithin"
+        },
+        {
+          "id": "c",
+          "text": "demgegenüber"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "zumal."
+    },
+    {
+      "id": "C1-14-Q02",
+      "type": "multiple_choice",
+      "promptTr": "„Die Frist ist abgelaufen; ___ ist der Antrag ungültig.“",
+      "options": [
+        {
+          "id": "a",
+          "text": "mithin"
+        },
+        {
+          "id": "b",
+          "text": "zumal"
+        },
+        {
+          "id": "c",
+          "text": "obwohl"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Sonuç."
+    },
+    {
+      "id": "C1-14-Q03",
+      "type": "multiple_choice",
+      "promptTr": "„Insofern hast du recht.“ ne demektir?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bu açıdan haklısın."
+        },
+        {
+          "id": "b",
+          "text": "Asla haklı değilsin."
+        },
+        {
+          "id": "c",
+          "text": "Bu yüzden haksızsın."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Sınırlı onay."
+    },
+    {
+      "id": "C1-14-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das Angebot ist ___ günstig, aber die Qualität ist schlecht.",
+      "hintTr": "parçacık",
+      "acceptedAnswers": [
+        "zwar"
+      ],
+      "explanationTr": "zwar … aber."
+    },
+    {
+      "id": "C1-14-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Der Plan ist insofern problematisch, ___ er zu teuer ist.",
+      "hintTr": "bağlaç",
+      "acceptedAnswers": [
+        "als"
+      ],
+      "explanationTr": "insofern … als."
+    },
+    {
+      "id": "C1-14-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "In der Stadt ist es laut, ___ ist es auf dem Land ruhig. (buna karşılık)",
+      "hintTr": "zarf",
+      "acceptedAnswers": [
+        "demgegenüber",
+        "hingegen",
+        "dagegen"
+      ],
+      "explanationTr": "Karşılaştırma."
+    },
+    {
+      "id": "C1-14-Q07",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Der Einwand ist berechtigt; ___ bleibt die Entscheidung bestehen. (buna rağmen)",
+      "hintTr": "zarf",
+      "acceptedAnswers": [
+        "gleichwohl",
+        "dennoch",
+        "trotzdem"
+      ],
+      "explanationTr": "Ödünleme."
+    },
+    {
+      "id": "C1-14-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Süre doldu; dolayısıyla başvuru geçersiz.",
+      "tokens": [
+        "Die",
+        "Frist",
+        "ist",
+        "abgelaufen",
+        "mithin",
+        "ist",
+        "der",
+        "Antrag",
+        "ungültig"
+      ],
+      "acceptedAnswers": [
+        "Die Frist ist abgelaufen, mithin ist der Antrag ungültig."
+      ],
+      "explanationTr": "mithin + V2."
+    },
+    {
+      "id": "C1-14-Q09",
+      "type": "transform",
+      "promptTr": "zumal ile birleştir.",
+      "sourceDe": "Wir sollten gehen. Es ist außerdem schon spät.",
+      "acceptedAnswers": [
+        "Wir sollten gehen, zumal es schon spät ist."
+      ],
+      "explanationTr": "zumal: fiil sonda."
+    },
+    {
+      "id": "C1-14-Q10",
+      "type": "transform",
+      "promptTr": "zwar … aber ile birleştir.",
+      "sourceDe": "Die Wohnung ist schön. Sie ist aber sehr teuer.",
+      "acceptedAnswers": [
+        "Die Wohnung ist zwar schön, aber sie ist sehr teuer.",
+        "Die Wohnung ist zwar schön, aber sehr teuer.",
+        "Die Wohnung ist zwar schön, doch sie ist sehr teuer."
+      ],
+      "explanationTr": "Ödünleme."
+    },
+    {
+      "id": "C1-14-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Wir sollten gehen, zumal es ist schon spät.",
+      "acceptedAnswers": [
+        "Wir sollten gehen, zumal es schon spät ist."
+      ],
+      "explanationTr": "Fiil sonda."
+    },
+    {
+      "id": "C1-14-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Mithin der Vertrag ist ungültig.",
+      "acceptedAnswers": [
+        "Mithin ist der Vertrag ungültig."
+      ],
+      "explanationTr": "V2."
+    },
+    {
+      "id": "C1-14-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bu açıdan haklısın.",
+      "acceptedAnswers": [
+        "Insofern hast du recht.",
+        "In dieser Hinsicht hast du recht."
+      ],
+      "explanationTr": "insofern."
+    }
+  ],
+  "production": [
+    {
+      "id": "C1-14-P01",
+      "type": "writing",
+      "promptTr": "Bir tartışma paragrafı yaz: karşı görüşü kabul et, kendi görüşünü savun, sonuç çıkar (en az dört ileri bağlayıcı).",
+      "sampleDe": "Homeoffice spart zwar Zeit, aber es fehlt der persönliche Kontakt. Insofern ist es nicht für alle geeignet. Demgegenüber bietet das Büro mehr Austausch, zumal viele Probleme im Gespräch schneller gelöst werden. Mithin ist ein Mischmodell sinnvoll.",
+      "sampleTr": "Evden çalışma zaman kazandırır ama kişisel temas eksik kalır. Bu açıdan herkese uygun değildir. Buna karşılık ofis daha çok etkileşim sunar, üstelik birçok sorun konuşarak daha hızlı çözülür. Dolayısıyla karma bir model mantıklıdır.",
+      "rubric": [
+        "Doğru bağlayıcı",
+        "Söz dizimi",
+        "Mantıksal akış"
+      ]
+    },
+    {
+      "id": "C1-14-P02",
+      "type": "speaking",
+      "promptTr": "Bir arkadaşının önerisine kısmen katıl, sonra itiraz et (zwar … aber, insofern, zumal).",
+      "sampleDe": "Du hast zwar recht, dass der Kurs günstig ist. Insofern ist er interessant. Aber ich nehme ihn nicht, zumal er sehr früh am Morgen ist.",
+      "sampleTr": "Kursun ucuz olduğu konusunda haklısın. Bu açıdan ilginç. Ama almayacağım, üstelik sabah çok erken.",
+      "rubric": [
+        "Ödünleme",
+        "zumal",
+        "Akıcılık"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "C1-14-R01",
+      "kind": "recall",
+      "frontTr": "Üstelik geç olduğu için gitmeliyiz.",
+      "backDe": "Wir sollten gehen, zumal es schon spät ist."
+    },
+    {
+      "id": "C1-14-R02",
+      "kind": "recognition",
+      "frontTr": "Mithin ist der Antrag ungültig.",
+      "backDe": "mithin: dolayısıyla (resmî sonuç)."
+    },
+    {
+      "id": "C1-14-R03",
+      "kind": "production",
+      "frontTr": "Bu açıdan haklısın.",
+      "backDe": "Insofern hast du recht."
+    },
+    {
+      "id": "C1-14-R04",
+      "kind": "contrast",
+      "frontTr": "zumal / weil",
+      "backDe": "Ek, güçlendirici neden / düz neden"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Konnektoren — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

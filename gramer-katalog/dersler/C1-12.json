@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "C1-12",
+  "level": "C1",
+  "order": 12,
+  "titleDe": "Fokuspartikeln und Skopus",
+  "titleTr": "Odak parçacıkları ve kapsam",
+  "category": "syntax",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B1-31",
+    "C1-11"
+  ],
+  "relatedTopicIds": [
+    "B1-31",
+    "C1-11",
+    "C1-20"
+  ],
+  "subtopics": [
+    "nur / lediglich / bloß: kısıtlama",
+    "auch / sogar / selbst: ekleme, beklenmedik dahil etme",
+    "ausgerechnet / gerade: şaşırtıcı seçim",
+    "erst / schon: zaman beklentisi",
+    "kapsam: parçacığın konumu anlamı değiştirir"
+  ],
+  "objectivesTr": [
+    "Odak parçacıklarının neyi odakladığını konuma göre belirler.",
+    "nur/lediglich, sogar/selbst, ausgerechnet gibi parçacıkların örtük anlamlarını ayırt eder.",
+    "Aynı cümlede parçacığın yerini değiştirerek farklı anlamlar üretir."
+  ],
+  "rules": [
+    {
+      "titleTr": "Kapsam",
+      "explanationTr": "Odak parçacığı genellikle hemen arkasındaki öğeyi (ya da vurgulananı) odaklar.",
+      "formula": "Nur sie hat den Bericht gelesen. ≠ Sie hat nur den Bericht gelesen.",
+      "noteTr": "Konum değişince anlam değişir."
+    },
+    {
+      "titleTr": "Kısıtlama ve ekleme",
+      "explanationTr": "nur/lediglich/bloß: başkası değil. auch: başkası da. sogar/selbst: beklenmedik biçimde o da.",
+      "formula": "Sogar der Chef war da.",
+      "noteTr": "lediglich daha resmî."
+    },
+    {
+      "titleTr": "Değerlendirme",
+      "explanationTr": "ausgerechnet: en olmayacak seçim (sitem). erst/schon: beklenenden geç/erken.",
+      "formula": "Ausgerechnet heute regnet es!",
+      "noteTr": "Konuşanın tutumunu taşır."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Konum ve anlam",
+      "head": [
+        "Cümle",
+        "Anlam"
+      ],
+      "rows": [
+        [
+          "Nur sie hat den Bericht gelesen.",
+          "Başka kimse okumadı."
+        ],
+        [
+          "Sie hat nur den Bericht gelesen.",
+          "Başka bir şey okumadı."
+        ],
+        [
+          "Sie hat den Bericht nur gelesen.",
+          "Okudu ama (ör.) yorum yazmadı."
+        ],
+        [
+          "Auch sie hat gelacht.",
+          "Başkaları gibi o da güldü."
+        ],
+        [
+          "Sie hat auch gelacht.",
+          "Güldü de (başka şeyler de yaptı) ya da o da."
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Nur sie hat den Bericht gelesen.",
+      "tr": "Raporu sadece o okudu.",
+      "analysisTr": "Odak: sie."
+    },
+    {
+      "de": "Sie hat nur den Bericht gelesen.",
+      "tr": "Sadece raporu okudu.",
+      "analysisTr": "Odak: den Bericht."
+    },
+    {
+      "de": "Er hat lediglich seine Pflicht getan.",
+      "tr": "Yalnızca görevini yaptı.",
+      "analysisTr": "lediglich: resmî kısıtlama."
+    },
+    {
+      "de": "Sogar der Chef hat mitgeholfen.",
+      "tr": "Müdür bile yardım etti.",
+      "analysisTr": "Beklenmedik dahil etme."
+    },
+    {
+      "de": "Selbst Experten waren überrascht.",
+      "tr": "Uzmanlar bile şaşırdı.",
+      "analysisTr": "selbst = sogar."
+    },
+    {
+      "de": "Ausgerechnet heute ist mein Auto kaputt.",
+      "tr": "Arabam tam da bugün bozuldu.",
+      "analysisTr": "Sitem."
+    },
+    {
+      "de": "Erst am Abend kam die Antwort.",
+      "tr": "Cevap ancak akşam geldi.",
+      "analysisTr": "Beklenenden geç."
+    },
+    {
+      "de": "Schon am Morgen war alles erledigt.",
+      "tr": "Sabahtan her şey bitmişti.",
+      "analysisTr": "Beklenenden erken."
+    },
+    {
+      "de": "Auch ich habe Fehler gemacht.",
+      "tr": "Ben de hata yaptım.",
+      "analysisTr": "Ekleme."
+    },
+    {
+      "de": "Das kostet bloß zehn Euro.",
+      "tr": "Sadece on euro tutuyor.",
+      "analysisTr": "bloß: konuşma dili."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Konum değişimi",
+      "items": [
+        {
+          "de": "Nur Anna hat angerufen.",
+          "tr": "Yalnız Anna aradı."
+        },
+        {
+          "de": "Anna hat nur angerufen.",
+          "tr": "Anna sadece aradı (gelmedi)."
+        }
+      ],
+      "explanationTr": "Parçacık arkasındakini odaklar."
+    },
+    {
+      "titleTr": "sogar / nur",
+      "items": [
+        {
+          "de": "Sogar Peter kam.",
+          "tr": "Peter bile geldi."
+        },
+        {
+          "de": "Nur Peter kam.",
+          "tr": "Yalnız Peter geldi."
+        }
+      ],
+      "explanationTr": "Ekleme / kısıtlama."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Nur ich habe gestern einen Apfel gegessen. (anlam: yalnızca elma yedim)",
+      "correct": "Ich habe gestern nur einen Apfel gegessen.",
+      "explanationTr": "Parçacık odaklanan öğenin önünde olmalı."
+    },
+    {
+      "wrong": "Er kam erst schon um zehn.",
+      "correct": "Er kam erst um zehn.",
+      "explanationTr": "erst ve schon zıt; biri seçilir."
+    },
+    {
+      "wrong": "Lediglich bloß einer kam.",
+      "correct": "Lediglich einer kam. / Bloß einer kam.",
+      "explanationTr": "Aynı anlamlı iki parçacık birden olmaz."
+    },
+    {
+      "wrong": "Sogar hat der Chef mitgeholfen.",
+      "correct": "Sogar der Chef hat mitgeholfen.",
+      "explanationTr": "sogar odaklanan öğeyle birlikte Vorfeld'de."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Odak parçacığı fener gibidir: hemen arkasındakini aydınlatır."
+    },
+    {
+      "type": "tip",
+      "textTr": "Cümleyi 'başkası değil / başka bir şey değil' diye test et."
+    }
+  ],
+  "practice": [
+    {
+      "id": "C1-12-Q01",
+      "type": "multiple_choice",
+      "promptTr": "„Sie hat nur den Bericht gelesen.“ ne demektir?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Başka bir şey okumadı, yalnız raporu."
+        },
+        {
+          "id": "b",
+          "text": "Başka kimse okumadı."
+        },
+        {
+          "id": "c",
+          "text": "Raporu yazmadı, sadece okudu."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Odak: den Bericht."
+    },
+    {
+      "id": "C1-12-Q02",
+      "type": "multiple_choice",
+      "promptTr": "„Ausgerechnet heute regnet es!“ ne ifade eder?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sitem: en olmayacak gün"
+        },
+        {
+          "id": "b",
+          "text": "Sevinç"
+        },
+        {
+          "id": "c",
+          "text": "Tahmin"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "ausgerechnet."
+    },
+    {
+      "id": "C1-12-Q03",
+      "type": "multiple_choice",
+      "promptTr": "„Erst um zehn kam er.“ ne ima eder?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Beklenenden geç geldi."
+        },
+        {
+          "id": "b",
+          "text": "Erken geldi."
+        },
+        {
+          "id": "c",
+          "text": "Hiç gelmedi."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "erst."
+    },
+    {
+      "id": "C1-12-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ der Chef hat mitgeholfen. (bile)",
+      "hintTr": "parçacık",
+      "acceptedAnswers": [
+        "Sogar",
+        "Selbst"
+      ],
+      "explanationTr": "Beklenmedik dahil etme."
+    },
+    {
+      "id": "C1-12-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Er hat ___ seine Pflicht getan. (yalnızca, resmî)",
+      "hintTr": "parçacık",
+      "acceptedAnswers": [
+        "lediglich"
+      ],
+      "explanationTr": "lediglich."
+    },
+    {
+      "id": "C1-12-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ ich habe Fehler gemacht. (de/da)",
+      "hintTr": "parçacık",
+      "acceptedAnswers": [
+        "Auch"
+      ],
+      "explanationTr": "auch."
+    },
+    {
+      "id": "C1-12-Q07",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ am Morgen war alles fertig. (erken)",
+      "hintTr": "parçacık",
+      "acceptedAnswers": [
+        "Schon",
+        "Bereits"
+      ],
+      "explanationTr": "schon."
+    },
+    {
+      "id": "C1-12-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Raporu sadece o okudu.",
+      "tokens": [
+        "Nur",
+        "sie",
+        "hat",
+        "den",
+        "Bericht",
+        "gelesen"
+      ],
+      "acceptedAnswers": [
+        "Nur sie hat den Bericht gelesen."
+      ],
+      "explanationTr": "nur + özne Vorfeld'de."
+    },
+    {
+      "id": "C1-12-Q09",
+      "type": "transform",
+      "promptTr": "Odağı nesneye kaydır: sadece raporu okudu.",
+      "sourceDe": "Nur sie hat den Bericht gelesen.",
+      "acceptedAnswers": [
+        "Sie hat nur den Bericht gelesen."
+      ],
+      "explanationTr": "Konum değişir."
+    },
+    {
+      "id": "C1-12-Q10",
+      "type": "transform",
+      "promptTr": "sogar ile yeniden yaz.",
+      "sourceDe": "Auch der Chef war überrascht, obwohl man das nicht erwartet hatte.",
+      "acceptedAnswers": [
+        "Sogar der Chef war überrascht.",
+        "Selbst der Chef war überrascht."
+      ],
+      "explanationTr": "Beklenmedik."
+    },
+    {
+      "id": "C1-12-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Er kam erst schon um zehn.",
+      "acceptedAnswers": [
+        "Er kam erst um zehn.",
+        "Er kam schon um zehn."
+      ],
+      "explanationTr": "Bir parçacık seç."
+    },
+    {
+      "id": "C1-12-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Sogar hat der Chef mitgeholfen.",
+      "acceptedAnswers": [
+        "Sogar der Chef hat mitgeholfen.",
+        "Selbst der Chef hat mitgeholfen."
+      ],
+      "explanationTr": "Parçacık + öğe birlikte."
+    },
+    {
+      "id": "C1-12-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Arabam tam da bugün bozuldu.",
+      "acceptedAnswers": [
+        "Ausgerechnet heute ist mein Auto kaputt.",
+        "Ausgerechnet heute ist mein Auto kaputtgegangen."
+      ],
+      "explanationTr": "ausgerechnet."
+    }
+  ],
+  "production": [
+    {
+      "id": "C1-12-P01",
+      "type": "writing",
+      "promptTr": "Bir toplantıyı odak parçacıklarıyla özetle (en az dört farklı parçacık).",
+      "sampleDe": "Nur drei Kollegen kamen pünktlich. Sogar der Chef war zu spät. Erst um zehn begann die Sitzung, und lediglich ein Punkt wurde besprochen.",
+      "sampleTr": "Yalnız üç meslektaş zamanında geldi. Müdür bile geç kaldı. Toplantı ancak onda başladı ve yalnızca bir madde konuşuldu.",
+      "rubric": [
+        "Doğru parçacık",
+        "Doğru konum",
+        "Örtük anlam"
+      ]
+    },
+    {
+      "id": "C1-12-P02",
+      "type": "speaking",
+      "promptTr": "Aynı cümleyi nur'un yerini üç kez değiştirerek söyle ve farkı açıkla.",
+      "sampleDe": "Nur ich habe Pizza bestellt. – Ich habe nur Pizza bestellt. – Ich habe Pizza nur bestellt, nicht gegessen.",
+      "sampleTr": "Pizzayı yalnız ben sipariş ettim. – Yalnız pizza sipariş ettim. – Pizzayı sadece sipariş ettim, yemedim.",
+      "rubric": [
+        "Konum",
+        "Açıklama",
+        "Anlam farkı"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "C1-12-R01",
+      "kind": "recall",
+      "frontTr": "Raporu sadece o okudu.",
+      "backDe": "Nur sie hat den Bericht gelesen."
+    },
+    {
+      "id": "C1-12-R02",
+      "kind": "recognition",
+      "frontTr": "Ausgerechnet heute ist mein Auto kaputt.",
+      "backDe": "Sitem: tam da bugün."
+    },
+    {
+      "id": "C1-12-R03",
+      "kind": "production",
+      "frontTr": "Müdür bile yardım etti.",
+      "backDe": "Sogar der Chef hat mitgeholfen."
+    },
+    {
+      "id": "C1-12-R04",
+      "kind": "contrast",
+      "frontTr": "Nur Anna hat angerufen / Anna hat nur angerufen",
+      "backDe": "Başka kimse değil / başka bir şey yapmadı"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Fokuspartikeln — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

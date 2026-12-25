@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "id": "C1-01",
+  "level": "C1",
+  "order": 1,
+  "titleDe": "Nominalstil und Verbalstil",
+  "titleTr": "İsim ve fiil ağırlıklı üslup",
+  "category": "noun",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B2-12",
+    "B2-13"
+  ],
+  "relatedTopicIds": [
+    "B2-12",
+    "B2-13",
+    "C1-13"
+  ],
+  "subtopics": [
+    "Nominalstil: isimleşme + edat",
+    "Verbalstil: fiil + yan cümle",
+    "iki yönlü dönüşüm",
+    "bilgi yoğunluğu ve resmîlik",
+    "isimleşmede Genitiv ve edat seçimi"
+  ],
+  "objectivesTr": [
+    "Fiil ağırlıklı bir cümleyi isim ağırlıklı (resmî) biçime ve tersine dönüştürür.",
+    "İsimleşmede fiilin öznesini/nesnesini Genitiv ya da von/durch ile doğru bağlar.",
+    "Metin türüne göre hangi üslubun uygun olduğuna karar verir."
+  ],
+  "rules": [
+    {
+      "titleTr": "Nominalstil",
+      "explanationTr": "Yan cümlenin fiili isme dönüşür, bağlaç yerine edat gelir. Bilgi yoğunlaşır, metin resmîleşir.",
+      "formula": "wenn der Antrag abgelehnt wird → bei Ablehnung des Antrags",
+      "noteTr": "Yasa, yönetmelik, rapor ve bilim dilinde yaygın."
+    },
+    {
+      "titleTr": "Verbalstil",
+      "explanationTr": "İsim tekrar fiile, edat bağlaca döner. Metin daha akıcı ve anlaşılır olur.",
+      "formula": "nach Abschluss der Arbeiten → nachdem die Arbeiten abgeschlossen sind",
+      "noteTr": "Konuşma, e-posta, açıklama metinlerinde tercih edilir."
+    },
+    {
+      "titleTr": "Özne ve nesne",
+      "explanationTr": "Fiilin nesnesi Genitiv olur; faili von/durch ile verilir.",
+      "formula": "Die Stadt baut die Brücke. → der Bau der Brücke durch die Stadt",
+      "noteTr": "Özne-geçişsiz fiilde özne Genitiv olur: die Ankunft des Zuges."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Edat ↔ bağlaç eşleşmeleri",
+      "head": [
+        "Edat (Nominalstil)",
+        "Bağlaç (Verbalstil)",
+        "İlişki"
+      ],
+      "rows": [
+        [
+          "bei",
+          "wenn / als",
+          "koşul, zaman"
+        ],
+        [
+          "nach",
+          "nachdem",
+          "öncelik"
+        ],
+        [
+          "vor",
+          "bevor",
+          "sonralık"
+        ],
+        [
+          "während",
+          "während",
+          "eşzaman"
+        ],
+        [
+          "wegen / aufgrund",
+          "weil / da",
+          "neden"
+        ],
+        [
+          "trotz",
+          "obwohl",
+          "karşıtlık"
+        ],
+        [
+          "zur / zwecks",
+          "um … zu / damit",
+          "amaç"
+        ],
+        [
+          "durch",
+          "indem",
+          "yöntem"
+        ],
+        [
+          "ohne",
+          "ohne dass / ohne … zu",
+          "eksik eşlik"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Bei Ablehnung des Antrags informieren wir Sie schriftlich.",
+      "tr": "Başvurunuz reddedilirse sizi yazılı olarak bilgilendiririz.",
+      "analysisTr": "bei + isimleşme = wenn-cümlesi."
+    },
+    {
+      "de": "Wenn der Antrag abgelehnt wird, informieren wir Sie schriftlich.",
+      "tr": "Başvuru reddedilirse sizi yazılı olarak bilgilendiririz.",
+      "analysisTr": "Verbalstil karşılığı."
+    },
+    {
+      "de": "Nach Abschluss der Bauarbeiten wird die Straße geöffnet.",
+      "tr": "İnşaat çalışmaları bittikten sonra yol açılacak.",
+      "analysisTr": "nach + Genitiv zinciri."
+    },
+    {
+      "de": "Vor Beginn der Prüfung müssen alle Handys ausgeschaltet werden.",
+      "tr": "Sınav başlamadan önce bütün telefonlar kapatılmalı.",
+      "analysisTr": "vor = bevor."
+    },
+    {
+      "de": "Wegen der Erhöhung der Preise sank die Nachfrage.",
+      "tr": "Fiyatların artırılması nedeniyle talep düştü.",
+      "analysisTr": "wegen + isimleşme."
+    },
+    {
+      "de": "Trotz intensiver Bemühungen wurde keine Lösung gefunden.",
+      "tr": "Yoğun çabalara rağmen çözüm bulunamadı.",
+      "analysisTr": "trotz + sıfatlı isim."
+    },
+    {
+      "de": "Zur Vermeidung von Missverständnissen bitten wir um schriftliche Bestätigung.",
+      "tr": "Yanlış anlamaları önlemek için yazılı onay rica ediyoruz.",
+      "analysisTr": "zur = um … zu."
+    },
+    {
+      "de": "Durch die Einführung neuer Regeln wurde die Sicherheit verbessert.",
+      "tr": "Yeni kuralların getirilmesiyle güvenlik iyileştirildi.",
+      "analysisTr": "durch = indem."
+    },
+    {
+      "de": "Der Bau der Brücke durch die Stadt dauerte drei Jahre.",
+      "tr": "Köprünün belediye tarafından inşası üç yıl sürdü.",
+      "analysisTr": "Nesne Genitiv, fail durch."
+    },
+    {
+      "de": "Die Ankunft des Zuges verzögert sich.",
+      "tr": "Trenin varışı gecikiyor.",
+      "analysisTr": "Geçişsiz fiilde özne Genitiv."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Nominal / verbal (koşul)",
+      "items": [
+        {
+          "de": "Bei Nichtzahlung erfolgt eine Mahnung.",
+          "tr": "Ödeme yapılmazsa ihtar gönderilir."
+        },
+        {
+          "de": "Wenn Sie nicht zahlen, bekommen Sie eine Mahnung.",
+          "tr": "Ödemezseniz ihtar alırsınız."
+        }
+      ],
+      "explanationTr": "Aynı içerik; birincisi resmî ve kişisiz, ikincisi doğrudan."
+    },
+    {
+      "titleTr": "Nominal / verbal (yöntem)",
+      "items": [
+        {
+          "de": "Durch regelmäßiges Üben verbessert man die Aussprache.",
+          "tr": "Düzenli alıştırmayla telaffuz gelişir."
+        },
+        {
+          "de": "Man verbessert die Aussprache, indem man regelmäßig übt.",
+          "tr": "Düzenli alıştırma yaparak telaffuz geliştirilir."
+        }
+      ],
+      "explanationTr": "durch ↔ indem."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Bei Ablehnung von dem Antrag …",
+      "correct": "Bei Ablehnung des Antrags …",
+      "explanationTr": "Resmî üslupta Genitiv beklenir."
+    },
+    {
+      "wrong": "Nach Abschluss der Arbeiten sind beendet, …",
+      "correct": "Nach Abschluss der Arbeiten …",
+      "explanationTr": "İsimleşmeden sonra ayrıca fiil gelmez."
+    },
+    {
+      "wrong": "Wegen die Preise steigen, …",
+      "correct": "Weil die Preise steigen, … / Wegen steigender Preise …",
+      "explanationTr": "wegen edat; yan cümle alamaz."
+    },
+    {
+      "wrong": "Die Ankunft vom Zug von dem Bahnhof …",
+      "correct": "Die Ankunft des Zuges am Bahnhof …",
+      "explanationTr": "Genitiv ve doğru yer edatı."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Fiil → isim, bağlaç → edat, özne/nesne → Genitiv."
+    },
+    {
+      "type": "tip",
+      "textTr": "Bir cümlede iki üç isimleşmeden fazlası okunurluğu düşürür; gerekirse bir yan cümleye geri aç."
+    }
+  ],
+  "practice": [
+    {
+      "id": "C1-01-Q01",
+      "type": "multiple_choice",
+      "promptTr": "„Wenn der Vertrag gekündigt wird, …“ Nominalstil karşılığı:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bei Kündigung des Vertrags …"
+        },
+        {
+          "id": "b",
+          "text": "Trotz Kündigung des Vertrags …"
+        },
+        {
+          "id": "c",
+          "text": "Zur Kündigung des Vertrags …"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "wenn → bei."
+    },
+    {
+      "id": "C1-01-Q02",
+      "type": "multiple_choice",
+      "promptTr": "„Nach Prüfung der Unterlagen …“ Verbalstil karşılığı:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nachdem die Unterlagen geprüft worden sind, …"
+        },
+        {
+          "id": "b",
+          "text": "Bevor die Unterlagen geprüft werden, …"
+        },
+        {
+          "id": "c",
+          "text": "Obwohl die Unterlagen geprüft werden, …"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "nach → nachdem."
+    },
+    {
+      "id": "C1-01-Q03",
+      "type": "multiple_choice",
+      "promptTr": "Hangi metin türünde Nominalstil en uygundur?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bir yönetmelik maddesi"
+        },
+        {
+          "id": "b",
+          "text": "Arkadaşa WhatsApp mesajı"
+        },
+        {
+          "id": "c",
+          "text": "Çocuğa masal"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Resmî, yoğun metin."
+    },
+    {
+      "id": "C1-01-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ Beginn der Sitzung bitte die Handys ausschalten. (önce)",
+      "hintTr": "edat",
+      "acceptedAnswers": [
+        "Vor"
+      ],
+      "explanationTr": "vor = bevor."
+    },
+    {
+      "id": "C1-01-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Zur Vermeidung ___ Fehlern bitte genau lesen.",
+      "hintTr": "edat",
+      "acceptedAnswers": [
+        "von"
+      ],
+      "explanationTr": "Artikelsiz çoğulda von."
+    },
+    {
+      "id": "C1-01-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Der Bau ___ Brücke dauerte drei Jahre.",
+      "hintTr": "Genitiv",
+      "acceptedAnswers": [
+        "der"
+      ],
+      "explanationTr": "Nesne Genitiv olur."
+    },
+    {
+      "id": "C1-01-Q07",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Ödeme yapılmazsa ihtar gönderilir.",
+      "tokens": [
+        "Bei",
+        "Nichtzahlung",
+        "erfolgt",
+        "eine",
+        "Mahnung"
+      ],
+      "acceptedAnswers": [
+        "Bei Nichtzahlung erfolgt eine Mahnung."
+      ],
+      "explanationTr": "bei + isim + V2."
+    },
+    {
+      "id": "C1-01-Q08",
+      "type": "transform",
+      "promptTr": "Nominalstil'e çevir (wegen ile).",
+      "sourceDe": "Weil die Preise erhöht wurden, sank die Nachfrage.",
+      "acceptedAnswers": [
+        "Wegen der Erhöhung der Preise sank die Nachfrage.",
+        "Wegen der Preiserhöhung sank die Nachfrage.",
+        "Aufgrund der Erhöhung der Preise sank die Nachfrage.",
+        "Aufgrund der Preiserhöhung sank die Nachfrage."
+      ],
+      "explanationTr": "weil → wegen + isimleşme."
+    },
+    {
+      "id": "C1-01-Q09",
+      "type": "transform",
+      "promptTr": "Verbalstil'e çevir (indem ile).",
+      "sourceDe": "Durch regelmäßiges Üben verbessert man die Aussprache.",
+      "acceptedAnswers": [
+        "Man verbessert die Aussprache, indem man regelmäßig übt."
+      ],
+      "explanationTr": "durch → indem."
+    },
+    {
+      "id": "C1-01-Q10",
+      "type": "transform",
+      "promptTr": "Verbalstil'e çevir (obwohl ile).",
+      "sourceDe": "Trotz intensiver Bemühungen wurde keine Lösung gefunden.",
+      "acceptedAnswers": [
+        "Obwohl man sich intensiv bemüht hat, wurde keine Lösung gefunden.",
+        "Obwohl man sich intensiv bemühte, wurde keine Lösung gefunden.",
+        "Obwohl man sich intensiv bemüht hatte, wurde keine Lösung gefunden."
+      ],
+      "explanationTr": "trotz → obwohl."
+    },
+    {
+      "id": "C1-01-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Bei Ablehnung von dem Antrag informieren wir Sie.",
+      "acceptedAnswers": [
+        "Bei Ablehnung des Antrags informieren wir Sie."
+      ],
+      "explanationTr": "Genitiv."
+    },
+    {
+      "id": "C1-01-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Wegen die Preise steigen, kaufen weniger Leute.",
+      "acceptedAnswers": [
+        "Weil die Preise steigen, kaufen weniger Leute."
+      ],
+      "explanationTr": "wegen edat, yan cümle için weil."
+    },
+    {
+      "id": "C1-01-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Sınav başlamadan önce bütün telefonlar kapatılmalı (vor Beginn ile).",
+      "acceptedAnswers": [
+        "Vor Beginn der Prüfung müssen alle Handys ausgeschaltet werden.",
+        "Vor Beginn der Prüfung müssen alle Telefone ausgeschaltet werden."
+      ],
+      "explanationTr": "vor + Genitiv."
+    }
+  ],
+  "production": [
+    {
+      "id": "C1-01-P01",
+      "type": "writing",
+      "promptTr": "Bir e-postadaki üç cümleyi resmî bir duyuruya çevir (Nominalstil).",
+      "sampleDe": "E-Mail: Wenn Sie sich nicht anmelden, können Sie nicht teilnehmen. Nachdem wir die Unterlagen geprüft haben, melden wir uns. — Duyuru: Ohne Anmeldung ist keine Teilnahme möglich. Nach Prüfung der Unterlagen erhalten Sie eine Rückmeldung.",
+      "sampleTr": "E-posta: Kayıt olmazsanız katılamazsınız. Belgeleri inceledikten sonra size döneriz. — Duyuru: Kayıt olmadan katılım mümkün değildir. Belgeler incelendikten sonra size geri dönüş yapılır.",
+      "rubric": [
+        "Edat ↔ bağlaç doğru",
+        "Genitiv",
+        "Anlam korunmuş"
+      ]
+    },
+    {
+      "id": "C1-01-P02",
+      "type": "speaking",
+      "promptTr": "Resmî bir duyuruyu bir arkadaşına günlük dille anlat: „Bei Verlust der Karte ist eine Gebühr zu entrichten.“",
+      "sampleDe": "Wenn du die Karte verlierst, musst du eine Gebühr bezahlen. Also pass gut darauf auf.",
+      "sampleTr": "Kartı kaybedersen ücret ödemen gerekiyor. O yüzden ona iyi dikkat et.",
+      "rubric": [
+        "Verbalstil",
+        "Anlam korunmuş",
+        "Doğal ton"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "C1-01-R01",
+      "kind": "recall",
+      "frontTr": "Başvurunuz reddedilirse sizi yazılı olarak bilgilendiririz (bei ile).",
+      "backDe": "Bei Ablehnung des Antrags informieren wir Sie schriftlich."
+    },
+    {
+      "id": "C1-01-R02",
+      "kind": "recognition",
+      "frontTr": "Nach Abschluss der Bauarbeiten wird die Straße geöffnet.",
+      "backDe": "nach = nachdem: İnşaat bittikten sonra yol açılacak."
+    },
+    {
+      "id": "C1-01-R03",
+      "kind": "production",
+      "frontTr": "Düzenli alıştırmayla telaffuz gelişir (durch ile).",
+      "backDe": "Durch regelmäßiges Üben verbessert man die Aussprache."
+    },
+    {
+      "id": "C1-01-R04",
+      "kind": "contrast",
+      "frontTr": "bei Nichtzahlung / wenn Sie nicht zahlen",
+      "backDe": "Nominal (resmî) / verbal (doğrudan)"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Nominalstil — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

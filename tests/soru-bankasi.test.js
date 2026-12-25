@@ -32,7 +32,7 @@ ok(B['SB-01453'].tip === 'gap' && /wartet/.test(B['SB-01453'].a.join()), 'SB-014
 ok(D.konular.length === 109 && D.konular.every(k => k.q.length && k.q.every(id => B[id]) && GK.has(k.gk)), '109 alt konu, her biri bankaya ve müfredata bağlı');
 ok(Object.entries(D.gk).every(([g, v]) => GK.has(g) && v.sb.every(id => B[id] && B[id].gk === g && B[id].tip !== 'tr_de')), 'müfredat dizini tutarlı (çeviri otomatik teste girmez)');
 const dersQ = fs.readdirSync(path.join(ROOT, 'gramer-katalog', 'dersler')).filter(f => f.endsWith('.json')).reduce((a, f) => a + JSON.parse(rd('gramer-katalog/dersler/' + f)).practice.length, 0);
-ok(dersQ >= 1560 && Object.values(D.gk).reduce((a, v) => a + v.ders, 0) === dersQ, 'tam ders alıştırmaları dizinde sayılı (' + dersQ + ')');
+ok(dersQ >= 1872 && Object.values(D.gk).reduce((a, v) => a + v.ders, 0) === dersQ, 'tam ders alıştırmaları dizinde sayılı (' + dersQ + ')');
 ok(Object.values(D.eski).every(id => B[id]) && Object.keys(D.eski).length >= 1248, 'eski Soru bankası kimliklerinin hepsi taşınıyor');
 
 // Aşama 4: tamamlanan seviyelerde her müfredat konusu en az 30 soru (banka + tam ders alıştırması)

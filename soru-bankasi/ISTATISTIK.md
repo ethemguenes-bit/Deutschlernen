@@ -3,8 +3,8 @@
 Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
 - Bankadaki soru: **3721** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
-- Tam gramer derslerindeki alıştırma: **1560** (ders dosyalarında; konu kimliğiyle dizinde)
-- Toplam: **5281**
+- Tam gramer derslerindeki alıştırma: **1872** (ders dosyalarında; konu kimliğiyle dizinde)
+- Toplam: **5593**
 
 ## Seviyeye göre
 
@@ -14,7 +14,7 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 | A2 | 566 | 364 | 930 |
 | B1 | 596 | 442 | 1038 |
 | B2 | 962 | 377 | 1339 |
-| C1 | 702 | 13 | 715 |
+| C1 | 702 | 325 | 1027 |
 | C2 | 420 | 0 | 420 |
 
 ## Kaynağa göre (banka)
@@ -35,7 +35,7 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 | cümle kurma | 466 |
 | Türkçeden Almancaya çeviri | 25 |
 
-Tam ders alıştırmalarının tipleri: multiple_choice 273, gap_fill 550, word_order 132, error_correction 236, transform 212, translation 157.
+Tam ders alıştırmalarının tipleri: multiple_choice 345, gap_fill 645, word_order 156, error_correction 275, transform 270, translation 181.
 
 ## Zorluğa göre (banka)
 
@@ -172,31 +172,31 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | B2-27 | Wortstellung: Mittelfeld und Nachfeld | 30 | 13 | 43 | 0 |
 | B2-28 | Textkonnektoren | 30 | 13 | 43 | 0 |
 | B2-29 | Wortbildung: komplexe Zusammensetzungen | 30 | 13 | 43 | 0 |
-| C1-01 | Nominalstil und Verbalstil | 30 | 0 | 30 | 0 |
-| C1-02 | Komplexe Nominalphrasen | 30 | 0 | 30 | 0 |
-| C1-03 | Partizipialkonstruktionen: Vertiefung | 30 | 0 | 30 | 0 |
+| C1-01 | Nominalstil und Verbalstil | 30 | 13 | 43 | 0 |
+| C1-02 | Komplexe Nominalphrasen | 30 | 13 | 43 | 0 |
+| C1-03 | Partizipialkonstruktionen: Vertiefung | 30 | 13 | 43 | 0 |
 | C1-04 | Gerundiv | 17 | 13 | 30 | 0 |
-| C1-05 | Modale Infinitivkonstruktionen | 30 | 0 | 30 | 0 |
-| C1-06 | Komplexe indirekte Rede | 30 | 0 | 30 | 0 |
-| C1-07 | Konjunktiv II: differenzierte Funktionen | 30 | 0 | 30 | 0 |
-| C1-08 | Komplexe Verbalkomplexe | 30 | 0 | 30 | 0 |
-| C1-09 | Unpersönliches Passiv | 30 | 0 | 30 | 0 |
-| C1-10 | Subjektive Modalität: Differenzierung | 30 | 0 | 30 | 0 |
-| C1-11 | Modalpartikeln | 30 | 0 | 30 | 0 |
-| C1-12 | Fokuspartikeln und Skopus | 30 | 0 | 30 | 0 |
-| C1-13 | Funktionsverbgefüge: Vertiefung | 30 | 0 | 30 | 0 |
-| C1-14 | Komplexe Konnektoren | 30 | 0 | 30 | 0 |
-| C1-15 | Restriktion und Ausnahme | 30 | 0 | 30 | 0 |
-| C1-16 | Weiterführende Relativsätze | 30 | 0 | 30 | 0 |
-| C1-17 | Uneingeleitete Nebensätze | 30 | 0 | 30 | 0 |
-| C1-18 | Attributsätze und Appositionen | 30 | 0 | 30 | 0 |
-| C1-19 | Topologische Felder | 30 | 0 | 30 | 0 |
-| C1-20 | Informationsstruktur und Thema-Rhema | 30 | 0 | 30 | 0 |
-| C1-21 | Links- und Rechtsversetzung | 30 | 0 | 30 | 0 |
-| C1-22 | Ellipsen und Koordination | 30 | 0 | 30 | 0 |
-| C1-23 | Textkohäsion und Referenz | 30 | 0 | 30 | 0 |
-| C1-24 | Registergerechte Grammatik | 30 | 0 | 30 | 0 |
-| C1-25 | Grammatische Mehrdeutigkeit | 30 | 0 | 30 | 0 |
+| C1-05 | Modale Infinitivkonstruktionen | 30 | 13 | 43 | 0 |
+| C1-06 | Komplexe indirekte Rede | 30 | 13 | 43 | 0 |
+| C1-07 | Konjunktiv II: differenzierte Funktionen | 30 | 13 | 43 | 0 |
+| C1-08 | Komplexe Verbalkomplexe | 30 | 13 | 43 | 0 |
+| C1-09 | Unpersönliches Passiv | 30 | 13 | 43 | 0 |
+| C1-10 | Subjektive Modalität: Differenzierung | 30 | 13 | 43 | 0 |
+| C1-11 | Modalpartikeln | 30 | 13 | 43 | 0 |
+| C1-12 | Fokuspartikeln und Skopus | 30 | 13 | 43 | 0 |
+| C1-13 | Funktionsverbgefüge: Vertiefung | 30 | 13 | 43 | 0 |
+| C1-14 | Komplexe Konnektoren | 30 | 13 | 43 | 0 |
+| C1-15 | Restriktion und Ausnahme | 30 | 13 | 43 | 0 |
+| C1-16 | Weiterführende Relativsätze | 30 | 13 | 43 | 0 |
+| C1-17 | Uneingeleitete Nebensätze | 30 | 13 | 43 | 0 |
+| C1-18 | Attributsätze und Appositionen | 30 | 13 | 43 | 0 |
+| C1-19 | Topologische Felder | 30 | 13 | 43 | 0 |
+| C1-20 | Informationsstruktur und Thema-Rhema | 30 | 13 | 43 | 0 |
+| C1-21 | Links- und Rechtsversetzung | 30 | 13 | 43 | 0 |
+| C1-22 | Ellipsen und Koordination | 30 | 13 | 43 | 0 |
+| C1-23 | Textkohäsion und Referenz | 30 | 13 | 43 | 0 |
+| C1-24 | Registergerechte Grammatik | 30 | 13 | 43 | 0 |
+| C1-25 | Grammatische Mehrdeutigkeit | 30 | 13 | 43 | 0 |
 | C2-01 | Präzise Tempus- und Aspektwahl | 30 | 0 | 30 | 0 |
 | C2-02 | Modus, Evidentialität und Distanzierung | 30 | 0 | 30 | 0 |
 | C2-03 | Valenz und Alternationsmuster | 30 | 0 | 30 | 0 |

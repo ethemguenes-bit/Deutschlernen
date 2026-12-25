@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 1,
+  "id": "C1-23",
+  "level": "C1",
+  "order": 23,
+  "titleDe": "Textkohäsion und Referenz",
+  "titleTr": "Metinsel bağlaşıklık ve gönderim",
+  "category": "cohesion",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B2-28",
+    "C1-16"
+  ],
+  "relatedTopicIds": [
+    "B2-28",
+    "C1-16",
+    "C1-21"
+  ],
+  "subtopics": [
+    "anafora: zamir ve işaret sözcüğü (dieser, jener, letzterer)",
+    "sözcüksel gönderim: eşanlam, üst kavram",
+    "zamir zarfları (darüber, dabei, dadurch)",
+    "bağlayıcılarla metin akışı",
+    "belirsiz gönderimi giderme"
+  ],
+  "objectivesTr": [
+    "Metinde zamir, işaret sözcüğü ve sözcüksel tekrarla tutarlı gönderim kurar.",
+    "dieser / jener / letzterer / ersterer ile birden çok adayı ayırt eder.",
+    "Belirsiz zamirleri bulup düzeltir."
+  ],
+  "rules": [
+    {
+      "titleTr": "Zamir ve işaret sözcüğü",
+      "explanationTr": "er/sie/es en yakın uygun adaya (çoğu zaman özneye) gönderir; dieser yakın ve vurgulu bir adaya.",
+      "formula": "Die Leitung prüfte den Vorschlag. Dieser wurde später angenommen.",
+      "noteTr": "dieser = son anılan uygun isim."
+    },
+    {
+      "titleTr": "Sözcüksel gönderim",
+      "explanationTr": "Aynı varlığa eşanlamlı ya da üst kavramla gönderme: der Hund → das Tier.",
+      "formula": "Merkel … die Kanzlerin … die Politikerin",
+      "noteTr": "Tekrardan kaçınır ama okuyucu bağlantıyı kurabilmeli."
+    },
+    {
+      "titleTr": "Zamir zarfları",
+      "explanationTr": "Önceki cümlenin içeriğine edatla gönderme: da(r) + edat.",
+      "formula": "Er hat gewonnen. Darüber freut er sich.",
+      "noteTr": "darüber = über die Tatsache, dass er gewonnen hat."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Gönderim araçları",
+      "head": [
+        "Araç",
+        "Örnek",
+        "İşlev"
+      ],
+      "rows": [
+        [
+          "kişi zamiri",
+          "Der Plan … Er …",
+          "en yakın uygun ad"
+        ],
+        [
+          "dieser",
+          "… Dieser wurde angenommen.",
+          "son anılan, vurgulu"
+        ],
+        [
+          "ersterer / letzterer",
+          "Studie und Bericht … Letzterer …",
+          "iki adaydan birini seçme"
+        ],
+        [
+          "sözcüksel",
+          "das Auto … der Wagen …",
+          "tekrarı önleme"
+        ],
+        [
+          "zamir zarfı",
+          "darauf, dabei, dadurch",
+          "önermeye gönderme"
+        ],
+        [
+          "isim tekrarı",
+          "… der Vorschlag …",
+          "kesin netlik"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Die Leitung prüfte den Vorschlag. Dieser wurde später angenommen.",
+      "tr": "Yönetim öneriyi inceledi. Öneri daha sonra kabul edildi.",
+      "analysisTr": "dieser = der Vorschlag."
+    },
+    {
+      "de": "Die Studie und der Bericht liegen vor. Letzterer ist kürzer.",
+      "tr": "Çalışma ve rapor hazır. Rapor daha kısa.",
+      "analysisTr": "letzterer: son anılan."
+    },
+    {
+      "de": "Er hat die Prüfung bestanden. Darüber freut er sich sehr.",
+      "tr": "Sınavı geçti. Buna çok seviniyor.",
+      "analysisTr": "darüber: önerme."
+    },
+    {
+      "de": "Ein Hund lief auf die Straße. Das Tier wurde fast überfahren.",
+      "tr": "Bir köpek yola fırladı. Hayvan neredeyse eziliyordu.",
+      "analysisTr": "Üst kavramla gönderim."
+    },
+    {
+      "de": "Anna traf ihre Kollegin. Diese war sehr aufgeregt.",
+      "tr": "Anna meslektaşıyla karşılaştı. Meslektaşı çok heyecanlıydı.",
+      "analysisTr": "diese: son anılan, belirsizliği giderir."
+    },
+    {
+      "de": "Anna traf ihre Kollegin. Sie war sehr aufgeregt.",
+      "tr": "Anna meslektaşıyla karşılaştı. O çok heyecanlıydı.",
+      "analysisTr": "sie belirsiz (çoğunlukla Anna okunur)."
+    },
+    {
+      "de": "Die Preise sind gestiegen. Dadurch kaufen die Leute weniger.",
+      "tr": "Fiyatlar arttı. Bu yüzden insanlar daha az alıyor.",
+      "analysisTr": "dadurch: sonuç."
+    },
+    {
+      "de": "Der Minister kündigte Reformen an. Der Politiker steht unter Druck.",
+      "tr": "Bakan reform açıkladı. Politikacı baskı altında.",
+      "analysisTr": "Sözcüksel gönderim."
+    },
+    {
+      "de": "Es gibt zwei Möglichkeiten: Die eine ist billig, die andere schnell.",
+      "tr": "İki seçenek var: biri ucuz, diğeri hızlı.",
+      "analysisTr": "die eine … die andere."
+    },
+    {
+      "de": "Wir haben das Problem besprochen. Dabei kamen neue Fragen auf.",
+      "tr": "Sorunu konuştuk. Bu sırada yeni sorular çıktı.",
+      "analysisTr": "dabei: eşlik eden durum."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "sie / diese",
+      "items": [
+        {
+          "de": "Anna traf Lisa. Sie war müde.",
+          "tr": "Anna Lisa'yla karşılaştı. O yorgundu (belirsiz)."
+        },
+        {
+          "de": "Anna traf Lisa. Diese war müde.",
+          "tr": "Anna Lisa'yla karşılaştı. Lisa yorgundu."
+        }
+      ],
+      "explanationTr": "dieser son anılana gönderir."
+    },
+    {
+      "titleTr": "Zamir / isim tekrarı",
+      "items": [
+        {
+          "de": "Er rief den Chef an. Er war nicht da.",
+          "tr": "Müdürü aradı. O yoktu (belirsiz)."
+        },
+        {
+          "de": "Er rief den Chef an. Der Chef war nicht da.",
+          "tr": "Müdürü aradı. Müdür yoktu."
+        }
+      ],
+      "explanationTr": "Hukuki ve teknik metinlerde isim tekrarı tercih edilir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Peter und Max kamen. Er war müde. (Max kastediliyor)",
+      "correct": "Peter und Max kamen. Max war müde.",
+      "explanationTr": "Belirsiz zamir yerine isim."
+    },
+    {
+      "wrong": "Die Studie und der Bericht liegen vor. Letztere ist kürzer. (rapor kastediliyor)",
+      "correct": "… Letzterer ist kürzer.",
+      "explanationTr": "letzterer, gönderilen ismin cinsine uyar."
+    },
+    {
+      "wrong": "Er hat gewonnen. Darauf freut er sich. (olmuş olay)",
+      "correct": "Er hat gewonnen. Darüber freut er sich.",
+      "explanationTr": "Olmuş olana: sich freuen über."
+    },
+    {
+      "wrong": "Der Vorschlag wurde geprüft. Dies wurde angenommen. (öneri kastediliyor)",
+      "correct": "Der Vorschlag wurde geprüft. Er wurde angenommen. / Dieser wurde angenommen.",
+      "explanationTr": "dies genellikle bir önermeye gönderir."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Belirsizlik varsa: dieser, letzterer ya da ismi tekrar et."
+    },
+    {
+      "type": "tip",
+      "textTr": "Her zamiri okuyucunun gözüyle kontrol et: kime gönderiyor, tek bir aday mı var?"
+    }
+  ],
+  "practice": [
+    {
+      "id": "C1-23-Q01",
+      "type": "multiple_choice",
+      "promptTr": "„Die Studie und der Bericht liegen vor. ___ ist kürzer.“ (rapor)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Letzterer"
+        },
+        {
+          "id": "b",
+          "text": "Letztere"
+        },
+        {
+          "id": "c",
+          "text": "Ersterer"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "der Bericht → letzterer."
+    },
+    {
+      "id": "C1-23-Q02",
+      "type": "multiple_choice",
+      "promptTr": "„Anna traf Lisa. Diese war müde.“ — diese kimdir?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lisa"
+        },
+        {
+          "id": "b",
+          "text": "Anna"
+        },
+        {
+          "id": "c",
+          "text": "belirsiz"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Son anılan."
+    },
+    {
+      "id": "C1-23-Q03",
+      "type": "multiple_choice",
+      "promptTr": "„Er hat gewonnen. ___ freut er sich.“",
+      "options": [
+        {
+          "id": "a",
+          "text": "Darüber"
+        },
+        {
+          "id": "b",
+          "text": "Darauf"
+        },
+        {
+          "id": "c",
+          "text": "Dafür"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "sich freuen über."
+    },
+    {
+      "id": "C1-23-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Leitung prüfte den Vorschlag. ___ wurde später angenommen. (bu, eril)",
+      "hintTr": "işaret zamiri",
+      "acceptedAnswers": [
+        "Dieser"
+      ],
+      "explanationTr": "dieser."
+    },
+    {
+      "id": "C1-23-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Preise sind gestiegen. ___ kaufen die Leute weniger. (bu yüzden)",
+      "hintTr": "zamir zarfı",
+      "acceptedAnswers": [
+        "Dadurch",
+        "Deshalb",
+        "Daher",
+        "Deswegen"
+      ],
+      "explanationTr": "Sonuç."
+    },
+    {
+      "id": "C1-23-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Es gibt zwei Möglichkeiten: Die eine ist billig, die ___ schnell.",
+      "hintTr": "zamir",
+      "acceptedAnswers": [
+        "andere"
+      ],
+      "explanationTr": "die eine … die andere."
+    },
+    {
+      "id": "C1-23-Q07",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Wir haben das Problem besprochen. ___ kamen neue Fragen auf. (bu sırada)",
+      "hintTr": "zamir zarfı",
+      "acceptedAnswers": [
+        "Dabei"
+      ],
+      "explanationTr": "dabei."
+    },
+    {
+      "id": "C1-23-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Sınavı geçti. Buna çok seviniyor (ikinci cümle).",
+      "tokens": [
+        "Darüber",
+        "freut",
+        "er",
+        "sich",
+        "sehr"
+      ],
+      "acceptedAnswers": [
+        "Darüber freut er sich sehr."
+      ],
+      "explanationTr": "Zamir zarfı Vorfeld'de."
+    },
+    {
+      "id": "C1-23-Q09",
+      "type": "transform",
+      "promptTr": "Belirsizliği gider (Lisa kastediliyor).",
+      "sourceDe": "Anna traf Lisa. Sie war müde.",
+      "acceptedAnswers": [
+        "Anna traf Lisa. Diese war müde.",
+        "Anna traf Lisa. Lisa war müde."
+      ],
+      "explanationTr": "diese ya da isim tekrarı."
+    },
+    {
+      "id": "C1-23-Q10",
+      "type": "transform",
+      "promptTr": "Zamir zarfıyla birleştir.",
+      "sourceDe": "Er hat die Stelle bekommen. Er freut sich über die Tatsache, dass er die Stelle bekommen hat.",
+      "acceptedAnswers": [
+        "Er hat die Stelle bekommen. Darüber freut er sich.",
+        "Er hat die Stelle bekommen. Er freut sich darüber."
+      ],
+      "explanationTr": "darüber."
+    },
+    {
+      "id": "C1-23-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Er hat gewonnen. Darauf freut er sich.",
+      "acceptedAnswers": [
+        "Er hat gewonnen. Darüber freut er sich.",
+        "Er hat gewonnen. Er freut sich darüber."
+      ],
+      "explanationTr": "über."
+    },
+    {
+      "id": "C1-23-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Die Studie und der Bericht liegen vor. Letztere ist kürzer.",
+      "acceptedAnswers": [
+        "Die Studie und der Bericht liegen vor. Letzterer ist kürzer."
+      ],
+      "explanationTr": "Cinsiyet uyumu (rapor)."
+    },
+    {
+      "id": "C1-23-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Yönetim öneriyi inceledi. Öneri daha sonra kabul edildi (dieser ile).",
+      "acceptedAnswers": [
+        "Die Leitung prüfte den Vorschlag. Dieser wurde später angenommen."
+      ],
+      "explanationTr": "dieser."
+    }
+  ],
+  "production": [
+    {
+      "id": "C1-23-P01",
+      "type": "writing",
+      "promptTr": "Bir olayı beş cümlede anlat; her cümle bir öncekine zamir, işaret sözcüğü ya da zamir zarfıyla bağlansın.",
+      "sampleDe": "Die Stadt plante einen neuen Radweg. Dieser sollte das Zentrum mit dem Bahnhof verbinden. Dafür mussten aber Parkplätze wegfallen. Darüber beschwerten sich viele Geschäftsleute. Deshalb wurde der Plan noch einmal geändert.",
+      "sampleTr": "Belediye yeni bir bisiklet yolu planladı. Bu yol merkezi istasyona bağlayacaktı. Bunun için otopark yerlerinin kaldırılması gerekiyordu. Bundan birçok esnaf şikâyet etti. Bu yüzden plan bir kez daha değiştirildi.",
+      "rubric": [
+        "Gönderim açık",
+        "Çeşitli araçlar",
+        "Akış"
+      ]
+    },
+    {
+      "id": "C1-23-P02",
+      "type": "speaking",
+      "promptTr": "İki kişiyi anlatırken kimin ne yaptığını karıştırmadan aktar.",
+      "sampleDe": "Mein Bruder und mein Cousin haben ein Café eröffnet. Ersterer kümmert sich um das Geld, letzterer um die Küche. Mein Bruder sagt, das funktioniert gut.",
+      "sampleTr": "Ağabeyim ve kuzenim bir kafe açtı. Ağabeyim parayla, kuzenim mutfakla ilgileniyor. Ağabeyim bunun iyi işlediğini söylüyor.",
+      "rubric": [
+        "ersterer / letzterer",
+        "İsim tekrarı",
+        "Netlik"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "C1-23-R01",
+      "kind": "recall",
+      "frontTr": "Yönetim öneriyi inceledi. Öneri daha sonra kabul edildi.",
+      "backDe": "Die Leitung prüfte den Vorschlag. Dieser wurde später angenommen."
+    },
+    {
+      "id": "C1-23-R02",
+      "kind": "recognition",
+      "frontTr": "Die Studie und der Bericht liegen vor. Letzterer ist kürzer.",
+      "backDe": "letzterer = der Bericht."
+    },
+    {
+      "id": "C1-23-R03",
+      "kind": "production",
+      "frontTr": "Sınavı geçti. Buna çok seviniyor.",
+      "backDe": "Er hat die Prüfung bestanden. Darüber freut er sich sehr."
+    },
+    {
+      "id": "C1-23-R04",
+      "kind": "contrast",
+      "frontTr": "Sie war müde / Diese war müde",
+      "backDe": "Belirsiz / son anılan"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Textkohäsion — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

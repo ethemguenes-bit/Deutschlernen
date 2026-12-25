@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "id": "C1-02",
+  "level": "C1",
+  "order": 2,
+  "titleDe": "Komplexe Nominalphrasen",
+  "titleTr": "Karmaşık isim grupları",
+  "category": "noun",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B2-16",
+    "B1-04"
+  ],
+  "relatedTopicIds": [
+    "B2-16",
+    "B1-04",
+    "C1-03"
+  ],
+  "subtopics": [
+    "Genitiv zinciri",
+    "edatlı niteleme (die Angst vor …)",
+    "sol niteleme: artikel + sıfat + isim",
+    "sağ niteleme: Genitiv, edat, ilgi cümlesi",
+    "çekim uyumu"
+  ],
+  "objectivesTr": [
+    "Karmaşık bir isim grubunun çekirdeğini ve niteleyicilerini ayırt eder.",
+    "Genitiv zincirinde ve edatlı nitelemelerde artikel ve sıfat çekimini doğru yapar.",
+    "Uzun isim gruplarını gerektiğinde ilgi cümlesine açarak sadeleştirir."
+  ],
+  "rules": [
+    {
+      "titleTr": "Yapı",
+      "explanationTr": "Sol niteleme (artikel, sıfat, ortaç) + çekirdek isim + sağ niteleme (Genitiv, edat öbeği, ilgi cümlesi).",
+      "formula": "die neuen Regeln [für Studierende] [der Universität]",
+      "noteTr": "Çekirdek isim fiil uyumunu belirler."
+    },
+    {
+      "titleTr": "Genitiv zinciri",
+      "explanationTr": "Her yeni Genitiv bir öncekini niteler. İkiden fazlası ağırlaşır.",
+      "formula": "die Folgen der Änderung des Vertrags",
+      "noteTr": "Sadeleştirme: die Folgen, wenn der Vertrag geändert wird."
+    },
+    {
+      "titleTr": "Edatlı niteleme",
+      "explanationTr": "Fiilin edatı isimde de kalır: Angst haben vor → die Angst vor …",
+      "formula": "das Interesse an Politik · die Teilnahme an der Sitzung",
+      "noteTr": "Edatın istediği hâl değişmez."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Fiil → isim: edat korunur",
+      "head": [
+        "Fiil",
+        "İsim",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "sich interessieren für",
+          "das Interesse an/für",
+          "das Interesse an Kunst"
+        ],
+        [
+          "Angst haben vor",
+          "die Angst vor",
+          "die Angst vor Prüfungen"
+        ],
+        [
+          "teilnehmen an",
+          "die Teilnahme an",
+          "die Teilnahme am Kurs"
+        ],
+        [
+          "sich beschweren über",
+          "die Beschwerde über",
+          "die Beschwerde über den Lärm"
+        ],
+        [
+          "warten auf",
+          "das Warten auf",
+          "das Warten auf den Bus"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Die Folgen der Änderung des Vertrags sind unklar.",
+      "tr": "Sözleşmenin değiştirilmesinin sonuçları belirsiz.",
+      "analysisTr": "Çekirdek: Folgen; iki Genitiv."
+    },
+    {
+      "de": "Die Zahl der Teilnehmer ist gestiegen.",
+      "tr": "Katılımcı sayısı arttı.",
+      "analysisTr": "Çekirdek Zahl (tekil) → ist."
+    },
+    {
+      "de": "Die Angst vieler Studierender vor Prüfungen ist groß.",
+      "tr": "Birçok öğrencinin sınav korkusu büyük.",
+      "analysisTr": "Genitiv + edatlı niteleme."
+    },
+    {
+      "de": "Das Interesse junger Menschen an Politik wächst.",
+      "tr": "Gençlerin siyasete ilgisi artıyor.",
+      "analysisTr": "an + Dativ korunur."
+    },
+    {
+      "de": "die Beschwerde der Mieter über den Lärm",
+      "tr": "kiracıların gürültü hakkındaki şikâyeti",
+      "analysisTr": "über + Akk."
+    },
+    {
+      "de": "der Leiter der Abteilung für internationale Beziehungen",
+      "tr": "uluslararası ilişkiler bölümünün başkanı",
+      "analysisTr": "Genitiv + für."
+    },
+    {
+      "de": "die Ergebnisse der im Mai durchgeführten Umfrage",
+      "tr": "mayısta yapılan anketin sonuçları",
+      "analysisTr": "Genitiv içinde ortaç."
+    },
+    {
+      "de": "ein Bericht über die Lage der Flüchtlinge im Süden",
+      "tr": "güneydeki mültecilerin durumu hakkında bir rapor",
+      "analysisTr": "Üç katmanlı sağ niteleme."
+    },
+    {
+      "de": "Die Teilnahme an der Sitzung ist Pflicht.",
+      "tr": "Toplantıya katılım zorunlu.",
+      "analysisTr": "teilnehmen an → die Teilnahme an."
+    },
+    {
+      "de": "Die Kosten des Umbaus der alten Schule werden geteilt.",
+      "tr": "Eski okulun yeniden düzenlenmesinin masrafları paylaşılacak.",
+      "analysisTr": "Genitiv zinciri; çoğul çekirdek."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Genitiv zinciri / ilgi cümlesi",
+      "items": [
+        {
+          "de": "die Folgen der Änderung des Vertrags",
+          "tr": "sözleşme değişikliğinin sonuçları"
+        },
+        {
+          "de": "die Folgen, die eine Änderung des Vertrags hätte",
+          "tr": "sözleşmenin değiştirilmesinin doğuracağı sonuçlar"
+        }
+      ],
+      "explanationTr": "İlgi cümlesi daha okunaklı, zinciri kırar."
+    },
+    {
+      "titleTr": "Genitiv / von",
+      "items": [
+        {
+          "de": "die Meinung der Experten",
+          "tr": "uzmanların görüşü"
+        },
+        {
+          "de": "die Meinung von Experten",
+          "tr": "uzmanların görüşü (artikelsiz)"
+        }
+      ],
+      "explanationTr": "Artikelsiz çoğulda von + Dativ."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Die Zahl der Teilnehmer sind gestiegen.",
+      "correct": "Die Zahl der Teilnehmer ist gestiegen.",
+      "explanationTr": "Çekirdek isim tekil."
+    },
+    {
+      "wrong": "das Interesse für Politik von jungen Menschen …",
+      "correct": "das Interesse junger Menschen an Politik …",
+      "explanationTr": "Genitiv ve edat sırası; an Politik."
+    },
+    {
+      "wrong": "die Angst von Prüfungen",
+      "correct": "die Angst vor Prüfungen",
+      "explanationTr": "Fiilin edatı korunur: vor."
+    },
+    {
+      "wrong": "die Meinung Experten",
+      "correct": "die Meinung von Experten",
+      "explanationTr": "Artikelsiz çoğulda von."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Önce çekirdeği bul, sonra sağa doğru niteleyicileri tek tek oku."
+    },
+    {
+      "type": "tip",
+      "textTr": "Fiilin edatını isme taşı: Angst vor, Interesse an, Teilnahme an."
+    }
+  ],
+  "practice": [
+    {
+      "id": "C1-02-Q01",
+      "type": "multiple_choice",
+      "promptTr": "„Die Zahl der neuen Mitglieder ___ gestiegen.“",
+      "options": [
+        {
+          "id": "a",
+          "text": "ist"
+        },
+        {
+          "id": "b",
+          "text": "sind"
+        },
+        {
+          "id": "c",
+          "text": "werden"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Çekirdek: Zahl (tekil)."
+    },
+    {
+      "id": "C1-02-Q02",
+      "type": "multiple_choice",
+      "promptTr": "„die Angst ___ Prüfungen“",
+      "options": [
+        {
+          "id": "a",
+          "text": "vor"
+        },
+        {
+          "id": "b",
+          "text": "von"
+        },
+        {
+          "id": "c",
+          "text": "über"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Angst haben vor."
+    },
+    {
+      "id": "C1-02-Q03",
+      "type": "multiple_choice",
+      "promptTr": "„die Ergebnisse der Studie des Instituts“ — çekirdek isim?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ergebnisse"
+        },
+        {
+          "id": "b",
+          "text": "Studie"
+        },
+        {
+          "id": "c",
+          "text": "Instituts"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "İlk isim çekirdektir."
+    },
+    {
+      "id": "C1-02-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "die Teilnahme ___ Kurs (an + dem)",
+      "hintTr": "edat + artikel",
+      "acceptedAnswers": [
+        "am"
+      ],
+      "explanationTr": "teilnehmen an."
+    },
+    {
+      "id": "C1-02-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "das Interesse junger Menschen ___ Politik",
+      "hintTr": "edat",
+      "acceptedAnswers": [
+        "an"
+      ],
+      "explanationTr": "Interesse an."
+    },
+    {
+      "id": "C1-02-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "die Meinung ___ Experten (artikelsiz çoğul)",
+      "hintTr": "edat",
+      "acceptedAnswers": [
+        "von"
+      ],
+      "explanationTr": "von + Dativ."
+    },
+    {
+      "id": "C1-02-Q07",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Folgen der Änderung ___ Vertrags sind unklar.",
+      "hintTr": "Genitiv",
+      "acceptedAnswers": [
+        "des"
+      ],
+      "explanationTr": "des Vertrags."
+    },
+    {
+      "id": "C1-02-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Gençlerin siyasete ilgisi artıyor.",
+      "tokens": [
+        "Das",
+        "Interesse",
+        "junger",
+        "Menschen",
+        "an",
+        "Politik",
+        "wächst"
+      ],
+      "acceptedAnswers": [
+        "Das Interesse junger Menschen an Politik wächst."
+      ],
+      "explanationTr": "Genitiv + edat öbeği."
+    },
+    {
+      "id": "C1-02-Q09",
+      "type": "transform",
+      "promptTr": "İsim grubuna dönüştür.",
+      "sourceDe": "Viele Studierende haben Angst vor Prüfungen.",
+      "acceptedAnswers": [
+        "die Angst vieler Studierender vor Prüfungen",
+        "Die Angst vieler Studierender vor Prüfungen"
+      ],
+      "explanationTr": "Özne Genitiv olur, edat kalır."
+    },
+    {
+      "id": "C1-02-Q10",
+      "type": "transform",
+      "promptTr": "Genitiv zincirini ilgi cümlesiyle sadeleştir.",
+      "sourceDe": "die Folgen der Änderung des Vertrags",
+      "acceptedAnswers": [
+        "die Folgen, die eine Änderung des Vertrags hätte",
+        "die Folgen, die eine Änderung des Vertrags hat",
+        "die Folgen, wenn der Vertrag geändert wird"
+      ],
+      "explanationTr": "Zincir kırılır."
+    },
+    {
+      "id": "C1-02-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Die Zahl der Teilnehmer sind gestiegen.",
+      "acceptedAnswers": [
+        "Die Zahl der Teilnehmer ist gestiegen."
+      ],
+      "explanationTr": "Uyum."
+    },
+    {
+      "id": "C1-02-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Die Angst von Prüfungen ist groß.",
+      "acceptedAnswers": [
+        "Die Angst vor Prüfungen ist groß."
+      ],
+      "explanationTr": "vor."
+    },
+    {
+      "id": "C1-02-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Toplantıya katılım zorunlu.",
+      "acceptedAnswers": [
+        "Die Teilnahme an der Sitzung ist Pflicht.",
+        "Die Teilnahme an der Sitzung ist verpflichtend."
+      ],
+      "explanationTr": "Teilnahme an."
+    }
+  ],
+  "production": [
+    {
+      "id": "C1-02-P01",
+      "type": "writing",
+      "promptTr": "Bir anket sonucunu üç cümleyle özetle; her cümlede en az bir Genitiv ya da edatlı niteleme olsun.",
+      "sampleDe": "Die Ergebnisse der Umfrage zeigen ein großes Interesse junger Menschen an Umweltthemen. Die Angst vieler Befragter vor dem Klimawandel ist gestiegen. Die Zahl der Teilnehmer an Demonstrationen hat sich verdoppelt.",
+      "sampleTr": "Anketin sonuçları gençlerin çevre konularına büyük ilgisini gösteriyor. Katılımcıların birçoğunun iklim değişikliği korkusu arttı. Gösterilere katılanların sayısı iki katına çıktı.",
+      "rubric": [
+        "Doğru Genitiv",
+        "Edat korunmuş",
+        "Fiil uyumu"
+      ]
+    },
+    {
+      "id": "C1-02-P02",
+      "type": "speaking",
+      "promptTr": "Uzun bir isim grubunu bir arkadaşına sade cümlelerle açıkla: „die Kosten des Umbaus der alten Schule“.",
+      "sampleDe": "Die alte Schule wird umgebaut. Das kostet viel Geld, und die Kosten werden geteilt.",
+      "sampleTr": "Eski okul yeniden düzenleniyor. Bu çok pahalı ve masraflar paylaşılıyor.",
+      "rubric": [
+        "Sadeleştirme",
+        "Anlam korunmuş",
+        "Doğal dil"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "C1-02-R01",
+      "kind": "recall",
+      "frontTr": "Sözleşmenin değiştirilmesinin sonuçları belirsiz.",
+      "backDe": "Die Folgen der Änderung des Vertrags sind unklar."
+    },
+    {
+      "id": "C1-02-R02",
+      "kind": "recognition",
+      "frontTr": "Die Zahl der Teilnehmer ist gestiegen.",
+      "backDe": "Çekirdek tekil: Zahl → ist."
+    },
+    {
+      "id": "C1-02-R03",
+      "kind": "production",
+      "frontTr": "birçok öğrencinin sınav korkusu",
+      "backDe": "die Angst vieler Studierender vor Prüfungen"
+    },
+    {
+      "id": "C1-02-R04",
+      "kind": "contrast",
+      "frontTr": "die Meinung der Experten / die Meinung von Experten",
+      "backDe": "Artikelli → Genitiv; artikelsiz çoğul → von"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Nominalphrase — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}
