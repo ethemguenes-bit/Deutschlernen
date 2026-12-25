@@ -1153,29 +1153,29 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js?v=137"></script>
-<script src="kilavuz.js?v=137"></script>
-<script src="insa.js?v=137"></script>
-<script src="poliglot.js?v=137"></script>
-<script src="onek.js?v=137"></script>
-<script src="hikaye.js?v=137"></script>
-<script src="hikayepilot.js?v=137"></script>
-<script src="gramerkatalog.js?v=137"></script>
-<script src="tekrar.js?v=137"></script>
-<script src="besser.js?v=137"></script>
-<script src="kelimeek.js?v=137"></script>
-<script src="kelimeses.js?v=137"></script>
-<script src="cumleses.js?v=137"></script>
-<script src="ileri.js?v=137"></script>
-<script src="film.js?v=137"></script>
-<script src="sorudizin.js?v=137"></script>
-<script src="sorular.js?v=137"></script>
-<script src="bugun.js?v=137"></script>
-<script src="sinav2veri.js?v=137"></script>
-<script src="sinav2.js?v=137"></script>
-<script src="denemeveri.js?v=137"></script>
-<script src="sinav3.js?v=137"></script>
-<script src="telcsb.js?v=137"></script>
+<script src="blocks.js?v=138"></script>
+<script src="kilavuz.js?v=138"></script>
+<script src="insa.js?v=138"></script>
+<script src="poliglot.js?v=138"></script>
+<script src="onek.js?v=138"></script>
+<script src="hikaye.js?v=138"></script>
+<script src="hikayepilot.js?v=138"></script>
+<script src="gramerkatalog.js?v=138"></script>
+<script src="tekrar.js?v=138"></script>
+<script src="besser.js?v=138"></script>
+<script src="kelimeek.js?v=138"></script>
+<script src="kelimeses.js?v=138"></script>
+<script src="cumleses.js?v=138"></script>
+<script src="ileri.js?v=138"></script>
+<script src="film.js?v=138"></script>
+<script src="sorudizin.js?v=138"></script>
+<script src="sorular.js?v=138"></script>
+<script src="bugun.js?v=138"></script>
+<script src="sinav2veri.js?v=138"></script>
+<script src="sinav2.js?v=138"></script>
+<script src="denemeveri.js?v=138"></script>
+<script src="sinav3.js?v=138"></script>
+<script src="telcsb.js?v=138"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5684,7 +5684,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v137';
+const APP_VER = 'v138';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -8221,6 +8221,45 @@ function viewStats() {
 }
 
 /* settings */
+/* Android hafif sürüm (satzheft-android): Ayarlar → "Bütün sesleri indir". SatzheftSes köprüsü yalnız hafif APK'da vardır;
+   tarayıcıda ve tam APK'da bu bölüm görünmez. Liste: kelimeses.js + cumleses.js'teki bütün kayıtlar. */
+const sesInd = { t: null, list: false };
+function sesIndVar() { return !!(window.SatzheftSes && SatzheftSes.light()); }
+function sesListesi() {
+  const a = [], d = window.KELIME_SES_DIR || 'ses/kelime';
+  if (typeof KELIME_SES !== 'undefined') for (const n of new Set(Object.values(KELIME_SES))) a.push(`${d}/${n}.mp3`);
+  if (typeof CUMLE_SES !== 'undefined') for (const h of CUMLE_SES) a.push(`ses/cumle/${h}.mp3`);
+  return a;
+}
+function sesIndDurum() {
+  if (!sesInd.list) { SatzheftSes.setList(sesListesi().join('\n')); sesInd.list = true; }
+  try { return JSON.parse(SatzheftSes.status()); } catch (e) { return {}; }
+}
+function sesIndIc(s) {
+  const tot = s.total || 0, have = s.have || 0, kalan = Math.max(0, tot - have), f = n => n.toLocaleString('tr-TR');
+  const mb = Math.max(1, Math.round(kalan * 0.0195));
+  if (s.running) return `<p class="muted small">İndiriliyor… <b>${f(have)} / ${f(tot)}</b> ses. Uygulamayı kullanmaya devam edebilirsin.</p>
+    <div style="height:8px;border-radius:4px;background:var(--line);overflow:hidden"><i style="display:block;height:100%;width:${tot ? Math.round(100 * have / tot) : 0}%;background:var(--accent)"></i></div>
+    <div class="row"><button class="btn" data-act="sesdur">Durdur</button></div>`;
+  if (tot && !kalan) return `<p class="muted small">✓ Bütün sesler telefonda (${f(tot)}). Uygulama internetsiz de bütün kelime ve cümleleri kayıtlı sesle okur.</p>`;
+  return `<p class="muted small">Telefonda <b>${f(have)} / ${f(tot)}</b> ses var. Eksikler ilk dinlemede internetten iner. Hepsini şimdi indirirsen internetsiz de bütün sesler çalışır (yaklaşık ${f(mb)} MB${s.metered ? '; Wi-Fi önerilir' : ''}).</p>
+    ${s.offline ? '<p class="small" style="color:var(--red)">İnternet bağlantısı yok gibi görünüyor; indirme durdu. Bağlanınca tekrar dene, kaldığı yerden devam eder.</p>' : s.failed ? `<p class="small" style="color:var(--red)">${f(s.failed)} ses indirilemedi. Tekrar dene.</p>` : ''}
+    <div class="row"><button class="btn primary" data-act="sesindir">🔊 Bütün sesleri indir</button></div>`;
+}
+function sesIndirHtml() {
+  if (!sesIndVar()) return '';
+  const s = sesIndDurum(); if (s.running) sesIndIzle();
+  return `<section class="sheet stack"><h2 style="margin:0">Sesler</h2><div id="sesIndKutu" class="stack">${sesIndIc(s)}</div></section>`;
+}
+function sesIndIzle() {
+  if (sesInd.t) return;
+  sesInd.t = setInterval(() => {
+    const k = $('#sesIndKutu'), s = sesIndDurum();
+    if (k) k.innerHTML = sesIndIc(s);
+    if (!s.running || !k) { clearInterval(sesInd.t); sesInd.t = null; if (s.running === false && k && s.total && s.have >= s.total) toast('Bütün sesler indirildi'); }
+  }, 1000);
+}
+function sesIndBasla() { SatzheftSes.start(); sesIndIzle(); const k = $('#sesIndKutu'); if (k) k.innerHTML = sesIndIc(sesIndDurum()); }
 function viewSettings() {
   const st = S.settings; const all = allSentences();
   const per = {}; for (const s of all) per[s.deck] = (per[s.deck] || 0) + 1;
@@ -8248,7 +8287,7 @@ function viewSettings() {
     <h2 style="margin:0">Kayıt ve yedek</h2>
     <p class="note">${syncTxt}</p>
     <div class="row"><button class="btn" data-act="export">Yedeği dışa aktar</button><button class="btn" data-act="import">Yedeği içe aktar</button></div>
-  </section>
+  </section>${sesIndirHtml()}
   <section class="sheet stack">
     <h2 style="margin:0">Hakkında</h2>
     <p class="muted small">Ana sayfa fotoğrafı: Brandenburger Tor, Berlin. Fotoğraf: VolleySteff, <a href="https://commons.wikimedia.org/wiki/File:201907-Berlin-Brandenburger_Tor.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, lisans <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.tr" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Kırpılıp küçültüldü.</p>
@@ -8481,6 +8520,8 @@ document.addEventListener('click', e => {
   else if (a === 'more') { listState.limit += 150; render(); }
   else if (a === 'close') closeModal();
   else if (a === 'export') openExport();
+  else if (a === 'sesindir') { if (sesIndDurum().metered) confirmBox('Mobil veri', 'Wi-Fi’a bağlı görünmüyorsun. Sesler yaklaşık 110 MB tutar ve mobil veri paketinden düşer. Yine de indirilsin mi?', 'İndir', sesIndBasla); else sesIndBasla(); }
+  else if (a === 'sesdur') { SatzheftSes.cancel(); toast('İndirme durduruldu; sonra kaldığı yerden devam eder'); }
   else if (a === 'import') openImport();
   else if (a === 'testsay') speak('Ich lerne jeden Tag ein bisschen Deutsch.');
   else if (a === 'reset') confirmBox('İlerlemeyi sıfırla', 'Tüm bölümlerdeki tekrar geçmişi ve istatistikler silinecek. Eklediğin cümleler, yıldızlı kartların ve mektupların kalacak. Bu geri alınamaz.', 'Sıfırla', resetAll);

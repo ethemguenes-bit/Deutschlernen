@@ -45,10 +45,22 @@ class AssetServer extends Thread {
         return buf.toByteArray();
     }
 
+    /** Ses dosyasının telefondaki kopyası; geçerli bir ses yolu değilse null. */
+    java.io.File audioFile(String path) {
+        if (path == null || !path.startsWith("ses/") || !path.endsWith(".mp3") || path.contains("..") || !path.matches("[A-Za-z0-9_./-]+")) return null;
+        return new java.io.File(cache, path);
+    }
+
+    /** Ses dosyası telefonda var mı (hafif sürümde indirilmiş kopya)? */
+    boolean hasAudio(String path) { java.io.File f = audioFile(path); return f != null && f.isFile() && f.length() > 0; }
+
+    /** "Bütün sesleri indir" için: dosya telefonda yoksa siteden indirip kaydeder. Telefonda varsa ya da indirildiyse true. */
+    boolean fetchAudio(String path) { return hasAudio(path) || remoteAudio(path) != null; }
+
     /** Hafif sürüm: ses/… dosyasını önce telefondaki kopyadan, yoksa siteden alır (8 sn zaman aşımı). Bulunamazsa null; sayfa telefonun sesine geçer. */
     private byte[] remoteAudio(String path) {
-        if (remote == null || !path.startsWith("ses/") || !path.endsWith(".mp3") || !path.matches("[A-Za-z0-9_./-]+")) return null;
-        java.io.File f = new java.io.File(cache, path);
+        java.io.File f = remote == null ? null : audioFile(path);
+        if (f == null) return null;
         try {
             if (f.isFile() && f.length() > 0) { InputStream in = new java.io.FileInputStream(f); byte[] b = readAll(in); in.close(); return b; }
             java.net.HttpURLConnection c = (java.net.HttpURLConnection) new java.net.URL(remote + path).openConnection();
