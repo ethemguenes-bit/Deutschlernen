@@ -81,7 +81,7 @@ function viewSoru() {
   return secHead('Soru bankası', `Gramer · ${SORU_KONU.length} konu, ${SORU_TUM.size} soru · ${all.ok} doğru`)
     + pills('data-sorulvl', ['A1', 'A2', 'B1', 'B2'].map(x => [x, x]), soruLvl)
     + `<section class="sheet stack" style="gap:10px"><div class="row" style="justify-content:space-between"><b>${soruLvl}</b><span class="muted small">${st.ok} / ${st.n} doğru</span></div><div class="meter" aria-hidden="true"><i style="width:${Math.round(100 * st.ok / (st.n || 1))}%"></i></div>
-      <div class="muted small">Karışık testte zorluk</div>${pills('data-soruzor', ['Hepsi', 'Kolay', 'Orta', 'Zor'].map((z, i) => [i, z]), soruZor)}
+      <div class="muted small">Karışık testte zorluk (seçili seviyeye göre: C1 kolay, A1 kolaydan zordur)</div>${pills('data-soruzor', ['Hepsi', 'Kolay', 'Orta', 'Zor'].map((z, i) => [i, z]), soruZor)}
       <button class="btn primary wide" data-sorugo="mix">🎲 ${soruLvl} karışık test · 20 soru</button>
       <button class="btn wide" data-sorugo="mixall">🌐 Bütün seviyelerden karışık · 20 soru</button>
       ${tk ? `<button class="btn wide" data-sorugo="tekrar">🔁 Tekrar zamanı gelenler · ${tk} soru</button>` : ''}

@@ -42,9 +42,9 @@ Zorluk otomatik atanır: çoktan seçmeli 1, boşluk ve cümle kurma 2, çeviri 
 
 | Zorluk | Soru |
 |---|---|
-| kolay | 975 |
-| orta | 1703 |
-| zor | 623 |
+| kolay | 991 |
+| orta | 1458 |
+| zor | 852 |
 
 ## Müfredat konusuna göre
 
