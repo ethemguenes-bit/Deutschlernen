@@ -1,12 +1,12 @@
 // A1-01 … A1-05 — kısa yazım biçimi (tools/ders_yaz.js)
-L({ id: "A1-01", cv: 2, related: ["A1-02", "A1-13"], src: "Personalpronomen",
+L({ id: "A1-01", cv: 3, related: ["A1-02", "A1-13"], src: "Personalpronomen",
   sub: ["ich, du, er/sie/es, wir, ihr, sie/Sie", "du / Sie hitabı", "er/sie/es artikele göre", "sie / sie / Sie"],
   goals: ["Özne zamirlerini (ich, du, er, sie, es, wir, ihr, sie, Sie) tanır ve kullanır.", "Samimi du / ihr ile resmî Sie hitabını doğru yerde seçer.", "sie (o, kadın), sie (onlar) ve Sie (siz) biçimlerini fiil ekinden ayırt eder; şeyler için zamiri artikele göre seçer."],
   rules: [
     ["Zamirler", "Özne zamirleri: ich (ben), du (sen), er (o, eril), sie (o, dişil), es (o, nötr), wir (biz), ihr (siz, samimi çoğul), sie (onlar), Sie (siz, resmî).", "ich · du · er/sie/es · wir · ihr · sie/Sie", "Türkçede özne zamiri çoğu zaman düşer (Geliyorum); Almancada özne yazılır: Ich komme."],
     ["er/sie/es: artikele göre", "Şeyler için de zamir artikele göre seçilir: der Tisch → er, die Lampe → sie, das Buch → es.", "der → er · die → sie · das → es", "das Mädchen dilbilgisel olarak nötrdür (es); konuşmada sie de duyulur."],
-    ["du ve Sie", "du: aile, arkadaş, çocuk, çoğu zaman gençler arası. Sie: tanımadığın yetişkinler, resmî yerler, iş. Resmî Sie her zaman büyük harfle yazılır ve fiil -en alır.", "du kommst · Sie kommen", "ihr: birden fazla kişiye samimi hitap: Kommt ihr?"],
-    ["sie, sie, Sie", "sie (o, kadın) ile fiil -t alır: sie kommt. sie (onlar) ve Sie (siz) ile fiil -en alır: sie kommen / Sie kommen.", "sie kommt · sie kommen · Sie kommen", "Cümle başında Sie/sie ayrımı bağlamdan anlaşılır."]
+    ["du ve Sie", "du: aile, arkadaş, çocuk, samimi ortamlar; gençler arasında da çoğu zaman du. Sie: resmî hitap; tanımadığın yetişkinlerin çoğu, resmî yerler, iş. Resmî Sie büyük harfle yazılır; fiil üçüncü çoğul kişi biçimini alır: Sie kommen, Sie sind.", "du kommst · Sie kommen", "ihr: birden fazla kişiye samimi hitap: Kommt ihr?"],
+    ["sie, sie, Sie", "sie (o, kadın) üçüncü tekil kişi biçimini alır, sie (onlar) ve Sie (siz, resmî) üçüncü çoğul kişi biçimini: sie kommt / sie kommen; sie kann / sie können; sie ist / sie sind. Düzenli fiillerde bu biçimler -t ve -en ile biter.", "sie kommt · sie kommen · Sie kommen", "Cümle başında Sie/sie ayrımı bağlamdan anlaşılır."]
   ],
   tables: [["Zamirler ve fiil", ["Zamir", "Türkçe", "kommen"], [["ich", "ben", "komme"], ["du", "sen", "kommst"], ["er / sie / es", "o", "kommt"], ["wir", "biz", "kommen"], ["ihr", "siz (samimi)", "kommt"], ["sie", "onlar", "kommen"], ["Sie", "siz (resmî)", "kommen"]]]],
   ex: [
@@ -20,20 +20,20 @@ L({ id: "A1-01", cv: 2, related: ["A1-02", "A1-13"], src: "Personalpronomen",
     ["Wie heißen Sie?", "Adınız ne?", "Sie: resmî hitap, büyük harf."],
     ["Wo ist der Schlüssel? – Er liegt auf dem Tisch.", "Anahtar nerede? – Masanın üstünde.", "der Schlüssel → er."],
     ["Die Lampe ist neu. Sie ist schön.", "Lamba yeni. Güzel.", "die Lampe → sie."],
-    ["Das Buch ist gut. Es ist spannend.", "Kitap iyi. Heyecanlı.", "das Buch → es."]
+    ["Das Buch ist gut. Es ist spannend.", "Kitap iyi. Sürükleyici.", "das Buch → es."]
   ],
   cmp: [
-    ["du / Sie", [["Hast du Zeit?", "Vaktin var mı?"], ["Haben Sie Zeit?", "Vaktiniz var mı?"]], "Aynı soru: arkadaşa du, tanımadığın yetişkine Sie. Sie ile fiil -en alır."],
+    ["du / Sie", [["Hast du Zeit?", "Vaktin var mı?"], ["Haben Sie Zeit?", "Vaktiniz var mı?"]], "Aynı soru: arkadaşa du, tanımadığın yetişkine Sie. Sie ile fiil üçüncü çoğul kişi biçimini alır: Sie haben."],
     ["sie (o) / sie (onlar)", [["Sie kommt aus Polen.", "O (kadın) Polonya'dan geliyor."], ["Sie kommen aus Polen.", "Onlar Polonya'dan geliyor."]], "Zamir aynı; fiil eki (-t / -en) farkı gösterir. İkinci cümle bağlama göre resmî 'siz' de olabilir."],
     ["Şeyler için zamir", [["Der Tisch ist alt. Er ist aus Holz.", "Masa eski. Ahşaptan."], ["Die Tasche ist alt. Sie ist aus Leder.", "Çanta eski. Deriden."]], "Türkçede şeyler için 'o' denir; Almancada zamir artikele göre seçilir."]
   ],
   err: [
-    ["Komme aus der Türkei.", "Ich komme aus der Türkei.", "Almancada özne düşmez; zamir yazılır."],
+    ["Komme aus der Türkei.", "Ich komme aus der Türkei.", "Nötr, tam bildirme cümlesinde özne yazılır: Ich komme aus der Türkei. (Emirde ve kısa, eksiltili konuşmada özne kullanılmayabilir.)"],
     ["Der Tisch ist neu. Es ist groß.", "Der Tisch ist neu. Er ist groß.", "der Tisch eril → er."],
     ["Wie heißen sie? (resmî soru)", "Wie heißen Sie?", "Resmî hitap Sie büyük harfle yazılır."],
     ["Du kommen morgen.", "Du kommst morgen.", "du ile fiil -st alır."]
   ],
-  mem: [["image", "Artikelin son harfine bak: deR → eR, diE → siE, daS → eS."], ["rule", "Büyük S'li Sie bir saygı şapkası takar; fiil de saygıyla -en alır: Sie kommen."]],
+  mem: [["image", "Artikelin son harfine bak: deR → eR, diE → siE, daS → eS."], ["rule", "Büyük S'li Sie bir saygı şapkası takar; fiil de 'onlar' biçimine geçer: Sie kommen, Sie sind."]],
   q: [
     mc("'Siz' (resmî) ile doğru soru hangisi?", ["Wie heißen Sie?", "Wie heißt du?", "Wie heißen sie?"], 0, "Resmî hitap: Sie, büyük harf, fiil -en.", { 1: "Bu samimi (du) hitaptır.", 2: "Küçük harfle sie 'onlar' demektir." }),
     gap("___ heiße Maria.", "ben", ["Ich"], "heiße → ich."),
@@ -45,8 +45,8 @@ L({ id: "A1-01", cv: 2, related: ["A1-02", "A1-13"], src: "Personalpronomen",
     ord("Sıraya koy: Bugün geliyor musunuz? (birkaç arkadaşa)", ["kommt", "ihr", "heute"], ["Kommt ihr heute?"], "ihr + kommt; evet-hayır sorusunda fiil başta."),
     fix("Der Tisch ist neu. Es ist groß.", ["Der Tisch ist neu. Er ist groß."], "der Tisch → er."),
     tr("Resmî hitaba (Sie) çevir.", "Hast du Zeit?", ["Haben Sie Zeit?"], "Sie ile haben; soru: fiil başta."),
-    tl("Onlar Berlin'de oturuyor.", ["Sie wohnen in Berlin.", "Sie leben in Berlin."], "sie (onlar) + -en."),
-    tl("O (erkek) Köln'de çalışıyor.", ["Er arbeitet in Köln."], "er + arbeitet."),
+    tl("Onlar Berlin'de oturuyor.", ["Sie wohnen in Berlin.", "Sie leben in Berlin.", "In Berlin wohnen sie.", "In Berlin leben sie."], "sie (onlar) + -en."),
+    tl("O (erkek) Köln'de çalışıyor.", ["Er arbeitet in Köln.", "In Köln arbeitet er."], "er + arbeitet."),
     mc("Tanımadığın bir doktora nasıl sorarsın?", ["Sprechen Sie Türkisch?", "Sprichst du Türkisch?", "Spricht sie Türkisch?"], 0, "Tanımadığın yetişkine Sie.", { 1: "du samimidir.", 2: "Bu, 'O (kadın) Türkçe konuşuyor mu?' demektir." })
   ],
   prod: [
@@ -56,7 +56,7 @@ L({ id: "A1-01", cv: 2, related: ["A1-02", "A1-13"], src: "Personalpronomen",
   rev: [["recall", "Adınız ne? (resmî)", "Wie heißen Sie?"], ["recognition", "Onlar Berlin'de oturuyor.", "Sie wohnen in Berlin."], ["production", "Anahtar nerede? – Masanın üstünde. (er)", "Wo ist der Schlüssel? – Er liegt auf dem Tisch."], ["contrast", "Vaktin var mı? / Vaktiniz var mı?", "Hast du Zeit? / Haben Sie Zeit?"]]
 });
 
-L({ id: "A1-02", related: ["A1-01", "A1-18"], src: "Verbflexion: sein und haben",
+L({ id: "A1-02", cv: 2, related: ["A1-01", "A1-18"], src: "Verbflexion: sein und haben",
   sub: ["sein çekimi", "haben çekimi", "kimlik ve sahiplik", "yaş, açlık, zaman kalıpları"],
   goals: ["sein ve haben fiillerini bütün kişilerde çekimler.", "Kimlik, meslek ve durum için sein; sahiplik için haben kullanır.", "Türkçedeki '-im var' ve yaş, açlık, zaman kalıplarını doğru fiille kurar."],
   rules: [
@@ -79,7 +79,7 @@ L({ id: "A1-02", related: ["A1-01", "A1-18"], src: "Verbflexion: sein und haben"
     ["Das ist mein Bruder. Er hat eine Wohnung in Köln.", "Bu benim kardeşim. Köln'de bir dairesi var.", "sein (Das ist) ve haben (Er hat) yan yana."]
   ],
   cmp: [
-    ["sein / haben: durum", [["Ich bin müde.", "Yorgunum."], ["Ich habe Hunger.", "Acıktım."]], "Durum sıfatla anlatılınca sein, isimle (Hunger, Durst, Zeit) anlatılınca haben."],
+    ["sein / haben: durum", [["Ich bin müde.", "Yorgunum."], ["Ich habe Hunger.", "Acıktım."]], "müde gibi durum sıfatlarında sein; Hunger, Durst, Zeit gibi belirli isim kalıplarında haben. Meslek gibi isim yüklemleri de sein ile kurulur: Ich bin Lehrer."],
     ["Kimlik / sahiplik", [["Er ist Arzt.", "O doktor."], ["Er hat einen Arzt.", "Onun bir doktoru var."]], "sein kimliği ya da mesleği, haben sahipliği bildirir."]
   ],
   err: [
@@ -111,7 +111,7 @@ L({ id: "A1-02", related: ["A1-01", "A1-18"], src: "Verbflexion: sein und haben"
   rev: [["recall", "Yorgun musun?", "Bist du müde?"], ["recognition", "İki çocuğumuz var.", "Wir haben zwei Kinder."], ["production", "35 yaşındayım.", "Ich bin 35 Jahre alt."], ["contrast", "Yorgunum. / Acıktım.", "Ich bin müde. / Ich habe Hunger."]]
 });
 
-L({ id: "A1-03", related: ["A1-04", "A1-05"], src: "Verbflexion im Präsens",
+L({ id: "A1-03", cv: 2, related: ["A1-04", "A1-05"], src: "Verbflexion im Präsens",
   sub: ["kök + kişi eki", "-t / -d köklerde -e-", "-s / -ß / -z köklerde du", "wir = mastar"],
   goals: ["Düzenli fiilleri kök + kişi eki ile bütün kişilerde çekimler.", "-t ya da -d ile biten köklerde araya -e- ekler (arbeitest, findet).", "-s, -ß, -z ile biten köklerde du biçimini yalnız -t ile kurar (heißt, tanzt)."],
   rules: [
@@ -156,7 +156,7 @@ L({ id: "A1-03", related: ["A1-04", "A1-05"], src: "Verbflexion im Präsens",
     fix("Du heißst Ali.", ["Du heißt Ali."], "du heißt."),
     tr("Özneyi 'er' yap.", "Ich arbeite in Köln.", ["Er arbeitet in Köln."], "er arbeitet."),
     tl("Mola veriyorlar.", ["Sie machen eine Pause.", "Sie machen Pause."], "sie (çoğul) + machen."),
-    tl("Hamburg'da oturuyorsun.", ["Du wohnst in Hamburg.", "Du lebst in Hamburg."], "du: -st.")
+    tl("Hamburg'da oturuyorsun.", ["Du wohnst in Hamburg.", "Du lebst in Hamburg.", "In Hamburg wohnst du.", "In Hamburg lebst du."], "du: -st.")
   ],
   prod: [
     ["writing", "Bir gününü 4 cümleyle anlat; düzenli fiiller kullan (arbeiten, kochen, lernen, spielen …).", "Ich arbeite bis 16 Uhr. Dann koche ich. Am Abend lerne ich Deutsch. Meine Kinder spielen draußen.", "16'ya kadar çalışıyorum. Sonra yemek pişiriyorum. Akşam Almanca öğreniyorum. Çocuklarım dışarıda oynuyor.", ["Doğru kişi ekleri", "Fiil ikinci sırada", "En az dört farklı fiil"]],
@@ -165,7 +165,7 @@ L({ id: "A1-03", related: ["A1-04", "A1-05"], src: "Verbflexion im Präsens",
   rev: [["recall", "O bugün çalışıyor.", "Er arbeitet heute."], ["recognition", "Adın ne?", "Wie heißt du?"], ["production", "Otobüsü mü bekliyorsun?", "Wartest du auf den Bus?"], ["contrast", "Çok ders çalışıyor. / Çok çalışıyor (işte).", "Er lernt viel. / Er arbeitet viel."]]
 });
 
-L({ id: "A1-04", related: ["A1-03", "A1-19"], src: "Starke Verben: Vokalwechsel im Präsens",
+L({ id: "A1-04", cv: 2, related: ["A1-03", "A1-19"], src: "Starke Verben: Vokalwechsel im Präsens",
   sub: ["a → ä", "e → i", "e → ie", "nehmen", "değişmeyen güçlü fiiller"],
   goals: ["Sık fiillerde du ve er/sie/es biçimindeki ünlü değişimini uygular (fährt, spricht, liest).", "nehmen'in özel biçimlerini (nimmst, nimmt) kullanır.", "Her güçlü fiilin Präsens'te ünlü değiştirmediğini bilir (er geht, er kommt)."],
   rules: [
@@ -209,7 +209,7 @@ L({ id: "A1-04", related: ["A1-03", "A1-19"], src: "Starke Verben: Vokalwechsel 
     ord("Sıraya koy: Ne yemeyi seversin?", ["was", "isst", "du", "gern"], ["Was isst du gern?"], "essen: du isst."),
     fix("Du sprechst gut Deutsch.", ["Du sprichst gut Deutsch."], "du sprichst."),
     fix("Er fahrt heute nach Köln.", ["Er fährt heute nach Köln."], "er fährt."),
-    tr("Özneyi 'er' yap.", "Ich helfe meiner Mutter.", ["Er hilft seiner Mutter.", "Er hilft meiner Mutter."], "helfen: er hilft."),
+    tr("Özneyi 'er' yap ve fiili uyarla. (Kendi annesi kastediliyorsa seiner, konuşanın annesiyse meiner.)", "Ich helfe meiner Mutter.", ["Er hilft seiner Mutter.", "Er hilft meiner Mutter."], "helfen: er hilft."),
     tl("Tabelayı görüyor musun?", ["Siehst du das Schild?"], "sehen: du siehst."),
     tl("Gazeteyi okuyor. (o, kadın)", ["Sie liest die Zeitung."], "lesen: sie liest.")
   ],
@@ -220,12 +220,12 @@ L({ id: "A1-04", related: ["A1-03", "A1-19"], src: "Starke Verben: Vokalwechsel 
   rev: [["recall", "Bir kitap okuyorsun.", "Du liest ein Buch."], ["recognition", "Otobüsle gidiyor.", "Er fährt mit dem Bus."], ["production", "Bir kahve alıyor. (o, kadın)", "Sie nimmt einen Kaffee."], ["contrast", "Türkçe konuşuyoruz. / Türkçe konuşuyor.", "Wir sprechen Türkisch. / Er spricht Türkisch."]]
 });
 
-L({ id: "A1-05", related: ["A1-06", "A1-07", "A1-26"], src: "Verbzweitstellung im Aussagesatz",
+L({ id: "A1-05", cv: 2, related: ["A1-06", "A1-07", "A1-26"], src: "Verbzweitstellung im Aussagesatz",
   sub: ["çekimli fiil ikinci öğe", "özne fiilden sonra", "öğe = kelime grubu", "zaman–yer eğilimi"],
   goals: ["Bildirme cümlesinde çekimli fiili ikinci öğeye koyar.", "Zaman, yer ya da başka bir öğe başa gelince özneyi fiilden sonraya alır (Heute arbeite ich).", "Kelime gruplarını tek öğe olarak sayar (Am Montag, mein Bruder)."],
   rules: [
     ["Fiil ikinci öğe", "Bildirme cümlesinde çekimli fiil her zaman ikinci öğedir. Birinci öğe özne, zaman, yer ya da nesne olabilir.", "Position 1 + finites Verb + …", "Öğe bir kelime grubu olabilir: Am Montag (1) arbeite (2) ich."],
-    ["Özne fiilden sonra", "Birinci yerde özne yoksa özne fiilin hemen arkasına geçer.", "Heute + arbeite + ich", "Türkçede yüklem sondadır; Almancada çekimli fiil ikinci yerdedir."],
+    ["Özne fiilden sonra", "Birinci öğede özne yoksa çekimli fiil yine ikinci öğede kalır; özne fiilden sonra gelir. Çoğu zaman hemen arkasındadır, ama zamir gibi öğeler araya girebilir: Heute hat mir der Chef geholfen.", "Heute + arbeite + ich", "Türkçede yüklem sondadır; Almancada çekimli fiil ikinci yerdedir."],
     ["Sıra eğilimi", "Özne başta olduğunda zaman bilgisi çoğunlukla yer bilgisinden önce gelir: Ich arbeite heute in Köln.", "Subjekt + Verb + Zeit + Ort", "Bu bir eğilimdir; başka sıralar vurgu için mümkündür ve hata sayılmaz."]
   ],
   tables: [["Aynı cümle, farklı başlangıç", ["1. öğe", "2. öğe (fiil)", "devamı"], [["Ich", "arbeite", "heute in Köln."], ["Heute", "arbeite", "ich in Köln."], ["In Köln", "arbeite", "ich heute."]]]],
@@ -269,7 +269,7 @@ L({ id: "A1-05", related: ["A1-06", "A1-07", "A1-26"], src: "Verbzweitstellung i
   ],
   prod: [
     ["writing", "Bir gününü 4 cümleyle yaz; her cümleye farklı bir zaman ifadesiyle başla (Am Morgen, Dann, Am Nachmittag, Am Abend).", "Am Morgen trinke ich Tee. Dann fahre ich zur Arbeit. Am Nachmittag lerne ich Deutsch. Am Abend koche ich für meine Familie.", "Sabah çay içiyorum. Sonra işe gidiyorum. Öğleden sonra Almanca öğreniyorum. Akşam ailem için yemek pişiriyorum.", ["Her cümlede fiil ikinci", "Özne fiilden sonra", "Dört farklı başlangıç"]],
-    ["speaking", "Hafta sonu planını anlat: üç cümle, her biri bir zaman ifadesiyle başlasın (Am Samstag, Am Sonntag, Danach).", "Am Samstag kaufe ich ein. Am Sonntag besuche ich meine Eltern. Danach gehen wir spazieren.", "Cumartesi alışveriş yapıyorum. Pazar ailemi ziyaret ediyorum. Sonra yürüyüşe çıkıyoruz.", ["Fiil ikinci öğe", "Özne fiilden sonra", "Anlaşılır plan"]]
+    ["speaking", "Hafta sonu planını anlat: üç cümle, her biri bir zaman ifadesiyle başlasın (Am Samstag, Am Sonntag, Danach).", "Am Samstag kaufe ich ein. Am Sonntag besuche ich meine Eltern. Danach gehen wir spazieren.", "Cumartesi alışveriş yapıyorum. Pazar anne ve babamı ziyaret ediyorum. Sonra yürüyüşe çıkıyoruz.", ["Fiil ikinci öğe", "Özne fiilden sonra", "Anlaşılır plan"]]
   ],
   rev: [["recall", "Bugün çalışıyorum. (Heute ile)", "Heute arbeite ich."], ["recognition", "Kurs pazartesi başlıyor.", "Am Montag beginnt der Kurs."], ["production", "Maalesef vaktim yok. (Leider ile)", "Leider habe ich keine Zeit."], ["contrast", "Saat yedide yemek yiyoruz. (iki sıra)", "Wir essen um sieben. / Um sieben essen wir."]]
 });

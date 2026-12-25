@@ -1151,26 +1151,26 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js?v=118"></script>
-<script src="kilavuz.js?v=118"></script>
-<script src="insa.js?v=118"></script>
-<script src="poliglot.js?v=118"></script>
-<script src="onek.js?v=118"></script>
-<script src="hikaye.js?v=118"></script>
-<script src="hikayepilot.js?v=118"></script>
-<script src="gramerkatalog.js?v=118"></script>
-<script src="tekrar.js?v=118"></script>
-<script src="besser.js?v=118"></script>
-<script src="kelimeek.js?v=118"></script>
-<script src="ileri.js?v=118"></script>
-<script src="film.js?v=118"></script>
-<script src="sorudizin.js?v=118"></script>
-<script src="sorular.js?v=118"></script>
-<script src="bugun.js?v=118"></script>
-<script src="sinav2veri.js?v=118"></script>
-<script src="sinav2.js?v=118"></script>
-<script src="denemeveri.js?v=118"></script>
-<script src="sinav3.js?v=118"></script>
+<script src="blocks.js?v=119"></script>
+<script src="kilavuz.js?v=119"></script>
+<script src="insa.js?v=119"></script>
+<script src="poliglot.js?v=119"></script>
+<script src="onek.js?v=119"></script>
+<script src="hikaye.js?v=119"></script>
+<script src="hikayepilot.js?v=119"></script>
+<script src="gramerkatalog.js?v=119"></script>
+<script src="tekrar.js?v=119"></script>
+<script src="besser.js?v=119"></script>
+<script src="kelimeek.js?v=119"></script>
+<script src="ileri.js?v=119"></script>
+<script src="film.js?v=119"></script>
+<script src="sorudizin.js?v=119"></script>
+<script src="sorular.js?v=119"></script>
+<script src="bugun.js?v=119"></script>
+<script src="sinav2veri.js?v=119"></script>
+<script src="sinav2.js?v=119"></script>
+<script src="denemeveri.js?v=119"></script>
+<script src="sinav3.js?v=119"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5318,7 +5318,7 @@ const LESSONS = [
   ex: [['Ich lerne Deutsch.', 'Almanca öğreniyorum.'], ['Du wohnst in Berlin.', 'Berlin\'de oturuyorsun.'], ['Er arbeitet im Büro.', 'O ofiste çalışıyor.'], ['Wir spielen gern Fußball.', 'Futbol oynamayı severiz.'], ['Sprechen Sie Türkisch?', 'Türkçe konuşuyor musunuz?']],
   tips: ['Türkçede de fiil kişiye göre ek alır (öğreni-yor-um, öğreni-yor-sun). Almancada da mantık aynı: kök + kişi eki.',
     'Präsens hem "şimdi yapıyorum" hem "genelde yaparım" anlamına gelir. Ayrı bir "-yor" eki yoktur.',
-    'Kökü -t veya -d ile bitenlerde araya -e- girer: du arbeitest, er findet.',
+    'Düzenli fiillerde kökü -t veya -d ile bitenlerde du, er/sie/es ve ihr biçiminde araya -e- girer: du arbeitest, er findet. Kök ünlüsü değişen bazı fiiller farklı çekilir: du hältst, er hält.',
     'Bazı fiillerde du ve er/sie/es biçiminde ünlü değişir: fahren → du fährst, sprechen → er spricht, sehen → er sieht.'],
   quiz: ['SB-01249', 'SB-01250', 'SB-01251', 'SB-01252'],
   link: /\b(ich|du|er|sie|wir|ihr)\s+\p{Ll}+(e|st|t|en)\b/iu },
@@ -5332,11 +5332,11 @@ const LESSONS = [
   tips: ['Türkçedeki "var" çoğu zaman "haben" olur: Bir arabam var = Ich habe ein Auto.',
     'Yaş "sein" ile söylenir: Ich bin 30 (Jahre alt). "Ich habe 30 Jahre" yanlıştır.',
     'Açlık, susuzluk, korku ve vakit "haben" ile söylenir: Ich habe Hunger / Durst / Angst / Zeit.',
-    'Meslek söylerken genellikle artikel kullanılmaz: Ich bin Lehrer. Sıfat gelirse artikel gelir: Sie ist eine sehr gute Ärztin.'],
+    'Meslek söylerken genellikle artikel kullanılmaz: Ich bin Lehrer. Değerlendirme bildiren bir sıfatla çoğunlukla ein/eine gelir: Sie ist eine sehr gute Ärztin. Unvan bildiren bazı sıfatlı yapılar artikelsiz kalabilir.'],
   quiz: ['SB-01253', 'SB-01254', 'SB-01255', 'SB-01256'],
   link: /\b(bin|bist|ist|sind|seid|habe|hast|hat|haben|habt)\b/u },
 { id: 'a1-artikel', level: 'A1', title: 'Artikel: der, die, das', sub: 'Belirli ve belirsiz artikel, kein',
-  rule: 'Her ismin bir cinsiyeti vardır: der (eril), die (dişil), das (nötr). Çoğulda Nominativ\'de (bu tabloda) artikel die; Dativ çoğulda den, Genitiv çoğulda der olur.',
+  rule: 'Her ismin dilbilgisel bir cinsiyeti vardır: der (eril), die (dişil), das (nötr). Belirli artikel çoğulda Nominativ ve Akkusativ\'de die (bu tabloda), Dativ\'de den, Genitiv\'de der olur.',
   info: [
     { t: 'table', cols: ['', 'cm', 'cf', 'cn', 'cp'], head: ['', 'eril', 'dişil', 'nötr', 'çoğul'], rows: [
       ['belirli', 'der Mann', 'die Frau', 'das Kind', 'die Kinder'], ['belirsiz (bir)', 'ein Mann', 'eine Frau', 'ein Kind', '— Kinder'], ['olumsuz (hiç)', 'kein Mann', 'keine Frau', 'kein Kind', 'keine Kinder']] },
@@ -5350,7 +5350,7 @@ const LESSONS = [
   quiz: ['SB-01257', 'SB-01258', 'SB-01259', 'SB-01260'],
   link: /\b(der|die|das|ein|eine|kein|keine)\s+\p{Lu}/u },
 { id: 'a1-satzbau', level: 'A1', title: 'Satzbau: Fiil 2. sırada', sub: 'Cümle düzeni ve soru cümleleri',
-  rule: 'Ana cümlede çekimli fiil her zaman 2. sıradadır. Evet/hayır sorularında fiil 1. sıraya geçer.',
+  rule: 'Nötr ana bildirme cümlesinde çekimli fiil 2. öğededir. W-sorusunda da 2. öğede, nötr evet/hayır sorusunda 1. öğededir.',
   info: [
     { t: 'slots', rows: [
       ['Düz cümle', [['Ich', 's'], ['lerne', 'v'], ['heute', 'o'], ['Deutsch.', 'o']]],
@@ -5367,7 +5367,7 @@ const LESSONS = [
   quiz: ['SB-01261', 'SB-01262', 'SB-01263', 'SB-01264'],
   link: /\?\s*$/u },
 { id: 'a1-akkusativ', level: 'A1', title: 'Akkusativ', sub: 'Belirtme hâli (-i hâli)',
-  rule: 'Fiilin etkilediği nesne Akkusativ olur. Sadece eril artikel değişir: der → den, ein → einen, kein → keinen.',
+  rule: 'Akkusativ, birçok fiilin istediği nesne hâlidir (sehen, kaufen, haben); helfen gibi bazı fiiller Dativ ister. Nominativ\'e göre yalnız eril tekil artikel değişir: der → den, ein → einen, kein → keinen.',
   info: [
     { t: 'table', cols: ['', 'cm', 'cf', 'cn', 'cp'], head: ['', 'eril', 'dişil', 'nötr', 'çoğul'], rows: [
       ['Nominativ (özne)', 'der / ein', 'die / eine', 'das / ein', 'die / —'], ['Akkusativ (nesne)', '**den / einen**', 'die / eine', 'das / ein', 'die / —']] },
@@ -5375,13 +5375,13 @@ const LESSONS = [
   ],
   ex: [['Ich kaufe einen Kaffee.', 'Bir kahve alıyorum.'], ['Siehst du den Bus?', 'Otobüsü görüyor musun?'], ['Wir haben keinen Balkon.', 'Balkonumuz yok.'], ['Ich brauche eine Tasche.', 'Bir çantaya ihtiyacım var.'], ['Er trinkt das Wasser.', 'Suyu içiyor.']],
   tips: ['Türkçedeki "-i" hâline benzer: Adamı görüyorum = Ich sehe den Mann.',
-    'İyi haber: sadece eril (der) kelimeler değişir. die, das ve çoğul aynı kalır.',
+    'İyi haber: Nominativ\'den Akkusativ\'e geçerken yalnız eril tekil artikel değişir. Dişil, nötr ve çoğul artikeller aynı kalır.',
     '"haben", "kaufen", "brauchen", "sehen", "trinken", "essen", "möchten" hep Akkusativ ister.',
     'Zamirler de değişir: ich → mich, du → dich, er → ihn, wir → uns.'],
   quiz: ['SB-01265', 'SB-01266', 'SB-01267', 'SB-01268'],
   link: /\b(den|einen|keinen|meinen|deinen|ihn|mich|dich)\b/u },
 { id: 'a1-modal', level: 'A1', title: 'Modalverben', sub: 'können, müssen, wollen, möchten…',
-  rule: 'Modal fiil 2. sırada çekilir, asıl fiil cümlenin SONUNA mastar olarak gider.',
+  rule: 'Nötr ana bildirme cümlesinde modal fiil 2. öğede çekilir, asıl fiil mastar olarak sona (sağ parantez) gider. Evet/hayır sorusunda modal fiil başa gelir; yan cümlede sıra farklıdır.',
   info: [
     { t: 'slots', rows: [['Örnek', [['Ich', 's'], ['kann', 'v'], ['heute nicht', 'o'], ['kommen.', 'v2']]], ['Soru', [['Musst', 'v'], ['du', 's'], ['morgen', 'o'], ['arbeiten?', 'v2']]]] },
     { t: 'table', head: ['', 'können', 'müssen', 'wollen', 'möchte (mögen)'], rows: [['ich', 'kann', 'muss', 'will', 'möchte'], ['du', 'kannst', 'musst', 'willst', 'möchtest'], ['er / sie', 'kann', 'muss', 'will', 'möchte'], ['wir / sie / Sie', 'können', 'müssen', 'wollen', 'möchten']] },
@@ -5389,13 +5389,13 @@ const LESSONS = [
   ],
   ex: [['Ich kann gut schwimmen.', 'İyi yüzebilirim.'], ['Du musst mehr schlafen.', 'Daha çok uyumalısın.'], ['Wir wollen nach Spanien fahren.', 'İspanya\'ya gitmek istiyoruz.'], ['Hier darf man nicht parken.', 'Buraya park edilmez.'], ['Ich möchte einen Tee.', 'Bir çay istiyorum.']],
   tips: ['Asıl fiilin sona gitmesi Türkçeye benzer: "Bugün gel-emem" → Ich kann heute nicht kommen.',
-    'ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann (er kannt değil!).',
+    'ich ve er/sie/es biçimi aynıdır: ich kann, er kann (er kannt değil!). Kibar istek biçimi de öyle: ich möchte, er möchte.',
     '"möchte" kibar istek içindir, alışverişte ve restoranda en çok bu kullanılır. Aslında mögen fiilinin Konjunktiv II biçimidir; geçmiş için wollen kullanılır: Ich wollte ins Kino gehen (möchtete diye bir biçim yoktur).',
     '"müssen nicht" = gerek yok (yasak değil!). Yasak için "nicht dürfen" kullanılır.'],
   quiz: ['SB-00061', 'SB-01269', 'SB-01270', 'SB-01271'],
   link: /\b(kann|kannst|können|muss|musst|müssen|will|willst|wollen|möchte|möchtest|möchten|darf|darfst|dürfen|soll|sollst|sollen)\b/u },
 { id: 'a1-trennbar', level: 'A1', title: 'Trennbare Verben', sub: 'Ayrılabilen fiiller',
-  rule: 'Bazı fiillerin ön eki cümlede ayrılır ve en SONA gider: aufstehen → Ich stehe um 7 Uhr auf.',
+  rule: 'Bazı fiillerin ön eki ana cümlede ve evet/hayır sorusunda ayrılır ve sona (sağ parantez) gider: aufstehen → Ich stehe um 7 Uhr auf. Mastarda ve weil gibi yan cümlelerde fiil bitişik kalır.',
   info: [
     { t: 'slots', rows: [['aufstehen', [['Ich', 's'], ['stehe', 'v'], ['um 7 Uhr', 'o'], ['auf.', 'v2']]], ['einkaufen', [['Wir', 's'], ['kaufen', 'v'], ['am Samstag', 'o'], ['ein.', 'v2']]], ['anrufen', [['Rufst', 'v'], ['du', 's'], ['mich', 'o'], ['an?', 'v2']]]] },
     { t: 'pairs', rows: [['an-, auf-, aus-, ein-, mit-, zu-, ab-, vor-, fern-, zurück-', 'Ayrılan ön ekler (vurgulu)'], ['be-, ver-, er-, ent-, ge-', 'Ayrılmayan ön ekler: bezahlen → ich bezahle']] }
@@ -5408,7 +5408,7 @@ const LESSONS = [
   quiz: ['SB-01272', 'SB-01273', 'SB-01274', 'SB-01275'],
   link: /\b(auf|an|aus|ein|mit|zu|fern|vor|ab|zurück)[.!?]\s*$/u },
 { id: 'a1-negation', level: 'A1', title: 'Verneinung: nicht oder kein?', sub: 'Olumsuzluk',
-  rule: 'İsim "ein"li veya artikelsizse "kein" kullanılır. Diğer her şey (fiil, sıfat, "der/die/das"lı isim) "nicht" ile olumsuz yapılır.',
+  rule: 'İsim "ein"li veya artikelsizse genellikle "kein" kullanılır. Diğer her şey (fiil, sıfat, "der/die/das"lı isim) "nicht" ile olumsuz yapılır. Özel vurgu karşıtlığında başka yapılar da olabilir.',
   info: [
     { t: 'flow', rows: [['Olumsuz yapacağın şey ein/eine ile ya da artikelsiz bir isim mi?', ''], ['Evet → kein / keine / keinen', 'Ich habe ein Auto → Ich habe kein Auto.'], ['Hayır → nicht', 'Ich komme → Ich komme nicht. / Das ist teuer → Das ist nicht teuer.']] },
     { t: 'slots', rows: [['nicht', [['Ich', 's'], ['arbeite', 'v'], ['heute', 'o'], ['nicht.', 'n']]], ['kein', [['Ich', 's'], ['habe', 'v'], ['keine', 'n'], ['Zeit.', 'o']]]] }
@@ -5416,7 +5416,7 @@ const LESSONS = [
   ex: [['Ich spreche nicht gut Deutsch.', 'Almancam iyi değil.'], ['Das ist nicht mein Handy.', 'Bu benim telefonum değil.'], ['Ich habe keinen Hunger.', 'Aç değilim.'], ['Wir haben keine Kinder.', 'Çocuğumuz yok.'], ['Er kommt heute nicht.', 'Bugün gelmiyor.']],
   tips: ['Türkçedeki "yok" çoğu zaman "kein" olur: Vaktim yok = Ich habe keine Zeit.',
     '"-me/-ma" ve "değil" çoğu zaman "nicht" olur: Gelmiyorum = Ich komme nicht. Pahalı değil = Nicht teuer.',
-    '"nicht" genelde olumsuz yapılan kelimenin hemen önüne, fiili olumsuz yapıyorsa cümlenin sonuna gider.',
+    '"nicht" genelde olumsuz yapılan kelimenin hemen önüne gelir. Bütün cümleyi olumsuz yapıyorsa sona, fiilin ikinci parçası varsa onun önüne gider: Ich komme nicht. / Ich kann nicht kommen.',
     '"kein" ein gibi çekilir: keinen Hunger (der), keine Zeit (die), kein Auto (das).'],
   quiz: ['SB-01276', 'SB-01277', 'SB-01278', 'SB-01279'],
   link: /\b(nicht|kein|keine|keinen)\b/u },
@@ -5672,7 +5672,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v118';
+const APP_VER = 'v119';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);

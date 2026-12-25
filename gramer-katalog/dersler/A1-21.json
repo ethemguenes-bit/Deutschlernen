@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "prerequisiteIds": [
     "A1-19",
     "A1-20"
@@ -33,7 +33,7 @@
   "rules": [
     {
       "titleTr": "Parantez",
-      "explanationTr": "Çekimli fiil ikinci öğede (sol parantez), fiilin ikinci parçası cümle sonunda (sağ parantez) durur.",
+      "explanationTr": "Nötr bildirme cümlesinde çekimli fiil ikinci öğede (sol parantez), fiilin ikinci parçası sağ parantezde durur. Temel A1 cümlelerinde sağ parantez sondadır; ileri yapılarda arkasına bir öğe gelebilir (Nachfeld).",
       "formula": "… + finites Verb + Mittelfeld + Verbteil",
       "noteTr": "Sağ parantez: modalda mastar (kommen), ayrılabilen fiilde ön ek (an), Perfekt'te Partizip (gearbeitet)."
     },
@@ -120,7 +120,7 @@
     },
     {
       "de": "Ich möchte am Wochenende meine Eltern besuchen.",
-      "tr": "Hafta sonu ailemi ziyaret etmek istiyorum.",
+      "tr": "Hafta sonu anne ve babamı ziyaret etmek istiyorum.",
       "analysisTr": "Uzun orta alan."
     },
     {
@@ -178,7 +178,7 @@
     {
       "wrong": "Ich kann kommen morgen.",
       "correct": "Ich kann morgen kommen.",
-      "explanationTr": "Mastar sağ parantezde, en sonda."
+      "explanationTr": "Nötr temel sırada morgen mastardan önce gelir; mastar sağ parantezde."
     },
     {
       "wrong": "Er hat gearbeitet gestern lange.",
@@ -377,7 +377,9 @@
       "acceptedAnswers": [
         "Darf ich hier mein Fahrrad abstellen?",
         "Kann ich hier mein Fahrrad abstellen?",
-        "Darf ich mein Fahrrad hier abstellen?"
+        "Darf ich mein Fahrrad hier abstellen?",
+        "Kann ich mein Fahrrad hier abstellen?",
+        "Könnte ich mein Fahrrad hier abstellen?"
       ],
       "explanationTr": "Darf … abstellen."
     },

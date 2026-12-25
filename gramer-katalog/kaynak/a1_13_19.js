@@ -1,5 +1,5 @@
 // A1-13 … A1-19
-L({ id: "A1-13", related: ["A1-01", "A1-12", "A1-23"], src: "Personalpronomen: Akkusativ",
+L({ id: "A1-13", cv: 2, related: ["A1-01", "A1-12", "A1-23"], src: "Personalpronomen: Akkusativ",
   sub: ["mich, dich, ihn, sie, es, uns, euch, sie/Sie", "ihn ↔ den", "Akkusativ fiilleri ve edatları", "zamir konumu"],
   goals: ["Akkusativ zamirlerini tanır ve kullanır.", "Eril isim yerine ihn kullanır (den Mann → ihn).", "Akkusativ isteyen fiil ve edatlardan sonra zamiri doğru seçer (für dich, ohne mich)."],
   rules: [
@@ -30,7 +30,7 @@ L({ id: "A1-13", related: ["A1-01", "A1-12", "A1-23"], src: "Personalpronomen: A
     ["Der Tisch ist schön. Ich kaufe es.", "Der Tisch ist schön. Ich kaufe ihn.", "der Tisch → ihn."],
     ["Wir besuchen ihr.", "Wir besuchen euch.", "ihr'in Akkusativ'i euch."]
   ],
-  mem: [["rule", "den ↔ ihn: ikisi de -n ile biter. Eril nesne her zaman bir -n taşır."], ["sound", "mich – dich: 'mih–dih' kafiyesi; uns – euch: 'biz–siz'."]],
+  mem: [["rule", "den ↔ ihn: eril tekil Akkusativ artikeli den ve zamiri ihn ikisi de -n ile biter. (Bu yalnız bu biçimler için bir ipucudur; özel isim -n almaz: Ich sehe Peter.)"], ["sound", "mich – dich: 'mih–dih' kafiyesi; uns – euch: 'biz–siz'."]],
   q: [
     gap("Ich sehe ___. (er)", "Akkusativ", ["ihn"], "er → ihn.", { er: "Nesne Akkusativ'de: ihn." }),
     gap("Das Geschenk ist für ___. (du)", "für + Akk.", ["dich"], "für + dich.", { du: "für Akkusativ ister: dich.", dir: "dir Dativ'dir; für + dich." }),
@@ -44,7 +44,7 @@ L({ id: "A1-13", related: ["A1-01", "A1-12", "A1-23"], src: "Personalpronomen: A
     fix("Ich sehe er jeden Tag.", ["Ich sehe ihn jeden Tag."], "Nesne: ihn."),
     tr("İsmi zamirle değiştir.", "Ich kenne den Lehrer.", ["Ich kenne ihn."], "den Lehrer → ihn."),
     tr("İsmi zamirle değiştir.", "Ich lese das Buch.", ["Ich lese es."], "das Buch → es."),
-    tl("Size bir şey sorabilir miyim?", ["Kann ich Sie etwas fragen?", "Darf ich Sie etwas fragen?"], "fragen + Akk.: Sie.")
+    tl("Size bir şey sorabilir miyim?", ["Kann ich Sie etwas fragen?", "Darf ich Sie etwas fragen?", "Könnte ich Sie etwas fragen?", "Kann ich euch etwas fragen?", "Darf ich euch etwas fragen?"], "fragen + Akk.: Sie.")
   ],
   prod: [
     ["writing", "Bir arkadaşına mesaj yaz: onu davet et, birini getirmesini iste, onu bekleyeceğini söyle (dich, ihn/sie, euch).", "Hallo Tom, ich lade dich am Samstag zum Essen ein. Bring bitte auch Anna mit, ich kenne sie noch nicht. Ich warte um sieben auf euch.", "Merhaba Tom, seni cumartesi yemeğe davet ediyorum. Lütfen Anna'yı da getir, onu henüz tanımıyorum. Saat yedide sizi bekliyorum.", ["dich / sie / euch doğru", "Akkusativ edatları", "Mesaj düzeni"]],
@@ -53,12 +53,12 @@ L({ id: "A1-13", related: ["A1-01", "A1-12", "A1-23"], src: "Personalpronomen: A
   rev: [["recall", "Onu görüyorum. (erkek)", "Ich sehe ihn."], ["recognition", "Hediye senin için.", "Das Geschenk ist für dich."], ["production", "Pazar sizi ziyaret ediyoruz.", "Wir besuchen euch am Sonntag."], ["contrast", "O beni görüyor. / Ben onu görüyorum.", "Er sieht mich. / Ich sehe ihn."]]
 });
 
-L({ id: "A1-14", related: ["A1-12", "A1-15"], src: "Possessivartikel",
+L({ id: "A1-14", cv: 2, related: ["A1-12", "A1-15"], src: "Possessivartikel",
   sub: ["mein, dein, sein, ihr, unser, euer, ihr/Ihr", "Nominativ ekleri", "Akkusativ: meinen", "sein / ihr ayrımı"],
   goals: ["İyelik artikelini sahibine göre seçer (sein / ihr).", "Eki ismin cinsiyetine ve hâline göre ekler (meine Mutter, meinen Bruder).", "euer'in ekli biçimini (eure) ve resmî Ihr'i doğru yazar."],
   rules: [
     ["Kök: sahip", "Kök sahibi gösterir: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie → ihr, Sie → Ihr.", "er → sein · sie → ihr", "Türkçede 'onun' tek; Almancada sahip erkekse sein, kadınsa ihr."],
-    ["Ek: isim", "Ek, sahip olunan isme göre ein/eine gibi değişir: mein Vater, meine Mutter, mein Kind, meine Kinder. Akkusativ'de yalnız eril: meinen Vater.", "mein- + ein-Ekleri", "euer ek alınca -e- düşer: eure Kinder, euren Sohn."],
+    ["Ek: isim", "Ek, sahip olunan isme göre ein/eine gibi değişir: mein Vater, meine Mutter, mein Kind, meine Kinder. Akkusativ'de yalnız eril: meinen Vater.", "mein- + ein-Ekleri", "euer ek alınca içteki e genellikle düşer: eure Kinder, euren Sohn. euere gibi biçimler de doğrudur."],
     ["Resmî Ihr", "Resmî hitapta Ihr büyük harfle yazılır: Ist das Ihr Koffer?", "Ihr · Ihre · Ihren", null]
   ],
   tables: [["Ekler (mein)", ["", "Eril", "Dişil", "Nötr", "Çoğul"], [["Nominativ", "mein", "meine", "mein", "meine"], ["Akkusativ", "meinen", "meine", "mein", "meine"]], "Bütün iyelik artikelleri aynı ekleri alır: dein-, sein-, ihr-, unser-, eur-, Ihr-."], ["Sahip → kök", ["Sahip", "Kök", "Örnek"], [["ich", "mein", "mein Bruder"], ["du", "dein", "deine Schwester"], ["er / es", "sein", "sein Auto"], ["sie (o)", "ihr", "ihr Mann"], ["wir", "unser", "unsere Wohnung"], ["ihr", "euer", "eure Kinder"], ["sie (onlar)", "ihr", "ihr Haus"], ["Sie", "Ihr", "Ihr Name"]]]],
@@ -81,7 +81,7 @@ L({ id: "A1-14", related: ["A1-12", "A1-15"], src: "Possessivartikel",
   err: [
     ["Ali und ihre Frau", "Ali und seine Frau", "Sahip Ali (erkek): sein."],
     ["Ich suche mein Schlüssel.", "Ich suche meinen Schlüssel.", "Eril Akkusativ: meinen."],
-    ["euere Kinder", "eure Kinder", "euer ek alınca -e- düşer."],
+    ["euer Kinder", "eure Kinder", "Çoğulda iyelik belirleyicisi -e eki alır: eure Kinder (euere Kinder de doğrudur)."],
     ["Wie ist ihr Name? (resmî)", "Wie ist Ihr Name?", "Resmî hitap: Ihr büyük harf."]
   ],
   mem: [["rule", "Önce sahibi sor (kimin? → sein/ihr), sonra ismin artikeline bak (der/die/das → ek)."], ["image", "mein = ein'in önüne m konmuş hali: ein → mein, eine → meine, einen → meinen."]],
@@ -90,9 +90,9 @@ L({ id: "A1-14", related: ["A1-12", "A1-15"], src: "Possessivartikel",
     gap("Ich suche ___ Schlüssel. (ich)", "eril, Akk.", ["meinen"], "Akkusativ eril: meinen.", { mein: "Schlüssel eril nesne: meinen." }),
     gap("Ali besucht ___ Mutter.", "sahip: Ali", ["seine"], "Sahip erkek: sein; Mutter dişil: -e.", { ihre: "Sahip Ali (erkek): seine." }),
     gap("Maria und ___ Mann kommen.", "sahip: Maria", ["ihr"], "Sahip kadın: ihr; Mann eril Nom.: ek yok.", { sein: "Sahip Maria (kadın): ihr." }),
-    gap("Sind das ___ Kinder? (ihr)", "euer + çoğul", ["eure"], "euer → eure.", { euere: "euer ek alınca -e- düşer: eure." }),
+    gap("Sind das ___ Kinder? (ihr)", "euer + çoğul", ["eure", "euere"], "euer → eure; euere de doğrudur.", { euer: "Çoğulda -e eki gerekir: eure." }),
     mc("Resmî: 'Adınız nedir?'", ["Wie ist Ihr Name?", "Wie ist ihr Name?", "Wie ist dein Name?"], 0, "Resmî Ihr.", { 1: "Küçük harfle ihr 'onun / onların' demektir.", 2: "dein samimidir." }),
-    mc("'Unser ___ ist klein.' (die Wohnung)", ["Unsere Wohnung", "Unser Wohnung", "Unseren Wohnung"], 0, "Dişil: unsere."),
+    mc("___ ist klein. (die Wohnung, wir) Doğru iyelik ve ismi seç.", ["Unsere Wohnung", "Unser Wohnung", "Unseren Wohnung"], 0, "Dişil: unsere."),
     ord("Sıraya koy: Telefonun nerede?", ["wo", "ist", "dein", "Handy"], ["Wo ist dein Handy?"], "dein + nötr."),
     fix("Ali und ihre Frau kommen heute.", ["Ali und seine Frau kommen heute."], "Sahip erkek: seine."),
     fix("Ich rufe mein Vater an.", ["Ich rufe meinen Vater an."], "Akkusativ eril: meinen."),
@@ -107,7 +107,7 @@ L({ id: "A1-14", related: ["A1-12", "A1-15"], src: "Possessivartikel",
   rev: [["recall", "Anahtarımı arıyorum.", "Ich suche meinen Schlüssel."], ["recognition", "Maria ve kocası geliyor.", "Maria und ihr Mann kommen."], ["production", "Bunlar sizin çocuklarınız mı? (ihr)", "Sind das eure Kinder?"], ["contrast", "Annesini ziyaret ediyor (erkek / kadın).", "Er besucht seine Mutter. / Sie besucht ihre Mutter."]]
 });
 
-L({ id: "A1-15", cv: 2, related: ["A1-09", "A1-16"], src: "Negation: kein",
+L({ id: "A1-15", cv: 3, related: ["A1-09", "A1-16"], src: "Negation: kein",
   sub: ["kein = nicht + ein", "kein-ekleri", "artikelsiz isimler", "keinen / keine / kein"],
   goals: ["Belirsiz ya da artikelsiz bir ismi kein ile olumsuz yapar.", "kein'i Nominativ ve Akkusativ'de doğru ekle kullanır.", "kein ile nicht'in hangi durumda kullanıldığını ayırt eder."],
   rules: [
@@ -135,7 +135,7 @@ L({ id: "A1-15", cv: 2, related: ["A1-09", "A1-16"], src: "Negation: kein",
   err: [
     ["Ich habe nicht Zeit.", "Ich habe keine Zeit.", "Artikelsiz isim: kein."],
     ["Er hat kein Bruder.", "Er hat keinen Bruder.", "Eril Akkusativ: keinen."],
-    ["Ich habe nicht ein Auto.", "Ich habe kein Auto.", "nicht + ein yerine kein."],
+    ["Ich habe nicht ein Auto.", "Ich habe kein Auto.", "Nötr olumsuzlukta nicht ein yerine kein kullanılır. (Sayıya vurgu yapılırken nicht ein mümkündür: Ich habe nicht ein Auto, sondern zwei.)"],
     ["Das ist nicht Problem.", "Das ist kein Problem.", "İsim olumsuz: kein."]
   ],
   mem: [["rule", "kein = k + ein: ein ne ek alıyorsa kein de aynısını alır."], ["image", "Türkçedeki 'yok' kelimesini duyunca ismin önüne kein koy: Param yok → kein Geld."]],
@@ -161,13 +161,13 @@ L({ id: "A1-15", cv: 2, related: ["A1-09", "A1-16"], src: "Negation: kein",
   rev: [["recall", "Arabam yok.", "Ich habe kein Auto."], ["recognition", "Erkek kardeşi yok.", "Er hat keinen Bruder."], ["production", "Vaktimiz yok.", "Wir haben keine Zeit."], ["contrast", "Arabam yok. / Araba yeni değil.", "Ich habe kein Auto. / Das Auto ist nicht neu."]]
 });
 
-L({ id: "A1-16", cv: 2, related: ["A1-15", "A1-21"], src: "Negation: nicht",
+L({ id: "A1-16", cv: 3, related: ["A1-15", "A1-21"], src: "Negation: nicht",
   sub: ["cümle olumsuzluğu", "nicht'in konumu", "sıfat / zarf / edat öbeği önünde", "öğe olumsuzluğu (sondern)"],
   goals: ["Fiil, sıfat ve belirli isimli cümleleri nicht ile olumsuz yapar.", "nicht'i temel konumlara yerleştirir: sonda, sıfat ve edat öbeğinin önünde, sağ parantezin önünde.", "Bir öğeyi nicht … sondern ile düzeltir."],
   rules: [
     ["Ne zaman nicht?", "Fiil, sıfat, zarf, belirli artikelli ya da iyelikli isim ve özel adlar nicht ile olumsuz yapılır.", "Ich komme nicht. · Das ist nicht mein Auto.", "ein/eine'li ya da artikelsiz isim: kein."],
     ["Konum", "Bütün cümle olumsuzsa nicht çoğu zaman sona yakın durur: Nesne ve zaman ifadelerinden sonra; sıfat, edat öbeği ve sağ parantezdeki mastar/ön ekten önce.", "Ich komme heute nicht. · Er wohnt nicht in Köln. · Ich kann nicht kommen.", "Konum vurguya göre değişebilir; bu temel konumlar en güvenlisidir."],
-    ["Öğe olumsuzluğu", "Yalnız bir öğe olumsuzsa nicht o öğenin önüne gelir; doğrusu sondern ile verilir.", "Nicht ich, sondern mein Bruder fährt.", null]
+    ["Öğe olumsuzluğu", "Yalnız bir öğe olumsuzsa nicht çoğu zaman o öğenin önüne gelir. Doğru bilgi ekleniyorsa sondern ile verilir; ama sondern zorunlu değildir: Nicht alle kommen.", "Nicht ich, sondern mein Bruder fährt.", null]
   ],
   tables: [["nicht'in konumu", ["Durum", "Örnek"], [["Fiil (sonda)", "Ich arbeite heute nicht."], ["Sıfat", "Das Zimmer ist nicht groß."], ["Edat öbeği", "Er wohnt nicht in Köln."], ["Mastar / ön ek", "Ich kann nicht kommen. · Ich rufe ihn nicht an."], ["Belirli nesneden sonra", "Ich kenne den Mann nicht."]]]],
   ex: [
@@ -184,7 +184,7 @@ L({ id: "A1-16", cv: 2, related: ["A1-15", "A1-21"], src: "Negation: nicht",
   ],
   cmp: [
     ["nicht / kein", [["Das ist nicht mein Handy.", "Bu benim telefonum değil."], ["Das ist kein Handy.", "Bu telefon değil."]], "İyelikli isim: nicht; belirsiz isim: kein."],
-    ["Cümle / öğe olumsuzluğu", [["Ich fahre morgen nicht nach Berlin.", "Yarın Berlin'e gitmiyorum."], ["Ich fahre nicht morgen, sondern übermorgen.", "Yarın değil, öbür gün gidiyorum."]], "Öğe olumsuzluğunda nicht o öğenin önünde ve sondern gelir."]
+    ["Cümle / öğe olumsuzluğu", [["Ich fahre morgen nicht nach Berlin.", "Yarın Berlin'e gitmiyorum."], ["Ich fahre nicht morgen, sondern übermorgen.", "Yarın değil, öbür gün gidiyorum."]], "Öğe olumsuzluğunda nicht olumsuzlanan öğenin önünde durur. İkinci cümlede doğru bilgi sondern ile veriliyor; her öğe olumsuzluğunda sondern gerekmez."]
   ],
   err: [
     ["Ich nicht komme heute.", "Ich komme heute nicht.", "Fiil ikinci öğe; nicht sona yakın."],
@@ -215,7 +215,7 @@ L({ id: "A1-16", cv: 2, related: ["A1-15", "A1-21"], src: "Negation: nicht",
   rev: [["recall", "Bugün gelmiyorum.", "Ich komme heute nicht."], ["recognition", "Köln'de oturmuyor.", "Er wohnt nicht in Köln."], ["production", "Bugün gelemem.", "Ich kann heute nicht kommen."], ["contrast", "Bu benim telefonum değil. / Bu telefon değil.", "Das ist nicht mein Handy. / Das ist kein Handy."]]
 });
 
-L({ id: "A1-17", cv: 2, related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitangaben",
+L({ id: "A1-17", cv: 3, related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitangaben",
   sub: ["sayılar: birler önce (einundzwanzig)", "resmî ve gündelik saat", "wie viel / wie viele", "ölçü ve miktar (ein Kilo Äpfel)"],
   goals: ["0–1000 arası sayıları söyler ve yazar; birleri onlardan önce söyler.", "Saati resmî ve gündelik biçimde söyler (halb acht = 7.30).", "Miktarı ölçü adlarıyla verir (ein Kilo Tomaten, zwei Flaschen Wasser)."],
   rules: [
@@ -244,7 +244,7 @@ L({ id: "A1-17", cv: 2, related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitang
     ["zwanzigeins", "einundzwanzig", "Birler önce, und ile."],
     ["Es ist halb sieben. (7.30 için)", "Es ist halb acht.", "halb + bir sonraki saat."],
     ["ein Kilo von Tomaten", "ein Kilo Tomaten", "Ölçüden sonra von gerekmez."],
-    ["zwei Kilos Äpfel", "zwei Kilo Äpfel", "Kilo çoğulda değişmez."]
+    ["zwei Kilos Äpfel", "zwei Kilo Äpfel", "Ölçü bildirirken Kilo çoğulda değişmez: zwei Kilo Äpfel. (Kilos biçimi ölçü dışındaki bağlamlarda duyulur: Die Kilos purzeln.)"]
   ],
   mem: [["rule", "Sayıyı söylerken Türkçenin tersini düşün: 'bir ve yirmi' = einundzwanzig."], ["image", "halb acht: sekize giden yolun yarısı."]],
   q: [
@@ -259,7 +259,7 @@ L({ id: "A1-17", cv: 2, related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitang
     fix("Ich bin zwanzigeins Jahre alt.", ["Ich bin einundzwanzig Jahre alt."], "einundzwanzig."),
     fix("Ich kaufe ein Kilo von Tomaten.", ["Ich kaufe ein Kilo Tomaten."], "von gerekmez."),
     tr("Gündelik söyleyişle yaz.", "Es ist sieben Uhr fünfundvierzig.", ["Es ist Viertel vor acht."], "7.45 = Viertel vor acht."),
-    tl("Bu otuz beş avro.", ["Das kostet fünfunddreißig Euro.", "Das kostet 35 Euro."], "fünfunddreißig."),
+    tl("Bu otuz beş avro.", ["Das kostet fünfunddreißig Euro.", "Das kostet 35 Euro.", "Das sind fünfunddreißig Euro.", "Das sind 35 Euro.", "Das macht fünfunddreißig Euro.", "Das macht 35 Euro."], "fünfunddreißig."),
     tl("Randevu ona çeyrek kala.", ["Der Termin ist um Viertel vor zehn."], "Viertel vor zehn = 9.45.")
   ],
   prod: [
@@ -269,11 +269,11 @@ L({ id: "A1-17", cv: 2, related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitang
   rev: [["recall", "Saat yedi buçuk.", "Es ist halb acht."], ["recognition", "Bir kilo domates alıyorum.", "Ich kaufe ein Kilo Tomaten."], ["production", "Bu otuz beş avro.", "Das kostet fünfunddreißig Euro."], ["contrast", "7.30 / 8.30", "halb acht / halb neun"]]
 });
 
-L({ id: "A1-18", cv: 2, related: ["A1-02", "A2-15"], src: "Adjektiv: prädikativer und adverbialer Gebrauch",
+L({ id: "A1-18", cv: 3, related: ["A1-02", "A2-15"], src: "Adjektiv: prädikativer und adverbialer Gebrauch",
   sub: ["sein + sıfat", "fiil + sıfat (zarf görevi)", "ek almayan sıfat", "sehr / zu / nicht"],
   goals: ["sein ve werden'den sonra sıfatı eksiz kullanır (Das Zimmer ist klein).", "Sıfatı eksiz olarak fiili nitelemek için kullanır (Er fährt schnell).", "sehr, zu ve nicht ile sıfatın derecesini ayarlar."],
   rules: [
-    ["Yüklem görevi", "sein, werden ve bleiben ile sıfat ek almaz.", "Subjekt + sein + Adjektiv", "Ek yalnız ismin önündeyken gelir (B1): ein kleines Zimmer."],
+    ["Yüklem görevi", "sein, werden ve bleiben ile sıfat ek almaz.", "Subjekt + sein + Adjektiv", "İsmin önündeki sıfat çekimlenir: ein kleines Zimmer. Ayrıntılar A2-15 ve A2-16 sıfat çekimi derslerinde."],
     ["Zarf görevi", "Aynı sıfat, fiilin nasıl yapıldığını eksiz olarak anlatır.", "Er fährt schnell. · Sie spricht gut Deutsch.", "Türkçedeki '-ca / -ce' gibi ayrı bir ek yok: schnell hem 'hızlı' hem 'hızlıca'."],
     ["Derece", "sehr (çok), ziemlich (oldukça), zu (fazla, olumsuz anlam), nicht (değil).", "Das ist zu teuer.", "zu 'gereğinden fazla'dır: Die Jacke ist zu groß = bana olmuyor."]
   ],
@@ -323,15 +323,15 @@ L({ id: "A1-18", cv: 2, related: ["A1-02", "A2-15"], src: "Adjektiv: prädikativ
   rev: [["recall", "Oda küçük.", "Das Zimmer ist klein."], ["recognition", "İyi Almanca konuşuyor.", "Sie spricht gut Deutsch."], ["production", "Bu fazla pahalı.", "Das ist zu teuer."], ["contrast", "Ceket çok büyük. / Ceket fazla büyük.", "Die Jacke ist sehr groß. / Die Jacke ist zu groß."]]
 });
 
-L({ id: "A1-19", related: ["A1-21", "A2-04"], src: "Modalverben",
+L({ id: "A1-19", cv: 2, related: ["A1-21", "A2-04"], src: "Modalverben",
   sub: ["können, müssen, dürfen, wollen, sollen, mögen", "möchten (istek)", "ich/er biçimi eksiz", "mastar sonda"],
   goals: ["Modal fiilleri Präsens'te çekimler; ich ve er biçiminin eksiz olduğunu bilir (ich kann, er muss).", "Modal fiil + sonda mastar yapısını kurar.", "Altı modalın temel anlamlarını ve kibar istek için möchte'yi kullanır."],
   rules: [
-    ["Anlamlar", "können: -ebilmek (yetenek, olanak). müssen: zorunda olmak. dürfen: izinli olmak. wollen: istemek (kararlı). sollen: (biri istiyor) -meli. mögen: sevmek. möchten: istemek (kibar).", "können · müssen · dürfen · wollen · sollen · mögen · möchten", "nicht müssen 'gerekmiyor' demektir: Du musst nicht kommen = gelmek zorunda değilsin. Yasak için nicht dürfen."],
-    ["Çekim", "Tekilde kök ünlüsü çoğu zaman değişir ve ich / er biçimleri ek almaz: ich kann, er kann; ich muss, er muss; ich will, er will.", "ich kann · du kannst · er kann · wir können", "möchten: ich möchte, du möchtest, er möchte."],
+    ["Anlamlar", "können: -ebilmek (yetenek, olanak). müssen: zorunda olmak. dürfen: izinli olmak. wollen: istemek (kararlı). sollen: başkasının beklentisi, -meli. mögen: sevmek, hoşlanmak. möchte-: kibar istek bildiren çekimli biçimler (ich möchte, du möchtest); tarihsel olarak mögen fiilinin Konjunktiv II biçiminden gelir.", "können · müssen · dürfen · wollen · sollen · mögen · möchte-", "nicht müssen 'gerekmiyor' demektir: Du musst nicht kommen = gelmek zorunda değilsin. Yasak için nicht dürfen."],
+    ["Çekim", "Tekilde kök ünlüsü çoğu zaman değişir ve ich / er biçimleri ek almaz: ich kann, er kann; ich muss, er muss; ich will, er will.", "ich kann · du kannst · er kann · wir können", "möchte- (kibar istek): ich möchte, du möchtest, er möchte."],
     ["Cümle", "Çekimli modal ikinci öğede, mastar cümle sonunda.", "Ich kann heute nicht kommen.", "Bu yapıya fiil parantezi denir (A1-21)."]
   ],
-  tables: [["Çekim", ["", "können", "müssen", "dürfen", "wollen", "möchten"], [["ich", "kann", "muss", "darf", "will", "möchte"], ["du", "kannst", "musst", "darfst", "willst", "möchtest"], ["er / sie / es", "kann", "muss", "darf", "will", "möchte"], ["wir", "können", "müssen", "dürfen", "wollen", "möchten"], ["ihr", "könnt", "müsst", "dürft", "wollt", "möchtet"], ["sie / Sie", "können", "müssen", "dürfen", "wollen", "möchten"]]]],
+  tables: [["Çekim", ["", "können", "müssen", "dürfen", "wollen", "möchte-"], [["ich", "kann", "muss", "darf", "will", "möchte"], ["du", "kannst", "musst", "darfst", "willst", "möchtest"], ["er / sie / es", "kann", "muss", "darf", "will", "möchte"], ["wir", "können", "müssen", "dürfen", "wollen", "möchten"], ["ihr", "könnt", "müsst", "dürft", "wollt", "möchtet"], ["sie / Sie", "können", "müssen", "dürfen", "wollen", "möchten"]]]],
   ex: [
     ["Ich muss arbeiten.", "Çalışmak zorundayım.", "müssen + mastar sonda."],
     ["Kannst du schwimmen?", "Yüzebiliyor musun?", "können: yetenek."],
@@ -345,12 +345,12 @@ L({ id: "A1-19", related: ["A1-21", "A2-04"], src: "Modalverben",
     ["Wir können morgen zusammen essen.", "Yarın birlikte yemek yiyebiliriz.", "können: olanak."]
   ],
   cmp: [
-    ["nicht müssen / nicht dürfen", [["Du musst nicht kommen.", "Gelmek zorunda değilsin."], ["Du darfst nicht kommen.", "Gelmen yasak."]], "Türkçe 'gelmemelisin' ikisine de benzer ama anlam çok farklı."],
+    ["nicht müssen / nicht dürfen", [["Du musst nicht kommen.", "Gelmek zorunda değilsin."], ["Du darfst nicht kommen.", "Gelmen yasak."]], "nicht müssen zorunluluk olmadığını, nicht dürfen izin olmadığını (yasak) bildirir: gelmek zorunda değilsin / gelmene izin yok. İkisini de 'gelmemelisin' diye çevirme."],
     ["will / möchte", [["Ich will ein Eis!", "Dondurma istiyorum! (kararlı)"], ["Ich möchte ein Eis, bitte.", "Bir dondurma rica ediyorum."]], "Dükkânda ve resmî yerde möchte daha kibar."],
     ["können / dürfen", [["Kann ich hier parken?", "Burada park edebilir miyim? (mümkün mü?)"], ["Darf ich hier parken?", "Burada park etmeme izin var mı?"]], "Gündelik dilde ikisi de izin sorar; dürfen daha resmî ve açıkça izinle ilgili."]
   ],
   err: [
-    ["Ich kann kommen morgen.", "Ich kann morgen kommen.", "Mastar sonda."],
+    ["Ich kann kommen morgen.", "Ich kann morgen kommen.", "Nötr temel sırada zaman öğesi mastardan önce gelir; mastar sağ parantezde."],
     ["Er kannt gut kochen.", "Er kann gut kochen.", "er biçimi eksiz: kann."],
     ["Ich muss zu arbeiten.", "Ich muss arbeiten.", "Modalden sonra zu yok."],
     ["Du musst nicht rauchen hier. (yasak anlamı)", "Du darfst hier nicht rauchen.", "Yasak: nicht dürfen."]

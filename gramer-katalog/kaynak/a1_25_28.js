@@ -107,11 +107,11 @@ L({ id: "A1-26", related: ["A1-05", "A2-21", "A2-26"], src: "Koordinierende Konj
   rev: [["recall", "Yorgunum ama çalışıyorum.", "Ich bin müde, aber ich arbeite."], ["recognition", "Evde kalıyorum çünkü hastayım.", "Ich bleibe zu Hause, denn ich bin krank."], ["production", "Kahve değil, çay içiyorum.", "Ich trinke keinen Kaffee, sondern Tee."], ["contrast", "denn / weil: Gelmiyorum çünkü hastayım.", "Ich komme nicht, denn ich bin krank. / Ich komme nicht, weil ich krank bin."]]
 });
 
-L({ id: "A1-27", cv: 2, related: ["A1-12", "A1-02"], src: "Das Pronomen es",
+L({ id: "A1-27", cv: 3, related: ["A1-12", "A1-02"], src: "Das Pronomen es",
   sub: ["es gibt + Akkusativ", "hava: es regnet", "saat: es ist acht", "Wie geht es dir?", "es gibt / sein farkı"],
   goals: ["Bir yerde bir şeyin var olduğunu es gibt + Akkusativ ile söyler.", "Hava ve saat ifadelerinde kişisiz es kullanır (Es regnet. Es ist acht.).", "Wie geht es dir? kalıbını ve cevaplarını kullanır."],
   rules: [
-    ["es gibt", "Bir yerde bir şeyin var olduğunu söyler; fiil her zaman tekil (gibt), nesne Akkusativ'dedir.", "es gibt + Akkusativ", "Çoğulda da gibt: Es gibt zwei Supermärkte. Olumsuz: Es gibt keinen Arzt hier."],
+    ["es gibt", "Bir yerde bir şeyin var olduğunu söyler. Fiil hep tekildir (Präsens: es gibt; geçmişte es gab, es hat … gegeben); nesne Akkusativ'dedir.", "es gibt + Akkusativ", "Çoğulda da gibt: Es gibt zwei Supermärkte. Olumsuz: Es gibt keinen Arzt hier."],
     ["Hava ve saat", "Hava fiilleri ve saat kişisiz es ile kurulur: Es regnet. Es schneit. Es ist kalt. Es ist acht Uhr.", "es + Wetterverb / es ist + Uhrzeit", "Türkçede özne yok (Yağmur yağıyor); Almancada es şart."],
     ["Kalıplar", "Wie geht es dir / Ihnen? – Es geht mir gut. Es tut mir leid. Es ist spät.", "Wie geht es …?", "Başka öğe başa gelince es fiilden sonra kalır: Heute regnet es. Ama es gibt'te de: Hier gibt es …"]
   ],
@@ -141,7 +141,7 @@ L({ id: "A1-27", cv: 2, related: ["A1-12", "A1-02"], src: "Das Pronomen es",
   mem: [["rule", "es gibt hep tekildir ve arkasından hep Akkusativ gelir: Es gibt einen …"], ["image", "es bir boş sandalye tutucusu: yağmurun yağdırıcısı yok, ama cümlenin öznesi olmalı."]],
   q: [
     gap("Hier gibt es ___ Supermarkt.", "der Supermarkt, Akk.", ["einen"], "es gibt + Akkusativ.", { ein: "es gibt Akkusativ ister: einen." }),
-    gap("Es ___ zwei Bäckereien in der Straße.", "geben", ["gibt"], "Her zaman gibt.", { geben: "es gibt çoğulda da tekil kalır." }),
+    gap("Es ___ zwei Bäckereien in der Straße.", "geben", ["gibt"], "Präsens'te es gibt kalıbında nesne çoğul da olsa fiil gibt.", { geben: "es gibt çoğulda da tekil kalır." }),
     gap("In unserem Dorf gibt es ___ Arzt.", "olumsuz, Akk.", ["keinen"], "keinen."),
     gap("Heute ist ___ sehr kalt.", "kişisiz özne", ["es"], "Hava: es."),
     mc("'Yağmur yağıyor.' hangisi?", ["Es regnet.", "Regnet.", "Das Regen regnet."], 0, "es gerekli."),
@@ -161,15 +161,15 @@ L({ id: "A1-27", cv: 2, related: ["A1-12", "A1-02"], src: "Das Pronomen es",
   rev: [["recall", "Burada bir süpermarket var.", "Hier gibt es einen Supermarkt."], ["recognition", "Bugün hava çok soğuk.", "Heute ist es sehr kalt."], ["production", "Burada eczane var mı?", "Gibt es hier eine Apotheke?"], ["contrast", "Burada bir park var. / Park evin arkasında.", "Hier gibt es einen Park. / Der Park ist hinter dem Haus."]]
 });
 
-L({ id: "A1-28", cv: 2, related: ["A1-21", "A2-01", "A2-02"], src: "Perfekt",
+L({ id: "A1-28", cv: 3, related: ["A1-21", "A2-01", "A2-02"], src: "Perfekt",
   sub: ["haben / sein + Partizip II", "ge-…-t (düzenli)", "ge-…-en (sık düzensiz)", "sein ile hareket ve değişim", "Partizip sonda"],
   goals: ["Günlük geçmiş olayları haben / sein + Partizip II ile anlatır.", "Düzenli fiillerin Partizip'ini (gemacht, gearbeitet) ve sık düzensiz fiilleri (gegessen, gefahren) kullanır.", "Hareket ve durum değişimi fiillerinde sein seçer (Ich bin gefahren)."],
   rules: [
     ["Yapı", "Perfekt = haben / sein (çekimli, ikinci öğe) + Partizip II (cümle sonunda). Konuşma dilinde geçmiş genellikle Perfekt ile anlatılır.", "Ich habe heute gearbeitet.", "Fiil parantezi: hat … gemacht."],
     ["Partizip II", "Düzenli: ge + kök + t (machen → gemacht, kaufen → gekauft, arbeiten → gearbeitet). Sık düzensiz: ge + … + en (essen → gegessen, sehen → gesehen, fahren → gefahren, schreiben → geschrieben).", "ge-…-t · ge-…-en", "-ieren fiillerinde ve be-/ver-/er- ön eklilerde ge- yok: telefoniert, bezahlt, verstanden (A2-01)."],
-    ["haben / sein", "Çoğu fiil haben alır. Yer değiştirme (gehen, fahren, kommen, fliegen) ve durum değişimi (aufstehen, einschlafen) sein alır. sein ve bleiben de sein ile: ich bin gewesen, ich bin geblieben.", "Ich bin nach Köln gefahren.", "Aynı fiil Akkusativ nesne alırsa haben ile kurulabilir: Ich habe das Auto in die Garage gefahren (A2-02). sitzen, stehen, liegen kuzeyde haben, güneyde (Güney Almanya, Avusturya, İsviçre) sein ile kullanılır; ikisi de doğrudur."]
+    ["haben / sein", "Çoğu fiil haben alır. Geçişsiz kullanılan yer değiştirme fiilleri (gehen, fahren, kommen, fliegen) ve durum değişimi bildiren fiiller (aufstehen, einschlafen) çoğunlukla sein alır. sein ve bleiben de sein ile: ich bin gewesen, ich bin geblieben. Nesneyle kullanılan fahren gibi fiiller haben alabilir.", "Ich bin nach Köln gefahren.", "Aynı fiil Akkusativ nesne alırsa haben ile kurulabilir: Ich habe das Auto in die Garage gefahren (A2-02). sitzen, stehen, liegen kuzeyde haben, güneyde (Güney Almanya, Avusturya, İsviçre) sein ile kullanılır; ikisi de doğrudur."]
   ],
-  tables: [["Sık Partizip II", ["Mastar", "Partizip II", "Yardımcı"], [["machen", "gemacht", "haben"], ["arbeiten", "gearbeitet", "haben"], ["kaufen", "gekauft", "haben"], ["essen", "gegessen", "haben"], ["trinken", "getrunken", "haben"], ["sehen", "gesehen", "haben"], ["schreiben", "geschrieben", "haben"], ["gehen", "gegangen", "sein"], ["fahren", "gefahren", "sein"], ["kommen", "gekommen", "sein"], ["aufstehen", "aufgestanden", "sein"], ["sein", "gewesen", "sein"]]]],
+  tables: [["Sık Partizip II", ["Mastar", "Partizip II", "Yardımcı"], [["machen", "gemacht", "haben"], ["arbeiten", "gearbeitet", "haben"], ["kaufen", "gekauft", "haben"], ["essen", "gegessen", "haben"], ["trinken", "getrunken", "haben"], ["sehen", "gesehen", "haben"], ["schreiben", "geschrieben", "haben"], ["gehen", "gegangen", "sein"], ["fahren", "gefahren", "sein (nesneyle: haben)"], ["kommen", "gekommen", "sein"], ["aufstehen", "aufgestanden", "sein"], ["sein", "gewesen", "sein"]]]],
   ex: [
     ["Ich habe heute gearbeitet.", "Bugün çalıştım.", "haben + gearbeitet."],
     ["Wir haben Pizza gegessen.", "Pizza yedik.", "essen → gegessen."],
@@ -183,23 +183,23 @@ L({ id: "A1-28", cv: 2, related: ["A1-21", "A2-01", "A2-02"], src: "Perfekt",
     ["Wo bist du gewesen?", "Neredeydin?", "sein → gewesen."]
   ],
   cmp: [
-    ["haben / sein", [["Ich habe viel gearbeitet.", "Çok çalıştım."], ["Ich bin nach Hause gegangen.", "Eve gittim."]], "Hareket ya da değişim → sein; diğerleri → haben."],
+    ["haben / sein", [["Ich habe viel gearbeitet.", "Çok çalıştım."], ["Ich bin nach Hause gegangen.", "Eve gittim."]], "arbeiten haben, geçişsiz yer değiştirme fiili gehen sein alır. Yardımcı fiil fiilin anlamına ve kullanımına bağlıdır; sein ve bleiben de sein alır."],
     ["Präsens / Perfekt", [["Ich kaufe Brot.", "Ekmek alıyorum."], ["Ich habe Brot gekauft.", "Ekmek aldım."]], "Perfekt'te çekimli fiil haben, ana fiil Partizip olarak sona gider."]
   ],
   err: [
     ["Ich habe nach Köln gefahren.", "Ich bin nach Köln gefahren.", "Hareket: sein."],
-    ["Ich habe gearbeitet heute.", "Ich habe heute gearbeitet.", "Partizip en sonda."],
+    ["Ich habe gearbeitet heute.", "Ich habe heute gearbeitet.", "Nötr temel sırada heute Partizip'ten önce gelir; Partizip sağ parantezde."],
     ["Wir haben Pizza geesst.", "Wir haben Pizza gegessen.", "essen düzensiz: gegessen."],
     ["Sie ist um sieben geaufstanden.", "Sie ist um sieben aufgestanden.", "Ayrılabilen fiilde -ge- ön ekle kök arasına girer."]
   ],
-  mem: [["rule", "Gidiyor, geliyor, değişiyor mu? → sein. Değilse → haben."], ["image", "Partizip cümlenin son vagonudur; haben / sein lokomotifin hemen arkasında."]],
+  mem: [["rule", "Temel ipucu: nesnesiz gidiyor, geliyor ya da değişiyor mu? → çoğunlukla sein. Değilse çoğunlukla haben. sein ve bleiben gibi istisnaları ayrıca öğren."], ["image", "Partizip cümlenin son vagonudur; haben / sein lokomotifin hemen arkasında."]],
   q: [
     gap("Ich ___ heute gearbeitet.", "haben / sein", ["habe"], "arbeiten: haben."),
     gap("Ich ___ nach Köln gefahren.", "haben / sein", ["bin"], "Hareket: sein.", { habe: "fahren bir yer değiştirmedir: bin." }),
     gap("Wir haben Pizza ___. (essen)", "Partizip II", ["gegessen"], "essen → gegessen.", { geesst: "essen düzensiz: gegessen." }),
     gap("Was hast du am Wochenende ___? (machen)", "Partizip II", ["gemacht"], "machen → gemacht."),
     gap("Sie ist um sieben ___. (aufstehen)", "Partizip II", ["aufgestanden"], "auf-ge-standen.", { geaufstanden: "-ge- ön ekle kök arasına girer: aufgestanden." }),
-    mc("Doğru cümle hangisi?", ["Wir sind gestern zu Hause geblieben.", "Wir haben gestern zu Hause geblieben.", "Wir sind gestern geblieben zu Hause."], 0, "bleiben: sein; Partizip sonda.", { 1: "bleiben sein ile kullanılır.", 2: "Partizip en sona gider." }),
+    mc("bleiben ile Perfekt'in nötr temel sırası hangisi?", ["Wir sind gestern zu Hause geblieben.", "Wir haben gestern zu Hause geblieben.", "Wir sind gestern geblieben zu Hause."], 0, "bleiben: sein; Partizip sonda.", { 1: "bleiben sein ile kullanılır.", 2: "Bu sıra konuşmada sonradan ekleme olarak duyulabilir; nötr temel sırada zu Hause Partizip'ten önce gelir." }),
     mc("'sehen' Partizip II hangisi?", ["gesehen", "gesieht", "gesehent"], 0, "sehen → gesehen."),
     ord("Sıraya koy: Bir film izledi.", ["er", "hat", "einen", "Film", "gesehen"], ["Er hat einen Film gesehen."], "hat … gesehen."),
     fix("Ich habe nach Köln gefahren.", ["Ich bin nach Köln gefahren."], "Hareket: sein."),

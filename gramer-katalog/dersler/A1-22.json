@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "prerequisiteIds": [
     "A1-03",
     "A1-20"
@@ -33,7 +33,7 @@
   "rules": [
     {
       "titleTr": "du",
-      "explanationTr": "du-biçiminden -st ve du atılır: du kommst → Komm! du arbeitest → Arbeite! e → i fiiller i'yi korur: du liest → Lies! du nimmst → Nimm!",
+      "explanationTr": "du-emrinde özne kullanılmaz; fiil kişi eki almaz: Komm! (Komme! de olur). Kökü -t/-d ile bitenlerde -e gerekir: Arbeite! e → i / ie değişimi korunur: Nimm!, Lies!",
       "formula": "du kommst → Komm!",
       "noteTr": "a → ä emirde yoktur: du fährst → Fahr!"
     },
@@ -191,7 +191,7 @@
     {
       "wrong": "Liest den Text! (du)",
       "correct": "Lies den Text!",
-      "explanationTr": "du-emrinde -st düşer: Lies."
+      "explanationTr": "du-emri kişi eki almaz; e → ie değişimi korunur: du liest → Lies!"
     },
     {
       "wrong": "Fähr vorsichtig!",
@@ -212,7 +212,7 @@
   "memoryAids": [
     {
       "type": "rule",
-      "textTr": "du-emri: 'du …st' den du ve -st'yi sil: du nimmst → Nimm!"
+      "textTr": "du-emri: özneyi ve kişi ekini at, değişmiş kökü koru: du nimmst → Nimm!, du liest → Lies!, du kommst → Komm!"
     },
     {
       "type": "image",
@@ -227,9 +227,10 @@
       "stemDe": "___ bitte her! (kommen, du)",
       "hintTr": "du-emri",
       "acceptedAnswers": [
-        "Komm"
+        "Komm",
+        "Komme"
       ],
-      "explanationTr": "du kommst → Komm!",
+      "explanationTr": "du kommst → Komm! (Komme! de doğrudur.)",
       "wrongAnswerFeedbackTr": {
         "Kommst": "Emirde -st düşer: Komm!"
       }

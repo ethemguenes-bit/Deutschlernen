@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "prerequisiteIds": [
     "A1-12"
   ],
@@ -39,7 +39,7 @@
       "titleTr": "Ek: isim",
       "explanationTr": "Ek, sahip olunan isme göre ein/eine gibi değişir: mein Vater, meine Mutter, mein Kind, meine Kinder. Akkusativ'de yalnız eril: meinen Vater.",
       "formula": "mein- + ein-Ekleri",
-      "noteTr": "euer ek alınca -e- düşer: eure Kinder, euren Sohn."
+      "noteTr": "euer ek alınca içteki e genellikle düşer: eure Kinder, euren Sohn. euere gibi biçimler de doğrudur."
     },
     {
       "titleTr": "Resmî Ihr",
@@ -220,9 +220,9 @@
       "explanationTr": "Eril Akkusativ: meinen."
     },
     {
-      "wrong": "euere Kinder",
+      "wrong": "euer Kinder",
       "correct": "eure Kinder",
-      "explanationTr": "euer ek alınca -e- düşer."
+      "explanationTr": "Çoğulda iyelik belirleyicisi -e eki alır: eure Kinder (euere Kinder de doğrudur)."
     },
     {
       "wrong": "Wie ist ihr Name? (resmî)",
@@ -301,11 +301,12 @@
       "stemDe": "Sind das ___ Kinder? (ihr)",
       "hintTr": "euer + çoğul",
       "acceptedAnswers": [
-        "eure"
+        "eure",
+        "euere"
       ],
-      "explanationTr": "euer → eure.",
+      "explanationTr": "euer → eure; euere de doğrudur.",
       "wrongAnswerFeedbackTr": {
-        "euere": "euer ek alınca -e- düşer: eure."
+        "euer": "Çoğulda -e eki gerekir: eure."
       }
     },
     {
@@ -338,7 +339,7 @@
     {
       "id": "A1-14-Q07",
       "type": "multiple_choice",
-      "promptTr": "'Unser ___ ist klein.' (die Wohnung)",
+      "promptTr": "___ ist klein. (die Wohnung, wir) Doğru iyelik ve ismi seç.",
       "options": [
         {
           "id": "a",
