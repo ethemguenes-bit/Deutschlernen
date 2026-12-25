@@ -1,0 +1,98 @@
+{
+ "_aciklama": "Soru bankasının (3877 soru, A1–C1) dökümleri seviye seviye elle okundu. Kimlikler değişmedi. İthal hikâye soruları hikaye-pilot paketinde düzeltildi. Otomatik taramada işaretlenip bilinçli bulunan kayıtlar (SB-00244, SB-00649, SB-00650 büyük/küçük harf şıkları; SB-04197 tireli/tiresiz cevap; SB-02660, 02688, 02689, 02690, 02705 noktasız isim öbekleri) değiştirilmedi. İnceleme yapay zekâ tarafından yapıldı; insan uzman incelemesi yerine geçmez. Hiçbir kayıt reviewed/published olarak işaretlenmedi.",
+ "uygulama_surumu": "v125",
+ "karar_sayilari": {
+  "uygulandi_v125": 12,
+  "degistirilmedi_bilincli": 9
+ },
+ "ciddiyet_sayilari": {
+  "hata": 4,
+  "oneri": 8
+ },
+ "kararlar": [
+  {
+   "kimlik": "SB-00853",
+   "alan": "q",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v125",
+   "not": "'Keşke daha çok çalışsaydım.' istemi cevapla (Ich hätte mehr lernen sollen = pişmanlık/zorunluluk) uyuşmuyordu; aynı istem SB-02053'te dilek kipiyle kullanılıyor. İstem 'Daha çok çalışmalıydım.' yapıldı."
+  },
+  {
+   "kimlik": "SB-01329",
+   "alan": "acik",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v125",
+   "not": "Açıklama şıklarda olmayan 'bei'yi anıyordu (kısa ders turundan devredilen kalem). 'mit ve für Genitiv almaz (mit + Dativ, für + Akkusativ)'."
+  },
+  {
+   "kimlik": "SB-01619",
+   "alan": "q",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v125",
+   "not": "Türkçe istemde yazım hatası: 'Treni' → 'Tren'."
+  },
+  {
+   "kimlik": "SB-04296",
+   "alan": "y",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v125",
+   "not": "Yönerge '(der Sohn)' diyordu, cevap 'den Schüler'; yönerge '(der Schüler)' yapıldı."
+  },
+  {
+   "kimlik": "SB-03744",
+   "alan": "y",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v125",
+   "not": "Ekranda altı çizili öğe yok; 'Altı çizili bilgiyi …' yerine '\"in Köln\" bilgisini soran W-sorusu yaz.'"
+  },
+  {
+   "kimlik": "SB-04072",
+   "alan": "y",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v125",
+   "not": "Aynı sorun; 'Sıfatı un- ile zıt anlamlı yap.'"
+  },
+  {
+   "kimlik": "SB-00678",
+   "alan": "q,a,acik",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v125",
+   "not": "Deyimsel kullanım 'Hausaufgaben aufgeben'; ipucu (aufgeben), cevap 'aufgegebenen', açıklama güncellendi."
+  },
+  {
+   "kimlik": "SB-00188",
+   "alan": "acik",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v125",
+   "not": "'-er ile bitenler çoğulda değişmez' fazla genel (die Mutter → Mütter); eril/nötr ile sınırlandı."
+  },
+  {
+   "kimlik": "SB-01595",
+   "alan": "acik",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v125",
+   "not": "'Gündelik dilde 14:30.' belirsizdi; halb drei'nin 14:30 için de kullanıldığı ve resmî 'vierzehn Uhr dreißig' biçimi yazıldı."
+  },
+  {
+   "kimlik": "SB-01599",
+   "alan": "acik",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v125",
+   "not": "'tekil kalır' → 'genellikle tekil kalır' (Kilos çoğulu sözlükte var)."
+  },
+  {
+   "kimlik": "SB-03787",
+   "alan": "q,a,acik",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v125",
+   "not": "'zwei Kilos Tomaten' kesin hata sayılamaz (Kilos biçimi kayıtlı, zwei Kilo daha yaygın). Hata düzeltme sorusu tartışmasız bir örneğe çevrildi: 'zwei Liters Milch → zwei Liter Milch'. Kilo/Kilos açık kalemi uzman incelemesine kalır."
+  },
+  {
+   "kimlik": "SB-01492 (hikaye-pilot:B2-05-q05)",
+   "alan": "prompt_tr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v125",
+   "not": "İthal çeviri sorusu; metin hikaye-pilot/stories_B2.json'da. 'önceden belirlememiş olarak' → 'önceden belirlemiş olmadan' (geçmiş mastar ipucu korunarak)."
+  }
+ ]
+}
