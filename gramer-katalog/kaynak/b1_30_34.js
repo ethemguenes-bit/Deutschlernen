@@ -108,7 +108,7 @@ L({ id: "B1-31", related: ["A1-16", "B1-30", "A1-26"], src: "Negation",
   rev: [["recall", "Bilmiyordum.", "Ich habe es nicht gewusst."], ["recognition", "Bunu ben değil, kardeşim yaptı.", "Nicht ich habe das gemacht, sondern mein Bruder."], ["production", "Vaktin yok mu? – Var, vaktim var.", "Hast du keine Zeit? – Doch, ich habe Zeit."], ["contrast", "Kitabı okumadım. / Kitabı değil, makaleyi okudum.", "Ich habe das Buch nicht gelesen. / Ich habe nicht das Buch gelesen, sondern den Artikel."]]
 });
 
-L({ id: "B1-32", related: ["A2-05", "B1-06", "B1-33"], src: "Wortbildung",
+L({ id: "B1-32", cv: 2, related: ["A2-05", "B1-06", "B1-33"], src: "Wortbildung",
   sub: ["isim ekleri: -ung, -heit, -keit, -schaft (die)", "-er / -in: yapan kişi", "sıfat ekleri: -lich, -ig, -bar, -los", "ön ekler: un-, miss-", "birleşik isimler: cins son parçadan"],
   goals: ["Sık isim eklerini tanır ve cinslerini çıkarır (-ung, -heit, -keit, -schaft → die).", "Fiil ve isimlerden sıfat türetir (-lich, -ig, -bar, -los) ve un- ile olumsuz anlam verir.", "Birleşik isimlerde cinsin son parçadan geldiğini uygular (die Haustür)."],
   rules: [
@@ -124,7 +124,7 @@ L({ id: "B1-32", related: ["A2-05", "B1-06", "B1-33"], src: "Wortbildung",
     ["Unsere Freundschaft ist mir wichtig.", "Arkadaşlığımız benim için önemli.", "-schaft."],
     ["Der Eintritt ist kostenlos.", "Giriş ücretsiz.", "-los."],
     ["Ist das Wasser trinkbar?", "Bu su içilebilir mi?", "-bar."],
-    ["Der Verkäufer war sehr unfreundlich.", "Satıcı çok kaba (nazik olmayan) idi.", "un- + freundlich."],
+    ["Der Verkäufer war sehr unfreundlich.", "Satıcı hiç nazik değildi.", "un- + freundlich."],
     ["Heute ist es sonnig und windig.", "Bugün güneşli ve rüzgârlı.", "-ig."],
     ["Wo ist die Haustür?", "Bina kapısı nerede?", "das Haus + die Tür → die."],
     ["Mein Arbeitsplatz ist in der Stadtmitte.", "İş yerim şehir merkezinde.", "Arbeit + s + Platz."],
@@ -138,7 +138,7 @@ L({ id: "B1-32", related: ["A2-05", "B1-06", "B1-33"], src: "Wortbildung",
     ["der Wohnung", "die Wohnung", "-ung: dişil."],
     ["das Haustür", "die Haustür", "Cins son parçadan: die Tür."],
     ["Der Eintritt ist kostlos.", "Der Eintritt ist kostenlos.", "Kosten + los."],
-    ["Das ist nicht möglich. → Das ist inmöglich.", "Das ist unmöglich.", "Olumsuz ön ek: un-."]
+    ["Das ist inmöglich.", "Das ist unmöglich.", "Olumsuz ön ek: un-."]
   ],
   mem: [["rule", "-ung, -heit, -keit, -schaft: dört dişi kardeş; hepsi die."], ["image", "Birleşik isim bir tren: cinsi son vagon taşır."]],
   q: [
@@ -217,7 +217,7 @@ L({ id: "B1-33", related: ["A2-01", "B1-06", "B1-32"], src: "Partizipialattribut
   rev: [["recall", "Ağlayan çocuk annesini arıyor.", "Das weinende Kind sucht seine Mutter."], ["recognition", "Çalınan çanta bulundu.", "Die gestohlene Tasche wurde gefunden."], ["production", "Artan fiyatlar bir sorun.", "Steigende Preise sind ein Problem."], ["contrast", "kaynayan su / kaynatılmış su", "das kochende Wasser / das gekochte Wasser"]]
 });
 
-L({ id: "B1-34", related: ["B1-12", "B1-11", "B1-25"], src: "Zeichensetzung: Komma",
+L({ id: "B1-34", cv: 2, related: ["B1-12", "B1-11", "B1-25"], src: "Zeichensetzung: Komma",
   sub: ["yan cümle önce ve sonra virgül", "ilgi cümlesi iki yanda", "zu-mastarda zorunlu virgül: um, ohne, statt; isme ve işaret sözcüğüne bağlı", "und / oder önünde virgül yok (sayımda)", "doğrudan konuşma: „…“"],
   goals: ["Ana ve yan cümle arasına virgül koyar; ortadaki yan ve ilgi cümlesini iki virgülle ayırır.", "zu-mastarda virgülün zorunlu olduğu durumları uygular (um/ohne/statt, isme bağlı, işaret sözcüğü).", "Sayımda und/oder önüne virgül koymaz; doğrudan konuşmayı Almanca tırnak ve noktalama ile yazar."],
   rules: [
@@ -257,12 +257,12 @@ L({ id: "B1-34", related: ["B1-12", "B1-11", "B1-25"], src: "Zeichensetzung: Kom
     mc("Hangisinde virgül ZORUNLU?", ["Er ging, ohne zu bezahlen.", "Ich versuche, pünktlich zu sein.", "Er hofft, bald zu kommen."], 0, "ohne … zu: zorunlu; diğerlerinde isteğe bağlı."),
     mc("Doğru doğrudan konuşma hangisi?", ["„Ich komme gleich“, sagte er.", "„Ich komme gleich.“ sagte er.", "\"Ich komme gleich\" sagte er."], 0, "Alıntıdan sonra virgül, nokta yok."),
     mc("Doğru noktalama hangisi?", ["Sie ist nicht reich, aber glücklich.", "Sie ist nicht reich aber glücklich.", "Sie ist nicht reich, aber, glücklich."], 0, "aber önünde virgül."),
-    fix("Ich glaube dass er kommt.", ["Ich glaube, dass er kommt."], "Virgül."),
-    fix("Das Buch, das ich lese ist spannend.", ["Das Buch, das ich lese, ist spannend."], "İkinci virgül."),
-    tr("wenn ile birleştir ve virgülü koy.", "Ich habe Zeit. Ich rufe dich an.", ["Wenn ich Zeit habe, rufe ich dich an.", "Ich rufe dich an, wenn ich Zeit habe."], "Yan cümle ile ana cümle arasında virgül."),
-    fix("Ich kaufe Brot, Käse, und Milch.", ["Ich kaufe Brot, Käse und Milch."], "und önünde virgül yok."),
-    fix("Er ging ohne sich zu verabschieden.", ["Er ging, ohne sich zu verabschieden."], "ohne … zu: virgül."),
-    tl("Bugün alışverişe gitmeye hevesim yok.", ["Ich habe keine Lust, heute einkaufen zu gehen."], "İsme bağlı zu-mastar: virgül zorunlu."),
+    vk(fix("Ich glaube dass er kommt.", ["Ich glaube, dass er kommt."], "Virgül.")),
+    vk(fix("Das Buch, das ich lese ist spannend.", ["Das Buch, das ich lese, ist spannend."], "İkinci virgül.")),
+    vk(tr("wenn ile birleştir ve virgülü koy.", "Ich habe Zeit. Ich rufe dich an.", ["Wenn ich Zeit habe, rufe ich dich an.", "Ich rufe dich an, wenn ich Zeit habe."], "Yan cümle ile ana cümle arasında virgül.")),
+    vk(fix("Ich kaufe Brot, Käse, und Milch.", ["Ich kaufe Brot, Käse und Milch."], "und önünde virgül yok.")),
+    vk(fix("Er ging ohne sich zu verabschieden.", ["Er ging, ohne sich zu verabschieden."], "ohne … zu: virgül.")),
+    vk(tl("Bugün alışverişe gitmeye hevesim yok.", ["Ich habe keine Lust, heute einkaufen zu gehen."], "İsme bağlı zu-mastar: virgül zorunlu.")),
     ord("Sıraya koy: Vakti olup olmadığını bilmiyorum.", ["ob", "er", "Zeit", "hat"], ["Ich weiß nicht, ob er Zeit hat."], "ob önünde virgül; fiil sonda.", "Ich weiß nicht, ")
   ],
   prod: [

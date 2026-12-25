@@ -1,5 +1,5 @@
 // B2-20 … B2-24
-L({ id: "B2-20", related: ["B1-24", "B2-28", "B2-19"], src: "Konsekutivsätze",
+L({ id: "B2-20", cv: 2, related: ["B1-24", "B2-28", "B2-19"], src: "Konsekutivsätze",
   sub: ["sodass / so dass", "so + sıfat + dass", "solch- / derart + dass", "zu + sıfat, als dass + Konj. II", "folglich, also (zarf karşılığı)"],
   goals: ["Bir eylemin sonucunu sodass ve so … dass ile anlatır.", "Ölçünün sonucu engellediğini zu … als dass + Konjunktiv II ile ifade eder.", "Sonuç yan cümlesini zarf (deshalb, folglich) ile ana cümleye çevirir."],
   rules: [
@@ -17,7 +17,7 @@ L({ id: "B2-20", related: ["B1-24", "B2-28", "B2-19"], src: "Konsekutivsätze",
     ["Die Wohnung ist zu teuer, als dass wir sie mieten könnten.", "Daire kiralayamayacağımız kadar pahalı.", "zu … als dass."],
     ["Er spricht zu schnell, als dass man ihn verstehen könnte.", "Anlaşılamayacak kadar hızlı konuşuyor.", "Konj. II."],
     ["Der Zug hatte Verspätung, sodass ich den Anschluss verpasste.", "Tren gecikti, bu yüzden aktarmayı kaçırdım.", "sodass."],
-    ["Es war so kalt, dass der See zugefroren ist.", "O kadar soğuktu ki göl dondu.", "so kalt."],
+    ["Es war so kalt, dass der See zufror.", "O kadar soğuktu ki göl dondu.", "so kalt."],
     ["Die Straße war gesperrt, folglich mussten wir umkehren.", "Yol kapalıydı, dolayısıyla geri dönmek zorunda kaldık.", "folglich + V2."]
   ],
   cmp: [
@@ -107,7 +107,7 @@ L({ id: "B2-21", related: ["B1-17", "A2-23", "B2-22"], src: "Konditionalsätze",
   rev: [["recall", "Soruların olursa beni ara.", "Falls du Fragen hast, ruf mich an."], ["recognition", "Bir aksilik olmazsa yarın görüşürüz.", "Sofern nichts dazwischenkommt, sehen wir uns morgen."], ["production", "Sorularınız olursa yardımcı olurum (resmî).", "Sollten Sie Fragen haben, stehe ich Ihnen gern zur Verfügung."], ["contrast", "Eve gelince / gelirsem ararım", "Wenn ich nach Hause komme, … / Falls ich nach Hause komme, …"]]
 });
 
-L({ id: "B2-22", related: ["B1-25", "B2-21", "B2-25"], src: "Konzessivsätze",
+L({ id: "B2-22", cv: 2, related: ["B1-25", "B2-21", "B2-25"], src: "Konzessivsätze",
   sub: ["obwohl (tekrar)", "auch wenn / selbst wenn", "wenngleich / obgleich (resmî)", "trotzdem / dennoch (ana cümle)", "so … auch, wie … auch"],
   goals: ["Gerçek karşıtlık (obwohl) ile varsayımsal karşıtlığı (auch wenn, selbst wenn) ayırır.", "wenngleich / obgleich'i resmî metinlerde tanır.", "Ödünleme ilişkisini trotzdem, dennoch ve trotz + Genitiv ile yeniden yazar."],
   rules: [
@@ -122,7 +122,7 @@ L({ id: "B2-22", related: ["B1-25", "B2-21", "B2-25"], src: "Konzessivsätze",
     ["Obwohl er krank war, ging er zur Arbeit.", "Hasta olmasına rağmen işe gitti.", "Gerçek."],
     ["Wenngleich die Ergebnisse gut sind, gibt es noch Probleme.", "Sonuçlar iyi olsa da hâlâ sorunlar var.", "Resmî."],
     ["Es war kalt, trotzdem gingen wir schwimmen.", "Soğuktu, yine de yüzmeye gittik.", "trotzdem + V2."],
-    ["Die Wohnung ist teuer; dennoch möchte ich sie mieten.", "Ev pahalı; yine de kiralamak istiyorum.", "dennoch."],
+    ["Die Wohnung ist teuer; dennoch möchte ich sie mieten.", "Daire pahalı; yine de kiralamak istiyorum.", "dennoch."],
     ["So sehr sie sich auch beeilte, sie verpasste den Bus.", "Ne kadar acele etse de otobüsü kaçırdı.", "so … auch."],
     ["Wie oft ich es auch erkläre, er versteht es nicht.", "Kaç kez açıklarsam açıklayayım anlamıyor.", "wie … auch."],
     ["Selbst wenn es regnet, findet das Spiel statt.", "Yağmur yağsa bile maç yapılacak.", "selbst wenn."],
@@ -161,7 +161,7 @@ L({ id: "B2-22", related: ["B1-25", "B2-21", "B2-25"], src: "Konzessivsätze",
   rev: [["recall", "Zor olsa da devam ediyorum.", "Auch wenn es schwierig ist, mache ich weiter."], ["recognition", "Param olsa bile bunu almazdım.", "Selbst wenn ich Geld hätte, würde ich das nicht kaufen."], ["production", "Soğuktu, yine de yüzmeye gittik.", "Es war kalt, trotzdem gingen wir schwimmen."], ["contrast", "Yağmasına rağmen / yağsa da", "Obwohl es regnet, … / Auch wenn es regnet, …"]]
 });
 
-L({ id: "B2-23", related: ["A2-17", "B1-26", "B2-20"], src: "Proportionalsätze",
+L({ id: "B2-23", cv: 2, related: ["A2-17", "B1-26", "B2-20"], src: "Proportionalsätze",
   sub: ["je + Komparativ: yan cümle, fiil sonda", "desto / umso + Komparativ: ana cümle, V2", "je mehr / je weniger", "isimle: je mehr Zeit", "kısa biçim: je früher, desto besser"],
   goals: ["İki değişkenin birlikte arttığını ya da azaldığını je … desto/umso ile anlatır.", "je-cümlesinde fiili sona, desto-cümlesinde fiili özneden önce koyar.", "Komparativ'i isimle ve sıfat ekiyle (je mehr Zeit, desto bessere Noten) kullanır."],
   rules: [
@@ -173,7 +173,7 @@ L({ id: "B2-23", related: ["A2-17", "B1-26", "B2-20"], src: "Proportionalsätze"
   ex: [
     ["Je mehr ich übe, desto sicherer werde ich.", "Ne kadar çok pratik yaparsam o kadar güven kazanırım.", "Temel yapı."],
     ["Je länger wir warten, desto teurer wird es.", "Ne kadar beklersek o kadar pahalı olur.", "länger / teurer."],
-    ["Je älter er wird, umso ruhiger ist er.", "Yaşlandıkça daha sakin.", "umso."],
+    ["Je älter er wird, umso ruhiger wird er.", "Yaşlandıkça sakinleşiyor.", "umso."],
     ["Je weniger du schläfst, desto müder bist du.", "Ne kadar az uyursan o kadar yorgun olursun.", "weniger."],
     ["Je mehr Bücher du liest, desto größer wird dein Wortschatz.", "Ne kadar çok kitap okursan kelime hazinen o kadar genişler.", "İsimle."],
     ["Je früher wir losfahren, desto weniger Stau gibt es.", "Ne kadar erken yola çıkarsak o kadar az trafik olur.", "früher."],

@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "prerequisiteIds": [
     "B2-28",
     "C1-16"
@@ -34,7 +34,7 @@
   "rules": [
     {
       "titleTr": "Zamir ve işaret sözcüğü",
-      "explanationTr": "er/sie/es en yakın uygun adaya (çoğu zaman özneye) gönderir; dieser yakın ve vurgulu bir adaya.",
+      "explanationTr": "er/sie/es çoğu zaman önceki cümlenin öznesine (konusuna) gönderir; dieser son anılan uygun isme.",
       "formula": "Die Leitung prüfte den Vorschlag. Dieser wurde später angenommen.",
       "noteTr": "dieser = son anılan uygun isim."
     },
@@ -63,7 +63,7 @@
         [
           "kişi zamiri",
           "Der Plan … Er …",
-          "en yakın uygun ad"
+          "çoğunlukla önceki özne/konu"
         ],
         [
           "dieser",
@@ -430,8 +430,8 @@
     {
       "id": "C1-23-R02",
       "kind": "recognition",
-      "frontTr": "Die Studie und der Bericht liegen vor. Letzterer ist kürzer.",
-      "backDe": "letzterer = der Bericht."
+      "frontTr": "Çalışma ve rapor hazır. Rapor daha kısa (letzterer ile).",
+      "backDe": "Die Studie und der Bericht liegen vor. Letzterer ist kürzer."
     },
     {
       "id": "C1-23-R03",
@@ -442,8 +442,8 @@
     {
       "id": "C1-23-R04",
       "kind": "contrast",
-      "frontTr": "Sie war müde / Diese war müde",
-      "backDe": "Belirsiz / son anılan"
+      "frontTr": "Anna Lisa'yla karşılaştı. O yorgundu (belirsiz) / … Lisa yorgundu",
+      "backDe": "Anna traf Lisa. Sie war müde. / Anna traf Lisa. Diese war müde."
     }
   ],
   "sourceRefs": [

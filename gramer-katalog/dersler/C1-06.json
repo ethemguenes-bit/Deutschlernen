@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "prerequisiteIds": [
     "B2-03",
     "B2-04"
@@ -368,10 +368,14 @@
       "promptTr": "Dolaylı anlatıma çevir (soru).",
       "sourceDe": "Er fragte: „Wo wohnst du?“",
       "acceptedAnswers": [
+        "Er fragte, wo ich wohnte.",
+        "Er fragte mich, wo ich wohnte.",
+        "Er fragte, wo ich wohnen würde.",
+        "Er fragte mich, wo ich wohnen würde.",
         "Er fragte, wo ich wohne.",
         "Er fragte mich, wo ich wohne."
       ],
-      "explanationTr": "W-sorusu, zamir kayar."
+      "explanationTr": "W-sorusu, zamir kayar. ich wohne Indikativ ile aynı olduğundan wohnte / wohnen würde; wohne da sık kullanılır."
     },
     {
       "id": "C1-06-Q12",
@@ -431,8 +435,8 @@
     {
       "id": "C1-06-R02",
       "kind": "recognition",
-      "frontTr": "Er sagte, ich solle mich schonen.",
-      "backDe": "Emir aktarımı: dinlenmem gerektiğini söyledi."
+      "frontTr": "Doktor dinlenmem gerektiğini söyledi (emir aktarımı).",
+      "backDe": "Der Arzt sagte, ich solle mich schonen."
     },
     {
       "id": "C1-06-R03",
@@ -443,8 +447,8 @@
     {
       "id": "C1-06-R04",
       "kind": "contrast",
-      "frontTr": "einräumen / bestreiten",
-      "backDe": "kabul etmek / inkâr etmek"
+      "frontTr": "Hata yapıldığını kabul etti / Olay yerinde bulunduğunu inkâr etti",
+      "backDe": "Sie räumte ein, dass Fehler gemacht worden seien. / Er bestritt, am Tatort gewesen zu sein."
     }
   ],
   "sourceRefs": [

@@ -1,0 +1,186 @@
+{
+ "_aciklama": "B1 elle inceleme (v120 içeriği) bulguları ve uygulama kararları. İnceleme yapay zekâ tarafından yapıldı; insan uzman incelemesi yerine geçmez. B1-13 ve B1-25 (pilot, önceki turda incelendi), index.html B1 kısa dersleri ve soru bankasının B1 bölümü kapsam dışıdır.",
+ "uygulama_surumu": "v121",
+ "karar_sayilari": {
+  "uygulandi_v121": 24,
+  "bekliyor_kaynak_dogrulamasi": 1
+ },
+ "kod_degisikligi": "index.html gkCheck: (1) error_correction sorusunda kaynak cümleyle aynı cevap (yazım farkı dışında) yanlış sayılır; (2) commaStrict: true olan sorularda virgül farkı yazım notu değil, yanlış sayılır. tools/ders_yaz.js: vk() yardımcısı.",
+ "kararlar": [
+  {
+   "kimlik": "B1-34-Q07",
+   "alan": "acceptedAnswers / cevap kontrolü",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v121",
+   "not": "Yanlış cümle aynen yazılınca yazım notuyla doğru sayılıyordu. Genel koruma eklendi (hatayı düzelt sorusunda kaynak cümleyle aynı cevap yanlış) ve soru commaStrict yapıldı."
+  },
+  {
+   "kimlik": "B1-34-Q08",
+   "alan": "acceptedAnswers / cevap kontrolü",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v121",
+   "not": "Q07 ile aynı sorun ve çözüm."
+  },
+  {
+   "kimlik": "B1-34-Q10",
+   "alan": "acceptedAnswers / cevap kontrolü",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v121",
+   "not": "Q07 ile aynı sorun ve çözüm."
+  },
+  {
+   "kimlik": "B1-34-Q11",
+   "alan": "acceptedAnswers / cevap kontrolü",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v121",
+   "not": "Q07 ile aynı sorun ve çözüm."
+  },
+  {
+   "kimlik": "B1-34-Q09",
+   "alan": "cevap kontrolü",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v121",
+   "not": "Virgülsüz cevap yazım notuyla doğru sayılıyordu; commaStrict: virgül farkı yanlış."
+  },
+  {
+   "kimlik": "B1-34-Q12",
+   "alan": "cevap kontrolü",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v121",
+   "not": "Virgülsüz çeviri yazım notuyla doğru sayılıyordu; commaStrict: virgül farkı yanlış, harf farkı yine yazım notu."
+  },
+  {
+   "kimlik": "B1-15-CT02-2",
+   "alan": "tr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v121",
+   "not": "'Araba almak yerine' (satın almak) → 'Arabayla gitmek yerine'."
+  },
+  {
+   "kimlik": "B1-32-ERR04",
+   "alan": "wrong",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v121",
+   "not": "Doğru cümle (Das ist nicht möglich) yanlış tarafta görünüyordu; yalnız 'Das ist inmöglich.' kaldı."
+  },
+  {
+   "kimlik": "B1-07-KR02",
+   "alan": "explanationTr / noteTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v121",
+   "not": "Nachbar 'tek heceli' listesindeydi; 'bazı başka eril isimler' olarak düzeltildi, des Nachbarn / des Nachbars notu eklendi."
+  },
+  {
+   "kimlik": "B1-16-MA02",
+   "alan": "textTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v121",
+   "not": "Umlaut ipucu sollte/wollte için yanlıştı; istisna belirtildi."
+  },
+  {
+   "kimlik": "B1-01-ERR02",
+   "alan": "wrong",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v121",
+   "not": "'(geçmiş anlamında)' bağlamı eklendi."
+  },
+  {
+   "kimlik": "B1-04-EX09",
+   "alan": "tr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v121",
+   "not": "Eltern → 'anne ve babası'."
+  },
+  {
+   "kimlik": "B1-04-Q08",
+   "alan": "promptTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v121",
+   "not": "Eltern → 'anne ve babası'."
+  },
+  {
+   "kimlik": "B1-05-KR02",
+   "alan": "noteTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v121",
+   "not": "wegen mir konuşma dili; standart meinetwegen."
+  },
+  {
+   "kimlik": "B1-11-KR03",
+   "alan": "explanationTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v121",
+   "not": "wo(r)+edat açıklaması: belirsiz zamirler (alles, etwas, nichts, das) ya da bütün bir cümle."
+  },
+  {
+   "kimlik": "B1-12-Q10",
+   "alan": "sourceDe / acceptedAnswers",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v121",
+   "not": "sagen + zu-mastar yapay; behaupten kullanıldı."
+  },
+  {
+   "kimlik": "B1-16-ERR01",
+   "alan": "wrong / explanationTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v121",
+   "not": "Gramer olarak doğru cümle; 'doğal söyleyiş olarak' kaydı ve üslup açıklaması."
+  },
+  {
+   "kimlik": "B1-29-ERR03",
+   "alan": "wrong / explanationTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v121",
+   "not": "Gramer olarak doğru cümle; 'doğal söyleyiş olarak' kaydı ve üslup açıklaması."
+  },
+  {
+   "kimlik": "B1-22-KR01",
+   "alan": "explanationTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v121",
+   "not": "'İki cümle aynı zamanda' → 'çoğu zaman aynı zaman kipindedir'."
+  },
+  {
+   "kimlik": "B1-22-KR03",
+   "alan": "noteTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v121",
+   "not": "bevor … zu yapısının olmadığı açıkça yazıldı."
+  },
+  {
+   "kimlik": "B1-23-ERR01",
+   "alan": "wrong / explanationTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v121",
+   "not": "'(bugün de süren alışkanlık için)' bağlamı eklendi."
+  },
+  {
+   "kimlik": "B1-24-EX10",
+   "alan": "de / tr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v121",
+   "not": "zweimal genommen → zweimal nachgenommen."
+  },
+  {
+   "kimlik": "B1-24-Q10",
+   "alan": "sourceDe / acceptedAnswers",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v121",
+   "not": "zweimal genommen → zweimal nachgenommen."
+  },
+  {
+   "kimlik": "B1-32-EX07",
+   "alan": "tr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v121",
+   "not": "'çok kaba (nazik olmayan) idi' → 'hiç nazik değildi'."
+  },
+  {
+   "kimlik": "B1-04-KR02",
+   "alan": "explanationTr / commonErrors",
+   "ciddiyet": "supheli",
+   "karar": "bekliyor_kaynak_dogrulamasi",
+   "not": "'Anna's — kesme işareti yok' fazla kesin olabilir (2006 kuralları açıklık için izin veriyor). Duden ile doğrulanmadan değiştirilmedi."
+  }
+ ]
+}

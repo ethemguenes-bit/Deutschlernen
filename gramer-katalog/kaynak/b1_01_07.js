@@ -1,5 +1,5 @@
 // B1-01 … B1-07
-L({ id: "B1-01", related: ["A2-03", "A2-04", "B1-02"], src: "Präteritum",
+L({ id: "B1-01", cv: 2, related: ["A2-03", "A2-04", "B1-02"], src: "Präteritum",
   sub: ["zayıf fiiller: -te", "güçlü fiiller: ünlü değişimi", "karışık fiiller: dachte, brachte, wusste", "ich / er/sie/es ekin yok", "yazıda Präteritum, konuşmada Perfekt"],
   goals: ["Sık kullanılan güçlü ve karışık fiillerin Präteritum biçimlerini tanır ve kullanır.", "ich ve er/sie/es biçimlerinin eksiz olduğunu uygular (ich kam, er kam).", "Yazılı anlatımda (hikâye, rapor) Präteritum, günlük konuşmada Perfekt seçer."],
   rules: [
@@ -27,7 +27,7 @@ L({ id: "B1-01", related: ["A2-03", "A2-04", "B1-02"], src: "Präteritum",
   ],
   err: [
     ["Er kamte gestern.", "Er kam gestern.", "Güçlü fiil -te almaz."],
-    ["Ich ginge ins Kino.", "Ich ging ins Kino.", "ich biçiminde ek yok; ginge Konjunktiv II'dir."],
+    ["Ich ginge ins Kino. (geçmiş anlamında)", "Ich ging ins Kino.", "ich biçiminde ek yok; ginge Konjunktiv II'dir."],
     ["Sie denkte an ihn.", "Sie dachte an ihn.", "Karışık fiil: dachte."],
     ["Wir wussten es nicht und gingten nach Hause.", "Wir wussten es nicht und gingen nach Hause.", "gehen → gingen."]
   ],
@@ -162,7 +162,7 @@ L({ id: "B1-03", related: ["A1-21", "A2-12", "B1-18"], src: "Futur I",
   rev: [["recall", "Seni yarın arayacağım.", "Ich werde dich morgen anrufen."], ["recognition", "Herhalde hasta.", "Er wird wohl krank sein."], ["production", "Seneye B1 sınavına gireceğim.", "Nächstes Jahr mache ich die B1-Prüfung."], ["contrast", "Doktor oluyor. / Gelecek.", "Er wird Arzt. / Er wird kommen."]]
 });
 
-L({ id: "B1-04", related: ["A2-07", "B1-05", "B1-06"], src: "Genitiv",
+L({ id: "B1-04", cv: 2, related: ["A2-07", "B1-05", "B1-06"], src: "Genitiv",
   sub: ["des / der / des / der", "eril ve nötr: -s / -es", "özel isimler: Annas Auto", "von + Dativ (konuşma)", "wessen?"],
   goals: ["Genitiv artikellerini (des, der, eines, einer) ve eril/nötr isimlerdeki -(e)s ekini kullanır.", "Özel isimlerde Genitiv -s ile aitlik kurar (Peters Bruder).", "Konuşmada sık görülen von + Dativ alternatifini tanır."],
   rules: [
@@ -180,7 +180,7 @@ L({ id: "B1-04", related: ["A2-07", "B1-05", "B1-06"], src: "Genitiv",
     ["Das ist die Meinung des Lehrers.", "Bu öğretmenin görüşü.", "des Lehrers."],
     ["Wessen Schlüssel ist das?", "Bu kimin anahtarı?", "wessen."],
     ["Am Ende des Tages war ich müde.", "Günün sonunda yorgundum.", "des Tages."],
-    ["Die Eltern meiner Freundin kommen aus Ankara.", "Kız arkadaşımın ailesi Ankara'dan.", "meiner Freundin."],
+    ["Die Eltern meiner Freundin kommen aus Ankara.", "Kız arkadaşımın anne ve babası Ankara'dan.", "meiner Freundin."],
     ["Das ist das Haus von meinem Onkel.", "Bu amcamın evi. (konuşma)", "von + Dativ."],
     ["Die Kosten des Kurses sind gestiegen.", "Kursun maliyeti arttı.", "des Kurses."]
   ],
@@ -203,7 +203,7 @@ L({ id: "B1-04", related: ["A2-07", "B1-05", "B1-06"], src: "Genitiv",
     gap("___ Schlüssel ist das?", "kimin", ["Wessen"], "wessen."),
     mc("Doğru olan hangisi?", ["Annas Bruder", "Anna's Bruder", "Bruder Annas'"], 0, "Kesme işareti yok."),
     mc("'öğretmenin görüşü' hangisi?", ["die Meinung des Lehrers", "die Meinung der Lehrer", "die Meinung des Lehrer"], 0, "des Lehrers.", { 1: "der Lehrer çoğul 'öğretmenlerin' demek." }),
-    ord("Sıraya koy: Kız arkadaşımın ailesi Ankara'dan.", ["die", "Eltern", "meiner", "Freundin", "kommen", "aus", "Ankara"], ["Die Eltern meiner Freundin kommen aus Ankara."], "meiner Freundin."),
+    ord("Sıraya koy: Kız arkadaşımın anne ve babası Ankara'dan.", ["die", "Eltern", "meiner", "Freundin", "kommen", "aus", "Ankara"], ["Die Eltern meiner Freundin kommen aus Ankara."], "meiner Freundin."),
     tr("Genitiv'e çevir.", "das Haus von meinem Onkel", ["das Haus meines Onkels"], "meines Onkels."),
     tr("Genitiv'e çevir.", "die Zimmer von der Wohnung", ["die Zimmer der Wohnung"], "der Wohnung."),
     fix("Das ist das Auto des Vater.", ["Das ist das Auto des Vaters."], "Vaters."),
@@ -217,12 +217,12 @@ L({ id: "B1-04", related: ["A2-07", "B1-05", "B1-06"], src: "Genitiv",
   rev: [["recall", "Bu babamın arabası.", "Das ist das Auto meines Vaters."], ["recognition", "Kadının çantası kırmızı.", "Die Tasche der Frau ist rot."], ["production", "Bu kimin anahtarı?", "Wessen Schlüssel ist das?"], ["contrast", "kardeşimin arabası (yazı / konuşma)", "das Auto meines Bruders / das Auto von meinem Bruder"]]
 });
 
-L({ id: "B1-05", related: ["B1-04", "A2-10", "B1-24"], src: "Präpositionen mit Genitiv",
+L({ id: "B1-05", cv: 2, related: ["B1-04", "A2-10", "B1-24"], src: "Präpositionen mit Genitiv",
   sub: ["wegen", "trotz", "während", "statt / anstatt", "innerhalb / außerhalb", "konuşmada wegen + Dativ"],
   goals: ["wegen, trotz, während, statt, innerhalb, außerhalb edatlarını Genitiv ile kullanır.", "wegen (sebep) ile trotz (rağmen) anlamlarını ayırt eder.", "Edat öbeği ile yan cümle karşılıklarını eşler (wegen des Regens = weil es regnet)."],
   rules: [
     ["Edatlar", "wegen (yüzünden), trotz (rağmen), während (sırasında), statt (yerine), innerhalb / außerhalb (içinde / dışında) Genitiv alır.", "wegen des Wetters · trotz des Regens · während des Kurses", "innerhalb einer Woche: bir hafta içinde."],
-    ["Konuşma dili", "Günlük konuşmada wegen ve trotz çoğu zaman Dativ ile duyulur: wegen dem Wetter. Yazıda ve sınavda Genitiv kullan.", "wegen des Wetters (yazı) / wegen dem Wetter (konuşma)", "Zamir: wegen mir, deinetwegen."],
+    ["Konuşma dili", "Günlük konuşmada wegen ve trotz çoğu zaman Dativ ile duyulur: wegen dem Wetter. Yazıda ve sınavda Genitiv kullan.", "wegen des Wetters (yazı) / wegen dem Wetter (konuşma)", "Zamir: wegen mir konuşma dilidir; standart biçim meinetwegen, deinetwegen."],
     ["Yan cümle karşılığı", "Edat öbeği yan cümleye dönüştürülebilir: wegen → weil, trotz → obwohl, während → während (bağlaç).", "Trotz des Regens … = Obwohl es regnet, …", "B1-24 ve B1-25 ile birlikte çalış."]
   ],
   tables: [["Genitiv edatları", ["Edat", "Anlam", "Örnek"], [["wegen", "yüzünden", "wegen des Staus"], ["trotz", "rağmen", "trotz der Kälte"], ["während", "sırasında", "während der Pause"], ["statt", "yerine", "statt eines Autos"], ["innerhalb", "içinde", "innerhalb einer Stunde"], ["außerhalb", "dışında", "außerhalb der Stadt"]]]],
@@ -326,12 +326,12 @@ L({ id: "B1-06", related: ["A2-15", "A2-16", "B1-33"], src: "Adjektivdeklination
   rev: [["recall", "Soğuk kahve içmeyi severim.", "Ich trinke gern kalten Kaffee."], ["recognition", "Hava iyi olunca mangal yaparız.", "Bei gutem Wetter grillen wir."], ["production", "Saygılarımla", "Mit freundlichen Grüßen"], ["contrast", "soğuk bir kahve / soğuk kahve", "ein kalter Kaffee / kalter Kaffee"]]
 });
 
-L({ id: "B1-07", related: ["B1-04", "A2-07", "B1-06"], src: "n-Deklination",
+L({ id: "B1-07", cv: 2, related: ["B1-04", "A2-07", "B1-06"], src: "n-Deklination",
   sub: ["zayıf eril isimler", "-e ile bitenler: der Junge, der Kollege", "insan / hayvan: der Mensch, der Bär", "-ent, -ant, -ist: der Student, der Polizist", "der Herr, der Name"],
   goals: ["n-çekimli eril isimleri tanır: Nominativ dışında -(e)n alırlar.", "Sık n-isimleri (Kollege, Kunde, Nachbar, Mensch, Student, Herr) doğru çeker.", "Herr (Herrn) ve Name (des Namens) özel biçimlerini kullanır."],
   rules: [
     ["Kural", "Bazı eril isimler Nominativ tekil dışında bütün biçimlerde -(e)n alır.", "der Kollege → den / dem / des Kollegen", "Çoğul da -(e)n: die Kollegen."],
-    ["Hangi isimler?", "-e ile biten eril insan/hayvan isimleri (Junge, Kollege, Kunde, Löwe); -ent, -ant, -ist, -at, -oge (Student, Praktikant, Polizist, Soldat, Biologe); bazı tek heceliler (Mensch, Held, Bär, Nachbar, Herr).", "der Mensch → den Menschen", "Das Auto ve der Käse gibi isimler n-çekimli değildir."],
+    ["Hangi isimler?", "-e ile biten eril insan/hayvan isimleri (Junge, Kollege, Kunde, Löwe); -ent, -ant, -ist, -at, -oge (Student, Praktikant, Polizist, Soldat, Biologe); bazı başka eril isimler (Mensch, Held, Bär, Herr, Nachbar).", "der Mensch → den Menschen", "Das Auto ve der Käse gibi isimler n-çekimli değildir. Nachbar'da Genitiv'de des Nachbarn yanında des Nachbars da görülür."],
     ["Özel biçimler", "der Herr: Akk./Dat./Gen. Herrn, çoğul Herren. der Name: Genitiv des Namens (ayrıca der Gedanke, der Glaube).", "Sehr geehrter Herr Kaya → Ich schreibe Herrn Kaya.", "Mektup adresi: Herrn Ali Kaya."]
   ],
   tables: [["Çekim", ["", "der Kollege", "der Mensch", "der Herr", "der Name"], [["Nom.", "der Kollege", "der Mensch", "der Herr", "der Name"], ["Akk.", "den Kollegen", "den Menschen", "den Herrn", "den Namen"], ["Dat.", "dem Kollegen", "dem Menschen", "dem Herrn", "dem Namen"], ["Gen.", "des Kollegen", "des Menschen", "des Herrn", "des Namens"]]]],

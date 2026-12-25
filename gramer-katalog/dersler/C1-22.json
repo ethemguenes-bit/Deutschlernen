@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "prerequisiteIds": [
     "B1-26",
     "C1-19"
@@ -36,11 +36,11 @@
       "titleTr": "Geriye eksiltme",
       "explanationTr": "İkinci cümlede birinci cümleyle aynı olan fiil (ve gerekirse diğer öğeler) düşer.",
       "formula": "Ich nehme Kaffee, sie Tee. · Er fährt nach Rom, sie nach Paris.",
-      "noteTr": "Düşen fiil aynı biçimde olmalı."
+      "noteTr": "Düşen fiil aynı fiil olmalı; çekimi farklı olabilir (nehme – nimmt)."
     },
     {
       "titleTr": "Ortak özne",
-      "explanationTr": "und/aber/oder ile bağlanan ana cümlelerde aynı özne bir kez yazılabilir, ancak ikinci cümle de V2 olmalı.",
+      "explanationTr": "und/aber/oder ile bağlanan ana cümlelerde özne ilk cümlede fiilden önceyse (Vorfeld'de) ikinci cümlede tekrar yazılmayabilir.",
       "formula": "Sie kam nach Hause und kochte das Essen.",
       "noteTr": "Vorfeld'de özne olmayan ikinci cümlede özne tekrar edilir: … und dann kochte sie."
     },
@@ -96,7 +96,7 @@
     },
     {
       "de": "Er fährt nach Rom, sie nach Paris.",
-      "tr": "O Roma'ya, o Paris'e gidiyor.",
+      "tr": "Adam Roma'ya, kadın Paris'e gidiyor.",
       "analysisTr": "Geriye eksiltme."
     },
     {
@@ -421,8 +421,8 @@
     {
       "id": "C1-22-R02",
       "kind": "recognition",
-      "frontTr": "Er ist gekommen und hat geholfen.",
-      "backDe": "Farklı yardımcı fiil düşürülemez."
+      "frontTr": "Geldi ve yardım etti (farklı yardımcı fiil).",
+      "backDe": "Er ist gekommen und hat geholfen."
     },
     {
       "id": "C1-22-R03",
@@ -433,8 +433,8 @@
     {
       "id": "C1-22-R04",
       "kind": "contrast",
-      "frontTr": "Sie singt und tanzt / Ich helfe dir und unterstütze dich",
-      "backDe": "Ortak öğe düşer / hâl farklıysa tekrar"
+      "frontTr": "Şarkı söylüyor ve dans ediyor / Sana yardım ediyorum ve seni destekliyorum",
+      "backDe": "Sie singt und tanzt. / Ich helfe dir und unterstütze dich."
     }
   ],
   "sourceRefs": [

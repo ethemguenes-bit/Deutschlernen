@@ -1,5 +1,5 @@
 // B2-13 … B2-15, B2-17 … B2-19 (B2-16 2. aşamada yazıldı)
-L({ id: "B2-13", related: ["B2-12", "B1-22", "C1-01"], src: "Verbalisierung",
+L({ id: "B2-13", cv: 2, related: ["B2-12", "B1-22", "C1-01"], src: "Verbalisierung",
   sub: ["isim öbeği → yan cümle", "nach / vor / bei → nachdem / bevor / wenn, als", "wegen / trotz → weil / obwohl", "zur / zum → um … zu / damit", "Genitiv → özne ya da nesne"],
   goals: ["Edat + isim öbeklerini uygun bağlaçla yan cümleye açar.", "İsimdeki gizli özneyi ve zamanı yan cümlede açıkça gösterir.", "Resmî metni günlük dile çevirirken fiilli üslubu kullanır."],
   rules: [
@@ -18,7 +18,7 @@ L({ id: "B2-13", related: ["B2-12", "B1-22", "C1-01"], src: "Verbalisierung",
     ["Indem man regelmäßig liest, lernt man viele Wörter.", "Düzenli okuyarak çok kelime öğrenilir.", "Durch regelmäßiges Lesen →"],
     ["Während er studierte, arbeitete er in einem Café.", "Üniversitede okurken bir kafede çalıştı.", "Während seines Studiums →"],
     ["Nachdem das Auto repariert worden war, fuhren wir weiter.", "Araba tamir edildikten sonra yola devam ettik.", "Nach der Reparatur des Autos →"],
-    ["Als die Kinder geboren wurden, zogen sie aufs Land.", "Çocuklar doğduğunda kırsala taşındılar.", "Bei der Geburt der Kinder →"]
+    ["Als die Kinder geboren wurden, zog die Familie aufs Land.", "Çocuklar doğduğunda aile kırsala taşındı.", "Bei der Geburt der Kinder →"]
   ],
   cmp: [
     ["nach / nachdem", [["Nach dem Essen gingen wir spazieren.", "Yemekten sonra yürüyüşe çıktık."], ["Nachdem wir gegessen hatten, gingen wir spazieren.", "Yemek yedikten sonra yürüyüşe çıktık."]], "Yan cümlede zaman kayması: hatten gegessen."],
@@ -107,7 +107,7 @@ L({ id: "B2-14", related: ["B1-33", "B2-15", "B2-16"], src: "Partizip I",
   rev: [["recall", "Bekleyen misafirler yorgun.", "Die wartenden Gäste sind müde."], ["recognition", "Lütfen aşağıdaki soruları cevaplayın.", "Bitte beantworten Sie die folgenden Fragen."], ["production", "Odaya gülerek girdi.", "Sie kam lachend ins Zimmer."], ["contrast", "kaynayan / pişmiş çorba", "die kochende Suppe / die gekochte Suppe"]]
 });
 
-L({ id: "B2-15", related: ["B2-14", "B2-07", "B2-16"], src: "Partizip II als Attribut",
+L({ id: "B2-15", cv: 2, related: ["B2-14", "B2-07", "B2-16"], src: "Partizip II als Attribut",
   sub: ["Partizip II + sıfat eki", "edilgen anlam (geçişli fiiller)", "tamamlanmış hareket (sein'li fiiller)", "ilgi cümlesine dönüşüm", "sıfatlaşmış Partizip II"],
   goals: ["Partizip II'yi isim önünde sıfat ekiyle kullanır.", "Geçişli fiillerde edilgen, sein'li fiillerde tamamlanmış etken anlamı ayırt eder.", "Partizip II nitelemesini ilgi cümlesine ve tersine çevirir."],
   rules: [
@@ -115,7 +115,7 @@ L({ id: "B2-15", related: ["B2-14", "B2-07", "B2-16"], src: "Partizip II als Att
     ["Edilgen anlam", "Geçişli fiillerde: üzerinde iş yapılmış şey.", "das reparierte Auto = das Auto, das repariert worden ist", "Türkçe: '-miş / -ılmış' (tamir edilmiş araba)."],
     ["Tamamlanmış hareket", "sein ile çekilen değişim fiillerinde: olmuş, bitmiş durum.", "der angekommene Zug = der Zug, der angekommen ist · das gefallene Laub", "Her sein-fiili olmaz: *der gegangene Mann (doğal değil)."]
   ],
-  tables: [["Partizip II nitelemesi", ["Partizip II", "Örnek", "İlgi cümlesi"], [["repariert", "das reparierte Auto", "das repariert worden ist"], ["gekocht", "ein gekochtes Ei", "das gekocht worden ist"], ["verloren", "der verlorene Schlüssel", "der verloren worden ist / den man verloren hat"], ["angekommen", "der angekommene Zug", "der angekommen ist"], ["gestohlen", "das gestohlene Fahrrad", "das gestohlen worden ist"]]]],
+  tables: [["Partizip II nitelemesi", ["Partizip II", "Örnek", "İlgi cümlesi"], [["repariert", "das reparierte Auto", "das repariert worden ist"], ["gekocht", "ein gekochtes Ei", "das gekocht worden ist"], ["verloren", "der verlorene Schlüssel", "den man verloren hat / der verloren gegangen ist"], ["angekommen", "der angekommene Zug", "der angekommen ist"], ["gestohlen", "das gestohlene Fahrrad", "das gestohlen worden ist"]]]],
   ex: [
     ["Die gestern gelieferten Pakete sind hier.", "Dün teslim edilen paketler burada.", "Edilgen."],
     ["Ich esse gern ein gekochtes Ei.", "Haşlanmış yumurta yemeyi severim.", "Nötr: -es."],
@@ -269,23 +269,23 @@ L({ id: "B2-18", related: ["B1-11", "B1-28", "C1-16"], src: "Relativsätze mit w
   rev: [["recall", "Söylediğin her şey önemli.", "Alles, was du sagst, ist wichtig."], ["recognition", "Bu, konuşmamız gereken bir şey.", "Das ist etwas, worüber wir sprechen müssen."], ["production", "Doğduğum köy küçük.", "Das Dorf, wo ich geboren bin, ist klein."], ["contrast", "Okuduğum kitap / okuduğum her şey", "Das Buch, das ich lese … / Alles, was ich lese …"]]
 });
 
-L({ id: "B2-19", related: ["B1-15", "B2-13", "B1-24"], src: "Modalsätze",
+L({ id: "B2-19", cv: 2, related: ["B1-15", "B2-13", "B1-24"], src: "Modalsätze",
   sub: ["indem: yöntem/araç", "dadurch, dass", "ohne dass / ohne … zu", "statt dass / anstatt … zu", "wobei (eşlik eden durum)"],
   goals: ["Bir sonuca nasıl ulaşıldığını indem ve dadurch, dass ile anlatır.", "ohne dass / ohne … zu ve statt dass / statt … zu arasında özneye göre seçim yapar.", "durch + isim öbeğini indem-cümlesine çevirir."],
   rules: [
     ["indem / dadurch, dass", "Yöntem: indem + fiil sonda. dadurch ana cümlede, dass yan cümlede.", "Sie lernt, indem sie laut liest. · Er hat dadurch abgenommen, dass er jeden Tag läuft.", "Türkçe: '-arak / -mek suretiyle'. Soru: Wie? Wodurch?"],
     ["ohne dass / ohne … zu", "Aynı özne → ohne … zu; farklı özne → ohne dass.", "Er ging, ohne sich zu verabschieden. · Er ging, ohne dass ich es merkte.", "Türkçe: '-madan'."],
-    ["statt dass / statt … zu", "Beklenen eylemin yerine. Aynı özne → statt … zu; farklı → statt dass.", "Statt zu lernen, sieht er fern. · Statt dass er hilft, sieht er fern (resmîde statt … zu tercih edilir).", "wobei: aynı anda olan ek durum: Er erklärte alles, wobei er sehr nervös war."]
+    ["statt dass / statt … zu", "Beklenen eylemin yerine. Aynı özne → statt … zu; farklı → statt dass.", "Statt zu lernen, sieht er fern. · Statt dass er anruft, schreibt sie ihm. (Özne aynıysa statt … zu daha doğal.)", "wobei: aynı anda olan ek durum: Er erklärte alles, wobei er sehr nervös war."]
   ],
   tables: [["Yöntem ve eksiklik", ["Bağlaç", "Anlam", "Örnek"], [["indem", "yöntem", "…, indem man übt."], ["dadurch, dass", "yöntem (vurgulu)", "Dadurch, dass er spart, …"], ["ohne … zu", "-madan (aynı özne)", "…, ohne zu fragen."], ["ohne dass", "-madan (farklı özne)", "…, ohne dass es jemand sah."], ["statt … zu", "yerine (aynı özne)", "Statt zu arbeiten, …"], ["statt dass", "yerine (farklı özne)", "Statt dass er kommt, …"]]]],
   ex: [
     ["Sie lernt Vokabeln, indem sie Karten schreibt.", "Kart yazarak kelime öğreniyor.", "indem."],
     ["Man spart Energie, indem man das Licht ausschaltet.", "Işığı kapatarak enerji tasarrufu yapılır.", "indem."],
-    ["Dadurch, dass er täglich läuft, ist er fit.", "Her gün koştuğu için formda.", "dadurch, dass."],
+    ["Dadurch, dass er täglich läuft, ist er fit.", "Her gün koşması sayesinde formda.", "dadurch, dass."],
     ["Er ging, ohne sich zu verabschieden.", "Vedalaşmadan gitti.", "Aynı özne."],
     ["Sie hat das Zimmer verlassen, ohne dass es jemand bemerkte.", "Kimse fark etmeden odadan çıktı.", "Farklı özne."],
     ["Statt zu lernen, spielt er Computerspiele.", "Ders çalışmak yerine bilgisayar oyunu oynuyor.", "statt … zu."],
-    ["Statt dass er mir hilft, schaut er nur zu.", "Bana yardım edeceğine sadece bakıyor.", "statt dass."],
+    ["Statt dass die Firma die Kosten übernimmt, müssen die Mitarbeiter zahlen.", "Masrafları firma karşılayacağı yerde çalışanlar ödemek zorunda.", "statt dass (farklı özne)."],
     ["Er hat das Problem gelöst, indem er den Chef anrief.", "Şefi arayarak sorunu çözdü.", "indem + geçmiş."],
     ["Wir kamen pünktlich an, ohne dass wir uns beeilen mussten.", "Acele etmek zorunda kalmadan zamanında vardık.", "ohne dass."],
     ["Sie hielt eine Rede, wobei sie sehr nervös war.", "Bir konuşma yaptı, bu sırada çok gergindi.", "wobei."]

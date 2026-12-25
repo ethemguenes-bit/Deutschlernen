@@ -1,5 +1,5 @@
 // C1-07 … C1-11
-L({ id: "C1-07", related: ["B2-04", "B2-05", "C1-10"], src: "Konjunktiv II",
+L({ id: "C1-07", cv: 2, related: ["B2-04", "B2-05", "C1-10"], src: "Konjunktiv II",
   sub: ["gerçek dışı koşul (şimdi/geçmiş)", "olasılık ve varsayım (es wäre denkbar)", "nezaket ve mesafe (Ich hätte eine Frage)", "sentetik biçim / würde + mastar", "als ob / als + Konj. II, beinahe/fast + Konj. II"],
   goals: ["Konj. II'nin koşul, olasılık, nezaket ve mesafe işlevlerini ayırt eder.", "Sentetik biçim ile würde + mastar arasında üsluba göre seçim yapar.", "Geçmiş gerçek dışı durumları (hätte/wäre + Partizip II) doğru kurar."],
   rules: [
@@ -51,15 +51,15 @@ L({ id: "C1-07", related: ["B2-04", "B2-05", "C1-10"], src: "Konjunktiv II",
     ["writing", "Bir şirkete temkinli bir öneri e-postası yaz (olasılık, nezaket, koşul).", "Es wäre denkbar, die Öffnungszeiten am Samstag zu verlängern. Wenn mehr Kunden kämen, könnten sich die Kosten lohnen. Hätten Sie Interesse an einem kurzen Gespräch?", "Cumartesi çalışma saatlerini uzatmak düşünülebilir. Daha çok müşteri gelirse masraflar karşılanabilir. Kısa bir görüşmeye ilginiz olur mu?", ["Konj. II işlevleri", "Doğru biçim", "Temkinli ton"]],
     ["speaking", "Geçmişte farklı yapsaydın neyin değişeceğini anlat (en az üç cümle).", "Wenn ich früher mit Deutsch angefangen hätte, wäre ich jetzt schon fertig. Ich hätte mehr sprechen sollen. Dann hätte ich weniger Angst gehabt.", "Almancaya daha erken başlasaydım şimdi bitirmiş olurdum. Daha çok konuşmalıydım. O zaman daha az korkardım.", ["Geçmiş Konj. II", "hätte + iki mastar", "Akıcılık"]]
   ],
-  rev: [["recall", "Durumun değişmesi düşünülebilir.", "Es wäre denkbar, dass sich die Lage ändert."], ["recognition", "Ich hätte beinahe den Zug verpasst.", "Kıl payı: neredeyse kaçırıyordum."], ["production", "Hiçbir şey bilmiyormuş gibi davranıyor (als ile).", "Er tut so, als wüsste er nichts."], ["contrast", "Haben Sie Zeit? / Hätten Sie Zeit?", "Doğrudan / kibar"]]
+  rev: [["recall", "Durumun değişmesi düşünülebilir.", "Es wäre denkbar, dass sich die Lage ändert."], ["recognition", "Az kalsın treni kaçırıyordum (kıl payı).", "Ich hätte beinahe den Zug verpasst."], ["production", "Hiçbir şey bilmiyormuş gibi davranıyor (als ile).", "Er tut so, als wüsste er nichts."], ["contrast", "Vaktiniz var mı? (doğrudan) / Acaba vaktiniz olur mu? (kibar)", "Haben Sie Zeit? / Hätten Sie Zeit?"]]
 });
 
-L({ id: "C1-08", related: ["B2-11", "B2-06", "C1-19"], src: "Verbalkomplex",
+L({ id: "C1-08", cv: 2, related: ["B2-11", "B2-06", "C1-19"], src: "Verbalkomplex",
   sub: ["iki ve üç fiilli kümeler", "ikame mastarı (Ersatzinfinitiv)", "yan cümlede yardımcı fiilin öne geçmesi (Oberfeld)", "edilgen + modal: hätte … werden können", "dizilim kuralları"],
   goals: ["Yan cümlede üç fiilli kümelerin dizilimini doğru kurar.", "Modal fiil + Perfekt yapılarında ikame mastarını ve yardımcı fiilin konumunu uygular.", "Edilgen ve modal fiilin birlikte olduğu karmaşık kümeleri anlar ve üretir."],
   rules: [
     ["Temel dizilim", "Yan cümlede fiiller sonda; normalde çekimli fiil en sonda.", "…, dass er kommen muss. · …, dass das Haus gebaut wird.", "Sıra sondan geriye: muss ← kommen."],
-    ["İkame mastarı", "Modal fiil (ve lassen, sehen, hören) başka bir mastarla Perfekt'te mastar biçiminde kalır.", "Er hat kommen müssen. (gemusst değil)", "brauchen de çoğu zaman: Er hätte nicht kommen brauchen."],
+    ["İkame mastarı", "Modal fiil (ve lassen, sehen, hören) başka bir mastarla Perfekt'te mastar biçiminde kalır.", "Er hat kommen müssen. (gemusst değil)", "brauchen de: Er hätte nicht zu kommen brauchen (konuşmada zu düşebilir)."],
     ["Oberfeld", "Yan cümlede ikame mastarı varsa çekimli yardımcı fiil kümenin başına geçer.", "…, dass er hat kommen müssen. · …, dass die Aufgabe hätte erledigt werden können.", "…, dass er kommen müssen hat değil."]
   ],
   tables: [["Kümelerin dizilimi (yan cümle)", ["Yapı", "Ana cümle", "Yan cümle (dass …)"], [["Modal + Präsens", "Er muss arbeiten.", "dass er arbeiten muss"], ["Modal + Perfekt", "Er hat arbeiten müssen.", "dass er hat arbeiten müssen"], ["Passiv + Modal", "Das muss erledigt werden.", "dass das erledigt werden muss"], ["Konj. II + Passiv + Modal", "Das hätte erledigt werden können.", "dass das hätte erledigt werden können"], ["Futur + Modal", "Er wird kommen müssen.", "dass er wird kommen müssen / kommen müssen wird"]]]],
@@ -72,7 +72,7 @@ L({ id: "C1-08", related: ["B2-11", "B2-06", "C1-19"], src: "Verbalkomplex",
     ["Wir haben das Auto reparieren lassen.", "Arabayı tamir ettirdik.", "lassen: ikame mastarı."],
     ["Ich habe ihn kommen sehen.", "Onun geldiğini gördüm.", "sehen + mastar."],
     ["Der Bericht hätte gestern fertig sein sollen.", "Rapor dün hazır olmalıydı.", "hätte + sein + sollen."],
-    ["Er sagt, dass er das nicht hätte tun dürfen.", "Bunu yapmaması gerektiğini söylüyor.", "Oberfeld: hätte öne."],
+    ["Er sagt, dass er das nicht hätte tun dürfen.", "Bunu yapmaya hakkı olmadığını (ama yaptığını) söylüyor.", "Oberfeld: hätte öne."],
     ["Das Gebäude wird abgerissen werden müssen.", "Binanın yıkılması gerekecek.", "Futur + Passiv + Modal."]
   ],
   cmp: [
@@ -96,7 +96,7 @@ L({ id: "C1-08", related: ["B2-11", "B2-06", "C1-19"], src: "Verbalkomplex",
     gap("Das Problem muss sofort gelöst ___.", "yardımcı fiil", ["werden"], "Modal + Passiv."),
     ord("Sıraya koy: Çalışmak zorunda kaldığını biliyorum.", ["Ich", "weiß", "dass", "er", "hat", "arbeiten", "müssen"], ["Ich weiß, dass er hat arbeiten müssen."], "Oberfeld."),
     tr("Perfekt'e çevir.", "Sie musste den Termin absagen.", ["Sie hat den Termin absagen müssen."], "İkame mastarı."),
-    tr("Yan cümleye çevir (weil ile).", "Er hat länger bleiben müssen.", ["weil er hat länger bleiben müssen", "Weil er hat länger bleiben müssen"], "Oberfeld."),
+    tr("Yan cümleye çevir (weil ile).", "Er hat länger bleiben müssen.", ["weil er länger hat bleiben müssen", "Weil er länger hat bleiben müssen", "weil er hat länger bleiben müssen", "Weil er hat länger bleiben müssen"], "Oberfeld: hat fiil kümesinin önüne geçer; länger Mittelfeld'de kalır."),
     fix("Er hat kommen gemusst.", ["Er hat kommen müssen."], "İkame mastarı."),
     fix("Sie sagt, dass die Arbeit erledigt werden hätte können.", ["Sie sagt, dass die Arbeit hätte erledigt werden können."], "hätte başa."),
     tl("Rapor dün hazır olmalıydı.", ["Der Bericht hätte gestern fertig sein sollen."], "hätte + sein + sollen.")
@@ -105,10 +105,10 @@ L({ id: "C1-08", related: ["B2-11", "B2-06", "C1-19"], src: "Verbalkomplex",
     ["writing", "Bir projede ters giden şeyleri raporla (en az üç karmaşık fiil kümesi).", "Die Software hätte früher getestet werden müssen. Wir haben den Termin zweimal verschieben müssen. Es ist bedauerlich, dass die Probleme nicht hätten vermieden werden können.", "Yazılım daha erken test edilmeliydi. Teslim tarihini iki kez ertelemek zorunda kaldık. Sorunların önlenememiş olması üzücü.", ["Doğru dizilim", "İkame mastarı", "Oberfeld"]],
     ["speaking", "Geçen hafta yapmak zorunda kaldığın ya da yaptırdığın şeyleri anlat.", "Letzte Woche habe ich viel arbeiten müssen. Außerdem habe ich mein Fahrrad reparieren lassen, weil ich es nicht selbst habe reparieren können.", "Geçen hafta çok çalışmak zorunda kaldım. Ayrıca bisikletimi tamir ettirdim, çünkü kendim tamir edemedim.", ["İkame mastarı", "lassen", "Yan cümle dizilimi"]]
   ],
-  rev: [["recall", "Görevin daha erken tamamlanabileceğini iddia ediyor.", "Sie behauptet, die Aufgabe hätte früher erledigt werden können."], ["recognition", "…, dass er hat arbeiten müssen.", "Oberfeld: yardımcı fiil öne geçer."], ["production", "Arabayı tamir ettirdik.", "Wir haben das Auto reparieren lassen."], ["contrast", "Er hat das gemusst / Er hat das machen müssen", "Mastarsız Partizip / ikame mastarı"]]
+  rev: [["recall", "Görevin daha erken tamamlanabileceğini iddia ediyor.", "Sie behauptet, die Aufgabe hätte früher erledigt werden können."], ["recognition", "…, çalışmak zorunda kaldığını (yan cümle, yardımcı fiil öne)", "…, dass er hat arbeiten müssen."], ["production", "Arabayı tamir ettirdik.", "Wir haben das Auto reparieren lassen."], ["contrast", "Bunu yapmak zorundaydı (mastarsız) / Bunu yapmak zorunda kaldı (mastarlı)", "Er hat das gemusst. / Er hat das machen müssen."]]
 });
 
-L({ id: "C1-09", related: ["B2-06", "B2-07", "C1-04"], src: "Unpersönliches Passiv",
+L({ id: "C1-09", cv: 2, related: ["B2-06", "B2-07", "C1-04"], src: "Unpersönliches Passiv",
   sub: ["öznesiz edilgen (Es wird gearbeitet.)", "Vorfeld-es ve düşmesi", "Dativ/Genitiv nesne edilgende kalır", "kişisiz edilgenle genel talimat", "man ile karşılaştırma"],
   goals: ["Geçişsiz fiillerle öznesiz edilgen kurar ve Vorfeld-es'in ne zaman düştüğünü bilir.", "Dativ ve Genitiv nesnelerin edilgende değişmediğini uygular (Dem Verletzten wurde geholfen).", "Kişisiz edilgen, man-cümlesi ve sein + zu arasında üsluba göre seçim yapar."],
   rules: [
@@ -136,7 +136,7 @@ L({ id: "C1-09", related: ["B2-06", "B2-07", "C1-04"], src: "Unpersönliches Pas
   err: [
     ["Der Verletzte wurde geholfen.", "Dem Verletzten wurde geholfen.", "Dativ özne olmaz."],
     ["Heute wird es gefeiert.", "Heute wird gefeiert.", "Vorfeld doluyken yer tutucu es düşer."],
-    ["Die Mitarbeiter wurden gekündigt.", "Den Mitarbeitern wurde gekündigt.", "kündigen + Dativ (kişi)."],
+    ["Die Mitarbeiter wurden gekündigt. (yazı standardında)", "Den Mitarbeitern wurde gekündigt.", "kündigen + Dativ (kişi). Konuşmada Akkusativ de duyulur."],
     ["Hier werden nicht geraucht.", "Hier wird nicht geraucht.", "Öznesiz edilgende fiil tekil."]
   ],
   mem: [["rule", "Öznesiz edilgen: fiil hep 'wird/wurde', Dativ hep Dativ."], ["tip", "es yalnız Vorfeld boşsa gelir; başa başka bir şey koyunca es kaybolur."]],
@@ -159,10 +159,10 @@ L({ id: "C1-09", related: ["B2-06", "B2-07", "C1-04"], src: "Unpersönliches Pas
     ["writing", "Bir iş yerinin kurallarını kişisiz edilgenle yaz (en az dört cümle).", "Im Büro wird nicht gegessen. Nach 18 Uhr wird nicht mehr telefoniert. Neuen Kollegen wird am ersten Tag geholfen. Es wird erwartet, dass alle pünktlich sind.", "Ofiste yemek yenmez. Saat 18'den sonra artık telefon edilmez. Yeni çalışanlara ilk gün yardım edilir. Herkesin dakik olması beklenir.", ["Öznesiz edilgen", "Dativ korunmuş", "es kullanımı"]],
     ["speaking", "Bir düğünü ya da bayramı eylemleri öne çıkararak anlat.", "Bei uns wird an Feiertagen viel gekocht. Es wird gesungen und getanzt, und den Kindern wird Geld geschenkt.", "Bizde bayramlarda çok yemek pişirilir. Şarkı söylenir, dans edilir ve çocuklara para hediye edilir.", ["Öznesiz edilgen", "Dativ", "Akıcılık"]]
   ],
-  rev: [["recall", "Yaralıya yardım edildi.", "Dem Verletzten wurde geholfen."], ["recognition", "Heute wird gefeiert.", "Vorfeld dolu → es yok."], ["production", "Burada sigara içilmez.", "Hier wird nicht geraucht."], ["contrast", "Man hilft ihm / Ihm wird geholfen", "Etken (man) / kişisiz edilgen"]]
+  rev: [["recall", "Yaralıya yardım edildi.", "Dem Verletzten wurde geholfen."], ["recognition", "Bugün kutlama yapılıyor (es olmadan).", "Heute wird gefeiert."], ["production", "Burada sigara içilmez.", "Hier wird nicht geraucht."], ["contrast", "Ona yardım ediliyor (man ile) / Ona yardım ediliyor (kişisiz edilgen)", "Man hilft ihm. / Ihm wird geholfen."]]
 });
 
-L({ id: "C1-10", related: ["B2-09", "B2-01", "C1-06"], src: "Modalverben (epistemisch)",
+L({ id: "C1-10", cv: 2, related: ["B2-09", "B2-01", "C1-06"], src: "Modalverben (epistemisch)",
   sub: ["muss / dürfte / könnte / kann nicht: kesinlik derecesi", "soll / will: aktarım ve iddia", "geçmişe çıkarım: Modal + Perfekt mastar", "werden + mastar: tahmin", "bağlama göre nesnel/öznel okuma"],
   goals: ["Öznel modal fiilleri kesinlik derecesine göre sıralar ve seçer.", "Geçmiş bir olay hakkında çıkarımı Modal + Perfekt mastarla ifade eder.", "soll ile will'in aktarım/iddia işlevini nesnel kullanımdan ayırt eder."],
   rules: [
@@ -213,10 +213,10 @@ L({ id: "C1-10", related: ["B2-09", "B2-01", "C1-06"], src: "Modalverben (episte
     ["writing", "Bir olay hakkında kısa haber yaz: duyum, iddia ve kendi çıkarımını ayır.", "Der Fahrer soll zu schnell gefahren sein. Er selbst will die Ampel nicht gesehen haben. Bei dem Wetter dürfte die Straße sehr glatt gewesen sein.", "Sürücünün çok hızlı gittiği söyleniyor. Kendisi trafik ışığını görmediğini iddia ediyor. Bu havada yol muhtemelen çok kaygandı.", ["soll / will / dürfte ayrımı", "Perfekt mastar", "Nesnel ton"]],
     ["speaking", "Arkadaşın gelmedi; nedenleri hakkında tahminler yürüt (en az üç farklı kesinlik).", "Er muss den Termin vergessen haben. Vielleicht könnte er auch krank sein. Er wird wohl gleich anrufen.", "Randevuyu unutmuş olmalı. Belki de hasta olabilir. Herhalde birazdan arar.", ["Kesinlik derecesi", "Doğru biçim", "Akıcılık"]]
   ],
-  rev: [["recall", "Muhtemelen çoktan varmıştır.", "Er dürfte bereits angekommen sein."], ["recognition", "Der Täter soll geflohen sein.", "Duyum: kaçtığı söyleniyor."], ["production", "Bu doğru olamaz.", "Das kann nicht stimmen."], ["contrast", "Er will kommen / Er will gekommen sein", "Nesnel istek / öznel iddia"]]
+  rev: [["recall", "Muhtemelen çoktan varmıştır.", "Er dürfte bereits angekommen sein."], ["recognition", "Failin kaçtığı söyleniyor (soll ile).", "Der Täter soll geflohen sein."], ["production", "Bu doğru olamaz.", "Das kann nicht stimmen."], ["contrast", "Gelmek istiyor / Geldiğini iddia ediyor", "Er will kommen. / Er will gekommen sein."]]
 });
 
-L({ id: "C1-11", related: ["B2-28", "B1-31", "C1-12"], src: "Modalpartikeln",
+L({ id: "C1-11", cv: 2, related: ["B2-28", "B1-31", "C1-12"], src: "Modalpartikeln",
   sub: ["doch: hatırlatma, ısrar, ricayı yumuşatma", "ja: bilinen bilgi, şaşkınlık", "mal: ricayı hafifletme", "denn: soruya ilgi/şaşkınlık katma", "eben / halt: değiştirilemez durum", "wohl: tahmin; eigentlich: konu değiştirme ya da itiraz"],
   goals: ["Yaygın kiplik parçacıklarının konuşmadaki işlevlerini tanır.", "Rica, soru ve açıklamalarda parçacıklarla tonu ayarlar.", "Parçacıkların Mittelfeld'deki konumunu ve vurgusuz olduklarını uygular."],
   rules: [
@@ -267,5 +267,5 @@ L({ id: "C1-11", related: ["B2-28", "B1-31", "C1-12"], src: "Modalpartikeln",
     ["speaking", "Bir arkadaşınla kısa bir diyalog yaz/söyle (en az dört farklı parçacık).", "A: Was machst du denn hier? B: Ich warte halt auf den Bus. Der kommt ja immer zu spät. A: Komm doch mal mit, ich fahre dich.", "A: Burada ne yapıyorsun böyle? B: Otobüsü bekliyorum işte. Hep geç geliyor ya. A: Gelsene, seni bırakayım.", ["Doğru işlev", "Doğru konum", "Doğal ton"]],
     ["writing", "Aynı ricayı iki kez yaz: resmî e-posta (parçacıksız) ve arkadaşa mesaj (parçacıklı).", "Resmî: Könnten Sie mir bitte die Unterlagen schicken? — Mesaj: Schick mir doch mal die Unterlagen, ja?", "Resmî: Belgeleri bana gönderebilir misiniz? — Mesaj: Belgeleri bana bir gönderiversene, olur mu?", ["Register farkı", "Parçacık seçimi", "Anlam korunmuş"]]
   ],
-  rev: [["recall", "Bir ara uğrasana.", "Komm doch mal vorbei."], ["recognition", "Das ist halt so.", "halt: kabullenme (durum böyle işte)."], ["production", "Burada ne oluyor böyle?", "Was ist denn hier los?"], ["contrast", "Wo warst du? / Wo warst du denn?", "Nötr / merak, sitem"]]
+  rev: [["recall", "Bir ara uğrasana.", "Komm doch mal vorbei."], ["recognition", "Durum böyle işte (halt ile).", "Das ist halt so."], ["production", "Burada ne oluyor böyle?", "Was ist denn hier los?"], ["contrast", "Neredeydin? (nötr) / Nerelerdeydin? (merak, sitem)", "Wo warst du? / Wo warst du denn?"]]
 });

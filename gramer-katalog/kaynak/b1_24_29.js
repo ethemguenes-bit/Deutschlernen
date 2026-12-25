@@ -1,5 +1,5 @@
 // B1-24, B1-26 … B1-29 (B1-25 pilot)
-L({ id: "B1-24", related: ["A2-21", "A2-26", "B1-25"], src: "Kausale und konsekutive Konnektoren",
+L({ id: "B1-24", cv: 2, related: ["A2-21", "A2-26", "B1-25"], src: "Kausale und konsekutive Konnektoren",
   sub: ["weil / da (yan cümle)", "denn (sıfır konum)", "nämlich (orta alan)", "deshalb / daher / deswegen (sonuç zarfı)", "sodass / so … dass (sonuç yan cümlesi)"],
   goals: ["Neden bildiren weil, da, denn, nämlich arasındaki söz dizimi farkını uygular.", "Sonuç bildiren deshalb / daher ile sodass, so … dass kullanır.", "Aynı ilişkiyi farklı bağlaçlarla yeniden yazar."],
   rules: [
@@ -18,7 +18,7 @@ L({ id: "B1-24", related: ["A2-21", "A2-26", "B1-25"], src: "Kausale und konseku
     ["Er war so müde, dass er sofort einschlief.", "O kadar yorgundu ki hemen uyudu.", "so … dass."],
     ["Die Miete ist gestiegen, daher suchen wir eine neue Wohnung.", "Kira arttı, bu yüzden yeni bir daire arıyoruz.", "daher."],
     ["Aufgrund des Streiks fahren heute keine Busse.", "Grev nedeniyle bugün otobüs yok.", "aufgrund + Gen."],
-    ["Das Essen war so lecker, dass ich zweimal genommen habe.", "Yemek o kadar lezzetliydi ki iki kez aldım.", "so … dass."]
+    ["Das Essen war so lecker, dass ich zweimal nachgenommen habe.", "Yemek o kadar lezzetliydi ki iki kez daha aldım.", "so … dass."]
   ],
   cmp: [
     ["weil / denn / nämlich", [["…, weil ich müde bin.", "yorgun olduğum için"], ["…, denn ich bin müde.", "çünkü yorgunum"], ["Ich bin nämlich müde.", "Çünkü yorgunum."]], "Anlam aynı, sıra farklı."],
@@ -41,7 +41,7 @@ L({ id: "B1-24", related: ["A2-21", "A2-26", "B1-25"], src: "Kausale und konseku
     mc("Hangisinde nämlich doğru yerde?", ["Ich bin nämlich krank.", "Nämlich bin ich krank.", "Ich bin krank nämlich, …"], 0, "Orta alanda."),
     ord("Sıraya koy: Kira arttı, bu yüzden yeni bir daire arıyoruz.", ["daher", "suchen", "wir", "eine", "neue", "Wohnung"], ["Die Miete ist gestiegen, daher suchen wir eine neue Wohnung."], "daher + fiil.", "Die Miete ist gestiegen, "),
     tr("denn ile yeniden yaz.", "Ich bleibe zu Hause, weil ich krank bin.", ["Ich bleibe zu Hause, denn ich bin krank."], "denn + ana cümle."),
-    tr("so … dass ile birleştir.", "Das Essen war sehr lecker. Ich habe zweimal genommen.", ["Das Essen war so lecker, dass ich zweimal genommen habe."], "so lecker, dass."),
+    tr("so … dass ile birleştir.", "Das Essen war sehr lecker. Ich habe zweimal nachgenommen.", ["Das Essen war so lecker, dass ich zweimal nachgenommen habe."], "so lecker, dass."),
     fix("Ich gehe früh ins Bett, denn ich müde bin.", ["Ich gehe früh ins Bett, denn ich bin müde."], "denn ich bin."),
     fix("Es regnete stark, sodass wurde das Spiel abgesagt.", ["Es regnete stark, sodass das Spiel abgesagt wurde."], "Fiil sonda."),
     tl("Grev nedeniyle bugün otobüs yok.", ["Aufgrund des Streiks fahren heute keine Busse.", "Wegen des Streiks fahren heute keine Busse."], "aufgrund / wegen + Genitiv.")
@@ -216,7 +216,7 @@ L({ id: "B1-28", related: ["B1-27", "A2-24", "B1-11"], src: "Pronominaladverbien
   rev: [["recall", "Neyi bekliyorsun?", "Worauf wartest du?"], ["recognition", "Süt almayı unutma lütfen.", "Denk bitte daran, Milch zu kaufen."], ["production", "Buna çok sevindim.", "Ich habe mich sehr darüber gefreut."], ["contrast", "Sınavı düşünüyorum → … / Annemi düşünüyorum → …", "Ich denke daran. / Ich denke an sie."]]
 });
 
-L({ id: "B1-29", related: ["A2-13", "A2-08", "B1-27"], src: "Reflexive Verben",
+L({ id: "B1-29", cv: 2, related: ["A2-13", "A2-08", "B1-27"], src: "Reflexive Verben",
   sub: ["Akkusativ dönüşlü: mich, dich, sich", "Dativ dönüşlü: mir, dir, sich", "başka nesne varsa Dativ", "sich etwas wünschen / ansehen / vorstellen", "sich vorstellen: tanıtmak / hayal etmek"],
   goals: ["Cümlede başka bir Akkusativ nesne olunca dönüşlü zamirin Dativ olduğunu uygular (Ich wasche mir die Hände).", "Dativ dönüşlü fiilleri kullanır: sich etwas wünschen, sich etwas ansehen, sich etwas leisten, sich etwas merken.", "sich vorstellen'in iki anlamını ayırt eder (Ich stelle mich vor / Ich stelle mir das vor)."],
   rules: [
@@ -245,7 +245,7 @@ L({ id: "B1-29", related: ["A2-13", "A2-08", "B1-27"], src: "Reflexive Verben",
   err: [
     ["Ich wasche mich die Hände.", "Ich wasche mir die Hände.", "Başka Akk. nesne var: mir."],
     ["Ich wünsche mich ein Fahrrad.", "Ich wünsche mir ein Fahrrad.", "sich (Dat.) etwas wünschen."],
-    ["Ich putze meine Zähne. (daha az doğal)", "Ich putze mir die Zähne.", "Vücut parçası: Dativ + artikel."],
+    ["Ich putze meine Zähne. (doğal söyleyiş olarak)", "Ich putze mir die Zähne.", "Gramer bakımından mümkün, ama vücut parçalarında Dativ dönüşlü zamir + artikel çok daha doğal."],
     ["Ich kann mich das nicht vorstellen.", "Ich kann mir das nicht vorstellen.", "Hayal etmek: mir."]
   ],
   mem: [["rule", "Cümlede iki nesne varsa: kişi → mir/dir, şey → Akk."], ["image", "mir = bana (bir şey ver): Ich wünsche mir … (bana bir dilek)."]],

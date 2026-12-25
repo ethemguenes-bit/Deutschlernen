@@ -1,9 +1,9 @@
 // C1-17 … C1-21
-L({ id: "C1-17", related: ["B1-17", "B2-03", "C1-15"], src: "Uneingeleitete Nebensätze",
+L({ id: "C1-17", cv: 2, related: ["B1-17", "B2-03", "C1-15"], src: "Uneingeleitete Nebensätze",
   sub: ["V1 koşul: Sollte es regnen, …", "V1 koşul: Hätte ich das gewusst, …", "ana cümlede so/dann", "V2 aktarılan içerik: Er sagte, er komme.", "yazılı kayıt ve üslup"],
   goals: ["Bağlaçsız (V1) koşul cümlelerini kurar ve wenn-cümlelerine dönüştürür.", "Ana cümlede so/dann ile bağlantıyı doğru kurar.", "dass'sız (V2) aktarılan içeriği tanır ve kullanır."],
   rules: [
-    ["V1 koşul", "wenn düşer, çekimli fiil başa geçer. Sık olarak sollte, hätte, wäre, würde ile.", "Sollte es regnen, bleiben wir hier. = Falls es regnet, …", "Ana cümle çoğu zaman so/dann ile başlar."],
+    ["V1 koşul", "wenn düşer, çekimli fiil başa geçer. Sık olarak sollte, hätte, wäre, würde ile.", "Sollte es regnen, bleiben wir hier. = Falls es regnet, …", "Ana cümle bazen so/dann ile başlar."],
     ["Gerçek dışı koşul", "Hätte/Wäre + … başta: geçmiş ya da şimdi gerçek dışı.", "Hätte ich das gewusst, wäre ich gekommen.", "Yazı ve resmî dilde wenn'den daha sık değil ama yaygın."],
     ["V2 içerik cümlesi", "sagen, glauben, meinen gibi fiillerden sonra dass düşebilir; o zaman V2 sıra.", "Er sagte, er komme morgen. · Ich glaube, sie hat recht.", "Olumsuz ana cümlede dass tercih edilir."]
   ],
@@ -17,7 +17,7 @@ L({ id: "C1-17", related: ["B1-17", "B2-03", "C1-15"], src: "Uneingeleitete Nebe
     ["Er sagte, er komme morgen.", "Yarın geleceğini söyledi.", "V2 aktarım."],
     ["Ich glaube, sie hat recht.", "Bence haklı.", "dass'sız V2."],
     ["Kommt er nicht, dann fangen wir ohne ihn an.", "Gelmezse onsuz başlarız.", "V1 + dann."],
-    ["Würde man die Steuern senken, stiege der Konsum.", "Vergiler düşürülse tüketim artar.", "würde + Konj. II."],
+    ["Würde man die Steuern senken, stiege der Konsum.", "Vergiler düşürülse tüketim artardı.", "würde + Konj. II."],
     ["Sie meinte, das sei kein Problem.", "Bunun sorun olmadığını söyledi.", "V2 + Konj. I."]
   ],
   cmp: [
@@ -50,10 +50,10 @@ L({ id: "C1-17", related: ["B1-17", "B2-03", "C1-15"], src: "Uneingeleitete Nebe
     ["writing", "Bir otel e-postasının son paragrafını yaz (en az iki V1 koşul).", "Sollten Sie später anreisen, teilen Sie uns dies bitte mit. Wünschen Sie ein Frühstück, so buchen Sie es bitte an der Rezeption. Sollte es Probleme geben, sind wir jederzeit erreichbar.", "Daha geç gelecekseniz lütfen bize bildirin. Kahvaltı isterseniz resepsiyondan ayırtın. Bir sorun olursa her zaman ulaşılabiliriz.", ["V1 dizilimi", "Ana cümle", "Resmî ton"]],
     ["speaking", "Geçmişte farklı olsaydı ne olurdu? Bağlaçsız koşullarla anlat.", "Hätte ich mehr gelernt, hätte ich die Prüfung bestanden. Wäre ich früher aufgestanden, hätte ich den Bus nicht verpasst.", "Daha çok çalışsaydım sınavı geçerdim. Daha erken kalksaydım otobüsü kaçırmazdım.", ["V1", "Konj. II geçmiş", "Akıcılık"]]
   ],
-  rev: [["recall", "Yağmur yağarsa burada kalacağız.", "Sollte es regnen, bleiben wir hier."], ["recognition", "Hätte ich das gewusst, wäre ich gekommen.", "Bağlaçsız gerçek dışı koşul."], ["production", "Bence haklı (dass'sız).", "Ich glaube, sie hat recht."], ["contrast", "Hast du Zeit? / Hast du Zeit, dann komm.", "Soru / koşul"]]
+  rev: [["recall", "Yağmur yağarsa burada kalacağız.", "Sollte es regnen, bleiben wir hier."], ["recognition", "Bunu bilseydim gelirdim (bağlaçsız koşul).", "Hätte ich das gewusst, wäre ich gekommen."], ["production", "Bence haklı (dass'sız).", "Ich glaube, sie hat recht."], ["contrast", "Vaktin var mı? (soru) / Vaktin varsa uğra (koşul)", "Hast du Zeit? / Hast du Zeit, dann komm vorbei."]]
 });
 
-L({ id: "C1-18", related: ["B2-17", "C1-02", "C1-16"], src: "Attributsätze",
+L({ id: "C1-18", cv: 2, related: ["B2-17", "C1-02", "C1-16"], src: "Attributsätze",
   sub: ["die Frage, ob …", "die Tatsache, dass …", "der Gedanke / die Hoffnung, … zu", "apozisyon ve hâl uyumu", "apozisyon virgülleri"],
   goals: ["İsmi niteleyen dass/ob/zu-cümlelerini doğru kurar.", "Apozisyonda hâl uyumunu (Herrn Müller, dem Leiter …) uygular.", "Niteleyici cümle ile ilgi cümlesini ayırt eder."],
   rules: [
@@ -104,10 +104,10 @@ L({ id: "C1-18", related: ["B2-17", "C1-02", "C1-16"], src: "Attributsätze",
     ["writing", "Bir toplantı tutanağı yaz: açık sorular ve tespitler (en az üç niteleyici cümle, bir apozisyon).", "Die Frage, ob das Budget reicht, bleibt offen. Die Tatsache, dass zwei Kollegen fehlen, erschwert die Planung. Herr Demir, der Projektleiter, macht den Vorschlag, die Frist zu verlängern.", "Bütçenin yetip yetmeyeceği sorusu açık kalıyor. İki meslektaşın eksik olması planlamayı zorlaştırıyor. Proje lideri Bay Demir sürenin uzatılmasını öneriyor.", ["ob / dass / zu", "Apozisyon uyumu", "Virgül"]],
     ["speaking", "Tanıdığın birini apozisyonla tanıt ve onunla ilgili bir umut ya da korkuyu anlat.", "Das ist Elif, meine beste Freundin. Sie hat die Hoffnung, bald in Wien zu studieren. Die Frage, ob sie ein Stipendium bekommt, ist aber noch offen.", "Bu Elif, en iyi arkadaşım. Yakında Viyana'da okuma umudu var. Ama burs alıp almayacağı sorusu henüz açık.", ["Apozisyon", "zu / ob", "Akıcılık"]]
   ],
-  rev: [["recall", "Katılıp katılmayacağımız henüz belli değil.", "Die Frage, ob wir teilnehmen, ist noch offen."], ["recognition", "Ich sprach mit Herrn Weber, dem Leiter der Abteilung.", "Dativ apozisyon."], ["production", "Yangını söndürme girişimi başarısız oldu.", "Der Versuch, das Feuer zu löschen, scheiterte."], ["contrast", "die Nachricht, dass er kommt / die Nachricht, die er schickte", "İçerik cümlesi / ilgi cümlesi"]]
+  rev: [["recall", "Katılıp katılmayacağımız henüz belli değil.", "Die Frage, ob wir teilnehmen, ist noch offen."], ["recognition", "Bölüm başkanı Bay Weber ile konuştum (apozisyon).", "Ich sprach mit Herrn Weber, dem Leiter der Abteilung."], ["production", "Yangını söndürme girişimi başarısız oldu.", "Der Versuch, das Feuer zu löschen, scheiterte."], ["contrast", "geleceği haberi (içerik cümlesi) / gönderdiği mesaj (ilgi cümlesi)", "die Nachricht, dass er kommt / die Nachricht, die er schickte"]]
 });
 
-L({ id: "C1-19", related: ["B2-27", "C1-08", "C1-20"], src: "Topologische Felder",
+L({ id: "C1-19", cv: 2, related: ["B2-27", "C1-08", "C1-20"], src: "Topologische Felder",
   sub: ["Vorfeld (tek öğe)", "sol ve sağ parantez (çekimli fiil / fiilin diğer parçaları)", "Mittelfeld", "Nachfeld (Ausklammerung)", "V1, V2, V-son cümle türleri"],
   goals: ["Bir cümleyi alanlara (Vorfeld, parantezler, Mittelfeld, Nachfeld) ayırır.", "V1, V2 ve V-son cümle türlerini işlevleriyle tanır.", "Nachfeld'e hangi öğelerin çıkabildiğini bilir ve uygular."],
   rules: [
@@ -158,10 +158,10 @@ L({ id: "C1-19", related: ["B2-27", "C1-08", "C1-20"], src: "Topologische Felder
     ["writing", "Aynı bilgiyi dört farklı Vorfeld'le yaz ve vurgunun nasıl değiştiğini bir cümleyle açıkla.", "Meine Schwester hat gestern in Köln eine Wohnung gefunden. / Gestern hat meine Schwester in Köln eine Wohnung gefunden. / In Köln hat meine Schwester gestern eine Wohnung gefunden. / Eine Wohnung hat meine Schwester gestern in Köln gefunden. — Was im Vorfeld steht, ist der Ausgangspunkt der Aussage.", "Kız kardeşim dün Köln'de bir ev buldu (dört sırayla). — Vorfeld'deki öğe söylemin çıkış noktasıdır.", ["V2 korunmuş", "Tek öğe Vorfeld'de", "Açıklama"]],
     ["speaking", "Bir cümleyi alanlarına ayırarak açıkla: „Morgen ruft sie ihren Chef an, weil sie krank ist.“", "Morgen ist das Vorfeld, ruft ist die linke Klammer, sie ihren Chef ist das Mittelfeld, an ist die rechte Klammer, und der weil-Satz steht im Nachfeld.", "Morgen Vorfeld, ruft sol parantez, sie ihren Chef Mittelfeld, an sağ parantez, weil-cümlesi Nachfeld'de.", ["Alan adları", "Doğru ayrım", "Açıklık"]]
   ],
-  rev: [["recall", "Raporu dün tamamladı (nesne başta).", "Den Bericht hat sie gestern fertiggestellt."], ["recognition", "Ich habe mehr gearbeitet als du.", "als du: Nachfeld."], ["production", "Raporu tamamladı mı?", "Hat sie den Bericht fertiggestellt?"], ["contrast", "V1 / V2 / V-son", "Soru-emir-koşul / bildirme / yan cümle"]]
+  rev: [["recall", "Raporu dün tamamladı (nesne başta).", "Den Bericht hat sie gestern fertiggestellt."], ["recognition", "Senden daha çok çalıştım (karşılaştırma sonda).", "Ich habe mehr gearbeitet als du."], ["production", "Raporu tamamladı mı?", "Hat sie den Bericht fertiggestellt?"], ["contrast", "Yarın geliyor mu? (V1) / Yarın geliyor. (V2) / …, yarın geldiği için (V-son)", "Kommt sie morgen? / Sie kommt morgen. / …, weil sie morgen kommt."]]
 });
 
-L({ id: "C1-20", related: ["C1-19", "C1-12", "C1-21"], src: "Informationsstruktur",
+L({ id: "C1-20", cv: 2, related: ["C1-19", "C1-12", "C1-21"], src: "Informationsstruktur",
   sub: ["tema (bilinen) – rema (yeni)", "nötr dizilim: özne başta", "işaretli dizilim: nesne/zarf başta", "Mittelfeld'de bilinen önce, yeni sonra", "zamirler öne, vurgu ve kontrast"],
   goals: ["Cümlede bilinen ve yeni bilgiyi ayırt eder.", "Bağlama uygun Vorfeld ve Mittelfeld dizilimi seçer.", "İşaretli dizilimle kontrast ve vurgu oluşturur."],
   rules: [
@@ -177,7 +177,7 @@ L({ id: "C1-20", related: ["C1-19", "C1-12", "C1-21"], src: "Informationsstruktu
     ["Ich habe ihr das Buch gestern gegeben.", "Kitabı ona dün verdim.", "Zamirler önce."],
     ["Ich habe das Buch einem Freund geliehen.", "Kitabı bir arkadaşa ödünç verdim.", "Belirsiz yeni bilgi sonda."],
     ["Gestern war ich im Kino. Der Film war langweilig.", "Dün sinemadaydım. Film sıkıcıydı.", "Bilinen (der Film) Vorfeld'de."],
-    ["Nicht den Chef, sondern die Kollegin habe ich gefragt.", "Müdürü değil, meslektaşı sordum.", "Kontrast Vorfeld'de."],
+    ["Nicht den Chef, sondern die Kollegin habe ich gefragt.", "Müdüre değil, meslektaşıma sordum.", "Kontrast Vorfeld'de."],
     ["Geholfen hat mir niemand.", "Bana kimse yardım etmedi.", "Partizip Vorfeld'de: güçlü vurgu."],
     ["Morgen beginnt das neue Semester.", "Yarın yeni dönem başlıyor.", "Zaman çerçevesi başta."],
     ["Das Problem kennen wir schon lange.", "Bu sorunu uzun zamandır biliyoruz.", "Bilinen konu başta."]
@@ -212,10 +212,10 @@ L({ id: "C1-20", related: ["C1-19", "C1-12", "C1-21"], src: "Informationsstruktu
     ["writing", "Kısa bir metin yaz; her cümle bir öncekinden bilinen bir öğeyle başlasın.", "Letzte Woche habe ich ein altes Fahrrad gekauft. Das Fahrrad war rot und ziemlich billig. Den Preis fand ich fair, aber die Bremsen waren kaputt. Die Bremsen hat mein Nachbar repariert.", "Geçen hafta eski bir bisiklet aldım. Bisiklet kırmızıydı ve epey ucuzdu. Fiyatı makul buldum ama frenler bozuktu. Frenleri komşum tamir etti.", ["Tema – rema", "V2", "Bağlantı"]],
     ["speaking", "Soru-cevap: arkadaşın sorsun, sen yeni bilgiyi doğru yere koyarak cevap ver (üç soru).", "Wer kommt heute? – Heute kommt Lisa. Was bringt sie mit? – Sie bringt einen Salat mit. Wann kommt sie? – Sie kommt um acht.", "Bugün kim geliyor? – Bugün Lisa geliyor. Ne getiriyor? – Bir salata getiriyor. Ne zaman geliyor? – Saat sekizde geliyor.", ["Yeni bilgi sonda", "V2", "Doğallık"]]
   ],
-  rev: [["recall", "Bu başvuruyla dün kimse ilgilenmedi.", "Diesen Antrag hat gestern niemand bearbeitet."], ["recognition", "Den Kuchen hat Oma gebacken.", "Yeni bilgi: Oma (pastayı kim yaptı?)."], ["production", "Kitabı ona dün verdim.", "Ich habe ihr das Buch gestern gegeben."], ["contrast", "dem Kind ein Buch / das Buch einem Kind", "Bilinen önce, yeni sonra"]]
+  rev: [["recall", "Bu başvuruyla dün kimse ilgilenmedi.", "Diesen Antrag hat gestern niemand bearbeitet."], ["recognition", "Pastayı büyükanne yaptı (yeni bilgi: büyükanne).", "Den Kuchen hat Oma gebacken."], ["production", "Kitabı ona dün verdim.", "Ich habe ihr das Buch gestern gegeben."], ["contrast", "Çocuğa bir kitap verdim / Kitabı bir çocuğa verdim", "Ich habe dem Kind ein Buch gegeben. / Ich habe das Buch einem Kind gegeben."]]
 });
 
-L({ id: "C1-21", related: ["C1-19", "C1-20", "C1-23"], src: "Links- und Rechtsversetzung",
+L({ id: "C1-21", cv: 2, related: ["C1-19", "C1-20", "C1-23"], src: "Links- und Rechtsversetzung",
   sub: ["sola ayırma: Den Herrn, den kenne ich.", "sağa ayırma: Ich kenne ihn, den Herrn.", "freies Thema: Was X betrifft, …", "konuşma dilindeki işlev", "yazı dilinde karşılıklar"],
   goals: ["Konuşmadaki sola ve sağa ayırma yapılarını tanır.", "Ayırma yapısında yer tutucu zamirin hâl uyumunu doğru kurar.", "Bu yapıları standart yazı dilinde (Was … betrifft, düz V2) karşılar."],
   rules: [
@@ -266,5 +266,5 @@ L({ id: "C1-21", related: ["C1-19", "C1-20", "C1-23"], src: "Links- und Rechtsve
     ["speaking", "Bir arkadaşına komşularını anlat; doğal konuşma için iki sola, bir sağa ayırma kullan.", "Die Nachbarin oben, die ist total nett. Ihr Mann, den sehe ich fast nie. Aber laut sind sie manchmal, die Kinder.", "Üstteki komşu, çok hoş biri. Kocası, onu neredeyse hiç görmüyorum. Ama bazen gürültülüler, çocuklar.", ["Hâl uyumu", "V2", "Doğal ton"]],
     ["writing", "Aynı içeriği bir e-postada yazı diline uygun yeniden yaz.", "Die Nachbarin im oberen Stock ist sehr nett. Ihren Mann sehe ich selten. Was die Kinder betrifft, so sind sie manchmal etwas laut.", "Üst kattaki komşu çok hoş. Kocasını nadiren görüyorum. Çocuklara gelince, bazen biraz gürültülüler.", ["Ayırma yok", "Was … betrifft", "Anlam korunmuş"]]
   ],
-  rev: [["recall", "O beyi, onu zaten tanıyorum.", "Den Herrn, den kenne ich schon."], ["recognition", "Ich kenne ihn schon, den Herrn.", "Sağa ayırma (sonradan netleştirme)."], ["production", "Randevuya gelince, onu ertelememiz gerekiyor.", "Was den Termin betrifft, so müssen wir ihn verschieben."], ["contrast", "Den Bericht, den habe ich geschickt / Den Bericht habe ich geschickt", "Konuşma / yazı"]]
+  rev: [["recall", "O beyi, onu zaten tanıyorum.", "Den Herrn, den kenne ich schon."], ["recognition", "Onu zaten tanıyorum, o beyi (sağa ayırma).", "Ich kenne ihn schon, den Herrn."], ["production", "Randevuya gelince, onu ertelememiz gerekiyor.", "Was den Termin betrifft, so müssen wir ihn verschieben."], ["contrast", "Raporu, onu zaten gönderdim (konuşma) / Raporu zaten gönderdim (yazı)", "Den Bericht, den habe ich schon geschickt. / Den Bericht habe ich schon geschickt."]]
 });
