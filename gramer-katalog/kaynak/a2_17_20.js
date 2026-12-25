@@ -54,11 +54,11 @@ L({ id: "A2-17", related: ["A1-18", "A2-18"], src: "Komparation: Komparativ",
   rev: [["recall", "Tren otobüsten daha hızlı.", "Der Zug ist schneller als der Bus."], ["recognition", "Ağabeyim benden büyük.", "Mein Bruder ist älter als ich."], ["production", "Çayı kahveye tercih ederim.", "Ich trinke lieber Tee als Kaffee."], ["contrast", "Benden uzun. / Benim kadar uzun.", "Er ist größer als ich. / Er ist so groß wie ich."]]
 });
 
-L({ id: "A2-18", related: ["A2-17", "A2-15"], src: "Komparation: Superlativ",
+L({ id: "A2-18", cv: 2, related: ["A2-17", "A2-15"], src: "Komparation: Superlativ",
   sub: ["am + sıfat-sten", "-d/-t/-s/-ß/-z: -esten", "isim önünde: der/die/das …-ste", "düzensizler: am besten, am meisten, am liebsten"],
   goals: ["Yüklem ve zarf görevinde Superlativ'i am …-sten ile kurar.", "İsim önünde der/die/das …-ste biçimini belirli artikel ekleriyle kullanır.", "Düzensizleri bilir: am besten, am meisten, am liebsten, am höchsten."],
   rules: [
-    ["am …-sten", "Fiilden sonra ya da zarf olarak: am + sıfat + -sten. -d, -t, -s, -ß, -z ile biten sıfatlarda -esten: am kürzesten, am ältesten, am heißesten.", "am schnellsten · am kürzesten", "Umlaut Komparativ'deki gibi: alt → am ältesten."],
+    ["am …-sten", "Fiilden sonra ya da zarf olarak: am + sıfat + -sten. -d, -t, -s, -ß, -sch, -z ile biten sıfatlarda çoğunlukla -esten: am kürzesten, am ältesten, am heißesten. İstisnalar: groß → am größten; -end ile biten ortaçlar -sten alır: am spannendsten.", "am schnellsten · am kürzesten", "Umlaut Komparativ'deki gibi: alt → am ältesten."],
     ["İsim önünde", "der/die/das + sıfat + -ste(n) (belirli artikel ekleri): der schnellste Zug, die größte Stadt, mit dem besten Freund.", "der schnellste · die größte · das beste", null],
     ["Düzensizler", "gut → am besten / der beste; viel → am meisten; gern → am liebsten; hoch → am höchsten; nah → am nächsten; groß → am größten.", "am besten · am meisten · am liebsten", "'En çok sevdiğim' çoğu zaman am liebsten ya da Lieblings-: mein Lieblingsessen."]
   ],
@@ -99,7 +99,7 @@ L({ id: "A2-18", related: ["A2-17", "A2-15"], src: "Komparation: Superlativ",
     fix("Das ist der am besten Kaffee.", ["Das ist der beste Kaffee."], "der beste."),
     tr("Superlativ'e çevir (am …).", "Der Zug ist schneller als der Bus.", ["Der Zug ist am schnellsten."], "am schnellsten."),
     tl("En büyük oğlum Köln'de okuyor.", ["Mein ältester Sohn studiert in Köln."], "mein ältester."),
-    tl("Zugspitze Almanya'nın en yüksek dağı.", ["Die Zugspitze ist der höchste Berg Deutschlands.", "Die Zugspitze ist der höchste Berg in Deutschland."], "der höchste.")
+    tl("Zugspitze Almanya'nın en yüksek dağı.", ["Die Zugspitze ist der höchste Berg Deutschlands.", "Die Zugspitze ist der höchste Berg in Deutschland.", "Die Zugspitze ist Deutschlands höchster Berg."], "der höchste.")
   ],
   prod: [
     ["writing", "Ailenden üç kişiyi karşılaştır: en büyük, en genç, en uzun / en çok …", "In meiner Familie ist mein Opa am ältesten. Meine kleine Schwester ist am jüngsten. Mein Bruder ist am größten, und meine Mutter kocht am besten.", "Ailemde en yaşlı dedem. En genç kız kardeşim. En uzun ağabeyim, en iyi yemeği annem yapıyor.", ["am …-sten doğru", "Düzensizler", "Dört cümle"]],
@@ -108,7 +108,7 @@ L({ id: "A2-18", related: ["A2-17", "A2-15"], src: "Komparation: Superlativ",
   rev: [["recall", "Bu yol en kısası.", "Dieser Weg ist am kürzesten."], ["recognition", "En çok döner yemeyi severim.", "Am liebsten esse ich Döner."], ["production", "Bu şehrin en iyi kahvesi.", "Das ist der beste Kaffee der Stadt."], ["contrast", "Bu tren en hızlısı. / Bu en hızlı tren.", "Dieser Zug ist am schnellsten. / Das ist der schnellste Zug."]]
 });
 
-L({ id: "A2-19", related: ["A1-12", "A2-07", "A2-15"], src: "Artikelwörter: dieser, welcher, was für ein",
+L({ id: "A2-19", cv: 2, related: ["A1-12", "A2-07", "A2-15"], src: "Artikelwörter: dieser, welcher, was für ein",
   sub: ["dieser / diese / dieses", "welcher? (hangi)", "was für ein? (ne tür)", "der-ekleri ile çekim", "zamir olarak: dieser hier"],
   goals: ["dieser ve welcher'i belirli artikel ekleriyle çekimler (diesen, welchem).", "Seçim için welcher, tür için was für ein ile soru sorar.", "dieser'i zamir olarak da kullanır (Ich nehme diesen)."],
   rules: [
@@ -128,7 +128,7 @@ L({ id: "A2-19", related: ["A1-12", "A2-07", "A2-15"], src: "Artikelwörter: die
     ["Was für Musik hörst du gern?", "Ne tür müzik dinlemeyi seversin?", "Artikelsiz: was für."],
     ["Welchen nimmst du? – Diesen hier.", "Hangisini alıyorsun? – Bunu.", "Zamir olarak."],
     ["Jeden Morgen trinke ich Tee.", "Her sabah çay içerim.", "jeder: Akk. eril -en."],
-    ["Diese Schuhe sind zu klein.", "Bu ayakkabılar çok küçük.", "Çoğul: diese."]
+    ["Diese Schuhe sind zu klein.", "Bu ayakkabılar fazla küçük.", "Çoğul: diese."]
   ],
   cmp: [
     ["welcher / was für ein", [["Welches Auto gehört dir?", "Hangi araba senin?"], ["Was für ein Auto hast du?", "Nasıl bir araban var?"]], "welcher: önündeki seçeneklerden hangisi; was für ein: ne tür."],
@@ -148,7 +148,7 @@ L({ id: "A2-19", related: ["A1-12", "A2-07", "A2-15"], src: "Artikelwörter: die
     gap("In ___ Straße wohnst du? (welcher)", "die Straße, Dat.", ["welcher"], "Dativ dişil: welcher.", { welche: "in + Dativ (konum): welcher." }),
     gap("___ Kleid gefällt dir besser? (welcher)", "das Kleid, Nom.", ["Welches"], "welches."),
     mc("'Nasıl bir araban var?' hangisi?", ["Was für ein Auto hast du?", "Welches Auto hast du?", "Was für einen Auto hast du?"], 0, "Tür: was für ein; Akk. nötr ein.", { 1: "Bu 'hangi araba' (seçeneklerden) demektir.", 2: "Auto nötr: ein." }),
-    mc("'Bu ayakkabılar çok küçük.' hangisi?", ["Diese Schuhe sind zu klein.", "Dieses Schuhe sind zu klein.", "Dieser Schuhe sind zu klein."], 0, "Çoğul: diese."),
+    mc("'Bu ayakkabılar fazla küçük.' hangisi?", ["Diese Schuhe sind zu klein.", "Dieses Schuhe sind zu klein.", "Dieser Schuhe sind zu klein."], 0, "Çoğul: diese."),
     ord("Sıraya koy: Ne tür müzik dinlemeyi seversin?", ["was", "für", "Musik", "hörst", "du", "gern"], ["Was für Musik hörst du gern?"], "was für + artikelsiz."),
     fix("Ich nehme dieser Mantel.", ["Ich nehme diesen Mantel."], "diesen."),
     fix("Welche Termin möchten Sie?", ["Welchen Termin möchten Sie?"], "welchen."),

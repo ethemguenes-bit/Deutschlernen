@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "prerequisiteIds": [
     "A2-21",
     "A1-26",
@@ -65,7 +65,7 @@
         [
           "Sıfır konum",
           "und, aber, denn, oder, sondern",
-          "özne + fiil",
+          "normal sıra (fiil 2. öğe)",
           "…, denn ich bin müde."
         ],
         [
@@ -100,7 +100,7 @@
       "analysisTr": "dann."
     },
     {
-      "de": "Der Bus kam nicht, deswegen bin ich zu spät.",
+      "de": "Der Bus kam nicht, deswegen bin ich zu spät gekommen.",
       "tr": "Otobüs gelmedi, bu yüzden geç kaldım.",
       "analysisTr": "deswegen."
     },
@@ -110,7 +110,7 @@
       "analysisTr": "trotzdem."
     },
     {
-      "de": "Er hat Prüfung, darum lernt er viel.",
+      "de": "Er hat eine Prüfung, darum lernt er viel.",
       "tr": "Sınavı var, bu yüzden çok çalışıyor.",
       "analysisTr": "darum."
     },
@@ -249,7 +249,7 @@
       "id": "A2-26-Q04",
       "type": "gap_fill",
       "promptTr": "Boşluğu doldur.",
-      "stemDe": "Der Bus kam nicht, ___ bin ich zu spät.",
+      "stemDe": "Der Bus kam nicht, ___ bin ich zu spät gekommen.",
       "hintTr": "bu yüzden",
       "acceptedAnswers": [
         "deshalb",
@@ -383,9 +383,10 @@
       "promptTr": "Almancaya çevir.",
       "sourceTr": "Otobüs gelmedi, bu yüzden geç kaldım.",
       "acceptedAnswers": [
-        "Der Bus kam nicht, deshalb bin ich zu spät.",
+        "Der Bus kam nicht, deshalb bin ich zu spät gekommen.",
         "Der Bus ist nicht gekommen, deshalb bin ich zu spät gekommen.",
-        "Der Bus kam nicht, deswegen bin ich zu spät."
+        "Der Bus kam nicht, deswegen bin ich zu spät gekommen.",
+        "Der Bus kam nicht, darum bin ich zu spät gekommen."
       ],
       "explanationTr": "deshalb."
     }
