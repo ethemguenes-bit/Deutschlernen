@@ -11,9 +11,9 @@ Hedef: her müfredat konusunda en az 30 soru. Sayıya banka soruları ve tam gra
 | B1 | **tamam (v101)** | 155 | 154 → 0 |
 | B2 | **tamam** (1. parça v102, 2. parça v103) | 305 + 322 | 627 → 0 |
 | C1 | **tamam (v104 + v105)** | 313 + 378 | 691 → 378 → 0 |
-| C2 | bekliyor | — | 406 |
+| C2 | **tamam (v107)** | 406 | 406 → 0 |
 
-Toplamda hedefe kalan: 2204 → 2040 (A1) → 1878 (A2) → 1724 (B1) → 1419 (B2 1. parça) → 1097 (B2 2. parça) → 784 (C1 1. parça) → **406** (C1 2. parça; yalnız C2 kaldı).
+Toplamda hedefe kalan: 2204 → 2040 (A1) → 1878 (A2) → 1724 (B1) → 1419 (B2 1. parça) → 1097 (B2 2. parça) → 784 (C1 1. parça) → 406 (C1 2. parça) → **0** (C2). Hedef (158 konu × 30 = 4740) karşılandı.
 
 ## A1 partisi (v99)
 
@@ -167,6 +167,33 @@ Toplamda hedefe kalan: 2204 → 2040 (A1) → 1878 (A2) → 1724 (B1) → 1419 (
 - **Tekrar kontrolü:** Bankada birebir tekrar yok.
 - **Kaynak dosya:** `soru-bankasi/yeni/C1-parti2.txt`.
 - **Kalan:** yalnız C2, 406 soru.
+
+## C2 partisi (v107)
+
+- **Kapsam:** C2-01 – C2-14, toplam 14 konu. Hepsi 30 soruya tamamlandı; C2-10'da ders alıştırmaları sayıldığı için 16 soru eklendi.
+- **Konular:**
+  - zaman ve görünüş seçimi
+  - bilgi kaynağı ve mesafe (soll/will, Konj. I, laut, angeblich)
+  - valans ve yapı dönüşümleri
+  - anlamsal roller ve bakış açısı
+  - niteleme yoğunluğu ve okunabilirlik
+  - yan ve ana cümle ağları (Korrelat)
+  - bağlayıcıların ince farkları
+  - odak ve örtük anlam
+  - bölgesel ve üslupsal varyasyon
+  - metin türüne uygun yeniden yazım
+  - metin tutarlılığı ve gönderim
+  - hata teşhisi ve redaksiyon
+  - bütünleşik üretim
+  - öz düzeltme ve gerekçeli seçim
+- **Tipler:** 270 çoktan seçmeli, 95 boşluk doldurma, 41 cümle kurma.
+- **Kurgu:**
+  - Bölgesel standart biçimler (ör. güneyde „ich bin gesessen“, Avusturya'da „Jänner“) ve konuşma dili biçimleri (wegen dem, weil + V2) hata diye işaretlenmedi; soru, bağlam ve register farkını soruyor.
+  - Redaksiyon sorularında üslup tercihi mutlak kural olarak sunulmadı.
+  - Bazı sorular bir yorum ya da değerlendirme istiyor (ör. örtük anlam). Doğru seçenek, Almanca dilbilgisi kaynaklarında yaygın kabul gören okumadır; bağlama göre başka okumalar da mümkün olabilir.
+- **Doğrulama:** 406 sorunun hepsi uygulamada doğru cevapla çözüldü ve doğru sayıldı.
+- **Tekrar kontrolü:** Bankada birebir tekrar yok.
+- **Kaynak dosyalar:** `soru-bankasi/yeni/C2-parti1.txt`, `C2-parti2.txt`.
 
 ## Uygulamadaki değişiklikler
 
