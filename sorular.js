@@ -23,12 +23,12 @@ function soruTasi(o) {
   for (const k of Object.keys(s)) { const n = SORU_DIZIN.eski[k]; if (!n) continue; const a = s[k], b = s[n]; s[n] = b ? { k: (a.k || 0) + (b.k || 0), w: (a.w || 0) + (b.w || 0), s: b.s } : a; delete s[k]; }
 }
 let SORU_MAP = null;
-const SB_T = { mc: 'sec', gap: 'yaz', order: 'kur' }; // serbest çeviri (tr_de) otomatik teste girmez
+const SB_T = { mc: 'sec', gap: 'yaz', order: 'kur', fix: 'duz', don: 'don' }; // serbest çeviri (tr_de) otomatik teste girmez; duz = hata düzeltme, don = dönüştürme (ikisi de tam cümle yazılır)
 function soruMap() {
   if (!SORU_MAP && sbHazir()) {
     SORU_MAP = {}; const KB = Object.fromEntries(SORU_KONU.map(k => [k.id, k]));
     for (const [id, e] of Object.entries(SORU_BANKASI)) { if (!SB_T[e.tip]) continue; const g = typeof GK_BY !== 'undefined' && GK_BY[e.gk];
-      SORU_MAP[id] = { id, t: SB_T[e.tip], q: e.q, a: e.a, o: e.o, n: e.acik, gk: e.gk, k: KB[e.alt] || { id: 'gk:' + e.gk, lvl: e.lv, ad: g ? g.de : e.gk, kural: g ? g.sub : '' } }; }
+      SORU_MAP[id] = { id, t: SB_T[e.tip], q: e.q, y: e.y, a: e.a, o: e.o, n: e.acik, gk: e.gk, k: KB[e.alt] || { id: 'gk:' + e.gk, lvl: e.lv, ad: g ? g.de : e.gk, kural: g ? g.sub : '' } }; }
   }
   return SORU_MAP || {};
 }
@@ -111,6 +111,7 @@ function soruHazir() {
   const T = soruT, q = soruMap()[T.ids[T.i]]; T.done = false; T.not = ''; T.sel = null; T.built = []; T.txt = ''; T.opts = [];
   if (!q) return;
   if (q.t === 'sec') T.opts = shuffle(q.o.slice());
+  if (q.t === 'duz') T.txt = q.q; // hatalı cümle kutuya gelir, öğrenci üzerinde düzeltir
   if (q.t === 'kur') { const w = qWords(q.a[0]); let n = 0; do { T.opts = shuffle(w.slice()); } while (T.opts.join(' ') === q.a[0] && ++n < 8); T.built = [T.opts.indexOf(w[0])]; } // ilk kelime verilir: tek doğru dizilim kalsın
 }
 const soruNorm = x => x.normalize('NFC').replace(/[.,!?;:„“"…]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -139,6 +140,12 @@ function soruYazKontrol(q, v) {
   return { ok: false, not: '' };
 }
 const soruYazDogru = (q, v) => soruYazKontrol(q, v).ok;
+/* Tam cümle (hata düzeltme, dönüştürme): cümle başı büyük harf ve sondaki noktalama gramer sayılmaz; gerisi soruYazKontrol ile */
+function soruCumleKontrol(q, v) {
+  const t = v.trim().replace(/^./, c => c.toLocaleUpperCase('de'));
+  if (q.t === 'duz' && soruNorm(t) === soruNorm(q.q)) return { ok: false, not: 'Cümleyi değiştirmedin: hata hâlâ duruyor.' };
+  return soruYazKontrol(q, t);
+}
 function soruDolu(q) {
   if (q.t === 'kur' || !q.q.includes('___')) return q.a[0];
   const par = q.a[0].split(' … '); let i = 0;
@@ -152,6 +159,7 @@ function soruCevap(v) {
   const q = soruMap()[T.ids[T.i]]; let ok;
   if (q.t === 'sec') { T.sel = v; ok = T.opts[v] === q.a[0]; }
   else if (q.t === 'yaz') { if (!v.trim()) return; T.txt = v; const r = soruYazKontrol(q, v); ok = r.ok; T.not = r.not; }
+  else if (q.t === 'duz' || q.t === 'don') { if (!v.trim()) return; T.txt = v; const r = soruCumleKontrol(q, v); ok = r.ok; T.not = r.not; }
   else { if (T.built.length < T.opts.length) return; const u = soruNorm(T.built.map(i => T.opts[i]).join(' ')).toLowerCase(); ok = q.a.some(a => soruNorm(a).toLowerCase() === u); }
   T.done = true; T.dogru = ok; if (ok) T.ok++; else T.wrong.push(q.id);
   soruKaydet(q.id, ok);
@@ -182,6 +190,11 @@ function viewSoruT() {
     body = `<div class="lang">Boşluğu doldur</div><div class="prompt" lang="de">${esc(q.q)}</div>
       <form id="soruForm" class="stack" style="gap:10px"><input id="soruIn" type="text" lang="de" aria-label="Cevabın" placeholder="Cevabın" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" value="${esc(T.txt)}" ${T.done ? 'disabled' : ''} class="soruin${T.done ? (T.dogru ? ' good' : ' bad') : ''}">
       ${T.done ? '' : `<button class="btn primary wide">Kontrol et</button>`}</form>`;
+  } else if (q.t === 'duz' || q.t === 'don') {
+    body = `<div class="lang">${q.t === 'duz' ? 'Hatayı bul ve cümleyi düzelt' : esc(q.y)}</div><div class="prompt${q.t === 'duz' ? ' qhata' : ''}" lang="de">${esc(q.q)}</div>
+      <form id="soruForm" class="stack" style="gap:10px"><textarea id="soruIn" rows="2" lang="de" aria-label="${q.t === 'duz' ? 'Düzeltilmiş cümle' : 'Dönüştürülmüş cümle'}" placeholder="Cümlenin tamamını yaz" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" ${T.done ? 'disabled' : ''} class="soruin${T.done ? (T.dogru ? ' good' : ' bad') : ''}">${esc(T.txt)}</textarea>
+      <p class="muted small" style="margin:0">${q.t === 'duz' ? 'Hatalı cümle kutuda; düzeltip gönder.' : 'Cümlenin tamamını yaz.'} Büyük/küçük harf ve ä ö ü ß dikkate alınır.</p>
+      ${T.done ? '' : `<button class="btn primary wide">Kontrol et</button>`}</form>`;
   } else {
     const used = new Set(T.built);
     body = `<div class="lang">Cümleyi kur · ilk sözcük verildi</div><div class="prompt">${esc(q.q)}</div>
@@ -189,7 +202,7 @@ function viewSoruT() {
       <div class="qbank">${T.opts.map((w, k) => `<button class="qchip" data-soruadd="${k}" ${used.has(k) || T.done ? 'disabled' : ''} lang="de">${esc(w)}</button>`).join('')}</div>
       ${T.done ? '' : `<button class="btn primary wide" data-sorukur="1" ${T.built.length < T.opts.length ? 'disabled' : ''}>Kontrol et</button>`}`;
   }
-  const umlaut = T.done && !T.dogru && !T.not && q.t === 'yaz' && q.a.some(a => soruDuz(a) === soruDuz(soruNorm(T.txt)));
+  const umlaut = T.done && !T.dogru && !T.not && (q.t === 'yaz' || q.t === 'duz' || q.t === 'don') && q.a.some(a => soruDuz(a) === soruDuz(soruNorm(T.txt)));
   const fb = T.done ? `<div class="qfb ${T.dogru ? 'good' : 'bad'}"><b>${T.dogru ? 'Doğru!' : 'Doğrusu:'}</b> <span lang="de">${esc(T.dogru && q.t === 'sec' ? '' : soruDolu(q))}</span></div>
       <p style="margin:0"><b>Neden?</b> ${esc(q.n)}${umlaut ? ' <b>Harfler doğru; büyük/küçük harfe ve ä, ö, ü, ß işaretlerine dikkat.</b>' : ''}${T.not ? ` <b>${esc(T.not)}</b>` : ''}</p>
       <div class="row" style="gap:8px">${canSpeak() ? `<button class="btn" data-say="${esc(soruSes(q))}">${ICON.play} Dinle</button>` : ''}<button class="btn primary" id="soruNext" data-sorunext="1" style="flex:1">${T.i + 1 < n ? 'Sonraki' : 'Sonuç'}</button></div>${typeof hataBtn === 'function' ? hataBtn('soru', q.id, q.k.id + ' · ' + q.q + ' → ' + q.a[0]) : ''}` : '';
@@ -211,3 +224,5 @@ function soruClick(t) {
   return false;
 }
 document.addEventListener('submit', e => { if (e.target.id !== 'soruForm') return; e.preventDefault(); const i = $('#soruIn'); if (i) soruCevap(i.value); });
+// Tam cümle kutusu (textarea): Enter gönderir, Shift+Enter yeni satır
+document.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && e.target.id === 'soruIn' && e.target.tagName === 'TEXTAREA') { e.preventDefault(); soruCevap(e.target.value); } });

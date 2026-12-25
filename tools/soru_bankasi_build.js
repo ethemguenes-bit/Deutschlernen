@@ -7,8 +7,8 @@
 // Tam gramer derslerinin alıştırmaları ders dosyalarında kalır; dizine yalnız konu başına sayıları yazılır.
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..'), SB = path.join(ROOT, 'soru-bankasi');
-const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'], TIPLER = ['mc', 'gap', 'order', 'tr_de'];
-const TIP_AD = { mc: 'çoktan seçmeli', gap: 'boşluk doldurma (yazarak)', order: 'cümle kurma', tr_de: 'Türkçeden Almancaya çeviri' };
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'], TIPLER = ['mc', 'gap', 'order', 'tr_de', 'fix', 'don'];
+const TIP_AD = { mc: 'çoktan seçmeli', gap: 'boşluk doldurma (yazarak)', order: 'cümle kurma', tr_de: 'Türkçeden Almancaya çeviri', fix: 'hata düzeltme (tam cümle)', don: 'dönüştürme (tam cümle)' };
 const errs = [], warn = [];
 const err = (id, m) => errs.push(`${id}: ${m}`);
 
@@ -57,6 +57,10 @@ for (const lv of LEVELS) {
       else { if (new Set(e.o.map(n1)).size !== e.o.length) err(id, 'aynı şık iki kez');
         if (a.length !== 1 || !e.o.includes(a[0])) err(id, 'doğru cevap şıklarda yok'); }
     } else if (e.o) err(id, 'şık yalnız çoktan seçmelide olur');
+    if (e.tip === 'don' && !n1(e.y || '')) err(id, 'dönüştürme yönergesi (y) yok');
+    else if (e.tip !== 'don' && e.y) err(id, 'yönerge (y) yalnız dönüştürmede olur');
+    if (e.tip === 'fix' && a.some(x => n1(x) === n1(q))) err(id, 'hatalı cümle doğru cevapla aynı');
+    if ((e.tip === 'fix' || e.tip === 'don') && /___/.test(q)) err(id, 'tam cümle sorusunda boşluk (___) olmaz');
     if (e.tip === 'gap' && !/___/.test(q) && !/[→=]/.test(q)) warn.push(`${id}: boşluk (___) ya da dönüştürme işareti yok`);
     all.push({ ...e, q, a, not });
   }
@@ -79,7 +83,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'gramer-katalog', 'dersler'))) {
 }
 
 // sorubankasi.js
-const RUN = ['lv', 'gk', 'alt', 'tip', 'zor', 'q', 'o', 'a', 'tr', 'acik', 'not', 'hikaye'];
+const RUN = ['lv', 'gk', 'alt', 'tip', 'zor', 'y', 'q', 'o', 'a', 'tr', 'acik', 'not', 'hikaye'];
 const bank = {}; for (const e of all) bank[e.id] = Object.fromEntries(RUN.filter(k => e[k] != null).map(k => [k, e[k]]));
 const head = '// OTOMATİK ÜRETİLDİ: node tools/soru_bankasi_build.js — elle düzenleme; kaynak soru-bankasi/kaynak/*.json\n';
 const bankJs = head + `window.SORU_BANKASI = ${JSON.stringify(bank)};\n`;
