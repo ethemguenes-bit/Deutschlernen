@@ -1,6 +1,9 @@
 package com.ethemguenes.satzheft;
 
 import android.app.Activity;
+import android.app.AlertDialog;
+import android.content.DialogInterface;
+import android.content.SharedPreferences;
 import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
@@ -66,6 +69,75 @@ public class MainActivity extends Activity {
         web.setWebChromeClient(new WebChromeClient());
         if (b != null) web.restoreState(b);
         else web.loadUrl("http://127.0.0.1:" + server.port() + "/index.html");
+        checkUpdate();
+    }
+
+    /* Güncelleme uyarısı: en çok 12 saatte bir GitHub'daki son "satzheft-apk-vNNN" sürümüne bakar.
+       Daha yeni bir sürüm varsa sorar; "İndir" bu APK türünün (hafif/tam) dosyasını tarayıcıda açar.
+       İnternet yoksa ya da bir hata olursa sessizce geçer. Hiçbir şey kendiliğinden indirilmez veya kurulmaz. */
+    static final String RELEASES = "https://api.github.com/repos/ethemguenes-bit/Deutschlernen/releases?per_page=30";
+    static final String TAG = "satzheft-apk-v";
+
+    private void checkUpdate() {
+        final SharedPreferences pref = getSharedPreferences("guncelleme", MODE_PRIVATE);
+        final long now = System.currentTimeMillis();
+        if (now - pref.getLong("son", 0) < 12L * 3600 * 1000) return;
+        final int mine;
+        try { mine = getPackageManager().getPackageInfo(getPackageName(), 0).versionCode; } catch (Exception e) { return; }
+        final String kind = server.isLight() ? "-hafif.apk" : "-tam.apk";
+        new Thread(new Runnable() { public void run() {
+            try {
+                java.net.HttpURLConnection c = (java.net.HttpURLConnection) new java.net.URL(RELEASES).openConnection();
+                c.setConnectTimeout(8000); c.setReadTimeout(8000);
+                c.setRequestProperty("Accept", "application/vnd.github+json");
+                c.setRequestProperty("User-Agent", "Satzheft-Android");
+                if (c.getResponseCode() != 200) { c.disconnect(); return; }
+                java.io.InputStream in = c.getInputStream();
+                java.io.ByteArrayOutputStream buf = new java.io.ByteArrayOutputStream();
+                byte[] bb = new byte[16384]; int r; while ((r = in.read(bb)) != -1) buf.write(bb, 0, r);
+                in.close(); c.disconnect();
+                pref.edit().putLong("son", now).apply();
+                org.json.JSONArray list = new org.json.JSONArray(buf.toString("UTF-8"));
+                int best = 0; String url = null, page = null;
+                for (int i = 0; i < list.length(); i++) {
+                    org.json.JSONObject rel = list.getJSONObject(i);
+                    String tag = rel.optString("tag_name");
+                    if (rel.optBoolean("draft") || rel.optBoolean("prerelease") || !tag.startsWith(TAG)) continue;
+                    int v; try { v = Integer.parseInt(tag.substring(TAG.length())); } catch (NumberFormatException e) { continue; }
+                    if (v <= best) continue;
+                    String u = null;
+                    org.json.JSONArray as = rel.optJSONArray("assets");
+                    for (int k = 0; as != null && k < as.length(); k++) {
+                        String n = as.getJSONObject(k).optString("name");
+                        if (n.endsWith(kind)) u = as.getJSONObject(k).optString("browser_download_url");
+                    }
+                    best = v; url = u; page = rel.optString("html_url");
+                }
+                if (best <= mine || best == pref.getInt("atla", 0)) return;
+                final int nv = best; final String link = url != null ? url : page;
+                runOnUiThread(new Runnable() { public void run() { askUpdate(pref, nv, link); } });
+            } catch (Exception ignored) { }
+        } }).start();
+    }
+
+    private void askUpdate(final SharedPreferences pref, final int v, final String link) {
+        if (isFinishing()) return;
+        new AlertDialog.Builder(this)
+            .setTitle("Yeni sürüm var")
+            .setMessage("Satzheft v" + v + " hazır (sende v" + mineVersion() + " var).\n\n"
+                + "İndir'e dokun, dosya inince aç ve \"Güncelle\" de. Eski uygulamayı silme: ilerlemen korunur.")
+            .setPositiveButton("İndir", new DialogInterface.OnClickListener() { public void onClick(DialogInterface d, int w) {
+                try { startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(link))); } catch (Exception ignored) {}
+            } })
+            .setNegativeButton("Sonra", null)
+            .setNeutralButton("Bu sürümü atla", new DialogInterface.OnClickListener() { public void onClick(DialogInterface d, int w) {
+                pref.edit().putInt("atla", v).apply();
+            } })
+            .show();
+    }
+
+    private int mineVersion() {
+        try { return getPackageManager().getPackageInfo(getPackageName(), 0).versionCode; } catch (Exception e) { return 0; }
     }
 
     private void ev(final String id, final String type) {

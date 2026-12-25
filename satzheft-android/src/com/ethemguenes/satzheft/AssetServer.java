@@ -35,6 +35,9 @@ class AssetServer extends Thread {
 
     int port() { return server.getLocalPort(); }
 
+    /** Hafif sürüm mü (sesler APK'da değil)? */
+    boolean isLight() { return remote != null; }
+
     private static byte[] readAll(InputStream a) throws IOException {
         ByteArrayOutputStream buf = new ByteArrayOutputStream();
         byte[] b = new byte[65536]; int r;
