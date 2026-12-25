@@ -1,0 +1,3638 @@
+{
+ "meta": {
+  "dosya": "Satzheft_Gramer_Denetim_Wegweiser.json",
+  "uygulama": "Satzheft",
+  "uygulama_surumu": "v117",
+  "olusturma_tarihi": "2026-12-25",
+  "kodlama": "UTF-8",
+  "uretici": "node tools/gramer_denetim_olustur.js",
+  "inceleme_durumu": "İnsan incelemesi yapılmadı (reviewStatus.human: none).",
+  "kimlik_semasi": {
+   "konu": "A1-04 (mevcut)",
+   "kural": "A1-04-KR01",
+   "tablo": "A1-04-TB01",
+   "ornek": "A1-04-EX01",
+   "karsitlik": "A1-04-CT01, cümlesi A1-04-CT01-1",
+   "sik_hata": "A1-04-ERR01",
+   "hafiza": "A1-04-MA01",
+   "kaynak": "A1-04-SRC01",
+   "alistirma_uretim_tekrar": "mevcut id korunur: alıştırma A1-04-Q01, üretim A1-04-P01, tekrar kartı A1-04-R01",
+   "kisa_ders": "KD:<id>, örnek KD:<id>-EX01",
+   "wegweiser": "WW:<id>, blok WW:<id>-B01, örnek WW:<id>-B01-1"
+  },
+  "koruma": "Kaynak kayıtlar değiştirilmeden aktarıldı. \"_\" ile başlayan alanlar denetim için eklendi; silindiklerinde kayıt kaynak dosyadakiyle birebir aynıdır.",
+  "kaynaklar": {
+   "tam_dersler": "gramer-katalog/dersler/*.json",
+   "kisa_dersler": "index.html (satır 5310…)",
+   "wegweiser": "rehber/grammatik.js, rehber/b2.js, rehber/b2extra.js, rehber/c1.js, rehber/c1extra.js",
+   "quiz_sorulari": "sorubankasi.js (kısa ders ve Wegweiser mini testleri; çözülmüş hâli _quiz_sorulari alanında)"
+  },
+  "sayilar": {
+   "tam_dersler": {
+    "A1": {
+     "konu": 28,
+     "kural": 85,
+     "tablo": 31,
+     "ornek_cumle": 285,
+     "karsitlik_cumlesi": 126,
+     "sik_hata": 113,
+     "alistirma": 364,
+     "uretim_ornegi": 56,
+     "tekrar_karti": 113,
+     "kaynak_atfi": 56
+    },
+    "A2": {
+     "konu": 28,
+     "kural": 85,
+     "tablo": 30,
+     "ornek_cumle": 298,
+     "karsitlik_cumlesi": 120,
+     "sik_hata": 114,
+     "alistirma": 364,
+     "uretim_ornegi": 56,
+     "tekrar_karti": 114,
+     "kaynak_atfi": 56
+    },
+    "B1": {
+     "konu": 34,
+     "kural": 104,
+     "tablo": 35,
+     "ornek_cumle": 349,
+     "karsitlik_cumlesi": 145,
+     "sik_hata": 137,
+     "alistirma": 442,
+     "uretim_ornegi": 68,
+     "tekrar_karti": 138,
+     "kaynak_atfi": 68
+    },
+    "B2": {
+     "konu": 29,
+     "kural": 89,
+     "tablo": 29,
+     "ornek_cumle": 291,
+     "karsitlik_cumlesi": 123,
+     "sik_hata": 117,
+     "alistirma": 377,
+     "uretim_ornegi": 58,
+     "tekrar_karti": 118,
+     "kaynak_atfi": 58
+    },
+    "C1": {
+     "konu": 25,
+     "kural": 78,
+     "tablo": 25,
+     "ornek_cumle": 250,
+     "karsitlik_cumlesi": 104,
+     "sik_hata": 101,
+     "alistirma": 325,
+     "uretim_ornegi": 50,
+     "tekrar_karti": 101,
+     "kaynak_atfi": 50
+    }
+   },
+   "tam_dersler_toplam": {
+    "konu": 144,
+    "kural": 441,
+    "tablo": 150,
+    "ornek_cumle": 1473,
+    "karsitlik_cumlesi": 618,
+    "sik_hata": 582,
+    "alistirma": 1872,
+    "uretim_ornegi": 288,
+    "tekrar_karti": 584,
+    "kaynak_atfi": 288
+   },
+   "kisa_ders": 24,
+   "kisa_ders_ornek_cumle": 184,
+   "wegweiser": 14,
+   "wegweiser_ornek_cumle": 68,
+   "tekrar_eden_cumle_grubu": 742,
+   "tekrarlarda_gecen_kayit": 1788,
+   "C2": "C2 seviyesi v111 sürümünde uygulamadan kaldırıldı; C2 gramer konusu yok (0)."
+  },
+  "bolum": "Wegweiser anlatımları",
+  "ana_dosya": "Satzheft_Gramer_Denetim_Dosyasi.json"
+ },
+ "denetim_talimati": {
+  "rol": "Almanca dil bilgisi uzmanı ve Türkçe konuşanlara Almanca öğreten (DaF) bir öğretmen gibi davran.",
+  "baglam": "Satzheft, Türkçe konuşanlar için bir Almanca öğrenme uygulamasıdır. Aşağıdaki içerik yapay zekâ yardımıyla hazırlanmış, yalnız otomatik testlerden geçmiş ve hiçbir insan uzman tarafından incelenmemiştir. Seviyeler (A1–C1) uygulamanın kendi müfredat önerisidir (levelBasis: satzheft_proposed), resmî Goethe/telc listesi değildir.",
+  "kriterler": [
+   "1. Gramer kurallarının doğruluğu",
+   "2. Eksik veya yanıltıcı açıklamalar",
+   "3. Almanca cümlelerin doğruluğu ve doğallığı",
+   "4. Türkçe çevirilerin doğruluğu",
+   "5. Konuların GER/CEFR seviyelerine uygunluğu",
+   "6. Eksik istisnalar",
+   "7. Konular arasındaki çelişkiler",
+   "8. Yanlış veya eksik çekim tabloları",
+   "9. Önerilen düzeltmeler",
+   "10. Kaynaklarla doğrulanması gereken bilgiler"
+  ],
+  "kurallar": [
+   "Yalnız gerçek sorunları bildir; üslup tercihi ya da \"daha iyi olabilir\" önerilerini ayrı tut (ciddiyet: oneri).",
+   "Her bulguyu mevcut kimlikle bağla (_denetim_kimligi; yoksa konu kimliği + _kaynak_yolu). Kimlik uydurma.",
+   "Alıştırmalarda kabul edilen cevaplar (acceptedAnswers, correctOptionIds) dışında doğru olan başka cevap varsa bildir.",
+   "İstisnalar için ayrı bir alan yoktur; istisnalar rules[].noteTr, contrasts ve commonErrors içinde anlatılır. Eksik istisnayı kriter 6 ile bildir.",
+   "sourceRefs içindeki checkedOn: null, kaynağın henüz açılıp kontrol edilmediği anlamına gelir.",
+   "_tekrar alanı aynı Almanca cümlenin başka yerlerde de geçtiğini gösterir; tekrar tek başına hata değildir.",
+   "Emin olmadığın noktaları \"kaynakla_dogrulanmali\": true ile işaretle; uydurma kaynak gösterme."
+  ],
+  "cikti_bicimi": {
+   "aciklama": "Yanıtı yalnız aşağıdaki biçimde bir JSON dizisi olarak ver. Sorun bulamadığın konular için kayıt yazma. Sonda bir özet nesnesi ekle.",
+   "bulgu": {
+    "kimlik": "A1-04-KR02",
+    "kriter": [
+     1,
+     9
+    ],
+    "ciddiyet": "hata | supheli | seviye | oneri",
+    "alan": "explanationTr",
+    "mevcut": "içerikteki metin (aynen)",
+    "sorun": "ne yanlış (Türkçe)",
+    "duzeltme": "önerilen doğru metin",
+    "kaynakla_dogrulanmali": false,
+    "kaynak_onerisi": "örn. Duden Grammatik, grammis (IDS), Goethe-Zertifikat Prüfungsziele"
+   },
+   "ozet": {
+    "_ozet": true,
+    "incelenen_konu": 0,
+    "hata": 0,
+    "supheli": 0,
+    "seviye": 0,
+    "oneri": 0,
+    "genel_degerlendirme": ""
+   }
+  }
+ },
+ "wegweiser_anlatimlari": [
+  {
+   "_denetim_kimligi": "WW:zeitformen",
+   "_tur": "wegweiser",
+   "_kaynak_dosya": "rehber/grammatik.js",
+   "_kaynak_satiri": 6,
+   "_kayit_kimligi": "zeitformen",
+   "_seviye_grubu": "A1–B1",
+   "_baslik_de": "Zeitformen",
+   "_baslik_tr": "Zamanlar + fiil çekimi",
+   "_bagli_konular": [
+    "B1-02",
+    "B1-03"
+   ],
+   "bloklar": [
+    {
+     "p": "Almancada altı zaman vardır. Günlük konuşmada en çok **Präsens** ve **Perfekt** kullanılır. Gelecek çoğu zaman **zaman ifadesi + Präsens** ile anlatılır (*Morgen arbeite ich.*); **Futur I** daha çok niyet, söz ve tahmin için kullanılır. **Präteritum** yazılı dilde (hikâye, haber) ve *sein, haben* ile modal fiillerde konuşmada da yaygındır.",
+     "_denetim_kimligi": "WW:zeitformen-B01",
+     "_kaynak_yolu": "/0"
+    },
+    {
+     "h": "Genel bakış",
+     "_denetim_kimligi": "WW:zeitformen-B02",
+     "_kaynak_yolu": "/1"
+    },
+    {
+     "table": {
+      "head": [
+       "Zaman",
+       "Yapı",
+       "Örnek",
+       "Türkçe"
+      ],
+      "rows": [
+       [
+        "Präsens",
+        "fiil çekimli",
+        "Ich arbeite.",
+        "Çalışıyorum / Çalışırım."
+       ],
+       [
+        "Präteritum",
+        "fiilin 2. hâli",
+        "Ich arbeitete.",
+        "Çalıştım / Çalışıyordum."
+       ],
+       [
+        "Perfekt",
+        "haben/sein + Partizip II",
+        "Ich habe gearbeitet.",
+        "Çalıştım."
+       ],
+       [
+        "Plusquamperfekt",
+        "hatte/war + Partizip II",
+        "Ich hatte gearbeitet.",
+        "Çalışmıştım."
+       ],
+       [
+        "Futur I",
+        "werden + mastar",
+        "Ich werde arbeiten.",
+        "Çalışacağım."
+       ],
+       [
+        "Futur II",
+        "werden + Partizip II + haben/sein",
+        "Ich werde gearbeitet haben.",
+        "Çalışmış olacağım."
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:zeitformen-B03",
+     "_kaynak_yolu": "/2"
+    },
+    {
+     "h": "1. Präsens (şimdiki / geniş zaman)",
+     "_denetim_kimligi": "WW:zeitformen-B04",
+     "_kaynak_yolu": "/3"
+    },
+    {
+     "p": "Şimdiki zaman, alışkanlıklar ve **yakın gelecek** için kullanılır. Gelecek için çoğu zaman bir zaman zarfı yeter: *Morgen fahre ich nach Berlin.*",
+     "_denetim_kimligi": "WW:zeitformen-B05",
+     "_kaynak_yolu": "/4"
+    },
+    {
+     "table": {
+      "head": [
+       "",
+       "machen",
+       "arbeiten",
+       "fahren",
+       "sein"
+      ],
+      "rows": [
+       [
+        "ich",
+        "mache",
+        "arbeite",
+        "fahre",
+        "bin"
+       ],
+       [
+        "du",
+        "machst",
+        "arbeitest",
+        "fährst",
+        "bist"
+       ],
+       [
+        "er/sie/es",
+        "macht",
+        "arbeitet",
+        "fährt",
+        "ist"
+       ],
+       [
+        "wir",
+        "machen",
+        "arbeiten",
+        "fahren",
+        "sind"
+       ],
+       [
+        "ihr",
+        "macht",
+        "arbeitet",
+        "fahrt",
+        "seid"
+       ],
+       [
+        "sie/Sie",
+        "machen",
+        "arbeiten",
+        "fahren",
+        "sind"
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:zeitformen-B06",
+     "_kaynak_yolu": "/5"
+    },
+    {
+     "tip": "Bazı güçlü fiillerde (hepsinde değil) Präsens'te ünlü değişir: a → ä, e → i/ie. Değişim sadece **du** ve **er/sie/es** biçiminde olur: ich fahre – du fährst – er fährt – wir fahren. Değişmeyenler de var: kommen → du kommst, gehen → du gehst.",
+     "_denetim_kimligi": "WW:zeitformen-B07",
+     "_kaynak_yolu": "/6"
+    },
+    {
+     "h": "2. Perfekt (konuşma dilinde geçmiş)",
+     "_denetim_kimligi": "WW:zeitformen-B08",
+     "_kaynak_yolu": "/7"
+    },
+    {
+     "p": "Yapı: **haben / sein** (çekimli, 2. sırada) + **Partizip II** (cümlenin sonunda).",
+     "_denetim_kimligi": "WW:zeitformen-B09",
+     "_kaynak_yolu": "/8"
+    },
+    {
+     "p": "**sein** ile kullanılanlar: yer değiştirme (gehen, fahren, fliegen, kommen), durum değişimi (aufwachen, einschlafen, sterben, werden) ve *sein, bleiben, passieren*. Geri kalan fiillerin çoğu **haben** alır.",
+     "_denetim_kimligi": "WW:zeitformen-B10",
+     "_kaynak_yolu": "/9"
+    },
+    {
+     "table": {
+      "head": [
+       "Fiil türü",
+       "Kural",
+       "Örnek"
+      ],
+      "rows": [
+       [
+        "Zayıf (düzenli)",
+        "ge- + kök + -t",
+        "machen → gemacht, arbeiten → gearbeitet"
+       ],
+       [
+        "Güçlü (düzensiz)",
+        "ge- + (değişen) kök + -en",
+        "schreiben → geschrieben, finden → gefunden"
+       ],
+       [
+        "Karma",
+        "ge- + değişen kök + -t",
+        "bringen → gebracht, denken → gedacht"
+       ],
+       [
+        "Ayrılabilen",
+        "ön ek + ge + kök",
+        "einkaufen → eingekauft, anrufen → angerufen"
+       ],
+       [
+        "Ayrılamayan (be-, ver-, er-, ent-, ge-, zer-, emp-, miss-)",
+        "ge- yok",
+        "bezahlen → bezahlt, verstehen → verstanden"
+       ],
+       [
+        "-ieren ile bitenler",
+        "ge- yok",
+        "studieren → studiert, telefonieren → telefoniert"
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:zeitformen-B11",
+     "_kaynak_yolu": "/10"
+    },
+    {
+     "ex": [
+      [
+       "Gestern habe ich lange gearbeitet.",
+       "Dün uzun süre çalıştım."
+      ],
+      [
+       "Wir sind am Wochenende nach Hamburg gefahren.",
+       "Hafta sonu Hamburg'a gittik."
+      ],
+      [
+       "Hast du schon eingekauft?",
+       "Alışverişi yaptın mı?"
+      ],
+      [
+       "Der Zug ist pünktlich angekommen.",
+       "Tren zamanında vardı."
+      ]
+     ],
+     "_denetim_kimligi": "WW:zeitformen-B12",
+     "_kaynak_yolu": "/11",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:zeitformen-B12-1",
+       "_kaynak_yolu": "/11/ex/0",
+       "de": "Gestern habe ich lange gearbeitet.",
+       "tr": "Dün uzun süre çalıştım."
+      },
+      {
+       "_denetim_kimligi": "WW:zeitformen-B12-2",
+       "_kaynak_yolu": "/11/ex/1",
+       "de": "Wir sind am Wochenende nach Hamburg gefahren.",
+       "tr": "Hafta sonu Hamburg'a gittik."
+      },
+      {
+       "_denetim_kimligi": "WW:zeitformen-B12-3",
+       "_kaynak_yolu": "/11/ex/2",
+       "de": "Hast du schon eingekauft?",
+       "tr": "Alışverişi yaptın mı?"
+      },
+      {
+       "_denetim_kimligi": "WW:zeitformen-B12-4",
+       "_kaynak_yolu": "/11/ex/3",
+       "de": "Der Zug ist pünktlich angekommen.",
+       "tr": "Tren zamanında vardı."
+      }
+     ]
+    },
+    {
+     "h": "3. Präteritum (yazı dilinde geçmiş)",
+     "_denetim_kimligi": "WW:zeitformen-B13",
+     "_kaynak_yolu": "/12"
+    },
+    {
+     "p": "Zayıf fiiller: kök + **-te** (machte, arbeitete). Güçlü fiiller kendi biçimini alır (ging, kam, sah) ve **ich / er** biçiminde ek almaz.",
+     "_denetim_kimligi": "WW:zeitformen-B14",
+     "_kaynak_yolu": "/13"
+    },
+    {
+     "table": {
+      "head": [
+       "",
+       "machen",
+       "gehen",
+       "sein",
+       "haben",
+       "können"
+      ],
+      "rows": [
+       [
+        "ich",
+        "machte",
+        "ging",
+        "war",
+        "hatte",
+        "konnte"
+       ],
+       [
+        "du",
+        "machtest",
+        "gingst",
+        "warst",
+        "hattest",
+        "konntest"
+       ],
+       [
+        "er/sie/es",
+        "machte",
+        "ging",
+        "war",
+        "hatte",
+        "konnte"
+       ],
+       [
+        "wir",
+        "machten",
+        "gingen",
+        "waren",
+        "hatten",
+        "konnten"
+       ],
+       [
+        "ihr",
+        "machtet",
+        "gingt",
+        "wart",
+        "hattet",
+        "konntet"
+       ],
+       [
+        "sie/Sie",
+        "machten",
+        "gingen",
+        "waren",
+        "hatten",
+        "konnten"
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:zeitformen-B15",
+     "_kaynak_yolu": "/14"
+    },
+    {
+     "tip": "Konuşurken \"Ich habe gehabt\", \"Ich bin gewesen\" yerine çoğunlukla **ich hatte**, **ich war**, **ich konnte**, **ich musste** denir.",
+     "_denetim_kimligi": "WW:zeitformen-B16",
+     "_kaynak_yolu": "/15"
+    },
+    {
+     "h": "4. Plusquamperfekt (geçmişten önceki geçmiş)",
+     "_denetim_kimligi": "WW:zeitformen-B17",
+     "_kaynak_yolu": "/16"
+    },
+    {
+     "p": "Geçmişte bir olaydan **daha önce** olanı anlatır. Yapı: **hatte / war** + Partizip II. Çoğu zaman *nachdem* ile kullanılır.",
+     "_denetim_kimligi": "WW:zeitformen-B18",
+     "_kaynak_yolu": "/17"
+    },
+    {
+     "ex": [
+      [
+       "Nachdem ich gegessen hatte, bin ich spazieren gegangen.",
+       "Yemek yedikten sonra yürüyüşe çıktım."
+      ],
+      [
+       "Als wir ankamen, war der Zug schon abgefahren.",
+       "Vardığımızda tren çoktan kalkmıştı."
+      ]
+     ],
+     "_denetim_kimligi": "WW:zeitformen-B19",
+     "_kaynak_yolu": "/18",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:zeitformen-B19-1",
+       "_kaynak_yolu": "/18/ex/0",
+       "de": "Nachdem ich gegessen hatte, bin ich spazieren gegangen.",
+       "tr": "Yemek yedikten sonra yürüyüşe çıktım."
+      },
+      {
+       "_denetim_kimligi": "WW:zeitformen-B19-2",
+       "_kaynak_yolu": "/18/ex/1",
+       "de": "Als wir ankamen, war der Zug schon abgefahren.",
+       "tr": "Vardığımızda tren çoktan kalkmıştı."
+      }
+     ]
+    },
+    {
+     "h": "5. Futur I (gelecek zaman)",
+     "_denetim_kimligi": "WW:zeitformen-B20",
+     "_kaynak_yolu": "/19"
+    },
+    {
+     "p": "Yapı: **werden** (çekimli) + **mastar** (sonda). Plan, tahmin, söz ve niyet bildirir. *Ich werde dich anrufen.* Tahmin: *Er wird wohl krank sein.* (Herhalde hastadır.)",
+     "_denetim_kimligi": "WW:zeitformen-B21",
+     "_kaynak_yolu": "/20"
+    },
+    {
+     "table": {
+      "head": [
+       "",
+       "werden",
+       "örnek"
+      ],
+      "rows": [
+       [
+        "ich",
+        "werde",
+        "Ich werde morgen kommen."
+       ],
+       [
+        "du",
+        "wirst",
+        "Du wirst das schaffen!"
+       ],
+       [
+        "er/sie/es",
+        "wird",
+        "Es wird regnen."
+       ],
+       [
+        "wir",
+        "werden",
+        "Wir werden umziehen."
+       ],
+       [
+        "ihr",
+        "werdet",
+        "Ihr werdet sehen."
+       ],
+       [
+        "sie/Sie",
+        "werden",
+        "Sie werden anrufen."
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:zeitformen-B22",
+     "_kaynak_yolu": "/21"
+    },
+    {
+     "h": "6. Futur II",
+     "_denetim_kimligi": "WW:zeitformen-B23",
+     "_kaynak_yolu": "/22"
+    },
+    {
+     "p": "Gelecekte bir anda **tamamlanmış** olacak eylem ya da geçmişe dair tahmin: *Bis Freitag werde ich den Bericht geschrieben haben.* (Cumaya kadar raporu yazmış olacağım.) B1 seviyesinde tanımak yeterlidir.",
+     "_denetim_kimligi": "WW:zeitformen-B24",
+     "_kaynak_yolu": "/23"
+    },
+    {
+     "tip": "Fiil sayfalarında her fiilin bu zamanlardaki tam çekimini görebilirsin: B1 wichtige Verben veya Unregelmäßige Verben listesinden bir fiile dokun.",
+     "_denetim_kimligi": "WW:zeitformen-B25",
+     "_kaynak_yolu": "/24"
+    },
+    {
+     "h": "Mini test",
+     "_denetim_kimligi": "WW:zeitformen-B26",
+     "_kaynak_yolu": "/25"
+    },
+    {
+     "quiz": [
+      "SB-01343",
+      "SB-01344",
+      "SB-01345",
+      "SB-00817",
+      "SB-01346",
+      "SB-01347",
+      "SB-01348",
+      "SB-00390"
+     ],
+     "_denetim_kimligi": "WW:zeitformen-B27",
+     "_kaynak_yolu": "/26",
+     "_quiz_sorulari": [
+      {
+       "kimlik": "SB-01343",
+       "soru": "Gestern ___ ich ins Kino gegangen. (Perfekt)",
+       "secenekler": [
+        "habe",
+        "bin",
+        "war",
+        "werde"
+       ],
+       "cevap": [
+        "bin"
+       ],
+       "aciklama": "gehen yer değiştirme bildirir; Perfekt'i sein ile: ich bin gegangen."
+      },
+      {
+       "kimlik": "SB-01344",
+       "soru": "Wir ___ gestern lange gearbeitet. (Perfekt)",
+       "secenekler": [
+        "sind",
+        "haben",
+        "hatten",
+        "werden"
+       ],
+       "cevap": [
+        "haben"
+       ],
+       "aciklama": "arbeiten'in Perfekt'i haben ile kurulur: wir haben gearbeitet."
+      },
+      {
+       "kimlik": "SB-01345",
+       "soru": "Partizip II von \"verstehen\":",
+       "secenekler": [
+        "geversteht",
+        "verstanden",
+        "gestanden",
+        "verstehte"
+       ],
+       "cevap": [
+        "verstanden"
+       ],
+       "aciklama": "ver- ayrılmaz ön ektir, Partizip II ge- almaz: verstanden."
+      },
+      {
+       "kimlik": "SB-00817",
+       "soru": "Morgen ___ es regnen.",
+       "secenekler": [
+        "wird",
+        "würde",
+        "werden"
+       ],
+       "cevap": [
+        "wird"
+       ],
+       "aciklama": "Futur I: wird + mastar."
+      },
+      {
+       "kimlik": "SB-01346",
+       "soru": "Nachdem er gegessen ___, ging er schlafen.",
+       "secenekler": [
+        "hat",
+        "hatte",
+        "war",
+        "ist"
+       ],
+       "cevap": [
+        "hatte"
+       ],
+       "aciklama": "nachdem ile önceki olay Plusquamperfekt: hatte + Partizip II."
+      },
+      {
+       "kimlik": "SB-01347",
+       "soru": "Präteritum von \"gehen\" (ich):",
+       "secenekler": [
+        "gehte",
+        "ging",
+        "gang",
+        "gegangen"
+       ],
+       "cevap": [
+        "ging"
+       ],
+       "aciklama": "gehen güçlü fiildir; Präteritum: ich ging."
+      },
+      {
+       "kimlik": "SB-01348",
+       "soru": "Partizip II von \"einkaufen\":",
+       "secenekler": [
+        "geeinkauft",
+        "eingekauft",
+        "einkaufte",
+        "eingekaufen"
+       ],
+       "cevap": [
+        "eingekauft"
+       ],
+       "aciklama": "Ayrılabilen fiilde ge- ön ekle kökün arasına girer: eingekauft."
+      },
+      {
+       "kimlik": "SB-00390",
+       "soru": "Was ___ passiert?",
+       "secenekler": [
+        "ist",
+        "hat",
+        "sind"
+       ],
+       "cevap": [
+        "ist"
+       ],
+       "aciklama": "passieren → sein."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_denetim_kimligi": "WW:relativ",
+   "_tur": "wegweiser",
+   "_kaynak_dosya": "rehber/grammatik.js",
+   "_kaynak_satiri": 59,
+   "_kayit_kimligi": "relativ",
+   "_seviye_grubu": "A1–B1",
+   "_baslik_de": "Relativsätze",
+   "_baslik_tr": "İlgi cümleleri",
+   "_bagli_konular": [
+    "B1-08",
+    "B1-09",
+    "B1-10",
+    "B1-11"
+   ],
+   "bloklar": [
+    {
+     "p": "Relativsatz (ilgi cümlesi) bir ismi daha ayrıntılı tanımlar. Türkçede **-an, -en, -dığı** ekleriyle kurulan yapıya karşılık gelir: *der Mann, **der** dort steht* = orada **duran** adam.",
+     "_denetim_kimligi": "WW:relativ-B01",
+     "_kaynak_yolu": "/0"
+    },
+    {
+     "h": "Kural",
+     "_denetim_kimligi": "WW:relativ-B02",
+     "_kaynak_yolu": "/1"
+    },
+    {
+     "p": "1) İlgi zamirinin **cinsi ve sayısı** tarif edilen isimden gelir. 2) **Hâli** (Nominativ, Akkusativ, Dativ, Genitiv) ilgi cümlesinin içindeki görevinden gelir. 3) Çekimli fiil ilgi cümlesinin **sonuna** gider. 4) İlgi cümlesi virgülle ayrılır.",
+     "_denetim_kimligi": "WW:relativ-B03",
+     "_kaynak_yolu": "/2"
+    },
+    {
+     "table": {
+      "head": [
+       "",
+       "maskulin",
+       "feminin",
+       "neutral",
+       "Plural"
+      ],
+      "rows": [
+       [
+        "Nominativ",
+        "der",
+        "die",
+        "das",
+        "die"
+       ],
+       [
+        "Akkusativ",
+        "den",
+        "die",
+        "das",
+        "die"
+       ],
+       [
+        "Dativ",
+        "dem",
+        "der",
+        "dem",
+        "**denen**"
+       ],
+       [
+        "Genitiv",
+        "**dessen**",
+        "**deren**",
+        "**dessen**",
+        "**deren**"
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:relativ-B04",
+     "_kaynak_yolu": "/3"
+    },
+    {
+     "tip": "Tablo neredeyse belirli artikel tablosuyla aynı. Farklı olanlar sadece kalın yazılanlar: Dativ çoğul **denen** ve tüm Genitiv biçimleri.",
+     "_denetim_kimligi": "WW:relativ-B05",
+     "_kaynak_yolu": "/4"
+    },
+    {
+     "h": "Nominativ: ilgi zamiri özne",
+     "_denetim_kimligi": "WW:relativ-B06",
+     "_kaynak_yolu": "/5"
+    },
+    {
+     "ex": [
+      [
+       "Das ist der Mann, der neben uns wohnt.",
+       "Bu, yanımızda oturan adam."
+      ],
+      [
+       "Ich habe eine Kollegin, die sehr gut kocht.",
+       "Çok iyi yemek yapan bir iş arkadaşım var."
+      ],
+      [
+       "Das Kind, das dort spielt, ist mein Sohn.",
+       "Orada oynayan çocuk benim oğlum."
+      ]
+     ],
+     "_denetim_kimligi": "WW:relativ-B07",
+     "_kaynak_yolu": "/6",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:relativ-B07-1",
+       "_kaynak_yolu": "/6/ex/0",
+       "de": "Das ist der Mann, der neben uns wohnt.",
+       "tr": "Bu, yanımızda oturan adam."
+      },
+      {
+       "_denetim_kimligi": "WW:relativ-B07-2",
+       "_kaynak_yolu": "/6/ex/1",
+       "de": "Ich habe eine Kollegin, die sehr gut kocht.",
+       "tr": "Çok iyi yemek yapan bir iş arkadaşım var."
+      },
+      {
+       "_denetim_kimligi": "WW:relativ-B07-3",
+       "_kaynak_yolu": "/6/ex/2",
+       "de": "Das Kind, das dort spielt, ist mein Sohn.",
+       "tr": "Orada oynayan çocuk benim oğlum."
+      }
+     ]
+    },
+    {
+     "h": "Akkusativ: ilgi zamiri nesne",
+     "_denetim_kimligi": "WW:relativ-B08",
+     "_kaynak_yolu": "/7"
+    },
+    {
+     "ex": [
+      [
+       "Der Film, den wir gestern gesehen haben, war super.",
+       "Dün izlediğimiz film süperdi."
+      ],
+      [
+       "Die Wohnung, die wir gemietet haben, ist sehr hell.",
+       "Kiraladığımız daire çok aydınlık."
+      ]
+     ],
+     "_denetim_kimligi": "WW:relativ-B09",
+     "_kaynak_yolu": "/8",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:relativ-B09-1",
+       "_kaynak_yolu": "/8/ex/0",
+       "de": "Der Film, den wir gestern gesehen haben, war super.",
+       "tr": "Dün izlediğimiz film süperdi."
+      },
+      {
+       "_denetim_kimligi": "WW:relativ-B09-2",
+       "_kaynak_yolu": "/8/ex/1",
+       "de": "Die Wohnung, die wir gemietet haben, ist sehr hell.",
+       "tr": "Kiraladığımız daire çok aydınlık."
+      }
+     ]
+    },
+    {
+     "h": "Dativ",
+     "_denetim_kimligi": "WW:relativ-B10",
+     "_kaynak_yolu": "/9"
+    },
+    {
+     "ex": [
+      [
+       "Das ist die Frau, der ich das Buch gegeben habe.",
+       "Bu, kitabı verdiğim kadın."
+      ],
+      [
+       "Die Kollegen, denen ich geholfen habe, haben sich bedankt.",
+       "Yardım ettiğim iş arkadaşları teşekkür etti."
+      ]
+     ],
+     "_denetim_kimligi": "WW:relativ-B11",
+     "_kaynak_yolu": "/10",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:relativ-B11-1",
+       "_kaynak_yolu": "/10/ex/0",
+       "de": "Das ist die Frau, der ich das Buch gegeben habe.",
+       "tr": "Bu, kitabı verdiğim kadın."
+      },
+      {
+       "_denetim_kimligi": "WW:relativ-B11-2",
+       "_kaynak_yolu": "/10/ex/1",
+       "de": "Die Kollegen, denen ich geholfen habe, haben sich bedankt.",
+       "tr": "Yardım ettiğim iş arkadaşları teşekkür etti."
+      }
+     ]
+    },
+    {
+     "h": "Genitiv (sahiplik)",
+     "_denetim_kimligi": "WW:relativ-B12",
+     "_kaynak_yolu": "/11"
+    },
+    {
+     "ex": [
+      [
+       "Das ist der Nachbar, dessen Auto immer vor meiner Garage steht.",
+       "Bu, arabası hep garajımın önünde duran komşu."
+      ],
+      [
+       "Die Frau, deren Tochter in meiner Klasse ist, ist Ärztin.",
+       "Kızı benim sınıfımda olan kadın doktor."
+      ]
+     ],
+     "_denetim_kimligi": "WW:relativ-B13",
+     "_kaynak_yolu": "/12",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:relativ-B13-1",
+       "_kaynak_yolu": "/12/ex/0",
+       "de": "Das ist der Nachbar, dessen Auto immer vor meiner Garage steht.",
+       "tr": "Bu, arabası hep garajımın önünde duran komşu."
+      },
+      {
+       "_denetim_kimligi": "WW:relativ-B13-2",
+       "_kaynak_yolu": "/12/ex/1",
+       "de": "Die Frau, deren Tochter in meiner Klasse ist, ist Ärztin.",
+       "tr": "Kızı benim sınıfımda olan kadın doktor."
+      }
+     ]
+    },
+    {
+     "h": "Edatlı ilgi cümlesi",
+     "_denetim_kimligi": "WW:relativ-B14",
+     "_kaynak_yolu": "/13"
+    },
+    {
+     "p": "Fiil bir edat istiyorsa, edat ilgi zamirinin **önüne** gelir ve hâli belirler: *warten auf + A → der Bus, **auf den** ich warte*.",
+     "_denetim_kimligi": "WW:relativ-B15",
+     "_kaynak_yolu": "/14"
+    },
+    {
+     "ex": [
+      [
+       "Das ist der Bus, auf den ich jeden Morgen warte.",
+       "Bu, her sabah beklediğim otobüs."
+      ],
+      [
+       "Die Stadt, in der ich geboren bin, liegt am Meer.",
+       "Doğduğum şehir deniz kenarında."
+      ],
+      [
+       "Der Freund, mit dem ich Fußball spiele, heißt Ali.",
+       "Birlikte futbol oynadığım arkadaşın adı Ali."
+      ]
+     ],
+     "_denetim_kimligi": "WW:relativ-B16",
+     "_kaynak_yolu": "/15",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:relativ-B16-1",
+       "_kaynak_yolu": "/15/ex/0",
+       "de": "Das ist der Bus, auf den ich jeden Morgen warte.",
+       "tr": "Bu, her sabah beklediğim otobüs."
+      },
+      {
+       "_denetim_kimligi": "WW:relativ-B16-2",
+       "_kaynak_yolu": "/15/ex/1",
+       "de": "Die Stadt, in der ich geboren bin, liegt am Meer.",
+       "tr": "Doğduğum şehir deniz kenarında."
+      },
+      {
+       "_denetim_kimligi": "WW:relativ-B16-3",
+       "_kaynak_yolu": "/15/ex/2",
+       "de": "Der Freund, mit dem ich Fußball spiele, heißt Ali.",
+       "tr": "Birlikte futbol oynadığım arkadaşın adı Ali."
+      }
+     ]
+    },
+    {
+     "h": "wo, was, wer",
+     "_denetim_kimligi": "WW:relativ-B17",
+     "_kaynak_yolu": "/16"
+    },
+    {
+     "p": "Yer bildiren isimlerden sonra konuşmada **wo** da kullanılır: *die Stadt, **wo** ich wohne*. Yazılı dilde ve sınavda daha güvenli olan edatlı ilgi zamiridir: *die Stadt, **in der** ich wohne*. **alles, etwas, nichts, das** ve en üstünlük sıfatlarından sonra **was** gelir: *Das ist alles, **was** ich weiß.* Genel kişiler için **wer**: *Wer zu spät kommt, muss warten.*",
+     "_denetim_kimligi": "WW:relativ-B18",
+     "_kaynak_yolu": "/17"
+    },
+    {
+     "ex": [
+      [
+       "Das ist das Beste, was mir passiert ist.",
+       "Başıma gelen en güzel şey bu."
+      ],
+      [
+       "Es gibt nichts, was er nicht isst.",
+       "Yemediği hiçbir şey yok."
+      ]
+     ],
+     "_denetim_kimligi": "WW:relativ-B19",
+     "_kaynak_yolu": "/18",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:relativ-B19-1",
+       "_kaynak_yolu": "/18/ex/0",
+       "de": "Das ist das Beste, was mir passiert ist.",
+       "tr": "Başıma gelen en güzel şey bu."
+      },
+      {
+       "_denetim_kimligi": "WW:relativ-B19-2",
+       "_kaynak_yolu": "/18/ex/1",
+       "de": "Es gibt nichts, was er nicht isst.",
+       "tr": "Yemediği hiçbir şey yok."
+      }
+     ]
+    },
+    {
+     "h": "Mini test",
+     "_denetim_kimligi": "WW:relativ-B20",
+     "_kaynak_yolu": "/19"
+    },
+    {
+     "quiz": [
+      "SB-01349",
+      "SB-01350",
+      "SB-01351",
+      "SB-01352",
+      "SB-01353",
+      "SB-01354",
+      "SB-01355",
+      "SB-01356"
+     ],
+     "_denetim_kimligi": "WW:relativ-B21",
+     "_kaynak_yolu": "/20",
+     "_quiz_sorulari": [
+      {
+       "kimlik": "SB-01349",
+       "soru": "Der Mann, ___ dort steht, ist mein Lehrer.",
+       "secenekler": [
+        "den",
+        "der",
+        "dem",
+        "dessen"
+       ],
+       "cevap": [
+        "der"
+       ],
+       "aciklama": "Der Mann eril, ilgi cümlesinde özne → der."
+      },
+      {
+       "kimlik": "SB-01350",
+       "soru": "Die Frau, ___ ich gestern getroffen habe, ist nett.",
+       "secenekler": [
+        "der",
+        "die",
+        "deren",
+        "den"
+       ],
+       "cevap": [
+        "die"
+       ],
+       "aciklama": "Die Frau dişil, treffen'in nesnesi (Akkusativ) → die."
+      },
+      {
+       "kimlik": "SB-01351",
+       "soru": "Das Buch, ___ du mir geschenkt hast, ist spannend.",
+       "secenekler": [
+        "der",
+        "den",
+        "das",
+        "dem"
+       ],
+       "cevap": [
+        "das"
+       ],
+       "aciklama": "Das Buch nötr, schenken'in doğrudan nesnesi (Akkusativ) → das."
+      },
+      {
+       "kimlik": "SB-01352",
+       "soru": "Die Kinder, mit ___ er spielt, sind laut.",
+       "secenekler": [
+        "die",
+        "denen",
+        "deren",
+        "den"
+       ],
+       "cevap": [
+        "denen"
+       ],
+       "aciklama": "mit Dativ ister; çoğul Dativ ilgi zamiri denen."
+      },
+      {
+       "kimlik": "SB-01353",
+       "soru": "Der Kollege, ___ Frau Ärztin ist, kommt aus Ankara.",
+       "secenekler": [
+        "der",
+        "dessen",
+        "deren",
+        "dem"
+       ],
+       "cevap": [
+        "dessen"
+       ],
+       "aciklama": "Sahiplik (onun karısı) Genitiv ilgi zamiriyle: eril → dessen."
+      },
+      {
+       "kimlik": "SB-01354",
+       "soru": "Das ist alles, ___ ich habe.",
+       "secenekler": [
+        "das",
+        "was",
+        "wo",
+        "der"
+       ],
+       "cevap": [
+        "was"
+       ],
+       "aciklama": "alles, etwas, nichts gibi kelimelerden sonra ilgi zamiri was'tır."
+      },
+      {
+       "kimlik": "SB-01355",
+       "soru": "Die Stadt, in ___ ich wohne, ist klein.",
+       "secenekler": [
+        "die",
+        "der",
+        "den",
+        "dem"
+       ],
+       "cevap": [
+        "der"
+       ],
+       "aciklama": "in + Dativ (wo?); die Stadt dişil → in der."
+      },
+      {
+       "kimlik": "SB-01356",
+       "soru": "Der Bus, auf ___ ich warte, kommt nicht.",
+       "secenekler": [
+        "dem",
+        "den",
+        "der",
+        "dessen"
+       ],
+       "cevap": [
+        "den"
+       ],
+       "aciklama": "warten auf + Akkusativ; der Bus eril → auf den."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_denetim_kimligi": "WW:konjunktionen",
+   "_tur": "wegweiser",
+   "_kaynak_dosya": "rehber/grammatik.js",
+   "_kaynak_satiri": 85,
+   "_kayit_kimligi": "konjunktionen",
+   "_seviye_grubu": "?",
+   "_baslik_de": "konjunktionen",
+   "_baslik_tr": "",
+   "_bagli_konular": [],
+   "bloklar": [
+    {
+     "p": "Bağlaçlar cümledeki **fiilin yerini** belirler. Üç grup vardır: fiil yerinde kalanlar (Position 0), fiili hemen arkasına alanlar (Position 1, bağlaç zarfları) ve fiili **sona** gönderenler (yan cümle bağlaçları).",
+     "_denetim_kimligi": "WW:konjunktionen-B01",
+     "_kaynak_yolu": "/0"
+    },
+    {
+     "table": {
+      "head": [
+       "Grup",
+       "Fiil nerede?",
+       "Örnek"
+      ],
+      "rows": [
+       [
+        "Position 0: und, aber, oder, denn, sondern",
+        "normal (2. sırada)",
+        "Ich bleibe zu Hause, **denn** ich **bin** krank."
+       ],
+       [
+        "Position 1: deshalb, trotzdem, dann, sonst …",
+        "bağlaçtan hemen sonra",
+        "Ich bin krank, **deshalb bleibe** ich zu Hause."
+       ],
+       [
+        "Nebensatz: weil, dass, wenn, obwohl …",
+        "cümlenin sonunda",
+        "Ich bleibe zu Hause, **weil** ich krank **bin**."
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:konjunktionen-B02",
+     "_kaynak_yolu": "/1"
+    },
+    {
+     "tip": "Yan cümle başa gelirse ana cümle **fiille** başlar: *Wenn ich Zeit habe, **komme** ich.* (Fiil – virgül – fiil kuralı.)",
+     "_denetim_kimligi": "WW:konjunktionen-B03",
+     "_kaynak_yolu": "/2"
+    },
+    {
+     "p": "Aşağıdaki listede her bağlacı örnek cümleleriyle bulabilirsin. Sonda bir alıştırma var.",
+     "_denetim_kimligi": "WW:konjunktionen-B04",
+     "_kaynak_yolu": "/3"
+    }
+   ]
+  },
+  {
+   "_denetim_kimligi": "WW:passiv",
+   "_tur": "wegweiser",
+   "_kaynak_dosya": "rehber/b2.js",
+   "_kaynak_satiri": 155,
+   "_kayit_kimligi": "passiv",
+   "_seviye_grubu": "B2",
+   "_baslik_de": "Passiv",
+   "_baslik_tr": "Edilgen yapı",
+   "_bagli_konular": [
+    "B2-06",
+    "B2-07"
+   ],
+   "bloklar": [
+    {
+     "p": "Passiv (edilgen yapı) **eylemin kendisini** öne çıkarır; kimin yaptığı önemsiz ya da bilinmiyordur. Türkçedeki **-ıl, -ın** eklerine karşılık gelir.",
+     "_denetim_kimligi": "WW:passiv-B01",
+     "_kaynak_yolu": "/0"
+    },
+    {
+     "table": {
+      "head": [
+       "Zaman",
+       "Yapı",
+       "Örnek"
+      ],
+      "rows": [
+       [
+        "Präsens",
+        "werden + Partizip II",
+        "Das Haus **wird** gebaut."
+       ],
+       [
+        "Präteritum",
+        "wurde + Partizip II",
+        "Das Haus **wurde** gebaut."
+       ],
+       [
+        "Perfekt",
+        "ist + Partizip II + worden",
+        "Das Haus **ist** gebaut **worden**."
+       ],
+       [
+        "Plusquamperfekt",
+        "war + Partizip II + worden",
+        "Das Haus **war** gebaut **worden**."
+       ],
+       [
+        "Futur I",
+        "wird + Partizip II + werden",
+        "Das Haus **wird** gebaut **werden**."
+       ],
+       [
+        "mit Modalverb",
+        "Modal + Partizip II + werden",
+        "Das Haus **muss** gebaut **werden**."
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:passiv-B02",
+     "_kaynak_yolu": "/1"
+    },
+    {
+     "tip": "Perfekt Passiv'de **geworden** değil, **worden** kullanılır: *Er ist operiert worden.*",
+     "_denetim_kimligi": "WW:passiv-B03",
+     "_kaynak_yolu": "/2"
+    },
+    {
+     "h": "Etken → Edilgen",
+     "_denetim_kimligi": "WW:passiv-B04",
+     "_kaynak_yolu": "/3"
+    },
+    {
+     "ex": [
+      [
+       "Der Mechaniker repariert das Auto. → Das Auto wird (vom Mechaniker) repariert.",
+       "Araç (tamirci tarafından) tamir ediliyor."
+      ],
+      [
+       "Man hat den Dieb gefasst. → Der Dieb ist gefasst worden.",
+       "Hırsız yakalandı."
+      ],
+      [
+       "In Deutschland wird viel Brot gegessen.",
+       "Almanya'da çok ekmek yenir."
+      ],
+      [
+       "Hier darf nicht geraucht werden.",
+       "Burada sigara içilemez."
+      ]
+     ],
+     "_denetim_kimligi": "WW:passiv-B05",
+     "_kaynak_yolu": "/4",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:passiv-B05-1",
+       "_kaynak_yolu": "/4/ex/0",
+       "de": "Der Mechaniker repariert das Auto. → Das Auto wird (vom Mechaniker) repariert.",
+       "tr": "Araç (tamirci tarafından) tamir ediliyor."
+      },
+      {
+       "_denetim_kimligi": "WW:passiv-B05-2",
+       "_kaynak_yolu": "/4/ex/1",
+       "de": "Man hat den Dieb gefasst. → Der Dieb ist gefasst worden.",
+       "tr": "Hırsız yakalandı."
+      },
+      {
+       "_denetim_kimligi": "WW:passiv-B05-3",
+       "_kaynak_yolu": "/4/ex/2",
+       "de": "In Deutschland wird viel Brot gegessen.",
+       "tr": "Almanya'da çok ekmek yenir.",
+       "_tekrar": [
+        "B1-18-EX06"
+       ]
+      },
+      {
+       "_denetim_kimligi": "WW:passiv-B05-4",
+       "_kaynak_yolu": "/4/ex/3",
+       "de": "Hier darf nicht geraucht werden.",
+       "tr": "Burada sigara içilemez.",
+       "_tekrar": [
+        "B1-20-EX03",
+        "B1-20-R02",
+        "KD:b1-passiv-EX05"
+       ]
+      }
+     ]
+    },
+    {
+     "h": "von / durch",
+     "_denetim_kimligi": "WW:passiv-B06",
+     "_kaynak_yolu": "/5"
+    },
+    {
+     "p": "Eylemi yapan kişi: **von + D** (*vom Arzt untersucht*). Araç veya neden: **durch + A** (*durch das Feuer zerstört*).",
+     "_denetim_kimligi": "WW:passiv-B07",
+     "_kaynak_yolu": "/6"
+    },
+    {
+     "h": "Zustandspassiv (durum edilgeni)",
+     "_denetim_kimligi": "WW:passiv-B08",
+     "_kaynak_yolu": "/7"
+    },
+    {
+     "p": "Bir eylemin **sonucunu** anlatır: **sein + Partizip II**. *Die Tür wird geschlossen* (kapatılıyor; süreç) ↔ *Die Tür ist geschlossen* (kapalı; durum).",
+     "_denetim_kimligi": "WW:passiv-B09",
+     "_kaynak_yolu": "/8"
+    },
+    {
+     "h": "Passiv-Ersatzformen (B2)",
+     "_denetim_kimligi": "WW:passiv-B10",
+     "_kaynak_yolu": "/9"
+    },
+    {
+     "table": {
+      "head": [
+       "Biçim",
+       "Anlam",
+       "Örnek"
+      ],
+      "rows": [
+       [
+        "man + Aktiv",
+        "genel özne",
+        "Man spricht hier Deutsch."
+       ],
+       [
+        "sein + zu + Infinitiv",
+        "kann / muss … werden",
+        "Die Rechnung ist bis Freitag zu bezahlen."
+       ],
+       [
+        "sich lassen + Infinitiv",
+        "kann … werden",
+        "Das Problem lässt sich lösen."
+       ],
+       [
+        "-bar / -lich",
+        "kann … werden",
+        "Das Wasser ist nicht trinkbar."
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:passiv-B11",
+     "_kaynak_yolu": "/10"
+    },
+    {
+     "h": "Mini test",
+     "_denetim_kimligi": "WW:passiv-B12",
+     "_kaynak_yolu": "/11"
+    },
+    {
+     "quiz": [
+      "SB-01357",
+      "SB-01358",
+      "SB-01359",
+      "SB-01360",
+      "SB-01361"
+     ],
+     "_denetim_kimligi": "WW:passiv-B13",
+     "_kaynak_yolu": "/12",
+     "_quiz_sorulari": [
+      {
+       "kimlik": "SB-01357",
+       "soru": "Das Paket ___ morgen geliefert.",
+       "secenekler": [
+        "ist",
+        "wird",
+        "hat",
+        "wurde"
+       ],
+       "cevap": [
+        "wird"
+       ],
+       "aciklama": "Edilgen: werden + Partizip II; gelecek de Präsens ile anlatılabilir: wird geliefert."
+      },
+      {
+       "kimlik": "SB-01358",
+       "soru": "Der Patient ist gestern operiert ___.",
+       "secenekler": [
+        "geworden",
+        "worden",
+        "werden",
+        "wurde"
+       ],
+       "cevap": [
+        "worden"
+       ],
+       "aciklama": "Perfekt edilgende werden'in Partizip'i worden olur: ist operiert worden."
+      },
+      {
+       "kimlik": "SB-01359",
+       "soru": "Die Formulare müssen bis Montag abgegeben ___.",
+       "secenekler": [
+        "werden",
+        "worden",
+        "wird",
+        "sein"
+       ],
+       "cevap": [
+        "werden"
+       ],
+       "aciklama": "Modal fiilli edilgen: müssen ... Partizip II + werden."
+      },
+      {
+       "kimlik": "SB-01360",
+       "soru": "Das lässt sich leicht ___.",
+       "secenekler": [
+        "erklärt",
+        "erklären",
+        "zu erklären",
+        "erklärbar"
+       ],
+       "cevap": [
+        "erklären"
+       ],
+       "aciklama": "sich lassen + mastar = -ebilir (edilgen yerine): Das lässt sich leicht erklären."
+      },
+      {
+       "kimlik": "SB-01361",
+       "soru": "Die Rechnung ist sofort ___.",
+       "secenekler": [
+        "bezahlt werden",
+        "zu bezahlen",
+        "bezahlen",
+        "bezahlbar zu"
+       ],
+       "cevap": [
+        "zu bezahlen"
+       ],
+       "aciklama": "sein + zu + mastar = yapılmalı: Die Rechnung ist sofort zu bezahlen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_denetim_kimligi": "WW:konjunktiv2",
+   "_tur": "wegweiser",
+   "_kaynak_dosya": "rehber/b2.js",
+   "_kaynak_satiri": 183,
+   "_kayit_kimligi": "konjunktiv2",
+   "_seviye_grubu": "?",
+   "_baslik_de": "konjunktiv2",
+   "_baslik_tr": "",
+   "_bagli_konular": [],
+   "bloklar": [
+    {
+     "p": "Konjunktiv II dilek, kibar rica, varsayım ve gerçek dışı durumlar için kullanılır. Türkçedeki **-se, -sa / -erdi, -ardı** yapısına benzer.",
+     "_denetim_kimligi": "WW:konjunktiv2-B01",
+     "_kaynak_yolu": "/0"
+    },
+    {
+     "h": "Yapı",
+     "_denetim_kimligi": "WW:konjunktiv2-B02",
+     "_kaynak_yolu": "/1"
+    },
+    {
+     "table": {
+      "head": [
+       "Fiil",
+       "Konjunktiv II",
+       "Türkçe"
+      ],
+      "rows": [
+       [
+        "sein",
+        "wäre",
+        "olsaydı / olurdu"
+       ],
+       [
+        "haben",
+        "hätte",
+        "olsaydı (sahip)"
+       ],
+       [
+        "werden",
+        "würde",
+        "-erdi"
+       ],
+       [
+        "können",
+        "könnte",
+        "-ebilirdi"
+       ],
+       [
+        "müssen",
+        "müsste",
+        "-meliydi"
+       ],
+       [
+        "dürfen",
+        "dürfte",
+        "-ebilirdi (izin)"
+       ],
+       [
+        "sollen",
+        "sollte",
+        "-meliydi (tavsiye)"
+       ],
+       [
+        "wollen",
+        "wollte",
+        "isterdi"
+       ],
+       [
+        "wissen",
+        "wüsste",
+        "bilseydi"
+       ],
+       [
+        "kommen",
+        "käme (würde kommen)",
+        "gelseydi"
+       ],
+       [
+        "gehen",
+        "ginge (würde gehen)",
+        "gitseydi"
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:konjunktiv2-B03",
+     "_kaynak_yolu": "/2"
+    },
+    {
+     "p": "Diğer fiillerin çoğunda **würde + mastar** kullanılır: *Ich **würde** gern mehr **reisen**.*",
+     "_denetim_kimligi": "WW:konjunktiv2-B04",
+     "_kaynak_yolu": "/3"
+    },
+    {
+     "h": "Kullanım",
+     "_denetim_kimligi": "WW:konjunktiv2-B05",
+     "_kaynak_yolu": "/4"
+    },
+    {
+     "ex": [
+      [
+       "Könnten Sie mir bitte helfen?",
+       "Bana yardım edebilir miydiniz? (kibar rica)"
+      ],
+      [
+       "Wenn ich mehr Zeit hätte, würde ich Gitarre lernen.",
+       "Daha çok vaktim olsaydı gitar öğrenirdim."
+      ],
+      [
+       "Ich wäre gern am Meer.",
+       "Deniz kenarında olmayı isterdim."
+      ],
+      [
+       "An deiner Stelle würde ich zum Arzt gehen.",
+       "Senin yerinde olsam doktora giderdim."
+      ],
+      [
+       "Du solltest weniger arbeiten.",
+       "Daha az çalışmalısın."
+      ]
+     ],
+     "_denetim_kimligi": "WW:konjunktiv2-B06",
+     "_kaynak_yolu": "/5",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:konjunktiv2-B06-1",
+       "_kaynak_yolu": "/5/ex/0",
+       "de": "Könnten Sie mir bitte helfen?",
+       "tr": "Bana yardım edebilir miydiniz? (kibar rica)"
+      },
+      {
+       "_denetim_kimligi": "WW:konjunktiv2-B06-2",
+       "_kaynak_yolu": "/5/ex/1",
+       "de": "Wenn ich mehr Zeit hätte, würde ich Gitarre lernen.",
+       "tr": "Daha çok vaktim olsaydı gitar öğrenirdim."
+      },
+      {
+       "_denetim_kimligi": "WW:konjunktiv2-B06-3",
+       "_kaynak_yolu": "/5/ex/2",
+       "de": "Ich wäre gern am Meer.",
+       "tr": "Deniz kenarında olmayı isterdim."
+      },
+      {
+       "_denetim_kimligi": "WW:konjunktiv2-B06-4",
+       "_kaynak_yolu": "/5/ex/3",
+       "de": "An deiner Stelle würde ich zum Arzt gehen.",
+       "tr": "Senin yerinde olsam doktora giderdim.",
+       "_tekrar": [
+        "B1-16-EX02",
+        "B1-16-ERR02:dogru",
+        "B1-16-R01"
+       ]
+      },
+      {
+       "_denetim_kimligi": "WW:konjunktiv2-B06-5",
+       "_kaynak_yolu": "/5/ex/4",
+       "de": "Du solltest weniger arbeiten.",
+       "tr": "Daha az çalışmalısın."
+      }
+     ]
+    },
+    {
+     "h": "Geçmiş (Vergangenheit)",
+     "_denetim_kimligi": "WW:konjunktiv2-B07",
+     "_kaynak_yolu": "/6"
+    },
+    {
+     "p": "Yapı: **hätte / wäre + Partizip II**. Geçmişte olmamış bir şey için: *Wenn ich das gewusst **hätte**, **wäre** ich früher **gekommen**.* (Bunu bilseydim daha erken gelirdim.)",
+     "_denetim_kimligi": "WW:konjunktiv2-B08",
+     "_kaynak_yolu": "/7"
+    },
+    {
+     "ex": [
+      [
+       "Ich hätte gern studiert.",
+       "Üniversite okumayı isterdim."
+      ],
+      [
+       "Wenn der Bus pünktlich gewesen wäre, hätte ich den Zug nicht verpasst.",
+       "Otobüs zamanında gelseydi treni kaçırmazdım."
+      ]
+     ],
+     "_denetim_kimligi": "WW:konjunktiv2-B09",
+     "_kaynak_yolu": "/8",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:konjunktiv2-B09-1",
+       "_kaynak_yolu": "/8/ex/0",
+       "de": "Ich hätte gern studiert.",
+       "tr": "Üniversite okumayı isterdim."
+      },
+      {
+       "_denetim_kimligi": "WW:konjunktiv2-B09-2",
+       "_kaynak_yolu": "/8/ex/1",
+       "de": "Wenn der Bus pünktlich gewesen wäre, hätte ich den Zug nicht verpasst.",
+       "tr": "Otobüs zamanında gelseydi treni kaçırmazdım."
+      }
+     ]
+    },
+    {
+     "h": "als ob / als wenn",
+     "_denetim_kimligi": "WW:konjunktiv2-B10",
+     "_kaynak_yolu": "/9"
+    },
+    {
+     "ex": [
+      [
+       "Er tut so, als ob er alles wüsste.",
+       "Her şeyi biliyormuş gibi yapıyor."
+      ],
+      [
+       "Sie sieht aus, als hätte sie nicht geschlafen.",
+       "Uyumamış gibi görünüyor."
+      ]
+     ],
+     "_denetim_kimligi": "WW:konjunktiv2-B11",
+     "_kaynak_yolu": "/10",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:konjunktiv2-B11-1",
+       "_kaynak_yolu": "/10/ex/0",
+       "de": "Er tut so, als ob er alles wüsste.",
+       "tr": "Her şeyi biliyormuş gibi yapıyor.",
+       "_tekrar": [
+        "B2-05-EX01",
+        "B2-05-R01"
+       ]
+      },
+      {
+       "_denetim_kimligi": "WW:konjunktiv2-B11-2",
+       "_kaynak_yolu": "/10/ex/1",
+       "de": "Sie sieht aus, als hätte sie nicht geschlafen.",
+       "tr": "Uyumamış gibi görünüyor."
+      }
+     ]
+    },
+    {
+     "h": "Mini test",
+     "_denetim_kimligi": "WW:konjunktiv2-B12",
+     "_kaynak_yolu": "/11"
+    },
+    {
+     "quiz": [
+      "SB-01362",
+      "SB-01363",
+      "SB-01364",
+      "SB-01365"
+     ],
+     "_denetim_kimligi": "WW:konjunktiv2-B13",
+     "_kaynak_yolu": "/12",
+     "_quiz_sorulari": [
+      {
+       "kimlik": "SB-01362",
+       "soru": "Wenn ich reich ___, würde ich ein Haus kaufen.",
+       "secenekler": [
+        "bin",
+        "wäre",
+        "war",
+        "würde"
+       ],
+       "cevap": [
+        "wäre"
+       ],
+       "aciklama": "Gerçek dışı koşul: sein → wäre."
+      },
+      {
+       "kimlik": "SB-01363",
+       "soru": "___ Sie mir bitte das Salz geben?",
+       "secenekler": [
+        "Können",
+        "Könnten",
+        "Konnten",
+        "Kann"
+       ],
+       "cevap": [
+        "Könnten"
+       ],
+       "aciklama": "Kibar rica: Könnten Sie ...?"
+      },
+      {
+       "kimlik": "SB-01364",
+       "soru": "Wenn ich Zeit gehabt ___, wäre ich gekommen.",
+       "secenekler": [
+        "hätte",
+        "wäre",
+        "würde",
+        "habe"
+       ],
+       "cevap": [
+        "hätte"
+       ],
+       "aciklama": "Geçmişte gerçekleşmemiş koşul: hätte/wäre + Partizip II; gehabt hätte."
+      },
+      {
+       "kimlik": "SB-01365",
+       "soru": "An deiner Stelle ___ ich das nicht machen.",
+       "secenekler": [
+        "werde",
+        "würde",
+        "wurde",
+        "wird"
+       ],
+       "cevap": [
+        "würde"
+       ],
+       "aciklama": "Tavsiye: An deiner Stelle würde ich ..."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_denetim_kimligi": "WW:adjdekl",
+   "_tur": "wegweiser",
+   "_kaynak_dosya": "rehber/b2.js",
+   "_kaynak_satiri": 203,
+   "_kayit_kimligi": "adjdekl",
+   "_seviye_grubu": "?",
+   "_baslik_de": "adjdekl",
+   "_baslik_tr": "",
+   "_bagli_konular": [],
+   "bloklar": [
+    {
+     "p": "Sıfat bir ismin önünde durduğunda ek alır. Ek, önündeki kelimeye (artikel) göre değişir. Üç tablo vardır.",
+     "_denetim_kimligi": "WW:adjdekl-B01",
+     "_kaynak_yolu": "/0"
+    },
+    {
+     "h": "1. Belirli artikel ile (der, die, das, dieser, jeder …)",
+     "_denetim_kimligi": "WW:adjdekl-B02",
+     "_kaynak_yolu": "/1"
+    },
+    {
+     "table": {
+      "head": [
+       "",
+       "maskulin",
+       "feminin",
+       "neutral",
+       "Plural"
+      ],
+      "rows": [
+       [
+        "Nom.",
+        "der neu**e** Tisch",
+        "die neu**e** Lampe",
+        "das neu**e** Bett",
+        "die neu**en** Stühle"
+       ],
+       [
+        "Akk.",
+        "den neu**en** Tisch",
+        "die neu**e** Lampe",
+        "das neu**e** Bett",
+        "die neu**en** Stühle"
+       ],
+       [
+        "Dat.",
+        "dem neu**en** Tisch",
+        "der neu**en** Lampe",
+        "dem neu**en** Bett",
+        "den neu**en** Stühlen"
+       ],
+       [
+        "Gen.",
+        "des neu**en** Tisches",
+        "der neu**en** Lampe",
+        "des neu**en** Bettes",
+        "der neu**en** Stühle"
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:adjdekl-B03",
+     "_kaynak_yolu": "/2"
+    },
+    {
+     "tip": "Kısa kural: Sadece 5 yerde **-e** (Nom. tekil 3 cins + Akk. dişil ve nötr), geri kalan her yerde **-en**.",
+     "_denetim_kimligi": "WW:adjdekl-B04",
+     "_kaynak_yolu": "/3"
+    },
+    {
+     "h": "2. Belirsiz artikel ile (ein, kein, mein …)",
+     "_denetim_kimligi": "WW:adjdekl-B05",
+     "_kaynak_yolu": "/4"
+    },
+    {
+     "table": {
+      "head": [
+       "",
+       "maskulin",
+       "feminin",
+       "neutral",
+       "Plural (keine/meine)"
+      ],
+      "rows": [
+       [
+        "Nom.",
+        "ein neu**er** Tisch",
+        "eine neu**e** Lampe",
+        "ein neu**es** Bett",
+        "keine neu**en** Stühle"
+       ],
+       [
+        "Akk.",
+        "einen neu**en** Tisch",
+        "eine neu**e** Lampe",
+        "ein neu**es** Bett",
+        "keine neu**en** Stühle"
+       ],
+       [
+        "Dat.",
+        "einem neu**en** Tisch",
+        "einer neu**en** Lampe",
+        "einem neu**en** Bett",
+        "keinen neu**en** Stühlen"
+       ],
+       [
+        "Gen.",
+        "eines neu**en** Tisches",
+        "einer neu**en** Lampe",
+        "eines neu**en** Bettes",
+        "keiner neu**en** Stühle"
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:adjdekl-B06",
+     "_kaynak_yolu": "/5"
+    },
+    {
+     "h": "3. Artikelsiz",
+     "_denetim_kimligi": "WW:adjdekl-B07",
+     "_kaynak_yolu": "/6"
+    },
+    {
+     "table": {
+      "head": [
+       "",
+       "maskulin",
+       "feminin",
+       "neutral",
+       "Plural"
+      ],
+      "rows": [
+       [
+        "Nom.",
+        "heiß**er** Tee",
+        "kalt**e** Milch",
+        "frisch**es** Brot",
+        "neu**e** Stühle"
+       ],
+       [
+        "Akk.",
+        "heiß**en** Tee",
+        "kalt**e** Milch",
+        "frisch**es** Brot",
+        "neu**e** Stühle"
+       ],
+       [
+        "Dat.",
+        "heiß**em** Tee",
+        "kalt**er** Milch",
+        "frisch**em** Brot",
+        "neu**en** Stühlen"
+       ],
+       [
+        "Gen.",
+        "heiß**en** Tees",
+        "kalt**er** Milch",
+        "frisch**en** Brotes",
+        "neu**er** Stühle"
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:adjdekl-B08",
+     "_kaynak_yolu": "/7"
+    },
+    {
+     "tip": "Artikelsiz tabloda sıfat, belirli artikelin ekini taşır (der → -er, dem → -em). Tek istisna Genitiv eril/nötr: **-en**.",
+     "_denetim_kimligi": "WW:adjdekl-B09",
+     "_kaynak_yolu": "/8"
+    },
+    {
+     "h": "Mini test",
+     "_denetim_kimligi": "WW:adjdekl-B10",
+     "_kaynak_yolu": "/9"
+    },
+    {
+     "quiz": [
+      "SB-01366",
+      "SB-01367",
+      "SB-01368",
+      "SB-01369"
+     ],
+     "_denetim_kimligi": "WW:adjdekl-B11",
+     "_kaynak_yolu": "/10",
+     "_quiz_sorulari": [
+      {
+       "kimlik": "SB-01366",
+       "soru": "Ich habe einen ___ Job gefunden.",
+       "secenekler": [
+        "neue",
+        "neuen",
+        "neuer",
+        "neues"
+       ],
+       "cevap": [
+        "neuen"
+       ],
+       "aciklama": "Eril Akkusativ, einen'den sonra sıfat -en: einen neuen Job."
+      },
+      {
+       "kimlik": "SB-01367",
+       "soru": "Das ist ein ___ Auto.",
+       "secenekler": [
+        "schöne",
+        "schönen",
+        "schönes",
+        "schöner"
+       ],
+       "cevap": [
+        "schönes"
+       ],
+       "aciklama": "Nötr Nominativ, ein'dan sonra sıfat -es: ein schönes Auto."
+      },
+      {
+       "kimlik": "SB-01368",
+       "soru": "Mit dem ___ Zug fahre ich nicht.",
+       "secenekler": [
+        "alte",
+        "alten",
+        "alter",
+        "altem"
+       ],
+       "cevap": [
+        "alten"
+       ],
+       "aciklama": "Dativ'de belirli artikelden sonra sıfat -en: mit dem alten Zug."
+      },
+      {
+       "kimlik": "SB-01369",
+       "soru": "Ich trinke gern ___ Kaffee.",
+       "secenekler": [
+        "schwarzen",
+        "schwarze",
+        "schwarzer",
+        "schwarzes"
+       ],
+       "cevap": [
+        "schwarzen"
+       ],
+       "aciklama": "Artikelsiz eril Akkusativ: sıfat artikel ekini alır, -en: schwarzen Kaffee."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_denetim_kimligi": "WW:genitivpraep",
+   "_tur": "wegweiser",
+   "_kaynak_dosya": "rehber/b2extra.js",
+   "_kaynak_satiri": 267,
+   "_kayit_kimligi": "genitivpraep",
+   "_seviye_grubu": "?",
+   "_baslik_de": "genitivpraep",
+   "_baslik_tr": "",
+   "_bagli_konular": [],
+   "bloklar": [
+    {
+     "p": "Bazı edatlar ardından gelen ismi **Genitiv** hâline sokar. Bunlar özellikle yazı dilinde, resmî mektuplarda ve haberlerde sık kullanılır.",
+     "_denetim_kimligi": "WW:genitivpraep-B01",
+     "_kaynak_yolu": "/0"
+    },
+    {
+     "table": {
+      "head": [
+       "",
+       "maskulin",
+       "feminin",
+       "neutral",
+       "Plural"
+      ],
+      "rows": [
+       [
+        "belirli",
+        "wegen **des** Regen**s**",
+        "wegen **der** Arbeit",
+        "wegen **des** Wetter**s**",
+        "wegen **der** Kosten"
+       ],
+       [
+        "belirsiz",
+        "trotz **eines** Fehler**s**",
+        "trotz **einer** Warnung",
+        "trotz **eines** Problem**s**",
+        "trotz **–** Probleme"
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:genitivpraep-B02",
+     "_kaynak_yolu": "/1"
+    },
+    {
+     "tip": "Eril ve nötr isimler Genitiv'de **-s / -es** eki alır: *des Mannes, des Kindes, des Problems*. Konuşma dilinde *wegen, trotz, statt* sıkça Dativ ile de kullanılır (*wegen dem Regen*), ama sınavda Genitiv tercih edilmelidir.",
+     "_denetim_kimligi": "WW:genitivpraep-B03",
+     "_kaynak_yolu": "/2"
+    }
+   ]
+  },
+  {
+   "_denetim_kimligi": "WW:konj1",
+   "_tur": "wegweiser",
+   "_kaynak_dosya": "rehber/b2extra.js",
+   "_kaynak_satiri": 276,
+   "_kayit_kimligi": "konj1",
+   "_seviye_grubu": "B2",
+   "_baslik_de": "Konjunktiv I",
+   "_baslik_tr": "Dolaylı anlatım",
+   "_bagli_konular": [
+    "B2-02",
+    "B2-03"
+   ],
+   "bloklar": [
+    {
+     "p": "Konjunktiv I **dolaylı anlatımda** (indirekte Rede) kullanılır: Birinin söylediğini, kendi sorumluluğumuzu almadan aktarırız. Haberlerde, gazetelerde ve resmî metinlerde çok görülür; günlük konuşmada daha az.",
+     "_denetim_kimligi": "WW:konj1-B01",
+     "_kaynak_yolu": "/0"
+    },
+    {
+     "p": "Aktarma fiilleri: *sagen, behaupten, erklären, berichten, mitteilen, meinen, betonen*. Türkçedeki **\"…mış, …dığını söyledi\"** yapısına yakındır.",
+     "_denetim_kimligi": "WW:konj1-B02",
+     "_kaynak_yolu": "/1"
+    },
+    {
+     "h": "Yapı: fiil kökü + Konjunktiv I eki",
+     "_denetim_kimligi": "WW:konj1-B03",
+     "_kaynak_yolu": "/2"
+    },
+    {
+     "table": {
+      "head": [
+       "",
+       "sein",
+       "haben",
+       "werden",
+       "können",
+       "kommen"
+      ],
+      "rows": [
+       [
+        "ich",
+        "sei",
+        "(habe → hätte)",
+        "(werde → würde)",
+        "könne",
+        "(komme → käme)"
+       ],
+       [
+        "du",
+        "sei(e)st",
+        "habest",
+        "werdest",
+        "könnest",
+        "kommest"
+       ],
+       [
+        "er/sie/es",
+        "**sei**",
+        "**habe**",
+        "**werde**",
+        "**könne**",
+        "**komme**"
+       ],
+       [
+        "wir",
+        "seien",
+        "(haben → hätten)",
+        "(werden → würden)",
+        "(können → könnten)",
+        "(kommen → kämen)"
+       ],
+       [
+        "ihr",
+        "seiet",
+        "habet",
+        "werdet",
+        "könnet",
+        "kommet"
+       ],
+       [
+        "sie/Sie",
+        "seien",
+        "(haben → hätten)",
+        "(werden → würden)",
+        "(können → könnten)",
+        "(kommen → kämen)"
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:konj1-B04",
+     "_kaynak_yolu": "/3"
+    },
+    {
+     "tip": "Pratikte en çok **er/sie/es** biçimi kullanılır: *er sei, er habe, er komme, er könne*. Konjunktiv I biçimi Präsens ile aynıysa (ör. *ich habe, wir kommen*) bunun yerine **Konjunktiv II** kullanılır.",
+     "_denetim_kimligi": "WW:konj1-B05",
+     "_kaynak_yolu": "/4"
+    },
+    {
+     "h": "Zamanlar",
+     "_denetim_kimligi": "WW:konj1-B06",
+     "_kaynak_yolu": "/5"
+    },
+    {
+     "table": {
+      "head": [
+       "Zaman",
+       "Yapı",
+       "Örnek"
+      ],
+      "rows": [
+       [
+        "Gegenwart",
+        "Konj. I",
+        "Er sagt, er **arbeite** viel."
+       ],
+       [
+        "Vergangenheit",
+        "habe / sei + Partizip II",
+        "Er sagt, er **habe** viel **gearbeitet**."
+       ],
+       [
+        "Zukunft",
+        "werde + Infinitiv",
+        "Er sagt, er **werde** morgen **kommen**."
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:konj1-B07",
+     "_kaynak_yolu": "/6"
+    },
+    {
+     "h": "Örnekler: doğrudan → dolaylı",
+     "_denetim_kimligi": "WW:konj1-B08",
+     "_kaynak_yolu": "/7"
+    },
+    {
+     "ex": [
+      [
+       "Der Minister: „Die Lage ist stabil.“ → Der Minister sagte, die Lage sei stabil.",
+       "Bakan durumun istikrarlı olduğunu söyledi."
+      ],
+      [
+       "Die Firma: „Wir haben keine Fehler gemacht.“ → Die Firma behauptet, sie habe keine Fehler gemacht.",
+       "Firma hiç hata yapmadığını iddia ediyor."
+      ],
+      [
+       "Mein Kollege: „Ich komme später.“ → Mein Kollege sagt, er komme später.",
+       "İş arkadaşım daha sonra geleceğini söylüyor."
+      ],
+      [
+       "Die Ärztin: „Sie müssen sich schonen.“ → Die Ärztin meinte, ich müsse mich schonen.",
+       "Doktor dinlenmem gerektiğini söyledi."
+      ],
+      [
+       "Der Reporter berichtet, es werde morgen schneien.",
+       "Muhabir yarın kar yağacağını bildiriyor."
+      ]
+     ],
+     "_denetim_kimligi": "WW:konj1-B09",
+     "_kaynak_yolu": "/8",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:konj1-B09-1",
+       "_kaynak_yolu": "/8/ex/0",
+       "de": "Der Minister: „Die Lage ist stabil.“ → Der Minister sagte, die Lage sei stabil.",
+       "tr": "Bakan durumun istikrarlı olduğunu söyledi."
+      },
+      {
+       "_denetim_kimligi": "WW:konj1-B09-2",
+       "_kaynak_yolu": "/8/ex/1",
+       "de": "Die Firma: „Wir haben keine Fehler gemacht.“ → Die Firma behauptet, sie habe keine Fehler gemacht.",
+       "tr": "Firma hiç hata yapmadığını iddia ediyor."
+      },
+      {
+       "_denetim_kimligi": "WW:konj1-B09-3",
+       "_kaynak_yolu": "/8/ex/2",
+       "de": "Mein Kollege: „Ich komme später.“ → Mein Kollege sagt, er komme später.",
+       "tr": "İş arkadaşım daha sonra geleceğini söylüyor."
+      },
+      {
+       "_denetim_kimligi": "WW:konj1-B09-4",
+       "_kaynak_yolu": "/8/ex/3",
+       "de": "Die Ärztin: „Sie müssen sich schonen.“ → Die Ärztin meinte, ich müsse mich schonen.",
+       "tr": "Doktor dinlenmem gerektiğini söyledi."
+      },
+      {
+       "_denetim_kimligi": "WW:konj1-B09-5",
+       "_kaynak_yolu": "/8/ex/4",
+       "de": "Der Reporter berichtet, es werde morgen schneien.",
+       "tr": "Muhabir yarın kar yağacağını bildiriyor."
+      }
+     ]
+    },
+    {
+     "h": "Soru ve emir aktarımı",
+     "_denetim_kimligi": "WW:konj1-B10",
+     "_kaynak_yolu": "/9"
+    },
+    {
+     "p": "Soru: **ob** veya soru kelimesiyle: *Sie fragte, **ob** ich Zeit **habe** / **wann** der Zug **komme**.* Emir: **sollen / mögen** ile: *Er sagte, ich **solle** pünktlich sein.*",
+     "_denetim_kimligi": "WW:konj1-B11",
+     "_kaynak_yolu": "/10"
+    },
+    {
+     "h": "Mini test",
+     "_denetim_kimligi": "WW:konj1-B12",
+     "_kaynak_yolu": "/11"
+    },
+    {
+     "quiz": [
+      "SB-01370",
+      "SB-01371",
+      "SB-01372",
+      "SB-01373",
+      "SB-01374"
+     ],
+     "_denetim_kimligi": "WW:konj1-B13",
+     "_kaynak_yolu": "/12",
+     "_quiz_sorulari": [
+      {
+       "kimlik": "SB-01370",
+       "soru": "Der Sprecher sagte, die Verhandlungen ___ erfolgreich.",
+       "secenekler": [
+        "sind",
+        "seien",
+        "wären gewesen",
+        "sein"
+       ],
+       "cevap": [
+        "seien"
+       ],
+       "aciklama": "Dolaylı anlatımda sein'ın Konjunktiv I'i: sie seien."
+      },
+      {
+       "kimlik": "SB-01371",
+       "soru": "Sie behauptet, sie ___ das nicht gewusst.",
+       "secenekler": [
+        "hat",
+        "habe",
+        "sei",
+        "hätte gehabt"
+       ],
+       "cevap": [
+        "habe"
+       ],
+       "aciklama": "Geçmiş dolaylı anlatım: habe + Partizip II (Konjunktiv I)."
+      },
+      {
+       "kimlik": "SB-01372",
+       "soru": "Er erklärte, er ___ nächste Woche zurückkommen.",
+       "secenekler": [
+        "wird",
+        "werde",
+        "würde gehabt",
+        "wurde"
+       ],
+       "cevap": [
+        "werde"
+       ],
+       "aciklama": "Gelecek dolaylı anlatım: er werde + mastar."
+      },
+      {
+       "kimlik": "SB-01373",
+       "soru": "Die Zeitung berichtet, der Täter ___ geflohen.",
+       "secenekler": [
+        "habe",
+        "sei",
+        "ist gewesen",
+        "werde"
+       ],
+       "cevap": [
+        "sei"
+       ],
+       "aciklama": "Konjunktiv I: er sei (geflohen)."
+      },
+      {
+       "kimlik": "SB-01374",
+       "soru": "Der Chef sagt, wir ___ das Projekt bis Freitag beenden. (müssen)",
+       "secenekler": [
+        "müssen",
+        "müssten",
+        "musste",
+        "gemusst"
+       ],
+       "cevap": [
+        "müssten"
+       ],
+       "aciklama": "wir müssen Konjunktiv I'de de müssen olur; ayırt edilemediği için Konjunktiv II müssten kullanılır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_denetim_kimligi": "WW:alsob",
+   "_tur": "wegweiser",
+   "_kaynak_dosya": "rehber/b2extra.js",
+   "_kaynak_satiri": 309,
+   "_kayit_kimligi": "alsob",
+   "_seviye_grubu": "B2",
+   "_baslik_de": "Als – Als ob – Als wenn",
+   "_baslik_tr": "Hayali karşılaştırma (-mış gibi)",
+   "_bagli_konular": [
+    "B2-05"
+   ],
+   "bloklar": [
+    {
+     "p": "**Irreale Vergleichssätze** (hayali karşılaştırma) gerçekte olmayan bir durumu karşılaştırma için kullanır. Türkçedeki **\"…mış gibi\"** yapısıdır. Daima **Konjunktiv II** ile kurulur.",
+     "_denetim_kimligi": "WW:alsob-B01",
+     "_kaynak_yolu": "/0"
+    },
+    {
+     "table": {
+      "head": [
+       "Bağlaç",
+       "Fiilin yeri",
+       "Örnek"
+      ],
+      "rows": [
+       [
+        "als ob",
+        "sonda",
+        "Er tut so, **als ob** er krank **wäre**."
+       ],
+       [
+        "als wenn",
+        "sonda",
+        "Er tut so, **als wenn** er krank **wäre**."
+       ],
+       [
+        "als",
+        "hemen arkasında (2. sıra)",
+        "Er tut so, **als wäre** er krank."
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:alsob-B02",
+     "_kaynak_yolu": "/1"
+    },
+    {
+     "tip": "Üçünün de anlamı aynıdır: *Sanki hastaymış gibi davranıyor.* Fark sadece fiilin yerindedir.",
+     "_denetim_kimligi": "WW:alsob-B03",
+     "_kaynak_yolu": "/2"
+    },
+    {
+     "h": "Sık kullanılan başlangıçlar",
+     "_denetim_kimligi": "WW:alsob-B04",
+     "_kaynak_yolu": "/3"
+    },
+    {
+     "ex": [
+      [
+       "Es scheint so, als ob …",
+       "… gibi görünüyor"
+      ],
+      [
+       "Es sieht so aus, als ob …",
+       "… gibi görünüyor (görüntü)"
+      ],
+      [
+       "Er tut so, als ob …",
+       "… gibi davranıyor"
+      ],
+      [
+       "Es klingt so, als ob …",
+       "kulağa … gibi geliyor"
+      ],
+      [
+       "Ich fühle mich, als ob …",
+       "kendimi … gibi hissediyorum"
+      ]
+     ],
+     "_denetim_kimligi": "WW:alsob-B05",
+     "_kaynak_yolu": "/4",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:alsob-B05-1",
+       "_kaynak_yolu": "/4/ex/0",
+       "de": "Es scheint so, als ob …",
+       "tr": "… gibi görünüyor"
+      },
+      {
+       "_denetim_kimligi": "WW:alsob-B05-2",
+       "_kaynak_yolu": "/4/ex/1",
+       "de": "Es sieht so aus, als ob …",
+       "tr": "… gibi görünüyor (görüntü)"
+      },
+      {
+       "_denetim_kimligi": "WW:alsob-B05-3",
+       "_kaynak_yolu": "/4/ex/2",
+       "de": "Er tut so, als ob …",
+       "tr": "… gibi davranıyor"
+      },
+      {
+       "_denetim_kimligi": "WW:alsob-B05-4",
+       "_kaynak_yolu": "/4/ex/3",
+       "de": "Es klingt so, als ob …",
+       "tr": "kulağa … gibi geliyor"
+      },
+      {
+       "_denetim_kimligi": "WW:alsob-B05-5",
+       "_kaynak_yolu": "/4/ex/4",
+       "de": "Ich fühle mich, als ob …",
+       "tr": "kendimi … gibi hissediyorum"
+      }
+     ]
+    },
+    {
+     "h": "Şimdiki zaman ve geçmiş",
+     "_denetim_kimligi": "WW:alsob-B06",
+     "_kaynak_yolu": "/5"
+    },
+    {
+     "p": "Şimdi: **wäre / hätte / würde + Infinitiv / Modal**. Geçmiş: **wäre / hätte + Partizip II**.",
+     "_denetim_kimligi": "WW:alsob-B07",
+     "_kaynak_yolu": "/6"
+    },
+    {
+     "ex": [
+      [
+       "Sie redet, als ob sie alles wüsste.",
+       "Her şeyi biliyormuş gibi konuşuyor."
+      ],
+      [
+       "Er sieht aus, als hätte er die ganze Nacht nicht geschlafen.",
+       "Bütün gece uyumamış gibi görünüyor."
+      ],
+      [
+       "Du tust so, als wenn nichts passiert wäre.",
+       "Hiçbir şey olmamış gibi davranıyorsun."
+      ],
+      [
+       "Es fühlt sich an, als wäre ich nie weg gewesen.",
+       "Hiç gitmemişim gibi hissettiriyor."
+      ],
+      [
+       "Er gibt Geld aus, als ob er Millionär wäre.",
+       "Milyonermiş gibi para harcıyor."
+      ]
+     ],
+     "_denetim_kimligi": "WW:alsob-B08",
+     "_kaynak_yolu": "/7",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:alsob-B08-1",
+       "_kaynak_yolu": "/7/ex/0",
+       "de": "Sie redet, als ob sie alles wüsste.",
+       "tr": "Her şeyi biliyormuş gibi konuşuyor."
+      },
+      {
+       "_denetim_kimligi": "WW:alsob-B08-2",
+       "_kaynak_yolu": "/7/ex/1",
+       "de": "Er sieht aus, als hätte er die ganze Nacht nicht geschlafen.",
+       "tr": "Bütün gece uyumamış gibi görünüyor."
+      },
+      {
+       "_denetim_kimligi": "WW:alsob-B08-3",
+       "_kaynak_yolu": "/7/ex/2",
+       "de": "Du tust so, als wenn nichts passiert wäre.",
+       "tr": "Hiçbir şey olmamış gibi davranıyorsun."
+      },
+      {
+       "_denetim_kimligi": "WW:alsob-B08-4",
+       "_kaynak_yolu": "/7/ex/3",
+       "de": "Es fühlt sich an, als wäre ich nie weg gewesen.",
+       "tr": "Hiç gitmemişim gibi hissettiriyor."
+      },
+      {
+       "_denetim_kimligi": "WW:alsob-B08-5",
+       "_kaynak_yolu": "/7/ex/4",
+       "de": "Er gibt Geld aus, als ob er Millionär wäre.",
+       "tr": "Milyonermiş gibi para harcıyor."
+      }
+     ]
+    },
+    {
+     "h": "Mini test",
+     "_denetim_kimligi": "WW:alsob-B09",
+     "_kaynak_yolu": "/8"
+    },
+    {
+     "quiz": [
+      "SB-01375",
+      "SB-01376",
+      "SB-01377",
+      "SB-01378"
+     ],
+     "_denetim_kimligi": "WW:alsob-B10",
+     "_kaynak_yolu": "/9",
+     "_quiz_sorulari": [
+      {
+       "kimlik": "SB-01375",
+       "soru": "Er tut so, als ob er mich nicht ___.",
+       "secenekler": [
+        "kennt",
+        "kennen würde",
+        "kennen wird",
+        "gekannt"
+       ],
+       "cevap": [
+        "kennen würde"
+       ],
+       "aciklama": "als ob + Konjunktiv II; kennen için yaygın biçim würde + mastar: kennen würde."
+      },
+      {
+       "kimlik": "SB-01376",
+       "soru": "Sie sieht aus, als ___ sie geweint.",
+       "secenekler": [
+        "ob",
+        "hätte",
+        "habe",
+        "wäre"
+       ],
+       "cevap": [
+        "hätte"
+       ],
+       "aciklama": "als (ob olmadan) kullanılırsa çekimli fiil hemen als'tan sonra gelir: als hätte sie geweint."
+      },
+      {
+       "kimlik": "SB-01377",
+       "soru": "Es scheint, als ___ es bald regnen.",
+       "secenekler": [
+        "würde",
+        "wird",
+        "wäre",
+        "hat"
+       ],
+       "cevap": [
+        "würde"
+       ],
+       "aciklama": "als + çekimli fiil: Es scheint, als würde es bald regnen."
+      },
+      {
+       "kimlik": "SB-01378",
+       "soru": "Er tut so, als wenn er reich ___.",
+       "secenekler": [
+        "ist",
+        "wäre",
+        "war",
+        "sei gewesen"
+       ],
+       "cevap": [
+        "wäre"
+       ],
+       "aciklama": "als wenn + Konjunktiv II, fiil sonda: als wenn er reich wäre."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_denetim_kimligi": "WW:relgen",
+   "_tur": "wegweiser",
+   "_kaynak_dosya": "rehber/b2extra.js",
+   "_kaynak_satiri": 338,
+   "_kayit_kimligi": "relgen",
+   "_seviye_grubu": "B2",
+   "_baslik_de": "Relativpronomen im Genitiv",
+   "_baslik_tr": "dessen / deren",
+   "_bagli_konular": [
+    "B2-17"
+   ],
+   "bloklar": [
+    {
+     "p": "İlgi cümlesinde **sahiplik** anlatılacaksa ilgi zamirinin **Genitiv** biçimi kullanılır. Türkçedeki *\"arabası bozulan adam\", \"kızı doktor olan kadın\"* yapılarına denk gelir.",
+     "_denetim_kimligi": "WW:relgen-B01",
+     "_kaynak_yolu": "/0"
+    },
+    {
+     "table": {
+      "head": [
+       "Önceki isim",
+       "İlgi zamiri (Genitiv)",
+       "Örnek"
+      ],
+      "rows": [
+       [
+        "der (maskulin)",
+        "**dessen**",
+        "der Mann, **dessen** Auto kaputt ist"
+       ],
+       [
+        "das (neutral)",
+        "**dessen**",
+        "das Kind, **dessen** Mutter Ärztin ist"
+       ],
+       [
+        "die (feminin)",
+        "**deren**",
+        "die Frau, **deren** Sohn hier arbeitet"
+       ],
+       [
+        "die (Plural)",
+        "**deren**",
+        "die Nachbarn, **deren** Hund ständig bellt"
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:relgen-B02",
+     "_kaynak_yolu": "/1"
+    },
+    {
+     "tip": "**dessen / deren** her zaman aynı kalır; arkasından gelen ismin **artikeli düşer**: *der Mann, dessen ~~das~~ Auto …*. Arkadaki isim sıfat alırsa artikelsiz çekime göre çekilir: *der Kollege, dessen neues Auto …*",
+     "_denetim_kimligi": "WW:relgen-B03",
+     "_kaynak_yolu": "/2"
+    },
+    {
+     "h": "Hatırlatma: Genitiv artikelleri",
+     "_denetim_kimligi": "WW:relgen-B04",
+     "_kaynak_yolu": "/3"
+    },
+    {
+     "table": {
+      "head": [
+       "",
+       "Nominativ",
+       "Genitiv"
+      ],
+      "rows": [
+       [
+        "maskulin",
+        "der / ein Mann",
+        "des / eines Mann**es**"
+       ],
+       [
+        "neutral",
+        "das / ein Kind",
+        "des / eines Kind**es**"
+       ],
+       [
+        "feminin",
+        "die / eine Frau",
+        "der / einer Frau"
+       ],
+       [
+        "Plural",
+        "die / – Leute",
+        "der / – Leute"
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:relgen-B05",
+     "_kaynak_yolu": "/4"
+    },
+    {
+     "h": "Örnekler",
+     "_denetim_kimligi": "WW:relgen-B06",
+     "_kaynak_yolu": "/5"
+    },
+    {
+     "ex": [
+      [
+       "Das ist die Kollegin, deren Mann in Istanbul lebt.",
+       "Bu, kocası İstanbul'da yaşayan iş arkadaşı."
+      ],
+      [
+       "Ich kenne einen Arzt, dessen Praxis auch samstags geöffnet hat.",
+       "Muayenehanesi cumartesileri de açık olan bir doktor tanıyorum."
+      ],
+      [
+       "Die Firma, deren Produkte wir verkaufen, sitzt in München.",
+       "Ürünlerini sattığımız firma Münih'te."
+      ],
+      [
+       "Das Haus, dessen Dach repariert wird, gehört meinem Onkel.",
+       "Çatısı tamir edilen ev amcama ait."
+      ],
+      [
+       "Die Studierenden, deren Prüfung verschoben wurde, waren verärgert.",
+       "Sınavı ertelenen öğrenciler kızgındı."
+      ]
+     ],
+     "_denetim_kimligi": "WW:relgen-B07",
+     "_kaynak_yolu": "/6",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:relgen-B07-1",
+       "_kaynak_yolu": "/6/ex/0",
+       "de": "Das ist die Kollegin, deren Mann in Istanbul lebt.",
+       "tr": "Bu, kocası İstanbul'da yaşayan iş arkadaşı."
+      },
+      {
+       "_denetim_kimligi": "WW:relgen-B07-2",
+       "_kaynak_yolu": "/6/ex/1",
+       "de": "Ich kenne einen Arzt, dessen Praxis auch samstags geöffnet hat.",
+       "tr": "Muayenehanesi cumartesileri de açık olan bir doktor tanıyorum."
+      },
+      {
+       "_denetim_kimligi": "WW:relgen-B07-3",
+       "_kaynak_yolu": "/6/ex/2",
+       "de": "Die Firma, deren Produkte wir verkaufen, sitzt in München.",
+       "tr": "Ürünlerini sattığımız firma Münih'te."
+      },
+      {
+       "_denetim_kimligi": "WW:relgen-B07-4",
+       "_kaynak_yolu": "/6/ex/3",
+       "de": "Das Haus, dessen Dach repariert wird, gehört meinem Onkel.",
+       "tr": "Çatısı tamir edilen ev amcama ait."
+      },
+      {
+       "_denetim_kimligi": "WW:relgen-B07-5",
+       "_kaynak_yolu": "/6/ex/4",
+       "de": "Die Studierenden, deren Prüfung verschoben wurde, waren verärgert.",
+       "tr": "Sınavı ertelenen öğrenciler kızgındı."
+      }
+     ]
+    },
+    {
+     "h": "Mini test",
+     "_denetim_kimligi": "WW:relgen-B08",
+     "_kaynak_yolu": "/7"
+    },
+    {
+     "quiz": [
+      "SB-01379",
+      "SB-01380",
+      "SB-01381",
+      "SB-01382"
+     ],
+     "_denetim_kimligi": "WW:relgen-B09",
+     "_kaynak_yolu": "/8",
+     "_quiz_sorulari": [
+      {
+       "kimlik": "SB-01379",
+       "soru": "Der Nachbar, ___ Hund immer bellt, ist umgezogen.",
+       "secenekler": [
+        "der",
+        "dessen",
+        "deren",
+        "dem"
+       ],
+       "cevap": [
+        "dessen"
+       ],
+       "aciklama": "Der Nachbar eril → Genitiv ilgi zamiri dessen."
+      },
+      {
+       "kimlik": "SB-01380",
+       "soru": "Die Schülerin, ___ Eltern aus Ankara kommen, spricht drei Sprachen.",
+       "secenekler": [
+        "deren",
+        "dessen",
+        "die",
+        "der"
+       ],
+       "cevap": [
+        "deren"
+       ],
+       "aciklama": "Die Schülerin dişil → deren."
+      },
+      {
+       "kimlik": "SB-01381",
+       "soru": "Das Restaurant, ___ Koch aus Italien kommt, ist sehr beliebt.",
+       "secenekler": [
+        "deren",
+        "das",
+        "dessen",
+        "dem"
+       ],
+       "cevap": [
+        "dessen"
+       ],
+       "aciklama": "Das Restaurant nötr → dessen."
+      },
+      {
+       "kimlik": "SB-01382",
+       "soru": "Die Mieter, ___ Wohnungen renoviert werden, wohnen im Hotel.",
+       "secenekler": [
+        "dessen",
+        "denen",
+        "deren",
+        "die"
+       ],
+       "cevap": [
+        "deren"
+       ],
+       "aciklama": "Die Mieter çoğul → deren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_denetim_kimligi": "WW:zweiteilig",
+   "_tur": "wegweiser",
+   "_kaynak_dosya": "rehber/b2extra.js",
+   "_kaynak_satiri": 366,
+   "_kayit_kimligi": "zweiteilig",
+   "_seviye_grubu": "B2",
+   "_baslik_de": "Zweiteilige Konnektoren",
+   "_baslik_tr": "entweder … oder, je … desto …",
+   "_bagli_konular": [
+    "B1-26"
+   ],
+   "bloklar": [
+    {
+     "p": "**Zweiteilige Konnektoren** iki parçalı bağlaçlardır. İki kelimeyi, iki cümle öğesini ya da iki cümleyi birbirine bağlar. B2 yazılı ve sözlü sınavında yüksek puan getirir.",
+     "_denetim_kimligi": "WW:zweiteilig-B01",
+     "_kaynak_yolu": "/0"
+    },
+    {
+     "table": {
+      "head": [
+       "Bağlaç",
+       "Anlam",
+       "Örnek"
+      ],
+      "rows": [
+       [
+        "entweder … oder",
+        "ya … ya da",
+        "**Entweder** wir fahren mit dem Zug **oder** wir fliegen."
+       ],
+       [
+        "weder … noch",
+        "ne … ne de",
+        "Ich habe **weder** Zeit **noch** Lust."
+       ],
+       [
+        "nicht nur …, sondern auch",
+        "sadece … değil, … de",
+        "Sie spricht **nicht nur** Deutsch, **sondern auch** Spanisch."
+       ],
+       [
+        "sowohl … als auch",
+        "hem … hem de",
+        "**Sowohl** Kinder **als auch** Erwachsene waren begeistert."
+       ],
+       [
+        "je …, desto / umso",
+        "ne kadar …, o kadar",
+        "**Je** mehr du übst, **desto** besser wirst du."
+       ],
+       [
+        "zwar …, aber",
+        "gerçi …, ama",
+        "Das Auto ist **zwar** alt, **aber** zuverlässig."
+       ],
+       [
+        "einerseits …, andererseits",
+        "bir yandan …, öte yandan",
+        "**Einerseits** ist die Stadt schön, **andererseits** sehr teuer."
+       ],
+       [
+        "mal …, mal",
+        "bazen …, bazen",
+        "**Mal** regnet es, **mal** scheint die Sonne."
+       ],
+       [
+        "teils …, teils",
+        "kısmen …, kısmen",
+        "Die Reaktionen waren **teils** positiv, **teils** negativ."
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:zweiteilig-B02",
+     "_kaynak_yolu": "/1"
+    },
+    {
+     "h": "Fiilin yeri",
+     "_denetim_kimligi": "WW:zweiteilig-B03",
+     "_kaynak_yolu": "/2"
+    },
+    {
+     "p": "**je …, desto**: *je* ile başlayan kısım yan cümledir (fiil sonda), *desto* kısmında fiil hemen *desto + sıfat*'tan sonra gelir: *Je **älter** er **wird**, desto **ruhiger wird** er.*",
+     "_denetim_kimligi": "WW:zweiteilig-B04",
+     "_kaynak_yolu": "/3"
+    },
+    {
+     "p": "**entweder / einerseits / zwar** cümlenin başında durursa fiil hemen arkalarından gelir: *Entweder **kommst** du mit, oder du bleibst hier.*",
+     "_denetim_kimligi": "WW:zweiteilig-B05",
+     "_kaynak_yolu": "/4"
+    },
+    {
+     "tip": "**weder … noch** zaten olumsuzdur; cümleye ayrıca *nicht* veya *kein* eklenmez: ~~Ich habe weder keine Zeit~~ → *Ich habe weder Zeit noch Geld.*",
+     "_denetim_kimligi": "WW:zweiteilig-B06",
+     "_kaynak_yolu": "/5"
+    },
+    {
+     "h": "Örnekler",
+     "_denetim_kimligi": "WW:zweiteilig-B07",
+     "_kaynak_yolu": "/6"
+    },
+    {
+     "ex": [
+      [
+       "Je früher wir anfangen, desto schneller sind wir fertig.",
+       "Ne kadar erken başlarsak o kadar çabuk biteriz."
+      ],
+      [
+       "Er hat sich weder entschuldigt noch angerufen.",
+       "Ne özür diledi ne de aradı."
+      ],
+      [
+       "Die Wohnung ist zwar klein, aber sie liegt zentral.",
+       "Daire gerçi küçük ama merkezde."
+      ],
+      [
+       "Homeoffice hat sowohl Vorteile als auch Nachteile.",
+       "Evden çalışmanın hem avantajları hem dezavantajları var."
+      ]
+     ],
+     "_denetim_kimligi": "WW:zweiteilig-B08",
+     "_kaynak_yolu": "/7",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:zweiteilig-B08-1",
+       "_kaynak_yolu": "/7/ex/0",
+       "de": "Je früher wir anfangen, desto schneller sind wir fertig.",
+       "tr": "Ne kadar erken başlarsak o kadar çabuk biteriz."
+      },
+      {
+       "_denetim_kimligi": "WW:zweiteilig-B08-2",
+       "_kaynak_yolu": "/7/ex/1",
+       "de": "Er hat sich weder entschuldigt noch angerufen.",
+       "tr": "Ne özür diledi ne de aradı."
+      },
+      {
+       "_denetim_kimligi": "WW:zweiteilig-B08-3",
+       "_kaynak_yolu": "/7/ex/2",
+       "de": "Die Wohnung ist zwar klein, aber sie liegt zentral.",
+       "tr": "Daire gerçi küçük ama merkezde."
+      },
+      {
+       "_denetim_kimligi": "WW:zweiteilig-B08-4",
+       "_kaynak_yolu": "/7/ex/3",
+       "de": "Homeoffice hat sowohl Vorteile als auch Nachteile.",
+       "tr": "Evden çalışmanın hem avantajları hem dezavantajları var."
+      }
+     ]
+    },
+    {
+     "h": "Mini test",
+     "_denetim_kimligi": "WW:zweiteilig-B09",
+     "_kaynak_yolu": "/8"
+    },
+    {
+     "quiz": [
+      "SB-01383",
+      "SB-01384",
+      "SB-01385",
+      "SB-01386",
+      "SB-01387"
+     ],
+     "_denetim_kimligi": "WW:zweiteilig-B10",
+     "_kaynak_yolu": "/9",
+     "_quiz_sorulari": [
+      {
+       "kimlik": "SB-01383",
+       "soru": "Ich trinke ___ Kaffee noch Tee.",
+       "secenekler": [
+        "entweder",
+        "weder",
+        "sowohl",
+        "zwar"
+       ],
+       "cevap": [
+        "weder"
+       ],
+       "aciklama": "weder ... noch = ne ... ne."
+      },
+      {
+       "kimlik": "SB-01384",
+       "soru": "___ mehr er verdient, desto mehr gibt er aus.",
+       "secenekler": [
+        "Je",
+        "Desto",
+        "Zwar",
+        "Weder"
+       ],
+       "cevap": [
+        "Je"
+       ],
+       "aciklama": "je + Komparativ ..., desto + Komparativ."
+      },
+      {
+       "kimlik": "SB-01385",
+       "soru": "Sie ist nicht nur intelligent, ___ auch fleißig.",
+       "secenekler": [
+        "aber",
+        "oder",
+        "sondern",
+        "noch"
+       ],
+       "cevap": [
+        "sondern"
+       ],
+       "aciklama": "nicht nur ... sondern auch."
+      },
+      {
+       "kimlik": "SB-01386",
+       "soru": "Das Hotel war zwar teuer, ___ der Service war hervorragend.",
+       "secenekler": [
+        "sondern",
+        "aber",
+        "oder",
+        "desto"
+       ],
+       "cevap": [
+        "aber"
+       ],
+       "aciklama": "zwar ... aber = gerçi ... ama."
+      },
+      {
+       "kimlik": "SB-01387",
+       "soru": "___ fahren wir ans Meer oder in die Berge.",
+       "secenekler": [
+        "Weder",
+        "Sowohl",
+        "Entweder",
+        "Einerseits"
+       ],
+       "cevap": [
+        "Entweder"
+       ],
+       "aciklama": "entweder ... oder = ya ... ya da."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_denetim_kimligi": "WW:partizip",
+   "_tur": "wegweiser",
+   "_kaynak_dosya": "rehber/c1.js",
+   "_kaynak_satiri": 110,
+   "_kayit_kimligi": "partizip",
+   "_seviye_grubu": "C1",
+   "_baslik_de": "C1 Partizipialkonstruktionen",
+   "_baslik_tr": "Sıfat fiiller",
+   "_bagli_konular": [
+    "B2-14",
+    "B2-15",
+    "B2-16",
+    "C1-03"
+   ],
+   "bloklar": [
+    {
+     "p": "C1 yazı dilinde uzun ilgi cümleleri yerine **sıfat fiil (Partizipialattribut)** kullanılır. Türkçedeki *-an / -dığı* sıfat fiillerine çok benzer; Türk öğrenciler için mantığı tanıdıktır.",
+     "_denetim_kimligi": "WW:partizip-B01",
+     "_kaynak_yolu": "/0"
+    },
+    {
+     "h": "Partizip I (süren eylem): Infinitiv + d",
+     "_denetim_kimligi": "WW:partizip-B02",
+     "_kaynak_yolu": "/1"
+    },
+    {
+     "ex": [
+      [
+       "das weinende Kind (= das Kind, das weint)",
+       "ağlayan çocuk"
+      ],
+      [
+       "die steigenden Preise (= die Preise, die steigen)",
+       "yükselen fiyatlar"
+      ],
+      [
+       "der seit Jahren in Berlin lebende Künstler",
+       "yıllardır Berlin'de yaşayan sanatçı"
+      ]
+     ],
+     "_denetim_kimligi": "WW:partizip-B03",
+     "_kaynak_yolu": "/2",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:partizip-B03-1",
+       "_kaynak_yolu": "/2/ex/0",
+       "de": "das weinende Kind (= das Kind, das weint)",
+       "tr": "ağlayan çocuk"
+      },
+      {
+       "_denetim_kimligi": "WW:partizip-B03-2",
+       "_kaynak_yolu": "/2/ex/1",
+       "de": "die steigenden Preise (= die Preise, die steigen)",
+       "tr": "yükselen fiyatlar"
+      },
+      {
+       "_denetim_kimligi": "WW:partizip-B03-3",
+       "_kaynak_yolu": "/2/ex/2",
+       "de": "der seit Jahren in Berlin lebende Künstler",
+       "tr": "yıllardır Berlin'de yaşayan sanatçı"
+      }
+     ]
+    },
+    {
+     "h": "Partizip II (tamamlanmış / edilgen eylem)",
+     "_denetim_kimligi": "WW:partizip-B04",
+     "_kaynak_yolu": "/3"
+    },
+    {
+     "ex": [
+      [
+       "das reparierte Auto (= das Auto, das repariert wurde)",
+       "tamir edilmiş araba"
+      ],
+      [
+       "die gestern veröffentlichte Studie",
+       "dün yayımlanan çalışma"
+      ],
+      [
+       "der aus der Türkei angereiste Gast",
+       "Türkiye'den gelmiş misafir"
+      ]
+     ],
+     "_denetim_kimligi": "WW:partizip-B05",
+     "_kaynak_yolu": "/4",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:partizip-B05-1",
+       "_kaynak_yolu": "/4/ex/0",
+       "de": "das reparierte Auto (= das Auto, das repariert wurde)",
+       "tr": "tamir edilmiş araba"
+      },
+      {
+       "_denetim_kimligi": "WW:partizip-B05-2",
+       "_kaynak_yolu": "/4/ex/1",
+       "de": "die gestern veröffentlichte Studie",
+       "tr": "dün yayımlanan çalışma"
+      },
+      {
+       "_denetim_kimligi": "WW:partizip-B05-3",
+       "_kaynak_yolu": "/4/ex/2",
+       "de": "der aus der Türkei angereiste Gast",
+       "tr": "Türkiye'den gelmiş misafir"
+      }
+     ]
+    },
+    {
+     "h": "zu + Partizip I (yapılması gereken)",
+     "_denetim_kimligi": "WW:partizip-B06",
+     "_kaynak_yolu": "/5"
+    },
+    {
+     "ex": [
+      [
+       "die zu erledigenden Aufgaben (= die Aufgaben, die erledigt werden müssen)",
+       "yapılması gereken görevler"
+      ],
+      [
+       "ein nicht zu unterschätzendes Problem",
+       "küçümsenmemesi gereken bir sorun"
+      ]
+     ],
+     "_denetim_kimligi": "WW:partizip-B07",
+     "_kaynak_yolu": "/6",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:partizip-B07-1",
+       "_kaynak_yolu": "/6/ex/0",
+       "de": "die zu erledigenden Aufgaben (= die Aufgaben, die erledigt werden müssen)",
+       "tr": "yapılması gereken görevler"
+      },
+      {
+       "_denetim_kimligi": "WW:partizip-B07-2",
+       "_kaynak_yolu": "/6/ex/1",
+       "de": "ein nicht zu unterschätzendes Problem",
+       "tr": "küçümsenmemesi gereken bir sorun"
+      }
+     ]
+    },
+    {
+     "tip": "Çözümleme tekniği: Artikeli bul, sonra ismi bul. Aradaki her şey ismi tanımlar. Sondaki sıfat fiili ilgi cümlesinin fiiline çevir: *die von der Regierung geplante Reform* → *die Reform, die von der Regierung geplant wurde*.",
+     "_denetim_kimligi": "WW:partizip-B08",
+     "_kaynak_yolu": "/7"
+    },
+    {
+     "h": "Mini test",
+     "_denetim_kimligi": "WW:partizip-B09",
+     "_kaynak_yolu": "/8"
+    },
+    {
+     "quiz": [
+      "SB-01388",
+      "SB-01389",
+      "SB-01390"
+     ],
+     "_denetim_kimligi": "WW:partizip-B10",
+     "_kaynak_yolu": "/9",
+     "_quiz_sorulari": [
+      {
+       "kimlik": "SB-01388",
+       "soru": "\"das Kind, das schläft\" =",
+       "secenekler": [
+        "das geschlafene Kind",
+        "das schlafende Kind",
+        "das zu schlafende Kind",
+        "das schlafte Kind"
+       ],
+       "cevap": [
+        "das schlafende Kind"
+       ],
+       "aciklama": "Eşzamanlı eylem: Partizip I (schlafend) sıfat gibi çekilir: das schlafende Kind."
+      },
+      {
+       "kimlik": "SB-01389",
+       "soru": "\"der Brief, der gestern geschrieben wurde\" =",
+       "secenekler": [
+        "der gestern schreibende Brief",
+        "der gestern geschriebene Brief",
+        "der gestern zu schreibende Brief",
+        "der geschriebte Brief"
+       ],
+       "cevap": [
+        "der gestern geschriebene Brief"
+       ],
+       "aciklama": "Edilgen ve tamamlanmış eylem Partizip II ile: der gestern geschriebene Brief."
+      },
+      {
+       "kimlik": "SB-01390",
+       "soru": "\"die Fragen, die geklärt werden müssen\" =",
+       "secenekler": [
+        "die geklärten Fragen",
+        "die klärenden Fragen",
+        "die zu klärenden Fragen",
+        "die klärten Fragen"
+       ],
+       "cevap": [
+        "die zu klärenden Fragen"
+       ],
+       "aciklama": "Gerundiv: zu + Partizip I = yapılması gereken: die zu klärenden Fragen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_denetim_kimligi": "WW:modalsubj",
+   "_tur": "wegweiser",
+   "_kaynak_dosya": "rehber/c1.js",
+   "_kaynak_satiri": 123,
+   "_kayit_kimligi": "modalsubj",
+   "_seviye_grubu": "C1",
+   "_baslik_de": "Modalverben (subjektiv)",
+   "_baslik_tr": "Tahmin ve iddia",
+   "_bagli_konular": [
+    "B2-09",
+    "C1-10"
+   ],
+   "bloklar": [
+    {
+     "p": "Modal fiiller C1'de **tahmin ve iddia** bildirmek için de kullanılır (subjektiver Gebrauch). Konuşanın ne kadar emin olduğunu gösterir.",
+     "_denetim_kimligi": "WW:modalsubj-B01",
+     "_kaynak_yolu": "/0"
+    },
+    {
+     "table": {
+      "head": [
+       "Biçim",
+       "Kesinlik",
+       "Örnek",
+       "Türkçe"
+      ],
+      "rows": [
+       [
+        "muss",
+        "~%90",
+        "Er muss krank sein.",
+        "Hasta olmalı (eminim)."
+       ],
+       [
+        "dürfte",
+        "~%75",
+        "Er dürfte krank sein.",
+        "Büyük ihtimalle hasta."
+       ],
+       [
+        "kann / könnte",
+        "~%50",
+        "Er könnte krank sein.",
+        "Hasta olabilir."
+       ],
+       [
+        "soll",
+        "duyum",
+        "Er soll krank sein.",
+        "Hastaymış (öyle söyleniyor)."
+       ],
+       [
+        "will",
+        "kendi iddiası",
+        "Er will krank gewesen sein.",
+        "Hasta olduğunu iddia ediyor."
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:modalsubj-B02",
+     "_kaynak_yolu": "/1"
+    },
+    {
+     "h": "Geçmiş için",
+     "_denetim_kimligi": "WW:modalsubj-B03",
+     "_kaynak_yolu": "/2"
+    },
+    {
+     "p": "Modal + **Partizip II + haben/sein**: *Sie muss den Zug verpasst **haben**.* (Treni kaçırmış olmalı.) *Er soll früher Profisportler gewesen **sein**.* (Eskiden profesyonel sporcuymuş.)",
+     "_denetim_kimligi": "WW:modalsubj-B04",
+     "_kaynak_yolu": "/3"
+    },
+    {
+     "ex": [
+      [
+       "Das Restaurant soll sehr gut sein.",
+       "Restoran çok iyiymiş."
+      ],
+      [
+       "Der Täter muss einen Schlüssel gehabt haben.",
+       "Failin anahtarı olmuş olmalı."
+      ],
+      [
+       "Sie dürfte inzwischen angekommen sein.",
+       "Şimdiye kadar büyük ihtimalle varmıştır."
+      ]
+     ],
+     "_denetim_kimligi": "WW:modalsubj-B05",
+     "_kaynak_yolu": "/4",
+     "_ornekler": [
+      {
+       "_denetim_kimligi": "WW:modalsubj-B05-1",
+       "_kaynak_yolu": "/4/ex/0",
+       "de": "Das Restaurant soll sehr gut sein.",
+       "tr": "Restoran çok iyiymiş."
+      },
+      {
+       "_denetim_kimligi": "WW:modalsubj-B05-2",
+       "_kaynak_yolu": "/4/ex/1",
+       "de": "Der Täter muss einen Schlüssel gehabt haben.",
+       "tr": "Failin anahtarı olmuş olmalı."
+      },
+      {
+       "_denetim_kimligi": "WW:modalsubj-B05-3",
+       "_kaynak_yolu": "/4/ex/2",
+       "de": "Sie dürfte inzwischen angekommen sein.",
+       "tr": "Şimdiye kadar büyük ihtimalle varmıştır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_denetim_kimligi": "WW:passers",
+   "_tur": "wegweiser",
+   "_kaynak_dosya": "rehber/c1extra.js",
+   "_kaynak_satiri": 220,
+   "_kayit_kimligi": "passers",
+   "_seviye_grubu": "C1",
+   "_baslik_de": "C1 Passiv-Ersatzformen",
+   "_baslik_tr": "sich lassen, sein + zu, -bar",
+   "_bagli_konular": [
+    "B2-08",
+    "C1-05"
+   ],
+   "bloklar": [
+    {
+     "p": "Sürekli **werden + Partizip II** kullanmak metni tekdüze yapar. C1 seviyesinde aynı edilgen anlamı veren alternatif yapılar tercih edilir.",
+     "_denetim_kimligi": "WW:passers-B01",
+     "_kaynak_yolu": "/0"
+    },
+    {
+     "table": {
+      "head": [
+       "Yapı",
+       "Anlam",
+       "Örnek"
+      ],
+      "rows": [
+       [
+        "Aktiv (man)",
+        "—",
+        "Man kann das Problem lösen."
+       ],
+       [
+        "Passiv",
+        "kann … werden",
+        "Das Problem kann gelöst werden."
+       ],
+       [
+        "sich lassen + Inf.",
+        "kann … werden",
+        "Das Problem **lässt sich** lösen."
+       ],
+       [
+        "sein + zu + Inf.",
+        "kann / muss … werden",
+        "Das Problem **ist zu** lösen."
+       ],
+       [
+        "-bar / -lich / -abel",
+        "kann … werden",
+        "Das Problem ist **lösbar**."
+       ]
+      ]
+     },
+     "_denetim_kimligi": "WW:passers-B02",
+     "_kaynak_yolu": "/1"
+    },
+    {
+     "tip": "**sein + zu** bağlama göre iki anlam taşır: *Die Rechnung ist sofort zu bezahlen* (ödenmeli = **müssen**) ↔ *Das ist leicht zu verstehen* (anlaşılabilir = **können**).",
+     "_denetim_kimligi": "WW:passers-B03",
+     "_kaynak_yolu": "/2"
+    },
+    {
+     "h": "Mini test",
+     "_denetim_kimligi": "WW:passers-B04",
+     "_kaynak_yolu": "/3"
+    },
+    {
+     "quiz": [
+      "SB-01391",
+      "SB-01392",
+      "SB-01393",
+      "SB-01394"
+     ],
+     "_denetim_kimligi": "WW:passers-B05",
+     "_kaynak_yolu": "/4",
+     "_quiz_sorulari": [
+      {
+       "kimlik": "SB-01391",
+       "soru": "Das Gerät kann nicht repariert werden. → Das Gerät ist ___.",
+       "secenekler": [
+        "reparierbar",
+        "irreparabel",
+        "zu reparieren",
+        "repariert"
+       ],
+       "cevap": [
+        "irreparabel"
+       ],
+       "aciklama": "-bar/-abel ekli sıfat \"yapılabilir\" anlamı taşır; nicht reparierbar = irreparabel."
+      },
+      {
+       "kimlik": "SB-01392",
+       "soru": "Man kann die Folgen kaum abschätzen. → Die Folgen ___ kaum abschätzen.",
+       "secenekler": [
+        "sind",
+        "lassen sich",
+        "werden",
+        "haben"
+       ],
+       "cevap": [
+        "lassen sich"
+       ],
+       "aciklama": "man kann ... = sich lassen + mastar: Die Folgen lassen sich kaum abschätzen."
+      },
+      {
+       "kimlik": "SB-01393",
+       "soru": "Der Antrag muss schriftlich gestellt werden. → Der Antrag ist schriftlich ___.",
+       "secenekler": [
+        "stellen",
+        "zu stellen",
+        "gestellt",
+        "stellbar"
+       ],
+       "cevap": [
+        "zu stellen"
+       ],
+       "aciklama": "muss ... werden = sein + zu + mastar: ist schriftlich zu stellen."
+      },
+      {
+       "kimlik": "SB-01394",
+       "soru": "Man kann das Wasser trinken. → Das Wasser ist ___.",
+       "secenekler": [
+        "trinkbar",
+        "trinklich",
+        "zu trinken werden",
+        "getrunken"
+       ],
+       "cevap": [
+        "trinkbar"
+       ],
+       "aciklama": "kann getrunken werden = -bar: trinkbar."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tekrarlar": [
+  {
+   "cumle": "An deiner Stelle würde ich zum Arzt gehen.",
+   "adet": 4,
+   "kimlikler": [
+    "B1-16-EX02",
+    "B1-16-ERR02:dogru",
+    "B1-16-R01",
+    "WW:konjunktiv2-B06-4"
+   ]
+  },
+  {
+   "cumle": "In Deutschland wird viel Brot gegessen.",
+   "adet": 2,
+   "kimlikler": [
+    "B1-18-EX06",
+    "WW:passiv-B05-3"
+   ]
+  },
+  {
+   "cumle": "Hier darf nicht geraucht werden.",
+   "adet": 4,
+   "kimlikler": [
+    "B1-20-EX03",
+    "B1-20-R02",
+    "KD:b1-passiv-EX05",
+    "WW:passiv-B05-4"
+   ]
+  },
+  {
+   "cumle": "Er tut so, als ob er alles wüsste.",
+   "adet": 3,
+   "kimlikler": [
+    "B2-05-EX01",
+    "B2-05-R01",
+    "WW:konjunktiv2-B11-1"
+   ]
+  }
+ ]
+}
