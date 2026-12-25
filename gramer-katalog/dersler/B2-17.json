@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "id": "B2-17",
+  "level": "B2",
+  "order": 17,
+  "titleDe": "Relativsatz im Genitiv",
+  "titleTr": "Genitiv ilgi cümlesi",
+  "category": "clause",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B1-04",
+    "B1-11"
+  ],
+  "relatedTopicIds": [
+    "B1-04",
+    "B1-11",
+    "B1-08"
+  ],
+  "subtopics": [
+    "dessen (eril/nötr)",
+    "deren (dişil/çoğul)",
+    "dessen/deren + isim (artikelsiz)",
+    "sıfat eki: dessen neues Auto",
+    "edat + dessen/deren"
+  ],
+  "objectivesTr": [
+    "Sahiplik bildiren ilgi cümlelerini dessen ve deren ile kurar.",
+    "dessen/deren'i öncül isme göre seçer; ardından gelen ismin artikelini düşürür.",
+    "Ardından gelen sıfatı güçlü çekimle çeker ve edatla kullanır."
+  ],
+  "rules": [
+    {
+      "titleTr": "Seçim",
+      "explanationTr": "Öncül eril/nötr → dessen; dişil/çoğul → deren. Seçim sahip olana göre, sahip olunana göre değil.",
+      "formula": "der Mann, dessen Frau … · die Frau, deren Sohn … · die Kinder, deren Eltern …",
+      "noteTr": "Türkçe: '-ının … olduğu' (oğlu burada okuyan kadın)."
+    },
+    {
+      "titleTr": "Artikel düşer",
+      "explanationTr": "dessen/deren'den sonra isim artikelsiz gelir.",
+      "formula": "die Frau, deren Sohn hier studiert (✗ deren der Sohn)",
+      "noteTr": "Sıfat güçlü çekilir: dessen neues Auto, deren kleine Tochter."
+    },
+    {
+      "titleTr": "Edatla",
+      "explanationTr": "Edat başa gelir, hâli dessen/deren değil, arkadaki isim taşır.",
+      "formula": "der Kollege, mit dessen Hilfe ich das geschafft habe",
+      "noteTr": "Resmî ve yazı dilinde sık."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "dessen / deren",
+      "head": [
+        "Öncül",
+        "İlgi zamiri",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "der Mann",
+          "dessen",
+          "der Mann, dessen Auto kaputt ist"
+        ],
+        [
+          "das Kind",
+          "dessen",
+          "das Kind, dessen Mutter Ärztin ist"
+        ],
+        [
+          "die Frau",
+          "deren",
+          "die Frau, deren Sohn hier studiert"
+        ],
+        [
+          "die Leute (çoğul)",
+          "deren",
+          "die Leute, deren Haus verkauft wurde"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Das ist die Frau, deren Sohn hier studiert.",
+      "tr": "Bu, oğlu burada üniversite okuyan kadın.",
+      "analysisTr": "deren (dişil öncül)."
+    },
+    {
+      "de": "Der Mann, dessen Auto gestohlen wurde, ruft die Polizei.",
+      "tr": "Arabası çalınan adam polisi arıyor.",
+      "analysisTr": "dessen."
+    },
+    {
+      "de": "Das Kind, dessen Mutter Ärztin ist, ist krank.",
+      "tr": "Annesi doktor olan çocuk hasta.",
+      "analysisTr": "dessen (nötr)."
+    },
+    {
+      "de": "Die Nachbarn, deren Hund immer bellt, sind umgezogen.",
+      "tr": "Köpeği sürekli havlayan komşular taşındı.",
+      "analysisTr": "deren (çoğul)."
+    },
+    {
+      "de": "Ich kenne einen Autor, dessen Bücher sehr bekannt sind.",
+      "tr": "Kitapları çok tanınan bir yazar tanıyorum.",
+      "analysisTr": "dessen + çoğul isim."
+    },
+    {
+      "de": "Die Firma, deren Produkte wir kaufen, kommt aus Japan.",
+      "tr": "Ürünlerini aldığımız firma Japon.",
+      "analysisTr": "deren Produkte (Akk., artikelsiz)."
+    },
+    {
+      "de": "Mein Kollege, mit dessen Hilfe ich das geschafft habe, ist toll.",
+      "tr": "Yardımıyla bunu başardığım meslektaşım harika.",
+      "analysisTr": "mit dessen Hilfe."
+    },
+    {
+      "de": "Die Stadt, deren alte Brücke berühmt ist, liegt am Fluss.",
+      "tr": "Eski köprüsü ünlü olan şehir nehir kenarında.",
+      "analysisTr": "deren alte (güçlü)."
+    },
+    {
+      "de": "Der Schüler, dessen neues Fahrrad rot ist, wohnt hier.",
+      "tr": "Yeni bisikleti kırmızı olan öğrenci burada oturuyor.",
+      "analysisTr": "dessen neues."
+    },
+    {
+      "de": "Das Projekt, an dessen Ende wir jetzt stehen, war schwer.",
+      "tr": "Sonuna geldiğimiz proje zordu.",
+      "analysisTr": "an dessen Ende."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "dessen / deren",
+      "items": [
+        {
+          "de": "der Mann, dessen Tochter …",
+          "tr": "kızı … olan adam"
+        },
+        {
+          "de": "die Frau, deren Tochter …",
+          "tr": "kızı … olan kadın"
+        }
+      ],
+      "explanationTr": "Sahibe (öncüle) bakılır."
+    },
+    {
+      "titleTr": "iki cümle / Genitiv ilgi",
+      "items": [
+        {
+          "de": "Die Frau hat einen Sohn. Ihr Sohn studiert hier.",
+          "tr": "Kadının bir oğlu var. Oğlu burada okuyor."
+        },
+        {
+          "de": "die Frau, deren Sohn hier studiert",
+          "tr": "oğlu burada okuyan kadın"
+        }
+      ],
+      "explanationTr": "ihr Sohn → deren Sohn."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "die Frau, dessen Sohn …",
+      "correct": "die Frau, deren Sohn …",
+      "explanationTr": "Dişil öncül: deren."
+    },
+    {
+      "wrong": "der Mann, dessen der Sohn …",
+      "correct": "der Mann, dessen Sohn …",
+      "explanationTr": "Artikel düşer."
+    },
+    {
+      "wrong": "die Stadt, deren alten Brücke …",
+      "correct": "die Stadt, deren alte Brücke …",
+      "explanationTr": "Güçlü çekim: alte."
+    },
+    {
+      "wrong": "der Kollege, dessen mit Hilfe …",
+      "correct": "der Kollege, mit dessen Hilfe …",
+      "explanationTr": "Edat başa."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "dessen = sein (eril/nötr sahip) · deren = ihr (dişil/çoğul sahip)."
+    },
+    {
+      "type": "image",
+      "textTr": "Sahibi göster: der Mann → sein Auto → dessen Auto."
+    }
+  ],
+  "practice": [
+    {
+      "id": "B2-17-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das ist die Frau, ___ Mann Arzt ist.",
+      "hintTr": "dişil öncül",
+      "acceptedAnswers": [
+        "deren"
+      ],
+      "explanationTr": "deren.",
+      "wrongAnswerFeedbackTr": {
+        "dessen": "Öncül dişil: deren."
+      }
+    },
+    {
+      "id": "B2-17-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Der Junge, ___ Fahrrad kaputt ist, weint.",
+      "hintTr": "eril öncül",
+      "acceptedAnswers": [
+        "dessen"
+      ],
+      "explanationTr": "dessen."
+    },
+    {
+      "id": "B2-17-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Kinder, ___ Eltern arbeiten, essen hier.",
+      "hintTr": "çoğul",
+      "acceptedAnswers": [
+        "deren"
+      ],
+      "explanationTr": "deren."
+    },
+    {
+      "id": "B2-17-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das Haus, ___ Dach neu ist, gehört uns.",
+      "hintTr": "nötr",
+      "acceptedAnswers": [
+        "dessen"
+      ],
+      "explanationTr": "dessen."
+    },
+    {
+      "id": "B2-17-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Kollegin, mit ___ Hilfe ich das geschafft habe, ist nett.",
+      "hintTr": "edat + Gen.",
+      "acceptedAnswers": [
+        "deren"
+      ],
+      "explanationTr": "mit deren Hilfe."
+    },
+    {
+      "id": "B2-17-Q06",
+      "type": "multiple_choice",
+      "promptTr": "„Arabası çalınan adam“",
+      "options": [
+        {
+          "id": "a",
+          "text": "der Mann, dessen Auto gestohlen wurde"
+        },
+        {
+          "id": "b",
+          "text": "der Mann, deren Auto gestohlen wurde"
+        },
+        {
+          "id": "c",
+          "text": "der Mann, dessen das Auto gestohlen wurde"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "dessen + artikelsiz isim."
+    },
+    {
+      "id": "B2-17-Q07",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "die Stadt, deren alte Kirche berühmt ist"
+        },
+        {
+          "id": "b",
+          "text": "die Stadt, deren alten Kirche berühmt ist"
+        },
+        {
+          "id": "c",
+          "text": "die Stadt, dessen alte Kirche berühmt ist"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "deren + güçlü çekim."
+    },
+    {
+      "id": "B2-17-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Bu, oğlu burada okuyan kadın.",
+      "tokens": [
+        "Das",
+        "ist",
+        "die",
+        "Frau",
+        "deren",
+        "Sohn",
+        "hier",
+        "studiert"
+      ],
+      "acceptedAnswers": [
+        "Das ist die Frau, deren Sohn hier studiert."
+      ],
+      "explanationTr": "deren + fiil sonda."
+    },
+    {
+      "id": "B2-17-Q09",
+      "type": "transform",
+      "promptTr": "Genitiv ilgi cümlesiyle birleştir.",
+      "sourceDe": "Ich kenne einen Autor. Seine Bücher sind bekannt.",
+      "acceptedAnswers": [
+        "Ich kenne einen Autor, dessen Bücher bekannt sind."
+      ],
+      "explanationTr": "sein → dessen."
+    },
+    {
+      "id": "B2-17-Q10",
+      "type": "transform",
+      "promptTr": "Genitiv ilgi cümlesiyle birleştir.",
+      "sourceDe": "Die Firma ist groß. Ihre Produkte sind teuer.",
+      "acceptedAnswers": [
+        "Die Firma, deren Produkte teuer sind, ist groß."
+      ],
+      "explanationTr": "ihr → deren."
+    },
+    {
+      "id": "B2-17-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Die Frau, dessen Tochter hier wohnt, ist nett.",
+      "acceptedAnswers": [
+        "Die Frau, deren Tochter hier wohnt, ist nett."
+      ],
+      "explanationTr": "deren."
+    },
+    {
+      "id": "B2-17-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Der Mann, dessen der Hund bellt, ist mein Nachbar.",
+      "acceptedAnswers": [
+        "Der Mann, dessen Hund bellt, ist mein Nachbar."
+      ],
+      "explanationTr": "Artikel düşer."
+    },
+    {
+      "id": "B2-17-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Köpeği sürekli havlayan komşular taşındı.",
+      "acceptedAnswers": [
+        "Die Nachbarn, deren Hund immer bellt, sind umgezogen.",
+        "Die Nachbarn, deren Hund ständig bellt, sind umgezogen."
+      ],
+      "explanationTr": "deren."
+    }
+  ],
+  "production": [
+    {
+      "id": "B2-17-P01",
+      "type": "writing",
+      "promptTr": "Ailenden ya da arkadaşlarından üç kişiyi Genitiv ilgi cümleleriyle tanıt.",
+      "sampleDe": "Meine Tante, deren Kinder schon erwachsen sind, wohnt in Bursa. Mein bester Freund, dessen Frau aus Spanien kommt, ist Lehrer. Meine Nachbarn, deren Garten wunderschön ist, laden uns oft ein.",
+      "sampleTr": "Çocukları artık yetişkin olan teyzem Bursa'da oturuyor. Karısı İspanyol olan en iyi arkadaşım öğretmen. Bahçesi çok güzel olan komşularımız bizi sık sık davet ediyor.",
+      "rubric": [
+        "dessen / deren doğru",
+        "Artikelsiz isim",
+        "Fiil sonda"
+      ]
+    },
+    {
+      "id": "B2-17-P02",
+      "type": "speaking",
+      "promptTr": "Bir şehri tanıt: dessen/deren ile.",
+      "sampleDe": "Wien ist eine Stadt, deren Kaffeehäuser weltberühmt sind. Der Stephansdom, dessen Turm man von weitem sieht, steht im Zentrum.",
+      "sampleTr": "Viyana, kahvehaneleri dünyaca ünlü bir şehir. Kulesi uzaktan görülen Stephansdom merkezde duruyor.",
+      "rubric": [
+        "Genitiv ilgi",
+        "Sıfat çekimi",
+        "Akıcılık"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "B2-17-R01",
+      "kind": "recall",
+      "frontTr": "Bu, oğlu burada okuyan kadın.",
+      "backDe": "Das ist die Frau, deren Sohn hier studiert."
+    },
+    {
+      "id": "B2-17-R02",
+      "kind": "recognition",
+      "frontTr": "Arabası çalınan adam polisi arıyor.",
+      "backDe": "Der Mann, dessen Auto gestohlen wurde, ruft die Polizei."
+    },
+    {
+      "id": "B2-17-R03",
+      "kind": "production",
+      "frontTr": "Yardımıyla bunu başardığım meslektaşım …",
+      "backDe": "Mein Kollege, mit dessen Hilfe ich das geschafft habe, …"
+    },
+    {
+      "id": "B2-17-R04",
+      "kind": "contrast",
+      "frontTr": "kızı … olan adam / kadın",
+      "backDe": "der Mann, dessen Tochter … / die Frau, deren Tochter …"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Relativsatz im Genitiv — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

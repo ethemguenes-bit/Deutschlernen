@@ -3,8 +3,8 @@
 Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
 - Bankadaki soru: **3301** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
-- Tam gramer derslerindeki alıştırma: **1223** (ders dosyalarında; konu kimliğiyle dizinde)
-- Toplam: **4524**
+- Tam gramer derslerindeki alıştırma: **1574** (ders dosyalarında; konu kimliğiyle dizinde)
+- Toplam: **4875**
 
 ## Seviyeye göre
 
@@ -13,7 +13,7 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 | A1 | 475 | 364 | 839 |
 | A2 | 566 | 364 | 930 |
 | B1 | 596 | 442 | 1038 |
-| B2 | 962 | 26 | 988 |
+| B2 | 962 | 377 | 1339 |
 | C1 | 702 | 13 | 715 |
 | C2 | 0 | 14 | 14 |
 
@@ -35,7 +35,7 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 | cümle kurma | 423 |
 | Türkçeden Almancaya çeviri | 25 |
 
-Tam ders alıştırmalarının tipleri: multiple_choice 226, gap_fill 415, word_order 105, error_correction 183, transform 162, translation 131, rewrite 1.
+Tam ders alıştırmalarının tipleri: multiple_choice 280, gap_fill 550, word_order 132, error_correction 237, transform 216, translation 158, rewrite 1.
 
 ## Zorluğa göre (banka)
 
@@ -143,35 +143,35 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | B1-32 | Wortbildung: Präfixe und Suffixe | 24 | 13 | 37 | 0 |
 | B1-33 | Partizipialadjektive: Einstieg | 17 | 13 | 30 | 0 |
 | B1-34 | Interpunktion in komplexen Sätzen | 17 | 13 | 30 | 0 |
-| B2-01 | Futur II | 30 | 0 | 30 | 0 |
-| B2-02 | Konjunktiv I | 30 | 0 | 30 | 0 |
-| B2-03 | Indirekte Rede: Tempus und Ersatzformen | 30 | 0 | 30 | 0 |
-| B2-04 | Konjunktiv II der Vergangenheit | 30 | 0 | 30 | 0 |
-| B2-05 | Irreale Vergleiche mit als ob | 30 | 0 | 30 | 0 |
-| B2-06 | Vorgangspassiv: alle relevanten Zeiten | 30 | 0 | 30 | 0 |
-| B2-07 | Zustandspassiv | 30 | 0 | 30 | 0 |
-| B2-08 | Passiversatzformen | 30 | 0 | 30 | 0 |
-| B2-09 | Modalverben: subjektive Bedeutung | 30 | 0 | 30 | 0 |
-| B2-10 | Modalverben im Perfekt und Ersatzinfinitiv | 30 | 0 | 30 | 0 |
+| B2-01 | Futur II | 30 | 13 | 43 | 0 |
+| B2-02 | Konjunktiv I | 30 | 13 | 43 | 0 |
+| B2-03 | Indirekte Rede: Tempus und Ersatzformen | 30 | 13 | 43 | 0 |
+| B2-04 | Konjunktiv II der Vergangenheit | 30 | 13 | 43 | 0 |
+| B2-05 | Irreale Vergleiche mit als ob | 30 | 13 | 43 | 0 |
+| B2-06 | Vorgangspassiv: alle relevanten Zeiten | 30 | 13 | 43 | 0 |
+| B2-07 | Zustandspassiv | 30 | 13 | 43 | 0 |
+| B2-08 | Passiversatzformen | 30 | 13 | 43 | 0 |
+| B2-09 | Modalverben: subjektive Bedeutung | 30 | 13 | 43 | 0 |
+| B2-10 | Modalverben im Perfekt und Ersatzinfinitiv | 30 | 13 | 43 | 0 |
 | B2-11 | Nebensatz mit Ersatzinfinitiv | 17 | 13 | 30 | 0 |
-| B2-12 | Nominalisierung | 30 | 0 | 30 | 0 |
-| B2-13 | Verbalisierung | 30 | 0 | 30 | 0 |
-| B2-14 | Partizip I als Attribut | 30 | 0 | 30 | 0 |
-| B2-15 | Partizip II als Attribut | 30 | 0 | 30 | 0 |
+| B2-12 | Nominalisierung | 30 | 13 | 43 | 0 |
+| B2-13 | Verbalisierung | 30 | 13 | 43 | 0 |
+| B2-14 | Partizip I als Attribut | 30 | 13 | 43 | 0 |
+| B2-15 | Partizip II als Attribut | 30 | 13 | 43 | 0 |
 | B2-16 | Erweiterte Partizipialattribute | 17 | 13 | 30 | 0 |
-| B2-17 | Relativsatz im Genitiv | 30 | 0 | 30 | 0 |
-| B2-18 | Relativsätze mit was und wo | 30 | 0 | 30 | 0 |
-| B2-19 | Modalsätze | 30 | 0 | 30 | 0 |
-| B2-20 | Konsekutivsätze | 30 | 0 | 30 | 0 |
-| B2-21 | Konditionalsätze: falls, sofern, vorausgesetzt | 30 | 0 | 30 | 0 |
-| B2-22 | Konzessivsätze: auch wenn, selbst wenn | 30 | 0 | 30 | 0 |
-| B2-23 | Je ... desto/umso | 30 | 0 | 30 | 0 |
-| B2-24 | Funktionsverbgefüge: Einstieg | 30 | 0 | 30 | 0 |
-| B2-25 | Präpositionen und Konnektoren: Umformungen | 30 | 0 | 30 | 0 |
-| B2-26 | Temporalsystem und Zeitbeziehungen | 30 | 0 | 30 | 0 |
-| B2-27 | Wortstellung: Mittelfeld und Nachfeld | 30 | 0 | 30 | 0 |
-| B2-28 | Textkonnektoren | 30 | 0 | 30 | 0 |
-| B2-29 | Wortbildung: komplexe Zusammensetzungen | 30 | 0 | 30 | 0 |
+| B2-17 | Relativsatz im Genitiv | 30 | 13 | 43 | 0 |
+| B2-18 | Relativsätze mit was und wo | 30 | 13 | 43 | 0 |
+| B2-19 | Modalsätze | 30 | 13 | 43 | 0 |
+| B2-20 | Konsekutivsätze | 30 | 13 | 43 | 0 |
+| B2-21 | Konditionalsätze: falls, sofern, vorausgesetzt | 30 | 13 | 43 | 0 |
+| B2-22 | Konzessivsätze: auch wenn, selbst wenn | 30 | 13 | 43 | 0 |
+| B2-23 | Je ... desto/umso | 30 | 13 | 43 | 0 |
+| B2-24 | Funktionsverbgefüge: Einstieg | 30 | 13 | 43 | 0 |
+| B2-25 | Präpositionen und Konnektoren: Umformungen | 30 | 13 | 43 | 0 |
+| B2-26 | Temporalsystem und Zeitbeziehungen | 30 | 13 | 43 | 0 |
+| B2-27 | Wortstellung: Mittelfeld und Nachfeld | 30 | 13 | 43 | 0 |
+| B2-28 | Textkonnektoren | 30 | 13 | 43 | 0 |
+| B2-29 | Wortbildung: komplexe Zusammensetzungen | 30 | 13 | 43 | 0 |
 | C1-01 | Nominalstil und Verbalstil | 30 | 0 | 30 | 0 |
 | C1-02 | Komplexe Nominalphrasen | 30 | 0 | 30 | 0 |
 | C1-03 | Partizipialkonstruktionen: Vertiefung | 30 | 0 | 30 | 0 |

@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 1,
+  "id": "B2-09",
+  "level": "B2",
+  "order": 9,
+  "titleDe": "Modalverben: subjektive Bedeutung",
+  "titleTr": "Modal fiillerde çıkarım ve aktarılan iddia",
+  "category": "modality",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B1-19",
+    "B2-03"
+  ],
+  "relatedTopicIds": [
+    "B2-03",
+    "B2-10",
+    "C1-10"
+  ],
+  "subtopics": [
+    "muss: kesine yakın çıkarım",
+    "dürfte / könnte: olasılık",
+    "kann nicht: imkânsızlık",
+    "soll: başkasının iddiası (duyum)",
+    "will: öznenin kendi iddiası",
+    "geçmiş: muss … gewesen sein"
+  ],
+  "objectivesTr": [
+    "Modal fiillerin öznel (tahmin/iddia) anlamını nesnel anlamından ayırır.",
+    "Kesinlik derecesine göre muss, dürfte, könnte, kann nicht seçer.",
+    "soll ve will ile aktarılan iddiayı anlatır; geçmiş için modal + Partizip II + haben/sein kullanır."
+  ],
+  "rules": [
+    {
+      "titleTr": "Olasılık ölçeği",
+      "explanationTr": "muss (~%90) > dürfte (~%75) > kann/könnte (~%50) ; kann nicht = imkânsız.",
+      "formula": "Er muss zu Hause sein. · Sie dürfte schon da sein. · Das könnte stimmen.",
+      "noteTr": "Türkçe: '-malı (tahmin)', 'muhtemelen', 'olabilir'."
+    },
+    {
+      "titleTr": "soll / will",
+      "explanationTr": "soll: başkaları öyle söylüyor (duyum). will: özne kendisi öyle iddia ediyor (şüphe).",
+      "formula": "Er soll sehr reich sein. · Er will den Unfall nicht gesehen haben.",
+      "noteTr": "Türkçe: '-mış (duyum)', 'iddiasına göre'."
+    },
+    {
+      "titleTr": "Geçmiş",
+      "explanationTr": "Modal (şimdiki zaman) + Partizip II + haben/sein. Modal çekimli, tahmin şimdi yapılıyor.",
+      "formula": "Er muss den Zug verpasst haben. · Sie soll gestern angekommen sein.",
+      "noteTr": "Nesnel geçmişle karıştırma: Er hat arbeiten müssen (zorundaydı)."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Öznel modal fiiller",
+      "head": [
+        "Modal",
+        "Anlam",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "muss",
+          "neredeyse kesin",
+          "Er muss krank sein."
+        ],
+        [
+          "dürfte",
+          "muhtemelen",
+          "Er dürfte krank sein."
+        ],
+        [
+          "kann / könnte",
+          "mümkün",
+          "Er könnte krank sein."
+        ],
+        [
+          "kann nicht",
+          "imkânsız",
+          "Er kann nicht krank sein."
+        ],
+        [
+          "soll",
+          "duyum",
+          "Er soll krank sein."
+        ],
+        [
+          "will",
+          "kendi iddiası",
+          "Er will krank gewesen sein."
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Er muss zu Hause sein, das Licht brennt.",
+      "tr": "Evde olmalı, ışık yanıyor.",
+      "analysisTr": "Kesine yakın çıkarım."
+    },
+    {
+      "de": "Sie dürfte jetzt schon in Berlin angekommen sein.",
+      "tr": "Muhtemelen şimdiye Berlin'e varmıştır.",
+      "analysisTr": "dürfte + geçmiş."
+    },
+    {
+      "de": "Das könnte der Grund sein.",
+      "tr": "Sebep bu olabilir.",
+      "analysisTr": "Olasılık."
+    },
+    {
+      "de": "Das kann nicht stimmen!",
+      "tr": "Bu doğru olamaz!",
+      "analysisTr": "İmkânsızlık."
+    },
+    {
+      "de": "Der neue Chef soll sehr streng sein.",
+      "tr": "Yeni patronun çok sert olduğu söyleniyor.",
+      "analysisTr": "Duyum."
+    },
+    {
+      "de": "Er will nichts davon gewusst haben.",
+      "tr": "Bundan haberi olmadığını iddia ediyor.",
+      "analysisTr": "Kendi iddiası, geçmiş."
+    },
+    {
+      "de": "Sie muss den Termin vergessen haben.",
+      "tr": "Randevuyu unutmuş olmalı.",
+      "analysisTr": "Geçmiş çıkarım."
+    },
+    {
+      "de": "In Hamburg soll es gestern stark geregnet haben.",
+      "tr": "Hamburg'da dün çok yağmur yağmış.",
+      "analysisTr": "Duyum, geçmiş."
+    },
+    {
+      "de": "Er kann das nicht allein gemacht haben.",
+      "tr": "Bunu tek başına yapmış olamaz.",
+      "analysisTr": "Geçmiş imkânsızlık."
+    },
+    {
+      "de": "Es dürfte etwa zwei Stunden dauern.",
+      "tr": "Muhtemelen iki saat kadar sürer.",
+      "analysisTr": "Tahmin."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "nesnel / öznel muss",
+      "items": [
+        {
+          "de": "Ich muss heute arbeiten.",
+          "tr": "Bugün çalışmak zorundayım."
+        },
+        {
+          "de": "Er muss krank sein.",
+          "tr": "Hasta olmalı (tahmin)."
+        }
+      ],
+      "explanationTr": "Öznel kullanımda konuşanın tahmini."
+    },
+    {
+      "titleTr": "soll / will",
+      "items": [
+        {
+          "de": "Er soll reich sein.",
+          "tr": "Zengin olduğu söyleniyor."
+        },
+        {
+          "de": "Er will reich sein.",
+          "tr": "Zengin olduğunu iddia ediyor / zengin olmak istiyor."
+        }
+      ],
+      "explanationTr": "soll: başkaları; will: kendisi."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Er muss den Zug verpasst.",
+      "correct": "Er muss den Zug verpasst haben.",
+      "explanationTr": "Geçmiş: + haben."
+    },
+    {
+      "wrong": "Sie soll gestern angekommen haben.",
+      "correct": "Sie soll gestern angekommen sein.",
+      "explanationTr": "ankommen sein ile."
+    },
+    {
+      "wrong": "Er hat krank sein müssen. (tahmin anlamında)",
+      "correct": "Er muss krank gewesen sein.",
+      "explanationTr": "Öznel geçmiş: muss … gewesen sein."
+    },
+    {
+      "wrong": "Das muss nicht stimmen! (imkânsız anlamında)",
+      "correct": "Das kann nicht stimmen!",
+      "explanationTr": "İmkânsızlık: kann nicht."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "muss > dürfte > könnte > kann nicht; soll = duymuşlar; will = kendisi diyor."
+    },
+    {
+      "type": "image",
+      "textTr": "Dedektif: 'Er muss es gewesen sein!' – ipuçlarından çıkarım."
+    }
+  ],
+  "practice": [
+    {
+      "id": "B2-09-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das Licht brennt. Er ___ zu Hause sein.",
+      "hintTr": "neredeyse kesin",
+      "acceptedAnswers": [
+        "muss"
+      ],
+      "explanationTr": "muss."
+    },
+    {
+      "id": "B2-09-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das ___ nicht stimmen, ich war doch dabei!",
+      "hintTr": "imkânsız",
+      "acceptedAnswers": [
+        "kann"
+      ],
+      "explanationTr": "kann nicht.",
+      "wrongAnswerFeedbackTr": {
+        "muss": "İmkânsızlık: kann nicht."
+      }
+    },
+    {
+      "id": "B2-09-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die neue Kollegin ___ sehr nett sein. (duyum)",
+      "hintTr": "başkaları söylüyor",
+      "acceptedAnswers": [
+        "soll"
+      ],
+      "explanationTr": "soll."
+    },
+    {
+      "id": "B2-09-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Er ___ den Unfall nicht gesehen haben. (kendi iddiası)",
+      "hintTr": "iddia",
+      "acceptedAnswers": [
+        "will"
+      ],
+      "explanationTr": "will."
+    },
+    {
+      "id": "B2-09-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Sie muss den Schlüssel vergessen ___.",
+      "hintTr": "geçmiş",
+      "acceptedAnswers": [
+        "haben"
+      ],
+      "explanationTr": "muss … vergessen haben."
+    },
+    {
+      "id": "B2-09-Q06",
+      "type": "multiple_choice",
+      "promptTr": "„Er dürfte schon zu Hause sein.“",
+      "options": [
+        {
+          "id": "a",
+          "text": "Muhtemelen evdedir."
+        },
+        {
+          "id": "b",
+          "text": "Eve gitmesine izin var."
+        },
+        {
+          "id": "c",
+          "text": "Kesinlikle evde değil."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "dürfte: muhtemelen."
+    },
+    {
+      "id": "B2-09-Q07",
+      "type": "multiple_choice",
+      "promptTr": "„Bunu tek başına yapmış olamaz.“",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er kann das nicht allein gemacht haben."
+        },
+        {
+          "id": "b",
+          "text": "Er hat das nicht allein machen können."
+        },
+        {
+          "id": "c",
+          "text": "Er muss das nicht allein gemacht haben."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "kann nicht + Partizip + haben."
+    },
+    {
+      "id": "B2-09-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Randevuyu unutmuş olmalı.",
+      "tokens": [
+        "Sie",
+        "muss",
+        "den",
+        "Termin",
+        "vergessen",
+        "haben"
+      ],
+      "acceptedAnswers": [
+        "Sie muss den Termin vergessen haben."
+      ],
+      "explanationTr": "muss … haben."
+    },
+    {
+      "id": "B2-09-Q09",
+      "type": "transform",
+      "promptTr": "soll ile duyum yap.",
+      "sourceDe": "Man sagt, dass er sehr reich ist.",
+      "acceptedAnswers": [
+        "Er soll sehr reich sein."
+      ],
+      "explanationTr": "soll."
+    },
+    {
+      "id": "B2-09-Q10",
+      "type": "transform",
+      "promptTr": "muss ile tahmine çevir.",
+      "sourceDe": "Ich bin sicher, dass sie den Bus verpasst hat.",
+      "acceptedAnswers": [
+        "Sie muss den Bus verpasst haben."
+      ],
+      "explanationTr": "muss … verpasst haben."
+    },
+    {
+      "id": "B2-09-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Er soll gestern nach Paris geflogen haben.",
+      "acceptedAnswers": [
+        "Er soll gestern nach Paris geflogen sein."
+      ],
+      "explanationTr": "fliegen sein ile."
+    },
+    {
+      "id": "B2-09-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Sie muss sehr müde gewesen.",
+      "acceptedAnswers": [
+        "Sie muss sehr müde gewesen sein."
+      ],
+      "explanationTr": "gewesen sein."
+    },
+    {
+      "id": "B2-09-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Yeni patronun çok sert olduğu söyleniyor.",
+      "acceptedAnswers": [
+        "Der neue Chef soll sehr streng sein."
+      ],
+      "explanationTr": "soll."
+    }
+  ],
+  "production": [
+    {
+      "id": "B2-09-P01",
+      "type": "writing",
+      "promptTr": "Gizemli bir olayı tahminlerle anlat: muss, dürfte, könnte, kann nicht, soll.",
+      "sampleDe": "Gestern ist im Büro ein Laptop verschwunden. Es muss jemand aus dem Haus gewesen sein, denn die Tür war abgeschlossen. Der Hausmeister kann es nicht gewesen sein, er war im Urlaub. Ein Kollege soll am Abend noch im Büro gewesen sein. Er dürfte mehr wissen.",
+      "sampleTr": "Dün ofiste bir dizüstü bilgisayar kayboldu. Binadan biri olmalı, çünkü kapı kilitliydi. Kapıcı olamaz, izindeydi. Bir meslektaşın akşam hâlâ ofiste olduğu söyleniyor. Muhtemelen o daha fazlasını biliyordur.",
+      "rubric": [
+        "Beş modal",
+        "Geçmiş yapı",
+        "Mantıklı anlatım"
+      ]
+    },
+    {
+      "id": "B2-09-P02",
+      "type": "speaking",
+      "promptTr": "Ünlü biri hakkında duyduklarını anlat (soll, will).",
+      "sampleDe": "Der Sänger soll sehr schüchtern sein. Er soll früher Lehrer gewesen sein. In einem Interview will er nie Gesangsunterricht gehabt haben.",
+      "sampleTr": "Şarkıcının çok utangaç olduğu söyleniyor. Eskiden öğretmenmiş. Bir röportajda hiç şan dersi almadığını iddia ediyor.",
+      "rubric": [
+        "soll / will",
+        "Geçmiş",
+        "Akıcılık"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "B2-09-R01",
+      "kind": "recall",
+      "frontTr": "Evde olmalı, ışık yanıyor.",
+      "backDe": "Er muss zu Hause sein, das Licht brennt."
+    },
+    {
+      "id": "B2-09-R02",
+      "kind": "recognition",
+      "frontTr": "Bu doğru olamaz!",
+      "backDe": "Das kann nicht stimmen!"
+    },
+    {
+      "id": "B2-09-R03",
+      "kind": "production",
+      "frontTr": "Randevuyu unutmuş olmalı.",
+      "backDe": "Sie muss den Termin vergessen haben."
+    },
+    {
+      "id": "B2-09-R04",
+      "kind": "contrast",
+      "frontTr": "Zengin olduğu söyleniyor / olduğunu iddia ediyor",
+      "backDe": "Er soll reich sein. / Er will reich sein."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Modalverben: epistemischer Gebrauch — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

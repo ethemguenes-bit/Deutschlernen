@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 1,
+  "id": "B2-12",
+  "level": "B2",
+  "order": 12,
+  "titleDe": "Nominalisierung",
+  "titleTr": "İsimleştirme ve hâl yönetimi",
+  "category": "noun",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B1-32",
+    "B1-04"
+  ],
+  "relatedTopicIds": [
+    "B2-13",
+    "B1-05",
+    "C1-01"
+  ],
+  "subtopics": [
+    "fiil → isim (-ung, mastar, gövde)",
+    "sıfat → isim (-heit, -keit)",
+    "özne/nesne → Genitiv ya da von",
+    "yan cümle → edat öbeği (nach, vor, bei, wegen, trotz, zur)",
+    "isimlerin artikelleri"
+  ],
+  "objectivesTr": [
+    "Fiil ve sıfatları yaygın eklerle isimleştirir ve artikellerini bilir.",
+    "Yan cümleleri nach, vor, bei, wegen, trotz, zu gibi edatlarla isim öbeğine çevirir.",
+    "Fiilin öznesini/nesnesini Genitiv ya da von + Dativ ile isim öbeğine taşır."
+  ],
+  "rules": [
+    {
+      "titleTr": "Ekler",
+      "explanationTr": "-ung (die), mastar (das), gövde (der), -heit/-keit (die).",
+      "formula": "ankommen → die Ankunft · entscheiden → die Entscheidung · lesen → das Lesen · möglich → die Möglichkeit",
+      "noteTr": "-ung, -heit, -keit, -ion: hep die."
+    },
+    {
+      "titleTr": "Yan cümle → edat",
+      "explanationTr": "nachdem → nach + Dativ; bevor → vor + Dativ; wenn/als → bei + Dativ; weil → wegen + Genitiv; obwohl → trotz + Genitiv; um … zu → zu + Dativ.",
+      "formula": "Nachdem er angekommen war, … → Nach seiner Ankunft …",
+      "noteTr": "Yazı ve resmî dilde sık."
+    },
+    {
+      "titleTr": "Özne ve nesne",
+      "explanationTr": "Fiilin nesnesi Genitiv olur; özne iyelik zamiri ya da durch/von ile.",
+      "formula": "Man repariert die Brücke. → die Reparatur der Brücke · Er kommt an. → seine Ankunft",
+      "noteTr": "Sıfat isim öncesine geçer: schnell reagieren → die schnelle Reaktion."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Yan cümle → isim öbeği",
+      "head": [
+        "Yan cümle",
+        "İsim öbeği"
+      ],
+      "rows": [
+        [
+          "Nachdem er angekommen war, …",
+          "Nach seiner Ankunft …"
+        ],
+        [
+          "Bevor wir abreisen, …",
+          "Vor unserer Abreise …"
+        ],
+        [
+          "Wenn es regnet, …",
+          "Bei Regen …"
+        ],
+        [
+          "Weil es stark schneite, …",
+          "Wegen des starken Schneefalls …"
+        ],
+        [
+          "Obwohl er krank war, …",
+          "Trotz seiner Krankheit …"
+        ],
+        [
+          "Um Geld zu sparen, …",
+          "Zum Geldsparen …"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Nach der Ankunft rief er an.",
+      "tr": "Vardıktan sonra aradı.",
+      "analysisTr": "nach + Dativ."
+    },
+    {
+      "de": "Vor der Abfahrt prüfen wir die Reifen.",
+      "tr": "Hareketten önce lastikleri kontrol ediyoruz.",
+      "analysisTr": "vor + Dativ."
+    },
+    {
+      "de": "Bei Regen fällt das Spiel aus.",
+      "tr": "Yağmurda maç iptal olur.",
+      "analysisTr": "bei = wenn."
+    },
+    {
+      "de": "Wegen des Streiks fahren keine Züge.",
+      "tr": "Grev nedeniyle tren yok.",
+      "analysisTr": "wegen + Gen."
+    },
+    {
+      "de": "Trotz der Kälte gingen wir spazieren.",
+      "tr": "Soğuğa rağmen yürüyüşe çıktık.",
+      "analysisTr": "trotz + Gen."
+    },
+    {
+      "de": "Zur Verbesserung der Aussprache übt sie täglich.",
+      "tr": "Telaffuzunu geliştirmek için her gün çalışıyor.",
+      "analysisTr": "zu + Dativ (amaç)."
+    },
+    {
+      "de": "Die Reparatur der Heizung dauert zwei Tage.",
+      "tr": "Kaloriferin tamiri iki gün sürer.",
+      "analysisTr": "Nesne → Genitiv."
+    },
+    {
+      "de": "Seine Entscheidung hat uns überrascht.",
+      "tr": "Kararı bizi şaşırttı.",
+      "analysisTr": "Özne → iyelik."
+    },
+    {
+      "de": "Die Pünktlichkeit der Züge hat sich verbessert.",
+      "tr": "Trenlerin dakikliği iyileşti.",
+      "analysisTr": "pünktlich → Pünktlichkeit."
+    },
+    {
+      "de": "Das Rauchen ist hier verboten.",
+      "tr": "Burada sigara içmek yasak.",
+      "analysisTr": "Mastar → das."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "fiilli / isimli",
+      "items": [
+        {
+          "de": "Weil es stark regnete, wurde das Spiel abgesagt.",
+          "tr": "Çok yağmur yağdığı için maç iptal edildi."
+        },
+        {
+          "de": "Wegen des starken Regens wurde das Spiel abgesagt.",
+          "tr": "Şiddetli yağmur nedeniyle maç iptal edildi."
+        }
+      ],
+      "explanationTr": "İsimli üslup daha kısa ve resmî."
+    },
+    {
+      "titleTr": "das Lesen / die Lektüre",
+      "items": [
+        {
+          "de": "Das Lesen fällt ihm schwer.",
+          "tr": "Okumak ona zor geliyor."
+        },
+        {
+          "de": "Die Lektüre des Romans dauerte eine Woche.",
+          "tr": "Romanın okunması bir hafta sürdü."
+        }
+      ],
+      "explanationTr": "Mastar isim süreci; -ung/başka isim sonucu ya da tek olayı anlatır."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Nach der Ankunft von ihm …",
+      "correct": "Nach seiner Ankunft …",
+      "explanationTr": "İyelik zamiri daha doğal."
+    },
+    {
+      "wrong": "Wegen dem Streik …",
+      "correct": "Wegen des Streiks …",
+      "explanationTr": "Yazı dilinde wegen + Genitiv."
+    },
+    {
+      "wrong": "Der Entscheidung war schwer.",
+      "correct": "Die Entscheidung war schwer.",
+      "explanationTr": "-ung: die."
+    },
+    {
+      "wrong": "Die Reparatur die Heizung …",
+      "correct": "Die Reparatur der Heizung …",
+      "explanationTr": "Nesne Genitiv."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "-ung, -heit, -keit, -ion = die; mastar = das."
+    },
+    {
+      "type": "image",
+      "textTr": "Fiil cümlesini sıkıştır: yan cümle → edat + isim, nesne → Genitiv."
+    }
+  ],
+  "practice": [
+    {
+      "id": "B2-12-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ der Ankunft rief sie ihre Mutter an. (nachdem)",
+      "hintTr": "edat",
+      "acceptedAnswers": [
+        "Nach"
+      ],
+      "explanationTr": "nachdem → nach."
+    },
+    {
+      "id": "B2-12-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Bei ___ fällt das Konzert aus. (regnen)",
+      "hintTr": "isim",
+      "acceptedAnswers": [
+        "Regen"
+      ],
+      "explanationTr": "bei Regen."
+    },
+    {
+      "id": "B2-12-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Trotz ___ Kälte gingen wir raus.",
+      "hintTr": "Genitiv",
+      "acceptedAnswers": [
+        "der"
+      ],
+      "explanationTr": "trotz der Kälte."
+    },
+    {
+      "id": "B2-12-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die ___ des Autos war teuer. (reparieren)",
+      "hintTr": "isim",
+      "acceptedAnswers": [
+        "Reparatur"
+      ],
+      "explanationTr": "reparieren → Reparatur."
+    },
+    {
+      "id": "B2-12-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Möglich___ besteht. (sıfattan isim)",
+      "hintTr": "ek",
+      "acceptedAnswers": [
+        "keit"
+      ],
+      "explanationTr": "Möglichkeit."
+    },
+    {
+      "id": "B2-12-Q06",
+      "type": "multiple_choice",
+      "promptTr": "„Bevor wir abreisen, …“ isim öbeği:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vor unserer Abreise …"
+        },
+        {
+          "id": "b",
+          "text": "Nach unserer Abreise …"
+        },
+        {
+          "id": "c",
+          "text": "Bei unserer Abreise …"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "bevor → vor."
+    },
+    {
+      "id": "B2-12-Q07",
+      "type": "multiple_choice",
+      "promptTr": "„entscheiden“ isminin artikeli?",
+      "options": [
+        {
+          "id": "a",
+          "text": "die Entscheidung"
+        },
+        {
+          "id": "b",
+          "text": "der Entscheidung"
+        },
+        {
+          "id": "c",
+          "text": "das Entscheidung"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "-ung: die."
+    },
+    {
+      "id": "B2-12-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Grev nedeniyle tren yok.",
+      "tokens": [
+        "Wegen",
+        "des",
+        "Streiks",
+        "fahren",
+        "keine",
+        "Züge"
+      ],
+      "acceptedAnswers": [
+        "Wegen des Streiks fahren keine Züge."
+      ],
+      "explanationTr": "wegen + Gen."
+    },
+    {
+      "id": "B2-12-Q09",
+      "type": "transform",
+      "promptTr": "İsim öbeğine çevir.",
+      "sourceDe": "Nachdem er angekommen war, rief er an.",
+      "acceptedAnswers": [
+        "Nach seiner Ankunft rief er an."
+      ],
+      "explanationTr": "nach seiner Ankunft."
+    },
+    {
+      "id": "B2-12-Q10",
+      "type": "transform",
+      "promptTr": "İsim öbeğine çevir.",
+      "sourceDe": "Obwohl sie krank war, ging sie zur Arbeit.",
+      "acceptedAnswers": [
+        "Trotz ihrer Krankheit ging sie zur Arbeit."
+      ],
+      "explanationTr": "trotz ihrer Krankheit."
+    },
+    {
+      "id": "B2-12-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Wegen dem starken Regen blieben wir zu Hause.",
+      "acceptedAnswers": [
+        "Wegen des starken Regens blieben wir zu Hause."
+      ],
+      "explanationTr": "Genitiv."
+    },
+    {
+      "id": "B2-12-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Der Lösung des Problems ist schwierig.",
+      "acceptedAnswers": [
+        "Die Lösung des Problems ist schwierig."
+      ],
+      "explanationTr": "die Lösung."
+    },
+    {
+      "id": "B2-12-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Soğuğa rağmen yürüyüşe çıktık.",
+      "acceptedAnswers": [
+        "Trotz der Kälte gingen wir spazieren.",
+        "Trotz der Kälte sind wir spazieren gegangen."
+      ],
+      "explanationTr": "trotz + Gen."
+    }
+  ],
+  "production": [
+    {
+      "id": "B2-12-P01",
+      "type": "writing",
+      "promptTr": "Bir duyuru yaz: isimleşmiş yapılarla (bei, nach, wegen, zur).",
+      "sampleDe": "Wegen Bauarbeiten bleibt die Bibliothek ab Montag geschlossen. Nach Abschluss der Arbeiten öffnen wir wieder. Bei Fragen wenden Sie sich bitte an die Information. Zur Rückgabe der Bücher nutzen Sie bitte den Briefkasten.",
+      "sampleTr": "İnşaat nedeniyle kütüphane pazartesiden itibaren kapalı. Çalışmalar bittikten sonra yeniden açılıyoruz. Sorularınız için lütfen danışmaya başvurun. Kitapları iade etmek için lütfen posta kutusunu kullanın.",
+      "rubric": [
+        "Dört edat öbeği",
+        "Doğru hâl",
+        "Resmî üslup"
+      ]
+    },
+    {
+      "id": "B2-12-P02",
+      "type": "speaking",
+      "promptTr": "Günlük rutinini isimlerle özetle.",
+      "sampleDe": "Nach dem Aufstehen trinke ich Kaffee. Vor der Arbeit gehe ich joggen. Beim Kochen höre ich Musik, und nach dem Abendessen lese ich.",
+      "sampleTr": "Kalktıktan sonra kahve içerim. İşten önce koşuya giderim. Yemek yaparken müzik dinlerim, akşam yemeğinden sonra okurum.",
+      "rubric": [
+        "nach/vor/bei + isim",
+        "Artikel",
+        "Akıcılık"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "B2-12-R01",
+      "kind": "recall",
+      "frontTr": "Vardıktan sonra aradı.",
+      "backDe": "Nach der Ankunft rief er an."
+    },
+    {
+      "id": "B2-12-R02",
+      "kind": "recognition",
+      "frontTr": "Grev nedeniyle tren yok.",
+      "backDe": "Wegen des Streiks fahren keine Züge."
+    },
+    {
+      "id": "B2-12-R03",
+      "kind": "production",
+      "frontTr": "Soğuğa rağmen yürüyüşe çıktık.",
+      "backDe": "Trotz der Kälte gingen wir spazieren."
+    },
+    {
+      "id": "B2-12-R04",
+      "kind": "contrast",
+      "frontTr": "yağdığı için / yağmur nedeniyle",
+      "backDe": "Weil es regnete, … / Wegen des Regens …"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Nominalisierung — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}
