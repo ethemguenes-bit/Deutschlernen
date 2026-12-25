@@ -43,6 +43,8 @@ for (const f of files) {
   ok(L.production.length >= 2 && L.production.every(p => NFC(p.promptTr) && NFC(p.sampleDe) && NFC(p.sampleTr) && p.rubric.length >= 2 && ['speaking', 'writing'].includes(p.type)), id + ' en az 2 üretim görevi');
   ok(L.review.length >= 4 && L.review.every(r => NFC(r.frontTr) && NFC(r.backDe)), id + ' en az 4 tekrar kartı');
   ok(['recall', 'recognition', 'production', 'contrast'].every(k => L.review.some(r => r.kind === k)), id + ' tekrar: tanıma, hatırlama, üretim, karşılaştırma');
+  { const deSet = new Set((JSON.stringify(L).match(/"de":"[^"]*"/g) || []).map(x => x.slice(6, -1).toLowerCase()));
+    ok(L.review.every(r => !/[ışğŞĞİ]/.test(r.backDe.replace(/\b[A-ZÄÖÜÇŞ]\S*/g, '')) && !deSet.has(r.frontTr.toLowerCase())), id + ' tekrar kartı yönü: ön Türkçe, arka Almanca'); }
   ok(L.sourceRefs.length >= 1 && L.sourceRefs.every(s => s.sourceId && NFC(s.locator) && (s.checkedOn === null || /^\d{4}-\d{2}-\d{2}$/.test(s.checkedOn))), id + ' kaynak kaydı');
   ok(L.sourceRefs.every(s => s.checkedOn !== null || s.scope !== 'level_confirmed'), id + ' doğrulanmamış kaynak level_confirmed değil');
   for (const g of ['practice', 'production', 'review']) ok(new Set(L[g].map(x => x.id)).size === L[g].length && L[g].every(x => x.id.startsWith(id + '-')), id + ' ' + g + ' kimlikleri benzersiz ve konuya bağlı');

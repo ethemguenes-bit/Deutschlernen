@@ -2,7 +2,7 @@
  "meta": {
   "dosya": "Satzheft_Gramer_Denetim_B2.json",
   "uygulama": "Satzheft",
-  "uygulama_surumu": "v122",
+  "uygulama_surumu": "v123",
   "olusturma_tarihi": "2026-12-25",
   "kodlama": "UTF-8",
   "uretici": "node tools/gramer_denetim_olustur.js",
@@ -106,8 +106,8 @@
    "kisa_ders_ornek_cumle": 184,
    "wegweiser": 14,
    "wegweiser_ornek_cumle": 68,
-   "tekrar_eden_cumle_grubu": 743,
-   "tekrarlarda_gecen_kayit": 1790,
+   "tekrar_eden_cumle_grubu": 757,
+   "tekrarlarda_gecen_kayit": 1824,
    "C2": "C2 seviyesi v111 sürümünde uygulamadan kaldırıldı; C2 gramer konusu yok (0)."
   },
   "bolum": "B2 (tam dersler + kısa dersler)",
@@ -6330,7 +6330,10 @@
        "de": "…, dass er hat arbeiten müssen.",
        "tr": "…, çalışmak zorunda kaldığını.",
        "_denetim_kimligi": "B2-11-CT02-1",
-       "_kaynak_yolu": "/contrasts/1/items/0"
+       "_kaynak_yolu": "/contrasts/1/items/0",
+       "_tekrar": [
+        "C1-08-R02"
+       ]
       },
       {
        "de": "…, dass er arbeiten musste.",
@@ -17986,6 +17989,14 @@
    "kimlikler": [
     "B2-10-EX09",
     "C1-08-EX07"
+   ]
+  },
+  {
+   "cumle": "…, dass er hat arbeiten müssen.",
+   "adet": 2,
+   "kimlikler": [
+    "B2-11-CT02-1",
+    "C1-08-R02"
    ]
   },
   {

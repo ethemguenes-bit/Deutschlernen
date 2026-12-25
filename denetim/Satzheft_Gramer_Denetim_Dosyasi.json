@@ -2,7 +2,7 @@
  "meta": {
   "dosya": "Satzheft_Gramer_Denetim_Dosyasi.json",
   "uygulama": "Satzheft",
-  "uygulama_surumu": "v122",
+  "uygulama_surumu": "v123",
   "olusturma_tarihi": "2026-12-25",
   "kodlama": "UTF-8",
   "uretici": "node tools/gramer_denetim_olustur.js",
@@ -106,8 +106,8 @@
    "kisa_ders_ornek_cumle": 184,
    "wegweiser": 14,
    "wegweiser_ornek_cumle": 68,
-   "tekrar_eden_cumle_grubu": 743,
-   "tekrarlarda_gecen_kayit": 1790,
+   "tekrar_eden_cumle_grubu": 757,
+   "tekrarlarda_gecen_kayit": 1824,
    "C2": "C2 seviyesi v111 sürümünde uygulamadan kaldırıldı; C2 gramer konusu yok (0)."
   }
  },
@@ -69093,7 +69093,10 @@
          "de": "…, dass er hat arbeiten müssen.",
          "tr": "…, çalışmak zorunda kaldığını.",
          "_denetim_kimligi": "B2-11-CT02-1",
-         "_kaynak_yolu": "/contrasts/1/items/0"
+         "_kaynak_yolu": "/contrasts/1/items/0",
+         "_tekrar": [
+          "C1-08-R02"
+         ]
         },
         {
          "de": "…, dass er arbeiten musste.",
@@ -80316,7 +80319,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-12",
       "B2-13"
@@ -80446,7 +80449,10 @@
        "tr": "İnşaat çalışmaları bittikten sonra yol açılacak.",
        "analysisTr": "nach + Genitiv zinciri.",
        "_denetim_kimligi": "C1-01-EX03",
-       "_kaynak_yolu": "/examples/2"
+       "_kaynak_yolu": "/examples/2",
+       "_tekrar": [
+        "C1-01-R02"
+       ]
       },
       {
        "de": "Vor Beginn der Prüfung müssen alle Handys ausgeschaltet werden.",
@@ -80855,10 +80861,13 @@
       {
        "id": "C1-01-R02",
        "kind": "recognition",
-       "frontTr": "Nach Abschluss der Bauarbeiten wird die Straße geöffnet.",
-       "backDe": "nach = nachdem: İnşaat bittikten sonra yol açılacak.",
+       "frontTr": "İnşaat bittikten sonra yol açılacak (nach ile, isim üslubu).",
+       "backDe": "Nach Abschluss der Bauarbeiten wird die Straße geöffnet.",
        "_denetim_kimligi": "C1-01-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-01-EX03"
+       ]
       },
       {
        "id": "C1-01-R03",
@@ -80875,8 +80884,8 @@
       {
        "id": "C1-01-R04",
        "kind": "contrast",
-       "frontTr": "bei Nichtzahlung / wenn Sie nicht zahlen",
-       "backDe": "Nominal (resmî) / verbal (doğrudan)",
+       "frontTr": "Ödeme yapılmazsa (resmî) / Ödemezseniz (doğrudan)",
+       "backDe": "Bei Nichtzahlung … / Wenn Sie nicht zahlen, …",
        "_denetim_kimligi": "C1-01-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -80930,7 +80939,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-16",
       "B1-04"
@@ -81035,7 +81044,8 @@
        "_denetim_kimligi": "C1-02-EX02",
        "_kaynak_yolu": "/examples/1",
        "_tekrar": [
-        "C1-02-ERR01:dogru"
+        "C1-02-ERR01:dogru",
+        "C1-02-R02"
        ]
       },
       {
@@ -81089,7 +81099,7 @@
       },
       {
        "de": "Die Kosten des Umbaus der alten Schule werden geteilt.",
-       "tr": "Eski okulun yeniden düzenlenmesinin masrafları paylaşılacak.",
+       "tr": "Eski okulun tadilatının masrafları paylaşılacak.",
        "analysisTr": "Genitiv zinciri; çoğul çekirdek.",
        "_denetim_kimligi": "C1-02-EX10",
        "_kaynak_yolu": "/examples/9"
@@ -81457,10 +81467,14 @@
       {
        "id": "C1-02-R02",
        "kind": "recognition",
-       "frontTr": "Die Zahl der Teilnehmer ist gestiegen.",
-       "backDe": "Çekirdek tekil: Zahl → ist.",
+       "frontTr": "Katılımcı sayısı arttı (çekirdek isim tekil).",
+       "backDe": "Die Zahl der Teilnehmer ist gestiegen.",
        "_denetim_kimligi": "C1-02-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-02-EX02",
+        "C1-02-ERR01:dogru"
+       ]
       },
       {
        "id": "C1-02-R03",
@@ -81473,8 +81487,8 @@
       {
        "id": "C1-02-R04",
        "kind": "contrast",
-       "frontTr": "die Meinung der Experten / die Meinung von Experten",
-       "backDe": "Artikelli → Genitiv; artikelsiz çoğul → von",
+       "frontTr": "uzmanların görüşü (artikelli) / uzmanların görüşü (artikelsiz çoğul)",
+       "backDe": "die Meinung der Experten / die Meinung von Experten",
        "_denetim_kimligi": "C1-02-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -81530,7 +81544,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "consolidation",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-16",
       "C1-02"
@@ -81690,14 +81704,14 @@
        "titleTr": "Partizip I / Partizip II",
        "items": [
         {
-         "de": "die verändernde Politik",
-         "tr": "değiştiren (dönüştürücü) politika",
+         "de": "der lobende Chef",
+         "tr": "öven müdür",
          "_denetim_kimligi": "C1-03-CT01-1",
          "_kaynak_yolu": "/contrasts/0/items/0"
         },
         {
-         "de": "die veränderte Politik",
-         "tr": "değiştirilmiş politika",
+         "de": "der gelobte Mitarbeiter",
+         "tr": "övülen çalışan",
          "_denetim_kimligi": "C1-03-CT01-2",
          "_kaynak_yolu": "/contrasts/0/items/1"
         }
@@ -81732,9 +81746,9 @@
      ],
      "commonErrors": [
       {
-       "wrong": "Die seit Jahren gestiegenen Mieten steigen weiter.",
-       "correct": "Die seit Jahren steigenden Mieten …",
-       "explanationTr": "Süren durum: Partizip I.",
+       "wrong": "die von vielen Menschen lesende Zeitung",
+       "correct": "die von vielen Menschen gelesene Zeitung",
+       "explanationTr": "Edilgen anlam: Partizip II. Partizip I edilgen anlam taşımaz.",
        "_denetim_kimligi": "C1-03-ERR01",
        "_kaynak_yolu": "/commonErrors/0"
       },
@@ -81753,8 +81767,8 @@
        "_kaynak_yolu": "/commonErrors/2"
       },
       {
-       "wrong": "der gerade ankommende Zug ist schon weg",
-       "correct": "der gerade angekommene Zug …",
+       "wrong": "Der vor einer Stunde ankommende Zug steht noch am Gleis.",
+       "correct": "Der vor einer Stunde angekommene Zug steht noch am Gleis.",
        "explanationTr": "Tamamlanmış: Partizip II.",
        "_denetim_kimligi": "C1-03-ERR04",
        "_kaynak_yolu": "/commonErrors/3"
@@ -82034,8 +82048,8 @@
       {
        "id": "C1-03-R02",
        "kind": "recognition",
-       "frontTr": "die seit Jahren steigenden Mieten",
-       "backDe": "die Mieten, die seit Jahren steigen",
+       "frontTr": "yıllardır artan kiralar (ortaçlı niteleme)",
+       "backDe": "die seit Jahren steigenden Mieten",
        "_denetim_kimligi": "C1-03-R02",
        "_kaynak_yolu": "/review/1"
       },
@@ -82050,8 +82064,8 @@
       {
        "id": "C1-03-R04",
        "kind": "contrast",
-       "frontTr": "die verändernde Politik / die veränderte Politik",
-       "backDe": "Partizip I (etken) / Partizip II (edilgen)",
+       "frontTr": "öven müdür (Partizip I) / övülen çalışan (Partizip II)",
+       "backDe": "der lobende Chef / der gelobte Mitarbeiter",
        "_denetim_kimligi": "C1-03-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -82756,7 +82770,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-08",
       "B1-12"
@@ -82901,7 +82915,10 @@
        "tr": "Eski ev çökmek üzere.",
        "analysisTr": "drohen: tehlike.",
        "_denetim_kimligi": "C1-05-EX07",
-       "_kaynak_yolu": "/examples/6"
+       "_kaynak_yolu": "/examples/6",
+       "_tekrar": [
+        "C1-05-R02"
+       ]
       },
       {
        "de": "Der Abend verspricht spannend zu werden.",
@@ -83276,10 +83293,13 @@
       {
        "id": "C1-05-R02",
        "kind": "recognition",
-       "frontTr": "Das Haus droht einzustürzen.",
-       "backDe": "Ev çökmek üzere (kiplik drohen).",
+       "frontTr": "Eski ev çökmek üzere (drohen ile).",
+       "backDe": "Das alte Haus droht einzustürzen.",
        "_denetim_kimligi": "C1-05-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-05-EX07"
+       ]
       },
       {
        "id": "C1-05-R03",
@@ -83296,8 +83316,8 @@
       {
        "id": "C1-05-R04",
        "kind": "contrast",
-       "frontTr": "Das ist zu bezahlen / Sie haben zu bezahlen",
-       "backDe": "sein + zu (edilgen) / haben + zu (etken)",
+       "frontTr": "Bu ödenmeli (edilgen) / Ödemeniz gerekiyor (etken)",
+       "backDe": "Das ist zu bezahlen. / Sie haben zu bezahlen.",
        "_denetim_kimligi": "C1-05-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -83351,7 +83371,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-03",
       "B2-04"
@@ -83498,7 +83518,10 @@
        "tr": "Doktor dinlenmem gerektiğini söyledi.",
        "analysisTr": "Emir: sollen.",
        "_denetim_kimligi": "C1-06-EX07",
-       "_kaynak_yolu": "/examples/6"
+       "_kaynak_yolu": "/examples/6",
+       "_tekrar": [
+        "C1-06-R02"
+       ]
       },
       {
        "de": "Man bat uns, wir möchten pünktlich erscheinen.",
@@ -83795,10 +83818,14 @@
        "promptTr": "Dolaylı anlatıma çevir (soru).",
        "sourceDe": "Er fragte: „Wo wohnst du?“",
        "acceptedAnswers": [
+        "Er fragte, wo ich wohnte.",
+        "Er fragte mich, wo ich wohnte.",
+        "Er fragte, wo ich wohnen würde.",
+        "Er fragte mich, wo ich wohnen würde.",
         "Er fragte, wo ich wohne.",
         "Er fragte mich, wo ich wohne."
        ],
-       "explanationTr": "W-sorusu, zamir kayar.",
+       "explanationTr": "W-sorusu, zamir kayar. ich wohne Indikativ ile aynı olduğundan wohnte / wohnen würde; wohne da sık kullanılır.",
        "_denetim_kimligi": "C1-06-Q11",
        "_kaynak_yolu": "/practice/10"
       },
@@ -83873,10 +83900,13 @@
       {
        "id": "C1-06-R02",
        "kind": "recognition",
-       "frontTr": "Er sagte, ich solle mich schonen.",
-       "backDe": "Emir aktarımı: dinlenmem gerektiğini söyledi.",
+       "frontTr": "Doktor dinlenmem gerektiğini söyledi (emir aktarımı).",
+       "backDe": "Der Arzt sagte, ich solle mich schonen.",
        "_denetim_kimligi": "C1-06-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-06-EX07"
+       ]
       },
       {
        "id": "C1-06-R03",
@@ -83892,8 +83922,8 @@
       {
        "id": "C1-06-R04",
        "kind": "contrast",
-       "frontTr": "einräumen / bestreiten",
-       "backDe": "kabul etmek / inkâr etmek",
+       "frontTr": "Hata yapıldığını kabul etti / Olay yerinde bulunduğunu inkâr etti",
+       "backDe": "Sie räumte ein, dass Fehler gemacht worden seien. / Er bestritt, am Tatort gewesen zu sein.",
        "_denetim_kimligi": "C1-06-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -83947,7 +83977,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-04",
       "B2-05"
@@ -84118,7 +84148,10 @@
        "tr": "Az kalsın treni kaçırıyordum.",
        "analysisTr": "Kıl payı.",
        "_denetim_kimligi": "C1-07-EX09",
-       "_kaynak_yolu": "/examples/8"
+       "_kaynak_yolu": "/examples/8",
+       "_tekrar": [
+        "C1-07-R02"
+       ]
       },
       {
        "de": "An deiner Stelle würde ich das Angebot annehmen.",
@@ -84493,10 +84526,13 @@
       {
        "id": "C1-07-R02",
        "kind": "recognition",
-       "frontTr": "Ich hätte beinahe den Zug verpasst.",
-       "backDe": "Kıl payı: neredeyse kaçırıyordum.",
+       "frontTr": "Az kalsın treni kaçırıyordum (kıl payı).",
+       "backDe": "Ich hätte beinahe den Zug verpasst.",
        "_denetim_kimligi": "C1-07-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-07-EX09"
+       ]
       },
       {
        "id": "C1-07-R03",
@@ -84512,8 +84548,8 @@
       {
        "id": "C1-07-R04",
        "kind": "contrast",
-       "frontTr": "Haben Sie Zeit? / Hätten Sie Zeit?",
-       "backDe": "Doğrudan / kibar",
+       "frontTr": "Vaktiniz var mı? (doğrudan) / Acaba vaktiniz olur mu? (kibar)",
+       "backDe": "Haben Sie Zeit? / Hätten Sie Zeit?",
        "_denetim_kimligi": "C1-07-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -84567,7 +84603,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-11",
       "B2-06"
@@ -84602,7 +84638,7 @@
        "titleTr": "İkame mastarı",
        "explanationTr": "Modal fiil (ve lassen, sehen, hören) başka bir mastarla Perfekt'te mastar biçiminde kalır.",
        "formula": "Er hat kommen müssen. (gemusst değil)",
-       "noteTr": "brauchen de çoğu zaman: Er hätte nicht kommen brauchen.",
+       "noteTr": "brauchen de: Er hätte nicht zu kommen brauchen (konuşmada zu düşebilir).",
        "_denetim_kimligi": "C1-08-KR02",
        "_kaynak_yolu": "/rules/1"
       },
@@ -84723,7 +84759,7 @@
       },
       {
        "de": "Er sagt, dass er das nicht hätte tun dürfen.",
-       "tr": "Bunu yapmaması gerektiğini söylüyor.",
+       "tr": "Bunu yapmaya hakkı olmadığını (ama yaptığını) söylüyor.",
        "analysisTr": "Oberfeld: hätte öne.",
        "_denetim_kimligi": "C1-08-EX09",
        "_kaynak_yolu": "/examples/8"
@@ -84998,10 +85034,12 @@
        "promptTr": "Yan cümleye çevir (weil ile).",
        "sourceDe": "Er hat länger bleiben müssen.",
        "acceptedAnswers": [
+        "weil er länger hat bleiben müssen",
+        "Weil er länger hat bleiben müssen",
         "weil er hat länger bleiben müssen",
         "Weil er hat länger bleiben müssen"
        ],
-       "explanationTr": "Oberfeld.",
+       "explanationTr": "Oberfeld: hat fiil kümesinin önüne geçer; länger Mittelfeld'de kalır.",
        "_denetim_kimligi": "C1-08-Q10",
        "_kaynak_yolu": "/practice/9"
       },
@@ -85090,10 +85128,13 @@
       {
        "id": "C1-08-R02",
        "kind": "recognition",
-       "frontTr": "…, dass er hat arbeiten müssen.",
-       "backDe": "Oberfeld: yardımcı fiil öne geçer.",
+       "frontTr": "…, çalışmak zorunda kaldığını (yan cümle, yardımcı fiil öne)",
+       "backDe": "…, dass er hat arbeiten müssen.",
        "_denetim_kimligi": "C1-08-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "B2-11-CT02-1"
+       ]
       },
       {
        "id": "C1-08-R03",
@@ -85110,8 +85151,8 @@
       {
        "id": "C1-08-R04",
        "kind": "contrast",
-       "frontTr": "Er hat das gemusst / Er hat das machen müssen",
-       "backDe": "Mastarsız Partizip / ikame mastarı",
+       "frontTr": "Bunu yapmak zorundaydı (mastarsız) / Bunu yapmak zorunda kaldı (mastarlı)",
+       "backDe": "Er hat das gemusst. / Er hat das machen müssen.",
        "_denetim_kimligi": "C1-08-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -85165,7 +85206,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-06",
       "B2-07"
@@ -85366,7 +85407,8 @@
          "_denetim_kimligi": "C1-09-CT02-2",
          "_kaynak_yolu": "/contrasts/1/items/1",
          "_tekrar": [
-          "C1-09-ERR02:dogru"
+          "C1-09-ERR02:dogru",
+          "C1-09-R02"
          ]
         }
        ],
@@ -85393,13 +85435,14 @@
        "_denetim_kimligi": "C1-09-ERR02",
        "_kaynak_yolu": "/commonErrors/1",
        "_tekrar": [
-        "C1-09-CT02-2"
+        "C1-09-CT02-2",
+        "C1-09-R02"
        ]
       },
       {
-       "wrong": "Die Mitarbeiter wurden gekündigt.",
+       "wrong": "Die Mitarbeiter wurden gekündigt. (yazı standardında)",
        "correct": "Den Mitarbeitern wurde gekündigt.",
-       "explanationTr": "kündigen + Dativ (kişi).",
+       "explanationTr": "kündigen + Dativ (kişi). Konuşmada Akkusativ de duyulur.",
        "_denetim_kimligi": "C1-09-ERR03",
        "_kaynak_yolu": "/commonErrors/2",
        "_tekrar": [
@@ -85693,10 +85736,14 @@
       {
        "id": "C1-09-R02",
        "kind": "recognition",
-       "frontTr": "Heute wird gefeiert.",
-       "backDe": "Vorfeld dolu → es yok.",
+       "frontTr": "Bugün kutlama yapılıyor (es olmadan).",
+       "backDe": "Heute wird gefeiert.",
        "_denetim_kimligi": "C1-09-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-09-CT02-2",
+        "C1-09-ERR02:dogru"
+       ]
       },
       {
        "id": "C1-09-R03",
@@ -85714,8 +85761,8 @@
       {
        "id": "C1-09-R04",
        "kind": "contrast",
-       "frontTr": "Man hilft ihm / Ihm wird geholfen",
-       "backDe": "Etken (man) / kişisiz edilgen",
+       "frontTr": "Ona yardım ediliyor (man ile) / Ona yardım ediliyor (kişisiz edilgen)",
+       "backDe": "Man hilft ihm. / Ihm wird geholfen.",
        "_denetim_kimligi": "C1-09-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -85771,7 +85818,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "consolidation",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-09",
       "B2-01"
@@ -86308,8 +86355,8 @@
       {
        "id": "C1-10-R02",
        "kind": "recognition",
-       "frontTr": "Der Täter soll geflohen sein.",
-       "backDe": "Duyum: kaçtığı söyleniyor.",
+       "frontTr": "Failin kaçtığı söyleniyor (soll ile).",
+       "backDe": "Der Täter soll geflohen sein.",
        "_denetim_kimligi": "C1-10-R02",
        "_kaynak_yolu": "/review/1"
       },
@@ -86330,8 +86377,8 @@
       {
        "id": "C1-10-R04",
        "kind": "contrast",
-       "frontTr": "Er will kommen / Er will gekommen sein",
-       "backDe": "Nesnel istek / öznel iddia",
+       "frontTr": "Gelmek istiyor / Geldiğini iddia ediyor",
+       "backDe": "Er will kommen. / Er will gekommen sein.",
        "_denetim_kimligi": "C1-10-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -86385,7 +86432,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-28",
       "B1-31"
@@ -86534,7 +86581,10 @@
        "tr": "Durum böyle işte.",
        "analysisTr": "halt: kabullenme.",
        "_denetim_kimligi": "C1-11-EX05",
-       "_kaynak_yolu": "/examples/4"
+       "_kaynak_yolu": "/examples/4",
+       "_tekrar": [
+        "C1-11-R02"
+       ]
       },
       {
        "de": "Dann nehmen wir eben den Bus.",
@@ -86949,10 +86999,13 @@
       {
        "id": "C1-11-R02",
        "kind": "recognition",
-       "frontTr": "Das ist halt so.",
-       "backDe": "halt: kabullenme (durum böyle işte).",
+       "frontTr": "Durum böyle işte (halt ile).",
+       "backDe": "Das ist halt so.",
        "_denetim_kimligi": "C1-11-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-11-EX05"
+       ]
       },
       {
        "id": "C1-11-R03",
@@ -86968,8 +87021,8 @@
       {
        "id": "C1-11-R04",
        "kind": "contrast",
-       "frontTr": "Wo warst du? / Wo warst du denn?",
-       "backDe": "Nötr / merak, sitem",
+       "frontTr": "Neredeydin? (nötr) / Nerelerdeydin? (merak, sitem)",
+       "backDe": "Wo warst du? / Wo warst du denn?",
        "_denetim_kimligi": "C1-11-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -87023,7 +87076,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B1-31",
       "C1-11"
@@ -87153,7 +87206,10 @@
        "tr": "Arabam tam da bugün bozuldu.",
        "analysisTr": "Sitem.",
        "_denetim_kimligi": "C1-12-EX06",
-       "_kaynak_yolu": "/examples/5"
+       "_kaynak_yolu": "/examples/5",
+       "_tekrar": [
+        "C1-12-R02"
+       ]
       },
       {
        "de": "Erst am Abend kam die Antwort.",
@@ -87546,10 +87602,13 @@
       {
        "id": "C1-12-R02",
        "kind": "recognition",
-       "frontTr": "Ausgerechnet heute ist mein Auto kaputt.",
-       "backDe": "Sitem: tam da bugün.",
+       "frontTr": "Arabam tam da bugün bozuldu (sitem).",
+       "backDe": "Ausgerechnet heute ist mein Auto kaputt.",
        "_denetim_kimligi": "C1-12-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-12-EX06"
+       ]
       },
       {
        "id": "C1-12-R03",
@@ -87566,8 +87625,8 @@
       {
        "id": "C1-12-R04",
        "kind": "contrast",
-       "frontTr": "Nur Anna hat angerufen / Anna hat nur angerufen",
-       "backDe": "Başka kimse değil / başka bir şey yapmadı",
+       "frontTr": "Yalnız Anna aradı / Anna sadece aradı (gelmedi)",
+       "backDe": "Nur Anna hat angerufen. / Anna hat nur angerufen.",
        "_denetim_kimligi": "C1-12-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -87621,7 +87680,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "consolidation",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-24",
       "C1-01"
@@ -88158,8 +88217,8 @@
       {
        "id": "C1-13-R02",
        "kind": "recognition",
-       "frontTr": "Sie können die Beratung in Anspruch nehmen.",
-       "backDe": "in Anspruch nehmen = yararlanmak.",
+       "frontTr": "Danışmanlıktan yararlanabilirsiniz (isim-fiil kalıbıyla).",
+       "backDe": "Sie können die Beratung in Anspruch nehmen.",
        "_denetim_kimligi": "C1-13-R02",
        "_kaynak_yolu": "/review/1"
       },
@@ -88177,8 +88236,8 @@
       {
        "id": "C1-13-R04",
        "kind": "contrast",
-       "frontTr": "zur Sprache bringen / zur Sprache kommen",
-       "backDe": "Gündeme getirmek (etken) / gündeme gelmek (süreç)",
+       "frontTr": "Konuyu gündeme getirdi / Konu gündeme geldi",
+       "backDe": "Er brachte das Thema zur Sprache. / Das Thema kam zur Sprache.",
        "_denetim_kimligi": "C1-13-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -88234,7 +88293,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-28",
       "B2-25"
@@ -88303,7 +88362,7 @@
          "insofern als",
          "bağlaç",
          "sınırlama",
-         "… olduğu ölçüde"
+         "… olması bakımından"
         ],
         [
          "insofern",
@@ -88364,7 +88423,7 @@
       },
       {
        "de": "Der Plan ist insofern problematisch, als er zu teuer ist.",
-       "tr": "Plan, çok pahalı olduğu ölçüde sorunlu.",
+       "tr": "Plan, çok pahalı olması bakımından sorunlu.",
        "analysisTr": "insofern … als.",
        "_denetim_kimligi": "C1-14-EX03",
        "_kaynak_yolu": "/examples/2"
@@ -88406,7 +88465,7 @@
       },
       {
        "de": "Sie arbeitet viel, wohingegen er kaum etwas tut.",
-       "tr": "O çok çalışıyor, oysa o neredeyse hiçbir şey yapmıyor.",
+       "tr": "Kadın çok çalışıyor, oysa adam neredeyse hiçbir şey yapmıyor.",
        "analysisTr": "wohingegen: bağlaç.",
        "_denetim_kimligi": "C1-14-EX09",
        "_kaynak_yolu": "/examples/8"
@@ -88454,7 +88513,7 @@
        "items": [
         {
          "de": "Es war spät, deshalb gingen wir.",
-         "tr": "Geçti, bu yüzden gittik.",
+         "tr": "Geç olmuştu, bu yüzden gittik.",
          "_denetim_kimligi": "C1-14-CT02-1",
          "_kaynak_yolu": "/contrasts/1/items/0"
         },
@@ -88790,8 +88849,8 @@
       {
        "id": "C1-14-R02",
        "kind": "recognition",
-       "frontTr": "Mithin ist der Antrag ungültig.",
-       "backDe": "mithin: dolayısıyla (resmî sonuç).",
+       "frontTr": "Dolayısıyla başvuru geçersiz (resmî sonuç).",
+       "backDe": "Mithin ist der Antrag ungültig.",
        "_denetim_kimligi": "C1-14-R02",
        "_kaynak_yolu": "/review/1"
       },
@@ -88809,8 +88868,8 @@
       {
        "id": "C1-14-R04",
        "kind": "contrast",
-       "frontTr": "zumal / weil",
-       "backDe": "Ek, güçlendirici neden / düz neden",
+       "frontTr": "Hasta olduğum için evde kalıyorum / Üstelik bir de hasta olduğum için evde kalıyorum",
+       "backDe": "Ich bleibe zu Hause, weil ich krank bin. / Ich bleibe zu Hause, zumal ich auch noch krank bin.",
        "_denetim_kimligi": "C1-14-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -88864,7 +88923,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-21",
       "C1-14"
@@ -88878,7 +88937,7 @@
       "soweit / sofern: … olduğu sürece/ölçüde",
       "es sei denn: … olmadıkça",
       "außer wenn / außer dass",
-      "insofern als: … olduğu ölçüde",
+      "insofern als: … olması bakımından",
       "nur dass: tek fark … olması"
      ],
      "objectivesTr": [
@@ -88972,7 +89031,10 @@
        "tr": "Bildiğim kadarıyla tatilde.",
        "analysisTr": "soweit: bilgi sınırı.",
        "_denetim_kimligi": "C1-15-EX02",
-       "_kaynak_yolu": "/examples/1"
+       "_kaynak_yolu": "/examples/1",
+       "_tekrar": [
+        "C1-15-R02"
+       ]
       },
       {
        "de": "Sofern nichts dazwischenkommt, beginnen wir um neun.",
@@ -89014,7 +89076,7 @@
       },
       {
        "de": "Er hat recht, insofern als die Kosten wirklich hoch sind.",
-       "tr": "Masraflar gerçekten yüksek olduğu ölçüde haklı.",
+       "tr": "Masrafların gerçekten yüksek olması bakımından haklı.",
        "analysisTr": "insofern als.",
        "_denetim_kimligi": "C1-15-EX08",
        "_kaynak_yolu": "/examples/7"
@@ -89276,7 +89338,7 @@
        "acceptedAnswers": [
         "Soweit ich weiß, ist er im Urlaub."
        ],
-       "explanationTr": "soweit + fiil sonda, ardından V1.",
+       "explanationTr": "soweit-cümlesi Vorfeld'de (fiil sonda), ardından çekimli fiil: ist.",
        "_denetim_kimligi": "C1-15-Q08",
        "_kaynak_yolu": "/practice/7"
       },
@@ -89396,10 +89458,13 @@
       {
        "id": "C1-15-R02",
        "kind": "recognition",
-       "frontTr": "Soweit ich weiß, ist er im Urlaub.",
-       "backDe": "Bildiğim kadarıyla tatilde.",
+       "frontTr": "Bildiğim kadarıyla tatilde.",
+       "backDe": "Soweit ich weiß, ist er im Urlaub.",
        "_denetim_kimligi": "C1-15-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-15-EX02"
+       ]
       },
       {
        "id": "C1-15-R03",
@@ -89415,8 +89480,8 @@
       {
        "id": "C1-15-R04",
        "kind": "contrast",
-       "frontTr": "soweit / sofern",
-       "backDe": "ölçü, bilgi sınırı / koşul",
+       "frontTr": "Bilgim olduğu kadarıyla doğru / Bu doğruysa planı değiştiririz",
+       "backDe": "Soweit ich informiert bin, ist das richtig. / Sofern das richtig ist, ändern wir den Plan.",
        "_denetim_kimligi": "C1-15-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -89470,7 +89535,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-18",
       "B2-28"
@@ -89714,7 +89779,7 @@
        "_denetim_kimligi": "C1-16-ERR03",
        "_kaynak_yolu": "/commonErrors/2",
        "_tekrar": [
-        "C1-16-Q12"
+        "C1-16-R02"
        ]
       },
       {
@@ -89832,7 +89897,7 @@
        "id": "C1-16-Q05",
        "type": "gap_fill",
        "promptTr": "Boşluğu doldur.",
-       "stemDe": "Die Firma automatisierte, ___ die Kosten sanken. (yöntem)",
+       "stemDe": "Die Firma automatisierte die Produktion, ___ die Kosten sanken. (yöntem)",
        "hintTr": "ilgi sözcüğü",
        "acceptedAnswers": [
         "wodurch"
@@ -90003,10 +90068,13 @@
       {
        "id": "C1-16-R02",
        "kind": "recognition",
-       "frontTr": "…, weshalb wir ein Taxi nahmen.",
-       "backDe": "weshalb: bu yüzden (ilgi bağlacı).",
+       "frontTr": "Tren iptal oldu, bu yüzden taksiye bindik (ilgi bağlacıyla).",
+       "backDe": "Der Zug fiel aus, weshalb wir ein Taxi nahmen.",
        "_denetim_kimligi": "C1-16-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-16-ERR03:dogru"
+       ]
       },
       {
        "id": "C1-16-R03",
@@ -90022,8 +90090,8 @@
       {
        "id": "C1-16-R04",
        "kind": "contrast",
-       "frontTr": "…, das teuer war / …, was mich überraschte",
-       "backDe": "İsme gönderme / önermeye gönderme",
+       "frontTr": "Çok pahalı olan bir araba aldı / Bir araba aldı, ki bu beni şaşırttı",
+       "backDe": "Er kaufte ein Auto, das sehr teuer war. / Er kaufte ein Auto, was mich überraschte.",
        "_denetim_kimligi": "C1-16-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -90077,7 +90145,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B1-17",
       "B2-03"
@@ -90104,7 +90172,7 @@
        "titleTr": "V1 koşul",
        "explanationTr": "wenn düşer, çekimli fiil başa geçer. Sık olarak sollte, hätte, wäre, würde ile.",
        "formula": "Sollte es regnen, bleiben wir hier. = Falls es regnet, …",
-       "noteTr": "Ana cümle çoğu zaman so/dann ile başlar.",
+       "noteTr": "Ana cümle bazen so/dann ile başlar.",
        "_denetim_kimligi": "C1-17-KR01",
        "_kaynak_yolu": "/rules/0"
       },
@@ -90230,7 +90298,7 @@
       },
       {
        "de": "Würde man die Steuern senken, stiege der Konsum.",
-       "tr": "Vergiler düşürülse tüketim artar.",
+       "tr": "Vergiler düşürülse tüketim artardı.",
        "analysisTr": "würde + Konj. II.",
        "_denetim_kimligi": "C1-17-EX09",
        "_kaynak_yolu": "/examples/8"
@@ -90316,7 +90384,10 @@
        "correct": "Hätte ich das gewusst, wäre ich gekommen.",
        "explanationTr": "Ana cümle fiille başlar.",
        "_denetim_kimligi": "C1-17-ERR02",
-       "_kaynak_yolu": "/commonErrors/1"
+       "_kaynak_yolu": "/commonErrors/1",
+       "_tekrar": [
+        "C1-17-R02"
+       ]
       },
       {
        "wrong": "Er sagte, er morgen komme.",
@@ -90617,10 +90688,13 @@
       {
        "id": "C1-17-R02",
        "kind": "recognition",
-       "frontTr": "Hätte ich das gewusst, wäre ich gekommen.",
-       "backDe": "Bağlaçsız gerçek dışı koşul.",
+       "frontTr": "Bunu bilseydim gelirdim (bağlaçsız koşul).",
+       "backDe": "Hätte ich das gewusst, wäre ich gekommen.",
        "_denetim_kimligi": "C1-17-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-17-ERR02:dogru"
+       ]
       },
       {
        "id": "C1-17-R03",
@@ -90636,8 +90710,8 @@
       {
        "id": "C1-17-R04",
        "kind": "contrast",
-       "frontTr": "Hast du Zeit? / Hast du Zeit, dann komm.",
-       "backDe": "Soru / koşul",
+       "frontTr": "Vaktin var mı? (soru) / Vaktin varsa uğra (koşul)",
+       "backDe": "Hast du Zeit? / Hast du Zeit, dann komm vorbei.",
        "_denetim_kimligi": "C1-17-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -90691,7 +90765,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-17",
       "C1-02"
@@ -90826,7 +90900,8 @@
        "_denetim_kimligi": "C1-18-EX05",
        "_kaynak_yolu": "/examples/4",
        "_tekrar": [
-        "C1-18-ERR02:dogru"
+        "C1-18-ERR02:dogru",
+        "C1-18-R02"
        ]
       },
       {
@@ -91222,10 +91297,14 @@
       {
        "id": "C1-18-R02",
        "kind": "recognition",
-       "frontTr": "Ich sprach mit Herrn Weber, dem Leiter der Abteilung.",
-       "backDe": "Dativ apozisyon.",
+       "frontTr": "Bölüm başkanı Bay Weber ile konuştum (apozisyon).",
+       "backDe": "Ich sprach mit Herrn Weber, dem Leiter der Abteilung.",
        "_denetim_kimligi": "C1-18-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-18-EX05",
+        "C1-18-ERR02:dogru"
+       ]
       },
       {
        "id": "C1-18-R03",
@@ -91242,8 +91321,8 @@
       {
        "id": "C1-18-R04",
        "kind": "contrast",
-       "frontTr": "die Nachricht, dass er kommt / die Nachricht, die er schickte",
-       "backDe": "İçerik cümlesi / ilgi cümlesi",
+       "frontTr": "geleceği haberi (içerik cümlesi) / gönderdiği mesaj (ilgi cümlesi)",
+       "backDe": "die Nachricht, dass er kommt / die Nachricht, die er schickte",
        "_denetim_kimligi": "C1-18-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -91297,7 +91376,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-27",
       "C1-08"
@@ -91439,7 +91518,8 @@
        "_denetim_kimligi": "C1-19-EX05",
        "_kaynak_yolu": "/examples/4",
        "_tekrar": [
-        "C1-19-CT02-2"
+        "C1-19-CT02-2",
+        "C1-19-R02"
        ]
       },
       {
@@ -91523,7 +91603,8 @@
          "_denetim_kimligi": "C1-19-CT02-2",
          "_kaynak_yolu": "/contrasts/1/items/1",
          "_tekrar": [
-          "C1-19-EX05"
+          "C1-19-EX05",
+          "C1-19-R02"
          ]
         }
        ],
@@ -91850,10 +91931,14 @@
       {
        "id": "C1-19-R02",
        "kind": "recognition",
-       "frontTr": "Ich habe mehr gearbeitet als du.",
-       "backDe": "als du: Nachfeld.",
+       "frontTr": "Senden daha çok çalıştım (karşılaştırma sonda).",
+       "backDe": "Ich habe mehr gearbeitet als du.",
        "_denetim_kimligi": "C1-19-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-19-CT02-2",
+        "C1-19-EX05"
+       ]
       },
       {
        "id": "C1-19-R03",
@@ -91866,8 +91951,8 @@
       {
        "id": "C1-19-R04",
        "kind": "contrast",
-       "frontTr": "V1 / V2 / V-son",
-       "backDe": "Soru-emir-koşul / bildirme / yan cümle",
+       "frontTr": "Yarın geliyor mu? (V1) / Yarın geliyor. (V2) / …, yarın geldiği için (V-son)",
+       "backDe": "Kommt sie morgen? / Sie kommt morgen. / …, weil sie morgen kommt.",
        "_denetim_kimligi": "C1-19-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -91921,7 +92006,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "C1-19",
       "C1-12"
@@ -92019,7 +92104,10 @@
        "tr": "Pastayı büyükanne yaptı.",
        "analysisTr": "Yeni bilgi: Oma.",
        "_denetim_kimligi": "C1-20-EX02",
-       "_kaynak_yolu": "/examples/1"
+       "_kaynak_yolu": "/examples/1",
+       "_tekrar": [
+        "C1-20-R02"
+       ]
       },
       {
        "de": "Oma hat einen Kuchen gebacken.",
@@ -92054,7 +92142,7 @@
       },
       {
        "de": "Nicht den Chef, sondern die Kollegin habe ich gefragt.",
-       "tr": "Müdürü değil, meslektaşı sordum.",
+       "tr": "Müdüre değil, meslektaşıma sordum.",
        "analysisTr": "Kontrast Vorfeld'de.",
        "_denetim_kimligi": "C1-20-EX07",
        "_kaynak_yolu": "/examples/6"
@@ -92433,10 +92521,13 @@
       {
        "id": "C1-20-R02",
        "kind": "recognition",
-       "frontTr": "Den Kuchen hat Oma gebacken.",
-       "backDe": "Yeni bilgi: Oma (pastayı kim yaptı?).",
+       "frontTr": "Pastayı büyükanne yaptı (yeni bilgi: büyükanne).",
+       "backDe": "Den Kuchen hat Oma gebacken.",
        "_denetim_kimligi": "C1-20-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-20-EX02"
+       ]
       },
       {
        "id": "C1-20-R03",
@@ -92452,8 +92543,8 @@
       {
        "id": "C1-20-R04",
        "kind": "contrast",
-       "frontTr": "dem Kind ein Buch / das Buch einem Kind",
-       "backDe": "Bilinen önce, yeni sonra",
+       "frontTr": "Çocuğa bir kitap verdim / Kitabı bir çocuğa verdim",
+       "backDe": "Ich habe dem Kind ein Buch gegeben. / Ich habe das Buch einem Kind gegeben.",
        "_denetim_kimligi": "C1-20-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -92507,7 +92598,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "C1-19",
       "C1-20"
@@ -92612,7 +92703,10 @@
        "tr": "Onu zaten tanıyorum, o beyi.",
        "analysisTr": "Sağa ayırma.",
        "_denetim_kimligi": "C1-21-EX02",
-       "_kaynak_yolu": "/examples/1"
+       "_kaynak_yolu": "/examples/1",
+       "_tekrar": [
+        "C1-21-R02"
+       ]
       },
       {
        "de": "Meine Schwester, die wohnt jetzt in Hamburg.",
@@ -93044,10 +93138,13 @@
       {
        "id": "C1-21-R02",
        "kind": "recognition",
-       "frontTr": "Ich kenne ihn schon, den Herrn.",
-       "backDe": "Sağa ayırma (sonradan netleştirme).",
+       "frontTr": "Onu zaten tanıyorum, o beyi (sağa ayırma).",
+       "backDe": "Ich kenne ihn schon, den Herrn.",
        "_denetim_kimligi": "C1-21-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-21-EX02"
+       ]
       },
       {
        "id": "C1-21-R03",
@@ -93063,8 +93160,8 @@
       {
        "id": "C1-21-R04",
        "kind": "contrast",
-       "frontTr": "Den Bericht, den habe ich geschickt / Den Bericht habe ich geschickt",
-       "backDe": "Konuşma / yazı",
+       "frontTr": "Raporu, onu zaten gönderdim (konuşma) / Raporu zaten gönderdim (yazı)",
+       "backDe": "Den Bericht, den habe ich schon geschickt. / Den Bericht habe ich schon geschickt.",
        "_denetim_kimligi": "C1-21-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -93118,7 +93215,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B1-26",
       "C1-19"
@@ -93145,13 +93242,13 @@
        "titleTr": "Geriye eksiltme",
        "explanationTr": "İkinci cümlede birinci cümleyle aynı olan fiil (ve gerekirse diğer öğeler) düşer.",
        "formula": "Ich nehme Kaffee, sie Tee. · Er fährt nach Rom, sie nach Paris.",
-       "noteTr": "Düşen fiil aynı biçimde olmalı.",
+       "noteTr": "Düşen fiil aynı fiil olmalı; çekimi farklı olabilir (nehme – nimmt).",
        "_denetim_kimligi": "C1-22-KR01",
        "_kaynak_yolu": "/rules/0"
       },
       {
        "titleTr": "Ortak özne",
-       "explanationTr": "und/aber/oder ile bağlanan ana cümlelerde aynı özne bir kez yazılabilir, ancak ikinci cümle de V2 olmalı.",
+       "explanationTr": "und/aber/oder ile bağlanan ana cümlelerde özne ilk cümlede fiilden önceyse (Vorfeld'de) ikinci cümlede tekrar yazılmayabilir.",
        "formula": "Sie kam nach Hause und kochte das Essen.",
        "noteTr": "Vorfeld'de özne olmayan ikinci cümlede özne tekrar edilir: … und dann kochte sie.",
        "_denetim_kimligi": "C1-22-KR02",
@@ -93218,7 +93315,7 @@
       },
       {
        "de": "Er fährt nach Rom, sie nach Paris.",
-       "tr": "O Roma'ya, o Paris'e gidiyor.",
+       "tr": "Adam Roma'ya, kadın Paris'e gidiyor.",
        "analysisTr": "Geriye eksiltme.",
        "_denetim_kimligi": "C1-22-EX02",
        "_kaynak_yolu": "/examples/1"
@@ -93270,7 +93367,8 @@
        "_kaynak_yolu": "/examples/7",
        "_tekrar": [
         "C1-22-CT02-2",
-        "C1-22-ERR02:dogru"
+        "C1-22-ERR02:dogru",
+        "C1-22-R02"
        ]
       },
       {
@@ -93325,7 +93423,8 @@
          "_kaynak_yolu": "/contrasts/1/items/1",
          "_tekrar": [
           "C1-22-EX08",
-          "C1-22-ERR02:dogru"
+          "C1-22-ERR02:dogru",
+          "C1-22-R02"
          ]
         }
        ],
@@ -93644,10 +93743,15 @@
       {
        "id": "C1-22-R02",
        "kind": "recognition",
-       "frontTr": "Er ist gekommen und hat geholfen.",
-       "backDe": "Farklı yardımcı fiil düşürülemez.",
+       "frontTr": "Geldi ve yardım etti (farklı yardımcı fiil).",
+       "backDe": "Er ist gekommen und hat geholfen.",
        "_denetim_kimligi": "C1-22-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-22-CT02-2",
+        "C1-22-EX08",
+        "C1-22-ERR02:dogru"
+       ]
       },
       {
        "id": "C1-22-R03",
@@ -93664,8 +93768,8 @@
       {
        "id": "C1-22-R04",
        "kind": "contrast",
-       "frontTr": "Sie singt und tanzt / Ich helfe dir und unterstütze dich",
-       "backDe": "Ortak öğe düşer / hâl farklıysa tekrar",
+       "frontTr": "Şarkı söylüyor ve dans ediyor / Sana yardım ediyorum ve seni destekliyorum",
+       "backDe": "Sie singt und tanzt. / Ich helfe dir und unterstütze dich.",
        "_denetim_kimligi": "C1-22-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -93719,7 +93823,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-28",
       "C1-16"
@@ -93744,7 +93848,7 @@
      "rules": [
       {
        "titleTr": "Zamir ve işaret sözcüğü",
-       "explanationTr": "er/sie/es en yakın uygun adaya (çoğu zaman özneye) gönderir; dieser yakın ve vurgulu bir adaya.",
+       "explanationTr": "er/sie/es çoğu zaman önceki cümlenin öznesine (konusuna) gönderir; dieser son anılan uygun isme.",
        "formula": "Die Leitung prüfte den Vorschlag. Dieser wurde später angenommen.",
        "noteTr": "dieser = son anılan uygun isim.",
        "_denetim_kimligi": "C1-23-KR01",
@@ -93779,7 +93883,7 @@
         [
          "kişi zamiri",
          "Der Plan … Er …",
-         "en yakın uygun ad"
+         "çoğunlukla önceki özne/konu"
         ],
         [
          "dieser",
@@ -93827,7 +93931,10 @@
        "tr": "Çalışma ve rapor hazır. Rapor daha kısa.",
        "analysisTr": "letzterer: son anılan.",
        "_denetim_kimligi": "C1-23-EX02",
-       "_kaynak_yolu": "/examples/1"
+       "_kaynak_yolu": "/examples/1",
+       "_tekrar": [
+        "C1-23-R02"
+       ]
       },
       {
        "de": "Er hat die Prüfung bestanden. Darüber freut er sich sehr.",
@@ -94239,10 +94346,13 @@
       {
        "id": "C1-23-R02",
        "kind": "recognition",
-       "frontTr": "Die Studie und der Bericht liegen vor. Letzterer ist kürzer.",
-       "backDe": "letzterer = der Bericht.",
+       "frontTr": "Çalışma ve rapor hazır. Rapor daha kısa (letzterer ile).",
+       "backDe": "Die Studie und der Bericht liegen vor. Letzterer ist kürzer.",
        "_denetim_kimligi": "C1-23-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-23-EX02"
+       ]
       },
       {
        "id": "C1-23-R03",
@@ -94258,8 +94368,8 @@
       {
        "id": "C1-23-R04",
        "kind": "contrast",
-       "frontTr": "Sie war müde / Diese war müde",
-       "backDe": "Belirsiz / son anılan",
+       "frontTr": "Anna Lisa'yla karşılaştı. O yorgundu (belirsiz) / … Lisa yorgundu",
+       "backDe": "Anna traf Lisa. Sie war müde. / Anna traf Lisa. Diese war müde.",
        "_denetim_kimligi": "C1-23-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -94314,7 +94424,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "C1-01",
       "C1-11",
@@ -94442,7 +94552,10 @@
        "tr": "Maliyetlerin artacağı varsayılabilir.",
        "analysisTr": "Akademik temkin.",
        "_denetim_kimligi": "C1-24-EX05",
-       "_kaynak_yolu": "/examples/4"
+       "_kaynak_yolu": "/examples/4",
+       "_tekrar": [
+        "C1-24-R02"
+       ]
       },
       {
        "de": "Die Ergebnisse deuten darauf hin, dass die Methode wirkt.",
@@ -94849,10 +94962,13 @@
       {
        "id": "C1-24-R02",
        "kind": "recognition",
-       "frontTr": "Es ist anzunehmen, dass die Kosten steigen.",
-       "backDe": "Akademik temkin: varsayılabilir.",
+       "frontTr": "Maliyetlerin artacağı varsayılabilir (akademik).",
+       "backDe": "Es ist anzunehmen, dass die Kosten steigen.",
        "_denetim_kimligi": "C1-24-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-24-EX05"
+       ]
       },
       {
        "id": "C1-24-R03",
@@ -94868,8 +94984,8 @@
       {
        "id": "C1-24-R04",
        "kind": "contrast",
-       "frontTr": "Kannst du mal helfen? / Könnten Sie mir behilflich sein?",
-       "backDe": "Samimi / resmî",
+       "frontTr": "Bana bir yardım eder misin? (samimi) / Bana yardımcı olabilir misiniz? (resmî)",
+       "backDe": "Kannst du mir mal helfen? / Könnten Sie mir bitte behilflich sein?",
        "_denetim_kimligi": "C1-24-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -94924,7 +95040,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "C1-12",
       "C1-18",
@@ -94995,7 +95111,7 @@
         [
          "Die Frau sieht das Mädchen.",
          "Kadın kızı görüyor.",
-         "Den Mann sieht die Frau. (Akk. açık)"
+         "Kız kadını görüyor (vurguyla ters okuma)."
         ],
         [
          "Alle sind nicht gekommen.",
@@ -95072,7 +95188,8 @@
        "_denetim_kimligi": "C1-25-EX07",
        "_kaynak_yolu": "/examples/6",
        "_tekrar": [
-        "C1-25-ERR02:dogru"
+        "C1-25-ERR02:dogru",
+        "C1-25-R02"
        ]
       },
       {
@@ -95160,7 +95277,8 @@
        "_denetim_kimligi": "C1-25-ERR02",
        "_kaynak_yolu": "/commonErrors/1",
        "_tekrar": [
-        "C1-25-EX07"
+        "C1-25-EX07",
+        "C1-25-R02"
        ]
       },
       {
@@ -95462,10 +95580,14 @@
       {
        "id": "C1-25-R02",
        "kind": "recognition",
-       "frontTr": "Nicht alle Studenten haben bestanden.",
-       "backDe": "Bazıları geçti, hepsi değil.",
+       "frontTr": "Öğrencilerin hepsi geçmedi (bazıları geçti).",
+       "backDe": "Nicht alle Studenten haben bestanden.",
        "_denetim_kimligi": "C1-25-R02",
-       "_kaynak_yolu": "/review/1"
+       "_kaynak_yolu": "/review/1",
+       "_tekrar": [
+        "C1-25-EX07",
+        "C1-25-ERR02:dogru"
+       ]
       },
       {
        "id": "C1-25-R03",
@@ -95481,8 +95603,8 @@
       {
        "id": "C1-25-R04",
        "kind": "contrast",
-       "frontTr": "die Kritik des Ministers / die Kritik am Minister",
-       "backDe": "Belirsiz (fail ya da hedef) / açık (hedef)",
+       "frontTr": "bakanın eleştirisi (belirsiz) / bakana yönelik eleştiri (açık)",
+       "backDe": "die Kritik des Ministers / die Kritik am Minister",
        "_denetim_kimligi": "C1-25-R04",
        "_kaynak_yolu": "/review/3"
       }
@@ -103817,6 +103939,14 @@
    ]
   },
   {
+   "cumle": "…, dass er hat arbeiten müssen.",
+   "adet": 2,
+   "kimlikler": [
+    "B2-11-CT02-1",
+    "C1-08-R02"
+   ]
+  },
+  {
    "cumle": "Er sagt, dass er gestern hat arbeiten müssen.",
    "adet": 2,
    "kimlikler": [
@@ -104366,6 +104496,14 @@
    ]
   },
   {
+   "cumle": "Nach Abschluss der Bauarbeiten wird die Straße geöffnet.",
+   "adet": 2,
+   "kimlikler": [
+    "C1-01-EX03",
+    "C1-01-R02"
+   ]
+  },
+  {
    "cumle": "Trotz intensiver Bemühungen wurde keine Lösung gefunden.",
    "adet": 2,
    "kimlikler": [
@@ -104399,10 +104537,11 @@
   },
   {
    "cumle": "Die Zahl der Teilnehmer ist gestiegen.",
-   "adet": 2,
+   "adet": 3,
    "kimlikler": [
     "C1-02-EX02",
-    "C1-02-ERR01:dogru"
+    "C1-02-ERR01:dogru",
+    "C1-02-R02"
    ]
   },
   {
@@ -104472,6 +104611,14 @@
    ]
   },
   {
+   "cumle": "Das alte Haus droht einzustürzen.",
+   "adet": 2,
+   "kimlikler": [
+    "C1-05-EX07",
+    "C1-05-R02"
+   ]
+  },
+  {
    "cumle": "Der Antrag hat bis Freitag einzureichen.",
    "adet": 2,
    "kimlikler": [
@@ -104493,6 +104640,14 @@
    "kimlikler": [
     "C1-06-EX04",
     "C1-06-R03"
+   ]
+  },
+  {
+   "cumle": "Der Arzt sagte, ich solle mich schonen.",
+   "adet": 2,
+   "kimlikler": [
+    "C1-06-EX07",
+    "C1-06-R02"
    ]
   },
   {
@@ -104525,6 +104680,14 @@
    "kimlikler": [
     "C1-07-EX08",
     "C1-07-R03"
+   ]
+  },
+  {
+   "cumle": "Ich hätte beinahe den Zug verpasst.",
+   "adet": 2,
+   "kimlikler": [
+    "C1-07-EX09",
+    "C1-07-R02"
    ]
   },
   {
@@ -104570,10 +104733,11 @@
   },
   {
    "cumle": "Heute wird gefeiert.",
-   "adet": 2,
+   "adet": 3,
    "kimlikler": [
     "C1-09-CT02-2",
-    "C1-09-ERR02:dogru"
+    "C1-09-ERR02:dogru",
+    "C1-09-R02"
    ]
   },
   {
@@ -104646,6 +104810,14 @@
    ]
   },
   {
+   "cumle": "Das ist halt so.",
+   "adet": 2,
+   "kimlikler": [
+    "C1-11-EX05",
+    "C1-11-R02"
+   ]
+  },
+  {
    "cumle": "Komm mal doch vorbei.",
    "adet": 2,
    "kimlikler": [
@@ -104669,6 +104841,14 @@
     "C1-12-EX04",
     "C1-12-ERR04:dogru",
     "C1-12-R03"
+   ]
+  },
+  {
+   "cumle": "Ausgerechnet heute ist mein Auto kaputt.",
+   "adet": 2,
+   "kimlikler": [
+    "C1-12-EX06",
+    "C1-12-R02"
    ]
   },
   {
@@ -104769,6 +104949,14 @@
    ]
   },
   {
+   "cumle": "Soweit ich weiß, ist er im Urlaub.",
+   "adet": 2,
+   "kimlikler": [
+    "C1-15-EX02",
+    "C1-15-R02"
+   ]
+  },
+  {
    "cumle": "Das Hotel war schön, nur dass es sehr laut war.",
    "adet": 2,
    "kimlikler": [
@@ -104827,6 +105015,14 @@
    ]
   },
   {
+   "cumle": "Der Zug fiel aus, weshalb wir ein Taxi nahmen.",
+   "adet": 2,
+   "kimlikler": [
+    "C1-16-ERR03:dogru",
+    "C1-16-R02"
+   ]
+  },
+  {
    "cumle": "Sollte es regnen, bleiben wir hier.",
    "adet": 3,
    "kimlikler": [
@@ -104868,6 +105064,14 @@
    ]
   },
   {
+   "cumle": "Hätte ich das gewusst, wäre ich gekommen.",
+   "adet": 2,
+   "kimlikler": [
+    "C1-17-ERR02:dogru",
+    "C1-17-R02"
+   ]
+  },
+  {
    "cumle": "Die Frage, ob wir teilnehmen, ist noch offen.",
    "adet": 2,
    "kimlikler": [
@@ -104886,10 +105090,11 @@
   },
   {
    "cumle": "Ich sprach mit Herrn Weber, dem Leiter der Abteilung.",
-   "adet": 2,
+   "adet": 3,
    "kimlikler": [
     "C1-18-EX05",
-    "C1-18-ERR02:dogru"
+    "C1-18-ERR02:dogru",
+    "C1-18-R02"
    ]
   },
   {
@@ -104910,10 +105115,11 @@
   },
   {
    "cumle": "Ich habe mehr gearbeitet als du.",
-   "adet": 2,
+   "adet": 3,
    "kimlikler": [
     "C1-19-CT02-2",
-    "C1-19-EX05"
+    "C1-19-EX05",
+    "C1-19-R02"
    ]
   },
   {
@@ -104966,6 +105172,14 @@
    ]
   },
   {
+   "cumle": "Den Kuchen hat Oma gebacken.",
+   "adet": 2,
+   "kimlikler": [
+    "C1-20-EX02",
+    "C1-20-R02"
+   ]
+  },
+  {
    "cumle": "Ich habe ihr das Buch gestern gegeben.",
    "adet": 2,
    "kimlikler": [
@@ -105008,6 +105222,14 @@
    ]
   },
   {
+   "cumle": "Ich kenne ihn schon, den Herrn.",
+   "adet": 2,
+   "kimlikler": [
+    "C1-21-EX02",
+    "C1-21-R02"
+   ]
+  },
+  {
    "cumle": "Dem Chef, dem habe ich alles erzählt.",
    "adet": 2,
    "kimlikler": [
@@ -105041,11 +105263,12 @@
   },
   {
    "cumle": "Er ist gekommen und hat geholfen.",
-   "adet": 3,
+   "adet": 4,
    "kimlikler": [
     "C1-22-CT02-2",
     "C1-22-EX08",
-    "C1-22-ERR02:dogru"
+    "C1-22-ERR02:dogru",
+    "C1-22-R02"
    ]
   },
   {
@@ -105098,6 +105321,14 @@
    ]
   },
   {
+   "cumle": "Die Studie und der Bericht liegen vor. Letzterer ist kürzer.",
+   "adet": 2,
+   "kimlikler": [
+    "C1-23-EX02",
+    "C1-23-R02"
+   ]
+  },
+  {
    "cumle": "Er hat die Prüfung bestanden. Darüber freut er sich sehr.",
    "adet": 2,
    "kimlikler": [
@@ -105127,6 +105358,14 @@
    "kimlikler": [
     "C1-24-EX03",
     "C1-24-R03"
+   ]
+  },
+  {
+   "cumle": "Es ist anzunehmen, dass die Kosten steigen.",
+   "adet": 2,
+   "kimlikler": [
+    "C1-24-EX05",
+    "C1-24-R02"
    ]
   },
   {
@@ -105180,10 +105419,11 @@
   },
   {
    "cumle": "Nicht alle Studenten haben bestanden.",
-   "adet": 2,
+   "adet": 3,
    "kimlikler": [
     "C1-25-EX07",
-    "C1-25-ERR02:dogru"
+    "C1-25-ERR02:dogru",
+    "C1-25-R02"
    ]
   },
   {
