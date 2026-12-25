@@ -1,6 +1,6 @@
 // Satzheft service worker: works offline after the first visit.
 // Bump VERSION whenever app files change so phones pick up the new version.
-const VERSION = 'satzheft-v134';
+const VERSION = 'satzheft-v135';
 const SHELL = ['./', './index.html', './blocks.js', './kilavuz.js', './insa.js', './poliglot.js', './onek.js', './hikaye.js', './hikayepilot.js', './gramerkatalog.js', './tekrar.js', './besser.js', './fonts/caveat.woff2', './fonts/Kalam-Regular.woff2', './fonts/Kalam-Bold.woff2', './kelimeek.js', './kelimeses.js', './ileri.js', './film.js', './sorudizin.js', './sorular.js', './sorubankasi.js', './bugun.js', './sinav2veri.js', './sinav2.js', './denemeveri.js', './sinav3.js', './rehber.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',
   './rehber/pruefung.js', './rehber/sinavveri.js', './rehber/sinav.js', './rehber/verben.js', './rehber/engine.js', './rehber/alltag.js', './rehber/bild.js', './rehber/bilder.js', './rehber/bild2.js', './rehber/bild3.js', './rehber/bildwort.js', './rehber/planen.js', './rehber/briefe.js', './rehber/briefe2.js', './rehber/briefe3.js',
   './rehber/grammatik.js', './rehber/b2.js', './rehber/b2briefe.js', './rehber/briefetiket.js', './rehber/b2sprechen.js', './rehber/b2extra.js', './rehber/c1.js', './rehber/c1texte.js', './rehber/c1extra.js', './rehber/c1wort2.js', './rehber/c1wort3.js', './rehber/c1nominal.js', './rehber/woerter.js', './rehber/kelimebild.js', './rehber/kelimebild2.js'];
@@ -13,9 +13,9 @@ const stampJs = u => /^\.\/[^/]+\.js$/.test(u) ? u + '?v=' + VNUM : u;
 // Resimler sürümden bağımsız ayrı önbellekte durur; yeni sürüm onları silmez. Yeni resim eklenince bu listeye de ekle.
 const IMG_CACHE = 'satzheft-img-v1';
 const IS_IMG = u => /\/img\/.+\.(jpg|webp)$/.test(new URL(u).pathname);
-// Kelime sesleri (ses/kelime/*.mp3) de sürümden bağımsız ayrı önbellekte durur; ilk çalındığında iner.
+// Kelime sesleri (ses/conrad/*.mp3; eski ses/kelime/*.mp3) de sürümden bağımsız ayrı önbellekte durur; ilk çalındığında iner.
 const SES_CACHE = 'satzheft-ses-v1';
-const IS_SES = u => /\/ses\/kelime\/\d{3}\.mp3$/.test(new URL(u).pathname);
+const IS_SES = u => /\/ses\/(kelime|conrad)\/\d{3,4}\.mp3$/.test(new URL(u).pathname);
 const IMAGES = [
   './rehber/img/ui/brandenburger-tor.jpg',
   ...`agree.jpg angry.jpg fate.jpg happy.jpg luck.jpg mistake.jpg ok.jpg relief.jpg sad.jpg sound.jpg stop.jpg success.jpg support.jpg surprise.jpg talk.jpg think.jpg time.jpg worry.jpg`.split(' ').map(f => './img/ifade/' + f),
