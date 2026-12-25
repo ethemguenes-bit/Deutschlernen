@@ -15,7 +15,11 @@ NOTE="Satzheft Android v$V.
 - Satzheft-v$V-tam.apk: bütün sesler içinde, internetsiz.
 
 Kurulu uygulamanın üzerine kurulur; ilerleme korunur. Telefon bilinmeyen kaynaktan yükleme izni ister."
-ID=$(gh api "repos/$REPO/releases" -f tag_name="$TAG" -f target_commitish=main -f name="Satzheft APK v$V" -f body="$NOTE" --jq .id)
+ID=$(gh api "repos/$REPO/releases" -f tag_name="$TAG" -f target_commitish=main -f name="Satzheft APK v$V" -f body="$NOTE" --jq .id) || {
+  echo "Sürüm GitHub'da oluşturulamadı. Elle yayınla: https://github.com/$REPO/releases/new"
+  echo "  Etiket (tag): $TAG   Başlık: Satzheft APK v$V"
+  echo "  Dosyalar: satzheft-android/Satzheft-v$V-hafif.apk ve satzheft-android/Satzheft-v$V-tam.apk"
+  exit 1; }
 for f in "Satzheft-v$V-hafif.apk" "Satzheft-v$V-tam.apk"; do
   gh api "https://uploads.github.com/repos/$REPO/releases/$ID/assets?name=$f" -H "Content-Type: application/vnd.android.package-archive" --input "$f" --jq '.name + " " + (.size|tostring)'
 done
