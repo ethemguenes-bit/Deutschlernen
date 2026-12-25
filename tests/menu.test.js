@@ -67,8 +67,13 @@ ok(tl.includes("'go:telcb2'") && tl.includes("'go:telcc1'"), 'telc B2/C1 kendi s
 const fx = idx.slice(idx.indexOf('function viewSinavFix('), idx.indexOf('function wgGet('));
 ok(/deneme: G \? exRow\([^\n]*schmod/.test(fx), 'Goethe Schreiben modül denemesi yalnız Goethe sayfasında');
 ok(idx.includes("else if (tab === 'telcb2') v.innerHTML = viewSinavFix('b2', 'telc');") && idx.includes("else if (tab === 'sinavperf') v.innerHTML = viewSinavPerf();"), 'telc ve performans ekranları render içinde');
-ok(idx.includes("telcb2: 'telc', telcc1: 'telc', sinavperf: 'study'"), 'geri tuşu: telc B2/C1 → telc, performans → ana sayfa');
+ok(idx.includes("telcb2: 'telc', telcc1: 'telc', telca2b1: 'telc', sinavperf: 'study'"), 'geri tuşu: telc B2/C1 → telc, performans → ana sayfa');
 const pf = idx.slice(idx.indexOf('function viewSinavPerf()'), idx.indexOf('\n}\n', idx.indexOf('function viewSinavPerf()')));
 for (const k of ['s3.hist', 's2.best', 's3.gs', 's3.adv', "wgGet('denemeler'", "wgGet('yazilar'", 'soruYanlis()', 'zayifKonular()']) ok(pf.includes(k), 'performans: ' + k);
 ok(!/localStorage\.setItem|save\(\)/.test(pf), 'performans sayfası veri yazmıyor');
+// v133: telc yapı tabloları (telc.net) ve A2·B1 adı
+ok(!idx.includes("'telc Deutsch B1'"), 'telc: var olmayan "telc Deutsch B1" adı kaldırıldı');
+ok(idx.includes("'go:telca2b1'") && idx.includes("else if (tab === 'telca2b1') v.innerHTML = viewTelcA2B1();") && idx.includes("telca2b1: 'telc'"), 'telc A2·B1 sayfası, render ve geri tuşu');
+ok(idx.includes(": TELC_TAB[k],") && /G \? exNone\(`\$\{ad\} sınav yapısı/.test(idx), 'tablo yalnız telc sayfasında; Goethe B2/C1 hâlâ henüz yok');
+ok(idx.includes('toplam 300') && idx.includes('doğrulanmadı') && idx.includes('kontrol 25.12.2026'), 'telc B2 puanları, kaynak ve doğrulanmamış geçme kuralı notu');
 console.log(n + ' kontrol · Bütün testler geçti');

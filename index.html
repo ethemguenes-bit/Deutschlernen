@@ -1151,27 +1151,27 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js?v=132"></script>
-<script src="kilavuz.js?v=132"></script>
-<script src="insa.js?v=132"></script>
-<script src="poliglot.js?v=132"></script>
-<script src="onek.js?v=132"></script>
-<script src="hikaye.js?v=132"></script>
-<script src="hikayepilot.js?v=132"></script>
-<script src="gramerkatalog.js?v=132"></script>
-<script src="tekrar.js?v=132"></script>
-<script src="besser.js?v=132"></script>
-<script src="kelimeek.js?v=132"></script>
-<script src="kelimeses.js?v=132"></script>
-<script src="ileri.js?v=132"></script>
-<script src="film.js?v=132"></script>
-<script src="sorudizin.js?v=132"></script>
-<script src="sorular.js?v=132"></script>
-<script src="bugun.js?v=132"></script>
-<script src="sinav2veri.js?v=132"></script>
-<script src="sinav2.js?v=132"></script>
-<script src="denemeveri.js?v=132"></script>
-<script src="sinav3.js?v=132"></script>
+<script src="blocks.js?v=133"></script>
+<script src="kilavuz.js?v=133"></script>
+<script src="insa.js?v=133"></script>
+<script src="poliglot.js?v=133"></script>
+<script src="onek.js?v=133"></script>
+<script src="hikaye.js?v=133"></script>
+<script src="hikayepilot.js?v=133"></script>
+<script src="gramerkatalog.js?v=133"></script>
+<script src="tekrar.js?v=133"></script>
+<script src="besser.js?v=133"></script>
+<script src="kelimeek.js?v=133"></script>
+<script src="kelimeses.js?v=133"></script>
+<script src="ileri.js?v=133"></script>
+<script src="film.js?v=133"></script>
+<script src="sorudizin.js?v=133"></script>
+<script src="sorular.js?v=133"></script>
+<script src="bugun.js?v=133"></script>
+<script src="sinav2veri.js?v=133"></script>
+<script src="sinav2.js?v=133"></script>
+<script src="denemeveri.js?v=133"></script>
+<script src="sinav3.js?v=133"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5673,7 +5673,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v132';
+const APP_VER = 'v133';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -6302,9 +6302,9 @@ function speakTts(text, rate) {
 
 /* ---------- rendering ---------- */
 const TAB_PARENT = { bugun: 'study', b2schmod: 'sinavb2', c1schmod: 'sinavc1', dtzdeneme: 'dtz', dtzdq: 'dtzdeneme', dtzdres: 'dtzdeneme', puanhesap: 'dtz', goetheschmod: 'goetheschreib', goetheschmodq: 'goetheschmod', dtzhoren: 'dtz', dtzlesen: 'dtz', dtzhq: 'dtzhoren', dtzlq: 'dtzlesen', dtzrueck: 'dtzsprech', dtzrueckq: 'dtzrueck', goethemein: 'goetheschreib', goethemeinq: 'goethemein', goethepraes: 'goethesprech', goethepraesq: 'goethepraes', goetherm: 'goethesprech', dtz: 'study', dtzschreib: 'dtz', dtzsprech: 'dtz', goethe: 'study', goetheschreib: 'goethe', goethesprech: 'goethe', gramer: 'study', sinavb2: 'study', sinavc1: 'study', besser: 'kelime', besserk: 'besser', bessert: 'besserk', bessers: 'besserk', onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', film: 'cumle', soru: 'study', sorut: 'soru', read: 'study', game: 'kelime' };
-Object.assign(TAB_PARENT, { sinavb2: 'goetheh', sinavc1: 'goetheh', telcb2: 'telc', telcc1: 'telc', sinavperf: 'study', mektup: 'study', yol: 'study', fiil: 'study', konus: 'study', tekrarm: 'study', goetheh: 'study', telc: 'study', pol: 'yol', onek: 'fiil', goethe: 'goetheh' });
+Object.assign(TAB_PARENT, { sinavb2: 'goetheh', sinavc1: 'goetheh', telcb2: 'telc', telcc1: 'telc', telca2b1: 'telc', sinavperf: 'study', mektup: 'study', yol: 'study', fiil: 'study', konus: 'study', tekrarm: 'study', goetheh: 'study', telc: 'study', pol: 'yol', onek: 'fiil', goethe: 'goetheh' });
 const NAV_OF = { bugun: 'study', b2schmod: 'study', c1schmod: 'study', dtzdeneme: 'study', dtzdq: 'study', dtzdres: 'study', puanhesap: 'study', goetheschmod: 'study', goetheschmodq: 'study', dtzhoren: 'study', dtzlesen: 'study', dtzhq: 'study', dtzlq: 'study', dtzrueck: 'study', dtzrueckq: 'study', goethemein: 'study', goethemeinq: 'study', goethepraes: 'study', goethepraesq: 'study', goetherm: 'study', dtz: 'study', dtzschreib: 'study', dtzsprech: 'study', goethe: 'study', goetheschreib: 'study', goethesprech: 'study', gramer: 'study', sinavb2: 'study', sinavc1: 'study', besser: 'study', besserk: 'study', bessert: 'study', bessers: 'study', onek: 'study', onekr: 'study', onekt: 'study', onekd: 'study', pol: 'study', polst: 'study', polc: 'study', polr: 'study', insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', film: 'study', soru: 'study', sorut: 'study', read: 'study', game: 'study', quiz: 'study' };
-Object.assign(NAV_OF, { telcb2: 'study', telcc1: 'study', sinavperf: 'study', mektup: 'study', yol: 'study', fiil: 'study', konus: 'study', tekrarm: 'study', goetheh: 'study', telc: 'study' });
+Object.assign(NAV_OF, { telcb2: 'study', telcc1: 'study', telca2b1: 'study', sinavperf: 'study', mektup: 'study', yol: 'study', fiil: 'study', konus: 'study', tekrarm: 'study', goetheh: 'study', telc: 'study' });
 function renderHeader() {
   const hb = $('.hback'); if (hb) hb.hidden = !TAB_PARENT[tab];
   $('#hStreak').textContent = streak();
@@ -6361,6 +6361,7 @@ function render() {
   else if (tab === 'sinavc1') v.innerHTML = viewSinavFix('c1');
   else if (tab === 'telcb2') v.innerHTML = viewSinavFix('b2', 'telc');
   else if (tab === 'telcc1') v.innerHTML = viewSinavFix('c1', 'telc');
+  else if (tab === 'telca2b1') v.innerHTML = viewTelcA2B1();
   else if (tab === 'sinavperf') v.innerHTML = viewSinavPerf();
   else if (tab === 'kelime') v.innerHTML = viewKelime();
   else if (tab === 'cumle') v.innerHTML = viewCumle();
@@ -6781,10 +6782,24 @@ function viewGoetheH() {
     + exRow('🎓', 'Goethe-Zertifikat B1', 'go:goethe', '4 modül') + exRow('📘', 'Goethe-Zertifikat B2', 'go:sinavb2') + exRow('📕', 'Goethe-Zertifikat C1', 'go:sinavc1')
     + `<p class="exnote">Goethe ve telc sınavlarının biçimi farklıdır. Her sınavın görevleri ve denemeleri kendi sayfasındadır; kelime, gramer ve örnek mektuplar gibi biçimden bağımsız materyal iki sınavda da gösterilir.</p>`;
 }
+/* telc yapı tabloları: kaynak telc.net sınav sayfaları ve telc Deutsch B2 "Tipps zur Prüfungsvorbereitung" PDF'i, kontrol 25.12.2026 (v133) */
+const TELC_SRC = '<span class="muted">Kaynak: telc.net (resmî sınav sayfası), kontrol 25.12.2026.</span>';
+const TELC_TAB = {
+  b2: exTable([['📰 Leseverstehen · 3 Teil, 20 görev (eşleştirme, çoktan seçmeli)', '90 dk*'], ['🧩 Sprachbausteine · 2 Teil: 10 dil bilgisi + 10 kelime görevi', '*'], ['🎧 Hörverstehen · 3 Teil, 20 richtig/falsch görevi', '≈20 dk'], ['✍️ Schriftlicher Ausdruck · yarı resmî e-posta', '30 dk'], ['🗣️ Mündlicher Ausdruck · 3 Teil, genelde 2 kişi, 20 dk hazırlık', '≈15 dk']])
+    + `<p class="exnote">* Lesen ve Sprachbausteine birlikte 90 dk, ara yok.<br>📊 <b>Puanlar:</b> Lesen 75 · Sprachbausteine 30 · Hören 75 · Schreiben 45 · Sprechen 75 · toplam 300. Geçme kuralı okunan kaynaklarda yazmadığı için burada verilmedi (doğrulanmadı). ${TELC_SRC}</p>`,
+  c1: exTable([['📰 Lesen · 3 Teil', '90 dk*'], ['🧩 Sprachbausteine · 1 Teil', '*'], ['🎧 Hören · 3 Teil', '≈40 dk'], ['✍️ Schreiben · 1 Teil', '70 dk'], ['🗣️ Sprechen · 2 Teil, genelde 2 kişi, 20 dk hazırlık', '≈16 dk']])
+    + `<p class="exnote">* Lesen ve Sprachbausteine birlikte 90 dk, ardından 20 dk ara.<br>Görev sayıları, puanlar ve geçme kuralı henüz eklenmedi; telc'in ücretsiz Übungstest'inden doğrulandıktan sonra eklenecek. ${TELC_SRC}</p>`,
+  a2b1: exTable([['📰 Leseverstehen · 4 Teil', '45 dk'], ['🧩 Sprachbausteine Lesen und Schreiben · 3 Teil', '35 dk'], ['🎧 Hören und Schreiben · 5 Teil', '35 dk'], ['✍️ Schreiben · 1 Teil', '10 dk'], ['🗣️ Sprechen · 3 Teil, genelde 2 kişi, hazırlık yok', '≈15 dk']])
+    + `<p class="exnote">İki seviyeli (ölçekli) sınav: her bölümde A2 ve B1 görevleri var, sonuç A2 ya da B1. Bölüm bölüm alınamaz. DTZ'den ayrı bir sınavdır. Puanlar ve geçme kuralı henüz eklenmedi. ${TELC_SRC}</p>`,
+};
 function viewTelc() {
-  return exHead('📘', 'var(--accent-bg)', 'telc', 'B1 · B2 · C1 hazırlığı')
-    + exRow('📗', 'telc Deutsch B1', '', 'henüz yok') + exRow('📘', 'telc Deutsch B2', 'go:telcb2') + exRow('📕', 'telc Deutsch C1', 'go:telcc1')
-    + `<p class="exnote">telc'e özgü görevler ve deneme sınavları henüz yok. B2 ve C1 sayfalarında şimdilik yalnız biçimden bağımsız ortak materyal (örnek mektuplar, konuşma ifadeleri, gramer, kelime) var. Goethe görevleri ve denemeleri telc sayfasında gösterilmez.</p>`;
+  return exHead('📘', 'var(--accent-bg)', 'telc', 'A2·B1 · B2 · C1 hazırlığı')
+    + exRow('📗', 'telc Deutsch A2·B1', 'go:telca2b1', 'yapı tablosu') + exRow('📘', 'telc Deutsch B2', 'go:telcb2') + exRow('📕', 'telc Deutsch C1', 'go:telcc1')
+    + `<p class="exnote">Sınav yapısı tabloları telc'in resmî sayfalarından alındı. telc'e özgü alıştırmalar ve deneme sınavları henüz yok; B2 ve C1 sayfalarında şimdilik biçimden bağımsız ortak materyal (örnek mektuplar, konuşma ifadeleri, gramer, kelime) var. Goethe görevleri ve denemeleri telc sayfasında gösterilmez.</p>`;
+}
+function viewTelcA2B1() {
+  return exHead('📗', 'var(--accent-bg)', 'telc Deutsch A2·B1', 'İki seviyeli genel dil sınavı · sonuç A2 ya da B1')
+    + exPlan({ rehber: TELC_TAB.a2b1, lesen: exNone('telc A2·B1 Leseverstehen alıştırmaları henüz yok'), horen: exNone('telc A2·B1 Hören alıştırmaları henüz yok'), schreiben: exNone('telc A2·B1 yazma görevleri henüz yok'), sprechen: exNone('telc A2·B1 konuşma görevleri henüz yok'), deneme: exNone('telc A2·B1 deneme sınavı henüz yok'), perf: exPerfRow() });
 }
 /* B2 / C1 sınav sayfası. ex: 'goethe' ya da 'telc'. Görevler ve denemeler yalnız ait olduğu sınavda; ortak materyal ikisinde */
 function viewSinavFix(k, ex = 'goethe') {
@@ -6794,7 +6809,7 @@ function viewSinavFix(k, ex = 'goethe') {
   const ad = G ? `Goethe-Zertifikat ${L}` : `telc Deutsch ${L}`;
   return exHead(k === 'b2' ? '📘' : '📕', 'var(--accent-bg)', ad, G ? 'Schreiben modül denemesi ve hazırlık materyali' : 'Biçimden bağımsız ortak hazırlık materyali')
     + exPlan({
-      rehber: exNone(`${ad} sınav yapısı, süre ve puan tablosu henüz eklenmedi; resmî kaynaktan doğrulandıktan sonra eklenecek`),
+      rehber: G ? exNone(`${ad} sınav yapısı, süre ve puan tablosu henüz eklenmedi; resmî kaynaktan doğrulandıktan sonra eklenecek`) : TELC_TAB[k],
       lesen: exNone(`${ad} Lesen alıştırmaları henüz yok`),
       horen: exNone(`${ad} Hören alıştırmaları henüz yok`),
       schreiben: (G ? '' : `<p class="exnote">telc görev biçimine göre hazırlanmış yazma görevleri henüz yok. Aşağıdakiler ortak örneklerdir.</p>`)
@@ -8306,7 +8321,7 @@ function openImport() {
 
 /* Wegweiser (rehber.html) sayfasına geçerken bulunulan ekran saklanır; oradaki geri tuşu buraya o ekranla döner.
    Yalnız geri tuşu "satzheft.back" işaretini koyar; 🏠 düğmesi ve normal açılış ana sayfadan başlar. */
-const RET_TABS = ['study', 'read', 'yol', 'fiil', 'konus', 'tekrarm', 'goetheh', 'telc', 'telcb2', 'telcc1', 'sinavperf', 'mektup', 'kelime', 'gramer', 'onek', 'soru', 'cumle', 'blok', 'kilavuz', 'pol', 'dtz', 'goethe', 'sinavb2', 'sinavc1', 'dtzschreib', 'goetheschreib', 'search', 'stats', 'settings'];
+const RET_TABS = ['study', 'read', 'yol', 'fiil', 'konus', 'tekrarm', 'goetheh', 'telc', 'telcb2', 'telcc1', 'telca2b1', 'sinavperf', 'mektup', 'kelime', 'gramer', 'onek', 'soru', 'cumle', 'blok', 'kilavuz', 'pol', 'dtz', 'goethe', 'sinavb2', 'sinavc1', 'dtzschreib', 'goetheschreib', 'search', 'stats', 'settings'];
 function rememberReturn() {
   try { sessionStorage.setItem('satzheft.ret', JSON.stringify({ tab: tab === 'bugun' ? 'study' : tab, learnSub, rlvl: rehberLvl, gk: gkTopic, at: Date.now() })); } catch (e) {}
 }
