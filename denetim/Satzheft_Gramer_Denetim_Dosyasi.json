@@ -2,7 +2,7 @@
  "meta": {
   "dosya": "Satzheft_Gramer_Denetim_Dosyasi.json",
   "uygulama": "Satzheft",
-  "uygulama_surumu": "v117",
+  "uygulama_surumu": "v118",
   "olusturma_tarihi": "2026-12-25",
   "kodlama": "UTF-8",
   "uretici": "node tools/gramer_denetim_olustur.js",
@@ -186,7 +186,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [],
      "relatedTopicIds": [
       "A1-02",
@@ -369,7 +369,7 @@
       },
       {
        "de": "Die Lampe ist neu. Sie ist schön.",
-       "tr": "Lamba yeni. Çok güzel.",
+       "tr": "Lamba yeni. Güzel.",
        "analysisTr": "die Lampe → sie.",
        "_denetim_kimligi": "A1-01-EX10",
        "_kaynak_yolu": "/examples/9"
@@ -4070,7 +4070,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "A1-05"
      ],
@@ -4186,7 +4186,7 @@
       },
       {
        "de": "Wohnt er in Köln? – Ja, er wohnt in Köln.",
-       "tr": "Köln'de mi oturuyor? – Evet.",
+       "tr": "Köln'de mi oturuyor? – Evet, Köln'de oturuyor.",
        "analysisTr": "Kısa ya da tam cevap.",
        "_denetim_kimligi": "A1-07-EX05",
        "_kaynak_yolu": "/examples/4"
@@ -5284,7 +5284,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "A1-08"
      ],
@@ -5644,7 +5644,7 @@
       {
        "id": "A1-09-Q04",
        "type": "multiple_choice",
-       "promptTr": "'O öğretmen.' (kadın) hangisi standart?",
+       "promptTr": "'O öğretmen.' (kadın, yalnız meslek bildiriliyor) en doğal söyleyiş hangisi?",
        "options": [
         {
          "id": "a",
@@ -5664,7 +5664,7 @@
        ],
        "explanationTr": "Meslek artikelsiz.",
        "optionFeedbackTr": {
-        "b": "Konuşmada duyulur ama standart değil.",
+        "b": "Dilbilgisi hatası değil, ama yalın meslek bildirirken artikelsiz söylemek daha doğaldır. eine Lehrerin çoğu zaman bir sınıflandırma ya da niteleme taşır: Sie ist eine sehr gute Lehrerin.",
         "c": "die Lehrerin belirli bir öğretmeni anlatır."
        },
        "_denetim_kimligi": "A1-09-Q04",
@@ -9134,7 +9134,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "A1-09",
       "A1-12"
@@ -9284,8 +9284,8 @@
        "_kaynak_yolu": "/examples/7"
       },
       {
-       "de": "Das ist keine Apotheke, das ist ein Arzt.",
-       "tr": "Bu eczane değil, doktor.",
+       "de": "Das ist keine Apotheke, das ist eine Bäckerei.",
+       "tr": "Bu eczane değil, fırın.",
        "analysisTr": "Nominativ dişil: keine.",
        "_denetim_kimligi": "A1-15-EX09",
        "_kaynak_yolu": "/examples/8"
@@ -9758,7 +9758,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "A1-05",
       "A1-15"
@@ -10028,7 +10028,7 @@
       {
        "id": "A1-16-Q01",
        "type": "multiple_choice",
-       "promptTr": "Doğru olan hangisi?",
+       "promptTr": "'Bugün gelmiyorum.' (genel olumsuzluk) için doğru olan hangisi?",
        "options": [
         {
          "id": "a",
@@ -10040,7 +10040,7 @@
         },
         {
          "id": "c",
-         "text": "Ich komme nicht heute. (cümle olumsuzluğu)"
+         "text": "Ich komme nicht heute."
         }
        ],
        "correctOptionIds": [
@@ -10363,7 +10363,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "A1-10"
      ],
@@ -10529,7 +10529,7 @@
       },
       {
        "de": "Der Termin ist um Viertel vor zehn.",
-       "tr": "Randevu ona çeyrek var.",
+       "tr": "Randevu ona çeyrek kala.",
        "analysisTr": "Viertel vor = 9.45.",
        "_denetim_kimligi": "A1-17-EX10",
        "_kaynak_yolu": "/examples/9"
@@ -10842,7 +10842,7 @@
        "id": "A1-17-Q13",
        "type": "translation",
        "promptTr": "Almancaya çevir.",
-       "sourceTr": "Randevu ona çeyrek var.",
+       "sourceTr": "Randevu ona çeyrek kala.",
        "acceptedAnswers": [
         "Der Termin ist um Viertel vor zehn."
        ],
@@ -10974,7 +10974,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "A1-02"
      ],
@@ -11130,7 +11130,7 @@
        "_kaynak_yolu": "/examples/7"
       },
       {
-       "de": "Es ist ziemlich kalt heute.",
+       "de": "Es ist heute ziemlich kalt.",
        "tr": "Bugün oldukça soğuk.",
        "analysisTr": "ziemlich.",
        "_denetim_kimligi": "A1-18-EX09",
@@ -11443,8 +11443,9 @@
        "promptTr": "Almancaya çevir.",
        "sourceTr": "Bugün oldukça soğuk.",
        "acceptedAnswers": [
-        "Es ist ziemlich kalt heute.",
-        "Heute ist es ziemlich kalt."
+        "Es ist heute ziemlich kalt.",
+        "Heute ist es ziemlich kalt.",
+        "Es ist ziemlich kalt heute."
        ],
        "explanationTr": "ziemlich + sıfat.",
        "_denetim_kimligi": "A1-18-Q13",
@@ -14168,7 +14169,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "intro",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "A1-12"
      ],
@@ -14210,7 +14211,7 @@
        "titleTr": "Dativ fiilleri",
        "explanationTr": "Bazı fiiller yalnız Dativ nesne alır: helfen, danken, gehören, gefallen, antworten, gratulieren.",
        "formula": "Ich helfe dem Mann. · Das gefällt mir.",
-       "noteTr": "Türkçede 'adama yardım etmek' de -e alır; ama 'teşekkür etmek' Türkçede -e, Almancada da Dativ: Ich danke dir.",
+       "noteTr": "Türkçede de 'adama yardım etmek', 'sana teşekkür etmek' -e hâliyle kurulur; Almancada da Dativ: Ich helfe dem Mann. Ich danke dir. Ama bu eşleşme her fiilde tutmaz: fragen Akkusativ ister (Ich frage dich = sana soruyorum).",
        "_denetim_kimligi": "A1-23-KR03",
        "_kaynak_yolu": "/rules/2"
       }
@@ -16754,7 +16755,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "A1-12",
       "A1-02"
@@ -16898,9 +16899,9 @@
        "_kaynak_yolu": "/examples/6"
       },
       {
-       "de": "Es tut mir leid, ich bin zu spät.",
+       "de": "Es tut mir leid, ich komme zu spät.",
        "tr": "Üzgünüm, geç kaldım.",
-       "analysisTr": "Kalıp.",
+       "analysisTr": "Kalıp: geç geldiğin anda söylenir.",
        "_denetim_kimligi": "A1-27-EX08",
        "_kaynak_yolu": "/examples/7"
       },
@@ -17217,10 +17218,13 @@
        "promptTr": "Almancaya çevir.",
        "sourceTr": "Üzgünüm, geç kaldım.",
        "acceptedAnswers": [
+        "Es tut mir leid, ich komme zu spät.",
+        "Tut mir leid, ich komme zu spät.",
         "Es tut mir leid, ich bin zu spät.",
-        "Tut mir leid, ich bin zu spät."
+        "Tut mir leid, ich bin zu spät.",
+        "Entschuldigung, ich bin zu spät."
        ],
-       "explanationTr": "Kalıp.",
+       "explanationTr": "Kalıp; konuşmada 'ich bin zu spät' da çok yaygındır.",
        "_denetim_kimligi": "A1-27-Q12",
        "_kaynak_yolu": "/practice/11"
       },
@@ -17363,7 +17367,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "intro",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "A1-02",
       "A1-21"
@@ -17406,7 +17410,7 @@
        "titleTr": "haben / sein",
        "explanationTr": "Çoğu fiil haben alır. Yer değiştirme (gehen, fahren, kommen, fliegen) ve durum değişimi (aufstehen, einschlafen) sein alır. sein ve bleiben de sein ile: ich bin gewesen, ich bin geblieben.",
        "formula": "Ich bin nach Köln gefahren.",
-       "noteTr": "Güney Almanca'da sitzen, stehen, liegen de sein ile kullanılır; standartta haben de doğrudur.",
+       "noteTr": "Aynı fiil Akkusativ nesne alırsa haben ile kurulabilir: Ich habe das Auto in die Garage gefahren (A2-02). sitzen, stehen, liegen kuzeyde haben, güneyde (Güney Almanya, Avusturya, İsviçre) sein ile kullanılır; ikisi de doğrudur.",
        "_denetim_kimligi": "A1-28-KR03",
        "_kaynak_yolu": "/rules/2"
       }
@@ -68834,7 +68838,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-10",
       "A2-22"
@@ -69003,7 +69007,7 @@
       },
       {
        "de": "Der Chef meint, dass wir das Projekt früher hätten abschließen sollen.",
-       "tr": "Şef, projeyi daha erken bitirmemiz gerektiğini düşünüyor.",
+       "tr": "Şefe göre projeyi daha erken bitirmeliydik (ama bitirmedik).",
        "analysisTr": "Konjunktiv II geçmiş: hätten + abschließen sollen.",
        "_denetim_kimligi": "B2-11-EX09",
        "_kaynak_yolu": "/examples/8",
@@ -69474,7 +69478,7 @@
       {
        "id": "B2-11-R05",
        "kind": "recognition",
-       "frontTr": "Şef, projeyi daha erken bitirmemiz gerektiğini düşünüyor.",
+       "frontTr": "Şefe göre projeyi daha erken bitirmeliydik (ama bitirmedik).",
        "backDe": "Der Chef meint, dass wir das Projekt früher hätten abschließen sollen.",
        "_denetim_kimligi": "B2-11-R05",
        "_kaynak_yolu": "/review/4",
@@ -82067,7 +82071,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "B2-14",
       "B2-08"
@@ -82326,7 +82330,7 @@
       {
        "wrong": "die zu schlafenden Kinder",
        "correct": "die schlafenden Kinder",
-       "explanationTr": "schlafen edilgen yapılamaz; Gerundiv kurulmaz. 'Uyuyan çocuklar' Partizip I.",
+       "explanationTr": "schlafen geçişsizdir; nitelenen isim (die Kinder) işe maruz kalan olamaz, bu yüzden Gerundiv kurulmaz. 'Uyuyan çocuklar' Partizip I ile söylenir.",
        "_denetim_kimligi": "C1-04-ERR04",
        "_kaynak_yolu": "/commonErrors/3"
       },
@@ -82491,7 +82495,7 @@
        "correctOptionIds": [
         "a"
        ],
-       "explanationTr": "schlafen edilgen yapılamaz; Gerundiv yalnız edilgen yapılabilen fiillerle kurulur.",
+       "explanationTr": "schlafen geçişsizdir (Akkusativ nesnesi yok). Gerundiv yalnız Akkusativ nesne alan, kişisel edilgeni kurulabilen fiillerle yapılır. (Hier wird geschlafen gibi kişisiz edilgen Gerundiv'e yetmez.)",
        "_denetim_kimligi": "C1-04-Q07",
        "_kaynak_yolu": "/practice/6"
       },

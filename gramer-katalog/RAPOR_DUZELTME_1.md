@@ -23,18 +23,12 @@ Bu turda dışarıdan gelen bir yapay zekâ bulgu dosyası yoktu (`bulgular_*.js
 | `gramer-katalog/DUZELTME_1_ESLEME.json` | Eşleme kaydı (yeni) |
 | `gramer-katalog/RAPOR_DUZELTME_1.md` | Bu rapor (yeni) |
 
-**Denetim paketi (`denetim/`) yeniden üretilmedi.** Bulgular eski kimliklerle gelebileceği için bu bilerek yapıldı. Onay verildiğinde şu komutlar çalıştırılacak:
-
-```
-node tools/gramer_denetim_olustur.js
-node tests/gramer-denetim.test.js
-```
-
-Deponun bir kopyasında yeniden üretim denendi:
+**Denetim paketi (`denetim/`) kullanıcı onayıyla yeniden üretildi** (`node tools/gramer_denetim_olustur.js`):
 - 7.525 denetim kimliğinin hepsi aynı kaldı; eksik ya da yeni kimlik yok.
+- Sayılar değişmedi; yalnız 12 dersin metinleri ve sürüm etiketi (v118) güncellendi.
 - Bütünlük testi geçti (4.343 kontrol).
 
-Hiçbir öğe eklenmedi ya da silinmedi; yalnız metinler değişti.
+Bu turdan önce gönderilmiş bulgular aynı kimliklerle eşleşmeye devam eder.
 
 ### İçerik düzeltmeleri (17 kayıt, 12 ders)
 
@@ -121,7 +115,7 @@ Tekrar gruplarının dağılımı:
 | `tests/soru-bankasi.test.js` (15.502) | PASS |
 | `tests/soru-kontrol.test.js` | PASS |
 | `tests/surum.test.js` (51) | PASS |
-| `tests/gramer-denetim.test.js` | **FAIL (beklenen)**: denetim paketi bilerek yeniden üretilmedi, eski içeriği tutuyor. Kopyada yeniden üretimden sonra PASS (4.343). |
+| `tests/gramer-denetim.test.js` (4.343) | PASS (paket onayla yeniden üretildikten sonra) |
 | Tarayıcı (Chromium, Pixel 7): 144 dersin 1.872 alıştırması anahtar cevapla çözüldü | PASS; sorunlu ders yok, konsol hatası yok |
 | 360 px genişlik: düzeltilen 12 ders | PASS; yatay taşma yok |
 | İlerleme koruma: `S.gkd` kaydı yeniden yüklemeden sonra | PASS. Soru kimlikleri değişmediği için eski ilerleme geçerli. |
@@ -137,7 +131,6 @@ Korunan veriler:
 |---|---|---|
 | Bütün dersler | İnsan uzman (Almanca öğretmeni) incelemesi yok. `inceleme/` sayfası hazır. | 1 |
 | 288 kaynak atfı (`*-SRC*`) | Kaynak sayfaları açılıp doğrulanmadı (`checkedOn: null`). | 1 |
-| `denetim/` paketi | 12 derste eski metin; onay sonrası yeniden üretilmeli. | 1 |
 | A1-19 (TB01, KR01) | "möchten" mastar gibi gösteriliyor; sözlük kaynağıyla kontrol gerekli. | 1 |
 | A2–C1'in 109 dersi | Bu turda yalnız otomatik regresyon taraması yapıldı; elle dil incelemesi sonraki turlara kaldı (önerilen sıra: A2, B1, B2, C1). | 2 |
 | B2-01 | §12 Futur II maddesi: dönüşlü örnek yok ("Er wird sich gefreut haben"). Yeni örnek eklenmesi önerilir. | 3 |
