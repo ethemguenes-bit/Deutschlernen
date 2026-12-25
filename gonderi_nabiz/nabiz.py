@@ -54,15 +54,15 @@ KHK, ASU, ANNE = R + 'gonderi_khk_sivil_olum/kaynak.mp4', R + 'gonderi_asuman_bi
 CROP = {KHK: (375, 30, 935, 590), ASU: (30, 142, 330, 442), ANNE: (40, 0, 760, 720)}
 L_KHK = 'TBMM Genel Kurulu · KHK konuşması'
 Q = [dict(t=0.0, src=KHK, cl=[(19.45, 24.11)], lab=L_KHK, size=860,
-          cap=[(0, 1.6, 'KHK ile bir gecede işinden,'), (1.6, 4.66, 'aşından, eşinden, ailesinden…')]),
-     dict(t=8.6, src=ASU, cl=[(158.08, 160.0), (162.71, 164.56), (166.77, 168.4)], lab='Eyüp Birinci · eşi Asuman Birinci için', size=760,
-          cap=[(0, 1.92, 'Tedaviyi reddetmiyoruz.'), (1.92, 3.77, 'Adam gibi tedavinin tamamlanmasını istiyoruz.'), (3.77, 5.4, 'En doğal hakkı: yaşam hakkı.')]),
+          cap=[(0, 1.6, 'KHK ile bir gecede işinden,'), (1.6, 4.66, 'aşından, eşinden, ailesinden, toprağından…')]),
+     dict(t=8.6, src=ASU, cl=[(158.08, 159.25), (162.71, 164.56), (166.77, 168.4)], lab='Eyüp Birinci · eşi Asuman Birinci için', size=760,
+          cap=[(0, 1.17, 'Tedaviyi reddetmiyoruz.'), (1.17, 3.02, 'Adam gibi tedavinin tamamlanmasını istiyoruz.'), (3.02, 5.4, 'En doğal hakkı: yaşam hakkı.')]),
      dict(t=26.6, src=KHK, cl=[(75.2, 81.6)], lab=L_KHK, size=860,
           cap=[(0, 2.5, 'Onları sivil ölüme terk edip'), (2.5, 4.25, 'hayalete çevirip'), (4.25, 6.4, 'görünmez kılmak istiyorsunuz.')]),
      dict(t=38.6, src=ANNE, cl=[(59.22, 63.37)], lab='Adalet nöbetindeki bir anne · Ankara', size=860,
           cap=[(0, 2.14, 'Ama benim sesim kısılmıyor, değil mi?'), (2.14, 4.15, 'Benim sesim herkese ulaştı.')]),
-     dict(t=53.3, src=ANNE, cl=[(127.33, 129.53)], lab='Adalet nöbetindeki bir anne · Ankara', size=860, big=True,
-          cap=[(0, 2.2, 'Ben artık susmayacağım.')]),
+     dict(t=53.3, src=ANNE, cl=[(127.33, 130.04)], lab='Adalet nöbetindeki bir anne · Ankara', size=860, big=True,
+          cap=[(0, 1.98, 'BEN ARTIK|SUSMAYACAĞIM.'), (1.98, 2.71, 'HİÇ|SUSMADIM.')]),
      dict(t=62.0, src=ANNE, cl=[(135.30, 140.84)], lab='Adalet nöbetindeki bir anne · Ankara', size=860,
           cap=[(0, 2.3, 'Sesimi duyan herkesten'), (2.3, 5.54, 'yardım ve destek istiyorum.')])]
 for q in Q: q['d'] = round(sum(b - a for a, b in q['cl']), 3)
@@ -164,7 +164,7 @@ BA = np.array(BEATS)
 def ecg_at(tau):
     out = np.zeros_like(tau)
     for b in BA[(BA > tau.min() - 0.6) & (BA < tau.max() + 0.1)]:
-        x = tau - b; m = (x > -0.1) & (x < 0.5); amp = 1 + 0.7 * (act(b) == 3) + 9.5 * ap(b, 71.2, 3.4) ** 2.2
+        x = tau - b; m = (x > -0.1) & (x < 0.5); amp = 1 + 0.7 * (act(b) == 3) + 25 * ap(b, 71.2, 3.4) ** 2.2
         out[m] += ecg_val(x[m]) * amp
     return out
 EY = 1760   # EKG taban çizgisi
@@ -173,7 +173,7 @@ def draw_ecg(d, t):
     xs = np.arange(40, 1041, 3); tau = t - (1040 - xs) / 330.0
     v = ecg_at(tau)
     amp = 62
-    pts = [(int(x), int(EY - y * amp)) for x, y in zip(xs, v)]
+    pts = [(int(x), int(np.clip(EY - y * amp, 175, 1900))) for x, y in zip(xs, v)]
     a = act(t); col = RED if a == 3 else ((150, 255, 190) if (a == 4 and t > 71) else GRN)
     surge = ap(t, 71, 3.6)
     d.line(pts, fill=col + (90,), width=12 + int(10 * surge))
@@ -186,7 +186,7 @@ def caption(d, q, rel, y0=1360):
     else: return
     if q.get('big'):
         aa = ease(ap(rel, a, 0.18))
-        for j, (s2, c) in enumerate([('BEN ARTIK', WH), ('SUSMAYACAĞIM.', RED)]):
+        for j, (s2, c) in enumerate(zip(s.split('|'), (WH, RED))):
             f = AN(int(150 * (1.2 - 0.2 * aa)))
             d.text((W / 2, y0 + 10 + j * 160), s2, font=f, fill=c + (int(255 * aa),), anchor='mm', stroke_width=5, stroke_fill=(0, 0, 0, 255))
         return
@@ -295,8 +295,8 @@ def frame(t):
     hrc = RED if a == 3 else GRN
     lb = max([b for b in BEATS if b <= t] or [0]); blink = 1 - ap(t, lb, 0.25)
     d.text((W - 40, 62), f'{int(round(bpm(t)))}', font=CP(70), fill=hrc + (255,), anchor='rm')
-    d.text((W - 150, 62), 'HR', font=CP(30), fill=hrc + (200,), anchor='rm')
-    d.ellipse([W - 232, 50, W - 208, 74], fill=hrc + (int(90 + 165 * blink),))
+    d.text((W - 196, 62), 'HR', font=CP(30), fill=hrc + (200,), anchor='rm')
+    d.ellipse([W - 268, 50, W - 244, 74], fill=hrc + (int(90 + 165 * blink),))
     if a == 3 and int(t * 2.5) % 2 == 0:
         d.text((W - 40, 1680), '▲ ALARM', font=CP(30), fill=RED + (255,), anchor='rm')
     draw_ecg(d, t)
@@ -375,6 +375,10 @@ if __name__ == '__main__':
         enc.stdin.write(frame(f / FPS).tobytes())
         if f % 300 == 0: print(f'{f}/{NF}', flush=True)
     enc.stdin.close(); enc.wait()
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', VO, '-i', f'{SC}/mix.wav', '-filter_complex', '[1:a]loudnorm=I=-14:TP=-1.5,aresample=48000[a]',
+    import json as _j
+    st = subprocess.run(['ffmpeg', '-hide_banner', '-i', f'{SC}/mix.wav', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    m = _j.loads(st[st.rfind('{'):st.rfind('}') + 1])
+    LN = f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true"
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', VO, '-i', f'{SC}/mix.wav', '-filter_complex', f'[1:a]alimiter=limit=0.6:level=false,{LN},aresample=48000[a]',
                     '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', '-movflags', '+faststart', OUT], check=True)
     print('ok', OUT)
