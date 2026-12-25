@@ -29,7 +29,7 @@ fs.readFileSync(path.resolve(file), 'utf8').split('\n').forEach((l, i) => {
   else if (tip === 'gap') { if (p.length !== 6) return errs.push(at + ' gap: 6 alan gerekli'); e.q = p[3]; e.a = p[4].split('/'); e.acik = p[5]; }
   else if (tip === 'order') { if (p.length !== 6) return errs.push(at + ' order: 6 alan gerekli'); e.q = p[3]; e.a = p[4].split(' / '); e.acik = p[5]; }
   else return errs.push(at + ' tip: ' + tip);
-  e.zor = Math.min(3, ({ mc: 1, gap: 2, order: 2 })[tip] + (/^(B2|C1)$/.test(e.lv) ? 1 : 0));
+  e.zor = 2; // geçici; aşağıda tools/soru_zorluk.js bütün bankayı konu başına yeniden dengeler
   yeni.push(e);
 });
 if (errs.length) { console.error(errs.join('\n')); process.exit(1); }
@@ -38,4 +38,5 @@ for (const [lv, L] of Object.entries(banka)) {
   if (!yeni.some(e => e.lv === lv)) continue;
   fs.writeFileSync(path.join(KD, lv + '.json'), '[\n' + L.map(e => JSON.stringify(Object.fromEntries(ORDER.filter(k => e[k] !== undefined).map(k => [k, e[k]])))).join(',\n') + '\n]\n');
 }
+require('./soru_zorluk').calistir();
 console.log(`${parti}: ${yeni.length} soru eklendi (${yeni[0].id} – ${yeni[yeni.length - 1].id})`);

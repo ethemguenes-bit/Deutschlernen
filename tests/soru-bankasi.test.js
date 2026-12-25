@@ -63,4 +63,14 @@ ok(/'\.\/sorudizin\.js'/.test(sw) && /'\.\/sorubankasi\.js'/.test(sw), 'iki dosy
 ok(/<script src="sorudizin\.js\?v=\d+"><\/script>\s*<script src="sorular\.js/.test(html), 'sorudizin.js sorular.js\'ten önce yükleniyor');
 ok(!/<script src="sorubankasi\.js/.test(html) && !/<script src="sorubankasi\.js/.test(rd('rehber.html')), 'sorubankasi.js sayfa açılışında yüklenmiyor (ilk ihtiyaçta)');
 ok(fs.statSync(path.join(ROOT, 'sorudizin.js')).size < 140e3, 'dizin küçük (<140 KB)');
+
+// Zorluk dengesi (tools/soru_zorluk.js): her seviyede kolay ~%30, zor ~%25; 10+ sorulu her konuda üç düzey de var
+for (const lv of ['A1', 'A2', 'B1', 'B2', 'C1']) {
+  const L = Object.values(B).filter(e => e.lv === lv), n = L.length, c = z => L.filter(e => e.zor === z).length;
+  ok(c(1) >= n * 0.2 && c(1) <= n * 0.4, lv + ' kolay payı %20–40 (' + c(1) + '/' + n + ')');
+  ok(c(3) >= n * 0.2 && c(3) <= n * 0.35, lv + ' zor payı %20–35 (' + c(3) + '/' + n + ')');
+  const g = {}; for (const e of L) (g[e.gk] = g[e.gk] || []).push(e.zor);
+  for (const [k, z] of Object.entries(g)) if (z.length >= 10) ok([1, 2, 3].every(x => z.includes(x)), lv + ' ' + k + ' konusunda kolay, orta ve zor soru var');
+}
+ok(Object.values(B).filter(e => e.tip === 'tr_de').every(e => e.zor === 3), 'çeviri soruları zor');
 console.log(n + ' kontrol · Bütün testler geçti');
