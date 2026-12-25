@@ -9,11 +9,11 @@ Hedef: her müfredat konusunda en az 30 soru. Sayıya banka soruları ve tam gra
 | A1 | **tamam (v99)** | 164 | 164 → 0 |
 | A2 | **tamam (v100)** | 162 | 162 → 0 |
 | B1 | **tamam (v101)** | 155 | 154 → 0 |
-| B2 | bekliyor (iki partide) | — | 627 |
+| B2 | 1. parça **tamam (v102)**, 2. parça bekliyor | 305 | 627 → 322 |
 | C1 | bekliyor (iki partide) | — | 691 |
 | C2 | bekliyor | — | 406 |
 
-Toplamda hedefe kalan: 2204 → 2040 (A1) → 1878 (A2) → **1724** (B1).
+Toplamda hedefe kalan: 2204 → 2040 (A1) → 1878 (A2) → 1724 (B1) → **1419** (B2 1. parça).
 
 ## A1 partisi (v99)
 
@@ -69,6 +69,34 @@ Toplamda hedefe kalan: 2204 → 2040 (A1) → 1878 (A2) → **1724** (B1).
 - **Tekrar kontrolü:** Bankada birebir var olan 3 soru yakalandı ve değiştirildi.
 - **Doğrulama:** 155 sorunun hepsi uygulamada doğru cevapla çözüldü ve doğru sayıldı.
 - **Kaynak dosya:** `soru-bankasi/yeni/B1-parti1.txt`.
+
+## B2 partisi, 1. parça (v102)
+
+- **Kapsam:** B2-01 – B2-14, toplam 14 konu; hepsi 30 soruya tamamlandı.
+- **Konular:**
+  - Futur II
+  - Konjunktiv I ve dolaylı anlatım
+  - Konjunktiv II geçmiş
+  - als ob
+  - Vorgangspassiv'in bütün zamanları
+  - Zustandspassiv
+  - Passiversatz
+  - modal fiillerin öznel anlamı
+  - Ersatzinfinitiv (ana cümle ve yan cümle)
+  - Nominalisierung / Verbalisierung
+  - Partizip I sıfat
+- **En çok soru eklenenler:**
+  - B2-06 Passiv zamanları: 30
+  - B2-13 Verbalisierung: 30
+  - B2-14 Partizip I: 29
+  - B2-03 dolaylı anlatımda zaman: 27
+  - B2-05 als ob: 25
+- **Tipler:** 179 çoktan seçmeli, 80 boşluk doldurma, 46 cümle kurma.
+- **Biçim varyantları:** Güney Almanca/Avusturya'da kabul gören "arbeiten hat müssen" sırası yanlış seçenek olarak kullanılmadı. Yanlış seçenekler açıkça hatalı biçimlerden seçildi.
+- **Tekrar kontrolü:** Bankada birebir var olan 1 soru yakalandı ve değiştirildi.
+- **Doğrulama:** 305 sorunun hepsi uygulamada doğru cevapla çözüldü ve doğru sayıldı.
+- **Kaynak dosya:** `soru-bankasi/yeni/B2-parti1.txt`.
+- **Kalan 2. parça:** B2-15 – B2-29, 322 soru.
 
 ## Uygulamadaki değişiklikler
 
