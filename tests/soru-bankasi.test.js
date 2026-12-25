@@ -85,4 +85,9 @@ for (const [id, e] of FD) {
 for (const t of K.topics) { const l = FD.filter(([, e]) => e.gk === t.id); ok(l.length >= 4 && l.some(([, e]) => e.tip === 'don'), t.id + ' konusunda en az 4 hata düzeltme/dönüştürme sorusu'); }
 ok(!Object.keys(B).some(id => { const n = +id.slice(3); return n >= 3302 && n <= 3721; }), 'silinen C2 kimlikleri (SB-03302–03721) yeniden kullanılmamış');
 ok(Object.values(D.gk).some(v => v.sb.some(id => B[id].tip === 'fix')), 'yeni tipler konu testlerine giriyor');
+
+// Seviye uyumu (v115): her soru ve her alt konu bağlı olduğu müfredat konusunun seviyesinde
+for (const [id, e] of Object.entries(B)) ok(e.lv === e.gk.slice(0, 2), id + ' seviyesi konusuyla aynı (' + e.lv + ' / ' + e.gk + ')');
+for (const k of JSON.parse(fs.readFileSync(path.join(ROOT, 'soru-bankasi', 'konular.json'), 'utf8')).konular) ok(k.lv === k.gk.slice(0, 2), k.id + ' alt konusu seviyesi konusuyla aynı');
+ok(/pills\('data-sorulvl', \['A1', 'A2', 'B1', 'B2', 'C1'\]/.test(fs.readFileSync(path.join(ROOT, 'sorular.js'), 'utf8')), 'Soru bankasında C1 seviyesi seçilebilir');
 console.log(n + ' kontrol · Bütün testler geçti');

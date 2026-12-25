@@ -76,20 +76,20 @@ const soruKonular = () => SORU_KONU.filter(k => k.lvl === soruLvl);
 const SORU_ALTLI = new Set(SORU_KONU.flatMap(k => k.ids));
 const soruGkKonu = lv => new Set(SORU_DIZIN.konular.filter(k => k.lv === lv).flatMap(k => [k.gk, ...k.gk2])); // o seviyedeki alt konuların kapsadığı müfredat konuları
 const soruGkSerbest = lv => Object.keys(SORU_DIZIN.gk).filter(g => g.startsWith(lv + '-')).map(g => ({ g, ids: soruGk(g).filter(id => !SORU_ALTLI.has(id)) })).filter(x => x.ids.length);
-const soruSeviye = lv => [...(lv ? SORU_KONU.filter(k => k.lvl === lv) : SORU_KONU).flatMap(k => k.ids), ...(lv ? soruGkSerbest(lv) : ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].flatMap(soruGkSerbest)).flatMap(x => x.ids)];
+const soruSeviye = lv => [...(lv ? SORU_KONU.filter(k => k.lvl === lv) : SORU_KONU).flatMap(k => k.ids), ...(lv ? soruGkSerbest(lv) : ['A1', 'A2', 'B1', 'B2', 'C1'].flatMap(soruGkSerbest)).flatMap(x => x.ids)];
 
 function viewSoru() {
-  if (!soruLvl) soruLvl = ['A1', 'A2', 'B1', 'B2'].includes(S.settings.level) ? S.settings.level : 'A1';
-  const all = soruStat(SORU_KONU), ks = soruKonular(), st = soruStat(ks), yan = soruYanlis().length, tk = soruTekrar().length;
+  if (!soruLvl) soruLvl = ['A1', 'A2', 'B1', 'B2', 'C1'].includes(S.settings.level) ? S.settings.level : 'A1';
+  const all = soruStat(SORU_KONU), ks = soruKonular(), st = soruStat([{ ids: soruSeviye(soruLvl) }]), yan = soruYanlis().length, tk = soruTekrar().length;
   return secHead('Soru bankası', `Gramer · ${SORU_KONU.length} konu, ${SORU_TUM.size} soru · ${all.ok} doğru`)
-    + pills('data-sorulvl', ['A1', 'A2', 'B1', 'B2'].map(x => [x, x]), soruLvl)
+    + pills('data-sorulvl', ['A1', 'A2', 'B1', 'B2', 'C1'].map(x => [x, x]), soruLvl)
     + `<section class="sheet stack" style="gap:10px"><div class="row" style="justify-content:space-between"><b>${soruLvl}</b><span class="muted small">${st.ok} / ${st.n} doğru</span></div><div class="meter" aria-hidden="true"><i style="width:${Math.round(100 * st.ok / (st.n || 1))}%"></i></div>
       <div class="muted small">Karışık testte zorluk (seçili seviyeye göre: C1 kolay, A1 kolaydan zordur)</div>${pills('data-soruzor', ['Hepsi', 'Kolay', 'Orta', 'Zor'].map((z, i) => [i, z]), soruZor)}
       <button class="btn primary wide" data-sorugo="mix">🎲 ${soruLvl} karışık test · 20 soru</button>
       <button class="btn wide" data-sorugo="mixall">🌐 Bütün seviyelerden karışık · 20 soru</button>
       ${tk ? `<button class="btn wide" data-sorugo="tekrar">🔁 Tekrar zamanı gelenler · ${tk} soru</button>` : ''}
       ${yan ? `<button class="btn wide" data-sorugo="wrong">↺ Yanlışlarım · ${yan} soru</button>` : ''}
-      <p class="muted small" style="margin:0">Zorluk soru tipine göre atanır: seçmeli kolay, yazma ve cümle kurma orta, B2'de bir basamak zor.</p></section>`
+      <p class="muted small" style="margin:0">Zorluk her müfredat konusunun içinde soru tipine ve cümle uzunluğuna göre dağıtılır: yaklaşık %30 kolay, %45 orta, %25 zor. Her soru, bağlı olduğu müfredat konusunun seviyesinde listelenir.</p></section>`
     + (s => s.length ? `<div class="ssec">Diğer müfredat konuları</div><div class="lrows">${s.map(({ g }) => { const ids = soruGk(g); let ok = 0; for (const id of ids) if ((soruSt(id) || {}).s) ok++; const t = typeof GK_BY !== 'undefined' && GK_BY[g]; return `<button class="lrow" data-sorugo="gk:${g}"><span><b lang="de">${esc(t ? t.de : g)}</b><br><span class="muted small">${g}${t ? ' · ' + esc(t.tr) : ''}</span></span><span class="muted small" style="white-space:nowrap">${ok} / ${ids.length} ${CHEV}</span></button>`; }).join('')}</div>` : '')((c => soruGkSerbest(soruLvl).filter(x => !c.has(x.g)))(soruGkKonu(soruLvl)))
     + SORU_GRUP.map(g => { const l = ks.filter(k => k.g === g); return l.length ? `<div class="ssec">${esc(g)}</div><div class="lrows">${l.map(k => { const s = soruStat([k]); return `<button class="lrow" data-sorugo="${k.id}"><span><b lang="de">${esc(k.ad)}</b><br><span class="muted small">${esc(k.tr)}</span></span><span class="muted small" style="white-space:nowrap">${s.ok === s.n ? '✅' : `${s.ok} / ${s.n}`} ${CHEV}</span></button>`; }).join('')}</div>` : ''; }).join('');
 }
