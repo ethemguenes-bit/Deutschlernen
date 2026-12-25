@@ -73,4 +73,16 @@ for (const lv of ['A1', 'A2', 'B1', 'B2', 'C1']) {
   for (const [k, z] of Object.entries(g)) if (z.length >= 10) ok([1, 2, 3].every(x => z.includes(x)), lv + ' ' + k + ' konusunda kolay, orta ve zor soru var');
 }
 ok(Object.values(B).filter(e => e.tip === 'tr_de').every(e => e.zor === 3), 'çeviri soruları zor');
+
+// Hata düzeltme (fix) ve dönüştürme (don): tam cümle yazılan tipler (v113)
+const FD = Object.entries(B).filter(([, e]) => e.tip === 'fix' || e.tip === 'don');
+ok(FD.filter(([, e]) => e.tip === 'fix').length >= 270 && FD.filter(([, e]) => e.tip === 'don').length >= 280, 'hata düzeltme ve dönüştürme soruları var');
+for (const [id, e] of FD) {
+  ok(e.q && !/___/.test(e.q) && e.a.length >= 1 && e.acik, id + ' tam cümle sorusu, cevap ve açıklama');
+  if (e.tip === 'fix') ok(!e.a.some(a => a.trim() === e.q.trim()), id + ' hatalı cümle doğru cevapla aynı değil');
+  if (e.tip === 'don') ok(!!e.y, id + ' dönüştürme yönergesi var');
+}
+for (const t of K.topics) { const l = FD.filter(([, e]) => e.gk === t.id); ok(l.length >= 4 && l.some(([, e]) => e.tip === 'don'), t.id + ' konusunda en az 4 hata düzeltme/dönüştürme sorusu'); }
+ok(!Object.keys(B).some(id => { const n = +id.slice(3); return n >= 3302 && n <= 3721; }), 'silinen C2 kimlikleri (SB-03302–03721) yeniden kullanılmamış');
+ok(Object.values(D.gk).some(v => v.sb.some(id => B[id].tip === 'fix')), 'yeni tipler konu testlerine giriyor');
 console.log(n + ' kontrol · Bütün testler geçti');

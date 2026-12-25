@@ -6,6 +6,8 @@
 //   mc    : cümle uzunluğu, şık sayısı, cevabın kaç kelime olduğu
 //   gap   : cümle uzunluğu, boşluğa giren kelime sayısı, parantez ipucu yoksa +
 //   order : dizilecek kelime sayısı
+//   fix   : hatalı cümleyi tam yazarak düzeltme; cümle uzunluğu
+//   don   : yönergeye göre tam cümle dönüştürme; cümle uzunluğu, cümlenin uzayıp uzamadığı
 //   tr_de : Türkçeden Almancaya serbest çeviri, her zaman zor (3)
 // Dağılım her seviye dosyasında konu başına (lv + gk) yapılır, böylece her konuda kolay, orta ve zor soru olur:
 //   en yüksek puanlı %25 zor (çoktan seçmeli, konuda başka tip yetmezse zor olur), en düşük %30 kolay, kalan orta.
@@ -22,6 +24,8 @@ function puan(e) {
   if (e.tip === 'mc') return 0.15 * kel(e.q) + 0.3 * Math.max(0, (e.o || []).length - 3) + 0.35 * Math.max(0, kel(e.a[0]) - 1);
   if (e.tip === 'gap') return 1 + 0.15 * kel(e.q) + 0.5 * Math.max(0, kel(e.a[0]) - 1) + (/\([^)]*\)/.test(e.q) ? 0 : 0.7);
   if (e.tip === 'order') return 0.6 + 0.25 * kel(e.a[0]);
+  if (e.tip === 'fix') return 1.4 + 0.15 * kel(e.q);
+  if (e.tip === 'don') return 1.6 + 0.15 * kel(e.q) + 0.1 * Math.max(0, kel(e.a[0]) - kel(e.q));
   return 1.5;
 }
 function dagit(L) {
