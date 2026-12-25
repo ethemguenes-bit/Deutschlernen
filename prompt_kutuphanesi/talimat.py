@@ -694,6 +694,87 @@ Referans: prompt_kutuphanesi/referans/ref_birlesik.mp4 (+ ref_birlesik_kareler.j
  notlar="İki ayrı videoyu (ör. sokak röportajı + uzman) tek bir çifte standart karşıtlığında birleştirir: lacivert başlık kutusu, beyaz halkalı yuvarlak konuşmacı, kırmızı kutulu vurucu kelimeler, serif büyük altyazı + İngilizce satır, kırık cam efekti, karşıtlık kapanış kartı. Referans: kullanıcının gönderdiği örnek (Aralık 2026)."),
 ]
 
+# ---------- Tasarım 19–20 (Aralık 2026) ----------
+D += [
+dict(no="19", ad="Tasarım 19 – Liste Tarzı", durum="Hazır", sure="60", etiketler="Liste; sivil ölüm; KHK; ihraç; damga; hayalet efekti; meclis konuşması",
+ ton="Soğuk ve ürpertici; insanları isimsiz bir listeye indirgeyen düzeni görünür kılar.",
+ claude="""Liste tarzında hazırla.
+Konuşmacı videosu: [dosya] – Ad, unvan: [Ad Soyad, parti] (yoksa TBMM GENEL KURULU)
+Konu satırı: [ör. KHK · SİVİL ÖLÜM]
+Damgalar (konuşmada geçtikçe): [ör. ON BİNLERCE İNSAN, BERAAT ETTİ, İTİRAZ HAKKI YOK]
+Hayalet anı: [ör. "hayalete çevirip görünmez kılmak"]
+Talepler (kapanış): [1–2 cümle]
+Süre: [ör. 60 sn]
+[İstersen: Önce yorum yap, onayımı bekle.]""",
+ video="""Kurgu talimatı (Liste):
+- Format: 9:16, 1080x1920, 30 fps; kaynak ses korunur.
+- Zemin: açık kâğıt (#EEEBE3) üzerinde sonsuz akan numaralı liste (Courier numara + gri bantlar, İSİM YOK; resmî belge taklidi değil), yavaş yukarı kayar.
+- Üst (baştan sona isim bandı): kırmızı kare + "KHK · SİVİL ÖLÜM" (Montserrat Bold, #C41E24), altında AD SOYAD (Montserrat Black 62) + unvan.
+- Konuşmacı: ortada beyaz çerçeveli fotoğraf kartı (900x960, gölge).
+- 0. kare (hook): altta siyah bantta en çarpıcı alıntı, son kelime kırmızı.
+- Damgalar: konuşmacı ilgili sözü söylediği an kırmızı lastik damga (Montserrat Black, pürüzlü doku, hafif eğik) kartın alt kısmına "basılır" (1,5x → 1x, 0,12 sn); yüzü kapatmaz.
+- Hayalet anı: konuşmacı 1,4 sn'de griye döner ve %70 saydamlaşıp listenin içinde kaybolur, liste hızlanır; karşı cümlede ("Ama öyle olmayacak") beyaz parlama ile renkli geri gelir.
+- Altyazı: koyu mürekkep Montserrat ExtraBold 58; söylenen kelime koyulaşır, anahtar kelimelerin altında kırmızı vurgu bloğu (yazı beyaz).
+- Kapanış: talepler siyah ve kırmızı kartlarda sırayla; atıf satırı; son 0,5 sn kâğıt rengine sönme.
+- Belirsiz kelime içeren cümleler kurguya alınmaz (kullanıcıya sorulur).""",
+ gorsel=KAPAK_N("Liste", "Düzen: kâğıt zemin, numaralı isimsiz liste, ortada çerçeveli konuşmacı karesi (gerçek kare), üstüne kırmızı damga (ör. BERAAT ETTİ), altta alıntı."),
+ negatif="", araclar="Claude Code (Python + PIL + ffmpeg)",
+ aciklama="""[Ad Soyad / Konuşmacı], TBMM'de [konu] hakkında konuştu.
+
+"[en çarpıcı alıntı]"
+
+📌 [madde]
+📌 [madde]
+
+"[talep]"
+Görüntü: TBMM Genel Kurulu""",
+ x="""[Konuşmacı]: "[alıntı]"
+"[ikinci alıntı]"
+"[talep]" """,
+ hashtag="#KHK #SivilÖlüm #KHKMağdurları #HukukDevleti #AdaletTerazisi",
+ muzik="Sade, ağır fon müziği -16 dB, konuşmaya sidechain; damga anlarında istenirse kısa kuru 'tak' sesi. " + SES,
+ diger="""Kontrol listesi: listede gerçek isim yok mu? · damgalar konuşmacının sözleriyle aynı/atıflı mı? · damga yüzü kapatıyor mu? · hayalet efekti doğru cümlede mi? · kesimler cümle sonunda mı? · isim bandı baştan sona mı?
+Kısa versiyon: hook + 2 damga + hayalet + talep, 30 sn.
+Üretici: gonderi_khk_sivil_olum/liste.py. Örnek kare: prompt_kutuphanesi/tasarim_19_liste.png.""",
+ notlar="Kâğıt zeminde akan isimsiz numaralı liste, çerçeveli konuşmacı kartı, kırmızı lastik damgalar, hayalet (kaybolup geri gelme) efekti, talep kartları. İlk kullanım: TBMM KHK konuşması (DEM Parti), Aralık 2026, 60 sn."),
+dict(no="20", ad="Tasarım 20 – Sansasyonel Haber Serisi Tarzı", durum="Hazır", sure="20-40 (her bölüm)", etiketler="Sansasyonel; haber; seri; bölüm bölüm; çarpan bant; darbe sesi; siyah-kırmızı; KHK",
+ ton="Sert, yüksek tempolu, sarsıcı; uzun bir konuşmayı konu bütünlüğünü bozmadan numaralı bir seriye böler.",
+ claude="""Sansasyonel haber serisi tarzında hazırla.
+Konuşmacı videosu: [dosya] – Ad, parti: [Ad Soyad, parti] (yoksa TBMM GENEL KURULU)
+Seri adı: [ör. KHK DOSYASI]
+Bölüm sayısı: [ör. 4] – her bölüm cümle sonunda bitsin, konu bütünlüğü bozulmasın.
+Her bölüm için manşet ve kanca cümlesi öner.
+[İstersen: Önce yorum yap, onayımı bekle.]""",
+ video="""Kurgu talimatı (Sansasyonel Haber Serisi):
+- Format: 9:16, 1080x1920, 30 fps; her bölüm 20–40 sn, cümle sonunda biter. "Devamı X. bölümde" kartı YOK (kullanıcı isteği); son bölüm 4 başlığın listesiyle kapanır.
+- Renk: siyah (#08080A) + kırmızı (#DE1220) + sarı (#FFD600); yazı Anton (Türkçe büyük harf: i→İ, ı→I).
+- Üst: kırmızı kutuda seri adı (Anton 64), sağda sarı "BÖLÜM X/N"; altında nabız gibi yanıp sönen kırmızı çizgi.
+- Video: 1080x1296 (y 170), kenar karartma, sürekli yavaş itme; vuruş anlarında %7 yakınlaşma.
+- İsim bandı baştan sona: kırmızı blokta AD SOYAD (Anton) + altında siyah satırda parti/konu.
+- 0. kare (hook): video kırmızıya boyanır, dev Anton harflerle bölümün en sert cümlesi (son satır sarı); başkasına ait sözse altında atıf satırı.
+- Altyazı: videonun altında siyah alanda dev Anton (118), üçer kelimelik gruplar; söylenen kelime sarı, anahtar kelime kırmızı, siyah kontur.
+- Çarpan bantlar: kritik ifadede kırmızı bant (Anton beyaz, siyah kenar şeritleri, -3° eğik) 1,35x → 1x çarpar, hafif sarsıntı, 0,18 sn kırmızı ekran parlaması + darbe sesi.
+- "Önceki bölümde" kartı (bölüm 2+): üstte 3 sn, tek satır özet.
+- Talepler: dev kırmızı/sarı Anton satırları altyazı alanında.
+- Kayıt eskiyse SON DAKİKA/CANLI yazılmaz; manşetler konuşmacıya atıflı.""",
+ gorsel=KAPAK_N("Sansasyonel Haber Serisi", "Düzen: siyah zemin, kırmızıya boyanmış gerçek kare, dev Anton harflerle kanca cümlesi, üstte seri adı ve BÖLÜM X/N. Seri kapakları Instagram ızgarasında yan yana durur."),
+ negatif="", araclar="Claude Code (Python + PIL + ffmpeg; darbe sesi numpy ile sentezlenir)",
+ aciklama="""[SERİ ADI] · Bölüm [X]/[N]
+
+[Konuşmacı]: "[kanca cümlesi]"
+
+[1–2 cümle bağlam]
+
+Diğer bölümler profilde.""",
+ x="""[SERİ ADI] [X]/[N] – [Konuşmacı]: "[kanca cümlesi]" """,
+ hashtag="#[konu] #[SeriAdı] #Adalet #HukukDevleti #AdaletTerazisi",
+ muzik="Fon müziği -14 dB (sidechain); çarpan bantlarda sentez darbe sesi (55 Hz düşen ton + çatırtı, öncesinde kısa 'whoosh') -9 dB; konuşmayı bastırmaz. " + SES,
+ diger="""Kontrol listesi: her bölüm cümle sonunda mı bitiyor? · manşet/kanca konuşmacının sözü ya da atıflı özet mi? · Türkçe büyük harf (İ) doğru mu? · çarpan bant yüzü kapatmıyor mu? · darbe sesi konuşmayı bastırmıyor mu? · SON DAKİKA yok mu?
+Kısa versiyon: tek bölüm, 1 kanca + 2 çarpan bant, 20 sn.
+Üretici: gonderi_khk_sivil_olum/sansasyonel.py (veri: haber_seri.py). Örnek kare: prompt_kutuphanesi/tasarim_20_sansasyonel.png.""",
+ notlar="Siyah-kırmızı sansasyonel tema, dev Anton altyazı, kırmızıya boyanmış kanca karesi, çarpan bantlar + parlama + darbe sesi, numaralı seri (Devamı kartı yok). İlk kullanım: KHK DOSYASI 4 bölüm (DEM Parti TBMM konuşması), Aralık 2026."),
+]
+
 # ---------- Markdown ----------
 md = ["# Tasarım Talimatları", "", "Her tasarım için: **Claude**, **Video (kurgu)**, **Görsel**, **Negatif**, **Paylaşım** (Instagram/TikTok/YouTube + X), **Müzik/Ses** ve **Diğer**.", "", ORTAK_KURAL, ""]
 for d in D:
