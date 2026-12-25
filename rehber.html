@@ -177,6 +177,7 @@ body.hide-tr .ph:not(.open) .t::after{content:'Türkçesi için dokun';display:b
 .chips{display:flex;gap:6px;flex-wrap:wrap}
 .chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600}
 .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.row .t .btags,.btags{display:flex;gap:4px;flex-wrap:wrap;margin-top:5px}.row .t .btags .tag,.btags .tag{display:inline-block;flex:none;width:auto;font-size:11px;line-height:1.5;padding:1px 8px;margin:0}.tag.ex-dtz{background:color-mix(in srgb,#d9622b 14%,var(--surface));color:#9a3f12}.tag.ex-g1,.tag.ex-g3{background:color-mix(in srgb,#2563eb 12%,var(--surface));color:#1d4ed8}.tag.ex-telcb2{background:color-mix(in srgb,#0f766e 12%,var(--surface));color:#0f5f58}
 .tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--surface2);border:1px solid var(--line);color:var(--soft)}
 .tag.gold{background:var(--gold-bg);color:var(--gold);border-color:transparent}
 .tag.acc{background:var(--accent-bg);color:var(--accent);border-color:transparent}
@@ -320,6 +321,7 @@ body.hide-tr .ph:not(.open) .t::after{content:'Türkçesi için dokun';display:b
 <script src="rehber/grammatik.js"></script>
 <script src="rehber/b2.js"></script>
 <script src="rehber/b2briefe.js"></script>
+<script src="rehber/briefetiket.js"></script>
 <script src="rehber/b2sprechen.js"></script>
 <script src="rehber/b2extra.js"></script>
 <script src="rehber/c1.js"></script>
@@ -332,8 +334,8 @@ body.hide-tr .ph:not(.open) .t::after{content:'Türkçesi için dokun';display:b
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="tekrar.js?v=133"></script>
-<script src="kelimeek.js?v=133"></script>
+<script src="tekrar.js?v=134"></script>
+<script src="kelimeek.js?v=134"></script>
 <script src="rehber/sinavveri.js"></script>
 <script src="rehber/sinav.js"></script>
 <script>
@@ -389,7 +391,14 @@ function mergeGroups(groups) { // aynı adlı kategorileri tek grupta toplar
   for (const g of groups) { const t = out.find(x => x.title === g.title); if (t) t.items.push(...g.items); else out.push(g); }
   return out;
 }
-const BRIEF_GROUPS = [['Einladung', 'Davet, tebrik ve cevap'], ['Bitte', 'Rica, yardım ve teşekkür'], ['Entschuldigung', 'Mazeret, hastalık ve erteleme'], ['Anfrage', 'Bilgi talebi ve başvuru'], ['Beschwerde', 'Şikâyet ve reklamasyon'], ['Mitteilung', 'Arıza ve bildirim'], ['Kündigung', 'Fesih ve iptal'], ['Prüfung', 'Goethe B1 Teil 1 tarzı (3 madde, ≈80 kelime). DTZ mektubu için DTZ deneme sınavına bak.']];
+const BRIEF_GROUPS = [['Einladung', 'Davet, tebrik ve cevap'], ['Bitte', 'Rica, yardım ve teşekkür'], ['Entschuldigung', 'Mazeret, hastalık ve erteleme'], ['Anfrage', 'Bilgi talebi ve başvuru'], ['Beschwerde', 'Şikâyet ve reklamasyon'], ['Mitteilung', 'Arıza ve bildirim'], ['Kündigung', 'Fesih ve iptal'], ['Prüfung', 'Sınav tarzı uzun örnekler (3 madde, ≈90 kelime)']];
+/* Mektup sınav etiketleri (rehber/briefetiket.js): B1 mektuplarına başlığa göre; B2 Briefe'nin hepsi telc B2 (v134) */
+function briefTags(b, key = 'briefe') {
+  if (key === 'b2briefe') return ['telcb2'];
+  if (key !== 'briefe' || !window.BRIEF_TAGS) return [];
+  return ['dtz', 'g1', 'g3'].filter(k => BRIEF_TAGS[k].includes(b.title));
+}
+const briefTagHtml = (b, key) => { const t = briefTags(b, key); return t.length ? `<span class="btags">${t.map(k => `<span class="tag ex-${k}">${esc(BRIEF_TAG_NAMES[k])}</span>`).join('')}</span>` : ''; };
 function sortBriefe(list) { const o = g => { const k = BRIEF_GROUPS.findIndex(x => x[0] === g); return k < 0 ? 99 : k; }; return list.map((b, k) => [b, k]).sort((x, y) => o(x[0].g) - o(y[0].g) || x[1] - y[1]).map(x => x[0]); }
 function parseEntries(str) { // "=başlık|…" + "~bölüm" / "?noktalar" + satırlar
   const out = []; let e = null, sec = null;
@@ -512,7 +521,7 @@ function phraseGroups(groups, opts = {}) {
     <ul class="list">${g.items.map(p => opts.gloss ? phrase(p[0], p[1], { ex: p[2], extr: p[3], term: true }) : phrase(p[0], p[1], opts)).join('')}</ul>`).join('');
 }
 function searchBox(ph, val = '') { return `<div class="sbox"><svg class="s" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input type="search" id="q" placeholder="${esc(ph)}" value="${esc(val)}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" data-clear aria-label="Temizle">${I.x}</button></div>`; }
-const rowLink = (href, title, sub, { em = '', n = '', thumb = '' } = {}) => `<li><a class="row" href="${href}">${thumb}${em ? `<span class="em">${em}</span>` : ''}<span class="t"><b>${esc(title)}</b>${sub ? `<span>${esc(sub)}</span>` : ''}</span>${n !== '' ? `<span class="n">${n}</span>` : ''}${I.chev}</a></li>`;
+const rowLink = (href, title, sub, { em = '', n = '', thumb = '', x = '' } = {}) => `<li><a class="row" href="${href}">${thumb}${em ? `<span class="em">${em}</span>` : ''}<span class="t"><b>${esc(title)}</b>${sub ? `<span>${esc(sub)}</span>` : ''}${x}</span>${n !== '' ? `<span class="n">${n}</span>` : ''}${I.chev}</a></li>`;
 
 /* ---------- Bölümler ---------- */
 const LEVELS = [{ id: 'a', label: 'A1 – B1', sub: 'Temel ve orta seviye' }, { id: 'b2', label: 'B2', sub: 'İleri orta seviye' }, { id: 'c1', label: 'C1', sub: 'İleri seviye' }];
@@ -630,7 +639,10 @@ const RENDER = {
   briefe(s, sub) {
     if (sub === 'kalip') return bar('Brief kalıp cümleleri', 'Hitap, giriş, rica, kapanış', { tr: true }) + `<main class="wrap stack">${phraseGroups(D.briefRed)}</main>`;
     if (sub != null && D.briefe[sub]) return briefDetail(D.briefe[sub], +sub);
+    UI.bf = /^f-(dtz|g1|g3)$/.test(sub || '') ? sub.slice(2) : '';
     return bar(s.de, s.tr) + `<main class="wrap stack"><a class="banner" href="#/s/briefe/kalip"><span>B1 Brief kalıp cümleleri<small>Her mektupta kullanabileceğin ifadeler</small></span>${I.chev}</a>
+      <div class="chips" role="group" aria-label="Sınava göre"><a class="chip" href="#/s/briefe" aria-pressed="${!UI.bf}">Hepsi</a>${['dtz', 'g1', 'g3'].map(k => `<a class="chip" href="#/s/briefe/f-${k}" aria-pressed="${UI.bf === k}">${BRIEF_TAG_NAMES[k]}</a>`).join('')}</div>
+      <p class="muted small" style="margin:0 2px">Etiket, mektubun hangi sınavın yazma görevine örnek olarak uyduğunu gösterir; resmî sınav görevi değildir. DTZ: kelime sınırı yok · Goethe B1 Teil 1: samimi, ≈80 kelime · Teil 3: tanıdık birine resmî, ≈40 kelime.</p>
       ${searchBox('Brief suchen… / Mektup ara…', UI.q)}<p class="muted small" id="bcount" style="margin:0 2px"></p><div id="blist" class="stack"></div></main>`;
   },
   wichtig(s) {
@@ -842,7 +854,7 @@ function letterSection(s, sub, key, redHref = '#/s/b2red', redName = 'B2 Redemit
   const list = D[key];
   if (sub != null && list[sub]) return briefDetail(list[sub], +sub, key);
   return bar(s.de, s.tr) + `<main class="wrap stack"><a class="banner" href="${redHref}"><span>Mektup kalıpları<small>Resmî yazı ve görüş ifadeleri (${redName})</small></span>${I.chev}</a>
-    <ul class="list">${list.map((b, i) => rowLink(`#/s/${key}/${i}`, b.title, b.tr + kindLabel(b.a))).join('')}</ul></main>`;
+    <ul class="list">${list.map((b, i) => rowLink(`#/s/${key}/${i}`, b.title, b.tr + kindLabel(b.a), { x: briefTagHtml(b, key) })).join('')}</ul></main>`;
 }
 const ENTRY_SEC = { einleitung: 'Giriş', hauptteil: 'Ana bölüm', erfahrung: 'Kendi deneyimin', vorteile: 'Avantajlar', nachteile: 'Dezavantajlar / eleştiri', heimat: 'Kendi ülkenle karşılaştırma', meinung: 'Kendi görüşün', schluss: 'Sonuç', pro: 'Lehte argümanlar (pro)', contra: 'Aleyhte argümanlar (contra)', dialog: 'Örnek tartışma' };
 function entrySection(s, sub, key, bannerText, bannerHref) {
@@ -883,12 +895,12 @@ function fillGloss() {
 function fillBriefe() {
   const el = $('#blist'); if (!el) return;
   const q = norm(UI.q || '');
-  const hit = b => !q || norm(b.title).includes(q) || norm(b.tr).includes(q) || norm(b.b || '').includes(q);
+  const hit = b => (!UI.bf || briefTags(b).includes(UI.bf)) && (!q || norm(b.title).includes(q) || norm(b.tr).includes(q) || norm(b.b || '').includes(q));
   let total = 0;
   const html = BRIEF_GROUPS.concat([['', 'Diğer']]).map(([g, label]) => {
     const items = D.briefe.map((b, i) => [b, i]).filter(([b]) => (BRIEF_GROUPS.some(x => x[0] === b.g) ? b.g : '') === g && hit(b));
     total += items.length;
-    return items.length ? `<div class="grp">${esc(label)}<span>${esc(g || '—')} · ${items.length}</span></div><ul class="list">${items.map(([b, i]) => rowLink(`#/s/briefe/${i}`, b.title, b.tr + (b.a === 'formell' ? ' · resmî' : ' · samimi'))).join('')}</ul>` : '';
+    return items.length ? `<div class="grp">${esc(label)}<span>${esc(g || '—')} · ${items.length}</span></div><ul class="list">${items.map(([b, i]) => rowLink(`#/s/briefe/${i}`, b.title, b.tr + (b.a === 'formell' ? ' · resmî' : ' · samimi'), { x: briefTagHtml(b) })).join('')}</ul>` : '';
   }).join('');
   el.innerHTML = html || '<p class="empty">Sonuç yok.</p>';
   const c = $('#bcount'); if (c) c.textContent = `${total} / ${D.briefe.length} mektup`;
@@ -896,7 +908,7 @@ function fillBriefe() {
 function briefDetail(b, i, key = 'briefe') {
   const lines = b.secs.flatMap(s => s.lines);
   return bar(b.title, b.tr + kindLabel(b.a), { tr: true }) + `<main class="wrap stack">
-    <div class="task"><b>Görev</b>${esc(b.b)}</div>
+    <div class="task"><b>Görev</b>${esc(b.b)}${briefTagHtml(b, key)}</div>
     <a class="btn" href="#/sinav/yaz/${key}/${i}">✍️ Önce kendin yaz · süreli</a>
     <div class="paper">${lines.map(([de, tr], k) => { const sig = k === lines.length - 1 || k === lines.length - 2 && /Grüß|Gruß|Grüße/.test(de); const id = reg(de, tr);
       return `<div class="ln ph${sig ? ' sig' : ''}" style="padding-inline:0"><div class="t" data-reveal><p class="de" lang="de">${esc(de)}</p><p class="tr">${esc(tr)}</p></div><div class="acts">${sayBtn(de)}${starBtn(id)}</div></div>`; }).join('')}</div>
@@ -973,7 +985,7 @@ function renderVerb(spec) {
     <p class="muted small" style="margin:-6px 2px 0">${esc(TENSE_TR[tense] || '')}</p>
     <section class="card"><table class="ctab">${rows.map((f, i) => { const line = tense === 'Imperativ' ? f : `${pron[i].split('/')[0]} ${f}`; return `<tr><td class="p">${esc(pron[i])}</td><td class="f" lang="de">${esc(f)}</td><td class="a">${sayBtn(line)}</td></tr>`; }).join('')}</table></section>
     ${c.both ? `<div class="note"><b>sein / haben anlama göre değişir:</b>${c.auxEx ? `<ul class="auxex">${c.auxEx.map(x => `<li lang="de">${esc(x)}</li>`).join('')}</ul>` : ' Yer değiştirme anlamında <i>sein</i>, nesneyle kullanıldığında <i>haben</i>.'}<span class="muted small">Tablo ${c.aux === 's' ? 'sein' : 'haben'} ile gösteriliyor.</span></div>` : ''}
-    <a class="muted small" style="align-self:center;padding:8px" href="https://github.com/ethemguenes-bit/Deutschlernen/issues/new?title=${encodeURIComponent('[fiil] ' + v.spec)}&body=${encodeURIComponent(`İçerik türü: fiil\nKimlik: ${v.spec}\nZaman: ${tense}\nSürüm: v133\n\nSorun nedir?\n\nDoğrusu ne olmalı?\n`)}" target="_blank" rel="noopener">⚑ Hata bildir</a>
+    <a class="muted small" style="align-self:center;padding:8px" href="https://github.com/ethemguenes-bit/Deutschlernen/issues/new?title=${encodeURIComponent('[fiil] ' + v.spec)}&body=${encodeURIComponent(`İçerik türü: fiil\nKimlik: ${v.spec}\nZaman: ${tense}\nSürüm: v134\n\nSorun nedir?\n\nDoğrusu ne olmalı?\n`)}" target="_blank" rel="noopener">⚑ Hata bildir</a>
   </main>`;
 }
 

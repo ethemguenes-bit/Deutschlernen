@@ -47,7 +47,7 @@ ok(act('yol').test('yol') && !act('yol').test('pol') && act('pol').test('polst')
 ok(act('fiil').test('fiil') && !act('fiil').test('onek') && act('onek').test('onekr'), 'Ön ekli fiiller alt ekranında yalnız Ön ekli fiiller seçili');
 ok(!act('cumle').test('blok') && act('blok').test('kutuphane') && act('cumle').test('film'), 'Cümleler ve Kalıp blokları ayrı seçili');
 const mk = idx.slice(idx.indexOf('function viewMektup()'), idx.indexOf('function viewDtz()'));
-for (const id of ['briefe', 'briefe/kalip', 'b2briefe', 'beruf', 'c1briefe', 'grafik']) ok(mk.includes(`'${id}')`), 'Mektuplar → rehber ' + id);
+for (const id of ['briefe', 'briefe/kalip', 'b2briefe', 'beruf', 'c1briefe', 'grafik']) ok(mk.includes(`'${id}')`) || mk.includes(`'${id}', '`), 'Mektuplar → rehber ' + id);
 for (const id of ['briefe', 'b2briefe', 'beruf', 'c1briefe', 'grafik']) ok(reh.includes(`{ id: '${id}', lvl:`), 'rehber bölümü var: ' + id);
 ok(reh.includes('#/s/briefe/kalip'), 'rehber: B1 mektup kalıpları adresi');
 ok(mk.includes("'href:rehber.html#/sinav'") && mk.includes("'go:dtzschreib'") && mk.includes("'go:goetheschreib'"), 'Mektuplar → süreli yazma ve sınav Schreiben sayfaları');
@@ -76,4 +76,17 @@ ok(!idx.includes("'telc Deutsch B1'"), 'telc: var olmayan "telc Deutsch B1" adı
 ok(idx.includes("'go:telca2b1'") && idx.includes("else if (tab === 'telca2b1') v.innerHTML = viewTelcA2B1();") && idx.includes("telca2b1: 'telc'"), 'telc A2·B1 sayfası, render ve geri tuşu');
 ok(idx.includes(": TELC_TAB[k],") && /G \? exNone\(`\$\{ad\} sınav yapısı/.test(idx), 'tablo yalnız telc sayfasında; Goethe B2/C1 hâlâ henüz yok');
 ok(idx.includes('toplam 300') && idx.includes('doğrulanmadı') && idx.includes('kontrol 25.12.2026'), 'telc B2 puanları, kaynak ve doğrulanmamış geçme kuralı notu');
+// v134: mektup sınav etiketleri
+{ const vm = require('vm'), w = {}; vm.createContext(w); w.window = w;
+  for (const f of ['briefe', 'briefe2', 'briefe3', 'c1texte', 'pruefung', 'briefetiket']) vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'rehber', f + '.js'), 'utf8'), w);
+  const heads = w.BRIEFE.split('\n').map(x => x.trim()).filter(x => x[0] === '=').map(x => x.slice(1).split('|'));
+  const titles = heads.map(p => p[0]), meta = Object.fromEntries(heads.map(p => [p[0], p[2]]));
+  ok(titles.length === 97, 'B1 mektup sayısı 97');
+  for (const k of ['dtz', 'g1', 'g3']) { ok(w.BRIEF_TAGS[k].length > 0 && w.BRIEF_TAGS[k].every(x => titles.includes(x)), `etiket ${k}: bütün başlıklar mevcut mektuplarda`); ok(new Set(w.BRIEF_TAGS[k]).size === w.BRIEF_TAGS[k].length, `etiket ${k}: tekrar yok`); }
+  ok(w.BRIEF_TAGS.g1.every(x => meta[x] === 'informell'), 'Goethe B1 Teil 1 etiketlileri samimi');
+  ok(w.BRIEF_TAGS.g3.every(x => meta[x] === 'formell'), 'Goethe B1 Teil 3 etiketlileri resmî');
+  ok(w.BRIEF_TAGS.dtz.length === 94 && w.BRIEF_TAGS.g1.length === 6 && w.BRIEF_TAGS.g3.length === 13, 'etiket sayıları 94 / 6 / 13');
+  const rh = fs.readFileSync(path.join(__dirname, '..', 'rehber.html'), 'utf8');
+  ok(rh.includes('<script src="rehber/briefetiket.js"></script>') && fs.readFileSync(path.join(__dirname, '..', 'sw.js'), 'utf8').includes("'./rehber/briefetiket.js'"), 'etiket dosyası yükleniyor ve önbellekte');
+  ok(idx.includes("'href:rehber.html#/s/briefe/f-dtz'") && idx.includes("'href:rehber.html#/s/briefe/f-g1'") && idx.includes("'href:rehber.html#/s/briefe/f-g3'"), 'DTZ/Goethe sayfaları süzülmüş mektup listesine gidiyor'); }
 console.log(n + ' kontrol · Bütün testler geçti');
