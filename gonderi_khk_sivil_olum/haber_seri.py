@@ -42,7 +42,7 @@ P = {
 }[PART]
 CUTS = P['cuts']; OFF = []; acc = 0.0
 for a, b in CUTS: OFF.append((a, b, acc)); acc += b - a
-CUTDUR = acc; END = 2.8; DUR = round(CUTDUR + END, 2)
+CUTDUR = acc; END = 2.8 if PART == 4 else 0.5; DUR = round(CUTDUR + END, 2)
 def E(s):
     for a, b, o in OFF:
         if a - 0.3 <= s <= b + 0.3: return o + min(max(0, s - a), b - a)
@@ -141,7 +141,7 @@ def frame(t, sp):
         dd.rectangle([W / 2 - 170, 640, W / 2 + 170, 700], fill=RED + (int(255 * a),)); dd.text((W / 2, 670), f'BÖLÜM {PART} / 4', font=MS('Black', 40), fill=WH + (int(255 * a),), anchor='mm')
         dd.text((W / 2, 790), 'TBMM Genel Kurulu’ndaki konuşmadan', font=MS('SemiBold', 36), fill=(200, 210, 225, int(255 * a)), anchor='mm')
     # kapanış kartı
-    if t >= CUTDUR:
+    if t >= CUTDUR and PART == 4:
         a = ap(t, CUTDUR, 0.35); dd.rectangle([0, VY, W, 1415], fill=NAVY + (int(255 * a),)); al = int(255 * a)
         if PART < 4:
             dd.text((W / 2, 560), 'DEVAMI', font=MS('Black', 60), fill=YEL + (al,), anchor='mm')
