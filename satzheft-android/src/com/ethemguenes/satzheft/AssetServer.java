@@ -13,12 +13,19 @@ import java.net.URLDecoder;
 /** Satzheft sayfalarını yalnız bu telefondan (127.0.0.1) erişilen küçük bir sunucuyla verir. */
 class AssetServer extends Thread {
     private final AssetManager assets;
+    /** Hafif sürüm: APK'da olmayan ses dosyaları bu adresten bir kez indirilir ve cache klasöründe saklanır. Tam sürümde null. */
+    private final String remote;
+    private final java.io.File cache;
     private final ServerSocket server;
     /** Sabit adres: ilerleme (localStorage) her açılışta aynı yerde kalsın. */
     static final int PORT = 47835;
 
-    AssetServer(AssetManager assets) throws IOException {
+    AssetServer(AssetManager assets, java.io.File cache) throws IOException {
         this.assets = assets;
+        this.cache = cache;
+        String r = null;
+        try { InputStream in = assets.open("remote.txt"); r = new String(readAll(in), "UTF-8").trim(); in.close(); } catch (IOException none) { r = null; }
+        this.remote = r == null || r.isEmpty() ? null : r;
         ServerSocket s;
         try { s = new ServerSocket(PORT, 50, InetAddress.getByName("127.0.0.1")); }
         catch (IOException busy) { s = new ServerSocket(0, 50, InetAddress.getByName("127.0.0.1")); }
@@ -27,6 +34,32 @@ class AssetServer extends Thread {
     }
 
     int port() { return server.getLocalPort(); }
+
+    private static byte[] readAll(InputStream a) throws IOException {
+        ByteArrayOutputStream buf = new ByteArrayOutputStream();
+        byte[] b = new byte[65536]; int r;
+        while ((r = a.read(b)) != -1) buf.write(b, 0, r);
+        return buf.toByteArray();
+    }
+
+    /** Hafif sürüm: ses/… dosyasını önce telefondaki kopyadan, yoksa siteden alır (8 sn zaman aşımı). Bulunamazsa null; sayfa telefonun sesine geçer. */
+    private byte[] remoteAudio(String path) {
+        if (remote == null || !path.startsWith("ses/") || !path.endsWith(".mp3") || !path.matches("[A-Za-z0-9_./-]+")) return null;
+        java.io.File f = new java.io.File(cache, path);
+        try {
+            if (f.isFile() && f.length() > 0) { InputStream in = new java.io.FileInputStream(f); byte[] b = readAll(in); in.close(); return b; }
+            java.net.HttpURLConnection c = (java.net.HttpURLConnection) new java.net.URL(remote + path).openConnection();
+            c.setConnectTimeout(8000); c.setReadTimeout(8000);
+            if (c.getResponseCode() != 200) { c.disconnect(); return null; }
+            InputStream in = c.getInputStream(); byte[] b = readAll(in); in.close(); c.disconnect();
+            if (b.length == 0) return null;
+            f.getParentFile().mkdirs();
+            java.io.File tmp = new java.io.File(f.getPath() + ".part");
+            java.io.FileOutputStream o = new java.io.FileOutputStream(tmp); o.write(b); o.close();
+            tmp.renameTo(f);
+            return b;
+        } catch (Exception e) { return null; }
+    }
 
     @Override public void run() {
         while (!server.isClosed()) {
@@ -89,12 +122,9 @@ class AssetServer extends Thread {
             if (!path.contains("..")) {
                 try {
                     InputStream a = assets.open("web/" + path);
-                    ByteArrayOutputStream buf = new ByteArrayOutputStream();
-                    byte[] b = new byte[65536]; int r;
-                    while ((r = a.read(b)) != -1) buf.write(b, 0, r);
+                    body = readAll(a);
                     a.close();
-                    body = buf.toByteArray();
-                } catch (IOException notFound) { body = null; }
+                } catch (IOException notFound) { body = remoteAudio(path); }
             }
             if (body == null) {
                 out.write("HTTP/1.1 404 Not Found\r\nContent-Length: 0\r\nConnection: close\r\n\r\n".getBytes("UTF-8"));
