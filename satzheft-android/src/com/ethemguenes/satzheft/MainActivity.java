@@ -25,6 +25,7 @@ public class MainActivity extends Activity {
     private AssetServer server;
     private TextToSpeech tts;
     private volatile boolean ttsReady = false;
+    private SesIndirici sesIndirici;
 
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
@@ -59,6 +60,7 @@ public class MainActivity extends Activity {
         s.setAllowFileAccess(false);
         s.setTextZoom(100);
         web.addJavascriptInterface(new Tts(), "SatzheftTTS");
+        if (server.isLight()) { sesIndirici = new SesIndirici(this, server); web.addJavascriptInterface(sesIndirici, "SatzheftSes"); }
         web.setWebViewClient(new WebViewClient() {
             @Override public boolean shouldOverrideUrlLoading(WebView v, String url) {
                 if (url.startsWith("http://127.0.0.1:")) return false;
@@ -173,6 +175,7 @@ public class MainActivity extends Activity {
     @Override protected void onPause() { super.onPause(); if (tts != null) tts.stop(); }
     @Override protected void onDestroy() {
         if (tts != null) tts.shutdown();
+        if (sesIndirici != null) sesIndirici.cancel();
         if (server != null) server.close();
         if (web != null) web.destroy();
         super.onDestroy();
