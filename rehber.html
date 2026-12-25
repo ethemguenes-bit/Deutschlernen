@@ -332,8 +332,8 @@ body.hide-tr .ph:not(.open) .t::after{content:'Türkçesi için dokun';display:b
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="tekrar.js?v=103"></script>
-<script src="kelimeek.js?v=103"></script>
+<script src="tekrar.js?v=104"></script>
+<script src="kelimeek.js?v=104"></script>
 <script src="rehber/sinavveri.js"></script>
 <script src="rehber/sinav.js"></script>
 <script>
@@ -973,7 +973,7 @@ function renderVerb(spec) {
     <p class="muted small" style="margin:-6px 2px 0">${esc(TENSE_TR[tense] || '')}</p>
     <section class="card"><table class="ctab">${rows.map((f, i) => { const line = tense === 'Imperativ' ? f : `${pron[i].split('/')[0]} ${f}`; return `<tr><td class="p">${esc(pron[i])}</td><td class="f" lang="de">${esc(f)}</td><td class="a">${sayBtn(line)}</td></tr>`; }).join('')}</table></section>
     ${c.both ? `<div class="note"><b>sein / haben anlama göre değişir:</b>${c.auxEx ? `<ul class="auxex">${c.auxEx.map(x => `<li lang="de">${esc(x)}</li>`).join('')}</ul>` : ' Yer değiştirme anlamında <i>sein</i>, nesneyle kullanıldığında <i>haben</i>.'}<span class="muted small">Tablo ${c.aux === 's' ? 'sein' : 'haben'} ile gösteriliyor.</span></div>` : ''}
-    <a class="muted small" style="align-self:center;padding:8px" href="https://github.com/ethemguenes-bit/Deutschlernen/issues/new?title=${encodeURIComponent('[fiil] ' + v.spec)}&body=${encodeURIComponent(`İçerik türü: fiil\nKimlik: ${v.spec}\nZaman: ${tense}\nSürüm: v103\n\nSorun nedir?\n\nDoğrusu ne olmalı?\n`)}" target="_blank" rel="noopener">⚑ Hata bildir</a>
+    <a class="muted small" style="align-self:center;padding:8px" href="https://github.com/ethemguenes-bit/Deutschlernen/issues/new?title=${encodeURIComponent('[fiil] ' + v.spec)}&body=${encodeURIComponent(`İçerik türü: fiil\nKimlik: ${v.spec}\nZaman: ${tense}\nSürüm: v104\n\nSorun nedir?\n\nDoğrusu ne olmalı?\n`)}" target="_blank" rel="noopener">⚑ Hata bildir</a>
   </main>`;
 }
 

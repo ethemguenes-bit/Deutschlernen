@@ -2,9 +2,9 @@
 
 Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
-- Bankadaki soru: **2610** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
+- Bankadaki soru: **2923** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
 - Tam gramer derslerindeki alıştırma: **1223** (ders dosyalarında; konu kimliğiyle dizinde)
-- Toplam: **3833**
+- Toplam: **4146**
 
 ## Seviyeye göre
 
@@ -14,7 +14,7 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 | A2 | 566 | 364 | 930 |
 | B1 | 596 | 442 | 1038 |
 | B2 | 962 | 26 | 988 |
-| C1 | 11 | 13 | 24 |
+| C1 | 324 | 13 | 337 |
 | C2 | 0 | 14 | 14 |
 
 ## Kaynağa göre (banka)
@@ -30,9 +30,9 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
 | Tip | Soru |
 |---|---|
-| çoktan seçmeli | 1549 |
-| boşluk doldurma (yazarak) | 685 |
-| cümle kurma | 351 |
+| çoktan seçmeli | 1757 |
+| boşluk doldurma (yazarak) | 755 |
+| cümle kurma | 386 |
 | Türkçeden Almancaya çeviri | 25 |
 
 Tam ders alıştırmalarının tipleri: multiple_choice 226, gap_fill 415, word_order 105, error_correction 183, transform 162, translation 131, rewrite 1.
@@ -44,8 +44,8 @@ Zorluk otomatik atanır: çoktan seçmeli 1, boşluk ve cümle kurma 2, çeviri 
 | Zorluk | Soru |
 |---|---|
 | kolay | 975 |
-| orta | 1221 |
-| zor | 414 |
+| orta | 1429 |
+| zor | 519 |
 
 ## Müfredat konusuna göre
 
@@ -172,18 +172,18 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | B2-27 | Wortstellung: Mittelfeld und Nachfeld | 30 | 0 | 30 | 0 |
 | B2-28 | Textkonnektoren | 30 | 0 | 30 | 0 |
 | B2-29 | Wortbildung: komplexe Zusammensetzungen | 30 | 0 | 30 | 0 |
-| C1-01 | Nominalstil und Verbalstil | 0 | 0 | 0 | 30 |
-| C1-02 | Komplexe Nominalphrasen | 0 | 0 | 0 | 30 |
-| C1-03 | Partizipialkonstruktionen: Vertiefung | 0 | 0 | 0 | 30 |
-| C1-04 | Gerundiv | 11 | 13 | 24 | 6 |
-| C1-05 | Modale Infinitivkonstruktionen | 1 | 0 | 1 | 29 |
-| C1-06 | Komplexe indirekte Rede | 0 | 0 | 0 | 30 |
-| C1-07 | Konjunktiv II: differenzierte Funktionen | 0 | 0 | 0 | 30 |
-| C1-08 | Komplexe Verbalkomplexe | 0 | 0 | 0 | 30 |
-| C1-09 | Unpersönliches Passiv | 0 | 0 | 0 | 30 |
-| C1-10 | Subjektive Modalität: Differenzierung | 0 | 0 | 0 | 30 |
-| C1-11 | Modalpartikeln | 22 | 0 | 22 | 8 |
-| C1-12 | Fokuspartikeln und Skopus | 0 | 0 | 0 | 30 |
+| C1-01 | Nominalstil und Verbalstil | 30 | 0 | 30 | 0 |
+| C1-02 | Komplexe Nominalphrasen | 30 | 0 | 30 | 0 |
+| C1-03 | Partizipialkonstruktionen: Vertiefung | 30 | 0 | 30 | 0 |
+| C1-04 | Gerundiv | 17 | 13 | 30 | 0 |
+| C1-05 | Modale Infinitivkonstruktionen | 30 | 0 | 30 | 0 |
+| C1-06 | Komplexe indirekte Rede | 30 | 0 | 30 | 0 |
+| C1-07 | Konjunktiv II: differenzierte Funktionen | 30 | 0 | 30 | 0 |
+| C1-08 | Komplexe Verbalkomplexe | 30 | 0 | 30 | 0 |
+| C1-09 | Unpersönliches Passiv | 30 | 0 | 30 | 0 |
+| C1-10 | Subjektive Modalität: Differenzierung | 30 | 0 | 30 | 0 |
+| C1-11 | Modalpartikeln | 30 | 0 | 30 | 0 |
+| C1-12 | Fokuspartikeln und Skopus | 30 | 0 | 30 | 0 |
 | C1-13 | Funktionsverbgefüge: Vertiefung | 1 | 0 | 1 | 29 |
 | C1-14 | Komplexe Konnektoren | 0 | 0 | 0 | 30 |
 | C1-15 | Restriktion und Ausnahme | 0 | 0 | 0 | 30 |
@@ -212,4 +212,4 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | C2-13 | Integrierte Grammatikproduktion | 0 | 0 | 0 | 30 |
 | C2-14 | Selbstkorrektur und begründete Sprachwahl | 0 | 0 | 0 | 30 |
 
-Hedefe (158 × 30 = 4740) kalan: **1097** soru.
+Hedefe (158 × 30 = 4740) kalan: **784** soru.

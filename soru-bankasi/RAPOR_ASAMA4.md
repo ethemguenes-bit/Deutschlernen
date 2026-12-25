@@ -10,10 +10,10 @@ Hedef: her müfredat konusunda en az 30 soru. Sayıya banka soruları ve tam gra
 | A2 | **tamam (v100)** | 162 | 162 → 0 |
 | B1 | **tamam (v101)** | 155 | 154 → 0 |
 | B2 | **tamam** (1. parça v102, 2. parça v103) | 305 + 322 | 627 → 0 |
-| C1 | bekliyor (iki partide) | — | 691 |
+| C1 | 1. parça **tamam (v104)**, 2. parça bekliyor | 313 | 691 → 378 |
 | C2 | bekliyor | — | 406 |
 
-Toplamda hedefe kalan: 2204 → 2040 (A1) → 1878 (A2) → 1724 (B1) → 1419 (B2 1. parça) → **1097** (B2 2. parça).
+Toplamda hedefe kalan: 2204 → 2040 (A1) → 1878 (A2) → 1724 (B1) → 1419 (B2 1. parça) → 1097 (B2 2. parça) → **784** (C1 1. parça).
 
 ## A1 partisi (v99)
 
@@ -120,6 +120,29 @@ Toplamda hedefe kalan: 2204 → 2040 (A1) → 1878 (A2) → 1724 (B1) → 1419 (
 - **Tekrar kontrolü:** Bankada birebir var olan 8 soru yakalandı ve değiştirildi.
 - **Doğrulama:** 322 sorunun hepsi uygulamada doğru cevapla çözüldü ve doğru sayıldı.
 - **Kaynak dosya:** `soru-bankasi/yeni/B2-parti2.txt`.
+
+## C1 partisi, 1. parça (v104)
+
+- **Kapsam:** C1-01 – C1-12, toplam 12 konu; hepsi 30 soruya tamamlandı.
+- **Konular:**
+  - nominal ↔ fiilli üslup
+  - karmaşık isim öbekleri (isimlerin sabit edatları dahil)
+  - Partizip öbekleri
+  - Gerundiv
+  - modal anlamlı mastar yapıları (sein/haben + zu, scheinen, brauchen, pflegen, drohen)
+  - karmaşık dolaylı anlatım
+  - Konjunktiv II'nin kibarlık/yumuşatma işlevleri
+  - karmaşık fiil öbekleri (Passiv + modal + geçmiş)
+  - öznesiz Passiv
+  - öznel modallık (angeblich, anscheinend/scheinbar …)
+  - modal parçacıklar
+  - odak parçacıkları ve etki alanları
+- **Tipler:** 208 çoktan seçmeli, 70 boşluk doldurma, 35 cümle kurma.
+- **Kurgu:** Belirsiz ya da birden çok doğru cevabı olabilecek seçeneklerden kaçınıldı. Örneğin dolaylı anlatımda Konjunktiv II'nin yedek olarak kabul edildiği yerlerde o biçim yanlış seçenek yapılmadı.
+- **Doğrulama:** 313 sorunun hepsi uygulamada doğru cevapla çözüldü ve doğru sayıldı.
+- **Tekrar kontrolü:** Bankada birebir tekrar yok.
+- **Kaynak dosya:** `soru-bankasi/yeni/C1-parti1.txt`.
+- **Kalan 2. parça:** C1-13 – C1-25, 378 soru.
 
 ## Uygulamadaki değişiklikler
 
