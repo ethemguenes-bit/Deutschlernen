@@ -10,10 +10,10 @@ Hedef: her müfredat konusunda en az 30 soru. Sayıya banka soruları ve tam gra
 | A2 | **tamam (v100)** | 162 | 162 → 0 |
 | B1 | **tamam (v101)** | 155 | 154 → 0 |
 | B2 | **tamam** (1. parça v102, 2. parça v103) | 305 + 322 | 627 → 0 |
-| C1 | 1. parça **tamam (v104)**, 2. parça bekliyor | 313 | 691 → 378 |
+| C1 | **tamam (v104 + v105)** | 313 + 378 | 691 → 378 → 0 |
 | C2 | bekliyor | — | 406 |
 
-Toplamda hedefe kalan: 2204 → 2040 (A1) → 1878 (A2) → 1724 (B1) → 1419 (B2 1. parça) → 1097 (B2 2. parça) → **784** (C1 1. parça).
+Toplamda hedefe kalan: 2204 → 2040 (A1) → 1878 (A2) → 1724 (B1) → 1419 (B2 1. parça) → 1097 (B2 2. parça) → 784 (C1 1. parça) → **406** (C1 2. parça; yalnız C2 kaldı).
 
 ## A1 partisi (v99)
 
@@ -143,6 +143,30 @@ Toplamda hedefe kalan: 2204 → 2040 (A1) → 1878 (A2) → 1724 (B1) → 1419 (
 - **Tekrar kontrolü:** Bankada birebir tekrar yok.
 - **Kaynak dosya:** `soru-bankasi/yeni/C1-parti1.txt`.
 - **Kalan 2. parça:** C1-13 – C1-25, 378 soru.
+
+## C1 partisi, 2. parça (v105)
+
+- **Kapsam:** C1-13 – C1-25, toplam 13 konu; hepsi 30 soruya tamamlandı.
+- **Konular:**
+  - Funktionsverbgefüge (etken/edilgen anlamlı kalıplar)
+  - karmaşık bağlaçlar (sowohl … als auch, weder … noch, zumal, wohingegen, insofern als …)
+  - kısıtlama ve istisna (außer, bis auf, abgesehen von, es sei denn …)
+  - devam ettiren ilgi cümleleri (was, wo(r)- + edat, weshalb)
+  - bağlaçsız yan cümleler (fiil başta koşul, dass'sız yan cümle)
+  - isim açıklayan yan cümleler ve Apposition
+  - konumsal alanlar (Vorfeld, cümle parantezi, Mittelfeld, Nachfeld)
+  - bilgi yapısı (Thema–Rhema)
+  - sola/sağa taşıma (Links-/Rechtsversetzung)
+  - eksiltme ve eşgüdüm
+  - metin bağdaşıklığı ve gönderme
+  - resmî yazı dili (alt konu „brief“)
+  - gramer kaynaklı belirsizlik
+- **Tipler:** 274 çoktan seçmeli, 67 boşluk doldurma, 37 cümle kurma.
+- **Kurgu:** Belirsizlik konusunda (C1-25) doğru cevap, belirsizliğin kendisini ya da onu gideren biçimi gösterir. Yanlış seçenekler tek anlamlı ve açıkça hatalı tutuldu. Konuşma dilinde geçerli olan biçimler (ör. Ausklammerung, Linksversetzung) yalnızca adlandırma sorularında kullanıldı; "yanlış" diye işaretlenmedi.
+- **Doğrulama:** 378 sorunun hepsi uygulamada doğru cevapla çözüldü ve doğru sayıldı.
+- **Tekrar kontrolü:** Bankada birebir tekrar yok.
+- **Kaynak dosya:** `soru-bankasi/yeni/C1-parti2.txt`.
+- **Kalan:** yalnız C2, 406 soru.
 
 ## Uygulamadaki değişiklikler
 
