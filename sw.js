@@ -1,7 +1,7 @@
 // Satzheft service worker: works offline after the first visit.
 // Bump VERSION whenever app files change so phones pick up the new version.
-const VERSION = 'satzheft-v126';
-const SHELL = ['./', './index.html', './blocks.js', './kilavuz.js', './insa.js', './poliglot.js', './onek.js', './hikaye.js', './hikayepilot.js', './gramerkatalog.js', './tekrar.js', './besser.js', './fonts/caveat.woff2', './fonts/Kalam-Regular.woff2', './fonts/Kalam-Bold.woff2', './kelimeek.js', './ileri.js', './film.js', './sorudizin.js', './sorular.js', './sorubankasi.js', './bugun.js', './sinav2veri.js', './sinav2.js', './denemeveri.js', './sinav3.js', './rehber.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',
+const VERSION = 'satzheft-v127';
+const SHELL = ['./', './index.html', './blocks.js', './kilavuz.js', './insa.js', './poliglot.js', './onek.js', './hikaye.js', './hikayepilot.js', './gramerkatalog.js', './tekrar.js', './besser.js', './fonts/caveat.woff2', './fonts/Kalam-Regular.woff2', './fonts/Kalam-Bold.woff2', './kelimeek.js', './kelimeses.js', './ileri.js', './film.js', './sorudizin.js', './sorular.js', './sorubankasi.js', './bugun.js', './sinav2veri.js', './sinav2.js', './denemeveri.js', './sinav3.js', './rehber.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',
   './rehber/pruefung.js', './rehber/sinavveri.js', './rehber/sinav.js', './rehber/verben.js', './rehber/engine.js', './rehber/alltag.js', './rehber/bild.js', './rehber/bilder.js', './rehber/bild2.js', './rehber/bild3.js', './rehber/bildwort.js', './rehber/planen.js', './rehber/briefe.js', './rehber/briefe2.js', './rehber/briefe3.js',
   './rehber/grammatik.js', './rehber/b2.js', './rehber/b2briefe.js', './rehber/b2sprechen.js', './rehber/b2extra.js', './rehber/c1.js', './rehber/c1texte.js', './rehber/c1extra.js', './rehber/c1wort2.js', './rehber/c1wort3.js', './rehber/c1nominal.js', './rehber/woerter.js', './rehber/kelimebild.js', './rehber/kelimebild2.js'];
 
@@ -13,6 +13,9 @@ const stampJs = u => /^\.\/[^/]+\.js$/.test(u) ? u + '?v=' + VNUM : u;
 // Resimler sürümden bağımsız ayrı önbellekte durur; yeni sürüm onları silmez. Yeni resim eklenince bu listeye de ekle.
 const IMG_CACHE = 'satzheft-img-v1';
 const IS_IMG = u => /\/img\/.+\.(jpg|webp)$/.test(new URL(u).pathname);
+// Kelime sesleri (ses/kelime/*.mp3) de sürümden bağımsız ayrı önbellekte durur; ilk çalındığında iner.
+const SES_CACHE = 'satzheft-ses-v1';
+const IS_SES = u => /\/ses\/kelime\/\d{3}\.mp3$/.test(new URL(u).pathname);
 const IMAGES = [
   './rehber/img/ui/brandenburger-tor.jpg',
   ...`agree.jpg angry.jpg fate.jpg happy.jpg luck.jpg mistake.jpg ok.jpg relief.jpg sad.jpg sound.jpg stop.jpg success.jpg support.jpg surprise.jpg talk.jpg think.jpg time.jpg worry.jpg`.split(' ').map(f => './img/ifade/' + f),
@@ -50,7 +53,7 @@ self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL.map(u => new Request(stampJs(u), { cache: 'reload' }))).then(() => carryLessons(c))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
-  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('satzheft-') && k !== VERSION && k !== IMG_CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('satzheft-') && k !== VERSION && k !== IMG_CACHE && k !== SES_CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
 self.addEventListener('fetch', e => {
   const req = e.request;
@@ -79,7 +82,7 @@ self.addEventListener('fetch', e => {
   }
   // Everything else (icons, fonts): cache first, then network, keeping a copy.
   e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(res => {
-    if (res.ok || res.type === 'opaque') { const copy = res.clone(); caches.open(IS_IMG(req.url) ? IMG_CACHE : VERSION).then(c => c.put(req, copy)); }
+    if (res.ok || res.type === 'opaque') { const copy = res.clone(); caches.open(IS_IMG(req.url) ? IMG_CACHE : IS_SES(req.url) ? SES_CACHE : VERSION).then(c => c.put(req, copy)); }
     return res;
   })));
 });
