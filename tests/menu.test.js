@@ -11,9 +11,9 @@ const SIDE = new Function('tab', 'learnSub', src + 'return SIDE_SEC;')(tab, lear
 const groups = SIDE.filter(x => x.length === 1).map(x => x[0]);
 ok(JSON.stringify(groups) === JSON.stringify(['Öğren', 'Pratik', 'Sınav hazırlığı', 'Araçlar']), 'menü grupları: ' + groups.join(', '));
 const want = {
-  'Öğren': ['Öğrenme yolu', 'Gramer', 'Kelimeler', 'Fiiller', 'Hikâyeler'],
-  'Pratik': ['Konuşma pratiği', 'Cümleler ve kalıplar', 'Soru bankası', 'Akıllı tekrar'],
-  'Sınav hazırlığı': ['DTZ A2–B1', 'Goethe', 'telc'],
+  'Öğren': ['Öğrenme yolu', 'Gramer', 'Kelimeler', 'Fiiller', 'Ön ekli fiiller', 'Hikâyeler', 'Poliglot yolu'],
+  'Pratik': ['Konuşma pratiği', 'Cümleler', 'Kalıp blokları', 'Soru bankası', 'Akıllı tekrar'],
+  'Sınav hazırlığı': ['DTZ A2–B1', 'Goethe', 'telc', 'Mektuplar'],
   'Araçlar': ['Cep kılavuzu', 'İlerlemem', 'Ayarlar'],
 };
 let g = null; const got = {};
@@ -40,5 +40,20 @@ for (const id of ['regel', 'reflex', 'trenn', 'untrenn']) {
   ok(fiil.includes(`'${id}')`), `Fiiller → rehber ${id}`);
 }
 // Geri dönüş: yeni sayfalar Wegweiser'den dönüşte hatırlanıyor
-for (const t of ['yol', 'fiil', 'konus', 'tekrarm', 'goetheh', 'telc']) ok(new RegExp(`RET_TABS = \\[[^\\]]*'${t}'`).test(idx), `RET_TABS: ${t}`);
+for (const t of ['yol', 'fiil', 'konus', 'tekrarm', 'goetheh', 'telc', 'mektup']) ok(new RegExp(`RET_TABS = \\[[^\\]]*'${t}'`).test(idx), `RET_TABS: ${t}`);
+// v130: menüde ayrı girişler, Mektuplar sayfası, B2/C1 Wegweiser bağlantıları
+const act = id => SIDE.find(x => x[0] === id)[4];
+ok(act('yol').test('yol') && !act('yol').test('pol') && act('pol').test('polst'), 'Poliglot alt ekranında yalnız Poliglot yolu seçili');
+ok(act('fiil').test('fiil') && !act('fiil').test('onek') && act('onek').test('onekr'), 'Ön ekli fiiller alt ekranında yalnız Ön ekli fiiller seçili');
+ok(!act('cumle').test('blok') && act('blok').test('kutuphane') && act('cumle').test('film'), 'Cümleler ve Kalıp blokları ayrı seçili');
+const mk = idx.slice(idx.indexOf('function viewMektup()'), idx.indexOf('function viewDtz()'));
+for (const id of ['briefe', 'briefe/kalip', 'b2briefe', 'beruf', 'c1briefe', 'grafik']) ok(mk.includes(`'${id}')`), 'Mektuplar → rehber ' + id);
+for (const id of ['briefe', 'b2briefe', 'beruf', 'c1briefe', 'grafik']) ok(reh.includes(`{ id: '${id}', lvl:`), 'rehber bölümü var: ' + id);
+ok(reh.includes('#/s/briefe/kalip'), 'rehber: B1 mektup kalıpları adresi');
+ok(mk.includes("'href:rehber.html#/sinav'") && mk.includes("'go:dtzschreib'") && mk.includes("'go:goetheschreib'"), 'Mektuplar → süreli yazma ve sınav Schreiben sayfaları');
+ok(idx.includes("mektup: 'study', yol:") && idx.includes("else if (tab === 'mektup') v.innerHTML = viewMektup();"), 'Mektuplar: ekran ve geri tuşu');
+const kon = idx.slice(idx.indexOf('function viewKonus()'), idx.indexOf('function kisiselPlan()'));
+for (const id of ['b2praes', 'b2problem', 'b2disk', 'b2red', 'c1praes', 'c1zitate', 'c1themen', 'c1red']) ok(kon.includes(`'${id}')`), 'Konuşma → rehber ' + id);
+for (const id of ['b2nvv', 'b2konn', 'c1nvv', 'idiom', 'partikeln', 'redew', 'sprich']) ok(idx.includes(`['${id}', `) && reh.includes(`{ id: '${id}', lvl:`), 'Kelimeler → rehber ' + id);
+ok(!idx.includes('const QUICK = {'), 'kullanılmayan QUICK listesi kaldırıldı');
 console.log(n + ' kontrol · Bütün testler geçti');

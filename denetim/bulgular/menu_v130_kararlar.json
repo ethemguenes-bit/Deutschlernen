@@ -1,0 +1,61 @@
+{
+ "_aciklama": "Menü ve navigasyon: küçük ve güvenli adım (menü inceleme raporunun 6.1 maddesi). Yalnız menü girişleri ve bağlantılar değişti; eğitim içeriği, veri dosyaları, içerik kimlikleri ve kullanıcı verisi (localStorage anahtarları) değişmedi. İçerik kopyalanmadı: Mektuplar sayfası Wegweiser'daki mevcut bölümlere bağlantı verir. İnceleme ve değişiklik yapay zekâ tarafından yapıldı; insan kullanılabilirlik testi yapılmadı.",
+ "uygulama_surumu": "v130",
+ "degisiklikler": [
+  {
+   "kimlik": "menu/onek",
+   "karar": "eklendi",
+   "not": "Ön ekli fiiller sol menüde Öğren grubuna (Fiiller'in altına) eklendi. Önce yalnız Fiiller sayfasının içinden açılıyordu. Fiiller girişinin seçili görünme kuralı /^fiil$/ oldu."
+  },
+  {
+   "kimlik": "menu/pol",
+   "karar": "eklendi",
+   "not": "Poliglot yolu sol menüde Öğren grubuna eklendi. Önce ana sayfa kartından ve başka bölümlerden açılıyordu. Öğrenme yolu girişinin seçili görünme kuralı /^yol$/ oldu."
+  },
+  {
+   "kimlik": "menu/blok",
+   "karar": "eklendi",
+   "not": "Kalıp blokları (ve Blok kütüphanem) sol menüde Pratik grubuna eklendi. 'Cümleler ve kalıplar' girişi 'Cümleler' oldu; Cümleler sayfasındaki iki sekmeli geçiş korunuyor."
+  },
+  {
+   "kimlik": "menu/mektup",
+   "karar": "eklendi",
+   "not": "Yeni 'Mektuplar' sayfası (Sınav hazırlığı grubu). B1 Briefe, B1 mektup kalıpları, B2 Briefe, Beruf Briefmuster, C1 Briefe, Grafikbeschreibung, süreli mektup yazma, DTZ ve Goethe B1 Schreiben bağlantıları. Mektuplar sınav türüne göre etiketlenmedi; sayfada bu açıkça yazıyor."
+  },
+  {
+   "kimlik": "konus/b2red,c1themen,c1red",
+   "karar": "eklendi",
+   "not": "Konuşma pratiği sayfasına B2 Redemittel, C1 Wichtige Themen ve C1 Redemittel bağlantıları eklendi. Önce yalnız Goethe/telc B2–C1 sayfalarından açılıyordu."
+  },
+  {
+   "kimlik": "kelime/b2-c1-kaliplar",
+   "karar": "eklendi",
+   "not": "Kelimeler sayfasına kapalı 'B2 ve C1 kelime kalıpları' kutusu eklendi: B2 Nomen-Verb-Verbindungen, B2 Konnektoren, C1 Nomen-Verb-Verbindungen, Idiomatische Verben, Modalpartikeln, Redewendungen, Sprichwörter."
+  },
+  {
+   "kimlik": "ara/dizin",
+   "karar": "eklendi",
+   "not": "Ana sayfa arama önerilerine Mektuplar, Poliglot yolu, Kalıp blokları ve Ön ekli fiiller eklendi."
+  },
+  {
+   "kimlik": "kod/QUICK",
+   "karar": "kaldirildi",
+   "not": "Hiçbir yerde kullanılmayan eski hızlı erişim listesi (QUICK) silindi."
+  }
+ ],
+ "dogrulama": {
+  "erisilen_ekran_once": 44,
+  "erisilen_ekran_sonra": 45,
+  "kaybolan_ekran": 0,
+  "rehber_baglantisi_once": 57,
+  "rehber_baglantisi_sonra": 58,
+  "kaybolan_rehber_baglantisi": 0,
+  "icerik_dosyasi_degisikligi": 0
+ },
+ "yapilmayanlar": [
+  "İki çalışma alanlı (Almanca öğren / Sınav hazırlığı) menü: ayrı onay bekliyor.",
+  "Mektuplara sınav türü etiketi: her mektubun incelenmesini gerektirir, ayrı içerik turu.",
+  "Sınav performansım sayfası, ana uygulama için 'kaldığın yer' ve 'son çalışılanlar'.",
+  "Geri tuşu: Poliglot yolu Öğrenme yolu'na, Ön ekli fiiller Fiiller'e döner (önceki davranış korundu)."
+ ]
+}
