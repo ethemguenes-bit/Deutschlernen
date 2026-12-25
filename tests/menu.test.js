@@ -104,4 +104,13 @@ ok(idx.includes('toplam 300') && idx.includes('doğrulanmadı') && idx.includes(
   ok(idx.includes('<script src="telcsb.js?v=') && fs.readFileSync(path.join(__dirname, '..', 'sw.js'), 'utf8').includes("'./telcsb.js'"), 'telcsb.js yükleniyor ve önbellekte');
   ok(idx.includes("if (sbHandle(t, t.dataset.act)) return;") && idx.includes("else if (tab === 'telcsbq') v.innerHTML = viewTelcSbQ();") && idx.includes("telcsb: 'telcb2', telcsbq: 'telcsb'"), 'telc SB: tıklama, ekran ve geri tuşu');
   ok(/!G && k === 'b2' \? exRow\('🧩', 'Sprachbausteine/.test(idx), 'Sprachbausteine yalnız telc B2 sayfasında (Goethe\'de yok)'); }
+// APK derleme betiği (satzheft-android)
+{ const A = f => fs.readFileSync(path.join(__dirname, '..', 'satzheft-android', f), 'utf8');
+  const sh = A('build.sh'), mf = A('AndroidManifest.xml'), tts = A('android-tts.js'), gi = A('.gitignore');
+  ok(/VERSION = '\[\^'\]\*-v/.test(sh) && sh.includes('--version-code "$V"'), 'APK sürümü sw.js VERSION\'dan okunuyor');
+  ok(!/versionCode=/.test(mf) && mf.includes('package="com.ethemguenes.satzheft.offline"'), 'manifestte sabit sürüm yok; ayrı paket adı');
+  ok(sh.includes('sw.js) ;;') && sh.includes('android-tts.js'), 'service worker paketlenmiyor; seslendirme köprüsü ekleniyor');
+  for (const d of ['rehber', 'ses', 'img', 'fonts', 'icons']) ok(new RegExp(`for d in [^\n]*\\b${d}\\b`).test(sh), 'APK klasörü: ' + d);
+  ok(/\*\.apk/.test(gi) && /build\//.test(gi), 'APK ve build klasörü depoya girmiyor');
+  ok(tts.includes('SatzheftTTS') && tts.includes('SpeechSynthesisUtterance') && tts.includes('__satzTtsEv'), 'seslendirme köprüsü speechSynthesis yerine geçiyor'); }
 console.log(n + ' kontrol · Bütün testler geçti');
