@@ -2,7 +2,7 @@
  "meta": {
   "dosya": "Satzheft_Gramer_Denetim_Dosyasi.json",
   "uygulama": "Satzheft",
-  "uygulama_surumu": "v127",
+  "uygulama_surumu": "v128",
   "olusturma_tarihi": "2026-12-25",
   "kodlama": "UTF-8",
   "uretici": "node tools/gramer_denetim_olustur.js",
@@ -63,7 +63,7 @@
      "alistirma": 442,
      "uretim_ornegi": 68,
      "tekrar_karti": 138,
-     "kaynak_atfi": 68
+     "kaynak_atfi": 73
     },
     "B2": {
      "konu": 29,
@@ -87,7 +87,7 @@
      "alistirma": 325,
      "uretim_ornegi": 50,
      "tekrar_karti": 101,
-     "kaynak_atfi": 50
+     "kaynak_atfi": 53
     }
    },
    "tam_dersler_toplam": {
@@ -100,7 +100,7 @@
     "alistirma": 1872,
     "uretim_ornegi": 288,
     "tekrar_karti": 584,
-    "kaynak_atfi": 288
+    "kaynak_atfi": 296
    },
    "kisa_ders": 24,
    "kisa_ders_ornek_cumle": 184,
@@ -30301,7 +30301,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 1,
+     "contentVersion": 2,
      "prerequisiteIds": [
       "A1-18"
      ],
@@ -30323,7 +30323,7 @@
      "rules": [
       {
        "titleTr": "Biçim",
-       "explanationTr": "Sıfat + -er: schnell → schneller, billig → billiger. Birçok tek heceli sıfatta Umlaut: alt → älter, groß → größer, jung → jünger, kalt → kälter, warm → wärmer.",
+       "explanationTr": "Sıfat + -er: schnell → schneller, billig → billiger. Umlaut yalnız bir grup sık sıfatta olur: alt → älter, groß → größer, jung → jünger, kalt → kälter, warm → wärmer (ayrıca arm, kurz, lang, stark …). Çoğu sıfat Umlaut almaz: klar → klarer; gesund, nass, rot iki biçimle de olur.",
        "formula": "Adjektiv + -er",
        "noteTr": "Türkçedeki 'daha' kelimesi yerine ek: daha hızlı → schneller.",
        "_denetim_kimligi": "A2-17-KR01",
@@ -30339,7 +30339,7 @@
       },
       {
        "titleTr": "Düzensizler",
-       "explanationTr": "gut → besser, viel → mehr, gern → lieber, hoch → höher, nah → näher. -el / -er ile bitenlerde e düşebilir: dunkel → dunkler, teuer → teurer.",
+       "explanationTr": "gut → besser, viel → mehr, gern → lieber, hoch → höher, nah → näher. -el ile bitenlerde e düşer: dunkel → dunkler. -er ile bitenlerde düşebilir; teuer gibi eu'lu sıfatlarda düşer: teurer.",
        "formula": "besser · mehr · lieber · höher",
        "noteTr": "İsim önünde ek alır: ein schnellerer Zug (B1).",
        "_denetim_kimligi": "A2-17-KR03",
@@ -44040,9 +44040,10 @@
      "sourceRefs": [
       {
        "sourceId": "IDS",
-       "scope": "rule_reference_to_check",
-       "locator": "grammis, Systematische Grammatik: n-Deklination — bu konuya ayrılmış sayfa bulunamadı (2026-12-25 taraması); başka kaynakla doğrulanmalı",
-       "checkedOn": null,
+       "scope": "section_reference",
+       "locator": "grammis, Systematische Grammatik: Agglutinierende Suffigierung und Suffixketten (https://grammis.ids-mannheim.de/systematische-grammatik/2759) — konuyu içeren üst bölüm; ayrı sayfa yok: Sayfa, 'sog. schwachen Maskulina'da Nominativ dışındaki bütün hâllerin -(e)n ile işaretlenebildiğini söyler.",
+       "url": "https://grammis.ids-mannheim.de/systematische-grammatik/2759",
+       "checkedOn": "2026-12-25",
        "_denetim_kimligi": "B1-07-SRC01",
        "_kaynak_yolu": "/sourceRefs/0"
       },
@@ -44053,6 +44054,33 @@
        "checkedOn": null,
        "_denetim_kimligi": "B1-07-SRC02",
        "_kaynak_yolu": "/sourceRefs/1"
+      },
+      {
+       "sourceId": "DWDS",
+       "scope": "external_reference",
+       "locator": "DWDS: Herr (https://www.dwds.de/wb/Herr) — Genitiv Singular Herrn, Nominativ Plural Herren",
+       "url": "https://www.dwds.de/wb/Herr",
+       "checkedOn": "2026-12-25",
+       "_denetim_kimligi": "B1-07-SRC03",
+       "_kaynak_yolu": "/sourceRefs/2"
+      },
+      {
+       "sourceId": "DWDS",
+       "scope": "external_reference",
+       "locator": "DWDS: Name (https://www.dwds.de/wb/Name) — Genitiv Singular Namens",
+       "url": "https://www.dwds.de/wb/Name",
+       "checkedOn": "2026-12-25",
+       "_denetim_kimligi": "B1-07-SRC04",
+       "_kaynak_yolu": "/sourceRefs/3"
+      },
+      {
+       "sourceId": "DWDS",
+       "scope": "external_reference",
+       "locator": "DWDS: Nachbar (https://www.dwds.de/wb/Nachbar) — Genitiv Singular Nachbars / Nachbarn",
+       "url": "https://www.dwds.de/wb/Nachbar",
+       "checkedOn": "2026-12-25",
+       "_denetim_kimligi": "B1-07-SRC05",
+       "_kaynak_yolu": "/sourceRefs/4"
       }
      ],
      "reviewStatus": {
@@ -60915,7 +60943,7 @@
       {
        "sourceId": "IDS",
        "scope": "rule_reference_to_check",
-       "locator": "grammis, Systematische Grammatik: Zeichensetzung: Komma — bu konuya ayrılmış sayfa bulunamadı (2026-12-25 taraması); başka kaynakla doğrulanmalı",
+       "locator": "grammis, Systematische Grammatik: Zeichensetzung: Komma — bu konuya ayrılmış sayfa bulunamadı (2026-12-25 taraması); aşağıdaki grammis dışı kaynaklarla karşılaştırıldı",
        "checkedOn": null,
        "_denetim_kimligi": "B1-34-SRC01",
        "_kaynak_yolu": "/sourceRefs/0"
@@ -60927,6 +60955,24 @@
        "checkedOn": null,
        "_denetim_kimligi": "B1-34-SRC02",
        "_kaynak_yolu": "/sourceRefs/1"
+      },
+      {
+       "sourceId": "DUDEN",
+       "scope": "external_reference",
+       "locator": "Duden, Rechtschreibregeln: Komma (https://www.duden.de/sprachwissen/rechtschreibregeln/komma) — yan cümleler (§ 73), zu-mastar (D 117), sayım ve und/oder (D 100–104), aber/doch/sondern",
+       "url": "https://www.duden.de/sprachwissen/rechtschreibregeln/komma",
+       "checkedOn": "2026-12-25",
+       "_denetim_kimligi": "B1-34-SRC03",
+       "_kaynak_yolu": "/sourceRefs/2"
+      },
+      {
+       "sourceId": "DUDEN",
+       "scope": "external_reference",
+       "locator": "Duden, Rechtschreibregeln: Anführungszeichen (https://www.duden.de/sprachwissen/rechtschreibregeln/anfuehrungszeichen) — doğrudan konuşmadan sonra virgül (§ 79 E1)",
+       "url": "https://www.duden.de/sprachwissen/rechtschreibregeln/anfuehrungszeichen",
+       "checkedOn": "2026-12-25",
+       "_denetim_kimligi": "B1-34-SRC04",
+       "_kaynak_yolu": "/sourceRefs/3"
       }
      ],
      "reviewStatus": {
@@ -65432,7 +65478,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 2,
+     "contentVersion": 3,
      "prerequisiteIds": [
       "B2-04",
       "B1-16"
@@ -65457,7 +65503,7 @@
      "rules": [
       {
        "titleTr": "als ob / als wenn",
-       "explanationTr": "Yan cümle, fiil sonda; fiil Konjunktiv II.",
+       "explanationTr": "Yan cümle, fiil sonda; fiil çoğunlukla Konjunktiv II (yazıda Konjunktiv I de görülür, bkz. Zaman).",
        "formula": "Er tut so, als ob er alles wüsste.",
        "noteTr": "Türkçe: '… -mış gibi'.",
        "_denetim_kimligi": "B2-05-KR01",
@@ -82843,7 +82889,7 @@
       {
        "sourceId": "IDS",
        "scope": "rule_reference_to_check",
-       "locator": "grammis, Systematische Grammatik: Gerundiv / modales Partizip — bu konuya ayrılmış sayfa bulunamadı (2026-12-25 taraması); başka kaynakla doğrulanmalı",
+       "locator": "grammis, Systematische Grammatik: Gerundiv / modales Partizip — bu konuya ayrılmış sayfa bulunamadı (2026-12-25 taraması); aşağıdaki grammis dışı kaynaklarla karşılaştırıldı",
        "checkedOn": null,
        "_denetim_kimligi": "C1-04-SRC01",
        "_kaynak_yolu": "/sourceRefs/0"
@@ -82855,6 +82901,24 @@
        "checkedOn": null,
        "_denetim_kimligi": "C1-04-SRC02",
        "_kaynak_yolu": "/sourceRefs/1"
+      },
+      {
+       "sourceId": "DUDEN",
+       "scope": "external_reference",
+       "locator": "Duden: Gerundivum (https://www.duden.de/rechtschreibung/Gerundivum) — yalnız terim tanımı: zorunluluk bildiren ortaç (Latince örnekle)",
+       "url": "https://www.duden.de/rechtschreibung/Gerundivum",
+       "checkedOn": "2026-12-25",
+       "_denetim_kimligi": "C1-04-SRC03",
+       "_kaynak_yolu": "/sourceRefs/2"
+      },
+      {
+       "sourceId": "DWDS",
+       "scope": "external_reference",
+       "locator": "DWDS: Gerundiv (https://www.dwds.de/wb/Gerundiv) — yalnız terim tanımı: Notwendigkeit; eş anlamlı zu-Partizip",
+       "url": "https://www.dwds.de/wb/Gerundiv",
+       "checkedOn": "2026-12-25",
+       "_denetim_kimligi": "C1-04-SRC04",
+       "_kaynak_yolu": "/sourceRefs/3"
       }
      ],
      "reviewStatus": {
@@ -95132,9 +95196,10 @@
      "sourceRefs": [
       {
        "sourceId": "IDS",
-       "scope": "rule_reference_to_check",
-       "locator": "grammis, Systematische Grammatik: Register — bu konuya ayrılmış sayfa bulunamadı (2026-12-25 taraması); başka kaynakla doğrulanmalı",
-       "checkedOn": null,
+       "scope": "partial_reference",
+       "locator": "grammis, Systematische Grammatik: Subjunktoren mit Hauptsatz-Stellung (https://grammis.ids-mannheim.de/systematische-grammatik/1607) — dersin yalnız bir bölümünü kapsar: yalnız \"weil + V2 konuşma dilinde\" bilgisini destekler; resmî ve akademik üslup kuralları için kaynak yok",
+       "url": "https://grammis.ids-mannheim.de/systematische-grammatik/1607",
+       "checkedOn": "2026-12-25",
        "_denetim_kimligi": "C1-24-SRC01",
        "_kaynak_yolu": "/sourceRefs/0"
       },
@@ -95751,9 +95816,10 @@
      "sourceRefs": [
       {
        "sourceId": "IDS",
-       "scope": "rule_reference_to_check",
-       "locator": "grammis, Systematische Grammatik: Ambiguität — bu konuya ayrılmış sayfa bulunamadı (2026-12-25 taraması); başka kaynakla doğrulanmalı",
-       "checkedOn": null,
+       "scope": "partial_reference",
+       "locator": "grammis, Systematische Grammatik: Negation und Quantifikation (https://grammis.ids-mannheim.de/systematische-grammatik/6357) — dersin yalnız bir bölümünü kapsar: olumsuzluk kapsamı (Alle … nicht / Nicht alle) kuralını destekler",
+       "url": "https://grammis.ids-mannheim.de/systematische-grammatik/6357",
+       "checkedOn": "2026-12-25",
        "_denetim_kimligi": "C1-25-SRC01",
        "_kaynak_yolu": "/sourceRefs/0"
       },
@@ -95764,6 +95830,15 @@
        "checkedOn": null,
        "_denetim_kimligi": "C1-25-SRC02",
        "_kaynak_yolu": "/sourceRefs/1"
+      },
+      {
+       "sourceId": "IDS",
+       "scope": "partial_reference",
+       "locator": "grammis, Systematische Grammatik: Wortformfunktion (https://grammis.ids-mannheim.de/systematische-grammatik/2707) — dersin yalnız bir bölümünü kapsar: aynı biçimin birden çok hâle karşılık gelmesi (Synkretismus) ve bağlamla netleşmesi",
+       "url": "https://grammis.ids-mannheim.de/systematische-grammatik/2707",
+       "checkedOn": "2026-12-25",
+       "_denetim_kimligi": "C1-25-SRC03",
+       "_kaynak_yolu": "/sourceRefs/2"
       }
      ],
      "reviewStatus": {

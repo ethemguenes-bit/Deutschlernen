@@ -209,8 +209,10 @@
     {"id": "C1-04-R05", "kind": "recognition", "frontTr": "hafife alınmaması gereken riskler", "backDe": "nicht zu unterschätzende Risiken"}
   ],
   "sourceRefs": [
-    {"sourceId": "IDS", "scope": "rule_reference_to_check", "locator": "grammis, Systematische Grammatik: Gerundiv / modales Partizip — bu konuya ayrılmış sayfa bulunamadı (2026-12-25 taraması); başka kaynakla doğrulanmalı", "checkedOn": null},
-    {"sourceId": "GER", "scope": "framework", "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi", "checkedOn": null}
+    {"sourceId": "IDS", "scope": "rule_reference_to_check", "locator": "grammis, Systematische Grammatik: Gerundiv / modales Partizip — bu konuya ayrılmış sayfa bulunamadı (2026-12-25 taraması); aşağıdaki grammis dışı kaynaklarla karşılaştırıldı", "checkedOn": null},
+    {"sourceId": "GER", "scope": "framework", "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi", "checkedOn": null},
+    {"sourceId": "DUDEN", "scope": "external_reference", "locator": "Duden: Gerundivum (https://www.duden.de/rechtschreibung/Gerundivum) — yalnız terim tanımı: zorunluluk bildiren ortaç (Latince örnekle)", "url": "https://www.duden.de/rechtschreibung/Gerundivum", "checkedOn": "2026-12-25"},
+    {"sourceId": "DWDS", "scope": "external_reference", "locator": "DWDS: Gerundiv (https://www.dwds.de/wb/Gerundiv) — yalnız terim tanımı: Notwendigkeit; eş anlamlı zu-Partizip", "url": "https://www.dwds.de/wb/Gerundiv", "checkedOn": "2026-12-25"}
   ],
   "reviewStatus": {"automated": "pass", "linguistic": "self_review", "pedagogical": "self_review", "human": "none"}
 }

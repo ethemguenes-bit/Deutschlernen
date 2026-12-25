@@ -1,0 +1,901 @@
+{
+ "_aciklama": "Ders kurallarının kaynak sayfalarla karşılaştırılması ve 5 kaynaksız konu için kaynak araması (v128). 144 dersin 441 kuralı, eşlenen grammis sayfasının metniyle (2026-12-25 taraması, 953 sayfa) okunarak karşılaştırıldı; kaynaksız 5 konu için grammis içi metin araması, Duden ve DWDS kullanıldı. 'celiski_yok' = kaynakta kurala aykırı bir ifade bulunmadı; bu, kuralın bütün ayrıntılarının kaynakta yer aldığı anlamına gelmez. grammis sayfaları çoğunlukla dilbilimsel tanım düzeyindedir; öğretim kurallarının birçok ayrıntısı (TeKaMoLo, sık kalıplar, Türkçe karşılıklar, sınav önerileri) sayfalarda geçmez. Doğrudan çelişki bulunmadı; kaynaktan daha kesin konuşan 2 ders düzeltildi. CEFR atıfları hâlâ doğrulanamadı (rm.coe.int otomatik erişimi engelliyor). İnceleme yapay zekâ tarafından yapıldı; insan uzman incelemesi yerine geçmez. Hiçbir kayıt reviewed/published ya da level_confirmed olarak işaretlenmedi.",
+ "uygulama_surumu": "v128",
+ "tarih": "2026-12-25",
+ "ozet": {
+  "ders": 144,
+  "kural": 441,
+  "sonuc_sayilari": {
+   "celiski_yok": 136,
+   "kesinlestirildi_v128": 2,
+   "destekleniyor": 3,
+   "kismen": 3
+  },
+  "bes_konu": {
+   "B1-07": "grammis 2759 (üst bölüm) + DWDS",
+   "B1-34": "Duden Komma + Anführungszeichen",
+   "C1-04": "Duden + DWDS, yalnız terim tanımı",
+   "C1-24": "grammis 1607, kısmi",
+   "C1-25": "grammis 6357 + 2707, kısmi"
+  },
+  "yeni_kaynak_turleri": {
+   "partial_reference": "grammis sayfası dersin yalnız bir bölümünü kapsar",
+   "external_reference": "Duden ya da DWDS sayfası, url ve kontrol tarihi ile"
+  },
+  "denetim_kimlikleri": "eski 7525 kimliğin tamamı korundu; yeni kaynak kayıtları için 8 kimlik eklendi (B1-07-SRC03–05, B1-34-SRC03–04, C1-04-SRC03–04, C1-25-SRC03); yeni kayıtlar CEFR kaydından sonra eklendi, eski SRC numaraları değişmedi"
+ },
+ "dersler": [
+  {
+   "kimlik": "A1-01",
+   "kaynak_turu": "konu",
+   "sayfa": 394,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-02",
+   "kaynak_turu": "bolum",
+   "sayfa": 1613,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-03",
+   "kaynak_turu": "konu",
+   "sayfa": 254,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-04",
+   "kaynak_turu": "bolum",
+   "sayfa": 2783,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-05",
+   "kaynak_turu": "konu",
+   "sayfa": 1886,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-06",
+   "kaynak_turu": "konu",
+   "sayfa": 1946,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-07",
+   "kaynak_turu": "konu",
+   "sayfa": 1947,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-08",
+   "kaynak_turu": "konu",
+   "sayfa": 371,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-09",
+   "kaynak_turu": "konu",
+   "sayfa": 372,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-10",
+   "kaynak_turu": "bolum",
+   "sayfa": 2924,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-11",
+   "kaynak_turu": "bolum",
+   "sayfa": 1540,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-12",
+   "kaynak_turu": "bolum",
+   "sayfa": 950,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-13",
+   "kaynak_turu": "bolum",
+   "sayfa": 394,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-14",
+   "kaynak_turu": "konu",
+   "sayfa": 373,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-15",
+   "kaynak_turu": "konu",
+   "sayfa": 1816,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-16",
+   "kaynak_turu": "konu",
+   "sayfa": 6361,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-17",
+   "kaynak_turu": "bolum",
+   "sayfa": 377,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-18",
+   "kaynak_turu": "bolum",
+   "sayfa": 276,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-19",
+   "kaynak_turu": "konu",
+   "sayfa": 380,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-20",
+   "kaynak_turu": "konu",
+   "sayfa": 810,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-21",
+   "kaynak_turu": "konu",
+   "sayfa": 1241,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-22",
+   "kaynak_turu": "konu",
+   "sayfa": 287,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-23",
+   "kaynak_turu": "bolum",
+   "sayfa": 1540,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-24",
+   "kaynak_turu": "konu",
+   "sayfa": 1448,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-25",
+   "kaynak_turu": "konu",
+   "sayfa": 1449,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-26",
+   "kaynak_turu": "konu",
+   "sayfa": 1281,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-27",
+   "kaynak_turu": "konu",
+   "sayfa": 395,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A1-28",
+   "kaynak_turu": "konu",
+   "sayfa": 259,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-01",
+   "kaynak_turu": "konu",
+   "sayfa": 1283,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-02",
+   "kaynak_turu": "konu",
+   "sayfa": 1219,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-03",
+   "kaynak_turu": "bolum",
+   "sayfa": 258,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-04",
+   "kaynak_turu": "bolum",
+   "sayfa": 1543,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-05",
+   "kaynak_turu": "konu",
+   "sayfa": 489,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-06",
+   "kaynak_turu": "bolum",
+   "sayfa": 394,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-07",
+   "kaynak_turu": "bolum",
+   "sayfa": 2924,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-08",
+   "kaynak_turu": "bolum",
+   "sayfa": 1540,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-09",
+   "kaynak_turu": "bolum",
+   "sayfa": 210,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-10",
+   "kaynak_turu": "bolum",
+   "sayfa": 210,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-11",
+   "kaynak_turu": "konu",
+   "sayfa": 1448,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-12",
+   "kaynak_turu": "konu",
+   "sayfa": 1318,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-13",
+   "kaynak_turu": "konu",
+   "sayfa": 403,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-14",
+   "kaynak_turu": "bolum",
+   "sayfa": 1089,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-15",
+   "kaynak_turu": "bolum",
+   "sayfa": 1637,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-16",
+   "kaynak_turu": "bolum",
+   "sayfa": 1637,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-17",
+   "kaynak_turu": "konu",
+   "sayfa": 465,
+   "sonuc": "kesinlestirildi_v128",
+   "not": "grammis 465: 'Nur bei wenigen umlautfähigen Adjektiven tritt im Komparativ und Superlativ tatsächlich ein Umlaut auf' (alt, arm, groß, jung, kalt, kurz, lang, stark, warm …; gesund, nass, rot iki biçimli). Dersteki 'Birçok tek heceli sıfatta Umlaut' ifadesi kaynaktan geniş; 'yalnız bir grup sık sıfatta' olarak düzeltildi. Aynı sayfa: -el ile bitenlerde e her zaman düşer (dunkler), -er ile bitenlerde düşebilir, eu'lu köklerde (teuer) kuraldır; ders 'düşebilir' diyordu, buna göre ayrıldı. cv 2."
+  },
+  {
+   "kimlik": "A2-18",
+   "kaynak_turu": "konu",
+   "sayfa": 465,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-19",
+   "kaynak_turu": "konu",
+   "sayfa": 375,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-20",
+   "kaynak_turu": "konu",
+   "sayfa": 406,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-21",
+   "kaynak_turu": "konu",
+   "sayfa": 2102,
+   "sonuc": "celiski_yok",
+   "not": "weil + V2'nin konuşma dilindeki kullanımı ders kapsamı dışında; grammis 1607 bunu 'gesprochene Umgangssprache' olarak anlatır (C1-24'e kısmi kaynak olarak bağlandı)."
+  },
+  {
+   "kimlik": "A2-22",
+   "kaynak_turu": "konu",
+   "sayfa": 2091,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-23",
+   "kaynak_turu": "konu",
+   "sayfa": 2101,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-24",
+   "kaynak_turu": "konu",
+   "sayfa": 2091,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-25",
+   "kaynak_turu": "bolum",
+   "sayfa": 310,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-26",
+   "kaynak_turu": "bolum",
+   "sayfa": 2602,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-27",
+   "kaynak_turu": "konu",
+   "sayfa": 749,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "A2-28",
+   "kaynak_turu": "bolum",
+   "sayfa": 1618,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-01",
+   "kaynak_turu": "konu",
+   "sayfa": 258,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-02",
+   "kaynak_turu": "konu",
+   "sayfa": 265,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-03",
+   "kaynak_turu": "konu",
+   "sayfa": 263,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-04",
+   "kaynak_turu": "konu",
+   "sayfa": 1640,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-05",
+   "kaynak_turu": "bolum",
+   "sayfa": 210,
+   "sonuc": "destekleniyor",
+   "not": "grammis 210: trotz gibi edatlar Genitiv yönetir, 'mitunter als Variante auch den Dativ'; dersteki konuşma dili notu kaynakla uyumlu."
+  },
+  {
+   "kimlik": "B1-06",
+   "kaynak_turu": "bolum",
+   "sayfa": 1637,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-07",
+   "kaynak_turu": "bolum",
+   "sayfa": 2759,
+   "sonuc": "destekleniyor",
+   "not": "grammis 2759: 'sog. schwachen Maskulina' Nominativ dışındaki bütün hâllerde -(e)n alabilir. DWDS çekim bilgisi: Kollege, Kunde, Junge, Student, Praktikant, Polizist, Soldat, Biologe, Mensch, Held, Löwe → Gen. -(e)n; Bär → Bären (konuşmada Bärs); Herr → Herrn, çoğul Herren; Nachbar → Nachbars / Nachbarn; Name → Namens, Gedanke → Gedankens, Glaube → Glaubens. Dersteki bütün örnek biçimler sözlükle uyumlu."
+  },
+  {
+   "kimlik": "B1-08",
+   "kaynak_turu": "bolum",
+   "sayfa": 368,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-09",
+   "kaynak_turu": "bolum",
+   "sayfa": 368,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-10",
+   "kaynak_turu": "bolum",
+   "sayfa": 368,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-11",
+   "kaynak_turu": "bolum",
+   "sayfa": 368,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-12",
+   "kaynak_turu": "bolum",
+   "sayfa": 1618,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-13",
+   "kaynak_turu": "konu",
+   "sayfa": 2111,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-14",
+   "kaynak_turu": "konu",
+   "sayfa": 2111,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-15",
+   "kaynak_turu": "bolum",
+   "sayfa": 2099,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-16",
+   "kaynak_turu": "bolum",
+   "sayfa": 310,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-17",
+   "kaynak_turu": "konu",
+   "sayfa": 998,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-18",
+   "kaynak_turu": "konu",
+   "sayfa": 928,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-19",
+   "kaynak_turu": "konu",
+   "sayfa": 929,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-20",
+   "kaynak_turu": "bolum",
+   "sayfa": 929,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-21",
+   "kaynak_turu": "konu",
+   "sayfa": 2104,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-22",
+   "kaynak_turu": "konu",
+   "sayfa": 2104,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-23",
+   "kaynak_turu": "konu",
+   "sayfa": 2104,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-24",
+   "kaynak_turu": "konu",
+   "sayfa": 2103,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-25",
+   "kaynak_turu": "konu",
+   "sayfa": 2109,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-26",
+   "kaynak_turu": "konu",
+   "sayfa": 2567,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-27",
+   "kaynak_turu": "bolum",
+   "sayfa": 1089,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-28",
+   "kaynak_turu": "konu",
+   "sayfa": 523,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-29",
+   "kaynak_turu": "bolum",
+   "sayfa": 403,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-30",
+   "kaynak_turu": "konu",
+   "sayfa": 785,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-31",
+   "kaynak_turu": "konu",
+   "sayfa": 2404,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-32",
+   "kaynak_turu": "bolum",
+   "sayfa": 485,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-33",
+   "kaynak_turu": "bolum",
+   "sayfa": 2530,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B1-34",
+   "kaynak_turu": "yok",
+   "sonuc": "destekleniyor",
+   "not": "Duden Komma: yan cümleler virgülle ayrılır, araya girince iki yanda (§ 73); zu-mastarda virgül um/ohne/statt/anstatt/außer/als ile, isme bağlıysa ve işaret sözcüğü varsa zorunlu (D 117), diğerlerinde isteğe bağlı; sayımda und/oder önünde virgül yok (D 104); aber/doch/jedoch/sondern önünde virgül. Duden Anführungszeichen § 79 E1: „Das muss jeder selbst entscheiden“, stellte er fest. Üç kuralın üçü de destekleniyor."
+  },
+  {
+   "kimlik": "B2-01",
+   "kaynak_turu": "konu",
+   "sayfa": 266,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-02",
+   "kaynak_turu": "bolum",
+   "sayfa": 310,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-03",
+   "kaynak_turu": "konu",
+   "sayfa": 544,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-04",
+   "kaynak_turu": "bolum",
+   "sayfa": 685,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-05",
+   "kaynak_turu": "konu",
+   "sayfa": 1001,
+   "sonuc": "kesinlestirildi_v128",
+   "not": "grammis 1001: als / als ob cümlesinde 'sowohl Konjunktiv Präsens als auch Konjunktiv Präteritum' kullanılabilir. Kural 1'deki 'fiil Konjunktiv II' ifadesi 'çoğunlukla Konjunktiv II (yazıda Konjunktiv I de görülür)' olarak düzeltildi; Kural 3'ün notu zaten Konj. I örneği veriyordu. cv 3."
+  },
+  {
+   "kimlik": "B2-06",
+   "kaynak_turu": "konu",
+   "sayfa": 929,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-07",
+   "kaynak_turu": "konu",
+   "sayfa": 1108,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-08",
+   "kaynak_turu": "bolum",
+   "sayfa": 1199,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-09",
+   "kaynak_turu": "konu",
+   "sayfa": 1552,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-10",
+   "kaynak_turu": "konu",
+   "sayfa": 1615,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-11",
+   "kaynak_turu": "konu",
+   "sayfa": 1615,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-12",
+   "kaynak_turu": "bolum",
+   "sayfa": 514,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-13",
+   "kaynak_turu": "bolum",
+   "sayfa": 514,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-14",
+   "kaynak_turu": "konu",
+   "sayfa": 1519,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-15",
+   "kaynak_turu": "bolum",
+   "sayfa": 1283,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-16",
+   "kaynak_turu": "bolum",
+   "sayfa": 2530,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-17",
+   "kaynak_turu": "bolum",
+   "sayfa": 368,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-18",
+   "kaynak_turu": "bolum",
+   "sayfa": 368,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-19",
+   "kaynak_turu": "bolum",
+   "sayfa": 2098,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-20",
+   "kaynak_turu": "konu",
+   "sayfa": 2103,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-21",
+   "kaynak_turu": "konu",
+   "sayfa": 2101,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-22",
+   "kaynak_turu": "konu",
+   "sayfa": 2109,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-23",
+   "kaynak_turu": "konu",
+   "sayfa": 2118,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-24",
+   "kaynak_turu": "konu",
+   "sayfa": 514,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-25",
+   "kaynak_turu": "bolum",
+   "sayfa": 2602,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-26",
+   "kaynak_turu": "konu",
+   "sayfa": 2104,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-27",
+   "kaynak_turu": "konu",
+   "sayfa": 4787,
+   "sonuc": "celiski_yok",
+   "not": "Eşlenen sayfa (4787 Nachfeld) yalnız Kural 3'ü kapsıyor; Kural 1–2 (Mittelfeld sırası) için A2-27/C1-20 eşlemelerindeki sayfalara bakılmalı. Eşleme değiştirilmedi."
+  },
+  {
+   "kimlik": "B2-28",
+   "kaynak_turu": "konu",
+   "sayfa": 1349,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "B2-29",
+   "kaynak_turu": "konu",
+   "sayfa": 1305,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-01",
+   "kaynak_turu": "bolum",
+   "sayfa": 1084,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-02",
+   "kaynak_turu": "konu",
+   "sayfa": 1469,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-03",
+   "kaynak_turu": "konu",
+   "sayfa": 2530,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-04",
+   "kaynak_turu": "yok",
+   "sonuc": "kismen",
+   "not": "grammis'te Gerundiv sayfası yok (953 sayfada 'Gerundiv' ve 'zu-Partizip' geçmiyor; yalnız örneklerde 'zu zahlende Einkommensteuer'). Duden 'Gerundivum' ve DWDS 'Gerundiv' yalnız terim tanımı veriyor: zorunluluk bildiren edilgen ortaç. Dersin zorunluluk anlamı destekleniyor; olanak anlamı, zu + Partizip I yapısı, ayrılabilir fiil kuralı ve üslup notu için açılmış kaynak yok."
+  },
+  {
+   "kimlik": "C1-05",
+   "kaynak_turu": "konu",
+   "sayfa": 1634,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-06",
+   "kaynak_turu": "konu",
+   "sayfa": 544,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-07",
+   "kaynak_turu": "bolum",
+   "sayfa": 310,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-08",
+   "kaynak_turu": "konu",
+   "sayfa": 1522,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-09",
+   "kaynak_turu": "konu",
+   "sayfa": 1068,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-10",
+   "kaynak_turu": "konu",
+   "sayfa": 1552,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-11",
+   "kaynak_turu": "konu",
+   "sayfa": 392,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-12",
+   "kaynak_turu": "konu",
+   "sayfa": 408,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-13",
+   "kaynak_turu": "konu",
+   "sayfa": 514,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-14",
+   "kaynak_turu": "konu",
+   "sayfa": 1182,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-15",
+   "kaynak_turu": "konu",
+   "sayfa": 2119,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-16",
+   "kaynak_turu": "konu",
+   "sayfa": 2114,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-17",
+   "kaynak_turu": "bolum",
+   "sayfa": 1950,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-18",
+   "kaynak_turu": "konu",
+   "sayfa": 1114,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-19",
+   "kaynak_turu": "konu",
+   "sayfa": 1241,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-20",
+   "kaynak_turu": "konu",
+   "sayfa": 794,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-21",
+   "kaynak_turu": "konu",
+   "sayfa": 1138,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-22",
+   "kaynak_turu": "bolum",
+   "sayfa": 2564,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-23",
+   "kaynak_turu": "bolum",
+   "sayfa": 2241,
+   "sonuc": "celiski_yok"
+  },
+  {
+   "kimlik": "C1-24",
+   "kaynak_turu": "kismi",
+   "sayfa": 1607,
+   "sonuc": "kismen",
+   "not": "Register'e ayrılmış grammis sayfası yok. grammis 1607 yalnız 'weil + Verbzweitsatz gesprochener Umgangssprache'yı destekler (Kural 1'in bir parçası). Resmî ve akademik üslup kuralları için açılmış kaynak yok."
+  },
+  {
+   "kimlik": "C1-25",
+   "kaynak_turu": "kismi",
+   "sayfa": 6357,
+   "sonuc": "kismen",
+   "not": "Ambiguität'e ayrılmış grammis sayfası yok. grammis 6357: 'Alle Kinder trinken nicht gern …' odaklamayla kapsam değiştirebilir, 'Nicht alle …' açıktır (Kural 3 destekleniyor). grammis 2707: aynı biçimin birden çok hâle karşılık gelmesi (Synkretismus) ve kullanımla netleşmesi (Kural 2 ile uyumlu). Edat öbeği bağlanması (Kural 1) için sayfa bulunamadı."
+  }
+ ]
+}
