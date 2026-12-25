@@ -1151,27 +1151,27 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js?v=129"></script>
-<script src="kilavuz.js?v=129"></script>
-<script src="insa.js?v=129"></script>
-<script src="poliglot.js?v=129"></script>
-<script src="onek.js?v=129"></script>
-<script src="hikaye.js?v=129"></script>
-<script src="hikayepilot.js?v=129"></script>
-<script src="gramerkatalog.js?v=129"></script>
-<script src="tekrar.js?v=129"></script>
-<script src="besser.js?v=129"></script>
-<script src="kelimeek.js?v=129"></script>
-<script src="kelimeses.js?v=129"></script>
-<script src="ileri.js?v=129"></script>
-<script src="film.js?v=129"></script>
-<script src="sorudizin.js?v=129"></script>
-<script src="sorular.js?v=129"></script>
-<script src="bugun.js?v=129"></script>
-<script src="sinav2veri.js?v=129"></script>
-<script src="sinav2.js?v=129"></script>
-<script src="denemeveri.js?v=129"></script>
-<script src="sinav3.js?v=129"></script>
+<script src="blocks.js?v=130"></script>
+<script src="kilavuz.js?v=130"></script>
+<script src="insa.js?v=130"></script>
+<script src="poliglot.js?v=130"></script>
+<script src="onek.js?v=130"></script>
+<script src="hikaye.js?v=130"></script>
+<script src="hikayepilot.js?v=130"></script>
+<script src="gramerkatalog.js?v=130"></script>
+<script src="tekrar.js?v=130"></script>
+<script src="besser.js?v=130"></script>
+<script src="kelimeek.js?v=130"></script>
+<script src="kelimeses.js?v=130"></script>
+<script src="ileri.js?v=130"></script>
+<script src="film.js?v=130"></script>
+<script src="sorudizin.js?v=130"></script>
+<script src="sorular.js?v=130"></script>
+<script src="bugun.js?v=130"></script>
+<script src="sinav2veri.js?v=130"></script>
+<script src="sinav2.js?v=130"></script>
+<script src="denemeveri.js?v=130"></script>
+<script src="sinav3.js?v=130"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5673,7 +5673,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v129';
+const APP_VER = 'v130';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -6302,9 +6302,9 @@ function speakTts(text, rate) {
 
 /* ---------- rendering ---------- */
 const TAB_PARENT = { bugun: 'study', b2schmod: 'sinavb2', c1schmod: 'sinavc1', dtzdeneme: 'dtz', dtzdq: 'dtzdeneme', dtzdres: 'dtzdeneme', puanhesap: 'dtz', goetheschmod: 'goetheschreib', goetheschmodq: 'goetheschmod', dtzhoren: 'dtz', dtzlesen: 'dtz', dtzhq: 'dtzhoren', dtzlq: 'dtzlesen', dtzrueck: 'dtzsprech', dtzrueckq: 'dtzrueck', goethemein: 'goetheschreib', goethemeinq: 'goethemein', goethepraes: 'goethesprech', goethepraesq: 'goethepraes', goetherm: 'goethesprech', dtz: 'study', dtzschreib: 'dtz', dtzsprech: 'dtz', goethe: 'study', goetheschreib: 'goethe', goethesprech: 'goethe', gramer: 'study', sinavb2: 'study', sinavc1: 'study', besser: 'kelime', besserk: 'besser', bessert: 'besserk', bessers: 'besserk', onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', film: 'cumle', soru: 'study', sorut: 'soru', read: 'study', game: 'kelime' };
-Object.assign(TAB_PARENT, { yol: 'study', fiil: 'study', konus: 'study', tekrarm: 'study', goetheh: 'study', telc: 'study', pol: 'yol', onek: 'fiil', goethe: 'goetheh' });
+Object.assign(TAB_PARENT, { mektup: 'study', yol: 'study', fiil: 'study', konus: 'study', tekrarm: 'study', goetheh: 'study', telc: 'study', pol: 'yol', onek: 'fiil', goethe: 'goetheh' });
 const NAV_OF = { bugun: 'study', b2schmod: 'study', c1schmod: 'study', dtzdeneme: 'study', dtzdq: 'study', dtzdres: 'study', puanhesap: 'study', goetheschmod: 'study', goetheschmodq: 'study', dtzhoren: 'study', dtzlesen: 'study', dtzhq: 'study', dtzlq: 'study', dtzrueck: 'study', dtzrueckq: 'study', goethemein: 'study', goethemeinq: 'study', goethepraes: 'study', goethepraesq: 'study', goetherm: 'study', dtz: 'study', dtzschreib: 'study', dtzsprech: 'study', goethe: 'study', goetheschreib: 'study', goethesprech: 'study', gramer: 'study', sinavb2: 'study', sinavc1: 'study', besser: 'study', besserk: 'study', bessert: 'study', bessers: 'study', onek: 'study', onekr: 'study', onekt: 'study', onekd: 'study', pol: 'study', polst: 'study', polc: 'study', polr: 'study', insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', film: 'study', soru: 'study', sorut: 'study', read: 'study', game: 'study', quiz: 'study' };
-Object.assign(NAV_OF, { yol: 'study', fiil: 'study', konus: 'study', tekrarm: 'study', goetheh: 'study', telc: 'study' });
+Object.assign(NAV_OF, { mektup: 'study', yol: 'study', fiil: 'study', konus: 'study', tekrarm: 'study', goetheh: 'study', telc: 'study' });
 function renderHeader() {
   const hb = $('.hback'); if (hb) hb.hidden = !TAB_PARENT[tab];
   $('#hStreak').textContent = streak();
@@ -6339,6 +6339,7 @@ function render() {
   else if (tab === 'tekrarm') v.innerHTML = viewTekrarM();
   else if (tab === 'goetheh') v.innerHTML = viewGoetheH();
   else if (tab === 'telc') v.innerHTML = viewTelc();
+  else if (tab === 'mektup') v.innerHTML = viewMektup();
   else if (tab === 'dtzhoren') v.innerHTML = viewS2List('h');
   else if (tab === 'dtzlesen') v.innerHTML = viewS2List('l');
   else if (tab === 'dtzhq' || tab === 'dtzlq') v.innerHTML = viewS2Task();
@@ -6425,11 +6426,6 @@ const HICON = {
 };
 const hicon = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${HICON[k]}</svg>`;
 const CHEV = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
-const QUICK = {
-  a: [['briefe', 'B1 Briefe', 'Mektup örnekleri', 'mail'], ['wichtig', 'Wichtige Verben', 'Edat ve hâl bilgisiyle', 'verb'], ['bild', 'Bildbeschreibung', 'Resim anlatma', 'img'], ['planen', 'Etwas planen', 'Diyaloglar', 'talk']],
-  b2: [['b2briefe', 'B2 Briefe', 'Şikâyet, başvuru', 'mail'], ['b2praep', 'Verben + Präp.', 'Edatlı fiiller', 'verb'], ['b2disk', 'Diskussionen', 'Tartışma konuları', 'talk'], ['b2wort', 'B2 Wortschatz', 'Kelimeler', 'words']],
-  c1: [['c1briefe', 'C1 Briefe', 'Resmî yazışma', 'mail'], ['c1wort', 'C1 Wortschatz', '400 kelime', 'words'], ['c1zitate', 'Zitate', 'Tartışma', 'quote'], ['nominal', 'Nominalisierung', '100 madde', 'verb']],
-};
 const rehberKeyFor = lvl => lvl === 'B2' ? 'b2' : lvl === 'C1' ? 'c1' : 'a';
 let rehberLvl = null;
 function lastRehber() { try { const v = JSON.parse(localStorage.getItem('satzheft.lastRehber') || 'null'); return v && v.h ? v : null; } catch (e) { return null; } }
@@ -6438,6 +6434,7 @@ function homeIndex() {
   const out = [
     ['Cümleler', 'Tüm cümleler, arama', { tab: 'list' }], ['Oyun', 'Kelime oyunu', { tab: 'game' }], ['Dersler ve hikâyeler', 'Gramer dersleri, okuma', { tab: 'read' }],
     ['İlerleme', 'İstatistik ve seviye yolu', { tab: 'stats' }], ['Ayarlar', 'Seviye, süre, ses, yedek', { tab: 'settings' }], ['Zayıf cümleler', 'Sık yanıldıkların', { act: 'weak' }],
+    ['Mektuplar', 'Örnek mektuplar B1 · B2 · C1, süreli yazma', { tab: 'mektup' }], ['Poliglot yolu', 'Hazır cümlelerle konuş', { tab: 'pol' }], ['Kalıp blokları', 'Sesli kur, blok kütüphanem', { tab: 'blok' }], ['Ön ekli fiiller', '1 kök, birçok anlam', { tab: 'onek' }],
   ];
   for (const m of Object.values(REHBER_MENU)) for (const [g, items] of m.groups) for (const [id, n] of items) out.push([n, `Rehber ${m.title} · ${g.split(' · ')[1] || g}`, { href: 'rehber.html#/s/' + id }]);
   return out;
@@ -6480,20 +6477,24 @@ function sectionStats() {
 const SIDE_SEC = [
   ['study', '🏠', 'Ana sayfa', null, /^(study|bugun)$/],
   ['Öğren'],
-  ['yol', '🗺️', 'Öğrenme yolu', 'go', /^(yol|pol)/],
+  ['yol', '🗺️', 'Öğrenme yolu', 'go', /^yol$/],
   ['sgram', '📚', 'Gramer', 'act', () => tab === 'read' && learnSub === 'grammar'],
   ['kelime', '🖼️', 'Kelimeler', 'go', /^(kelime|game|besser)/],
-  ['fiil', '🏃', 'Fiiller', 'go', /^(fiil|onek)/],
+  ['fiil', '🏃', 'Fiiller', 'go', /^fiil$/],
+  ['onek', '🧩', 'Ön ekli fiiller', 'go', /^onek/],
   ['shikaye', '📖', 'Hikâyeler', 'act', () => tab === 'read' && learnSub === 'stories'],
+  ['pol', '🌍', 'Poliglot yolu', 'go', /^pol/],
   ['Pratik'],
   ['konus', '🗣️', 'Konuşma pratiği', 'go', /^konus$/],
-  ['cumle', '💬', 'Cümleler ve kalıplar', 'go', /^(cumle|list|film|blok|insa|kutuphane)/],
+  ['cumle', '💬', 'Cümleler', 'go', /^(cumle|list|film)$/],
+  ['blok', '🧱', 'Kalıp blokları', 'go', /^(blok|blokdetay|insa|kutuphane)$/],
   ['soru', '❓', 'Soru bankası', 'tab', /^soru/],
   ['tekrarm', '🔁', 'Akıllı tekrar', 'go', /^tekrarm$/],
   ['Sınav hazırlığı'],
   ['dtz', '🇩🇪', 'DTZ A2–B1', 'go', /^dtz/],
   ['goetheh', '🎓', 'Goethe', 'go', /^goethe/],
   ['telc', '📘', 'telc', 'go', /^telc$/],
+  ['mektup', '✉️', 'Mektuplar', 'go', /^mektup$/],
   ['Araçlar'],
   ['kilavuz', '🧭', 'Cep kılavuzu', 'go', /^(kil|tanit)/],
   ['stats', '📊', 'İlerlemem', 'tab', /^stats$/],
@@ -6606,6 +6607,16 @@ function exCard([e, t, d, c, st, to]) {
 }
 const exRow = (e, t, to, sm = '') => { const [k, v] = (to || '').split(/:(.+)/); const inner = `<span class="e" aria-hidden="true">${e}</span><span class="l">${t}</span><small>${sm}</small>${to ? CHEV : ''}`;
   return !to ? `<div class="exrow off">${inner}</div>` : k === 'href' ? `<a class="exrow" href="${v}">${inner}</a>` : `<button class="exrow" data-${k}="${v}">${inner}</button>`; };
+/* Mektuplar: Wegweiser'daki örnek mektup bölümlerine tek giriş (içerik rehber.html'de, kopyalanmaz) */
+function viewMektup() {
+  const H = t => `<div class="exlh">${t}</div>`, R = (e, t, id, sm = '') => exRow(e, t, 'href:rehber.html#/s/' + id, sm);
+  return exHead('✉️', 'color-mix(in srgb,#a16207 14%,var(--sheet))', 'Mektuplar', 'Örnek mektuplar, kalıplar ve süreli yazma')
+    + H('A2–B1 · DTZ ve Goethe B1') + R('✉️', '<span lang="de">B1 Briefe</span> · mektup ve e-posta', 'briefe') + R('🧩', 'B1 mektup kalıp cümleleri', 'briefe/kalip')
+    + H('B2') + R('✉️', '<span lang="de">B2 Briefe</span> · şikâyet, başvuru, bilgi talebi', 'b2briefe') + R('💼', '<span lang="de">Beruf Briefmuster</span> · iş yazışmaları', 'beruf')
+    + H('C1') + R('✉️', '<span lang="de">C1 Briefe</span> · şikâyet, okur mektubu, resmî', 'c1briefe') + R('📈', '<span lang="de">Grafikbeschreibung</span> · grafik anlatma', 'grafik')
+    + H('Yazma pratiği') + exRow('⏱️', 'Süreli mektup yaz ve kontrol et', 'href:rehber.html#/sinav') + exRow('🇩🇪', 'DTZ · Schreiben görevi', 'go:dtzschreib') + exRow('🎓', 'Goethe B1 · Schreiben görevleri', 'go:goetheschreib')
+    + `<p class="exnote">B1 mektupları DTZ ve Goethe B1 için ortak örneklerdir; sınav türüne göre ayrı etiketlenmemiştir. Görevin biçimi (madde sayısı, kelime hedefi, süre) için ilgili sınav sayfasına bak.</p>`;
+}
 function viewDtz() {
   return exHead('🇩🇪', 'var(--red-bg)', 'DTZ A2–B1', '<span lang="de">Deutsch-Test für Zuwanderer</span> · sonuç A2 ya da B1')
     + exTable([['🎧 Hören · 20 soru', '25 dk'], ['📰 Lesen · 25 soru', '45 dk'], ['✍️ Schreiben · 1 mektup (2 görevden 1)', '30 dk'], ['🗣️ Sprechen · iki kişi birlikte', '≈16 dk']])
@@ -6704,8 +6715,8 @@ function viewKonus() {
     + H('Günlük konuşma') + exRow('🌍', 'Poliglot yolu · hazır cümlelerle konuş', 'go:pol') + R('💬', '<span lang="de">Alltagsdeutsch</span> · günlük hayatta Almanca', 'alltag') + exRow('🧱', 'Kalıp blokları · sesli kur', 'go:blok')
     + H('Kendini anlat') + exRow('🙋', 'Kendimi tanıtıyorum', 'go:tanit') + exRow('❔', '<span lang="de">Rückfragen</span> · soru sor, cevap ver', 'go:dtzrueck', '5 konu')
     + H('Sınav konuşması · A2–B1') + R('🖼️', 'Resim anlatma', 'bild') + R('🤝', 'Birlikte plan yapma', 'planen') + exRow('🎤', 'Sunum · Goethe B1', 'go:goethepraes', '8 konu') + exRow('🎭', 'Rol yapma (Sınav modu)', 'href:rehber.html#/sinav/rol')
-    + H('B2') + R('🎤', 'Sunumlar', 'b2praes') + R('🛠️', 'Problem çözme', 'b2problem') + R('⚖️', 'Tartışmalar', 'b2disk')
-    + H('C1') + R('🎤', 'Sunumlar', 'c1praes') + R('💭', 'Alıntılar ve görüşler', 'c1zitate');
+    + H('B2') + R('🎤', 'Sunumlar', 'b2praes') + R('🛠️', 'Problem çözme', 'b2problem') + R('⚖️', 'Tartışmalar', 'b2disk') + R('🗨️', '<span lang="de">Redemittel</span> · tartışma ve sunum ifadeleri', 'b2red')
+    + H('C1') + R('🎤', 'Sunumlar', 'c1praes') + R('💭', 'Alıntılar ve görüşler', 'c1zitate') + R('📚', 'Önemli konular · konulara göre ifadeler', 'c1themen') + R('🗨️', '<span lang="de">Redemittel</span> · görüş, argüman, yapı', 'c1red');
 }
 /* Kişisel günlük plan: tekrar zamanı gelenler → en zayıf konu → sıradaki yeni konu → kart tekrarı → hikâye.
    Plan cevaplardan ve Bugün çalış ayarından (seviye, dakika) her açılışta yeniden hesaplanır. */
@@ -6780,6 +6791,7 @@ function kelList() {
   if (ws.length < total) html += `<button class="btn wide" data-act="kelmore">Tümünü göster (${total})</button>`;
   return html;
 }
+const KEL_REHBER = [['b2nvv', 'B2 Nomen-Verb-Verbindungen'], ['b2konn', 'B2 Konnektoren'], ['c1nvv', 'C1 Nomen-Verb-Verbindungen'], ['idiom', 'C1 Idiomatische Verben'], ['partikeln', 'C1 Modalpartikeln'], ['redew', 'Redewendungen'], ['sprich', 'Sprichwörter']];
 function viewKelime() {
   const kl = S.settings.kelLvl || 'A1', st = sectionStats().kelime;
   const deck = { A1: 'w-A1', A2: 'w-A2', B1: 'w-B1', B2: 'b2wort', C1: 'c1wort' }[kl];
@@ -6794,7 +6806,8 @@ function viewKelime() {
       <button class="tile2" data-tab="game"><span class="e">🎮</span><b>Kelime oyunu</b><span>Eşleştir, süreye karşı</span></button>
       <a class="tile2" href="rehber.html#/karten/${st.cards ? 'start/mine' : ''}"><span class="e">⭐</span><b>Kartlarım</b><span>${st.due ? st.due + ' tekrar bekliyor' : st.cards ? st.cards + ' kart' : 'Bilmediklerin burada toplanır'}</span></a>
     </div>
-    <a class="lrow" href="rehber.html#/s/wortschatz"><span>📗 <span lang="de">B1 Wortschatz</span> · konulara göre kelimeler</span>${CHEV}</a>` + list;
+    <a class="lrow" href="rehber.html#/s/wortschatz"><span>📗 <span lang="de">B1 Wortschatz</span> · konulara göre kelimeler</span>${CHEV}</a>` + list
+    + `<details class="how"><summary>📒 B2 ve C1 kelime kalıpları</summary><div class="rd-chips">${KEL_REHBER.map(([id, n]) => `<a href="rehber.html#/s/${id}" lang="de">${esc(n)}</a>`).join('')}</div></details>`;
 }
 const ckSeg = cur => `<div class="seg" role="group" aria-label="Cümleler ve kalıplar" style="grid-template-columns:1fr 1fr"><button data-go="cumle" aria-pressed="${cur === 'cumle'}">💬 Cümleler</button><button data-go="blok" aria-pressed="${cur === 'blok'}">🧱 Kalıp blokları</button></div>`;
 function viewCumle() { return ckSeg('cumle') + viewCumle0(); }
@@ -8231,7 +8244,7 @@ function openImport() {
 
 /* Wegweiser (rehber.html) sayfasına geçerken bulunulan ekran saklanır; oradaki geri tuşu buraya o ekranla döner.
    Yalnız geri tuşu "satzheft.back" işaretini koyar; 🏠 düğmesi ve normal açılış ana sayfadan başlar. */
-const RET_TABS = ['study', 'read', 'yol', 'fiil', 'konus', 'tekrarm', 'goetheh', 'telc', 'kelime', 'gramer', 'onek', 'soru', 'cumle', 'blok', 'kilavuz', 'pol', 'dtz', 'goethe', 'sinavb2', 'sinavc1', 'dtzschreib', 'goetheschreib', 'search', 'stats', 'settings'];
+const RET_TABS = ['study', 'read', 'yol', 'fiil', 'konus', 'tekrarm', 'goetheh', 'telc', 'mektup', 'kelime', 'gramer', 'onek', 'soru', 'cumle', 'blok', 'kilavuz', 'pol', 'dtz', 'goethe', 'sinavb2', 'sinavc1', 'dtzschreib', 'goetheschreib', 'search', 'stats', 'settings'];
 function rememberReturn() {
   try { sessionStorage.setItem('satzheft.ret', JSON.stringify({ tab: tab === 'bugun' ? 'study' : tab, learnSub, rlvl: rehberLvl, gk: gkTopic, at: Date.now() })); } catch (e) {}
 }
