@@ -1151,27 +1151,27 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js?v=133"></script>
-<script src="kilavuz.js?v=133"></script>
-<script src="insa.js?v=133"></script>
-<script src="poliglot.js?v=133"></script>
-<script src="onek.js?v=133"></script>
-<script src="hikaye.js?v=133"></script>
-<script src="hikayepilot.js?v=133"></script>
-<script src="gramerkatalog.js?v=133"></script>
-<script src="tekrar.js?v=133"></script>
-<script src="besser.js?v=133"></script>
-<script src="kelimeek.js?v=133"></script>
-<script src="kelimeses.js?v=133"></script>
-<script src="ileri.js?v=133"></script>
-<script src="film.js?v=133"></script>
-<script src="sorudizin.js?v=133"></script>
-<script src="sorular.js?v=133"></script>
-<script src="bugun.js?v=133"></script>
-<script src="sinav2veri.js?v=133"></script>
-<script src="sinav2.js?v=133"></script>
-<script src="denemeveri.js?v=133"></script>
-<script src="sinav3.js?v=133"></script>
+<script src="blocks.js?v=134"></script>
+<script src="kilavuz.js?v=134"></script>
+<script src="insa.js?v=134"></script>
+<script src="poliglot.js?v=134"></script>
+<script src="onek.js?v=134"></script>
+<script src="hikaye.js?v=134"></script>
+<script src="hikayepilot.js?v=134"></script>
+<script src="gramerkatalog.js?v=134"></script>
+<script src="tekrar.js?v=134"></script>
+<script src="besser.js?v=134"></script>
+<script src="kelimeek.js?v=134"></script>
+<script src="kelimeses.js?v=134"></script>
+<script src="ileri.js?v=134"></script>
+<script src="film.js?v=134"></script>
+<script src="sorudizin.js?v=134"></script>
+<script src="sorular.js?v=134"></script>
+<script src="bugun.js?v=134"></script>
+<script src="sinav2veri.js?v=134"></script>
+<script src="sinav2.js?v=134"></script>
+<script src="denemeveri.js?v=134"></script>
+<script src="sinav3.js?v=134"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5673,7 +5673,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v133';
+const APP_VER = 'v134';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -6616,11 +6616,11 @@ const exRow = (e, t, to, sm = '') => { const [k, v] = (to || '').split(/:(.+)/);
 function viewMektup() {
   const H = t => `<div class="exlh">${t}</div>`, R = (e, t, id, sm = '') => exRow(e, t, 'href:rehber.html#/s/' + id, sm);
   return exHead('✉️', 'color-mix(in srgb,#a16207 14%,var(--sheet))', 'Mektuplar', 'Örnek mektuplar, kalıplar ve süreli yazma')
-    + H('A2–B1 · DTZ ve Goethe B1') + R('✉️', '<span lang="de">B1 Briefe</span> · mektup ve e-posta', 'briefe') + R('🧩', 'B1 mektup kalıp cümleleri', 'briefe/kalip')
-    + H('B2') + R('✉️', '<span lang="de">B2 Briefe</span> · şikâyet, başvuru, bilgi talebi', 'b2briefe') + R('💼', '<span lang="de">Beruf Briefmuster</span> · iş yazışmaları', 'beruf')
+    + H('A2–B1 · DTZ ve Goethe B1') + R('✉️', '<span lang="de">B1 Briefe</span> · mektup ve e-posta', 'briefe', '97') + R('🇩🇪', 'DTZ\'ye uygun', 'briefe/f-dtz', '94') + R('🎓', 'Goethe B1 Teil 1 · samimi, ≈80 kelime', 'briefe/f-g1', '6') + R('🎓', 'Goethe B1 Teil 3 · resmî, ≈40 kelime', 'briefe/f-g3', '13') + R('🧩', 'B1 mektup kalıp cümleleri', 'briefe/kalip')
+    + H('B2') + R('✉️', '<span lang="de">B2 Briefe</span> · şikâyet, başvuru, bilgi talebi', 'b2briefe', 'telc B2') + R('💼', '<span lang="de">Beruf Briefmuster</span> · iş yazışmaları', 'beruf')
     + H('C1') + R('✉️', '<span lang="de">C1 Briefe</span> · şikâyet, okur mektubu, resmî', 'c1briefe') + R('📈', '<span lang="de">Grafikbeschreibung</span> · grafik anlatma', 'grafik')
     + H('Yazma pratiği') + exRow('⏱️', 'Süreli mektup yaz ve kontrol et', 'href:rehber.html#/sinav') + exRow('🇩🇪', 'DTZ · Schreiben görevi', 'go:dtzschreib') + exRow('🎓', 'Goethe B1 · Schreiben görevleri', 'go:goetheschreib')
-    + `<p class="exnote">B1 mektupları DTZ ve Goethe B1 için ortak örneklerdir; sınav türüne göre ayrı etiketlenmemiştir. Görevin biçimi (madde sayısı, kelime hedefi, süre) için ilgili sınav sayfasına bak.</p>`;
+    + `<p class="exnote">Etiketler mektubun hangi sınavın yazma görevine örnek olarak uyduğunu gösterir; resmî sınav görevi değildir. B2 Briefe yarı resmî/resmî e-postalar olduğu için telc B2 ile etiketlendi. Goethe B2/C1 ve telc C1 yazma biçimi doğrulanmadığı için Beruf ve C1 mektuplarında sınav etiketi yok. Görev biçimi (madde sayısı, kelime hedefi, süre) için ilgili sınav sayfasına bak.</p>`;
 }
 /* Sınav sayfası iskeleti: her sınav ve seviye aynı sırada gösterilir; içeriği olmayan bölüm açıkça "henüz yok" der (v132) */
 const EX_SEC = [['rehber', '📋', 'Sınav rehberi'], ['lesen', '📰', 'Lesen · Okuma'], ['horen', '🎧', 'Hören · Dinleme'], ['schreiben', '✍️', 'Schreiben · Yazma'], ['sprechen', '🗣️', 'Sprechen · Konuşma'], ['deneme', '⏱️', 'Deneme sınavları'], ['perf', '📊', 'Performansım']];
@@ -6645,7 +6645,7 @@ function viewDtz() {
 function viewDtzSchreib() {
   return exHead('✍️', 'color-mix(in srgb,#d9622b 14%,var(--sheet))', 'DTZ · Schreiben', '30 dk · 2 görevden birini seç · 1 mektup')
     + `<p class="exnote">Görevdeki <b>4 maddenin hepsini</b> işle. DTZ'de zorunlu bir kelime sınırı yok; her maddeye bir iki cümle yeterli. Hitap, giriş, 4 madde ve selamla bitir.</p>`
-    + `<div class="exlh">Çalış</div>` + exRow('✉️', 'Örnek mektuplar (B1 Briefe)', 'href:rehber.html#/s/briefe') + exRow('⏱️', 'Süreli mektup yaz ve kontrol et', 'href:rehber.html#/sinav', '30 dk');
+    + `<div class="exlh">Çalış</div>` + exRow('✉️', 'DTZ\'ye uygun örnek mektuplar', 'href:rehber.html#/s/briefe/f-dtz', 'etiketli') + exRow('⏱️', 'Süreli mektup yaz ve kontrol et', 'href:rehber.html#/sinav', '30 dk');
 }
 function viewDtzSprech() {
   return exHead('🗣️', 'color-mix(in srgb,#7a3fb8 14%,var(--sheet))', 'DTZ · Sprechen', '≈16 dk · iki kişi birlikte · 100 puan')
@@ -6671,9 +6671,9 @@ function viewGoethe() {
 function viewGoetheSchreib() {
   return exHead('✍️', 'color-mix(in srgb,#d9622b 14%,var(--sheet))', 'Goethe B1 · Schreiben', '60 dk · 3 görev')
     + `<div class="exlh">Görevler</div>`
-    + exRow('1️⃣', 'Kişisel e-posta · ≈80 kelime · 20 dk', 'href:rehber.html#/s/briefe', 'Örnekler')
+    + exRow('1️⃣', 'Kişisel e-posta · ≈80 kelime · 20 dk', 'href:rehber.html#/s/briefe/f-g1', 'Örnekler')
     + exRow('2️⃣', 'Görüş yazısı (forum) · ≈80 kelime · 25 dk', 'go:goethemein', '8 konu')
-    + exRow('3️⃣', 'Resmî e-posta · ≈40 kelime · 15 dk', 'href:rehber.html#/s/briefe', 'Örnekler')
+    + exRow('3️⃣', 'Resmî e-posta · ≈40 kelime · 15 dk', 'href:rehber.html#/s/briefe/f-g3', 'Örnekler')
     + `<div class="exlh">Pratik</div>` + exRow('⏱️', 'Modül denemesi · 3 görev arka arkaya', 'go:goetheschmod', '60 dk') + exRow('📝', 'Süreli mektup yaz ve kontrol et', 'href:rehber.html#/sinav');
 }
 function viewGoetheSprech() {

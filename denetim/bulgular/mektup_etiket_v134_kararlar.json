@@ -1,0 +1,129 @@
+{
+ "_aciklama": "Mektuplara sınav etiketi (v134). Etiket, mektubun hangi sınavın yazma görevine ÖRNEK olarak uyduğunu gösterir; resmî sınav görevi değildir. Mektup metinleri değişmedi; etiketler ayrı dosyada (rehber/briefetiket.js), başlığa göre. Ölçüm: hitap/selam satırları hariç Almanca kelime sayısı, resmî/samimi alanı, görev metni (yapay zekâ ile elle okundu). İnsan uzman incelemesi yapılmadı.",
+ "uygulama_surumu": "v134",
+ "olcutler": {
+  "dtz": "Günlük durum mektubu/e-postası, resmî ya da samimi; DTZ'de kelime sınırı yok (uygulamadaki DTZ Schreiben açıklaması, g.a.s.t.).",
+  "g1": "Goethe B1 Schreiben Teil 1: samimi e-posta, ≈80 kelime → 60–110 kelime aralığı.",
+  "g3": "Goethe B1 Schreiben Teil 3: tanıdık bir kişiye (öğretmen, şef, ev sahibi) resmî kısa e-posta, ≈40 kelime → 30–66 kelime aralığı.",
+  "telcb2": "telc Deutsch B2 Schriftlicher Ausdruck: halbformelle E-Mail (telc B2 Tipps PDF) → B2 Briefe'nin 13 resmî e-postası."
+ },
+ "sayilar": {
+  "B1_mektup": 97,
+  "dtz": 94,
+  "g1": 6,
+  "g3": 13,
+  "B2_Briefe_telcb2": 13,
+  "Beruf_etiketsiz": 10,
+  "C1_etiketsiz": 9,
+  "toplam_mektup": 129
+ },
+ "dtz_disinda_kalan": [
+  {
+   "baslik": "Beschwerde: falsches Paket (kurz)",
+   "neden": "25 kelimelik kısa örnek; görev maddelerini işlemiyor"
+  },
+  {
+   "baslik": "Ansage an die Nachbarn",
+   "neden": "mektup değil, apartman duyurusu (Aushang)"
+  },
+  {
+   "baslik": "Kaffeemaschine kaufen (kurz)",
+   "neden": "20 kelimelik kısa örnek"
+  }
+ ],
+ "g1": [
+  {
+   "baslik": "Einladung zur Einweihungsparty",
+   "kelime": 104
+  },
+  {
+   "baslik": "Einladung zum Geburtstag",
+   "kelime": 85
+  },
+  {
+   "baslik": "Auf eine Einladung antworten",
+   "kelime": 77
+  },
+  {
+   "baslik": "Prüfung: Einladung absagen",
+   "kelime": 92
+  },
+  {
+   "baslik": "Prüfung: Von der neuen Arbeit erzählen",
+   "kelime": 91
+  },
+  {
+   "baslik": "Prüfung: Um Hilfe beim Umzug bitten",
+   "kelime": 93
+  }
+ ],
+ "g3": [
+  {
+   "baslik": "Entschuldigung für die Schule",
+   "kelime": 66
+  },
+  {
+   "baslik": "Entschuldigung für den Sprachkurs",
+   "kelime": 61
+  },
+  {
+   "baslik": "Krankmeldung beim Arbeitgeber",
+   "kelime": 61
+  },
+  {
+   "baslik": "Erlaubnis für ein Haustier",
+   "kelime": 54
+  },
+  {
+   "baslik": "Schulbefreiung wegen Zahnbehandlung",
+   "kelime": 42
+  },
+  {
+   "baslik": "Entschuldigung und Nachprüfung",
+   "kelime": 42
+  },
+  {
+   "baslik": "Umzugshilfe: förmliche Bitte",
+   "kelime": 48
+  },
+  {
+   "baslik": "Entschuldigung: Kind fehlt (Familienfeier)",
+   "kelime": 38
+  },
+  {
+   "baslik": "Krankmeldung des Kindes beim Lehrer",
+   "kelime": 37
+  },
+  {
+   "baslik": "Krankmeldung und Unterrichtsmaterialien",
+   "kelime": 37
+  },
+  {
+   "baslik": "Antwort auf die Einladung der Lehrerin",
+   "kelime": 41
+  },
+  {
+   "baslik": "Besichtigungstermin absagen oder verschieben",
+   "kelime": 43
+  },
+  {
+   "baslik": "Die Überstunden: Antwort",
+   "kelime": 46
+  }
+ ],
+ "etiket_verilmeyenler": [
+  "Beruf Briefmuster (10): iş yazışmaları; telc Deutsch B2 Beruf ayrı sınav ve uygulamada yok.",
+  "C1 Briefe (9): Goethe C1 ve telc C1 yazma biçimi doğrulanmadı.",
+  "Goethe B2 etiketi: goethe.de otomatik erişimi engellediği için biçim doğrulanmadı."
+ ],
+ "diger": [
+  "B1 'Prüfung' grubunun açıklaması düzeltildi: 'Goethe B1 Teil 1 tarzı' yazıyordu ama gruptaki 3 mektup resmî; yeni açıklama 'Sınav tarzı uzun örnekler (3 madde, ≈90 kelime)'.",
+  "DTZ ve Goethe B1 Schreiben sayfaları süzülmüş mektup listesine bağlandı (#/s/briefe/f-dtz, f-g1, f-g3)."
+ ],
+ "dogrulama": {
+  "erisilen_ekran": 49,
+  "kaybolan_ekran": 0,
+  "rehber_baglantisi_once": 58,
+  "rehber_baglantisi_sonra": 61
+ }
+}
