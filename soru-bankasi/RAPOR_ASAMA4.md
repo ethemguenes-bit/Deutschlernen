@@ -8,12 +8,12 @@ Hedef: her müfredat konusunda en az 30 soru. Sayıya banka soruları ve tam gra
 |---|---|---|---|
 | A1 | **tamam (v99)** | 164 | 164 → 0 |
 | A2 | **tamam (v100)** | 162 | 162 → 0 |
-| B1 | bekliyor | — | 154 |
+| B1 | **tamam (v101)** | 155 | 154 → 0 |
 | B2 | bekliyor (iki partide) | — | 627 |
 | C1 | bekliyor (iki partide) | — | 691 |
 | C2 | bekliyor | — | 406 |
 
-Toplamda hedefe kalan: 2204 → 2040 (A1) → **1878** (A2).
+Toplamda hedefe kalan: 2204 → 2040 (A1) → 1878 (A2) → **1724** (B1).
 
 ## A1 partisi (v99)
 
@@ -52,6 +52,23 @@ Toplamda hedefe kalan: 2204 → 2040 (A1) → **1878** (A2).
 - **Tekrar kontrolü:** Bankada birebir var olan 8 soru yakalandı ve değiştirildi.
 - **Doğrulama:** 162 sorunun hepsi uygulamada doğru cevapla çözüldü ve doğru sayıldı.
 - **Kaynak dosya:** `soru-bankasi/yeni/A2-parti1.txt`.
+
+## B1 partisi (v101)
+
+- **Konular:** 22 B1 konusu 30 soruya tamamlandı. Geri kalan 12 konu zaten 30'un üstündeydi.
+- **En çok soru eklenenler:**
+  - B1-31 olumsuzluğun yeri ve vurgu: 18
+  - B1-34 karmaşık cümlelerde noktalama: 17
+  - B1-10 Dativ'de ilgi cümlesi: 16
+  - B1-09 Akkusativ'de ilgi cümlesi: 14
+  - B1-22 bevor/nachdem: 12
+  - B1-23 während, seitdem, bis, sobald: 10
+  - B1-25 obwohl: 10
+- **Tipler:** 104 çoktan seçmeli, 32 boşluk doldurma, 19 cümle kurma.
+- **Noktalama soruları:** Yalnız çoktan seçmeli (yazarak cevapta virgül kontrolü yapılmıyor).
+- **Tekrar kontrolü:** Bankada birebir var olan 3 soru yakalandı ve değiştirildi.
+- **Doğrulama:** 155 sorunun hepsi uygulamada doğru cevapla çözüldü ve doğru sayıldı.
+- **Kaynak dosya:** `soru-bankasi/yeni/B1-parti1.txt`.
 
 ## Uygulamadaki değişiklikler
 

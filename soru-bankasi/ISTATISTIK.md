@@ -2,9 +2,9 @@
 
 Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
-- Bankadaki soru: **1828** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
+- Bankadaki soru: **1983** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
 - Tam gramer derslerindeki alıştırma: **1223** (ders dosyalarında; konu kimliğiyle dizinde)
-- Toplam: **3051**
+- Toplam: **3206**
 
 ## Seviyeye göre
 
@@ -12,7 +12,7 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 |---|---|---|---|
 | A1 | 475 | 364 | 839 |
 | A2 | 566 | 364 | 930 |
-| B1 | 441 | 442 | 883 |
+| B1 | 596 | 442 | 1038 |
 | B2 | 335 | 26 | 361 |
 | C1 | 11 | 13 | 24 |
 | C2 | 0 | 14 | 14 |
@@ -30,9 +30,9 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
 | Tip | Soru |
 |---|---|
-| çoktan seçmeli | 1049 |
-| boşluk doldurma (yazarak) | 508 |
-| cümle kurma | 246 |
+| çoktan seçmeli | 1153 |
+| boşluk doldurma (yazarak) | 540 |
+| cümle kurma | 265 |
 | Türkçeden Almancaya çeviri | 25 |
 
 Tam ders alıştırmalarının tipleri: multiple_choice 226, gap_fill 415, word_order 105, error_correction 183, transform 162, translation 131, rewrite 1.
@@ -43,8 +43,8 @@ Zorluk otomatik atanır: çoktan seçmeli 1, boşluk ve cümle kurma 2, çeviri 
 
 | Zorluk | Soru |
 |---|---|
-| kolay | 871 |
-| orta | 774 |
+| kolay | 975 |
+| orta | 825 |
 | zor | 183 |
 
 ## Müfredat konusuna göre
@@ -110,39 +110,39 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | A2-27 | Wortstellung im Mittelfeld: Grundlagen | 17 | 13 | 30 | 0 |
 | A2-28 | Infinitiv mit zu: häufige Wendungen | 17 | 13 | 30 | 0 |
 | B1-01 | Präteritum: weitere Verben | 19 | 13 | 32 | 0 |
-| B1-02 | Plusquamperfekt | 13 | 13 | 26 | 4 |
+| B1-02 | Plusquamperfekt | 17 | 13 | 30 | 0 |
 | B1-03 | Futur I und Zukunft mit Präsens | 24 | 13 | 37 | 0 |
 | B1-04 | Genitiv bei Nomen | 24 | 13 | 37 | 0 |
 | B1-05 | Genitivpräpositionen | 25 | 13 | 38 | 0 |
 | B1-06 | Adjektivdeklination vollständig | 26 | 13 | 39 | 0 |
 | B1-07 | N-Deklination | 22 | 13 | 35 | 0 |
-| B1-08 | Relativsätze im Nominativ | 14 | 13 | 27 | 3 |
-| B1-09 | Relativsätze im Akkusativ | 3 | 13 | 16 | 14 |
-| B1-10 | Relativsätze im Dativ | 1 | 13 | 14 | 16 |
-| B1-11 | Relativsätze mit Präposition | 16 | 13 | 29 | 1 |
+| B1-08 | Relativsätze im Nominativ | 17 | 13 | 30 | 0 |
+| B1-09 | Relativsätze im Akkusativ | 17 | 13 | 30 | 0 |
+| B1-10 | Relativsätze im Dativ | 17 | 13 | 30 | 0 |
+| B1-11 | Relativsätze mit Präposition | 17 | 13 | 30 | 0 |
 | B1-12 | Infinitiv mit zu: System | 31 | 13 | 44 | 0 |
-| B1-13 | Finalsätze mit um ... zu | 12 | 13 | 25 | 5 |
-| B1-14 | Finalsätze mit damit | 10 | 13 | 23 | 7 |
+| B1-13 | Finalsätze mit um ... zu | 17 | 13 | 30 | 0 |
+| B1-14 | Finalsätze mit damit | 17 | 13 | 30 | 0 |
 | B1-15 | ohne ... zu und statt ... zu | 24 | 13 | 37 | 0 |
-| B1-16 | Konjunktiv II: würde und synthetische Formen | 15 | 13 | 28 | 2 |
-| B1-17 | Irreale Konditionalsätze und Wünsche | 15 | 13 | 28 | 2 |
-| B1-18 | Vorgangspassiv im Präsens | 15 | 13 | 28 | 2 |
+| B1-16 | Konjunktiv II: würde und synthetische Formen | 17 | 13 | 30 | 0 |
+| B1-17 | Irreale Konditionalsätze und Wünsche | 17 | 13 | 30 | 0 |
+| B1-18 | Vorgangspassiv im Präsens | 17 | 13 | 30 | 0 |
 | B1-19 | Vorgangspassiv im Präteritum und Perfekt | 19 | 13 | 32 | 0 |
-| B1-20 | Passiv mit Modalverben | 13 | 13 | 26 | 4 |
-| B1-21 | Temporalsätze mit als und wenn | 15 | 13 | 28 | 2 |
-| B1-22 | Temporalsätze mit bevor und nachdem | 5 | 13 | 18 | 12 |
-| B1-23 | Temporalsätze mit während, seitdem, bis, sobald | 7 | 13 | 20 | 10 |
-| B1-24 | Kausal- und Konsekutivverbindungen | 10 | 13 | 23 | 7 |
-| B1-25 | Konzessivsätze mit obwohl und obgleich | 7 | 13 | 20 | 10 |
+| B1-20 | Passiv mit Modalverben | 17 | 13 | 30 | 0 |
+| B1-21 | Temporalsätze mit als und wenn | 17 | 13 | 30 | 0 |
+| B1-22 | Temporalsätze mit bevor und nachdem | 17 | 13 | 30 | 0 |
+| B1-23 | Temporalsätze mit während, seitdem, bis, sobald | 17 | 13 | 30 | 0 |
+| B1-24 | Kausal- und Konsekutivverbindungen | 17 | 13 | 30 | 0 |
+| B1-25 | Konzessivsätze mit obwohl und obgleich | 17 | 13 | 30 | 0 |
 | B1-26 | Zweiteilige Konnektoren | 18 | 13 | 31 | 0 |
 | B1-27 | Verben mit festen Präpositionen | 39 | 13 | 52 | 0 |
-| B1-28 | Pronominaladverbien | 13 | 13 | 26 | 4 |
-| B1-29 | Reflexive Verben: Akkusativ/Dativ | 12 | 13 | 25 | 5 |
-| B1-30 | Adverbien und Satzgliedstellung | 12 | 13 | 25 | 5 |
-| B1-31 | Negationsstellung und Fokus | 0 | 13 | 13 | 17 |
+| B1-28 | Pronominaladverbien | 17 | 13 | 30 | 0 |
+| B1-29 | Reflexive Verben: Akkusativ/Dativ | 17 | 13 | 30 | 0 |
+| B1-30 | Adverbien und Satzgliedstellung | 17 | 13 | 30 | 0 |
+| B1-31 | Negationsstellung und Fokus | 18 | 13 | 31 | 0 |
 | B1-32 | Wortbildung: Präfixe und Suffixe | 24 | 13 | 37 | 0 |
-| B1-33 | Partizipialadjektive: Einstieg | 12 | 13 | 25 | 5 |
-| B1-34 | Interpunktion in komplexen Sätzen | 0 | 13 | 13 | 17 |
+| B1-33 | Partizipialadjektive: Einstieg | 17 | 13 | 30 | 0 |
+| B1-34 | Interpunktion in komplexen Sätzen | 17 | 13 | 30 | 0 |
 | B2-01 | Futur II | 10 | 0 | 10 | 20 |
 | B2-02 | Konjunktiv I | 12 | 0 | 12 | 18 |
 | B2-03 | Indirekte Rede: Tempus und Ersatzformen | 3 | 0 | 3 | 27 |
@@ -212,4 +212,4 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | C2-13 | Integrierte Grammatikproduktion | 0 | 0 | 0 | 30 |
 | C2-14 | Selbstkorrektur und begründete Sprachwahl | 0 | 0 | 0 | 30 |
 
-Hedefe (158 × 30 = 4740) kalan: **1878** soru.
+Hedefe (158 × 30 = 4740) kalan: **1724** soru.
