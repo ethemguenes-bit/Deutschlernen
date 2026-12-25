@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Satzheft · Öğretmen inceleme listesi</title>
+<!-- OTOMATİK ÜRETİLDİ: node tools/inceleme_olustur.js (şablon: tools/inceleme_sablon.html) -->
+<style>
+:root{--paper:#f4f6fb;--sheet:#fff;--ink:#1b2350;--ink-soft:#5b6385;--line:#dde2ef;--accent:#2f4fd8;--accent-bg:#e8ecfd;--ok:#1f7a4d;--ok-bg:#e3f4ea;--no:#c0392b;--no-bg:#fbe7e4;--q:#9a6b00;--q-bg:#fdf3d8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:16px}
+h1{font-size:22px;margin:8px 0 4px}h2{font-size:18px;margin:28px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--accent)}
+h3{font-size:16px;margin:0}h4{font-size:13px;margin:14px 0 4px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.04em}
+.muted{color:var(--ink-soft)}.small{font-size:13px}
+.card{background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0;box-shadow:0 1px 2px rgba(27,35,80,.05)}
+.card.done{border-left:5px solid var(--ok)}.card.bad{border-left:5px solid var(--no)}.card.unsure{border-left:5px solid var(--q)}
+.head{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:6px}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--accent-bg);color:var(--accent)}
+.de{font-family:Georgia,"Times New Roman",serif;font-size:17px}
+ul{margin:4px 0;padding-left:20px}li{margin:2px 0}
+.rule{border-left:3px solid var(--accent-bg);padding:2px 0 2px 10px;margin:6px 0}
+.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;background:var(--paper);padding:2px 6px;border-radius:6px;display:inline-block}
+table{border-collapse:collapse;font-size:14px;margin:4px 0;width:100%}th,td{border:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}th{background:var(--paper)}
+.tbl{overflow-x:auto}
+.wrong{text-decoration:line-through;text-decoration-color:var(--no);color:var(--no)}.right{color:var(--ok);font-weight:600}
+.opt{display:inline-block;margin:2px 6px 2px 0;padding:1px 8px;border:1px solid var(--line);border-radius:8px}.opt.c{border-color:var(--ok);background:var(--ok-bg);font-weight:600}
+.rate{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}
+.crit{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0}
+.crit>span{flex:1 1 220px;font-size:14px}
+.seg{display:inline-flex;gap:4px;flex-wrap:wrap}
+.seg label{display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:4px 10px;border:1px solid var(--line);border-radius:10px;cursor:pointer;font-size:14px;background:var(--sheet)}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label:has(input:checked){border-color:var(--accent);background:var(--accent-bg);font-weight:600}
+.seg label.v-ok:has(input:checked){border-color:var(--ok);background:var(--ok-bg);color:var(--ok)}
+.seg label.v-no:has(input:checked){border-color:var(--no);background:var(--no-bg);color:var(--no)}
+.seg label.v-q:has(input:checked){border-color:var(--q);background:var(--q-bg);color:var(--q)}
+.seg input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
+textarea,input[type=text]{width:100%;font:inherit;font-size:15px;padding:8px;border:1px solid var(--line);border-radius:10px;background:var(--sheet);color:var(--ink)}
+textarea{min-height:56px;margin-top:6px}
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);padding:8px 0;border-bottom:1px solid var(--line)}
+.meter{height:8px;border-radius:99px;background:var(--line);overflow:hidden}.meter i{display:block;height:100%;background:var(--accent);width:0}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+button.b{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--accent);background:var(--sheet);color:var(--accent);font:inherit;font-weight:600;cursor:pointer}
+button.b.pri{background:var(--accent);color:#fff}
+.note{background:var(--q-bg);border:1px solid #f0dca0;border-radius:12px;padding:10px 12px;font-size:14px}
+.legend span{display:inline-block;margin-right:12px}
+@media print{.bar,.btns,.noprint{display:none!important}body{background:#fff}.card{break-inside:avoid;box-shadow:none}.seg input{position:static;opacity:1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Satzheft · Öğretmen inceleme listesi</h1>
+  <p class="muted small">Uygulama sürümü {{SURUM}} · {{DERS}} gramer dersi + {{SORU}} soru · her seviyeden (A1–C1) rastgele seçildi</p>
+
+  <div class="card">
+    <h3>Bu liste ne için?</h3>
+    <p>Satzheft'teki gramer dersleri ve sorular yapay zekâ yardımıyla hazırlandı ve şimdiye kadar yalnız otomatik testlerden geçti. <b>Hiçbir öğretmen ya da dil uzmanı tarafından incelenmedi.</b> Bu liste, içeriğin bir bölümünü rastgele seçerek bir uzmanın kontrol etmesini sağlar. Buradaki hata oranı, bütün içeriğin ne kadar güvenilir olduğu hakkında fikir verir.</p>
+    <h4>Nasıl yapılır?</h4>
+    <ol>
+      <li>Her kartı okuyun. Almanca dil bilgisi, örnek cümleler, Türkçe açıklamalar ve cevap anahtarı doğru mu?</li>
+      <li>Her ölçüt için <b>✓ Doğru</b>, <b>✗ Hatalı</b> ya da <b>? Emin değilim</b> seçin. Hatalıysa kısa bir not yazın: ne yanlış, doğrusu ne olmalı?</li>
+      <li>Seviye uygun değilse belirtin. Seviyeler uygulamanın kendi müfredat önerisidir, resmî Goethe/GER listesi değildir.</li>
+      <li>Bitirince <b>Sonuçları indir</b> düğmesiyle dosyayı kaydedip uygulama sahibine gönderin.</li>
+    </ol>
+    <p class="note">İşaretleriniz bu cihazda otomatik saklanır; sayfayı kapatıp sonra devam edebilirsiniz. Başka bir cihaza geçerseniz işaretler taşınmaz. Sayfa yazdırılarak kâğıt üzerinde de doldurulabilir.</p>
+    <label class="small" for="ad">İnceleyen (ad, unvan; isteğe bağlı)</label>
+    <input type="text" id="ad" autocomplete="name" placeholder="örn. Ayşe Yılmaz, DaF öğretmeni">
+  </div>
+
+  <div class="bar">
+    <div class="small" id="durum" aria-live="polite"></div>
+    <div class="meter" aria-hidden="true"><i id="mt"></i></div>
+  </div>
+
+  <div id="liste"></div>
+
+  <div class="card noprint">
+    <h3>Bitirdiğinizde</h3>
+    <p class="small muted">Dosya, her ölçüt için seçiminizi ve notlarınızı içerir (CSV; Excel ya da Google Sheets ile açılır).</p>
+    <div class="btns">
+      <button class="b pri" id="indir">Sonuçları indir (CSV)</button>
+      <button class="b" id="kopya">Özeti panoya kopyala</button>
+      <button class="b" onclick="print()">Yazdır</button>
+      <button class="b" id="sil">İşaretleri temizle</button>
+    </div>
+    <p class="small" id="msg" aria-live="polite"></p>
+  </div>
+</div>
+<script>
+const VERI = /*VERI*/null;
+const KEY = 'satzheft.inceleme.' + VERI.tohum;
+const DERS_OLC = [['kural', 'Kural anlatımı Almanca dil bilgisine göre doğru'], ['ornek', 'Örnek cümleler doğru ve doğal'], ['tr', 'Türkçe açıklamalar doğru ve anlaşılır'], ['alistirma', 'Alıştırma cevapları doğru, başka doğru cevap atlanmamış'], ['seviye', 'Konu bu seviyeye uygun']];
+const SORU_OLC = [['icerik', 'Soru, cevap anahtarı ve açıklama doğru'], ['seviye', 'Soru bu seviyeye uygun']];
+const DEG = [['ok', '✓ Doğru', 'v-ok'], ['no', '✗ Hatalı', 'v-no'], ['q', '? Emin değilim', 'v-q']];
+const SEV = [['ok', 'Uygun', 'v-ok'], ['dusuk', 'Daha alt seviye', 'v-q'], ['yuksek', 'Daha üst seviye', 'v-q']];
+let S = {}; try { S = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const blank = s => esc(s).replace(/_{2,}/g, '<b>___</b>');
+
+function seg(id, key, opts) {
+  const v = (S[id] || {})[key];
+  return `<span class="seg" role="radiogroup">${opts.map(([val, lab, cls]) => `<label class="${cls}"><input type="radio" name="${id}|${key}" value="${val}"${v === val ? ' checked' : ''}><span>${lab}</span></label>`).join('')}</span>`;
+}
+function rateHtml(it, olc) {
+  return `<div class="rate">${olc.map(([k, lab]) => `<div class="crit"><span>${lab}</span>${seg(it.id, k, k === 'seviye' ? SEV : DEG)}</div>`).join('')}
+    <textarea data-not="${it.id}" aria-label="${it.id} için not" placeholder="Not: ne yanlış, doğrusu ne olmalı? (isteğe bağlı)">${esc((S[it.id] || {}).not || '')}</textarea></div>`;
+}
+function dersHtml(it) {
+  const t = it.table;
+  return `<div class="card" id="c-${it.id}"><div class="head"><span class="chip">${it.lv}</span><span class="chip">${it.id}</span><span class="chip">Gramer dersi</span></div>
+    <h3 lang="de">${esc(it.de)}</h3><p class="muted" style="margin:0">${esc(it.tr)}</p>
+    ${it.obj.length ? `<h4>Hedefler</h4><ul>${it.obj.map(o => `<li>${esc(o)}</li>`).join('')}</ul>` : ''}
+    <h4>Kurallar</h4>${it.rules.map(r => `<div class="rule"><b>${esc(r.t)}</b><br>${esc(r.e)}${r.f ? `<br><span class="f" lang="de">${esc(r.f)}</span>` : ''}${r.n ? `<br><span class="small muted">${esc(r.n)}</span>` : ''}</div>`).join('')}
+    ${t ? `<h4>${esc(t.titleTr || 'Tablo')}</h4><div class="tbl"><table lang="de"><thead><tr>${t.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}
+    <h4>Örnekler</h4><ul>${it.ex.map(e => `<li><span class="de" lang="de">${esc(e.de)}</span><br><span class="small">${esc(e.tr)}</span>${e.a ? ` <span class="small muted">· ${esc(e.a)}</span>` : ''}</li>`).join('')}</ul>
+    ${it.err.length ? `<h4>Sık yapılan hatalar</h4><ul>${it.err.map(e => `<li><span class="wrong" lang="de">${esc(e.w)}</span> → <span class="right" lang="de">${esc(e.c)}</span><br><span class="small muted">${esc(e.e)}</span></li>`).join('')}</ul>` : ''}
+    <h4>Alıştırmalardan örnek (cevaplarıyla)</h4><ol>${it.pr.map(q => `<li><span class="small">${esc(q.p)}</span>${q.s ? `<br><span class="de" lang="de">${blank(q.s)}</span>` : ''}${q.o.length ? `<br>${q.o.map(o => `<span class="opt${q.c.includes(o) ? ' c' : ''}" lang="de">${esc(o)}</span>`).join('')}` : ''}<br><span class="small">Kabul edilen cevap: <b lang="de">${q.c.map(esc).join(' · ') || '—'}</b></span>${q.x ? `<br><span class="small muted">${esc(q.x)}</span>` : ''}</li>`).join('')}</ol>
+    ${rateHtml(it, DERS_OLC)}</div>`;
+}
+function soruHtml(it) {
+  return `<div class="card" id="c-${it.id}"><div class="head"><span class="chip">${it.lv}</span><span class="chip">${it.id}</span><span class="chip">${esc(it.tip)}</span></div>
+    <p class="small muted" style="margin:0 0 6px">Konu: <span lang="de">${esc(it.gkAd)}</span> (${esc(it.gk)})</p>
+    ${it.y ? `<p class="small" style="margin:0">Yönerge: ${esc(it.y)}</p>` : ''}
+    <p class="de" style="margin:4px 0" lang="${/[ğışçöüĞİŞÇÖÜ]/.test(it.q) && !it.o.length ? 'tr' : 'de'}">${blank(it.q)}</p>
+    ${it.o.length ? `<div>${it.o.map(o => `<span class="opt${it.a.includes(o) ? ' c' : ''}" lang="de">${esc(o)}</span>`).join('')}</div>` : ''}
+    <p class="small" style="margin:6px 0 0">${it.o.length ? 'Doğru şık' : 'Kabul edilen cevap(lar)'}: <b lang="de">${it.a.map(esc).join(' · ')}</b></p>
+    ${it.x ? `<p class="small muted" style="margin:2px 0 0">Açıklama: ${esc(it.x)}</p>` : ''}
+    ${rateHtml(it, SORU_OLC)}</div>`;
+}
+const olcOf = it => it.k === 'ders' ? DERS_OLC : SORU_OLC;
+const bitti = it => olcOf(it).every(([k]) => (S[it.id] || {})[k]);
+function cardState(it) {
+  const c = document.getElementById('c-' + it.id); if (!c) return; const s = S[it.id] || {};
+  const vals = olcOf(it).map(([k]) => s[k]);
+  c.classList.toggle('bad', vals.includes('no') || (!!s.seviye && s.seviye !== 'ok'));
+  c.classList.toggle('unsure', !c.classList.contains('bad') && vals.includes('q'));
+  c.classList.toggle('done', bitti(it) && !c.classList.contains('bad') && !c.classList.contains('unsure'));
+}
+function durum() {
+  const n = VERI.items.filter(bitti).length, hat = VERI.items.filter(it => { const s = S[it.id] || {}; return olcOf(it).some(([k]) => s[k] === 'no'); }).length;
+  document.getElementById('durum').textContent = `${n} / ${VERI.items.length} kart incelendi · ${hat} kartta hata işaretlendi`;
+  document.getElementById('mt').style.width = (100 * n / VERI.items.length) + '%';
+}
+function render() {
+  let h = '';
+  for (const lv of ['A1', 'A2', 'B1', 'B2', 'C1']) {
+    const L = VERI.items.filter(i => i.lv === lv); if (!L.length) continue;
+    h += `<h2>${lv}</h2>` + L.filter(i => i.k === 'ders').map(dersHtml).join('') + `<h4>${lv} · soru bankasından ${L.filter(i => i.k === 'soru').length} soru</h4>` + L.filter(i => i.k === 'soru').map(soruHtml).join('');
+  }
+  document.getElementById('liste').innerHTML = h; VERI.items.forEach(cardState); durum();
+}
+document.addEventListener('change', e => {
+  const t = e.target; if (t.type !== 'radio') return; const [id, k] = t.name.split('|');
+  (S[id] = S[id] || {})[k] = t.value; save(); const it = VERI.items.find(i => i.id === id); cardState(it); durum();
+});
+document.addEventListener('input', e => {
+  const t = e.target;
+  if (t.dataset.not) { (S[t.dataset.not] = S[t.dataset.not] || {}).not = t.value; save(); }
+  if (t.id === 'ad') { S._ad = t.value; save(); }
+});
+const lab = (k, v) => { const o = (k === 'seviye' ? SEV : DEG).find(x => x[0] === v); return o ? o[1].replace(/^[✓✗?] /, '') : ''; };
+function csv() {
+  const q = s => '"' + String(s == null ? '' : s).replace(/"/g, '""') + '"', rows = [['kimlik', 'tür', 'seviye', 'başlık/soru', 'ölçüt', 'değerlendirme', 'not']];
+  for (const it of VERI.items) { const s = S[it.id] || {}; olcOf(it).forEach(([k, ad], i) => rows.push([it.id, it.k === 'ders' ? 'ders' : it.tip, it.lv, it.k === 'ders' ? it.de : it.q, ad, lab(k, s[k]), i === 0 ? s.not || '' : ''])); }
+  rows.push(['_bilgi', 'sürüm ' + VERI.surum, 'tohum ' + VERI.tohum, 'inceleyen: ' + (S._ad || '-'), new Date().toISOString().slice(0, 10), '', '']);
+  return '\ufeff' + rows.map(r => r.map(q).join(',')).join('\n');
+}
+function ozet() {
+  const n = VERI.items.filter(bitti).length, L = [`Satzheft inceleme (${VERI.surum}) · ${S._ad || 'inceleyen belirtilmedi'} · ${n}/${VERI.items.length} kart`];
+  for (const it of VERI.items) { const s = S[it.id] || {}, bad = olcOf(it).filter(([k]) => s[k] === 'no' || (k === 'seviye' && s[k] && s[k] !== 'ok')).map(([k, ad]) => ad + ': ' + lab(k, s[k]));
+    if (bad.length || s.not) L.push(`- ${it.id} (${it.lv}): ${bad.join('; ') || 'not'}${s.not ? ' — ' + s.not : ''}`); }
+  return L.join('\n');
+}
+const msg = t => { document.getElementById('msg').textContent = t; };
+document.getElementById('indir').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv()], { type: 'text/csv;charset=utf-8' })); a.download = 'satzheft-inceleme-' + VERI.surum + '.csv'; document.body.appendChild(a); a.click(); a.remove(); msg('Dosya indirildi. Lütfen uygulama sahibine gönderin.'); };
+document.getElementById('kopya').onclick = () => { const t = ozet(); (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => msg('Özet panoya kopyalandı; e-posta ya da mesaja yapıştırabilirsiniz.'), () => { prompt('Özeti kopyalayın:', t); }); };
+document.getElementById('sil').onclick = () => { if (!confirm('Bütün işaretler ve notlar silinsin mi?')) return; S = {}; save(); document.getElementById('ad').value = ''; render(); msg('İşaretler temizlendi.'); };
+document.getElementById('ad').value = S._ad || '';
+render();
+</script>
+</body>
+</html>
