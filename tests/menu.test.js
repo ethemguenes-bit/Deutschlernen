@@ -118,7 +118,8 @@ ok(idx.includes('toplam 300') && idx.includes('doğrulanmadı') && idx.includes(
   ok(/if \[ "\$VAR" = hafif \]; then find build\/assets\/web\/ses -name '\*\.mp3' -delete; printf '%s' "\$REMOTE" > build\/assets\/remote.txt; fi/.test(sh), 'hafif: mp3 yok, site adresi remote.txt');
   ok(as.includes('catch (IOException notFound) { body = remoteAudio(path); }') && as.includes('!path.startsWith("ses/")') && as.includes('.part'), 'hafif: yalnız ses/ mp3 siteden indirilip saklanıyor');
   const ma = A('src/com/ethemguenes/satzheft/MainActivity.java'), ya = A('yayinla.sh');
-  ok(ma.includes('checkUpdate();') && ma.includes('static final String TAG = "satzheft-apk-v";') && ma.includes('12L * 3600 * 1000') && ma.includes('Bu sürümü atla'), 'güncelleme uyarısı: 12 saatte bir, satzheft-apk-v sürümleri');
+  ok(ma.includes('checkUpdate(false);') && ma.includes('static final String TAG = "satzheft-apk-v";') && ma.includes('12L * 3600 * 1000') && ma.includes('Bu sürümü atla'), 'güncelleme uyarısı: 12 saatte bir, satzheft-apk-v sürümleri');
+  ok(ma.includes('"SatzheftApp"') && ma.includes('checkUpdate(true)') && ma.includes('if (!manual && best == pref.getInt("atla", 0)) return;') && ma.includes('Güncelsin'), 'Ayarlar → Güncellemeleri denetle: 12 saat sınırı ve atla tercihi olmadan');
   ok(ma.includes('rel.optBoolean("draft") || rel.optBoolean("prerelease")') && ma.includes('server.isLight() ? "-hafif.apk" : "-tam.apk"'), 'taslak sürüm atlanıyor; APK türüne göre dosya');
   ok(ya.includes('TAG="satzheft-apk-v$V"') && ya.includes('zaten yayınlanmış') && ya.includes('uploads.github.com'), 'yayınlama betiği aynı sürümü iki kez yayınlamıyor'); }
 console.log(n + ' kontrol · Bütün testler geçti');

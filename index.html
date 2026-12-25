@@ -1153,29 +1153,29 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js?v=139"></script>
-<script src="kilavuz.js?v=139"></script>
-<script src="insa.js?v=139"></script>
-<script src="poliglot.js?v=139"></script>
-<script src="onek.js?v=139"></script>
-<script src="hikaye.js?v=139"></script>
-<script src="hikayepilot.js?v=139"></script>
-<script src="gramerkatalog.js?v=139"></script>
-<script src="tekrar.js?v=139"></script>
-<script src="besser.js?v=139"></script>
-<script src="kelimeek.js?v=139"></script>
-<script src="kelimeses.js?v=139"></script>
-<script src="cumleses.js?v=139"></script>
-<script src="ileri.js?v=139"></script>
-<script src="film.js?v=139"></script>
-<script src="sorudizin.js?v=139"></script>
-<script src="sorular.js?v=139"></script>
-<script src="bugun.js?v=139"></script>
-<script src="sinav2veri.js?v=139"></script>
-<script src="sinav2.js?v=139"></script>
-<script src="denemeveri.js?v=139"></script>
-<script src="sinav3.js?v=139"></script>
-<script src="telcsb.js?v=139"></script>
+<script src="blocks.js?v=140"></script>
+<script src="kilavuz.js?v=140"></script>
+<script src="insa.js?v=140"></script>
+<script src="poliglot.js?v=140"></script>
+<script src="onek.js?v=140"></script>
+<script src="hikaye.js?v=140"></script>
+<script src="hikayepilot.js?v=140"></script>
+<script src="gramerkatalog.js?v=140"></script>
+<script src="tekrar.js?v=140"></script>
+<script src="besser.js?v=140"></script>
+<script src="kelimeek.js?v=140"></script>
+<script src="kelimeses.js?v=140"></script>
+<script src="cumleses.js?v=140"></script>
+<script src="ileri.js?v=140"></script>
+<script src="film.js?v=140"></script>
+<script src="sorudizin.js?v=140"></script>
+<script src="sorular.js?v=140"></script>
+<script src="bugun.js?v=140"></script>
+<script src="sinav2veri.js?v=140"></script>
+<script src="sinav2.js?v=140"></script>
+<script src="denemeveri.js?v=140"></script>
+<script src="sinav3.js?v=140"></script>
+<script src="telcsb.js?v=140"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5684,7 +5684,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v139';
+const APP_VER = 'v140';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -8260,6 +8260,12 @@ function sesIndIzle() {
   }, 1000);
 }
 function sesIndBasla() { SatzheftSes.start(); sesIndIzle(); const k = $('#sesIndKutu'); if (k) k.innerHTML = sesIndIc(sesIndDurum()); }
+/* Hangi uygulama: Android APK (hafif/tam) ya da tarayıcı/web uygulaması. SatzheftTTS köprüsü yalnız APK'da var. */
+function uygTuru() {
+  if (window.SatzheftApp) { try { return 'Android ' + SatzheftApp.kind(); } catch (e) {} }
+  if (window.SatzheftTTS) return 'Android ' + (window.SatzheftSes ? 'hafif' : 'tam');
+  return 'Web';
+}
 function viewSettings() {
   const st = S.settings; const all = allSentences();
   const per = {}; for (const s of all) per[s.deck] = (per[s.deck] || 0) + 1;
@@ -8290,7 +8296,8 @@ function viewSettings() {
   </section>${sesIndirHtml()}
   <section class="sheet stack">
     <h2 style="margin:0">Hakkında</h2>
-    <p class="muted small">Sürüm: <b>${APP_VER}</b></p>
+    <p class="muted small">Sürüm: <b>${APP_VER}</b> · ${uygTuru()}</p>
+    ${window.SatzheftApp ? '<div class="row"><button class="btn" data-act="guncdenetle">Güncellemeleri denetle</button></div>' : ''}
     <p class="muted small">Ana sayfa fotoğrafı: Brandenburger Tor, Berlin. Fotoğraf: VolleySteff, <a href="https://commons.wikimedia.org/wiki/File:201907-Berlin-Brandenburger_Tor.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, lisans <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.tr" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Kırpılıp küçültüldü.</p>
   </section>
   <section class="sheet stack">
@@ -8522,6 +8529,7 @@ document.addEventListener('click', e => {
   else if (a === 'close') closeModal();
   else if (a === 'export') openExport();
   else if (a === 'sesindir') { if (sesIndDurum().metered) confirmBox('Mobil veri', 'Wi-Fi’a bağlı görünmüyorsun. Sesler yaklaşık 110 MB tutar ve mobil veri paketinden düşer. Yine de indirilsin mi?', 'İndir', sesIndBasla); else sesIndBasla(); }
+  else if (a === 'guncdenetle') { toast('Denetleniyor…'); SatzheftApp.checkUpdate(); }
   else if (a === 'sesdur') { SatzheftSes.cancel(); toast('İndirme durduruldu; sonra kaldığı yerden devam eder'); }
   else if (a === 'import') openImport();
   else if (a === 'testsay') speak('Ich lerne jeden Tag ein bisschen Deutsch.');
