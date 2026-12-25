@@ -162,7 +162,7 @@ L({ id: "B1-03", related: ["A1-21", "A2-12", "B1-18"], src: "Futur I",
   rev: [["recall", "Seni yarın arayacağım.", "Ich werde dich morgen anrufen."], ["recognition", "Herhalde hasta.", "Er wird wohl krank sein."], ["production", "Seneye B1 sınavına gireceğim.", "Nächstes Jahr mache ich die B1-Prüfung."], ["contrast", "Doktor oluyor. / Gelecek.", "Er wird Arzt. / Er wird kommen."]]
 });
 
-L({ id: "B1-04", cv: 2, related: ["A2-07", "B1-05", "B1-06"], src: "Genitiv",
+L({ id: "B1-04", cv: 3, related: ["A2-07", "B1-05", "B1-06"], src: "Genitiv",
   sub: ["des / der / des / der", "eril ve nötr: -s / -es", "özel isimler: Annas Auto", "von + Dativ (konuşma)", "wessen?"],
   goals: ["Genitiv artikellerini (des, der, eines, einer) ve eril/nötr isimlerdeki -(e)s ekini kullanır.", "Özel isimlerde Genitiv -s ile aitlik kurar (Peters Bruder).", "Konuşmada sık görülen von + Dativ alternatifini tanır."],
   rules: [
@@ -191,7 +191,7 @@ L({ id: "B1-04", cv: 2, related: ["A2-07", "B1-05", "B1-06"], src: "Genitiv",
   err: [
     ["das Auto des Vater", "das Auto des Vaters", "Eril Genitiv: -s eki."],
     ["die Tasche des Frau", "die Tasche der Frau", "Dişil: der."],
-    ["Anna's Auto", "Annas Auto", "Almancada kesme işareti yok."],
+    ["Anna's Auto", "Annas Auto", "Genitiv -s isme kesme işaretsiz eklenir. Kesme işareti yalnızca s, ß, x, z ile biten isimlerde -s yerine konur: Hans' Auto."],
     ["die Tasche der Fraus", "die Tasche der Frau", "Dişil isim ek almaz."]
   ],
   mem: [["rule", "Eril ve nötr çift işaret: des … -s. Dişil ve çoğul tek işaret: der."], ["image", "Genitiv bir ip: das Auto ← des Vaters (arkadaki sahibi gösterir)."]],
@@ -201,7 +201,7 @@ L({ id: "B1-04", cv: 2, related: ["A2-07", "B1-05", "B1-06"], src: "Genitiv",
     gap("Der Name ___ Kindes ist Elif.", "artikel", ["des"], "Nötr: des."),
     gap("Am Ende des ___ war ich müde. (Tag)", "Genitiv", ["Tages"], "Tek heceli: -es."),
     gap("___ Schlüssel ist das?", "kimin", ["Wessen"], "wessen."),
-    mc("Doğru olan hangisi?", ["Annas Bruder", "Anna's Bruder", "Bruder Annas'"], 0, "Kesme işareti yok."),
+    mc("Doğru olan hangisi?", ["Annas Bruder", "Anna's Bruder", "Bruder Annas'"], 0, "Genitiv -s kesme işaretsiz eklenir: Annas Bruder."),
     mc("'öğretmenin görüşü' hangisi?", ["die Meinung des Lehrers", "die Meinung der Lehrer", "die Meinung des Lehrer"], 0, "des Lehrers.", { 1: "der Lehrer çoğul 'öğretmenlerin' demek." }),
     ord("Sıraya koy: Kız arkadaşımın anne ve babası Ankara'dan.", ["die", "Eltern", "meiner", "Freundin", "kommen", "aus", "Ankara"], ["Die Eltern meiner Freundin kommen aus Ankara."], "meiner Freundin."),
     tr("Genitiv'e çevir.", "das Haus von meinem Onkel", ["das Haus meines Onkels"], "meines Onkels."),

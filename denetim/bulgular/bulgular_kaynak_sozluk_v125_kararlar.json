@@ -1,0 +1,50 @@
+{
+ "_aciklama": "Kaynak ve sözlük kontrolü turu. (1) 144 dersin grammis (IDS, Systematische Grammatik) atfı 953 sayfalık taramayla sayfalara eşlendi: 87 konu doğrudan konuya ayrılmış sayfaya, 52 konu yalnız konuyu içeren üst bölüme bağlandı; 5 konuda (B1-07 n-Deklination, B1-34 Komma, C1-04 Gerundiv, C1-24 Register, C1-25 Ambiguität) uygun sayfa bulunamadı ve atıf 'doğrulanmalı' olarak kaldı. Eşleme sayfa başlığı ve sayfa metninde geçen anahtar terimle yapıldı; ders kuralları sayfa içeriğiyle tek tek karşılaştırılmadı. Ayrıntı: gramer-katalog/kaynak_dogrulama.json. (2) 144 CEFR atfı doğrulanamadı: rm.coe.int ve www.coe.int otomatik erişimi engelledi; checkedOn null kaldı. (3) Açık sözlük kalemleri Duden ve DWDS ile kontrol edildi. İnceleme yapay zekâ tarafından yapıldı; insan uzman incelemesi yerine geçmez. Hiçbir kayıt reviewed/published ya da level_confirmed olarak işaretlenmedi.",
+ "uygulama_surumu": "v126",
+ "kaynak_atiflari": {
+  "toplam": 288,
+  "grammis_konu_sayfasi": 87,
+  "grammis_ust_bolum": 52,
+  "grammis_bulunamadi": 5,
+  "cefr_dogrulanamadi": 144,
+  "tarama_tarihi": "2026-12-25",
+  "taranan_sayfa": 953
+ },
+ "sozluk_kararlari": [
+  {
+   "kimlik": "A2-10-CT01/R04",
+   "konu": "hierher gekommen → hierhergekommen",
+   "karar": "uygulandi_v126",
+   "not": "Duden ('ist hierhergekommen') ve DWDS ('ist hierhergekommen') bitişik yazımı veriyor. Örnek cümle ve tekrar kartı düzeltildi.",
+   "kaynak": "https://www.duden.de/rechtschreibung/hierherkommen ; https://www.dwds.de/wb/hierherkommen"
+  },
+  {
+   "kimlik": "A2-17-Q07",
+   "konu": "teuerer",
+   "karar": "degistirilmedi",
+   "not": "DWDS: 'Komparativ: teurer'; Duden: 'teu|rer'. teuerer sözlüklerde verilmiyor; çeldirici olarak kalabilir, doğru cevap teurer.",
+   "kaynak": "https://www.dwds.de/wb/teuer ; https://www.duden.de/rechtschreibung/teuer"
+  },
+  {
+   "kimlik": "A1-17 / SB-01599 / SB-03787",
+   "konu": "Kilo / Kilos",
+   "karar": "degistirilmedi",
+   "not": "DWDS: 'Nominativ Plural: Kilos · Plural bei Mengenangabe: Kilo'; Duden: 'Plural: die Kilo[s]'. Ders kuralı (ölçü bildirirken zwei Kilo) DWDS ile uyumlu; v125'te SB-03787 tartışmasız örneğe çevrilmişti.",
+   "kaynak": "https://www.dwds.de/wb/Kilo ; https://www.duden.de/rechtschreibung/Kilo"
+  },
+  {
+   "kimlik": "B1-04-KR02 (ERR) / B1-04-Q06",
+   "konu": "Anna's — kesme işareti",
+   "karar": "uygulandi_v126",
+   "not": "Duden (§ 80): kesme işareti Genitiv'de yalnızca s, ss, ß, tz, z, x, ce ile biten isimlerde -s yerine konur (Hans' Auto); isimle birlikte özel ad (dükkân adı) oluşturuyorsa netlik için ara sıra görülür (Andrea's Kiosk), 'Aber nur: Willis Karotten'. 'Almancada kesme işareti yok' fazla kesindi; açıklamalar 'Genitiv -s kesme işaretsiz eklenir … Hans' Auto' olarak düzeltildi. Doğru cevap değişmedi.",
+   "kaynak": "https://www.duden.de/sprachwissen/rechtschreibregeln/apostroph"
+  },
+  {
+   "kimlik": "A2-28-KR01",
+   "konu": "zu-mastar virgül kuralı",
+   "karar": "uygulandi_v126",
+   "not": "Duden (D 117): virgül; als/anstatt/außer/ohne/statt/um ile başlayan, bir isme ya da sıfata bağlı, ya da es/daran gibi bir gönderme sözcüğüyle duyurulan mastar öbeklerinde konur. Ders notu doğruydu ama um/ohne/statt durumu eksikti; eklendi.",
+   "kaynak": "https://www.duden.de/sprachwissen/rechtschreibregeln/komma"
+  }
+ ]
+}

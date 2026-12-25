@@ -220,7 +220,7 @@ L({ id: "A2-09", related: ["A1-12", "A2-10", "A2-14"], src: "Präpositionen mit 
   rev: [["recall", "Bu kardeşim için.", "Das ist für meinen Bruder."], ["recognition", "Parkın içinden geçiyoruz.", "Wir gehen durch den Park."], ["production", "Sensiz gitmem.", "Ohne dich gehe ich nicht."], ["contrast", "Sekizde gelirim. / Sekiz sularında gelirim.", "Ich komme um acht. / Ich komme gegen acht."]]
 });
 
-L({ id: "A2-10", related: ["A2-07", "A1-24", "A2-11"], src: "Präpositionen mit Dativ",
+L({ id: "A2-10", cv: 2, related: ["A2-07", "A1-24", "A2-11"], src: "Präpositionen mit Dativ",
   sub: ["aus, bei, mit, nach, seit, von, zu", "außer, gegenüber", "birleşmeler: beim, vom, zum, zur", "seit + Präsens"],
   goals: ["aus, außer, bei, mit, nach, seit, von, zu, gegenüber'den sonra Dativ kullanır.", "Birleşmeleri (beim, vom, zum, zur) doğru yazar.", "seit ile hâlâ süren durumu Präsens'te anlatır (Ich wohne seit zwei Jahren hier)."],
   rules: [
@@ -243,7 +243,7 @@ L({ id: "A2-10", related: ["A2-07", "A1-24", "A2-11"], src: "Präpositionen mit 
     ["Seit einer Woche regnet es.", "Bir haftadır yağmur yağıyor.", "seit + einer."]
   ],
   cmp: [
-    ["seit / vor", [["Ich wohne seit drei Jahren hier.", "Üç yıldır burada oturuyorum."], ["Ich bin vor drei Jahren hierher gekommen.", "Üç yıl önce buraya geldim."]], "seit süre ve hâlâ devam (Präsens); vor geçmişteki bir an (Perfekt)."],
+    ["seit / vor", [["Ich wohne seit drei Jahren hier.", "Üç yıldır burada oturuyorum."], ["Ich bin vor drei Jahren hierhergekommen.", "Üç yıl önce buraya geldim."]], "seit süre ve hâlâ devam (Präsens); vor geçmişteki bir an (Perfekt)."],
     ["aus / von", [["Ich komme aus der Türkei.", "Türkiye'denim."], ["Ich komme von der Arbeit.", "İşten geliyorum."]], "aus köken ya da içinden; von bir yerden/kişiden dönüş."]
   ],
   err: [
@@ -272,5 +272,5 @@ L({ id: "A2-10", related: ["A2-07", "A1-24", "A2-11"], src: "Präpositionen mit 
     ["writing", "Kendini tanıt: nereden geldin, ne zamandan beri buradasın, kiminle oturuyorsun, işe neyle gidiyorsun?", "Ich komme aus dem Irak. Seit vier Jahren wohne ich in Hannover. Ich wohne mit meiner Frau und unseren Kindern zusammen. Ich arbeite bei einer Logistikfirma und fahre jeden Tag mit der Straßenbahn zur Arbeit.", "Irak'tan geliyorum. Dört yıldır Hannover'de oturuyorum. Karım ve çocuklarımızla birlikte oturuyorum. Bir lojistik firmasında çalışıyorum ve her gün işe tramvayla gidiyorum.", ["aus / seit / mit / bei / zu", "Dativ ekleri", "seit + Präsens"]],
     ["speaking", "Yeni bir komşuya yakındaki yerleri Dativ edatlarıyla (gegenüber, nach, von) tarif et.", "Die Bäckerei ist gegenüber dem Rathaus. Nach der Kreuzung kommt die Apotheke. Vom Bahnhof sind es nur fünf Minuten zu Fuß.", "Fırın belediyenin karşısında. Kavşaktan sonra eczane geliyor. İstasyondan yürüyerek sadece beş dakika.", ["Dativ edatları", "Birleşmeler", "Anlaşılır tarif"]]
   ],
-  rev: [["recall", "Otobüsle gidiyorum.", "Ich fahre mit dem Bus."], ["recognition", "İki yıldır burada oturuyorum.", "Ich wohne seit zwei Jahren hier."], ["production", "Kardeşim dışında herkes burada.", "Außer meinem Bruder sind alle da."], ["contrast", "Üç yıldır burada oturuyorum. / Üç yıl önce buraya geldim.", "Ich wohne seit drei Jahren hier. / Ich bin vor drei Jahren hierher gekommen."]]
+  rev: [["recall", "Otobüsle gidiyorum.", "Ich fahre mit dem Bus."], ["recognition", "İki yıldır burada oturuyorum.", "Ich wohne seit zwei Jahren hier."], ["production", "Kardeşim dışında herkes burada.", "Außer meinem Bruder sind alle da."], ["contrast", "Üç yıldır burada oturuyorum. / Üç yıl önce buraya geldim.", "Ich wohne seit drei Jahren hier. / Ich bin vor drei Jahren hierhergekommen."]]
 });

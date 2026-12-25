@@ -324,11 +324,11 @@ L({ id: "A2-27", related: ["A2-08", "A1-21", "A2-12"], src: "Wortstellung im Mit
   rev: [["recall", "Onu sana yarın getiririm.", "Ich bringe es dir morgen."], ["recognition", "Bugün işe otobüsle gidiyorum.", "Ich fahre heute mit dem Bus zur Arbeit."], ["production", "Onu bana bu akşam gönderebilir misin?", "Kannst du sie mir heute Abend schicken?"], ["contrast", "Mektubu dün yazdım. / Dün bir mektup yazdım.", "Ich habe den Brief gestern geschrieben. / Ich habe gestern einen Brief geschrieben."]]
 });
 
-L({ id: "A2-28", cv: 2, related: ["A1-21", "A2-05", "B1-12"], src: "Infinitiv mit zu",
+L({ id: "A2-28", cv: 3, related: ["A1-21", "A2-05", "B1-12"], src: "Infinitiv mit zu",
   sub: ["versuchen, anfangen, vorhaben, vergessen + zu", "Es ist + sıfat + zu", "Lust / Zeit haben + zu", "ayrılabilen: aufzustehen", "modal fiilden sonra zu yok"],
   goals: ["Sık fiil ve kalıplardan sonra zu + mastar kullanır (Ich versuche, früher aufzustehen).", "Ayrılabilen fiillerde zu'yu ön ek ile kök arasına koyar (anzurufen).", "Modal fiillerden ve gehen/lassen gibi fiillerden sonra zu kullanmaz."],
   rules: [
-    ["Ne zaman zu?", "versuchen, anfangen, aufhören, vergessen, vorhaben, beginnen, hoffen ve Lust / Zeit haben, Es ist wichtig / schön / schwer'den sonra mastar zu ile gelir.", "Ich versuche, früher aufzustehen.", "Virgül çoğu zaman isteğe bağlıdır ama okumayı kolaylaştırır. Mastar öbeği es gibi bir gönderme sözcüğüyle duyurulmuşsa ya da genişletilmiş öbek bir isme bağlıysa virgül konmalıdır: Es ist wichtig, pünktlich zu sein. Hast du Lust, ins Kino zu gehen?"],
+    ["Ne zaman zu?", "versuchen, anfangen, aufhören, vergessen, vorhaben, beginnen, hoffen ve Lust / Zeit haben, Es ist wichtig / schön / schwer'den sonra mastar zu ile gelir.", "Ich versuche, früher aufzustehen.", "Virgül çoğu zaman isteğe bağlıdır ama okumayı kolaylaştırır. Mastar öbeği es gibi bir gönderme sözcüğüyle duyurulmuşsa ya da öbek bir isme bağlıysa virgül konmalıdır: Es ist wichtig, pünktlich zu sein. Hast du Lust, ins Kino zu gehen? um, ohne, statt ile başlayan öbekte de virgül zorunludur (B1)."],
     ["Sıra", "zu + mastar cümle sonundadır; diğer öğeler önünde durur. Ayrılabilen fiilde zu ortaya girer: aufzustehen, anzurufen, einzukaufen.", "…, morgen früh einzukaufen.", "Ayrılmayan fiilde zu önde: zu besuchen, zu vergessen."],
     ["zu yok", "Modal fiillerden (können, müssen, wollen …), werden'den ve gehen, lassen, sehen, hören fiillerinden sonra zu gelmez.", "Ich muss arbeiten. · Ich gehe einkaufen.", "Türk öğrenenlerin sık hatası: Ich muss zu arbeiten."]
   ],

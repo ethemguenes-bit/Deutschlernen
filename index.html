@@ -1151,26 +1151,26 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js?v=125"></script>
-<script src="kilavuz.js?v=125"></script>
-<script src="insa.js?v=125"></script>
-<script src="poliglot.js?v=125"></script>
-<script src="onek.js?v=125"></script>
-<script src="hikaye.js?v=125"></script>
-<script src="hikayepilot.js?v=125"></script>
-<script src="gramerkatalog.js?v=125"></script>
-<script src="tekrar.js?v=125"></script>
-<script src="besser.js?v=125"></script>
-<script src="kelimeek.js?v=125"></script>
-<script src="ileri.js?v=125"></script>
-<script src="film.js?v=125"></script>
-<script src="sorudizin.js?v=125"></script>
-<script src="sorular.js?v=125"></script>
-<script src="bugun.js?v=125"></script>
-<script src="sinav2veri.js?v=125"></script>
-<script src="sinav2.js?v=125"></script>
-<script src="denemeveri.js?v=125"></script>
-<script src="sinav3.js?v=125"></script>
+<script src="blocks.js?v=126"></script>
+<script src="kilavuz.js?v=126"></script>
+<script src="insa.js?v=126"></script>
+<script src="poliglot.js?v=126"></script>
+<script src="onek.js?v=126"></script>
+<script src="hikaye.js?v=126"></script>
+<script src="hikayepilot.js?v=126"></script>
+<script src="gramerkatalog.js?v=126"></script>
+<script src="tekrar.js?v=126"></script>
+<script src="besser.js?v=126"></script>
+<script src="kelimeek.js?v=126"></script>
+<script src="ileri.js?v=126"></script>
+<script src="film.js?v=126"></script>
+<script src="sorudizin.js?v=126"></script>
+<script src="sorular.js?v=126"></script>
+<script src="bugun.js?v=126"></script>
+<script src="sinav2veri.js?v=126"></script>
+<script src="sinav2.js?v=126"></script>
+<script src="denemeveri.js?v=126"></script>
+<script src="sinav3.js?v=126"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5672,7 +5672,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v125';
+const APP_VER = 'v126';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
