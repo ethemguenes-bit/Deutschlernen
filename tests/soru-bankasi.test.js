@@ -36,8 +36,7 @@ ok(Object.values(D.eski).every(id => B[id]) && Object.keys(D.eski).length >= 124
 
 // Aşama 4: tamamlanan seviyelerde her müfredat konusu en az 30 soru (banka + tam ders alıştırması)
 const say = g => Object.values(B).filter(e => e.gk === g).length + ((D.gk[g] || {}).ders || 0);
-for (const lv of ['A1', 'A2', 'B1', 'B2']) for (const t of K.topics.filter(t => t.lv === lv)) ok(say(t.id) >= 30, t.id + ' en az 30 soru (' + say(t.id) + ')');
-for (const t of K.topics.filter(t => /^C1-(0[1-9]|1[0-2])$/.test(t.id))) ok(say(t.id) >= 30, t.id + ' en az 30 soru (C1 1. parça, ' + say(t.id) + ')');
+for (const lv of ['A1', 'A2', 'B1', 'B2', 'C1']) for (const t of K.topics.filter(t => t.lv === lv)) ok(say(t.id) >= 30, t.id + ' en az 30 soru (' + say(t.id) + ')');
 ok(Object.values(B).filter(e => e.gk.startsWith('A1-') && e.zor && e.acik).length >= 475, 'A1 partisi bankada');
 
 // 4) Modüller soru metni tutmuyor, bankaya bağlı
@@ -62,5 +61,5 @@ const sw = rd('sw.js');
 ok(/'\.\/sorudizin\.js'/.test(sw) && /'\.\/sorubankasi\.js'/.test(sw), 'iki dosya da çevrimdışı önbellekte');
 ok(/<script src="sorudizin\.js\?v=\d+"><\/script>\s*<script src="sorular\.js/.test(html), 'sorudizin.js sorular.js\'ten önce yükleniyor');
 ok(!/<script src="sorubankasi\.js/.test(html) && !/<script src="sorubankasi\.js/.test(rd('rehber.html')), 'sorubankasi.js sayfa açılışında yüklenmiyor (ilk ihtiyaçta)');
-ok(fs.statSync(path.join(ROOT, 'sorudizin.js')).size < 120e3, 'dizin küçük (<120 KB)');
+ok(fs.statSync(path.join(ROOT, 'sorudizin.js')).size < 140e3, 'dizin küçük (<140 KB)');
 console.log(n + ' kontrol · Bütün testler geçti');

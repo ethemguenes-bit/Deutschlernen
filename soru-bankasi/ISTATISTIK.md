@@ -2,9 +2,9 @@
 
 Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
-- Bankadaki soru: **2923** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
+- Bankadaki soru: **3301** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
 - Tam gramer derslerindeki alıştırma: **1223** (ders dosyalarında; konu kimliğiyle dizinde)
-- Toplam: **4146**
+- Toplam: **4524**
 
 ## Seviyeye göre
 
@@ -14,7 +14,7 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 | A2 | 566 | 364 | 930 |
 | B1 | 596 | 442 | 1038 |
 | B2 | 962 | 26 | 988 |
-| C1 | 324 | 13 | 337 |
+| C1 | 702 | 13 | 715 |
 | C2 | 0 | 14 | 14 |
 
 ## Kaynağa göre (banka)
@@ -30,9 +30,9 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
 | Tip | Soru |
 |---|---|
-| çoktan seçmeli | 1757 |
-| boşluk doldurma (yazarak) | 755 |
-| cümle kurma | 386 |
+| çoktan seçmeli | 2031 |
+| boşluk doldurma (yazarak) | 822 |
+| cümle kurma | 423 |
 | Türkçeden Almancaya çeviri | 25 |
 
 Tam ders alıştırmalarının tipleri: multiple_choice 226, gap_fill 415, word_order 105, error_correction 183, transform 162, translation 131, rewrite 1.
@@ -44,8 +44,8 @@ Zorluk otomatik atanır: çoktan seçmeli 1, boşluk ve cümle kurma 2, çeviri 
 | Zorluk | Soru |
 |---|---|
 | kolay | 975 |
-| orta | 1429 |
-| zor | 519 |
+| orta | 1703 |
+| zor | 623 |
 
 ## Müfredat konusuna göre
 
@@ -184,19 +184,19 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | C1-10 | Subjektive Modalität: Differenzierung | 30 | 0 | 30 | 0 |
 | C1-11 | Modalpartikeln | 30 | 0 | 30 | 0 |
 | C1-12 | Fokuspartikeln und Skopus | 30 | 0 | 30 | 0 |
-| C1-13 | Funktionsverbgefüge: Vertiefung | 1 | 0 | 1 | 29 |
-| C1-14 | Komplexe Konnektoren | 0 | 0 | 0 | 30 |
-| C1-15 | Restriktion und Ausnahme | 0 | 0 | 0 | 30 |
-| C1-16 | Weiterführende Relativsätze | 0 | 0 | 0 | 30 |
-| C1-17 | Uneingeleitete Nebensätze | 1 | 0 | 1 | 29 |
-| C1-18 | Attributsätze und Appositionen | 0 | 0 | 0 | 30 |
-| C1-19 | Topologische Felder | 0 | 0 | 0 | 30 |
-| C1-20 | Informationsstruktur und Thema-Rhema | 0 | 0 | 0 | 30 |
-| C1-21 | Links- und Rechtsversetzung | 0 | 0 | 0 | 30 |
-| C1-22 | Ellipsen und Koordination | 0 | 0 | 0 | 30 |
-| C1-23 | Textkohäsion und Referenz | 0 | 0 | 0 | 30 |
-| C1-24 | Registergerechte Grammatik | 10 | 0 | 10 | 20 |
-| C1-25 | Grammatische Mehrdeutigkeit | 0 | 0 | 0 | 30 |
+| C1-13 | Funktionsverbgefüge: Vertiefung | 30 | 0 | 30 | 0 |
+| C1-14 | Komplexe Konnektoren | 30 | 0 | 30 | 0 |
+| C1-15 | Restriktion und Ausnahme | 30 | 0 | 30 | 0 |
+| C1-16 | Weiterführende Relativsätze | 30 | 0 | 30 | 0 |
+| C1-17 | Uneingeleitete Nebensätze | 30 | 0 | 30 | 0 |
+| C1-18 | Attributsätze und Appositionen | 30 | 0 | 30 | 0 |
+| C1-19 | Topologische Felder | 30 | 0 | 30 | 0 |
+| C1-20 | Informationsstruktur und Thema-Rhema | 30 | 0 | 30 | 0 |
+| C1-21 | Links- und Rechtsversetzung | 30 | 0 | 30 | 0 |
+| C1-22 | Ellipsen und Koordination | 30 | 0 | 30 | 0 |
+| C1-23 | Textkohäsion und Referenz | 30 | 0 | 30 | 0 |
+| C1-24 | Registergerechte Grammatik | 30 | 0 | 30 | 0 |
+| C1-25 | Grammatische Mehrdeutigkeit | 30 | 0 | 30 | 0 |
 | C2-01 | Präzise Tempus- und Aspektwahl | 0 | 0 | 0 | 30 |
 | C2-02 | Modus, Evidentialität und Distanzierung | 0 | 0 | 0 | 30 |
 | C2-03 | Valenz und Alternationsmuster | 0 | 0 | 0 | 30 |
@@ -212,4 +212,4 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | C2-13 | Integrierte Grammatikproduktion | 0 | 0 | 0 | 30 |
 | C2-14 | Selbstkorrektur und begründete Sprachwahl | 0 | 0 | 0 | 30 |
 
-Hedefe (158 × 30 = 4740) kalan: **784** soru.
+Hedefe (158 × 30 = 4740) kalan: **406** soru.
