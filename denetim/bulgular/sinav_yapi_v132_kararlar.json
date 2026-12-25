@@ -1,0 +1,60 @@
+{
+ "_aciklama": "Sınav hazırlığı yapı işi (menü inceleme raporu A grubu, 1–3. maddeler). Yeni sınav içeriği yazılmadı; mevcut içerik tek düzen sayfalara yerleştirildi, içeriği olmayan bölümler açıkça 'henüz yok' diye gösteriliyor. Eğitim içeriği, veri dosyaları, kimlikler ve kullanıcı verisi değişmedi; Sınav performansım sayfası yalnız okur. Değişiklikler yapay zekâ tarafından yapıldı; insan kullanılabilirlik testi yapılmadı.",
+ "uygulama_surumu": "v132",
+ "degisiklikler": [
+  {
+   "kimlik": "sinav/iskelet",
+   "karar": "eklendi",
+   "not": "Her sınav ve seviye sayfası aynı 7 bölüm sırasıyla gösterilir: Sınav rehberi, Lesen, Hören, Schreiben, Sprechen, Deneme sınavları, Performansım. İçeriği olmayan bölüm '⏳ … henüz yok' satırıyla görünür."
+  },
+  {
+   "kimlik": "sinav/dtz",
+   "karar": "duzenlendi",
+   "not": "DTZ sayfası iskelete taşındı: yapı tablosu, B1 kuralı ve puan hesaplayıcı Rehber'de; 2 Lesen ve 2 Hören seti, Schreiben, Sprechen, 2 deneme ve son deneme sonucu kendi bölümlerinde. Boş bölüm yok."
+  },
+  {
+   "kimlik": "sinav/goethe-b1",
+   "karar": "duzenlendi",
+   "not": "Goethe B1 iskelete taşındı. Lesen ve Hören 'henüz yok'; Deneme bölümünde Schreiben modül denemesi var, Hören/Lesen/Sprechen modül denemeleri 'henüz yok'."
+  },
+  {
+   "kimlik": "sinav/goethe-b2-c1",
+   "karar": "duzenlendi",
+   "not": "sinavb2/sinavc1 artık yalnız Goethe-Zertifikat B2/C1 sayfası. Sınav rehberi (yapı/süre/puan), Lesen ve Hören 'henüz yok'. Goethe Schreiben modül denemesi Deneme bölümünde. Mektup ve konuşma materyali Schreiben/Sprechen'de; gramer ve kelime 'Ortak hazırlık' altında. Geri tuşu Goethe sayfasına döner."
+  },
+  {
+   "kimlik": "sinav/telc-b2-c1",
+   "karar": "eklendi",
+   "not": "Yeni telcb2/telcc1 sayfaları. telc sayfası artık 'Goethe ile ortak' deyip Goethe sayfalarına göndermiyor. telc sayfalarında Goethe Schreiben modül denemesi gösterilmez; yalnız biçimden bağımsız ortak materyal (örnek mektuplar, konuşma ifadeleri, gramer, kelime) 'ortak örnek' notuyla gösterilir. Rehber, Lesen, Hören ve Deneme 'henüz yok'."
+  },
+  {
+   "kimlik": "sinav/telc-b1",
+   "karar": "duzenlendi",
+   "not": "telc Deutsch B1 satırı 'henüz yok' olarak gösteriliyor. Önceki DTZ ve Goethe B1 yönlendirmeleri telc sayfasından kaldırıldı."
+  },
+  {
+   "kimlik": "sinav/performans",
+   "karar": "eklendi",
+   "not": "Yeni 'Sınav performansım' sayfası ve menü girişi. DTZ denemeleri (son 5), DTZ Hören/Lesen tam test en iyi sonuçları, Goethe B1/B2/C1 Schreiben modül durumu, süreli yazılan mektuplar (Wegweiser wg.yazilar), B1 mini denemeler (wg.denemeler), yanlış cevaplanan gramer soruları ve zayıf konular. Resmî puan olmadığı yazıyor."
+  },
+  {
+   "kimlik": "yol/b2-c1",
+   "karar": "duzenlendi",
+   "not": "Öğrenme yolunda 'telc / Goethe B2' ve 'telc / Goethe C1' tek satırı Goethe ve telc olarak ikiye ayrıldı."
+  }
+ ],
+ "dogrulama": {
+  "erisilen_ekran_once": 45,
+  "erisilen_ekran_sonra": 48,
+  "kaybolan_ekran": 0,
+  "rehber_baglantisi_once": 58,
+  "rehber_baglantisi_sonra": 58,
+  "icerik_dosyasi_degisikligi": 0
+ },
+ "yapilmayanlar": [
+  "Goethe B2/C1 ve telc B2/C1 için sınav yapısı, süre ve puan tabloları (resmî kaynaktan doğrulanarak ayrı turda).",
+  "Goethe B1, B2, C1 ve telc için Lesen ve Hören alıştırmaları; telc Sprachbausteine; telc B1 (yeni içerik, ayrı onay).",
+  "Sınav türüne göre soru bankası (sorularda sınav türü alanı yok).",
+  "Mektuplara sınav türü etiketi."
+ ]
+}
