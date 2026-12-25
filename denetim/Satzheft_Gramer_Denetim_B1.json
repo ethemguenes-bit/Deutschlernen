@@ -2,7 +2,7 @@
  "meta": {
   "dosya": "Satzheft_Gramer_Denetim_B1.json",
   "uygulama": "Satzheft",
-  "uygulama_surumu": "v125",
+  "uygulama_surumu": "v126",
   "olusturma_tarihi": "2026-12-25",
   "kodlama": "UTF-8",
   "uretici": "node tools/gramer_denetim_olustur.js",
@@ -762,16 +762,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Präteritum — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "rule_reference",
+     "locator": "grammis, Systematische Grammatik: Präteritum (https://grammis.ids-mannheim.de/systematische-grammatik/258) — konuya ayrılmış sayfa",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/258",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-01-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-01-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -1357,16 +1358,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Plusquamperfekt — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "rule_reference",
+     "locator": "grammis, Systematische Grammatik: Präteritumperfekt (https://grammis.ids-mannheim.de/systematische-grammatik/265) — konuya ayrılmış sayfa",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/265",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-02-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-02-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -1968,16 +1970,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Futur I — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "rule_reference",
+     "locator": "grammis, Systematische Grammatik: Futur (https://grammis.ids-mannheim.de/systematische-grammatik/263) — konuya ayrılmış sayfa",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/263",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-03-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-03-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -2016,7 +2019,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A2-07",
     "A1-08"
@@ -2252,7 +2255,7 @@
     {
      "wrong": "Anna's Auto",
      "correct": "Annas Auto",
-     "explanationTr": "Almancada kesme işareti yok.",
+     "explanationTr": "Genitiv -s isme kesme işaretsiz eklenir. Kesme işareti yalnızca s, ß, x, z ile biten isimlerde -s yerine konur: Hans' Auto.",
      "_denetim_kimligi": "B1-04-ERR03",
      "_kaynak_yolu": "/commonErrors/2"
     },
@@ -2374,7 +2377,7 @@
      "correctOptionIds": [
       "a"
      ],
-     "explanationTr": "Kesme işareti yok.",
+     "explanationTr": "Genitiv -s kesme işaretsiz eklenir: Annas Bruder.",
      "_denetim_kimligi": "B1-04-Q06",
      "_kaynak_yolu": "/practice/5"
     },
@@ -2563,16 +2566,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Genitiv — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "rule_reference",
+     "locator": "grammis, Systematische Grammatik: Erweiterung von Nominalphrasen mit Genitivattributen (https://grammis.ids-mannheim.de/systematische-grammatik/1640) — konuya ayrılmış sayfa",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/1640",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-04-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-04-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -3189,16 +3193,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Präpositionen mit Genitiv — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "section_reference",
+     "locator": "grammis, Systematische Grammatik: Präposition (https://grammis.ids-mannheim.de/systematische-grammatik/210) — konuyu içeren üst bölüm; ayrı sayfa yok",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/210",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-05-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-05-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -3834,16 +3839,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Adjektivdeklination — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "section_reference",
+     "locator": "grammis, Systematische Grammatik: Erweiterung von Nominalphrasen mit Adjektiven (https://grammis.ids-mannheim.de/systematische-grammatik/1637) — konuyu içeren üst bölüm; ayrı sayfa yok",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/1637",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-06-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-06-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -4447,7 +4453,7 @@
     {
      "sourceId": "IDS",
      "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: n-Deklination — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+     "locator": "grammis, Systematische Grammatik: n-Deklination — bu konuya ayrılmış sayfa bulunamadı (2026-12-25 taraması); başka kaynakla doğrulanmalı",
      "checkedOn": null,
      "_denetim_kimligi": "B1-07-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
@@ -4455,7 +4461,7 @@
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-07-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -5060,16 +5066,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Relativsätze — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "section_reference",
+     "locator": "grammis, Systematische Grammatik: Relativ-Elemente (https://grammis.ids-mannheim.de/systematische-grammatik/368) — konuyu içeren üst bölüm; ayrı sayfa yok",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/368",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-08-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-08-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -5681,16 +5688,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Relativsätze — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "section_reference",
+     "locator": "grammis, Systematische Grammatik: Relativ-Elemente (https://grammis.ids-mannheim.de/systematische-grammatik/368) — konuyu içeren üst bölüm; ayrı sayfa yok",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/368",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-09-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-09-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -6271,16 +6279,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Relativsätze — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "section_reference",
+     "locator": "grammis, Systematische Grammatik: Relativ-Elemente (https://grammis.ids-mannheim.de/systematische-grammatik/368) — konuyu içeren üst bölüm; ayrı sayfa yok",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/368",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-10-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-10-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -6862,16 +6871,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Relativsätze — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "section_reference",
+     "locator": "grammis, Systematische Grammatik: Relativ-Elemente (https://grammis.ids-mannheim.de/systematische-grammatik/368) — konuyu içeren üst bölüm; ayrı sayfa yok",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/368",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-11-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-11-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -7463,16 +7473,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Infinitiv mit zu — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "section_reference",
+     "locator": "grammis, Systematische Grammatik: Kohärente Infinitivkonstruktion (https://grammis.ids-mannheim.de/systematische-grammatik/1618) — konuyu içeren üst bölüm; ayrı sayfa yok",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/1618",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-12-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-12-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -8181,16 +8192,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Infinitivkonstruktionen / Finalsätze — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "rule_reference",
+     "locator": "grammis, Systematische Grammatik: Finalsätze (https://grammis.ids-mannheim.de/systematische-grammatik/2111) — konuya ayrılmış sayfa",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/2111",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-13-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-13-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -8785,16 +8797,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Finalsätze — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "rule_reference",
+     "locator": "grammis, Systematische Grammatik: Finalsätze (https://grammis.ids-mannheim.de/systematische-grammatik/2111) — konuya ayrılmış sayfa",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/2111",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-14-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-14-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -9403,16 +9416,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Infinitivkonstruktionen mit ohne und statt — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "section_reference",
+     "locator": "grammis, Systematische Grammatik: Verbgruppenbezogene Adverbialsätze (https://grammis.ids-mannheim.de/systematische-grammatik/2099) — konuyu içeren üst bölüm; ayrı sayfa yok",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/2099",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-15-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-15-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -10030,16 +10044,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Konjunktiv II — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "section_reference",
+     "locator": "grammis, Systematische Grammatik: Indikativ und Konjunktiv (https://grammis.ids-mannheim.de/systematische-grammatik/310) — konuyu içeren üst bölüm; ayrı sayfa yok",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/310",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-16-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-16-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -10634,16 +10649,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Irreale Konditionalsätze — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "rule_reference",
+     "locator": "grammis, Systematische Grammatik: Kontrafaktisches Argumentieren (https://grammis.ids-mannheim.de/systematische-grammatik/998) — konuya ayrılmış sayfa",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/998",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-17-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-17-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -11253,16 +11269,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Passiv — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "rule_reference",
+     "locator": "grammis, Systematische Grammatik: Genus Verbi: Aktiv und Passiv (https://grammis.ids-mannheim.de/systematische-grammatik/928) — konuya ayrılmış sayfa",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/928",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-18-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-18-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -11852,16 +11869,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Passiv — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "rule_reference",
+     "locator": "grammis, Systematische Grammatik: Werden-Passiv (https://grammis.ids-mannheim.de/systematische-grammatik/929) — konuya ayrılmış sayfa",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/929",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-19-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-19-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -12466,16 +12484,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Passiv mit Modalverb — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "section_reference",
+     "locator": "grammis, Systematische Grammatik: Werden-Passiv (https://grammis.ids-mannheim.de/systematische-grammatik/929) — konuyu içeren üst bölüm; ayrı sayfa yok",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/929",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-20-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-20-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -13059,16 +13078,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Temporalsätze: als, wenn — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "rule_reference",
+     "locator": "grammis, Systematische Grammatik: Temporalsätze (https://grammis.ids-mannheim.de/systematische-grammatik/2104) — konuya ayrılmış sayfa",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/2104",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-21-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-21-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -13673,16 +13693,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Temporalsätze: bevor, nachdem — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "rule_reference",
+     "locator": "grammis, Systematische Grammatik: Temporalsätze (https://grammis.ids-mannheim.de/systematische-grammatik/2104) — konuya ayrılmış sayfa",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/2104",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-22-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-22-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -14283,16 +14304,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Temporalsätze — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "rule_reference",
+     "locator": "grammis, Systematische Grammatik: Temporalsätze (https://grammis.ids-mannheim.de/systematische-grammatik/2104) — konuya ayrılmış sayfa",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/2104",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-23-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-23-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -14933,16 +14955,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Kausale und konsekutive Konnektoren — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "rule_reference",
+     "locator": "grammis, Systematische Grammatik: Konsekutivsätze (https://grammis.ids-mannheim.de/systematische-grammatik/2103) — konuya ayrılmış sayfa",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/2103",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-24-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-24-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -15629,16 +15652,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Konzessivsätze — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "rule_reference",
+     "locator": "grammis, Systematische Grammatik: Konzessivsätze (https://grammis.ids-mannheim.de/systematische-grammatik/2109) — konuya ayrılmış sayfa",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/2109",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-25-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-25-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -16242,16 +16266,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Mehrteilige Konnektoren — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "rule_reference",
+     "locator": "grammis, Systematische Grammatik: Stellung von sowohl ... als auch (https://grammis.ids-mannheim.de/systematische-grammatik/2567) — konuya ayrılmış sayfa",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/2567",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-26-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-26-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -16894,16 +16919,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Verben mit Präpositionalobjekt — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "section_reference",
+     "locator": "grammis, Systematische Grammatik: Nominalphrasen mit Präpositivkomplement (https://grammis.ids-mannheim.de/systematische-grammatik/1089) — konuyu içeren üst bölüm; ayrı sayfa yok",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/1089",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-27-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-27-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -17499,16 +17525,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Pronominaladverbien — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "rule_reference",
+     "locator": "grammis, Systematische Grammatik: Präpositionaladverb und w-Präpositionaladverb (https://grammis.ids-mannheim.de/systematische-grammatik/523) — konuya ayrılmış sayfa",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/523",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-28-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-28-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -18131,16 +18158,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Reflexive Verben — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "section_reference",
+     "locator": "grammis, Systematische Grammatik: Reflexiv-Pronomen (https://grammis.ids-mannheim.de/systematische-grammatik/403) — konuyu içeren üst bölüm; ayrı sayfa yok",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/403",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-29-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-29-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -18764,16 +18792,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Adverbien und Stellung der Satzglieder — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "rule_reference",
+     "locator": "grammis, Systematische Grammatik: Gesamtabfolge der Komplemente und Supplemente (https://grammis.ids-mannheim.de/systematische-grammatik/785) — konuya ayrılmış sayfa",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/785",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-30-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-30-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -19390,16 +19419,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Negation — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "rule_reference",
+     "locator": "grammis, Systematische Grammatik: Negation (https://grammis.ids-mannheim.de/systematische-grammatik/2404) — konuya ayrılmış sayfa",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/2404",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-31-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-31-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -19998,16 +20028,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Wortbildung — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "section_reference",
+     "locator": "grammis, Systematische Grammatik: Einheiten der Wortbildung (https://grammis.ids-mannheim.de/systematische-grammatik/485) — konuyu içeren üst bölüm; ayrı sayfa yok",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/485",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-32-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-32-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -20595,16 +20626,17 @@
    "sourceRefs": [
     {
      "sourceId": "IDS",
-     "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Partizipialattribute — ilgili alt sayfa henüz açılıp kontrol edilmedi",
-     "checkedOn": null,
+     "scope": "section_reference",
+     "locator": "grammis, Systematische Grammatik: Adjektiv- und Partizipialkonstruktionen als internes Konnekt (https://grammis.ids-mannheim.de/systematische-grammatik/2530) — konuyu içeren üst bölüm; ayrı sayfa yok",
+     "url": "https://grammis.ids-mannheim.de/systematische-grammatik/2530",
+     "checkedOn": "2026-12-25",
      "_denetim_kimligi": "B1-33-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
     },
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-33-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"
@@ -21295,7 +21327,7 @@
     {
      "sourceId": "IDS",
      "scope": "rule_reference_to_check",
-     "locator": "grammis, Systematische Grammatik: Zeichensetzung: Komma — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+     "locator": "grammis, Systematische Grammatik: Zeichensetzung: Komma — bu konuya ayrılmış sayfa bulunamadı (2026-12-25 taraması); başka kaynakla doğrulanmalı",
      "checkedOn": null,
      "_denetim_kimligi": "B1-34-SRC01",
      "_kaynak_yolu": "/sourceRefs/0"
@@ -21303,7 +21335,7 @@
     {
      "sourceId": "GER",
      "scope": "framework",
-     "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+     "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
      "checkedOn": null,
      "_denetim_kimligi": "B1-34-SRC02",
      "_kaynak_yolu": "/sourceRefs/1"

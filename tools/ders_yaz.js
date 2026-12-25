@@ -6,6 +6,15 @@ const ROOT = path.join(__dirname, '..'), SRC = path.join(ROOT, 'gramer-katalog',
 const kctx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'gramerkatalog.js'), 'utf8'), kctx);
 const BY = Object.fromEntries(kctx.window.GRAMER_KATALOG.topics.map(t => [t.id, t]));
 const ab = i => 'abcdef'[i];
+// Kaynak atıfları: gramer-katalog/kaynak_dogrulama.json (grammis eşlemesi). CEFR bölümü açılıp kontrol edilemedi (checkedOn: null).
+const KD = JSON.parse(fs.readFileSync(path.join(ROOT, 'gramer-katalog', 'kaynak_dogrulama.json'), 'utf8'));
+const GER_REF = { sourceId: 'GER', scope: 'framework', locator: 'CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi', checkedOn: null };
+function kaynakRefs(id, src) {
+  const k = KD.konular[id];
+  if (!k || k.tur === 'yok') return [{ sourceId: 'IDS', scope: 'rule_reference_to_check', locator: `grammis, Systematische Grammatik: ${src} — bu konuya ayrılmış sayfa bulunamadı (${KD.tarih} taraması); başka kaynakla doğrulanmalı`, checkedOn: null }, GER_REF];
+  const url = `https://grammis.ids-mannheim.de/systematische-grammatik/${k.sayfa}`;
+  return [{ sourceId: 'IDS', scope: k.tur === 'konu' ? 'rule_reference' : 'section_reference', locator: `grammis, Systematische Grammatik: ${k.baslik} (${url}) — ${k.tur === 'konu' ? 'konuya ayrılmış sayfa' : 'konuyu içeren üst bölüm; ayrı sayfa yok'}`, url, checkedOn: KD.tarih }, GER_REF];
+}
 // Soru yardımcıları
 const mc = (promptTr, opts, right, explanationTr, fb = {}) => ({ type: 'multiple_choice', promptTr, options: opts.map((text, i) => ({ id: ab(i), text })), correctOptionIds: [ab(right)], explanationTr, optionFeedbackTr: Object.fromEntries(Object.entries(fb).map(([k, v]) => [ab(+k), v])) });
 const gap = (stemDe, hintTr, acc, explanationTr, wrong) => ({ type: 'gap_fill', promptTr: 'Boşluğu doldur.', stemDe, hintTr, acceptedAnswers: acc, explanationTr, ...(wrong ? { wrongAnswerFeedbackTr: wrong } : {}) });
@@ -33,10 +42,7 @@ function L(d) {
     practice: d.q.map((q, i) => ({ id: `${t.id}-Q${pad(i + 1)}`, ...q })),
     production: d.prod.map(([type, promptTr, sampleDe, sampleTr, rubric], i) => ({ id: `${t.id}-P${pad(i + 1)}`, type, promptTr, sampleDe, sampleTr, rubric })),
     review: d.rev.map(([kind, frontTr, backDe], i) => ({ id: `${t.id}-R${pad(i + 1)}`, kind, frontTr, backDe })),
-    sourceRefs: [
-      { sourceId: 'IDS', scope: 'rule_reference_to_check', locator: `grammis, Systematische Grammatik: ${d.src} — ilgili alt sayfa henüz açılıp kontrol edilmedi`, checkedOn: null },
-      { sourceId: 'GER', scope: 'framework', locator: 'CEFR Companion Volume: Grammatical accuracy (genel çerçeve)', checkedOn: null }
-    ],
+    sourceRefs: kaynakRefs(t.id, d.src),
     reviewStatus: { automated: 'pass', linguistic: 'self_review', pedagogical: 'self_review', human: 'none' }
   };
   for (const q of lesson.practice) if (q.optionFeedbackTr && !Object.keys(q.optionFeedbackTr).length) delete q.optionFeedbackTr;
