@@ -13,6 +13,8 @@ const ord = (promptTr, tokens, acc, explanationTr, prefixDe) => ({ type: 'word_o
 const tr = (promptTr, sourceDe, acc, explanationTr, wrong, alts) => ({ type: 'transform', promptTr, sourceDe, acceptedAnswers: acc, explanationTr, ...(wrong ? { wrongAnswerFeedbackTr: wrong } : {}), ...(alts ? { acceptedAlternatives: alts.map(([answer, noteTr]) => ({ answer, noteTr })) } : {}) });
 const fix = (sourceDe, acc, explanationTr, promptTr = 'Hatayı düzelt.') => ({ type: 'error_correction', promptTr, sourceDe, acceptedAnswers: acc, explanationTr });
 const tl = (sourceTr, acc, explanationTr, wrong, promptTr = 'Almancaya çevir.') => ({ type: 'translation', promptTr, sourceTr, acceptedAnswers: acc, explanationTr, ...(wrong ? { wrongAnswerFeedbackTr: wrong } : {}) });
+// Virgül sıkı: virgül farkı yazım notu değil, yanlış sayılır (noktalama dersleri için)
+const vk = q => ({ ...q, commaStrict: true });
 const out = [];
 function L(d) {
   const t = BY[d.id]; if (!t) throw new Error('Bilinmeyen konu ' + d.id);
@@ -41,6 +43,6 @@ function L(d) {
   out.push(lesson);
 }
 const files = fs.existsSync(SRC) ? fs.readdirSync(SRC).filter(f => f.endsWith('.js')).sort() : [];
-for (const f of files) vm.runInNewContext(fs.readFileSync(path.join(SRC, f), 'utf8'), { L, mc, gap, ord, tr, fix, tl }, { filename: f });
+for (const f of files) vm.runInNewContext(fs.readFileSync(path.join(SRC, f), 'utf8'), { L, mc, gap, ord, tr, fix, tl, vk }, { filename: f });
 for (const l of out) fs.writeFileSync(path.join(OUT, l.id + '.json'), JSON.stringify(l, null, 2) + '\n');
 console.log(out.length + ' ders yazıldı: ' + out.map(l => l.id).join(', '));

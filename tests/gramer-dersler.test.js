@@ -13,7 +13,7 @@ const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 const grab = name => { const i = html.indexOf('const ' + name + ' = '); assert.ok(i > 0, name + ' bulunamadı'); return html.slice(i, html.indexOf('\n', i)); };
 const fstart = html.indexOf('function gkCheck(q, raw) {'), fend = html.indexOf('\n}\n', fstart) + 3;
 const sstart = html.indexOf('function gkSie(a, b) {'), send = html.indexOf('\n}\n', sstart) + 3;
-const api = new Function(`${grab('gkN1')}\n${grab('gkN2')}\n${grab('gkFull')}\n${grab('GK_SIE_W')}\n${grab('GK_SIE')}\n${html.slice(sstart, send)}\n${html.slice(fstart, fend)}\nreturn { gkN1, gkN2, gkFull, gkCheck, GK_SIE };`)();
+const api = new Function(`${grab('gkN1')}\n${grab('gkN2')}\n${grab('gkFull')}\n${grab('GK_SIE_W')}\n${grab('GK_SIE')}\n${grab('gkKom')}\n${grab('GK_KOMMA')}\n${grab('GK_AYNI')}\n${html.slice(sstart, send)}\n${html.slice(fstart, fend)}\nreturn { gkN1, gkN2, gkFull, gkCheck, GK_SIE, GK_KOMMA, GK_AYNI };`)();
 
 const files = fs.readdirSync(DIR).filter(f => f.endsWith('.json')).sort();
 ok(map.pilot.every(id => files.includes(id + '.json')), '8 pilot dersin dosyası var');
@@ -61,6 +61,7 @@ for (const f of files) {
     if (q.type === 'gap_fill') ok((q.stemDe.match(/___/g) || []).length === 1, q.id + ' tek boşluk');
     if (['transform', 'error_correction'].includes(q.type)) ok(NFC(q.sourceDe), q.id + ' kaynak cümle');
     if (q.type === 'error_correction') ok(!q.acceptedAnswers.some(a => api.gkN1(a) === api.gkN1(q.sourceDe)), q.id + ' hatalı cümle doğru sayılmıyor');
+    if (q.type === 'error_correction') ok(api.gkCheck(q, q.sourceDe).ok === 0, q.id + ' hatalı cümle değiştirilmeden yazılınca yanlış');
     if (q.type === 'translation') ok(NFC(q.sourceTr), q.id + ' Türkçe kaynak');
     if (q.type === 'word_order') {
       const bag = q.tokens.map(x => x.toLowerCase()).sort().join(' ');
@@ -85,6 +86,14 @@ const U = { type: 'gap_fill', stemDe: 'Ich danke ___ Hilfe.', acceptedAnswers: [
 ok(api.gkCheck(U, 'fuer die').ok === 1 && api.gkCheck(U, 'fuer die').spell === true, 'ue klavye alternatifi kabul + standart yazım notu');
 ok(api.gkCheck(U, 'fu\u0308r die').ok === 1 && !api.gkCheck(U, 'fu\u0308r die').spell, 'ayrışık (NFD) ü, NFC ile aynı sayılır');
 ok(api.gkCheck({ type: 'gap_fill', stemDe: 'Das ist ___ Straße.', acceptedAnswers: ['die'] }, 'die').ok === 1, 'ß içeren cümlede boşluk doldurma');
+// Virgül sıkı sorular (commaStrict) ve değiştirilmeden yazılan hatalı cümle
+const KS = { type: 'translation', commaStrict: true, acceptedAnswers: ['Ich glaube, dass er kommt.'] };
+ok(api.gkCheck(KS, 'Ich glaube dass er kommt.').ok === 0 && api.gkCheck(KS, 'Ich glaube dass er kommt.').fb === api.GK_KOMMA, 'commaStrict: eksik virgül yanlış');
+ok(api.gkCheck(KS, 'Ich glaube, dass, er kommt').ok === 0, 'commaStrict: fazla virgül yanlış');
+ok(api.gkCheck(KS, 'ich glaube, dass er kommt').ok === 1 && api.gkCheck(KS, 'ich glaube, dass er kommt').spell === true, 'commaStrict: harf farkı yine yazım notu');
+const EC = { type: 'error_correction', sourceDe: 'Ich glaube dass er kommt.', acceptedAnswers: ['Ich glaube, dass er kommt.'] };
+ok(api.gkCheck(EC, 'Ich glaube dass er kommt').ok === 0 && api.gkCheck(EC, 'Ich glaube dass er kommt').fb === api.GK_AYNI, 'hatalı cümle aynen yazılınca yanlış');
+ok(api.gkCheck(EC, 'Ich glaube, dass er kommt').ok === 1, 'düzeltilmiş cümle doğru');
 // Sie/sie (siz ↔ o/onlar), Ihr/ihr, Ihnen/ihnen: cümle başı dışında yalnız harf büyüklüğü farkı anlamı değiştirir → yanlış
 const SI = { type: 'translation', acceptedAnswers: ['Wie heißen Sie?'] };
 ok(api.gkCheck(SI, 'Wie heißen sie?').ok === 0 && api.gkCheck(SI, 'Wie heißen sie?').fb === api.GK_SIE, 'resmî Sie yerine sie: yanlış + açıklama');

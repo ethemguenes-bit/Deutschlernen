@@ -161,13 +161,13 @@ L({ id: "B1-10", related: ["B1-09", "B1-11", "A2-07"], src: "Relativsätze",
   rev: [["recall", "Bu sık sık yardım ettiğim arkadaş.", "Das ist der Freund, dem ich oft helfe."], ["recognition", "Güvendiğim iş arkadaşları az.", "Die Kollegen, denen ich vertraue, sind wenige."], ["production", "Arabası bozuk olan adam otobüs bekliyor.", "Der Mann, dessen Auto kaputt ist, wartet auf den Bus."], ["contrast", "Gördüğüm adam / Yardım ettiğim adam", "der Mann, den ich sehe / der Mann, dem ich helfe"]]
 });
 
-L({ id: "B1-11", related: ["B1-10", "A2-14", "B1-28"], src: "Relativsätze",
+L({ id: "B1-11", cv: 2, related: ["B1-10", "A2-14", "B1-28"], src: "Relativsätze",
   sub: ["edat + ilgi zamiri", "hâli edat belirler", "edatlı fiiller: warten auf, sprechen über", "wo / worüber (yer ve şeyler için)"],
   goals: ["Edatlı ilgi cümlesi kurar: edat ilgi zamirinin önüne gelir (die Stadt, in der ich wohne).", "Zamirin hâlini edata göre seçer (mit + Dat., für + Akk.).", "Yer için wo, belirsiz şeyler için wo(r)+edat kullanımını tanır."],
   rules: [
     ["Edat önde", "Edat ilgi zamirinin önüne gelir; ikisi birlikte ilgi cümlesini başlatır.", "die Stadt, in der ich wohne", "Edat sona kalmaz (İngilizcedeki gibi değil)."],
     ["Hâl", "Cins ve sayı isimden, hâl edattan gelir: mit / bei / von + Dativ, für / über / auf (Akk.) + Akkusativ.", "der Kollege, mit dem ich arbeite · das Thema, über das wir sprechen", "Edatlı fiillerde fiilin edatı kullanılır: warten auf → der Bus, auf den ich warte."],
-    ["wo / wo(r)-", "Yer için 'in dem / in der' yerine wo da kullanılır. Bir şeyi değil, bütün bir ifadeyi (alles, etwas, das) işaret ederken wo(r)+edat gelir.", "die Stadt, wo ich wohne · Das ist alles, worüber wir gesprochen haben.", "Kişiler için wo(r)- kullanılmaz."]
+    ["wo / wo(r)-", "Yer için 'in dem / in der' yerine wo da kullanılır. Belirsiz zamirlere (alles, etwas, nichts, das) ya da bütün bir cümleye gönderme yaparken wo(r)+edat gelir.", "die Stadt, wo ich wohne · Das ist alles, worüber wir gesprochen haben.", "Kişiler için wo(r)- kullanılmaz."]
   ],
   tables: [["Edatlı ilgi cümleleri", ["Edat / fiil", "Örnek"], [["mit + Dat.", "der Kollege, mit dem ich arbeite"], ["in + Dat. (wo?)", "die Stadt, in der ich wohne"], ["für + Akk.", "die Firma, für die ich arbeite"], ["warten auf + Akk.", "der Bus, auf den ich warte"], ["sprechen über + Akk.", "das Thema, über das wir sprechen"], ["sich freuen auf + Akk.", "der Urlaub, auf den ich mich freue"]]]],
   ex: [
@@ -215,7 +215,7 @@ L({ id: "B1-11", related: ["B1-10", "A2-14", "B1-28"], src: "Relativsätze",
   rev: [["recall", "Bu doğduğum şehir.", "Das ist die Stadt, in der ich geboren bin."], ["recognition", "Beklediğim otobüs gelmiyor.", "Der Bus, auf den ich warte, kommt nicht."], ["production", "Birlikte çalıştığım iş arkadaşı çok iyi.", "Der Kollege, mit dem ich arbeite, ist sehr nett."], ["contrast", "tanıdığım iş arkadaşı / birlikte çalıştığım iş arkadaşı", "der Kollege, den ich kenne / der Kollege, mit dem ich arbeite"]]
 });
 
-L({ id: "B1-12", related: ["A2-28", "B1-13", "B1-15"], src: "Infinitiv mit zu",
+L({ id: "B1-12", cv: 2, related: ["A2-28", "B1-13", "B1-15"], src: "Infinitiv mit zu",
   sub: ["fiil + zu: versuchen, beschließen, bitten, empfehlen", "isim + zu: die Möglichkeit, die Zeit, die Lust", "sıfat + zu: Es ist leicht / möglich", "dass-cümlesi ile değiştirme", "özne aynı olmalı"],
   goals: ["zu-mastar öbeğini fiil, isim ve sıfat kalıplarından sonra sistemli kullanır.", "zu-mastarı dass-cümlesine (ve tersine) çevirir; öznelerin aynı veya çıkarılabilir olmasına dikkat eder.", "Perfekt mastarı (gemacht zu haben) tanır."],
   rules: [
@@ -257,7 +257,7 @@ L({ id: "B1-12", related: ["A2-28", "B1-13", "B1-15"], src: "Infinitiv mit zu",
     mc("Hangisinde zu-mastar KULLANILAMAZ?", ["Ich will, dass du kommst.", "Ich verspreche, pünktlich zu sein.", "Ich versuche, ruhig zu bleiben."], 0, "Özneler farklı (ich / du): dass."),
     ord("Sıraya koy: Yurt dışında okuma imkânım var.", ["im", "Ausland", "zu", "studieren"], ["Ich habe die Möglichkeit, im Ausland zu studieren."], "Möglichkeit + zu.", "Ich habe die Möglichkeit, "),
     tr("zu-mastara çevir.", "Ich hoffe, dass ich bald eine Stelle finde.", ["Ich hoffe, bald eine Stelle zu finden."], "Aynı özne."),
-    tr("zu-mastara çevir.", "Er sagt, dass er krank gewesen ist.", ["Er sagt, krank gewesen zu sein."], "Perfekt: gewesen zu sein."),
+    tr("zu-mastara çevir.", "Er behauptet, dass er krank gewesen ist.", ["Er behauptet, krank gewesen zu sein."], "Perfekt: gewesen zu sein."),
     fix("Ich habe beschlossen, zu umziehen.", ["Ich habe beschlossen, umzuziehen."], "umzuziehen."),
     fix("Ich hoffe, du zu kommen.", ["Ich hoffe, dass du kommst."], "dass."),
     tl("Yeni bir dil öğrenmek kolay değil.", ["Es ist nicht leicht, eine neue Sprache zu lernen.", "Es ist nicht einfach, eine neue Sprache zu lernen."], "Es ist + sıfat + zu.")
@@ -323,7 +323,7 @@ L({ id: "B1-14", related: ["B1-13", "A2-22", "B1-24"], src: "Finalsätze",
   rev: [["recall", "Beni anlaman için yavaş konuşuyorum.", "Ich spreche langsam, damit du mich verstehst."], ["recognition", "Çocuklarımız okuyabilsin diye para biriktiriyoruz.", "Wir sparen, damit unsere Kinder studieren können."], ["production", "Haberin olsun diye seni arıyorum.", "Ich rufe dich an, damit du Bescheid weißt."], ["contrast", "Sınavı geçmek için … / Sınavı geçsin diye …", "Ich lerne, um die Prüfung zu bestehen. / Ich helfe ihm, damit er die Prüfung besteht."]]
 });
 
-L({ id: "B1-15", related: ["B1-12", "B1-13", "B1-25"], src: "Infinitivkonstruktionen mit ohne und statt",
+L({ id: "B1-15", cv: 2, related: ["B1-12", "B1-13", "B1-25"], src: "Infinitivkonstruktionen mit ohne und statt",
   sub: ["ohne … zu: -meden, -madan", "statt / anstatt … zu: -mek yerine", "ohne dass / statt dass (farklı özne)", "zu-mastar sonda"],
   goals: ["ohne … zu ile 'bir şeyi yapmadan' anlamını kurar.", "statt … zu ile 'bir şeyi yapmak yerine' anlamını kurar.", "Özneler farklıysa ohne dass / statt dass kullanır."],
   rules: [
@@ -346,7 +346,7 @@ L({ id: "B1-15", related: ["B1-12", "B1-13", "B1-25"], src: "Infinitivkonstrukti
   ],
   cmp: [
     ["ohne zu / ohne dass", [["Er ging, ohne zu bezahlen.", "Ödemeden gitti."], ["Er ging, ohne dass wir es merkten.", "Biz fark etmeden gitti."]], "Özne aynı: ohne zu; farklı: ohne dass."],
-    ["um zu / statt zu", [["Ich fahre Rad, um fit zu bleiben.", "Formda kalmak için bisiklete biniyorum."], ["Ich fahre Rad, statt das Auto zu nehmen.", "Araba almak yerine bisiklete biniyorum."]], "Amaç / yerine koyma."]
+    ["um zu / statt zu", [["Ich fahre Rad, um fit zu bleiben.", "Formda kalmak için bisiklete biniyorum."], ["Ich fahre Rad, statt das Auto zu nehmen.", "Arabayla gitmek yerine bisiklete biniyorum."]], "Amaç / yerine koyma."]
   ],
   err: [
     ["Er ging, ohne zu sich verabschieden.", "Er ging, ohne sich zu verabschieden.", "zu mastardan hemen önce."],

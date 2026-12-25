@@ -1151,26 +1151,26 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js?v=120"></script>
-<script src="kilavuz.js?v=120"></script>
-<script src="insa.js?v=120"></script>
-<script src="poliglot.js?v=120"></script>
-<script src="onek.js?v=120"></script>
-<script src="hikaye.js?v=120"></script>
-<script src="hikayepilot.js?v=120"></script>
-<script src="gramerkatalog.js?v=120"></script>
-<script src="tekrar.js?v=120"></script>
-<script src="besser.js?v=120"></script>
-<script src="kelimeek.js?v=120"></script>
-<script src="ileri.js?v=120"></script>
-<script src="film.js?v=120"></script>
-<script src="sorudizin.js?v=120"></script>
-<script src="sorular.js?v=120"></script>
-<script src="bugun.js?v=120"></script>
-<script src="sinav2veri.js?v=120"></script>
-<script src="sinav2.js?v=120"></script>
-<script src="denemeveri.js?v=120"></script>
-<script src="sinav3.js?v=120"></script>
+<script src="blocks.js?v=121"></script>
+<script src="kilavuz.js?v=121"></script>
+<script src="insa.js?v=121"></script>
+<script src="poliglot.js?v=121"></script>
+<script src="onek.js?v=121"></script>
+<script src="hikaye.js?v=121"></script>
+<script src="hikayepilot.js?v=121"></script>
+<script src="gramerkatalog.js?v=121"></script>
+<script src="tekrar.js?v=121"></script>
+<script src="besser.js?v=121"></script>
+<script src="kelimeek.js?v=121"></script>
+<script src="ileri.js?v=121"></script>
+<script src="film.js?v=121"></script>
+<script src="sorudizin.js?v=121"></script>
+<script src="sorular.js?v=121"></script>
+<script src="bugun.js?v=121"></script>
+<script src="sinav2veri.js?v=121"></script>
+<script src="sinav2.js?v=121"></script>
+<script src="denemeveri.js?v=121"></script>
+<script src="sinav3.js?v=121"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5672,7 +5672,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v120';
+const APP_VER = 'v121';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -5809,12 +5809,18 @@ function gkSie(a, b) {
   }
   return false;
 }
+/* Virgül dizisi: kelimeler ve virgüller sırasıyla (commaStrict sorularında virgül farkı yanlış sayılır). */
+const gkKom = s => gkN2(gkN1(s).replace(/,/g, ' qqkomma ')).split(' ').map(w => w === 'qqkomma' ? ',' : 'w').join('');
+const GK_KOMMA = 'Bu soruda virgül konunun kendisi: virgül eksik, fazla ya da yanlış yerde.';
+const GK_AYNI = 'Cümleyi değiştirmeden yazdın; içindeki hatayı bulup düzelt.';
 function gkCheck(q, raw) {
   const ans = gkFull(q, raw), acc = q.acceptedAnswers.map(a => gkFull(q, a)), alt = (q.acceptedAlternatives || []).map(x => ({ ...x, answer: gkFull(q, x.answer) }));
   const n1 = gkN1(ans), n2 = gkN2(ans);
   if (acc.some(a => gkN1(a) === n1)) return { ok: 1 };
   const a1 = alt.find(x => gkN1(x.answer) === n1); if (a1) return { ok: 1, note: a1.noteTr };
   const s2 = acc.find(a => gkN2(a) === n2);
+  if (q.type === 'error_correction' && q.sourceDe && gkN2(q.sourceDe) === n2) return { ok: 0, fb: GK_AYNI };
+  if (s2 && q.commaStrict && gkKom(ans) !== gkKom(s2)) return { ok: 0, fb: GK_KOMMA };
   if (s2) return gkSie(ans, s2) ? { ok: 0, fb: GK_SIE } : { ok: 1, spell: q.type !== 'word_order', std: s2 };
   const a2 = alt.find(x => gkN2(x.answer) === n2); if (a2) return gkSie(ans, a2.answer) ? { ok: 0, fb: GK_SIE } : { ok: 1, note: a2.noteTr, spell: true, std: a2.answer };
   const wf = Object.entries(q.wrongAnswerFeedbackTr || {}).find(([k]) => gkN2(gkFull(q, k)) === n2);
