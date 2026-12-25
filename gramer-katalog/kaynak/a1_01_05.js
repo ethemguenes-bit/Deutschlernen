@@ -1,5 +1,5 @@
 // A1-01 … A1-05 — kısa yazım biçimi (tools/ders_yaz.js)
-L({ id: "A1-01", related: ["A1-02", "A1-13"], src: "Personalpronomen",
+L({ id: "A1-01", cv: 2, related: ["A1-02", "A1-13"], src: "Personalpronomen",
   sub: ["ich, du, er/sie/es, wir, ihr, sie/Sie", "du / Sie hitabı", "er/sie/es artikele göre", "sie / sie / Sie"],
   goals: ["Özne zamirlerini (ich, du, er, sie, es, wir, ihr, sie, Sie) tanır ve kullanır.", "Samimi du / ihr ile resmî Sie hitabını doğru yerde seçer.", "sie (o, kadın), sie (onlar) ve Sie (siz) biçimlerini fiil ekinden ayırt eder; şeyler için zamiri artikele göre seçer."],
   rules: [
@@ -19,7 +19,7 @@ L({ id: "A1-01", related: ["A1-02", "A1-13"], src: "Personalpronomen",
     ["Sie wohnen in Berlin.", "Onlar Berlin'de oturuyor.", "sie (çoğul) + wohnen."],
     ["Wie heißen Sie?", "Adınız ne?", "Sie: resmî hitap, büyük harf."],
     ["Wo ist der Schlüssel? – Er liegt auf dem Tisch.", "Anahtar nerede? – Masanın üstünde.", "der Schlüssel → er."],
-    ["Die Lampe ist neu. Sie ist schön.", "Lamba yeni. Çok güzel.", "die Lampe → sie."],
+    ["Die Lampe ist neu. Sie ist schön.", "Lamba yeni. Güzel.", "die Lampe → sie."],
     ["Das Buch ist gut. Es ist spannend.", "Kitap iyi. Heyecanlı.", "das Buch → es."]
   ],
   cmp: [

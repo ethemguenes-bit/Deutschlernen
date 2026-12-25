@@ -107,7 +107,7 @@ L({ id: "A1-14", related: ["A1-12", "A1-15"], src: "Possessivartikel",
   rev: [["recall", "Anahtarımı arıyorum.", "Ich suche meinen Schlüssel."], ["recognition", "Maria ve kocası geliyor.", "Maria und ihr Mann kommen."], ["production", "Bunlar sizin çocuklarınız mı? (ihr)", "Sind das eure Kinder?"], ["contrast", "Annesini ziyaret ediyor (erkek / kadın).", "Er besucht seine Mutter. / Sie besucht ihre Mutter."]]
 });
 
-L({ id: "A1-15", related: ["A1-09", "A1-16"], src: "Negation: kein",
+L({ id: "A1-15", cv: 2, related: ["A1-09", "A1-16"], src: "Negation: kein",
   sub: ["kein = nicht + ein", "kein-ekleri", "artikelsiz isimler", "keinen / keine / kein"],
   goals: ["Belirsiz ya da artikelsiz bir ismi kein ile olumsuz yapar.", "kein'i Nominativ ve Akkusativ'de doğru ekle kullanır.", "kein ile nicht'in hangi durumda kullanıldığını ayırt eder."],
   rules: [
@@ -125,7 +125,7 @@ L({ id: "A1-15", related: ["A1-09", "A1-16"], src: "Negation: kein",
     ["Ich habe keine Ahnung.", "Hiç bilmiyorum.", "Kalıp."],
     ["Sie trinkt keinen Kaffee.", "Kahve içmiyor.", "Kaffee eril Akk.: keinen."],
     ["Heute habe ich keine Lust.", "Bugün canım istemiyor.", "Kalıp: keine Lust."],
-    ["Das ist keine Apotheke, das ist ein Arzt.", "Bu eczane değil, doktor.", "Nominativ dişil: keine."],
+    ["Das ist keine Apotheke, das ist eine Bäckerei.", "Bu eczane değil, fırın.", "Nominativ dişil: keine."],
     ["Wir haben keine Kinder.", "Çocuğumuz yok.", "Çoğul Akk.: keine."]
   ],
   cmp: [
@@ -161,7 +161,7 @@ L({ id: "A1-15", related: ["A1-09", "A1-16"], src: "Negation: kein",
   rev: [["recall", "Arabam yok.", "Ich habe kein Auto."], ["recognition", "Erkek kardeşi yok.", "Er hat keinen Bruder."], ["production", "Vaktimiz yok.", "Wir haben keine Zeit."], ["contrast", "Arabam yok. / Araba yeni değil.", "Ich habe kein Auto. / Das Auto ist nicht neu."]]
 });
 
-L({ id: "A1-16", related: ["A1-15", "A1-21"], src: "Negation: nicht",
+L({ id: "A1-16", cv: 2, related: ["A1-15", "A1-21"], src: "Negation: nicht",
   sub: ["cümle olumsuzluğu", "nicht'in konumu", "sıfat / zarf / edat öbeği önünde", "öğe olumsuzluğu (sondern)"],
   goals: ["Fiil, sıfat ve belirli isimli cümleleri nicht ile olumsuz yapar.", "nicht'i temel konumlara yerleştirir: sonda, sıfat ve edat öbeğinin önünde, sağ parantezin önünde.", "Bir öğeyi nicht … sondern ile düzeltir."],
   rules: [
@@ -194,7 +194,7 @@ L({ id: "A1-16", related: ["A1-15", "A1-21"], src: "Negation: nicht",
   ],
   mem: [["rule", "nicht sona doğru yürür ama sıfat, yer ve mastar duvarlarının önünde durur."], ["image", "nicht ve sondern bir çift: 'şu değil, bu'."]],
   q: [
-    mc("Doğru olan hangisi?", ["Ich komme heute nicht.", "Ich nicht komme heute.", "Ich komme nicht heute. (cümle olumsuzluğu)"], 0, "Cümle olumsuzluğu: nicht zamandan sonra.", { 1: "Fiil ikinci öğe olmalı.", 2: "Bu 'bugün değil (başka gün)' vurgusudur; genel olumsuzluk değil." }),
+    mc("'Bugün gelmiyorum.' (genel olumsuzluk) için doğru olan hangisi?", ["Ich komme heute nicht.", "Ich nicht komme heute.", "Ich komme nicht heute."], 0, "Cümle olumsuzluğu: nicht zamandan sonra.", { 1: "Fiil ikinci öğe olmalı.", 2: "Bu 'bugün değil (başka gün)' vurgusudur; genel olumsuzluk değil." }),
     mc("Doğru olan hangisi?", ["Ich kann nicht kommen.", "Ich kann kommen nicht.", "Ich nicht kann kommen."], 0, "nicht mastarın önünde.", { 1: "nicht mastarın önüne gelir.", 2: "Fiil ikinci öğe olmalı." }),
     tr("Olumsuz yap.", "Er wohnt in Köln.", ["Er wohnt nicht in Köln."], "Edat öbeğinin önünde."),
     tr("Olumsuz yap.", "Das Zimmer ist groß.", ["Das Zimmer ist nicht groß."], "Sıfatın önünde."),
@@ -215,7 +215,7 @@ L({ id: "A1-16", related: ["A1-15", "A1-21"], src: "Negation: nicht",
   rev: [["recall", "Bugün gelmiyorum.", "Ich komme heute nicht."], ["recognition", "Köln'de oturmuyor.", "Er wohnt nicht in Köln."], ["production", "Bugün gelemem.", "Ich kann heute nicht kommen."], ["contrast", "Bu benim telefonum değil. / Bu telefon değil.", "Das ist nicht mein Handy. / Das ist kein Handy."]]
 });
 
-L({ id: "A1-17", related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitangaben",
+L({ id: "A1-17", cv: 2, related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitangaben",
   sub: ["sayılar: birler önce (einundzwanzig)", "resmî ve gündelik saat", "wie viel / wie viele", "ölçü ve miktar (ein Kilo Äpfel)"],
   goals: ["0–1000 arası sayıları söyler ve yazar; birleri onlardan önce söyler.", "Saati resmî ve gündelik biçimde söyler (halb acht = 7.30).", "Miktarı ölçü adlarıyla verir (ein Kilo Tomaten, zwei Flaschen Wasser)."],
   rules: [
@@ -234,7 +234,7 @@ L({ id: "A1-17", related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitangaben",
     ["Zwei Flaschen Wasser, bitte.", "İki şişe su lütfen.", "Flasche → Flaschen."],
     ["Wie viele Stunden arbeitest du? – Acht.", "Kaç saat çalışıyorsun? – Sekiz.", "wie viele + çoğul."],
     ["Meine Telefonnummer ist null eins sieben fünf …", "Telefon numaram sıfır bir yedi beş …", "Numaralar rakam rakam."],
-    ["Der Termin ist um Viertel vor zehn.", "Randevu ona çeyrek var.", "Viertel vor = 9.45."]
+    ["Der Termin ist um Viertel vor zehn.", "Randevu ona çeyrek kala.", "Viertel vor = 9.45."]
   ],
   cmp: [
     ["halb acht / acht Uhr dreißig", [["Es ist halb acht.", "Saat yedi buçuk."], ["Es ist acht Uhr dreißig.", "Saat sekiz buçuk."]], "halb bir sonraki saate göre söylenir: halb acht = 7.30."],
@@ -260,7 +260,7 @@ L({ id: "A1-17", related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitangaben",
     fix("Ich kaufe ein Kilo von Tomaten.", ["Ich kaufe ein Kilo Tomaten."], "von gerekmez."),
     tr("Gündelik söyleyişle yaz.", "Es ist sieben Uhr fünfundvierzig.", ["Es ist Viertel vor acht."], "7.45 = Viertel vor acht."),
     tl("Bu otuz beş avro.", ["Das kostet fünfunddreißig Euro.", "Das kostet 35 Euro."], "fünfunddreißig."),
-    tl("Randevu ona çeyrek var.", ["Der Termin ist um Viertel vor zehn."], "Viertel vor zehn = 9.45.")
+    tl("Randevu ona çeyrek kala.", ["Der Termin ist um Viertel vor zehn."], "Viertel vor zehn = 9.45.")
   ],
   prod: [
     ["writing", "Günlük planını saatlerle yaz: en az beş saat, gündelik biçimde (halb acht, Viertel nach …).", "Ich stehe um halb sieben auf. Um Viertel nach sieben frühstücke ich. Um acht fange ich an zu arbeiten. Um halb eins mache ich Pause. Um fünf gehe ich nach Hause.", "Altı buçukta kalkarım. Yediyi çeyrek geçe kahvaltı yaparım. Sekizde çalışmaya başlarım. On iki buçukta mola veririm. Beşte eve giderim.", ["Saatler doğru", "halb / Viertel doğru", "um + saat"]],
@@ -269,7 +269,7 @@ L({ id: "A1-17", related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitangaben",
   rev: [["recall", "Saat yedi buçuk.", "Es ist halb acht."], ["recognition", "Bir kilo domates alıyorum.", "Ich kaufe ein Kilo Tomaten."], ["production", "Bu otuz beş avro.", "Das kostet fünfunddreißig Euro."], ["contrast", "7.30 / 8.30", "halb acht / halb neun"]]
 });
 
-L({ id: "A1-18", related: ["A1-02", "A2-15"], src: "Adjektiv: prädikativer und adverbialer Gebrauch",
+L({ id: "A1-18", cv: 2, related: ["A1-02", "A2-15"], src: "Adjektiv: prädikativer und adverbialer Gebrauch",
   sub: ["sein + sıfat", "fiil + sıfat (zarf görevi)", "ek almayan sıfat", "sehr / zu / nicht"],
   goals: ["sein ve werden'den sonra sıfatı eksiz kullanır (Das Zimmer ist klein).", "Sıfatı eksiz olarak fiili nitelemek için kullanır (Er fährt schnell).", "sehr, zu ve nicht ile sıfatın derecesini ayarlar."],
   rules: [
@@ -287,7 +287,7 @@ L({ id: "A1-18", related: ["A1-02", "A2-15"], src: "Adjektiv: prädikativer und 
     ["Das Wetter ist sehr schön.", "Hava çok güzel.", "sehr + sıfat."],
     ["Die Kinder werden müde.", "Çocuklar yoruluyor.", "werden + sıfat."],
     ["Bitte sprechen Sie langsam.", "Lütfen yavaş konuşun.", "langsam: zarf."],
-    ["Es ist ziemlich kalt heute.", "Bugün oldukça soğuk.", "ziemlich."],
+    ["Es ist heute ziemlich kalt.", "Bugün oldukça soğuk.", "ziemlich."],
     ["Der Test war ganz einfach.", "Sınav epey kolaydı.", "ganz + sıfat."]
   ],
   cmp: [
@@ -314,7 +314,7 @@ L({ id: "A1-18", related: ["A1-02", "A2-15"], src: "Adjektiv: prädikativer und 
     tr("Olumsuz yap.", "Das ist teuer.", ["Das ist nicht teuer."], "nicht + sıfat."),
     tr("'werden' ile yaz: (Çocuklar yoruluyor.)", "Die Kinder sind müde.", ["Die Kinder werden müde."], "werden + sıfat."),
     tl("Çorba sıcak.", ["Die Suppe ist heiß.", "Die Suppe ist warm."], "sein + sıfat."),
-    tl("Bugün oldukça soğuk.", ["Es ist ziemlich kalt heute.", "Heute ist es ziemlich kalt."], "ziemlich + sıfat.")
+    tl("Bugün oldukça soğuk.", ["Es ist heute ziemlich kalt.", "Heute ist es ziemlich kalt.", "Es ist ziemlich kalt heute."], "ziemlich + sıfat.")
   ],
   prod: [
     ["writing", "Yeni daireni anlat: dört sıfat kullan, bir tanesinde zu ile bir sorun söyle.", "Die Wohnung ist hell und ruhig. Die Küche ist sehr modern. Aber das Bad ist zu klein.", "Daire aydınlık ve sessiz. Mutfak çok modern. Ama banyo fazla küçük.", ["Sıfatlar eksiz", "sehr / zu doğru", "Dört sıfat"]],

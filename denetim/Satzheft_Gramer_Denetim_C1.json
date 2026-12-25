@@ -2,7 +2,7 @@
  "meta": {
   "dosya": "Satzheft_Gramer_Denetim_C1.json",
   "uygulama": "Satzheft",
-  "uygulama_surumu": "v117",
+  "uygulama_surumu": "v118",
   "olusturma_tarihi": "2026-12-25",
   "kodlama": "UTF-8",
   "uretici": "node tools/gramer_denetim_olustur.js",
@@ -1981,7 +1981,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B2-14",
     "B2-08"
@@ -2240,7 +2240,7 @@
     {
      "wrong": "die zu schlafenden Kinder",
      "correct": "die schlafenden Kinder",
-     "explanationTr": "schlafen edilgen yapılamaz; Gerundiv kurulmaz. 'Uyuyan çocuklar' Partizip I.",
+     "explanationTr": "schlafen geçişsizdir; nitelenen isim (die Kinder) işe maruz kalan olamaz, bu yüzden Gerundiv kurulmaz. 'Uyuyan çocuklar' Partizip I ile söylenir.",
      "_denetim_kimligi": "C1-04-ERR04",
      "_kaynak_yolu": "/commonErrors/3"
     },
@@ -2405,7 +2405,7 @@
      "correctOptionIds": [
       "a"
      ],
-     "explanationTr": "schlafen edilgen yapılamaz; Gerundiv yalnız edilgen yapılabilen fiillerle kurulur.",
+     "explanationTr": "schlafen geçişsizdir (Akkusativ nesnesi yok). Gerundiv yalnız Akkusativ nesne alan, kişisel edilgeni kurulabilen fiillerle yapılır. (Hier wird geschlafen gibi kişisiz edilgen Gerundiv'e yetmez.)",
      "_denetim_kimligi": "C1-04-Q07",
      "_kaynak_yolu": "/practice/6"
     },

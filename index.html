@@ -1151,26 +1151,26 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js?v=117"></script>
-<script src="kilavuz.js?v=117"></script>
-<script src="insa.js?v=117"></script>
-<script src="poliglot.js?v=117"></script>
-<script src="onek.js?v=117"></script>
-<script src="hikaye.js?v=117"></script>
-<script src="hikayepilot.js?v=117"></script>
-<script src="gramerkatalog.js?v=117"></script>
-<script src="tekrar.js?v=117"></script>
-<script src="besser.js?v=117"></script>
-<script src="kelimeek.js?v=117"></script>
-<script src="ileri.js?v=117"></script>
-<script src="film.js?v=117"></script>
-<script src="sorudizin.js?v=117"></script>
-<script src="sorular.js?v=117"></script>
-<script src="bugun.js?v=117"></script>
-<script src="sinav2veri.js?v=117"></script>
-<script src="sinav2.js?v=117"></script>
-<script src="denemeveri.js?v=117"></script>
-<script src="sinav3.js?v=117"></script>
+<script src="blocks.js?v=118"></script>
+<script src="kilavuz.js?v=118"></script>
+<script src="insa.js?v=118"></script>
+<script src="poliglot.js?v=118"></script>
+<script src="onek.js?v=118"></script>
+<script src="hikaye.js?v=118"></script>
+<script src="hikayepilot.js?v=118"></script>
+<script src="gramerkatalog.js?v=118"></script>
+<script src="tekrar.js?v=118"></script>
+<script src="besser.js?v=118"></script>
+<script src="kelimeek.js?v=118"></script>
+<script src="ileri.js?v=118"></script>
+<script src="film.js?v=118"></script>
+<script src="sorudizin.js?v=118"></script>
+<script src="sorular.js?v=118"></script>
+<script src="bugun.js?v=118"></script>
+<script src="sinav2veri.js?v=118"></script>
+<script src="sinav2.js?v=118"></script>
+<script src="denemeveri.js?v=118"></script>
+<script src="sinav3.js?v=118"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5672,7 +5672,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v117';
+const APP_VER = 'v118';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -5796,14 +5796,27 @@ function gkTekrarBasla(id) {
 const gkN1 = s => String(s || '').normalize('NFC').replace(/[„“”«»]/g, '"').replace(/[’‘`´]/g, "'").replace(/\s+/g, ' ').replace(/\s+([,.;:!?])/g, '$1').trim().replace(/[.!?]+$/, '').trim();
 const gkN2 = s => gkN1(s).toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^\p{L}\p{N} ]/gu, ' ').replace(/\s+/g, ' ').trim();
 const gkFull = (q, a) => q.type === 'gap_fill' ? q.stemDe.replace('___', a) : (q.prefixDe && !gkN1(a).startsWith(gkN1(q.prefixDe)) ? q.prefixDe + ' ' + a : a);
+/* Sie/sie, Ihr/ihr, Ihnen/ihnen: cümle başı dışında yalnız büyük/küçük harfi farklıysa anlam değişir (siz ↔ o/onlar); yazım notu değil, yanlış sayılır. */
+const GK_SIE_W = new Set(['sie', 'ihr', 'ihre', 'ihren', 'ihrem', 'ihrer', 'ihres', 'ihnen']);
+const GK_SIE = 'Büyük/küçük harf burada anlamı değiştirir: Sie, Ihr, Ihnen resmî hitaptır (siz, sizin, size); sie, ihr, ihnen "o, onlar, onun, onlara" demektir.';
+function gkSie(a, b) {
+  const t = s => gkN1(s).split(' '), x = t(a), y = t(b);
+  if (x.length !== y.length) return false;
+  for (let i = 0; i < x.length; i++) {
+    const w = x[i].replace(/[^\p{L}]/gu, ''), v = y[i].replace(/[^\p{L}]/gu, '');
+    const bas = i === 0 || /[.!?:–—]$/.test(x[i - 1]) || /^[–—]$/.test(x[i - 1]) || /^["„]/.test(x[i]);
+    if (!bas && w !== v && GK_SIE_W.has(w.toLowerCase()) && w.toLowerCase() === v.toLowerCase()) return true;
+  }
+  return false;
+}
 function gkCheck(q, raw) {
   const ans = gkFull(q, raw), acc = q.acceptedAnswers.map(a => gkFull(q, a)), alt = (q.acceptedAlternatives || []).map(x => ({ ...x, answer: gkFull(q, x.answer) }));
   const n1 = gkN1(ans), n2 = gkN2(ans);
   if (acc.some(a => gkN1(a) === n1)) return { ok: 1 };
   const a1 = alt.find(x => gkN1(x.answer) === n1); if (a1) return { ok: 1, note: a1.noteTr };
   const s2 = acc.find(a => gkN2(a) === n2);
-  if (s2) return { ok: 1, spell: q.type !== 'word_order', std: s2 };
-  const a2 = alt.find(x => gkN2(x.answer) === n2); if (a2) return { ok: 1, note: a2.noteTr, spell: true, std: a2.answer };
+  if (s2) return gkSie(ans, s2) ? { ok: 0, fb: GK_SIE } : { ok: 1, spell: q.type !== 'word_order', std: s2 };
+  const a2 = alt.find(x => gkN2(x.answer) === n2); if (a2) return gkSie(ans, a2.answer) ? { ok: 0, fb: GK_SIE } : { ok: 1, note: a2.noteTr, spell: true, std: a2.answer };
   const wf = Object.entries(q.wrongAnswerFeedbackTr || {}).find(([k]) => gkN2(gkFull(q, k)) === n2);
   return { ok: 0, fb: wf ? wf[1] : '' };
 }

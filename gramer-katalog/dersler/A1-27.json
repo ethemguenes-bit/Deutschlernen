@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "prerequisiteIds": [
     "A1-12",
     "A1-02"
@@ -122,9 +122,9 @@
       "analysisTr": "Kalıp."
     },
     {
-      "de": "Es tut mir leid, ich bin zu spät.",
+      "de": "Es tut mir leid, ich komme zu spät.",
       "tr": "Üzgünüm, geç kaldım.",
-      "analysisTr": "Kalıp."
+      "analysisTr": "Kalıp: geç geldiğin anda söylenir."
     },
     {
       "de": "Gibt es hier eine Apotheke?",
@@ -375,10 +375,13 @@
       "promptTr": "Almancaya çevir.",
       "sourceTr": "Üzgünüm, geç kaldım.",
       "acceptedAnswers": [
+        "Es tut mir leid, ich komme zu spät.",
+        "Tut mir leid, ich komme zu spät.",
         "Es tut mir leid, ich bin zu spät.",
-        "Tut mir leid, ich bin zu spät."
+        "Tut mir leid, ich bin zu spät.",
+        "Entschuldigung, ich bin zu spät."
       ],
-      "explanationTr": "Kalıp."
+      "explanationTr": "Kalıp; konuşmada 'ich bin zu spät' da çok yaygındır."
     },
     {
       "id": "A1-27-Q13",
