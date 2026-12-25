@@ -19,7 +19,7 @@ function L(d) {
   const pad = n => String(n).padStart(2, '0');
   const lesson = {
     schemaVersion: 1, id: t.id, level: t.lv, order: t.o, titleDe: t.de, titleTr: d.titleTr || t.tr, category: t.cat,
-    levelBasis: 'satzheft_proposed', learningStage: t.stage, status: 'draft', contentVersion: 1,
+    levelBasis: 'satzheft_proposed', learningStage: t.stage, status: 'draft', contentVersion: d.cv || 1,
     prerequisiteIds: t.pre, relatedTopicIds: d.related || [], subtopics: d.sub,
     objectivesTr: d.goals,
     rules: d.rules.map(([titleTr, explanationTr, formula, noteTr]) => ({ titleTr, explanationTr, formula, ...(noteTr ? { noteTr } : {}) })),

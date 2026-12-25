@@ -161,13 +161,13 @@ L({ id: "A1-22", related: ["A1-20", "A1-07"], src: "Imperativ",
   rev: [["recall", "Lütfen burada bekleyin.", "Warten Sie bitte hier."], ["recognition", "Metni oku!", "Lies den Text!"], ["production", "Yarın beni ara!", "Ruf mich morgen an!"], ["contrast", "Yavaş konuş! / İyi uykular!", "Sprich langsam! / Schlaf gut!"]]
 });
 
-L({ id: "A1-23", related: ["A1-12", "A2-06", "A2-07"], src: "Kasus: Dativ",
+L({ id: "A1-23", cv: 2, related: ["A1-12", "A2-06", "A2-07"], src: "Kasus: Dativ",
   sub: ["dem / der / dem / den (+n)", "einem / einer / einem", "alıcı: geben, schenken", "Dativ fiilleri: helfen, danken, gehören, gefallen", "mir / dir"],
   goals: ["Dativ artikellerini (dem, der, dem, den + -n) ve belirsiz biçimleri tanır.", "Alıcıyı (kime?) Dativ'de verir: Ich gebe dem Kind ein Buch.", "Sık Dativ fiillerini (helfen, danken, gehören, gefallen) ve mir / dir zamirlerini kullanır."],
   rules: [
     ["Biçimler", "Belirli: dem (eril), der (dişil), dem (nötr), den + -n (çoğul). Belirsiz: einem, einer, einem.", "dem Mann · der Frau · dem Kind · den Kindern", "Çoğulda isim de -n alır: den Kindern (zaten -n / -s ile bitenler hariç: den Autos)."],
     ["Alıcı", "Bir şey verilen, gösterilen, anlatılan kişi Dativ'dedir; verilen şey Akkusativ'dedir. Soru: wem? (kime?).", "geben + Dativ (Person) + Akkusativ (Sache)", "Türkçedeki '-e' hâline benzer: çocuğa → dem Kind."],
-    ["Dativ fiilleri", "Bazı fiiller yalnız Dativ nesne alır: helfen, danken, gehören, gefallen, antworten, gratulieren.", "Ich helfe dem Mann. · Das gefällt mir.", "Türkçede 'adama yardım etmek' de -e alır; ama 'teşekkür etmek' Türkçede -e, Almancada da Dativ: Ich danke dir."]
+    ["Dativ fiilleri", "Bazı fiiller yalnız Dativ nesne alır: helfen, danken, gehören, gefallen, antworten, gratulieren.", "Ich helfe dem Mann. · Das gefällt mir.", "Türkçede de 'adama yardım etmek', 'sana teşekkür etmek' -e hâliyle kurulur; Almancada da Dativ: Ich helfe dem Mann. Ich danke dir. Ama bu eşleşme her fiilde tutmaz: fragen Akkusativ ister (Ich frage dich = sana soruyorum)."]
   ],
   tables: [["Dativ", ["", "Eril", "Dişil", "Nötr", "Çoğul"], [["Belirli", "dem", "der", "dem", "den …n"], ["Belirsiz", "einem", "einer", "einem", "– …n"], ["İyelik (mein)", "meinem", "meiner", "meinem", "meinen …n"]]], ["Zamirler", ["Nominativ", "Dativ"], [["ich", "mir"], ["du", "dir"], ["er / es", "ihm"], ["sie", "ihr"], ["wir", "uns"], ["ihr", "euch"], ["sie / Sie", "ihnen / Ihnen"]]]],
   ex: [

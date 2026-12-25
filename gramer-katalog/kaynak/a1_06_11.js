@@ -54,7 +54,7 @@ L({ id: "A1-06", related: ["A1-05", "A1-07"], src: "Interrogativsätze: W-Fragen
   rev: [["recall", "Nerelisin?", "Woher kommst du?"], ["recognition", "Otobüs nereye gidiyor?", "Wohin fährt der Bus?"], ["production", "Kaç çocuğunuz var?", "Wie viele Kinder haben Sie?"], ["contrast", "Neredesin? / Nereye gidiyorsun?", "Wo bist du? / Wohin gehst du?"]]
 });
 
-L({ id: "A1-07", related: ["A1-06", "A1-16"], src: "Interrogativsätze: Entscheidungsfragen",
+L({ id: "A1-07", cv: 2, related: ["A1-06", "A1-16"], src: "Interrogativsätze: Entscheidungsfragen",
   sub: ["çekimli fiil başta", "ja / nein", "doch", "kısa cevaplar"],
   goals: ["Evet-hayır sorusunu çekimli fiil başta olacak şekilde kurar.", "ja, nein ve kısa cevaplarla yanıt verir.", "Olumsuz soruya olumlu cevapta doch kullanır."],
   rules: [
@@ -68,7 +68,7 @@ L({ id: "A1-07", related: ["A1-06", "A1-16"], src: "Interrogativsätze: Entschei
     ["Kommst du mit?", "Sen de geliyor musun?", "mitkommen: ön ek sonda."],
     ["Sprechen Sie Englisch?", "İngilizce konuşuyor musunuz?", "Resmî soru."],
     ["Ist das Ihr Koffer?", "Bu sizin bavulunuz mu?", "sein başta."],
-    ["Wohnt er in Köln? – Ja, er wohnt in Köln.", "Köln'de mi oturuyor? – Evet.", "Kısa ya da tam cevap."],
+    ["Wohnt er in Köln? – Ja, er wohnt in Köln.", "Köln'de mi oturuyor? – Evet, Köln'de oturuyor.", "Kısa ya da tam cevap."],
     ["Arbeitest du heute? – Nein, heute habe ich frei.", "Bugün çalışıyor musun? – Hayır, bugün izinliyim.", "nein + açıklama."],
     ["Hast du keinen Hunger? – Doch!", "Aç değil misin? – Açım tabii!", "Olumsuz soruya olumlu cevap: doch."],
     ["Kannst du mir helfen?", "Bana yardım edebilir misin?", "Modal fiil başta, mastar sonda."],
@@ -162,7 +162,7 @@ L({ id: "A1-08", related: ["A1-09", "A1-10"], src: "Genus des Substantivs; Defin
   rev: [["recall", "Daire büyük.", "Die Wohnung ist groß."], ["recognition", "Kızın adı Lea.", "Das Mädchen heißt Lea."], ["production", "Kitaplar pahalı.", "Die Bücher sind teuer."], ["contrast", "Lamba yeni. / Lambalar yeni.", "Die Lampe ist neu. / Die Lampen sind neu."]]
 });
 
-L({ id: "A1-09", related: ["A1-08", "A1-15"], src: "Indefinitartikel und Nullartikel",
+L({ id: "A1-09", cv: 2, related: ["A1-08", "A1-15"], src: "Indefinitartikel und Nullartikel",
   sub: ["ein / eine", "çoğulda artikel yok", "meslek ve uyruk", "madde adları"],
   goals: ["ein / eine'yi yalın hâlde ismin cinsiyetine göre seçer.", "Belirsiz çoğulda artikel kullanmaz.", "Meslek, uyruk ve sayılamayan madde adlarında artikelsiz kullanımı uygular."],
   rules: [
@@ -199,7 +199,7 @@ L({ id: "A1-09", related: ["A1-08", "A1-15"], src: "Indefinitartikel und Nullart
     gap("Das ist ___ Tasche.", "die Tasche", ["eine"], "Dişil: eine.", { ein: "Tasche dişil: eine." }),
     gap("Dort ist ___ Café.", "das Café", ["ein"], "Nötr: ein.", { eine: "Café nötr: ein." }),
     mc("'Bunlar elma.' hangisi?", ["Das sind Äpfel.", "Das sind eine Äpfel.", "Das sind ein Äpfel."], 0, "Belirsiz çoğulda artikel yok.", { 1: "Çoğulda belirsiz artikel kullanılmaz.", 2: "Çoğulda belirsiz artikel kullanılmaz." }),
-    mc("'O öğretmen.' (kadın) hangisi standart?", ["Sie ist Lehrerin.", "Sie ist eine Lehrerin.", "Sie ist die Lehrerin."], 0, "Meslek artikelsiz.", { 1: "Konuşmada duyulur ama standart değil.", 2: "die Lehrerin belirli bir öğretmeni anlatır." }),
+    mc("'O öğretmen.' (kadın, yalnız meslek bildiriliyor) en doğal söyleyiş hangisi?", ["Sie ist Lehrerin.", "Sie ist eine Lehrerin.", "Sie ist die Lehrerin."], 0, "Meslek artikelsiz.", { 1: "Dilbilgisi hatası değil, ama yalın meslek bildirirken artikelsiz söylemek daha doğaldır. eine Lehrerin çoğu zaman bir sınıflandırma ya da niteleme taşır: Sie ist eine sehr gute Lehrerin.", 2: "die Lehrerin belirli bir öğretmeni anlatır." }),
     mc("Doğru olan hangisi?", ["Er ist ein guter Arzt.", "Er ist guter Arzt.", "Er ist eine gute Arzt."], 0, "Sıfatla meslek: ein + sıfat.", { 1: "Sıfat varsa artikel gerekir.", 2: "Arzt eril: ein guter." }),
     gap("Da ist ein Hund. ___ Hund ist groß.", "artık bilinen köpek", ["Der"], "İkinci söz: belirli artikel."),
     ord("Sıraya koy: Su içiyorum.", ["ich", "trinke", "Wasser"], ["Ich trinke Wasser."], "Madde adı artikelsiz."),

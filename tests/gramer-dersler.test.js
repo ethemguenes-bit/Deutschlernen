@@ -12,7 +12,8 @@ let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
 const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 const grab = name => { const i = html.indexOf('const ' + name + ' = '); assert.ok(i > 0, name + ' bulunamadı'); return html.slice(i, html.indexOf('\n', i)); };
 const fstart = html.indexOf('function gkCheck(q, raw) {'), fend = html.indexOf('\n}\n', fstart) + 3;
-const api = new Function(`${grab('gkN1')}\n${grab('gkN2')}\n${grab('gkFull')}\n${html.slice(fstart, fend)}\nreturn { gkN1, gkN2, gkFull, gkCheck };`)();
+const sstart = html.indexOf('function gkSie(a, b) {'), send = html.indexOf('\n}\n', sstart) + 3;
+const api = new Function(`${grab('gkN1')}\n${grab('gkN2')}\n${grab('gkFull')}\n${grab('GK_SIE_W')}\n${grab('GK_SIE')}\n${html.slice(sstart, send)}\n${html.slice(fstart, fend)}\nreturn { gkN1, gkN2, gkFull, gkCheck, GK_SIE };`)();
 
 const files = fs.readdirSync(DIR).filter(f => f.endsWith('.json')).sort();
 ok(map.pilot.every(id => files.includes(id + '.json')), '8 pilot dersin dosyası var');
@@ -84,4 +85,12 @@ const U = { type: 'gap_fill', stemDe: 'Ich danke ___ Hilfe.', acceptedAnswers: [
 ok(api.gkCheck(U, 'fuer die').ok === 1 && api.gkCheck(U, 'fuer die').spell === true, 'ue klavye alternatifi kabul + standart yazım notu');
 ok(api.gkCheck(U, 'fu\u0308r die').ok === 1 && !api.gkCheck(U, 'fu\u0308r die').spell, 'ayrışık (NFD) ü, NFC ile aynı sayılır');
 ok(api.gkCheck({ type: 'gap_fill', stemDe: 'Das ist ___ Straße.', acceptedAnswers: ['die'] }, 'die').ok === 1, 'ß içeren cümlede boşluk doldurma');
+// Sie/sie (siz ↔ o/onlar), Ihr/ihr, Ihnen/ihnen: cümle başı dışında yalnız harf büyüklüğü farkı anlamı değiştirir → yanlış
+const SI = { type: 'translation', acceptedAnswers: ['Wie heißen Sie?'] };
+ok(api.gkCheck(SI, 'Wie heißen sie?').ok === 0 && api.gkCheck(SI, 'Wie heißen sie?').fb === api.GK_SIE, 'resmî Sie yerine sie: yanlış + açıklama');
+ok(api.gkCheck(SI, 'wie heißen Sie').ok === 1 && api.gkCheck(SI, 'wie heißen Sie').spell === true, 'cümle başı küçük harf: doğru + yazım notu');
+ok(api.gkCheck({ type: 'gap_fill', stemDe: 'Maria und ___ Mann kommen.', acceptedAnswers: ['ihr'] }, 'Ihr').ok === 0, 'ihr (onun) yerine Ihr (sizin): yanlış');
+ok(api.gkCheck({ type: 'translation', acceptedAnswers: ['Sie kommen aus Polen.'] }, 'sie kommen aus Polen.').ok === 1, 'cümle başındaki Sie/sie belirsiz: yazım notu');
+ok(api.gkCheck({ type: 'translation', acceptedAnswers: ['Ich danke Ihnen.'] }, 'ich danke ihnen').ok === 0, 'Ihnen yerine ihnen: yanlış');
+ok(api.gkCheck({ type: 'translation', acceptedAnswers: ['Hast du Zeit? – Ja. Sie auch?'] }, 'Hast du Zeit? – Ja. sie auch?').ok === 1, 'nokta/tire sonrası cümle başı: yazım notu');
 console.log(n + ' kontrol · Bütün testler geçti');
