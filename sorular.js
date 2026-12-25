@@ -47,12 +47,15 @@ const SB_GK = {}; for (const g in SORU_DIZIN.gk) for (const id of SORU_DIZIN.gk[
    aralık 3 → 7 → 14 → 30 güne uzar, sonra öğrenildi sayılıp takvimden çıkar. Yeniden yanlış yapılırsa baştan başlar. */
 const SR_GUN = [1, 3, 7, 14, 30];
 const gunNo = (t = Date.now()) => Math.floor((t - new Date(t).getTimezoneOffset() * 60000) / 864e5); // yerel gün numarası
-function soruKaydet(id, ok) {
-  if (!S.soru) S.soru = {}; const s = S.soru[id] || (S.soru[id] = { k: 0, w: 0, s: 0 }), g = gunNo();
-  s[ok ? 'k' : 'w']++; s.s = ok ? 1 : 0; s.t = g;
+/* Bir cevabın takvime etkisi (soru bankası ve tam ders alıştırmaları ortak kullanır) */
+function srAdim(s, ok) {
+  const g = gunNo(); s[ok ? 'k' : 'w'] = (s[ok ? 'k' : 'w'] || 0) + 1; s.s = ok ? 1 : 0; s.t = g;
   if (!ok) { s.b = 0; s.d = g + SR_GUN[0]; }
   else if (s.d && s.d <= g) { s.b = (s.b || 0) + 1; s.d = s.b < SR_GUN.length ? g + SR_GUN[s.b] : 0; } // zamanı gelmiş tekrar doğru: aralık uzar
   return s;
+}
+function soruKaydet(id, ok) {
+  if (!S.soru) S.soru = {}; return srAdim(S.soru[id] || (S.soru[id] = { k: 0, w: 0, s: 0 }), ok);
 }
 /* Tekrar zamanı gelen sorular: önce en çok gecikenler */
 const soruTekrar = () => Object.keys(S.soru || {}).filter(id => SORU_TUM.has(id) && S.soru[id].d && S.soru[id].d <= gunNo()).sort((a, b) => S.soru[a].d - S.soru[b].d);

@@ -6,7 +6,7 @@ class FakeDate extends Date { constructor(...a) { super(...(a.length ? a : [now]
 const ctx = { S: {}, Date: FakeDate, document: { addEventListener() {} }, hash: s => s };
 ctx.window = ctx; vm.createContext(ctx);
 for (const f of ['sorudizin.js', 'sorubankasi.js']) vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), ctx);
-vm.runInContext(fs.readFileSync(path.join(ROOT, 'sorular.js'), 'utf8') + ';Object.assign(this,{soruGk,soruKaydet,soruTekrar,soruTakvim,konuDurum,zayifKonular,soruYanlis,gunNo,SB_GK});', ctx);
+vm.runInContext(fs.readFileSync(path.join(ROOT, 'sorular.js'), 'utf8') + ';Object.assign(this,{srAdim,soruGk,soruKaydet,soruTekrar,soruTakvim,konuDurum,zayifKonular,soruYanlis,gunNo,SB_GK});', ctx);
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
 const gun = d => { now += d * 864e5; };
 const id = ctx.soruGk('A1-12')[0], S = () => ctx.S.soru[id], due = () => ctx.soruTekrar().includes(id), kalan = () => S().d - ctx.gunNo();
@@ -44,4 +44,12 @@ const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 ok(/LQ\.forEach\(\(q, i\) => soruKaydet\(q\.id/.test(html), 'kısa ders testi kaydediliyor');
 ok(/soruKaydet\(hkOf\(st\)\.g\.q\[g\.i\]/.test(html), 'hikâye mini alıştırması kaydediliyor');
 ok(/if \(it\.sb && !it\.re\) \{ soruKaydet\(it\.sb/.test(html), 'pilot boşluk sorusu kaydediliyor');
+
+// Ders alıştırmaları (S.gkt): aynı kurallar srAdim ile; banka listelerine karışmaz (v114)
+{ const x = {}; ctx.srAdim(x, false); const g0 = ctx.gunNo(); ok(x.b === 0 && x.d === g0 + 1, 'ders alıştırması yanlış: ertesi gün');
+  gun(1); ctx.srAdim(x, true); ok(x.b === 1 && x.d === ctx.gunNo() + 3, 'ders alıştırması zamanında doğru: 3 gün');
+  ctx.S.gkt = { 'A1-12-Q01': { b: 0, d: 1 } }; ok(!ctx.soruTekrar().includes('A1-12-Q01'), 'ders alıştırması banka tekrar listesine girmez');
+  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  ok(/function gkRecord[\s\S]{0,400}srAdim\(S\.gkt/.test(html), 'gkRecord cevabı ders takvimine yazar');
+  ok(/data-act="gkpdue"/.test(html) && /function gkTekrarBasla/.test(html), 'Akıllı tekrar ve ders sayfasında ders tekrarı başlatılabilir'); }
 console.log(n + ' kontrol · Bütün testler geçti');
