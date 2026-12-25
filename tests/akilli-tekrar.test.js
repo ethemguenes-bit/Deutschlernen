@@ -3,10 +3,10 @@ const fs = require('fs'), path = require('path'), vm = require('vm'), assert = r
 const ROOT = path.join(__dirname, '..');
 let now = new Date(2027, 0, 10, 12).getTime();
 class FakeDate extends Date { constructor(...a) { super(...(a.length ? a : [now])); } static now() { return now; } }
-const ctx = { S: {}, Date: FakeDate, document: { addEventListener() {} }, hash: s => s };
+const LS = {}; const ctx = { S: {}, Date: FakeDate, localStorage: { getItem: k => k in LS ? LS[k] : null, setItem: (k, v) => { LS[k] = String(v); }, removeItem: k => { delete LS[k]; } }, document: { addEventListener() {} }, hash: s => s };
 ctx.window = ctx; vm.createContext(ctx);
 for (const f of ['sorudizin.js', 'sorubankasi.js']) vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), ctx);
-vm.runInContext(fs.readFileSync(path.join(ROOT, 'sorular.js'), 'utf8') + ';Object.assign(this,{srAdim,soruGk,soruKaydet,soruTekrar,soruTakvim,konuDurum,zayifKonular,soruYanlis,gunNo,SB_GK});', ctx);
+vm.runInContext(fs.readFileSync(path.join(ROOT, 'tekrar.js'), 'utf8') + ';\n' + fs.readFileSync(path.join(ROOT, 'sorular.js'), 'utf8') + ';Object.assign(this,{sbKuyrugaYaz,sbKuyrukIsle,srAdim,soruGk,soruKaydet,soruTekrar,soruTakvim,konuDurum,zayifKonular,soruYanlis,gunNo,SB_GK});', ctx);
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
 const gun = d => { now += d * 864e5; };
 const id = ctx.soruGk('A1-12')[0], S = () => ctx.S.soru[id], due = () => ctx.soruTekrar().includes(id), kalan = () => S().d - ctx.gunNo();
@@ -52,4 +52,16 @@ ok(/if \(it\.sb && !it\.re\) \{ soruKaydet\(it\.sb/.test(html), 'pilot boşluk s
   const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   ok(/function gkRecord[\s\S]{0,400}srAdim\(S\.gkt/.test(html), 'gkRecord cevabı ders takvimine yazar');
   ok(/data-act="gkpdue"/.test(html) && /function gkTekrarBasla/.test(html), 'Akıllı tekrar ve ders sayfasında ders tekrarı başlatılabilir'); }
+
+// Wegweiser mini testleri (v116): rehber.html cevabı kuyruğa yazar, index.html cevap gününe göre ortak kayda işler
+{ ctx.S.soru = {}; const w = ctx.soruGk('A1-12')[2], w2 = ctx.soruGk('A1-12')[3], g0 = ctx.gunNo();
+  ctx.sbKuyrugaYaz(w, false); ctx.sbKuyrugaYaz(w2, true); ctx.sbKuyrugaYaz('SB-99999', false);
+  ok(JSON.parse(LS['satzheft.sbq']).length === 3 && !ctx.S.soru[w], 'cevaplar kuyrukta, kayda henüz işlenmedi');
+  gun(2); ok(ctx.sbKuyrukIsle() === 2 && !('satzheft.sbq' in LS), 'kuyruk işlendi ve temizlendi; bankada olmayan kimlik atlandı');
+  ok(ctx.S.soru[w].d === g0 + 1 && ctx.soruTekrar().includes(w), 'iki gün önceki yanlış: cevap gününe göre planlandı, zamanı geçti');
+  ok(ctx.S.soru[w2].s === 1 && !ctx.S.soru[w2].d, 'doğru cevap kayıtta, takvime girmez');
+  ok(ctx.sbKuyrukIsle() === 0, 'boş kuyruk');
+  const rh = fs.readFileSync(path.join(ROOT, 'rehber.html'), 'utf8');
+  ok(/sb: id/.test(rh) && /sbKuyrugaYaz\(q\.dataset\.sb/.test(rh) && /<script src="tekrar\.js/.test(rh), 'rehber.html banka sorularını kuyruğa yazar');
+  ok(/if \(sbKuyrukIsle\(\)\) save\(\)/.test(fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8')), 'index.html açılışta kuyruğu işler'); }
 console.log(n + ' kontrol · Bütün testler geçti');

@@ -1179,26 +1179,26 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js?v=115"></script>
-<script src="kilavuz.js?v=115"></script>
-<script src="insa.js?v=115"></script>
-<script src="poliglot.js?v=115"></script>
-<script src="onek.js?v=115"></script>
-<script src="hikaye.js?v=115"></script>
-<script src="hikayepilot.js?v=115"></script>
-<script src="gramerkatalog.js?v=115"></script>
-<script src="tekrar.js?v=115"></script>
-<script src="besser.js?v=115"></script>
-<script src="kelimeek.js?v=115"></script>
-<script src="ileri.js?v=115"></script>
-<script src="film.js?v=115"></script>
-<script src="sorudizin.js?v=115"></script>
-<script src="sorular.js?v=115"></script>
-<script src="bugun.js?v=115"></script>
-<script src="sinav2veri.js?v=115"></script>
-<script src="sinav2.js?v=115"></script>
-<script src="denemeveri.js?v=115"></script>
-<script src="sinav3.js?v=115"></script>
+<script src="blocks.js?v=116"></script>
+<script src="kilavuz.js?v=116"></script>
+<script src="insa.js?v=116"></script>
+<script src="poliglot.js?v=116"></script>
+<script src="onek.js?v=116"></script>
+<script src="hikaye.js?v=116"></script>
+<script src="hikayepilot.js?v=116"></script>
+<script src="gramerkatalog.js?v=116"></script>
+<script src="tekrar.js?v=116"></script>
+<script src="besser.js?v=116"></script>
+<script src="kelimeek.js?v=116"></script>
+<script src="ileri.js?v=116"></script>
+<script src="film.js?v=116"></script>
+<script src="sorudizin.js?v=116"></script>
+<script src="sorular.js?v=116"></script>
+<script src="bugun.js?v=116"></script>
+<script src="sinav2veri.js?v=116"></script>
+<script src="sinav2.js?v=116"></script>
+<script src="denemeveri.js?v=116"></script>
+<script src="sinav3.js?v=116"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5700,7 +5700,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v115';
+const APP_VER = 'v116';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -6733,7 +6733,7 @@ function viewTekrarM() {
     + exRow('🔁', 'Tekrar zamanı gelenler', tk ? 'act:sorutekrar' : '', tk ? tk + ' soru' : 'bugün yok')
     + exRow('❓', 'Yanlışlarım · son cevabı yanlış olanlar', yan ? 'act:soruwrong' : '', yan ? yan + ' soru' : 'yanlış yok')
     + (n => `<button class="exrow" ${n ? `data-act="gkpdue" data-v="${gkTekrarKonular()[0]}"` : 'disabled'}><span class="e" aria-hidden="true">📘</span><span class="l">Ders alıştırmaları · tekrar zamanı gelenler</span><small>${n ? n + ' alıştırma · ' + gkTekrarKonular().length + ' ders' : 'bugün yok'}</small>${n ? CHEV : ''}</button>`)(gkTekrarIds().length)
-    + `<p class="exnote">Soru bankası, kısa ders testleri ve hikâye alıştırmalarındaki cevaplar tek kayıtta toplanır. Yanlış cevaplanan soru ertesi gün tekrara gelir; zamanında doğru cevapladıkça aralık 3, 7, 14 ve 30 güne uzar, sonra öğrenildi sayılır. Tam gramer derslerinin alıştırmaları aynı kurallarla ayrı tutulur ve derse göre tekrar edilir. Şu an takvimde ${tv} soru ve ${gkTakvim()} ders alıştırması var.</p>`
+    + `<p class="exnote">Soru bankası, kısa ders testleri, hikâye alıştırmaları ve Wegweiser mini testlerindeki cevaplar tek kayıtta toplanır. Yanlış cevaplanan soru ertesi gün tekrara gelir; zamanında doğru cevapladıkça aralık 3, 7, 14 ve 30 güne uzar, sonra öğrenildi sayılır. Tam gramer derslerinin alıştırmaları aynı kurallarla ayrı tutulur ve derse göre tekrar edilir. Şu an takvimde ${tv} soru ve ${gkTakvim()} ders alıştırması var.</p>`
     + `<div class="exlh">Zayıf konuların</div>`
     + (zk.length ? zk.map(o => { const t = GK_BY[o.gk]; return `<button class="exrow" data-gk="${o.gk}"><span class="e" aria-hidden="true">🎯</span><span class="l"><span lang="de">${esc(t ? t.de : o.gk)}</span><br><span class="muted small">${o.gk} · ${o.ok}/${o.n} doğru${o.dw ? ` · derste ${o.dw} yanlış alıştırma` : ''}</span></span><small>%${Math.round(100 * o.p)}</small>${CHEV}</button>`; }).join('')
       : `<p class="exnote">${kd.length ? 'Şu an zayıf konun yok: en az 4 cevap verdiğin konuların hepsinde başarın %70 ya da üstünde.' : 'Henüz yeterli cevap yok. Bir konuda en az 4 soru çözünce başarı oranı burada görünür.'}</p>`)
@@ -6742,7 +6742,7 @@ function viewTekrarM() {
     + exRow('⭐', 'Kelime kartlarım', 'href:rehber.html#/karten/' + (st.cards ? 'start/mine' : ''), st.due ? st.due + ' tekrar' : st.cards ? st.cards + ' kart' : '')
     + exRow('🌍', 'Poliglot cümleleri', 'go:pol', pd ? pd + ' tekrar' : '')
     + exRow('✍️', 'Daha iyi söyle', 'go:besser', bd ? bd + ' tekrar' : '')
-    + `<p class="exnote">Kelime kartları, Poliglot ve Daha iyi söyle kendi tekrar takvimlerini tutar. Wegweiser sayfalarındaki mini testler henüz ortak kayda yazılmıyor.</p>`;
+    + `<p class="exnote">Kelime kartları, Poliglot ve Daha iyi söyle kendi tekrar takvimlerini tutar. Wegweiser gramer anlatımlarındaki mini testlerin cevapları da gramer sorularının takvimine yazılır; oradaki rastgele üretilen alıştırmalar (bağlaç, edat, Stammformen) takvime girmez.</p>`;
 }
 function viewGoetheH() {
   return exHead('🎓', 'var(--accent-bg)', 'Goethe-Zertifikat', 'B1 · B2 · C1 hazırlığı')
@@ -8215,9 +8215,9 @@ function writeExtra(x) {
   for (const [k, v] of Object.entries(x)) if (EXTRA_KEY.test(k) && typeof v === 'string') { try { JSON.parse(v); localStorage.setItem(k, v); } catch (e) {} }
 }
 function resetAll() {
-  for (const k of ['cards', 'days', 'stories', 'lessons', 'words', 'pol', 'blk', 'insa', 'onek', 'besser', 'kil', 'soru']) S[k] = {};
+  for (const k of ['cards', 'days', 'stories', 'lessons', 'words', 'pol', 'blk', 'insa', 'onek', 'besser', 'kil', 'soru', 'gkt']) S[k] = {};
   S.game = { best: {}, rounds: 0 }; S.blkStats = { n: 0, ok: 0 }; delete S.settings.polSt;
-  for (const k of ['satzheft.act', 'satzheft.goal', 'satzheft.kseen', 'satzheft.sinav', 'satzheft.lastRehber', 'wg.srs', 'wg.deneme', 'wg.denemeler', 'wg.art']) { try { localStorage.removeItem(k); } catch (e) {} }
+  for (const k of ['satzheft.act', 'satzheft.goal', 'satzheft.kseen', 'satzheft.sinav', 'satzheft.lastRehber', 'satzheft.sbq', 'wg.srs', 'wg.deneme', 'wg.denemeler', 'wg.art']) { try { localStorage.removeItem(k); } catch (e) {} }
   const mine = lsJSON('wg.cards', {}); for (const c of Object.values(mine)) { c.box = 0; c.due = 0; } // yıldızlı kartlar kalır, baştan başlar
   try { localStorage.setItem('wg.cards', JSON.stringify(mine)); } catch (e) {}
   bgDrop(); sess = null; quiz = null; polCur = null; polRev = null; save(); render(); toast('İlerleme sıfırlandı');
@@ -8463,6 +8463,9 @@ document.addEventListener('keydown', e => {
 
 /* ---------- boot ---------- */
 S = loadLocal() || defaultState();
+if (sbKuyrukIsle()) save(); // Wegweiser mini testlerinin cevapları ortak kayda
+/* Wegweiser'den geri tuşuyla dönülünce sayfa önbellekten gelebilir: kaydı yeniden oku, kuyruğu işle */
+addEventListener('pageshow', e => { if (!e.persisted) return; S = loadLocal() || S; if (sbKuyrukIsle()) save(); render(); });
 restoreReturn();
 render();
 initCloud();

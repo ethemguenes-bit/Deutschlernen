@@ -41,21 +41,21 @@ const soruGk = gk => (SORU_DIZIN.gk[gk] || { sb: [] }).sb;
 const SB_GK = {}; for (const g in SORU_DIZIN.gk) for (const id of SORU_DIZIN.gk[g].sb) SB_GK[id] = g; // soru → müfredat konusu (banka yüklenmeden)
 
 /* ---------- Akıllı tekrar (Aşama 3) ----------
-   Ortak kayıt: Soru bankası, kısa ders testleri, hikâye mini alıştırmaları ve pilot boşluk soruları aynı soruyu
+   Ortak kayıt: Soru bankası, kısa ders testleri, hikâye mini alıştırmaları, pilot boşluk soruları ve Wegweiser mini testleri (kuyruk: sbKuyrukIsle) aynı soruyu
    aynı kimlikle S.soru'ya yazar: { k: doğru, w: yanlış, s: son cevap 1/0, t: son gün, b: kutu, d: tekrar günü }.
    Aralıklı tekrar: yanlış cevaplanan soru ertesi gün tekrara gelir; zamanı gelen tekrarda doğru cevaplandıkça
    aralık 3 → 7 → 14 → 30 güne uzar, sonra öğrenildi sayılıp takvimden çıkar. Yeniden yanlış yapılırsa baştan başlar. */
-const SR_GUN = [1, 3, 7, 14, 30];
-const gunNo = (t = Date.now()) => Math.floor((t - new Date(t).getTimezoneOffset() * 60000) / 864e5); // yerel gün numarası
-/* Bir cevabın takvime etkisi (soru bankası ve tam ders alıştırmaları ortak kullanır) */
-function srAdim(s, ok) {
-  const g = gunNo(); s[ok ? 'k' : 'w'] = (s[ok ? 'k' : 'w'] || 0) + 1; s.s = ok ? 1 : 0; s.t = g;
-  if (!ok) { s.b = 0; s.d = g + SR_GUN[0]; }
-  else if (s.d && s.d <= g) { s.b = (s.b || 0) + 1; s.d = s.b < SR_GUN.length ? g + SR_GUN[s.b] : 0; } // zamanı gelmiş tekrar doğru: aralık uzar
-  return s;
+// SR_GUN, gunNo ve srAdim tekrar.js'te (Wegweiser sayfası da aynı kuralı kullanır)
+function soruKaydet(id, ok, t) {
+  if (!S.soru) S.soru = {}; return srAdim(S.soru[id] || (S.soru[id] = { k: 0, w: 0, s: 0 }), ok, t ? gunNo(t) : gunNo());
 }
-function soruKaydet(id, ok) {
-  if (!S.soru) S.soru = {}; return srAdim(S.soru[id] || (S.soru[id] = { k: 0, w: 0, s: 0 }), ok);
+/* Wegweiser mini test kuyruğunu ortak kayda işle (cevap gününe göre); işlenen soru sayısını döndürür */
+function sbKuyrukIsle() {
+  let q; try { q = JSON.parse(localStorage.getItem(SB_KUYRUK) || '[]'); } catch (e) { q = []; }
+  if (!Array.isArray(q) || !q.length) return 0;
+  let n = 0; for (const [id, ok, t] of q) if (SORU_TUM.has(id)) { soruKaydet(id, !!ok, t); n++; }
+  try { localStorage.removeItem(SB_KUYRUK); } catch (e) {}
+  return n;
 }
 /* Tekrar zamanı gelen sorular: önce en çok gecikenler */
 const soruTekrar = () => Object.keys(S.soru || {}).filter(id => SORU_TUM.has(id) && S.soru[id].d && S.soru[id].d <= gunNo()).sort((a, b) => S.soru[a].d - S.soru[b].d);
