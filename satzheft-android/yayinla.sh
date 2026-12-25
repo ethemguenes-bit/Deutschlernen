@@ -2,6 +2,8 @@
 # Hafif ve tam APK'yı derler ve GitHub'da "satzheft-apk-vNNN" sürümü (release) olarak yayınlar.
 # Kurulu uygulamalar en çok 12 saatte bir bu sürümlere bakar; daha yenisini görünce "Yeni sürüm var" diye sorar.
 # Gerekenler: build.sh'nin araçları + gh (GitHub girişi yapılmış). Aynı sürüm numarası ikinci kez yayınlanmaz.
+# Normalde bunu GitHub Actions çalıştırır (.github/workflows/apk.yml): sürüm yükseltip main'e birleştirmek yeter.
+# Elle çalıştırırken imza şifresini ver: SATZ_IMZA_SIFRE=… sh yayinla.sh
 set -e
 cd "$(dirname "$0")"
 REPO=${SATZ_REPO:-ethemguenes-bit/Deutschlernen}

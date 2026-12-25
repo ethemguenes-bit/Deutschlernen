@@ -5,9 +5,11 @@
 #                                                 internet yoksa telefonun Almanca sesi okur)
 #   ./build.sh ikisi  → ikisini birden
 # İki sürüm aynı paket adını ve anahtarı kullanır: biri diğerinin üzerine kurulabilir, ilerleme korunur.
-# Gerekenler (Ubuntu): android-sdk-platform-23 aapt apksigner dalvik-exchange zipalign, JDK, python3
-# İmza anahtarı: SATZ_KEYSTORE (varsayılan ~/.satzheft-release.jks; yoksa oluşturulur).
-# Aynı anahtarla imzalanmayan yeni sürüm eskisinin üzerine kurulamaz; anahtarı sakla, depoya koyma.
+# Gerekenler (Ubuntu): android-sdk-platform-23 aapt apksigner dalvik-exchange zipalign, JDK, python3, openssl
+# İmza anahtarı: imza.jks.enc (bu klasörde, şifreli). Şifresi SATZ_IMZA_SIFRE ortam değişkeninde verilir;
+# GitHub'da Actions secret'ı olarak durur ve yayınlamayı .github/workflows/apk.yml yapar.
+# Bütün sürümler bu tek anahtarla imzalanmalı: başka anahtarla imzalanan APK kurulu uygulamanın üzerine kurulamaz.
+# Yalnız deneme için: SATZ_KEYSTORE=dosya (yoksa oluşturulur). Böyle imzalanan APK'yı yayınlama.
 set -e
 cd "$(dirname "$0")"
 VAR=${1:-tam}
@@ -43,8 +45,11 @@ javac -source 8 -target 8 -nowarn -encoding UTF-8 -bootclasspath "$JAR" -cp "$JA
 java -jar $BT/lib/dx.jar --dex --min-sdk-version=24 --output=build/classes.dex build/classes
 (cd build && zip -q unsigned.apk classes.dex)
 zipalign -f -p 4 build/unsigned.apk build/aligned.apk
-KS=${SATZ_KEYSTORE:-$HOME/.satzheft-release.jks}
+if [ -n "$SATZ_KEYSTORE" ]; then KS=$SATZ_KEYSTORE
+elif [ -n "$SATZ_IMZA_SIFRE" ]; then KS=build/imza.jks; openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in imza.jks.enc -out "$KS" -pass env:SATZ_IMZA_SIFRE
+else echo "İmza şifresi yok: SATZ_IMZA_SIFRE ortam değişkenini ver (deneme için SATZ_KEYSTORE=dosya)."; exit 1; fi
 [ -f "$KS" ] || keytool -genkeypair -keystore "$KS" -storepass satzheft-key -keypass satzheft-key -alias satzheft -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Satzheft" >/dev/null 2>&1
 apksigner sign --ks "$KS" --ks-pass pass:satzheft-key --key-pass pass:satzheft-key --ks-key-alias satzheft --out "Satzheft-v$V-$VAR.apk" build/aligned.apk
+rm -f build/imza.jks
 apksigner verify --print-certs "Satzheft-v$V-$VAR.apk" | head -2
 ls -la "Satzheft-v$V-$VAR.apk"

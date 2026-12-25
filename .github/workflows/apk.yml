@@ -1,0 +1,41 @@
+# Satzheft Android: sürüm yükselince (sw.js → VERSION) hafif ve tam APK'yı derleyip "satzheft-apk-vNNN" olarak yayınlar.
+# İmza: satzheft-android/imza.jks.enc, şifresi repository secret'ı SATZ_IMZA_SIFRE.
+# Aynı sürüm zaten yayınlanmışsa hiçbir şey yapmaz. Elle çalıştırmak için: Actions → Satzheft APK → Run workflow.
+name: Satzheft APK
+on:
+  push:
+    branches: [main]
+    paths: [sw.js, satzheft-android/**, .github/workflows/apk.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: satzheft-apk
+  cancel-in-progress: false
+jobs:
+  apk:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sürüm
+        id: v
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(sed -n "s/.*VERSION = '[^']*-v\([0-9]*\)'.*/\1/p" sw.js | head -1)
+          echo "v=$V" >> "$GITHUB_OUTPUT"
+          if gh api "repos/${{ github.repository }}/releases/tags/satzheft-apk-v$V" >/dev/null 2>&1; then
+            echo "satzheft-apk-v$V zaten yayınlanmış; atlanıyor."; echo "skip=1" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Araçlar
+        if: steps.v.outputs.skip != '1'
+        run: sudo apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq android-sdk-platform-23 aapt apksigner dalvik-exchange zipalign
+      - name: Derle ve yayınla
+        if: steps.v.outputs.skip != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SATZ_IMZA_SIFRE: ${{ secrets.SATZ_IMZA_SIFRE }}
+          SATZ_REPO: ${{ github.repository }}
+        run: |
+          if [ -z "$SATZ_IMZA_SIFRE" ]; then echo "::error::SATZ_IMZA_SIFRE secret'ı yok (Settings → Secrets and variables → Actions)."; exit 1; fi
+          sh satzheft-android/yayinla.sh
