@@ -12,8 +12,10 @@ R = '/home/user/Deutschlernen/'
 HERE = os.path.dirname(os.path.abspath(__file__))
 SC = '/tmp/claude-0/s/176994638755/scratchpad/nabiz'; os.makedirs(SC, exist_ok=True)
 TILES = '/tmp/claude-0/s/176994638755/scratchpad/nabiz_tiles'
-OUT = f'{HERE}/nabiz_magduriyetler_75sn.mp4'
-W, H, FPS, DUR = 1080, 1920, 30, 75.0
+OUT = f'{HERE}/nabiz_magduriyetler_51sn.mp4'
+W, H, FPS, DUR = 1080, 1920, 30, 51.0
+# zaman çizelgesi: yükseliş, alarm, sessizlik, dinginlik, final dalgası
+A2, A3, S0, S1, SG, SGD = 4.8, 26.0, 36.0, 37.0, 47.2, 3.4
 RED = (226, 30, 40); WH = (255, 255, 255); GRN = (70, 255, 130); BG = (6, 6, 8)
 
 @lru_cache(None)
@@ -27,27 +29,27 @@ def ease(x): return 1 - (1 - x) ** 3
 def eio(x): return x * x * (3 - 2 * x)
 
 # ---------- nabız eğrisi ve vuruşlar ----------
-BPM_PTS = [(0, 60), (4, 60), (22, 76), (22.01, 90), (48, 124), (48.01, 140), (59.5, 146), (59.51, 58), (60.5, 58), (70, 52), (71, 60), (74.6, 172), (75, 172)]
+BPM_PTS = [(0, 72), (A2, 84), (A2 + 0.01, 92), (A3, 126), (A3 + 0.01, 140), (S0, 148), (S0 + 0.01, 58), (S1, 58), (SG - 1, 52), (SG, 60), (DUR - 0.4, 172), (DUR, 172)]
 def bpm(t): return float(np.interp(t, [p[0] for p in BPM_PTS], [p[1] for p in BPM_PTS]))
 BEATS = []; ph = 0.0; tt = 0.0
 while tt < DUR:
     ph += bpm(tt) / 60 / 1000; tt += 0.001
     if ph >= 1: ph -= 1; BEATS.append(round(tt, 3))
-BEATS = [b for b in BEATS if not (59.5 <= b < 60.5)]
+BEATS = [b for b in BEATS if not (S0 <= b < S1)]
 BEATS = [0.05] + BEATS
 def act(t):
-    if t < 22: return 1
-    if t < 48: return 2
-    if t < 59.5: return 3
-    if t < 60.5: return 0           # sessizlik
+    if t < A2: return 1
+    if t < A3: return 2
+    if t < S0: return 3
+    if t < S1: return 0           # sessizlik
     return 4
 def tension(t):
     a = act(t)
     if a == 1: return 0.12
-    if a == 2: return 0.3 + 0.45 * (t - 22) / 26
+    if a == 2: return 0.3 + 0.45 * (t - A2) / (A3 - A2)
     if a == 3: return 1.0
     if a == 0: return 0
-    return 0.1 + 0.6 * ap(t, 71, 3.6)
+    return 0.1 + 0.6 * ap(t, SG, SGD)
 
 # ---------- alıntılar (gerçek konuşmalar) ----------
 KHK, ASU, ANNE = R + 'gonderi_khk_sivil_olum/kaynak.mp4', R + 'gonderi_asuman_birinci/kaynak.mp4', R + 'gonderi_yeni_video/kaynak.mp4'
@@ -55,23 +57,23 @@ CROP = {KHK: (375, 30, 935, 590), ASU: (30, 142, 330, 442), ANNE: (40, 0, 760, 7
 L_KHK = 'TBMM Genel Kurulu · KHK konuşması'
 Q = [dict(t=0.0, src=KHK, cl=[(19.45, 24.11)], lab=L_KHK, size=860,
           cap=[(0, 1.6, 'KHK ile bir gecede işinden,'), (1.6, 4.66, 'aşından, eşinden, ailesinden, toprağından…')]),
-     dict(t=8.6, src=ASU, cl=[(158.08, 159.25), (162.71, 164.56), (166.77, 168.4)], lab='Eyüp Birinci · eşi Asuman Birinci için', size=760,
+     dict(t=6.6, src=ASU, cl=[(158.08, 159.25), (162.71, 164.56), (166.77, 168.4)], lab='Eyüp Birinci · eşi Asuman Birinci için', size=760,
           cap=[(0, 1.17, 'Tedaviyi reddetmiyoruz.'), (1.17, 3.02, 'Adam gibi tedavinin tamamlanmasını istiyoruz.'), (3.02, 5.4, 'En doğal hakkı: yaşam hakkı.')]),
-     dict(t=26.6, src=KHK, cl=[(75.2, 81.6)], lab=L_KHK, size=860,
+     dict(t=13.0, src=KHK, cl=[(75.2, 81.6)], lab=L_KHK, size=860,
           cap=[(0, 2.5, 'Onları sivil ölüme terk edip'), (2.5, 4.25, 'hayalete çevirip'), (4.25, 6.4, 'görünmez kılmak istiyorsunuz.')]),
-     dict(t=38.6, src=ANNE, cl=[(59.22, 63.37)], lab='Adalet nöbetindeki bir anne · Ankara', size=860,
+     dict(t=21.2, src=ANNE, cl=[(59.22, 63.37)], lab='Adalet nöbetindeki bir anne · Ankara', size=860,
           cap=[(0, 2.14, 'Ama benim sesim kısılmıyor, değil mi?'), (2.14, 4.15, 'Benim sesim herkese ulaştı.')]),
-     dict(t=53.3, src=ANNE, cl=[(127.33, 130.04)], lab='Adalet nöbetindeki bir anne · Ankara', size=860, big=True,
+     dict(t=30.6, src=ANNE, cl=[(127.33, 130.04)], lab='Adalet nöbetindeki bir anne · Ankara', size=860, big=True,
           cap=[(0, 1.98, 'BEN ARTIK|SUSMAYACAĞIM.'), (1.98, 2.71, 'HİÇ|SUSMADIM.')]),
-     dict(t=62.0, src=ANNE, cl=[(135.30, 140.84)], lab='Adalet nöbetindeki bir anne · Ankara', size=860,
+     dict(t=37.6, src=ANNE, cl=[(135.30, 140.84)], lab='Adalet nöbetindeki bir anne · Ankara', size=860,
           cap=[(0, 2.3, 'Sesimi duyan herkesten'), (2.3, 5.54, 'yardım ve destek istiyorum.')])]
 for q in Q: q['d'] = round(sum(b - a for a, b in q['cl']), 3)
 KEYS = {'gecede', 'işinden,', 'reddetmiyoruz.', 'yaşam', 'hakkı.', 'sivil', 'ölüme', 'hayalete', 'görünmez', 'kısılmıyor,', 'herkese', 'yardım', 'destek'}
 GROW = 0.45
-END_TXT = (67.9, 72.6)
+END_TXT = (43.7, SG)
 
 # ---------- karo havuzu ----------
-VID_IDX = [1, 3, 5, 8, 10, 13, 14, 17, 18, 22, 27, 32, 34, 38, 42, 49, 50, 51, 53]
+VID_IDX = [1, 3, 5, 8, 10, 13, 14, 17, 18, 22, 27, 32, 34, 42, 49, 50, 51, 53]
 PHOTOS = ['video_emin_bebek/anne_bebek.jpg', 'video_elif_nur/elif_nur.jpg', 'gonderi_60_baro_ne_istiyor/foto_tayfun_kahraman.jpg',
           'gonderi_kerem_oyun_alani/foto_park.png', 'video_elif_nur/gorsel_yatak.jpg']
 ATMOS = [f'gonderi_yeni_video/gorseller/g{i}.png' for i in range(1, 9)] + [
@@ -106,7 +108,7 @@ NF = int(DUR * FPS)
 OFFS = np.zeros((NF, NC)); acc = np.zeros(NC); bi = 0
 for f in range(NF):
     t = f / FPS; a = act(t)
-    sp = {1: 26, 2: 26 + 70 * (t - 22) / 26, 3: 110, 0: 0, 4: 10}[a] * (1 + 0.8 * ap(t, 71, 3.6) * 4 * (a == 4))
+    sp = {1: 70, 2: 70 + 50 * (t - A2) / (A3 - A2), 3: 125, 0: 0, 4: 14}[a] * (1 + 0.8 * ap(t, SG, SGD) * 4 * (a == 4))
     for c in range(NC): acc[c] += (1 if c % 2 == 0 else -1) * sp * (0.8 + 0.12 * c) / FPS
     while bi < len(BEATS) and BEATS[bi] <= t:
         if a == 3: acc += np.where(np.arange(NC) % 2 == 0, 1, -1) * STEP * 0.5
@@ -125,14 +127,16 @@ def pick_slot(t, seed):
         if 400 < y < 1300 and COLS[c][k] < NREAL: return c, k
     return 2, 3
 FEAT = []   # (t0, hold, c, k, size)
-for i, (t0, hold) in enumerate([(4.9, 2.3), (15.2, 2.2), (19.0, 2.0), (22.2, 1.4), (24.3, 1.3), (33.6, 1.2), (35.7, 1.2), (44.0, 1.0), (46.0, 1.0)]):
+for i, (t0, hold) in enumerate([(4.72, 0.5), (26.0, 0.7), (34.0, 0.6)]):
     c, k = pick_slot(t0, 100 + i); FEAT.append((t0, hold, c, k, 760))
 for i, q in enumerate(Q):
     c, k = pick_slot(max(0, q['t'] - GROW), 300 + i); q['slot'] = (c, k)
 POPS = []
 for i, b in enumerate(BEATS):
-    if act(b) == 3 and not any(q['t'] - 0.5 <= b < q['t'] + q['d'] + 0.5 for q in Q):
+    if act(b) in (2, 3) and not any(q['t'] - 0.6 <= b < q['t'] + q['d'] + 0.5 for q in Q) and not any(f[0] - 0.3 <= b < f[0] + 2 * GROW + f[1] for f in FEAT):
         c, k = pick_slot(b, 500 + i); POPS.append((b, c, k))
+        if act(b) == 2 and i % 2 == 0:   # yükselişte vuruş başına iki kare
+            c, k = pick_slot(b + 0.01, 700 + i); POPS.append((b, c, k))
 
 # ekonomi çizgisi (simgesel, rakamsız)
 r2 = np.random.default_rng(11); n = 60
@@ -164,7 +168,7 @@ BA = np.array(BEATS)
 def ecg_at(tau):
     out = np.zeros_like(tau)
     for b in BA[(BA > tau.min() - 0.6) & (BA < tau.max() + 0.1)]:
-        x = tau - b; m = (x > -0.1) & (x < 0.5); amp = 1 + 0.7 * (act(b) == 3) + 25 * ap(b, 71.2, 3.4) ** 2.2
+        x = tau - b; m = (x > -0.1) & (x < 0.5); amp = 1 + 0.7 * (act(b) == 3) + 25 * ap(b, SG + 0.2, SGD - 0.2) ** 2.2
         out[m] += ecg_val(x[m]) * amp
     return out
 EY = 1760   # EKG taban çizgisi
@@ -174,8 +178,8 @@ def draw_ecg(d, t):
     v = ecg_at(tau)
     amp = 62
     pts = [(int(x), int(np.clip(EY - y * amp, 175, 1900))) for x, y in zip(xs, v)]
-    a = act(t); col = RED if a == 3 else ((150, 255, 190) if (a == 4 and t > 71) else GRN)
-    surge = ap(t, 71, 3.6)
+    a = act(t); col = RED if a == 3 else ((150, 255, 190) if (a == 4 and t > SG) else GRN)
+    surge = ap(t, SG, SGD)
     d.line(pts, fill=col + (90,), width=12 + int(10 * surge))
     d.line(pts, fill=col + (255,), width=4 + int(2 * surge))
     hx, hy = pts[-1]; d.ellipse([hx - 7, hy - 7, hx + 7, hy + 7], fill=WH + (255,))
@@ -235,13 +239,13 @@ def frame(t):
             if y < -TS or y > H: continue
             mos.paste(SMALL[COLS[c][k]], (int(x), int(y)))
     # renk: gerilimle doygunluk ve kırmızı ton
-    sat = {1: 0.25, 2: 0.25 + 0.5 * (te - 0.3) / 0.45, 3: 0.85, 4: 0.3 + 0.7 * ap(t, 71, 3.6)}[a]
-    bri = {1: 0.5, 2: 0.55, 3: 0.62, 4: 0.36 + 0.5 * ap(t, 71, 3.6)}[a]
+    sat = {1: 0.25, 2: 0.25 + 0.5 * (te - 0.3) / 0.45, 3: 0.85, 4: 0.3 + 0.7 * ap(t, SG, SGD)}[a]
+    bri = {1: 0.5, 2: 0.55, 3: 0.62, 4: 0.36 + 0.5 * ap(t, SG, SGD)}[a]
     mos = ImageEnhance.Brightness(ImageEnhance.Color(mos).enhance(sat)).enhance(bri)
     if a == 3:
         lb = max([b for b in BEATS if b <= t] or [0]); pulse = 0.22 * (1 - ap(t, lb, 0.25))
         mos = Image.blend(mos, Image.new('RGB', (W, H), (120, 0, 6)), 0.12 + pulse)
-    if a == 4 and t < 71:
+    if a == 4 and t < SG:
         mos = Image.blend(mos, Image.new('RGB', (W, H), (40, 28, 10)), 0.18)
     if qa or (END_TXT[0] <= t < END_TXT[1] + 0.4):
         dim = (qa[2] * 0.6) if qa else 0.55 * ap(t, END_TXT[0], 0.5) * (1 - ap(t, END_TXT[1], 0.4))
@@ -254,8 +258,8 @@ def frame(t):
                 c, k = pick_slot(b, 900 + j); x, y, s = slot_rect(t, c, k)
                 d.rectangle([x - 3, y - 3, x + s + 3, y + s + 3], outline=WH + (int(255 * (1 - ap(t, b, 0.16))),), width=5)
     # ekonomi çizgisi
-    if 22 <= t < 60:
-        p = ap(t, 22, 36); nshow = max(2, int(len(ECO) * p)); al = int(255 * (1 - ap(t, 59.0, 0.5)) * (0.55 if qa else 1))
+    if A2 + 1 <= t < S0 + 0.5:
+        p = ap(t, A2 + 1, S0 - A2 - 1); nshow = max(2, int(len(ECO) * p)); al = int(255 * (1 - ap(t, S0 - 0.5, 0.5)) * (0.55 if qa else 1))
         pts = ECO[:nshow]
         for gy in range(360, 1600, 160): d.line([(60, gy), (1020, gy)], fill=(255, 255, 255, int(al * 0.08)), width=1)
         d.line(pts, fill=RED + (int(al * 0.35),), width=16); d.line(pts, fill=RED + (al,), width=6)
@@ -290,7 +294,7 @@ def frame(t):
     d.text((74, 62), 'NABIZ', font=M('Black', 54), fill=WH + (255,), anchor='lm')
     d.text((40, 118), 'Mağduriyetlerin kalp atışı', font=M('Medium', 30), fill=(205, 205, 210, 255), anchor='lm')
     # EKG bandı + nabız göstergesi
-    surge = ap(t, 71, 3.6)
+    surge = ap(t, SG, SGD)
     d.rectangle([0, 1640, W, 1880], fill=(0, 0, 0, int(200 * (1 - 0.6 * surge))))
     hrc = RED if a == 3 else GRN
     lb = max([b for b in BEATS if b <= t] or [0]); blink = 1 - ap(t, lb, 0.25)
@@ -304,10 +308,10 @@ def frame(t):
     if a == 3:   # sarsıntı
         lb = max([b for b in BEATS if b <= t] or [0]); sh = int(10 * (1 - ap(t, lb, 0.15)))
         if sh: im = im.transform(im.size, Image.AFFINE, (1, 0, (sh if int(lb * 10) % 2 else -sh), 0, 1, sh // 2), fillcolor=BG)
-    if t >= 74.55: im = Image.blend(im, Image.new('RGB', im.size, WH), 0.85 * (1 - ap(t, 74.55, 0.3)))
-    if t >= 74.85: im = Image.new('RGB', im.size, (0, 0, 0))
-    if t < 60.5 and t > 59.2: im = Image.blend(im, Image.new('RGB', im.size, (0, 0, 0)), ap(t, 59.2, 0.3))
-    if 60.5 <= t < 61.3: im = Image.blend(Image.new('RGB', im.size, (0, 0, 0)), im, ap(t, 60.5, 0.8))
+    if t >= DUR - 0.45: im = Image.blend(im, Image.new('RGB', im.size, WH), 0.85 * (1 - ap(t, DUR - 0.45, 0.3)))
+    if t >= DUR - 0.15: im = Image.new('RGB', im.size, (0, 0, 0))
+    if S0 - 0.3 < t < S1: im = Image.blend(im, Image.new('RGB', im.size, (0, 0, 0)), ap(t, S0 - 0.3, 0.3))
+    if S1 <= t < S1 + 0.8: im = Image.blend(Image.new('RGB', im.size, (0, 0, 0)), im, ap(t, S1, 0.8))
     return im
 
 # ---------- ses ----------
@@ -320,27 +324,27 @@ def put(y, s, t):
 def music():
     n = int(DUR * SR); y = np.zeros(n, np.float32); tt = np.arange(n) / SR; r = np.random.default_rng(3)
     te = np.array([tension(x) for x in np.arange(0, DUR, 0.01)]); TE = np.interp(tt, np.arange(0, DUR, 0.01), te)
-    gate = np.ones(n); gate[int(59.5 * SR):int(60.5 * SR)] = 0
+    gate = np.ones(n); gate[int(S0 * SR):int(S1 * SR)] = 0
     # drone
     dr = (np.sin(2 * np.pi * 55 * tt) + 0.6 * np.sin(2 * np.pi * 82.4 * tt) + 0.35 * np.sin(2 * np.pi * 110.3 * tt + np.sin(tt * 0.7)))
     dr += 0.25 * np.sin(2 * np.pi * 116.5 * tt) * (TE > 0.9)
-    y += dr * (0.03 + 0.11 * TE) * (tt < 71.0) * gate
+    y += dr * (0.03 + 0.11 * TE) * (tt < SG) * gate
     # yükselen gürültü (riser)
     nz = np.convolve(r.normal(0, 1, n), np.ones(12) / 12, 'same')
-    rise = np.clip((tt - 40) / 19.5, 0, 1) ** 2 * (tt < 59.5) + np.clip((tt - 71) / 3.6, 0, 1) ** 2 * (tt < 74.6)
+    rise = np.clip((tt - (S0 - 12)) / 12, 0, 1) ** 2 * (tt < S0) + np.clip((tt - SG) / SGD, 0, 1) ** 2 * (tt < DUR - 0.4)
     y += nz * rise * 0.09
     for b in BEATS:
         a = act(b)
         if a == 0: continue
-        g = {1: 0.25, 2: 0.5, 3: 0.8, 4: 0.3}[a] + 0.7 * ap(b, 71, 3.6)
+        g = {1: 0.25, 2: 0.5, 3: 0.8, 4: 0.3}[a] + 0.7 * ap(b, SG, SGD)
         lub = tone(58, 0.16, g, 22) + tone(44, 0.16, g * 0.6, 18)
         put(y, lub, b); put(y, tone(64, 0.14, g * 0.55, 26), b + 0.17)
         if a in (1, 2, 4): put(y, tone(1000, 0.085, 0.11 if a != 4 else 0.06, 30), b)   # monitör bip
-    for k in np.arange(48.3, 59.3, 1.2):   # alarm
+    for k in np.arange(A3 + 0.3, S0 - 0.2, 1.2):   # alarm
         for j in range(3): put(y, tone(880, 0.09, 0.1, 6), k + j * 0.16)
-    for t0, fs in [(60.7, (130.8, 155.6, 196.0)), (64.7, (103.8, 130.8, 155.6)), (68.7, (155.6, 196.0, 233.1)), (71.2, (116.5, 146.8, 174.6))]:
+    for t0, fs in [(S1 + 0.2, (130.8, 155.6, 196.0)), (S1 + 3.6, (103.8, 130.8, 155.6)), (S1 + 7.0, (155.6, 196.0, 233.1)), (SG, (116.5, 146.8, 174.6))]:
         for fq in fs: put(y, tone(fq, 3.8, 0.07, 0.9) + tone(fq * 2, 3.8, 0.025, 1.4), t0)
-    put(y, (tone(48, 1.6, 1.0, 3.5) + np.convolve(r.normal(0, 1, int(1.6 * SR)), np.ones(4) / 4, 'same') * np.exp(-np.arange(int(1.6 * SR)) / SR * 9) * 0.6) * 0.9, 74.55)
+    put(y, (tone(48, 1.6, 1.0, 3.5) + np.convolve(r.normal(0, 1, int(1.6 * SR)), np.ones(4) / 4, 'same') * np.exp(-np.arange(int(1.6 * SR)) / SR * 9) * 0.6) * 0.9, DUR - 0.45)
     return y * gate
 def wav_write(p, y):
     with wave.open(p, 'w') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(y, -1, 1) * 32767).astype(np.int16).tobytes())

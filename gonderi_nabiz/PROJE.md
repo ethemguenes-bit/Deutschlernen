@@ -1,4 +1,8 @@
-# NABIZ – mağduriyetlerin kalp atışı (75 sn, 9:16)
+# NABIZ – mağduriyetlerin kalp atışı (9:16)
+
+**Güncel sürüm: `nabiz_magduriyetler_51sn.mp4` (51 sn, −13,8 LUFS).** Bir izleyici yorumu üzerine sıkıştırıldı: baştaki kare gelişleri hızlandı (kolonlar daha hızlı akıyor, yükselişte her vuruşta 1–2 kare fırlıyor), konuşmalar arasındaki boşluklar 1,5–2 sn'ye indi. Zaman çizelgesi: hook 0–4,7 · yükseliş 4,8–26 · alarm 26–36 · sessizlik 36–37 · dinginlik 37–47,2 · final dalgası 47,2–51. Konuşma başlangıçları: 0 / 6,6 / 13,0 / 21,2 / 30,6 / 37,6.
+
+İlk sürüm (75 sn) aşağıda anlatılıyor; ondan sonra kod 51 sn'ye göre güncellendi.
 
 Arşivdeki videolardan kareler kolonlar hâlinde akar. Bazı kareler büyüyerek ortaya gelir, sonra yerine döner. Araya gerçek konuşmalar girer; seslendirme yok.
 - Altta sürekli bir EKG çizgisi var; nabız 60 → 140'a çıkar, sonra 1 sn siyah sessizlik.
