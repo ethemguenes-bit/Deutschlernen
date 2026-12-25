@@ -1151,27 +1151,27 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js?v=130"></script>
-<script src="kilavuz.js?v=130"></script>
-<script src="insa.js?v=130"></script>
-<script src="poliglot.js?v=130"></script>
-<script src="onek.js?v=130"></script>
-<script src="hikaye.js?v=130"></script>
-<script src="hikayepilot.js?v=130"></script>
-<script src="gramerkatalog.js?v=130"></script>
-<script src="tekrar.js?v=130"></script>
-<script src="besser.js?v=130"></script>
-<script src="kelimeek.js?v=130"></script>
-<script src="kelimeses.js?v=130"></script>
-<script src="ileri.js?v=130"></script>
-<script src="film.js?v=130"></script>
-<script src="sorudizin.js?v=130"></script>
-<script src="sorular.js?v=130"></script>
-<script src="bugun.js?v=130"></script>
-<script src="sinav2veri.js?v=130"></script>
-<script src="sinav2.js?v=130"></script>
-<script src="denemeveri.js?v=130"></script>
-<script src="sinav3.js?v=130"></script>
+<script src="blocks.js?v=131"></script>
+<script src="kilavuz.js?v=131"></script>
+<script src="insa.js?v=131"></script>
+<script src="poliglot.js?v=131"></script>
+<script src="onek.js?v=131"></script>
+<script src="hikaye.js?v=131"></script>
+<script src="hikayepilot.js?v=131"></script>
+<script src="gramerkatalog.js?v=131"></script>
+<script src="tekrar.js?v=131"></script>
+<script src="besser.js?v=131"></script>
+<script src="kelimeek.js?v=131"></script>
+<script src="kelimeses.js?v=131"></script>
+<script src="ileri.js?v=131"></script>
+<script src="film.js?v=131"></script>
+<script src="sorudizin.js?v=131"></script>
+<script src="sorular.js?v=131"></script>
+<script src="bugun.js?v=131"></script>
+<script src="sinav2veri.js?v=131"></script>
+<script src="sinav2.js?v=131"></script>
+<script src="denemeveri.js?v=131"></script>
+<script src="sinav3.js?v=131"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5673,7 +5673,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v130';
+const APP_VER = 'v131';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -6481,7 +6481,6 @@ const SIDE_SEC = [
   ['sgram', '📚', 'Gramer', 'act', () => tab === 'read' && learnSub === 'grammar'],
   ['kelime', '🖼️', 'Kelimeler', 'go', /^(kelime|game|besser)/],
   ['fiil', '🏃', 'Fiiller', 'go', /^fiil$/],
-  ['onek', '🧩', 'Ön ekli fiiller', 'go', /^onek/],
   ['shikaye', '📖', 'Hikâyeler', 'act', () => tab === 'read' && learnSub === 'stories'],
   ['pol', '🌍', 'Poliglot yolu', 'go', /^pol/],
   ['Pratik'],
@@ -6495,6 +6494,7 @@ const SIDE_SEC = [
   ['goetheh', '🎓', 'Goethe', 'go', /^goethe/],
   ['telc', '📘', 'telc', 'go', /^telc$/],
   ['mektup', '✉️', 'Mektuplar', 'go', /^mektup$/],
+  ['onek', '🧩', 'Ön ekli fiiller', 'go', /^onek/],
   ['Araçlar'],
   ['kilavuz', '🧭', 'Cep kılavuzu', 'go', /^(kil|tanit)/],
   ['stats', '📊', 'İlerlemem', 'tab', /^stats$/],

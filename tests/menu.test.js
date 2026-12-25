@@ -11,9 +11,9 @@ const SIDE = new Function('tab', 'learnSub', src + 'return SIDE_SEC;')(tab, lear
 const groups = SIDE.filter(x => x.length === 1).map(x => x[0]);
 ok(JSON.stringify(groups) === JSON.stringify(['Öğren', 'Pratik', 'Sınav hazırlığı', 'Araçlar']), 'menü grupları: ' + groups.join(', '));
 const want = {
-  'Öğren': ['Öğrenme yolu', 'Gramer', 'Kelimeler', 'Fiiller', 'Ön ekli fiiller', 'Hikâyeler', 'Poliglot yolu'],
+  'Öğren': ['Öğrenme yolu', 'Gramer', 'Kelimeler', 'Fiiller', 'Hikâyeler', 'Poliglot yolu'],
   'Pratik': ['Konuşma pratiği', 'Cümleler', 'Kalıp blokları', 'Soru bankası', 'Akıllı tekrar'],
-  'Sınav hazırlığı': ['DTZ A2–B1', 'Goethe', 'telc', 'Mektuplar'],
+  'Sınav hazırlığı': ['DTZ A2–B1', 'Goethe', 'telc', 'Mektuplar', 'Ön ekli fiiller'],
   'Araçlar': ['Cep kılavuzu', 'İlerlemem', 'Ayarlar'],
 };
 let g = null; const got = {};
