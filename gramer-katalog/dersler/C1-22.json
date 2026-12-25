@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "id": "C1-22",
+  "level": "C1",
+  "order": 22,
+  "titleDe": "Ellipsen und Koordination",
+  "titleTr": "Eksiltili yapılar ve sıralama",
+  "category": "clause",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B1-26",
+    "C1-19"
+  ],
+  "relatedTopicIds": [
+    "B1-26",
+    "C1-19",
+    "C1-23"
+  ],
+  "subtopics": [
+    "ortak öğenin düşmesi (Ich nehme Kaffee, sie Tee.)",
+    "ortak özne/fiilin bir kez yazılması",
+    "ileriye eksiltme: Ich kaufe und er bezahlt die Karten.",
+    "paralellik ve hâl uyumu",
+    "eksiltmenin sınırları"
+  ],
+  "objectivesTr": [
+    "Sıralı cümlelerde ortak öğeyi doğru biçimde düşürür.",
+    "Eksiltmede hâl ve biçim uyumunun korunması gerektiğini bilir.",
+    "Anlamı bozan ya da belirsizleştiren eksiltmeleri düzeltir."
+  ],
+  "rules": [
+    {
+      "titleTr": "Geriye eksiltme",
+      "explanationTr": "İkinci cümlede birinci cümleyle aynı olan fiil (ve gerekirse diğer öğeler) düşer.",
+      "formula": "Ich nehme Kaffee, sie Tee. · Er fährt nach Rom, sie nach Paris.",
+      "noteTr": "Düşen fiil aynı biçimde olmalı."
+    },
+    {
+      "titleTr": "Ortak özne",
+      "explanationTr": "und/aber/oder ile bağlanan ana cümlelerde aynı özne bir kez yazılabilir, ancak ikinci cümle de V2 olmalı.",
+      "formula": "Sie kam nach Hause und kochte das Essen.",
+      "noteTr": "Vorfeld'de özne olmayan ikinci cümlede özne tekrar edilir: … und dann kochte sie."
+    },
+    {
+      "titleTr": "Paralellik",
+      "explanationTr": "Eksiltilen öğe her iki tarafta aynı hâlde ve görevde olmalı.",
+      "formula": "Ich helfe dir und (ich) unterstütze dich.",
+      "noteTr": "Ich helfe und unterstütze dich yanlış: helfen + Dativ, unterstützen + Akk."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Eksiltme olanakları",
+      "head": [
+        "Tam biçim",
+        "Eksiltili",
+        "Not"
+      ],
+      "rows": [
+        [
+          "Ich nehme Kaffee, und sie nimmt Tee.",
+          "Ich nehme Kaffee, sie Tee.",
+          "Fiil farklı çekimde ama aynı fiil: kabul görür"
+        ],
+        [
+          "Er wohnt in Bonn, und sie wohnt in Köln.",
+          "Er wohnt in Bonn, sie in Köln.",
+          "Aynı fiil"
+        ],
+        [
+          "Ich kaufe die Karten, und er bezahlt die Karten.",
+          "Ich kaufe und er bezahlt die Karten.",
+          "İleriye eksiltme, aynı hâl"
+        ],
+        [
+          "Sie singt und sie tanzt.",
+          "Sie singt und tanzt.",
+          "Ortak özne"
+        ],
+        [
+          "Ich helfe dir und ich unterstütze dich.",
+          "Ich helfe dir und unterstütze dich.",
+          "Nesne farklı hâlde: tekrar gerekir"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Ich nehme Kaffee, sie Tee.",
+      "tr": "Ben kahve, o çay alıyor.",
+      "analysisTr": "Fiil düştü."
+    },
+    {
+      "de": "Er fährt nach Rom, sie nach Paris.",
+      "tr": "O Roma'ya, o Paris'e gidiyor.",
+      "analysisTr": "Geriye eksiltme."
+    },
+    {
+      "de": "Sie kam nach Hause und kochte das Essen.",
+      "tr": "Eve geldi ve yemeği pişirdi.",
+      "analysisTr": "Ortak özne."
+    },
+    {
+      "de": "Ich kaufe und er bezahlt die Karten.",
+      "tr": "Biletleri ben alıyorum, o ödüyor.",
+      "analysisTr": "İleriye eksiltme."
+    },
+    {
+      "de": "Ich helfe dir und unterstütze dich.",
+      "tr": "Sana yardım ediyorum ve seni destekliyorum.",
+      "analysisTr": "Nesne tekrarlandı (Dat./Akk.)."
+    },
+    {
+      "de": "Anna studiert Medizin, ihr Bruder Jura.",
+      "tr": "Anna tıp, ağabeyi hukuk okuyor.",
+      "analysisTr": "Paralel yapı."
+    },
+    {
+      "de": "Wir haben gegessen, getrunken und gelacht.",
+      "tr": "Yedik, içtik ve güldük.",
+      "analysisTr": "Ortak yardımcı fiil."
+    },
+    {
+      "de": "Er ist gekommen und hat geholfen.",
+      "tr": "Geldi ve yardım etti.",
+      "analysisTr": "Farklı yardımcı fiil tekrar edilir."
+    },
+    {
+      "de": "Mal regnet es, mal scheint die Sonne.",
+      "tr": "Bazen yağmur yağıyor, bazen güneş açıyor.",
+      "analysisTr": "Eksiltme yok: farklı fiiller."
+    },
+    {
+      "de": "Die Mutter arbeitet in Berlin, der Vater in München.",
+      "tr": "Anne Berlin'de, baba Münih'te çalışıyor.",
+      "analysisTr": "Fiil düştü."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Tam / eksiltili",
+      "items": [
+        {
+          "de": "Er trinkt Wasser, und sie trinkt Saft.",
+          "tr": "O su içiyor, o da meyve suyu içiyor."
+        },
+        {
+          "de": "Er trinkt Wasser, sie Saft.",
+          "tr": "O su, o meyve suyu içiyor."
+        }
+      ],
+      "explanationTr": "Eksiltme metni sıkılaştırır."
+    },
+    {
+      "titleTr": "Uygun / uygunsuz eksiltme",
+      "items": [
+        {
+          "de": "Ich habe gelesen und geschrieben.",
+          "tr": "Okudum ve yazdım (ortak haben)."
+        },
+        {
+          "de": "Er ist gekommen und hat geholfen.",
+          "tr": "Geldi ve yardım etti (sein/haben farklı)."
+        }
+      ],
+      "explanationTr": "Farklı yardımcı fiil düşürülemez."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Ich helfe und unterstütze dich.",
+      "correct": "Ich helfe dir und unterstütze dich.",
+      "explanationTr": "helfen + Dativ; tek zamir iki hâli karşılayamaz."
+    },
+    {
+      "wrong": "Er ist gekommen und geholfen.",
+      "correct": "Er ist gekommen und hat geholfen.",
+      "explanationTr": "Yardımcı fiil farklı."
+    },
+    {
+      "wrong": "Gestern kam sie und dann kochte das Essen.",
+      "correct": "Gestern kam sie, und dann kochte sie das Essen.",
+      "explanationTr": "İkinci cümlede Vorfeld dolu: özne tekrar."
+    },
+    {
+      "wrong": "Ich nehme Kaffee, sie nimmt.",
+      "correct": "Ich nehme Kaffee, sie Tee. / … und sie auch.",
+      "explanationTr": "Düşen öğe yerine farklı olan kalır."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Aynı olanı sil, farklı olanı bırak; hâl ve yardımcı fiil aynı olmalı."
+    },
+    {
+      "type": "tip",
+      "textTr": "Eksiltmeden sonra cümleyi tam haline geri aç: dilbilgisi yine doğru mu?"
+    }
+  ],
+  "practice": [
+    {
+      "id": "C1-22-Q01",
+      "type": "multiple_choice",
+      "promptTr": "„Ich nehme Kaffee, und sie nimmt Tee.“ eksiltili:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich nehme Kaffee, sie Tee."
+        },
+        {
+          "id": "b",
+          "text": "Ich nehme Kaffee, sie nimmt."
+        },
+        {
+          "id": "c",
+          "text": "Ich Kaffee, sie nimmt Tee."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Fiil düşer."
+    },
+    {
+      "id": "C1-22-Q02",
+      "type": "multiple_choice",
+      "promptTr": "Hangisi doğru?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er ist gekommen und hat geholfen."
+        },
+        {
+          "id": "b",
+          "text": "Er ist gekommen und geholfen."
+        },
+        {
+          "id": "c",
+          "text": "Er hat gekommen und geholfen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Farklı yardımcı fiil."
+    },
+    {
+      "id": "C1-22-Q03",
+      "type": "multiple_choice",
+      "promptTr": "Hangisi yanlış eksiltmedir?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich helfe und unterstütze dich."
+        },
+        {
+          "id": "b",
+          "text": "Ich helfe dir und unterstütze dich."
+        },
+        {
+          "id": "c",
+          "text": "Sie singt und tanzt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Hâl farkı."
+    },
+    {
+      "id": "C1-22-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Er fährt nach Rom, sie ___ Paris.",
+      "hintTr": "edat",
+      "acceptedAnswers": [
+        "nach"
+      ],
+      "explanationTr": "Fiil düşer, edat kalır."
+    },
+    {
+      "id": "C1-22-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich helfe ___ und unterstütze dich.",
+      "hintTr": "zamir (Dativ)",
+      "acceptedAnswers": [
+        "dir"
+      ],
+      "explanationTr": "helfen + Dativ."
+    },
+    {
+      "id": "C1-22-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Er ist gekommen und ___ geholfen.",
+      "hintTr": "yardımcı fiil",
+      "acceptedAnswers": [
+        "hat"
+      ],
+      "explanationTr": "haben tekrar."
+    },
+    {
+      "id": "C1-22-Q07",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Gestern kam sie, und dann kochte ___ das Essen.",
+      "hintTr": "zamir",
+      "acceptedAnswers": [
+        "sie"
+      ],
+      "explanationTr": "Vorfeld dolu: özne tekrar."
+    },
+    {
+      "id": "C1-22-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Anna tıp, ağabeyi hukuk okuyor.",
+      "tokens": [
+        "Anna",
+        "studiert",
+        "Medizin",
+        "ihr",
+        "Bruder",
+        "Jura"
+      ],
+      "acceptedAnswers": [
+        "Anna studiert Medizin, ihr Bruder Jura."
+      ],
+      "explanationTr": "Eksiltili paralel yapı."
+    },
+    {
+      "id": "C1-22-Q09",
+      "type": "transform",
+      "promptTr": "Eksiltiyle sıkılaştır.",
+      "sourceDe": "Die Mutter arbeitet in Berlin, und der Vater arbeitet in München.",
+      "acceptedAnswers": [
+        "Die Mutter arbeitet in Berlin, der Vater in München."
+      ],
+      "explanationTr": "Fiil düşer."
+    },
+    {
+      "id": "C1-22-Q10",
+      "type": "transform",
+      "promptTr": "İleriye eksiltmeyle birleştir.",
+      "sourceDe": "Ich kaufe die Karten, und er bezahlt die Karten.",
+      "acceptedAnswers": [
+        "Ich kaufe und er bezahlt die Karten."
+      ],
+      "explanationTr": "Ortak nesne bir kez."
+    },
+    {
+      "id": "C1-22-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich helfe und unterstütze dich.",
+      "acceptedAnswers": [
+        "Ich helfe dir und unterstütze dich."
+      ],
+      "explanationTr": "Dativ."
+    },
+    {
+      "id": "C1-22-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Er ist gekommen und geholfen.",
+      "acceptedAnswers": [
+        "Er ist gekommen und hat geholfen."
+      ],
+      "explanationTr": "hat."
+    },
+    {
+      "id": "C1-22-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Ben kahve, o çay alıyor.",
+      "acceptedAnswers": [
+        "Ich nehme Kaffee, sie Tee.",
+        "Ich nehme Kaffee, er Tee."
+      ],
+      "explanationTr": "Geriye eksiltme."
+    }
+  ],
+  "production": [
+    {
+      "id": "C1-22-P01",
+      "type": "writing",
+      "promptTr": "Bir ailenin üyelerinin ne yaptığını eksiltili paralel cümlelerle anlat (en az dört).",
+      "sampleDe": "Meine Mutter arbeitet als Lehrerin, mein Vater als Ingenieur. Meine Schwester studiert in Wien, mein Bruder in Graz. Am Wochenende kocht meine Mutter, mein Vater spült.",
+      "sampleTr": "Annem öğretmen, babam mühendis olarak çalışıyor. Kız kardeşim Viyana'da, erkek kardeşim Graz'da okuyor. Hafta sonu annem yemek yapıyor, babam bulaşık yıkıyor.",
+      "rubric": [
+        "Doğru eksiltme",
+        "Paralellik",
+        "Anlam açık"
+      ]
+    },
+    {
+      "id": "C1-22-P02",
+      "type": "speaking",
+      "promptTr": "Bir restoranda arkadaşlarının siparişlerini garsona eksiltili cümlelerle söyle.",
+      "sampleDe": "Ich nehme die Suppe, meine Freundin den Salat und mein Kollege die Pizza. Zum Trinken nehme ich ein Wasser, die beiden Apfelsaft.",
+      "sampleTr": "Ben çorba, kız arkadaşım salata, meslektaşım pizza alıyor. İçecek olarak ben su, o ikisi elma suyu.",
+      "rubric": [
+        "Eksiltme",
+        "Akkusativ korunmuş",
+        "Doğallık"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "C1-22-R01",
+      "kind": "recall",
+      "frontTr": "Ben kahve, o çay alıyor.",
+      "backDe": "Ich nehme Kaffee, sie Tee."
+    },
+    {
+      "id": "C1-22-R02",
+      "kind": "recognition",
+      "frontTr": "Er ist gekommen und hat geholfen.",
+      "backDe": "Farklı yardımcı fiil düşürülemez."
+    },
+    {
+      "id": "C1-22-R03",
+      "kind": "production",
+      "frontTr": "Sana yardım ediyorum ve seni destekliyorum.",
+      "backDe": "Ich helfe dir und unterstütze dich."
+    },
+    {
+      "id": "C1-22-R04",
+      "kind": "contrast",
+      "frontTr": "Sie singt und tanzt / Ich helfe dir und unterstütze dich",
+      "backDe": "Ortak öğe düşer / hâl farklıysa tekrar"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Ellipse und Koordination — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

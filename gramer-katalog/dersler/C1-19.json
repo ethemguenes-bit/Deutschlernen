@@ -1,0 +1,476 @@
+{
+  "schemaVersion": 1,
+  "id": "C1-19",
+  "level": "C1",
+  "order": 19,
+  "titleDe": "Topologische Felder",
+  "titleTr": "Cümle alanları modeli",
+  "category": "syntax",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B2-27",
+    "C1-08"
+  ],
+  "relatedTopicIds": [
+    "B2-27",
+    "C1-08",
+    "C1-20"
+  ],
+  "subtopics": [
+    "Vorfeld (tek öğe)",
+    "sol ve sağ parantez (çekimli fiil / fiilin diğer parçaları)",
+    "Mittelfeld",
+    "Nachfeld (Ausklammerung)",
+    "V1, V2, V-son cümle türleri"
+  ],
+  "objectivesTr": [
+    "Bir cümleyi alanlara (Vorfeld, parantezler, Mittelfeld, Nachfeld) ayırır.",
+    "V1, V2 ve V-son cümle türlerini işlevleriyle tanır.",
+    "Nachfeld'e hangi öğelerin çıkabildiğini bilir ve uygular."
+  ],
+  "rules": [
+    {
+      "titleTr": "Alanlar",
+      "explanationTr": "Vorfeld | sol parantez | Mittelfeld | sağ parantez | Nachfeld.",
+      "formula": "Den Bericht | hat | sie gestern | fertiggestellt | .",
+      "noteTr": "Vorfeld'de yalnız bir öğe (bir öbek) bulunur."
+    },
+    {
+      "titleTr": "Parantezler",
+      "explanationTr": "Sol parantez: çekimli fiil (V2/V1) ya da bağlaç (V-son). Sağ parantez: Partizip, mastar, ayrılan önek; V-son'da bütün fiiller.",
+      "formula": "Sie | ruft | ihn morgen | an. · …, dass | sie ihn morgen | anruft.",
+      "noteTr": "Yan cümlede bağlaç sol parantezdedir."
+    },
+    {
+      "titleTr": "Nachfeld",
+      "explanationTr": "Sağ parantezden sonra: yan cümleler, karşılaştırmalar (als/wie), bazen ağır edat öbekleri.",
+      "formula": "Ich habe mehr gearbeitet als du. · Er hat gesagt, dass er kommt.",
+      "noteTr": "Nominativ/Akkusativ nesneler normalde Nachfeld'e çıkmaz."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Cümle alanları",
+      "head": [
+        "Vorfeld",
+        "Sol parantez",
+        "Mittelfeld",
+        "Sağ parantez",
+        "Nachfeld"
+      ],
+      "rows": [
+        [
+          "Den Bericht",
+          "hat",
+          "sie gestern",
+          "fertiggestellt",
+          "—"
+        ],
+        [
+          "Gestern",
+          "hat",
+          "sie den Bericht",
+          "fertiggestellt",
+          "—"
+        ],
+        [
+          "—",
+          "Hat",
+          "sie den Bericht",
+          "fertiggestellt",
+          "?"
+        ],
+        [
+          "—",
+          "dass",
+          "sie den Bericht gestern",
+          "fertiggestellt hat",
+          "—"
+        ],
+        [
+          "Ich",
+          "habe",
+          "mehr",
+          "gearbeitet",
+          "als du"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Den Bericht hat sie gestern fertiggestellt.",
+      "tr": "Raporu dün tamamladı.",
+      "analysisTr": "Nesne Vorfeld'de."
+    },
+    {
+      "de": "Gestern hat sie den Bericht fertiggestellt.",
+      "tr": "Dün raporu tamamladı.",
+      "analysisTr": "Zaman Vorfeld'de."
+    },
+    {
+      "de": "Hat sie den Bericht schon fertiggestellt?",
+      "tr": "Raporu tamamladı mı?",
+      "analysisTr": "V1: soru."
+    },
+    {
+      "de": "Ich weiß, dass sie den Bericht gestern fertiggestellt hat.",
+      "tr": "Raporu dün tamamladığını biliyorum.",
+      "analysisTr": "V-son."
+    },
+    {
+      "de": "Ich habe mehr gearbeitet als du.",
+      "tr": "Senden daha çok çalıştım.",
+      "analysisTr": "Karşılaştırma Nachfeld'de."
+    },
+    {
+      "de": "Er hat versprochen, morgen zu kommen.",
+      "tr": "Yarın geleceğine söz verdi.",
+      "analysisTr": "zu-mastar Nachfeld'de."
+    },
+    {
+      "de": "Sie ruft ihn morgen an.",
+      "tr": "Onu yarın arayacak.",
+      "analysisTr": "Ayrılan önek sağ parantezde."
+    },
+    {
+      "de": "Wir haben uns getroffen mit den neuen Kollegen.",
+      "tr": "Yeni meslektaşlarla buluştuk.",
+      "analysisTr": "Edat öbeği Nachfeld'de (konuşmada)."
+    },
+    {
+      "de": "Komm sofort her!",
+      "tr": "Hemen buraya gel!",
+      "analysisTr": "V1: emir."
+    },
+    {
+      "de": "Dass er kommt, glaube ich nicht.",
+      "tr": "Geleceğine inanmıyorum.",
+      "analysisTr": "Yan cümle Vorfeld'de."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "V2 / V1 / V-son",
+      "items": [
+        {
+          "de": "Sie kommt morgen.",
+          "tr": "Yarın geliyor."
+        },
+        {
+          "de": "Kommt sie morgen?",
+          "tr": "Yarın geliyor mu?"
+        },
+        {
+          "de": "…, weil sie morgen kommt.",
+          "tr": "…, yarın geldiği için."
+        }
+      ],
+      "explanationTr": "Çekimli fiilin yeri cümle türünü belirler."
+    },
+    {
+      "titleTr": "Mittelfeld / Nachfeld",
+      "items": [
+        {
+          "de": "Ich habe mehr als du gearbeitet.",
+          "tr": "Senden çok çalıştım (daha seyrek)."
+        },
+        {
+          "de": "Ich habe mehr gearbeitet als du.",
+          "tr": "Senden çok çalıştım (olağan)."
+        }
+      ],
+      "explanationTr": "Karşılaştırma çoğunlukla Nachfeld'de."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Gestern sie hat den Bericht fertiggestellt.",
+      "correct": "Gestern hat sie den Bericht fertiggestellt.",
+      "explanationTr": "Vorfeld'de tek öğe."
+    },
+    {
+      "wrong": "Den Bericht gestern hat sie fertiggestellt.",
+      "correct": "Den Bericht hat sie gestern fertiggestellt.",
+      "explanationTr": "İki ayrı öğe Vorfeld'de olmaz."
+    },
+    {
+      "wrong": "Sie ruft an ihn morgen.",
+      "correct": "Sie ruft ihn morgen an.",
+      "explanationTr": "Önek sağ parantezde."
+    },
+    {
+      "wrong": "Ich habe gelesen das Buch.",
+      "correct": "Ich habe das Buch gelesen.",
+      "explanationTr": "Akk. nesne Nachfeld'e çıkmaz."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Bir öğe – fiil – orta – fiil – kuyruk."
+    },
+    {
+      "type": "tip",
+      "textTr": "Vorfeld testi: öğeyi başa al; tek başına anlamlı bir öbek mi?"
+    }
+  ],
+  "practice": [
+    {
+      "id": "C1-19-Q01",
+      "type": "multiple_choice",
+      "promptTr": "„Den Bericht hat sie gestern fertiggestellt.“ — Vorfeld'de ne var?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Den Bericht"
+        },
+        {
+          "id": "b",
+          "text": "hat"
+        },
+        {
+          "id": "c",
+          "text": "sie gestern"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "İlk öğe."
+    },
+    {
+      "id": "C1-19-Q02",
+      "type": "multiple_choice",
+      "promptTr": "„Hat sie den Bericht fertiggestellt?“ hangi cümle türü?",
+      "options": [
+        {
+          "id": "a",
+          "text": "V1"
+        },
+        {
+          "id": "b",
+          "text": "V2"
+        },
+        {
+          "id": "c",
+          "text": "V-son"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Fiil başta."
+    },
+    {
+      "id": "C1-19-Q03",
+      "type": "multiple_choice",
+      "promptTr": "Hangi öğe tipik olarak Nachfeld'e çıkar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "als-karşılaştırma"
+        },
+        {
+          "id": "b",
+          "text": "Akkusativ nesne"
+        },
+        {
+          "id": "c",
+          "text": "Ayrılan önek"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Karşılaştırma."
+    },
+    {
+      "id": "C1-19-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Gestern ___ sie den Bericht fertiggestellt.",
+      "hintTr": "yardımcı fiil",
+      "acceptedAnswers": [
+        "hat"
+      ],
+      "explanationTr": "Sol parantez."
+    },
+    {
+      "id": "C1-19-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Sie ruft ihn morgen ___.",
+      "hintTr": "önek",
+      "acceptedAnswers": [
+        "an"
+      ],
+      "explanationTr": "Sağ parantez."
+    },
+    {
+      "id": "C1-19-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich habe mehr gearbeitet ___ du.",
+      "hintTr": "karşılaştırma",
+      "acceptedAnswers": [
+        "als"
+      ],
+      "explanationTr": "Nachfeld."
+    },
+    {
+      "id": "C1-19-Q07",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich weiß, ___ sie den Bericht fertiggestellt hat.",
+      "hintTr": "bağlaç",
+      "acceptedAnswers": [
+        "dass"
+      ],
+      "explanationTr": "V-son: bağlaç sol parantezde."
+    },
+    {
+      "id": "C1-19-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Raporu dün tamamladı (nesne başta).",
+      "tokens": [
+        "Den",
+        "Bericht",
+        "hat",
+        "sie",
+        "gestern",
+        "fertiggestellt"
+      ],
+      "acceptedAnswers": [
+        "Den Bericht hat sie gestern fertiggestellt."
+      ],
+      "explanationTr": "Vorfeld + V2."
+    },
+    {
+      "id": "C1-19-Q09",
+      "type": "transform",
+      "promptTr": "Zamanı Vorfeld'e al.",
+      "sourceDe": "Sie hat den Bericht gestern fertiggestellt.",
+      "acceptedAnswers": [
+        "Gestern hat sie den Bericht fertiggestellt."
+      ],
+      "explanationTr": "Vorfeld değişir, V2 kalır."
+    },
+    {
+      "id": "C1-19-Q10",
+      "type": "transform",
+      "promptTr": "Soru cümlesine (V1) çevir.",
+      "sourceDe": "Sie hat den Bericht schon fertiggestellt.",
+      "acceptedAnswers": [
+        "Hat sie den Bericht schon fertiggestellt?"
+      ],
+      "explanationTr": "V1."
+    },
+    {
+      "id": "C1-19-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Gestern sie hat den Bericht fertiggestellt.",
+      "acceptedAnswers": [
+        "Gestern hat sie den Bericht fertiggestellt."
+      ],
+      "explanationTr": "V2."
+    },
+    {
+      "id": "C1-19-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich habe gelesen das Buch.",
+      "acceptedAnswers": [
+        "Ich habe das Buch gelesen."
+      ],
+      "explanationTr": "Nesne Mittelfeld'de."
+    },
+    {
+      "id": "C1-19-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Geleceğine inanmıyorum (yan cümle başta).",
+      "acceptedAnswers": [
+        "Dass er kommt, glaube ich nicht.",
+        "Dass sie kommt, glaube ich nicht."
+      ],
+      "explanationTr": "Yan cümle Vorfeld'de."
+    }
+  ],
+  "production": [
+    {
+      "id": "C1-19-P01",
+      "type": "writing",
+      "promptTr": "Aynı bilgiyi dört farklı Vorfeld'le yaz ve vurgunun nasıl değiştiğini bir cümleyle açıkla.",
+      "sampleDe": "Meine Schwester hat gestern in Köln eine Wohnung gefunden. / Gestern hat meine Schwester in Köln eine Wohnung gefunden. / In Köln hat meine Schwester gestern eine Wohnung gefunden. / Eine Wohnung hat meine Schwester gestern in Köln gefunden. — Was im Vorfeld steht, ist der Ausgangspunkt der Aussage.",
+      "sampleTr": "Kız kardeşim dün Köln'de bir ev buldu (dört sırayla). — Vorfeld'deki öğe söylemin çıkış noktasıdır.",
+      "rubric": [
+        "V2 korunmuş",
+        "Tek öğe Vorfeld'de",
+        "Açıklama"
+      ]
+    },
+    {
+      "id": "C1-19-P02",
+      "type": "speaking",
+      "promptTr": "Bir cümleyi alanlarına ayırarak açıkla: „Morgen ruft sie ihren Chef an, weil sie krank ist.“",
+      "sampleDe": "Morgen ist das Vorfeld, ruft ist die linke Klammer, sie ihren Chef ist das Mittelfeld, an ist die rechte Klammer, und der weil-Satz steht im Nachfeld.",
+      "sampleTr": "Morgen Vorfeld, ruft sol parantez, sie ihren Chef Mittelfeld, an sağ parantez, weil-cümlesi Nachfeld'de.",
+      "rubric": [
+        "Alan adları",
+        "Doğru ayrım",
+        "Açıklık"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "C1-19-R01",
+      "kind": "recall",
+      "frontTr": "Raporu dün tamamladı (nesne başta).",
+      "backDe": "Den Bericht hat sie gestern fertiggestellt."
+    },
+    {
+      "id": "C1-19-R02",
+      "kind": "recognition",
+      "frontTr": "Ich habe mehr gearbeitet als du.",
+      "backDe": "als du: Nachfeld."
+    },
+    {
+      "id": "C1-19-R03",
+      "kind": "production",
+      "frontTr": "Raporu tamamladı mı?",
+      "backDe": "Hat sie den Bericht fertiggestellt?"
+    },
+    {
+      "id": "C1-19-R04",
+      "kind": "contrast",
+      "frontTr": "V1 / V2 / V-son",
+      "backDe": "Soru-emir-koşul / bildirme / yan cümle"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Topologische Felder — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

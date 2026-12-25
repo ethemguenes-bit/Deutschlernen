@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "id": "C1-20",
+  "level": "C1",
+  "order": 20,
+  "titleDe": "Informationsstruktur und Thema-Rhema",
+  "titleTr": "Bilgi yapısı",
+  "category": "syntax",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "C1-19",
+    "C1-12"
+  ],
+  "relatedTopicIds": [
+    "C1-19",
+    "C1-12",
+    "C1-21"
+  ],
+  "subtopics": [
+    "tema (bilinen) – rema (yeni)",
+    "nötr dizilim: özne başta",
+    "işaretli dizilim: nesne/zarf başta",
+    "Mittelfeld'de bilinen önce, yeni sonra",
+    "zamirler öne, vurgu ve kontrast"
+  ],
+  "objectivesTr": [
+    "Cümlede bilinen ve yeni bilgiyi ayırt eder.",
+    "Bağlama uygun Vorfeld ve Mittelfeld dizilimi seçer.",
+    "İşaretli dizilimle kontrast ve vurgu oluşturur."
+  ],
+  "rules": [
+    {
+      "titleTr": "Tema – rema",
+      "explanationTr": "Bilinen bilgi (tema) genellikle önce, yeni bilgi (rema) sona doğru gelir.",
+      "formula": "Wer hat das gemacht? – Das hat Anna gemacht.",
+      "noteTr": "Yeni bilgi cümle sonunda vurgu alır."
+    },
+    {
+      "titleTr": "Vorfeld",
+      "explanationTr": "Önceki cümleyle bağ kuran öğe ya da kontrast öğesi Vorfeld'e çıkar.",
+      "formula": "Diesen Antrag hat gestern niemand bearbeitet.",
+      "noteTr": "Nesne başta: işaretli, vurgulu."
+    },
+    {
+      "titleTr": "Mittelfeld",
+      "explanationTr": "Zamirler önce; bilinen (belirli) isimler belirsiz/yeni isimlerden önce.",
+      "formula": "Ich habe dem Kind das Buch gegeben. · Ich habe das Buch einem Kind gegeben.",
+      "noteTr": "Belirsiz yeni bilgi sona kayar."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Soru ve uygun cevap",
+      "head": [
+        "Soru",
+        "Uygun cevap",
+        "Neden"
+      ],
+      "rows": [
+        [
+          "Wer hat den Kuchen gebacken?",
+          "Den Kuchen hat Oma gebacken.",
+          "Yeni bilgi (Oma) sona yakın"
+        ],
+        [
+          "Was hat Oma gebacken?",
+          "Oma hat einen Kuchen gebacken.",
+          "Yeni bilgi: einen Kuchen"
+        ],
+        [
+          "Wann kommt er?",
+          "Er kommt morgen.",
+          "Yeni: morgen"
+        ],
+        [
+          "Wem hast du das Buch gegeben?",
+          "Das Buch habe ich meiner Schwester gegeben.",
+          "Bilinen öne"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Diesen Antrag hat gestern niemand bearbeitet.",
+      "tr": "Bu başvuruyla dün kimse ilgilenmedi.",
+      "analysisTr": "Nesne Vorfeld'de: konu."
+    },
+    {
+      "de": "Den Kuchen hat Oma gebacken.",
+      "tr": "Pastayı büyükanne yaptı.",
+      "analysisTr": "Yeni bilgi: Oma."
+    },
+    {
+      "de": "Oma hat einen Kuchen gebacken.",
+      "tr": "Büyükanne bir pasta yaptı.",
+      "analysisTr": "Nötr; yeni: einen Kuchen."
+    },
+    {
+      "de": "Ich habe ihr das Buch gestern gegeben.",
+      "tr": "Kitabı ona dün verdim.",
+      "analysisTr": "Zamirler önce."
+    },
+    {
+      "de": "Ich habe das Buch einem Freund geliehen.",
+      "tr": "Kitabı bir arkadaşa ödünç verdim.",
+      "analysisTr": "Belirsiz yeni bilgi sonda."
+    },
+    {
+      "de": "Gestern war ich im Kino. Der Film war langweilig.",
+      "tr": "Dün sinemadaydım. Film sıkıcıydı.",
+      "analysisTr": "Bilinen (der Film) Vorfeld'de."
+    },
+    {
+      "de": "Nicht den Chef, sondern die Kollegin habe ich gefragt.",
+      "tr": "Müdürü değil, meslektaşı sordum.",
+      "analysisTr": "Kontrast Vorfeld'de."
+    },
+    {
+      "de": "Geholfen hat mir niemand.",
+      "tr": "Bana kimse yardım etmedi.",
+      "analysisTr": "Partizip Vorfeld'de: güçlü vurgu."
+    },
+    {
+      "de": "Morgen beginnt das neue Semester.",
+      "tr": "Yarın yeni dönem başlıyor.",
+      "analysisTr": "Zaman çerçevesi başta."
+    },
+    {
+      "de": "Das Problem kennen wir schon lange.",
+      "tr": "Bu sorunu uzun zamandır biliyoruz.",
+      "analysisTr": "Bilinen konu başta."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Nötr / işaretli",
+      "items": [
+        {
+          "de": "Niemand hat diesen Antrag bearbeitet.",
+          "tr": "Bu başvuruyla kimse ilgilenmedi."
+        },
+        {
+          "de": "Diesen Antrag hat niemand bearbeitet.",
+          "tr": "Bu başvuruyla (öbürleriyle değil) kimse ilgilenmedi."
+        }
+      ],
+      "explanationTr": "Nesne başta: konu ya da kontrast."
+    },
+    {
+      "titleTr": "Belirli / belirsiz sıra",
+      "items": [
+        {
+          "de": "Ich habe dem Kind ein Buch gegeben.",
+          "tr": "Çocuğa bir kitap verdim."
+        },
+        {
+          "de": "Ich habe das Buch einem Kind gegeben.",
+          "tr": "Kitabı bir çocuğa verdim."
+        }
+      ],
+      "explanationTr": "Bilinen önce, yeni sonra."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Wer hat das gemacht? – Anna das hat gemacht.",
+      "correct": "Das hat Anna gemacht. / Anna hat das gemacht.",
+      "explanationTr": "V2 korunur."
+    },
+    {
+      "wrong": "Ich habe gegeben ihr das Buch.",
+      "correct": "Ich habe ihr das Buch gegeben.",
+      "explanationTr": "Zamirler Mittelfeld'in başında."
+    },
+    {
+      "wrong": "Ich habe einem Freund es geliehen.",
+      "correct": "Ich habe es einem Freund geliehen.",
+      "explanationTr": "Zamir önce."
+    },
+    {
+      "wrong": "Was hat Oma gebacken? – Einen Kuchen Oma hat gebacken.",
+      "correct": "Oma hat einen Kuchen gebacken. / Einen Kuchen hat Oma gebacken.",
+      "explanationTr": "V2."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Bilinen → yeni; zamir → isim; belirli → belirsiz."
+    },
+    {
+      "type": "tip",
+      "textTr": "Soruyu sor: cevabın yeni bilgisi cümlenin sonuna doğru olmalı."
+    }
+  ],
+  "practice": [
+    {
+      "id": "C1-20-Q01",
+      "type": "multiple_choice",
+      "promptTr": "„Wer hat den Kuchen gebacken?“ en doğal cevap:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Den Kuchen hat Oma gebacken."
+        },
+        {
+          "id": "b",
+          "text": "Oma hat gebacken den Kuchen."
+        },
+        {
+          "id": "c",
+          "text": "Gebacken Oma den Kuchen hat."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Yeni bilgi sona yakın."
+    },
+    {
+      "id": "C1-20-Q02",
+      "type": "multiple_choice",
+      "promptTr": "„Diesen Antrag hat niemand bearbeitet.“ — nesne neden başta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Konu ya da kontrast olduğu için"
+        },
+        {
+          "id": "b",
+          "text": "Dilbilgisi zorunluluğu"
+        },
+        {
+          "id": "c",
+          "text": "Soru olduğu için"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "İşaretli dizilim."
+    },
+    {
+      "id": "C1-20-Q03",
+      "type": "multiple_choice",
+      "promptTr": "Mittelfeld'de hangi sıra doğal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich habe es ihm gegeben."
+        },
+        {
+          "id": "b",
+          "text": "Ich habe ihm es gegeben."
+        },
+        {
+          "id": "c",
+          "text": "Ich habe gegeben es ihm."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Akk. zamir Dat. zamirden önce."
+    },
+    {
+      "id": "C1-20-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich habe ___ das Buch gegeben. (ona, dişil)",
+      "hintTr": "zamir",
+      "acceptedAnswers": [
+        "ihr"
+      ],
+      "explanationTr": "Zamir önce."
+    },
+    {
+      "id": "C1-20-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich habe das Buch ___ Freund geliehen. (belirsiz)",
+      "hintTr": "artikel",
+      "acceptedAnswers": [
+        "einem"
+      ],
+      "explanationTr": "Yeni bilgi sonda."
+    },
+    {
+      "id": "C1-20-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Gestern war ich im Kino. ___ Film war langweilig.",
+      "hintTr": "artikel",
+      "acceptedAnswers": [
+        "Der"
+      ],
+      "explanationTr": "Bilinen bilgi."
+    },
+    {
+      "id": "C1-20-Q07",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Nicht den Chef, ___ die Kollegin habe ich gefragt.",
+      "hintTr": "bağlaç",
+      "acceptedAnswers": [
+        "sondern"
+      ],
+      "explanationTr": "Kontrast."
+    },
+    {
+      "id": "C1-20-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Bu başvuruyla dün kimse ilgilenmedi.",
+      "tokens": [
+        "Diesen",
+        "Antrag",
+        "hat",
+        "gestern",
+        "niemand",
+        "bearbeitet"
+      ],
+      "acceptedAnswers": [
+        "Diesen Antrag hat gestern niemand bearbeitet."
+      ],
+      "explanationTr": "Nesne Vorfeld'de."
+    },
+    {
+      "id": "C1-20-Q09",
+      "type": "transform",
+      "promptTr": "Bilinen öğeyi (das Buch) öne alarak yeniden yaz.",
+      "sourceDe": "Ich habe einem Freund das Buch geliehen.",
+      "acceptedAnswers": [
+        "Das Buch habe ich einem Freund geliehen.",
+        "Ich habe das Buch einem Freund geliehen."
+      ],
+      "explanationTr": "Bilinen önce."
+    },
+    {
+      "id": "C1-20-Q10",
+      "type": "transform",
+      "promptTr": "Kontrastı Vorfeld'e al.",
+      "sourceDe": "Ich habe nicht den Chef, sondern die Kollegin gefragt.",
+      "acceptedAnswers": [
+        "Nicht den Chef, sondern die Kollegin habe ich gefragt."
+      ],
+      "explanationTr": "İşaretli dizilim."
+    },
+    {
+      "id": "C1-20-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich habe einem Freund es geliehen.",
+      "acceptedAnswers": [
+        "Ich habe es einem Freund geliehen."
+      ],
+      "explanationTr": "Zamir önce."
+    },
+    {
+      "id": "C1-20-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich habe gegeben ihr das Buch.",
+      "acceptedAnswers": [
+        "Ich habe ihr das Buch gegeben."
+      ],
+      "explanationTr": "Mittelfeld."
+    },
+    {
+      "id": "C1-20-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bana kimse yardım etmedi (geholfen başta).",
+      "acceptedAnswers": [
+        "Geholfen hat mir niemand."
+      ],
+      "explanationTr": "Partizip Vorfeld'de."
+    }
+  ],
+  "production": [
+    {
+      "id": "C1-20-P01",
+      "type": "writing",
+      "promptTr": "Kısa bir metin yaz; her cümle bir öncekinden bilinen bir öğeyle başlasın.",
+      "sampleDe": "Letzte Woche habe ich ein altes Fahrrad gekauft. Das Fahrrad war rot und ziemlich billig. Den Preis fand ich fair, aber die Bremsen waren kaputt. Die Bremsen hat mein Nachbar repariert.",
+      "sampleTr": "Geçen hafta eski bir bisiklet aldım. Bisiklet kırmızıydı ve epey ucuzdu. Fiyatı makul buldum ama frenler bozuktu. Frenleri komşum tamir etti.",
+      "rubric": [
+        "Tema – rema",
+        "V2",
+        "Bağlantı"
+      ]
+    },
+    {
+      "id": "C1-20-P02",
+      "type": "speaking",
+      "promptTr": "Soru-cevap: arkadaşın sorsun, sen yeni bilgiyi doğru yere koyarak cevap ver (üç soru).",
+      "sampleDe": "Wer kommt heute? – Heute kommt Lisa. Was bringt sie mit? – Sie bringt einen Salat mit. Wann kommt sie? – Sie kommt um acht.",
+      "sampleTr": "Bugün kim geliyor? – Bugün Lisa geliyor. Ne getiriyor? – Bir salata getiriyor. Ne zaman geliyor? – Saat sekizde geliyor.",
+      "rubric": [
+        "Yeni bilgi sonda",
+        "V2",
+        "Doğallık"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "C1-20-R01",
+      "kind": "recall",
+      "frontTr": "Bu başvuruyla dün kimse ilgilenmedi.",
+      "backDe": "Diesen Antrag hat gestern niemand bearbeitet."
+    },
+    {
+      "id": "C1-20-R02",
+      "kind": "recognition",
+      "frontTr": "Den Kuchen hat Oma gebacken.",
+      "backDe": "Yeni bilgi: Oma (pastayı kim yaptı?)."
+    },
+    {
+      "id": "C1-20-R03",
+      "kind": "production",
+      "frontTr": "Kitabı ona dün verdim.",
+      "backDe": "Ich habe ihr das Buch gestern gegeben."
+    },
+    {
+      "id": "C1-20-R04",
+      "kind": "contrast",
+      "frontTr": "dem Kind ein Buch / das Buch einem Kind",
+      "backDe": "Bilinen önce, yeni sonra"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Informationsstruktur — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

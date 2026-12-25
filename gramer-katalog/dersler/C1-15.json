@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 1,
+  "id": "C1-15",
+  "level": "C1",
+  "order": 15,
+  "titleDe": "Restriktion und Ausnahme",
+  "titleTr": "Sınırlama ve istisna",
+  "category": "cohesion",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B2-21",
+    "C1-14"
+  ],
+  "relatedTopicIds": [
+    "B2-21",
+    "C1-14",
+    "C1-17"
+  ],
+  "subtopics": [
+    "soweit / sofern: … olduğu sürece/ölçüde",
+    "es sei denn: … olmadıkça",
+    "außer wenn / außer dass",
+    "insofern als: … olduğu ölçüde",
+    "nur dass: tek fark … olması"
+  ],
+  "objectivesTr": [
+    "Sınırlama ve istisna bildiren bağlaçları anlamlarına göre seçer.",
+    "es sei denn'in ana cümle düzenini (V2) ve diğer bağlaçların fiil sonda yapısını uygular.",
+    "Bir kuralı istisnasıyla birlikte resmî ve günlük üslupta ifade eder."
+  ],
+  "rules": [
+    {
+      "titleTr": "soweit / sofern",
+      "explanationTr": "Koşul ya da sınır: … olduğu sürece/ölçüde. Fiil sonda.",
+      "formula": "Soweit ich weiß, ist er im Urlaub. · Sofern nichts dazwischenkommt, komme ich.",
+      "noteTr": "soweit bilgi sınırı için sık: soweit ich weiß."
+    },
+    {
+      "titleTr": "es sei denn",
+      "explanationTr": "İstisna: … olmadıkça. Ardından ana cümle düzeni (V2) ya da dass-cümlesi gelir.",
+      "formula": "Ich komme morgen, es sei denn, ich werde krank.",
+      "noteTr": "= außer wenn ich krank werde."
+    },
+    {
+      "titleTr": "außer wenn / nur dass",
+      "explanationTr": "außer wenn: koşullu istisna. nur dass: bir farkı belirtir.",
+      "formula": "Das Hotel war schön, nur dass es laut war.",
+      "noteTr": "nur dass: olumlu bir yargıyı sınırlar."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Bağlaç ve dizilim",
+      "head": [
+        "Bağlaç",
+        "Dizilim",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "soweit",
+          "fiil sonda",
+          "soweit ich weiß"
+        ],
+        [
+          "sofern",
+          "fiil sonda",
+          "sofern es möglich ist"
+        ],
+        [
+          "es sei denn",
+          "V2 (ya da dass)",
+          "es sei denn, es regnet"
+        ],
+        [
+          "außer wenn",
+          "fiil sonda",
+          "außer wenn es regnet"
+        ],
+        [
+          "nur dass",
+          "fiil sonda",
+          "nur dass es teuer ist"
+        ],
+        [
+          "insofern als",
+          "fiil sonda",
+          "insofern als er recht hat"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Ich komme morgen, es sei denn, ich werde krank.",
+      "tr": "Hasta olmadığım sürece yarın geleceğim.",
+      "analysisTr": "es sei denn + V2."
+    },
+    {
+      "de": "Soweit ich weiß, ist er im Urlaub.",
+      "tr": "Bildiğim kadarıyla tatilde.",
+      "analysisTr": "soweit: bilgi sınırı."
+    },
+    {
+      "de": "Sofern nichts dazwischenkommt, beginnen wir um neun.",
+      "tr": "Bir aksilik olmazsa dokuzda başlarız.",
+      "analysisTr": "sofern: koşul."
+    },
+    {
+      "de": "Wir fahren am Wochenende ans Meer, außer wenn es regnet.",
+      "tr": "Yağmur yağmadıkça hafta sonu denize gidiyoruz.",
+      "analysisTr": "außer wenn."
+    },
+    {
+      "de": "Das Hotel war schön, nur dass es sehr laut war.",
+      "tr": "Otel güzeldi, yalnız çok gürültülüydü.",
+      "analysisTr": "nur dass."
+    },
+    {
+      "de": "Die Regel gilt für alle, es sei denn, es liegt ein Attest vor.",
+      "tr": "Rapor yoksa kural herkes için geçerlidir.",
+      "analysisTr": "Resmî istisna."
+    },
+    {
+      "de": "Soweit es die Zeit erlaubt, beantworten wir auch Fragen.",
+      "tr": "Zaman elverdiği ölçüde soruları da yanıtlarız.",
+      "analysisTr": "soweit: ölçü."
+    },
+    {
+      "de": "Er hat recht, insofern als die Kosten wirklich hoch sind.",
+      "tr": "Masraflar gerçekten yüksek olduğu ölçüde haklı.",
+      "analysisTr": "insofern als."
+    },
+    {
+      "de": "Sofern Sie Fragen haben, melden Sie sich bitte.",
+      "tr": "Sorunuz olursa lütfen bize ulaşın.",
+      "analysisTr": "Resmî koşul."
+    },
+    {
+      "de": "Ich trinke keinen Kaffee, außer wenn ich sehr müde bin.",
+      "tr": "Çok yorgun olmadıkça kahve içmem.",
+      "analysisTr": "İstisna."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "es sei denn / wenn … nicht",
+      "items": [
+        {
+          "de": "Ich komme, es sei denn, es regnet.",
+          "tr": "Yağmur yağmadıkça gelirim."
+        },
+        {
+          "de": "Ich komme, wenn es nicht regnet.",
+          "tr": "Yağmur yağmazsa gelirim."
+        }
+      ],
+      "explanationTr": "Anlam yakın; es sei denn istisnayı vurgular."
+    },
+    {
+      "titleTr": "soweit / sofern",
+      "items": [
+        {
+          "de": "Soweit ich informiert bin, ist das richtig.",
+          "tr": "Bilgim olduğu kadarıyla doğru."
+        },
+        {
+          "de": "Sofern das richtig ist, ändern wir den Plan.",
+          "tr": "Bu doğruysa planı değiştiririz."
+        }
+      ],
+      "explanationTr": "soweit: ölçü/sınır; sofern: koşul."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Ich komme, es sei denn, ich krank werde.",
+      "correct": "Ich komme, es sei denn, ich werde krank.",
+      "explanationTr": "es sei denn'den sonra V2."
+    },
+    {
+      "wrong": "Soweit ich weiß es, …",
+      "correct": "Soweit ich es weiß, … / Soweit ich weiß, …",
+      "explanationTr": "soweit: fiil sonda."
+    },
+    {
+      "wrong": "Das Hotel war schön, nur dass es war laut.",
+      "correct": "Das Hotel war schön, nur dass es laut war.",
+      "explanationTr": "nur dass: fiil sonda."
+    },
+    {
+      "wrong": "Es sei denn regnet es, wir kommen.",
+      "correct": "Wir kommen, es sei denn, es regnet.",
+      "explanationTr": "es sei denn ana cümleden sonra gelir."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "es sei denn = 'olmadıkça', ardından düz cümle (V2)."
+    },
+    {
+      "type": "tip",
+      "textTr": "Soweit ich weiß = Bildiğim kadarıyla: hazır kalıp."
+    }
+  ],
+  "practice": [
+    {
+      "id": "C1-15-Q01",
+      "type": "multiple_choice",
+      "promptTr": "„Ich komme, ___ ich werde krank.“",
+      "options": [
+        {
+          "id": "a",
+          "text": "es sei denn,"
+        },
+        {
+          "id": "b",
+          "text": "sofern"
+        },
+        {
+          "id": "c",
+          "text": "außer dass"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "es sei denn + V2."
+    },
+    {
+      "id": "C1-15-Q02",
+      "type": "multiple_choice",
+      "promptTr": "„Soweit ich weiß, …“ ne demektir?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bildiğim kadarıyla …"
+        },
+        {
+          "id": "b",
+          "text": "Bilmediğim için …"
+        },
+        {
+          "id": "c",
+          "text": "Bilsem de …"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Bilgi sınırı."
+    },
+    {
+      "id": "C1-15-Q03",
+      "type": "multiple_choice",
+      "promptTr": "„Das Essen war gut, nur dass es kalt war.“ — nur dass ne yapar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Olumlu yargıyı bir farkla sınırlar."
+        },
+        {
+          "id": "b",
+          "text": "Neden bildirir."
+        },
+        {
+          "id": "c",
+          "text": "Sonuç bildirir."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "nur dass."
+    },
+    {
+      "id": "C1-15-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich komme morgen, es sei ___, ich werde krank.",
+      "hintTr": "sözcük",
+      "acceptedAnswers": [
+        "denn"
+      ],
+      "explanationTr": "es sei denn."
+    },
+    {
+      "id": "C1-15-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ nichts dazwischenkommt, beginnen wir um neun. (koşul)",
+      "hintTr": "bağlaç",
+      "acceptedAnswers": [
+        "Sofern",
+        "Wenn",
+        "Falls"
+      ],
+      "explanationTr": "sofern."
+    },
+    {
+      "id": "C1-15-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Wir fahren ans Meer, außer ___ es regnet.",
+      "hintTr": "bağlaç",
+      "acceptedAnswers": [
+        "wenn"
+      ],
+      "explanationTr": "außer wenn."
+    },
+    {
+      "id": "C1-15-Q07",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ es die Zeit erlaubt, beantworten wir Fragen. (ölçüde)",
+      "hintTr": "bağlaç",
+      "acceptedAnswers": [
+        "Soweit",
+        "Sofern"
+      ],
+      "explanationTr": "soweit."
+    },
+    {
+      "id": "C1-15-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Bildiğim kadarıyla tatilde.",
+      "tokens": [
+        "Soweit",
+        "ich",
+        "weiß",
+        "ist",
+        "er",
+        "im",
+        "Urlaub"
+      ],
+      "acceptedAnswers": [
+        "Soweit ich weiß, ist er im Urlaub."
+      ],
+      "explanationTr": "soweit + fiil sonda, ardından V1."
+    },
+    {
+      "id": "C1-15-Q09",
+      "type": "transform",
+      "promptTr": "es sei denn ile yeniden yaz.",
+      "sourceDe": "Ich komme, wenn es nicht regnet.",
+      "acceptedAnswers": [
+        "Ich komme, es sei denn, es regnet."
+      ],
+      "explanationTr": "es sei denn + V2."
+    },
+    {
+      "id": "C1-15-Q10",
+      "type": "transform",
+      "promptTr": "nur dass ile birleştir.",
+      "sourceDe": "Die Wohnung ist toll. Allerdings ist sie zu klein.",
+      "acceptedAnswers": [
+        "Die Wohnung ist toll, nur dass sie zu klein ist."
+      ],
+      "explanationTr": "nur dass."
+    },
+    {
+      "id": "C1-15-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich komme, es sei denn, ich krank werde.",
+      "acceptedAnswers": [
+        "Ich komme, es sei denn, ich werde krank."
+      ],
+      "explanationTr": "V2."
+    },
+    {
+      "id": "C1-15-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Das Hotel war schön, nur dass es war laut.",
+      "acceptedAnswers": [
+        "Das Hotel war schön, nur dass es laut war."
+      ],
+      "explanationTr": "Fiil sonda."
+    },
+    {
+      "id": "C1-15-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Çok yorgun olmadıkça kahve içmem.",
+      "acceptedAnswers": [
+        "Ich trinke keinen Kaffee, außer wenn ich sehr müde bin.",
+        "Ich trinke keinen Kaffee, es sei denn, ich bin sehr müde."
+      ],
+      "explanationTr": "außer wenn / es sei denn."
+    }
+  ],
+  "production": [
+    {
+      "id": "C1-15-P01",
+      "type": "writing",
+      "promptTr": "Bir kursun katılım kurallarını istisnalarıyla yaz (en az dört farklı bağlaç).",
+      "sampleDe": "Die Teilnahme ist Pflicht, es sei denn, Sie legen ein Attest vor. Sofern Sie verhindert sind, melden Sie sich bitte vorher. Soweit es möglich ist, werden versäumte Stunden nachgeholt. Der Kurs findet immer statt, außer wenn weniger als fünf Personen kommen.",
+      "sampleTr": "Rapor sunmadıkça katılım zorunludur. Katılamayacaksanız lütfen önceden bildirin. Mümkün olduğu ölçüde kaçırılan dersler telafi edilir. Beş kişiden az gelmedikçe kurs her zaman yapılır.",
+      "rubric": [
+        "Bağlaç anlamı",
+        "Dizilim",
+        "Resmî ton"
+      ]
+    },
+    {
+      "id": "C1-15-P02",
+      "type": "speaking",
+      "promptTr": "Hafta sonu planını istisnalarıyla anlat.",
+      "sampleDe": "Am Samstag gehe ich wandern, es sei denn, es regnet. Soweit ich weiß, kommt Ayşe mit. Das wird schön, nur dass wir sehr früh aufstehen müssen.",
+      "sampleTr": "Cumartesi yürüyüşe gidiyorum, yağmur yağmadıkça. Bildiğim kadarıyla Ayşe de geliyor. Güzel olacak, yalnız çok erken kalkmamız gerekiyor.",
+      "rubric": [
+        "es sei denn",
+        "soweit",
+        "nur dass"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "C1-15-R01",
+      "kind": "recall",
+      "frontTr": "Hasta olmadığım sürece yarın geleceğim.",
+      "backDe": "Ich komme morgen, es sei denn, ich werde krank."
+    },
+    {
+      "id": "C1-15-R02",
+      "kind": "recognition",
+      "frontTr": "Soweit ich weiß, ist er im Urlaub.",
+      "backDe": "Bildiğim kadarıyla tatilde."
+    },
+    {
+      "id": "C1-15-R03",
+      "kind": "production",
+      "frontTr": "Otel güzeldi, yalnız çok gürültülüydü.",
+      "backDe": "Das Hotel war schön, nur dass es sehr laut war."
+    },
+    {
+      "id": "C1-15-R04",
+      "kind": "contrast",
+      "frontTr": "soweit / sofern",
+      "backDe": "ölçü, bilgi sınırı / koşul"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Restriktivsätze — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

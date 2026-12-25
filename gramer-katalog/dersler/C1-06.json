@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 1,
+  "id": "C1-06",
+  "level": "C1",
+  "order": 6,
+  "titleDe": "Komplexe indirekte Rede",
+  "titleTr": "Karmaşık dolaylı anlatım",
+  "category": "clause",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B2-03",
+    "B2-04"
+  ],
+  "relatedTopicIds": [
+    "B2-03",
+    "B2-04",
+    "C1-10"
+  ],
+  "subtopics": [
+    "Konj. I ve yedek Konj. II",
+    "aktarımda zaman: sei gekommen, werde kommen",
+    "aktarılan soru (ob, W-sözcüğü) ve emir (solle/möge)",
+    "zamir ve zaman zarflarının kaydırılması",
+    "aktarım fiilleri (betonen, einräumen, bestreiten)"
+  ],
+  "objectivesTr": [
+    "Uzun bir açıklamayı Konj. I ile tutarlı biçimde aktarır, gerektiğinde Konj. II'ye geçer.",
+    "Aktarılan sözde geçmiş, şimdi ve geleceği doğru biçimlerle verir.",
+    "Aktarım fiili seçerek konuşanın tutumunu (kabul, ret, vurgu) yansıtır."
+  ],
+  "rules": [
+    {
+      "titleTr": "Biçim seçimi",
+      "explanationTr": "Konj. I, Indikativ'den farklıysa kullanılır; aynıysa Konj. II'ye geçilir.",
+      "formula": "er habe · sie seien · sie hätten (haben = Indikativ)",
+      "noteTr": "würde + mastar da yedek biçimdir."
+    },
+    {
+      "titleTr": "Zaman",
+      "explanationTr": "Şimdi: er komme. Geçmiş: er sei gekommen / habe gesagt. Gelecek: er werde kommen.",
+      "formula": "Sie sagte, sie habe das nicht gewusst.",
+      "noteTr": "Aktarımda tek bir geçmiş biçimi vardır."
+    },
+    {
+      "titleTr": "Soru ve emir",
+      "explanationTr": "Soru: ob / W-sözcüğü + Konj. Emir: sollen (kesin) ya da mögen (kibar).",
+      "formula": "Er fragte, ob ich Zeit habe. · Sie sagte, ich solle warten.",
+      "noteTr": "möge daha resmî ve yumuşak."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Konjunktiv I ve yedek biçim",
+      "head": [
+        "Kişi",
+        "sein",
+        "haben",
+        "kommen"
+      ],
+      "rows": [
+        [
+          "ich",
+          "sei",
+          "hätte (habe = Ind.)",
+          "käme / würde kommen"
+        ],
+        [
+          "du",
+          "sei(e)st",
+          "habest",
+          "kommest"
+        ],
+        [
+          "er/sie",
+          "sei",
+          "habe",
+          "komme"
+        ],
+        [
+          "wir",
+          "seien",
+          "hätten",
+          "kämen / würden kommen"
+        ],
+        [
+          "sie/Sie",
+          "seien",
+          "hätten",
+          "kämen / würden kommen"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Die Sprecherin erklärte, man werde die Entscheidung prüfen.",
+      "tr": "Sözcü kararın inceleneceğini açıkladı.",
+      "analysisTr": "werde + mastar: gelecek."
+    },
+    {
+      "de": "Der Minister betonte, er habe von nichts gewusst.",
+      "tr": "Bakan hiçbir şeyden haberi olmadığını vurguladı.",
+      "analysisTr": "habe gewusst: geçmiş."
+    },
+    {
+      "de": "Die Firma teilte mit, die Produktion sei eingestellt worden.",
+      "tr": "Şirket üretimin durdurulduğunu bildirdi.",
+      "analysisTr": "Edilgen geçmiş."
+    },
+    {
+      "de": "Die Kunden behaupten, sie hätten keine Rechnung erhalten.",
+      "tr": "Müşteriler fatura almadıklarını iddia ediyor.",
+      "analysisTr": "haben → hätten (çoğul)."
+    },
+    {
+      "de": "Er fragte, ob wir morgen Zeit hätten.",
+      "tr": "Yarın vaktimiz olup olmadığını sordu.",
+      "analysisTr": "Aktarılan evet/hayır sorusu."
+    },
+    {
+      "de": "Sie wollte wissen, wann der Zug ankomme.",
+      "tr": "Trenin ne zaman varacağını öğrenmek istedi.",
+      "analysisTr": "W-sorusu."
+    },
+    {
+      "de": "Der Arzt sagte, ich solle mich schonen.",
+      "tr": "Doktor dinlenmem gerektiğini söyledi.",
+      "analysisTr": "Emir: sollen."
+    },
+    {
+      "de": "Man bat uns, wir möchten pünktlich erscheinen.",
+      "tr": "Bizden dakik gelmemiz rica edildi.",
+      "analysisTr": "Kibar emir: möchten/mögen."
+    },
+    {
+      "de": "Der Angeklagte bestritt, am Tatort gewesen zu sein.",
+      "tr": "Sanık olay yerinde bulunduğunu inkâr etti.",
+      "analysisTr": "bestreiten + mastar."
+    },
+    {
+      "de": "Sie räumte ein, dass Fehler gemacht worden seien.",
+      "tr": "Hatalar yapıldığını kabul etti.",
+      "analysisTr": "einräumen: kabul."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Konj. I / Indikativ",
+      "items": [
+        {
+          "de": "Er sagt, er sei krank.",
+          "tr": "Hasta olduğunu söylüyor (aktarım)."
+        },
+        {
+          "de": "Er sagt, dass er krank ist.",
+          "tr": "Hasta olduğunu söylüyor (gündelik)."
+        }
+      ],
+      "explanationTr": "Haber dilinde Konj. I mesafe gösterir."
+    },
+    {
+      "titleTr": "sollen / mögen (emir)",
+      "items": [
+        {
+          "de": "Sie sagte, ich solle sofort kommen.",
+          "tr": "Hemen gelmemi söyledi."
+        },
+        {
+          "de": "Sie bat, ich möge sofort kommen.",
+          "tr": "Hemen gelmemi rica etti."
+        }
+      ],
+      "explanationTr": "möge daha kibar ve resmî."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Er sagte, er sei gestern gekommen sein.",
+      "correct": "Er sagte, er sei gestern gekommen.",
+      "explanationTr": "Geçmiş: sei + Partizip II."
+    },
+    {
+      "wrong": "Sie sagten, sie haben keine Zeit.",
+      "correct": "Sie sagten, sie hätten keine Zeit.",
+      "explanationTr": "Konj. I = Indikativ → Konj. II."
+    },
+    {
+      "wrong": "Er fragte, ob ich habe Zeit.",
+      "correct": "Er fragte, ob ich Zeit hätte.",
+      "explanationTr": "Yan cümlede fiil sonda; habe = Ind. olduğundan hätte."
+    },
+    {
+      "wrong": "Er sagte, ich soll warten (haber metni).",
+      "correct": "Er sagte, ich solle warten.",
+      "explanationTr": "Aktarımda Konj. I."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Konj. I'i dene; Indikativ'le aynıysa Konj. II'ye geç."
+    },
+    {
+      "type": "tip",
+      "textTr": "Aktarım fiili tutumu taşır: betonen (vurgu), einräumen (kabul), bestreiten (ret)."
+    }
+  ],
+  "practice": [
+    {
+      "id": "C1-06-Q01",
+      "type": "multiple_choice",
+      "promptTr": "„Sie sagten: ‚Wir haben keine Zeit.‘“ aktarım:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie sagten, sie hätten keine Zeit."
+        },
+        {
+          "id": "b",
+          "text": "Sie sagten, sie haben keine Zeit."
+        },
+        {
+          "id": "c",
+          "text": "Sie sagten, sie hatten keine Zeit."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "haben = Ind. → hätten."
+    },
+    {
+      "id": "C1-06-Q02",
+      "type": "multiple_choice",
+      "promptTr": "„Er sagte: ‚Ich bin gestern gekommen.‘“ aktarım:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er sagte, er sei gestern gekommen."
+        },
+        {
+          "id": "b",
+          "text": "Er sagte, er komme gestern."
+        },
+        {
+          "id": "c",
+          "text": "Er sagte, er wäre gestern kommen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "sei + Partizip II."
+    },
+    {
+      "id": "C1-06-Q03",
+      "type": "multiple_choice",
+      "promptTr": "Hangi fiil kabul (ödün) bildirir?",
+      "options": [
+        {
+          "id": "a",
+          "text": "einräumen"
+        },
+        {
+          "id": "b",
+          "text": "bestreiten"
+        },
+        {
+          "id": "c",
+          "text": "behaupten"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "einräumen = kabul etmek."
+    },
+    {
+      "id": "C1-06-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Sprecherin erklärte, man ___ die Entscheidung prüfen. (werden, Konj. I)",
+      "hintTr": "Konj. I",
+      "acceptedAnswers": [
+        "werde"
+      ],
+      "explanationTr": "Gelecek."
+    },
+    {
+      "id": "C1-06-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Der Minister betonte, er ___ von nichts gewusst. (haben, Konj. I)",
+      "hintTr": "Konj. I",
+      "acceptedAnswers": [
+        "habe"
+      ],
+      "explanationTr": "habe gewusst."
+    },
+    {
+      "id": "C1-06-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Er fragte, ___ wir morgen Zeit hätten.",
+      "hintTr": "bağlaç",
+      "acceptedAnswers": [
+        "ob"
+      ],
+      "explanationTr": "Evet/hayır sorusu."
+    },
+    {
+      "id": "C1-06-Q07",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Der Arzt sagte, ich ___ mich schonen. (sollen, Konj. I)",
+      "hintTr": "Konj. I",
+      "acceptedAnswers": [
+        "solle"
+      ],
+      "explanationTr": "Emir aktarımı."
+    },
+    {
+      "id": "C1-06-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Trenin ne zaman varacağını öğrenmek istedi.",
+      "tokens": [
+        "Sie",
+        "wollte",
+        "wissen",
+        "wann",
+        "der",
+        "Zug",
+        "ankomme"
+      ],
+      "acceptedAnswers": [
+        "Sie wollte wissen, wann der Zug ankomme."
+      ],
+      "explanationTr": "W-sorusu, fiil sonda."
+    },
+    {
+      "id": "C1-06-Q09",
+      "type": "transform",
+      "promptTr": "Dolaylı anlatıma çevir.",
+      "sourceDe": "Die Firma: „Die Produktion wird eingestellt.“",
+      "acceptedAnswers": [
+        "Die Firma teilte mit, die Produktion werde eingestellt.",
+        "Die Firma sagte, die Produktion werde eingestellt."
+      ],
+      "explanationTr": "werde + Partizip II (edilgen)."
+    },
+    {
+      "id": "C1-06-Q10",
+      "type": "transform",
+      "promptTr": "Dolaylı anlatıma çevir (emir).",
+      "sourceDe": "Sie sagte zu mir: „Warte hier!“",
+      "acceptedAnswers": [
+        "Sie sagte, ich solle hier warten.",
+        "Sie sagte mir, ich solle hier warten."
+      ],
+      "explanationTr": "Emir → solle."
+    },
+    {
+      "id": "C1-06-Q11",
+      "type": "transform",
+      "promptTr": "Dolaylı anlatıma çevir (soru).",
+      "sourceDe": "Er fragte: „Wo wohnst du?“",
+      "acceptedAnswers": [
+        "Er fragte, wo ich wohne.",
+        "Er fragte mich, wo ich wohne."
+      ],
+      "explanationTr": "W-sorusu, zamir kayar."
+    },
+    {
+      "id": "C1-06-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Sie sagten, sie haben keine Rechnung erhalten.",
+      "acceptedAnswers": [
+        "Sie sagten, sie hätten keine Rechnung erhalten."
+      ],
+      "explanationTr": "Konj. II yedek biçimi."
+    },
+    {
+      "id": "C1-06-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Sanık olay yerinde bulunduğunu inkâr etti.",
+      "acceptedAnswers": [
+        "Der Angeklagte bestritt, am Tatort gewesen zu sein.",
+        "Der Angeklagte bestritt, dass er am Tatort gewesen sei."
+      ],
+      "explanationTr": "bestreiten."
+    }
+  ],
+  "production": [
+    {
+      "id": "C1-06-P01",
+      "type": "writing",
+      "promptTr": "Kısa bir basın açıklamasını haber diliyle aktar (en az dört Konj. I/II biçimi).",
+      "sampleDe": "Der Bürgermeister erklärte, die Stadt werde das Schwimmbad renovieren. Man habe die Kosten genau geprüft. Die Arbeiten sollten im Frühjahr beginnen. Er räumte ein, dass es zu Verzögerungen kommen könne.",
+      "sampleTr": "Belediye başkanı şehrin yüzme havuzunu yenileyeceğini açıkladı. Maliyetlerin dikkatle incelendiğini, çalışmaların ilkbaharda başlaması gerektiğini söyledi. Gecikmeler olabileceğini kabul etti.",
+      "rubric": [
+        "Biçim seçimi",
+        "Zaman doğru",
+        "Aktarım fiilleri"
+      ]
+    },
+    {
+      "id": "C1-06-P02",
+      "type": "speaking",
+      "promptTr": "Bir toplantıda söylenenleri müdürüne aktar (soru ve emir dahil).",
+      "sampleDe": "Herr Kaya hat gefragt, ob wir das Budget erhöhen könnten. Frau Lenz meinte, wir sollten erst die Zahlen abwarten. Sie betonte, das Projekt sei trotzdem wichtig.",
+      "sampleTr": "Bay Kaya bütçeyi artırıp artıramayacağımızı sordu. Bayan Lenz önce rakamları beklememiz gerektiğini düşünüyor. Projenin yine de önemli olduğunu vurguladı.",
+      "rubric": [
+        "ob / W-soru",
+        "sollen",
+        "Konj. biçimleri"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "C1-06-R01",
+      "kind": "recall",
+      "frontTr": "Sözcü kararın inceleneceğini açıkladı.",
+      "backDe": "Die Sprecherin erklärte, man werde die Entscheidung prüfen."
+    },
+    {
+      "id": "C1-06-R02",
+      "kind": "recognition",
+      "frontTr": "Er sagte, ich solle mich schonen.",
+      "backDe": "Emir aktarımı: dinlenmem gerektiğini söyledi."
+    },
+    {
+      "id": "C1-06-R03",
+      "kind": "production",
+      "frontTr": "Müşteriler fatura almadıklarını iddia ediyor.",
+      "backDe": "Die Kunden behaupten, sie hätten keine Rechnung erhalten."
+    },
+    {
+      "id": "C1-06-R04",
+      "kind": "contrast",
+      "frontTr": "einräumen / bestreiten",
+      "backDe": "kabul etmek / inkâr etmek"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Indirekte Rede — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

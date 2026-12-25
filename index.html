@@ -1126,26 +1126,26 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js?v=107"></script>
-<script src="kilavuz.js?v=107"></script>
-<script src="insa.js?v=107"></script>
-<script src="poliglot.js?v=107"></script>
-<script src="onek.js?v=107"></script>
-<script src="hikaye.js?v=107"></script>
-<script src="hikayepilot.js?v=107"></script>
-<script src="gramerkatalog.js?v=107"></script>
-<script src="tekrar.js?v=107"></script>
-<script src="besser.js?v=107"></script>
-<script src="kelimeek.js?v=107"></script>
-<script src="ileri.js?v=107"></script>
-<script src="film.js?v=107"></script>
-<script src="sorudizin.js?v=107"></script>
-<script src="sorular.js?v=107"></script>
-<script src="bugun.js?v=107"></script>
-<script src="sinav2veri.js?v=107"></script>
-<script src="sinav2.js?v=107"></script>
-<script src="denemeveri.js?v=107"></script>
-<script src="sinav3.js?v=107"></script>
+<script src="blocks.js?v=109"></script>
+<script src="kilavuz.js?v=109"></script>
+<script src="insa.js?v=109"></script>
+<script src="poliglot.js?v=109"></script>
+<script src="onek.js?v=109"></script>
+<script src="hikaye.js?v=109"></script>
+<script src="hikayepilot.js?v=109"></script>
+<script src="gramerkatalog.js?v=109"></script>
+<script src="tekrar.js?v=109"></script>
+<script src="besser.js?v=109"></script>
+<script src="kelimeek.js?v=109"></script>
+<script src="ileri.js?v=109"></script>
+<script src="film.js?v=109"></script>
+<script src="sorudizin.js?v=109"></script>
+<script src="sorular.js?v=109"></script>
+<script src="bugun.js?v=109"></script>
+<script src="sinav2veri.js?v=109"></script>
+<script src="sinav2.js?v=109"></script>
+<script src="denemeveri.js?v=109"></script>
+<script src="sinav3.js?v=109"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5647,7 +5647,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v107';
+const APP_VER = 'v109';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -5671,7 +5671,7 @@ function startPractice(ids, label) {
   sess.cur = pickNext(); render(); $('#main').scrollTop = 0;
 }
 /* ---------- Gramer müfredatı (gramerkatalog.js; kaynak gramer-katalog/) ----------
-   Konu kimlikleri kalıcıdır (A1-01 … C2-14). Durum: draft = kısa ders veya Wegweiser anlatımı var, planned = hazırlanıyor.
+   Konu kimlikleri kalıcıdır (A1-01 … C2-14). Durum: draft = kısa ders veya Wegweiser anlatımı var, planned = hazırlanıyor (C2'de tam ders yok; yalnız soru bankası).
    Eski ders kimlikleri ve S.lessons ilerlemesi değişmez; konu, bağlı kısa ders tamamlanınca tamam sayılır. */
 const GK = window.GRAMER_KATALOG || { topics: [], rehber: {} };
 const GK_LV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -5686,7 +5686,7 @@ function gkBadge(t) {
   if (t.tam) return '<span class="chip gk-full">Ders</span>';
   if (t.ders.length) return '<span class="chip young">Kısa ders</span>';
   if (t.rehber.length) return '<span class="chip">Wegweiser</span>';
-  return '<span class="chip gk-soon">Hazırlanıyor</span>';
+  return t.lv === 'C2' ? '<span class="chip gk-soon">Ders yok</span>' : '<span class="chip gk-soon">Hazırlanıyor</span>';
 }
 function gkListHtml() {
   const q = gkQ.trim().toLocaleLowerCase('tr');
@@ -5701,7 +5701,7 @@ function viewGrammar() {
   if (gkTopic && GK_BY[gkTopic]) return viewGkTopic(GK_BY[gkTopic]);
   const lv = gkLvl(), avail = GK.topics.filter(gkAvail).length, done = GK.topics.filter(gkDone).length;
   const next = GK.topics.find(t => t.lv === lv && (t.tam || t.ders.length) && !gkDone(t));
-  return `<div><h3>Gramer</h3><p class="muted small">A1–C2 müfredatı: ${GK.topics.length} konu, ${avail} konuda ders veya anlatım var, ${done} konu tamamlandı. Soluk konuların dersi hazırlanıyor.</p></div>
+  return `<div><h3>Gramer</h3><p class="muted small">A1–C2 müfredatı: ${GK.topics.length} konu, ${avail} konuda ders veya anlatım var, ${done} konu tamamlandı. Soluk konuların dersi hazırlanıyor; C2 konularında tam ders yok, yalnız soru bankası var.</p></div>
     <button class="lrow" data-tab="soru"><span>❓ <b>Soru bankası</b> · ${SORU_KONU.length} konu, ${soruStat(SORU_KONU).n} soru</span>${CHEV}</button>
     <form class="hsearch" id="gksearch" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="gkq" type="search" value="${esc(gkQ)}" placeholder="Konu ara: Dativ, weil, A2-11 …" autocomplete="off" spellcheck="false" aria-label="Gramer konusu ara"></form>
     <div class="seg gk-seg" role="group" aria-label="Gramer seviyesi">${GK_LV.map(l => { const T = GK.topics.filter(t => t.lv === l);
@@ -5732,7 +5732,7 @@ function viewGkTopic(t) {
         ${other.length ? `<p class="muted small">Bu kısa ders şu konuları da işler: ${other.join(', ')}.</p>` : ''}`; }).join('')}
       ${t.rehber.map(r => `<a class="lrow" href="rehber.html#/s/${r}"><span>🧭 <b>Wegweiser:</b> <span lang="de">${esc(GK.rehber[r] || r)}</span></span>${CHEV}</a>`).join('')}
       ${t.tam ? '' : '<p class="muted small">Kısa dersler müfredatın tam ders standardına (en az 8 örnek, 12 alıştırma, tekrar kartları) göre aşamalı olarak genişletilecek.</p>'}</section>`
-    : t.tam ? '' : `<section class="sheet gk-sec gk-soonbox"><h4>Bu konunun dersi hazırlanıyor</h4><p>Şimdilik yukarıdaki örneğe ve alt konulara bakabilirsin.${pre.length ? ' Önce aşağıdaki konuları çalışmak işini kolaylaştırır.' : ''}</p></section>`}
+    : t.tam ? '' : t.lv === 'C2' ? `<section class="sheet gk-sec gk-soonbox"><h4>Bu konu için tam ders yok</h4><p>C2 konularında tam ders hazırlanmıyor. Yukarıdaki örneğe, alt konulara ve aşağıdaki soru bankası testine bakabilirsin.</p></section>` : `<section class="sheet gk-sec gk-soonbox"><h4>Bu konunun dersi hazırlanıyor</h4><p>Şimdilik yukarıdaki örneğe ve alt konulara bakabilirsin.${pre.length ? ' Önce aşağıdaki konuları çalışmak işini kolaylaştırır.' : ''}</p></section>`}
     ${gkSoruHtml(t)}
     ${pre.length ? `<section class="gk-sec"><h4>Önerilen ön bilgi</h4><div class="gk-pres">${chips(pre)}</div></section>` : ''}
     ${after.length ? `<section class="gk-sec"><h4>Bu konudan sonra</h4><div class="gk-pres">${chips(after.slice(0, 8))}</div></section>` : ''}

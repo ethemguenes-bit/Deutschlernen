@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 1,
+  "id": "C1-24",
+  "level": "C1",
+  "order": 24,
+  "titleDe": "Registergerechte Grammatik",
+  "titleTr": "İletişim durumuna uygun gramer",
+  "category": "style",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "C1-01",
+    "C1-11",
+    "C1-23"
+  ],
+  "relatedTopicIds": [
+    "C1-01",
+    "C1-11",
+    "C1-23"
+  ],
+  "subtopics": [
+    "konuşma / yazı",
+    "samimi / resmî (du/Sie, hitap ve kapanış)",
+    "akademik dil: kişisiz yapılar, temkin",
+    "iş dili: hazır kalıplar",
+    "aynı içeriğin farklı kayıtlarda üretimi"
+  ],
+  "objectivesTr": [
+    "Aynı içeriği samimi, resmî ve akademik kayıtta ifade eder.",
+    "Kayda özgü gramer araçlarını (kişisiz edilgen, Konj. II, Nominalstil, parçacıklar) seçer.",
+    "Bir metindeki kayıt karışıklıklarını bulup düzeltir."
+  ],
+  "rules": [
+    {
+      "titleTr": "Samimi / konuşma",
+      "explanationTr": "du, parçacıklar (mal, halt), kısaltmalar (hab, gibt's), weil + V2, Perfekt.",
+      "formula": "Kannst du mal kurz schauen? Ich hab grad keine Zeit.",
+      "noteTr": "Yazıda bilinçli üslup olarak kullanılabilir."
+    },
+    {
+      "titleTr": "Resmî / iş",
+      "explanationTr": "Sie, Konj. II ile rica, hazır kalıplar, Nominalstil, Präteritum.",
+      "formula": "Hiermit bestätige ich den Erhalt Ihrer Nachricht.",
+      "noteTr": "Hitap: Sehr geehrte/r …; kapanış: Mit freundlichen Grüßen."
+    },
+    {
+      "titleTr": "Akademik",
+      "explanationTr": "Kişisiz yapılar (man, edilgen, es lässt sich), temkin (dürfte, scheint), atıf.",
+      "formula": "Es ist anzunehmen, dass … · Die Ergebnisse deuten darauf hin, dass …",
+      "noteTr": "ich-kullanımı alana göre değişir."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Aynı içerik, üç kayıt",
+      "head": [
+        "Samimi",
+        "Resmî",
+        "Akademik"
+      ],
+      "rows": [
+        [
+          "Ich hab deine Mail bekommen.",
+          "Hiermit bestätige ich den Erhalt Ihrer Nachricht.",
+          "—"
+        ],
+        [
+          "Kannst du mir helfen?",
+          "Könnten Sie mir bitte behilflich sein?",
+          "—"
+        ],
+        [
+          "Ich glaub, das stimmt nicht.",
+          "Ich habe Zweifel an der Richtigkeit.",
+          "Diese Annahme erscheint fraglich."
+        ],
+        [
+          "Das hat super geklappt.",
+          "Das Vorhaben wurde erfolgreich umgesetzt.",
+          "Die Maßnahme erwies sich als wirksam."
+        ],
+        [
+          "Wir müssen das checken.",
+          "Dies ist zu prüfen.",
+          "Dies bedarf einer weiteren Untersuchung."
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Hiermit bestätige ich den Erhalt Ihrer Nachricht.",
+      "tr": "Mesajınızı aldığımı bildiririm.",
+      "analysisTr": "Resmî kalıp."
+    },
+    {
+      "de": "Ich hab deine Mail bekommen, danke!",
+      "tr": "Mailini aldım, sağ ol!",
+      "analysisTr": "Samimi."
+    },
+    {
+      "de": "Könnten Sie mir bitte die Unterlagen zusenden?",
+      "tr": "Belgeleri bana gönderebilir misiniz?",
+      "analysisTr": "Resmî rica."
+    },
+    {
+      "de": "Schick mir doch mal die Unterlagen.",
+      "tr": "Belgeleri bana bir gönderiversene.",
+      "analysisTr": "Samimi rica."
+    },
+    {
+      "de": "Es ist anzunehmen, dass die Kosten steigen.",
+      "tr": "Maliyetlerin artacağı varsayılabilir.",
+      "analysisTr": "Akademik temkin."
+    },
+    {
+      "de": "Die Ergebnisse deuten darauf hin, dass die Methode wirkt.",
+      "tr": "Sonuçlar yöntemin işe yaradığına işaret ediyor.",
+      "analysisTr": "Akademik."
+    },
+    {
+      "de": "Leider muss ich den Termin absagen.",
+      "tr": "Maalesef randevuyu iptal etmem gerekiyor.",
+      "analysisTr": "Nötr-resmî."
+    },
+    {
+      "de": "Sorry, ich schaff's morgen nicht.",
+      "tr": "Kusura bakma, yarın yetişemiyorum.",
+      "analysisTr": "Samimi."
+    },
+    {
+      "de": "Für Rückfragen stehe ich Ihnen gern zur Verfügung.",
+      "tr": "Sorularınız için memnuniyetle hazırım.",
+      "analysisTr": "Resmî kapanış."
+    },
+    {
+      "de": "Dies bedarf einer weiteren Untersuchung.",
+      "tr": "Bu daha fazla inceleme gerektiriyor.",
+      "analysisTr": "bedürfen + Genitiv: akademik."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Samimi / resmî rica",
+      "items": [
+        {
+          "de": "Kannst du mir mal helfen?",
+          "tr": "Bana bir yardım eder misin?"
+        },
+        {
+          "de": "Könnten Sie mir bitte behilflich sein?",
+          "tr": "Bana yardımcı olabilir misiniz?"
+        }
+      ],
+      "explanationTr": "du + mal / Sie + Konj. II + bitte."
+    },
+    {
+      "titleTr": "Resmî / akademik",
+      "items": [
+        {
+          "de": "Das muss geprüft werden.",
+          "tr": "Bunun incelenmesi gerekiyor."
+        },
+        {
+          "de": "Dies bedarf einer weiteren Prüfung.",
+          "tr": "Bu daha fazla inceleme gerektiriyor."
+        }
+      ],
+      "explanationTr": "Akademik dil daha nominal ve kişisiz."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Sehr geehrter Herr Weber, kannst du mir mal helfen?",
+      "correct": "Sehr geehrter Herr Weber, könnten Sie mir bitte helfen?",
+      "explanationTr": "Hitap ve rica aynı kayıtta olmalı."
+    },
+    {
+      "wrong": "Hallo Frau Dr. Lang, ich hab Ihre Mail bekommen.",
+      "correct": "Sehr geehrte Frau Dr. Lang, ich habe Ihre Nachricht erhalten.",
+      "explanationTr": "Resmî yazıda kısaltma yok."
+    },
+    {
+      "wrong": "Die Ergebnisse zeigen halt, dass die Methode wirkt.",
+      "correct": "Die Ergebnisse zeigen, dass die Methode wirkt.",
+      "explanationTr": "Akademik metinde parçacık yok."
+    },
+    {
+      "wrong": "Mit freundlichen Grüßen, tschüss!",
+      "correct": "Mit freundlichen Grüßen",
+      "explanationTr": "Kapanış karışık kayıt."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Kaydı başta seç ve sonuna kadar koru: hitap, zamir, rica biçimi, kapanış."
+    },
+    {
+      "type": "tip",
+      "textTr": "Resmîleştirme araçları: Sie, Konj. II, edilgen, Nominalstil, hazır kalıp."
+    }
+  ],
+  "practice": [
+    {
+      "id": "C1-24-Q01",
+      "type": "multiple_choice",
+      "promptTr": "Resmî e-postada en uygun rica:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Könnten Sie mir bitte die Unterlagen zusenden?"
+        },
+        {
+          "id": "b",
+          "text": "Schick mir mal die Unterlagen."
+        },
+        {
+          "id": "c",
+          "text": "Unterlagen, bitte!"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Sie + Konj. II."
+    },
+    {
+      "id": "C1-24-Q02",
+      "type": "multiple_choice",
+      "promptTr": "Akademik metne uygun hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es ist anzunehmen, dass die Kosten steigen."
+        },
+        {
+          "id": "b",
+          "text": "Ich glaub, die Kosten gehen hoch."
+        },
+        {
+          "id": "c",
+          "text": "Die Kosten steigen halt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Kişisiz, temkinli."
+    },
+    {
+      "id": "C1-24-Q03",
+      "type": "multiple_choice",
+      "promptTr": "„Sorry, ich schaff's morgen nicht.“ hangi kayıt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Samimi/konuşma"
+        },
+        {
+          "id": "b",
+          "text": "Resmî"
+        },
+        {
+          "id": "c",
+          "text": "Akademik"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Kısaltma, sorry."
+    },
+    {
+      "id": "C1-24-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ bestätige ich den Erhalt Ihrer Nachricht.",
+      "hintTr": "zarf",
+      "acceptedAnswers": [
+        "Hiermit"
+      ],
+      "explanationTr": "Resmî kalıp."
+    },
+    {
+      "id": "C1-24-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Für Rückfragen stehe ich Ihnen gern zur ___.",
+      "hintTr": "isim",
+      "acceptedAnswers": [
+        "Verfügung"
+      ],
+      "explanationTr": "Kapanış."
+    },
+    {
+      "id": "C1-24-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Dies bedarf ___ weiteren Untersuchung. (Genitiv)",
+      "hintTr": "artikel",
+      "acceptedAnswers": [
+        "einer"
+      ],
+      "explanationTr": "bedürfen + Gen."
+    },
+    {
+      "id": "C1-24-Q07",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Ergebnisse deuten ___ hin, dass die Methode wirkt.",
+      "hintTr": "zamir zarfı",
+      "acceptedAnswers": [
+        "darauf"
+      ],
+      "explanationTr": "hindeuten auf."
+    },
+    {
+      "id": "C1-24-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Mesajınızı aldığımı bildiririm.",
+      "tokens": [
+        "Hiermit",
+        "bestätige",
+        "ich",
+        "den",
+        "Erhalt",
+        "Ihrer",
+        "Nachricht"
+      ],
+      "acceptedAnswers": [
+        "Hiermit bestätige ich den Erhalt Ihrer Nachricht."
+      ],
+      "explanationTr": "Resmî kalıp."
+    },
+    {
+      "id": "C1-24-Q09",
+      "type": "transform",
+      "promptTr": "Resmî kayda çevir.",
+      "sourceDe": "Kannst du mir mal helfen?",
+      "acceptedAnswers": [
+        "Könnten Sie mir bitte helfen?",
+        "Könnten Sie mir bitte behilflich sein?",
+        "Könnten Sie mir helfen?"
+      ],
+      "explanationTr": "Sie + Konj. II."
+    },
+    {
+      "id": "C1-24-Q10",
+      "type": "transform",
+      "promptTr": "Akademik kayda çevir (es ist anzunehmen ile).",
+      "sourceDe": "Ich glaube, die Kosten steigen.",
+      "acceptedAnswers": [
+        "Es ist anzunehmen, dass die Kosten steigen."
+      ],
+      "explanationTr": "Kişisiz temkin."
+    },
+    {
+      "id": "C1-24-Q11",
+      "type": "transform",
+      "promptTr": "Samimi kayda çevir.",
+      "sourceDe": "Leider muss ich den Termin absagen.",
+      "acceptedAnswers": [
+        "Sorry, ich muss den Termin absagen.",
+        "Sorry, ich schaff den Termin nicht.",
+        "Tut mir leid, ich muss den Termin absagen."
+      ],
+      "explanationTr": "Samimi."
+    },
+    {
+      "id": "C1-24-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Sehr geehrter Herr Weber, kannst du mir mal helfen?",
+      "acceptedAnswers": [
+        "Sehr geehrter Herr Weber, könnten Sie mir bitte helfen?",
+        "Sehr geehrter Herr Weber, könnten Sie mir helfen?"
+      ],
+      "explanationTr": "Kayıt uyumu."
+    },
+    {
+      "id": "C1-24-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bu daha fazla inceleme gerektiriyor (akademik).",
+      "acceptedAnswers": [
+        "Dies bedarf einer weiteren Untersuchung.",
+        "Dies bedarf weiterer Untersuchung."
+      ],
+      "explanationTr": "bedürfen + Gen."
+    }
+  ],
+  "production": [
+    {
+      "id": "C1-24-P01",
+      "type": "writing",
+      "promptTr": "Bir gecikmeyi üç kayıtta bildir: arkadaşa mesaj, müşteriye e-posta, rapor cümlesi.",
+      "sampleDe": "Mesaj: Sorry, ich bin spät dran, der Zug hatte Verspätung! — E-Mail: Leider verzögert sich die Lieferung aufgrund technischer Probleme. Wir bitten um Ihr Verständnis. — Bericht: Infolge technischer Störungen kam es zu Lieferverzögerungen.",
+      "sampleTr": "Mesaj: Kusura bakma, geç kaldım, tren rötar yaptı! — E-posta: Teknik sorunlar nedeniyle teslimat maalesef gecikiyor. Anlayışınızı rica ederiz. — Rapor: Teknik arızalar sonucunda teslimat gecikmeleri yaşandı.",
+      "rubric": [
+        "Kayıt doğru",
+        "Gramer araçları",
+        "Anlam korunmuş"
+      ]
+    },
+    {
+      "id": "C1-24-P02",
+      "type": "speaking",
+      "promptTr": "Bir telefon görüşmesinde resmî bir rica ile başla, sonra tanıdık birine aynı ricayı samimi söyle.",
+      "sampleDe": "Guten Tag, Kaya hier. Könnten Sie mir bitte sagen, wann das Paket ankommt? — Hey Lisa, sag mal, weißt du, wann das Paket kommt?",
+      "sampleTr": "İyi günler, ben Kaya. Paketin ne zaman geleceğini söyleyebilir misiniz? — Selam Lisa, baksana, paketin ne zaman geleceğini biliyor musun?",
+      "rubric": [
+        "Kayıt geçişi",
+        "Sie / du",
+        "Doğal ton"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "C1-24-R01",
+      "kind": "recall",
+      "frontTr": "Mesajınızı aldığımı bildiririm.",
+      "backDe": "Hiermit bestätige ich den Erhalt Ihrer Nachricht."
+    },
+    {
+      "id": "C1-24-R02",
+      "kind": "recognition",
+      "frontTr": "Es ist anzunehmen, dass die Kosten steigen.",
+      "backDe": "Akademik temkin: varsayılabilir."
+    },
+    {
+      "id": "C1-24-R03",
+      "kind": "production",
+      "frontTr": "Belgeleri bana gönderebilir misiniz? (resmî)",
+      "backDe": "Könnten Sie mir bitte die Unterlagen zusenden?"
+    },
+    {
+      "id": "C1-24-R04",
+      "kind": "contrast",
+      "frontTr": "Kannst du mal helfen? / Könnten Sie mir behilflich sein?",
+      "backDe": "Samimi / resmî"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Register — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

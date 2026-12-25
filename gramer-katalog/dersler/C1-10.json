@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "C1-10",
+  "level": "C1",
+  "order": 10,
+  "titleDe": "Subjektive Modalität: Differenzierung",
+  "titleTr": "Olasılık, çıkarım ve aktarım",
+  "category": "modality",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "consolidation",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B2-09",
+    "B2-01"
+  ],
+  "relatedTopicIds": [
+    "B2-09",
+    "B2-01",
+    "C1-06"
+  ],
+  "subtopics": [
+    "muss / dürfte / könnte / kann nicht: kesinlik derecesi",
+    "soll / will: aktarım ve iddia",
+    "geçmişe çıkarım: Modal + Perfekt mastar",
+    "werden + mastar: tahmin",
+    "bağlama göre nesnel/öznel okuma"
+  ],
+  "objectivesTr": [
+    "Öznel modal fiilleri kesinlik derecesine göre sıralar ve seçer.",
+    "Geçmiş bir olay hakkında çıkarımı Modal + Perfekt mastarla ifade eder.",
+    "soll ile will'in aktarım/iddia işlevini nesnel kullanımdan ayırt eder."
+  ],
+  "rules": [
+    {
+      "titleTr": "Kesinlik ölçeği",
+      "explanationTr": "muss (neredeyse kesin) > dürfte / wird (muhtemel) > kann / könnte (olası) > kann nicht (olanaksız).",
+      "formula": "Er muss zu Hause sein. · Er dürfte zu Hause sein. · Er könnte zu Hause sein.",
+      "noteTr": "dürfte yalnız bu anlamda Konj. II biçimindedir."
+    },
+    {
+      "titleTr": "Geçmişe çıkarım",
+      "explanationTr": "Modal (Präsens/Konj. II) + Partizip II + haben/sein.",
+      "formula": "Er dürfte bereits angekommen sein.",
+      "noteTr": "Er musste angekommen sein değil: çıkarım şimdi yapılıyor."
+    },
+    {
+      "titleTr": "Aktarım",
+      "explanationTr": "soll: başkaları söylüyor. will: özne kendisi iddia ediyor (konuşan şüpheli).",
+      "formula": "Sie soll sehr reich sein. · Er will das allein geschafft haben.",
+      "noteTr": "Nesnel soll/will ile karıştırma: Er will Arzt werden."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Kesinlik ve kaynak",
+      "head": [
+        "Biçim",
+        "Anlam",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "muss",
+          "neredeyse kesin çıkarım",
+          "Das muss ein Fehler sein."
+        ],
+        [
+          "wird",
+          "tahmin",
+          "Er wird im Stau stehen."
+        ],
+        [
+          "dürfte",
+          "muhtemel",
+          "Das dürfte genügen."
+        ],
+        [
+          "könnte / kann",
+          "olası",
+          "Sie könnte recht haben."
+        ],
+        [
+          "kann nicht",
+          "olanaksız",
+          "Das kann nicht stimmen."
+        ],
+        [
+          "soll",
+          "duyum",
+          "Er soll krank sein."
+        ],
+        [
+          "will",
+          "öznenin iddiası",
+          "Er will nichts gesehen haben."
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Er dürfte bereits angekommen sein.",
+      "tr": "Muhtemelen çoktan varmıştır.",
+      "analysisTr": "dürfte + Perfekt mastar."
+    },
+    {
+      "de": "Das muss ein Missverständnis sein.",
+      "tr": "Bu bir yanlış anlama olmalı.",
+      "analysisTr": "Güçlü çıkarım."
+    },
+    {
+      "de": "Sie könnte den Termin vergessen haben.",
+      "tr": "Randevuyu unutmuş olabilir.",
+      "analysisTr": "Olasılık, geçmiş."
+    },
+    {
+      "de": "Das kann nicht stimmen.",
+      "tr": "Bu doğru olamaz.",
+      "analysisTr": "Olanaksızlık."
+    },
+    {
+      "de": "Er wird wohl im Stau stehen.",
+      "tr": "Herhalde trafikte kalmıştır.",
+      "analysisTr": "werden + wohl: tahmin."
+    },
+    {
+      "de": "Der Täter soll über die Grenze geflohen sein.",
+      "tr": "Failin sınırdan kaçtığı söyleniyor.",
+      "analysisTr": "soll: duyum."
+    },
+    {
+      "de": "Er will das ganz allein geschafft haben.",
+      "tr": "Bunu tek başına başardığını iddia ediyor.",
+      "analysisTr": "will: şüpheli iddia."
+    },
+    {
+      "de": "Sie muss sehr müde gewesen sein.",
+      "tr": "Çok yorgun olmuş olmalı.",
+      "analysisTr": "muss + Perfekt mastar."
+    },
+    {
+      "de": "Er will Arzt werden.",
+      "tr": "Doktor olmak istiyor.",
+      "analysisTr": "Nesnel will (karşılaştırma)."
+    },
+    {
+      "de": "Das dürfte für heute genügen.",
+      "tr": "Bugünlük bu yeterli olsa gerek.",
+      "analysisTr": "Kibar, temkinli kapanış."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "muss / dürfte / könnte",
+      "items": [
+        {
+          "de": "Er muss krank sein.",
+          "tr": "Hasta olmalı (eminim)."
+        },
+        {
+          "de": "Er dürfte krank sein.",
+          "tr": "Muhtemelen hasta."
+        },
+        {
+          "de": "Er könnte krank sein.",
+          "tr": "Hasta olabilir."
+        }
+      ],
+      "explanationTr": "Kesinlik azalıyor."
+    },
+    {
+      "titleTr": "Nesnel / öznel will",
+      "items": [
+        {
+          "de": "Er will morgen kommen.",
+          "tr": "Yarın gelmek istiyor."
+        },
+        {
+          "de": "Er will gestern gekommen sein.",
+          "tr": "Dün geldiğini iddia ediyor."
+        }
+      ],
+      "explanationTr": "Perfekt mastar öznel okumayı gösterir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Er musste schon angekommen sein. (şimdiki çıkarım)",
+      "correct": "Er muss schon angekommen sein.",
+      "explanationTr": "Çıkarım şimdi: Präsens modal + Perfekt mastar."
+    },
+    {
+      "wrong": "Er dürfte bereits ankommen haben.",
+      "correct": "Er dürfte bereits angekommen sein.",
+      "explanationTr": "Partizip II + sein."
+    },
+    {
+      "wrong": "Das kann nicht stimmen haben.",
+      "correct": "Das kann nicht gestimmt haben.",
+      "explanationTr": "Geçmiş: Partizip II + haben."
+    },
+    {
+      "wrong": "Sie soll sehr reich gewesen.",
+      "correct": "Sie soll sehr reich gewesen sein.",
+      "explanationTr": "Perfekt mastar: gewesen sein."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Kesinlik merdiveni: muss → wird → dürfte → könnte → kann nicht."
+    },
+    {
+      "type": "tip",
+      "textTr": "Geçmişe çıkarımda modal şimdiki zamanda kalır; geçmişi mastar taşır."
+    }
+  ],
+  "practice": [
+    {
+      "id": "C1-10-Q01",
+      "type": "multiple_choice",
+      "promptTr": "En güçlü çıkarım hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er muss zu Hause sein."
+        },
+        {
+          "id": "b",
+          "text": "Er dürfte zu Hause sein."
+        },
+        {
+          "id": "c",
+          "text": "Er könnte zu Hause sein."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "muss."
+    },
+    {
+      "id": "C1-10-Q02",
+      "type": "multiple_choice",
+      "promptTr": "„Sie soll sehr reich sein.“ ne demektir?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Çok zengin olduğu söyleniyor."
+        },
+        {
+          "id": "b",
+          "text": "Çok zengin olmalı (zorunluluk)."
+        },
+        {
+          "id": "c",
+          "text": "Çok zengin olmak istiyor."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Duyum."
+    },
+    {
+      "id": "C1-10-Q03",
+      "type": "multiple_choice",
+      "promptTr": "„Er will nichts gesehen haben.“ ne demektir?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hiçbir şey görmediğini iddia ediyor."
+        },
+        {
+          "id": "b",
+          "text": "Hiçbir şey görmek istemiyor."
+        },
+        {
+          "id": "c",
+          "text": "Hiçbir şey görmemiş olmalı."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "will + Perfekt mastar."
+    },
+    {
+      "id": "C1-10-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Er dürfte bereits angekommen ___.",
+      "hintTr": "yardımcı fiil",
+      "acceptedAnswers": [
+        "sein"
+      ],
+      "explanationTr": "sein-fiili."
+    },
+    {
+      "id": "C1-10-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Sie könnte den Termin vergessen ___.",
+      "hintTr": "yardımcı fiil",
+      "acceptedAnswers": [
+        "haben"
+      ],
+      "explanationTr": "haben-fiili."
+    },
+    {
+      "id": "C1-10-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das ___ nicht stimmen. (olanaksız)",
+      "hintTr": "modal",
+      "acceptedAnswers": [
+        "kann"
+      ],
+      "explanationTr": "kann nicht."
+    },
+    {
+      "id": "C1-10-Q07",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Er ___ wohl im Stau stehen. (tahmin)",
+      "hintTr": "yardımcı fiil",
+      "acceptedAnswers": [
+        "wird"
+      ],
+      "explanationTr": "werden + wohl."
+    },
+    {
+      "id": "C1-10-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Çok yorgun olmuş olmalı.",
+      "tokens": [
+        "Sie",
+        "muss",
+        "sehr",
+        "müde",
+        "gewesen",
+        "sein"
+      ],
+      "acceptedAnswers": [
+        "Sie muss sehr müde gewesen sein."
+      ],
+      "explanationTr": "muss + Perfekt mastar."
+    },
+    {
+      "id": "C1-10-Q09",
+      "type": "transform",
+      "promptTr": "Modal fiille yeniden yaz (muhtemelen → dürfte).",
+      "sourceDe": "Er ist wahrscheinlich schon gegangen.",
+      "acceptedAnswers": [
+        "Er dürfte schon gegangen sein."
+      ],
+      "explanationTr": "dürfte + Perfekt mastar."
+    },
+    {
+      "id": "C1-10-Q10",
+      "type": "transform",
+      "promptTr": "Modal fiille yeniden yaz (söylentiye göre → soll).",
+      "sourceDe": "Man sagt, dass der Minister zurückgetreten ist.",
+      "acceptedAnswers": [
+        "Der Minister soll zurückgetreten sein."
+      ],
+      "explanationTr": "soll."
+    },
+    {
+      "id": "C1-10-Q11",
+      "type": "transform",
+      "promptTr": "Modal fiille yeniden yaz (iddia → will).",
+      "sourceDe": "Er behauptet, dass er das allein geschafft hat.",
+      "acceptedAnswers": [
+        "Er will das allein geschafft haben."
+      ],
+      "explanationTr": "will."
+    },
+    {
+      "id": "C1-10-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Er dürfte bereits ankommen haben.",
+      "acceptedAnswers": [
+        "Er dürfte bereits angekommen sein."
+      ],
+      "explanationTr": "Perfekt mastar."
+    },
+    {
+      "id": "C1-10-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bu bir yanlış anlama olmalı.",
+      "acceptedAnswers": [
+        "Das muss ein Missverständnis sein."
+      ],
+      "explanationTr": "muss."
+    }
+  ],
+  "production": [
+    {
+      "id": "C1-10-P01",
+      "type": "writing",
+      "promptTr": "Bir olay hakkında kısa haber yaz: duyum, iddia ve kendi çıkarımını ayır.",
+      "sampleDe": "Der Fahrer soll zu schnell gefahren sein. Er selbst will die Ampel nicht gesehen haben. Bei dem Wetter dürfte die Straße sehr glatt gewesen sein.",
+      "sampleTr": "Sürücünün çok hızlı gittiği söyleniyor. Kendisi trafik ışığını görmediğini iddia ediyor. Bu havada yol muhtemelen çok kaygandı.",
+      "rubric": [
+        "soll / will / dürfte ayrımı",
+        "Perfekt mastar",
+        "Nesnel ton"
+      ]
+    },
+    {
+      "id": "C1-10-P02",
+      "type": "speaking",
+      "promptTr": "Arkadaşın gelmedi; nedenleri hakkında tahminler yürüt (en az üç farklı kesinlik).",
+      "sampleDe": "Er muss den Termin vergessen haben. Vielleicht könnte er auch krank sein. Er wird wohl gleich anrufen.",
+      "sampleTr": "Randevuyu unutmuş olmalı. Belki de hasta olabilir. Herhalde birazdan arar.",
+      "rubric": [
+        "Kesinlik derecesi",
+        "Doğru biçim",
+        "Akıcılık"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "C1-10-R01",
+      "kind": "recall",
+      "frontTr": "Muhtemelen çoktan varmıştır.",
+      "backDe": "Er dürfte bereits angekommen sein."
+    },
+    {
+      "id": "C1-10-R02",
+      "kind": "recognition",
+      "frontTr": "Der Täter soll geflohen sein.",
+      "backDe": "Duyum: kaçtığı söyleniyor."
+    },
+    {
+      "id": "C1-10-R03",
+      "kind": "production",
+      "frontTr": "Bu doğru olamaz.",
+      "backDe": "Das kann nicht stimmen."
+    },
+    {
+      "id": "C1-10-R04",
+      "kind": "contrast",
+      "frontTr": "Er will kommen / Er will gekommen sein",
+      "backDe": "Nesnel istek / öznel iddia"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Modalverben (epistemisch) — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

@@ -1,0 +1,461 @@
+{
+  "schemaVersion": 1,
+  "id": "C1-08",
+  "level": "C1",
+  "order": 8,
+  "titleDe": "Komplexe Verbalkomplexe",
+  "titleTr": "Karmaşık fiil kümeleri",
+  "category": "verb",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B2-11",
+    "B2-06"
+  ],
+  "relatedTopicIds": [
+    "B2-11",
+    "B2-06",
+    "C1-19"
+  ],
+  "subtopics": [
+    "iki ve üç fiilli kümeler",
+    "ikame mastarı (Ersatzinfinitiv)",
+    "yan cümlede yardımcı fiilin öne geçmesi (Oberfeld)",
+    "edilgen + modal: hätte … werden können",
+    "dizilim kuralları"
+  ],
+  "objectivesTr": [
+    "Yan cümlede üç fiilli kümelerin dizilimini doğru kurar.",
+    "Modal fiil + Perfekt yapılarında ikame mastarını ve yardımcı fiilin konumunu uygular.",
+    "Edilgen ve modal fiilin birlikte olduğu karmaşık kümeleri anlar ve üretir."
+  ],
+  "rules": [
+    {
+      "titleTr": "Temel dizilim",
+      "explanationTr": "Yan cümlede fiiller sonda; normalde çekimli fiil en sonda.",
+      "formula": "…, dass er kommen muss. · …, dass das Haus gebaut wird.",
+      "noteTr": "Sıra sondan geriye: muss ← kommen."
+    },
+    {
+      "titleTr": "İkame mastarı",
+      "explanationTr": "Modal fiil (ve lassen, sehen, hören) başka bir mastarla Perfekt'te mastar biçiminde kalır.",
+      "formula": "Er hat kommen müssen. (gemusst değil)",
+      "noteTr": "brauchen de çoğu zaman: Er hätte nicht kommen brauchen."
+    },
+    {
+      "titleTr": "Oberfeld",
+      "explanationTr": "Yan cümlede ikame mastarı varsa çekimli yardımcı fiil kümenin başına geçer.",
+      "formula": "…, dass er hat kommen müssen. · …, dass die Aufgabe hätte erledigt werden können.",
+      "noteTr": "…, dass er kommen müssen hat değil."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Kümelerin dizilimi (yan cümle)",
+      "head": [
+        "Yapı",
+        "Ana cümle",
+        "Yan cümle (dass …)"
+      ],
+      "rows": [
+        [
+          "Modal + Präsens",
+          "Er muss arbeiten.",
+          "dass er arbeiten muss"
+        ],
+        [
+          "Modal + Perfekt",
+          "Er hat arbeiten müssen.",
+          "dass er hat arbeiten müssen"
+        ],
+        [
+          "Passiv + Modal",
+          "Das muss erledigt werden.",
+          "dass das erledigt werden muss"
+        ],
+        [
+          "Konj. II + Passiv + Modal",
+          "Das hätte erledigt werden können.",
+          "dass das hätte erledigt werden können"
+        ],
+        [
+          "Futur + Modal",
+          "Er wird kommen müssen.",
+          "dass er wird kommen müssen / kommen müssen wird"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Sie behauptet, die Aufgabe hätte früher erledigt werden können.",
+      "tr": "Görevin daha erken tamamlanabileceğini iddia ediyor.",
+      "analysisTr": "Konj. II + Passiv + Modal."
+    },
+    {
+      "de": "Er hat gestern länger arbeiten müssen.",
+      "tr": "Dün daha uzun çalışmak zorunda kaldı.",
+      "analysisTr": "İkame mastarı."
+    },
+    {
+      "de": "Ich weiß, dass er hat arbeiten müssen.",
+      "tr": "Çalışmak zorunda kaldığını biliyorum.",
+      "analysisTr": "Oberfeld: hat öne."
+    },
+    {
+      "de": "Das Problem muss sofort gelöst werden.",
+      "tr": "Sorun hemen çözülmeli.",
+      "analysisTr": "Modal + Passiv."
+    },
+    {
+      "de": "Es ist klar, dass das Problem sofort gelöst werden muss.",
+      "tr": "Sorunun hemen çözülmesi gerektiği açık.",
+      "analysisTr": "Yan cümlede çekimli fiil sonda."
+    },
+    {
+      "de": "Wir haben das Auto reparieren lassen.",
+      "tr": "Arabayı tamir ettirdik.",
+      "analysisTr": "lassen: ikame mastarı."
+    },
+    {
+      "de": "Ich habe ihn kommen sehen.",
+      "tr": "Onun geldiğini gördüm.",
+      "analysisTr": "sehen + mastar."
+    },
+    {
+      "de": "Der Bericht hätte gestern fertig sein sollen.",
+      "tr": "Rapor dün hazır olmalıydı.",
+      "analysisTr": "hätte + sein + sollen."
+    },
+    {
+      "de": "Er sagt, dass er das nicht hätte tun dürfen.",
+      "tr": "Bunu yapmaması gerektiğini söylüyor.",
+      "analysisTr": "Oberfeld: hätte öne."
+    },
+    {
+      "de": "Das Gebäude wird abgerissen werden müssen.",
+      "tr": "Binanın yıkılması gerekecek.",
+      "analysisTr": "Futur + Passiv + Modal."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Ana cümle / yan cümle",
+      "items": [
+        {
+          "de": "Er hat kommen müssen.",
+          "tr": "Gelmek zorunda kaldı."
+        },
+        {
+          "de": "…, weil er hat kommen müssen.",
+          "tr": "…, gelmek zorunda kaldığı için."
+        }
+      ],
+      "explanationTr": "Yan cümlede hat kümenin başına geçer."
+    },
+    {
+      "titleTr": "Tam fiil / modal kullanım",
+      "items": [
+        {
+          "de": "Er hat das gemusst.",
+          "tr": "Bunu yapmak zorundaydı (mastarsız)."
+        },
+        {
+          "de": "Er hat das machen müssen.",
+          "tr": "Bunu yapmak zorunda kaldı."
+        }
+      ],
+      "explanationTr": "İkame mastarı yalnız başka mastar varsa."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Er hat kommen gemusst.",
+      "correct": "Er hat kommen müssen.",
+      "explanationTr": "İkame mastarı."
+    },
+    {
+      "wrong": "…, dass er kommen müssen hat.",
+      "correct": "…, dass er hat kommen müssen.",
+      "explanationTr": "Oberfeld: yardımcı fiil öne."
+    },
+    {
+      "wrong": "…, dass die Aufgabe erledigt werden hätte können.",
+      "correct": "…, dass die Aufgabe hätte erledigt werden können.",
+      "explanationTr": "hätte kümenin başında."
+    },
+    {
+      "wrong": "Wir haben das Auto reparieren gelassen.",
+      "correct": "Wir haben das Auto reparieren lassen.",
+      "explanationTr": "lassen + mastar: ikame mastarı."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "İki mastar yan yana gelince yardımcı fiil (hat/hätte/wird) hepsinin önüne çıkar."
+    },
+    {
+      "type": "tip",
+      "textTr": "Kümeyi sondan oku: können ← werden ← erledigt ← hätte."
+    }
+  ],
+  "practice": [
+    {
+      "id": "C1-08-Q01",
+      "type": "multiple_choice",
+      "promptTr": "„Er ___ gestern länger arbeiten müssen.“",
+      "options": [
+        {
+          "id": "a",
+          "text": "hat"
+        },
+        {
+          "id": "b",
+          "text": "ist"
+        },
+        {
+          "id": "c",
+          "text": "wurde"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Perfekt + ikame mastarı."
+    },
+    {
+      "id": "C1-08-Q02",
+      "type": "multiple_choice",
+      "promptTr": "Yan cümlede doğru dizilim:",
+      "options": [
+        {
+          "id": "a",
+          "text": "…, dass er hat arbeiten müssen."
+        },
+        {
+          "id": "b",
+          "text": "…, dass er arbeiten müssen hat."
+        },
+        {
+          "id": "c",
+          "text": "…, dass er arbeiten hat gemusst."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Oberfeld."
+    },
+    {
+      "id": "C1-08-Q03",
+      "type": "multiple_choice",
+      "promptTr": "„Das hätte erledigt werden können.“ ne demektir?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bu tamamlanabilirdi (ama yapılmadı)."
+        },
+        {
+          "id": "b",
+          "text": "Bu tamamlanmalı."
+        },
+        {
+          "id": "c",
+          "text": "Bu tamamlandı."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Geçmiş olanak, gerçek dışı."
+    },
+    {
+      "id": "C1-08-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Wir haben das Auto reparieren ___.",
+      "hintTr": "mastar",
+      "acceptedAnswers": [
+        "lassen"
+      ],
+      "explanationTr": "İkame mastarı."
+    },
+    {
+      "id": "C1-08-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Er hat das nicht machen ___. (dürfen)",
+      "hintTr": "mastar",
+      "acceptedAnswers": [
+        "dürfen"
+      ],
+      "explanationTr": "İkame mastarı."
+    },
+    {
+      "id": "C1-08-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "…, dass die Aufgabe ___ erledigt werden können. (Konj. II)",
+      "hintTr": "yardımcı fiil",
+      "acceptedAnswers": [
+        "hätte"
+      ],
+      "explanationTr": "Oberfeld."
+    },
+    {
+      "id": "C1-08-Q07",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das Problem muss sofort gelöst ___.",
+      "hintTr": "yardımcı fiil",
+      "acceptedAnswers": [
+        "werden"
+      ],
+      "explanationTr": "Modal + Passiv."
+    },
+    {
+      "id": "C1-08-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Çalışmak zorunda kaldığını biliyorum.",
+      "tokens": [
+        "Ich",
+        "weiß",
+        "dass",
+        "er",
+        "hat",
+        "arbeiten",
+        "müssen"
+      ],
+      "acceptedAnswers": [
+        "Ich weiß, dass er hat arbeiten müssen."
+      ],
+      "explanationTr": "Oberfeld."
+    },
+    {
+      "id": "C1-08-Q09",
+      "type": "transform",
+      "promptTr": "Perfekt'e çevir.",
+      "sourceDe": "Sie musste den Termin absagen.",
+      "acceptedAnswers": [
+        "Sie hat den Termin absagen müssen."
+      ],
+      "explanationTr": "İkame mastarı."
+    },
+    {
+      "id": "C1-08-Q10",
+      "type": "transform",
+      "promptTr": "Yan cümleye çevir (weil ile).",
+      "sourceDe": "Er hat länger bleiben müssen.",
+      "acceptedAnswers": [
+        "weil er hat länger bleiben müssen",
+        "Weil er hat länger bleiben müssen"
+      ],
+      "explanationTr": "Oberfeld."
+    },
+    {
+      "id": "C1-08-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Er hat kommen gemusst.",
+      "acceptedAnswers": [
+        "Er hat kommen müssen."
+      ],
+      "explanationTr": "İkame mastarı."
+    },
+    {
+      "id": "C1-08-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Sie sagt, dass die Arbeit erledigt werden hätte können.",
+      "acceptedAnswers": [
+        "Sie sagt, dass die Arbeit hätte erledigt werden können."
+      ],
+      "explanationTr": "hätte başa."
+    },
+    {
+      "id": "C1-08-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Rapor dün hazır olmalıydı.",
+      "acceptedAnswers": [
+        "Der Bericht hätte gestern fertig sein sollen."
+      ],
+      "explanationTr": "hätte + sein + sollen."
+    }
+  ],
+  "production": [
+    {
+      "id": "C1-08-P01",
+      "type": "writing",
+      "promptTr": "Bir projede ters giden şeyleri raporla (en az üç karmaşık fiil kümesi).",
+      "sampleDe": "Die Software hätte früher getestet werden müssen. Wir haben den Termin zweimal verschieben müssen. Es ist bedauerlich, dass die Probleme nicht hätten vermieden werden können.",
+      "sampleTr": "Yazılım daha erken test edilmeliydi. Teslim tarihini iki kez ertelemek zorunda kaldık. Sorunların önlenememiş olması üzücü.",
+      "rubric": [
+        "Doğru dizilim",
+        "İkame mastarı",
+        "Oberfeld"
+      ]
+    },
+    {
+      "id": "C1-08-P02",
+      "type": "speaking",
+      "promptTr": "Geçen hafta yapmak zorunda kaldığın ya da yaptırdığın şeyleri anlat.",
+      "sampleDe": "Letzte Woche habe ich viel arbeiten müssen. Außerdem habe ich mein Fahrrad reparieren lassen, weil ich es nicht selbst habe reparieren können.",
+      "sampleTr": "Geçen hafta çok çalışmak zorunda kaldım. Ayrıca bisikletimi tamir ettirdim, çünkü kendim tamir edemedim.",
+      "rubric": [
+        "İkame mastarı",
+        "lassen",
+        "Yan cümle dizilimi"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "C1-08-R01",
+      "kind": "recall",
+      "frontTr": "Görevin daha erken tamamlanabileceğini iddia ediyor.",
+      "backDe": "Sie behauptet, die Aufgabe hätte früher erledigt werden können."
+    },
+    {
+      "id": "C1-08-R02",
+      "kind": "recognition",
+      "frontTr": "…, dass er hat arbeiten müssen.",
+      "backDe": "Oberfeld: yardımcı fiil öne geçer."
+    },
+    {
+      "id": "C1-08-R03",
+      "kind": "production",
+      "frontTr": "Arabayı tamir ettirdik.",
+      "backDe": "Wir haben das Auto reparieren lassen."
+    },
+    {
+      "id": "C1-08-R04",
+      "kind": "contrast",
+      "frontTr": "Er hat das gemusst / Er hat das machen müssen",
+      "backDe": "Mastarsız Partizip / ikame mastarı"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Verbalkomplex — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

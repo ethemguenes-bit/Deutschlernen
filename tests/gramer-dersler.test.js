@@ -15,9 +15,9 @@ const fstart = html.indexOf('function gkCheck(q, raw) {'), fend = html.indexOf('
 const api = new Function(`${grab('gkN1')}\n${grab('gkN2')}\n${grab('gkFull')}\n${html.slice(fstart, fend)}\nreturn { gkN1, gkN2, gkFull, gkCheck };`)();
 
 const files = fs.readdirSync(DIR).filter(f => f.endsWith('.json')).sort();
-ok(map.pilot.every(id => files.includes(id + '.json')), '9 pilot dersin dosyası var');
+ok(map.pilot.every(id => files.includes(id + '.json')), '8 pilot dersin dosyası var');
 // Aşama 3 partileri: tamamlanan seviyelerde her konunun tam dersi olmalı
-for (const lv of ['A1', 'A2', 'B1', 'B2']) ok(K.topics.filter(t => t.lv === lv).every(t => files.includes(t.id + '.json')), lv + ' seviyesinin bütün konularında tam ders var');
+for (const lv of ['A1', 'A2', 'B1', 'B2', 'C1']) ok(K.topics.filter(t => t.lv === lv).every(t => files.includes(t.id + '.json')), lv + ' seviyesinin bütün konularında tam ders var');
 const NFC = s => typeof s === 'string' && s.trim() !== '' && s === s.normalize('NFC');
 const TYPES = ['multiple_choice', 'gap_fill', 'word_order', 'transform', 'error_correction', 'translation', 'rewrite'];
 const allQ = new Set();

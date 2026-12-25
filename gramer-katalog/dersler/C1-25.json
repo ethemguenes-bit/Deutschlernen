@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 1,
+  "id": "C1-25",
+  "level": "C1",
+  "order": 25,
+  "titleDe": "Grammatische Mehrdeutigkeit",
+  "titleTr": "Gramer kaynaklı anlam belirsizliği",
+  "category": "style",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "C1-12",
+    "C1-18",
+    "C1-20"
+  ],
+  "relatedTopicIds": [
+    "C1-12",
+    "C1-18",
+    "C1-20"
+  ],
+  "subtopics": [
+    "bağlanma belirsizliği (mit dem Fernglas)",
+    "zamir göndergesi belirsizliği",
+    "olumsuzluk kapsamı (nicht alle / alle nicht)",
+    "özne/nesne belirsizliği (Die Frau sieht das Mädchen.)",
+    "netleştirme yolları: sıra, ilgi cümlesi, isim tekrarı"
+  ],
+  "objectivesTr": [
+    "Gramer kaynaklı anlam belirsizliklerini tanır ve iki okumayı açıklar.",
+    "Belirsizliği söz dizimi, ilgi cümlesi ya da sözcük seçimiyle giderir.",
+    "Olumsuzluğun kapsamını (nicht'in yeri) bilinçli seçer."
+  ],
+  "rules": [
+    {
+      "titleTr": "Bağlanma",
+      "explanationTr": "Bir edat öbeği fiile ya da isme bağlanabilir.",
+      "formula": "Ich sah den Mann mit dem Fernglas. → dürbünle gördüm / dürbünlü adamı gördüm.",
+      "noteTr": "Netleştirme: Mit dem Fernglas sah ich den Mann. / den Mann, der ein Fernglas hatte."
+    },
+    {
+      "titleTr": "Hâl belirsizliği",
+      "explanationTr": "Dişil, nötr ve çoğul isimlerde Nom. ile Akk. aynıdır; sıra ve bağlam belirler.",
+      "formula": "Die Mutter liebt die Tochter.",
+      "noteTr": "Varsayılan: ilk öğe özne; vurguyla tersi de okunabilir."
+    },
+    {
+      "titleTr": "Olumsuzluk kapsamı",
+      "explanationTr": "nicht'in yeri neyin olumsuzlandığını belirler.",
+      "formula": "Alle sind nicht gekommen. (belirsiz) · Nicht alle sind gekommen. (bazıları geldi)",
+      "noteTr": "Yazıda açık biçimi seç."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Belirsizlik ve netleştirme",
+      "head": [
+        "Belirsiz",
+        "Okuma 1",
+        "Okuma 2 / netleştirme"
+      ],
+      "rows": [
+        [
+          "Ich sah den Mann mit dem Fernglas.",
+          "Mit dem Fernglas sah ich den Mann.",
+          "Ich sah den Mann, der ein Fernglas hatte."
+        ],
+        [
+          "Peter rief Max an, weil er krank war.",
+          "…, weil Peter krank war.",
+          "…, weil Max krank war."
+        ],
+        [
+          "Die Frau sieht das Mädchen.",
+          "Kadın kızı görüyor.",
+          "Den Mann sieht die Frau. (Akk. açık)"
+        ],
+        [
+          "Alle sind nicht gekommen.",
+          "Keiner kam: Niemand ist gekommen.",
+          "Nicht alle sind gekommen."
+        ],
+        [
+          "der Besuch des Präsidenten",
+          "Başkan ziyaret etti.",
+          "Başkan ziyaret edildi: der Besuch beim Präsidenten."
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Ich sah den Mann mit dem Fernglas.",
+      "tr": "Adamı dürbünle gördüm / dürbünlü adamı gördüm.",
+      "analysisTr": "Bağlanma belirsizliği."
+    },
+    {
+      "de": "Mit dem Fernglas sah ich den Mann.",
+      "tr": "Adamı dürbünle gördüm.",
+      "analysisTr": "Netleştirme: Vorfeld."
+    },
+    {
+      "de": "Ich sah den Mann, der ein Fernglas hatte.",
+      "tr": "Dürbünü olan adamı gördüm.",
+      "analysisTr": "Netleştirme: ilgi cümlesi."
+    },
+    {
+      "de": "Peter rief Max an, weil er Hilfe brauchte.",
+      "tr": "Peter, yardıma ihtiyacı olduğu için Max'i aradı (kimin?).",
+      "analysisTr": "Zamir belirsizliği."
+    },
+    {
+      "de": "Peter rief Max an, weil dieser Hilfe brauchte.",
+      "tr": "Peter, Max'in yardıma ihtiyacı olduğu için onu aradı.",
+      "analysisTr": "dieser: son anılan."
+    },
+    {
+      "de": "Die Mutter liebt die Tochter.",
+      "tr": "Anne kızını seviyor (varsayılan okuma).",
+      "analysisTr": "Nom./Akk. aynı biçim."
+    },
+    {
+      "de": "Nicht alle Studenten haben bestanden.",
+      "tr": "Öğrencilerin hepsi geçmedi (bazıları geçti).",
+      "analysisTr": "Kapsam açık."
+    },
+    {
+      "de": "Kein Student hat bestanden.",
+      "tr": "Hiçbir öğrenci geçmedi.",
+      "analysisTr": "Tam olumsuzluk."
+    },
+    {
+      "de": "Die Kritik des Ministers war scharf.",
+      "tr": "Bakanın eleştirisi sertti (bakan mı eleştirdi, bakan mı eleştirildi?).",
+      "analysisTr": "Genitiv belirsizliği."
+    },
+    {
+      "de": "Die Kritik am Minister war scharf.",
+      "tr": "Bakana yönelik eleştiri sertti.",
+      "analysisTr": "Netleştirme: an."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "nicht'in yeri",
+      "items": [
+        {
+          "de": "Ich habe nicht alle Bücher gelesen.",
+          "tr": "Bütün kitapları okumadım (bazılarını okudum)."
+        },
+        {
+          "de": "Alle Bücher habe ich nicht gelesen.",
+          "tr": "Belirsiz: hiçbirini mi, hepsini değil mi?"
+        }
+      ],
+      "explanationTr": "Açık biçim: nicht alle / keins."
+    },
+    {
+      "titleTr": "Genitiv / an",
+      "items": [
+        {
+          "de": "die Kritik des Ministers",
+          "tr": "bakanın (yaptığı ya da aldığı) eleştiri"
+        },
+        {
+          "de": "die Kritik am Minister",
+          "tr": "bakana yönelik eleştiri"
+        }
+      ],
+      "explanationTr": "Edat bağlantıyı netleştirir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Peter rief Max an, weil er krank war. (Max kastediliyor)",
+      "correct": "Peter rief Max an, weil dieser krank war.",
+      "explanationTr": "dieser ya da isim tekrarı."
+    },
+    {
+      "wrong": "Alle Studenten haben nicht bestanden. (bazıları geçti)",
+      "correct": "Nicht alle Studenten haben bestanden.",
+      "explanationTr": "Kapsam açık."
+    },
+    {
+      "wrong": "Ich sah den Mann mit dem Fernglas. (kendi dürbünümle demek istiyorum)",
+      "correct": "Mit dem Fernglas sah ich den Mann.",
+      "explanationTr": "Vorfeld ile netleştirme."
+    },
+    {
+      "wrong": "Die Kritik des Ministers war scharf. (bakan eleştirildi)",
+      "correct": "Die Kritik am Minister war scharf.",
+      "explanationTr": "an ile."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Belirsizlik varsa: yer değiştir, ilgi cümlesine aç ya da ismi tekrar et."
+    },
+    {
+      "type": "tip",
+      "textTr": "Cümleyi iki farklı Türkçe çeviriyle oku; ikisi de mümkünse netleştir."
+    }
+  ],
+  "practice": [
+    {
+      "id": "C1-25-Q01",
+      "type": "multiple_choice",
+      "promptTr": "„Ich sah den Mann mit dem Fernglas.“ kaç okuma mümkün?",
+      "options": [
+        {
+          "id": "a",
+          "text": "İki"
+        },
+        {
+          "id": "b",
+          "text": "Bir"
+        },
+        {
+          "id": "c",
+          "text": "Hiç"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Bağlanma belirsizliği."
+    },
+    {
+      "id": "C1-25-Q02",
+      "type": "multiple_choice",
+      "promptTr": "„Bütün öğrenciler değil, bazıları geçti.“",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nicht alle Studenten haben bestanden."
+        },
+        {
+          "id": "b",
+          "text": "Kein Student hat bestanden."
+        },
+        {
+          "id": "c",
+          "text": "Alle Studenten haben bestanden."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "nicht alle."
+    },
+    {
+      "id": "C1-25-Q03",
+      "type": "multiple_choice",
+      "promptTr": "„Bakana yönelik eleştiri“ en açık biçim:",
+      "options": [
+        {
+          "id": "a",
+          "text": "die Kritik am Minister"
+        },
+        {
+          "id": "b",
+          "text": "die Kritik des Ministers"
+        },
+        {
+          "id": "c",
+          "text": "die Kritik vom Minister"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "an."
+    },
+    {
+      "id": "C1-25-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Peter rief Max an, weil ___ Hilfe brauchte. (Max)",
+      "hintTr": "işaret zamiri",
+      "acceptedAnswers": [
+        "dieser"
+      ],
+      "explanationTr": "Son anılan."
+    },
+    {
+      "id": "C1-25-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ alle Studenten haben bestanden. (bazıları geçti)",
+      "hintTr": "olumsuzluk",
+      "acceptedAnswers": [
+        "Nicht"
+      ],
+      "explanationTr": "Kapsam."
+    },
+    {
+      "id": "C1-25-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich sah den Mann, ___ ein Fernglas hatte.",
+      "hintTr": "ilgi zamiri",
+      "acceptedAnswers": [
+        "der"
+      ],
+      "explanationTr": "İlgi cümlesi."
+    },
+    {
+      "id": "C1-25-Q07",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Kritik ___ Minister war scharf. (an + dem)",
+      "hintTr": "edat",
+      "acceptedAnswers": [
+        "am"
+      ],
+      "explanationTr": "an."
+    },
+    {
+      "id": "C1-25-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Adamı dürbünle gördüm (netleştirilmiş).",
+      "tokens": [
+        "Mit",
+        "dem",
+        "Fernglas",
+        "sah",
+        "ich",
+        "den",
+        "Mann"
+      ],
+      "acceptedAnswers": [
+        "Mit dem Fernglas sah ich den Mann."
+      ],
+      "explanationTr": "Vorfeld."
+    },
+    {
+      "id": "C1-25-Q09",
+      "type": "transform",
+      "promptTr": "İlgi cümlesiyle netleştir: dürbünü olan adam.",
+      "sourceDe": "Ich sah den Mann mit dem Fernglas.",
+      "acceptedAnswers": [
+        "Ich sah den Mann, der ein Fernglas hatte.",
+        "Ich sah den Mann, der ein Fernglas trug."
+      ],
+      "explanationTr": "İlgi cümlesi."
+    },
+    {
+      "id": "C1-25-Q10",
+      "type": "transform",
+      "promptTr": "Zamiri netleştir (Peter kastediliyor).",
+      "sourceDe": "Peter rief Max an, weil er Hilfe brauchte.",
+      "acceptedAnswers": [
+        "Peter rief Max an, weil Peter Hilfe brauchte.",
+        "Weil Peter Hilfe brauchte, rief er Max an."
+      ],
+      "explanationTr": "İsim tekrarı ya da sıra."
+    },
+    {
+      "id": "C1-25-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Alle Studenten haben nicht bestanden. (anlam: bazıları geçti)",
+      "acceptedAnswers": [
+        "Nicht alle Studenten haben bestanden."
+      ],
+      "explanationTr": "nicht alle."
+    },
+    {
+      "id": "C1-25-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Die Kritik des Ministers war scharf. (anlam: bakan eleştirildi)",
+      "acceptedAnswers": [
+        "Die Kritik am Minister war scharf."
+      ],
+      "explanationTr": "an."
+    },
+    {
+      "id": "C1-25-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bütün kitapları okumadım (bazılarını okudum).",
+      "acceptedAnswers": [
+        "Ich habe nicht alle Bücher gelesen."
+      ],
+      "explanationTr": "nicht alle."
+    }
+  ],
+  "production": [
+    {
+      "id": "C1-25-P01",
+      "type": "writing",
+      "promptTr": "Belirsiz bir cümle yaz, iki okumasını açıkla ve iki netleştirilmiş biçimini ver.",
+      "sampleDe": "Satz: Der Lehrer sprach mit dem Schüler über seinen Fehler. — Lesart 1: der Fehler des Lehrers; Lesart 2: der Fehler des Schülers. — Klar: Der Lehrer sprach mit dem Schüler über dessen Fehler. / Der Lehrer sprach mit dem Schüler über einen eigenen Fehler.",
+      "sampleTr": "Cümle: Öğretmen öğrenciyle onun hatası hakkında konuştu. — Okuma 1: öğretmenin hatası; okuma 2: öğrencinin hatası. — Net: dessen (öğrencinin) / einen eigenen (öğretmenin kendi) hatası.",
+      "rubric": [
+        "İki okuma",
+        "Netleştirme",
+        "Gramer gerekçesi"
+      ]
+    },
+    {
+      "id": "C1-25-P02",
+      "type": "speaking",
+      "promptTr": "Bir arkadaşının belirsiz cümlesini fark et ve kibarca netleştirmesini iste.",
+      "sampleDe": "Du hast gesagt: „Alle sind nicht gekommen.“ Meinst du, dass niemand gekommen ist, oder dass nicht alle gekommen sind?",
+      "sampleTr": "„Hepsi gelmedi“ dedin. Hiç kimse gelmedi mi demek istiyorsun, yoksa hepsi değil mi?",
+      "rubric": [
+        "Belirsizliği adlandırma",
+        "İki seçenek",
+        "Kibarlık"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "C1-25-R01",
+      "kind": "recall",
+      "frontTr": "Adamı dürbünle gördüm / dürbünlü adamı gördüm.",
+      "backDe": "Ich sah den Mann mit dem Fernglas."
+    },
+    {
+      "id": "C1-25-R02",
+      "kind": "recognition",
+      "frontTr": "Nicht alle Studenten haben bestanden.",
+      "backDe": "Bazıları geçti, hepsi değil."
+    },
+    {
+      "id": "C1-25-R03",
+      "kind": "production",
+      "frontTr": "bakana yönelik eleştiri",
+      "backDe": "die Kritik am Minister"
+    },
+    {
+      "id": "C1-25-R04",
+      "kind": "contrast",
+      "frontTr": "die Kritik des Ministers / die Kritik am Minister",
+      "backDe": "Belirsiz (fail ya da hedef) / açık (hedef)"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Ambiguität — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

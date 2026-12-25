@@ -1,0 +1,462 @@
+{
+  "schemaVersion": 1,
+  "id": "C1-21",
+  "level": "C1",
+  "order": 21,
+  "titleDe": "Links- und Rechtsversetzung",
+  "titleTr": "Sola-sağa ayırma",
+  "category": "syntax",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "C1-19",
+    "C1-20"
+  ],
+  "relatedTopicIds": [
+    "C1-19",
+    "C1-20",
+    "C1-23"
+  ],
+  "subtopics": [
+    "sola ayırma: Den Herrn, den kenne ich.",
+    "sağa ayırma: Ich kenne ihn, den Herrn.",
+    "freies Thema: Was X betrifft, …",
+    "konuşma dilindeki işlev",
+    "yazı dilinde karşılıklar"
+  ],
+  "objectivesTr": [
+    "Konuşmadaki sola ve sağa ayırma yapılarını tanır.",
+    "Ayırma yapısında yer tutucu zamirin hâl uyumunu doğru kurar.",
+    "Bu yapıları standart yazı dilinde (Was … betrifft, düz V2) karşılar."
+  ],
+  "rules": [
+    {
+      "titleTr": "Sola ayırma",
+      "explanationTr": "Öğe cümlenin önüne çıkar, Vorfeld'de aynı hâlde bir işaret zamiri (der/die/das) onu tekrarlar.",
+      "formula": "Den Herrn, den kenne ich schon.",
+      "noteTr": "Konuşmada konu belirleme."
+    },
+    {
+      "titleTr": "Sağa ayırma",
+      "explanationTr": "Önce zamir kullanılır, sonra açıklama olarak isim sona eklenir.",
+      "formula": "Ich kenne ihn schon, den Herrn.",
+      "noteTr": "Netleştirme ya da sonradan ekleme."
+    },
+    {
+      "titleTr": "Yazı dili",
+      "explanationTr": "Resmî yazıda ayırma azdır; düz V2 ya da 'Was … betrifft' tercih edilir.",
+      "formula": "Was den Herrn betrifft, kenne ich ihn schon. · Den Herrn kenne ich schon.",
+      "noteTr": "Yazıda ayırma konuşmayı taklit eder."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Yapılar",
+      "head": [
+        "Yapı",
+        "Örnek",
+        "Kayıt"
+      ],
+      "rows": [
+        [
+          "sola ayırma",
+          "Den Film, den habe ich gesehen.",
+          "konuşma"
+        ],
+        [
+          "sağa ayırma",
+          "Ich habe ihn gesehen, den Film.",
+          "konuşma"
+        ],
+        [
+          "freies Thema",
+          "Der Film – ich fand ihn toll.",
+          "konuşma"
+        ],
+        [
+          "Was … betrifft",
+          "Was den Film betrifft, so fand ich ihn toll.",
+          "yazı/standart"
+        ],
+        [
+          "düz V2",
+          "Den Film habe ich gesehen.",
+          "nötr"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Den Herrn, den kenne ich schon.",
+      "tr": "O beyi, onu zaten tanıyorum.",
+      "analysisTr": "Sola ayırma, Akk."
+    },
+    {
+      "de": "Ich kenne ihn schon, den Herrn.",
+      "tr": "Onu zaten tanıyorum, o beyi.",
+      "analysisTr": "Sağa ayırma."
+    },
+    {
+      "de": "Meine Schwester, die wohnt jetzt in Hamburg.",
+      "tr": "Kız kardeşim, o şimdi Hamburg'da oturuyor.",
+      "analysisTr": "Sola ayırma, Nom."
+    },
+    {
+      "de": "Dem Chef, dem habe ich alles erzählt.",
+      "tr": "Müdüre, ona her şeyi anlattım.",
+      "analysisTr": "Dativ uyumu."
+    },
+    {
+      "de": "Das war super, das Konzert gestern.",
+      "tr": "Harikaydı, dünkü konser.",
+      "analysisTr": "Sağa ayırma."
+    },
+    {
+      "de": "Was den Termin betrifft, so müssen wir ihn verschieben.",
+      "tr": "Randevuya gelince, onu ertelememiz gerekiyor.",
+      "analysisTr": "Standart yazı karşılığı."
+    },
+    {
+      "de": "Der neue Kollege – ich finde ihn sympathisch.",
+      "tr": "Yeni meslektaş, onu sempatik buluyorum.",
+      "analysisTr": "freies Thema."
+    },
+    {
+      "de": "Die Wohnung, die ist leider zu teuer.",
+      "tr": "Daire, maalesef çok pahalı.",
+      "analysisTr": "Konuşma dili."
+    },
+    {
+      "de": "Die Wohnung ist leider zu teuer.",
+      "tr": "Daire maalesef çok pahalı.",
+      "analysisTr": "Düz yazı karşılığı."
+    },
+    {
+      "de": "Hast du sie gesehen, die neue Ausstellung?",
+      "tr": "Gördün mü onu, yeni sergiyi?",
+      "analysisTr": "Soru + sağa ayırma."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "Konuşma / yazı",
+      "items": [
+        {
+          "de": "Den Bericht, den habe ich schon geschickt.",
+          "tr": "Raporu, onu zaten gönderdim."
+        },
+        {
+          "de": "Den Bericht habe ich schon geschickt.",
+          "tr": "Raporu zaten gönderdim."
+        }
+      ],
+      "explanationTr": "Yazıda tekrar eden zamir düşer."
+    },
+    {
+      "titleTr": "Sola / sağa ayırma",
+      "items": [
+        {
+          "de": "Der Film, der war toll.",
+          "tr": "Film, harikaydı."
+        },
+        {
+          "de": "Der war toll, der Film.",
+          "tr": "Harikaydı, film."
+        }
+      ],
+      "explanationTr": "Sol: konu açar; sağ: sonradan netleştirir."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Den Herrn, der kenne ich schon.",
+      "correct": "Den Herrn, den kenne ich schon.",
+      "explanationTr": "Zamir aynı hâlde (Akk.)."
+    },
+    {
+      "wrong": "Dem Chef, den habe ich alles erzählt.",
+      "correct": "Dem Chef, dem habe ich alles erzählt.",
+      "explanationTr": "Dativ uyumu."
+    },
+    {
+      "wrong": "Den Herrn, den ich kenne schon.",
+      "correct": "Den Herrn, den kenne ich schon.",
+      "explanationTr": "Ayırmada zamir Vorfeld'de, ardından V2."
+    },
+    {
+      "wrong": "Der Bericht, der habe ich geschickt. (resmî e-posta)",
+      "correct": "Den Bericht habe ich geschickt.",
+      "explanationTr": "Resmî yazıda ayırma yok; Akk."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Ayrılan öğe ile zamir aynı hâli taşır: den Herrn – den, dem Chef – dem."
+    },
+    {
+      "type": "tip",
+      "textTr": "Yazıya geçerken zamiri sil, öğeyi Vorfeld'de bırak."
+    }
+  ],
+  "practice": [
+    {
+      "id": "C1-21-Q01",
+      "type": "multiple_choice",
+      "promptTr": "„Den Herrn, ___ kenne ich schon.“",
+      "options": [
+        {
+          "id": "a",
+          "text": "den"
+        },
+        {
+          "id": "b",
+          "text": "der"
+        },
+        {
+          "id": "c",
+          "text": "dem"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Akk. uyumu."
+    },
+    {
+      "id": "C1-21-Q02",
+      "type": "multiple_choice",
+      "promptTr": "„Dem Chef, ___ habe ich alles erzählt.“",
+      "options": [
+        {
+          "id": "a",
+          "text": "dem"
+        },
+        {
+          "id": "b",
+          "text": "den"
+        },
+        {
+          "id": "c",
+          "text": "der"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Dativ."
+    },
+    {
+      "id": "C1-21-Q03",
+      "type": "multiple_choice",
+      "promptTr": "Hangisi resmî yazı için en uygundur?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Was den Termin betrifft, so müssen wir ihn verschieben."
+        },
+        {
+          "id": "b",
+          "text": "Den Termin, den müssen wir verschieben."
+        },
+        {
+          "id": "c",
+          "text": "Wir müssen ihn verschieben, den Termin."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Was … betrifft."
+    },
+    {
+      "id": "C1-21-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Meine Schwester, ___ wohnt jetzt in Hamburg.",
+      "hintTr": "zamir",
+      "acceptedAnswers": [
+        "die"
+      ],
+      "explanationTr": "Nom."
+    },
+    {
+      "id": "C1-21-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich kenne ___ schon, den Herrn.",
+      "hintTr": "zamir",
+      "acceptedAnswers": [
+        "ihn"
+      ],
+      "explanationTr": "Sağa ayırma."
+    },
+    {
+      "id": "C1-21-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Was den Termin ___, so müssen wir ihn verschieben.",
+      "hintTr": "fiil",
+      "acceptedAnswers": [
+        "betrifft",
+        "angeht"
+      ],
+      "explanationTr": "Was … betrifft."
+    },
+    {
+      "id": "C1-21-Q07",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das war super, ___ Konzert gestern.",
+      "hintTr": "artikel",
+      "acceptedAnswers": [
+        "das"
+      ],
+      "explanationTr": "Sağa ayırma."
+    },
+    {
+      "id": "C1-21-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: O beyi, onu zaten tanıyorum.",
+      "tokens": [
+        "Den",
+        "Herrn",
+        "den",
+        "kenne",
+        "ich",
+        "schon"
+      ],
+      "acceptedAnswers": [
+        "Den Herrn, den kenne ich schon."
+      ],
+      "explanationTr": "Sola ayırma."
+    },
+    {
+      "id": "C1-21-Q09",
+      "type": "transform",
+      "promptTr": "Yazı diline çevir (düz V2).",
+      "sourceDe": "Den Bericht, den habe ich schon geschickt.",
+      "acceptedAnswers": [
+        "Den Bericht habe ich schon geschickt.",
+        "Ich habe den Bericht schon geschickt."
+      ],
+      "explanationTr": "Zamir düşer."
+    },
+    {
+      "id": "C1-21-Q10",
+      "type": "transform",
+      "promptTr": "Was … betrifft ile yeniden yaz.",
+      "sourceDe": "Die Wohnung, die ist zu teuer.",
+      "acceptedAnswers": [
+        "Was die Wohnung betrifft, so ist sie zu teuer.",
+        "Was die Wohnung betrifft, ist sie zu teuer."
+      ],
+      "explanationTr": "Standart."
+    },
+    {
+      "id": "C1-21-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Den Herrn, der kenne ich schon.",
+      "acceptedAnswers": [
+        "Den Herrn, den kenne ich schon."
+      ],
+      "explanationTr": "Akk."
+    },
+    {
+      "id": "C1-21-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Dem Chef, den habe ich alles erzählt.",
+      "acceptedAnswers": [
+        "Dem Chef, dem habe ich alles erzählt."
+      ],
+      "explanationTr": "Dativ."
+    },
+    {
+      "id": "C1-21-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Gördün mü onu, yeni sergiyi? (sağa ayırma)",
+      "acceptedAnswers": [
+        "Hast du sie gesehen, die neue Ausstellung?"
+      ],
+      "explanationTr": "Zamir önce, isim sonda."
+    }
+  ],
+  "production": [
+    {
+      "id": "C1-21-P01",
+      "type": "speaking",
+      "promptTr": "Bir arkadaşına komşularını anlat; doğal konuşma için iki sola, bir sağa ayırma kullan.",
+      "sampleDe": "Die Nachbarin oben, die ist total nett. Ihr Mann, den sehe ich fast nie. Aber laut sind sie manchmal, die Kinder.",
+      "sampleTr": "Üstteki komşu, çok hoş biri. Kocası, onu neredeyse hiç görmüyorum. Ama bazen gürültülüler, çocuklar.",
+      "rubric": [
+        "Hâl uyumu",
+        "V2",
+        "Doğal ton"
+      ]
+    },
+    {
+      "id": "C1-21-P02",
+      "type": "writing",
+      "promptTr": "Aynı içeriği bir e-postada yazı diline uygun yeniden yaz.",
+      "sampleDe": "Die Nachbarin im oberen Stock ist sehr nett. Ihren Mann sehe ich selten. Was die Kinder betrifft, so sind sie manchmal etwas laut.",
+      "sampleTr": "Üst kattaki komşu çok hoş. Kocasını nadiren görüyorum. Çocuklara gelince, bazen biraz gürültülüler.",
+      "rubric": [
+        "Ayırma yok",
+        "Was … betrifft",
+        "Anlam korunmuş"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "C1-21-R01",
+      "kind": "recall",
+      "frontTr": "O beyi, onu zaten tanıyorum.",
+      "backDe": "Den Herrn, den kenne ich schon."
+    },
+    {
+      "id": "C1-21-R02",
+      "kind": "recognition",
+      "frontTr": "Ich kenne ihn schon, den Herrn.",
+      "backDe": "Sağa ayırma (sonradan netleştirme)."
+    },
+    {
+      "id": "C1-21-R03",
+      "kind": "production",
+      "frontTr": "Randevuya gelince, onu ertelememiz gerekiyor.",
+      "backDe": "Was den Termin betrifft, so müssen wir ihn verschieben."
+    },
+    {
+      "id": "C1-21-R04",
+      "kind": "contrast",
+      "frontTr": "Den Bericht, den habe ich geschickt / Den Bericht habe ich geschickt",
+      "backDe": "Konuşma / yazı"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Links- und Rechtsversetzung — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

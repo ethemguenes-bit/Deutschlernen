@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 1,
+  "id": "C1-09",
+  "level": "C1",
+  "order": 9,
+  "titleDe": "Unpersönliches Passiv",
+  "titleTr": "Kişisiz edilgen",
+  "category": "verb",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B2-06",
+    "B2-07"
+  ],
+  "relatedTopicIds": [
+    "B2-06",
+    "B2-07",
+    "C1-04"
+  ],
+  "subtopics": [
+    "öznesiz edilgen (Es wird gearbeitet.)",
+    "Vorfeld-es ve düşmesi",
+    "Dativ/Genitiv nesne edilgende kalır",
+    "kişisiz edilgenle genel talimat",
+    "man ile karşılaştırma"
+  ],
+  "objectivesTr": [
+    "Geçişsiz fiillerle öznesiz edilgen kurar ve Vorfeld-es'in ne zaman düştüğünü bilir.",
+    "Dativ ve Genitiv nesnelerin edilgende değişmediğini uygular (Dem Verletzten wurde geholfen).",
+    "Kişisiz edilgen, man-cümlesi ve sein + zu arasında üsluba göre seçim yapar."
+  ],
+  "rules": [
+    {
+      "titleTr": "Öznesiz edilgen",
+      "explanationTr": "Geçişsiz fiiller de edilgen olur; özne yoktur, fiil hep 3. tekil.",
+      "formula": "Hier wird nicht geraucht. · Gestern wurde lange diskutiert.",
+      "noteTr": "Eylemin kendisi öne çıkar."
+    },
+    {
+      "titleTr": "Vorfeld-es",
+      "explanationTr": "Başka bir öğe Vorfeld'de yoksa yer tutucu es gelir; başka öğe gelince düşer.",
+      "formula": "Es wird getanzt. → Heute wird getanzt.",
+      "noteTr": "es gerçek özne değildir."
+    },
+    {
+      "titleTr": "Dativ değişmez",
+      "explanationTr": "Etken cümledeki Dativ (ya da Genitiv) nesne edilgende de Dativ kalır, özne olmaz.",
+      "formula": "Man hilft dem Verletzten. → Dem Verletzten wird geholfen.",
+      "noteTr": "Der Verletzte wird geholfen yanlıştır."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Dönüşüm",
+      "head": [
+        "Etken (man)",
+        "Kişisiz edilgen"
+      ],
+      "rows": [
+        [
+          "Man arbeitet hier viel.",
+          "Hier wird viel gearbeitet."
+        ],
+        [
+          "Man hilft ihm.",
+          "Ihm wird geholfen."
+        ],
+        [
+          "Man dankt den Helfern.",
+          "Den Helfern wird gedankt."
+        ],
+        [
+          "Man raucht hier nicht.",
+          "Hier wird nicht geraucht."
+        ],
+        [
+          "Man gedenkt der Opfer.",
+          "Der Opfer wird gedacht."
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Dem Verletzten wurde geholfen.",
+      "tr": "Yaralıya yardım edildi.",
+      "analysisTr": "Dativ kalır."
+    },
+    {
+      "de": "Es wird hier nicht geraucht.",
+      "tr": "Burada sigara içilmez.",
+      "analysisTr": "Vorfeld-es."
+    },
+    {
+      "de": "Hier wird nicht geraucht.",
+      "tr": "Burada sigara içilmez.",
+      "analysisTr": "es düşer."
+    },
+    {
+      "de": "Am Wochenende wird nicht gearbeitet.",
+      "tr": "Hafta sonu çalışılmaz.",
+      "analysisTr": "Zaman Vorfeld'de."
+    },
+    {
+      "de": "Den Mitarbeitern wurde gekündigt.",
+      "tr": "Çalışanların işine son verildi.",
+      "analysisTr": "kündigen + Dativ."
+    },
+    {
+      "de": "Es wurde lange über den Plan diskutiert.",
+      "tr": "Plan üzerinde uzun süre tartışıldı.",
+      "analysisTr": "Geçişsiz + edat öbeği."
+    },
+    {
+      "de": "Der Opfer wurde mit einer Schweigeminute gedacht.",
+      "tr": "Kurbanlar bir dakikalık saygı duruşuyla anıldı.",
+      "analysisTr": "gedenken + Genitiv kalır."
+    },
+    {
+      "de": "Jetzt wird aber geschlafen!",
+      "tr": "Hadi artık uyuma vakti!",
+      "analysisTr": "Emir anlamı."
+    },
+    {
+      "de": "Uns wurde mitgeteilt, dass der Kurs ausfällt.",
+      "tr": "Kursun iptal edildiği bize bildirildi.",
+      "analysisTr": "Dativ + dass-cümlesi."
+    },
+    {
+      "de": "Bei der Feier wurde viel gelacht.",
+      "tr": "Kutlamada çok gülündü.",
+      "analysisTr": "Eylem öne."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "man / edilgen",
+      "items": [
+        {
+          "de": "Man hilft dem Kind.",
+          "tr": "Çocuğa yardım ediliyor (birisi yapıyor)."
+        },
+        {
+          "de": "Dem Kind wird geholfen.",
+          "tr": "Çocuğa yardım ediliyor."
+        }
+      ],
+      "explanationTr": "Anlam yakın; edilgen eylemi, man failin varlığını hissettirir."
+    },
+    {
+      "titleTr": "es var / es yok",
+      "items": [
+        {
+          "de": "Es wird heute gefeiert.",
+          "tr": "Bugün kutlama yapılıyor."
+        },
+        {
+          "de": "Heute wird gefeiert.",
+          "tr": "Bugün kutlama yapılıyor."
+        }
+      ],
+      "explanationTr": "Vorfeld doluysa es gerekmez."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Der Verletzte wurde geholfen.",
+      "correct": "Dem Verletzten wurde geholfen.",
+      "explanationTr": "Dativ özne olmaz."
+    },
+    {
+      "wrong": "Heute wird es gefeiert.",
+      "correct": "Heute wird gefeiert.",
+      "explanationTr": "Vorfeld doluyken yer tutucu es düşer."
+    },
+    {
+      "wrong": "Die Mitarbeiter wurden gekündigt.",
+      "correct": "Den Mitarbeitern wurde gekündigt.",
+      "explanationTr": "kündigen + Dativ (kişi)."
+    },
+    {
+      "wrong": "Hier werden nicht geraucht.",
+      "correct": "Hier wird nicht geraucht.",
+      "explanationTr": "Öznesiz edilgende fiil tekil."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Öznesiz edilgen: fiil hep 'wird/wurde', Dativ hep Dativ."
+    },
+    {
+      "type": "tip",
+      "textTr": "es yalnız Vorfeld boşsa gelir; başa başka bir şey koyunca es kaybolur."
+    }
+  ],
+  "practice": [
+    {
+      "id": "C1-09-Q01",
+      "type": "multiple_choice",
+      "promptTr": "„Man hilft dem Verletzten.“ edilgen:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dem Verletzten wird geholfen."
+        },
+        {
+          "id": "b",
+          "text": "Der Verletzte wird geholfen."
+        },
+        {
+          "id": "c",
+          "text": "Den Verletzten wird geholfen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Dativ kalır."
+    },
+    {
+      "id": "C1-09-Q02",
+      "type": "multiple_choice",
+      "promptTr": "„Heute ___ gefeiert.“",
+      "options": [
+        {
+          "id": "a",
+          "text": "wird"
+        },
+        {
+          "id": "b",
+          "text": "wird es"
+        },
+        {
+          "id": "c",
+          "text": "werden"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Vorfeld dolu, es yok, tekil."
+    },
+    {
+      "id": "C1-09-Q03",
+      "type": "multiple_choice",
+      "promptTr": "Hangisi doğru?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Den Mitarbeitern wurde gekündigt."
+        },
+        {
+          "id": "b",
+          "text": "Die Mitarbeiter wurden gekündigt."
+        },
+        {
+          "id": "c",
+          "text": "Den Mitarbeitern wurden gekündigt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "kündigen + Dativ, tekil fiil."
+    },
+    {
+      "id": "C1-09-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ wird hier nicht geraucht. (yer tutucu)",
+      "hintTr": "zamir",
+      "acceptedAnswers": [
+        "Es"
+      ],
+      "explanationTr": "Vorfeld-es."
+    },
+    {
+      "id": "C1-09-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Am Wochenende ___ nicht gearbeitet.",
+      "hintTr": "yardımcı fiil",
+      "acceptedAnswers": [
+        "wird"
+      ],
+      "explanationTr": "Tekil."
+    },
+    {
+      "id": "C1-09-Q06",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ Kind wurde sofort geholfen.",
+      "hintTr": "artikel (Dativ)",
+      "acceptedAnswers": [
+        "Dem"
+      ],
+      "explanationTr": "Dativ."
+    },
+    {
+      "id": "C1-09-Q07",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Uns ___ mitgeteilt, dass der Kurs ausfällt. (Präteritum)",
+      "hintTr": "yardımcı fiil",
+      "acceptedAnswers": [
+        "wurde"
+      ],
+      "explanationTr": "Tekil."
+    },
+    {
+      "id": "C1-09-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Plan üzerinde uzun süre tartışıldı.",
+      "tokens": [
+        "Es",
+        "wurde",
+        "lange",
+        "über",
+        "den",
+        "Plan",
+        "diskutiert"
+      ],
+      "acceptedAnswers": [
+        "Es wurde lange über den Plan diskutiert."
+      ],
+      "explanationTr": "Vorfeld-es."
+    },
+    {
+      "id": "C1-09-Q09",
+      "type": "transform",
+      "promptTr": "Kişisiz edilgene çevir.",
+      "sourceDe": "Man arbeitet hier sehr viel.",
+      "acceptedAnswers": [
+        "Hier wird sehr viel gearbeitet.",
+        "Es wird hier sehr viel gearbeitet."
+      ],
+      "explanationTr": "man → wird + Partizip II."
+    },
+    {
+      "id": "C1-09-Q10",
+      "type": "transform",
+      "promptTr": "Vorfeld'e zaman zarfı koyarak yeniden yaz.",
+      "sourceDe": "Es wird morgen getanzt.",
+      "acceptedAnswers": [
+        "Morgen wird getanzt."
+      ],
+      "explanationTr": "es düşer."
+    },
+    {
+      "id": "C1-09-Q11",
+      "type": "transform",
+      "promptTr": "Edilgene çevir.",
+      "sourceDe": "Man dankt den Helfern.",
+      "acceptedAnswers": [
+        "Den Helfern wird gedankt."
+      ],
+      "explanationTr": "Dativ kalır."
+    },
+    {
+      "id": "C1-09-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Der Verletzte wurde geholfen.",
+      "acceptedAnswers": [
+        "Dem Verletzten wurde geholfen."
+      ],
+      "explanationTr": "Dativ."
+    },
+    {
+      "id": "C1-09-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Kutlamada çok gülündü.",
+      "acceptedAnswers": [
+        "Bei der Feier wurde viel gelacht.",
+        "Auf der Feier wurde viel gelacht."
+      ],
+      "explanationTr": "Öznesiz edilgen."
+    }
+  ],
+  "production": [
+    {
+      "id": "C1-09-P01",
+      "type": "writing",
+      "promptTr": "Bir iş yerinin kurallarını kişisiz edilgenle yaz (en az dört cümle).",
+      "sampleDe": "Im Büro wird nicht gegessen. Nach 18 Uhr wird nicht mehr telefoniert. Neuen Kollegen wird am ersten Tag geholfen. Es wird erwartet, dass alle pünktlich sind.",
+      "sampleTr": "Ofiste yemek yenmez. Saat 18'den sonra artık telefon edilmez. Yeni çalışanlara ilk gün yardım edilir. Herkesin dakik olması beklenir.",
+      "rubric": [
+        "Öznesiz edilgen",
+        "Dativ korunmuş",
+        "es kullanımı"
+      ]
+    },
+    {
+      "id": "C1-09-P02",
+      "type": "speaking",
+      "promptTr": "Bir düğünü ya da bayramı eylemleri öne çıkararak anlat.",
+      "sampleDe": "Bei uns wird an Feiertagen viel gekocht. Es wird gesungen und getanzt, und den Kindern wird Geld geschenkt.",
+      "sampleTr": "Bizde bayramlarda çok yemek pişirilir. Şarkı söylenir, dans edilir ve çocuklara para hediye edilir.",
+      "rubric": [
+        "Öznesiz edilgen",
+        "Dativ",
+        "Akıcılık"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "C1-09-R01",
+      "kind": "recall",
+      "frontTr": "Yaralıya yardım edildi.",
+      "backDe": "Dem Verletzten wurde geholfen."
+    },
+    {
+      "id": "C1-09-R02",
+      "kind": "recognition",
+      "frontTr": "Heute wird gefeiert.",
+      "backDe": "Vorfeld dolu → es yok."
+    },
+    {
+      "id": "C1-09-R03",
+      "kind": "production",
+      "frontTr": "Burada sigara içilmez.",
+      "backDe": "Hier wird nicht geraucht."
+    },
+    {
+      "id": "C1-09-R04",
+      "kind": "contrast",
+      "frontTr": "Man hilft ihm / Ihm wird geholfen",
+      "backDe": "Etken (man) / kişisiz edilgen"
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Unpersönliches Passiv — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}
