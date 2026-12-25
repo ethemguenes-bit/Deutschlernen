@@ -1,0 +1,451 @@
+{
+  "schemaVersion": 1,
+  "id": "B2-27",
+  "level": "B2",
+  "order": 27,
+  "titleDe": "Wortstellung: Mittelfeld und Nachfeld",
+  "titleTr": "Orta ve son alan",
+  "category": "syntax",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B1-30",
+    "B2-16"
+  ],
+  "relatedTopicIds": [
+    "B1-30",
+    "B2-16",
+    "C1-19"
+  ],
+  "subtopics": [
+    "orta alan sırası: zamir önce",
+    "Dativ – Akkusativ (isim) / Akkusativ – Dativ (zamir)",
+    "TeKaMoLo eğilimi",
+    "bilinen önce, yeni sonra",
+    "son alan: yan cümle, karşılaştırma, uzun edat öbeği"
+  ],
+  "objectivesTr": [
+    "Orta alanda zamirleri isimlerden önce, bilinen bilgiyi yeni bilgiden önce sıralar.",
+    "Dativ ve Akkusativ nesnelerin isim/zamir durumuna göre sırasını uygular.",
+    "Yan cümleleri ve karşılaştırmaları sağ paranteze değil son alana (Nachfeld) koyar."
+  ],
+  "rules": [
+    {
+      "titleTr": "Zamir ve nesneler",
+      "explanationTr": "Zamirler önce (Akk. zamir > Dat. zamir), sonra isimler (Dat. isim > Akk. isim).",
+      "formula": "Ich gebe dem Kind das Buch. · Ich gebe es dem Kind. · Ich gebe es ihm.",
+      "noteTr": "İsim + zamir: zamir önce: Ich gebe ihm das Buch."
+    },
+    {
+      "titleTr": "Zarflar ve bilgi yapısı",
+      "explanationTr": "Eğilim: zaman – neden – tarz – yer (TeKaMoLo). Bilinen bilgi önce, yeni ve vurgulu bilgi sağ paranteze yakın.",
+      "formula": "Ich fahre morgen wegen der Arbeit mit dem Zug nach Köln.",
+      "noteTr": "nicht genellikle olumsuzladığı öğenin önünde."
+    },
+    {
+      "titleTr": "Son alan (Nachfeld)",
+      "explanationTr": "Sağ parantezden sonra: yan cümleler; çoğu zaman als/wie karşılaştırmaları; konuşmada bazen edat öbekleri.",
+      "formula": "Er hat gestern den Termin bestätigt, von dem ich erzählt habe. · Sie ist schneller gelaufen als ich.",
+      "noteTr": "Uzun öğeyi sona taşımak cümleyi okunur kılar."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Cümle alanları",
+      "head": [
+        "Vorfeld",
+        "Sol parantez",
+        "Orta alan",
+        "Sağ parantez",
+        "Son alan"
+      ],
+      "rows": [
+        [
+          "Gestern",
+          "hat",
+          "er mir das Buch",
+          "gegeben",
+          "—"
+        ],
+        [
+          "Er",
+          "hat",
+          "gestern den Termin",
+          "bestätigt",
+          "von dem ich erzählt habe"
+        ],
+        [
+          "Sie",
+          "ist",
+          "heute schneller",
+          "gelaufen",
+          "als ich"
+        ],
+        [
+          "Ich",
+          "gebe",
+          "es ihm",
+          "—",
+          "—"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Ich gebe dem Kind das Buch.",
+      "tr": "Çocuğa kitabı veriyorum.",
+      "analysisTr": "Dat. isim + Akk. isim."
+    },
+    {
+      "de": "Ich gebe es dem Kind.",
+      "tr": "Onu çocuğa veriyorum.",
+      "analysisTr": "Zamir önce."
+    },
+    {
+      "de": "Ich gebe es ihm.",
+      "tr": "Onu ona veriyorum.",
+      "analysisTr": "Akk. zamir + Dat. zamir."
+    },
+    {
+      "de": "Ich habe ihm gestern das Paket geschickt.",
+      "tr": "Ona dün paketi gönderdim.",
+      "analysisTr": "Zamir önce, yeni bilgi sona."
+    },
+    {
+      "de": "Er hat gestern den Termin bestätigt, von dem ich erzählt habe.",
+      "tr": "Dün bahsettiğim randevuyu onayladı.",
+      "analysisTr": "İlgi cümlesi son alanda."
+    },
+    {
+      "de": "Sie ist heute schneller gelaufen als ich.",
+      "tr": "Bugün benden hızlı koştu.",
+      "analysisTr": "Karşılaştırma son alanda."
+    },
+    {
+      "de": "Wir fahren morgen wegen des Streiks mit dem Auto nach Köln.",
+      "tr": "Yarın grev nedeniyle arabayla Köln'e gidiyoruz.",
+      "analysisTr": "TeKaMoLo."
+    },
+    {
+      "de": "Ich habe mich sehr gefreut über deinen Besuch.",
+      "tr": "Ziyaretine çok sevindim.",
+      "analysisTr": "Konuşmada edat öbeği son alana kayabilir."
+    },
+    {
+      "de": "Kannst du mir das bitte morgen erklären?",
+      "tr": "Bunu bana yarın açıklayabilir misin?",
+      "analysisTr": "Zamirler önce."
+    },
+    {
+      "de": "Er hat das Buch nicht gelesen, das ich ihm empfohlen habe.",
+      "tr": "Ona önerdiğim kitabı okumadı.",
+      "analysisTr": "İlgi cümlesi sonda."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "isim / zamir sırası",
+      "items": [
+        {
+          "de": "Ich zeige dem Gast das Zimmer.",
+          "tr": "Misafire odayı gösteriyorum."
+        },
+        {
+          "de": "Ich zeige es ihm.",
+          "tr": "Onu ona gösteriyorum."
+        }
+      ],
+      "explanationTr": "İsimde Dat. önce; zamirde Akk. önce."
+    },
+    {
+      "titleTr": "orta alan / son alan",
+      "items": [
+        {
+          "de": "Er hat den Mann, den ich kenne, gesehen.",
+          "tr": "Tanıdığım adamı gördü."
+        },
+        {
+          "de": "Er hat den Mann gesehen, den ich kenne.",
+          "tr": "Tanıdığım adamı gördü."
+        }
+      ],
+      "explanationTr": "Uzun ilgi cümlesi son alanda daha okunur."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Ich gebe ihm es.",
+      "correct": "Ich gebe es ihm.",
+      "explanationTr": "Akk. zamir önce."
+    },
+    {
+      "wrong": "Ich gebe das Buch ihm.",
+      "correct": "Ich gebe ihm das Buch.",
+      "explanationTr": "Zamir isimden önce."
+    },
+    {
+      "wrong": "Ich zeige dem Gast es.",
+      "correct": "Ich zeige es dem Gast.",
+      "explanationTr": "Zamir isimden önce."
+    },
+    {
+      "wrong": "Er hat, dass er kommt, gesagt.",
+      "correct": "Er hat gesagt, dass er kommt.",
+      "explanationTr": "dass-cümlesi son alanda."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Zamir önce, isim sonra · bilinen önce, yeni sonra · uzun cümle en sona."
+    },
+    {
+      "type": "image",
+      "textTr": "Bavul yerleştirme: küçükler (zamirler) önce, büyük paket (yan cümle) en arkaya."
+    }
+  ],
+  "practice": [
+    {
+      "id": "B2-27-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich gebe ___ dem Kind. (das Buch → zamir)",
+      "hintTr": "Akk. zamir",
+      "acceptedAnswers": [
+        "es"
+      ],
+      "explanationTr": "es dem Kind."
+    },
+    {
+      "id": "B2-27-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Kannst du ___ das erklären? (bana)",
+      "hintTr": "Dat. zamir",
+      "acceptedAnswers": [
+        "mir"
+      ],
+      "explanationTr": "mir das."
+    },
+    {
+      "id": "B2-27-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Sie ist schneller gelaufen ___ ich.",
+      "hintTr": "karşılaştırma",
+      "acceptedAnswers": [
+        "als"
+      ],
+      "explanationTr": "als ich (son alan)."
+    },
+    {
+      "id": "B2-27-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Ich zeige es ___. (dem Gast → zamir)",
+      "hintTr": "Dat. zamir",
+      "acceptedAnswers": [
+        "ihm"
+      ],
+      "explanationTr": "es ihm."
+    },
+    {
+      "id": "B2-27-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Er hat den Termin bestätigt, ___ ich erzählt habe.",
+      "hintTr": "edat + ilgi zamiri",
+      "acceptedAnswers": [
+        "von dem"
+      ],
+      "explanationTr": "von dem."
+    },
+    {
+      "id": "B2-27-Q06",
+      "type": "multiple_choice",
+      "promptTr": "Doğru sıra hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich habe ihm gestern das Paket geschickt."
+        },
+        {
+          "id": "b",
+          "text": "Ich habe das Paket ihm gestern geschickt."
+        },
+        {
+          "id": "c",
+          "text": "Ich habe gestern das Paket ihm geschickt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Zamir önce."
+    },
+    {
+      "id": "B2-27-Q07",
+      "type": "multiple_choice",
+      "promptTr": "Hangisi daha doğal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er hat gesagt, dass er später kommt."
+        },
+        {
+          "id": "b",
+          "text": "Er hat, dass er später kommt, gesagt."
+        },
+        {
+          "id": "c",
+          "text": "Er hat dass er später kommt gesagt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "dass-cümlesi son alanda."
+    },
+    {
+      "id": "B2-27-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Onu ona veriyorum.",
+      "tokens": [
+        "Ich",
+        "gebe",
+        "es",
+        "ihm"
+      ],
+      "acceptedAnswers": [
+        "Ich gebe es ihm."
+      ],
+      "explanationTr": "Akk. zamir + Dat. zamir."
+    },
+    {
+      "id": "B2-27-Q09",
+      "type": "transform",
+      "promptTr": "İki nesneyi de zamire çevir.",
+      "sourceDe": "Ich schenke meiner Mutter die Blumen.",
+      "acceptedAnswers": [
+        "Ich schenke sie ihr."
+      ],
+      "explanationTr": "Akk. zamir önce: sie ihr."
+    },
+    {
+      "id": "B2-27-Q10",
+      "type": "transform",
+      "promptTr": "İlgi cümlesini son alana taşı.",
+      "sourceDe": "Ich habe das Buch, das du mir geliehen hast, gelesen.",
+      "acceptedAnswers": [
+        "Ich habe das Buch gelesen, das du mir geliehen hast."
+      ],
+      "explanationTr": "İlgi cümlesi sonda."
+    },
+    {
+      "id": "B2-27-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich habe gegeben es ihr.",
+      "acceptedAnswers": [
+        "Ich habe es ihr gegeben."
+      ],
+      "explanationTr": "Partizip sağ parantezde."
+    },
+    {
+      "id": "B2-27-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Ich schenke das Buch ihm.",
+      "acceptedAnswers": [
+        "Ich schenke ihm das Buch."
+      ],
+      "explanationTr": "Zamir isimden önce."
+    },
+    {
+      "id": "B2-27-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Bunu bana yarın açıklayabilir misin?",
+      "acceptedAnswers": [
+        "Kannst du mir das morgen erklären?",
+        "Kannst du mir das bitte morgen erklären?"
+      ],
+      "explanationTr": "Zamirler önce."
+    }
+  ],
+  "production": [
+    {
+      "id": "B2-27-P01",
+      "type": "writing",
+      "promptTr": "Bir hediye alışverişini anlat: nesneleri zamire çevirerek tekrarsız yaz.",
+      "sampleDe": "Ich habe meiner Schwester zum Geburtstag ein Buch gekauft. Ich habe es ihr gestern gegeben. Sie hat sich mehr gefreut, als ich gedacht hatte. Das Buch ist von einer Autorin, die sie sehr mag.",
+      "sampleTr": "Kız kardeşime doğum günü için bir kitap aldım. Onu ona dün verdim. Düşündüğümden daha çok sevindi. Kitap çok sevdiği bir yazarın.",
+      "rubric": [
+        "Zamir sırası",
+        "Son alan",
+        "Akıcılık"
+      ]
+    },
+    {
+      "id": "B2-27-P02",
+      "type": "speaking",
+      "promptTr": "Birine yol tarif et ya da bir şey ödünç ver: zamirlerle.",
+      "sampleDe": "Kannst du mir dein Fahrrad leihen? – Ja, ich leihe es dir gern. Ich bringe es dir morgen vorbei, wenn ich Zeit habe.",
+      "sampleTr": "Bisikletini bana ödünç verir misin? – Evet, memnuniyetle veririm. Vaktim olursa yarın sana getiririm.",
+      "rubric": [
+        "es dir / mir dein",
+        "wenn-cümlesi sonda",
+        "Doğallık"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "B2-27-R01",
+      "kind": "recall",
+      "frontTr": "Onu ona veriyorum.",
+      "backDe": "Ich gebe es ihm."
+    },
+    {
+      "id": "B2-27-R02",
+      "kind": "recognition",
+      "frontTr": "Dün bahsettiğim randevuyu onayladı.",
+      "backDe": "Er hat gestern den Termin bestätigt, von dem ich erzählt habe."
+    },
+    {
+      "id": "B2-27-R03",
+      "kind": "production",
+      "frontTr": "Bugün benden hızlı koştu.",
+      "backDe": "Sie ist heute schneller gelaufen als ich."
+    },
+    {
+      "id": "B2-27-R04",
+      "kind": "contrast",
+      "frontTr": "Misafire odayı / onu ona",
+      "backDe": "Ich zeige dem Gast das Zimmer. / Ich zeige es ihm."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Wortstellung: Mittelfeld und Nachfeld — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

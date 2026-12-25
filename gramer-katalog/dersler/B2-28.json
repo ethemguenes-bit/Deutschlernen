@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "id": "B2-28",
+  "level": "B2",
+  "order": 28,
+  "titleDe": "Textkonnektoren",
+  "titleTr": "Metinsel bağlayıcılar",
+  "category": "cohesion",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B1-26",
+    "B2-20"
+  ],
+  "relatedTopicIds": [
+    "B1-26",
+    "B2-20",
+    "B2-25"
+  ],
+  "subtopics": [
+    "ekleme: außerdem, zudem, darüber hinaus",
+    "karşıtlık: hingegen, dagegen, jedoch, vielmehr",
+    "sonuç: folglich, demnach, somit",
+    "ödünleme: dennoch, trotzdem",
+    "sıralama: zunächst, anschließend, schließlich"
+  ],
+  "objectivesTr": [
+    "Metin bağlayıcılarını işlevlerine (ekleme, karşıtlık, sonuç, sıralama) göre seçer.",
+    "Bağlayıcı zarfları Vorfeld'de (V2) ya da orta alanda doğru konumlandırır.",
+    "Noktalamayı (virgül, noktalı virgül, nokta) bağlayıcıya göre kullanır."
+  ],
+  "rules": [
+    {
+      "titleTr": "Ekleme ve sıralama",
+      "explanationTr": "außerdem, zudem, darüber hinaus, ferner; zunächst, anschließend, schließlich.",
+      "formula": "Die Wohnung ist hell. Außerdem ist sie günstig.",
+      "noteTr": "Zarf Vorfeld'de → fiil + özne."
+    },
+    {
+      "titleTr": "Karşıtlık",
+      "explanationTr": "hingegen/dagegen: iki şeyi karşılaştırır. jedoch: ama. vielmehr: 'aksine, daha doğrusu' (olumsuzdan sonra).",
+      "formula": "Er liebt Berge, sie hingegen das Meer. · Das ist kein Fehler, vielmehr ist es eine Chance.",
+      "noteTr": "jedoch ve hingegen orta alanda da durabilir."
+    },
+    {
+      "titleTr": "Sonuç ve ödünleme",
+      "explanationTr": "folglich, somit, demnach: mantıksal sonuç. dennoch, trotzdem: beklenmeyen sonuç.",
+      "formula": "Die Straße war gesperrt; folglich kamen wir zu spät.",
+      "noteTr": "Noktalı virgül iki bağımsız cümleyi bağlar."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Metin bağlayıcıları",
+      "head": [
+        "İşlev",
+        "Bağlayıcılar",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "ekleme",
+          "außerdem, zudem, darüber hinaus",
+          "Zudem ist sie günstig."
+        ],
+        [
+          "karşıtlık",
+          "hingegen, dagegen, jedoch",
+          "Er hingegen bleibt."
+        ],
+        [
+          "düzeltme",
+          "vielmehr",
+          "…, vielmehr ist es eine Chance."
+        ],
+        [
+          "sonuç",
+          "folglich, somit, demnach",
+          "Folglich müssen wir sparen."
+        ],
+        [
+          "ödünleme",
+          "dennoch, trotzdem",
+          "Dennoch gebe ich nicht auf."
+        ],
+        [
+          "sıralama",
+          "zunächst, anschließend, schließlich",
+          "Zunächst lesen Sie den Text."
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Die Wohnung ist teuer; dennoch möchte ich sie mieten.",
+      "tr": "Ev pahalı; yine de kiralamak istiyorum.",
+      "analysisTr": "dennoch."
+    },
+    {
+      "de": "Die Lage ist gut. Außerdem ist die Wohnung hell.",
+      "tr": "Konum iyi. Ayrıca daire aydınlık.",
+      "analysisTr": "außerdem."
+    },
+    {
+      "de": "Er arbeitet gern im Team, sie hingegen arbeitet lieber allein.",
+      "tr": "O ekip çalışmasını sever, kadın ise yalnız çalışmayı tercih eder.",
+      "analysisTr": "hingegen orta alanda."
+    },
+    {
+      "de": "Das ist kein Problem, vielmehr ist es eine Chance.",
+      "tr": "Bu bir sorun değil, aksine bir fırsat.",
+      "analysisTr": "vielmehr."
+    },
+    {
+      "de": "Die Preise sind gestiegen; folglich kaufen die Leute weniger.",
+      "tr": "Fiyatlar arttı; dolayısıyla insanlar daha az alıyor.",
+      "analysisTr": "folglich."
+    },
+    {
+      "de": "Zunächst lesen Sie den Text, anschließend beantworten Sie die Fragen.",
+      "tr": "Önce metni okuyun, ardından soruları cevaplayın.",
+      "analysisTr": "Sıralama."
+    },
+    {
+      "de": "Darüber hinaus bieten wir kostenlose Kurse an.",
+      "tr": "Bunun ötesinde ücretsiz kurslar sunuyoruz.",
+      "analysisTr": "darüber hinaus."
+    },
+    {
+      "de": "Die Studie zeigt jedoch, dass das nicht stimmt.",
+      "tr": "Ancak çalışma bunun doğru olmadığını gösteriyor.",
+      "analysisTr": "jedoch orta alanda."
+    },
+    {
+      "de": "Er hat alle Prüfungen bestanden. Somit kann er studieren.",
+      "tr": "Bütün sınavları geçti. Böylece üniversiteye gidebilir.",
+      "analysisTr": "somit."
+    },
+    {
+      "de": "Schließlich haben wir uns für das kleinere Auto entschieden.",
+      "tr": "Sonunda küçük arabada karar kıldık.",
+      "analysisTr": "schließlich."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "aber / jedoch / hingegen",
+      "items": [
+        {
+          "de": "Er ist reich, aber unglücklich.",
+          "tr": "Zengin ama mutsuz."
+        },
+        {
+          "de": "Er ist reich, jedoch unglücklich.",
+          "tr": "Zengin, ancak mutsuz."
+        },
+        {
+          "de": "Er ist reich, sein Bruder hingegen arm.",
+          "tr": "O zengin, kardeşi ise fakir."
+        }
+      ],
+      "explanationTr": "hingegen iki kişiyi/şeyi karşılaştırır."
+    },
+    {
+      "titleTr": "sondern / vielmehr",
+      "items": [
+        {
+          "de": "Das ist nicht billig, sondern teuer.",
+          "tr": "Bu ucuz değil, pahalı."
+        },
+        {
+          "de": "Das ist nicht billig, vielmehr ist es sehr teuer.",
+          "tr": "Bu ucuz değil, daha doğrusu çok pahalı."
+        }
+      ],
+      "explanationTr": "vielmehr zarf: V2."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Außerdem die Wohnung ist hell.",
+      "correct": "Außerdem ist die Wohnung hell.",
+      "explanationTr": "Zarf + V2."
+    },
+    {
+      "wrong": "Die Preise sind gestiegen, folglich die Leute kaufen weniger.",
+      "correct": "Die Preise sind gestiegen, folglich kaufen die Leute weniger.",
+      "explanationTr": "folglich + V2."
+    },
+    {
+      "wrong": "Das ist kein Problem, vielmehr es ist eine Chance.",
+      "correct": "Das ist kein Problem, vielmehr ist es eine Chance.",
+      "explanationTr": "vielmehr + V2."
+    },
+    {
+      "wrong": "Zunächst Sie lesen den Text.",
+      "correct": "Zunächst lesen Sie den Text.",
+      "explanationTr": "V2."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Bağlayıcı zarf Vorfeld'deyse fiil hemen arkasından gelir."
+    },
+    {
+      "type": "image",
+      "textTr": "Metin köprüleri: außerdem (+), hingegen (↔), folglich (→), dennoch (↯)."
+    }
+  ],
+  "practice": [
+    {
+      "id": "B2-28-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Wohnung ist hell. ___ ist sie günstig. (ayrıca)",
+      "hintTr": "ekleme",
+      "acceptedAnswers": [
+        "Außerdem",
+        "Zudem",
+        "Darüber hinaus"
+      ],
+      "explanationTr": "außerdem + V2."
+    },
+    {
+      "id": "B2-28-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Er mag Kaffee, sie ___ trinkt lieber Tee.",
+      "hintTr": "karşılaştırma",
+      "acceptedAnswers": [
+        "hingegen",
+        "dagegen",
+        "jedoch"
+      ],
+      "explanationTr": "hingegen."
+    },
+    {
+      "id": "B2-28-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das ist kein Nachteil, ___ ist es ein Vorteil.",
+      "hintTr": "düzeltme",
+      "acceptedAnswers": [
+        "vielmehr"
+      ],
+      "explanationTr": "vielmehr.",
+      "wrongAnswerFeedbackTr": {
+        "sondern": "sondern bağlaçtır; V2'li zarf: vielmehr."
+      }
+    },
+    {
+      "id": "B2-28-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Straße war gesperrt; ___ kamen wir zu spät.",
+      "hintTr": "sonuç",
+      "acceptedAnswers": [
+        "folglich",
+        "deshalb",
+        "daher",
+        "somit"
+      ],
+      "explanationTr": "folglich."
+    },
+    {
+      "id": "B2-28-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "___ lesen Sie den Text, dann beantworten Sie die Fragen.",
+      "hintTr": "sıralama",
+      "acceptedAnswers": [
+        "Zunächst",
+        "Zuerst"
+      ],
+      "explanationTr": "zunächst."
+    },
+    {
+      "id": "B2-28-Q06",
+      "type": "multiple_choice",
+      "promptTr": "Doğru olan hangisi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Lage ist gut; dennoch ist die Miete niedrig."
+        },
+        {
+          "id": "b",
+          "text": "Die Lage ist gut; dennoch die Miete ist niedrig."
+        },
+        {
+          "id": "c",
+          "text": "Die Lage ist gut; dennoch die Miete niedrig ist."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "dennoch + V2."
+    },
+    {
+      "id": "B2-28-Q07",
+      "type": "multiple_choice",
+      "promptTr": "„O dağları sever, kadın ise denizi.“",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er liebt die Berge, sie hingegen das Meer."
+        },
+        {
+          "id": "b",
+          "text": "Er liebt die Berge, folglich sie das Meer."
+        },
+        {
+          "id": "c",
+          "text": "Er liebt die Berge, außerdem sie das Meer."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "hingegen: karşılaştırma."
+    },
+    {
+      "id": "B2-28-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Bunun ötesinde ücretsiz kurslar sunuyoruz.",
+      "tokens": [
+        "Darüber",
+        "hinaus",
+        "bieten",
+        "wir",
+        "kostenlose",
+        "Kurse",
+        "an"
+      ],
+      "acceptedAnswers": [
+        "Darüber hinaus bieten wir kostenlose Kurse an."
+      ],
+      "explanationTr": "darüber hinaus + V2."
+    },
+    {
+      "id": "B2-28-Q09",
+      "type": "transform",
+      "promptTr": "folglich ile yeniden yaz.",
+      "sourceDe": "Weil die Preise gestiegen sind, kaufen die Leute weniger.",
+      "acceptedAnswers": [
+        "Die Preise sind gestiegen, folglich kaufen die Leute weniger.",
+        "Die Preise sind gestiegen; folglich kaufen die Leute weniger."
+      ],
+      "explanationTr": "folglich + V2."
+    },
+    {
+      "id": "B2-28-Q10",
+      "type": "transform",
+      "promptTr": "vielmehr ile yeniden yaz.",
+      "sourceDe": "Das ist kein Problem, sondern eine Chance.",
+      "acceptedAnswers": [
+        "Das ist kein Problem, vielmehr ist es eine Chance.",
+        "Das ist kein Problem; vielmehr ist es eine Chance."
+      ],
+      "explanationTr": "vielmehr ist es."
+    },
+    {
+      "id": "B2-28-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Außerdem wir haben einen Garten.",
+      "acceptedAnswers": [
+        "Außerdem haben wir einen Garten."
+      ],
+      "explanationTr": "V2."
+    },
+    {
+      "id": "B2-28-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Er ist müde, dennoch er arbeitet weiter.",
+      "acceptedAnswers": [
+        "Er ist müde, dennoch arbeitet er weiter."
+      ],
+      "explanationTr": "V2."
+    },
+    {
+      "id": "B2-28-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Önce metni okuyun, ardından soruları cevaplayın.",
+      "acceptedAnswers": [
+        "Zunächst lesen Sie den Text, anschließend beantworten Sie die Fragen.",
+        "Zuerst lesen Sie den Text, anschließend beantworten Sie die Fragen.",
+        "Zunächst lesen Sie den Text, danach beantworten Sie die Fragen."
+      ],
+      "explanationTr": "zunächst … anschließend."
+    }
+  ],
+  "production": [
+    {
+      "id": "B2-28-P01",
+      "type": "writing",
+      "promptTr": "Uzaktan çalışmanın artı ve eksilerini tartışan bir paragraf: en az beş bağlayıcı.",
+      "sampleDe": "Homeoffice hat viele Vorteile. Zunächst spart man Zeit, weil man nicht pendeln muss. Außerdem kann man flexibler arbeiten. Viele fühlen sich jedoch einsam. Der Kontakt zu Kollegen fehlt; folglich leidet manchmal die Teamarbeit. Dennoch möchten die meisten nicht mehr jeden Tag ins Büro.",
+      "sampleTr": "Evden çalışmanın birçok avantajı var. Öncelikle yol gitmek gerekmediği için zamandan tasarruf edilir. Ayrıca daha esnek çalışılabilir. Ancak birçok kişi kendini yalnız hissediyor. Meslektaşlarla temas eksik; dolayısıyla ekip çalışması bazen zarar görüyor. Yine de çoğu kişi artık her gün ofise gitmek istemiyor.",
+      "rubric": [
+        "Beş bağlayıcı",
+        "V2 sırası",
+        "Mantıklı akış"
+      ]
+    },
+    {
+      "id": "B2-28-P02",
+      "type": "speaking",
+      "promptTr": "İki şehri karşılaştır: hingegen, außerdem, folglich.",
+      "sampleDe": "Berlin ist groß und laut. München hingegen ist ruhiger. Außerdem ist München sehr sauber. Die Mieten sind dort aber hoch; folglich wohnen viele außerhalb.",
+      "sampleTr": "Berlin büyük ve gürültülü. Münih ise daha sakin. Ayrıca Münih çok temiz. Ama oradaki kiralar yüksek; dolayısıyla birçok kişi şehir dışında oturuyor.",
+      "rubric": [
+        "hingegen",
+        "außerdem / folglich",
+        "Karşılaştırma"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "B2-28-R01",
+      "kind": "recall",
+      "frontTr": "Ev pahalı; yine de kiralamak istiyorum.",
+      "backDe": "Die Wohnung ist teuer; dennoch möchte ich sie mieten."
+    },
+    {
+      "id": "B2-28-R02",
+      "kind": "recognition",
+      "frontTr": "Bu bir sorun değil, aksine bir fırsat.",
+      "backDe": "Das ist kein Problem, vielmehr ist es eine Chance."
+    },
+    {
+      "id": "B2-28-R03",
+      "kind": "production",
+      "frontTr": "Önce metni okuyun, ardından soruları cevaplayın.",
+      "backDe": "Zunächst lesen Sie den Text, anschließend beantworten Sie die Fragen."
+    },
+    {
+      "id": "B2-28-R04",
+      "kind": "contrast",
+      "frontTr": "ama / ise (karşılaştırma)",
+      "backDe": "Er ist reich, aber unglücklich. / Er ist reich, sein Bruder hingegen arm."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Textkonnektoren — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

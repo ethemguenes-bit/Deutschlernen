@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 1,
+  "id": "B2-03",
+  "level": "B2",
+  "order": 3,
+  "titleDe": "Indirekte Rede: Tempus und Ersatzformen",
+  "titleTr": "Dolaylı anlatım",
+  "category": "clause",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B2-02",
+    "B1-16"
+  ],
+  "relatedTopicIds": [
+    "B2-02",
+    "B1-16",
+    "C1-06"
+  ],
+  "subtopics": [
+    "zaman ilişkisi: şimdi, geçmiş, gelecek",
+    "Konjunktiv I ile Indikativ aynıysa Konjunktiv II",
+    "zamir ve zaman/yer zarfı dönüşümü",
+    "dolaylı soru (ob, W-sözcüğü)",
+    "dolaylı emir (sollen / mögen)"
+  ],
+  "objectivesTr": [
+    "Doğrudan sözü dolaylı anlatıma çevirirken zamirleri ve zaman zarflarını uyarlar.",
+    "Üç zaman ilişkisini (sei / sei gewesen / werde) doğru kurar; Konjunktiv I görünmezse Konjunktiv II'ye geçer.",
+    "Dolaylı soru ve emri ob, W-sözcüğü ve sollen ile aktarır."
+  ],
+  "rules": [
+    {
+      "titleTr": "Zaman",
+      "explanationTr": "Aktarım anındaki zamana göre: eşzaman → Konj. I şimdiki (er sei); öncelik → Konj. I geçmiş (er sei gewesen, er habe gemacht); sonralık → werde + mastar.",
+      "formula": "Er sagt, er arbeite / er habe gearbeitet / er werde arbeiten.",
+      "noteTr": "Ana cümlenin zamanı (sagt / sagte) bu seçimi değiştirmez."
+    },
+    {
+      "titleTr": "Yedek biçim",
+      "explanationTr": "Konjunktiv I Indikativ ile aynıysa (özellikle çoğulda: sie haben) Konjunktiv II kullanılır: sie hätten, sie würden kommen.",
+      "formula": "Sie sagen, sie hätten keine Zeit.",
+      "noteTr": "Günlük konuşmada çoğu zaman Indikativ ya da würde kullanılır."
+    },
+    {
+      "titleTr": "Soru ve emir",
+      "explanationTr": "Evet/hayır sorusu → ob; W-sorusu → W-sözcüğü; emir → sollen (rica: mögen).",
+      "formula": "Er fragt, ob ich komme. · Sie sagt, ich solle warten.",
+      "noteTr": "Zamirleri ve hier/heute/morgen gibi zarfları bakış açısına göre değiştir: heute → an diesem Tag."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Dolaylı anlatım",
+      "head": [
+        "Doğrudan",
+        "Dolaylı",
+        "İlişki"
+      ],
+      "rows": [
+        [
+          "„Ich bin müde.“",
+          "Er sagt, er sei müde.",
+          "eşzaman"
+        ],
+        [
+          "„Ich war müde.“",
+          "Er sagt, er sei müde gewesen.",
+          "öncelik"
+        ],
+        [
+          "„Ich habe gegessen.“",
+          "Er sagt, er habe gegessen.",
+          "öncelik"
+        ],
+        [
+          "„Ich werde kommen.“",
+          "Er sagt, er werde kommen.",
+          "sonralık"
+        ],
+        [
+          "„Wir haben Zeit.“",
+          "Sie sagen, sie hätten Zeit.",
+          "Konj. II yedek"
+        ],
+        [
+          "„Komm!“",
+          "Er sagt, ich solle kommen.",
+          "emir"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Sie sagte, sie sei gestern beim Arzt gewesen.",
+      "tr": "Dün doktorda olduğunu söyledi.",
+      "analysisTr": "Öncelik: sei gewesen."
+    },
+    {
+      "de": "Er erklärte, er werde das Projekt leiten.",
+      "tr": "Projeyi yöneteceğini açıkladı.",
+      "analysisTr": "Sonralık: werde."
+    },
+    {
+      "de": "Die Kinder sagen, sie hätten Hunger.",
+      "tr": "Çocuklar aç olduklarını söylüyor.",
+      "analysisTr": "haben = Indikativ → hätten."
+    },
+    {
+      "de": "Er fragte, ob ich morgen Zeit hätte.",
+      "tr": "Yarın vaktim olup olmadığını sordu.",
+      "analysisTr": "Dolaylı soru: ob."
+    },
+    {
+      "de": "Sie wollte wissen, wann der Zug abfahre.",
+      "tr": "Trenin ne zaman kalkacağını öğrenmek istedi.",
+      "analysisTr": "W-sorusu."
+    },
+    {
+      "de": "Der Lehrer sagt, wir sollen leise sein.",
+      "tr": "Öğretmen sessiz olmamızı söylüyor.",
+      "analysisTr": "Emir → sollen."
+    },
+    {
+      "de": "Sie bat mich, ich möge sie anrufen.",
+      "tr": "Kendisini aramamı rica etti.",
+      "analysisTr": "Rica → möge."
+    },
+    {
+      "de": "Er sagte, er komme am nächsten Tag.",
+      "tr": "Ertesi gün geleceğini söyledi.",
+      "analysisTr": "morgen → am nächsten Tag."
+    },
+    {
+      "de": "Die Firma teilte mit, die Lieferung habe sich verzögert.",
+      "tr": "Firma teslimatın geciktiğini bildirdi.",
+      "analysisTr": "Öncelik: habe sich verzögert."
+    },
+    {
+      "de": "Sie meinten, sie würden später kommen.",
+      "tr": "Daha sonra geleceklerini söylediler.",
+      "analysisTr": "werden çoğulda → würden."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "sei / sei gewesen / werde",
+      "items": [
+        {
+          "de": "Er sagt, er sei krank.",
+          "tr": "Hasta olduğunu söylüyor."
+        },
+        {
+          "de": "Er sagt, er sei krank gewesen.",
+          "tr": "Hasta olmuş olduğunu söylüyor."
+        },
+        {
+          "de": "Er sagt, er werde krank.",
+          "tr": "Hastalanacağını söylüyor."
+        }
+      ],
+      "explanationTr": "Zaman ilişkisi biçimi belirler."
+    },
+    {
+      "titleTr": "Konj. I / Konj. II yedek",
+      "items": [
+        {
+          "de": "Er sagt, er habe Zeit.",
+          "tr": "Vakti olduğunu söylüyor."
+        },
+        {
+          "de": "Sie sagen, sie hätten Zeit.",
+          "tr": "Vakitleri olduğunu söylüyorlar."
+        }
+      ],
+      "explanationTr": "sie haben = Indikativ → hätten."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Er sagte, er war krank gewesen sei.",
+      "correct": "Er sagte, er sei krank gewesen.",
+      "explanationTr": "Öncelik: sei gewesen."
+    },
+    {
+      "wrong": "Sie sagen, sie haben keine Zeit. (resmî)",
+      "correct": "Sie sagen, sie hätten keine Zeit.",
+      "explanationTr": "Konj. I görünmüyor → hätten."
+    },
+    {
+      "wrong": "Er fragte, ob kommst du morgen.",
+      "correct": "Er fragte, ob ich morgen komme.",
+      "explanationTr": "Dolaylı soru: fiil sonda, zamir değişir."
+    },
+    {
+      "wrong": "Sie sagte: „Ich komme morgen.“ → Sie sagte, ich komme morgen.",
+      "correct": "Sie sagte, sie komme am nächsten Tag.",
+      "explanationTr": "Zamir ve zaman zarfı dönüşür."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "Üç kutu: sei (şimdi) · sei gewesen / habe gemacht (önce) · werde (sonra)."
+    },
+    {
+      "type": "image",
+      "textTr": "Konj. I görünmez olunca (sie haben) Konj. II maskesi takılır (sie hätten)."
+    }
+  ],
+  "practice": [
+    {
+      "id": "B2-03-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Sie sagt, sie ___ gestern im Kino gewesen. (sein)",
+      "hintTr": "öncelik",
+      "acceptedAnswers": [
+        "sei"
+      ],
+      "explanationTr": "sei gewesen."
+    },
+    {
+      "id": "B2-03-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Er erklärte, er ___ das Problem lösen. (werden)",
+      "hintTr": "sonralık",
+      "acceptedAnswers": [
+        "werde"
+      ],
+      "explanationTr": "werde lösen."
+    },
+    {
+      "id": "B2-03-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Schüler sagen, sie ___ keine Lust. (haben)",
+      "hintTr": "Konj. II yedek",
+      "acceptedAnswers": [
+        "hätten"
+      ],
+      "explanationTr": "sie haben = Indikativ.",
+      "wrongAnswerFeedbackTr": {
+        "haben": "Indikativ ile aynı: hätten."
+      }
+    },
+    {
+      "id": "B2-03-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Er fragt, ___ ich mitkomme.",
+      "hintTr": "evet/hayır sorusu",
+      "acceptedAnswers": [
+        "ob"
+      ],
+      "explanationTr": "ob."
+    },
+    {
+      "id": "B2-03-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Ärztin sagt, ich ___ viel trinken. (emir)",
+      "hintTr": "sollen",
+      "acceptedAnswers": [
+        "solle",
+        "soll"
+      ],
+      "explanationTr": "Emir: solle."
+    },
+    {
+      "id": "B2-03-Q06",
+      "type": "multiple_choice",
+      "promptTr": "„Ich habe die Rechnung bezahlt.“ → Er sagt, …",
+      "options": [
+        {
+          "id": "a",
+          "text": "er habe die Rechnung bezahlt."
+        },
+        {
+          "id": "b",
+          "text": "er hat die Rechnung bezahlt habe."
+        },
+        {
+          "id": "c",
+          "text": "er habe die Rechnung bezahlen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Öncelik: habe bezahlt."
+    },
+    {
+      "id": "B2-03-Q07",
+      "type": "multiple_choice",
+      "promptTr": "„Kommt pünktlich!“ → Der Trainer sagt, …",
+      "options": [
+        {
+          "id": "a",
+          "text": "wir sollen pünktlich kommen."
+        },
+        {
+          "id": "b",
+          "text": "wir kommen pünktlich!"
+        },
+        {
+          "id": "c",
+          "text": "ob wir pünktlich kommen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "Emir → sollen."
+    },
+    {
+      "id": "B2-03-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Trenin ne zaman kalktığını sordu.",
+      "tokens": [
+        "Sie",
+        "fragte",
+        "wann",
+        "der",
+        "Zug",
+        "abfahre"
+      ],
+      "acceptedAnswers": [
+        "Sie fragte, wann der Zug abfahre."
+      ],
+      "explanationTr": "W-sorusu, fiil sonda."
+    },
+    {
+      "id": "B2-03-Q09",
+      "type": "transform",
+      "promptTr": "Dolaylı anlatıma çevir.",
+      "sourceDe": "Er sagte: „Ich war gestern zu Hause.“",
+      "acceptedAnswers": [
+        "Er sagte, er sei am Vortag zu Hause gewesen.",
+        "Er sagte, er sei am Tag davor zu Hause gewesen."
+      ],
+      "explanationTr": "ich → er; gestern → am Vortag; sei gewesen.",
+      "acceptedAlternatives": [
+        {
+          "answer": "Er sagte, er sei gestern zu Hause gewesen.",
+          "noteTr": "Doğru; ama bakış açısı değiştiyse gestern → am Vortag daha uygun."
+        }
+      ]
+    },
+    {
+      "id": "B2-03-Q10",
+      "type": "transform",
+      "promptTr": "Dolaylı soruya çevir.",
+      "sourceDe": "Sie fragt: „Hast du Zeit?“",
+      "acceptedAnswers": [
+        "Sie fragt, ob ich Zeit habe.",
+        "Sie fragt, ob ich Zeit hätte."
+      ],
+      "explanationTr": "ob + zamir dönüşümü."
+    },
+    {
+      "id": "B2-03-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Er sagt, er werde morgen kommen werde.",
+      "acceptedAnswers": [
+        "Er sagt, er werde morgen kommen."
+      ],
+      "explanationTr": "werde bir kez."
+    },
+    {
+      "id": "B2-03-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Sie fragte, wann fährt der Bus ab.",
+      "acceptedAnswers": [
+        "Sie fragte, wann der Bus abfahre.",
+        "Sie fragte, wann der Bus abfährt."
+      ],
+      "explanationTr": "Dolaylı soru: fiil sonda."
+    },
+    {
+      "id": "B2-03-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Çocuklar aç olduklarını söylüyor (dolaylı).",
+      "acceptedAnswers": [
+        "Die Kinder sagen, sie hätten Hunger."
+      ],
+      "explanationTr": "hätten (Konj. II yedek)."
+    }
+  ],
+  "production": [
+    {
+      "id": "B2-03-P01",
+      "type": "writing",
+      "promptTr": "Bir iş görüşmesinde duyduklarını bir arkadaşına aktar: zaman ilişkisi, soru ve emir.",
+      "sampleDe": "Die Personalchefin sagte, die Firma suche neue Mitarbeiter. Sie fragte, ob ich Erfahrung im Verkauf habe. Sie erklärte, die Stelle werde im März frei. Am Ende sagte sie, ich solle meine Zeugnisse schicken.",
+      "sampleTr": "İnsan kaynakları müdürü firmanın yeni çalışanlar aradığını söyledi. Satışta deneyimim olup olmadığını sordu. Pozisyonun martta boşalacağını açıkladı. Sonunda belgelerimi göndermemi söyledi.",
+      "rubric": [
+        "Üç zaman ilişkisi",
+        "ob / solle",
+        "Zamir dönüşümü"
+      ]
+    },
+    {
+      "id": "B2-03-P02",
+      "type": "speaking",
+      "promptTr": "Dün telefonda konuştuğun birinin söylediklerini aktar.",
+      "sampleDe": "Meine Mutter sagte, sie sei beim Arzt gewesen. Es gehe ihr besser. Sie fragte, wann ich sie besuche, und sagte, ich solle einen Kuchen mitbringen.",
+      "sampleTr": "Annem doktorda olduğunu söyledi. Daha iyiymiş. Onu ne zaman ziyaret edeceğimi sordu ve bir pasta getirmemi söyledi.",
+      "rubric": [
+        "sei gewesen",
+        "Dolaylı soru",
+        "Emir"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "B2-03-R01",
+      "kind": "recall",
+      "frontTr": "Dün doktorda olduğunu söyledi.",
+      "backDe": "Sie sagte, sie sei am Vortag beim Arzt gewesen."
+    },
+    {
+      "id": "B2-03-R02",
+      "kind": "recognition",
+      "frontTr": "Yarın vaktim olup olmadığını sordu.",
+      "backDe": "Er fragte, ob ich am nächsten Tag Zeit hätte."
+    },
+    {
+      "id": "B2-03-R03",
+      "kind": "production",
+      "frontTr": "Öğretmen sessiz olmamızı söylüyor.",
+      "backDe": "Der Lehrer sagt, wir sollen leise sein."
+    },
+    {
+      "id": "B2-03-R04",
+      "kind": "contrast",
+      "frontTr": "Vakti olduğunu / vakitleri olduğunu söylüyor",
+      "backDe": "Er sagt, er habe Zeit. / Sie sagen, sie hätten Zeit."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Indirekte Rede — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}

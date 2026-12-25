@@ -1,0 +1,442 @@
+{
+  "schemaVersion": 1,
+  "id": "B2-08",
+  "level": "B2",
+  "order": 8,
+  "titleDe": "Passiversatzformen",
+  "titleTr": "Edilgen yerine kullanılan yapılar",
+  "category": "verb",
+  "levelBasis": "satzheft_proposed",
+  "learningStage": "systematic",
+  "status": "draft",
+  "contentVersion": 1,
+  "prerequisiteIds": [
+    "B2-07",
+    "B1-32"
+  ],
+  "relatedTopicIds": [
+    "B2-07",
+    "B1-32",
+    "C1-05"
+  ],
+  "subtopics": [
+    "man + etken",
+    "sich lassen + mastar",
+    "sein + zu + mastar",
+    "-bar / -lich sıfatları",
+    "anlam ve üslup farkları"
+  ],
+  "objectivesTr": [
+    "Edilgen yerine man, sich lassen, sein + zu ve -bar sıfatlarını kullanır.",
+    "Hangi biçimin olanak, hangisinin zorunluluk anlattığını ayırt eder.",
+    "Edilgen + modal cümleleri bu biçimlere dönüştürür."
+  ],
+  "rules": [
+    {
+      "titleTr": "man",
+      "explanationTr": "Kişisiz özne, etken fiil. Gündelik dilde en yaygın.",
+      "formula": "Man repariert das Auto. = Das Auto wird repariert.",
+      "noteTr": "man her zaman tekil fiil alır."
+    },
+    {
+      "titleTr": "sich lassen / -bar",
+      "explanationTr": "Olanak: können + edilgen. sich lassen + mastar ya da fiil gövdesi + -bar.",
+      "formula": "Das Problem lässt sich lösen. = Das Problem ist lösbar. = Das Problem kann gelöst werden.",
+      "noteTr": "Olumsuz: unlösbar, lässt sich nicht lösen."
+    },
+    {
+      "titleTr": "sein + zu",
+      "explanationTr": "Bağlama göre zorunluluk (müssen) ya da olanak (können) + edilgen.",
+      "formula": "Die Rechnung ist bis Freitag zu bezahlen. (= muss bezahlt werden) · Das ist nicht zu ändern. (= kann nicht geändert werden)",
+      "noteTr": "Resmî yazılarda sık."
+    }
+  ],
+  "tables": [
+    {
+      "titleTr": "Edilgen yerine",
+      "head": [
+        "Biçim",
+        "Örnek",
+        "Anlam"
+      ],
+      "rows": [
+        [
+          "man",
+          "Man öffnet die Tür.",
+          "die Tür wird geöffnet"
+        ],
+        [
+          "sich lassen",
+          "Die Tür lässt sich öffnen.",
+          "kann geöffnet werden"
+        ],
+        [
+          "-bar",
+          "Das Wasser ist trinkbar.",
+          "kann getrunken werden"
+        ],
+        [
+          "sein + zu",
+          "Die Tür ist zu öffnen.",
+          "muss/kann geöffnet werden"
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "de": "Das Problem lässt sich leicht lösen.",
+      "tr": "Sorun kolayca çözülebilir.",
+      "analysisTr": "sich lassen."
+    },
+    {
+      "de": "Das Wasser ist nicht trinkbar.",
+      "tr": "Su içilebilir değil.",
+      "analysisTr": "-bar."
+    },
+    {
+      "de": "Die Formulare sind bis Montag abzugeben.",
+      "tr": "Formların pazartesiye kadar teslim edilmesi gerekiyor.",
+      "analysisTr": "sein + zu: zorunluluk."
+    },
+    {
+      "de": "Das ist leider nicht zu ändern.",
+      "tr": "Maalesef bu değiştirilemez.",
+      "analysisTr": "sein + zu: olanak."
+    },
+    {
+      "de": "Man spricht hier Deutsch und Türkisch.",
+      "tr": "Burada Almanca ve Türkçe konuşulur.",
+      "analysisTr": "man."
+    },
+    {
+      "de": "Der Fehler ist kaum erkennbar.",
+      "tr": "Hata zor fark edilir.",
+      "analysisTr": "-bar."
+    },
+    {
+      "de": "Diese Tür lässt sich nicht schließen.",
+      "tr": "Bu kapı kapanmıyor.",
+      "analysisTr": "Olumsuz olanak."
+    },
+    {
+      "de": "Der Antrag ist schriftlich zu stellen.",
+      "tr": "Başvurunun yazılı yapılması gerekir.",
+      "analysisTr": "Resmî zorunluluk."
+    },
+    {
+      "de": "Seine Schrift ist unlesbar.",
+      "tr": "El yazısı okunmuyor.",
+      "analysisTr": "un- + -bar."
+    },
+    {
+      "de": "Das lässt sich nicht beweisen.",
+      "tr": "Bu kanıtlanamaz.",
+      "analysisTr": "sich lassen."
+    }
+  ],
+  "contrasts": [
+    {
+      "titleTr": "lässt sich / ist zu",
+      "items": [
+        {
+          "de": "Das Fenster lässt sich öffnen.",
+          "tr": "Pencere açılabilir."
+        },
+        {
+          "de": "Das Fenster ist zu öffnen.",
+          "tr": "Pencere açılmalı / açılabilir."
+        }
+      ],
+      "explanationTr": "sich lassen: olanak; sein + zu: çoğunlukla zorunluluk."
+    },
+    {
+      "titleTr": "kann … werden / -bar",
+      "items": [
+        {
+          "de": "Das Wasser kann getrunken werden.",
+          "tr": "Su içilebilir."
+        },
+        {
+          "de": "Das Wasser ist trinkbar.",
+          "tr": "Su içilebilir."
+        }
+      ],
+      "explanationTr": "-bar daha kısa ve sıfat gibi."
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "Das Problem lässt lösen.",
+      "correct": "Das Problem lässt sich lösen.",
+      "explanationTr": "sich gerekir."
+    },
+    {
+      "wrong": "Die Rechnung ist bis Freitag bezahlen.",
+      "correct": "Die Rechnung ist bis Freitag zu bezahlen.",
+      "explanationTr": "sein + zu."
+    },
+    {
+      "wrong": "Man sprechen hier Deutsch.",
+      "correct": "Man spricht hier Deutsch.",
+      "explanationTr": "man tekil."
+    },
+    {
+      "wrong": "Das Formular ist auszufüllen werden.",
+      "correct": "Das Formular ist auszufüllen.",
+      "explanationTr": "sein + zu edilgen anlamı zaten taşır."
+    }
+  ],
+  "memoryAids": [
+    {
+      "type": "rule",
+      "textTr": "lässt sich / -bar = kann · ist zu = muss (çoğu zaman)."
+    },
+    {
+      "type": "image",
+      "textTr": "-bar = 'yapılabilir' rozeti: trinkbar, lesbar, machbar."
+    }
+  ],
+  "practice": [
+    {
+      "id": "B2-08-Q01",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Das Problem ___ sich lösen.",
+      "hintTr": "olanak",
+      "acceptedAnswers": [
+        "lässt"
+      ],
+      "explanationTr": "lässt sich."
+    },
+    {
+      "id": "B2-08-Q02",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Die Rechnung ist sofort ___ bezahlen.",
+      "hintTr": "zorunluluk",
+      "acceptedAnswers": [
+        "zu"
+      ],
+      "explanationTr": "sein + zu."
+    },
+    {
+      "id": "B2-08-Q03",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Dieses Wasser ist nicht trink___.",
+      "hintTr": "sıfat eki",
+      "acceptedAnswers": [
+        "bar"
+      ],
+      "explanationTr": "trinkbar."
+    },
+    {
+      "id": "B2-08-Q04",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Der Antrag ist bis Ende März ___. (einreichen)",
+      "hintTr": "sein + zu",
+      "acceptedAnswers": [
+        "einzureichen"
+      ],
+      "explanationTr": "ein-zu-reichen."
+    },
+    {
+      "id": "B2-08-Q05",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Hier ___ man nicht rauchen. (dürfen)",
+      "hintTr": "man",
+      "acceptedAnswers": [
+        "darf"
+      ],
+      "explanationTr": "man darf."
+    },
+    {
+      "id": "B2-08-Q06",
+      "type": "multiple_choice",
+      "promptTr": "„Das ist nicht zu ändern.“ ne demektir?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bu değiştirilemez."
+        },
+        {
+          "id": "b",
+          "text": "Bu değiştirilmemeli."
+        },
+        {
+          "id": "c",
+          "text": "Bunu değiştirmek istemiyorum."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "sein + zu: olanak (olumsuz)."
+    },
+    {
+      "id": "B2-08-Q07",
+      "type": "multiple_choice",
+      "promptTr": "„Das Formular kann online ausgefüllt werden.“ ile aynı:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Formular lässt sich online ausfüllen."
+        },
+        {
+          "id": "b",
+          "text": "Das Formular lässt online ausfüllen."
+        },
+        {
+          "id": "c",
+          "text": "Das Formular ist online ausgefüllt worden."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanationTr": "lässt sich + mastar."
+    },
+    {
+      "id": "B2-08-Q08",
+      "type": "word_order",
+      "promptTr": "Sıraya koy: Bu kapı kapanmıyor.",
+      "tokens": [
+        "Diese",
+        "Tür",
+        "lässt",
+        "sich",
+        "nicht",
+        "schließen"
+      ],
+      "acceptedAnswers": [
+        "Diese Tür lässt sich nicht schließen."
+      ],
+      "explanationTr": "lässt sich nicht."
+    },
+    {
+      "id": "B2-08-Q09",
+      "type": "transform",
+      "promptTr": "sich lassen ile yeniden yaz.",
+      "sourceDe": "Der Fehler kann leicht korrigiert werden.",
+      "acceptedAnswers": [
+        "Der Fehler lässt sich leicht korrigieren."
+      ],
+      "explanationTr": "lässt sich korrigieren."
+    },
+    {
+      "id": "B2-08-Q10",
+      "type": "transform",
+      "promptTr": "sein + zu ile yeniden yaz.",
+      "sourceDe": "Die Unterlagen müssen bis Freitag abgegeben werden.",
+      "acceptedAnswers": [
+        "Die Unterlagen sind bis Freitag abzugeben."
+      ],
+      "explanationTr": "sind abzugeben."
+    },
+    {
+      "id": "B2-08-Q11",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Das Wasser ist nicht trinken bar.",
+      "acceptedAnswers": [
+        "Das Wasser ist nicht trinkbar."
+      ],
+      "explanationTr": "trinkbar tek sözcük."
+    },
+    {
+      "id": "B2-08-Q12",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Das Problem lässt sich lösen werden.",
+      "acceptedAnswers": [
+        "Das Problem lässt sich lösen."
+      ],
+      "explanationTr": "lässt sich + yalın mastar."
+    },
+    {
+      "id": "B2-08-Q13",
+      "type": "translation",
+      "promptTr": "Almancaya çevir.",
+      "sourceTr": "Sorun kolayca çözülebilir (sich lassen).",
+      "acceptedAnswers": [
+        "Das Problem lässt sich leicht lösen."
+      ],
+      "explanationTr": "lässt sich lösen."
+    }
+  ],
+  "production": [
+    {
+      "id": "B2-08-P01",
+      "type": "writing",
+      "promptTr": "Bir kurumun kurallarını yaz: sein + zu, sich lassen, -bar.",
+      "sampleDe": "Anträge sind schriftlich zu stellen. Die Formulare lassen sich auch online ausfüllen. Fehlende Unterlagen sind innerhalb von zwei Wochen nachzureichen. Unvollständige Anträge sind leider nicht bearbeitbar.",
+      "sampleTr": "Başvurular yazılı yapılmalıdır. Formlar çevrimiçi de doldurulabilir. Eksik belgeler iki hafta içinde tamamlanmalıdır. Eksik başvurular maalesef işleme alınamaz.",
+      "rubric": [
+        "Üç farklı biçim",
+        "Anlam doğru",
+        "Resmî ton"
+      ]
+    },
+    {
+      "id": "B2-08-P02",
+      "type": "speaking",
+      "promptTr": "Evinde çalışmayan şeyleri anlat.",
+      "sampleDe": "Das Fenster im Bad lässt sich nicht öffnen. Die Heizung ist kaum regelbar, und die Schrift auf der Waschmaschine ist nicht mehr lesbar. Das ist so nicht auszuhalten!",
+      "sampleTr": "Banyodaki pencere açılmıyor. Kalorifer neredeyse ayarlanamıyor, çamaşır makinesindeki yazı artık okunmuyor. Böyle dayanılmaz!",
+      "rubric": [
+        "sich lassen",
+        "-bar",
+        "sein + zu"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "B2-08-R01",
+      "kind": "recall",
+      "frontTr": "Sorun kolayca çözülebilir.",
+      "backDe": "Das Problem lässt sich leicht lösen."
+    },
+    {
+      "id": "B2-08-R02",
+      "kind": "recognition",
+      "frontTr": "Su içilebilir değil.",
+      "backDe": "Das Wasser ist nicht trinkbar."
+    },
+    {
+      "id": "B2-08-R03",
+      "kind": "production",
+      "frontTr": "Formların pazartesiye kadar teslim edilmesi gerekiyor.",
+      "backDe": "Die Formulare sind bis Montag abzugeben."
+    },
+    {
+      "id": "B2-08-R04",
+      "kind": "contrast",
+      "frontTr": "açılabilir / açılmalı",
+      "backDe": "Das Fenster lässt sich öffnen. / Das Fenster ist zu öffnen."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference_to_check",
+      "locator": "grammis, Systematische Grammatik: Passiversatzformen — ilgili alt sayfa henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume: Grammatical accuracy (genel çerçeve)",
+      "checkedOn": null
+    }
+  ],
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  }
+}
