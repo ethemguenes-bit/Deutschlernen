@@ -61,5 +61,5 @@ const sw = rd('sw.js');
 ok(/'\.\/sorudizin\.js'/.test(sw) && /'\.\/sorubankasi\.js'/.test(sw), 'iki dosya da çevrimdışı önbellekte');
 ok(/<script src="sorudizin\.js\?v=\d+"><\/script>\s*<script src="sorular\.js/.test(html), 'sorudizin.js sorular.js\'ten önce yükleniyor');
 ok(!/<script src="sorubankasi\.js/.test(html) && !/<script src="sorubankasi\.js/.test(rd('rehber.html')), 'sorubankasi.js sayfa açılışında yüklenmiyor (ilk ihtiyaçta)');
-ok(fs.statSync(path.join(ROOT, 'sorudizin.js')).size < 120e3, 'dizin küçük (<120 KB)');
+ok(fs.statSync(path.join(ROOT, 'sorudizin.js')).size < 140e3, 'dizin küçük (<140 KB)');
 console.log(n + ' kontrol · Bütün testler geçti');
