@@ -60,6 +60,7 @@ public class MainActivity extends Activity {
         s.setAllowFileAccess(false);
         s.setTextZoom(100);
         web.addJavascriptInterface(new Tts(), "SatzheftTTS");
+        web.addJavascriptInterface(new App(), "SatzheftApp");
         if (server.isLight()) { sesIndirici = new SesIndirici(this, server); web.addJavascriptInterface(sesIndirici, "SatzheftSes"); }
         web.setWebViewClient(new WebViewClient() {
             @Override public boolean shouldOverrideUrlLoading(WebView v, String url) {
@@ -71,21 +72,30 @@ public class MainActivity extends Activity {
         web.setWebChromeClient(new WebChromeClient());
         if (b != null) web.restoreState(b);
         else web.loadUrl("http://127.0.0.1:" + server.port() + "/index.html");
-        checkUpdate();
+        checkUpdate(false);
     }
 
     /* Güncelleme uyarısı: en çok 12 saatte bir GitHub'daki son "satzheft-apk-vNNN" sürümüne bakar.
        Daha yeni bir sürüm varsa sorar; "İndir" bu APK türünün (hafif/tam) dosyasını tarayıcıda açar.
-       İnternet yoksa ya da bir hata olursa sessizce geçer. Hiçbir şey kendiliğinden indirilmez veya kurulmaz. */
+       İnternet yoksa ya da bir hata olursa sessizce geçer. Hiçbir şey kendiliğinden indirilmez veya kurulmaz.
+       manual=true (Ayarlar → "Güncellemeleri denetle"): 12 saat sınırına ve "Bu sürümü atla"ya bakmaz, sonucu kısa bir mesajla söyler. */
     static final String RELEASES = "https://api.github.com/repos/ethemguenes-bit/Deutschlernen/releases?per_page=30";
     static final String TAG = "satzheft-apk-v";
 
-    private void checkUpdate() {
+    private volatile boolean checking = false;
+
+    private void say(final String msg) {
+        runOnUiThread(new Runnable() { public void run() { if (!isFinishing()) Toast.makeText(MainActivity.this, msg, Toast.LENGTH_LONG).show(); } });
+    }
+
+    private void checkUpdate(final boolean manual) {
         final SharedPreferences pref = getSharedPreferences("guncelleme", MODE_PRIVATE);
         final long now = System.currentTimeMillis();
-        if (now - pref.getLong("son", 0) < 12L * 3600 * 1000) return;
-        final int mine;
-        try { mine = getPackageManager().getPackageInfo(getPackageName(), 0).versionCode; } catch (Exception e) { return; }
+        if (!manual && now - pref.getLong("son", 0) < 12L * 3600 * 1000) return;
+        if (checking) return;
+        final int mine = mineVersion();
+        if (mine == 0) return;
+        checking = true;
         final String kind = server.isLight() ? "-hafif.apk" : "-tam.apk";
         new Thread(new Runnable() { public void run() {
             try {
@@ -93,7 +103,7 @@ public class MainActivity extends Activity {
                 c.setConnectTimeout(8000); c.setReadTimeout(8000);
                 c.setRequestProperty("Accept", "application/vnd.github+json");
                 c.setRequestProperty("User-Agent", "Satzheft-Android");
-                if (c.getResponseCode() != 200) { c.disconnect(); return; }
+                if (c.getResponseCode() != 200) { c.disconnect(); if (manual) say("Şu an denetlenemedi; biraz sonra tekrar dene."); return; }
                 java.io.InputStream in = c.getInputStream();
                 java.io.ByteArrayOutputStream buf = new java.io.ByteArrayOutputStream();
                 byte[] bb = new byte[16384]; int r; while ((r = in.read(bb)) != -1) buf.write(bb, 0, r);
@@ -115,10 +125,12 @@ public class MainActivity extends Activity {
                     }
                     best = v; url = u; page = rel.optString("html_url");
                 }
-                if (best <= mine || best == pref.getInt("atla", 0)) return;
+                if (best <= mine) { if (manual) say("Güncelsin: Satzheft v" + mine + " en son sürüm."); return; }
+                if (!manual && best == pref.getInt("atla", 0)) return;
                 final int nv = best; final String link = url != null ? url : page;
                 runOnUiThread(new Runnable() { public void run() { askUpdate(pref, nv, link); } });
-            } catch (Exception ignored) { }
+            } catch (Exception e) { if (manual) say("Denetlenemedi: internet bağlantını kontrol et."); }
+            finally { checking = false; }
         } }).start();
     }
 
@@ -147,6 +159,15 @@ public class MainActivity extends Activity {
         web.post(new Runnable() { public void run() {
             web.evaluateJavascript("window.__satzTtsEv&&window.__satzTtsEv(" + org.json.JSONObject.quote(id) + ",'" + type + "')", null);
         } });
+    }
+
+    /** Sayfanın uygulamayı tanıması ve "Güncellemeleri denetle" düğmesi için. */
+    class App {
+        @JavascriptInterface public int version() { return mineVersion(); }
+        @JavascriptInterface public String kind() { return server.isLight() ? "hafif" : "tam"; }
+        @JavascriptInterface public void checkUpdate() {
+            runOnUiThread(new Runnable() { public void run() { MainActivity.this.checkUpdate(true); } });
+        }
     }
 
     class Tts {
