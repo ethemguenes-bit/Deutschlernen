@@ -1255,3 +1255,77 @@ Fon müziği -14 dB (sidechain); çarpan bantlarda sentez darbe sesi (55 Hz dü�
 Kontrol listesi: her bölüm cümle sonunda mı bitiyor? · manşet/kanca konuşmacının sözü ya da atıflı özet mi? · Türkçe büyük harf (İ) doğru mu? · çarpan bant yüzü kapatmıyor mu? · darbe sesi konuşmayı bastırmıyor mu? · SON DAKİKA yok mu?
 Kısa versiyon: tek bölüm, 1 kanca + 2 çarpan bant, 20 sn.
 Üretici: gonderi_khk_sivil_olum/sansasyonel.py (veri: haber_seri.py). Örnek kare: prompt_kutuphanesi/tasarim_20_sansasyonel.png.
+
+---
+
+## Tasarım 21 – Konuşma Zinciri Tarzı
+*Ağırbaşlı ve birleştirici; farklı videolardaki gerçek konuşmalardan alınan birer ikişer cümleyi arka arkaya dizerek tek bir mesaj kurar.*
+
+### 1. Claude talimatı
+```
+Konuşma zinciri tarzında hazırla.
+Videolar: [dosya 1, dosya 2, …] – her konuşmacının adı/unvanı: [ad veya "Milletvekili"]
+Ana mesaj: [ör. insanlara yapılan adaletsizlikler]
+Her videodan 1–2 cümle seç; sıra bir hikâye kursun (sorun → mağduriyet → soru → umut/direniş).
+Her kesit için kısa konu etiketi öner (ör. BİR GECEDE, SİVİL ÖLÜM).
+Kapanış sorusu: [ör. ADALET NEREDE?]
+[İstersen: Önce yorum yap, onayımı bekle.]
+```
+### 2. Video (kurgu) talimatı
+```
+Kurgu talimatı (Konuşma Zinciri):
+- Format: 9:16, 1080x1920, 30 fps; 45–60 sn; seslendirme yok, yalnızca gerçek konuşmalar.
+- Seçim: her videodan 1–2 tam cümle; kesimler sessizlik/enerji çukurunda; her kesit otomatik dökümle kontrol edilir (kırpık kelime yok). Net olmayan kelimeler işaretlenir, kullanıcıya sorulur.
+- Sıra (örnek): bir gecede ihraç → fişleme zulümdür → beraat ama dönemedi → hasta mahpus → annesiz çocuk → sivil ölüm → hangi adalet? → susmayan anne.
+- Zemin: aktif klibin bulanık, koyu (parlaklık %28, doygunluk %40) hâli.
+- Üst bant (sabit): "AYRI SESLER" (Anton 82, beyaz) + "AYNI SORU: ADALET NEREDE?" (Montserrat Black 40, kırmızı #E21E28).
+- Pencere: 940 px genişlik, x 70, y 300; konuşmacı yüzü ortada; kaynak videonun kendi yazı/bantları kırpılarak dışarıda bırakılır; beyaz 4 px çerçeve.
+- Konu etiketi: pencerenin üstünde kırmızı kutu "01 · BİR GECEDE" (Montserrat Black 34).
+- İsim bandı (klip boyunca): pencerenin altında kırmızı şerit + siyah kutu; ad (Black 38) + unvan/konu (Medium 28). Ad yalnızca kullanıcıdan, videodaki yazıdan ya da oturum başkanının hitabından; yoksa "Milletvekili".
+- Altyazı: isim bandının altında Montserrat ExtraBold 60, kelime kelime griden beyaza; anahtar kelimeler kırmızı kutuda. Son kesitte dev Anton iki satır (beyaz/kırmızı).
+- Zincir göstergesi: altta (y 1810) noktalar ve çizgi; geçilen kesitler kırmızı, aktif olan büyük.
+- Geçiş: 0,32 sn; yeni pencere aşağıdan kayarak gelir, 0,14 sn kırmızı parlama + darbe sesi (aynı konuşmacıda parlama yok).
+- Kapanış (4 sn, siyah): "Ayrı ayrı hayatlar." / "Ayrı ayrı sesler." / "Aynı soru:" / dev Anton kırmızı "ADALET NEREDE?" + küçük "Adalet Terazisi".
+- Videoda hashtag yok; eski kayıtta SON DAKİKA/CANLI yok.
+```
+### 3. Görsel talimatı
+```
+Konuşma Zinciri tarzında bu videonun kapak görselini hazırla.
+Boyut: 1080x1920 (dikey). Ayrıca X için 1600x900 yatay sürüm.
+Düzen: üstte AYRI SESLER / AYNI SORU bandı, ortada son konuşmacının gerçek karesi, altta dev Anton kapanış cümlesi (ör. BEN ARTIK SUSMAYACAĞIM). Alternatif: 4 konuşmacının gerçek kareleri 2x2 ızgara + ortada kırmızı soru.
+Konuşmacı varsa yalnızca videodan gerçek kare kullan; yapay zekâ ile yüz üretme; yüz yazıyla kapanmasın. "Temsili görsel" yazısı konmaz.
+```
+### 4. Paylaşım
+**Instagram / TikTok / YouTube açıklaması:**
+```
+Ayrı sesler. Aynı soru. ⚖️
+
+Bu videoda [N] farklı konuşmadan birer ikişer cümle var. Arka arkaya dinleyince tek bir hikâye anlatıyorlar:
+
+▪️ "[cümle 1]" ([konuşmacı 1])
+▪️ "[cümle 2]" ([konuşmacı 2])
+…
+
+Her cümlenin arkasında bir hayat var.
+Sizce [kapanış sorusu]? Yorumlara yazın.
+
+İfadeler konuşmacılara aittir. Kaynaklar ilk yorumda.
+```
+**X (Twitter):**
+```
+[kısa tekrar eden satırlar: Bir gecede işinden edilen. / Beraat edip göreve dönemeyen. / …]
+
+[N] ayrı konuşma, [N] ayrı hayat.
+Hepsinin sorduğu tek soru:
+
+[Kapanış sorusu]
+```
+**Hashtag'ler (sadece açıklamada, videoda değil):** `#Adalet #İnsanHakları #HukukDevleti #[konu] #Vicdan #AdaletTerazisi`
+
+### 5. Müzik / ses
+Fon müziği -17 dB, konuşmalar altında %60 ducking; kapanışta yükselip söner. Kesit geçişlerinde sentez darbe sesi (55 Hz düşen ton + çatırtı), kapanış sorusunda güçlü darbe. Her kesit: highpass 80 Hz + gürültü azaltma + kompresör + -16 LUFS. Konuşma: highpass + kompresör, -16 LUFS. Müzik: -16 dB, konuşma altında ducking (sidechain). Efekt: kesimlerde hafif whoosh, vurguda alçak boom. Toplam: -14 LUFS, tepe -1,5 dB, 48 kHz.
+
+### 6. Diğer
+Kontrol listesi: her kesit tam cümle mi (otomatik dökümle kontrol)? · sıra anlamlı bir hikâye kuruyor mu? · her ad doğru kaynaktan mı (yüzden tanımlama yok)? · kaynak videonun bantları/altyazıları kırpıldı mı? · net olmayan kelimeler işaretlendi mi? · yazılar yüzü kapatmıyor mu? · hashtag/SON DAKİKA yok mu?
+Kısa versiyon: 4 kesit (hook + 2 mağduriyet + susmayan ses) + kapanış, 25–30 sn.
+Üretici: gonderi_adalet_zinciri/zincir.py (kesit listesi C, kırpma CROP). Örnek kare: prompt_kutuphanesi/tasarim_21_konusma_zinciri.png.

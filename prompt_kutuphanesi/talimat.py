@@ -773,6 +773,55 @@ Diğer bölümler profilde.""",
 Kısa versiyon: tek bölüm, 1 kanca + 2 çarpan bant, 20 sn.
 Üretici: gonderi_khk_sivil_olum/sansasyonel.py (veri: haber_seri.py). Örnek kare: prompt_kutuphanesi/tasarim_20_sansasyonel.png.""",
  notlar="Siyah-kırmızı sansasyonel tema, dev Anton altyazı, kırmızıya boyanmış kanca karesi, çarpan bantlar + parlama + darbe sesi, numaralı seri (Devamı kartı yok). İlk kullanım: KHK DOSYASI 4 bölüm (DEM Parti TBMM konuşması), Aralık 2026."),
+dict(no="21", ad="Tasarım 21 – Konuşma Zinciri Tarzı", durum="Hazır", sure="45-60", etiketler="Zincir; derleme; ayrı sesler; gerçek konuşmalar; tek mesaj; isim bandı; zincir göstergesi; kapanış sorusu",
+ ton="Ağırbaşlı ve birleştirici; farklı videolardaki gerçek konuşmalardan alınan birer ikişer cümleyi arka arkaya dizerek tek bir mesaj kurar.",
+ claude="""Konuşma zinciri tarzında hazırla.
+Videolar: [dosya 1, dosya 2, …] – her konuşmacının adı/unvanı: [ad veya "Milletvekili"]
+Ana mesaj: [ör. insanlara yapılan adaletsizlikler]
+Her videodan 1–2 cümle seç; sıra bir hikâye kursun (sorun → mağduriyet → soru → umut/direniş).
+Her kesit için kısa konu etiketi öner (ör. BİR GECEDE, SİVİL ÖLÜM).
+Kapanış sorusu: [ör. ADALET NEREDE?]
+[İstersen: Önce yorum yap, onayımı bekle.]""",
+ video="""Kurgu talimatı (Konuşma Zinciri):
+- Format: 9:16, 1080x1920, 30 fps; 45–60 sn; seslendirme yok, yalnızca gerçek konuşmalar.
+- Seçim: her videodan 1–2 tam cümle; kesimler sessizlik/enerji çukurunda; her kesit otomatik dökümle kontrol edilir (kırpık kelime yok). Net olmayan kelimeler işaretlenir, kullanıcıya sorulur.
+- Sıra (örnek): bir gecede ihraç → fişleme zulümdür → beraat ama dönemedi → hasta mahpus → annesiz çocuk → sivil ölüm → hangi adalet? → susmayan anne.
+- Zemin: aktif klibin bulanık, koyu (parlaklık %28, doygunluk %40) hâli.
+- Üst bant (sabit): "AYRI SESLER" (Anton 82, beyaz) + "AYNI SORU: ADALET NEREDE?" (Montserrat Black 40, kırmızı #E21E28).
+- Pencere: 940 px genişlik, x 70, y 300; konuşmacı yüzü ortada; kaynak videonun kendi yazı/bantları kırpılarak dışarıda bırakılır; beyaz 4 px çerçeve.
+- Konu etiketi: pencerenin üstünde kırmızı kutu "01 · BİR GECEDE" (Montserrat Black 34).
+- İsim bandı (klip boyunca): pencerenin altında kırmızı şerit + siyah kutu; ad (Black 38) + unvan/konu (Medium 28). Ad yalnızca kullanıcıdan, videodaki yazıdan ya da oturum başkanının hitabından; yoksa "Milletvekili".
+- Altyazı: isim bandının altında Montserrat ExtraBold 60, kelime kelime griden beyaza; anahtar kelimeler kırmızı kutuda. Son kesitte dev Anton iki satır (beyaz/kırmızı).
+- Zincir göstergesi: altta (y 1810) noktalar ve çizgi; geçilen kesitler kırmızı, aktif olan büyük.
+- Geçiş: 0,32 sn; yeni pencere aşağıdan kayarak gelir, 0,14 sn kırmızı parlama + darbe sesi (aynı konuşmacıda parlama yok).
+- Kapanış (4 sn, siyah): "Ayrı ayrı hayatlar." / "Ayrı ayrı sesler." / "Aynı soru:" / dev Anton kırmızı "ADALET NEREDE?" + küçük "Adalet Terazisi".
+- Videoda hashtag yok; eski kayıtta SON DAKİKA/CANLI yok.""",
+ gorsel=KAPAK_N("Konuşma Zinciri", "Düzen: üstte AYRI SESLER / AYNI SORU bandı, ortada son konuşmacının gerçek karesi, altta dev Anton kapanış cümlesi (ör. BEN ARTIK SUSMAYACAĞIM). Alternatif: 4 konuşmacının gerçek kareleri 2x2 ızgara + ortada kırmızı soru."),
+ negatif="", araclar="Claude Code (Python + PIL + ffmpeg; yerel otomatik döküm ile kesim kontrolü; darbe sesi numpy ile sentezlenir)",
+ aciklama="""Ayrı sesler. Aynı soru. ⚖️
+
+Bu videoda [N] farklı konuşmadan birer ikişer cümle var. Arka arkaya dinleyince tek bir hikâye anlatıyorlar:
+
+▪️ "[cümle 1]" ([konuşmacı 1])
+▪️ "[cümle 2]" ([konuşmacı 2])
+…
+
+Her cümlenin arkasında bir hayat var.
+Sizce [kapanış sorusu]? Yorumlara yazın.
+
+İfadeler konuşmacılara aittir. Kaynaklar ilk yorumda.""",
+ x="""[kısa tekrar eden satırlar: Bir gecede işinden edilen. / Beraat edip göreve dönemeyen. / …]
+
+[N] ayrı konuşma, [N] ayrı hayat.
+Hepsinin sorduğu tek soru:
+
+[Kapanış sorusu]""",
+ hashtag="#Adalet #İnsanHakları #HukukDevleti #[konu] #Vicdan #AdaletTerazisi",
+ muzik="Fon müziği -17 dB, konuşmalar altında %60 ducking; kapanışta yükselip söner. Kesit geçişlerinde sentez darbe sesi (55 Hz düşen ton + çatırtı), kapanış sorusunda güçlü darbe. Her kesit: highpass 80 Hz + gürültü azaltma + kompresör + -16 LUFS. " + SES,
+ diger="""Kontrol listesi: her kesit tam cümle mi (otomatik dökümle kontrol)? · sıra anlamlı bir hikâye kuruyor mu? · her ad doğru kaynaktan mı (yüzden tanımlama yok)? · kaynak videonun bantları/altyazıları kırpıldı mı? · net olmayan kelimeler işaretlendi mi? · yazılar yüzü kapatmıyor mu? · hashtag/SON DAKİKA yok mu?
+Kısa versiyon: 4 kesit (hook + 2 mağduriyet + susmayan ses) + kapanış, 25–30 sn.
+Üretici: gonderi_adalet_zinciri/zincir.py (kesit listesi C, kırpma CROP). Örnek kare: prompt_kutuphanesi/tasarim_21_konusma_zinciri.png.""",
+ notlar="Farklı videolardan gerçek cümlelerle tek mesaj: bulanık zemin, çerçeveli pencere, konu etiketi, sabit isim bandı, karaoke altyazı, alt zincir göstergesi, kapanış sorusu. İlk kullanım: Ayrı Sesler, Aynı Soru (8 konuşmacı, 56,5 sn), Aralık 2026."),
 ]
 
 # ---------- Markdown ----------
