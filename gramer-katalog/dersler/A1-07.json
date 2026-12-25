@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "A1-05"
   ],
@@ -31,7 +31,7 @@
   "rules": [
     {
       "titleTr": "Fiil başta",
-      "explanationTr": "Evet-hayır sorusunda çekimli fiil birinci sıradadır; özne hemen arkasından gelir.",
+      "explanationTr": "Nötr evet-hayır sorusunda çekimli fiil birinci sıradadır; özne çoğu zaman hemen arkasından gelir, ama araya başka öğeler girebilir: Hat dir der Chef geholfen?",
       "formula": "Verb + Subjekt + …?",
       "noteTr": "Türkçedeki mi/mı ekinin karşılığı fiili başa almaktır: Geliyor musun? → Kommst du?"
     },
@@ -158,9 +158,9 @@
   ],
   "commonErrors": [
     {
-      "wrong": "Du hast Zeit? (yazıda soru)",
+      "wrong": "Du hast Zeit? (nötr soru olarak)",
       "correct": "Hast du Zeit?",
-      "explanationTr": "Konuşmada tonlamayla mümkün ama standart soru fiille başlar."
+      "explanationTr": "Du hast Zeit? bir onay ya da şaşırma sorusu olabilir (Vaktin var, öyle mi?). Nötr evet-hayır sorusu çekimli fiille başlar."
     },
     {
       "wrong": "Hast du kein Auto? – Ja, ich habe ein Auto.",
@@ -192,7 +192,7 @@
     {
       "id": "A1-07-Q01",
       "type": "multiple_choice",
-      "promptTr": "'Vaktin var mı?' hangisi?",
+      "promptTr": "'Vaktin var mı?' anlamında, çekimli fiilin başta olduğu nötr evet-hayır sorusu hangisi?",
       "options": [
         {
           "id": "a",
@@ -210,10 +210,10 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanationTr": "Evet-hayır sorusunda fiil başta.",
+      "explanationTr": "Nötr evet-hayır sorusunda fiil başta.",
       "optionFeedbackTr": {
-        "b": "Bu bildirme cümlesidir; standart soru fiille başlar.",
-        "c": "Bu vurgulu bildirme cümlesidir."
+        "b": "Bu biçim tonlamayla onay sorusu olabilir; aranan nötr soru fiille başlar.",
+        "c": "Bu vurgulu bir bildirme ya da şaşırma sorusu olabilir; aranan nötr soru fiille başlar."
       }
     },
     {
@@ -355,9 +355,10 @@
       "promptTr": "Almancaya çevir.",
       "sourceTr": "Bu sizin bavulunuz mu?",
       "acceptedAnswers": [
-        "Ist das Ihr Koffer?"
+        "Ist das Ihr Koffer?",
+        "Ist das euer Koffer?"
       ],
-      "explanationTr": "sein başta; Ihr büyük harf."
+      "explanationTr": "sein başta; resmî Ihr büyük harf, birkaç arkadaşa euer."
     },
     {
       "id": "A1-07-Q13",
@@ -365,9 +366,10 @@
       "promptTr": "Almancaya çevir.",
       "sourceTr": "İngilizce konuşuyor musunuz?",
       "acceptedAnswers": [
-        "Sprechen Sie Englisch?"
+        "Sprechen Sie Englisch?",
+        "Sprecht ihr Englisch?"
       ],
-      "explanationTr": "Fiil başta; Sie."
+      "explanationTr": "Fiil başta; resmî Sie, birkaç arkadaşa ihr."
     }
   ],
   "production": [

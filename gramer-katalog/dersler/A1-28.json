@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "intro",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "A1-02",
     "A1-21"
@@ -46,7 +46,7 @@
     },
     {
       "titleTr": "haben / sein",
-      "explanationTr": "Çoğu fiil haben alır. Yer değiştirme (gehen, fahren, kommen, fliegen) ve durum değişimi (aufstehen, einschlafen) sein alır. sein ve bleiben de sein ile: ich bin gewesen, ich bin geblieben.",
+      "explanationTr": "Çoğu fiil haben alır. Geçişsiz kullanılan yer değiştirme fiilleri (gehen, fahren, kommen, fliegen) ve durum değişimi bildiren fiiller (aufstehen, einschlafen) çoğunlukla sein alır. sein ve bleiben de sein ile: ich bin gewesen, ich bin geblieben. Nesneyle kullanılan fahren gibi fiiller haben alabilir.",
       "formula": "Ich bin nach Köln gefahren.",
       "noteTr": "Aynı fiil Akkusativ nesne alırsa haben ile kurulabilir: Ich habe das Auto in die Garage gefahren (A2-02). sitzen, stehen, liegen kuzeyde haben, güneyde (Güney Almanya, Avusturya, İsviçre) sein ile kullanılır; ikisi de doğrudur."
     }
@@ -103,7 +103,7 @@
         [
           "fahren",
           "gefahren",
-          "sein"
+          "sein (nesneyle: haben)"
         ],
         [
           "kommen",
@@ -188,7 +188,7 @@
           "tr": "Eve gittim."
         }
       ],
-      "explanationTr": "Hareket ya da değişim → sein; diğerleri → haben."
+      "explanationTr": "arbeiten haben, geçişsiz yer değiştirme fiili gehen sein alır. Yardımcı fiil fiilin anlamına ve kullanımına bağlıdır; sein ve bleiben de sein alır."
     },
     {
       "titleTr": "Präsens / Perfekt",
@@ -214,7 +214,7 @@
     {
       "wrong": "Ich habe gearbeitet heute.",
       "correct": "Ich habe heute gearbeitet.",
-      "explanationTr": "Partizip en sonda."
+      "explanationTr": "Nötr temel sırada heute Partizip'ten önce gelir; Partizip sağ parantezde."
     },
     {
       "wrong": "Wir haben Pizza geesst.",
@@ -230,7 +230,7 @@
   "memoryAids": [
     {
       "type": "rule",
-      "textTr": "Gidiyor, geliyor, değişiyor mu? → sein. Değilse → haben."
+      "textTr": "Temel ipucu: nesnesiz gidiyor, geliyor ya da değişiyor mu? → çoğunlukla sein. Değilse çoğunlukla haben. sein ve bleiben gibi istisnaları ayrıca öğren."
     },
     {
       "type": "image",
@@ -305,7 +305,7 @@
     {
       "id": "A1-28-Q06",
       "type": "multiple_choice",
-      "promptTr": "Doğru cümle hangisi?",
+      "promptTr": "bleiben ile Perfekt'in nötr temel sırası hangisi?",
       "options": [
         {
           "id": "a",
@@ -326,7 +326,7 @@
       "explanationTr": "bleiben: sein; Partizip sonda.",
       "optionFeedbackTr": {
         "b": "bleiben sein ile kullanılır.",
-        "c": "Partizip en sona gider."
+        "c": "Bu sıra konuşmada sonradan ekleme olarak duyulabilir; nötr temel sırada zu Hause Partizip'ten önce gelir."
       }
     },
     {

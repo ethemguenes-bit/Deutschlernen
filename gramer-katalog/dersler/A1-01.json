@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [],
   "relatedTopicIds": [
     "A1-02",
@@ -41,13 +41,13 @@
     },
     {
       "titleTr": "du ve Sie",
-      "explanationTr": "du: aile, arkadaş, çocuk, çoğu zaman gençler arası. Sie: tanımadığın yetişkinler, resmî yerler, iş. Resmî Sie her zaman büyük harfle yazılır ve fiil -en alır.",
+      "explanationTr": "du: aile, arkadaş, çocuk, samimi ortamlar; gençler arasında da çoğu zaman du. Sie: resmî hitap; tanımadığın yetişkinlerin çoğu, resmî yerler, iş. Resmî Sie büyük harfle yazılır; fiil üçüncü çoğul kişi biçimini alır: Sie kommen, Sie sind.",
       "formula": "du kommst · Sie kommen",
       "noteTr": "ihr: birden fazla kişiye samimi hitap: Kommt ihr?"
     },
     {
       "titleTr": "sie, sie, Sie",
-      "explanationTr": "sie (o, kadın) ile fiil -t alır: sie kommt. sie (onlar) ve Sie (siz) ile fiil -en alır: sie kommen / Sie kommen.",
+      "explanationTr": "sie (o, kadın) üçüncü tekil kişi biçimini alır, sie (onlar) ve Sie (siz, resmî) üçüncü çoğul kişi biçimini: sie kommt / sie kommen; sie kann / sie können; sie ist / sie sind. Düzenli fiillerde bu biçimler -t ve -en ile biter.",
       "formula": "sie kommt · sie kommen · Sie kommen",
       "noteTr": "Cümle başında Sie/sie ayrımı bağlamdan anlaşılır."
     }
@@ -152,7 +152,7 @@
     },
     {
       "de": "Das Buch ist gut. Es ist spannend.",
-      "tr": "Kitap iyi. Heyecanlı.",
+      "tr": "Kitap iyi. Sürükleyici.",
       "analysisTr": "das Buch → es."
     }
   ],
@@ -169,7 +169,7 @@
           "tr": "Vaktiniz var mı?"
         }
       ],
-      "explanationTr": "Aynı soru: arkadaşa du, tanımadığın yetişkine Sie. Sie ile fiil -en alır."
+      "explanationTr": "Aynı soru: arkadaşa du, tanımadığın yetişkine Sie. Sie ile fiil üçüncü çoğul kişi biçimini alır: Sie haben."
     },
     {
       "titleTr": "sie (o) / sie (onlar)",
@@ -204,7 +204,7 @@
     {
       "wrong": "Komme aus der Türkei.",
       "correct": "Ich komme aus der Türkei.",
-      "explanationTr": "Almancada özne düşmez; zamir yazılır."
+      "explanationTr": "Nötr, tam bildirme cümlesinde özne yazılır: Ich komme aus der Türkei. (Emirde ve kısa, eksiltili konuşmada özne kullanılmayabilir.)"
     },
     {
       "wrong": "Der Tisch ist neu. Es ist groß.",
@@ -229,7 +229,7 @@
     },
     {
       "type": "rule",
-      "textTr": "Büyük S'li Sie bir saygı şapkası takar; fiil de saygıyla -en alır: Sie kommen."
+      "textTr": "Büyük S'li Sie bir saygı şapkası takar; fiil de 'onlar' biçimine geçer: Sie kommen, Sie sind."
     }
   ],
   "practice": [
@@ -403,7 +403,9 @@
       "sourceTr": "Onlar Berlin'de oturuyor.",
       "acceptedAnswers": [
         "Sie wohnen in Berlin.",
-        "Sie leben in Berlin."
+        "Sie leben in Berlin.",
+        "In Berlin wohnen sie.",
+        "In Berlin leben sie."
       ],
       "explanationTr": "sie (onlar) + -en."
     },
@@ -413,7 +415,8 @@
       "promptTr": "Almancaya çevir.",
       "sourceTr": "O (erkek) Köln'de çalışıyor.",
       "acceptedAnswers": [
-        "Er arbeitet in Köln."
+        "Er arbeitet in Köln.",
+        "In Köln arbeitet er."
       ],
       "explanationTr": "er + arbeitet."
     },

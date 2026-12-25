@@ -1,0 +1,600 @@
+{
+ "_aciklama": "A1 yapay zekâ denetim bulguları (v117 içeriği üzerinde yapılmış) için uygulama kararları. Bulguların tam metni kullanıcının ilettiği dosyadadır; burada her bulgunun kimliği, alanı, ciddiyeti ve kararı tutulur. Hiçbir kayıt insan uzman incelemesinden geçmiş sayılmaz.",
+ "kaynak_bulgu_ozeti": {
+  "incelenen_konu": 36,
+  "hata": 49,
+  "supheli": 1,
+  "seviye": 0,
+  "oneri": 45
+ },
+ "uygulama_surumu": "v119",
+ "karar_sayilari": {
+  "uygulandi_v119": 86,
+  "onceden_duzeltildi_v118": 7,
+  "reddedildi": 2
+ },
+ "kararlar": [
+  {
+   "kimlik": "A1-01-KR03",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119",
+   "not": "Aynı '-en alır' ifadesi A1-01 CT01 ve hafıza ipucu MA02'de de vardı; onlar da düzeltildi."
+  },
+  {
+   "kimlik": "A1-01-KR04",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-01-ERR01",
+   "alan": "explanationTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-01-EX10",
+   "alan": "tr",
+   "ciddiyet": "oneri",
+   "karar": "onceden_duzeltildi_v118"
+  },
+  {
+   "kimlik": "A1-01-EX11",
+   "alan": "tr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119",
+   "not": "'Kitap iyi. Sürükleyici.' uygulandı (gut → iyi korundu)."
+  },
+  {
+   "kimlik": "A1-02-CT01",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-04-Q11",
+   "alan": "promptTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-05-KR02",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-06-KR01",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-06-KR01",
+   "alan": "formula",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-07-KR01",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-07-ERR01",
+   "alan": "wrong",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-07-Q01",
+   "alan": "promptTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-07-Q01",
+   "alan": "optionFeedbackTr/b",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-07-Q01",
+   "alan": "optionFeedbackTr/c",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-08-KR02",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-08-MA02",
+   "alan": "textTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-09-KR03",
+   "alan": "noteTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-09-ERR01",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-09-CT02",
+   "alan": "explanationTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-09-Q04",
+   "alan": "promptTr",
+   "ciddiyet": "hata",
+   "karar": "onceden_duzeltildi_v118"
+  },
+  {
+   "kimlik": "A1-09-Q04",
+   "alan": "optionFeedbackTr/b",
+   "ciddiyet": "hata",
+   "karar": "onceden_duzeltildi_v118"
+  },
+  {
+   "kimlik": "A1-10-CT01",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-11-CT01",
+   "alan": "explanationTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-12-MA01",
+   "alan": "textTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-12-MA02",
+   "alan": "textTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-13-MA01",
+   "alan": "textTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-14-KR02",
+   "alan": "noteTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-14-ERR03",
+   "alan": "wrong",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119",
+   "not": "Yanlış örnek 'euer Kinder' yapıldı."
+  },
+  {
+   "kimlik": "A1-14-ERR03",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-14-Q05",
+   "alan": "acceptedAnswers",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-14-Q05",
+   "alan": "wrongAnswerFeedbackTr/euere",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119",
+   "not": "euere anahtarı kaldırıldı; yerine 'euer' için -e eki geri bildirimi eklendi."
+  },
+  {
+   "kimlik": "A1-14-Q07",
+   "alan": "promptTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-15-EX09",
+   "alan": "de",
+   "ciddiyet": "oneri",
+   "karar": "onceden_duzeltildi_v118",
+   "not": "v118'de 'Das ist keine Apotheke, das ist eine Bäckerei.' yapıldı; önerilen Arztpraxis yerine, aynı sorunu çözüyor."
+  },
+  {
+   "kimlik": "A1-15-EX09",
+   "alan": "tr",
+   "ciddiyet": "oneri",
+   "karar": "onceden_duzeltildi_v118",
+   "not": "v118'de 'Bu eczane değil, fırın.' yapıldı."
+  },
+  {
+   "kimlik": "A1-15-ERR03",
+   "alan": "explanationTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-16-KR03",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-16-CT02",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-17-EX10",
+   "alan": "tr",
+   "ciddiyet": "oneri",
+   "karar": "onceden_duzeltildi_v118"
+  },
+  {
+   "kimlik": "A1-17-ERR04",
+   "alan": "explanationTr",
+   "ciddiyet": "supheli",
+   "karar": "uygulandi_v119",
+   "not": "Ölçü bağlamına daraltıldı; bulgu kaynakla_dogrulanmali=true, sözlükle ayrıca doğrulanmadı."
+  },
+  {
+   "kimlik": "A1-18-KR01",
+   "alan": "noteTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-19-KR01",
+   "alan": "explanationTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119",
+   "not": "Formül ve tablo başlığı da 'möchte-' yapıldı; KR02 notu güncellendi."
+  },
+  {
+   "kimlik": "A1-19-CT01",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-19-ERR01",
+   "alan": "explanationTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-20-ERR03",
+   "alan": "explanationTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-20-Q06",
+   "alan": "promptTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-20-Q06",
+   "alan": "optionFeedbackTr/c",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-21-KR01",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-21-ERR01",
+   "alan": "explanationTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-21-EX06",
+   "alan": "tr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-05-P02",
+   "alan": "sampleTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-22-KR01",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-22-ERR01",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-22-MA01",
+   "alan": "textTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-22-Q01",
+   "alan": "acceptedAnswers",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-23-KR03",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-23-MA01",
+   "alan": "textTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-24-EX10",
+   "alan": "tr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-24-Q09",
+   "alan": "promptTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-26-ERR03",
+   "alan": "explanationTr",
+   "ciddiyet": "oneri",
+   "karar": "reddedildi",
+   "gerekce": "Bir bilgi düzeltilirken (Köln değil, Bonn) standart Almancada sondern gerekir; 'nicht …, aber …' bu kullanımda yanlış sayılır. Mevcut içerik korundu."
+  },
+  {
+   "kimlik": "A1-26-Q09",
+   "alan": "promptTr",
+   "ciddiyet": "hata",
+   "karar": "reddedildi",
+   "gerekce": "Bir bilgi düzeltilirken (Köln değil, Bonn) standart Almancada sondern gerekir; 'nicht …, aber …' bu kullanımda yanlış sayılır. Mevcut içerik korundu."
+  },
+  {
+   "kimlik": "A1-27-KR01",
+   "alan": "explanationTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-27-Q02",
+   "alan": "explanationTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-28-KR03",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-28-TB01",
+   "alan": "rows/8/2",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119",
+   "not": "Hücre 'sein (nesneyle: haben)' olarak kısaltıldı (360 px tablo genişliği)."
+  },
+  {
+   "kimlik": "A1-28-CT01",
+   "alan": "explanationTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-28-MA01",
+   "alan": "textTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-28-ERR02",
+   "alan": "explanationTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-28-Q06",
+   "alan": "promptTr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-28-Q06",
+   "alan": "optionFeedbackTr/c",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "KD:a1-praesens",
+   "alan": "tips/2",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "KD:a1-sein-haben",
+   "alan": "tips/3",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "SB-01256",
+   "alan": "soru",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "SB-01258",
+   "alan": "aciklama",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119",
+   "not": "Aynı genelleme SB-03751'de de vardı; o da düzeltildi."
+  },
+  {
+   "kimlik": "KD:a1-artikel",
+   "alan": "rule",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "KD:a1-satzbau",
+   "alan": "rule",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "SB-01262",
+   "alan": "soru",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "KD:a1-akkusativ",
+   "alan": "rule",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "KD:a1-akkusativ",
+   "alan": "tips/1",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "KD:a1-modal",
+   "alan": "rule",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "KD:a1-modal",
+   "alan": "tips/1",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "SB-01274",
+   "alan": "aciklama",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "KD:a1-trennbar",
+   "alan": "rule",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "KD:a1-negation",
+   "alan": "rule",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "KD:a1-negation",
+   "alan": "tips/2",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-01-Q11",
+   "alan": "acceptedAnswers",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-01-Q12",
+   "alan": "acceptedAnswers",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-03-Q13",
+   "alan": "acceptedAnswers",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-07-Q12",
+   "alan": "acceptedAnswers",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-07-Q13",
+   "alan": "acceptedAnswers",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-13-Q13",
+   "alan": "acceptedAnswers",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-17-Q12",
+   "alan": "acceptedAnswers",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-17-Q13",
+   "alan": "sourceTr",
+   "ciddiyet": "oneri",
+   "karar": "onceden_duzeltildi_v118"
+  },
+  {
+   "kimlik": "A1-21-Q12",
+   "alan": "acceptedAnswers",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  },
+  {
+   "kimlik": "A1-14-Q05",
+   "alan": "explanationTr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v119"
+  }
+ ]
+}
