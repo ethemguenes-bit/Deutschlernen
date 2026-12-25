@@ -323,7 +323,7 @@ L({ id: "B1-14", related: ["B1-13", "A2-22", "B1-24"], src: "Finalsätze",
   rev: [["recall", "Beni anlaman için yavaş konuşuyorum.", "Ich spreche langsam, damit du mich verstehst."], ["recognition", "Çocuklarımız okuyabilsin diye para biriktiriyoruz.", "Wir sparen, damit unsere Kinder studieren können."], ["production", "Haberin olsun diye seni arıyorum.", "Ich rufe dich an, damit du Bescheid weißt."], ["contrast", "Sınavı geçmek için … / Sınavı geçsin diye …", "Ich lerne, um die Prüfung zu bestehen. / Ich helfe ihm, damit er die Prüfung besteht."]]
 });
 
-L({ id: "B1-15", cv: 2, related: ["B1-12", "B1-13", "B1-25"], src: "Infinitivkonstruktionen mit ohne und statt",
+L({ id: "B1-15", cv: 3, related: ["B1-12", "B1-13", "B1-25"], src: "Infinitivkonstruktionen mit ohne und statt",
   sub: ["ohne … zu: -meden, -madan", "statt / anstatt … zu: -mek yerine", "ohne dass / statt dass (farklı özne)", "zu-mastar sonda"],
   goals: ["ohne … zu ile 'bir şeyi yapmadan' anlamını kurar.", "statt … zu ile 'bir şeyi yapmak yerine' anlamını kurar.", "Özneler farklıysa ohne dass / statt dass kullanır."],
   rules: [
@@ -341,7 +341,7 @@ L({ id: "B1-15", cv: 2, related: ["B1-12", "B1-13", "B1-25"], src: "Infinitivkon
     ["Ohne zu zögern, half sie dem Mann.", "Hiç tereddüt etmeden adama yardım etti.", "Başta ohne … zu."],
     ["Anstatt anzurufen, schrieb er eine Nachricht.", "Aramak yerine mesaj yazdı.", "anstatt … anzurufen."],
     ["Man kann nicht Deutsch lernen, ohne Fehler zu machen.", "Hata yapmadan Almanca öğrenilmez.", "ohne Fehler zu machen."],
-    ["Statt dass er hilft, beschwert er sich nur.", "Yardım edeceğine sadece şikâyet ediyor.", "statt dass."],
+    ["Statt dass er mir hilft, muss ich alles allein machen.", "O bana yardım edeceği yerde her şeyi tek başıma yapmak zorundayım.", "statt dass (farklı özne)."],
     ["Sie verließ das Haus, ohne die Tür abzuschließen.", "Kapıyı kilitlemeden evden çıktı.", "abzuschließen."]
   ],
   cmp: [

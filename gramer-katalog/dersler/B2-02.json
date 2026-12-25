@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "prerequisiteIds": [
     "B1-01",
     "B1-03"
@@ -192,14 +192,14 @@
   ],
   "commonErrors": [
     {
-      "wrong": "Er sagt, er ist sei krank.",
+      "wrong": "Er sagt, er sein krank.",
       "correct": "Er sagt, er sei krank.",
-      "explanationTr": "Yalnız sei."
+      "explanationTr": "sein'in Konjunktiv I biçimi sei; mastar kullanılmaz."
     },
     {
-      "wrong": "Sie sagt, sie hat sei keine Zeit.",
+      "wrong": "Sie sagt, sie habt keine Zeit.",
       "correct": "Sie sagt, sie habe keine Zeit.",
-      "explanationTr": "haben → habe."
+      "explanationTr": "Konjunktiv I: gövde + -e → habe."
     },
     {
       "wrong": "Er sagt, er kommt morgen. (resmî haber)",
@@ -368,21 +368,22 @@
       "id": "B2-02-Q11",
       "type": "error_correction",
       "promptTr": "Hatayı düzelt.",
-      "sourceDe": "Er sagt, er hat sei krank gewesen.",
+      "sourceDe": "Er sagt, er seie krank gewesen.",
       "acceptedAnswers": [
         "Er sagt, er sei krank gewesen."
       ],
-      "explanationTr": "Perfekt: sei gewesen."
+      "explanationTr": "sei -e eki almaz; Perfekt: sei gewesen."
     },
     {
       "id": "B2-02-Q12",
       "type": "error_correction",
       "promptTr": "Hatayı düzelt.",
-      "sourceDe": "Der Sprecher sagt, der Zug kommt komme später.",
+      "sourceDe": "Der Sprecher sagt, dass der Zug komme später.",
       "acceptedAnswers": [
+        "Der Sprecher sagt, dass der Zug später komme.",
         "Der Sprecher sagt, der Zug komme später."
       ],
-      "explanationTr": "Yalnız komme."
+      "explanationTr": "dass ile fiil sonda; dass'sız aktarımda ana cümle sırası."
     },
     {
       "id": "B2-02-Q13",

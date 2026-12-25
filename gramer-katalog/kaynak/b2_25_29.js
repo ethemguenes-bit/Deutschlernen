@@ -1,5 +1,5 @@
 // B2-25 … B2-29
-L({ id: "B2-25", related: ["B2-12", "B2-13", "B1-05"], src: "Präpositionen und Konnektoren",
+L({ id: "B2-25", cv: 2, related: ["B2-12", "B2-13", "B1-05"], src: "Präpositionen und Konnektoren",
   sub: ["aufgrund / infolge / wegen ↔ weil, da", "trotz ↔ obwohl / trotzdem", "zwecks / zur ↔ um … zu, damit", "mithilfe / durch ↔ indem", "bei / im Falle ↔ wenn, falls"],
   goals: ["Aynı mantıksal ilişkiyi edat, bağlaç ve zarfla üç ayrı biçimde ifade eder.", "Genitiv isteyen resmî edatları (aufgrund, infolge, zwecks, mithilfe) doğru çeker.", "Üslup gereği resmî metinde edat, konuşmada bağlaç seçer."],
   rules: [
@@ -28,7 +28,7 @@ L({ id: "B2-25", related: ["B2-12", "B2-13", "B1-05"], src: "Präpositionen und 
     ["Aufgrund dem Regen …", "Aufgrund des Regens …", "Genitiv."],
     ["Trotz es regnete, …", "Obwohl es regnete, …", "trotz edat, cümle alamaz."],
     ["Zwecks der Anmeldung zu …", "Zwecks Anmeldung …", "zwecks artikelsiz, tek başına."],
-    ["Mithilfe von einem Wörterbuch er übersetzte.", "Mithilfe eines Wörterbuchs übersetzte er.", "Gen. ve V2."]
+    ["Mithilfe von einem Wörterbuch er übersetzte.", "Mithilfe eines Wörterbuchs übersetzte er.", "Hata fiilin yerinde: V2. mithilfe + Genitiv da mithilfe von + Dativ da doğrudur."]
   ],
   mem: [["rule", "Her ilişki için üçlü: edat (isim) · bağlaç (fiil sonda) · zarf (V2)."], ["image", "Aynı anlamın üç kıyafeti: resmî, günlük, yazı."]],
   q: [
@@ -53,7 +53,7 @@ L({ id: "B2-25", related: ["B2-12", "B2-13", "B1-05"], src: "Präpositionen und 
   rev: [["recall", "Grev nedeniyle birçok uçuş iptal edildi.", "Aufgrund des Streiks fielen viele Flüge aus."], ["recognition", "Bir sözlük yardımıyla metni çevirdi.", "Mithilfe eines Wörterbuchs hat er den Text übersetzt."], ["production", "Gecikme durumunda sizi bilgilendiririz.", "Im Falle einer Verspätung informieren wir Sie."], ["contrast", "Soğuğa rağmen / soğuk olmasına rağmen", "Trotz der Kälte … / Obwohl es kalt war, …"]]
 });
 
-L({ id: "B2-26", related: ["B1-23", "B1-22", "B2-01"], src: "Temporalsätze",
+L({ id: "B2-26", cv: 2, related: ["B1-23", "B1-22", "B2-01"], src: "Temporalsätze",
   sub: ["solange: süre boyunca", "sobald / sowie: … olur olmaz", "ehe = bevor", "seit / seitdem: başlangıçtan beri", "bis: … -e kadar", "zaman uyumu (eşzaman, öncelik, sonralık)"],
   goals: ["Zaman bağlaçlarını eşzaman, öncelik ve sonralık ilişkisine göre seçer.", "solange, sobald, seit(dem), bis, ehe bağlaçlarını doğru anlamda kullanır.", "Yan cümle ile ana cümle arasında zaman uyumunu (Plusquamperfekt, Perfekt) korur."],
   rules: [
@@ -82,7 +82,7 @@ L({ id: "B2-26", related: ["B1-23", "B1-22", "B2-01"], src: "Temporalsätze",
     ["Seit ich in Berlin gewohnt habe, fahre ich Rad. (hâlâ oturuyor)", "Seit ich in Berlin wohne, fahre ich Rad.", "Süren durum: şimdiki zaman."],
     ["Sobald ich bin zu Hause, rufe ich an.", "Sobald ich zu Hause bin, rufe ich an.", "Fiil sonda."],
     ["Nachdem er aß, ging er.", "Nachdem er gegessen hatte, ging er.", "Öncelik: Plusquamperfekt."],
-    ["Ich warte, bis du kommst nicht.", "Ich warte, bis du kommst.", "bis zaten sınır; olumsuzluk gerekmez."]
+    ["Ich warte, bis du nicht kommst.", "Ich warte, bis du kommst.", "Türkçedeki 'gelmeyinceye kadar' gibi olumsuzluk eklenmez; bis sınırı zaten verir."]
   ],
   mem: [["rule", "solange = süre · sobald = anında sonra · seit = başlangıç · bis = bitiş."], ["image", "Zaman çizgisi: seit |———| bis; sobald ⚡ hemen ardından."]],
   q: [
@@ -161,7 +161,7 @@ L({ id: "B2-27", related: ["B1-30", "B2-16", "C1-19"], src: "Wortstellung: Mitte
   rev: [["recall", "Onu ona veriyorum.", "Ich gebe es ihm."], ["recognition", "Dün bahsettiğim randevuyu onayladı.", "Er hat gestern den Termin bestätigt, von dem ich erzählt habe."], ["production", "Bugün benden hızlı koştu.", "Sie ist heute schneller gelaufen als ich."], ["contrast", "Misafire odayı / onu ona", "Ich zeige dem Gast das Zimmer. / Ich zeige es ihm."]]
 });
 
-L({ id: "B2-28", related: ["B1-26", "B2-20", "B2-25"], src: "Textkonnektoren",
+L({ id: "B2-28", cv: 2, related: ["B1-26", "B2-20", "B2-25"], src: "Textkonnektoren",
   sub: ["ekleme: außerdem, zudem, darüber hinaus", "karşıtlık: hingegen, dagegen, jedoch, vielmehr", "sonuç: folglich, demnach, somit", "ödünleme: dennoch, trotzdem", "sıralama: zunächst, anschließend, schließlich"],
   goals: ["Metin bağlayıcılarını işlevlerine (ekleme, karşıtlık, sonuç, sıralama) göre seçer.", "Bağlayıcı zarfları Vorfeld'de (V2) ya da orta alanda doğru konumlandırır.", "Noktalamayı (virgül, noktalı virgül, nokta) bağlayıcıya göre kullanır."],
   rules: [
@@ -171,7 +171,7 @@ L({ id: "B2-28", related: ["B1-26", "B2-20", "B2-25"], src: "Textkonnektoren",
   ],
   tables: [["Metin bağlayıcıları", ["İşlev", "Bağlayıcılar", "Örnek"], [["ekleme", "außerdem, zudem, darüber hinaus", "Zudem ist sie günstig."], ["karşıtlık", "hingegen, dagegen, jedoch", "Er hingegen bleibt."], ["düzeltme", "vielmehr", "…, vielmehr ist es eine Chance."], ["sonuç", "folglich, somit, demnach", "Folglich müssen wir sparen."], ["ödünleme", "dennoch, trotzdem", "Dennoch gebe ich nicht auf."], ["sıralama", "zunächst, anschließend, schließlich", "Zunächst lesen Sie den Text."]]]],
   ex: [
-    ["Die Wohnung ist teuer; dennoch möchte ich sie mieten.", "Ev pahalı; yine de kiralamak istiyorum.", "dennoch."],
+    ["Die Wohnung ist teuer; dennoch möchte ich sie mieten.", "Daire pahalı; yine de kiralamak istiyorum.", "dennoch."],
     ["Die Lage ist gut. Außerdem ist die Wohnung hell.", "Konum iyi. Ayrıca daire aydınlık.", "außerdem."],
     ["Er arbeitet gern im Team, sie hingegen arbeitet lieber allein.", "O ekip çalışmasını sever, kadın ise yalnız çalışmayı tercih eder.", "hingegen orta alanda."],
     ["Das ist kein Problem, vielmehr ist es eine Chance.", "Bu bir sorun değil, aksine bir fırsat.", "vielmehr."],
@@ -212,14 +212,14 @@ L({ id: "B2-28", related: ["B1-26", "B2-20", "B2-25"], src: "Textkonnektoren",
     ["writing", "Uzaktan çalışmanın artı ve eksilerini tartışan bir paragraf: en az beş bağlayıcı.", "Homeoffice hat viele Vorteile. Zunächst spart man Zeit, weil man nicht pendeln muss. Außerdem kann man flexibler arbeiten. Viele fühlen sich jedoch einsam. Der Kontakt zu Kollegen fehlt; folglich leidet manchmal die Teamarbeit. Dennoch möchten die meisten nicht mehr jeden Tag ins Büro.", "Evden çalışmanın birçok avantajı var. Öncelikle yol gitmek gerekmediği için zamandan tasarruf edilir. Ayrıca daha esnek çalışılabilir. Ancak birçok kişi kendini yalnız hissediyor. Meslektaşlarla temas eksik; dolayısıyla ekip çalışması bazen zarar görüyor. Yine de çoğu kişi artık her gün ofise gitmek istemiyor.", ["Beş bağlayıcı", "V2 sırası", "Mantıklı akış"]],
     ["speaking", "İki şehri karşılaştır: hingegen, außerdem, folglich.", "Berlin ist groß und laut. München hingegen ist ruhiger. Außerdem ist München sehr sauber. Die Mieten sind dort aber hoch; folglich wohnen viele außerhalb.", "Berlin büyük ve gürültülü. Münih ise daha sakin. Ayrıca Münih çok temiz. Ama oradaki kiralar yüksek; dolayısıyla birçok kişi şehir dışında oturuyor.", ["hingegen", "außerdem / folglich", "Karşılaştırma"]]
   ],
-  rev: [["recall", "Ev pahalı; yine de kiralamak istiyorum.", "Die Wohnung ist teuer; dennoch möchte ich sie mieten."], ["recognition", "Bu bir sorun değil, aksine bir fırsat.", "Das ist kein Problem, vielmehr ist es eine Chance."], ["production", "Önce metni okuyun, ardından soruları cevaplayın.", "Zunächst lesen Sie den Text, anschließend beantworten Sie die Fragen."], ["contrast", "ama / ise (karşılaştırma)", "Er ist reich, aber unglücklich. / Er ist reich, sein Bruder hingegen arm."]]
+  rev: [["recall", "Daire pahalı; yine de kiralamak istiyorum.", "Die Wohnung ist teuer; dennoch möchte ich sie mieten."], ["recognition", "Bu bir sorun değil, aksine bir fırsat.", "Das ist kein Problem, vielmehr ist es eine Chance."], ["production", "Önce metni okuyun, ardından soruları cevaplayın.", "Zunächst lesen Sie den Text, anschließend beantworten Sie die Fragen."], ["contrast", "ama / ise (karşılaştırma)", "Er ist reich, aber unglücklich. / Er ist reich, sein Bruder hingegen arm."]]
 });
 
-L({ id: "B2-29", related: ["B1-32", "B2-12", "A1-17"], src: "Wortbildung: Komposition und Derivation",
+L({ id: "B2-29", cv: 2, related: ["B1-32", "B2-12", "A1-17"], src: "Wortbildung: Komposition und Derivation",
   sub: ["birleşik isim: son öğe artikeli belirler", "bağlantı sesleri (-s-, -n-, -en-, -er-)", "üç ve daha fazla öğeli birleşikler", "türetme ekleri: -ung, -heit, -keit, -schaft, -nis", "sıfat ekleri: -bar, -los, -voll, -haft, -ig"],
   goals: ["Birleşik isimleri öğelerine ayırır ve artikelini son öğeden belirler.", "Yaygın bağlantı seslerini (Arbeitszeit, Sonnenbrille) tanır.", "Türetme eklerinin anlamını ve artikelini (die Freundschaft, das Ergebnis) bilir."],
   rules: [
-    ["Birleşik isim", "Son öğe (Grundwort) anlam türünü ve artikeli belirler; önceki öğeler niteler.", "die Arbeit + die Zeit + die Regelung → die Arbeitszeitregelung", "der Hausschlüssel: bir anahtar türü; das Schlüsselhaus olmaz."],
+    ["Birleşik isim", "Son öğe (Grundwort) anlam türünü ve artikeli belirler; önceki öğeler niteler.", "die Arbeit + die Zeit + die Regelung → die Arbeitszeitregelung", "der Hausschlüssel: bir anahtar türü; das Schlüsselhaus olsaydı bir ev türü olurdu."],
     ["Bağlantı sesleri", "Öğeler arasında -s-, -n-, -en-, -er-, -e- gelebilir; kurala değil alışkanlığa bağlıdır.", "Arbeit-s-platz · Sonne-n-brille · Kind-er-garten · Hund-e-hütte", "-ung, -heit, -keit, -ion, -tät'ten sonra hep -s-: Wohnungsmarkt."],
     ["Türetme", "İsim ekleri: -ung, -heit, -keit, -schaft (die); -nis (das/die), -tum (das), -er (der). Sıfat ekleri: -bar (yapılabilir), -los (-sız), -voll (dolu), -haft, -ig, -lich.", "die Freundschaft · das Ergebnis · der Reichtum · arbeitslos · wertvoll", "un- olumsuzluk: unmöglich, unbekannt."]
   ],
@@ -234,7 +234,7 @@ L({ id: "B2-29", related: ["B1-32", "B2-12", "A1-17"], src: "Wortbildung: Kompos
     ["Das Ergebnis der Prüfung kommt morgen.", "Sınav sonucu yarın geliyor.", "-nis: das."],
     ["Seit zwei Monaten ist er arbeitslos.", "İki aydır işsiz.", "-los."],
     ["Das ist ein wertvoller Tipp.", "Bu değerli bir ipucu.", "-voll."],
-    ["Die Gesundheitsversicherung zahlt die Behandlung.", "Sağlık sigortası tedaviyi ödüyor.", "-heit + -s-."]
+    ["Das Gesundheitsamt hat die Schule kontrolliert.", "Sağlık dairesi okulu denetledi.", "-heit + -s-."]
   ],
   cmp: [
     ["son öğe belirler", [["der Hausschlüssel", "ev anahtarı"], ["das Schlüsselbrett", "anahtar panosu"]], "Ne olduğunu son öğe söyler: Schlüssel (anahtar) / Brett (pano)."],
@@ -260,7 +260,7 @@ L({ id: "B2-29", related: ["B1-32", "B2-12", "A1-17"], src: "Wortbildung: Kompos
     tr("Sıfat ekiyle yeniden yaz.", "Er hat keine Arbeit.", ["Er ist arbeitslos."], "-los."),
     fix("Der Wohnungmarkt ist schwierig.", ["Der Wohnungsmarkt ist schwierig."], "-s-."),
     fix("Die Ergebnis ist da.", ["Das Ergebnis ist da."], "das."),
-    tl("Sağlık sigortası tedaviyi ödüyor.", ["Die Gesundheitsversicherung zahlt die Behandlung.", "Die Krankenversicherung zahlt die Behandlung."], "Gesundheit + s + Versicherung.")
+    tl("Sağlık sigortası tedaviyi ödüyor.", ["Die Krankenversicherung zahlt die Behandlung."], "Almanya'da yerleşik terim: Kranken + Versicherung.")
   ],
   prod: [
     ["writing", "İş yerini tanıt: en az beş birleşik isim ve üç türemiş sözcük.", "Ich arbeite in einer Softwarefirma. Mein Arbeitsplatz ist im dritten Stock. Die Arbeitszeiten sind flexibel, und die Zusammenarbeit im Team ist sehr angenehm. Die Firma bietet auch eine kostenlose Mitgliedschaft im Fitnessstudio an. Die Weiterbildungsmöglichkeiten sind wertvoll.", "Bir yazılım firmasında çalışıyorum. Çalışma yerim üçüncü katta. Çalışma saatleri esnek ve ekipteki işbirliği çok hoş. Firma spor salonunda ücretsiz üyelik de sunuyor. Eğitim olanakları değerli.", ["Beş birleşik isim", "Doğru artikel", "Türetme ekleri"]],

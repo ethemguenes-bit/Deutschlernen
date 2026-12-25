@@ -2,7 +2,7 @@
  "meta": {
   "dosya": "Satzheft_Gramer_Denetim_B2.json",
   "uygulama": "Satzheft",
-  "uygulama_surumu": "v121",
+  "uygulama_surumu": "v122",
   "olusturma_tarihi": "2026-12-25",
   "kodlama": "UTF-8",
   "uretici": "node tools/gramer_denetim_olustur.js",
@@ -771,7 +771,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-01",
     "B1-03"
@@ -1014,9 +1014,9 @@
    ],
    "commonErrors": [
     {
-     "wrong": "Er sagt, er ist sei krank.",
+     "wrong": "Er sagt, er sein krank.",
      "correct": "Er sagt, er sei krank.",
-     "explanationTr": "Yalnız sei.",
+     "explanationTr": "sein'in Konjunktiv I biçimi sei; mastar kullanılmaz.",
      "_denetim_kimligi": "B2-02-ERR01",
      "_kaynak_yolu": "/commonErrors/0",
      "_tekrar": [
@@ -1028,9 +1028,9 @@
      ]
     },
     {
-     "wrong": "Sie sagt, sie hat sei keine Zeit.",
+     "wrong": "Sie sagt, sie habt keine Zeit.",
      "correct": "Sie sagt, sie habe keine Zeit.",
-     "explanationTr": "haben → habe.",
+     "explanationTr": "Konjunktiv I: gövde + -e → habe.",
      "_denetim_kimligi": "B2-02-ERR02",
      "_kaynak_yolu": "/commonErrors/1"
     },
@@ -1229,11 +1229,11 @@
      "id": "B2-02-Q11",
      "type": "error_correction",
      "promptTr": "Hatayı düzelt.",
-     "sourceDe": "Er sagt, er hat sei krank gewesen.",
+     "sourceDe": "Er sagt, er seie krank gewesen.",
      "acceptedAnswers": [
       "Er sagt, er sei krank gewesen."
      ],
-     "explanationTr": "Perfekt: sei gewesen.",
+     "explanationTr": "sei -e eki almaz; Perfekt: sei gewesen.",
      "_denetim_kimligi": "B2-02-Q11",
      "_kaynak_yolu": "/practice/10"
     },
@@ -1241,11 +1241,12 @@
      "id": "B2-02-Q12",
      "type": "error_correction",
      "promptTr": "Hatayı düzelt.",
-     "sourceDe": "Der Sprecher sagt, der Zug kommt komme später.",
+     "sourceDe": "Der Sprecher sagt, dass der Zug komme später.",
      "acceptedAnswers": [
+      "Der Sprecher sagt, dass der Zug später komme.",
       "Der Sprecher sagt, der Zug komme später."
      ],
-     "explanationTr": "Yalnız komme.",
+     "explanationTr": "dass ile fiil sonda; dass'sız aktarımda ana cümle sırası.",
      "_denetim_kimligi": "B2-02-Q12",
      "_kaynak_yolu": "/practice/11"
     },
@@ -1391,7 +1392,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B2-02",
     "B1-16"
@@ -1485,11 +1486,14 @@
    ],
    "examples": [
     {
-     "de": "Sie sagte, sie sei gestern beim Arzt gewesen.",
-     "tr": "Dün doktorda olduğunu söyledi.",
+     "de": "Sie sagte, sie sei am Vortag beim Arzt gewesen.",
+     "tr": "Bir gün önce doktorda olduğunu söyledi.",
      "analysisTr": "Öncelik: sei gewesen.",
      "_denetim_kimligi": "B2-03-EX01",
-     "_kaynak_yolu": "/examples/0"
+     "_kaynak_yolu": "/examples/0",
+     "_tekrar": [
+      "B2-03-R01"
+     ]
     },
     {
      "de": "Er erklärte, er werde das Projekt leiten.",
@@ -1522,7 +1526,7 @@
     {
      "de": "Der Lehrer sagt, wir sollen leise sein.",
      "tr": "Öğretmen sessiz olmamızı söylüyor.",
-     "analysisTr": "Emir → sollen.",
+     "analysisTr": "Emir → sollen. wir sollen Indikativ ile aynı olduğundan yazıda wir sollten de kullanılır.",
      "_denetim_kimligi": "B2-03-EX06",
      "_kaynak_yolu": "/examples/5",
      "_tekrar": [
@@ -1582,8 +1586,8 @@
        "_kaynak_yolu": "/contrasts/0/items/1"
       },
       {
-       "de": "Er sagt, er werde krank.",
-       "tr": "Hastalanacağını söylüyor.",
+       "de": "Er sagt, er werde kommen.",
+       "tr": "Geleceğini söylüyor.",
        "_denetim_kimligi": "B2-03-CT01-3",
        "_kaynak_yolu": "/contrasts/0/items/2"
       }
@@ -1773,7 +1777,7 @@
      "correctOptionIds": [
       "a"
      ],
-     "explanationTr": "Emir → sollen.",
+     "explanationTr": "Emir → sollen (wir sollen Indikativ ile aynı; yazıda wir sollten de olur).",
      "_denetim_kimligi": "B2-03-Q07",
      "_kaynak_yolu": "/practice/6"
     },
@@ -1900,10 +1904,13 @@
     {
      "id": "B2-03-R01",
      "kind": "recall",
-     "frontTr": "Dün doktorda olduğunu söyledi.",
+     "frontTr": "Bir gün önce doktorda olduğunu söyledi.",
      "backDe": "Sie sagte, sie sei am Vortag beim Arzt gewesen.",
      "_denetim_kimligi": "B2-03-R01",
-     "_kaynak_yolu": "/review/0"
+     "_kaynak_yolu": "/review/0",
+     "_tekrar": [
+      "B2-03-EX01"
+     ]
     },
     {
      "id": "B2-03-R02",
@@ -1984,7 +1991,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-16",
     "B1-02"
@@ -2160,13 +2167,13 @@
      "items": [
       {
        "de": "Wenn ich Zeit hätte, käme ich.",
-       "tr": "Vaktim olsa gelirim.",
+       "tr": "Vaktim olsa gelirdim (şimdi).",
        "_denetim_kimligi": "B2-04-CT01-1",
        "_kaynak_yolu": "/contrasts/0/items/0"
       },
       {
        "de": "Wenn ich Zeit gehabt hätte, wäre ich gekommen.",
-       "tr": "Vaktim olsaydı gelirdim.",
+       "tr": "Vaktim olsaydı gelirdim (o zaman).",
        "_denetim_kimligi": "B2-04-CT01-2",
        "_kaynak_yolu": "/contrasts/0/items/1"
       }
@@ -2513,7 +2520,7 @@
     {
      "id": "B2-04-R04",
      "kind": "contrast",
-     "frontTr": "Vaktim olsa gelirim / olsaydı gelirdim",
+     "frontTr": "Vaktim olsa gelirdim (şimdi) / olsaydı gelirdim (o zaman)",
      "backDe": "Wenn ich Zeit hätte, käme ich. / Wenn ich Zeit gehabt hätte, wäre ich gekommen.",
      "_denetim_kimligi": "B2-04-R04",
      "_kaynak_yolu": "/review/3"
@@ -2570,7 +2577,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B2-04",
     "B1-16"
@@ -2807,13 +2814,13 @@
      ]
     },
     {
-     "wrong": "Sie sieht aus, als ob sie krank ist.",
+     "wrong": "Sie sieht aus, als ob sie krank ist. (yazı dilinde)",
      "correct": "Sie sieht aus, als ob sie krank wäre.",
-     "explanationTr": "Gerçek dışı: Konj. II.",
+     "explanationTr": "Gerçek dışı: Konj. II. Konuşmada als ob + Indikativ da duyulur.",
      "_denetim_kimligi": "B2-05-ERR03",
      "_kaynak_yolu": "/commonErrors/2",
      "_tekrar": [
-      "B2-05-Q12"
+      "B2-05-CT02-1"
      ]
     },
     {
@@ -2898,7 +2905,7 @@
      "id": "B2-05-Q05",
      "type": "gap_fill",
      "promptTr": "Boşluğu doldur.",
-     "stemDe": "Tu nicht so, ___ ob du nichts verstehst!",
+     "stemDe": "Tu nicht so, ___ ob du nichts verstehen würdest!",
      "hintTr": "benzetme",
      "acceptedAnswers": [
       "als"
@@ -3025,10 +3032,7 @@
      ],
      "explanationTr": "Konj. II.",
      "_denetim_kimligi": "B2-05-Q12",
-     "_kaynak_yolu": "/practice/11",
-     "_tekrar": [
-      "B2-05-ERR03:yanlis"
-     ]
+     "_kaynak_yolu": "/practice/11"
     },
     {
      "id": "B2-05-Q13",
@@ -3172,7 +3176,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "consolidation",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-19",
     "B2-01",
@@ -3216,7 +3220,7 @@
      "titleTr": "Futur",
      "explanationTr": "Futur I: wird + Partizip II + werden. Futur II (tanıma): wird + Partizip II + worden sein.",
      "formula": "Die Straße wird gesperrt werden. · Bis Montag wird alles erledigt worden sein.",
-     "noteTr": "Yan cümlede: …, dass das Haus gebaut worden ist.",
+     "noteTr": "Yan cümlede werden en sonda: …, dass die Straße gesperrt werden wird.",
      "_denetim_kimligi": "B2-06-KR03",
      "_kaynak_yolu": "/rules/2"
     }
@@ -3332,8 +3336,8 @@
      "_kaynak_yolu": "/examples/7"
     },
     {
-     "de": "In diesem Haus wurde früher Brot gebacken.",
-     "tr": "Bu evde eskiden ekmek pişirilirdi.",
+     "de": "In diesem Haus wurde früher viel gefeiert.",
+     "tr": "Bu evde eskiden çok kutlama yapılırdı.",
      "analysisTr": "Öznesiz edilgen.",
      "_denetim_kimligi": "B2-06-EX09",
      "_kaynak_yolu": "/examples/8"
@@ -3773,7 +3777,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B2-06",
     "A1-02"
@@ -4185,11 +4189,11 @@
      "id": "B2-07-Q11",
      "type": "error_correction",
      "promptTr": "Hatayı düzelt.",
-     "sourceDe": "Die Geschäfte werden sonntags geschlossen sein worden.",
+     "sourceDe": "Die Geschäfte werden seit gestern geschlossen.",
      "acceptedAnswers": [
-      "Die Geschäfte sind sonntags geschlossen."
+      "Die Geschäfte sind seit gestern geschlossen."
      ],
-     "explanationTr": "Durum: sind geschlossen.",
+     "explanationTr": "seit + süren durum: sein + Partizip II.",
      "_denetim_kimligi": "B2-07-Q11",
      "_kaynak_yolu": "/practice/10"
     },
@@ -4339,7 +4343,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B2-07",
     "B1-32"
@@ -4434,7 +4438,7 @@
     },
     {
      "de": "Das Wasser ist nicht trinkbar.",
-     "tr": "Su içilebilir değil.",
+     "tr": "Bu su içilemez.",
      "analysisTr": "-bar.",
      "_denetim_kimligi": "B2-08-EX02",
      "_kaynak_yolu": "/examples/1",
@@ -4829,7 +4833,7 @@
     {
      "id": "B2-08-R02",
      "kind": "recognition",
-     "frontTr": "Su içilebilir değil.",
+     "frontTr": "Bu su içilemez.",
      "backDe": "Das Wasser ist nicht trinkbar.",
      "_denetim_kimligi": "B2-08-R02",
      "_kaynak_yolu": "/review/1",
@@ -4908,7 +4912,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-19",
     "B2-03"
@@ -5123,13 +5127,13 @@
        "_kaynak_yolu": "/contrasts/1/items/0"
       },
       {
-       "de": "Er will reich sein.",
-       "tr": "Zengin olduğunu iddia ediyor / zengin olmak istiyor.",
+       "de": "Er will reich gewesen sein.",
+       "tr": "(Eskiden) zengin olduğunu iddia ediyor.",
        "_denetim_kimligi": "B2-09-CT02-2",
        "_kaynak_yolu": "/contrasts/1/items/1"
       }
      ],
-     "explanationTr": "soll: başkaları; will: kendisi.",
+     "explanationTr": "soll: başkaları; will: kendisi. Er will reich sein çoğu zaman 'zengin olmak istiyor' demektir; iddia anlamı geçmiş mastarla belirginleşir.",
      "_denetim_kimligi": "B2-09-CT02",
      "_kaynak_yolu": "/contrasts/1"
     }
@@ -5453,8 +5457,8 @@
     {
      "id": "B2-09-R04",
      "kind": "contrast",
-     "frontTr": "Zengin olduğu söyleniyor / olduğunu iddia ediyor",
-     "backDe": "Er soll reich sein. / Er will reich sein.",
+     "frontTr": "Zengin olduğu söyleniyor / (eskiden) zengin olduğunu iddia ediyor",
+     "backDe": "Er soll reich sein. / Er will reich gewesen sein.",
      "_denetim_kimligi": "B2-09-R04",
      "_kaynak_yolu": "/review/3"
     }
@@ -6806,7 +6810,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-32",
     "B1-04"
@@ -6831,7 +6835,7 @@
    "rules": [
     {
      "titleTr": "Ekler",
-     "explanationTr": "-ung (die), mastar (das), gövde (der), -heit/-keit (die).",
+     "explanationTr": "-ung (die), mastar (das), fiil gövdesi (çoğu der: der Besuch, der Anfang; ama die Ankunft), -heit/-keit (die).",
      "formula": "ankommen → die Ankunft · entscheiden → die Entscheidung · lesen → das Lesen · möglich → die Möglichkeit",
      "noteTr": "-ung, -heit, -keit, -ion: hep die.",
      "_denetim_kimligi": "B2-12-KR01",
@@ -7016,9 +7020,9 @@
    ],
    "commonErrors": [
     {
-     "wrong": "Nach der Ankunft von ihm …",
+     "wrong": "Nach der Ankunft von ihm … (doğal söyleyiş olarak)",
      "correct": "Nach seiner Ankunft …",
-     "explanationTr": "İyelik zamiri daha doğal.",
+     "explanationTr": "Gramer bakımından mümkün, ama iyelik zamiri çok daha doğal.",
      "_denetim_kimligi": "B2-12-ERR01",
      "_kaynak_yolu": "/commonErrors/0"
     },
@@ -7384,7 +7388,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B2-12",
     "B1-22"
@@ -7551,8 +7555,8 @@
      "_kaynak_yolu": "/examples/8"
     },
     {
-     "de": "Als die Kinder geboren wurden, zogen sie aufs Land.",
-     "tr": "Çocuklar doğduğunda kırsala taşındılar.",
+     "de": "Als die Kinder geboren wurden, zog die Familie aufs Land.",
+     "tr": "Çocuklar doğduğunda aile kırsala taşındı.",
      "analysisTr": "Bei der Geburt der Kinder →",
      "_denetim_kimligi": "B2-13-EX10",
      "_kaynak_yolu": "/examples/9"
@@ -8568,7 +8572,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-33",
     "B2-07"
@@ -8638,7 +8642,7 @@
       [
        "verloren",
        "der verlorene Schlüssel",
-       "der verloren worden ist / den man verloren hat"
+       "den man verloren hat / der verloren gegangen ist"
       ],
       [
        "angekommen",
@@ -10994,7 +10998,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-14",
     "B1-24"
@@ -11036,7 +11040,7 @@
     {
      "titleTr": "statt dass / statt … zu",
      "explanationTr": "Beklenen eylemin yerine. Aynı özne → statt … zu; farklı → statt dass.",
-     "formula": "Statt zu lernen, sieht er fern. · Statt dass er hilft, sieht er fern (resmîde statt … zu tercih edilir).",
+     "formula": "Statt zu lernen, sieht er fern. · Statt dass er anruft, schreibt sie ihm. (Özne aynıysa statt … zu daha doğal.)",
      "noteTr": "wobei: aynı anda olan ek durum: Er erklärte alles, wobei er sehr nervös war.",
      "_denetim_kimligi": "B2-19-KR03",
      "_kaynak_yolu": "/rules/2"
@@ -11106,7 +11110,7 @@
     },
     {
      "de": "Dadurch, dass er täglich läuft, ist er fit.",
-     "tr": "Her gün koştuğu için formda.",
+     "tr": "Her gün koşması sayesinde formda.",
      "analysisTr": "dadurch, dass.",
      "_denetim_kimligi": "B2-19-EX03",
      "_kaynak_yolu": "/examples/2"
@@ -11143,9 +11147,9 @@
      "_kaynak_yolu": "/examples/5"
     },
     {
-     "de": "Statt dass er mir hilft, schaut er nur zu.",
-     "tr": "Bana yardım edeceğine sadece bakıyor.",
-     "analysisTr": "statt dass.",
+     "de": "Statt dass die Firma die Kosten übernimmt, müssen die Mitarbeiter zahlen.",
+     "tr": "Masrafları firma karşılayacağı yerde çalışanlar ödemek zorunda.",
+     "analysisTr": "statt dass (farklı özne).",
      "_denetim_kimligi": "B2-19-EX07",
      "_kaynak_yolu": "/examples/6"
     },
@@ -11601,7 +11605,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-24",
     "A2-22"
@@ -11758,7 +11762,7 @@
      "_kaynak_yolu": "/examples/7"
     },
     {
-     "de": "Es war so kalt, dass der See zugefroren ist.",
+     "de": "Es war so kalt, dass der See zufror.",
      "tr": "O kadar soğuktu ki göl dondu.",
      "analysisTr": "so kalt.",
      "_denetim_kimligi": "B2-20-EX09",
@@ -12775,7 +12779,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-25",
     "B2-21"
@@ -12914,7 +12918,7 @@
     },
     {
      "de": "Die Wohnung ist teuer; dennoch möchte ich sie mieten.",
-     "tr": "Ev pahalı; yine de kiralamak istiyorum.",
+     "tr": "Daire pahalı; yine de kiralamak istiyorum.",
      "analysisTr": "dennoch.",
      "_denetim_kimligi": "B2-22-EX06",
      "_kaynak_yolu": "/examples/5",
@@ -13377,7 +13381,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A2-17",
     "B1-26"
@@ -13478,8 +13482,8 @@
      "_kaynak_yolu": "/examples/1"
     },
     {
-     "de": "Je älter er wird, umso ruhiger ist er.",
-     "tr": "Yaşlandıkça daha sakin.",
+     "de": "Je älter er wird, umso ruhiger wird er.",
+     "tr": "Yaşlandıkça sakinleşiyor.",
      "analysisTr": "umso.",
      "_denetim_kimligi": "B2-23-EX03",
      "_kaynak_yolu": "/examples/2"
@@ -14555,7 +14559,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B2-12",
     "B1-05",
@@ -14812,7 +14816,7 @@
     {
      "wrong": "Mithilfe von einem Wörterbuch er übersetzte.",
      "correct": "Mithilfe eines Wörterbuchs übersetzte er.",
-     "explanationTr": "Gen. ve V2.",
+     "explanationTr": "Hata fiilin yerinde: V2. mithilfe + Genitiv da mithilfe von + Dativ da doğrudur.",
      "_denetim_kimligi": "B2-25-ERR04",
      "_kaynak_yolu": "/commonErrors/3"
     }
@@ -15166,7 +15170,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-23",
     "B2-01",
@@ -15416,9 +15420,9 @@
      ]
     },
     {
-     "wrong": "Ich warte, bis du kommst nicht.",
+     "wrong": "Ich warte, bis du nicht kommst.",
      "correct": "Ich warte, bis du kommst.",
-     "explanationTr": "bis zaten sınır; olumsuzluk gerekmez.",
+     "explanationTr": "Türkçedeki 'gelmeyinceye kadar' gibi olumsuzluk eklenmez; bis sınırı zaten verir.",
      "_denetim_kimligi": "B2-26-ERR04",
      "_kaynak_yolu": "/commonErrors/3"
     }
@@ -16346,7 +16350,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-26",
     "B2-20"
@@ -16441,7 +16445,7 @@
    "examples": [
     {
      "de": "Die Wohnung ist teuer; dennoch möchte ich sie mieten.",
-     "tr": "Ev pahalı; yine de kiralamak istiyorum.",
+     "tr": "Daire pahalı; yine de kiralamak istiyorum.",
      "analysisTr": "dennoch.",
      "_denetim_kimligi": "B2-28-EX01",
      "_kaynak_yolu": "/examples/0",
@@ -16863,7 +16867,7 @@
     {
      "id": "B2-28-R01",
      "kind": "recall",
-     "frontTr": "Ev pahalı; yine de kiralamak istiyorum.",
+     "frontTr": "Daire pahalı; yine de kiralamak istiyorum.",
      "backDe": "Die Wohnung ist teuer; dennoch möchte ich sie mieten.",
      "_denetim_kimligi": "B2-28-R01",
      "_kaynak_yolu": "/review/0",
@@ -16953,7 +16957,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-32",
     "B2-12"
@@ -16980,7 +16984,7 @@
      "titleTr": "Birleşik isim",
      "explanationTr": "Son öğe (Grundwort) anlam türünü ve artikeli belirler; önceki öğeler niteler.",
      "formula": "die Arbeit + die Zeit + die Regelung → die Arbeitszeitregelung",
-     "noteTr": "der Hausschlüssel: bir anahtar türü; das Schlüsselhaus olmaz.",
+     "noteTr": "der Hausschlüssel: bir anahtar türü; das Schlüsselhaus olsaydı bir ev türü olurdu.",
      "_denetim_kimligi": "B2-29-KR01",
      "_kaynak_yolu": "/rules/0"
     },
@@ -17132,8 +17136,8 @@
      "_kaynak_yolu": "/examples/8"
     },
     {
-     "de": "Die Gesundheitsversicherung zahlt die Behandlung.",
-     "tr": "Sağlık sigortası tedaviyi ödüyor.",
+     "de": "Das Gesundheitsamt hat die Schule kontrolliert.",
+     "tr": "Sağlık dairesi okulu denetledi.",
      "analysisTr": "-heit + -s-.",
      "_denetim_kimligi": "B2-29-EX10",
      "_kaynak_yolu": "/examples/9"
@@ -17413,10 +17417,9 @@
      "promptTr": "Almancaya çevir.",
      "sourceTr": "Sağlık sigortası tedaviyi ödüyor.",
      "acceptedAnswers": [
-      "Die Gesundheitsversicherung zahlt die Behandlung.",
       "Die Krankenversicherung zahlt die Behandlung."
      ],
-     "explanationTr": "Gesundheit + s + Versicherung.",
+     "explanationTr": "Almanya'da yerleşik terim: Kranken + Versicherung.",
      "_denetim_kimligi": "B2-29-Q13",
      "_kaynak_yolu": "/practice/12"
     }
@@ -17740,6 +17743,14 @@
    ]
   },
   {
+   "cumle": "Sie sagte, sie sei am Vortag beim Arzt gewesen.",
+   "adet": 2,
+   "kimlikler": [
+    "B2-03-EX01",
+    "B2-03-R01"
+   ]
+  },
+  {
    "cumle": "Der Lehrer sagt, wir sollen leise sein.",
    "adet": 2,
    "kimlikler": [
@@ -17820,14 +17831,6 @@
    "kimlikler": [
     "B2-05-EX07",
     "B2-05-R03"
-   ]
-  },
-  {
-   "cumle": "Sie sieht aus, als ob sie krank ist.",
-   "adet": 2,
-   "kimlikler": [
-    "B2-05-ERR03:yanlis",
-    "B2-05-Q12"
    ]
   },
   {

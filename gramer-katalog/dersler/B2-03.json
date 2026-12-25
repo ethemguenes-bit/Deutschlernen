@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "prerequisiteIds": [
     "B2-02",
     "B1-16"
@@ -95,8 +95,8 @@
   ],
   "examples": [
     {
-      "de": "Sie sagte, sie sei gestern beim Arzt gewesen.",
-      "tr": "Dün doktorda olduğunu söyledi.",
+      "de": "Sie sagte, sie sei am Vortag beim Arzt gewesen.",
+      "tr": "Bir gün önce doktorda olduğunu söyledi.",
       "analysisTr": "Öncelik: sei gewesen."
     },
     {
@@ -122,7 +122,7 @@
     {
       "de": "Der Lehrer sagt, wir sollen leise sein.",
       "tr": "Öğretmen sessiz olmamızı söylüyor.",
-      "analysisTr": "Emir → sollen."
+      "analysisTr": "Emir → sollen. wir sollen Indikativ ile aynı olduğundan yazıda wir sollten de kullanılır."
     },
     {
       "de": "Sie bat mich, ich möge sie anrufen.",
@@ -158,8 +158,8 @@
           "tr": "Hasta olmuş olduğunu söylüyor."
         },
         {
-          "de": "Er sagt, er werde krank.",
-          "tr": "Hastalanacağını söylüyor."
+          "de": "Er sagt, er werde kommen.",
+          "tr": "Geleceğini söylüyor."
         }
       ],
       "explanationTr": "Zaman ilişkisi biçimi belirler."
@@ -315,7 +315,7 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanationTr": "Emir → sollen."
+      "explanationTr": "Emir → sollen (wir sollen Indikativ ile aynı; yazıda wir sollten de olur)."
     },
     {
       "id": "B2-03-Q08",
@@ -424,7 +424,7 @@
     {
       "id": "B2-03-R01",
       "kind": "recall",
-      "frontTr": "Dün doktorda olduğunu söyledi.",
+      "frontTr": "Bir gün önce doktorda olduğunu söyledi.",
       "backDe": "Sie sagte, sie sei am Vortag beim Arzt gewesen."
     },
     {
