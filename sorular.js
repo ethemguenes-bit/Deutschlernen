@@ -142,7 +142,6 @@ function soruYazKontrol(q, v) {
   }
   return { ok: false, not: '' };
 }
-const soruYazDogru = (q, v) => soruYazKontrol(q, v).ok;
 /* Tam cümle (hata düzeltme, dönüştürme): cümle başı büyük harf ve sondaki noktalama gramer sayılmaz; gerisi soruYazKontrol ile */
 function soruCumleKontrol(q, v) {
   const t = v.trim().replace(/^./, c => c.toLocaleUpperCase('de'));

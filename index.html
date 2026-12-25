@@ -240,10 +240,9 @@ nav.tabs .inner{display:grid;grid-template-columns:repeat(4,1fr)}
 .lvnote{margin:0 0 -4px}
 .gk-seg{grid-template-columns:repeat(6,1fr)}.gk-seg button{padding-left:2px;padding-right:2px}
 .gk-id{font-family:var(--f-ui,inherit);font-size:11px;font-weight:700;color:var(--ink-soft);margin-right:4px;letter-spacing:.02em}
-.gk-pl button .de,.gk-pl button .tr{opacity:.55}.chip.gk-soon{border-style:dashed}
-.gk-ex{display:flex;flex-direction:column;gap:4px;align-items:flex-start}.gk-ex .de{margin:0;font-family:var(--f-sent);font-size:18px}.gk-ex .tr{margin:0;color:var(--ink-soft);font-size:14px}
+
 .gk-sec{display:flex;flex-direction:column;gap:8px}.gk-sec h4{margin:0;font-size:14px}.gk-sec p{margin:0;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
-.gk-soonbox{border-style:dashed}
+
 .gk-pres{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .gk-pre{border:1px solid var(--line);background:var(--sheet);border-radius:999px;padding:5px 11px;font-size:13px;color:var(--ink);text-align:left;max-width:100%;overflow-wrap:anywhere}
 .gk-pre small{font-weight:700;color:var(--ink-soft)}.gk-pre.ok{background:var(--green-bg);border-color:transparent}
@@ -427,22 +426,6 @@ details.how .method{margin-top:12px}
 .fsel label>span{font-size:12px;color:var(--ink-soft);font-weight:600}
 .fsel select{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit;font-size:14px;padding:0 10px}
 .fsel select:disabled{opacity:.55}
-.cont{display:flex;align-items:center;gap:12px;width:100%;padding:14px;border:1px solid var(--line);border-radius:var(--r);background:var(--sheet);box-shadow:var(--shadow);text-decoration:none;color:var(--ink);text-align:left}
-.cont.two{flex-wrap:wrap}
-.cont .cbtns{flex-basis:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.cont .cbtns .btn{min-height:44px;text-decoration:none;font-size:14px;padding:8px 10px}
-.cont .ci{width:44px;height:44px;border-radius:12px;background:#0f766e;color:#fff;display:grid;place-items:center;flex:none}
-.cont .ci svg{width:22px;height:22px}
-.cont .ct{flex:1;min-width:0;display:flex;flex-direction:column}
-.cont .ct small{font-size:12px;font-weight:700;color:#0f766e;text-transform:uppercase;letter-spacing:.05em}
-.cont .ct b{font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.cont .ct span{font-size:13px;color:var(--ink-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.cont>svg,.plink>svg{width:18px;height:18px;color:var(--ink-soft);flex:none}
-.plink{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:6px 10px;width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--sheet);text-align:left;color:var(--ink)}
-.plink .pl-t{display:flex;flex-direction:column;min-width:0}
-.plink .pl-t b{font-size:15px} .plink .pl-t span{font-size:12px;color:var(--ink-soft)}
-.plink .pl-p{font-weight:700;color:var(--accent);font-size:15px}
-.plink .pbar{grid-column:1/-1}
 .qhead{display:flex;justify-content:space-between;align-items:center}
 .qhead h2{margin:0}
 .linkbtn{border:0;background:none;color:var(--accent);font-weight:600;font-size:14px;display:flex;align-items:center;gap:2px;padding:8px 0;min-height:40px}
@@ -459,17 +442,6 @@ details.how .method{margin-top:12px}
 .qt .qi.g{background:var(--accent-bg);color:var(--accent)}
 .qt .qi svg{width:20px;height:20px}
 .qt b{font-size:15px;line-height:1.25} .qt>span:last-child{font-size:12px;color:var(--ink-soft)}
-/* Rehber sekmesi */
-.rhead h2{font-family:var(--f-sent);font-size:24px;text-transform:none;letter-spacing:0;color:var(--ink);margin:0}
-.rseg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
-.rseg button{border:1px solid var(--line);background:var(--sheet);border-radius:12px;padding:9px 6px;display:flex;flex-direction:column;align-items:center;gap:1px;color:var(--ink);min-height:52px}
-.rseg b{font-size:15px} .rseg span{font-size:11px;color:var(--ink-soft);text-align:center}
-.rseg button[aria-pressed="true"]{background:#0f766e;border-color:#0f766e;color:#fff}
-.rseg button[aria-pressed="true"] span{color:rgba(255,255,255,.85)}
-.rg h2{margin-bottom:6px;text-transform:none;letter-spacing:.02em;font-size:14px}
-.rg a.rl{display:flex;justify-content:space-between;align-items:center;min-height:48px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:15px;font-weight:600}
-.rg a.rl:last-child{border-bottom:0}
-.rg a.rl svg{width:16px;height:16px;color:var(--ink-soft)}
 .rd-chips{display:flex;flex-wrap:wrap;gap:8px}
 .rd-chips a{min-height:40px;display:inline-flex;align-items:center;padding:0 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-size:14px;font-weight:600;text-decoration:none}
 .hbtn{width:36px;height:36px;border-radius:12px;border:1px solid var(--line);background:var(--sheet);display:grid;place-items:center;color:var(--ink);padding:0}
@@ -1179,26 +1151,26 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js?v=116"></script>
-<script src="kilavuz.js?v=116"></script>
-<script src="insa.js?v=116"></script>
-<script src="poliglot.js?v=116"></script>
-<script src="onek.js?v=116"></script>
-<script src="hikaye.js?v=116"></script>
-<script src="hikayepilot.js?v=116"></script>
-<script src="gramerkatalog.js?v=116"></script>
-<script src="tekrar.js?v=116"></script>
-<script src="besser.js?v=116"></script>
-<script src="kelimeek.js?v=116"></script>
-<script src="ileri.js?v=116"></script>
-<script src="film.js?v=116"></script>
-<script src="sorudizin.js?v=116"></script>
-<script src="sorular.js?v=116"></script>
-<script src="bugun.js?v=116"></script>
-<script src="sinav2veri.js?v=116"></script>
-<script src="sinav2.js?v=116"></script>
-<script src="denemeveri.js?v=116"></script>
-<script src="sinav3.js?v=116"></script>
+<script src="blocks.js?v=117"></script>
+<script src="kilavuz.js?v=117"></script>
+<script src="insa.js?v=117"></script>
+<script src="poliglot.js?v=117"></script>
+<script src="onek.js?v=117"></script>
+<script src="hikaye.js?v=117"></script>
+<script src="hikayepilot.js?v=117"></script>
+<script src="gramerkatalog.js?v=117"></script>
+<script src="tekrar.js?v=117"></script>
+<script src="besser.js?v=117"></script>
+<script src="kelimeek.js?v=117"></script>
+<script src="ileri.js?v=117"></script>
+<script src="film.js?v=117"></script>
+<script src="sorudizin.js?v=117"></script>
+<script src="sorular.js?v=117"></script>
+<script src="bugun.js?v=117"></script>
+<script src="sinav2veri.js?v=117"></script>
+<script src="sinav2.js?v=117"></script>
+<script src="denemeveri.js?v=117"></script>
+<script src="sinav3.js?v=117"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5700,7 +5672,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v116';
+const APP_VER = 'v117';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -5724,47 +5696,39 @@ function startPractice(ids, label) {
   sess.cur = pickNext(); render(); $('#main').scrollTop = 0;
 }
 /* ---------- Gramer müfredatı (gramerkatalog.js; kaynak gramer-katalog/) ----------
-   Konu kimlikleri kalıcıdır (A1-01 … C1-25). Durum: draft = kısa ders veya Wegweiser anlatımı var, planned = hazırlanıyor. C2 seviyesi uygulamadan kaldırıldı (v111).
+   Konu kimlikleri kalıcıdır (A1-01 … C1-25). Bütün konular tam derstir (tam: true); kısa dersler ve Wegweiser anlatımları konu sayfasında ek kaynak olarak listelenir. C2 seviyesi uygulamadan kaldırıldı (v111); "hazırlanıyor" yolları v117'de silindi.
    Eski ders kimlikleri ve S.lessons ilerlemesi değişmez; konu, bağlı kısa ders tamamlanınca tamam sayılır. */
 const GK = window.GRAMER_KATALOG || { topics: [], rehber: {} };
 const GK_LV = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const GK_BY = Object.fromEntries(GK.topics.map(t => [t.id, t]));
 const GK_OF_LESSON = {}; GK.topics.forEach(t => t.ders.forEach(l => (GK_OF_LESSON[l] = GK_OF_LESSON[l] || []).push(t.id)));
-let gkTopic = null, gkQ = '', gkReady = false, gkFavOnly = false;
+let gkTopic = null, gkQ = '', gkFavOnly = false;
 /* Gramer defteri tasarımı (.nb): bütün tam derslerde ve alıştırmalarında (B1-16 pilotu v110, yaygınlaştırma v111). */
 const gkNb = id => !!(GK_BY[id] && GK_BY[id].tam);
 const gkFav = id => !!(S.gkFav && S.gkFav[id]);
 const nbRings = () => `<div class="nb-rings" aria-hidden="true">${'<i></i>'.repeat(160)}</div>`; // fazlası görünmez (overflow: hidden)
 const gkLvl = () => { const l = S.settings.gk || S.settings.level; return GK_LV.includes(l) ? l : 'A1'; };
-const gkAvail = t => t.status !== 'planned';
 const gkDone = t => t.ders.some(id => lessonStat(id)) || !!(S.gkd && S.gkd[t.id] && S.gkd[t.id].done);
-function gkBadge(t) {
-  if (gkDone(t)) return '<span class="chip mature">✓ Tamam</span>';
-  if (t.tam) return '<span class="chip gk-full">Ders</span>';
-  if (t.ders.length) return '<span class="chip young">Kısa ders</span>';
-  if (t.rehber.length) return '<span class="chip">Wegweiser</span>';
-  return '<span class="chip gk-soon">Hazırlanıyor</span>';
-}
+const gkBadge = t => gkDone(t) ? '<span class="chip mature">✓ Tamam</span>' : '<span class="chip gk-full">Ders</span>';
 function gkListHtml() {
   const q = gkQ.trim().toLocaleLowerCase('tr');
   let list = q ? GK.topics.filter(t => (t.id + ' ' + t.de + ' ' + t.tr + ' ' + t.sub).toLocaleLowerCase('tr').includes(q)) : GK.topics.filter(t => t.lv === gkLvl());
-  if (gkReady) list = list.filter(gkAvail);
   if (gkFavOnly) list = list.filter(t => gkFav(t.id));
-  if (!list.length) return `<div class="sheet empty">${gkFavOnly ? 'Favori gramer konun yok. Bir konunun sayfasındaki ♡ düğmesiyle ekleyebilirsin.' : q ? 'Bu aramayla eşleşen konu yok.' : 'Bu seviyede hazır konu yok. "Yalnız hazır olanlar" filtresini kapatırsan bütün konuları görürsün.'}</div>`;
-  return `${q ? `<p class="muted small">${list.length} konu bulundu.</p>` : ''}<ul class="slist gk-list">${list.map(t => `<li${gkAvail(t) ? '' : ' class="gk-pl"'}><button data-gk="${t.id}">
+  if (!list.length) return `<div class="sheet empty">${gkFavOnly ? 'Favori gramer konun yok. Bir konunun sayfasındaki ♡ düğmesiyle ekleyebilirsin.' : 'Bu aramayla eşleşen konu yok.'}</div>`;
+  return `${q ? `<p class="muted small">${list.length} konu bulundu.</p>` : ''}<ul class="slist gk-list">${list.map(t => `<li><button data-gk="${t.id}">
     <span class="de" lang="de"><small class="gk-id">${t.id}</small> ${esc(t.de)}</span><span class="tr">${esc(t.tr)}</span><span class="meta">${gkFav(t.id) ? '<span class="chip" aria-label="Favori">♥</span> ' : ''}${gkBadge(t)}</span></button></li>`).join('')}</ul>`;
 }
 function viewGrammar() {
   if (gkPr && gkTopic === gkPr.id && gkLes(gkPr.id)) return viewGkPractice();
   if (gkTopic && GK_BY[gkTopic]) return viewGkTopic(GK_BY[gkTopic]);
-  const lv = gkLvl(), avail = GK.topics.filter(gkAvail).length, done = GK.topics.filter(gkDone).length;
-  const next = GK.topics.find(t => t.lv === lv && (t.tam || t.ders.length) && !gkDone(t));
-  return `<div><h3>Gramer</h3><p class="muted small">A1–C1 müfredatı: ${GK.topics.length} konu, ${avail} konuda ders veya anlatım var, ${done} konu tamamlandı. Soluk konuların dersi hazırlanıyor.</p></div>
+  const lv = gkLvl(), done = GK.topics.filter(gkDone).length;
+  const next = GK.topics.find(t => t.lv === lv && !gkDone(t));
+  return `<div><h3>Gramer</h3><p class="muted small">A1–C1 müfredatı: ${GK.topics.length} konu, hepsinde tam ders var, ${done} konu tamamlandı.</p></div>
     <button class="lrow" data-tab="soru"><span>❓ <b>Soru bankası</b> · ${SORU_KONU.length} konu, ${soruStat(SORU_KONU).n} soru</span>${CHEV}</button>
     <form class="hsearch" id="gksearch" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="gkq" type="search" value="${esc(gkQ)}" placeholder="Konu ara: Dativ, weil, A2-11 …" autocomplete="off" spellcheck="false" aria-label="Gramer konusu ara"></form>
     <div class="seg gk-seg" role="group" aria-label="Gramer seviyesi">${GK_LV.map(l => { const T = GK.topics.filter(t => t.lv === l);
-      return `<button data-gklv="${l}" aria-pressed="${l === lv}">${l}<br><span class="small muted">${T.filter(gkAvail).length}/${T.length}</span></button>`; }).join('')}</div>
-    <div class="hk-flt"><button class="hk-chip${gkReady ? ' on' : ''}" data-act="gkready" aria-pressed="${gkReady}">Yalnız hazır olanlar</button><button class="hk-chip${gkFavOnly ? ' on' : ''}" data-act="gkfavonly" aria-pressed="${gkFavOnly}">♥ Favoriler</button></div>
+      return `<button data-gklv="${l}" aria-pressed="${l === lv}">${l}<br><span class="small muted">${T.filter(gkDone).length}/${T.length}</span></button>`; }).join('')}</div>
+    <div class="hk-flt"><button class="hk-chip${gkFavOnly ? ' on' : ''}" data-act="gkfavonly" aria-pressed="${gkFavOnly}">♥ Favoriler</button></div>
     ${next && !gkQ ? `<button class="lrow gk-next" data-gk="${next.id}"><span>▶ <b>Sıradaki:</b> <span lang="de">${esc(next.de)}</span> <small class="muted">${next.id}</small></span>${CHEV}</button>` : ''}
     <div id="gklist">${gkListHtml()}</div>
     <details class="how"><summary>📒 Wegweiser gramer anlatımları</summary>${Object.values(REHBER_MENU).map(m => `<div class="exlh">${m.title}</div><div class="rd-chips">${((m.groups.find(g => g[0].startsWith('Grammatik')) || [0, []])[1]).map(([id, n]) => `<a href="rehber.html#/s/${id}" lang="de">${esc(n)}</a>`).join('')}</div>`).join('')}</details>`;
@@ -5780,18 +5744,16 @@ function viewGkTopic(t) {
   const pre = t.pre.map(id => GK_BY[id]).filter(Boolean), after = GK.topics.filter(x => x.pre.includes(t.id));
   const chips = arr => arr.map(x => `<button class="gk-pre${gkDone(x) ? ' ok' : ''}" data-gk="${x.id}"><small>${x.id}</small> <span lang="de">${esc(x.de)}</span>${gkDone(x) ? ' ✓' : ''}</button>`).join('');
   const lessons = t.ders.map(id => LESSONS.find(l => l.id === id)).filter(Boolean);
-  const nb = t.tam && gkNb(t.id) && gkLoaded[t.lv], fav = gkFav(t.id);
+  const nb = gkNb(t.id) && gkLoaded[t.lv], fav = gkFav(t.id);
   return `<div class="row"><button class="iconbtn" data-act="gkback" aria-label="Konu listesine dön">${ICON.back}</button><span class="chip">${t.lv}</span><span class="chip">${t.id}</span>${gkBadge(t)}<button class="iconbtn nb-fav" data-act="gkfav" aria-pressed="${fav}" aria-label="${fav ? 'Favorilerden çıkar' : 'Konuyu favorilere ekle'}" style="margin-left:auto">${fav ? '♥' : '♡'}</button></div>
     ${nb ? '' : `<div><h3 class="stitle" lang="de">${esc(t.de)}</h3><p class="muted" style="margin:0">${esc(t.tr)}</p></div>`}
-    ${t.tam ? (gkNeedL(t.lv) ? gkLessonHtml(t, gkLes(t.id)) : `<section class="sheet gk-sec">${gkLoadErr[t.lv] ? `<p>Ders dosyası yüklenemedi. İnternet bağlantını kontrol edip yeniden dene.</p><button class="btn" data-act="gkretry">Yeniden dene</button>` : '<p class="muted">Ders yükleniyor…</p>'}</section>`) : `<section class="sheet gk-ex"><p class="de" lang="de">${esc(t.exDe)}</p><p class="tr">${esc(t.exTr)}</p>${canSpeak() ? `<button class="hk-say" data-say="${esc(t.exDe)}">🔊 Dinle</button>` : ''}</section>
-    <section class="sheet gk-sec"><h4>Bu konuda neler var?</h4><p>${esc(t.sub)}</p></section>`}
-    ${lessons.length || t.rehber.length ? `<section class="sheet gk-sec"><h4>${t.tam ? 'Ek kaynaklar' : 'Çalış'}</h4>
+    ${gkNeedL(t.lv) ? gkLessonHtml(t, gkLes(t.id)) : `<section class="sheet gk-sec">${gkLoadErr[t.lv] ? `<p>Ders dosyası yüklenemedi. İnternet bağlantını kontrol edip yeniden dene.</p><button class="btn" data-act="gkretry">Yeniden dene</button>` : '<p class="muted">Ders yükleniyor…</p>'}</section>`}
+    ${lessons.length || t.rehber.length ? `<section class="sheet gk-sec"><h4>Ek kaynaklar</h4>
       ${lessons.map(l => { const st = lessonStat(l.id), other = (GK_OF_LESSON[l.id] || []).filter(x => x !== t.id);
         return `<button class="lrow" data-lesson="${l.id}"><span>📘 <b>Kısa ders:</b> <span lang="de">${esc(l.title)}</span>${st ? ` <small class="muted">· test ${st.score}/${st.total}</small>` : ''}</span>${CHEV}</button>
         ${other.length ? `<p class="muted small">Bu kısa ders şu konuları da işler: ${other.join(', ')}.</p>` : ''}`; }).join('')}
       ${t.rehber.map(r => `<a class="lrow" href="rehber.html#/s/${r}"><span>🧭 <b>Wegweiser:</b> <span lang="de">${esc(GK.rehber[r] || r)}</span></span>${CHEV}</a>`).join('')}
-      ${t.tam ? '' : '<p class="muted small">Kısa dersler müfredatın tam ders standardına (en az 8 örnek, 12 alıştırma, tekrar kartları) göre aşamalı olarak genişletilecek.</p>'}</section>`
-    : t.tam ? '' : `<section class="sheet gk-sec gk-soonbox"><h4>Bu konunun dersi hazırlanıyor</h4><p>Şimdilik yukarıdaki örneğe ve alt konulara bakabilirsin.${pre.length ? ' Önce aşağıdaki konuları çalışmak işini kolaylaştırır.' : ''}</p></section>`}
+</section>` : ''}
     ${gkSoruHtml(t)}
     ${pre.length ? `<section class="gk-sec"><h4>Önerilen ön bilgi</h4><div class="gk-pres">${chips(pre)}</div></section>` : ''}
     ${after.length ? `<section class="gk-sec"><h4>Bu konudan sonra</h4><div class="gk-pres">${chips(after.slice(0, 8))}</div></section>` : ''}
@@ -6508,7 +6470,7 @@ function secPct() {
   return { st, read: pct(les + srd, (typeof LESSONS !== 'undefined' ? LESSONS.length : 0) + STORIES.length), kelime: st.kelime.p, onek: pct(ONEK_ALL.filter(onekKnown).length, ONEK_ALL.length),
     soru: (s => pct(s.ok, s.n))(soruStat(SORU_KONU)), cumle: st.cumle.p, blok: pct(BLOCKS.filter(b => blkState(b.id).st >= 3).length, BLOCKS.length),
     kilavuz: pct(kilStat(KIL_ALL), KIL_ALL.length), pol: pct(POL_ALL.filter(x => (polSt(x.id).s || 0) >= 2).length, POL_ALL.length),
-    sgram: pct(GK.topics.filter(gkDone).length, GK.topics.filter(gkAvail).length), shikaye: pct(srd, STORIES.length) };
+    sgram: pct(GK.topics.filter(gkDone).length, GK.topics.length), shikaye: pct(srd, STORIES.length) };
 }
 function sideGroups() { const out = [[null, []]]; for (const x of SIDE_SEC) { if (x.length === 1) out.push([x[0], []]); else out[out.length - 1][1].push(x); } return out; }
 function sideHtml() {
@@ -6660,19 +6622,19 @@ document.addEventListener('toggle', e => {
 /* Gramer konusu satırı: dersi hazır olmayan konu soluk ve tıklanamaz */
 function gkRow(id) {
   const t = GK_BY[id]; if (!t) return '';
-  return exRow(gkDone(t) ? '✅' : '📘', `<span lang="de">${esc(t.de)}</span>`, gkAvail(t) ? 'gk:' + id : '', `${t.id}${gkAvail(t) ? '' : ' · hazırlanıyor'}`);
+  return exRow(gkDone(t) ? '✅' : '📘', `<span lang="de">${esc(t.de)}</span>`, 'gk:' + id, t.id);
 }
 let yolLv = null;
 function viewYol() {
-  const lv = yolLv || gkLvl(), T = GK.topics.filter(t => t.lv === lv), done = T.filter(gkDone).length, ready = T.filter(gkAvail).length;
-  const next = T.find(t => gkAvail(t) && !gkDone(t)), P = secPct();
+  const lv = yolLv || gkLvl(), T = GK.topics.filter(t => t.lv === lv), done = T.filter(gkDone).length;
+  const next = T.find(t => !gkDone(t)), P = secPct();
   const st = STORIES.filter(x => x.level === lv), srd = st.filter(x => (storyStat(x.id) || {}).read).length;
   const sk = SORU_KONU.filter(k => k.lvl === lv), ss = soruStat(sk);
   const step = (n, t, body) => `<section class="sheet yol-st"><div class="yol-h"><span class="yol-n">${n}</span><b>${t}</b></div>${body}</section>`;
   let n = 0, html = '';
   if (lv === 'A1' || lv === 'A2') html += step(++n, 'Konuşarak başla', exRow('🌍', 'Poliglot yolu · 10 aşama, 200 temel cümle', 'go:pol', `%${P.pol}`));
-  html += step(++n, 'Gramer', `<p class="muted small">${T.length} konu · ${ready} konuda ders var · ${done} tamamlandı</p>
-    ${next ? `<button class="btn primary wide" data-gk="${next.id}"><span>▶ Sıradaki: <span lang="de">${esc(next.de)}</span></span></button>` : ready ? '<p class="small">Bu seviyedeki hazır konuların hepsini bitirdin.</p>' : '<p class="small muted">Bu seviyenin dersleri hazırlanıyor.</p>'}
+  html += step(++n, 'Gramer', `<p class="muted small">${T.length} konu · ${done} tamamlandı</p>
+    ${next ? `<button class="btn primary wide" data-gk="${next.id}"><span>▶ Sıradaki: <span lang="de">${esc(next.de)}</span></span></button>` : '<p class="small">Bu seviyedeki konuların hepsini bitirdin.</p>'}
     ${exRow('📚', `${lv} konularının hepsi`, 'act:yolgram')}`);
   html += step(++n, 'Kelimeler', `<button class="exrow" data-act="yolkel" data-v="${lv}"><span class="e" aria-hidden="true">🖼️</span><span class="l">${lv} kelimeleri ve kartlar</span><small></small>${CHEV}</button>`);
   if (st.length) html += step(++n, 'Okuma', exRow('📖', `${lv} hikâyeleri`, 'act:shikaye', `${srd}/${st.length} okundu`));
@@ -6711,7 +6673,7 @@ function viewKonus() {
    Plan cevaplardan ve Bugün çalış ayarından (seviye, dakika) her açılışta yeniden hesaplanır. */
 function kisiselPlan() {
   const pl = bgPlan(), tk = soruTekrar().length, zk = zayifKonular()[0], bl = bgLeft(), nx = hkNextStory();
-  const yeni = GK.topics.find(t => t.lv === pl.lvl && gkAvail(t) && !gkDone(t));
+  const yeni = GK.topics.find(t => t.lv === pl.lvl && !gkDone(t));
   const L = [];
   L.push({ e: '🔁', ad: tk ? `Tekrar zamanı gelen ${Math.min(tk, 20)} soru` : 'Bugün tekrar zamanı gelen soru yok', ok: !tk, at: tk ? 'data-sorugo="tekrar"' : '' });
   const dt = gkTekrarIds().length, dk = gkTekrarKonular();
@@ -6760,15 +6722,6 @@ function viewSinavFix(k) {
   return exHead(k === 'b2' ? '📘' : '📕', 'var(--accent-bg)', m.title + ' sınavları', m.sub)
     + `<a class="btn primary wide" href="rehber.html#/sinav" style="min-height:52px">📝 Sınav modu: mektup, deneme, konuşma</a>`
     + exRow('✍️', `Goethe ${k === 'b2' ? 'B2' : 'C1'} Schreiben modül denemesi · 2 görev`, 'go:' + k + 'schmod', '75 dk')
-    + m.groups.map(([h, items, chips]) => `<div class="ssec">${SINAV_H[h] || h}</div>${chips
-      ? `<div class="rd-chips">${items.map(([id, n]) => `<a href="rehber.html#/s/${id}">${esc(n)}</a>`).join('')}</div>`
-      : `<div class="lrows">${items.map(([id, n]) => `<a class="lrow" href="rehber.html#/s/${id}"><span>${esc(n)}</span>${CHEV}</a>`).join('')}</div>`}`).join('')
-    + `<a class="lrow" href="rehber.html#/lvl/${m.lvl}" style="margin-top:6px"><span class="muted">Rehber'in tamamı · ${m.title}</span>${CHEV}</a>`;
-}
-function viewSinav() {
-  const k = rehberLvl || (rehberLvl = rehberKeyFor(S.settings.level)), m = REHBER_MENU[k], last = lastRehber();
-  return secHead('Sınava hazırlık', m.sub) + `<a class="btn primary wide" href="rehber.html#/sinav" style="min-height:52px">📝 Sınav modu: mektup, deneme, konuşma</a>` + pills('data-rlvl', [['a', 'A1–B1'], ['b2', 'B2'], ['c1', 'C1']], k)
-    + (last ? `<a class="btn wide" href="rehber.html?devam${esc(last.h)}">▶ Devam: ${esc(last.t)}</a>` : '')
     + m.groups.map(([h, items, chips]) => `<div class="ssec">${SINAV_H[h] || h}</div>${chips
       ? `<div class="rd-chips">${items.map(([id, n]) => `<a href="rehber.html#/s/${id}">${esc(n)}</a>`).join('')}</div>`
       : `<div class="lrows">${items.map(([id, n]) => `<a class="lrow" href="rehber.html#/s/${id}"><span>${esc(n)}</span>${CHEV}</a>`).join('')}</div>`}`).join('')
@@ -6912,22 +6865,6 @@ const REHBER_MENU = {
     ['Grammatik · Gramer', [['nominal', 'Nominalisierung'], ['partizip', 'Partizipien'], ['passers', 'Passiv-Ersatz'], ['modalsubj', 'Modalverben'], ['c1konn', 'Konnektoren']], true],
     ['Wortschatz · Kelime', [['c1wort', 'C1 Wortschatz'], ['idiom', 'Idiomatische Verben'], ['c1nvv', 'Nomen-Verb-Verb.'], ['redew', 'Redewendungen'], ['sprich', 'Sprichwörter'], ['partikeln', 'Modalpartikeln']]]] },
 };
-function viewRehber() {
-  const k = rehberLvl || (rehberLvl = rehberKeyFor(S.settings.level));
-  const m = REHBER_MENU[k];
-  const seg = `<div class="rseg" role="group" aria-label="Rehber seviyesi">${Object.keys(REHBER_MENU).map(x => `<button data-rlvl="${x}" aria-pressed="${x === k}"><b>${REHBER_MENU[x].title}</b><span>${REHBER_MENU[x].sub}</span></button>`).join('')}</div>`;
-  const groups = m.groups.map(([h, items, chips]) => `<section class="sheet rg"><h2>${h}</h2>${chips
-    ? `<div class="rd-chips">${items.map(([id, n]) => `<a href="rehber.html#/s/${id}">${esc(n)}</a>`).join('')}</div>`
-    : items.map(([id, n]) => `<a class="rl" href="rehber.html#/s/${id}"><span>${esc(n)}</span>${CHEV}</a>`).join('')}</section>`).join('');
-  return `<div class="stack">
-    <div class="rhead"><h2>Rehber</h2><p class="muted small">Sınav hazırlığı: yazma, konuşma, gramer ve kelime</p></div>
-    <a class="hsearch as-link" href="rehber.html#/suche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Rehber'de ara: kelime, fiil, mektup…</span></a>
-    ${seg}
-    <button class="cont" data-tab="read"><span class="ci">${hicon('book')}</span><span class="ct"><small>Satzheft</small><b>Dersler ve hikâyeler</b><span>Gramer dersleri, okuma parçaları</span></span>${CHEV}</button>
-    ${groups}
-    <a class="btn wide" href="rehber.html#/lvl/${m.lvl}">Rehber'i tam ekran aç · ${m.title}</a>
-  </div>`;
-}
 
 /* IFADE-DATA */
 const IFADE_FOTO = {"happy": {"f": "happy.jpg", "w": 640, "h": 399, "ad": "Sevinç", "by": "Free for Commercial Use", "lic": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Siberian_woman_portrait_by_%C3%81ngelo_Gonz%C3%A1lez.jpg"}, "sad": {"f": "sad.jpg", "w": 500, "h": 331, "ad": "Üzüntü", "by": "Jiri Hodan", "lic": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Sad_Woman.jpg"}, "angry": {"f": "angry.jpg", "w": 500, "h": 333, "ad": "Öfke", "by": "Shixart1985", "lic": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Frustrated_woman_holds_telephone_receiver_while_working_at_laptop.jpg"}, "agree": {"f": "agree.jpg", "w": 500, "h": 333, "ad": "Onaylama", "by": "perzon seo", "lic": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Business_man_and_woman_handshake_in_work_office.jpg"}, "success": {"f": "success.jpg", "w": 500, "h": 281, "ad": "Başarı", "by": "Fleets", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Samoa_celebrating_2021_RLWC_Semi-Final_success.jpg"}, "mistake": {"f": "mistake.jpg", "w": 500, "h": 434, "ad": "Hata", "by": "Peterlocicero", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Guy_Facepalms.jpg"}, "luck": {"f": "luck.jpg", "w": 500, "h": 452, "ad": "Şans", "by": "Phyzome", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Four-leaf_clover.jpg"}, "fate": {"f": "fate.jpg", "w": 500, "h": 333, "ad": "Hayat ve kader", "by": "Timothy A. Gonsalves", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Darcha_Padum_Road_Below_Shinku_La_Lahaul_Oct22_A7C_03533.jpg"}, "stop": {"f": "stop.jpg", "w": 500, "h": 333, "ad": "Ret ve uyarı", "by": "vperemen.com", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Stop_Coronavirus_COVID-19.jpg"}, "support": {"f": "support.jpg", "w": 500, "h": 500, "ad": "Destek", "by": "Decha Aulia", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Best_friends_holiday.jpg"}, "talk": {"f": "talk.jpg", "w": 500, "h": 333, "ad": "Konuşma", "by": "Matti Blume", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:BMW_press_conference,_IAA_2017,_Frankfurt_(1Y7A1746).jpg"}, "sound": {"f": "sound.jpg", "w": 500, "h": 402, "ad": "Ses", "by": "Bruce Mars", "lic": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Girl_in_headphones_(cropped).jpg"}, "ok": {"f": "ok.jpg", "w": 500, "h": 500, "ad": "Her şey yolunda", "by": "Pogrebnoj-Alexandroff", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Thumb_up.JPG"}, "worry": {"f": "worry.jpg", "w": 500, "h": 333, "ad": "Endişe", "by": "Shixart1985", "lic": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Frustrated_woman_working_on_laptop_in_a_bright_kitchen.jpg"}, "surprise": {"f": "surprise.jpg", "w": 500, "h": 334, "ad": "Şaşkınlık", "by": "Ben White", "lic": "CC0", "page": "https://commons.wikimedia.org/wiki/File:The_Wonder_of_a_Book_(Unsplash).jpg"}, "relief": {"f": "relief.jpg", "w": 500, "h": 333, "ad": "Rahatlama", "by": "Jordan Bauer", "lic": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Honeymoon_5_(Unsplash).jpg"}, "time": {"f": "time.jpg", "w": 500, "h": 403, "ad": "Zaman", "by": "Garonzi Stefania", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Wall_clock_in_morning_time.jpg"}, "think": {"f": "think.jpg", "w": 460, "h": 449, "ad": "Düşünme", "by": "Acediscovery", "lic": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Rodin_Thinker-Musee-Rodin-Paris.jpg"}};
@@ -8323,7 +8260,6 @@ document.addEventListener('click', e => {
   if (t.dataset.dir) { S.settings.dir = t.dataset.dir; save(); render(); return; }
   if (t.dataset.level) { const changed = S.settings.level !== t.dataset.level; S.settings.level = t.dataset.level; if (changed) { S.settings.topic = ''; homeTopicsAll = false; } if (tab === 'stats') tab = 'study'; save(); render(); $('#main').scrollTop = 0; if (changed) toast(t.dataset.level === 'all' ? 'Tüm seviyeler karışık' : 'Seviye: ' + LEVEL_LABEL[t.dataset.level]); return; }
   if (t.dataset.topic !== undefined) { S.settings.topic = t.dataset.topic; save(); render(); toast(t.dataset.topic ? 'Konu: ' + t.dataset.topic.replace(/^(A1|A2|B1|B2|C1) · /, '') : 'Karışık: seviyenin tüm konuları'); return; }
-  if (t.dataset.rlvl) { rehberLvl = t.dataset.rlvl; render(); return; }
   if (t.dataset.kellvl) { S.settings.kelLvl = t.dataset.kellvl; kelQ = ''; kelMore = false; save(); render(); return; }
   if (t.dataset.kzoom) { const k = kbildI(t.dataset.kzoom); if (!k) return; const ov = document.createElement('div'); ov.className = 'kzoom'; ov.innerHTML = `<figure><img src="rehber/img/kelime/${k}" alt="${esc(t.dataset.kzoom)}"><figcaption lang="de">${esc(t.dataset.kzoom)}</figcaption></figure>`; ov.addEventListener('click', () => ov.remove()); document.body.appendChild(ov); return; }
   if (soruClick(t)) return;
@@ -8352,7 +8288,6 @@ document.addEventListener('click', e => {
   else if (a === 'hback' && tab === 'read' && learnSub === 'grammar' && lesson) { lesson = null; render(); $('#main').scrollTop = 0; }
   else if ((a === 'hback' && tab === 'read' && learnSub === 'grammar' && gkTopic) || a === 'gkback') { gkTopic = null; if (gkFromT) { tab = gkFromT; gkFromT = null; } render(); $('#main').scrollTop = 0; }
   else if (a === 'hback' && tab === 'read' && gkFrom) { tab = gkFrom; gkFrom = null; render(); $('#main').scrollTop = 0; }
-  else if (a === 'gkready') { gkReady = !gkReady; render(); }
   else if (a === 'gkfavonly') { gkFavOnly = !gkFavOnly; render(); }
   else if (a === 'hback') { const pt = TAB_PARENT[tab] || 'study'; tab = pt; hideWord(); stopStory(); render(); $('#main').scrollTop = 0; }
   else if (a === 'kelmore') { kelMore = true; const k = $('#klist'); if (k) k.innerHTML = kelList(); }
