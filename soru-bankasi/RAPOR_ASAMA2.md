@@ -84,7 +84,7 @@ Konu başına 30 soru hedefine (158 × 30 = 4740) **2204 soru** kalıyor. 38 kon
 
 ## Bilinen eksikler (sonraki aşamalar)
 
-- **Seviye uyuşmazlıkları elle bakılmayı bekliyor.** Bazı soruların seviyesi bağlı olduğu müfredat konusunun seviyesinden farklı (örn. B2 gerundiv → C1-04, A2 partikel → C1-11). Kayıtlar korunuyor.
+- **Seviye uyuşmazlıkları elle bakılmayı bekliyor.** Bazı soruların seviyesi bağlı olduğu müfredat konusunun seviyesinden farklı (örn. B2 gerundiv → C1-04, A2 partikel → C1-11). Kayıtlar korunuyor. **→ v115'te düzeltildi:** 357 sorunun ve 28 alt konunun seviyesi bağlı olduğu müfredat konusunun seviyesine çekildi. Soru içeriği değişmedi, hiçbir soru silinmedi.
 - **Yeni soru tipleri henüz bankada yok.** Hata düzeltme, dönüştürme, artikel/edat odaklı ayrı tipler ve metin tamamlama şimdilik yalnız tam derslerde var. Bankada çoktan seçmeli, boşluk, cümle kurma ve çeviri bulunuyor.
 - **Akıllı tekrar yapılmadı (Aşama 3).** Yanlış soruların aralıklı tekrarı, zayıf konular ve kişisel plan, tam ders alıştırmalarıyla ortak ilerleme bu aşamada yok.
 - **Genişletme yapılmadı (Aşama 4+).** Konu başına 30 soru ve doğrulanmış yeni içerik sonraki aşamada.

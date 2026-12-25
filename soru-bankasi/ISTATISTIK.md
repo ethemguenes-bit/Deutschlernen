@@ -10,11 +10,11 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
 | Seviye | Banka | Ders alıştırması | Toplam |
 |---|---|---|---|
-| A1 | 587 | 364 | 951 |
-| A2 | 678 | 364 | 1042 |
-| B1 | 732 | 442 | 1174 |
-| B2 | 1078 | 377 | 1455 |
-| C1 | 802 | 325 | 1127 |
+| A1 | 639 | 364 | 1003 |
+| A2 | 635 | 364 | 999 |
+| B1 | 806 | 442 | 1248 |
+| B2 | 960 | 377 | 1337 |
+| C1 | 837 | 325 | 1162 |
 
 ## Kaynağa göre (banka)
 
@@ -44,9 +44,9 @@ Zorluk otomatik atanır: çoktan seçmeli 1, boşluk ve cümle kurma 2, çeviri 
 
 | Zorluk | Soru |
 |---|---|
-| kolay | 1143 |
-| orta | 1738 |
-| zor | 996 |
+| kolay | 1133 |
+| orta | 1762 |
+| zor | 982 |
 
 ## Müfredat konusuna göre
 
