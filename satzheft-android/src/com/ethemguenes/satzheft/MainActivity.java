@@ -26,7 +26,7 @@ public class MainActivity extends Activity {
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
         try {
-            server = new AssetServer(getAssets());
+            server = new AssetServer(getAssets(), new java.io.File(getFilesDir(), "sescache"));
             server.start();
         } catch (IOException e) {
             Toast.makeText(this, "Uygulama başlatılamadı", Toast.LENGTH_LONG).show();

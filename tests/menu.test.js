@@ -112,5 +112,9 @@ ok(idx.includes('toplam 300') && idx.includes('doğrulanmadı') && idx.includes(
   ok(sh.includes('sw.js) ;;') && sh.includes('android-tts.js'), 'service worker paketlenmiyor; seslendirme köprüsü ekleniyor');
   for (const d of ['rehber', 'ses', 'img', 'fonts', 'icons']) ok(new RegExp(`for d in [^\n]*\\b${d}\\b`).test(sh), 'APK klasörü: ' + d);
   ok(/\*\.apk/.test(gi) && /build\//.test(gi), 'APK ve build klasörü depoya girmiyor');
-  ok(tts.includes('SatzheftTTS') && tts.includes('SpeechSynthesisUtterance') && tts.includes('__satzTtsEv'), 'seslendirme köprüsü speechSynthesis yerine geçiyor'); }
+  ok(tts.includes('SatzheftTTS') && tts.includes('SpeechSynthesisUtterance') && tts.includes('__satzTtsEv'), 'seslendirme köprüsü speechSynthesis yerine geçiyor');
+  const as = A('src/com/ethemguenes/satzheft/AssetServer.java');
+  ok(/case "\$VAR" in tam\|hafif\)/.test(sh) && sh.includes('"Satzheft-v$V-$VAR.apk"') && sh.includes('ikisi'), 'iki sürüm: tam ve hafif');
+  ok(/if \[ "\$VAR" = hafif \]; then find build\/assets\/web\/ses -name '\*\.mp3' -delete; printf '%s' "\$REMOTE" > build\/assets\/remote.txt; fi/.test(sh), 'hafif: mp3 yok, site adresi remote.txt');
+  ok(as.includes('catch (IOException notFound) { body = remoteAudio(path); }') && as.includes('!path.startsWith("ses/")') && as.includes('.part'), 'hafif: yalnız ses/ mp3 siteden indirilip saklanıyor'); }
 console.log(n + ' kontrol · Bütün testler geçti');
