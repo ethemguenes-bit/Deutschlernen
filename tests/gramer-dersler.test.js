@@ -78,6 +78,32 @@ for (const f of files) {
   }
 }
 
+// ZUM Deutsch Lernen'den uyarlanan ek alıştırmalar (L.zum): lisans/kaynak kaydı ve cevap anahtarı
+let zumN = 0;
+for (const f of files) {
+  const L = JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8'));
+  if (!L.zum) continue;
+  ok(Array.isArray(L.zum) && L.zum.length >= 1, L.id + ' zum setleri dizi');
+  const pIds = new Set(L.practice.map(q => q.id));
+  for (const z of L.zum) {
+    ok(z.source === 'ZUM Deutsch Lernen' && z.license === 'CC BY-SA 4.0' && NFC(z.titleDe) && z.authors.length >= 1 && z.authors.every(NFC), z.id + ' kaynak, eser adı, yazar, lisans');
+    ok(/^https:\/\/apps\.zum\.de\/apps\/\d+$/.test(z.url) && /^https:\/\/deutsch-lernen\.zum\.de\/wiki\/\S+$/.test(z.pageUrl) && /^\d{4}-\d{2}-\d{2}$/.test(z.checkedOn), z.id + ' bağlantılar ve kontrol tarihi');
+    ok(z.items.length >= 1, z.id + ' en az bir soru');
+    for (const q of z.items) {
+      zumN++;
+      ok(q.id.startsWith(L.id + '-Z') && !pIds.has(q.id) && !allQ.has(q.id), q.id + ' kimlik benzersiz ve konuya bağlı'); allQ.add(q.id);
+      ok(['gap_fill', 'multiple_choice'].includes(q.type) && NFC(q.promptTr) && NFC(q.explanationTr) && NFC(q.stemDe), q.id + ' tür, yönerge, cümle, açıklama');
+      ok((q.stemDe.match(/___/g) || []).length === 1, q.id + ' tek boşluk');
+      if (q.type === 'multiple_choice') {
+        ok(q.options.length >= 2 && new Set(q.options.map(o => o.text)).size === q.options.length && q.correctOptionIds.length === 1 && q.options.some(o => o.id === q.correctOptionIds[0]), q.id + ' seçenekler ve tek doğru');
+      } else {
+        ok(q.acceptedAnswers.length >= 1 && q.acceptedAnswers.every(NFC) && q.acceptedAnswers.every(a => api.gkCheck(q, a).ok === 1 && !api.gkCheck(q, a).spell), q.id + ' anahtar cevaplar doğru');
+      }
+    }
+  }
+}
+ok(zumN >= 300, 'ZUM ek alıştırmaları (' + zumN + ')');
+
 // Cevap denetimi politikası (§11): NFC, boşluk, sondaki nokta; harf/umlaut/virgül farkı yazım notu; gramer hatası yanlış
 const Q = { type: 'translation', acceptedAnswers: ['Ich koche zu Hause, um Geld zu sparen.'], wrongAnswerFeedbackTr: {} };
 const C = s => api.gkCheck(Q, s);
