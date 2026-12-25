@@ -2,9 +2,9 @@
 
 Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
-- Bankadaki soru: **1983** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
+- Bankadaki soru: **2288** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
 - Tam gramer derslerindeki alıştırma: **1223** (ders dosyalarında; konu kimliğiyle dizinde)
-- Toplam: **3206**
+- Toplam: **3511**
 
 ## Seviyeye göre
 
@@ -13,7 +13,7 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 | A1 | 475 | 364 | 839 |
 | A2 | 566 | 364 | 930 |
 | B1 | 596 | 442 | 1038 |
-| B2 | 335 | 26 | 361 |
+| B2 | 640 | 26 | 666 |
 | C1 | 11 | 13 | 24 |
 | C2 | 0 | 14 | 14 |
 
@@ -30,9 +30,9 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
 | Tip | Soru |
 |---|---|
-| çoktan seçmeli | 1153 |
-| boşluk doldurma (yazarak) | 540 |
-| cümle kurma | 265 |
+| çoktan seçmeli | 1332 |
+| boşluk doldurma (yazarak) | 620 |
+| cümle kurma | 311 |
 | Türkçeden Almancaya çeviri | 25 |
 
 Tam ders alıştırmalarının tipleri: multiple_choice 226, gap_fill 415, word_order 105, error_correction 183, transform 162, translation 131, rewrite 1.
@@ -44,8 +44,8 @@ Zorluk otomatik atanır: çoktan seçmeli 1, boşluk ve cümle kurma 2, çeviri 
 | Zorluk | Soru |
 |---|---|
 | kolay | 975 |
-| orta | 825 |
-| zor | 183 |
+| orta | 1004 |
+| zor | 309 |
 
 ## Müfredat konusuna göre
 
@@ -143,20 +143,20 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | B1-32 | Wortbildung: Präfixe und Suffixe | 24 | 13 | 37 | 0 |
 | B1-33 | Partizipialadjektive: Einstieg | 17 | 13 | 30 | 0 |
 | B1-34 | Interpunktion in komplexen Sätzen | 17 | 13 | 30 | 0 |
-| B2-01 | Futur II | 10 | 0 | 10 | 20 |
-| B2-02 | Konjunktiv I | 12 | 0 | 12 | 18 |
-| B2-03 | Indirekte Rede: Tempus und Ersatzformen | 3 | 0 | 3 | 27 |
-| B2-04 | Konjunktiv II der Vergangenheit | 11 | 0 | 11 | 19 |
-| B2-05 | Irreale Vergleiche mit als ob | 5 | 0 | 5 | 25 |
-| B2-06 | Vorgangspassiv: alle relevanten Zeiten | 0 | 0 | 0 | 30 |
-| B2-07 | Zustandspassiv | 10 | 0 | 10 | 20 |
-| B2-08 | Passiversatzformen | 20 | 0 | 20 | 10 |
-| B2-09 | Modalverben: subjektive Bedeutung | 10 | 0 | 10 | 20 |
-| B2-10 | Modalverben im Perfekt und Ersatzinfinitiv | 10 | 0 | 10 | 20 |
-| B2-11 | Nebensatz mit Ersatzinfinitiv | 0 | 13 | 13 | 17 |
-| B2-12 | Nominalisierung | 10 | 0 | 10 | 20 |
-| B2-13 | Verbalisierung | 0 | 0 | 0 | 30 |
-| B2-14 | Partizip I als Attribut | 1 | 0 | 1 | 29 |
+| B2-01 | Futur II | 30 | 0 | 30 | 0 |
+| B2-02 | Konjunktiv I | 30 | 0 | 30 | 0 |
+| B2-03 | Indirekte Rede: Tempus und Ersatzformen | 30 | 0 | 30 | 0 |
+| B2-04 | Konjunktiv II der Vergangenheit | 30 | 0 | 30 | 0 |
+| B2-05 | Irreale Vergleiche mit als ob | 30 | 0 | 30 | 0 |
+| B2-06 | Vorgangspassiv: alle relevanten Zeiten | 30 | 0 | 30 | 0 |
+| B2-07 | Zustandspassiv | 30 | 0 | 30 | 0 |
+| B2-08 | Passiversatzformen | 30 | 0 | 30 | 0 |
+| B2-09 | Modalverben: subjektive Bedeutung | 30 | 0 | 30 | 0 |
+| B2-10 | Modalverben im Perfekt und Ersatzinfinitiv | 30 | 0 | 30 | 0 |
+| B2-11 | Nebensatz mit Ersatzinfinitiv | 17 | 13 | 30 | 0 |
+| B2-12 | Nominalisierung | 30 | 0 | 30 | 0 |
+| B2-13 | Verbalisierung | 30 | 0 | 30 | 0 |
+| B2-14 | Partizip I als Attribut | 30 | 0 | 30 | 0 |
 | B2-15 | Partizip II als Attribut | 0 | 0 | 0 | 30 |
 | B2-16 | Erweiterte Partizipialattribute | 11 | 13 | 24 | 6 |
 | B2-17 | Relativsatz im Genitiv | 5 | 0 | 5 | 25 |
@@ -212,4 +212,4 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | C2-13 | Integrierte Grammatikproduktion | 0 | 0 | 0 | 30 |
 | C2-14 | Selbstkorrektur und begründete Sprachwahl | 0 | 0 | 0 | 30 |
 
-Hedefe (158 × 30 = 4740) kalan: **1724** soru.
+Hedefe (158 × 30 = 4740) kalan: **1419** soru.
