@@ -67,7 +67,7 @@ ok(tl.includes("'go:telcb2'") && tl.includes("'go:telcc1'"), 'telc B2/C1 kendi s
 const fx = idx.slice(idx.indexOf('function viewSinavFix('), idx.indexOf('function wgGet('));
 ok(/deneme: G \? exRow\([^\n]*schmod/.test(fx), 'Goethe Schreiben modül denemesi yalnız Goethe sayfasında');
 ok(idx.includes("else if (tab === 'telcb2') v.innerHTML = viewSinavFix('b2', 'telc');") && idx.includes("else if (tab === 'sinavperf') v.innerHTML = viewSinavPerf();"), 'telc ve performans ekranları render içinde');
-ok(idx.includes("telcb2: 'telc', telcc1: 'telc', telca2b1: 'telc', sinavperf: 'study'"), 'geri tuşu: telc B2/C1 → telc, performans → ana sayfa');
+ok(idx.includes("telcb2: 'telc', telcc1: 'telc', telca2b1: 'telc',") && idx.includes(" sinavperf: 'study',"), 'geri tuşu: telc B2/C1 → telc, performans → ana sayfa');
 const pf = idx.slice(idx.indexOf('function viewSinavPerf()'), idx.indexOf('\n}\n', idx.indexOf('function viewSinavPerf()')));
 for (const k of ['s3.hist', 's2.best', 's3.gs', 's3.adv', "wgGet('denemeler'", "wgGet('yazilar'", 'soruYanlis()', 'zayifKonular()']) ok(pf.includes(k), 'performans: ' + k);
 ok(!/localStorage\.setItem|save\(\)/.test(pf), 'performans sayfası veri yazmıyor');
@@ -89,4 +89,19 @@ ok(idx.includes('toplam 300') && idx.includes('doğrulanmadı') && idx.includes(
   const rh = fs.readFileSync(path.join(__dirname, '..', 'rehber.html'), 'utf8');
   ok(rh.includes('<script src="rehber/briefetiket.js"></script>') && fs.readFileSync(path.join(__dirname, '..', 'sw.js'), 'utf8').includes("'./rehber/briefetiket.js'"), 'etiket dosyası yükleniyor ve önbellekte');
   ok(idx.includes("'href:rehber.html#/s/briefe/f-dtz'") && idx.includes("'href:rehber.html#/s/briefe/f-g1'") && idx.includes("'href:rehber.html#/s/briefe/f-g3'"), 'DTZ/Goethe sayfaları süzülmüş mektup listesine gidiyor'); }
+// v135: telc B2 Sprachbausteine
+{ const vm = require('vm'), w = {}; vm.createContext(w); w.window = w;
+  vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'telcsb.js'), 'utf8').split('/* Görünüm ve durum */')[0], w);
+  const SB = w.TELC_SB; ok(Array.isArray(SB) && SB.length === 2, 'telc SB: 2 set');
+  SB.forEach((T, si) => {
+    const g1 = (T.t1.x.match(/\[(\d+)\]/g) || []).map(x => +x.slice(1, -1)), g2 = (T.t2.x.match(/\[(\d+)\]/g) || []).map(x => +x.slice(1, -1));
+    ok(g1.join() === '1,2,3,4,5,6,7,8,9,10' && g2.join() === '1,2,3,4,5,6,7,8,9,10', `set ${si + 1}: iki metinde de 1–10 boşluk sırayla`);
+    ok(T.t1.q.length === 10 && T.t1.q.every(q => q[0].length === 3 && new Set(q[0]).size === 3 && q[1] >= 0 && q[1] < 3 && q[2].length > 10), `set ${si + 1} Teil 1: 10 soru, 3 farklı seçenek, doğru indeks, açıklama`);
+    ok(T.t2.bank.length === 15 && new Set(T.t2.bank).size === 15, `set ${si + 1} Teil 2: 15 farklı kelime`);
+    ok(T.t2.a.length === 10 && new Set(T.t2.a).size === 10 && T.t2.a.every(a => a >= 0 && a < 15), `set ${si + 1} Teil 2: 10 farklı cevap, 5 kelime artıyor`);
+    ok(T.t2.tip.length === 10, `set ${si + 1} Teil 2: her boşluğa açıklama`);
+    ok(new Set(T.t1.q.map(q => q[1])).size === 3, `set ${si + 1} Teil 1: doğru cevap hep aynı harfte değil`); });
+  ok(idx.includes('<script src="telcsb.js?v=') && fs.readFileSync(path.join(__dirname, '..', 'sw.js'), 'utf8').includes("'./telcsb.js'"), 'telcsb.js yükleniyor ve önbellekte');
+  ok(idx.includes("if (sbHandle(t, t.dataset.act)) return;") && idx.includes("else if (tab === 'telcsbq') v.innerHTML = viewTelcSbQ();") && idx.includes("telcsb: 'telcb2', telcsbq: 'telcsb'"), 'telc SB: tıklama, ekran ve geri tuşu');
+  ok(/!G && k === 'b2' \? exRow\('🧩', 'Sprachbausteine/.test(idx), 'Sprachbausteine yalnız telc B2 sayfasında (Goethe\'de yok)'); }
 console.log(n + ' kontrol · Bütün testler geçti');
