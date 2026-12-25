@@ -26,12 +26,12 @@ const CAT_FIX = { 'A1-14': 'noun', 'A2-01': 'verb', 'A2-08': 'verb', 'A2-09': 'p
   'B1-18': 'verb', 'B1-19': 'verb', 'B1-20': 'verb', 'B1-24': 'cohesion', 'B1-29': 'verb', 'B2-05': 'clause', 'B2-08': 'verb', 'B2-10': 'verb',
   'B2-23': 'cohesion', 'B2-28': 'cohesion', 'C1-15': 'cohesion', 'C1-21': 'syntax' };
 const cat = (de, id) => CAT_FIX[id] || (CAT.find(([, re]) => re.test(de)) || ['verb'])[0];
-const stage = (lv, de) => lv === 'C2' ? 'mastery' : /Einstieg|häufige Wendungen|Grundlagen/.test(de) ? 'intro'
+const stage = (lv, de) => /Einstieg|häufige Wendungen|Grundlagen/.test(de) ? 'intro'
   : /Vertiefung|vollständig|alle relevanten|Differenzierung|System/.test(de) ? 'consolidation' : 'systematic';
 
 const topics = [];
 for (const line of md.split('\n')) {
-  if (!/^\| [ABC][12]-\d\d /.test(line)) continue;
+  if (!/^\| (A1|A2|B1|B2|C1)-\d\d /.test(line)) continue; // C2 uygulamadan kaldırıldı (v111); MUFREDAT_TR.md §9 yalnız arşiv
   const c = line.split('|').map(s => s.trim());
   const [id, title, pre, body] = [c[1], c[2], c[3], c[4]];
   const [de, tr] = title.split(' / ').map(s => s.trim());
@@ -61,8 +61,8 @@ const out = { v: 1, src: 'Satzheft Grammatik Master Curriculum 1.0 (24.12.2026)'
   rehber: Object.fromEntries(Object.entries(map.rehber).map(([k, v]) => [k, v.baslik])), topics };
 const js = `// OTOMATİK ÜRETİLDİ: node tools/gramer_katalog_build.js — kaynak gramer-katalog/MUFREDAT_TR.md + eslestirme.json\nwindow.GRAMER_KATALOG = ${JSON.stringify(out)};\n`;
 fs.writeFileSync(path.join(ROOT, 'gramerkatalog.js'), js);
-// Tam dersler seviye başına ayrı dosyada: gramerdersler_a1.js … gramerdersler_c2.js. Uygulama yalnız açılan seviyenin dosyasını yükler.
-const LVS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+// Tam dersler seviye başına ayrı dosyada: gramerdersler_a1.js … gramerdersler_c1.js. Uygulama yalnız açılan seviyenin dosyasını yükler.
+const LVS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 for (const f of fs.readdirSync(ROOT).filter(f => /^gramerdersler(_[a-c][12])?\.js$/.test(f))) fs.unlinkSync(path.join(ROOT, f));
 for (const lv of LVS) {
   const part = Object.fromEntries(Object.entries(lessons).filter(([id]) => id.startsWith(lv + '-')));

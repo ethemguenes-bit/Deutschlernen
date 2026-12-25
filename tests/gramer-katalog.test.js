@@ -11,10 +11,11 @@ assert.strictEqual(fs.readFileSync(FILE, 'utf8'), before, 'gramerkatalog.js gün
 assert.strictEqual(lsnap(), lbefore, 'gramerdersler_<seviye>.js güncel değil: node tools/gramer_katalog_build.js çalıştır');
 const ctx = { window: {} }; vm.runInNewContext(before, ctx); const K = ctx.window.GRAMER_KATALOG, T = K.topics;
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
-const LV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], WANT = { A1: 28, A2: 28, B1: 34, B2: 29, C1: 25, C2: 14 };
+const LV = ['A1', 'A2', 'B1', 'B2', 'C1'], WANT = { A1: 28, A2: 28, B1: 34, B2: 29, C1: 25 }; // C2 kaldırıldı (v111)
 
-ok(T.length === 158, '158 konu');
-ok(new Set(T.map(t => t.id)).size === 158, 'kimlikler benzersiz');
+ok(T.length === 144, '144 konu (A1–C1)');
+ok(!T.some(t => t.lv === 'C2'), 'C2 konusu yok');
+ok(new Set(T.map(t => t.id)).size === 144, 'kimlikler benzersiz');
 for (const lv of LV) {
   const L = T.filter(t => t.lv === lv);
   ok(L.length === WANT[lv], lv + ' konu sayısı ' + WANT[lv]);

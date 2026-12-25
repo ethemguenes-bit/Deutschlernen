@@ -29,7 +29,7 @@ fs.readFileSync(path.resolve(file), 'utf8').split('\n').forEach((l, i) => {
   else if (tip === 'gap') { if (p.length !== 6) return errs.push(at + ' gap: 6 alan gerekli'); e.q = p[3]; e.a = p[4].split('/'); e.acik = p[5]; }
   else if (tip === 'order') { if (p.length !== 6) return errs.push(at + ' order: 6 alan gerekli'); e.q = p[3]; e.a = p[4].split(' / '); e.acik = p[5]; }
   else return errs.push(at + ' tip: ' + tip);
-  e.zor = Math.min(3, ({ mc: 1, gap: 2, order: 2 })[tip] + (/^(B2|C1|C2)$/.test(e.lv) ? 1 : 0));
+  e.zor = Math.min(3, ({ mc: 1, gap: 2, order: 2 })[tip] + (/^(B2|C1)$/.test(e.lv) ? 1 : 0));
   yeni.push(e);
 });
 if (errs.length) { console.error(errs.join('\n')); process.exit(1); }
