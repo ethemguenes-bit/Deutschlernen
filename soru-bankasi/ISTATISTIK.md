@@ -2,8 +2,8 @@
 
 Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
-- Bankadaki soru: **3707** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
-- Tam gramer derslerindeki alıştırma: **1574** (ders dosyalarında; konu kimliğiyle dizinde)
+- Bankadaki soru: **3721** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
+- Tam gramer derslerindeki alıştırma: **1560** (ders dosyalarında; konu kimliğiyle dizinde)
 - Toplam: **5281**
 
 ## Seviyeye göre
@@ -15,7 +15,7 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 | B1 | 596 | 442 | 1038 |
 | B2 | 962 | 377 | 1339 |
 | C1 | 702 | 13 | 715 |
-| C2 | 406 | 14 | 420 |
+| C2 | 420 | 0 | 420 |
 
 ## Kaynağa göre (banka)
 
@@ -30,12 +30,12 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
 | Tip | Soru |
 |---|---|
-| çoktan seçmeli | 2301 |
-| boşluk doldurma (yazarak) | 917 |
-| cümle kurma | 464 |
+| çoktan seçmeli | 2308 |
+| boşluk doldurma (yazarak) | 922 |
+| cümle kurma | 466 |
 | Türkçeden Almancaya çeviri | 25 |
 
-Tam ders alıştırmalarının tipleri: multiple_choice 280, gap_fill 550, word_order 132, error_correction 237, transform 216, translation 158, rewrite 1.
+Tam ders alıştırmalarının tipleri: multiple_choice 273, gap_fill 550, word_order 132, error_correction 236, transform 212, translation 157.
 
 ## Zorluğa göre (banka)
 
@@ -44,8 +44,8 @@ Zorluk otomatik atanır: çoktan seçmeli 1, boşluk ve cümle kurma 2, çeviri 
 | Zorluk | Soru |
 |---|---|
 | kolay | 975 |
-| orta | 1973 |
-| zor | 759 |
+| orta | 1980 |
+| zor | 766 |
 
 ## Müfredat konusuna göre
 
@@ -206,7 +206,7 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | C2-07 | Feinabstimmung von Konnektoren | 30 | 0 | 30 | 0 |
 | C2-08 | Fokus, Implikatur und Wortstellung | 30 | 0 | 30 | 0 |
 | C2-09 | Grammatische und stilistische Variation | 30 | 0 | 30 | 0 |
-| C2-10 | Textsortengerechte Umformulierungen | 16 | 14 | 30 | 0 |
+| C2-10 | Textsortengerechte Umformulierungen | 30 | 0 | 30 | 0 |
 | C2-11 | Diskurskohärenz und Referenzkontrolle | 30 | 0 | 30 | 0 |
 | C2-12 | Fehlerdiagnose und Lektorat | 30 | 0 | 30 | 0 |
 | C2-13 | Integrierte Grammatikproduktion | 30 | 0 | 30 | 0 |

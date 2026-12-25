@@ -77,3 +77,10 @@ Toplam: 27 ders, 351 yeni alıştırma sorusu.
 
 ## Sıradaki
 C1 partisi: 19 planned konu ve kısa dersi olan 5 konu (C1-04 tam).
+
+## Sonraki karar (v108)
+
+- C2 tam dersleri iptal edildi; C2-10 pilot dersi de kaldırıldı (`gramer-katalog/dersler/C2-10.json`, `gramerdersler_c2.js`).
+- Pilot listesi 9'dan 8'e indi.
+- Uygulamada C2 konuları "Ders yok" etiketiyle görünüyor. Konu sayfasında örnek, alt konular ve soru bankası testi duruyor.
+- Aşama 3'te kalan iş yalnızca C1'in 24 konusu.

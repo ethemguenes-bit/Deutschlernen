@@ -195,6 +195,13 @@ Toplamda hedefe kalan: 2204 → 2040 (A1) → 1878 (A2) → 1724 (B1) → 1419 (
 - **Tekrar kontrolü:** Bankada birebir tekrar yok.
 - **Kaynak dosyalar:** `soru-bankasi/yeni/C2-parti1.txt`, `C2-parti2.txt`.
 
+## C2-10 tamamlama (v108)
+
+- C2 gramer dersleri iptal edildi ve C2-10 pilot dersi kaldırıldı. Bu yüzden o dersin 14 alıştırması artık C2-10'un sayısına girmiyor.
+- C2-10'un yeniden 30'a ulaşması için 14 soru eklendi (SB-03708 – SB-03721): 7 çoktan seçmeli, 5 boşluk doldurma, 2 cümle kurma.
+- Kaynak dosya: `soru-bankasi/yeni/C2-parti3.txt`.
+- Hedefe kalan yine 0.
+
 ## Uygulamadaki değişiklikler
 
 - **Karışık testler alt konusu olmayan soruları da içeriyor.** Seviye testinde ve "bütün seviyeler" testinde artık o seviyenin bütün banka soruları var.

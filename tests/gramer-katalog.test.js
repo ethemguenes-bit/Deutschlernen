@@ -43,7 +43,7 @@ ok(Object.keys(map.ders).every(id => lessonIds.includes(id)), 'eşleştirmede ol
 for (const [id, v] of Object.entries({ ...map.ders, ...map.rehber })) ok(['reuse', 'revise', 'split', 'merge'].includes(v.karar) && v.konular.every(t => by[t]), id + ' karar ve konular geçerli');
 const menu = html.slice(html.indexOf('const REHBER_MENU = {'), html.indexOf('const REHBER_MENU = {') + 6000);
 for (const r of Object.keys(map.rehber)) ok(new RegExp(`\\['${r}',`).test(menu), 'Wegweiser bölümü var: ' + r);
-ok(map.pilot.length === 9 && map.pilot.every(id => by[id] && by[id].pilot), '9 pilot konu işaretli');
+ok(map.pilot.length === 8 && map.pilot.every(id => by[id] && by[id].pilot), '8 pilot konu işaretli');
 
 // §12 kontrol listesinden kısa ders düzeltmeleri (geri alınmasın)
 // Kısa ders mini testleri artık merkezî soru bankasında: index.html + banka kaynağı birlikte aranır
