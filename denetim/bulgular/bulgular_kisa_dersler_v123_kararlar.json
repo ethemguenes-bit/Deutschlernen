@@ -1,0 +1,64 @@
+{
+ "_aciklama": "index.html içindeki 24 kısa dersin (A1, A2, B1 için 8'er) elle incelemesi. Mini testlerin metni soru bankasından gelir; soru bankası ayrı iş kalemidir ve bu turda değiştirilmedi. İnceleme yapay zekâ tarafından yapıldı; insan uzman incelemesi yerine geçmez. Uygulamadaki iki atıf (artikel renkleri, kelime oyununun B1 edatlı fiiller bölümü) kontrol edildi ve doğru.",
+ "uygulama_surumu": "v124",
+ "karar_sayilari": {
+  "uygulandi_v124": 6,
+  "ertelendi_soru_bankasi": 1
+ },
+ "ciddiyet_sayilari": {
+  "hata": 1,
+  "oneri": 5,
+  "not": 1
+ },
+ "kararlar": [
+  {
+   "kimlik": "a2-komparativ/TIP2",
+   "alan": "tips",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v124",
+   "not": "'Tek heceli sıfatların çoğu umlaut alır' yanlış genelleme; 'Bazı tek heceli sıfatlar umlaut alır … Çoğu almaz: klein → kleiner, schnell → schneller.'"
+  },
+  {
+   "kimlik": "a2-komparativ/EX2",
+   "alan": "ex.tr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v124",
+   "not": "'so alt wie ich' için 'Ağabeyim' çelişkili; 'Erkek kardeşim'."
+  },
+  {
+   "kimlik": "a1-praesens/TIP3",
+   "alan": "tips",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v124",
+   "not": "-e- kuralı 'düzenli fiil' ile sınırlıydı (finden düzensiz); 'Kökü -t veya -d ile biten fiillerde', ihr wartet örneği."
+  },
+  {
+   "kimlik": "a2-nebensatz/TIP3",
+   "alan": "tips",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v124",
+   "not": "denn 'konuşmada' değil, daha çok yazıda; konuşmada weil daha sık."
+  },
+  {
+   "kimlik": "a2-adjektiv/TIP1",
+   "alan": "tips",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v124",
+   "not": "Tablodaki biçim sayısı 7 değil 8."
+  },
+  {
+   "kimlik": "b1-konjunktiv2/TIP2",
+   "alan": "tips",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v124",
+   "not": "Belirsiz 'İki hâlde de' ifadesi kaldırıldı."
+  },
+  {
+   "kimlik": "b1-genitiv/Q3 (SB-01329)",
+   "alan": "acik",
+   "ciddiyet": "not",
+   "karar": "ertelendi_soru_bankasi",
+   "not": "Açıklama şıklarda olmayan 'bei'den söz ediyor. Soru bankası ayrı iş kaleminde; bu turda değiştirilmedi."
+  }
+ ]
+}
