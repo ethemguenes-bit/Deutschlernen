@@ -2,9 +2,9 @@
 
 Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
-- Bankadaki soru: **3721** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
+- Bankadaki soru: **3301** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
 - Tam gramer derslerindeki alıştırma: **1872** (ders dosyalarında; konu kimliğiyle dizinde)
-- Toplam: **5593**
+- Toplam: **5173**
 
 ## Seviyeye göre
 
@@ -15,7 +15,6 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 | B1 | 596 | 442 | 1038 |
 | B2 | 962 | 377 | 1339 |
 | C1 | 702 | 325 | 1027 |
-| C2 | 420 | 0 | 420 |
 
 ## Kaynağa göre (banka)
 
@@ -30,9 +29,9 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
 | Tip | Soru |
 |---|---|
-| çoktan seçmeli | 2308 |
-| boşluk doldurma (yazarak) | 922 |
-| cümle kurma | 466 |
+| çoktan seçmeli | 2031 |
+| boşluk doldurma (yazarak) | 822 |
+| cümle kurma | 423 |
 | Türkçeden Almancaya çeviri | 25 |
 
 Tam ders alıştırmalarının tipleri: multiple_choice 345, gap_fill 645, word_order 156, error_correction 275, transform 270, translation 181.
@@ -44,8 +43,8 @@ Zorluk otomatik atanır: çoktan seçmeli 1, boşluk ve cümle kurma 2, çeviri 
 | Zorluk | Soru |
 |---|---|
 | kolay | 975 |
-| orta | 1980 |
-| zor | 766 |
+| orta | 1703 |
+| zor | 623 |
 
 ## Müfredat konusuna göre
 
@@ -197,19 +196,5 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | C1-23 | Textkohäsion und Referenz | 30 | 13 | 43 | 0 |
 | C1-24 | Registergerechte Grammatik | 30 | 13 | 43 | 0 |
 | C1-25 | Grammatische Mehrdeutigkeit | 30 | 13 | 43 | 0 |
-| C2-01 | Präzise Tempus- und Aspektwahl | 30 | 0 | 30 | 0 |
-| C2-02 | Modus, Evidentialität und Distanzierung | 30 | 0 | 30 | 0 |
-| C2-03 | Valenz und Alternationsmuster | 30 | 0 | 30 | 0 |
-| C2-04 | Semantische Rollen und Perspektivierung | 30 | 0 | 30 | 0 |
-| C2-05 | Attributdichte und Lesbarkeit | 30 | 0 | 30 | 0 |
-| C2-06 | Komplexe hypotaktische und parataktische Strukturen | 30 | 0 | 30 | 0 |
-| C2-07 | Feinabstimmung von Konnektoren | 30 | 0 | 30 | 0 |
-| C2-08 | Fokus, Implikatur und Wortstellung | 30 | 0 | 30 | 0 |
-| C2-09 | Grammatische und stilistische Variation | 30 | 0 | 30 | 0 |
-| C2-10 | Textsortengerechte Umformulierungen | 30 | 0 | 30 | 0 |
-| C2-11 | Diskurskohärenz und Referenzkontrolle | 30 | 0 | 30 | 0 |
-| C2-12 | Fehlerdiagnose und Lektorat | 30 | 0 | 30 | 0 |
-| C2-13 | Integrierte Grammatikproduktion | 30 | 0 | 30 | 0 |
-| C2-14 | Selbstkorrektur und begründete Sprachwahl | 30 | 0 | 30 | 0 |
 
 Hedefe (158 × 30 = 4740) kalan: **0** soru.

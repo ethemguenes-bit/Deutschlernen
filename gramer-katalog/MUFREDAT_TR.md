@@ -238,6 +238,8 @@ Kaynak sayfaları 24.12.2026 tarihinde kontrol edildi. Bu kaynaklar tabloya teme
 
 ## 9. C2 — bütünleşik ustalık ve redaksiyon
 
+> **Arşiv (v111):** C2 seviyesi uygulamadan tamamen kaldırıldı (konu listesi, dersler, soru bankası). Bu bölüm yalnız müfredat belgesi olarak duruyor; katalog derlemesi C2 satırlarını okumaz.
+
 Bu bölüm yeni zorunlu gramer yapıları listesi değildir. C1 ve önceki seviyelerden gelen yapıları çok farklı metinlerde doğru, esnek ve amaçla uyumlu kullanmayı hedefleyen ileri uygulama üniteleridir. Stil tercihi, bölgesel varyant ve gerçek hata birbirinden ayrılmalıdır.
 
 | ID | Almanca / Türkçe konu | Ön koşul | Alt konular ve hedef örnek (DE → TR) |

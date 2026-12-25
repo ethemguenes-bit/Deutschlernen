@@ -19,7 +19,7 @@ const GK = new Set(K.topics.map(t => t.id)), ids = Object.keys(B);
 ok(ids.length >= 1502 && D.toplam === ids.length, 'banka en az 1502 soru (' + ids.length + ')');
 ok(ids.every(id => /^SB-\d{5}$/.test(id)), 'kimlik biçimi SB-00000');
 for (const [id, e] of Object.entries(B)) {
-  ok(GK.has(e.gk) && ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].includes(e.lv) && [1, 2, 3].includes(e.zor), id + ' seviye, konu, zorluk');
+  ok(GK.has(e.gk) && ['A1', 'A2', 'B1', 'B2', 'C1'].includes(e.lv) && [1, 2, 3].includes(e.zor), id + ' seviye, konu, zorluk');
   ok(e.q && e.a.length && e.acik, id + ' soru, cevap, Türkçe açıklama');
   if (e.tip === 'mc') ok(e.o.includes(e.a[0]) && new Set(e.o).size === e.o.length, id + ' doğru şık var, şıklar tekil');
 }
@@ -37,7 +37,7 @@ ok(Object.values(D.eski).every(id => B[id]) && Object.keys(D.eski).length >= 124
 
 // Aşama 4: tamamlanan seviyelerde her müfredat konusu en az 30 soru (banka + tam ders alıştırması)
 const say = g => Object.values(B).filter(e => e.gk === g).length + ((D.gk[g] || {}).ders || 0);
-for (const lv of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) for (const t of K.topics.filter(t => t.lv === lv)) ok(say(t.id) >= 30, t.id + ' en az 30 soru (' + say(t.id) + ')');
+for (const lv of ['A1', 'A2', 'B1', 'B2', 'C1']) for (const t of K.topics.filter(t => t.lv === lv)) ok(say(t.id) >= 30, t.id + ' en az 30 soru (' + say(t.id) + ')');
 ok(Object.values(B).filter(e => e.gk.startsWith('A1-') && e.zor && e.acik).length >= 475, 'A1 partisi bankada');
 
 // 4) Modüller soru metni tutmuyor, bankaya bağlı

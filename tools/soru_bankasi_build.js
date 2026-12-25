@@ -7,7 +7,7 @@
 // Tam gramer derslerinin alıştırmaları ders dosyalarında kalır; dizine yalnız konu başına sayıları yazılır.
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..'), SB = path.join(ROOT, 'soru-bankasi');
-const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], TIPLER = ['mc', 'gap', 'order', 'tr_de'];
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'], TIPLER = ['mc', 'gap', 'order', 'tr_de'];
 const TIP_AD = { mc: 'çoktan seçmeli', gap: 'boşluk doldurma (yazarak)', order: 'cümle kurma', tr_de: 'Türkçeden Almancaya çeviri' };
 const errs = [], warn = [];
 const err = (id, m) => errs.push(`${id}: ${m}`);
