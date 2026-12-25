@@ -11,9 +11,14 @@ const KD = JSON.parse(fs.readFileSync(path.join(ROOT, 'gramer-katalog', 'kaynak_
 const GER_REF = { sourceId: 'GER', scope: 'framework', locator: 'CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi', checkedOn: null };
 function kaynakRefs(id, src) {
   const k = KD.konular[id];
-  if (!k || k.tur === 'yok') return [{ sourceId: 'IDS', scope: 'rule_reference_to_check', locator: `grammis, Systematische Grammatik: ${src} — bu konuya ayrılmış sayfa bulunamadı (${KD.tarih} taraması); başka kaynakla doğrulanmalı`, checkedOn: null }, GER_REF];
-  const url = `https://grammis.ids-mannheim.de/systematische-grammatik/${k.sayfa}`;
-  return [{ sourceId: 'IDS', scope: k.tur === 'konu' ? 'rule_reference' : 'section_reference', locator: `grammis, Systematische Grammatik: ${k.baslik} (${url}) — ${k.tur === 'konu' ? 'konuya ayrılmış sayfa' : 'konuyu içeren üst bölüm; ayrı sayfa yok'}`, url, checkedOn: KD.tarih }, GER_REF];
+  const G = n => `https://grammis.ids-mannheim.de/systematische-grammatik/${n}`;
+  const dis = ((k && k.dis) || []).map(x => ({ sourceId: x.sourceId, scope: 'external_reference', locator: `${x.baslik} (${x.url}) — ${x.not}`, url: x.url, checkedOn: KD.tarih }));
+  if (!k || k.tur === 'yok') return [{ sourceId: 'IDS', scope: 'rule_reference_to_check', locator: `grammis, Systematische Grammatik: ${src} — bu konuya ayrılmış sayfa bulunamadı (${KD.tarih} taraması); ${dis.length ? 'aşağıdaki grammis dışı kaynaklarla karşılaştırıldı' : 'başka kaynakla doğrulanmalı'}`, checkedOn: null }, GER_REF, ...dis];
+  const url = G(k.sayfa);
+  const scope = { konu: 'rule_reference', bolum: 'section_reference', kismi: 'partial_reference' }[k.tur];
+  const ac = { konu: 'konuya ayrılmış sayfa', bolum: 'konuyu içeren üst bölüm; ayrı sayfa yok', kismi: 'dersin yalnız bir bölümünü kapsar' }[k.tur] + (k.not ? `: ${k.not}` : '');
+  const ek = (k.ek || []).map(e => ({ sourceId: 'IDS', scope: 'partial_reference', locator: `grammis, Systematische Grammatik: ${e.baslik} (${G(e.sayfa)}) — dersin yalnız bir bölümünü kapsar: ${e.not}`, url: G(e.sayfa), checkedOn: KD.tarih }));
+  return [{ sourceId: 'IDS', scope, locator: `grammis, Systematische Grammatik: ${k.baslik} (${url}) — ${ac}`, url, checkedOn: KD.tarih }, GER_REF, ...ek, ...dis];
 }
 // Soru yardımcıları
 const mc = (promptTr, opts, right, explanationTr, fb = {}) => ({ type: 'multiple_choice', promptTr, options: opts.map((text, i) => ({ id: ab(i), text })), correctOptionIds: [ab(right)], explanationTr, optionFeedbackTr: Object.fromEntries(Object.entries(fb).map(([k, v]) => [ab(+k), v])) });

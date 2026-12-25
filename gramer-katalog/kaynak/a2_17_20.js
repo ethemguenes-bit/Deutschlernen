@@ -1,11 +1,11 @@
 // A2-17 … A2-20
-L({ id: "A2-17", related: ["A1-18", "A2-18"], src: "Komparation: Komparativ",
+L({ id: "A2-17", cv: 2, related: ["A1-18", "A2-18"], src: "Komparation: Komparativ",
   sub: ["sıfat + -er", "tek heceli: Umlaut (alt → älter)", "als / so … wie", "düzensizler: gut → besser, viel → mehr, gern → lieber"],
   goals: ["Sıfatların karşılaştırma biçimini -er ile kurar; sık Umlaut'lu biçimleri bilir (älter, größer).", "Farkı als, eşitliği so … wie ile söyler.", "Düzensiz biçimleri kullanır: besser, mehr, lieber, höher."],
   rules: [
-    ["Biçim", "Sıfat + -er: schnell → schneller, billig → billiger. Birçok tek heceli sıfatta Umlaut: alt → älter, groß → größer, jung → jünger, kalt → kälter, warm → wärmer.", "Adjektiv + -er", "Türkçedeki 'daha' kelimesi yerine ek: daha hızlı → schneller."],
+    ["Biçim", "Sıfat + -er: schnell → schneller, billig → billiger. Umlaut yalnız bir grup sık sıfatta olur: alt → älter, groß → größer, jung → jünger, kalt → kälter, warm → wärmer (ayrıca arm, kurz, lang, stark …). Çoğu sıfat Umlaut almaz: klar → klarer; gesund, nass, rot iki biçimle de olur.", "Adjektiv + -er", "Türkçedeki 'daha' kelimesi yerine ek: daha hızlı → schneller."],
     ["als / so … wie", "Fark: Komparativ + als. Eşitlik: so + yalın sıfat + wie. Olumsuz eşitlik: nicht so … wie.", "schneller als · so schnell wie", "Yaygın hata: schneller wie (konuşmada duyulur, standart değil)."],
-    ["Düzensizler", "gut → besser, viel → mehr, gern → lieber, hoch → höher, nah → näher. -el / -er ile bitenlerde e düşebilir: dunkel → dunkler, teuer → teurer.", "besser · mehr · lieber · höher", "İsim önünde ek alır: ein schnellerer Zug (B1)."]
+    ["Düzensizler", "gut → besser, viel → mehr, gern → lieber, hoch → höher, nah → näher. -el ile bitenlerde e düşer: dunkel → dunkler. -er ile bitenlerde düşebilir; teuer gibi eu'lu sıfatlarda düşer: teurer.", "besser · mehr · lieber · höher", "İsim önünde ek alır: ein schnellerer Zug (B1)."]
   ],
   tables: [["Sık Komparativ biçimleri", ["Sıfat", "Komparativ"], [["schnell", "schneller"], ["alt", "älter"], ["groß", "größer"], ["jung", "jünger"], ["teuer", "teurer"], ["gut", "besser"], ["viel", "mehr"], ["gern", "lieber"], ["hoch", "höher"]]]],
   ex: [

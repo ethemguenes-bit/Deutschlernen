@@ -1,5 +1,5 @@
 {
- "_aciklama": "grammis Systematische Grammatik (IDS Mannheim) eşlemesi. 2026-12-25'te 953 sayfa tarandı. tur: konu = konuya ayrılmış sayfa; bolum = konuyu içeren üst ya da yakın bölüm (ayrı sayfa yok); yok = uygun sayfa bulunamadı. Eşleme sayfa başlığı ve sayfa metninde geçen anahtar terimle yapıldı; ders kuralları sayfa içeriğiyle tek tek karşılaştırılmadı. İnsan uzman incelemesi yerine geçmez.",
+ "_aciklama": "grammis Systematische Grammatik (IDS Mannheim) eşlemesi. 2026-12-25'te 953 sayfa tarandı. tur: konu = konuya ayrılmış sayfa; bolum = konuyu içeren üst ya da yakın bölüm (ayrı sayfa yok); kismi = sayfa dersin yalnız bir bölümünü kapsıyor (not alanına bakın); yok = uygun sayfa bulunamadı. ek = aynı konu için ek grammis sayfaları; dis = grammis dışı kaynaklar (Duden, DWDS). 2026-12-25'te ders kuralları eşlenen sayfa metniyle okunarak karşılaştırıldı (sonuçlar: denetim/bulgular/bulgular_kaynak_karsilastirma_v127_kararlar.json). İnsan uzman incelemesi yerine geçmez.",
  "tarih": "2026-12-25",
  "konular": {
   "A1-01": {
@@ -499,8 +499,33 @@
    "konu": "Adjektivdeklination"
   },
   "B1-07": {
-   "tur": "yok",
-   "konu": "n-Deklination"
+   "tur": "bolum",
+   "sayfa": 2759,
+   "baslik": "Agglutinierende Suffigierung und Suffixketten",
+   "anahtar": "schwachen Maskulina",
+   "anahtar_sayisi": 1,
+   "konu": "n-Deklination",
+   "not": "Sayfa, 'sog. schwachen Maskulina'da Nominativ dışındaki bütün hâllerin -(e)n ile işaretlenebildiğini söyler.",
+   "dis": [
+    {
+     "sourceId": "DWDS",
+     "url": "https://www.dwds.de/wb/Herr",
+     "baslik": "DWDS: Herr",
+     "not": "Genitiv Singular Herrn, Nominativ Plural Herren"
+    },
+    {
+     "sourceId": "DWDS",
+     "url": "https://www.dwds.de/wb/Name",
+     "baslik": "DWDS: Name",
+     "not": "Genitiv Singular Namens"
+    },
+    {
+     "sourceId": "DWDS",
+     "url": "https://www.dwds.de/wb/Nachbar",
+     "baslik": "DWDS: Nachbar",
+     "not": "Genitiv Singular Nachbars / Nachbarn"
+    }
+   ]
   },
   "B1-08": {
    "tur": "bolum",
@@ -712,7 +737,21 @@
   },
   "B1-34": {
    "tur": "yok",
-   "konu": "Zeichensetzung: Komma"
+   "konu": "Zeichensetzung: Komma",
+   "dis": [
+    {
+     "sourceId": "DUDEN",
+     "url": "https://www.duden.de/sprachwissen/rechtschreibregeln/komma",
+     "baslik": "Duden, Rechtschreibregeln: Komma",
+     "not": "yan cümleler (§ 73), zu-mastar (D 117), sayım ve und/oder (D 100–104), aber/doch/sondern"
+    },
+    {
+     "sourceId": "DUDEN",
+     "url": "https://www.duden.de/sprachwissen/rechtschreibregeln/anfuehrungszeichen",
+     "baslik": "Duden, Rechtschreibregeln: Anführungszeichen",
+     "not": "doğrudan konuşmadan sonra virgül (§ 79 E1)"
+    }
+   ]
   },
   "B2-01": {
    "tur": "konu",
@@ -972,7 +1011,21 @@
   },
   "C1-04": {
    "tur": "yok",
-   "konu": "Gerundiv / modales Partizip"
+   "konu": "Gerundiv / modales Partizip",
+   "dis": [
+    {
+     "sourceId": "DUDEN",
+     "url": "https://www.duden.de/rechtschreibung/Gerundivum",
+     "baslik": "Duden: Gerundivum",
+     "not": "yalnız terim tanımı: zorunluluk bildiren ortaç (Latince örnekle)"
+    },
+    {
+     "sourceId": "DWDS",
+     "url": "https://www.dwds.de/wb/Gerundiv",
+     "baslik": "DWDS: Gerundiv",
+     "not": "yalnız terim tanımı: Notwendigkeit; eş anlamlı zu-Partizip"
+    }
+   ]
   },
   "C1-05": {
    "tur": "konu",
@@ -1127,12 +1180,29 @@
    "konu": "Textkohäsion"
   },
   "C1-24": {
-   "tur": "yok",
-   "konu": "Register"
+   "tur": "kismi",
+   "sayfa": 1607,
+   "baslik": "Subjunktoren mit Hauptsatz-Stellung",
+   "anahtar": "gesprochenen Umgangssprache",
+   "anahtar_sayisi": 1,
+   "konu": "Register",
+   "not": "yalnız \"weil + V2 konuşma dilinde\" bilgisini destekler; resmî ve akademik üslup kuralları için kaynak yok"
   },
   "C1-25": {
-   "tur": "yok",
-   "konu": "Ambiguität"
+   "tur": "kismi",
+   "sayfa": 6357,
+   "baslik": "Negation und Quantifikation",
+   "anahtar": "Skopus",
+   "anahtar_sayisi": 2,
+   "konu": "Ambiguität",
+   "not": "olumsuzluk kapsamı (Alle … nicht / Nicht alle) kuralını destekler",
+   "ek": [
+    {
+     "sayfa": 2707,
+     "baslik": "Wortformfunktion",
+     "not": "aynı biçimin birden çok hâle karşılık gelmesi (Synkretismus) ve bağlamla netleşmesi"
+    }
+   ]
   }
  }
 }

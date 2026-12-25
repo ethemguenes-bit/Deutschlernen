@@ -215,11 +215,11 @@ L({ id: "B2-04", cv: 2, related: ["B1-16", "B1-17", "B2-05"], src: "Konjunktiv I
   rev: [["recall", "Bunu bilseydim daha erken gelirdim.", "Wenn ich das gewusst hätte, wäre ich früher gekommen."], ["recognition", "Keşke daha çok çalışsaydım!", "Hätte ich nur mehr gelernt!"], ["production", "Beni aramalıydın.", "Du hättest mich anrufen sollen."], ["contrast", "Vaktim olsa gelirdim (şimdi) / olsaydı gelirdim (o zaman)", "Wenn ich Zeit hätte, käme ich. / Wenn ich Zeit gehabt hätte, wäre ich gekommen."]]
 });
 
-L({ id: "B2-05", cv: 2, related: ["B1-16", "B2-04", "B1-26"], src: "Irreale Vergleichssätze",
+L({ id: "B2-05", cv: 3, related: ["B1-16", "B2-04", "B1-26"], src: "Irreale Vergleichssätze",
   sub: ["als ob / als wenn + Konj. II (fiil sonda)", "als + Konj. II (fiil hemen arkada)", "eşzaman ve öncelik (wäre / wäre gewesen)", "so tun, als ob", "Konjunktiv I ile benzetme (resmî)"],
   goals: ["Gerçek olmayan benzetmeleri als ob / als wenn ve als + fiil ile kurar.", "Eşzaman için şimdiki, öncelik için geçmiş Konjunktiv II seçer.", "so tun, als ob; aussehen, als ob; sich fühlen, als ob kalıplarını kullanır."],
   rules: [
-    ["als ob / als wenn", "Yan cümle, fiil sonda; fiil Konjunktiv II.", "Er tut so, als ob er alles wüsste.", "Türkçe: '… -mış gibi'."],
+    ["als ob / als wenn", "Yan cümle, fiil sonda; fiil çoğunlukla Konjunktiv II (yazıda Konjunktiv I de görülür, bkz. Zaman).", "Er tut so, als ob er alles wüsste.", "Türkçe: '… -mış gibi'."],
     ["als + fiil", "ob/wenn düşer, çekimli fiil als'den hemen sonra gelir.", "Er tut so, als wüsste er alles.", "Anlam aynı, daha yazınsal."],
     ["Zaman", "Ana cümleyle eşzaman → wüsste, wäre, hätte; öncelik → hätte/wäre + Partizip II.", "Sie sieht aus, als ob sie nicht geschlafen hätte.", "Resmî metinde Konj. I de olabilir: als ob er krank sei."]
   ],

@@ -47,7 +47,8 @@ for (const f of files) {
     ok(L.review.every(r => !/[ışğŞĞİ]/.test(r.backDe.replace(/\b[A-ZÄÖÜÇŞ]\S*/g, '')) && !deSet.has(r.frontTr.toLowerCase())), id + ' tekrar kartı yönü: ön Türkçe, arka Almanca'); }
   ok(L.sourceRefs.length >= 1 && L.sourceRefs.every(s => s.sourceId && NFC(s.locator) && (s.checkedOn === null || /^\d{4}-\d{2}-\d{2}$/.test(s.checkedOn))), id + ' kaynak kaydı');
   ok(L.sourceRefs.every(s => s.checkedOn !== null || s.scope !== 'level_confirmed'), id + ' doğrulanmamış kaynak level_confirmed değil');
-  ok(L.sourceRefs.every(s => !/^(rule|section)_reference$/.test(s.scope) || (s.checkedOn && /^https:\/\/grammis\.ids-mannheim\.de\/systematische-grammatik\/\d+$/.test(s.url) && s.locator.includes(s.url))), id + ' kontrol edilmiş grammis atfı bağlantılı');
+  ok(L.sourceRefs.every(s => !/^(rule|section|partial)_reference$/.test(s.scope) || (s.checkedOn && /^https:\/\/grammis\.ids-mannheim\.de\/systematische-grammatik\/\d+$/.test(s.url) && s.locator.includes(s.url))), id + ' kontrol edilmiş grammis atfı bağlantılı');
+  ok(L.sourceRefs.every(s => s.scope !== 'external_reference' || (['DUDEN', 'DWDS'].includes(s.sourceId) && s.checkedOn && /^https:\/\/www\.(duden|dwds)\.de\/\S+$/.test(s.url) && s.locator.includes(s.url))), id + ' grammis dışı kaynak bağlantılı ve tarihli');
   for (const g of ['practice', 'production', 'review']) ok(new Set(L[g].map(x => x.id)).size === L[g].length && L[g].every(x => x.id.startsWith(id + '-')), id + ' ' + g + ' kimlikleri benzersiz ve konuya bağlı');
   for (const q of L.practice) {
     ok(!allQ.has(q.id), q.id + ' genel olarak benzersiz'); allQ.add(q.id);
