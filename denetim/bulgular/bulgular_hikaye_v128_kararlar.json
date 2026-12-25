@@ -1,0 +1,144 @@
+{
+ "_aciklama": "Hikâyelerin elle incelemesi: index.html STORY_DATA içindeki 15 eski hikâye, hikaye.js ekleri (boşluk doldurma, kelime kartları, gramer kutuları) ve hikaye-pilot/ altındaki 25 pilot hikâye (cümle, çeviri, çözümleme, kelime, çağrışım, gramer, alıştırma, cevap anahtarı, konuşma). Hikâye kimlikleri ve alıştırma kimlikleri değişmedi; soru bankasına aktarılan pilot alıştırmaların metni değişmedi. Pilot düzeltmeler tools/pilot_fix_v129.py ile uygulandı, manifest karma değerleri yenilendi. Zayıf ama yanlış olmayan bazı çağrışımlar (B1-03 Werkzeug, B1-04 Vorschlag, B2-03 Klopfen) olduğu gibi bırakıldı. İnceleme yapay zekâ tarafından yapıldı; insan uzman incelemesi yerine geçmez.",
+ "uygulama_surumu": "v129",
+ "incelenen": {
+  "eski_hikaye": 15,
+  "hikaye_js_eki": 15,
+  "pilot_hikaye": 25
+ },
+ "karar_sayilari": {
+  "uygulandi_v129": 18
+ },
+ "ciddiyet_sayilari": {
+  "hata": 8,
+  "oneri": 10
+ },
+ "kararlar": [
+  {
+   "kimlik": "index.html STORY_DATA / Das gestohlene Fahrrad / c1",
+   "alan": "de+tr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v129",
+   "not": "İlk cümle Präsens (fährt, regnet, schneit) iken anlatı Präteritum/Plusquamperfekt; tutarlılık için 'Jeden Morgen fuhr … regnete oder schneite', TR 'giderdi'."
+  },
+  {
+   "kimlik": "index.html STORY_DATA / Das gestohlene Fahrrad / c7",
+   "alan": "tr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v129",
+   "not": "Rahmennummer bisiklette 'şasi numarası' değil 'çerçeve (kadro) numarası'."
+  },
+  {
+   "kimlik": "index.html STORY_DATA / Das gestohlene Fahrrad / sözlük",
+   "alan": "gloss",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v129",
+   "not": "rahmennummer=şasi numarası → çerçeve (kadro) numarası."
+  },
+  {
+   "kimlik": "index.html STORY_DATA / Zwei Städte, ein Zuhause / 'ein bisschen deutsch geworden'",
+   "alan": "tr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v129",
+   "not": "'er sei … geworden' bir değişimi anlatır: 'biraz Alman olduğunu' → 'biraz Almanlaştığını'."
+  },
+  {
+   "kimlik": "index.html STORY_DATA / Die Geburtstagsparty / sözlük darf",
+   "alan": "gloss",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v129",
+   "not": "'Murat darf nichts wissen' cümlesinde anlam 'bilmemeli'; 'darf=-meli (izinli)' yanıltıcı → 'izinli olmak (nicht dürfen: -memeli)'."
+  },
+  {
+   "kimlik": "index.html STORY_DATA / Zwei Städte, ein Zuhause / sözlük spontaneität",
+   "alan": "gloss",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v129",
+   "not": "doğallık → kendiliğindenlik, doğallık."
+  },
+  {
+   "kimlik": "hikaye.js / #der Keks",
+   "alan": "tr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v129",
+   "not": "Hikâye çevirisi 'kurabiye' diyor; kelime kartı 'bisküvi' → 'kurabiye, bisküvi'."
+  },
+  {
+   "kimlik": "A2-02-m01",
+   "alan": "association_tr+image_prompt_en",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v129",
+   "not": "'der Herd' çağrışımı anlamsızdı (harf/yumurta); 'Her dem yemek pişen yorgun ocak' çağrışımı ve uyumlu görsel istemi."
+  },
+  {
+   "kimlik": "B1-03-s06",
+   "alan": "tr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v129",
+   "not": "Almancada olmayan 'her zaman' eklenmişti; lieber → 'uğraşmaktansa'."
+  },
+  {
+   "kimlik": "B1-04-s11",
+   "alan": "analysis_tr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v129",
+   "not": "'trotzdem ikinci ana fiil' belirsiz → trotzdem başta, sollte ikinci öğe; würde + bieten geçmişten bakılan gelecek."
+  },
+  {
+   "kimlik": "B2-02-p01",
+   "alan": "sample_answer_de",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v129",
+   "not": "'werden … vorgesehen' doğal değil → 'sind … vorgesehen, Einwegverpackungen nur für eine'."
+  },
+  {
+   "kimlik": "C1-01-s10",
+   "alan": "analysis_tr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v129",
+   "not": "'wie schwer + zu sein' → 'wie schwer … vorzunehmen war: sein + zu'."
+  },
+  {
+   "kimlik": "C1-02-s01",
+   "alan": "tr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v129",
+   "not": "'umudunu ilişkilendirdi' Türkçede bozuk; cümle yeniden kuruldu."
+  },
+  {
+   "kimlik": "C1-03-s03",
+   "alan": "analysis_tr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v129",
+   "not": "Metinde 'wahrnehmbaren', çözümlemede 'wahrnehmbarer' yazıyordu; düzeltildi ve -bar sıfatı açıklandı."
+  },
+  {
+   "kimlik": "C1-04-s03",
+   "alan": "analysis_tr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v129",
+   "not": "'die derjenigen' anlaşılmaz → 'derjenigen, die: Genitiv işaret zamiri + ilgi cümlesi'."
+  },
+  {
+   "kimlik": "C1-05-s06",
+   "alan": "tr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v129",
+   "not": "geschweige denn cümlesinin çevirisi ağırdı; sadeleştirildi."
+  },
+  {
+   "kimlik": "C1-05-s11",
+   "alan": "tr",
+   "ciddiyet": "hata",
+   "karar": "uygulandi_v129",
+   "not": "'keine eindeutige Grundlage' = kesin dayanak yok; 'yorumuna açık bir dayanak' ters anlam veriyordu."
+  },
+  {
+   "kimlik": "C1-05-s13",
+   "alan": "tr",
+   "ciddiyet": "oneri",
+   "karar": "uygulandi_v129",
+   "not": "'ohne dass es … bedürfe' yanlış yere bağlanıyordu; 'Hannah'ya, bunun için ayrıca bir gerekçe gerekmeden, … sordu'."
+  }
+ ]
+}

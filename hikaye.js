@@ -108,7 +108,7 @@ window.HIKAYE_RAW = `
 #der Ball|isim|A1|top
 #schnell|sıfat|A1|hızlı
 #froh|sıfat|A2|mutlu, memnun
-#der Keks|isim|A1|bisküvi
+#der Keks|isim|A1|kurabiye, bisküvi
 &Modal fiil können
 &ex|Sie *kann* nicht spazieren *gehen*.
 &tx|*können* (-ebilmek) gibi modal fiiller çekimlenip *2. sıraya* gelir; asıl fiil *mastar* hâlinde cümlenin sonuna gider. ich/er/sie kann · du kannst · wir/Sie können.
