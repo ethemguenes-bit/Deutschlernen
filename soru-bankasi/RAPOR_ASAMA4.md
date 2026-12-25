@@ -9,11 +9,11 @@ Hedef: her müfredat konusunda en az 30 soru. Sayıya banka soruları ve tam gra
 | A1 | **tamam (v99)** | 164 | 164 → 0 |
 | A2 | **tamam (v100)** | 162 | 162 → 0 |
 | B1 | **tamam (v101)** | 155 | 154 → 0 |
-| B2 | 1. parça **tamam (v102)**, 2. parça bekliyor | 305 | 627 → 322 |
+| B2 | **tamam** (1. parça v102, 2. parça v103) | 305 + 322 | 627 → 0 |
 | C1 | bekliyor (iki partide) | — | 691 |
 | C2 | bekliyor | — | 406 |
 
-Toplamda hedefe kalan: 2204 → 2040 (A1) → 1878 (A2) → 1724 (B1) → **1419** (B2 1. parça).
+Toplamda hedefe kalan: 2204 → 2040 (A1) → 1878 (A2) → 1724 (B1) → 1419 (B2 1. parça) → **1097** (B2 2. parça).
 
 ## A1 partisi (v99)
 
@@ -97,6 +97,29 @@ Toplamda hedefe kalan: 2204 → 2040 (A1) → 1878 (A2) → 1724 (B1) → **1419
 - **Doğrulama:** 305 sorunun hepsi uygulamada doğru cevapla çözüldü ve doğru sayıldı.
 - **Kaynak dosya:** `soru-bankasi/yeni/B2-parti1.txt`.
 - **Kalan 2. parça:** B2-15 – B2-29, 322 soru.
+
+## B2 partisi, 2. parça (v103)
+
+- **Kapsam:** B2-15 – B2-29, toplam 15 konu. Böylece B2'nin 29 konusunun hepsi en az 30 soruya ulaştı.
+- **Konular:**
+  - Partizip II sıfat ve genişletilmiş sıfat öbekleri
+  - Genitiv ilgi cümlesi (dessen/deren)
+  - was/wo/wer ile ilgi cümlesi
+  - indem / ohne … zu / statt … zu
+  - so …, dass / zu …, um … zu
+  - falls / sofern / vorausgesetzt
+  - auch wenn / selbst wenn / zwar … aber
+  - je … desto
+  - Funktionsverbgefüge
+  - edat ↔ bağlaç dönüşümleri
+  - zaman sistemi
+  - orta alan / Nachfeld sözcük sırası
+  - metin bağlaçları
+  - kelime türetme
+- **Tipler:** 217 çoktan seçmeli, 65 boşluk doldurma, 40 cümle kurma.
+- **Tekrar kontrolü:** Bankada birebir var olan 8 soru yakalandı ve değiştirildi.
+- **Doğrulama:** 322 sorunun hepsi uygulamada doğru cevapla çözüldü ve doğru sayıldı.
+- **Kaynak dosya:** `soru-bankasi/yeni/B2-parti2.txt`.
 
 ## Uygulamadaki değişiklikler
 

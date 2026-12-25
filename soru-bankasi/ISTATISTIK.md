@@ -2,9 +2,9 @@
 
 Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
-- Bankadaki soru: **2288** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
+- Bankadaki soru: **2610** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
 - Tam gramer derslerindeki alıştırma: **1223** (ders dosyalarında; konu kimliğiyle dizinde)
-- Toplam: **3511**
+- Toplam: **3833**
 
 ## Seviyeye göre
 
@@ -13,7 +13,7 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 | A1 | 475 | 364 | 839 |
 | A2 | 566 | 364 | 930 |
 | B1 | 596 | 442 | 1038 |
-| B2 | 640 | 26 | 666 |
+| B2 | 962 | 26 | 988 |
 | C1 | 11 | 13 | 24 |
 | C2 | 0 | 14 | 14 |
 
@@ -30,9 +30,9 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
 | Tip | Soru |
 |---|---|
-| çoktan seçmeli | 1332 |
-| boşluk doldurma (yazarak) | 620 |
-| cümle kurma | 311 |
+| çoktan seçmeli | 1549 |
+| boşluk doldurma (yazarak) | 685 |
+| cümle kurma | 351 |
 | Türkçeden Almancaya çeviri | 25 |
 
 Tam ders alıştırmalarının tipleri: multiple_choice 226, gap_fill 415, word_order 105, error_correction 183, transform 162, translation 131, rewrite 1.
@@ -44,8 +44,8 @@ Zorluk otomatik atanır: çoktan seçmeli 1, boşluk ve cümle kurma 2, çeviri 
 | Zorluk | Soru |
 |---|---|
 | kolay | 975 |
-| orta | 1004 |
-| zor | 309 |
+| orta | 1221 |
+| zor | 414 |
 
 ## Müfredat konusuna göre
 
@@ -157,21 +157,21 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | B2-12 | Nominalisierung | 30 | 0 | 30 | 0 |
 | B2-13 | Verbalisierung | 30 | 0 | 30 | 0 |
 | B2-14 | Partizip I als Attribut | 30 | 0 | 30 | 0 |
-| B2-15 | Partizip II als Attribut | 0 | 0 | 0 | 30 |
-| B2-16 | Erweiterte Partizipialattribute | 11 | 13 | 24 | 6 |
-| B2-17 | Relativsatz im Genitiv | 5 | 0 | 5 | 25 |
-| B2-18 | Relativsätze mit was und wo | 11 | 0 | 11 | 19 |
-| B2-19 | Modalsätze | 10 | 0 | 10 | 20 |
-| B2-20 | Konsekutivsätze | 10 | 0 | 10 | 20 |
-| B2-21 | Konditionalsätze: falls, sofern, vorausgesetzt | 10 | 0 | 10 | 20 |
-| B2-22 | Konzessivsätze: auch wenn, selbst wenn | 10 | 0 | 10 | 20 |
-| B2-23 | Je ... desto/umso | 17 | 0 | 17 | 13 |
-| B2-24 | Funktionsverbgefüge: Einstieg | 10 | 0 | 10 | 20 |
-| B2-25 | Präpositionen und Konnektoren: Umformungen | 10 | 0 | 10 | 20 |
-| B2-26 | Temporalsystem und Zeitbeziehungen | 0 | 0 | 0 | 30 |
-| B2-27 | Wortstellung: Mittelfeld und Nachfeld | 0 | 0 | 0 | 30 |
-| B2-28 | Textkonnektoren | 11 | 0 | 11 | 19 |
-| B2-29 | Wortbildung: komplexe Zusammensetzungen | 0 | 0 | 0 | 30 |
+| B2-15 | Partizip II als Attribut | 30 | 0 | 30 | 0 |
+| B2-16 | Erweiterte Partizipialattribute | 17 | 13 | 30 | 0 |
+| B2-17 | Relativsatz im Genitiv | 30 | 0 | 30 | 0 |
+| B2-18 | Relativsätze mit was und wo | 30 | 0 | 30 | 0 |
+| B2-19 | Modalsätze | 30 | 0 | 30 | 0 |
+| B2-20 | Konsekutivsätze | 30 | 0 | 30 | 0 |
+| B2-21 | Konditionalsätze: falls, sofern, vorausgesetzt | 30 | 0 | 30 | 0 |
+| B2-22 | Konzessivsätze: auch wenn, selbst wenn | 30 | 0 | 30 | 0 |
+| B2-23 | Je ... desto/umso | 30 | 0 | 30 | 0 |
+| B2-24 | Funktionsverbgefüge: Einstieg | 30 | 0 | 30 | 0 |
+| B2-25 | Präpositionen und Konnektoren: Umformungen | 30 | 0 | 30 | 0 |
+| B2-26 | Temporalsystem und Zeitbeziehungen | 30 | 0 | 30 | 0 |
+| B2-27 | Wortstellung: Mittelfeld und Nachfeld | 30 | 0 | 30 | 0 |
+| B2-28 | Textkonnektoren | 30 | 0 | 30 | 0 |
+| B2-29 | Wortbildung: komplexe Zusammensetzungen | 30 | 0 | 30 | 0 |
 | C1-01 | Nominalstil und Verbalstil | 0 | 0 | 0 | 30 |
 | C1-02 | Komplexe Nominalphrasen | 0 | 0 | 0 | 30 |
 | C1-03 | Partizipialkonstruktionen: Vertiefung | 0 | 0 | 0 | 30 |
@@ -212,4 +212,4 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | C2-13 | Integrierte Grammatikproduktion | 0 | 0 | 0 | 30 |
 | C2-14 | Selbstkorrektur und begründete Sprachwahl | 0 | 0 | 0 | 30 |
 
-Hedefe (158 × 30 = 4740) kalan: **1419** soru.
+Hedefe (158 × 30 = 4740) kalan: **1097** soru.
