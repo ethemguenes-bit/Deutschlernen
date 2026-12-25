@@ -55,7 +55,7 @@ L({ id: "A2-06", related: ["A1-23", "A1-13", "A2-08"], src: "Personalpronomen: D
   rev: [["recall", "Bana yardım edebilir misiniz?", "Können Sie mir helfen?"], ["recognition", "Üşüyorum.", "Mir ist kalt."], ["production", "Onlarla sinemaya gidiyorum.", "Ich gehe mit ihnen ins Kino."], ["contrast", "Beni görüyor. / Bana yardım ediyor.", "Er sieht mich. / Er hilft mir."]]
 });
 
-L({ id: "A2-07", related: ["A1-23", "A2-06", "A2-10"], src: "Dativ: Artikelwörter und Plural",
+L({ id: "A2-07", cv: 2, related: ["A1-23", "A2-06", "A2-10"], src: "Dativ: Artikelwörter und Plural",
   sub: ["dem / der / dem / den", "einem / einer / einem", "meinem / meiner / meinen", "çoğulda -n", "-s ve -n çoğullarında ek yok"],
   goals: ["Belirli, belirsiz ve iyelik artikelini Dativ'de çekimler.", "Dativ çoğulunda isme -n ekler (mit den Kindern) ve istisnaları bilir (den Autos, den Frauen).", "Dativ edatları ve fiillerinde artikeli doğru seçer."],
   rules: [
@@ -66,7 +66,7 @@ L({ id: "A2-07", related: ["A1-23", "A2-06", "A2-10"], src: "Dativ: Artikelwört
   tables: [["Dativ", ["", "Eril", "Dişil", "Nötr", "Çoğul"], [["Belirli", "dem Mann", "der Frau", "dem Kind", "den Kindern"], ["Belirsiz", "einem Mann", "einer Frau", "einem Kind", "Kindern"], ["İyelik", "meinem Mann", "meiner Frau", "meinem Kind", "meinen Kindern"], ["Olumsuz", "keinem Mann", "keiner Frau", "keinem Kind", "keinen Kindern"]]]],
   ex: [
     ["Ich spreche mit den Kindern.", "Çocuklarla konuşuyorum.", "Çoğul Dativ: den Kindern."],
-    ["Er wohnt bei seinen Eltern.", "Ailesinin yanında oturuyor.", "seinen Eltern (Eltern zaten -n)."],
+    ["Er wohnt bei seinen Eltern.", "Anne ve babasının yanında yaşıyor.", "seinen Eltern (Eltern zaten -n)."],
     ["Ich fahre mit einem Freund nach Berlin.", "Bir arkadaşla Berlin'e gidiyorum.", "einem Freund."],
     ["Sie arbeitet in einer Bäckerei.", "Bir fırında çalışıyor.", "in + einer (konum)."],
     ["Ich gebe meiner Tochter Geld.", "Kızıma para veriyorum.", "meiner Tochter."],
@@ -87,7 +87,7 @@ L({ id: "A2-07", related: ["A1-23", "A2-06", "A2-10"], src: "Dativ: Artikelwört
     ["Ich wohne bei meine Eltern.", "Ich wohne bei meinen Eltern.", "bei + Dativ çoğul: meinen."],
     ["mit den Autosn", "mit den Autos", "-s çoğulunda ek yok."]
   ],
-  mem: [["rule", "Dativ'de -m, -r, -n: deM, deR, deN … und das Nomen -n."], ["image", "Dativ çoğulu çift -n taşır: deN KinderN."]],
+  mem: [["rule", "Dativ'de -m, -r, -n: deM, deR, deN; çoğulda isim de -n alır."], ["image", "Dativ çoğulu çift -n taşır: deN KinderN."]],
   q: [
     gap("Ich spreche mit den ___. (Kind, çoğul)", "Dativ çoğul", ["Kindern"], "-n.", { Kinder: "Dativ çoğulda isim -n alır." }),
     gap("Ich helfe ___ Bruder. (mein)", "Dativ eril", ["meinem"], "meinem.", { meinen: "helfen Dativ ister: meinem." }),
@@ -107,10 +107,10 @@ L({ id: "A2-07", related: ["A1-23", "A2-06", "A2-10"], src: "Dativ: Artikelwört
     ["writing", "Kiminle neler yapıyorsun? Beş cümle, her birinde Dativ (mit meinem …, bei meiner …, den Kindern …).", "Am Wochenende gehe ich mit meinen Kindern in den Park. Mit meinem Mann koche ich gern. Ich telefoniere oft mit meiner Schwester. Meinen Eltern helfe ich im Garten. Bei meinen Freunden fühle ich mich wohl.", "Hafta sonu çocuklarımla parka giderim. Kocamla yemek yapmayı severim. Kız kardeşimle sık sık telefonlaşırım. Anneme babama bahçede yardım ederim. Arkadaşlarımın yanında kendimi iyi hissederim.", ["Dativ artikelleri", "Çoğulda -n", "Beş cümle"]],
     ["speaking", "Ailenden birine hediye seç: kime ne vereceğini ve neden söyle.", "Ich schenke meiner Mutter eine Tasche, denn ihre alte Tasche ist kaputt. Meinem Vater gebe ich ein Buch, und den Kindern kaufe ich Spiele.", "Anneme bir çanta hediye ediyorum çünkü eski çantası bozuk. Babama bir kitap veriyorum, çocuklara oyun alıyorum.", ["Dativ alıcı", "Çoğul -n", "denn + V2"]]
   ],
-  rev: [["recall", "Çocuklarla konuşuyorum.", "Ich spreche mit den Kindern."], ["recognition", "Ailesinin yanında oturuyor.", "Er wohnt bei seinen Eltern."], ["production", "Kızıma para veriyorum.", "Ich gebe meiner Tochter Geld."], ["contrast", "Kardeşimi ziyaret ediyorum. / Kardeşime yardım ediyorum.", "Ich besuche meinen Bruder. / Ich helfe meinem Bruder."]]
+  rev: [["recall", "Çocuklarla konuşuyorum.", "Ich spreche mit den Kindern."], ["recognition", "Anne ve babasının yanında yaşıyor.", "Er wohnt bei seinen Eltern."], ["production", "Kızıma para veriyorum.", "Ich gebe meiner Tochter Geld."], ["contrast", "Kardeşimi ziyaret ediyorum. / Kardeşime yardım ediyorum.", "Ich besuche meinen Bruder. / Ich helfe meinem Bruder."]]
 });
 
-L({ id: "A2-08", related: ["A2-06", "A2-07", "A2-27"], src: "Verben mit Dativ- und Akkusativobjekt",
+L({ id: "A2-08", cv: 2, related: ["A2-06", "A2-07", "A2-27"], src: "Verben mit Dativ- und Akkusativobjekt",
   sub: ["geben, schenken, zeigen, schicken, erklären, bringen", "kişi Dativ, şey Akkusativ", "iki isim: Dativ önce", "Akkusativ zamir: önce"],
   goals: ["İki nesneli fiillerde kişiyi Dativ'e, şeyi Akkusativ'e koyar.", "İki isim nesnede genellikle Dativ'i önce koyar (Ich gebe dem Kind den Ball).", "Akkusativ bir zamir olduğunda onu öne alır (Ich gebe ihn dem Kind / Ich gebe ihn ihm)."],
   rules: [
@@ -124,7 +124,7 @@ L({ id: "A2-08", related: ["A2-06", "A2-07", "A2-27"], src: "Verben mit Dativ- u
     ["Er zeigt den Gästen die Wohnung.", "Misafirlere daireyi gösteriyor.", "İki isim: Dativ önce."],
     ["Kannst du mir das erklären?", "Bunu bana açıklayabilir misin?", "mir + das."],
     ["Ich schicke meiner Mutter ein Paket.", "Anneme bir paket gönderiyorum.", "meiner Mutter + ein Paket."],
-    ["Wir schenken ihm einen Gutschein.", "Ona bir hediye çeki hediye ediyoruz.", "ihm + einen Gutschein."],
+    ["Wir schenken ihm einen Gutschein.", "Ona bir alışveriş çeki hediye ediyoruz.", "ihm + einen Gutschein."],
     ["Das Buch? Ich gebe es dir morgen.", "Kitap mı? Onu sana yarın veririm.", "Akk. zamir önce: es dir."],
     ["Bringen Sie mir bitte die Rechnung.", "Lütfen bana hesabı getirin.", "mir + die Rechnung."],
     ["Die Lehrerin erklärt den Schülern die Regel.", "Öğretmen öğrencilere kuralı açıklıyor.", "den Schülern + die Regel."],

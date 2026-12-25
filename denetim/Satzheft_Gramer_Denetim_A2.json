@@ -2,7 +2,7 @@
  "meta": {
   "dosya": "Satzheft_Gramer_Denetim_A2.json",
   "uygulama": "Satzheft",
-  "uygulama_surumu": "v119",
+  "uygulama_surumu": "v120",
   "olusturma_tarihi": "2026-12-25",
   "kodlama": "UTF-8",
   "uretici": "node tools/gramer_denetim_olustur.js",
@@ -831,7 +831,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A2-01",
     "A1-02"
@@ -865,7 +865,7 @@
      "titleTr": "sein: hareket ve değişim",
      "explanationTr": "A'dan B'ye yer değiştirme (gehen, fahren, fliegen, kommen, laufen) ve durum değişimi (aufstehen, einschlafen, aufwachen, sterben, wachsen) sein alır.",
      "formula": "sein + Partizip II",
-     "noteTr": "Hareket yeri değil yönü önemli: Ich bin durch den Park gelaufen.",
+     "noteTr": "Varış noktası söylenmese de yer değiştirme sein alır: Ich bin durch den Park gelaufen.",
      "_denetim_kimligi": "A2-02-KR02",
      "_kaynak_yolu": "/rules/1"
     },
@@ -1119,7 +1119,7 @@
     },
     {
      "type": "image",
-     "textTr": "sein bir yolculuk biletidir: gitmek, gelmek, uyanmak, uyumak, olmak.",
+     "textTr": "sein bir yolculuk biletidir: gitmek, gelmek, uyanmak, uykuya dalmak, olmak. (uyumak = schlafen ise haben alır.)",
      "_denetim_kimligi": "A2-02-MA02",
      "_kaynak_yolu": "/memoryAids/1"
     }
@@ -1467,7 +1467,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A1-02",
     "A1-28"
@@ -1845,7 +1845,7 @@
     {
      "id": "A2-03-Q07",
      "type": "multiple_choice",
-     "promptTr": "Konuşmada en doğal olan hangisi?",
+     "promptTr": "Konuşmada en yaygın olan hangisi?",
      "options": [
       {
        "id": "a",
@@ -1865,7 +1865,7 @@
      ],
      "explanationTr": "İkisi de doğru ama sein için Präteritum daha yaygın.",
      "optionFeedbackTr": {
-      "b": "Bu da doğru ama daha az kullanılır."
+      "b": "Bu da doğru; genel olarak daha az kullanılır, ama bazı bölgelerde (özellikle güneyde) konuşmada sık duyulur."
      },
      "_denetim_kimligi": "A2-03-Q07",
      "_kaynak_yolu": "/practice/6"
@@ -2088,7 +2088,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A1-19",
     "A2-03"
@@ -2111,7 +2111,7 @@
    "rules": [
     {
      "titleTr": "Biçim",
-     "explanationTr": "Kök + -te + kişi eki; Umlaut düşer: können → konnte, müssen → musste, dürfen → durfte, mögen → mochte. wollen → wollte, sollen → sollte.",
+     "explanationTr": "Kök + -te + kişi eki; Umlaut düşer: können → konnte, müssen → musste, dürfen → durfte, mögen → mochte (g → ch). wollen → wollte, sollen → sollte.",
      "formula": "konn-te · muss-te · durf-te",
      "noteTr": "ich ve er biçimi aynı: ich musste, er musste.",
      "_denetim_kimligi": "A2-04-KR01",
@@ -2128,7 +2128,7 @@
      "titleTr": "Kullanım",
      "explanationTr": "Konuşmada da modal fiillerin geçmişi genellikle Präteritum ile anlatılır. Perfekt biçimi (habe arbeiten müssen) daha nadir ve B2'de işlenir.",
      "formula": "Ich konnte nicht kommen.",
-     "noteTr": "möchten'in geçmişi yoktur; wollte kullanılır: Ich wollte dich anrufen.",
+     "noteTr": "möchte- biçimlerinin ayrı bir geçmişi yoktur; wollte kullanılır: Ich wollte dich anrufen.",
      "_denetim_kimligi": "A2-04-KR03",
      "_kaynak_yolu": "/rules/2"
     }
@@ -2330,7 +2330,7 @@
        "_kaynak_yolu": "/contrasts/1/items/1"
       }
      ],
-     "explanationTr": "möchten'in geçmişi wollte ile söylenir.",
+     "explanationTr": "möchte- biçimlerinin geçmişi wollte ile söylenir.",
      "_denetim_kimligi": "A2-04-CT02",
      "_kaynak_yolu": "/contrasts/1"
     }
@@ -2359,7 +2359,7 @@
     {
      "wrong": "Ich möchtete dich anrufen.",
      "correct": "Ich wollte dich anrufen.",
-     "explanationTr": "möchten'in geçmişi: wollte.",
+     "explanationTr": "möchte- biçiminin ayrı geçmişi yok: wollte.",
      "_denetim_kimligi": "A2-04-ERR03",
      "_kaynak_yolu": "/commonErrors/2",
      "_tekrar": [
@@ -2370,7 +2370,7 @@
     {
      "wrong": "Wir mussten arbeiten gestern lange.",
      "correct": "Wir mussten gestern lange arbeiten.",
-     "explanationTr": "Mastar sonda.",
+     "explanationTr": "Nötr temel sırada zaman öğesi mastardan önce gelir; mastar sağ parantezde.",
      "_denetim_kimligi": "A2-04-ERR04",
      "_kaynak_yolu": "/commonErrors/3"
     }
@@ -2725,7 +2725,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A1-20",
     "A2-01"
@@ -2765,7 +2765,7 @@
      "titleTr": "Sahte arkadaş",
      "explanationTr": "bekommen 'almak, elde etmek' demektir, İngilizce become değil. 'olmak' werden'dir.",
      "formula": "Ich bekomme ein Geschenk. (Hediye alıyorum.)",
-     "noteTr": "Bazı ön ekler (über-, unter-, um-, durch-) hem ayrılan hem ayrılmayan olabilir: B1'de.",
+     "noteTr": "Bazı ön ekler (über-, unter-, um-, durch-) anlama göre hem ayrılan hem ayrılmayan olabilir: Er übersetzt den Text (çeviriyor) / Der Fährmann setzt uns über (karşıya geçiriyor).",
      "_denetim_kimligi": "A2-05-KR03",
      "_kaynak_yolu": "/rules/2"
     }
@@ -2801,7 +2801,7 @@
       ],
       [
        "entschuldigen",
-       "özür dilemek",
+       "mazur görmek (sich entschuldigen: özür dilemek)",
        "entschuldigt"
       ],
       [
@@ -3012,7 +3012,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "B-E-E-G-M-V-Z: be, emp, ent, er, ge, miss, ver, zer: bu sekiz ek yapışıktır, ayrılmaz.",
+     "textTr": "be, emp, ent, er, ge, miss, ver, zer: bu sekiz ek yapışıktır, ayrılmaz.",
      "_denetim_kimligi": "A2-05-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -4027,7 +4027,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A1-23",
     "A1-10",
@@ -4132,7 +4132,7 @@
     },
     {
      "de": "Er wohnt bei seinen Eltern.",
-     "tr": "Ailesinin yanında oturuyor.",
+     "tr": "Anne ve babasının yanında yaşıyor.",
      "analysisTr": "seinen Eltern (Eltern zaten -n).",
      "_denetim_kimligi": "A2-07-EX02",
      "_kaynak_yolu": "/examples/1",
@@ -4302,7 +4302,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "Dativ'de -m, -r, -n: deM, deR, deN … und das Nomen -n.",
+     "textTr": "Dativ'de -m, -r, -n: deM, deR, deN; çoğulda isim de -n alır.",
      "_denetim_kimligi": "A2-07-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -4567,7 +4567,7 @@
     {
      "id": "A2-07-R02",
      "kind": "recognition",
-     "frontTr": "Ailesinin yanında oturuyor.",
+     "frontTr": "Anne ve babasının yanında yaşıyor.",
      "backDe": "Er wohnt bei seinen Eltern.",
      "_denetim_kimligi": "A2-07-R02",
      "_kaynak_yolu": "/review/1",
@@ -4644,7 +4644,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A1-12",
     "A2-06"
@@ -4762,7 +4762,7 @@
     },
     {
      "de": "Wir schenken ihm einen Gutschein.",
-     "tr": "Ona bir hediye çeki hediye ediyoruz.",
+     "tr": "Ona bir alışveriş çeki hediye ediyoruz.",
      "analysisTr": "ihm + einen Gutschein.",
      "_denetim_kimligi": "A2-08-EX05",
      "_kaynak_yolu": "/examples/4"
@@ -7231,7 +7231,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A1-25",
     "A2-10"
@@ -7369,14 +7369,14 @@
     },
     {
      "de": "Während des Urlaubs war ich bei meinen Eltern.",
-     "tr": "Tatil süresince ailemin yanındaydım.",
+     "tr": "Tatil süresince anne ve babamın yanındaydım.",
      "analysisTr": "während + Genitiv.",
      "_denetim_kimligi": "A2-12-EX06",
      "_kaynak_yolu": "/examples/5"
     },
     {
      "de": "Bist du schon fertig?",
-     "tr": "Bitirdin mi bile?",
+     "tr": "Şimdiden bitirdin mi?",
      "analysisTr": "schon.",
      "_denetim_kimligi": "A2-12-EX07",
      "_kaynak_yolu": "/examples/6"
@@ -7447,7 +7447,7 @@
      "items": [
       {
        "de": "Es ist schon zehn Uhr.",
-       "tr": "Saat şimdiden on (geç kaldık).",
+       "tr": "Saat on olmuş bile (geç kaldık).",
        "_denetim_kimligi": "A2-12-CT02-1",
        "_kaynak_yolu": "/contrasts/1/items/0",
        "_tekrar": [
@@ -7690,7 +7690,7 @@
     {
      "id": "A2-12-Q09",
      "type": "word_order",
-     "promptTr": "Sıraya koy: Bitirdin mi bile?",
+     "promptTr": "Sıraya koy: Şimdiden bitirdin mi?",
      "tokens": [
       "bist",
       "du",
@@ -7890,7 +7890,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A1-13",
     "A2-06"
@@ -7923,7 +7923,7 @@
     },
     {
      "titleTr": "Fiil türleri",
-     "explanationTr": "Bazı fiiller hep dönüşlüdür (sich freuen, sich beeilen, sich erholen). Bazıları hem dönüşlü hem nesneli kullanılır: Ich wasche mich. / Ich wasche das Auto.",
+     "explanationTr": "Bazı fiiller yalnız dönüşlü kullanılır (sich beeilen, sich erholen, sich bedanken). sich freuen de çoğunlukla dönüşlüdür; ama Das freut mich (bu beni sevindiriyor) da doğrudur. Bazıları hem dönüşlü hem nesneli kullanılır: Ich wasche mich. / Ich wasche das Auto.",
      "formula": "sich freuen · sich waschen",
      "noteTr": "Türkçedeki -n- / -l- ekleriyle örtüşmeyebilir: sich anmelden = kaydolmak, sich erkälten = üşütmek.",
      "_denetim_kimligi": "A2-13-KR02",
@@ -8172,9 +8172,9 @@
    ],
    "commonErrors": [
     {
-     "wrong": "Er freut ihn.",
+     "wrong": "Er freut ihn. (kendisi seviniyor)",
      "correct": "Er freut sich.",
-     "explanationTr": "Üçüncü kişi dönüşlü: sich.",
+     "explanationTr": "Kendisi seviniyorsa üçüncü kişi dönüşlü zamiri sich gelir. Er freut ihn başka anlamdır: o, onu sevindiriyor.",
      "_denetim_kimligi": "A2-13-ERR01",
      "_kaynak_yolu": "/commonErrors/0"
     },
@@ -8565,7 +8565,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "intro",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A2-09",
     "A2-10",
@@ -8610,7 +8610,7 @@
      "titleTr": "freuen auf / über",
      "explanationTr": "sich freuen auf + Akk.: gelecekteki bir şeyi dört gözle beklemek. sich freuen über + Akk.: olmuş/var olan bir şeye sevinmek.",
      "formula": "Ich freue mich auf den Urlaub. · Ich freue mich über das Geschenk.",
-     "noteTr": "Edatlı soru ve zamirler (worauf? darauf) B1-27'de.",
+     "noteTr": "Edatlı soru ve zamirler (worauf? darauf) B1-28'de.",
      "_denetim_kimligi": "A2-14-KR03",
      "_kaynak_yolu": "/rules/2"
     }
@@ -8642,7 +8642,7 @@
       [
        "sich freuen",
        "auf / über + Akk.",
-       "-i beklemek / -e sevinmek"
+       "-i dört gözle beklemek / -e sevinmek"
       ],
       [
        "sprechen",
@@ -9240,7 +9240,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A1-18",
     "A1-12",
@@ -9364,9 +9364,9 @@
      "_kaynak_yolu": "/examples/3"
     },
     {
-     "de": "Wir wohnen in dem alten Haus.",
+     "de": "Wir wohnen im alten Haus.",
      "tr": "Eski evde oturuyoruz.",
-     "analysisTr": "Dativ: -en.",
+     "analysisTr": "Dativ: -en (in dem → im).",
      "_denetim_kimligi": "A2-15-EX05",
      "_kaynak_yolu": "/examples/4",
      "_tekrar": [
@@ -9484,8 +9484,8 @@
      ]
     },
     {
-     "wrong": "in dem alte Haus",
-     "correct": "in dem alten Haus",
+     "wrong": "im alte Haus",
+     "correct": "im alten Haus",
      "explanationTr": "Dativ: -en.",
      "_denetim_kimligi": "A2-15-ERR03",
      "_kaynak_yolu": "/commonErrors/2"
@@ -9562,7 +9562,7 @@
      "id": "A2-15-Q04",
      "type": "gap_fill",
      "promptTr": "Boşluğu doldur.",
-     "stemDe": "Wir wohnen in dem ___ Haus. (alt)",
+     "stemDe": "Wir wohnen im ___ Haus. (alt)",
      "hintTr": "Dativ",
      "acceptedAnswers": [
       "alten"
@@ -9785,7 +9785,7 @@
      "id": "A2-15-R03",
      "kind": "production",
      "frontTr": "Eski evde oturuyoruz.",
-     "backDe": "Wir wohnen in dem alten Haus.",
+     "backDe": "Wir wohnen im alten Haus.",
      "_denetim_kimligi": "A2-15-R03",
      "_kaynak_yolu": "/review/2",
      "_tekrar": [
@@ -9852,7 +9852,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A2-15",
     "A1-14"
@@ -10022,7 +10022,7 @@
     },
     {
      "de": "Ich kaufe frische Brötchen.",
-     "tr": "Taze küçük ekmek alıyorum.",
+     "tr": "Taze sandviç ekmeği alıyorum.",
      "analysisTr": "Artikelsiz çoğul: -e.",
      "_denetim_kimligi": "A2-16-EX11",
      "_kaynak_yolu": "/examples/10"
@@ -11089,7 +11089,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A2-17",
     "A2-15"
@@ -11112,7 +11112,7 @@
    "rules": [
     {
      "titleTr": "am …-sten",
-     "explanationTr": "Fiilden sonra ya da zarf olarak: am + sıfat + -sten. -d, -t, -s, -ß, -z ile biten sıfatlarda -esten: am kürzesten, am ältesten, am heißesten.",
+     "explanationTr": "Fiilden sonra ya da zarf olarak: am + sıfat + -sten. -d, -t, -s, -ß, -sch, -z ile biten sıfatlarda çoğunlukla -esten: am kürzesten, am ältesten, am heißesten. İstisnalar: groß → am größten; -end ile biten ortaçlar -sten alır: am spannendsten.",
      "formula": "am schnellsten · am kürzesten",
      "noteTr": "Umlaut Komparativ'deki gibi: alt → am ältesten.",
      "_denetim_kimligi": "A2-18-KR01",
@@ -11576,7 +11576,8 @@
      "sourceTr": "Zugspitze Almanya'nın en yüksek dağı.",
      "acceptedAnswers": [
       "Die Zugspitze ist der höchste Berg Deutschlands.",
-      "Die Zugspitze ist der höchste Berg in Deutschland."
+      "Die Zugspitze ist der höchste Berg in Deutschland.",
+      "Die Zugspitze ist Deutschlands höchster Berg."
      ],
      "explanationTr": "der höchste.",
      "_denetim_kimligi": "A2-18-Q13",
@@ -11709,7 +11710,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A1-12",
     "A2-07"
@@ -11882,7 +11883,7 @@
     },
     {
      "de": "Diese Schuhe sind zu klein.",
-     "tr": "Bu ayakkabılar çok küçük.",
+     "tr": "Bu ayakkabılar fazla küçük.",
      "analysisTr": "Çoğul: diese.",
      "_denetim_kimligi": "A2-19-EX11",
      "_kaynak_yolu": "/examples/10"
@@ -12100,7 +12101,7 @@
     {
      "id": "A2-19-Q07",
      "type": "multiple_choice",
-     "promptTr": "'Bu ayakkabılar çok küçük.' hangisi?",
+     "promptTr": "'Bu ayakkabılar fazla küçük.' hangisi?",
      "options": [
       {
        "id": "a",
@@ -13673,7 +13674,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A2-21"
    ],
@@ -13698,7 +13699,7 @@
      "titleTr": "Fiil sonda",
      "explanationTr": "dass yan cümlesinde çekimli fiil en sondadır; ana cümle ile arasına virgül konur.",
      "formula": "Hauptsatz, dass + … + Verb.",
-     "noteTr": "Ayrılabilen fiil birleşir: …, dass er morgen ankommt. Modal: …, dass ich kommen kann.",
+     "noteTr": "Ayrılabilen fiil birleşir: …, dass er morgen ankommt. Modal: …, dass ich kommen kann. (Ersatzinfinitiv ile çekimli fiil öne geçer: …, dass er hat kommen können; B2-11.)",
      "_denetim_kimligi": "A2-22-KR01",
      "_kaynak_yolu": "/rules/0"
     },
@@ -13726,7 +13727,7 @@
       "Ana cümle",
       "dass",
       "Orta alan",
-      "Fiil"
+      "Fiil (sonda)"
      ],
      "rows": [
       [
@@ -13750,8 +13751,8 @@
       [
        "Es ist schade,",
        "dass",
-       "ihr nicht kommen",
-       "könnt."
+       "ihr nicht",
+       "kommen könnt."
       ]
      ],
      "_denetim_kimligi": "A2-22-TB01",
@@ -15506,7 +15507,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A1-19",
     "A2-04"
@@ -15539,7 +15540,7 @@
     },
     {
      "titleTr": "Rica",
-     "explanationTr": "Könnten Sie …? Würden Sie …? + mastar sonda. Kann Sie …? de doğrudur ama daha az kibardır.",
+     "explanationTr": "Könnten Sie …? Würden Sie …? + mastar sonda. Können Sie …? de doğrudur ama daha az kibardır.",
      "formula": "Könnten Sie bitte das Fenster schließen?",
      "noteTr": "Würden Sie mir helfen? ≈ Könnten Sie mir helfen?",
      "_denetim_kimligi": "A2-25-KR02",
@@ -15771,9 +15772,9 @@
      ]
     },
     {
-     "wrong": "Ich will einen Kaffee. (kafede)",
+     "wrong": "Ich will einen Kaffee. (kafede, kibar sipariş olarak)",
      "correct": "Ich hätte gern einen Kaffee.",
-     "explanationTr": "Siparişte kibar biçim.",
+     "explanationTr": "Gramer hatası değil, ama siparişte kaba durur; kibar biçim hätte gern ya da möchte.",
      "_denetim_kimligi": "A2-25-ERR02",
      "_kaynak_yolu": "/commonErrors/1",
      "_tekrar": [
@@ -15794,9 +15795,9 @@
      ]
     },
     {
-     "wrong": "Das würde nett sein.",
+     "wrong": "Das würde nett sein. (doğal söyleyiş olarak)",
      "correct": "Das wäre nett.",
-     "explanationTr": "sein için wäre daha doğal.",
+     "explanationTr": "Gramer bakımından mümkün, ama sein ile wäre çok daha doğal.",
      "_denetim_kimligi": "A2-25-ERR04",
      "_kaynak_yolu": "/commonErrors/3"
     }
@@ -16161,7 +16162,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A2-21",
     "A1-26",
@@ -16223,7 +16224,7 @@
       [
        "Sıfır konum",
        "und, aber, denn, oder, sondern",
-       "özne + fiil",
+       "normal sıra (fiil 2. öğe)",
        "…, denn ich bin müde."
       ],
       [
@@ -16279,7 +16280,7 @@
      ]
     },
     {
-     "de": "Der Bus kam nicht, deswegen bin ich zu spät.",
+     "de": "Der Bus kam nicht, deswegen bin ich zu spät gekommen.",
      "tr": "Otobüs gelmedi, bu yüzden geç kaldım.",
      "analysisTr": "deswegen.",
      "_denetim_kimligi": "A2-26-EX04",
@@ -16293,7 +16294,7 @@
      "_kaynak_yolu": "/examples/4"
     },
     {
-     "de": "Er hat Prüfung, darum lernt er viel.",
+     "de": "Er hat eine Prüfung, darum lernt er viel.",
      "tr": "Sınavı var, bu yüzden çok çalışıyor.",
      "analysisTr": "darum.",
      "_denetim_kimligi": "A2-26-EX06",
@@ -16516,7 +16517,7 @@
      "id": "A2-26-Q04",
      "type": "gap_fill",
      "promptTr": "Boşluğu doldur.",
-     "stemDe": "Der Bus kam nicht, ___ bin ich zu spät.",
+     "stemDe": "Der Bus kam nicht, ___ bin ich zu spät gekommen.",
      "hintTr": "bu yüzden",
      "acceptedAnswers": [
       "deshalb",
@@ -16674,9 +16675,10 @@
      "promptTr": "Almancaya çevir.",
      "sourceTr": "Otobüs gelmedi, bu yüzden geç kaldım.",
      "acceptedAnswers": [
-      "Der Bus kam nicht, deshalb bin ich zu spät.",
+      "Der Bus kam nicht, deshalb bin ich zu spät gekommen.",
       "Der Bus ist nicht gekommen, deshalb bin ich zu spät gekommen.",
-      "Der Bus kam nicht, deswegen bin ich zu spät."
+      "Der Bus kam nicht, deswegen bin ich zu spät gekommen.",
+      "Der Bus kam nicht, darum bin ich zu spät gekommen."
      ],
      "explanationTr": "deshalb.",
      "_denetim_kimligi": "A2-26-Q13",
@@ -17453,7 +17455,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "intro",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A1-21",
     "A2-05"
@@ -17480,7 +17482,7 @@
      "titleTr": "Ne zaman zu?",
      "explanationTr": "versuchen, anfangen, aufhören, vergessen, vorhaben, beginnen, hoffen ve Lust / Zeit haben, Es ist wichtig / schön / schwer'den sonra mastar zu ile gelir.",
      "formula": "Ich versuche, früher aufzustehen.",
-     "noteTr": "Virgül çoğu zaman konur; zorunlu değildir ama okumayı kolaylaştırır.",
+     "noteTr": "Virgül çoğu zaman isteğe bağlıdır ama okumayı kolaylaştırır. Mastar öbeği es gibi bir gönderme sözcüğüyle duyurulmuşsa ya da genişletilmiş öbek bir isme bağlıysa virgül konmalıdır: Es ist wichtig, pünktlich zu sein. Hast du Lust, ins Kino zu gehen?",
      "_denetim_kimligi": "A2-28-KR01",
      "_kaynak_yolu": "/rules/0"
     },
@@ -17931,8 +17933,7 @@
      "promptTr": "Almancaya çevir.",
      "sourceTr": "Dakik olmak önemli.",
      "acceptedAnswers": [
-      "Es ist wichtig, pünktlich zu sein.",
-      "Es ist wichtig pünktlich zu sein."
+      "Es ist wichtig, pünktlich zu sein."
      ],
      "explanationTr": "Es ist + sıfat + zu.",
      "_denetim_kimligi": "A2-28-Q12",
@@ -17945,7 +17946,7 @@
      "sourceTr": "Kapıyı kilitlemeyi unutma!",
      "acceptedAnswers": [
       "Vergiss nicht, die Tür abzuschließen!",
-      "Vergiss nicht, die Tür zuzumachen!"
+      "Vergiss nicht, die Tür zuzuschließen!"
      ],
      "explanationTr": "ab-zu-schließen.",
      "_denetim_kimligi": "A2-28-Q13",
@@ -20875,7 +20876,7 @@
    ]
   },
   {
-   "cumle": "Wir wohnen in dem alten Haus.",
+   "cumle": "Wir wohnen im alten Haus.",
    "adet": 2,
    "kimlikler": [
     "A2-15-EX05",
