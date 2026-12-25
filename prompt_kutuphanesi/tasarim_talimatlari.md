@@ -1060,3 +1060,71 @@ Sade, ağırbaşlı fon müziği (fon_muzigi.wav) -16 dB, konuşmaya sidechain i
 Kontrol listesi: konuşmacı adı/unvanı kullanıcıdan mı? · yüz takibi tüm karelerde başı ortalıyor mu? · kaynak logo/altyazı daireye girmiyor mu? · bölüm grafiği sonraki bölüme taşmıyor mu? · altyazı kaynak altyazıyla aynı mı? · görsellerde yüz/yazı yok mu? · "Temsili görsel" yazısı yok mu?
 Kısa versiyon: 4 bölüm (hook cümlesi, ana iddia, tarih/veri, sonuç), 35–40 sn.
 Üretici: gonderi_feti_yildiz/kronik.py (yuz_takip.json). Örnek kare: prompt_kutuphanesi/tasarim_17_kronik.png.
+
+---
+
+## Tasarım 18 – Çift Tanık Tarzı
+*Sert ve sarsıcı; iki ayrı tanığın sözlerini tek bir adaletsizlik karşıtlığında birleştirir.*
+
+### 1. Claude talimatı
+```
+Çift Tanık tarzında hazırla.
+Video 1: [dosya] – Konuşan: [Ad Soyad veya VATANDAŞ], rol: [ör. Sokak röportajı]
+Video 2: [dosya] – Konuşan: [Ad Soyad], rol: [ör. Hukukçu, KHK'lı]
+Karşıtlık: [A tarafı – ör. Eski bakana 19 gün] ↔ [B tarafı – ör. 1.300 dolar için 2 yıl]
+Kapanış sorusu: [ör. Nerede bu kanun?]
+İngilizce altyazı: [evet/hayır]
+[İstersen: Önce yorum yap, onayımı bekle.]
+```
+### 2. Video (kurgu) talimatı
+```
+Kurgu talimatı (Çift Tanık):
+- Format: 9:16, 1080x1920, 30 fps; toplam 40–55 sn. Sıra: Tanık 1 (≈%40) → Tanık 2 (≈%50) → karşıtlık kapanış kartı (3–4 sn).
+- Zemin: konuya göre B-roll/görsel (kelepçe, tokmak, para destesi, saat, terazi), bulanık, koyu lacivert tonlu (renk doygunluğu düşük), yavaş hareket; vuruş anlarında beyaz kırık cam çizgileri belirir.
+- Üst: lacivert (#0E1A34) kutu, altında ince kırmızı çizgi; içinde beyaz serif kalın BÜYÜK HARF başlık (Playfair Black). Her tanıkta 2 bölüm başlığı (ör. "ESKİ BAKAN 19 GÜNDE EV HAPSİNE ÇIKTI" → "14 YIL YATAN ADAM SORUYOR").
+- Konuşmacı: ortada beyaz halkalı daire (≈420 px), yalnızca yüz/omuz; altında lacivert isim kutusu (AD SOYAD veya VATANDAŞ) + rol satırı ("Sokak röportajı", "Hukukçu, KHK'lı"). İsim bandı tanık boyunca sabit.
+- Altyazı: ortada büyük beyaz serif (Playfair Black, siyah kontur), kelime/öbek akışı; vurucu kelime kırmızı (#CE1622) kutuda beyaz BÜYÜK HARF (19 GÜN, KALK İÇERİ!, 14 SENE, 1.300 $, BLOKE, 7 DEFA, MİLYARLAR). Altında küçük İngilizce çeviri satırı (serif, beyaz).
+- 0. kare (hook): Tanık 1'in en çarpıcı rakamı kırmızı kutuda + başlık; kırık cam efekti.
+- Geçiş: tanıklar arasında kısa beyaz flaş / kırık cam; başlık kutusu değişir.
+- Kapanış kartı: konuşmacı yok; "[A]’ya / KIRMIZI KUTU / [B]’ye / KIRMIZI KUTU / [soru] / KIRMIZI KUTU" + İngilizce özet satırı.
+- Sol altta hesap logosu (Adalet Terazisi) baştan sona.
+- İki ayrı kaynaktan gelen ses: her biri ayrı normalize edilir, aralarında 0,2 sn boşluk; kaynak altyazı/logo kırpılır.
+```
+### 3. Görsel talimatı
+```
+Çift Tanık tarzında bu videonun kapak görselini hazırla.
+Boyut: 1080x1920 (dikey). Ayrıca X için 1600x900 yatay sürüm.
+Düzen: koyu lacivert bulanık zemin, üstte lacivert başlık kutusu, ortada iki tanığın yuvarlak kareleri (üst üste veya yan yana), altta kırmızı kutuda karşıtlık rakamları (ör. 19 GÜN ↔ 2 YIL).
+Konuşmacı varsa yalnızca videodan gerçek kare kullan; yapay zekâ ile yüz üretme; yüz yazıyla kapanmasın. "Temsili görsel" yazısı konmaz.
+Zemin görselleri (ChatGPT/Gemini, 9:16): "Dark navy toned, blurred close-up of [handcuffs on a table / a judge's gavel / stacks of banknotes / an old wall clock / scales of justice], low saturation, cinematic, shallow depth of field, no people's faces, no text, no logos. 
+```
+### Negatif prompt
+```
+faces, people, text, letters, watermark, logo, flag, bright colors, cartoon, oversaturated
+```
+### 4. Paylaşım
+**Instagram / TikTok / YouTube açıklaması:**
+```
+[A tarafı]: [süre/sonuç]. [B tarafı]: [süre/sonuç].
+
+🎙 [Tanık 1]: "[alıntı]"
+🎙 [Tanık 2]: "[alıntı]"
+
+Nerede bu [adalet/kanun]?
+```
+**X (Twitter):**
+```
+[A]: [19 gün]. [B]: [2 yıl].
+[Tanık 1]: "[alıntı]"
+[Tanık 2]: "[alıntı]"
+Nerede bu [adalet]?
+```
+**Hashtag'ler (sadece açıklamada, videoda değil):** `#[konu] #ÇifteStandart #Adalet #KHK #HukukDevleti #AdaletTerazisi`
+
+### 5. Müzik / ses
+Gergin, alçak tonlu fon müziği -16 dB (sidechain); kırmızı kutu ve kırık cam anlarında kısa darbe sesi (-9 dB); tanık geçişinde kısa 'whoosh'. Konuşma: highpass + kompresör, -16 LUFS. Müzik: -16 dB, konuşma altında ducking (sidechain). Efekt: kesimlerde hafif whoosh, vurguda alçak boom. Toplam: -14 LUFS, tepe -1,5 dB, 48 kHz.
+
+### 6. Diğer
+Kontrol listesi: iki tanığın adı/rolü kullanıcıdan veya videodaki yazıdan mı? · karşıtlık rakamları konuşmacıların sözleriyle aynı mı (atıflı)? · İngilizce çeviri doğru mu? · kaynak kanal logoları kırpıldı mı? · yazılar yüzü kapatmıyor mu? · "Temsili görsel" yok mu?
+Kısa versiyon: her tanıktan tek vurucu cümle + kapanış kartı, 25–30 sn.
+Referans: prompt_kutuphanesi/referans/ref_birlesik.mp4 (+ ref_birlesik_kareler.jpg). Örnek kare: prompt_kutuphanesi/tasarim_18_cift_tanik.png (üretici: ornek_tasarimlar/cift_tanik.py).

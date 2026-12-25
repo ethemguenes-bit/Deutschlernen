@@ -650,6 +650,50 @@ Kısa versiyon: 4 bölüm (hook cümlesi, ana iddia, tarih/veri, sonuç), 35–4
  notlar="Belgesel bölümler, sinematik görseller, sağ üstte yüz takipli altın halkalı konuşmacı, kelime kelime aydınlanan altyazı, bölüm ilerleme çubuğu. İlk kullanım: MHP'li Feti Yıldız – AİHM kararları (Aralık 2026), 76 sn. Kullanıcı isteğiyle 'BÖLÜM I/II' etiketleri kaldırıldı, yalnız konu başlığı kalır."),
 ]
 
+# ---------- Tasarım 18 (Aralık 2026) ----------
+D += [
+dict(no="18", ad="Tasarım 18 – Çift Tanık Tarzı", durum="Hazır", sure="50", etiketler="Çift Tanık; iki video birleşik; çifte standart; karşıtlık; sokak röportajı; uzman; KHK; iki dilli",
+ ton="Sert ve sarsıcı; iki ayrı tanığın sözlerini tek bir adaletsizlik karşıtlığında birleştirir.",
+ claude="""Çift Tanık tarzında hazırla.
+Video 1: [dosya] – Konuşan: [Ad Soyad veya VATANDAŞ], rol: [ör. Sokak röportajı]
+Video 2: [dosya] – Konuşan: [Ad Soyad], rol: [ör. Hukukçu, KHK'lı]
+Karşıtlık: [A tarafı – ör. Eski bakana 19 gün] ↔ [B tarafı – ör. 1.300 dolar için 2 yıl]
+Kapanış sorusu: [ör. Nerede bu kanun?]
+İngilizce altyazı: [evet/hayır]
+[İstersen: Önce yorum yap, onayımı bekle.]""",
+ video="""Kurgu talimatı (Çift Tanık):
+- Format: 9:16, 1080x1920, 30 fps; toplam 40–55 sn. Sıra: Tanık 1 (≈%40) → Tanık 2 (≈%50) → karşıtlık kapanış kartı (3–4 sn).
+- Zemin: konuya göre B-roll/görsel (kelepçe, tokmak, para destesi, saat, terazi), bulanık, koyu lacivert tonlu (renk doygunluğu düşük), yavaş hareket; vuruş anlarında beyaz kırık cam çizgileri belirir.
+- Üst: lacivert (#0E1A34) kutu, altında ince kırmızı çizgi; içinde beyaz serif kalın BÜYÜK HARF başlık (Playfair Black). Her tanıkta 2 bölüm başlığı (ör. "ESKİ BAKAN 19 GÜNDE EV HAPSİNE ÇIKTI" → "14 YIL YATAN ADAM SORUYOR").
+- Konuşmacı: ortada beyaz halkalı daire (≈420 px), yalnızca yüz/omuz; altında lacivert isim kutusu (AD SOYAD veya VATANDAŞ) + rol satırı ("Sokak röportajı", "Hukukçu, KHK'lı"). İsim bandı tanık boyunca sabit.
+- Altyazı: ortada büyük beyaz serif (Playfair Black, siyah kontur), kelime/öbek akışı; vurucu kelime kırmızı (#CE1622) kutuda beyaz BÜYÜK HARF (19 GÜN, KALK İÇERİ!, 14 SENE, 1.300 $, BLOKE, 7 DEFA, MİLYARLAR). Altında küçük İngilizce çeviri satırı (serif, beyaz).
+- 0. kare (hook): Tanık 1'in en çarpıcı rakamı kırmızı kutuda + başlık; kırık cam efekti.
+- Geçiş: tanıklar arasında kısa beyaz flaş / kırık cam; başlık kutusu değişir.
+- Kapanış kartı: konuşmacı yok; "[A]’ya / KIRMIZI KUTU / [B]’ye / KIRMIZI KUTU / [soru] / KIRMIZI KUTU" + İngilizce özet satırı.
+- Sol altta hesap logosu (Adalet Terazisi) baştan sona.
+- İki ayrı kaynaktan gelen ses: her biri ayrı normalize edilir, aralarında 0,2 sn boşluk; kaynak altyazı/logo kırpılır.""",
+ gorsel=KAPAK_N("Çift Tanık", "Düzen: koyu lacivert bulanık zemin, üstte lacivert başlık kutusu, ortada iki tanığın yuvarlak kareleri (üst üste veya yan yana), altta kırmızı kutuda karşıtlık rakamları (ör. 19 GÜN ↔ 2 YIL).") + """
+Zemin görselleri (ChatGPT/Gemini, 9:16): "Dark navy toned, blurred close-up of [handcuffs on a table / a judge's gavel / stacks of banknotes / an old wall clock / scales of justice], low saturation, cinematic, shallow depth of field, no people's faces, no text, no logos. """,
+ negatif="faces, people, text, letters, watermark, logo, flag, bright colors, cartoon, oversaturated",
+ araclar="Claude Code (Python + PIL + ffmpeg); ChatGPT/Gemini (zemin görselleri)",
+ aciklama="""[A tarafı]: [süre/sonuç]. [B tarafı]: [süre/sonuç].
+
+🎙 [Tanık 1]: "[alıntı]"
+🎙 [Tanık 2]: "[alıntı]"
+
+Nerede bu [adalet/kanun]?""",
+ x="""[A]: [19 gün]. [B]: [2 yıl].
+[Tanık 1]: "[alıntı]"
+[Tanık 2]: "[alıntı]"
+Nerede bu [adalet]?""",
+ hashtag="#[konu] #ÇifteStandart #Adalet #KHK #HukukDevleti #AdaletTerazisi",
+ muzik="Gergin, alçak tonlu fon müziği -16 dB (sidechain); kırmızı kutu ve kırık cam anlarında kısa darbe sesi (-9 dB); tanık geçişinde kısa 'whoosh'. " + SES,
+ diger="""Kontrol listesi: iki tanığın adı/rolü kullanıcıdan veya videodaki yazıdan mı? · karşıtlık rakamları konuşmacıların sözleriyle aynı mı (atıflı)? · İngilizce çeviri doğru mu? · kaynak kanal logoları kırpıldı mı? · yazılar yüzü kapatmıyor mu? · "Temsili görsel" yok mu?
+Kısa versiyon: her tanıktan tek vurucu cümle + kapanış kartı, 25–30 sn.
+Referans: prompt_kutuphanesi/referans/ref_birlesik.mp4 (+ ref_birlesik_kareler.jpg). Örnek kare: prompt_kutuphanesi/tasarim_18_cift_tanik.png (üretici: ornek_tasarimlar/cift_tanik.py).""",
+ notlar="İki ayrı videoyu (ör. sokak röportajı + uzman) tek bir çifte standart karşıtlığında birleştirir: lacivert başlık kutusu, beyaz halkalı yuvarlak konuşmacı, kırmızı kutulu vurucu kelimeler, serif büyük altyazı + İngilizce satır, kırık cam efekti, karşıtlık kapanış kartı. Referans: kullanıcının gönderdiği örnek (Aralık 2026)."),
+]
+
 # ---------- Markdown ----------
 md = ["# Tasarım Talimatları", "", "Her tasarım için: **Claude**, **Video (kurgu)**, **Görsel**, **Negatif**, **Paylaşım** (Instagram/TikTok/YouTube + X), **Müzik/Ses** ve **Diğer**.", "", ORTAK_KURAL, ""]
 for d in D:
