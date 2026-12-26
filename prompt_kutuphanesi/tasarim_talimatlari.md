@@ -1391,3 +1391,74 @@ Tamamen sentez ses: nabız eğrisine bağlı kalp atışı (lub-dub) + monitör 
 Kontrol listesi: mozaikte siyasetçi karesi yok mu? · konuşmalar arası boşluk ≤2 sn mi? · ilk 5 sn hızlı mı? · her kesit tam cümle mi (otomatik döküm)? · grafik rakamsız mı? · sessizlik gerçekten sessiz mi? · EKG finalde tavan yapıyor mu? · −14 LUFS, tepe −1,5 dB?
 Kısa versiyon: hook + 2 konuşma + alarm + sessizlik + final, 25–30 sn.
 Üretici: gonderi_nabiz/nabiz.py (A2/A3/S0/S1/SG zaman sabitleri, Q konuşma listesi). Örnek kare: prompt_kutuphanesi/tasarim_22_nabiz.png.
+
+---
+
+## Tasarım 23 – Sayaç Monitör Tarzı
+*Acil ve ağırbaşlı; konuşmacının verdiği rakamı ilk karede sayarak gösterir, konuşmayı zayıf atan bir kalp çizgisi eşliğinde akıtır, talepler kartıyla biter.*
+
+### 1. Claude talimatı
+```
+Sayaç Monitör tarzında hazırla.
+Konuşmacı videosu: [dosya] – Ad, unvan: [Ad Soyad, parti/görev] (yoksa "Milletvekili")
+Sayaç rakamları: [ör. 1.400 hasta mahpus / 335 ağır hasta] – konuşmacının söylediği rakamlar.
+Damgalar: [ör. ÖLÜMÜ BEKLENEN İNSANLAR, TAHLİYE]
+Talepler kartı: [3 madde + kırmızı dev çağrı]
+Süre: [ör. 50 sn]; [İstersen: anlam bütünlüğü bozulmadan iki bölüme böl.]
+```
+### 2. Video (kurgu) talimatı
+```
+Kurgu talimatı (Sayaç Monitör):
+- Format: 9:16, 1080x1920, 30 fps; 45–60 sn (iki bölüm: 20–35 sn). Seslendirme yok; konuşmadan tam cümleler, kesimler sessizlikte, her kesit otomatik dökümle kontrol (kırpık kelime yok).
+- Zemin: aktif karenin bulanık, koyu hâli.
+- Üst panel (0. kare hook): iki sayaç yan yana (Anton 120): sol beyaz [rakam 1] + etiket, sağ kırmızı [rakam 2] + etiket; ilk karede rakam görünür, 1,3 sn içinde tamamlanır; altında "Konuşmacının aktardığı istatistik" (bölünürse "BÖLÜM X/2 · …").
+- Pencere: 1000x1000 (x 40, y 380), konuşmacı merkezli kırpma; geniş/yakın çekim geçişinde kırpma yumuşakça değişir; beyaz çerçeve.
+- Damga: kritik cümlede pencerenin sol altında kırmızı çerçeveli Anton damga (1,4x → 1x, 3° eğik) + alçak darbe sesi.
+- İsim bandı (baştan sona): pencerenin altında kırmızı şerit + siyah kutu; AD (Black 40) + parti · yer (Medium 26).
+- Altyazı: Montserrat ExtraBold 58, kelime kelime griden beyaza; anahtar kelime kırmızı kutu.
+- Alt: zayıf ve düzensiz atan kırmızı EKG çizgisi (rakam yok).
+- Kesitler arası 0,12 sn beyaz parlama.
+- Kapanış (6 sn, siyah): sayaç rakamları + "Basın toplantısındaki talepler:" 3 madde + kırmızı/beyaz dev çağrı (ör. TAYFUN KAHRAMAN / TAHLİYE EDİLSİN). Bölünmüş 1. bölümde talepler yerine en güçlü alıntı + konuşmacı adı + kısa çağrı.
+- Varyant (tek kişi tanıklığı, ör. Asuman Birinci'ye Nefes Ol): sayaç yok, tam ekran dikey video, açılışta dev Anton iki satır, kapanışta kişi kartı + "TEDAVİSİ YAPILSIN."
+- Videoda hashtag yok; kayıt eskiyse SON DAKİKA/CANLI yok.
+```
+### 3. Görsel talimatı
+```
+Sayaç Monitör tarzında bu videonun kapak görselini hazırla.
+Boyut: 1080x1920 (dikey). Ayrıca X için 1600x900 yatay sürüm.
+Düzen: üstte iki sayaç (beyaz/kırmızı), ortada konuşmacının gerçek karesi, sol altta kırmızı damga, altta kalp çizgisi.
+Konuşmacı varsa yalnızca videodan gerçek kare kullan; yapay zekâ ile yüz üretme; yüz yazıyla kapanmasın. "Temsili görsel" yazısı konmaz.
+```
+### 4. Paylaşım
+**Instagram / TikTok / YouTube açıklaması:**
+```
+[Rakam 1]. [Rakam 2]. 🫀
+
+[Ad, unvan], [yer]de [konu] anlattı:
+▪️ "[alıntı 1]"
+▪️ "[alıntı 2]"
+
+Talepleri:
+✔️ [talep 1]
+✔️ [talep 2]
+✔️ [talep 3]
+
+İfadeler konuşmacıya aittir.
+```
+**X (Twitter):**
+```
+[Rakam cümlesi].
+
+[Ad]: "[en güçlü alıntı]"
+
+[talepler, kısa] @[ilgili kurum]
+```
+**Hashtag'ler (sadece açıklamada, videoda değil):** `#HastaMahpuslar #İnsanHakları #[kişi] #YaşamHakkı #AdaletTerazisi`
+
+### 5. Müzik / ses
+Fon müziği -18 dB, konuşma altında %55 ducking; her ~0,95 sn hafif monitör bipi; damgalarda 55 Hz darbe; kapanışta müzik yükselir. Son: limiter + loudnorm, gerekirse ses seviyesi düzeltmesi. Konuşma: highpass + kompresör, -16 LUFS. Müzik: -16 dB, konuşma altında ducking (sidechain). Efekt: kesimlerde hafif whoosh, vurguda alçak boom. Toplam: -14 LUFS, tepe -1,5 dB, 48 kHz.
+
+### 6. Diğer
+Kontrol listesi: rakamlar konuşmacının söylediği mi, atıf satırı var mı? · ad doğru kaynaktan mı? · her kesit tam cümle mi (otomatik döküm)? · damga yüzü kapatmıyor mu? · kalp çizgisinde sahte değer yok mu? · −14 LUFS?
+Kısa versiyon / bölme: 1. bölüm rakamlar + durum (20–25 sn), 2. bölüm sonuçlar + talepler (30–35 sn); her bölüm kendi kapanış kartıyla, "Devamı" kartı yok.
+Üretici: gonderi_335_hasta_mahpus/hasta_mahpus.py (PART=1/2); varyant: gonderi_asuman_nefes/nefes.py. Örnek kare: prompt_kutuphanesi/tasarim_23_sayac_monitor.png.

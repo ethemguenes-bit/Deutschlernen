@@ -859,6 +859,52 @@ Her karenin arkasında bir hayat var.
 Kısa versiyon: hook + 2 konuşma + alarm + sessizlik + final, 25–30 sn.
 Üretici: gonderi_nabiz/nabiz.py (A2/A3/S0/S1/SG zaman sabitleri, Q konuşma listesi). Örnek kare: prompt_kutuphanesi/tasarim_22_nabiz.png.""",
  notlar="Mozaik + büyüyüp küçülen kareler + kalp monitörü EKG + nabız eğrisine bağlı gerilim + 1 sn sessizlik + tavan yapan final. İlk kullanım: NABIZ – mağduriyetlerin kalp atışı (75 sn → izleyici yorumuyla 51 sn sıkı sürüm), Aralık 2026."),
+dict(no="23", ad="Tasarım 23 – Sayaç Monitör Tarzı", durum="Hazır", sure="45-60 (bölünürse 20-35)", etiketler="Sayaç; rakam; monitör; EKG; hasta mahpus; damga; talepler kartı; acil çağrı; iki bölüm",
+ ton="Acil ve ağırbaşlı; konuşmacının verdiği rakamı ilk karede sayarak gösterir, konuşmayı zayıf atan bir kalp çizgisi eşliğinde akıtır, talepler kartıyla biter.",
+ claude="""Sayaç Monitör tarzında hazırla.
+Konuşmacı videosu: [dosya] – Ad, unvan: [Ad Soyad, parti/görev] (yoksa "Milletvekili")
+Sayaç rakamları: [ör. 1.400 hasta mahpus / 335 ağır hasta] – konuşmacının söylediği rakamlar.
+Damgalar: [ör. ÖLÜMÜ BEKLENEN İNSANLAR, TAHLİYE]
+Talepler kartı: [3 madde + kırmızı dev çağrı]
+Süre: [ör. 50 sn]; [İstersen: anlam bütünlüğü bozulmadan iki bölüme böl.]""",
+ video="""Kurgu talimatı (Sayaç Monitör):
+- Format: 9:16, 1080x1920, 30 fps; 45–60 sn (iki bölüm: 20–35 sn). Seslendirme yok; konuşmadan tam cümleler, kesimler sessizlikte, her kesit otomatik dökümle kontrol (kırpık kelime yok).
+- Zemin: aktif karenin bulanık, koyu hâli.
+- Üst panel (0. kare hook): iki sayaç yan yana (Anton 120): sol beyaz [rakam 1] + etiket, sağ kırmızı [rakam 2] + etiket; ilk karede rakam görünür, 1,3 sn içinde tamamlanır; altında "Konuşmacının aktardığı istatistik" (bölünürse "BÖLÜM X/2 · …").
+- Pencere: 1000x1000 (x 40, y 380), konuşmacı merkezli kırpma; geniş/yakın çekim geçişinde kırpma yumuşakça değişir; beyaz çerçeve.
+- Damga: kritik cümlede pencerenin sol altında kırmızı çerçeveli Anton damga (1,4x → 1x, 3° eğik) + alçak darbe sesi.
+- İsim bandı (baştan sona): pencerenin altında kırmızı şerit + siyah kutu; AD (Black 40) + parti · yer (Medium 26).
+- Altyazı: Montserrat ExtraBold 58, kelime kelime griden beyaza; anahtar kelime kırmızı kutu.
+- Alt: zayıf ve düzensiz atan kırmızı EKG çizgisi (rakam yok).
+- Kesitler arası 0,12 sn beyaz parlama.
+- Kapanış (6 sn, siyah): sayaç rakamları + "Basın toplantısındaki talepler:" 3 madde + kırmızı/beyaz dev çağrı (ör. TAYFUN KAHRAMAN / TAHLİYE EDİLSİN). Bölünmüş 1. bölümde talepler yerine en güçlü alıntı + konuşmacı adı + kısa çağrı.
+- Varyant (tek kişi tanıklığı, ör. Asuman Birinci'ye Nefes Ol): sayaç yok, tam ekran dikey video, açılışta dev Anton iki satır, kapanışta kişi kartı + "TEDAVİSİ YAPILSIN."
+- Videoda hashtag yok; kayıt eskiyse SON DAKİKA/CANLI yok.""",
+ gorsel=KAPAK_N("Sayaç Monitör", "Düzen: üstte iki sayaç (beyaz/kırmızı), ortada konuşmacının gerçek karesi, sol altta kırmızı damga, altta kalp çizgisi."),
+ negatif="", araclar="Claude Code (Python + PIL + ffmpeg; monitör bipi ve darbe sesi numpy ile; yerel otomatik döküm ile kesim kontrolü)",
+ aciklama="""[Rakam 1]. [Rakam 2]. 🫀
+
+[Ad, unvan], [yer]de [konu] anlattı:
+▪️ "[alıntı 1]"
+▪️ "[alıntı 2]"
+
+Talepleri:
+✔️ [talep 1]
+✔️ [talep 2]
+✔️ [talep 3]
+
+İfadeler konuşmacıya aittir.""",
+ x="""[Rakam cümlesi].
+
+[Ad]: "[en güçlü alıntı]"
+
+[talepler, kısa] @[ilgili kurum]""",
+ hashtag="#HastaMahpuslar #İnsanHakları #[kişi] #YaşamHakkı #AdaletTerazisi",
+ muzik="Fon müziği -18 dB, konuşma altında %55 ducking; her ~0,95 sn hafif monitör bipi; damgalarda 55 Hz darbe; kapanışta müzik yükselir. Son: limiter + loudnorm, gerekirse ses seviyesi düzeltmesi. " + SES,
+ diger="""Kontrol listesi: rakamlar konuşmacının söylediği mi, atıf satırı var mı? · ad doğru kaynaktan mı? · her kesit tam cümle mi (otomatik döküm)? · damga yüzü kapatmıyor mu? · kalp çizgisinde sahte değer yok mu? · −14 LUFS?
+Kısa versiyon / bölme: 1. bölüm rakamlar + durum (20–25 sn), 2. bölüm sonuçlar + talepler (30–35 sn); her bölüm kendi kapanış kartıyla, "Devamı" kartı yok.
+Üretici: gonderi_335_hasta_mahpus/hasta_mahpus.py (PART=1/2); varyant: gonderi_asuman_nefes/nefes.py. Örnek kare: prompt_kutuphanesi/tasarim_23_sayac_monitor.png.""",
+ notlar="Sayaçlı üst panel + konuşmacı penceresi + damgalar + zayıf kalp çizgisi + talepler kartı; iki bölüme bölünebilir. İlk kullanım: 335 ağır hasta mahpus (Prof. Dr. Mühip Kanko, Aralık 2026); varyant: Asuman Birinci'ye Nefes Ol."),
 ]
 
 # ---------- Markdown ----------
