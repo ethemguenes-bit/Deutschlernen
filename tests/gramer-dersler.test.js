@@ -102,7 +102,7 @@ for (const f of files) {
     }
   }
 }
-ok(zumN >= 950, 'ZUM ek alıştırmaları (' + zumN + ')');
+ok(zumN >= 1150, 'ZUM ek alıştırmaları (' + zumN + ')');
 
 // Cevap denetimi politikası (§11): NFC, boşluk, sondaki nokta; harf/umlaut/virgül farkı yazım notu; gramer hatası yanlış
 const Q = { type: 'translation', acceptedAnswers: ['Ich koche zu Hause, um Geld zu sparen.'], wrongAnswerFeedbackTr: {} };
