@@ -2,8 +2,8 @@
  "meta": {
   "dosya": "Satzheft_Gramer_Denetim_A1.json",
   "uygulama": "Satzheft",
-  "uygulama_surumu": "v129",
-  "olusturma_tarihi": "2026-12-25",
+  "uygulama_surumu": "v145",
+  "olusturma_tarihi": "2026-12-26",
   "kodlama": "UTF-8",
   "uretici": "node tools/gramer_denetim_olustur.js",
   "inceleme_durumu": "İnsan incelemesi yapılmadı (reviewStatus.human: none).",
@@ -23,7 +23,7 @@
   "koruma": "Kaynak kayıtlar değiştirilmeden aktarıldı. \"_\" ile başlayan alanlar denetim için eklendi; silindiklerinde kayıt kaynak dosyadakiyle birebir aynıdır.",
   "kaynaklar": {
    "tam_dersler": "gramer-katalog/dersler/*.json",
-   "kisa_dersler": "index.html (satır 5311…)",
+   "kisa_dersler": "index.html (satır 5324…)",
    "wegweiser": "rehber/grammatik.js, rehber/b2.js, rehber/b2extra.js, rehber/c1.js, rehber/c1extra.js",
    "quiz_sorulari": "sorubankasi.js (kısa ders ve Wegweiser mini testleri; çözülmüş hâli _quiz_sorulari alanında)"
   },
@@ -861,7 +861,117 @@
     "linguistic": "self_review",
     "pedagogical": "self_review",
     "human": "none"
-   }
+   },
+   "zum": [
+    {
+     "id": "A1-01-ZS1",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Personalpronomen",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/28481",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Personalpronomen_-_im_Nominativ%2C_Akkusativ_und_Dativ_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-01-Z01",
+       "type": "gap_fill",
+       "promptTr": "Uygun özne zamirini yaz.",
+       "stemDe": "Peter ist mein Freund; ___ wohnt in Berlin.",
+       "acceptedAnswers": [
+        "er"
+       ],
+       "explanationTr": "Özne zamiri, kimin/neyin eylemi yaptığını gösterir ve fiil ona göre çekilir: Peter → er, Maria → sie, Peter und Maria → sie, Max (sen) → du, Irina und Ahmet (siz) → ihr."
+      },
+      {
+       "id": "A1-01-Z02",
+       "type": "gap_fill",
+       "promptTr": "Uygun özne zamirini yaz.",
+       "stemDe": "Peter ist mein Freund; er wohnt in Berlin. Maria kommt aus Spanien; ___ lernt Deutsch.",
+       "acceptedAnswers": [
+        "sie"
+       ],
+       "explanationTr": "Özne zamiri, kimin/neyin eylemi yaptığını gösterir ve fiil ona göre çekilir: Peter → er, Maria → sie, Peter und Maria → sie, Max (sen) → du, Irina und Ahmet (siz) → ihr."
+      },
+      {
+       "id": "A1-01-Z03",
+       "type": "gap_fill",
+       "promptTr": "Uygun özne zamirini yaz.",
+       "stemDe": "Maria kommt aus Spanien; sie lernt Deutsch. Peter und Maria wohnen in Berlin und ___ lernen Deutsch.",
+       "acceptedAnswers": [
+        "sie"
+       ],
+       "explanationTr": "Özne zamiri, kimin/neyin eylemi yaptığını gösterir ve fiil ona göre çekilir: Peter → er, Maria → sie, Peter und Maria → sie, Max (sen) → du, Irina und Ahmet (siz) → ihr."
+      },
+      {
+       "id": "A1-01-Z04",
+       "type": "gap_fill",
+       "promptTr": "Uygun özne zamirini yaz.",
+       "stemDe": "Peter und Maria wohnen in Berlin und sie lernen Deutsch. Hallo Max, kommst ___ morgen zum Deutschkurs?",
+       "acceptedAnswers": [
+        "du"
+       ],
+       "explanationTr": "Özne zamiri, kimin/neyin eylemi yaptığını gösterir ve fiil ona göre çekilir: Peter → er, Maria → sie, Peter und Maria → sie, Max (sen) → du, Irina und Ahmet (siz) → ihr."
+      },
+      {
+       "id": "A1-01-Z05",
+       "type": "gap_fill",
+       "promptTr": "Uygun özne zamirini yaz.",
+       "stemDe": "Hallo Max, kommst du morgen zum Deutschkurs? Hallo Irina und Ahmet, kommt ___ auch?",
+       "acceptedAnswers": [
+        "ihr"
+       ],
+       "explanationTr": "Özne zamiri, kimin/neyin eylemi yaptığını gösterir ve fiil ona göre çekilir: Peter → er, Maria → sie, Peter und Maria → sie, Max (sen) → du, Irina und Ahmet (siz) → ihr."
+      }
+     ]
+    },
+    {
+     "id": "A1-01-ZS2",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Personalpronomen",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/41851",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Personalpronomen_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-01-Z06",
+       "type": "gap_fill",
+       "promptTr": "Uygun özne zamirini yaz.",
+       "stemDe": "Das bin ___.",
+       "acceptedAnswers": [
+        "ich"
+       ],
+       "explanationTr": "Fiil çekimi zamiri belli eder: bin → ich, bist → du, seid → ihr."
+      },
+      {
+       "id": "A1-01-Z07",
+       "type": "gap_fill",
+       "promptTr": "Uygun özne zamirini yaz.",
+       "stemDe": "Das bist ___.",
+       "acceptedAnswers": [
+        "du"
+       ],
+       "explanationTr": "Fiil çekimi zamiri belli eder: bin → ich, bist → du, seid → ihr."
+      },
+      {
+       "id": "A1-01-Z08",
+       "type": "gap_fill",
+       "promptTr": "Uygun özne zamirini yaz.",
+       "stemDe": "Das seid ___.",
+       "acceptedAnswers": [
+        "ihr"
+       ],
+       "explanationTr": "Fiil çekimi zamiri belli eder: bin → ich, bist → du, seid → ihr."
+      }
+     ]
+    }
+   ]
   },
   {
    "_denetim_kimligi": "A1-02",
@@ -1497,7 +1607,419 @@
     "linguistic": "self_review",
     "pedagogical": "self_review",
     "human": "none"
-   }
+   },
+   "zum": [
+    {
+     "id": "A1-02-ZS1",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "sein und haben - im Präsens | Aufgaben-Reihe",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/30651",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Sein_und_haben_-_im_Pr%C3%A4sens_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-02-Z01",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ich ___",
+       "acceptedAnswers": [
+        "bin"
+       ],
+       "hintTr": "sein · ich",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z02",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "bist"
+       ],
+       "hintTr": "sein · du",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z03",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "ist"
+       ],
+       "hintTr": "sein · er/sie/es",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z04",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "wir ___",
+       "acceptedAnswers": [
+        "sind"
+       ],
+       "hintTr": "sein · wir",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z05",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ihr ___",
+       "acceptedAnswers": [
+        "seid"
+       ],
+       "hintTr": "sein · ihr",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z06",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "sie ___",
+       "acceptedAnswers": [
+        "sind"
+       ],
+       "hintTr": "sein · sie (onlar) / Sie",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z07",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ich ___",
+       "acceptedAnswers": [
+        "habe"
+       ],
+       "hintTr": "haben · ich",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z08",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "hast"
+       ],
+       "hintTr": "haben · du",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z09",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "hat"
+       ],
+       "hintTr": "haben · er/sie/es",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z10",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "wir ___",
+       "acceptedAnswers": [
+        "haben"
+       ],
+       "hintTr": "haben · wir",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z11",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ihr ___",
+       "acceptedAnswers": [
+        "habt"
+       ],
+       "hintTr": "haben · ihr",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z12",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "sie ___",
+       "acceptedAnswers": [
+        "haben"
+       ],
+       "hintTr": "haben · sie (onlar) / Sie",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z13",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "___ du 12 Jahre alt?",
+       "acceptedAnswers": [
+        "Bist"
+       ],
+       "hintTr": "sein",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z14",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Nein, ich ___ 13 Jahre alt.",
+       "acceptedAnswers": [
+        "bin"
+       ],
+       "hintTr": "sein",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z15",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Tina ___ in der 8. Klasse.",
+       "acceptedAnswers": [
+        "ist"
+       ],
+       "hintTr": "sein",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z16",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "___ Renate die Mutter von Tina?",
+       "acceptedAnswers": [
+        "Ist"
+       ],
+       "hintTr": "sein",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z17",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "___ Stefan und Tina die Kinder von Renate?",
+       "acceptedAnswers": [
+        "Sind"
+       ],
+       "hintTr": "sein",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z18",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Meine Freunde ___ Rafael und Leon.",
+       "acceptedAnswers": [
+        "sind"
+       ],
+       "hintTr": "sein",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z19",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "___ Melanie deine Lehrerin?",
+       "acceptedAnswers": [
+        "Ist"
+       ],
+       "hintTr": "sein",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z20",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Wie viele Personen ___ ihr zu Hause?",
+       "acceptedAnswers": [
+        "seid"
+       ],
+       "hintTr": "sein",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z21",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Wir ___ vier Personen zu Hause: meine Mutter, mein Vater, mein Bruder und ich.",
+       "acceptedAnswers": [
+        "sind"
+       ],
+       "hintTr": "sein",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z22",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Herr und Frau Meyer ___ die Eltern von Tina und Stefan.",
+       "acceptedAnswers": [
+        "sind"
+       ],
+       "hintTr": "sein",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z23",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Entschuldigung, ___ Sie Frau Scholz?",
+       "acceptedAnswers": [
+        "sind"
+       ],
+       "hintTr": "sein",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z24",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Nein, ich ___ Frau Schulz.",
+       "acceptedAnswers": [
+        "bin"
+       ],
+       "hintTr": "sein",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z25",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Wer ___ du?",
+       "acceptedAnswers": [
+        "bist"
+       ],
+       "hintTr": "sein",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z26",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Ich ___ keine Geschwister.",
+       "acceptedAnswers": [
+        "habe"
+       ],
+       "hintTr": "haben",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z27",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "___ du eine große Familie?",
+       "acceptedAnswers": [
+        "Hast"
+       ],
+       "hintTr": "haben",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z28",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Tina ___ eine Katze. Sie heißt Mitzie.",
+       "acceptedAnswers": [
+        "hat"
+       ],
+       "hintTr": "haben",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z29",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Familie Meier ___ ein Haus.",
+       "acceptedAnswers": [
+        "hat"
+       ],
+       "hintTr": "haben",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z30",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Stefan ___ einen Freund. Er heißt Christoph.",
+       "acceptedAnswers": [
+        "hat"
+       ],
+       "hintTr": "haben",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z31",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "___ Stefan eine Schwester?",
+       "acceptedAnswers": [
+        "Hat"
+       ],
+       "hintTr": "haben",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z32",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Wir ___ keine E-Mail-Adresse.",
+       "acceptedAnswers": [
+        "haben"
+       ],
+       "hintTr": "haben",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z33",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "___ ihr Geschwister?",
+       "acceptedAnswers": [
+        "Habt"
+       ],
+       "hintTr": "haben",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z34",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Stefan und Tina ___ einen Onkel. Er heißt Thomas. Und sie haben viele Freunde.",
+       "acceptedAnswers": [
+        "haben"
+       ],
+       "hintTr": "haben",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z35",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Stefan und Tina haben einen Onkel. Er heißt Thomas. Und sie ___ viele Freunde.",
+       "acceptedAnswers": [
+        "haben"
+       ],
+       "hintTr": "haben",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      },
+      {
+       "id": "A1-02-Z36",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "___ Sie Kinder, Frau Meier?",
+       "acceptedAnswers": [
+        "Haben"
+       ],
+       "hintTr": "haben",
+       "explanationTr": "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+      }
+     ]
+    }
+   ]
   },
   {
    "_denetim_kimligi": "A1-03",
@@ -2122,7 +2644,421 @@
     "linguistic": "self_review",
     "pedagogical": "self_review",
     "human": "none"
-   }
+   },
+   "zum": [
+    {
+     "id": "A1-03-ZS1",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "leben - im Präsens",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/22091",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Pr%C3%A4sens_-_schwache_Verben_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-03-Z01",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ich ___",
+       "acceptedAnswers": [
+        "lerne"
+       ],
+       "hintTr": "lernen · ich",
+       "explanationTr": "Düzenli fiilde kök + ek: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. Kökü s/ß/z ile biten fiilde du biçimine yalnız -t gelir: du heißt."
+      },
+      {
+       "id": "A1-03-Z02",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "lernst"
+       ],
+       "hintTr": "lernen · du",
+       "explanationTr": "Düzenli fiilde kök + ek: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. Kökü s/ß/z ile biten fiilde du biçimine yalnız -t gelir: du heißt."
+      },
+      {
+       "id": "A1-03-Z03",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "lernt"
+       ],
+       "hintTr": "lernen · er/sie/es",
+       "explanationTr": "Düzenli fiilde kök + ek: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. Kökü s/ß/z ile biten fiilde du biçimine yalnız -t gelir: du heißt."
+      },
+      {
+       "id": "A1-03-Z04",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "wir ___",
+       "acceptedAnswers": [
+        "lernen"
+       ],
+       "hintTr": "lernen · wir",
+       "explanationTr": "Düzenli fiilde kök + ek: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. Kökü s/ß/z ile biten fiilde du biçimine yalnız -t gelir: du heißt."
+      },
+      {
+       "id": "A1-03-Z05",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ihr ___",
+       "acceptedAnswers": [
+        "lernt"
+       ],
+       "hintTr": "lernen · ihr",
+       "explanationTr": "Düzenli fiilde kök + ek: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. Kökü s/ß/z ile biten fiilde du biçimine yalnız -t gelir: du heißt."
+      },
+      {
+       "id": "A1-03-Z06",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "sie ___",
+       "acceptedAnswers": [
+        "lernen"
+       ],
+       "hintTr": "lernen · sie (onlar) / Sie",
+       "explanationTr": "Düzenli fiilde kök + ek: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. Kökü s/ß/z ile biten fiilde du biçimine yalnız -t gelir: du heißt."
+      }
+     ]
+    },
+    {
+     "id": "A1-03-ZS2",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "leben - im Präsens",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/22087",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Pr%C3%A4sens_-_schwache_Verben_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-03-Z07",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ich ___",
+       "acceptedAnswers": [
+        "lebe"
+       ],
+       "hintTr": "leben · ich",
+       "explanationTr": "Düzenli fiilde kök + ek: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en."
+      },
+      {
+       "id": "A1-03-Z08",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "lebst"
+       ],
+       "hintTr": "leben · du",
+       "explanationTr": "Düzenli fiilde kök + ek: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en."
+      },
+      {
+       "id": "A1-03-Z09",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "lebt"
+       ],
+       "hintTr": "leben · er/sie/es",
+       "explanationTr": "Düzenli fiilde kök + ek: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en."
+      },
+      {
+       "id": "A1-03-Z10",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "wir ___",
+       "acceptedAnswers": [
+        "leben"
+       ],
+       "hintTr": "leben · wir",
+       "explanationTr": "Düzenli fiilde kök + ek: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en."
+      },
+      {
+       "id": "A1-03-Z11",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ihr ___",
+       "acceptedAnswers": [
+        "lebt"
+       ],
+       "hintTr": "leben · ihr",
+       "explanationTr": "Düzenli fiilde kök + ek: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en."
+      },
+      {
+       "id": "A1-03-Z12",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "sie ___",
+       "acceptedAnswers": [
+        "leben"
+       ],
+       "hintTr": "leben · sie (onlar) / Sie",
+       "explanationTr": "Düzenli fiilde kök + ek: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en."
+      }
+     ]
+    },
+    {
+     "id": "A1-03-ZS3",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "kommen - im Präsens",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/26857",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Pr%C3%A4sens_-_schwache_Verben_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-03-Z13",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ich ___",
+       "acceptedAnswers": [
+        "komme"
+       ],
+       "hintTr": "kommen · ich",
+       "explanationTr": "Düzenli fiilde kök + ek: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en."
+      },
+      {
+       "id": "A1-03-Z14",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "kommst"
+       ],
+       "hintTr": "kommen · du",
+       "explanationTr": "Düzenli fiilde kök + ek: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en."
+      },
+      {
+       "id": "A1-03-Z15",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "kommt"
+       ],
+       "hintTr": "kommen · er/sie/es",
+       "explanationTr": "Düzenli fiilde kök + ek: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en."
+      },
+      {
+       "id": "A1-03-Z16",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "wir ___",
+       "acceptedAnswers": [
+        "kommen"
+       ],
+       "hintTr": "kommen · wir",
+       "explanationTr": "Düzenli fiilde kök + ek: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en."
+      },
+      {
+       "id": "A1-03-Z17",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ihr ___",
+       "acceptedAnswers": [
+        "kommt"
+       ],
+       "hintTr": "kommen · ihr",
+       "explanationTr": "Düzenli fiilde kök + ek: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en."
+      },
+      {
+       "id": "A1-03-Z18",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "sie ___",
+       "acceptedAnswers": [
+        "kommen"
+       ],
+       "hintTr": "kommen · sie (onlar) / Sie",
+       "explanationTr": "Düzenli fiilde kök + ek: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en."
+      }
+     ]
+    },
+    {
+     "id": "A1-03-ZS4",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "heißen - im Präsens",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/22102",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Pr%C3%A4sens_-_schwache_Verben_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-03-Z19",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ich ___",
+       "acceptedAnswers": [
+        "heiße"
+       ],
+       "hintTr": "heißen · ich",
+       "explanationTr": "heißen: kök heiß- ß ile bittiği için du biçimi heißt olur (du heißt, er heißt)."
+      },
+      {
+       "id": "A1-03-Z20",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "heißt"
+       ],
+       "hintTr": "heißen · er/sie/es",
+       "explanationTr": "heißen: kök heiß- ß ile bittiği için du biçimi heißt olur (du heißt, er heißt)."
+      },
+      {
+       "id": "A1-03-Z21",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "wir ___",
+       "acceptedAnswers": [
+        "heißen"
+       ],
+       "hintTr": "heißen · wir",
+       "explanationTr": "heißen: kök heiß- ß ile bittiği için du biçimi heißt olur (du heißt, er heißt)."
+      },
+      {
+       "id": "A1-03-Z22",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ihr ___",
+       "acceptedAnswers": [
+        "heißt"
+       ],
+       "hintTr": "heißen · ihr",
+       "explanationTr": "heißen: kök heiß- ß ile bittiği için du biçimi heißt olur (du heißt, er heißt)."
+      },
+      {
+       "id": "A1-03-Z23",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "sie ___",
+       "acceptedAnswers": [
+        "heißen"
+       ],
+       "hintTr": "heißen · sie (onlar) / Sie",
+       "explanationTr": "heißen: kök heiß- ß ile bittiği için du biçimi heißt olur (du heißt, er heißt)."
+      }
+     ]
+    },
+    {
+     "id": "A1-03-ZS5",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "regelmäßige Verben konjugieren | Lernpfad",
+     "authors": [
+      "Lukas_Seidensticker",
+      "Karl Kirst (Bearbeitung)"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/47830",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Pr%C3%A4sens_-_regelm%C3%A4%C3%9Fige_und_unregelm%C3%A4%C3%9Fige_Verben_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-03-Z24",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Das Mädchen ___ in die Schule.",
+       "acceptedAnswers": [
+        "geht"
+       ],
+       "hintTr": "gehen",
+       "explanationTr": "Fiil özneye göre çekilir: das Mädchen / Peter → -t, die Jungen → -en, ihr → -t, du → -st. sein düzensizdir: ist, sind."
+      },
+      {
+       "id": "A1-03-Z25",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Peter ___ so schnell es geht nach Hause.",
+       "acceptedAnswers": [
+        "rennt"
+       ],
+       "hintTr": "rennen",
+       "explanationTr": "Fiil özneye göre çekilir: das Mädchen / Peter → -t, die Jungen → -en, ihr → -t, du → -st. sein düzensizdir: ist, sind."
+      },
+      {
+       "id": "A1-03-Z26",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Ihr ___ jetzt sofort in die Klasse!",
+       "acceptedAnswers": [
+        "geht"
+       ],
+       "hintTr": "gehen",
+       "explanationTr": "Fiil özneye göre çekilir: das Mädchen / Peter → -t, die Jungen → -en, ihr → -t, du → -st. sein düzensizdir: ist, sind."
+      },
+      {
+       "id": "A1-03-Z27",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Die Jungen ___ durch die Turnhalle.",
+       "acceptedAnswers": [
+        "rennen"
+       ],
+       "hintTr": "rennen",
+       "explanationTr": "Fiil özneye göre çekilir: das Mädchen / Peter → -t, die Jungen → -en, ihr → -t, du → -st. sein düzensizdir: ist, sind."
+      },
+      {
+       "id": "A1-03-Z28",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Heute ___ ein schöner Tag.",
+       "acceptedAnswers": [
+        "ist"
+       ],
+       "hintTr": "sein",
+       "explanationTr": "Fiil özneye göre çekilir: das Mädchen / Peter → -t, die Jungen → -en, ihr → -t, du → -st. sein düzensizdir: ist, sind."
+      },
+      {
+       "id": "A1-03-Z29",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Nach dem Unterricht ___ sich Lina auf die Pause.",
+       "acceptedAnswers": [
+        "freut"
+       ],
+       "hintTr": "freuen",
+       "explanationTr": "Fiil özneye göre çekilir: das Mädchen / Peter → -t, die Jungen → -en, ihr → -t, du → -st. sein düzensizdir: ist, sind."
+      },
+      {
+       "id": "A1-03-Z30",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Die Ferien ___ bald da.",
+       "acceptedAnswers": [
+        "sind"
+       ],
+       "hintTr": "sein",
+       "explanationTr": "Fiil özneye göre çekilir: das Mädchen / Peter → -t, die Jungen → -en, ihr → -t, du → -st. sein düzensizdir: ist, sind."
+      },
+      {
+       "id": "A1-03-Z31",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Du ___ sehr gerne Fußball.",
+       "acceptedAnswers": [
+        "spielst"
+       ],
+       "hintTr": "spielen",
+       "explanationTr": "Fiil özneye göre çekilir: das Mädchen / Peter → -t, die Jungen → -en, ihr → -t, du → -st. sein düzensizdir: ist, sind."
+      }
+     ]
+    }
+   ]
   },
   {
    "_denetim_kimligi": "A1-04",
@@ -2769,7 +3705,259 @@
     "linguistic": "self_review",
     "pedagogical": "self_review",
     "human": "none"
-   }
+   },
+   "zum": [
+    {
+     "id": "A1-04-ZS1",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Starke Verben - im Präsens - A1 | Aufgaben-Reihe",
+     "authors": [
+      "Material Redaktion zebis",
+      "Mario Test Tester"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/35272",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Pr%C3%A4sens_-_starke_Verben_-_A1_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-04-Z01",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "du ___ an",
+       "acceptedAnswers": [
+        "fängst"
+       ],
+       "hintTr": "anfangen · du",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      },
+      {
+       "id": "A1-04-Z02",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "er/sie/es ___ an",
+       "acceptedAnswers": [
+        "fängt"
+       ],
+       "hintTr": "anfangen · er/sie/es",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      },
+      {
+       "id": "A1-04-Z03",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "isst"
+       ],
+       "hintTr": "essen · du",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      },
+      {
+       "id": "A1-04-Z04",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "isst"
+       ],
+       "hintTr": "essen · er/sie/es",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      },
+      {
+       "id": "A1-04-Z05",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "fährst"
+       ],
+       "hintTr": "fahren · du",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      },
+      {
+       "id": "A1-04-Z06",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "fährt"
+       ],
+       "hintTr": "fahren · er/sie/es",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      },
+      {
+       "id": "A1-04-Z07",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "du ___ fern",
+       "acceptedAnswers": [
+        "siehst"
+       ],
+       "hintTr": "fernsehen · du",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      },
+      {
+       "id": "A1-04-Z08",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "er/sie/es ___ fern",
+       "acceptedAnswers": [
+        "sieht"
+       ],
+       "hintTr": "fernsehen · er/sie/es",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      },
+      {
+       "id": "A1-04-Z09",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "liest"
+       ],
+       "hintTr": "lesen · du",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      },
+      {
+       "id": "A1-04-Z10",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "liest"
+       ],
+       "hintTr": "lesen · er/sie/es",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      },
+      {
+       "id": "A1-04-Z11",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "nimmst"
+       ],
+       "hintTr": "nehmen · du",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      },
+      {
+       "id": "A1-04-Z12",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "nimmt"
+       ],
+       "hintTr": "nehmen · er/sie/es",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      },
+      {
+       "id": "A1-04-Z13",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "sprichst"
+       ],
+       "hintTr": "sprechen · du",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      },
+      {
+       "id": "A1-04-Z14",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "spricht"
+       ],
+       "hintTr": "sprechen · er/sie/es",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      },
+      {
+       "id": "A1-04-Z15",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "schläfst"
+       ],
+       "hintTr": "schlafen · du",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      },
+      {
+       "id": "A1-04-Z16",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "schläft"
+       ],
+       "hintTr": "schlafen · er/sie/es",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      },
+      {
+       "id": "A1-04-Z17",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "triffst"
+       ],
+       "hintTr": "treffen · du",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      },
+      {
+       "id": "A1-04-Z18",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "trifft"
+       ],
+       "hintTr": "treffen · er/sie/es",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      }
+     ]
+    },
+    {
+     "id": "A1-04-ZS2",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Präsens - starke Verben - geben - nehmen - lesen | Aufgaben-Reihe",
+     "authors": [
+      "Material Redaktion zebis",
+      "Mario Test Tester"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/41542",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Pr%C3%A4sens_-_starke_Verben_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-04-Z19",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "gibst"
+       ],
+       "hintTr": "geben · du",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      },
+      {
+       "id": "A1-04-Z20",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek (ünlü değişimine dikkat).",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "gibt"
+       ],
+       "hintTr": "geben · er/sie/es",
+       "explanationTr": "Bazı güçlü fiillerde kök ünlüsü yalnız du ve er/sie/es biçiminde değişir: a → ä (fahren → du fährst), e → i (sprechen → du sprichst), e → ie (lesen → du liest). ich, wir, ihr, sie biçimleri düzenlidir."
+      }
+     ]
+    }
+   ]
   },
   {
    "_denetim_kimligi": "A1-05",
@@ -5273,7 +6461,168 @@
     "linguistic": "self_review",
     "pedagogical": "self_review",
     "human": "none"
-   }
+   },
+   "zum": [
+    {
+     "id": "A1-08-ZS1",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Die Artikel in der deutschen Sprache",
+     "authors": [
+      "Ralf Klötzke",
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/26636",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Artikel_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-08-Z01",
+       "type": "multiple_choice",
+       "promptTr": "Doğru artikeli seç.",
+       "stemDe": "___ Mann",
+       "options": [
+        {
+         "id": "a",
+         "text": "der"
+        },
+        {
+         "id": "b",
+         "text": "die"
+        },
+        {
+         "id": "c",
+         "text": "das"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "explanationTr": "Kişilerde artikel çoğu zaman doğal cinsiyete uyar: der Mann, die Frau; das Kind nötrdür. Çoğulda artikel her zaman die: die Männer, die Frauen, die Kinder."
+      },
+      {
+       "id": "A1-08-Z02",
+       "type": "multiple_choice",
+       "promptTr": "Doğru artikeli seç.",
+       "stemDe": "___ Frau",
+       "options": [
+        {
+         "id": "a",
+         "text": "der"
+        },
+        {
+         "id": "b",
+         "text": "die"
+        },
+        {
+         "id": "c",
+         "text": "das"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "explanationTr": "Kişilerde artikel çoğu zaman doğal cinsiyete uyar: der Mann, die Frau; das Kind nötrdür. Çoğulda artikel her zaman die: die Männer, die Frauen, die Kinder."
+      },
+      {
+       "id": "A1-08-Z03",
+       "type": "multiple_choice",
+       "promptTr": "Doğru artikeli seç.",
+       "stemDe": "___ Kind",
+       "options": [
+        {
+         "id": "a",
+         "text": "der"
+        },
+        {
+         "id": "b",
+         "text": "die"
+        },
+        {
+         "id": "c",
+         "text": "das"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "explanationTr": "Kişilerde artikel çoğu zaman doğal cinsiyete uyar: der Mann, die Frau; das Kind nötrdür. Çoğulda artikel her zaman die: die Männer, die Frauen, die Kinder."
+      },
+      {
+       "id": "A1-08-Z04",
+       "type": "multiple_choice",
+       "promptTr": "Doğru artikeli seç.",
+       "stemDe": "___ Männer",
+       "options": [
+        {
+         "id": "a",
+         "text": "der"
+        },
+        {
+         "id": "b",
+         "text": "die"
+        },
+        {
+         "id": "c",
+         "text": "das"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "explanationTr": "Kişilerde artikel çoğu zaman doğal cinsiyete uyar: der Mann, die Frau; das Kind nötrdür. Çoğulda artikel her zaman die: die Männer, die Frauen, die Kinder."
+      },
+      {
+       "id": "A1-08-Z05",
+       "type": "multiple_choice",
+       "promptTr": "Doğru artikeli seç.",
+       "stemDe": "___ Frauen",
+       "options": [
+        {
+         "id": "a",
+         "text": "der"
+        },
+        {
+         "id": "b",
+         "text": "die"
+        },
+        {
+         "id": "c",
+         "text": "das"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "explanationTr": "Kişilerde artikel çoğu zaman doğal cinsiyete uyar: der Mann, die Frau; das Kind nötrdür. Çoğulda artikel her zaman die: die Männer, die Frauen, die Kinder."
+      },
+      {
+       "id": "A1-08-Z06",
+       "type": "multiple_choice",
+       "promptTr": "Doğru artikeli seç.",
+       "stemDe": "___ Kinder",
+       "options": [
+        {
+         "id": "a",
+         "text": "der"
+        },
+        {
+         "id": "b",
+         "text": "die"
+        },
+        {
+         "id": "c",
+         "text": "das"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "explanationTr": "Kişilerde artikel çoğu zaman doğal cinsiyete uyar: der Mann, die Frau; das Kind nötrdür. Çoğulda artikel her zaman die: die Männer, die Frauen, die Kinder."
+      }
+     ]
+    }
+   ]
   },
   {
    "_denetim_kimligi": "A1-09",
@@ -5925,7 +7274,247 @@
     "linguistic": "self_review",
     "pedagogical": "self_review",
     "human": "none"
-   }
+   },
+   "zum": [
+    {
+     "id": "A1-09-ZS1",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Unbestimmter Artikel und Negativartikel - Akkusativ",
+     "authors": [
+      "Marija Nijemčević Perović"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/41863",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Unbestimmter_Artikel_und_Negativartikel_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-09-Z01",
+       "type": "multiple_choice",
+       "promptTr": "Boşluğa uyan artikeli seç (– = artikel yok).",
+       "stemDe": "Ich kaufe ___ Kuchen. Er ist lecker!",
+       "options": [
+        {
+         "id": "a",
+         "text": "einen"
+        },
+        {
+         "id": "b",
+         "text": "eine"
+        },
+        {
+         "id": "c",
+         "text": "keine"
+        },
+        {
+         "id": "d",
+         "text": "ein"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "explanationTr": "Akkusativ (fiilin nesnesi): eril einen / keinen, dişil eine / keine, nötr ein / kein. Çoğulda belirsiz artikel yoktur (– Eier); olumsuzu keine. Sayılamayan şeylerde de artikel düşebilir: Essen wir Salat?"
+      },
+      {
+       "id": "A1-09-Z02",
+       "type": "multiple_choice",
+       "promptTr": "Boşluğa uyan artikeli seç (– = artikel yok).",
+       "stemDe": "Sie kochen ___ Suppe.",
+       "options": [
+        {
+         "id": "a",
+         "text": "einen"
+        },
+        {
+         "id": "b",
+         "text": "eine"
+        },
+        {
+         "id": "c",
+         "text": "keine"
+        },
+        {
+         "id": "d",
+         "text": "ein"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "explanationTr": "Akkusativ (fiilin nesnesi): eril einen / keinen, dişil eine / keine, nötr ein / kein. Çoğulda belirsiz artikel yoktur (– Eier); olumsuzu keine. Sayılamayan şeylerde de artikel düşebilir: Essen wir Salat?"
+      },
+      {
+       "id": "A1-09-Z03",
+       "type": "multiple_choice",
+       "promptTr": "Boşluğa uyan artikeli seç (– = artikel yok).",
+       "stemDe": "Wir haben ___ Eier mehr. Ich brauche aber Eier für die Kekse. Gehst du einkaufen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "einen"
+        },
+        {
+         "id": "b",
+         "text": "keine"
+        },
+        {
+         "id": "c",
+         "text": "keinen"
+        },
+        {
+         "id": "d",
+         "text": "kein"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "explanationTr": "Akkusativ (fiilin nesnesi): eril einen / keinen, dişil eine / keine, nötr ein / kein. Çoğulda belirsiz artikel yoktur (– Eier); olumsuzu keine. Sayılamayan şeylerde de artikel düşebilir: Essen wir Salat?"
+      },
+      {
+       "id": "A1-09-Z04",
+       "type": "multiple_choice",
+       "promptTr": "Boşluğa uyan artikeli seç (– = artikel yok).",
+       "stemDe": "Wir haben keine Eier mehr. Ich brauche aber ___ Eier für die Kekse. Gehst du einkaufen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "einen"
+        },
+        {
+         "id": "b",
+         "text": "eine"
+        },
+        {
+         "id": "c",
+         "text": "keine"
+        },
+        {
+         "id": "d",
+         "text": "– (artikel yok)"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "explanationTr": "Akkusativ (fiilin nesnesi): eril einen / keinen, dişil eine / keine, nötr ein / kein. Çoğulda belirsiz artikel yoktur (– Eier); olumsuzu keine. Sayılamayan şeylerde de artikel düşebilir: Essen wir Salat?"
+      },
+      {
+       "id": "A1-09-Z05",
+       "type": "multiple_choice",
+       "promptTr": "Boşluğa uyan artikeli seç (– = artikel yok).",
+       "stemDe": "Paul isst ___ Brot mit Schinken.",
+       "options": [
+        {
+         "id": "a",
+         "text": "einen"
+        },
+        {
+         "id": "b",
+         "text": "eine"
+        },
+        {
+         "id": "c",
+         "text": "keine"
+        },
+        {
+         "id": "d",
+         "text": "ein"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "explanationTr": "Akkusativ (fiilin nesnesi): eril einen / keinen, dişil eine / keine, nötr ein / kein. Çoğulda belirsiz artikel yoktur (– Eier); olumsuzu keine. Sayılamayan şeylerde de artikel düşebilir: Essen wir Salat?"
+      },
+      {
+       "id": "A1-09-Z06",
+       "type": "multiple_choice",
+       "promptTr": "Boşluğa uyan artikeli seç (– = artikel yok).",
+       "stemDe": "Essen wir heute Abend ___ Salat? - Ja? Das ist super!",
+       "options": [
+        {
+         "id": "a",
+         "text": "einen"
+        },
+        {
+         "id": "b",
+         "text": "eine"
+        },
+        {
+         "id": "c",
+         "text": "keine"
+        },
+        {
+         "id": "d",
+         "text": "– (artikel yok)"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "explanationTr": "Akkusativ (fiilin nesnesi): eril einen / keinen, dişil eine / keine, nötr ein / kein. Çoğulda belirsiz artikel yoktur (– Eier); olumsuzu keine. Sayılamayan şeylerde de artikel düşebilir: Essen wir Salat?"
+      },
+      {
+       "id": "A1-09-Z07",
+       "type": "multiple_choice",
+       "promptTr": "Boşluğa uyan artikeli seç (– = artikel yok).",
+       "stemDe": "Ich brauche ___ Käse. Ich habe noch ein Stück im Kühlschrank.",
+       "options": [
+        {
+         "id": "a",
+         "text": "einen"
+        },
+        {
+         "id": "b",
+         "text": "keine"
+        },
+        {
+         "id": "c",
+         "text": "keinen"
+        },
+        {
+         "id": "d",
+         "text": "kein"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "explanationTr": "Akkusativ (fiilin nesnesi): eril einen / keinen, dişil eine / keine, nötr ein / kein. Çoğulda belirsiz artikel yoktur (– Eier); olumsuzu keine. Sayılamayan şeylerde de artikel düşebilir: Essen wir Salat?"
+      },
+      {
+       "id": "A1-09-Z08",
+       "type": "multiple_choice",
+       "promptTr": "Boşluğa uyan artikeli seç (– = artikel yok).",
+       "stemDe": "Eva macht heute ___ Fleisch. Es gibt Fisch!",
+       "options": [
+        {
+         "id": "a",
+         "text": "einen"
+        },
+        {
+         "id": "b",
+         "text": "keine"
+        },
+        {
+         "id": "c",
+         "text": "keinen"
+        },
+        {
+         "id": "d",
+         "text": "kein"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "explanationTr": "Akkusativ (fiilin nesnesi): eril einen / keinen, dişil eine / keine, nötr ein / kein. Çoğulda belirsiz artikel yoktur (– Eier); olumsuzu keine. Sayılamayan şeylerde de artikel düşebilir: Essen wir Salat?"
+      }
+     ]
+    }
+   ]
   },
   {
    "_denetim_kimligi": "A1-10",
@@ -8489,7 +10078,175 @@
     "linguistic": "self_review",
     "pedagogical": "self_review",
     "human": "none"
-   }
+   },
+   "zum": [
+    {
+     "id": "A1-13-ZS1",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Personalpronomen",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/28481",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Personalpronomen_-_im_Nominativ%2C_Akkusativ_und_Dativ_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-13-Z01",
+       "type": "gap_fill",
+       "promptTr": "Zamiri Akkusativ biçimde yaz.",
+       "stemDe": "Peter ist mein Freund. Ich besuche ___ in Berlin.",
+       "acceptedAnswers": [
+        "ihn"
+       ],
+       "explanationTr": "Akkusativ zamirleri: mich, dich, ihn, sie, es, uns, euch, sie, Sie. besuchen, sehen gibi fiillerin nesnesi Akkusativ olur: Ich besuche ihn."
+      },
+      {
+       "id": "A1-13-Z02",
+       "type": "gap_fill",
+       "promptTr": "Zamiri Akkusativ biçimde yaz.",
+       "stemDe": "Maria kommt aus Spanien. Ich sehe ___ im Deutschkurs.",
+       "acceptedAnswers": [
+        "sie"
+       ],
+       "explanationTr": "Akkusativ zamirleri: mich, dich, ihn, sie, es, uns, euch, sie, Sie. besuchen, sehen gibi fiillerin nesnesi Akkusativ olur: Ich besuche ihn."
+      },
+      {
+       "id": "A1-13-Z03",
+       "type": "gap_fill",
+       "promptTr": "Zamiri Akkusativ biçimde yaz.",
+       "stemDe": "Peter und Maria wohnen in Berlin. Du kannst ___ dort besuchen.",
+       "acceptedAnswers": [
+        "sie"
+       ],
+       "explanationTr": "Akkusativ zamirleri: mich, dich, ihn, sie, es, uns, euch, sie, Sie. besuchen, sehen gibi fiillerin nesnesi Akkusativ olur: Ich besuche ihn."
+      },
+      {
+       "id": "A1-13-Z04",
+       "type": "gap_fill",
+       "promptTr": "Zamiri Akkusativ biçimde yaz.",
+       "stemDe": "Du kannst sie dort besuchen. Hallo Max, ich möchte ___ morgen besuchen.",
+       "acceptedAnswers": [
+        "dich"
+       ],
+       "explanationTr": "Akkusativ zamirleri: mich, dich, ihn, sie, es, uns, euch, sie, Sie. besuchen, sehen gibi fiillerin nesnesi Akkusativ olur: Ich besuche ihn."
+      },
+      {
+       "id": "A1-13-Z05",
+       "type": "gap_fill",
+       "promptTr": "Zamiri Akkusativ biçimde yaz.",
+       "stemDe": "Passt das? Hallo Irina und Ahmet, kann ich ___ am Samstag besuchen?",
+       "acceptedAnswers": [
+        "euch"
+       ],
+       "explanationTr": "Akkusativ zamirleri: mich, dich, ihn, sie, es, uns, euch, sie, Sie. besuchen, sehen gibi fiillerin nesnesi Akkusativ olur: Ich besuche ihn."
+      }
+     ]
+    },
+    {
+     "id": "A1-13-ZS2",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Personalpronomen (Singular) - im Nominativ und Akkusativ | Zuordnung",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/30303",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Personalpronomen_-_im_Nominativ%2C_Akkusativ_und_Dativ_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-13-Z06",
+       "type": "gap_fill",
+       "promptTr": "Akkusativ biçimini yaz.",
+       "stemDe": "ich → ___",
+       "acceptedAnswers": [
+        "mich"
+       ],
+       "hintTr": "Nominativ → Akkusativ",
+       "explanationTr": "ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, sie → sie, Sie → Sie. Yalnız er (ihn) belirgin değişir; sie, es, Sie aynı kalır."
+      },
+      {
+       "id": "A1-13-Z07",
+       "type": "gap_fill",
+       "promptTr": "Akkusativ biçimini yaz.",
+       "stemDe": "du → ___",
+       "acceptedAnswers": [
+        "dich"
+       ],
+       "hintTr": "Nominativ → Akkusativ",
+       "explanationTr": "ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, sie → sie, Sie → Sie. Yalnız er (ihn) belirgin değişir; sie, es, Sie aynı kalır."
+      },
+      {
+       "id": "A1-13-Z08",
+       "type": "gap_fill",
+       "promptTr": "Akkusativ biçimini yaz.",
+       "stemDe": "er → ___",
+       "acceptedAnswers": [
+        "ihn"
+       ],
+       "hintTr": "Nominativ → Akkusativ",
+       "explanationTr": "ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, sie → sie, Sie → Sie. Yalnız er (ihn) belirgin değişir; sie, es, Sie aynı kalır."
+      },
+      {
+       "id": "A1-13-Z09",
+       "type": "gap_fill",
+       "promptTr": "Akkusativ biçimini yaz.",
+       "stemDe": "es → ___",
+       "acceptedAnswers": [
+        "es"
+       ],
+       "hintTr": "Nominativ → Akkusativ",
+       "explanationTr": "ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, sie → sie, Sie → Sie. Yalnız er (ihn) belirgin değişir; sie, es, Sie aynı kalır."
+      },
+      {
+       "id": "A1-13-Z10",
+       "type": "gap_fill",
+       "promptTr": "Akkusativ biçimini yaz.",
+       "stemDe": "sie → ___",
+       "acceptedAnswers": [
+        "sie"
+       ],
+       "hintTr": "Nominativ → Akkusativ",
+       "explanationTr": "ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, sie → sie, Sie → Sie. Yalnız er (ihn) belirgin değişir; sie, es, Sie aynı kalır."
+      },
+      {
+       "id": "A1-13-Z11",
+       "type": "gap_fill",
+       "promptTr": "Akkusativ biçimini yaz.",
+       "stemDe": "wir → ___",
+       "acceptedAnswers": [
+        "uns"
+       ],
+       "hintTr": "Nominativ → Akkusativ",
+       "explanationTr": "ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, sie → sie, Sie → Sie. Yalnız er (ihn) belirgin değişir; sie, es, Sie aynı kalır."
+      },
+      {
+       "id": "A1-13-Z12",
+       "type": "gap_fill",
+       "promptTr": "Akkusativ biçimini yaz.",
+       "stemDe": "ihr → ___",
+       "acceptedAnswers": [
+        "euch"
+       ],
+       "hintTr": "Nominativ → Akkusativ",
+       "explanationTr": "ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, sie → sie, Sie → Sie. Yalnız er (ihn) belirgin değişir; sie, es, Sie aynı kalır."
+      },
+      {
+       "id": "A1-13-Z13",
+       "type": "gap_fill",
+       "promptTr": "Akkusativ biçimini yaz.",
+       "stemDe": "Sie → ___",
+       "acceptedAnswers": [
+        "Sie"
+       ],
+       "hintTr": "Nominativ → Akkusativ",
+       "explanationTr": "ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, sie → sie, Sie → Sie. Yalnız er (ihn) belirgin değişir; sie, es, Sie aynı kalır."
+      }
+     ]
+    }
+   ]
   },
   {
    "_denetim_kimligi": "A1-14",
@@ -9132,7 +10889,748 @@
     "linguistic": "self_review",
     "pedagogical": "self_review",
     "human": "none"
-   }
+   },
+   "zum": [
+    {
+     "id": "A1-14-ZS1",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Possessivpronomen (A1) | Meine Familie 1 | Lückentext",
+     "authors": [
+      "chenna113",
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/29603",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Possessivartikel_trainieren_-_1_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-14-Z01",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Das ist Roberto. ___ Geschwister heißen Antonio und Giovanni.",
+       "acceptedAnswers": [
+        "Seine"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z02",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Die Familie hat ein Haus. ___ Haus ist klein.",
+       "acceptedAnswers": [
+        "Ihr"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z03",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Roberto hat auch eine Katze. ___ Katze ist 7 Jahre alt.",
+       "acceptedAnswers": [
+        "Seine"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z04",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Sie lesen viel. ___ Bücher sind interessant.",
+       "acceptedAnswers": [
+        "Ihre"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z05",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Roberto hat viele Freunde. ___ bester Freund heißt Karim.",
+       "acceptedAnswers": [
+        "Sein"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      }
+     ]
+    },
+    {
+     "id": "A1-14-ZS2",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Possessivpronomen (A1) | Meine Familie 1 | Lückentext",
+     "authors": [
+      "chenna113",
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/29602",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Possessivartikel_trainieren_-_1_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-14-Z06",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Sie sind Geschwister. ___ Familie wohnt in Frankreich.",
+       "acceptedAnswers": [
+        "Ihre"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z07",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Matilde mag Julian. Julian ist ___ Freund.",
+       "acceptedAnswers": [
+        "ihr"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z08",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Luciane lernt Deutsch. ___ Lehrer kommt aus Deutschland.",
+       "acceptedAnswers": [
+        "Ihr"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z09",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Ich bin Matthias. ___ Eltern und ich leben in Österreich.",
+       "acceptedAnswers": [
+        "Meine"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z10",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Meine Eltern und ich leben in Österreich. ___ Vater heißt Anton, er arbeitet als Arzt.",
+       "acceptedAnswers": [
+        "Mein"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z11",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Mein Vater heißt Anton, er arbeitet als Arzt. ___ Beruf ist interessant.",
+       "acceptedAnswers": [
+        "Sein"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z12",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Sein Beruf ist interessant. ___ Mutter ist Sekretärin von Beruf.",
+       "acceptedAnswers": [
+        "Meine"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z13",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Wir haben ein Haus mit Garten. ___ Garten ist schön.",
+       "acceptedAnswers": [
+        "Unser"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z14",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Und ihr? Was ist ___ Hobby?",
+       "acceptedAnswers": [
+        "euer"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      }
+     ]
+    },
+    {
+     "id": "A1-14-ZS3",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Possessivartikel einsetzen",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/24326",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Possessivartikel_trainieren_-_2_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-14-Z15",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Karl, wie heißt ___ Cousin?",
+       "acceptedAnswers": [
+        "dein"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z16",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Wir treffen ___ Freunde im Kino.",
+       "acceptedAnswers": [
+        "unsere"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z17",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Sind das die Brüder von Markus? - Ja, das sind ___ Brüder.",
+       "acceptedAnswers": [
+        "seine"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z18",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Das sind Christina und ___ Schwester.",
+       "acceptedAnswers": [
+        "ihre"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z19",
+       "type": "gap_fill",
+       "promptTr": "Uygun iyelik sözcüğünü yaz.",
+       "stemDe": "Du hast ___ Tasche vergessen.",
+       "acceptedAnswers": [
+        "deine"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      }
+     ]
+    },
+    {
+     "id": "A1-14-ZS4",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Possessivartikel (A1) | Familie | Zuordnung",
+     "authors": [
+      "chenna113",
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/29604",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Possessivartikel_trainieren_-_1_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-14-Z20",
+       "type": "multiple_choice",
+       "promptTr": "Uygun iyelik sözcüğünü seç.",
+       "stemDe": "Ich habe drei Geschwister. ___ Schwestern heißen Claudia und Sabine.",
+       "options": [
+        {
+         "id": "a",
+         "text": "Meine"
+        },
+        {
+         "id": "b",
+         "text": "Mein"
+        },
+        {
+         "id": "c",
+         "text": "Unser"
+        },
+        {
+         "id": "d",
+         "text": "Unsere"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z21",
+       "type": "multiple_choice",
+       "promptTr": "Uygun iyelik sözcüğünü seç.",
+       "stemDe": "Meine Schwestern heißen Claudia und Sabine. Und ___ Bruder heißt Raffael.",
+       "options": [
+        {
+         "id": "a",
+         "text": "meine"
+        },
+        {
+         "id": "b",
+         "text": "mein"
+        },
+        {
+         "id": "c",
+         "text": "unser"
+        },
+        {
+         "id": "d",
+         "text": "unsere"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z22",
+       "type": "multiple_choice",
+       "promptTr": "Uygun iyelik sözcüğünü seç.",
+       "stemDe": "Und mein Bruder heißt Raffael. ___ Eltern haben ein Haus.",
+       "options": [
+        {
+         "id": "a",
+         "text": "Meine"
+        },
+        {
+         "id": "b",
+         "text": "Mein"
+        },
+        {
+         "id": "c",
+         "text": "Unser"
+        },
+        {
+         "id": "d",
+         "text": "Unsere"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z23",
+       "type": "multiple_choice",
+       "promptTr": "Uygun iyelik sözcüğünü seç.",
+       "stemDe": "Meine Eltern haben ein Haus. Und ___ Haus ist groß.",
+       "options": [
+        {
+         "id": "a",
+         "text": "meine"
+        },
+        {
+         "id": "b",
+         "text": "mein"
+        },
+        {
+         "id": "c",
+         "text": "unser"
+        },
+        {
+         "id": "d",
+         "text": "unsere"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z24",
+       "type": "multiple_choice",
+       "promptTr": "Uygun iyelik sözcüğünü seç.",
+       "stemDe": "Und unser Haus ist groß. ___ Nachbarn sind nett.",
+       "options": [
+        {
+         "id": "a",
+         "text": "Meine"
+        },
+        {
+         "id": "b",
+         "text": "Mein"
+        },
+        {
+         "id": "c",
+         "text": "Unser"
+        },
+        {
+         "id": "d",
+         "text": "Unsere"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z25",
+       "type": "multiple_choice",
+       "promptTr": "Uygun iyelik sözcüğünü seç.",
+       "stemDe": "Sie haben ein Restaurant. ___ Restaurant ist sehr gut.",
+       "options": [
+        {
+         "id": "a",
+         "text": "Meine"
+        },
+        {
+         "id": "b",
+         "text": "Mein"
+        },
+        {
+         "id": "c",
+         "text": "Ihr"
+        },
+        {
+         "id": "d",
+         "text": "Ihre"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z26",
+       "type": "multiple_choice",
+       "promptTr": "Uygun iyelik sözcüğünü seç.",
+       "stemDe": "Ich habe viele Freunde. Sandra ist ___ beste Freundin.",
+       "options": [
+        {
+         "id": "a",
+         "text": "meine"
+        },
+        {
+         "id": "b",
+         "text": "mein"
+        },
+        {
+         "id": "c",
+         "text": "unser"
+        },
+        {
+         "id": "d",
+         "text": "unsere"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z27",
+       "type": "multiple_choice",
+       "promptTr": "Uygun iyelik sözcüğünü seç.",
+       "stemDe": "Sandra ist meine beste Freundin. Und ___ Eltern kommen aus Spanien.",
+       "options": [
+        {
+         "id": "a",
+         "text": "meine"
+        },
+        {
+         "id": "b",
+         "text": "mein"
+        },
+        {
+         "id": "c",
+         "text": "ihr"
+        },
+        {
+         "id": "d",
+         "text": "ihre"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z28",
+       "type": "multiple_choice",
+       "promptTr": "Uygun iyelik sözcüğünü seç.",
+       "stemDe": "Und ihre Eltern kommen aus Spanien. Wie heißen ___ Freunde?",
+       "options": [
+        {
+         "id": "a",
+         "text": "meine"
+        },
+        {
+         "id": "b",
+         "text": "mein"
+        },
+        {
+         "id": "c",
+         "text": "unser"
+        },
+        {
+         "id": "d",
+         "text": "deine"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      }
+     ]
+    },
+    {
+     "id": "A1-14-ZS5",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Gesundheit und Krankheit - Possessivartikel",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/24040",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Possessivartikel_trainieren_-_2_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-14-Z29",
+       "type": "multiple_choice",
+       "promptTr": "Uygun iyelik sözcüğünü seç.",
+       "stemDe": "Gleich kommt Florian. Florian ist ___ Freund.",
+       "options": [
+        {
+         "id": "a",
+         "text": "ihr"
+        },
+        {
+         "id": "b",
+         "text": "ihren"
+        },
+        {
+         "id": "c",
+         "text": "ihre"
+        },
+        {
+         "id": "d",
+         "text": "mein"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z30",
+       "type": "multiple_choice",
+       "promptTr": "Uygun iyelik sözcüğünü seç.",
+       "stemDe": "Florian ist ihr Freund. Sie zieht ___ Rock an.",
+       "options": [
+        {
+         "id": "a",
+         "text": "ihr"
+        },
+        {
+         "id": "b",
+         "text": "ihren"
+        },
+        {
+         "id": "c",
+         "text": "ihre"
+        },
+        {
+         "id": "d",
+         "text": "mein"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z31",
+       "type": "multiple_choice",
+       "promptTr": "Uygun iyelik sözcüğünü seç.",
+       "stemDe": "Also schnell. Sie macht ___ Haare.",
+       "options": [
+        {
+         "id": "a",
+         "text": "ihr"
+        },
+        {
+         "id": "b",
+         "text": "ihren"
+        },
+        {
+         "id": "c",
+         "text": "ihre"
+        },
+        {
+         "id": "d",
+         "text": "mein"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z32",
+       "type": "multiple_choice",
+       "promptTr": "Uygun iyelik sözcüğünü seç.",
+       "stemDe": "Schnell springt sie die Treppe hinunter. Da passiert es: Sie fällt und... ___ Bein tut so weh.",
+       "options": [
+        {
+         "id": "a",
+         "text": "ihr"
+        },
+        {
+         "id": "b",
+         "text": "ihren"
+        },
+        {
+         "id": "c",
+         "text": "ihre"
+        },
+        {
+         "id": "d",
+         "text": "mein"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z33",
+       "type": "multiple_choice",
+       "promptTr": "Uygun iyelik sözcüğünü seç.",
+       "stemDe": "Hast du Schmerzen? Was tut dir weh?“ Sara sagt: „___ Bein tut mir weh.“ Ihr Knie wird schon ganz dick.",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ihr"
+        },
+        {
+         "id": "b",
+         "text": "Ihren"
+        },
+        {
+         "id": "c",
+         "text": "Ihre"
+        },
+        {
+         "id": "d",
+         "text": "Mein"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z34",
+       "type": "multiple_choice",
+       "promptTr": "Uygun iyelik sözcüğünü seç.",
+       "stemDe": "Hast du Schmerzen? Was tut dir weh?“ Sara sagt: „Mein Bein tut mir weh.“ ___ Knie wird schon ganz dick.",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ihr"
+        },
+        {
+         "id": "b",
+         "text": "Ihren"
+        },
+        {
+         "id": "c",
+         "text": "Ihre"
+        },
+        {
+         "id": "d",
+         "text": "Mein"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z35",
+       "type": "multiple_choice",
+       "promptTr": "Uygun iyelik sözcüğünü seç.",
+       "stemDe": "Sie kann nicht mehr gehen. Florian ruft ___ Vater an.",
+       "options": [
+        {
+         "id": "a",
+         "text": "ihr"
+        },
+        {
+         "id": "b",
+         "text": "ihren"
+        },
+        {
+         "id": "c",
+         "text": "seinen"
+        },
+        {
+         "id": "d",
+         "text": "sein"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      },
+      {
+       "id": "A1-14-Z36",
+       "type": "multiple_choice",
+       "promptTr": "Uygun iyelik sözcüğünü seç.",
+       "stemDe": "Florian ruft seinen Vater an. ___ Vater ist nämlich Arzt.",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ihr"
+        },
+        {
+         "id": "b",
+         "text": "Ihren"
+        },
+        {
+         "id": "c",
+         "text": "Seinen"
+        },
+        {
+         "id": "d",
+         "text": "Sein"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "explanationTr": "Sahibe göre: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr. Sona gelen ek isme göre: dişil ve çoğul -e (meine Mutter, seine Geschwister), eril Akkusativ -en (ihren Rock); euer + e → eure."
+      }
+     ]
+    }
+   ]
   },
   {
    "_denetim_kimligi": "A1-15",
@@ -10982,7 +13480,322 @@
     "linguistic": "self_review",
     "pedagogical": "self_review",
     "human": "none"
-   }
+   },
+   "zum": [
+    {
+     "id": "A1-17-ZS1",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Zahlen und Ziffern im Deutschen",
+     "authors": [
+      "ZUM Deutsch Lernen",
+      "Anett Kreißig"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/15181",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Zahlen_1_-_20_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-17-Z01",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "3 = ___",
+       "acceptedAnswers": [
+        "drei"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z02",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "zwanzig = ___",
+       "acceptedAnswers": [
+        "20"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z03",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "6 = ___",
+       "acceptedAnswers": [
+        "sechs"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z04",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "sechzehn = ___",
+       "acceptedAnswers": [
+        "16"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z05",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "4 = ___",
+       "acceptedAnswers": [
+        "vier"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z06",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "18 = ___",
+       "acceptedAnswers": [
+        "achtzehn"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z07",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "7 = ___",
+       "acceptedAnswers": [
+        "sieben"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z08",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "acht = ___",
+       "acceptedAnswers": [
+        "8"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z09",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "14 = ___",
+       "acceptedAnswers": [
+        "vierzehn"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z10",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "2 = ___",
+       "acceptedAnswers": [
+        "zwei"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z11",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "neun = ___",
+       "acceptedAnswers": [
+        "9"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z12",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "fünfzehn = ___",
+       "acceptedAnswers": [
+        "15"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z13",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "10 = ___",
+       "acceptedAnswers": [
+        "zehn"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z14",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "zwölf = ___",
+       "acceptedAnswers": [
+        "12"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z15",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "1 = ___",
+       "acceptedAnswers": [
+        "eins"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z16",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "19 = ___",
+       "acceptedAnswers": [
+        "neunzehn"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z17",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "11 = ___",
+       "acceptedAnswers": [
+        "elf"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z18",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "13 = ___",
+       "acceptedAnswers": [
+        "dreizehn"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z19",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "siebzehn = ___",
+       "acceptedAnswers": [
+        "17"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      },
+      {
+       "id": "A1-17-Z20",
+       "type": "gap_fill",
+       "promptTr": "Rakamla yazılanı yazıyla, yazıyla yazılanı rakamla yaz.",
+       "stemDe": "fünf = ___",
+       "acceptedAnswers": [
+        "5"
+       ],
+       "explanationTr": "13–19 arası: birler + zehn (dreizehn, sechzehn: sechs değil sech-, siebzehn: sieben değil sieb-). 20: zwanzig."
+      }
+     ]
+    },
+    {
+     "id": "A1-17-ZS2",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Uhrzeiten - formell und informell",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/12372",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Uhrzeit_-_Stunden_-_halbe_Stunden_-_Viertelstunden_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-17-Z21",
+       "type": "gap_fill",
+       "promptTr": "Saati resmî biçimde (24 saat) rakamla yaz.",
+       "stemDe": "Es ist halb zwei. = ___ Uhr",
+       "acceptedAnswers": [
+        "13.30",
+        "13:30"
+       ],
+       "hintTr": "resmî, 24 saat (öğleden sonra)",
+       "explanationTr": "Günlük dilde 12 saat kullanılır: halb sechs = 5.30 (altıya yarım saat kala). Resmî dilde 24 saat: 17.30 Uhr. Viertel nach = çeyrek geçe, Viertel vor = çeyrek kala."
+      },
+      {
+       "id": "A1-17-Z22",
+       "type": "gap_fill",
+       "promptTr": "Saati resmî biçimde (24 saat) rakamla yaz.",
+       "stemDe": "Es ist Viertel vor sechs. = ___ Uhr",
+       "acceptedAnswers": [
+        "17.45",
+        "17:45"
+       ],
+       "hintTr": "resmî, 24 saat (öğleden sonra)",
+       "explanationTr": "Günlük dilde 12 saat kullanılır: halb sechs = 5.30 (altıya yarım saat kala). Resmî dilde 24 saat: 17.30 Uhr. Viertel nach = çeyrek geçe, Viertel vor = çeyrek kala."
+      },
+      {
+       "id": "A1-17-Z23",
+       "type": "gap_fill",
+       "promptTr": "Saati resmî biçimde (24 saat) rakamla yaz.",
+       "stemDe": "Es ist halb sechs. = ___ Uhr",
+       "acceptedAnswers": [
+        "17.30",
+        "17:30"
+       ],
+       "hintTr": "resmî, 24 saat (öğleden sonra)",
+       "explanationTr": "Günlük dilde 12 saat kullanılır: halb sechs = 5.30 (altıya yarım saat kala). Resmî dilde 24 saat: 17.30 Uhr. Viertel nach = çeyrek geçe, Viertel vor = çeyrek kala."
+      },
+      {
+       "id": "A1-17-Z24",
+       "type": "gap_fill",
+       "promptTr": "Saati resmî biçimde (24 saat) rakamla yaz.",
+       "stemDe": "Es ist Viertel nach zwei. = ___ Uhr",
+       "acceptedAnswers": [
+        "14.15",
+        "14:15"
+       ],
+       "hintTr": "resmî, 24 saat (öğleden sonra)",
+       "explanationTr": "Günlük dilde 12 saat kullanılır: halb sechs = 5.30 (altıya yarım saat kala). Resmî dilde 24 saat: 17.30 Uhr. Viertel nach = çeyrek geçe, Viertel vor = çeyrek kala."
+      },
+      {
+       "id": "A1-17-Z25",
+       "type": "gap_fill",
+       "promptTr": "Saati resmî biçimde (24 saat) rakamla yaz.",
+       "stemDe": "Es ist halb sieben. = ___ Uhr",
+       "acceptedAnswers": [
+        "18.30",
+        "18:30"
+       ],
+       "hintTr": "resmî, 24 saat (öğleden sonra)",
+       "explanationTr": "Günlük dilde 12 saat kullanılır: halb sechs = 5.30 (altıya yarım saat kala). Resmî dilde 24 saat: 17.30 Uhr. Viertel nach = çeyrek geçe, Viertel vor = çeyrek kala."
+      },
+      {
+       "id": "A1-17-Z26",
+       "type": "gap_fill",
+       "promptTr": "Saati resmî biçimde (24 saat) rakamla yaz.",
+       "stemDe": "Es ist halb zwölf. = ___ Uhr",
+       "acceptedAnswers": [
+        "23.30",
+        "23:30"
+       ],
+       "hintTr": "resmî, 24 saat (öğleden sonra)",
+       "explanationTr": "Günlük dilde 12 saat kullanılır: halb sechs = 5.30 (altıya yarım saat kala). Resmî dilde 24 saat: 17.30 Uhr. Viertel nach = çeyrek geçe, Viertel vor = çeyrek kala."
+      },
+      {
+       "id": "A1-17-Z27",
+       "type": "gap_fill",
+       "promptTr": "Saati resmî biçimde (24 saat) rakamla yaz.",
+       "stemDe": "Es ist Viertel vor zehn. = ___ Uhr",
+       "acceptedAnswers": [
+        "21.45",
+        "21:45"
+       ],
+       "hintTr": "resmî, 24 saat (öğleden sonra)",
+       "explanationTr": "Günlük dilde 12 saat kullanılır: halb sechs = 5.30 (altıya yarım saat kala). Resmî dilde 24 saat: 17.30 Uhr. Viertel nach = çeyrek geçe, Viertel vor = çeyrek kala."
+      }
+     ]
+    }
+   ]
   },
   {
    "_denetim_kimligi": "A1-18",
@@ -12263,7 +15076,750 @@
     "linguistic": "self_review",
     "pedagogical": "self_review",
     "human": "none"
-   }
+   },
+   "zum": [
+    {
+     "id": "A1-19-ZS1",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Modalverben - Präsens | Aufgaben-Reihe",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/42632",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Modalverben_-_Pr%C3%A4sens_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-19-Z01",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "darfst"
+       ],
+       "hintTr": "dürfen · du",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z02",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "darf"
+       ],
+       "hintTr": "dürfen · er/sie/es",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z03",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ihr ___",
+       "acceptedAnswers": [
+        "dürft"
+       ],
+       "hintTr": "dürfen · ihr",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z04",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "sie ___",
+       "acceptedAnswers": [
+        "dürfen"
+       ],
+       "hintTr": "dürfen · sie (onlar) / Sie",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z05",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ich ___",
+       "acceptedAnswers": [
+        "kann"
+       ],
+       "hintTr": "können · ich",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z06",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "kannst"
+       ],
+       "hintTr": "können · du",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z07",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "wir ___",
+       "acceptedAnswers": [
+        "können"
+       ],
+       "hintTr": "können · wir",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z08",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ihr ___",
+       "acceptedAnswers": [
+        "könnt"
+       ],
+       "hintTr": "können · ihr",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z09",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ich ___",
+       "acceptedAnswers": [
+        "mag"
+       ],
+       "hintTr": "mögen · ich",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z10",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "magst"
+       ],
+       "hintTr": "mögen · du",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z11",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "mag"
+       ],
+       "hintTr": "mögen · er/sie/es",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z12",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "wir ___",
+       "acceptedAnswers": [
+        "mögen"
+       ],
+       "hintTr": "mögen · wir",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z13",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ihr ___",
+       "acceptedAnswers": [
+        "mögt"
+       ],
+       "hintTr": "mögen · ihr",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z14",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "sie ___",
+       "acceptedAnswers": [
+        "mögen"
+       ],
+       "hintTr": "mögen · sie (onlar) / Sie",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z15",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ich ___",
+       "acceptedAnswers": [
+        "muss"
+       ],
+       "hintTr": "müssen · ich",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z16",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "musst"
+       ],
+       "hintTr": "müssen · du",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z17",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "muss"
+       ],
+       "hintTr": "müssen · er/sie/es",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z18",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "wir ___",
+       "acceptedAnswers": [
+        "müssen"
+       ],
+       "hintTr": "müssen · wir",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z19",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ihr ___",
+       "acceptedAnswers": [
+        "müsst"
+       ],
+       "hintTr": "müssen · ihr",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z20",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "sie ___",
+       "acceptedAnswers": [
+        "müssen"
+       ],
+       "hintTr": "müssen · sie (onlar) / Sie",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z21",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ich ___",
+       "acceptedAnswers": [
+        "soll"
+       ],
+       "hintTr": "sollen · ich",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z22",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "sollst"
+       ],
+       "hintTr": "sollen · du",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z23",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "soll"
+       ],
+       "hintTr": "sollen · er/sie/es",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z24",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "wir ___",
+       "acceptedAnswers": [
+        "sollen"
+       ],
+       "hintTr": "sollen · wir",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z25",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ihr ___",
+       "acceptedAnswers": [
+        "sollt"
+       ],
+       "hintTr": "sollen · ihr",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z26",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "sie ___",
+       "acceptedAnswers": [
+        "sollen"
+       ],
+       "hintTr": "sollen · sie (onlar) / Sie",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z27",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ich ___",
+       "acceptedAnswers": [
+        "will"
+       ],
+       "hintTr": "wollen · ich",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z28",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "willst"
+       ],
+       "hintTr": "wollen · du",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z29",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "will"
+       ],
+       "hintTr": "wollen · er/sie/es",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z30",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "wir ___",
+       "acceptedAnswers": [
+        "wollen"
+       ],
+       "hintTr": "wollen · wir",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z31",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ihr ___",
+       "acceptedAnswers": [
+        "wollt"
+       ],
+       "hintTr": "wollen · ihr",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z32",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "sie ___",
+       "acceptedAnswers": [
+        "wollen"
+       ],
+       "hintTr": "wollen · sie (onlar) / Sie",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z33",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "du ___",
+       "acceptedAnswers": [
+        "möchtest"
+       ],
+       "hintTr": "möchten · du",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z34",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "er/sie/es ___",
+       "acceptedAnswers": [
+        "möchte"
+       ],
+       "hintTr": "möchten · er/sie/es",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z35",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "ihr ___",
+       "acceptedAnswers": [
+        "möchtet"
+       ],
+       "hintTr": "möchten · ihr",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      },
+      {
+       "id": "A1-19-Z36",
+       "type": "gap_fill",
+       "promptTr": "Fiili bu kişiye göre çek.",
+       "stemDe": "sie ___",
+       "acceptedAnswers": [
+        "möchten"
+       ],
+       "hintTr": "möchten · sie (onlar) / Sie",
+       "explanationTr": "Modal fiillerde ich ve er/sie/es biçimi aynıdır ve ek almaz: ich kann, er kann; ich muss, sie muss. Çoğu modal fiilin tekil kökü farklıdır: können → kann, müssen → muss, dürfen → darf, wollen → will. möchten: ich möchte, du möchtest."
+      }
+     ]
+    },
+    {
+     "id": "A1-19-ZS2",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "wollen | Aufgaben-Reihe",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/41455",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Modalverben_-_A1_-_wollen_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-19-Z37",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "___ ihr auch ein Frühstück in der Schule machen?",
+       "acceptedAnswers": [
+        "Wollt"
+       ],
+       "hintTr": "wollen",
+       "explanationTr": "wollen: ich will, du willst, er/sie/es will, wir wollen, ihr wollt, sie/Sie wollen. Modal fiil 2. sırada, asıl fiil mastar hâliyle sonda: Was willst du mitbringen?"
+      },
+      {
+       "id": "A1-19-Z38",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Wann ___ wir das Frühstück machen?",
+       "acceptedAnswers": [
+        "wollen"
+       ],
+       "hintTr": "wollen",
+       "explanationTr": "wollen: ich will, du willst, er/sie/es will, wir wollen, ihr wollt, sie/Sie wollen. Modal fiil 2. sırada, asıl fiil mastar hâliyle sonda: Was willst du mitbringen?"
+      },
+      {
+       "id": "A1-19-Z39",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Was ___ du mitbringen, Amer?",
+       "acceptedAnswers": [
+        "willst"
+       ],
+       "hintTr": "wollen",
+       "explanationTr": "wollen: ich will, du willst, er/sie/es will, wir wollen, ihr wollt, sie/Sie wollen. Modal fiil 2. sırada, asıl fiil mastar hâliyle sonda: Was willst du mitbringen?"
+      },
+      {
+       "id": "A1-19-Z40",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Und was ___ Sie mitbringen, Frau Langer?",
+       "acceptedAnswers": [
+        "wollen"
+       ],
+       "hintTr": "wollen",
+       "explanationTr": "wollen: ich will, du willst, er/sie/es will, wir wollen, ihr wollt, sie/Sie wollen. Modal fiil 2. sırada, asıl fiil mastar hâliyle sonda: Was willst du mitbringen?"
+      },
+      {
+       "id": "A1-19-Z41",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Anna ___ typisches Essen aus Griechenland mitbringen.",
+       "acceptedAnswers": [
+        "will"
+       ],
+       "hintTr": "wollen",
+       "explanationTr": "wollen: ich will, du willst, er/sie/es will, wir wollen, ihr wollt, sie/Sie wollen. Modal fiil 2. sırada, asıl fiil mastar hâliyle sonda: Was willst du mitbringen?"
+      },
+      {
+       "id": "A1-19-Z42",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Ich ___ lieber Unterricht machen.",
+       "acceptedAnswers": [
+        "will"
+       ],
+       "hintTr": "wollen",
+       "explanationTr": "wollen: ich will, du willst, er/sie/es will, wir wollen, ihr wollt, sie/Sie wollen. Modal fiil 2. sırada, asıl fiil mastar hâliyle sonda: Was willst du mitbringen?"
+      }
+     ]
+    },
+    {
+     "id": "A1-19-ZS3",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "können | Aufgaben-Reihe",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/27170",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Modalverben_-_k%C3%B6nnen_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-19-Z43",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "JULIA: Ich ___ gut schwimmen!",
+       "acceptedAnswers": [
+        "kann"
+       ],
+       "hintTr": "können",
+       "explanationTr": "können: ich kann, du kannst, er/sie/es kann, wir können, ihr könnt, sie/Sie können."
+      },
+      {
+       "id": "A1-19-Z44",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "JULIA: Ich kann gut schwimmen! ANNIKA: Du ___ gut schwimmen, aber Papa kann super gut schwimmen!",
+       "acceptedAnswers": [
+        "kannst"
+       ],
+       "hintTr": "können",
+       "explanationTr": "können: ich kann, du kannst, er/sie/es kann, wir können, ihr könnt, sie/Sie können."
+      },
+      {
+       "id": "A1-19-Z45",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "JULIA: Ich kann gut schwimmen! ANNIKA: Du kannst gut schwimmen, aber Papa ___ super gut schwimmen!",
+       "acceptedAnswers": [
+        "kann"
+       ],
+       "hintTr": "können",
+       "explanationTr": "können: ich kann, du kannst, er/sie/es kann, wir können, ihr könnt, sie/Sie können."
+      },
+      {
+       "id": "A1-19-Z46",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "ANNIKA: Du kannst gut schwimmen, aber Papa kann super gut schwimmen! MUTTER: Ihr ___ hoffentlich auch gut Deutsch- und Mathe-Hausaufgaben machen!",
+       "acceptedAnswers": [
+        "könnt"
+       ],
+       "hintTr": "können",
+       "explanationTr": "können: ich kann, du kannst, er/sie/es kann, wir können, ihr könnt, sie/Sie können."
+      },
+      {
+       "id": "A1-19-Z47",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "MUTTER: Ihr könnt hoffentlich auch gut Deutsch- und Mathe-Hausaufgaben machen! JULIA und ANNIKA: Ja, Mama, das ___ wir perfekt machen! - Und Eltern können manchmal nerven!",
+       "acceptedAnswers": [
+        "können"
+       ],
+       "hintTr": "können",
+       "explanationTr": "können: ich kann, du kannst, er/sie/es kann, wir können, ihr könnt, sie/Sie können."
+      },
+      {
+       "id": "A1-19-Z48",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "MUTTER: Ihr könnt hoffentlich auch gut Deutsch- und Mathe-Hausaufgaben machen! JULIA und ANNIKA: Ja, Mama, das können wir perfekt machen! - Und Eltern ___ manchmal nerven!",
+       "acceptedAnswers": [
+        "können"
+       ],
+       "hintTr": "können",
+       "explanationTr": "können: ich kann, du kannst, er/sie/es kann, wir können, ihr könnt, sie/Sie können."
+      }
+     ]
+    },
+    {
+     "id": "A1-19-ZS4",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "dürfen | Aufgaben-Reihe",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/27174",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Modalverben_-_m%C3%BCssen_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-19-Z49",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "MUTTER: Es gibt viel Arbeit. Alle ___ helfen.",
+       "acceptedAnswers": [
+        "müssen"
+       ],
+       "hintTr": "müssen",
+       "explanationTr": "müssen: ich muss, du musst, er/sie/es muss, wir müssen, ihr müsst, sie/Sie müssen."
+      },
+      {
+       "id": "A1-19-Z50",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Alle müssen helfen. Frank, du ___ einkaufen.",
+       "acceptedAnswers": [
+        "musst"
+       ],
+       "hintTr": "müssen",
+       "explanationTr": "müssen: ich muss, du musst, er/sie/es muss, wir müssen, ihr müsst, sie/Sie müssen."
+      },
+      {
+       "id": "A1-19-Z51",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Frank, du musst einkaufen. Und ihr, Kinder, ihr ___ putzen.",
+       "acceptedAnswers": [
+        "müsst"
+       ],
+       "hintTr": "müssen",
+       "explanationTr": "müssen: ich muss, du musst, er/sie/es muss, wir müssen, ihr müsst, sie/Sie müssen."
+      },
+      {
+       "id": "A1-19-Z52",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Und ihr, Kinder, ihr müsst putzen. ANNIKA und JULIA: Wir ___ putzen und Papa muss nur einkaufen.",
+       "acceptedAnswers": [
+        "müssen"
+       ],
+       "hintTr": "müssen",
+       "explanationTr": "müssen: ich muss, du musst, er/sie/es muss, wir müssen, ihr müsst, sie/Sie müssen."
+      },
+      {
+       "id": "A1-19-Z53",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "Und ihr, Kinder, ihr müsst putzen. ANNIKA und JULIA: Wir müssen putzen und Papa ___ nur einkaufen.",
+       "acceptedAnswers": [
+        "muss"
+       ],
+       "hintTr": "müssen",
+       "explanationTr": "müssen: ich muss, du musst, er/sie/es muss, wir müssen, ihr müsst, sie/Sie müssen."
+      },
+      {
+       "id": "A1-19-Z54",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "MUTTER: Nicht fair, nicht fair? Ich ___ kochen, das ist auch nicht fair.",
+       "acceptedAnswers": [
+        "muss"
+       ],
+       "hintTr": "müssen",
+       "explanationTr": "müssen: ich muss, du musst, er/sie/es muss, wir müssen, ihr müsst, sie/Sie müssen."
+      }
+     ]
+    },
+    {
+     "id": "A1-19-ZS5",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "dürfen | Aufgaben-Reihe",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/27171",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Modalverben_-_A1_-_d%C3%BCrfen_-_1_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-19-Z55",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "MUTTER: Annika, du ___ jetzt nicht am Computer spielen.",
+       "acceptedAnswers": [
+        "darfst"
+       ],
+       "hintTr": "dürfen",
+       "explanationTr": "dürfen: ich darf, du darfst, er/sie/es darf, wir dürfen, ihr dürft, sie/Sie dürfen."
+      },
+      {
+       "id": "A1-19-Z56",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "MUTTER: Annika, du darfst jetzt nicht am Computer spielen. ANNIKA: Warum ___ ich das nicht?",
+       "acceptedAnswers": [
+        "darf"
+       ],
+       "hintTr": "dürfen",
+       "explanationTr": "dürfen: ich darf, du darfst, er/sie/es darf, wir dürfen, ihr dürft, sie/Sie dürfen."
+      },
+      {
+       "id": "A1-19-Z57",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "MUTTER: Du musst Hausaufgaben machen. ANNIKA: ___ Julia am Computer spielen?",
+       "acceptedAnswers": [
+        "Darf"
+       ],
+       "hintTr": "dürfen",
+       "explanationTr": "dürfen: ich darf, du darfst, er/sie/es darf, wir dürfen, ihr dürft, sie/Sie dürfen."
+      },
+      {
+       "id": "A1-19-Z58",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "ANNIKA: Darf Julia am Computer spielen? MUTTER: Nein, ihr ___ beide nicht am Computer spielen und ihr dürft jetzt auch nicht fernsehen.",
+       "acceptedAnswers": [
+        "dürft"
+       ],
+       "hintTr": "dürfen",
+       "explanationTr": "dürfen: ich darf, du darfst, er/sie/es darf, wir dürfen, ihr dürft, sie/Sie dürfen."
+      },
+      {
+       "id": "A1-19-Z59",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "ANNIKA: Darf Julia am Computer spielen? MUTTER: Nein, ihr dürft beide nicht am Computer spielen und ihr ___ jetzt auch nicht fernsehen.",
+       "acceptedAnswers": [
+        "dürft"
+       ],
+       "hintTr": "dürfen",
+       "explanationTr": "dürfen: ich darf, du darfst, er/sie/es darf, wir dürfen, ihr dürft, sie/Sie dürfen."
+      },
+      {
+       "id": "A1-19-Z60",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "MUTTER: Nein, ihr dürft beide nicht am Computer spielen und ihr dürft jetzt auch nicht fernsehen. ANNIKA: Wir ___ nicht fernsehen?",
+       "acceptedAnswers": [
+        "dürfen"
+       ],
+       "hintTr": "dürfen",
+       "explanationTr": "dürfen: ich darf, du darfst, er/sie/es darf, wir dürfen, ihr dürft, sie/Sie dürfen."
+      },
+      {
+       "id": "A1-19-Z61",
+       "type": "gap_fill",
+       "promptTr": "Boşluğu doldur.",
+       "stemDe": "ANNIKA: Wir dürfen nicht fernsehen? Alle meine Freunde ___ viel mehr fernsehen!",
+       "acceptedAnswers": [
+        "dürfen"
+       ],
+       "hintTr": "dürfen",
+       "explanationTr": "dürfen: ich darf, du darfst, er/sie/es darf, wir dürfen, ihr dürft, sie/Sie dürfen."
+      }
+     ]
+    }
+   ]
   },
   {
    "_denetim_kimligi": "A1-20",
@@ -12896,7 +16452,112 @@
     "linguistic": "self_review",
     "pedagogical": "self_review",
     "human": "none"
-   }
+   },
+   "zum": [
+    {
+     "id": "A1-20-ZS1",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Ein Tag im Leben von Sergio | Aufgaben-Reihe",
+     "authors": [
+      "Nadja Hillhoff",
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/40536",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Trennbare_Verben_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-20-Z01",
+       "type": "gap_fill",
+       "promptTr": "Ayrılabilen fiilin ön ekini yaz.",
+       "stemDe": "Sergio steht um 7:15 Uhr ___.",
+       "acceptedAnswers": [
+        "auf"
+       ],
+       "hintTr": "aufstehen",
+       "explanationTr": "Ayrılabilen fiilde çekimli kısım 2. sırada, ön ek cümlenin sonunda: aufstehen → Sergio steht um 7:15 Uhr auf."
+      },
+      {
+       "id": "A1-20-Z02",
+       "type": "gap_fill",
+       "promptTr": "Ayrılabilen fiilin ön ekini yaz.",
+       "stemDe": "Dann zieht er seine Kleidung ___.",
+       "acceptedAnswers": [
+        "an"
+       ],
+       "hintTr": "anziehen",
+       "explanationTr": "Ayrılabilen fiilde çekimli kısım 2. sırada, ön ek cümlenin sonunda: aufstehen → Sergio steht um 7:15 Uhr auf."
+      },
+      {
+       "id": "A1-20-Z03",
+       "type": "gap_fill",
+       "promptTr": "Ayrılabilen fiilin ön ekini yaz.",
+       "stemDe": "Er packt sich ein Schulbrot ___.",
+       "acceptedAnswers": [
+        "ein"
+       ],
+       "hintTr": "einpacken",
+       "explanationTr": "Ayrılabilen fiilde çekimli kısım 2. sırada, ön ek cümlenin sonunda: aufstehen → Sergio steht um 7:15 Uhr auf."
+      },
+      {
+       "id": "A1-20-Z04",
+       "type": "gap_fill",
+       "promptTr": "Ayrılabilen fiilin ön ekini yaz.",
+       "stemDe": "Dann geht er um 7:55 Uhr ___.",
+       "acceptedAnswers": [
+        "los"
+       ],
+       "hintTr": "losgehen",
+       "explanationTr": "Ayrılabilen fiilde çekimli kısım 2. sırada, ön ek cümlenin sonunda: aufstehen → Sergio steht um 7:15 Uhr auf."
+      },
+      {
+       "id": "A1-20-Z05",
+       "type": "gap_fill",
+       "promptTr": "Ayrılabilen fiilin ön ekini yaz.",
+       "stemDe": "Er steigt um 8:16 Uhr in den Bus ___.",
+       "acceptedAnswers": [
+        "ein"
+       ],
+       "hintTr": "einsteigen",
+       "explanationTr": "Ayrılabilen fiilde çekimli kısım 2. sırada, ön ek cümlenin sonunda: aufstehen → Sergio steht um 7:15 Uhr auf."
+      },
+      {
+       "id": "A1-20-Z06",
+       "type": "gap_fill",
+       "promptTr": "Ayrılabilen fiilin ön ekini yaz.",
+       "stemDe": "Um 8:32 Uhr steigt er an der Haltestelle Schule ___.",
+       "acceptedAnswers": [
+        "aus"
+       ],
+       "hintTr": "aussteigen",
+       "explanationTr": "Ayrılabilen fiilde çekimli kısım 2. sırada, ön ek cümlenin sonunda: aufstehen → Sergio steht um 7:15 Uhr auf."
+      },
+      {
+       "id": "A1-20-Z07",
+       "type": "gap_fill",
+       "promptTr": "Ayrılabilen fiilin ön ekini yaz.",
+       "stemDe": "Sergio kommt um 8:37 Uhr in der Schule ___.",
+       "acceptedAnswers": [
+        "an"
+       ],
+       "hintTr": "ankommen",
+       "explanationTr": "Ayrılabilen fiilde çekimli kısım 2. sırada, ön ek cümlenin sonunda: aufstehen → Sergio steht um 7:15 Uhr auf."
+      },
+      {
+       "id": "A1-20-Z08",
+       "type": "gap_fill",
+       "promptTr": "Ayrılabilen fiilin ön ekini yaz.",
+       "stemDe": "Die Schule geht heute um 8:45 Uhr ___.",
+       "acceptedAnswers": [
+        "los"
+       ],
+       "hintTr": "losgehen",
+       "explanationTr": "Ayrılabilen fiilde çekimli kısım 2. sırada, ön ek cümlenin sonunda: aufstehen → Sergio steht um 7:15 Uhr auf."
+      }
+     ]
+    }
+   ]
   },
   {
    "_denetim_kimligi": "A1-21",
@@ -15560,7 +19221,296 @@
     "linguistic": "self_review",
     "pedagogical": "self_review",
     "human": "none"
-   }
+   },
+   "zum": [
+    {
+     "id": "A1-24-ZS1",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Wo oder wohin? - in - bestimmter Artikel | Lückentext",
+     "authors": [
+      "SaginaV",
+      "Karl Kirst (Bearbeitung)"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/41394",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Wo_oder_wohin_-_Pr%C3%A4positionen_und_bestimmter_Artikel_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-24-Z01",
+       "type": "gap_fill",
+       "promptTr": "in ve doğru artikeli yaz.",
+       "stemDe": "Gehen wir heute Abend ___ Kino oder bleiben wir lieber zu Hause?",
+       "acceptedAnswers": [
+        "ins",
+        "in das"
+       ],
+       "hintTr": "in + artikel · wo? / wohin?",
+       "explanationTr": "Wo? (nerede, durum) → in + Dativ: im (in dem) Park, in der Schule. Wohin? (nereye, yön) → in + Akkusativ: ins (in das) Kino, in den Park, in die Schule. in dem → im, in das → ins kaynaşır."
+      },
+      {
+       "id": "A1-24-Z02",
+       "type": "gap_fill",
+       "promptTr": "in ve doğru artikeli yaz.",
+       "stemDe": "Das Essen ___ Restaurant ist oft sehr teuer.",
+       "acceptedAnswers": [
+        "im",
+        "in dem"
+       ],
+       "hintTr": "in + artikel · wo? / wohin?",
+       "explanationTr": "Wo? (nerede, durum) → in + Dativ: im (in dem) Park, in der Schule. Wohin? (nereye, yön) → in + Akkusativ: ins (in das) Kino, in den Park, in die Schule. in dem → im, in das → ins kaynaşır."
+      },
+      {
+       "id": "A1-24-Z03",
+       "type": "gap_fill",
+       "promptTr": "in ve doğru artikeli yaz.",
+       "stemDe": "Das Essen ___ Pizzeria ist nicht so teuer, aber leider nicht immer gut.",
+       "acceptedAnswers": [
+        "in der"
+       ],
+       "hintTr": "in + artikel · wo? / wohin?",
+       "explanationTr": "Wo? (nerede, durum) → in + Dativ: im (in dem) Park, in der Schule. Wohin? (nereye, yön) → in + Akkusativ: ins (in das) Kino, in den Park, in die Schule. in dem → im, in das → ins kaynaşır."
+      },
+      {
+       "id": "A1-24-Z04",
+       "type": "gap_fill",
+       "promptTr": "in ve doğru artikeli yaz.",
+       "stemDe": "Kommst du immer pünktlich ___ Schule?",
+       "acceptedAnswers": [
+        "in die"
+       ],
+       "hintTr": "in + artikel · wo? / wohin?",
+       "explanationTr": "Wo? (nerede, durum) → in + Dativ: im (in dem) Park, in der Schule. Wohin? (nereye, yön) → in + Akkusativ: ins (in das) Kino, in den Park, in die Schule. in dem → im, in das → ins kaynaşır."
+      },
+      {
+       "id": "A1-24-Z05",
+       "type": "gap_fill",
+       "promptTr": "in ve doğru artikeli yaz.",
+       "stemDe": "___ Schule lerne ich Deutsch, Mathe und Politik.",
+       "acceptedAnswers": [
+        "In der"
+       ],
+       "hintTr": "in + artikel · wo? / wohin?",
+       "explanationTr": "Wo? (nerede, durum) → in + Dativ: im (in dem) Park, in der Schule. Wohin? (nereye, yön) → in + Akkusativ: ins (in das) Kino, in den Park, in die Schule. in dem → im, in das → ins kaynaşır."
+      },
+      {
+       "id": "A1-24-Z06",
+       "type": "gap_fill",
+       "promptTr": "in ve doğru artikeli yaz.",
+       "stemDe": "Ich habe heute einen Termin ___ Jobcenter.",
+       "acceptedAnswers": [
+        "im",
+        "in dem"
+       ],
+       "hintTr": "in + artikel · wo? / wohin?",
+       "explanationTr": "Wo? (nerede, durum) → in + Dativ: im (in dem) Park, in der Schule. Wohin? (nereye, yön) → in + Akkusativ: ins (in das) Kino, in den Park, in die Schule. in dem → im, in das → ins kaynaşır."
+      },
+      {
+       "id": "A1-24-Z07",
+       "type": "gap_fill",
+       "promptTr": "in ve doğru artikeli yaz.",
+       "stemDe": "Gehen wir lieber ___ Park oder ins Schwimmbad?",
+       "acceptedAnswers": [
+        "in den"
+       ],
+       "hintTr": "in + artikel · wo? / wohin?",
+       "explanationTr": "Wo? (nerede, durum) → in + Dativ: im (in dem) Park, in der Schule. Wohin? (nereye, yön) → in + Akkusativ: ins (in das) Kino, in den Park, in die Schule. in dem → im, in das → ins kaynaşır."
+      },
+      {
+       "id": "A1-24-Z08",
+       "type": "gap_fill",
+       "promptTr": "in ve doğru artikeli yaz.",
+       "stemDe": "Gehen wir lieber in den Park oder ___ Schwimmbad?",
+       "acceptedAnswers": [
+        "ins",
+        "in das"
+       ],
+       "hintTr": "in + artikel · wo? / wohin?",
+       "explanationTr": "Wo? (nerede, durum) → in + Dativ: im (in dem) Park, in der Schule. Wohin? (nereye, yön) → in + Akkusativ: ins (in das) Kino, in den Park, in die Schule. in dem → im, in das → ins kaynaşır."
+      },
+      {
+       "id": "A1-24-Z09",
+       "type": "gap_fill",
+       "promptTr": "in ve doğru artikeli yaz.",
+       "stemDe": "Ich kaufe meine Kleidung immer ___ kleinen Kleiderladen in der Goethe-Straße.",
+       "acceptedAnswers": [
+        "im",
+        "in dem"
+       ],
+       "hintTr": "in + artikel · wo? / wohin?",
+       "explanationTr": "Wo? (nerede, durum) → in + Dativ: im (in dem) Park, in der Schule. Wohin? (nereye, yön) → in + Akkusativ: ins (in das) Kino, in den Park, in die Schule. in dem → im, in das → ins kaynaşır."
+      },
+      {
+       "id": "A1-24-Z10",
+       "type": "gap_fill",
+       "promptTr": "in ve doğru artikeli yaz.",
+       "stemDe": "Ich muss heute noch einkaufen. Gehen wir zusammen ___ Supermarkt?",
+       "acceptedAnswers": [
+        "in den"
+       ],
+       "hintTr": "in + artikel · wo? / wohin?",
+       "explanationTr": "Wo? (nerede, durum) → in + Dativ: im (in dem) Park, in der Schule. Wohin? (nereye, yön) → in + Akkusativ: ins (in das) Kino, in den Park, in die Schule. in dem → im, in das → ins kaynaşır."
+      },
+      {
+       "id": "A1-24-Z11",
+       "type": "gap_fill",
+       "promptTr": "in ve doğru artikeli yaz.",
+       "stemDe": "Wo ist dein Rucksack? - Oh nein! Ich habe ihn ___ Bus vergessen!",
+       "acceptedAnswers": [
+        "im",
+        "in dem"
+       ],
+       "hintTr": "in + artikel · wo? / wohin?",
+       "explanationTr": "Wo? (nerede, durum) → in + Dativ: im (in dem) Park, in der Schule. Wohin? (nereye, yön) → in + Akkusativ: ins (in das) Kino, in den Park, in die Schule. in dem → im, in das → ins kaynaşır."
+      },
+      {
+       "id": "A1-24-Z12",
+       "type": "gap_fill",
+       "promptTr": "in ve doğru artikeli yaz.",
+       "stemDe": "Warst du schon mal ___ Schwimmbad?",
+       "acceptedAnswers": [
+        "im",
+        "in dem"
+       ],
+       "hintTr": "in + artikel · wo? / wohin?",
+       "explanationTr": "Wo? (nerede, durum) → in + Dativ: im (in dem) Park, in der Schule. Wohin? (nereye, yön) → in + Akkusativ: ins (in das) Kino, in den Park, in die Schule. in dem → im, in das → ins kaynaşır."
+      },
+      {
+       "id": "A1-24-Z13",
+       "type": "gap_fill",
+       "promptTr": "in ve doğru artikeli yaz.",
+       "stemDe": "Am Freitag sind immer viele Menschen ___ Moschee.",
+       "acceptedAnswers": [
+        "in der"
+       ],
+       "hintTr": "in + artikel · wo? / wohin?",
+       "explanationTr": "Wo? (nerede, durum) → in + Dativ: im (in dem) Park, in der Schule. Wohin? (nereye, yön) → in + Akkusativ: ins (in das) Kino, in den Park, in die Schule. in dem → im, in das → ins kaynaşır."
+      },
+      {
+       "id": "A1-24-Z14",
+       "type": "gap_fill",
+       "promptTr": "in ve doğru artikeli yaz.",
+       "stemDe": "Am Sonntag gehen viele Menschen ___ Kirche.",
+       "acceptedAnswers": [
+        "in die"
+       ],
+       "hintTr": "in + artikel · wo? / wohin?",
+       "explanationTr": "Wo? (nerede, durum) → in + Dativ: im (in dem) Park, in der Schule. Wohin? (nereye, yön) → in + Akkusativ: ins (in das) Kino, in den Park, in die Schule. in dem → im, in das → ins kaynaşır."
+      },
+      {
+       "id": "A1-24-Z15",
+       "type": "gap_fill",
+       "promptTr": "in ve doğru artikeli yaz.",
+       "stemDe": "Meine Großmutter wohnt jetzt ___ Altenheim.",
+       "acceptedAnswers": [
+        "im",
+        "in dem"
+       ],
+       "hintTr": "in + artikel · wo? / wohin?",
+       "explanationTr": "Wo? (nerede, durum) → in + Dativ: im (in dem) Park, in der Schule. Wohin? (nereye, yön) → in + Akkusativ: ins (in das) Kino, in den Park, in die Schule. in dem → im, in das → ins kaynaşır."
+      },
+      {
+       "id": "A1-24-Z16",
+       "type": "gap_fill",
+       "promptTr": "in ve doğru artikeli yaz.",
+       "stemDe": "Ich möchte nicht ___ Natur arbeiten, im Winter ist es manchmal sehr kalt.",
+       "acceptedAnswers": [
+        "in der"
+       ],
+       "hintTr": "in + artikel · wo? / wohin?",
+       "explanationTr": "Wo? (nerede, durum) → in + Dativ: im (in dem) Park, in der Schule. Wohin? (nereye, yön) → in + Akkusativ: ins (in das) Kino, in den Park, in die Schule. in dem → im, in das → ins kaynaşır."
+      },
+      {
+       "id": "A1-24-Z17",
+       "type": "gap_fill",
+       "promptTr": "in ve doğru artikeli yaz.",
+       "stemDe": "Wir arbeiten jeden Tag 4 Stunden als Security ___ Supermarkt.",
+       "acceptedAnswers": [
+        "im",
+        "in dem"
+       ],
+       "hintTr": "in + artikel · wo? / wohin?",
+       "explanationTr": "Wo? (nerede, durum) → in + Dativ: im (in dem) Park, in der Schule. Wohin? (nereye, yön) → in + Akkusativ: ins (in das) Kino, in den Park, in die Schule. in dem → im, in das → ins kaynaşır."
+      },
+      {
+       "id": "A1-24-Z18",
+       "type": "gap_fill",
+       "promptTr": "in ve doğru artikeli yaz.",
+       "stemDe": "Wenn ich Bargeld brauche, gehe ich ___ Bank.",
+       "acceptedAnswers": [
+        "in die"
+       ],
+       "hintTr": "in + artikel · wo? / wohin?",
+       "explanationTr": "Wo? (nerede, durum) → in + Dativ: im (in dem) Park, in der Schule. Wohin? (nereye, yön) → in + Akkusativ: ins (in das) Kino, in den Park, in die Schule. in dem → im, in das → ins kaynaşır."
+      }
+     ]
+    },
+    {
+     "id": "A1-24-ZS2",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Nomen mit verstecktem bestimmtem Artikel",
+     "authors": [
+      "thomas.hilarius.meyer",
+      "Karl Kirst (Bearbeitung)"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/41489",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Wo_oder_wohin_-_Pr%C3%A4positionen_und_bestimmter_Artikel_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-24-Z19",
+       "type": "gap_fill",
+       "promptTr": "Kaynaşmış biçimi aç: edat + artikel + isim.",
+       "stemDe": "im Haus = ___",
+       "acceptedAnswers": [
+        "in dem Haus"
+       ],
+       "explanationTr": "Bazı edatlar artikelle kaynaşır: im = in dem, am = an dem, beim = bei dem, zum = zu dem, zur = zu der, ins = in das."
+      },
+      {
+       "id": "A1-24-Z20",
+       "type": "gap_fill",
+       "promptTr": "Kaynaşmış biçimi aç: edat + artikel + isim.",
+       "stemDe": "zum Hafen = ___",
+       "acceptedAnswers": [
+        "zu dem Hafen"
+       ],
+       "explanationTr": "Bazı edatlar artikelle kaynaşır: im = in dem, am = an dem, beim = bei dem, zum = zu dem, zur = zu der, ins = in das."
+      },
+      {
+       "id": "A1-24-Z21",
+       "type": "gap_fill",
+       "promptTr": "Kaynaşmış biçimi aç: edat + artikel + isim.",
+       "stemDe": "beim Essen = ___",
+       "acceptedAnswers": [
+        "bei dem Essen"
+       ],
+       "explanationTr": "Bazı edatlar artikelle kaynaşır: im = in dem, am = an dem, beim = bei dem, zum = zu dem, zur = zu der, ins = in das."
+      },
+      {
+       "id": "A1-24-Z22",
+       "type": "gap_fill",
+       "promptTr": "Kaynaşmış biçimi aç: edat + artikel + isim.",
+       "stemDe": "am Computer = ___",
+       "acceptedAnswers": [
+        "an dem Computer"
+       ],
+       "explanationTr": "Bazı edatlar artikelle kaynaşır: im = in dem, am = an dem, beim = bei dem, zum = zu dem, zur = zu der, ins = in das."
+      },
+      {
+       "id": "A1-24-Z23",
+       "type": "gap_fill",
+       "promptTr": "Kaynaşmış biçimi aç: edat + artikel + isim.",
+       "stemDe": "hinterm Ofen = ___",
+       "acceptedAnswers": [
+        "hinter dem Ofen"
+       ],
+       "explanationTr": "Bazı edatlar artikelle kaynaşır: im = in dem, am = an dem, beim = bei dem, zum = zu dem, zur = zu der, ins = in das."
+      }
+     ]
+    }
+   ]
   },
   {
    "_denetim_kimligi": "A1-25",
@@ -16774,7 +20724,264 @@
     "linguistic": "self_review",
     "pedagogical": "self_review",
     "human": "none"
-   }
+   },
+   "zum": [
+    {
+     "id": "A1-26-ZS1",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Die Konnektoren: und, oder, aber",
+     "authors": [
+      "RamaDeshmukh",
+      "Karl Kirst (Überarbeitung)"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/42105",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Und_-_oder_-_aber_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-26-Z01",
+       "type": "multiple_choice",
+       "promptTr": "Uygun bağlacı seç.",
+       "stemDe": "Ich kaufe ein Kilo Äpfel ___ ich kaufe zwei Kilo Bananen.",
+       "options": [
+        {
+         "id": "a",
+         "text": "und"
+        },
+        {
+         "id": "b",
+         "text": "oder"
+        },
+        {
+         "id": "c",
+         "text": "aber"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "explanationTr": "und = ve (ekleme), oder = veya (seçenek), aber = ama (karşıtlık; önüne virgül gelir). Üçünden sonra da fiil 2. sırada kalır: …, aber ich spreche kein Englisch."
+      },
+      {
+       "id": "A1-26-Z02",
+       "type": "multiple_choice",
+       "promptTr": "Uygun bağlacı seç.",
+       "stemDe": "Am Abend gehen wir ins Kino ___ wir gehen ins Theater.",
+       "options": [
+        {
+         "id": "a",
+         "text": "und"
+        },
+        {
+         "id": "b",
+         "text": "oder"
+        },
+        {
+         "id": "c",
+         "text": "aber"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "explanationTr": "und = ve (ekleme), oder = veya (seçenek), aber = ama (karşıtlık; önüne virgül gelir). Üçünden sonra da fiil 2. sırada kalır: …, aber ich spreche kein Englisch."
+      },
+      {
+       "id": "A1-26-Z03",
+       "type": "multiple_choice",
+       "promptTr": "Uygun bağlacı seç.",
+       "stemDe": "Am Samstag spielen wir Fußball ___ am Sonntag spielen wir Cricket.",
+       "options": [
+        {
+         "id": "a",
+         "text": "und"
+        },
+        {
+         "id": "b",
+         "text": "oder"
+        },
+        {
+         "id": "c",
+         "text": "aber"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "explanationTr": "und = ve (ekleme), oder = veya (seçenek), aber = ama (karşıtlık; önüne virgül gelir). Üçünden sonra da fiil 2. sırada kalır: …, aber ich spreche kein Englisch."
+      },
+      {
+       "id": "A1-26-Z04",
+       "type": "multiple_choice",
+       "promptTr": "Uygun bağlacı seç.",
+       "stemDe": "Ich wohne in England, ___ ich spreche kein Englisch.",
+       "options": [
+        {
+         "id": "a",
+         "text": "und"
+        },
+        {
+         "id": "b",
+         "text": "oder"
+        },
+        {
+         "id": "c",
+         "text": "aber"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "explanationTr": "und = ve (ekleme), oder = veya (seçenek), aber = ama (karşıtlık; önüne virgül gelir). Üçünden sonra da fiil 2. sırada kalır: …, aber ich spreche kein Englisch."
+      },
+      {
+       "id": "A1-26-Z05",
+       "type": "multiple_choice",
+       "promptTr": "Uygun bağlacı seç.",
+       "stemDe": "Sie wohnt in Berlin, ___ sie arbeitet in Potsdam.",
+       "options": [
+        {
+         "id": "a",
+         "text": "und"
+        },
+        {
+         "id": "b",
+         "text": "oder"
+        },
+        {
+         "id": "c",
+         "text": "aber"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "explanationTr": "und = ve (ekleme), oder = veya (seçenek), aber = ama (karşıtlık; önüne virgül gelir). Üçünden sonra da fiil 2. sırada kalır: …, aber ich spreche kein Englisch."
+      },
+      {
+       "id": "A1-26-Z06",
+       "type": "multiple_choice",
+       "promptTr": "Uygun bağlacı seç.",
+       "stemDe": "Am Abend treffe ich meine Freunde ___ wir sehen zusammen fern.",
+       "options": [
+        {
+         "id": "a",
+         "text": "und"
+        },
+        {
+         "id": "b",
+         "text": "oder"
+        },
+        {
+         "id": "c",
+         "text": "aber"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "explanationTr": "und = ve (ekleme), oder = veya (seçenek), aber = ama (karşıtlık; önüne virgül gelir). Üçünden sonra da fiil 2. sırada kalır: …, aber ich spreche kein Englisch."
+      },
+      {
+       "id": "A1-26-Z07",
+       "type": "multiple_choice",
+       "promptTr": "Uygun bağlacı seç.",
+       "stemDe": "Möchtest du Kaffee trinken ___ möchtest du Tee trinken?",
+       "options": [
+        {
+         "id": "a",
+         "text": "und"
+        },
+        {
+         "id": "b",
+         "text": "oder"
+        },
+        {
+         "id": "c",
+         "text": "aber"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "explanationTr": "und = ve (ekleme), oder = veya (seçenek), aber = ama (karşıtlık; önüne virgül gelir). Üçünden sonra da fiil 2. sırada kalır: …, aber ich spreche kein Englisch."
+      },
+      {
+       "id": "A1-26-Z08",
+       "type": "multiple_choice",
+       "promptTr": "Uygun bağlacı seç.",
+       "stemDe": "Lernen wir Deutsch ___ spielen wir Tischtennis?",
+       "options": [
+        {
+         "id": "a",
+         "text": "und"
+        },
+        {
+         "id": "b",
+         "text": "oder"
+        },
+        {
+         "id": "c",
+         "text": "aber"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "explanationTr": "und = ve (ekleme), oder = veya (seçenek), aber = ama (karşıtlık; önüne virgül gelir). Üçünden sonra da fiil 2. sırada kalır: …, aber ich spreche kein Englisch."
+      },
+      {
+       "id": "A1-26-Z09",
+       "type": "multiple_choice",
+       "promptTr": "Uygun bağlacı seç.",
+       "stemDe": "Meine Schule ist groß ___ hat viele Studenten.",
+       "options": [
+        {
+         "id": "a",
+         "text": "und"
+        },
+        {
+         "id": "b",
+         "text": "oder"
+        },
+        {
+         "id": "c",
+         "text": "aber"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "explanationTr": "und = ve (ekleme), oder = veya (seçenek), aber = ama (karşıtlık; önüne virgül gelir). Üçünden sonra da fiil 2. sırada kalır: …, aber ich spreche kein Englisch."
+      },
+      {
+       "id": "A1-26-Z10",
+       "type": "multiple_choice",
+       "promptTr": "Uygun bağlacı seç.",
+       "stemDe": "Ich möchte eine Stunde schlafen, ___ ich habe keine Pause.",
+       "options": [
+        {
+         "id": "a",
+         "text": "und"
+        },
+        {
+         "id": "b",
+         "text": "oder"
+        },
+        {
+         "id": "c",
+         "text": "aber"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "explanationTr": "und = ve (ekleme), oder = veya (seçenek), aber = ama (karşıtlık; önüne virgül gelir). Üçünden sonra da fiil 2. sırada kalır: …, aber ich spreche kein Englisch."
+      }
+     ]
+    }
+   ]
   },
   {
    "_denetim_kimligi": "A1-27",
@@ -18049,7 +22256,567 @@
     "linguistic": "self_review",
     "pedagogical": "self_review",
     "human": "none"
-   }
+   },
+   "zum": [
+    {
+     "id": "A1-28-ZS1",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Perfekt mit haben - schwache Verben - A1",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/41726",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Perfekt_mit_haben_-_regelm%C3%A4%C3%9Fig_-_schwache_Verben_-_A1_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-28-Z01",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "Svetlana hat viel ___.",
+       "acceptedAnswers": [
+        "gelernt"
+       ],
+       "hintTr": "lernen",
+       "explanationTr": "Zayıf (düzenli) fiil: ge + kök + t → lernen → gelernt, machen → gemacht. Yardımcı fiil haben 2. sırada, Partizip II sonda."
+      },
+      {
+       "id": "A1-28-Z02",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "Mats hat die Hausaufgaben gut ___.",
+       "acceptedAnswers": [
+        "gemacht"
+       ],
+       "hintTr": "machen",
+       "explanationTr": "Zayıf (düzenli) fiil: ge + kök + t → lernen → gelernt, machen → gemacht. Yardımcı fiil haben 2. sırada, Partizip II sonda."
+      },
+      {
+       "id": "A1-28-Z03",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "Die Kinder haben zwei Stunden ___.",
+       "acceptedAnswers": [
+        "gespielt"
+       ],
+       "hintTr": "spielen",
+       "explanationTr": "Zayıf (düzenli) fiil: ge + kök + t → lernen → gelernt, machen → gemacht. Yardımcı fiil haben 2. sırada, Partizip II sonda."
+      },
+      {
+       "id": "A1-28-Z04",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "Inga hat viel ___.",
+       "acceptedAnswers": [
+        "gekauft"
+       ],
+       "hintTr": "kaufen",
+       "explanationTr": "Zayıf (düzenli) fiil: ge + kök + t → lernen → gelernt, machen → gemacht. Yardımcı fiil haben 2. sırada, Partizip II sonda."
+      }
+     ]
+    },
+    {
+     "id": "A1-28-ZS2",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Perfekt mit haben - starke Verben - A1",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/41727",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Perfekt_mit_haben_-_unregelm%C3%A4%C3%9Fig_-_starke_Verben_-_A1_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-28-Z05",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "Gestern habe ich Freunde ___.",
+       "acceptedAnswers": [
+        "getroffen"
+       ],
+       "hintTr": "treffen",
+       "explanationTr": "Güçlü fiil: ge + (çoğu zaman değişen kök) + en → treffen → getroffen, trinken → getrunken, schreiben → geschrieben."
+      },
+      {
+       "id": "A1-28-Z06",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "Der Mann hat Wasser ___.",
+       "acceptedAnswers": [
+        "getrunken"
+       ],
+       "hintTr": "trinken",
+       "explanationTr": "Güçlü fiil: ge + (çoğu zaman değişen kök) + en → treffen → getroffen, trinken → getrunken, schreiben → geschrieben."
+      },
+      {
+       "id": "A1-28-Z07",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "Das Mädchen hat gut Deutsch ___.",
+       "acceptedAnswers": [
+        "gesprochen"
+       ],
+       "hintTr": "sprechen",
+       "explanationTr": "Güçlü fiil: ge + (çoğu zaman değişen kök) + en → treffen → getroffen, trinken → getrunken, schreiben → geschrieben."
+      },
+      {
+       "id": "A1-28-Z08",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "Der Junge hat einen Brief ___.",
+       "acceptedAnswers": [
+        "geschrieben"
+       ],
+       "hintTr": "schreiben",
+       "explanationTr": "Güçlü fiil: ge + (çoğu zaman değişen kök) + en → treffen → getroffen, trinken → getrunken, schreiben → geschrieben."
+      }
+     ]
+    },
+    {
+     "id": "A1-28-ZS3",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Perfekt mit sein - A1",
+     "authors": [
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/41728",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Perfekt_mit_sein_-_A1_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-28-Z09",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "Der Mann ist spazieren ___.",
+       "acceptedAnswers": [
+        "gegangen"
+       ],
+       "hintTr": "gehen",
+       "explanationTr": "Yer değiştirme bildiren fiiller (gehen, fahren, kommen) Perfekt'i sein ile kurar: Er ist nach Hause gekommen."
+      },
+      {
+       "id": "A1-28-Z10",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "Der Junge ist Fahrrad ___.",
+       "acceptedAnswers": [
+        "gefahren"
+       ],
+       "hintTr": "fahren",
+       "explanationTr": "Yer değiştirme bildiren fiiller (gehen, fahren, kommen) Perfekt'i sein ile kurar: Er ist nach Hause gekommen."
+      },
+      {
+       "id": "A1-28-Z11",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "Das Mädchen ist nach Hause ___.",
+       "acceptedAnswers": [
+        "gekommen"
+       ],
+       "hintTr": "kommen",
+       "explanationTr": "Yer değiştirme bildiren fiiller (gehen, fahren, kommen) Perfekt'i sein ile kurar: Er ist nach Hause gekommen."
+      }
+     ]
+    },
+    {
+     "id": "A1-28-ZS4",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Partizip II von regelmäßigen Verben - A1",
+     "authors": [
+      "RamaDeshmuk",
+      "Karl Kirst (Bearbeitung)"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/42450",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Partizip_II_-_A1_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-25",
+     "items": [
+      {
+       "id": "A1-28-Z12",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "machen → hat ___",
+       "acceptedAnswers": [
+        "gemacht"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z13",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "spielen → hat ___",
+       "acceptedAnswers": [
+        "gespielt"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z14",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "lernen → hat ___",
+       "acceptedAnswers": [
+        "gelernt"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z15",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "kaufen → hat ___",
+       "acceptedAnswers": [
+        "gekauft"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z16",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "wohnen → hat ___",
+       "acceptedAnswers": [
+        "gewohnt"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z17",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "arbeiten → hat ___",
+       "acceptedAnswers": [
+        "gearbeitet"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z18",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "hören → hat ___",
+       "acceptedAnswers": [
+        "gehört"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z19",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "fragen → hat ___",
+       "acceptedAnswers": [
+        "gefragt"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z20",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "leben → hat ___",
+       "acceptedAnswers": [
+        "gelebt"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z21",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "brauchen → hat ___",
+       "acceptedAnswers": [
+        "gebraucht"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z22",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "tanzen → hat ___",
+       "acceptedAnswers": [
+        "getanzt"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z23",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "kochen → hat ___",
+       "acceptedAnswers": [
+        "gekocht"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z24",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "kosten → hat ___",
+       "acceptedAnswers": [
+        "gekostet"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z25",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "lachen → hat ___",
+       "acceptedAnswers": [
+        "gelacht"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z26",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "reden → hat ___",
+       "acceptedAnswers": [
+        "geredet"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z27",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "feiern → hat ___",
+       "acceptedAnswers": [
+        "gefeiert"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z28",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "weinen → hat ___",
+       "acceptedAnswers": [
+        "geweint"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z29",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "zeichnen → hat ___",
+       "acceptedAnswers": [
+        "gezeichnet"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z30",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "besuchen → hat ___",
+       "acceptedAnswers": [
+        "besucht"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z31",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "bestellen → hat ___",
+       "acceptedAnswers": [
+        "bestellt"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z32",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "beantworten → hat ___",
+       "acceptedAnswers": [
+        "beantwortet"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z33",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "ergänzen → hat ___",
+       "acceptedAnswers": [
+        "ergänzt"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z34",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "erzählen → hat ___",
+       "acceptedAnswers": [
+        "erzählt"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z35",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "telefonieren → hat ___",
+       "acceptedAnswers": [
+        "telefoniert"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z36",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "fotografieren → hat ___",
+       "acceptedAnswers": [
+        "fotografiert"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z37",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "kommentieren → hat ___",
+       "acceptedAnswers": [
+        "kommentiert"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z38",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "reparieren → hat ___",
+       "acceptedAnswers": [
+        "repariert"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z39",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "recherchieren → hat ___",
+       "acceptedAnswers": [
+        "recherchiert"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z40",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "einkaufen → hat ___",
+       "acceptedAnswers": [
+        "eingekauft"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z41",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "abholen → hat ___",
+       "acceptedAnswers": [
+        "abgeholt"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z42",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "anmachen → hat ___",
+       "acceptedAnswers": [
+        "angemacht"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z43",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "ausmachen → hat ___",
+       "acceptedAnswers": [
+        "ausgemacht"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z44",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "aufmachen → hat ___",
+       "acceptedAnswers": [
+        "aufgemacht"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z45",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "zumachen → hat ___",
+       "acceptedAnswers": [
+        "zugemacht"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z46",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "öffnen → hat ___",
+       "acceptedAnswers": [
+        "geöffnet"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z47",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "rechnen → hat ___",
+       "acceptedAnswers": [
+        "gerechnet"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z48",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "warten → hat ___",
+       "acceptedAnswers": [
+        "gewartet"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      },
+      {
+       "id": "A1-28-Z49",
+       "type": "gap_fill",
+       "promptTr": "Partizip II biçimini yaz.",
+       "stemDe": "üben → hat ___",
+       "acceptedAnswers": [
+        "geübt"
+       ],
+       "explanationTr": "Düzenli fiilde Partizip II: ge + kök + t (machen → gemacht). Kökü -t/-d ile bitince araya e girer: arbeiten → gearbeitet."
+      }
+     ]
+    }
+   ]
   }
  ],
  "kisa_dersler": [
@@ -18057,7 +22824,7 @@
    "_denetim_kimligi": "KD:a1-praesens",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5312,
+   "_kaynak_satiri": 5325,
    "_kayit_kimligi": "a1-praesens",
    "_bagli_konular": [
     "A1-03",
@@ -18251,7 +23018,7 @@
    "_denetim_kimligi": "KD:a1-sein-haben",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5326,
+   "_kaynak_satiri": 5339,
    "_kayit_kimligi": "a1-sein-haben",
    "_bagli_konular": [
     "A1-02"
@@ -18501,7 +23268,7 @@
    "_denetim_kimligi": "KD:a1-artikel",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5339,
+   "_kaynak_satiri": 5352,
    "_kayit_kimligi": "a1-artikel",
    "_bagli_konular": [
     "A1-08",
@@ -18728,7 +23495,7 @@
    "_denetim_kimligi": "KD:a1-satzbau",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5353,
+   "_kaynak_satiri": 5366,
    "_kayit_kimligi": "a1-satzbau",
    "_bagli_konular": [
     "A1-05",
@@ -19015,7 +23782,7 @@
    "_denetim_kimligi": "KD:a1-akkusativ",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5370,
+   "_kaynak_satiri": 5383,
    "_kayit_kimligi": "a1-akkusativ",
    "_bagli_konular": [
     "A1-12",
@@ -19238,7 +24005,7 @@
    "_denetim_kimligi": "KD:a1-modal",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5384,
+   "_kaynak_satiri": 5397,
    "_kayit_kimligi": "a1-modal",
    "_bagli_konular": [
     "A1-19",
@@ -19532,7 +24299,7 @@
    "_denetim_kimligi": "KD:a1-trennbar",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5398,
+   "_kaynak_satiri": 5411,
    "_kayit_kimligi": "a1-trennbar",
    "_bagli_konular": [
     "A1-20",
@@ -19780,7 +24547,7 @@
    "_denetim_kimligi": "KD:a1-negation",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5411,
+   "_kaynak_satiri": 5424,
    "_kayit_kimligi": "a1-negation",
    "_bagli_konular": [
     "A1-15",

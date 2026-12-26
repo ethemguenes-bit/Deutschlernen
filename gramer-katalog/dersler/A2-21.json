@@ -10,9 +10,22 @@
   "learningStage": "systematic",
   "status": "draft",
   "contentVersion": 1,
-  "prerequisiteIds": ["A1-21", "A1-26"],
-  "relatedTopicIds": ["A2-22", "A2-26", "B1-25"],
-  "subtopics": ["weil + fiil sonda", "yan cümle önce / sonra", "modal, Perfekt ve ayrılabilir fiil", "weil ve denn", "deshalb"],
+  "prerequisiteIds": [
+    "A1-21",
+    "A1-26"
+  ],
+  "relatedTopicIds": [
+    "A2-22",
+    "A2-26",
+    "B1-25"
+  ],
+  "subtopics": [
+    "weil + fiil sonda",
+    "yan cümle önce / sonra",
+    "modal, Perfekt ve ayrılabilir fiil",
+    "weil ve denn",
+    "deshalb"
+  ],
   "objectivesTr": [
     "weil ile neden bildiren yan cümle kurar ve çekimli fiili sona koyar.",
     "Yan cümle başa geldiğinde ana cümlede fiil + özne sırasını uygular.",
@@ -47,167 +60,500 @@
   "tables": [
     {
       "titleTr": "Üç yapı yan yana",
-      "head": ["Yapı", "Fiil yeri", "Örnek"],
+      "head": [
+        "Yapı",
+        "Fiil yeri",
+        "Örnek"
+      ],
       "rows": [
-        ["…, weil …", "yan cümlede sonda", "Ich bleibe zu Hause, weil ich krank bin."],
-        ["Weil …, …", "ana cümlede virgülden hemen sonra", "Weil ich krank bin, bleibe ich zu Hause."],
-        ["…, denn …", "ikinci sırada", "Ich bleibe zu Hause, denn ich bin krank."]
+        [
+          "…, weil …",
+          "yan cümlede sonda",
+          "Ich bleibe zu Hause, weil ich krank bin."
+        ],
+        [
+          "Weil …, …",
+          "ana cümlede virgülden hemen sonra",
+          "Weil ich krank bin, bleibe ich zu Hause."
+        ],
+        [
+          "…, denn …",
+          "ikinci sırada",
+          "Ich bleibe zu Hause, denn ich bin krank."
+        ]
       ]
     }
   ],
   "examples": [
-    {"de": "Ich bleibe zu Hause, weil ich krank bin.", "tr": "Hasta olduğum için evde kalıyorum.", "analysisTr": "bin yan cümlenin sonunda."},
-    {"de": "Weil ich krank bin, bleibe ich zu Hause.", "tr": "Hasta olduğum için evde kalıyorum.", "analysisTr": "Yan cümle başta; bleibe virgülden hemen sonra."},
-    {"de": "Sie lernt Deutsch, weil sie in Deutschland arbeiten möchte.", "tr": "Almanya'da çalışmak istediği için Almanca öğreniyor.", "analysisTr": "Modal fiil möchte sonda, arbeiten hemen önünde."},
-    {"de": "Ich komme zu spät, weil der Bus nicht gekommen ist.", "tr": "Otobüs gelmediği için geç kalıyorum.", "analysisTr": "Perfekt: yardımcı fiil ist en sonda."},
-    {"de": "Er ist müde, weil er jeden Tag früh aufsteht.", "tr": "Her gün erken kalktığı için yorgun.", "analysisTr": "Ayrılabilir fiil yan cümlede bitişik: aufsteht."},
-    {"de": "Wir kaufen kein Auto, weil es zu teuer ist.", "tr": "Çok pahalı olduğu için araba almıyoruz.", "analysisTr": "ist sonda."},
-    {"de": "Ich rufe dich an, weil ich eine Frage habe.", "tr": "Bir sorum olduğu için seni arıyorum.", "analysisTr": "Ana cümlede ayrılabilir fiil (rufe … an), yan cümlede habe sonda."},
-    {"de": "Warum gehst du zum Arzt? – Weil ich Kopfschmerzen habe.", "tr": "Neden doktora gidiyorsun? – Başım ağrıdığı için.", "analysisTr": "Kısa cevapta weil cümlesi tek başına kullanılabilir."},
-    {"de": "Ich bleibe zu Hause, denn ich bin krank.", "tr": "Evde kalıyorum, çünkü hastayım.", "analysisTr": "denn: fiil (bin) ikinci sırada."},
-    {"de": "Weil das Wetter schön ist, gehen wir in den Park.", "tr": "Hava güzel olduğu için parka gidiyoruz.", "analysisTr": "Yan cümle başta; gehen virgülden hemen sonra."}
+    {
+      "de": "Ich bleibe zu Hause, weil ich krank bin.",
+      "tr": "Hasta olduğum için evde kalıyorum.",
+      "analysisTr": "bin yan cümlenin sonunda."
+    },
+    {
+      "de": "Weil ich krank bin, bleibe ich zu Hause.",
+      "tr": "Hasta olduğum için evde kalıyorum.",
+      "analysisTr": "Yan cümle başta; bleibe virgülden hemen sonra."
+    },
+    {
+      "de": "Sie lernt Deutsch, weil sie in Deutschland arbeiten möchte.",
+      "tr": "Almanya'da çalışmak istediği için Almanca öğreniyor.",
+      "analysisTr": "Modal fiil möchte sonda, arbeiten hemen önünde."
+    },
+    {
+      "de": "Ich komme zu spät, weil der Bus nicht gekommen ist.",
+      "tr": "Otobüs gelmediği için geç kalıyorum.",
+      "analysisTr": "Perfekt: yardımcı fiil ist en sonda."
+    },
+    {
+      "de": "Er ist müde, weil er jeden Tag früh aufsteht.",
+      "tr": "Her gün erken kalktığı için yorgun.",
+      "analysisTr": "Ayrılabilir fiil yan cümlede bitişik: aufsteht."
+    },
+    {
+      "de": "Wir kaufen kein Auto, weil es zu teuer ist.",
+      "tr": "Çok pahalı olduğu için araba almıyoruz.",
+      "analysisTr": "ist sonda."
+    },
+    {
+      "de": "Ich rufe dich an, weil ich eine Frage habe.",
+      "tr": "Bir sorum olduğu için seni arıyorum.",
+      "analysisTr": "Ana cümlede ayrılabilir fiil (rufe … an), yan cümlede habe sonda."
+    },
+    {
+      "de": "Warum gehst du zum Arzt? – Weil ich Kopfschmerzen habe.",
+      "tr": "Neden doktora gidiyorsun? – Başım ağrıdığı için.",
+      "analysisTr": "Kısa cevapta weil cümlesi tek başına kullanılabilir."
+    },
+    {
+      "de": "Ich bleibe zu Hause, denn ich bin krank.",
+      "tr": "Evde kalıyorum, çünkü hastayım.",
+      "analysisTr": "denn: fiil (bin) ikinci sırada."
+    },
+    {
+      "de": "Weil das Wetter schön ist, gehen wir in den Park.",
+      "tr": "Hava güzel olduğu için parka gidiyoruz.",
+      "analysisTr": "Yan cümle başta; gehen virgülden hemen sonra."
+    }
   ],
   "contrasts": [
     {
       "titleTr": "weil / denn",
-      "items": [{"de": "Ich lerne heute, weil ich morgen eine Prüfung habe.", "tr": "Yarın sınavım olduğu için bugün çalışıyorum."}, {"de": "Ich lerne heute, denn ich habe morgen eine Prüfung.", "tr": "Bugün çalışıyorum, çünkü yarın sınavım var."}],
+      "items": [
+        {
+          "de": "Ich lerne heute, weil ich morgen eine Prüfung habe.",
+          "tr": "Yarın sınavım olduğu için bugün çalışıyorum."
+        },
+        {
+          "de": "Ich lerne heute, denn ich habe morgen eine Prüfung.",
+          "tr": "Bugün çalışıyorum, çünkü yarın sınavım var."
+        }
+      ],
       "explanationTr": "Anlam aynı, dizim farklı: weil'den sonra fiil sonda, denn'den sonra ikinci sırada."
     },
     {
       "titleTr": "weil / deshalb",
-      "items": [{"de": "Ich bleibe zu Hause, weil ich krank bin.", "tr": "Hasta olduğum için evde kalıyorum."}, {"de": "Ich bin krank. Deshalb bleibe ich zu Hause.", "tr": "Hastayım. Bu yüzden evde kalıyorum."}],
+      "items": [
+        {
+          "de": "Ich bleibe zu Hause, weil ich krank bin.",
+          "tr": "Hasta olduğum için evde kalıyorum."
+        },
+        {
+          "de": "Ich bin krank. Deshalb bleibe ich zu Hause.",
+          "tr": "Hastayım. Bu yüzden evde kalıyorum."
+        }
+      ],
       "explanationTr": "weil nedeni, deshalb sonucu başlatır. deshalb'dan sonra fiil hemen gelir (ikinci sıra)."
     }
   ],
   "commonErrors": [
-    {"wrong": "Ich bleibe zu Hause, weil ich bin krank.", "correct": "Ich bleibe zu Hause, weil ich krank bin.", "explanationTr": "weil cümlesinde çekimli fiil sona gider."},
-    {"wrong": "Weil ich krank bin, ich bleibe zu Hause.", "correct": "Weil ich krank bin, bleibe ich zu Hause.", "explanationTr": "Başa gelen yan cümle birinci öğedir; ana cümle fiille başlar."},
-    {"wrong": "Ich komme nicht, weil ich muss arbeiten.", "correct": "Ich komme nicht, weil ich arbeiten muss.", "explanationTr": "Modal fiil (muss) sona, mastar (arbeiten) önüne."},
-    {"wrong": "Er ist müde, weil er steht früh auf.", "correct": "Er ist müde, weil er früh aufsteht.", "explanationTr": "Yan cümlede ayrılabilir fiil sonda ve bitişik yazılır."},
-    {"wrong": "Denn ich krank bin, bleibe ich zu Hause.", "correct": "Weil ich krank bin, bleibe ich zu Hause.", "explanationTr": "Başa yalnız weil gelebilir; denn'den sonra fiil sona gitmez."}
+    {
+      "wrong": "Ich bleibe zu Hause, weil ich bin krank.",
+      "correct": "Ich bleibe zu Hause, weil ich krank bin.",
+      "explanationTr": "weil cümlesinde çekimli fiil sona gider."
+    },
+    {
+      "wrong": "Weil ich krank bin, ich bleibe zu Hause.",
+      "correct": "Weil ich krank bin, bleibe ich zu Hause.",
+      "explanationTr": "Başa gelen yan cümle birinci öğedir; ana cümle fiille başlar."
+    },
+    {
+      "wrong": "Ich komme nicht, weil ich muss arbeiten.",
+      "correct": "Ich komme nicht, weil ich arbeiten muss.",
+      "explanationTr": "Modal fiil (muss) sona, mastar (arbeiten) önüne."
+    },
+    {
+      "wrong": "Er ist müde, weil er steht früh auf.",
+      "correct": "Er ist müde, weil er früh aufsteht.",
+      "explanationTr": "Yan cümlede ayrılabilir fiil sonda ve bitişik yazılır."
+    },
+    {
+      "wrong": "Denn ich krank bin, bleibe ich zu Hause.",
+      "correct": "Weil ich krank bin, bleibe ich zu Hause.",
+      "explanationTr": "Başa yalnız weil gelebilir; denn'den sonra fiil sona gitmez."
+    }
   ],
   "memoryAids": [
-    {"type": "image", "textTr": "weil fiili sıranın en arkasına gönderir; fiil cümlenin kapısını arkadan kapatır. denn fiile dokunmaz, sıra bozulmaz."},
-    {"type": "contrast", "textTr": "Virgülde iki fiil yan yana geliyorsa doğru yoldasın: Weil ich krank bin, bleibe ich zu Hause."}
+    {
+      "type": "image",
+      "textTr": "weil fiili sıranın en arkasına gönderir; fiil cümlenin kapısını arkadan kapatır. denn fiile dokunmaz, sıra bozulmaz."
+    },
+    {
+      "type": "contrast",
+      "textTr": "Virgülde iki fiil yan yana geliyorsa doğru yoldasın: Weil ich krank bin, bleibe ich zu Hause."
+    }
   ],
   "practice": [
     {
-      "id": "A2-21-Q01", "type": "multiple_choice",
+      "id": "A2-21-Q01",
+      "type": "multiple_choice",
       "promptTr": "Doğru cümleyi seç.",
-      "options": [{"id": "a", "text": "Ich lerne, weil ich eine Prüfung habe."}, {"id": "b", "text": "Ich lerne, weil ich habe eine Prüfung."}, {"id": "c", "text": "Ich lerne, weil habe ich eine Prüfung."}],
-      "correctOptionIds": ["a"],
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich lerne, weil ich eine Prüfung habe."
+        },
+        {
+          "id": "b",
+          "text": "Ich lerne, weil ich habe eine Prüfung."
+        },
+        {
+          "id": "c",
+          "text": "Ich lerne, weil habe ich eine Prüfung."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
       "explanationTr": "weil cümlesinde çekimli fiil (habe) sonda.",
-      "optionFeedbackTr": {"b": "habe sona gitmeli.", "c": "Yan cümlede özne weil'den hemen sonra, fiil en sonda."}
+      "optionFeedbackTr": {
+        "b": "habe sona gitmeli.",
+        "c": "Yan cümlede özne weil'den hemen sonra, fiil en sonda."
+      }
     },
     {
-      "id": "A2-21-Q02", "type": "word_order",
+      "id": "A2-21-Q02",
+      "type": "word_order",
       "promptTr": "Yan cümleyi sıraya koy: Bugün çalışmak zorunda olduğum için gelmiyorum.",
       "prefixDe": "Ich komme nicht,",
-      "tokens": ["weil", "ich", "heute", "arbeiten", "muss"],
-      "acceptedAnswers": ["Ich komme nicht, weil ich heute arbeiten muss."],
+      "tokens": [
+        "weil",
+        "ich",
+        "heute",
+        "arbeiten",
+        "muss"
+      ],
+      "acceptedAnswers": [
+        "Ich komme nicht, weil ich heute arbeiten muss."
+      ],
       "explanationTr": "Modal fiil (muss) en sonda, mastar (arbeiten) önünde."
     },
     {
-      "id": "A2-21-Q03", "type": "transform",
-      "promptTr": "Yan cümleyi başa al.", "sourceDe": "Wir bleiben zu Hause, weil es regnet.",
-      "acceptedAnswers": ["Weil es regnet, bleiben wir zu Hause."],
+      "id": "A2-21-Q03",
+      "type": "transform",
+      "promptTr": "Yan cümleyi başa al.",
+      "sourceDe": "Wir bleiben zu Hause, weil es regnet.",
+      "acceptedAnswers": [
+        "Weil es regnet, bleiben wir zu Hause."
+      ],
       "explanationTr": "Yan cümle birinci öğe olur; ana cümle fiille başlar: bleiben wir.",
-      "wrongAnswerFeedbackTr": {"Weil es regnet, wir bleiben zu Hause.": "Ana cümlede fiil önce gelmeli: bleiben wir."}
+      "wrongAnswerFeedbackTr": {
+        "Weil es regnet, wir bleiben zu Hause.": "Ana cümlede fiil önce gelmeli: bleiben wir."
+      }
     },
     {
-      "id": "A2-21-Q04", "type": "transform",
-      "promptTr": "denn yerine weil kullan.", "sourceDe": "Ich gehe zum Arzt, denn ich habe Fieber.",
-      "acceptedAnswers": ["Ich gehe zum Arzt, weil ich Fieber habe."],
+      "id": "A2-21-Q04",
+      "type": "transform",
+      "promptTr": "denn yerine weil kullan.",
+      "sourceDe": "Ich gehe zum Arzt, denn ich habe Fieber.",
+      "acceptedAnswers": [
+        "Ich gehe zum Arzt, weil ich Fieber habe."
+      ],
       "explanationTr": "weil ile fiil (habe) sona gider."
     },
     {
-      "id": "A2-21-Q05", "type": "multiple_choice",
+      "id": "A2-21-Q05",
+      "type": "multiple_choice",
       "promptTr": "Boşluğa uygun olanı seç: Ich bin müde, ___ ich habe schlecht geschlafen.",
-      "options": [{"id": "a", "text": "weil"}, {"id": "b", "text": "denn"}, {"id": "c", "text": "deshalb"}],
-      "correctOptionIds": ["b"],
+      "options": [
+        {
+          "id": "a",
+          "text": "weil"
+        },
+        {
+          "id": "b",
+          "text": "denn"
+        },
+        {
+          "id": "c",
+          "text": "deshalb"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
       "explanationTr": "Fiil (habe) ikinci sırada: bu dizim denn ile olur.",
-      "optionFeedbackTr": {"a": "weil olsaydı fiil sonda olurdu: weil ich schlecht geschlafen habe.", "c": "deshalb sonuç bildirir ve kendisinden hemen sonra fiil gelir."}
+      "optionFeedbackTr": {
+        "a": "weil olsaydı fiil sonda olurdu: weil ich schlecht geschlafen habe.",
+        "c": "deshalb sonuç bildirir ve kendisinden hemen sonra fiil gelir."
+      }
     },
     {
-      "id": "A2-21-Q06", "type": "gap_fill",
-      "promptTr": "Fiili doğru biçimde yaz.", "stemDe": "Er ist müde, weil er jeden Tag früh ___.", "hintTr": "aufstehen",
-      "acceptedAnswers": ["aufsteht"],
+      "id": "A2-21-Q06",
+      "type": "gap_fill",
+      "promptTr": "Fiili doğru biçimde yaz.",
+      "stemDe": "Er ist müde, weil er jeden Tag früh ___.",
+      "hintTr": "aufstehen",
+      "acceptedAnswers": [
+        "aufsteht"
+      ],
       "explanationTr": "Yan cümlede ayrılabilir fiil sonda ve bitişik: aufsteht.",
-      "wrongAnswerFeedbackTr": {"steht auf": "Yan cümlede ön ek ayrılmaz: aufsteht."}
+      "wrongAnswerFeedbackTr": {
+        "steht auf": "Yan cümlede ön ek ayrılmaz: aufsteht."
+      }
     },
     {
-      "id": "A2-21-Q07", "type": "gap_fill",
-      "promptTr": "Yardımcı fiili yaz.", "stemDe": "Ich komme zu spät, weil der Bus nicht gekommen ___.", "hintTr": "Perfekt",
-      "acceptedAnswers": ["ist"],
+      "id": "A2-21-Q07",
+      "type": "gap_fill",
+      "promptTr": "Yardımcı fiili yaz.",
+      "stemDe": "Ich komme zu spät, weil der Bus nicht gekommen ___.",
+      "hintTr": "Perfekt",
+      "acceptedAnswers": [
+        "ist"
+      ],
       "explanationTr": "kommen Perfekt'te sein alır; yan cümlede ist en sonda.",
-      "wrongAnswerFeedbackTr": {"hat": "kommen bir yere gelme (hareket) bildirir: Perfekt'te sein."}
+      "wrongAnswerFeedbackTr": {
+        "hat": "kommen bir yere gelme (hareket) bildirir: Perfekt'te sein."
+      }
     },
     {
-      "id": "A2-21-Q08", "type": "error_correction",
-      "promptTr": "Hatayı düzelt.", "sourceDe": "Weil ich keine Zeit habe, ich komme nicht.",
-      "acceptedAnswers": ["Weil ich keine Zeit habe, komme ich nicht."],
+      "id": "A2-21-Q08",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Weil ich keine Zeit habe, ich komme nicht.",
+      "acceptedAnswers": [
+        "Weil ich keine Zeit habe, komme ich nicht."
+      ],
       "explanationTr": "Yan cümle başta → ana cümle fiille başlar: komme ich."
     },
     {
-      "id": "A2-21-Q09", "type": "error_correction",
-      "promptTr": "Hatayı düzelt.", "sourceDe": "Sie lernt Deutsch, weil sie möchte in Berlin studieren.",
-      "acceptedAnswers": ["Sie lernt Deutsch, weil sie in Berlin studieren möchte."],
+      "id": "A2-21-Q09",
+      "type": "error_correction",
+      "promptTr": "Hatayı düzelt.",
+      "sourceDe": "Sie lernt Deutsch, weil sie möchte in Berlin studieren.",
+      "acceptedAnswers": [
+        "Sie lernt Deutsch, weil sie in Berlin studieren möchte."
+      ],
       "explanationTr": "Modal fiil (möchte) en sona, mastar (studieren) önüne."
     },
     {
-      "id": "A2-21-Q10", "type": "translation",
-      "promptTr": "weil kullanarak Almancaya çevir.", "sourceTr": "Çok pahalı olduğu için araba almıyoruz.",
-      "acceptedAnswers": ["Wir kaufen kein Auto, weil es zu teuer ist.", "Weil es zu teuer ist, kaufen wir kein Auto.", "Wir kaufen kein Auto, weil es sehr teuer ist.", "Weil es sehr teuer ist, kaufen wir kein Auto.", "Wir kaufen keinen Wagen, weil er zu teuer ist."],
+      "id": "A2-21-Q10",
+      "type": "translation",
+      "promptTr": "weil kullanarak Almancaya çevir.",
+      "sourceTr": "Çok pahalı olduğu için araba almıyoruz.",
+      "acceptedAnswers": [
+        "Wir kaufen kein Auto, weil es zu teuer ist.",
+        "Weil es zu teuer ist, kaufen wir kein Auto.",
+        "Wir kaufen kein Auto, weil es sehr teuer ist.",
+        "Weil es sehr teuer ist, kaufen wir kein Auto.",
+        "Wir kaufen keinen Wagen, weil er zu teuer ist."
+      ],
       "explanationTr": "Yan cümle sonda ya da başta olabilir; ist yan cümlenin sonunda."
     },
     {
-      "id": "A2-21-Q11", "type": "multiple_choice",
+      "id": "A2-21-Q11",
+      "type": "multiple_choice",
       "promptTr": "Warum lernst du Deutsch? sorusuna uygun kısa cevap hangisi?",
-      "options": [{"id": "a", "text": "Weil ich in Deutschland lebe."}, {"id": "b", "text": "Denn ich lebe in Deutschland."}, {"id": "c", "text": "Weil ich lebe in Deutschland."}],
-      "correctOptionIds": ["a"],
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil ich in Deutschland lebe."
+        },
+        {
+          "id": "b",
+          "text": "Denn ich lebe in Deutschland."
+        },
+        {
+          "id": "c",
+          "text": "Weil ich lebe in Deutschland."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
       "explanationTr": "Warum? sorusuna tek başına cevap weil ile verilir; fiil sonda.",
-      "optionFeedbackTr": {"b": "denn tek başına cevap başlatmaz; bir ana cümleye bağlanır.", "c": "weil'den sonra fiil sona gider: lebe."}
+      "optionFeedbackTr": {
+        "b": "denn tek başına cevap başlatmaz; bir ana cümleye bağlanır.",
+        "c": "weil'den sonra fiil sona gider: lebe."
+      }
     },
     {
-      "id": "A2-21-Q12", "type": "word_order",
+      "id": "A2-21-Q12",
+      "type": "word_order",
       "promptTr": "Kelimeleri sıraya koy: Hava güzel olduğu için parka gidiyoruz. (weil ile başla)",
-      "tokens": ["weil", "das", "Wetter", "schön", "ist", "gehen", "wir", "in", "den", "Park"],
-      "acceptedAnswers": ["Weil das Wetter schön ist, gehen wir in den Park."],
+      "tokens": [
+        "weil",
+        "das",
+        "Wetter",
+        "schön",
+        "ist",
+        "gehen",
+        "wir",
+        "in",
+        "den",
+        "Park"
+      ],
+      "acceptedAnswers": [
+        "Weil das Wetter schön ist, gehen wir in den Park."
+      ],
       "explanationTr": "Yan cümlede ist sonda; virgülden sonra gehen wir."
     },
     {
-      "id": "A2-21-Q13", "type": "gap_fill",
-      "promptTr": "Fiili doğru biçimde yaz.", "stemDe": "Ich rufe dich an, weil ich eine Frage ___.", "hintTr": "haben",
-      "acceptedAnswers": ["habe"],
+      "id": "A2-21-Q13",
+      "type": "gap_fill",
+      "promptTr": "Fiili doğru biçimde yaz.",
+      "stemDe": "Ich rufe dich an, weil ich eine Frage ___.",
+      "hintTr": "haben",
+      "acceptedAnswers": [
+        "habe"
+      ],
       "explanationTr": "ich habe; yan cümlede sonda."
     }
   ],
   "production": [
     {
-      "id": "A2-21-P01", "type": "writing",
+      "id": "A2-21-P01",
+      "type": "writing",
       "promptTr": "Öğretmenine bugün kursa gelemeyeceğini bildiren kısa bir mesaj yaz. Nedeni weil ile ver, bir ek bilgiyi denn ile ekle.",
       "sampleDe": "Hallo Frau Krause, ich kann heute leider nicht kommen, weil ich Fieber habe. Ich gehe heute zum Arzt, denn ich fühle mich sehr schlecht. Viele Grüße, Murat",
       "sampleTr": "Merhaba Bayan Krause, ateşim olduğu için bugün maalesef gelemiyorum. Bugün doktora gidiyorum, çünkü kendimi çok kötü hissediyorum. Selamlar, Murat",
-      "rubric": ["weil cümlesinde fiil sonda", "denn cümlesinde fiil ikinci sırada", "Selamlama ve kapanış"]
+      "rubric": [
+        "weil cümlesinde fiil sonda",
+        "denn cümlesinde fiil ikinci sırada",
+        "Selamlama ve kapanış"
+      ]
     },
     {
-      "id": "A2-21-P02", "type": "speaking",
+      "id": "A2-21-P02",
+      "type": "speaking",
       "promptTr": "Neden Almanca öğreniyorsun? Üç neden söyle; birinde weil cümlesini başa al.",
       "sampleDe": "Ich lerne Deutsch, weil ich in Deutschland lebe. Ich lerne auch Deutsch, weil ich eine bessere Arbeit finden möchte. Weil meine Kinder hier zur Schule gehen, möchte ich mit den Lehrern sprechen.",
       "sampleTr": "Almanya'da yaşadığım için Almanca öğreniyorum. Daha iyi bir iş bulmak istediğim için de Almanca öğreniyorum. Çocuklarım burada okula gittiği için öğretmenlerle konuşmak istiyorum.",
-      "rubric": ["Üç farklı neden", "Fiil yan cümlede sonda", "Başa alınan cümleden sonra fiil + özne"]
+      "rubric": [
+        "Üç farklı neden",
+        "Fiil yan cümlede sonda",
+        "Başa alınan cümleden sonra fiil + özne"
+      ]
     }
   ],
   "review": [
-    {"id": "A2-21-R01", "kind": "recall", "frontTr": "Hasta olduğum için evde kalıyorum.", "backDe": "Ich bleibe zu Hause, weil ich krank bin."},
-    {"id": "A2-21-R02", "kind": "production", "frontTr": "Hava güzel olduğu için parka gidiyoruz. (Weil ile başla)", "backDe": "Weil das Wetter schön ist, gehen wir in den Park."},
-    {"id": "A2-21-R03", "kind": "contrast", "frontTr": "Evde kalıyorum, çünkü hastayım. (denn)", "backDe": "Ich bleibe zu Hause, denn ich bin krank."},
-    {"id": "A2-21-R04", "kind": "recall", "frontTr": "Bugün çalışmak zorunda olduğum için gelmiyorum.", "backDe": "Ich komme nicht, weil ich heute arbeiten muss."},
-    {"id": "A2-21-R05", "kind": "recognition", "frontTr": "Her gün erken kalktığı için yorgun.", "backDe": "Er ist müde, weil er jeden Tag früh aufsteht."}
+    {
+      "id": "A2-21-R01",
+      "kind": "recall",
+      "frontTr": "Hasta olduğum için evde kalıyorum.",
+      "backDe": "Ich bleibe zu Hause, weil ich krank bin."
+    },
+    {
+      "id": "A2-21-R02",
+      "kind": "production",
+      "frontTr": "Hava güzel olduğu için parka gidiyoruz. (Weil ile başla)",
+      "backDe": "Weil das Wetter schön ist, gehen wir in den Park."
+    },
+    {
+      "id": "A2-21-R03",
+      "kind": "contrast",
+      "frontTr": "Evde kalıyorum, çünkü hastayım. (denn)",
+      "backDe": "Ich bleibe zu Hause, denn ich bin krank."
+    },
+    {
+      "id": "A2-21-R04",
+      "kind": "recall",
+      "frontTr": "Bugün çalışmak zorunda olduğum için gelmiyorum.",
+      "backDe": "Ich komme nicht, weil ich heute arbeiten muss."
+    },
+    {
+      "id": "A2-21-R05",
+      "kind": "recognition",
+      "frontTr": "Her gün erken kalktığı için yorgun.",
+      "backDe": "Er ist müde, weil er jeden Tag früh aufsteht."
+    }
   ],
   "sourceRefs": [
-    {"sourceId": "IDS", "scope": "rule_reference", "locator": "grammis, Systematische Grammatik: Kausalsätze (https://grammis.ids-mannheim.de/systematische-grammatik/2102) — konuya ayrılmış sayfa", "url": "https://grammis.ids-mannheim.de/systematische-grammatik/2102", "checkedOn": "2026-12-25"},
-    {"sourceId": "GER", "scope": "framework", "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi", "checkedOn": null}
+    {
+      "sourceId": "IDS",
+      "scope": "rule_reference",
+      "locator": "grammis, Systematische Grammatik: Kausalsätze (https://grammis.ids-mannheim.de/systematische-grammatik/2102) — konuya ayrılmış sayfa",
+      "url": "https://grammis.ids-mannheim.de/systematische-grammatik/2102",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "sourceId": "GER",
+      "scope": "framework",
+      "locator": "CEFR Companion Volume (2020): Grammatical accuracy ölçeği (genel çerçeve) — bölüm henüz açılıp kontrol edilmedi",
+      "checkedOn": null
+    }
   ],
-  "reviewStatus": {"automated": "pass", "linguistic": "self_review", "pedagogical": "self_review", "human": "none"}
+  "reviewStatus": {
+    "automated": "pass",
+    "linguistic": "self_review",
+    "pedagogical": "self_review",
+    "human": "none"
+  },
+  "zum": [
+    {
+      "id": "A2-21-ZS1",
+      "source": "ZUM Deutsch Lernen",
+      "titleDe": "Gespräch beim Arzt - Teil 2: Der Arzt untersucht Frau Müller.",
+      "authors": [
+        "Nina Papageorgiou",
+        "Karl Kirst"
+      ],
+      "license": "CC BY-SA 4.0",
+      "url": "https://apps.zum.de/apps/28632",
+      "pageUrl": "https://deutsch-lernen.zum.de/wiki/Weil-S%C3%A4tze_%28Interaktive_%C3%9Cbungen%29",
+      "checkedOn": "2026-12-25",
+      "items": [
+        {
+          "type": "gap_fill",
+          "promptTr": "weil cümlesindeki fiili yaz.",
+          "stemDe": "Es ist kalt. Ich ziehe einen Pullover an, weil es kalt ___.",
+          "acceptedAnswers": [
+            "ist"
+          ],
+          "id": "A2-21-Z01",
+          "explanationTr": "weil yan cümlesinde çekimli fiil en sona gider: …, weil es kalt ist. Perfekt'te yardımcı fiil en sonda: …, weil er nicht alles verstanden hat."
+        },
+        {
+          "type": "gap_fill",
+          "promptTr": "weil cümlesindeki fiili yaz.",
+          "stemDe": "Es regnet heute. Ida braucht jetzt einen Regenschirm, weil es heute ___.",
+          "acceptedAnswers": [
+            "regnet"
+          ],
+          "id": "A2-21-Z02",
+          "explanationTr": "weil yan cümlesinde çekimli fiil en sona gider: …, weil es kalt ist. Perfekt'te yardımcı fiil en sonda: …, weil er nicht alles verstanden hat."
+        },
+        {
+          "type": "gap_fill",
+          "promptTr": "weil cümlesindeki fiili yaz.",
+          "stemDe": "Sie haben viel gearbeitet. Alle sind müde, weil sie viel gearbeitet ___.",
+          "acceptedAnswers": [
+            "haben"
+          ],
+          "id": "A2-21-Z03",
+          "explanationTr": "weil yan cümlesinde çekimli fiil en sona gider: …, weil es kalt ist. Perfekt'te yardımcı fiil en sonda: …, weil er nicht alles verstanden hat."
+        },
+        {
+          "type": "gap_fill",
+          "promptTr": "weil cümlesindeki fiili yaz.",
+          "stemDe": "Er hat nicht alles verstanden. Albert fragt noch einmal, weil er nicht alles ___.",
+          "acceptedAnswers": [
+            "verstanden hat"
+          ],
+          "id": "A2-21-Z04",
+          "explanationTr": "weil yan cümlesinde çekimli fiil en sona gider: …, weil es kalt ist. Perfekt'te yardımcı fiil en sonda: …, weil er nicht alles verstanden hat."
+        }
+      ]
+    }
+  ]
 }

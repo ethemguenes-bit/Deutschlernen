@@ -2,8 +2,8 @@
  "meta": {
   "dosya": "Satzheft_Gramer_Denetim_B1.json",
   "uygulama": "Satzheft",
-  "uygulama_surumu": "v129",
-  "olusturma_tarihi": "2026-12-25",
+  "uygulama_surumu": "v145",
+  "olusturma_tarihi": "2026-12-26",
   "kodlama": "UTF-8",
   "uretici": "node tools/gramer_denetim_olustur.js",
   "inceleme_durumu": "İnsan incelemesi yapılmadı (reviewStatus.human: none).",
@@ -23,7 +23,7 @@
   "koruma": "Kaynak kayıtlar değiştirilmeden aktarıldı. \"_\" ile başlayan alanlar denetim için eklendi; silindiklerinde kayıt kaynak dosyadakiyle birebir aynıdır.",
   "kaynaklar": {
    "tam_dersler": "gramer-katalog/dersler/*.json",
-   "kisa_dersler": "index.html (satır 5311…)",
+   "kisa_dersler": "index.html (satır 5324…)",
    "wegweiser": "rehber/grammatik.js, rehber/b2.js, rehber/b2extra.js, rehber/c1.js, rehber/c1extra.js",
    "quiz_sorulari": "sorubankasi.js (kısa ders ve Wegweiser mini testleri; çözülmüş hâli _quiz_sorulari alanında)"
   },
@@ -16315,7 +16315,791 @@
     "linguistic": "self_review",
     "pedagogical": "self_review",
     "human": "none"
-   }
+   },
+   "zum": [
+    {
+     "id": "B1-26-ZS1",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Zweiteilige Konnektoren | Zuordnung 2",
+     "authors": [
+      "Kalle Lina",
+      "Judith Schmidt",
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/43286",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Zweiteilige_Konnektoren_-_B2_-_C1_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-26",
+     "items": [
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Im Urlaub fahre ich ___ ans Meer oder in die Berge.",
+       "acceptedAnswers": [
+        "entweder"
+       ],
+       "id": "B1-26-Z01",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Im Urlaub fahre ich entweder ans Meer ___ in die Berge.",
+       "acceptedAnswers": [
+        "oder"
+       ],
+       "id": "B1-26-Z02",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "___ mehr Kaffee ich trinke, desto schlechter schlafe ich.",
+       "acceptedAnswers": [
+        "Je"
+       ],
+       "id": "B1-26-Z03",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Je mehr Kaffee ich trinke, ___ schlechter schlafe ich.",
+       "acceptedAnswers": [
+        "desto",
+        "umso"
+       ],
+       "id": "B1-26-Z04",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Ich trinke ___ Kaffee als auch Tee zum Frühstück. Ich mag beides.",
+       "acceptedAnswers": [
+        "sowohl"
+       ],
+       "id": "B1-26-Z05",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Ich trinke sowohl Kaffee ___ Tee zum Frühstück. Ich mag beides.",
+       "acceptedAnswers": [
+        "als auch"
+       ],
+       "id": "B1-26-Z06",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Ich bin ___ nicht reich, aber ich habe genug Geld zum Leben.",
+       "acceptedAnswers": [
+        "zwar"
+       ],
+       "id": "B1-26-Z07",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Ich bin zwar nicht reich, ___ ich habe genug Geld zum Leben.",
+       "acceptedAnswers": [
+        "aber",
+        "doch"
+       ],
+       "id": "B1-26-Z08",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Ich habe ___ versucht, ihn anzurufen, sondern ich habe auch an seiner Haustür geklingelt. Aber niemand hat geöffnet.",
+       "acceptedAnswers": [
+        "nicht nur"
+       ],
+       "id": "B1-26-Z09",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Ich habe nicht nur versucht, ihn anzurufen, ___ ich habe auch an seiner Haustür geklingelt. Aber niemand hat geöffnet.",
+       "acceptedAnswers": [
+        "sondern"
+       ],
+       "id": "B1-26-Z10",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Ich habe nicht nur versucht, ihn anzurufen, sondern ich habe ___ an seiner Haustür geklingelt. Aber niemand hat geöffnet.",
+       "acceptedAnswers": [
+        "auch"
+       ],
+       "id": "B1-26-Z11",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Sie isst ___ Fleisch noch Fisch, denn sie ist Vegetarierin.",
+       "acceptedAnswers": [
+        "weder"
+       ],
+       "id": "B1-26-Z12",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Sie isst weder Fleisch ___ Fisch, denn sie ist Vegetarierin.",
+       "acceptedAnswers": [
+        "noch"
+       ],
+       "id": "B1-26-Z13",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Ich arbeite ___ vormittags als auch nachmittags. Ab 18 Uhr habe ich dann endlich frei.",
+       "acceptedAnswers": [
+        "sowohl"
+       ],
+       "id": "B1-26-Z14",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Ich arbeite sowohl vormittags ___ nachmittags. Ab 18 Uhr habe ich dann endlich frei.",
+       "acceptedAnswers": [
+        "als auch"
+       ],
+       "id": "B1-26-Z15",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "___ würde ich gerne auf dem Land leben, andererseits kann man in der Stadt besser einkaufen und ausgehen.",
+       "acceptedAnswers": [
+        "Einerseits"
+       ],
+       "id": "B1-26-Z16",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Einerseits würde ich gerne auf dem Land leben, ___ kann man in der Stadt besser einkaufen und ausgehen.",
+       "acceptedAnswers": [
+        "andererseits"
+       ],
+       "id": "B1-26-Z17",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "___ wir schieben eine Tiefkühl-Pizza in den Ofen oder wir bestellen etwas zu essen. Jedenfalls habe ich heute keine Lust zu kochen!",
+       "acceptedAnswers": [
+        "Entweder"
+       ],
+       "id": "B1-26-Z18",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Entweder wir schieben eine Tiefkühl-Pizza in den Ofen ___ wir bestellen etwas zu essen. Jedenfalls habe ich heute keine Lust zu kochen!",
+       "acceptedAnswers": [
+        "oder"
+       ],
+       "id": "B1-26-Z19",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Er geht ___ ins Theater noch in Konzerte. Er ist ein absoluter Kulturmuffel!",
+       "acceptedAnswers": [
+        "weder"
+       ],
+       "id": "B1-26-Z20",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Er geht weder ins Theater ___ in Konzerte. Er ist ein absoluter Kulturmuffel!",
+       "acceptedAnswers": [
+        "noch"
+       ],
+       "id": "B1-26-Z21",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "___ länger ich in Bremen lebe, desto weniger stört mich das schlechte Wetter.",
+       "acceptedAnswers": [
+        "Je"
+       ],
+       "id": "B1-26-Z22",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Je länger ich in Bremen lebe, ___ weniger stört mich das schlechte Wetter.",
+       "acceptedAnswers": [
+        "desto",
+        "umso"
+       ],
+       "id": "B1-26-Z23",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "___ möchte ich gesund leben und auch abnehmen, andererseits liebe ich Fast Food und Süßigkeiten.",
+       "acceptedAnswers": [
+        "Einerseits"
+       ],
+       "id": "B1-26-Z24",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Einerseits möchte ich gesund leben und auch abnehmen, ___ liebe ich Fast Food und Süßigkeiten.",
+       "acceptedAnswers": [
+        "andererseits"
+       ],
+       "id": "B1-26-Z25",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "___ du gehst jetzt freiwillig oder ich rufe die Polizei!",
+       "acceptedAnswers": [
+        "Entweder"
+       ],
+       "id": "B1-26-Z26",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Entweder du gehst jetzt freiwillig ___ ich rufe die Polizei!",
+       "acceptedAnswers": [
+        "oder"
+       ],
+       "id": "B1-26-Z27",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Der Typ ist ___ arrogant, sondern auch dämlich!",
+       "acceptedAnswers": [
+        "nicht nur"
+       ],
+       "id": "B1-26-Z28",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Der Typ ist nicht nur arrogant, ___ dämlich!",
+       "acceptedAnswers": [
+        "sondern auch"
+       ],
+       "id": "B1-26-Z29",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Dein Text ist ___ interessant, aber leider voller Grammatik-Fehler.",
+       "acceptedAnswers": [
+        "zwar"
+       ],
+       "id": "B1-26-Z30",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Dein Text ist zwar interessant, ___ leider voller Grammatik-Fehler.",
+       "acceptedAnswers": [
+        "aber",
+        "doch"
+       ],
+       "id": "B1-26-Z31",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      }
+     ]
+    },
+    {
+     "id": "B1-26-ZS2",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Zweiteilige Konnektoren | Zuordnung",
+     "authors": [
+      "Matthias Knust"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/43068",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Zweiteilige_Konnektoren_-_B2_-_C1_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-26",
+     "items": [
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Mein Onkel war sehr vielseitig begabt und interessiert. Er konnte ___ sein Auto selbst reparieren, sondern auch mehrere Instrumente spielen.",
+       "acceptedAnswers": [
+        "nicht nur"
+       ],
+       "id": "B1-26-Z32",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Mein Onkel war sehr vielseitig begabt und interessiert. Er konnte nicht nur sein Auto selbst reparieren, ___ mehrere Instrumente spielen.",
+       "acceptedAnswers": [
+        "sondern auch"
+       ],
+       "id": "B1-26-Z33",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Er konnte nicht nur sein Auto selbst reparieren, sondern auch mehrere Instrumente spielen. ___ konnte er keine Noten lesen, aber er spielte entweder nach, was er hörte, oder er erfand selbst die tollsten Melodien.",
+       "acceptedAnswers": [
+        "Zwar"
+       ],
+       "id": "B1-26-Z34",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Er konnte nicht nur sein Auto selbst reparieren, sondern auch mehrere Instrumente spielen. Zwar konnte er keine Noten lesen, ___ er spielte entweder nach, was er hörte, oder er erfand selbst die tollsten Melodien.",
+       "acceptedAnswers": [
+        "aber",
+        "doch"
+       ],
+       "id": "B1-26-Z35",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Er konnte nicht nur sein Auto selbst reparieren, sondern auch mehrere Instrumente spielen. Zwar konnte er keine Noten lesen, aber er spielte ___ nach, was er hörte, oder er erfand selbst die tollsten Melodien.",
+       "acceptedAnswers": [
+        "entweder"
+       ],
+       "id": "B1-26-Z36",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Er konnte nicht nur sein Auto selbst reparieren, sondern auch mehrere Instrumente spielen. Zwar konnte er keine Noten lesen, aber er spielte entweder nach, was er hörte, ___ er erfand selbst die tollsten Melodien.",
+       "acceptedAnswers": [
+        "oder"
+       ],
+       "id": "B1-26-Z37",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Zwar konnte er keine Noten lesen, aber er spielte entweder nach, was er hörte, oder er erfand selbst die tollsten Melodien. ___ vielseitig er war, so hilfsbereit war er auch.",
+       "acceptedAnswers": [
+        "So"
+       ],
+       "id": "B1-26-Z38",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Zwar konnte er keine Noten lesen, aber er spielte entweder nach, was er hörte, oder er erfand selbst die tollsten Melodien. So vielseitig er war, ___ hilfsbereit war er auch.",
+       "acceptedAnswers": [
+        "so"
+       ],
+       "id": "B1-26-Z39",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "So vielseitig er war, so hilfsbereit war er auch. ___ half er seinem Nachbarn, wenn der Probleme mit seinem Auto hatte, oder er reparierte die Fahrräder von uns Kindern.",
+       "acceptedAnswers": [
+        "Entweder"
+       ],
+       "id": "B1-26-Z40",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "So vielseitig er war, so hilfsbereit war er auch. Entweder half er seinem Nachbarn, wenn der Probleme mit seinem Auto hatte, ___ er reparierte die Fahrräder von uns Kindern.",
+       "acceptedAnswers": [
+        "oder"
+       ],
+       "id": "B1-26-Z41",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Entweder half er seinem Nachbarn, wenn der Probleme mit seinem Auto hatte, oder er reparierte die Fahrräder von uns Kindern. ___ älter er wurde, desto großzügiger ging er mit seinem Geld um.",
+       "acceptedAnswers": [
+        "Je"
+       ],
+       "id": "B1-26-Z42",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Entweder half er seinem Nachbarn, wenn der Probleme mit seinem Auto hatte, oder er reparierte die Fahrräder von uns Kindern. Je älter er wurde, ___ großzügiger ging er mit seinem Geld um.",
+       "acceptedAnswers": [
+        "desto",
+        "umso"
+       ],
+       "id": "B1-26-Z43",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Je älter er wurde, desto großzügiger ging er mit seinem Geld um. Das war ___ schön für uns Kinder, weil er unser Taschengeld aufbesserte, aber andererseits war seine Frau sauer, wenn sie beim Einkaufen sparen musste.",
+       "acceptedAnswers": [
+        "einerseits"
+       ],
+       "id": "B1-26-Z44",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Je älter er wurde, desto großzügiger ging er mit seinem Geld um. Das war einerseits schön für uns Kinder, weil er unser Taschengeld aufbesserte, aber ___ war seine Frau sauer, wenn sie beim Einkaufen sparen musste.",
+       "acceptedAnswers": [
+        "andererseits"
+       ],
+       "id": "B1-26-Z45",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      }
+     ]
+    },
+    {
+     "id": "B1-26-ZS3",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Zweiteilige Satzverbindungen - B2 - C1",
+     "authors": [
+      "Expedition Deutsch",
+      "Karl Kirst (Bearbeitung)"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/40319",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Zweiteilige_Konnektoren_-_B2_-_C1_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-26",
+     "items": [
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Ein Arbeitnehmer sollte von seiner Tätigkeit ___ überfordert noch unterfordert sein.",
+       "acceptedAnswers": [
+        "weder"
+       ],
+       "id": "B1-26-Z46",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Ein Arbeitnehmer sollte von seiner Tätigkeit weder überfordert ___ unterfordert sein.",
+       "acceptedAnswers": [
+        "noch"
+       ],
+       "id": "B1-26-Z47",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Wer eine eigene Firma gründen möchte, muss ___ eine gute Idee haben, sondern auch viel Organisationstalent und Geduld mitbringen.",
+       "acceptedAnswers": [
+        "nicht nur"
+       ],
+       "id": "B1-26-Z48",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Wer eine eigene Firma gründen möchte, muss nicht nur eine gute Idee haben, ___ viel Organisationstalent und Geduld mitbringen.",
+       "acceptedAnswers": [
+        "sondern auch"
+       ],
+       "id": "B1-26-Z49",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Seine derzeitige Arbeit macht ihm ___ Spaß noch verdient er genug Geld damit, deswegen hat er begonnen, sich eine neue Stelle zu suchen.",
+       "acceptedAnswers": [
+        "weder"
+       ],
+       "id": "B1-26-Z50",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Seine derzeitige Arbeit macht ihm weder Spaß ___ verdient er genug Geld damit, deswegen hat er begonnen, sich eine neue Stelle zu suchen.",
+       "acceptedAnswers": [
+        "noch"
+       ],
+       "id": "B1-26-Z51",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "___ seine Eltern als auch seine Freunde haben Philip geraten, Jura zu studieren.",
+       "acceptedAnswers": [
+        "Sowohl"
+       ],
+       "id": "B1-26-Z52",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Sowohl seine Eltern ___ seine Freunde haben Philip geraten, Jura zu studieren.",
+       "acceptedAnswers": [
+        "als auch"
+       ],
+       "id": "B1-26-Z53",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Er möchte nach dem Studium ___ ein Praktikum bei einer großen Firma machen oder noch ein Jahr ins Ausland gehen, um dort zu arbeiten.",
+       "acceptedAnswers": [
+        "entweder"
+       ],
+       "id": "B1-26-Z54",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Er möchte nach dem Studium entweder ein Praktikum bei einer großen Firma machen ___ noch ein Jahr ins Ausland gehen, um dort zu arbeiten.",
+       "acceptedAnswers": [
+        "oder"
+       ],
+       "id": "B1-26-Z55",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Untersuchungen haben gezeigt, dass das Gehalt ___ wichtig ist, damit ein Mitarbeiter motiviert ist, aber vor allem scheint es wichtig zu sein, dass die Anforderungen am Arbeitsplatz mit den Interessen und Fähigkeiten des Angestellten übereinstimmen.",
+       "acceptedAnswers": [
+        "zwar"
+       ],
+       "id": "B1-26-Z56",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Untersuchungen haben gezeigt, dass das Gehalt zwar wichtig ist, damit ein Mitarbeiter motiviert ist, ___ vor allem scheint es wichtig zu sein, dass die Anforderungen am Arbeitsplatz mit den Interessen und Fähigkeiten des Angestellten übereinstimmen.",
+       "acceptedAnswers": [
+        "aber",
+        "doch"
+       ],
+       "id": "B1-26-Z57",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "___ ist Till sehr an moderner Kunst interessiert, andererseits ist er gern mit Menschen zusammen – also ist er Museumsführer geworden.",
+       "acceptedAnswers": [
+        "Einerseits"
+       ],
+       "id": "B1-26-Z58",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Einerseits ist Till sehr an moderner Kunst interessiert, ___ ist er gern mit Menschen zusammen – also ist er Museumsführer geworden.",
+       "acceptedAnswers": [
+        "andererseits"
+       ],
+       "id": "B1-26-Z59",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Wenn ich ___ kreativ sein kann und andererseits abwechslungsreiche Aufgaben erledige, dann macht mir die Arbeit viel Spaß.",
+       "acceptedAnswers": [
+        "einerseits"
+       ],
+       "id": "B1-26-Z60",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Wenn ich einerseits kreativ sein kann und ___ abwechslungsreiche Aufgaben erledige, dann macht mir die Arbeit viel Spaß.",
+       "acceptedAnswers": [
+        "andererseits"
+       ],
+       "id": "B1-26-Z61",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Hanjo hat ___ nicht Musik studiert, aber er spielt so gut Geige, dass er mittlerweile zu kleinen Konzerten Einladungen erhält.",
+       "acceptedAnswers": [
+        "zwar"
+       ],
+       "id": "B1-26-Z62",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Hanjo hat zwar nicht Musik studiert, ___ er spielt so gut Geige, dass er mittlerweile zu kleinen Konzerten Einladungen erhält.",
+       "acceptedAnswers": [
+        "aber",
+        "doch"
+       ],
+       "id": "B1-26-Z63",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Die Selbstständigkeit verlangt von Oliver ___ einen hohen Arbeitseinsatz, sie gibt ihm aber viel Freiheit in seinen Entscheidungen.",
+       "acceptedAnswers": [
+        "zwar"
+       ],
+       "id": "B1-26-Z64",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Die Selbstständigkeit verlangt von Oliver zwar einen hohen Arbeitseinsatz, sie gibt ihm ___ viel Freiheit in seinen Entscheidungen.",
+       "acceptedAnswers": [
+        "trotzdem",
+        "aber",
+        "doch"
+       ],
+       "id": "B1-26-Z65",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      }
+     ]
+    },
+    {
+     "id": "B1-26-ZS4",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Zweiteilige Konnektoren: einerseits - andererseits, entweder - oder, je - desto, nicht nur - sondern auch, sowohl - als auch, weder - noch",
+     "authors": [
+      "Kalle Lina",
+      "Judith Schmidt",
+      "Karl Kirst (Bearbeitung)"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/42786",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Zweiteilige_Konnektoren_-_B2_-_C1_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-26",
+     "items": [
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Ich habe ___ versucht, ihn anzurufen, sondern auch an seiner Haustür geklingelt. Aber niemand hat geöffnet.",
+       "acceptedAnswers": [
+        "nicht nur"
+       ],
+       "id": "B1-26-Z66",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Ich habe nicht nur versucht, ihn anzurufen, ___ an seiner Haustür geklingelt. Aber niemand hat geöffnet.",
+       "acceptedAnswers": [
+        "sondern auch"
+       ],
+       "id": "B1-26-Z67",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "___ würde ich gerne auf dem Land leben, andererseits gefällt mir, dass man in der Stadt besser einkaufen und ausgehen kann.",
+       "acceptedAnswers": [
+        "Einerseits"
+       ],
+       "id": "B1-26-Z68",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Einerseits würde ich gerne auf dem Land leben, ___ gefällt mir, dass man in der Stadt besser einkaufen und ausgehen kann.",
+       "acceptedAnswers": [
+        "andererseits"
+       ],
+       "id": "B1-26-Z69",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Dein Text ist ___ interessant, aber leider voller Fehler.",
+       "acceptedAnswers": [
+        "zwar"
+       ],
+       "id": "B1-26-Z70",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      },
+      {
+       "type": "gap_fill",
+       "promptTr": "Eksik bağlaç parçasını yaz.",
+       "stemDe": "Dein Text ist zwar interessant, ___ leider voller Fehler.",
+       "acceptedAnswers": [
+        "aber",
+        "doch"
+       ],
+       "id": "B1-26-Z71",
+       "explanationTr": "İki parçalı bağlaçlar: nicht nur … sondern auch (ekleme), sowohl … als auch (ikisi de), weder … noch (ikisi de değil), entweder … oder (seçenek), zwar … aber (kısıtlama), einerseits … andererseits (iki yön), je + Komparativ …, desto/umso + Komparativ."
+      }
+     ]
+    }
+   ]
   },
   {
    "_denetim_kimligi": "B1-27",
@@ -16968,7 +17752,3265 @@
     "linguistic": "self_review",
     "pedagogical": "self_review",
     "human": "none"
-   }
+   },
+   "zum": [
+    {
+     "id": "B1-27-ZS1",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Verben mit festen Präpositionen - B1 - B2 | Auswahl 1",
+     "authors": [
+      "Elvira Groot",
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/44817",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Verben_mit_Pr%C3%A4positionen_-_B1_-_B2_-_2_-_Multiple_Choice_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-26",
+     "items": [
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich streiten ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "auf + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z01",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sprechen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "um + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "auf + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z02",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich freuen ___ ein Fest / eine Person",
+       "options": [
+        {
+         "id": "a",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "um + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "zu + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z03",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sprechen ___ etwas / jemanden",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "um + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "auf + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z04",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "warten ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "um + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "zu + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z05",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich verlieben ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "über + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z06",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich erinnern ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "an + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "über + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z07",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich ärgern ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z08",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "teilnehmen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "auf + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z09",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich interessieren ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z10",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      }
+     ]
+    },
+    {
+     "id": "B1-27-ZS2",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Verben mit festen Präpositionen - B1 - B2 | Auswahl 2",
+     "authors": [
+      "Elvira Groot",
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/44823",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Verben_mit_Pr%C3%A4positionen_-_B1_-_B2_-_2_-_Multiple_Choice_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-26",
+     "items": [
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "abhängen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "auf + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z11",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "achten ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "an + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z12",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "anfangen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "um + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "zu + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z13",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich anpassen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "um + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "an + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "zu + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z14",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "anrufen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "bei + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "über + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z15",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "antworten ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "auf + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "id": "B1-27-Z16",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "arbeiten ___ etwas / einem Projekt / einer Aufgabe",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "nach + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "id": "B1-27-Z17",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "arbeiten ___ etwas oder jemanden / eine Firma / einen Auftraggeber / ein Ziel",
+       "options": [
+        {
+         "id": "a",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "auf + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z18",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "arbeiten ___ (Beruf) / Aushilfe / Taxifahrer:in",
+       "options": [
+        {
+         "id": "a",
+         "text": "als + Nominativ"
+        },
+        {
+         "id": "b",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "vor + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z19",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich ärgern ___ etwas oder jemanden",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z20",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "aufhören ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "über + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z21",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      }
+     ]
+    },
+    {
+     "id": "B1-27-ZS3",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Verben mit festen Präpositionen - B1 - B2 | Auswahl 3",
+     "authors": [
+      "Elvira Groot",
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/44824",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Verben_mit_Pr%C3%A4positionen_-_B1_-_B2_-_2_-_Multiple_Choice_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-26",
+     "items": [
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "reden ___ (Thema)",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "auf + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z22",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich erkundigen ___ (Thema)",
+       "options": [
+        {
+         "id": "a",
+         "text": "an + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "nach + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z23",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "danken ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "um + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "zu + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z24",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich entschuldigen ___ (Person)",
+       "options": [
+        {
+         "id": "a",
+         "text": "um + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "id": "B1-27-Z25",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich erkundigen ___ (Person)",
+       "options": [
+        {
+         "id": "a",
+         "text": "um + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "bei + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "zu + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z26",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "gratulieren ___ (Ereignis)",
+       "options": [
+        {
+         "id": "a",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "über + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z27",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich unterhalten ___ (Thema)",
+       "options": [
+        {
+         "id": "a",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "auf + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z28",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "diskutieren ___ (Thema)",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "bei + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z29",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "bitten ___ (Sache)",
+       "options": [
+        {
+         "id": "a",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "um + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "auf + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z30",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "diskutieren ___ (Person)",
+       "options": [
+        {
+         "id": "a",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z31",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      }
+     ]
+    },
+    {
+     "id": "B1-27-ZS4",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Verben mit festen Präpositionen - B1 - B2 - Teil 1 - um - in - auf - und als | Zuordnung",
+     "authors": [
+      "Elvira Groot",
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/44825",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Verben_mit_Pr%C3%A4positionen_-_B1_-_B2_-_1_-_Zuordnungen_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-26",
+     "items": [
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "es geht ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "als + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "id": "B1-27-Z32",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "es handelt sich ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "als + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "id": "B1-27-Z33",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich umstellen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "als + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z34",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich Sorgen machen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "als + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "id": "B1-27-Z35",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich einstellen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "als + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z36",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich verlassen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "als + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z37",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich vorbereiten ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "als + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z38",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "beschreiben ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "als + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z39",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sehen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "als + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z40",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "bezeichnen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "als + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z41",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "gliedern ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "als + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z42",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "geraten ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "als + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z43",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich kümmern ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "als + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "id": "B1-27-Z44",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich sorgen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "als + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "id": "B1-27-Z45",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "bitten ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "als + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "id": "B1-27-Z46",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "zurückführen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "als + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z47",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "verzichten ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "als + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "in + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "um + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z48",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      }
+     ]
+    },
+    {
+     "id": "B1-27-ZS5",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Verben mit festen Präpositionen - B1 - B2 - Teil 3 - vor - an - bei - mit | Zuordnung",
+     "authors": [
+      "Elvira Groot",
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/44826",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Verben_mit_Pr%C3%A4positionen_-_B1_-_B2_-_1_-_Zuordnungen_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-26",
+     "items": [
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich wundern ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "gegen + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z49",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich erholen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "gegen + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z50",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich ernähren ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "gegen + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z51",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "verfügen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "gegen + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z52",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "kämpfen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "gegen + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "id": "B1-27-Z53",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "verstoßen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "gegen + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "id": "B1-27-Z54",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "ausgehen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "gegen + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z55",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "träumen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "gegen + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z56",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "halten ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "gegen + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z57",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "erklären ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "gegen + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z58",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "rechnen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "gegen + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z59",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "beginnen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "gegen + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z60",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich auseinandersetzen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "gegen + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z61",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich beschäftigen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "von + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "gegen + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z62",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      }
+     ]
+    },
+    {
+     "id": "B1-27-ZS6",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Verben mit festen Präpositionen - B1 - B2 - Teil 3 - vor - an - bei - mit | Zuordnung",
+     "authors": [
+      "Elvira Groot",
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/44828",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Verben_mit_Pr%C3%A4positionen_-_B1_-_B2_-_1_-_Zuordnungen_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-26",
+     "items": [
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "(sich) schützen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z63",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "warnen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z64",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "Angst haben ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z65",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich bedanken ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "id": "B1-27-Z66",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich erkundigen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "id": "B1-27-Z67",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "schreiben ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z68",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sterben ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z69",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "leiden ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z70",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "erkennen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z71",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "zweifeln ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z72",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "verbinden ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z73",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "zu tun haben ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z74",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "reden ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z75",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich unterhalten ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z76",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich entschuldigen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "id": "B1-27-Z77",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich orientieren ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z78",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich fürchten ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z79",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich beschweren ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "id": "B1-27-Z80",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich ängstigen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z81",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich beklagen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "id": "B1-27-Z82",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "telefonieren ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "vor + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "mit + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "an + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "bei + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z83",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      }
+     ]
+    },
+    {
+     "id": "B1-27-ZS7",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Verben mit festen Präpositionen - B1 - B2 - Teil 4 - zu - unter - aus - nach | Zuordnung",
+     "authors": [
+      "Elvira Groot",
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/44812",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Verben_mit_Pr%C3%A4positionen_-_B1_-_B2_-_1_-_Zuordnungen_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-26",
+     "items": [
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich entschließen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "nach + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "aus + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "unter + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z84",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "stammen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "nach + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "aus + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "unter + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z85",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich eignen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "nach + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "aus + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "unter + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z86",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich sehnen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "nach + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "aus + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "unter + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z87",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "verstehen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "nach + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "aus + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "unter + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "id": "B1-27-Z88",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "führen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "nach + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "aus + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "unter + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z89",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "gratulieren ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "nach + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "aus + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "unter + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z90",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "gehören ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "nach + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "aus + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "unter + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z91",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "befördern ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "nach + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "aus + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "unter + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z92",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "einladen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "nach + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "aus + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "unter + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z93",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "bestehen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "nach + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "aus + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "unter + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z94",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "riechen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "nach + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "aus + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "unter + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z95",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "schmecken ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "nach + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "aus + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "unter + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z96",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "fragen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "zu + Dativ"
+        },
+        {
+         "id": "b",
+         "text": "nach + Dativ"
+        },
+        {
+         "id": "c",
+         "text": "aus + Dativ"
+        },
+        {
+         "id": "d",
+         "text": "unter + Dativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z97",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      }
+     ]
+    },
+    {
+     "id": "B1-27-ZS8",
+     "source": "ZUM Deutsch Lernen",
+     "titleDe": "Verben mit festen Präpositionen - B1 - B2 - Teil 5 - auf - an - über - für | Zuordnung",
+     "authors": [
+      "Elvira Groot",
+      "Karl Kirst"
+     ],
+     "license": "CC BY-SA 4.0",
+     "url": "https://apps.zum.de/apps/44790",
+     "pageUrl": "https://deutsch-lernen.zum.de/wiki/Verben_mit_Pr%C3%A4positionen_-_B1_-_B2_-_1_-_Zuordnungen_%28Interaktive_%C3%9Cbungen%29",
+     "checkedOn": "2026-12-26",
+     "items": [
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich konzentrieren ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z98",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich gewöhnen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "d"
+       ],
+       "id": "B1-27-Z99",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich aufregen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z100",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich entscheiden ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z101",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sich beschränken ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z102",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "hoffen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z103",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "senken ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z104",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "aufpassen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z105",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "reagieren ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "a"
+       ],
+       "id": "B1-27-Z106",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "ausgeben ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z107",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "sorgen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "b"
+       ],
+       "id": "B1-27-Z108",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "berichten ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z109",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "diskutieren ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z110",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "lachen ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z111",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      },
+      {
+       "type": "multiple_choice",
+       "promptTr": "Fiilin aldığı edatı ve hâli seç.",
+       "stemDe": "nachdenken ___",
+       "options": [
+        {
+         "id": "a",
+         "text": "auf + Akkusativ"
+        },
+        {
+         "id": "b",
+         "text": "für + Akkusativ"
+        },
+        {
+         "id": "c",
+         "text": "über + Akkusativ"
+        },
+        {
+         "id": "d",
+         "text": "an + Akkusativ"
+        }
+       ],
+       "correctOptionIds": [
+        "c"
+       ],
+       "id": "B1-27-Z112",
+       "explanationTr": "Bu fiiller sabit bir edatla kullanılır; edat ve hâli fiille birlikte öğren: warten auf + Akk. (Ich warte auf den Bus), teilnehmen an + Dat. (an dem Kurs), sich erkundigen nach + Dat. (nach dem Weg), sich bedanken bei + Dat. (bei dir) für + Akk. (für das Geschenk)."
+      }
+     ]
+    }
+   ]
   },
   {
    "_denetim_kimligi": "B1-28",
@@ -21400,7 +25442,7 @@
    "_denetim_kimligi": "KD:b1-praeteritum",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5530,
+   "_kaynak_satiri": 5543,
    "_kayit_kimligi": "b1-praeteritum",
    "_bagli_konular": [
     "A2-03",
@@ -21651,7 +25693,7 @@
    "_denetim_kimligi": "KD:b1-passiv",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5544,
+   "_kaynak_satiri": 5557,
    "_kayit_kimligi": "b1-passiv",
    "_bagli_konular": [
     "B1-18",
@@ -21919,7 +25961,7 @@
    "_denetim_kimligi": "KD:b1-konjunktiv2",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5558,
+   "_kaynak_satiri": 5571,
    "_kayit_kimligi": "b1-konjunktiv2",
    "_bagli_konular": [
     "A2-25",
@@ -22177,7 +26219,7 @@
    "_denetim_kimligi": "KD:b1-relativsatz",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5572,
+   "_kaynak_satiri": 5585,
    "_kayit_kimligi": "b1-relativsatz",
    "_bagli_konular": [
     "B1-08",
@@ -22442,7 +26484,7 @@
    "_denetim_kimligi": "KD:b1-genitiv",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5585,
+   "_kaynak_satiri": 5598,
    "_kayit_kimligi": "b1-genitiv",
    "_bagli_konular": [
     "B1-04",
@@ -22683,7 +26725,7 @@
    "_denetim_kimligi": "KD:b1-zuinfinitiv",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5598,
+   "_kaynak_satiri": 5611,
    "_kayit_kimligi": "b1-zuinfinitiv",
    "_bagli_konular": [
     "B1-12",
@@ -22968,7 +27010,7 @@
    "_denetim_kimligi": "KD:b1-praepverben",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5611,
+   "_kaynak_satiri": 5624,
    "_kayit_kimligi": "b1-praepverben",
    "_bagli_konular": [
     "B1-27",
@@ -23208,7 +27250,7 @@
    "_denetim_kimligi": "KD:b1-konnektoren",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5624,
+   "_kaynak_satiri": 5637,
    "_kayit_kimligi": "b1-konnektoren",
    "_bagli_konular": [
     "A2-26",
