@@ -33,10 +33,10 @@
      "konu": 28,
      "kural": 85,
      "tablo": 31,
-     "ornek_cumle": 285,
+     "ornek_cumle": 288,
      "karsitlik_cumlesi": 126,
      "sik_hata": 113,
-     "alistirma": 364,
+     "alistirma": 365,
      "uretim_ornegi": 56,
      "tekrar_karti": 113,
      "kaynak_atfi": 56
@@ -51,7 +51,7 @@
      "alistirma": 364,
      "uretim_ornegi": 56,
      "tekrar_karti": 114,
-     "kaynak_atfi": 56
+     "kaynak_atfi": 57
     },
     "B1": {
      "konu": 34,
@@ -63,7 +63,7 @@
      "alistirma": 442,
      "uretim_ornegi": 68,
      "tekrar_karti": 138,
-     "kaynak_atfi": 73
+     "kaynak_atfi": 74
     },
     "B2": {
      "konu": 29,
@@ -94,20 +94,20 @@
     "konu": 144,
     "kural": 441,
     "tablo": 150,
-    "ornek_cumle": 1473,
+    "ornek_cumle": 1476,
     "karsitlik_cumlesi": 618,
     "sik_hata": 582,
-    "alistirma": 1872,
+    "alistirma": 1873,
     "uretim_ornegi": 288,
     "tekrar_karti": 584,
-    "kaynak_atfi": 296
+    "kaynak_atfi": 298
    },
    "kisa_ders": 24,
    "kisa_ders_ornek_cumle": 184,
    "wegweiser": 14,
    "wegweiser_ornek_cumle": 68,
-   "tekrar_eden_cumle_grubu": 757,
-   "tekrarlarda_gecen_kayit": 1824,
+   "tekrar_eden_cumle_grubu": 758,
+   "tekrarlarda_gecen_kayit": 1825,
    "C2": "C2 seviyesi v111 sürümünde uygulamadan kaldırıldı; C2 gramer konusu yok (0)."
   },
   "bolum": "B2 (tam dersler + kısa dersler)",
@@ -772,7 +772,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-01",
     "B1-03"
@@ -813,7 +813,7 @@
     },
     {
      "titleTr": "Kullanım",
-     "explanationTr": "Konjunktiv I başkasının sözünü tarafsız aktarır (haber, rapor). Konuşan doğruluğu üstlenmez.",
+     "explanationTr": "Konjunktiv I bir sözün başkasına ait olduğunu işaretler (haber, rapor). Bu tek başına şüphe ya da ret bildirmez; konuşan yalnız aktardığını gösterir. Günlük dilde dolaylı anlatımda Indikativ de standarttır: Er sagt, dass er morgen kommt.",
      "formula": "Der Minister sagt, er habe keine Zeit.",
      "noteTr": "Bazı kalıplarda dilek: Es lebe die Freiheit! Gott sei Dank!",
      "_denetim_kimligi": "B2-02-KR03",
@@ -988,7 +988,7 @@
        ]
       }
      ],
-     "explanationTr": "Konjunktiv I: aktarılan söz, konuşan doğruluğu üstlenmez.",
+     "explanationTr": "Konjunktiv I: söz başkasına ait olarak işaretlenir (doğruluk konusunda yargı bildirmez).",
      "_denetim_kimligi": "B2-02-CT01",
      "_kaynak_yolu": "/contrasts/0"
     },
@@ -1039,6 +1039,7 @@
      "wrong": "Er sagt, er kommt morgen. (resmî haber)",
      "correct": "Er sagt, er komme morgen.",
      "explanationTr": "Resmî aktarımda Konjunktiv I.",
+     "kind": "style",
      "_denetim_kimligi": "B2-02-ERR03",
      "_kaynak_yolu": "/commonErrors/2"
     },
@@ -1394,7 +1395,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-02",
     "B1-16"
@@ -1419,7 +1420,7 @@
    "rules": [
     {
      "titleTr": "Zaman",
-     "explanationTr": "Aktarım anındaki zamana göre: eşzaman → Konj. I şimdiki (er sei); öncelik → Konj. I geçmiş (er sei gewesen, er habe gemacht); sonralık → werde + mastar.",
+     "explanationTr": "Zaman, aktarılan sözün söylendiği ana göre seçilir: o anla eşzaman → Konj. I şimdiki (er arbeite gerade); o andan önce → Konj. I geçmiş (er habe am Sonntag gearbeitet); o andan sonra → werde + mastar (er werde am Dienstag arbeiten).",
      "formula": "Er sagt, er arbeite / er habe gearbeitet / er werde arbeiten.",
      "noteTr": "Ana cümlenin zamanı (sagt / sagte) bu seçimi değiştirmez.",
      "_denetim_kimligi": "B2-03-KR01",
@@ -1427,7 +1428,7 @@
     },
     {
      "titleTr": "Yedek biçim",
-     "explanationTr": "Konjunktiv I Indikativ ile aynıysa (özellikle çoğulda: sie haben) Konjunktiv II kullanılır: sie hätten, sie würden kommen.",
+     "explanationTr": "Konjunktiv I Indikativ ile aynıysa (özellikle çoğulda: sie haben), aktarımı belirginleştirmek için yazıda çoğunlukla Konjunktiv II ya da würde kullanılır: sie hätten, sie würden kommen.",
      "formula": "Sie sagen, sie hätten keine Zeit.",
      "noteTr": "Günlük konuşmada çoğu zaman Indikativ ya da würde kullanılır.",
      "_denetim_kimligi": "B2-03-KR02",
@@ -1437,7 +1438,7 @@
      "titleTr": "Soru ve emir",
      "explanationTr": "Evet/hayır sorusu → ob; W-sorusu → W-sözcüğü; emir → sollen (rica: mögen).",
      "formula": "Er fragt, ob ich komme. · Sie sagt, ich solle warten.",
-     "noteTr": "Zamirleri ve hier/heute/morgen gibi zarfları bakış açısına göre değiştir: heute → an diesem Tag.",
+     "noteTr": "Zamirleri ve hier/heute/morgen gibi zarfları yalnız bakış açısı değiştiyse değiştir: başka bir günün sözünü aktarıyorsan heute → an diesem Tag; aynı gün aktarıyorsan heute kalabilir.",
      "_denetim_kimligi": "B2-03-KR03",
      "_kaynak_yolu": "/rules/2"
     }
@@ -1631,6 +1632,7 @@
      "wrong": "Sie sagen, sie haben keine Zeit. (resmî)",
      "correct": "Sie sagen, sie hätten keine Zeit.",
      "explanationTr": "Konj. I görünmüyor → hätten.",
+     "kind": "style",
      "_denetim_kimligi": "B2-03-ERR02",
      "_kaynak_yolu": "/commonErrors/1"
     },
@@ -2581,7 +2583,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "B2-04",
     "B1-16"
@@ -2821,6 +2823,7 @@
      "wrong": "Sie sieht aus, als ob sie krank ist. (yazı dilinde)",
      "correct": "Sie sieht aus, als ob sie krank wäre.",
      "explanationTr": "Gerçek dışı: Konj. II. Konuşmada als ob + Indikativ da duyulur.",
+     "kind": "style",
      "_denetim_kimligi": "B2-05-ERR03",
      "_kaynak_yolu": "/commonErrors/2",
      "_tekrar": [
@@ -2838,7 +2841,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "als ob → fiil sonda · als → fiil hemen arkada · fiil hep Konj. II.",
+     "textTr": "als ob → fiil sonda · als → fiil hemen arkada · fiil çoğunlukla Konj. II (güvenli seçim); resmî dilde Konj. I de olur: als ob er krank sei.",
      "_denetim_kimligi": "B2-05-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -3032,9 +3035,11 @@
      "sourceDe": "Sie sieht aus, als ob sie krank ist.",
      "acceptedAnswers": [
       "Sie sieht aus, als ob sie krank wäre.",
-      "Sie sieht aus, als wäre sie krank."
+      "Sie sieht aus, als wäre sie krank.",
+      "Sie sieht aus, als ob sie krank sei.",
+      "Sie sieht aus, als sei sie krank."
      ],
-     "explanationTr": "Konj. II.",
+     "explanationTr": "Yazıda gerçek dışı benzetme: Konj. II (resmî dilde Konj. I de olur).",
      "_denetim_kimligi": "B2-05-Q12",
      "_kaynak_yolu": "/practice/11"
     },
@@ -3047,9 +3052,13 @@
       "Er tut so, als ob er alles wüsste.",
       "Er tut so, als wüsste er alles.",
       "Sie tut so, als ob sie alles wüsste.",
-      "Sie tut so, als wüsste sie alles."
+      "Sie tut so, als wüsste sie alles.",
+      "Er tut so, als ob er alles wisse.",
+      "Er tut so, als wisse er alles.",
+      "Sie tut so, als ob sie alles wisse.",
+      "Sie tut so, als wisse sie alles."
      ],
-     "explanationTr": "als ob / als + wüsste.",
+     "explanationTr": "als ob / als + wüsste (resmî dilde Konj. I wisse da olur).",
      "_denetim_kimligi": "B2-05-Q13",
      "_kaynak_yolu": "/practice/12"
     }
@@ -3783,7 +3792,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-06",
     "A1-02"
@@ -3818,7 +3827,7 @@
      "titleTr": "İşlem ↔ durum",
      "explanationTr": "werden + Partizip II: süreç (açılıyor). sein + Partizip II: sonuç (açık).",
      "formula": "Die Tür wird geöffnet. → Die Tür ist geöffnet.",
-     "noteTr": "Durum edilgeni yalnız sonuç bırakan geçişli fiillerle kurulur.",
+     "noteTr": "Durum edilgeni, sonuç durumu bırakan geçişli fiillerle kurulur (geöffnet, repariert, reserviert); sonuç bırakmayan fiiller (grüßen, sehen) bunu pek almaz. Kişisiz kalıplar da vardır: Damit ist mir geholfen.",
      "_denetim_kimligi": "B2-07-KR02",
      "_kaynak_yolu": "/rules/1"
     },
@@ -3989,7 +3998,8 @@
     {
      "wrong": "Die Tür wird geöffnet bis 18 Uhr.",
      "correct": "Die Tür ist bis 18 Uhr geöffnet.",
-     "explanationTr": "Süre bildiren durum: sein.",
+     "explanationTr": "Kapının 18'e kadar açık durduğunu söylemek için sein: Die Tür ist bis 18 Uhr geöffnet. (Die Tür wird bis 18 Uhr geöffnet ise başka anlamdır: kapı en geç 18'de açılacak; Partizip de sona gider.)",
+     "kind": "context",
      "_denetim_kimligi": "B2-07-ERR01",
      "_kaynak_yolu": "/commonErrors/0"
     },
@@ -4018,7 +4028,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "wird = hareket var · ist = iş bitmiş, sonuç duruyor.",
+     "textTr": "wird = işlem gerçekleşiyor · ist = işlem bitmiş, sonuç duruyor.",
      "_denetim_kimligi": "B2-07-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -4350,7 +4360,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-07",
     "B1-32"
@@ -4588,7 +4598,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "lässt sich / -bar = kann · ist zu = muss (çoğu zaman).",
+     "textTr": "lässt sich / -bar = kann · ist zu = bağlama göre muss / soll (Die Rechnung ist zu zahlen) ya da kann (Das Problem ist leicht zu lösen; Das ist nicht zu ändern).",
      "_denetim_kimligi": "B2-08-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -4920,7 +4930,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-19",
     "B2-03"
@@ -4945,8 +4955,8 @@
    ],
    "rules": [
     {
-     "titleTr": "Olasılık ölçeği",
-     "explanationTr": "muss (~%90) > dürfte (~%75) > kann/könnte (~%50) ; kann nicht = imkânsız.",
+     "titleTr": "Çıkarım dereceleri",
+     "explanationTr": "muss: güçlü çıkarım (neredeyse eminim); dürfte: ihtiyatlı, muhtemel çıkarım; kann / könnte: olasılık; kann nicht: olanaksızlık çıkarımı. Bu bir sabit ölçek değildir; bağlam, kanıt ve wohl / sicher gibi sözcükler yorumu değiştirir.",
      "formula": "Er muss zu Hause sein. · Sie dürfte schon da sein. · Das könnte stimmen.",
      "noteTr": "Türkçe: '-malı (tahmin)', 'muhtemelen', 'olabilir'.",
      "_denetim_kimligi": "B2-09-KR01",
@@ -5172,6 +5182,7 @@
      "wrong": "Das muss nicht stimmen! (imkânsız anlamında)",
      "correct": "Das kann nicht stimmen!",
      "explanationTr": "İmkânsızlık: kann nicht.",
+     "kind": "context",
      "_denetim_kimligi": "B2-09-ERR04",
      "_kaynak_yolu": "/commonErrors/3",
      "_tekrar": [
@@ -5185,7 +5196,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "muss > dürfte > könnte > kann nicht; soll = duymuşlar; will = kendisi diyor.",
+     "textTr": "muss (güçlü çıkarım) · dürfte (muhtemel) · könnte (olası) · kann nicht (olanaksız); soll = duymuşlar; will = kendisi diyor.",
      "_denetim_kimligi": "B2-09-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -5522,7 +5533,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A2-04",
     "A2-02",
@@ -5784,7 +5795,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "Sonda iki mastar varsa (arbeiten müssen) Partizip yok; yalnız modal varsa gemusst.",
+     "textTr": "Modal başka bir mastarla Perfekt'teyse (arbeiten müssen) Partizip yok; yalnız modal varsa gemusst. lassen de böyle (reparieren lassen); sehen / hören / helfen ile iki biçim de görülür (kommen sehen / gesehen).",
      "_denetim_kimligi": "B2-10-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -6120,7 +6131,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-10",
     "A2-22"
@@ -6422,7 +6433,7 @@
     },
     {
      "type": "rule",
-     "textTr": "Sonda iki mastar görüyorsan yardımcı fiili onların önüne al. Bir mastar + bir Partizip görüyorsan normal sıra.",
+     "textTr": "Perfekt'te ikame mastarı varsa (arbeiten müssen, reparieren lassen) yan cümlede çekimli yardımcı fiili (habe, hat, hätte) iki mastarın önüne al: …, weil ich habe arbeiten müssen. Bir mastar + bir Partizip görüyorsan normal sıra. Her iki mastarlı kümede değil: …, weil er schwimmen gehen will (yardımcı fiil yok, öne geçen bir şey yok).",
      "_denetim_kimligi": "B2-11-MA02",
      "_kaynak_yolu": "/memoryAids/1"
     }
@@ -6824,7 +6835,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-32",
     "B1-04"
@@ -6865,7 +6876,7 @@
     },
     {
      "titleTr": "Özne ve nesne",
-     "explanationTr": "Fiilin nesnesi Genitiv olur; özne iyelik zamiri ya da durch/von ile.",
+     "explanationTr": "Çoğu zaman fiilin Akkusativ nesnesi Genitiv olur; yapan iyelik zamiri ya da durch/von ile verilir: Die Stadt baut die Brücke → der Bau der Brücke durch die Stadt. Geçişsiz fiilde özne Genitiv olur: der Zug kommt an → die Ankunft des Zuges. Dönüşüm mekanik değildir: isim başka edat isteyebilir (sich interessieren für → das Interesse an), bazı bilgiler örtük kalabilir.",
      "formula": "Man repariert die Brücke. → die Reparatur der Brücke · Er kommt an. → seine Ankunft",
      "noteTr": "Sıfat isim öncesine geçer: schnell reagieren → die schnelle Reaktion.",
      "_denetim_kimligi": "B2-12-KR03",
@@ -7037,6 +7048,7 @@
      "wrong": "Nach der Ankunft von ihm … (doğal söyleyiş olarak)",
      "correct": "Nach seiner Ankunft …",
      "explanationTr": "Gramer bakımından mümkün, ama iyelik zamiri çok daha doğal.",
+     "kind": "style",
      "_denetim_kimligi": "B2-12-ERR01",
      "_kaynak_yolu": "/commonErrors/0"
     },
@@ -7044,6 +7056,7 @@
      "wrong": "Wegen dem Streik …",
      "correct": "Wegen des Streiks …",
      "explanationTr": "Yazı dilinde wegen + Genitiv.",
+     "kind": "style",
      "_denetim_kimligi": "B2-12-ERR02",
      "_kaynak_yolu": "/commonErrors/1"
     },
@@ -7403,7 +7416,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-12",
     "B1-22"
@@ -7430,13 +7443,13 @@
      "titleTr": "Edat → bağlaç",
      "explanationTr": "nach → nachdem (zaman kayması!), vor → bevor, bei → wenn/als, während → während, wegen → weil, trotz → obwohl, zu → um … zu / damit, durch → indem.",
      "formula": "Nach dem Essen … → Nachdem wir gegessen hatten, …",
-     "noteTr": "nachdem: ana cümle Präteritum ise yan cümle Plusquamperfekt.",
+     "noteTr": "nachdem: standart dilde ana cümle Präteritum ise yan cümle Plusquamperfekt (Präsens ise Perfekt). Diğer bağlaçlarda (bevor, wenn/als, während) zaman kaydırılmaz.",
      "_denetim_kimligi": "B2-13-KR01",
      "_kaynak_yolu": "/rules/0"
     },
     {
      "titleTr": "Özne ve nesne",
-     "explanationTr": "Genitiv nesne ya da özne olur; iyelik zamiri özneye döner.",
+     "explanationTr": "Genitiv nesne ya da özne olabilir; iyelik zamiri çoğunlukla özneye döner. Anlamı ve yapanı koruyan biçimi seç.",
      "formula": "die Reparatur des Autos → (jemand) repariert das Auto · seine Ankunft → er kommt an",
      "noteTr": "Edilgen de olabilir: Nach der Reparatur des Autos … → Nachdem das Auto repariert worden war, …",
      "_denetim_kimligi": "B2-13-KR02",
@@ -8000,7 +8013,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-33",
     "B1-06"
@@ -8033,7 +8046,7 @@
     },
     {
      "titleTr": "Anlam",
-     "explanationTr": "Etken ve eşzamanlı: şu an yapılan eylem. İlgi cümlesine çevrilir.",
+     "explanationTr": "Etken ve eşzamanlı: cümlenin anlattığı zamanda süren eylem (konuşma anı değil). İlgi cümlesine çevrilir: die damals lebende Frau = die Frau, die damals lebte. Bazıları sıfatlaşmıştır: spannend, reizend.",
      "formula": "die wartenden Gäste = die Gäste, die warten",
      "noteTr": "Türkçe: '-en / -an' (bekleyen misafirler).",
      "_denetim_kimligi": "B2-14-KR02",
@@ -8260,7 +8273,7 @@
     },
     {
      "type": "image",
-     "textTr": "-end = 'şu anda -en': lachend = gülen.",
+     "textTr": "-end = 'o sırada -en': lachend = gülen.",
      "_denetim_kimligi": "B2-14-MA02",
      "_kaynak_yolu": "/memoryAids/1"
     }
@@ -8589,7 +8602,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-33",
     "B2-07"
@@ -8632,7 +8645,7 @@
      "titleTr": "Tamamlanmış hareket",
      "explanationTr": "sein ile çekilen değişim fiillerinde: olmuş, bitmiş durum.",
      "formula": "der angekommene Zug = der Zug, der angekommen ist · das gefallene Laub",
-     "noteTr": "Her sein-fiili olmaz: *der gegangene Mann (doğal değil).",
+     "noteTr": "Her sein-fiili otomatik olmaz: tek başına der gegangene Mann doğal durmaz; uygun tamlayıcıyla olur: die ins Ausland gegangenen Fachkräfte. Durum değişimi bildiren fiiller en doğal olanlardır: der angekommene Zug, das eingeschlafene Kind.",
      "_denetim_kimligi": "B2-15-KR03",
      "_kaynak_yolu": "/rules/2"
     }
@@ -9172,7 +9185,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B2-14",
     "B2-15",
@@ -9214,9 +9227,9 @@
     },
     {
      "titleTr": "Dönüşüm",
-     "explanationTr": "Relativsatz'tan nitelemeye: ilgi zamiri ve yardımcı fiil düşer, çekimli fiil ortaç olur ve ismin önüne geçer; diğer öğelerin sırası korunur.",
+     "explanationTr": "Relativsatz'tan nitelemeye: ilgi zamiri ve yardımcı fiil düşer, fiil ortaç olur ve ismin önüne geçer; diğer öğeler genellikle aynı sırada ortacın önüne gelir. Önce doğru ortacı seç: die Gäste, die gestern angekommen sind → die gestern angekommenen Gäste (etken Partizip II). Modal anlam (können, sollen) ortaçta kaybolabilir; o zaman ilgi cümlesinde bırak.",
      "formula": "der Zug, der aus München kommt → der aus München kommende Zug",
-     "noteTr": "Ters yönde, ortacın anlamına göre zaman ve çatı seçilir: Partizip I → Präsens etken, Partizip II (geçişli) → Passiv.",
+     "noteTr": "Ters yönde, ortacın anlamına göre zaman ve çatı seçilir: Partizip I → etken, cümlenin zamanında (die damals lebende Frau → die damals lebte), Partizip II (geçişli) → Passiv. Zamanı bağlama göre seç.",
      "_denetim_kimligi": "B2-16-KR03",
      "_kaynak_yolu": "/rules/2"
     },
@@ -10427,7 +10440,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-11",
     "A2-20"
@@ -10452,7 +10465,7 @@
    "rules": [
     {
      "titleTr": "was",
-     "explanationTr": "alles, etwas, nichts, vieles, weniges, das, das Einzige, das Beste (üstünlük) + was. Bütün cümleye gönderme de was.",
+     "explanationTr": "alles, nichts, vieles, weniges, das, das Einzige, das Beste (üstünlük) + was. etwas'tan sonra was ve das ikisi de olur. Üstünlükten sonra was çok daha yaygın ve önerilir; das da belgelenmiştir (das Beste, das ich kenne). Bütün cümleye gönderme hep was: Er kam zu spät, was mich ärgerte. Somut bir isimde das: das Buch, das ich lese.",
      "formula": "Alles, was du sagst, ist wichtig. · Das ist das Beste, was ich je gegessen habe. · Er kam zu spät, was mich ärgerte.",
      "noteTr": "das Buch, das … (belirli isim) ↔ alles, was … (belirsiz).",
      "_denetim_kimligi": "B2-18-KR01",
@@ -10470,7 +10483,7 @@
      "titleTr": "wo (yer)",
      "explanationTr": "Yer isimlerinden sonra wo ya da edat + ilgi zamiri.",
      "formula": "die Stadt, wo ich wohne = die Stadt, in der ich wohne",
-     "noteTr": "Şehir/ülke adlarında yalnız wo: in Berlin, wo …",
+     "noteTr": "Yer ilişkisinde şehir/ülke adlarından sonra wo doğaldır: in Berlin, wo ich wohne, … Başka ilişkilerde normal ilgi zamiri gelir: Berlin, das eine große Stadt ist, … / Berlin, in dessen Zentrum ich arbeite, …",
      "_denetim_kimligi": "B2-18-KR03",
      "_kaynak_yolu": "/rules/2"
     }
@@ -10662,7 +10675,8 @@
     {
      "wrong": "Das ist das Beste, das ich kenne.",
      "correct": "Das ist das Beste, was ich kenne.",
-     "explanationTr": "Sıfatlaşmış üstünlük + was.",
+     "explanationTr": "Gramer hatası sayılmaz: das da belgelenmiştir. Ama isimleşmiş üstünlükten sonra was çok daha yaygın ve önerilir.",
+     "kind": "style",
      "_denetim_kimligi": "B2-18-ERR02",
      "_kaynak_yolu": "/commonErrors/1"
     },
@@ -10670,6 +10684,7 @@
      "wrong": "Das ist etwas, über was ich nicht spreche.",
      "correct": "Das ist etwas, worüber ich nicht spreche.",
      "explanationTr": "Yazı dilinde worüber.",
+     "kind": "style",
      "_denetim_kimligi": "B2-18-ERR03",
      "_kaynak_yolu": "/commonErrors/2"
     },
@@ -10719,9 +10734,10 @@
      "stemDe": "Das ist das Beste, ___ mir passiert ist.",
      "hintTr": "üstünlük",
      "acceptedAnswers": [
-      "was"
+      "was",
+      "das"
      ],
-     "explanationTr": "was.",
+     "explanationTr": "was (yaygın ve önerilen); das da mümkündür.",
      "_denetim_kimligi": "B2-18-Q02",
      "_kaynak_yolu": "/practice/1"
     },
@@ -11019,7 +11035,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-14",
     "B1-24"
@@ -11285,7 +11301,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "Wie? → indem · ohne/statt: özne aynıysa zu, farklıysa dass.",
+     "textTr": "Wie? → indem · ohne/statt: temel kural: yapan aynıysa zu, açıkça farklıysa dass. Kişisiz cümlede yapan bağlamdan anlaşılabilir.",
      "_denetim_kimligi": "B2-19-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -11627,7 +11643,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-24",
     "A2-22"
@@ -11661,7 +11677,7 @@
     {
      "titleTr": "solch- / derart",
      "explanationTr": "İsimle: solch- / so ein + isim, dass. Vurgulu: derart … dass.",
-     "formula": "Er hatte solchen Hunger, dass er zwei Teller aß. · Sie war derart müde, dass sie einschlief.",
+     "formula": "Er hatte solchen Hunger, dass er zwei Teller Suppe aß. · Sie war derart müde, dass sie einschlief.",
      "noteTr": "Türkçe: 'öyle … ki'.",
      "_denetim_kimligi": "B2-20-KR02",
      "_kaynak_yolu": "/rules/1"
@@ -12217,7 +12233,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-17",
     "A2-23"
@@ -12236,7 +12252,7 @@
    ],
    "objectivesTr": [
     "Koşulun niteliğine göre wenn, falls, sofern, vorausgesetzt seçer.",
-    "Olasılığı düşük koşulları sollte ya da falls ile anlatır.",
+    "Temkinli ya da resmî koşulları sollte ya da falls ile anlatır.",
     "Koşulu bei + isim ya da im Falle + Genitiv ile isim öbeğine çevirir."
    ],
    "rules": [
@@ -12258,7 +12274,7 @@
     },
     {
      "titleTr": "Diğer biçimler",
-     "explanationTr": "im Fall(e), dass / für den Fall, dass; bağlaçsız: Sollte … (olası değilse). İsim öbeği: bei + Dativ, im Falle + Genitiv.",
+     "explanationTr": "im Fall(e), dass / für den Fall, dass; bağlaçsız: Sollte … (temkinli, resmî koşul: olur da …). İsim öbeği: bei + Dativ, im Falle + Genitiv.",
      "formula": "Sollten Sie Fragen haben, rufen Sie an. · Bei Fragen rufen Sie an.",
      "noteTr": "Bağlaçsız koşulda fiil başta.",
      "_denetim_kimligi": "B2-21-KR03",
@@ -12427,7 +12443,7 @@
        "_kaynak_yolu": "/contrasts/1/items/1"
       }
      ],
-     "explanationTr": "Sollte daha resmî ve daha az olası.",
+     "explanationTr": "Sollte daha resmî ve temkinlidir; olasılığın düşük olduğunu her zaman söylemez.",
      "_denetim_kimligi": "B2-21-CT02",
      "_kaynak_yolu": "/contrasts/1"
     }
@@ -12471,7 +12487,7 @@
     },
     {
      "type": "image",
-     "textTr": "Koşul ölçeği: wenn (normal) → falls (belki) → Sollte (pek sanmam ama).",
+     "textTr": "wenn (genel koşul) · falls (belki) · Sollte (temkinli, resmî: olur da …). Sollten Sie Fragen haben, rufen Sie an = Sorunuz olursa arayın. Bu bir olasılık yüzdesi bildirmez.",
      "_denetim_kimligi": "B2-21-MA02",
      "_kaynak_yolu": "/memoryAids/1"
     }
@@ -13406,7 +13422,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A2-17",
     "B1-26"
@@ -13449,7 +13465,7 @@
      "titleTr": "Kısa biçim",
      "explanationTr": "Fiilsiz kalıplar konuşmada yaygın.",
      "formula": "Je früher, desto besser. · Je mehr, desto lustiger.",
-     "noteTr": "umso = desto; umso daha çok resmî/yazı dilinde.",
+     "noteTr": "umso = desto; ikisi de standarttır.",
      "_denetim_kimligi": "B2-23-KR03",
      "_kaynak_yolu": "/rules/2"
     }
@@ -13658,7 +13674,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "je … fiil SONDA, desto … fiil ÖNDE.",
+     "textTr": "je-cümlesi: fiil SONDA; desto/umso-cümlesi: desto + karşılaştırma öbeği birinci öğe, fiil hemen arkasında (V2): Je mehr ich übe, desto sicherer spreche ich.",
      "_denetim_kimligi": "B2-23-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -13995,7 +14011,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "intro",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B2-12",
     "B1-27"
@@ -14020,9 +14036,9 @@
    "rules": [
     {
      "titleTr": "Yapı",
-     "explanationTr": "Anlam isimde, fiil (stellen, bringen, kommen, nehmen, treffen) yalnız işlev taşır.",
+     "explanationTr": "Anlamın büyük kısmı isimdedir; fiil (stellen, bringen, kommen, nehmen, treffen) anlamca zayıflar ama başlangıç, durum ya da etkenlik gibi farkları taşır: in Kraft treten (başlamak) / in Kraft sein (durum) / in Kraft setzen (yürürlüğe koymak).",
      "formula": "eine Entscheidung treffen = entscheiden · einen Antrag stellen = beantragen",
-     "noteTr": "Kalıp olarak öğren: fiil değiştirilemez.",
+     "noteTr": "Kalıp olarak öğren: fiil çoğu zaman sabittir; bazı kalıplarda iki fiil de olur: eine Entscheidung treffen / fällen.",
      "_denetim_kimligi": "B2-24-KR01",
      "_kaynak_yolu": "/rules/0"
     },
@@ -14036,7 +14052,7 @@
     },
     {
      "titleTr": "Etken / edilgen",
-     "explanationTr": "bringen/stellen: etken (bir şeyi bir duruma getirmek). kommen/finden: edilgen anlam.",
+     "explanationTr": "bringen/stellen: etken (bir şeyi bir duruma getirmek). kommen/finden: çoğu zaman edilgen ya da süreç anlamı (Anwendung finden ≈ angewendet werden). Her kalıbı tek tek öğren.",
      "formula": "etwas zur Sprache bringen (konuyu açmak) ↔ zur Sprache kommen (konu açılmak) · Anwendung finden = angewendet werden",
      "noteTr": "Resmî ve idari dilde yaygın.",
      "_denetim_kimligi": "B2-24-KR03",
@@ -14586,7 +14602,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-12",
     "B1-05",
@@ -14614,7 +14630,7 @@
      "titleTr": "Üç biçim",
      "explanationTr": "Edat + isim (resmî), bağlaç + yan cümle, zarf + ana cümle (V2).",
      "formula": "Aufgrund des Regens … · Weil es regnete, … · Es regnete, deshalb …",
-     "noteTr": "Anlam aynı, söz dizimi ve üslup farklı.",
+     "noteTr": "Anlam çoğunlukla aynı, söz dizimi ve üslup farklı; dönüştürürken özneyi, zamanı ve anlamın yönünü koru.",
      "_denetim_kimligi": "B2-25-KR01",
      "_kaynak_yolu": "/rules/0"
     },
@@ -14622,13 +14638,13 @@
      "titleTr": "Genitiv edatları",
      "explanationTr": "aufgrund, infolge, wegen, trotz, zwecks, mithilfe, anlässlich, während + Genitiv.",
      "formula": "infolge des Unfalls · zwecks Klärung · mithilfe eines Wörterbuchs",
-     "noteTr": "zwecks çoğu zaman artikelsiz: zwecks Anmeldung.",
+     "noteTr": "zwecks çoğu zaman artikelsiz: zwecks Anmeldung. Artikelli Genitiv de mümkündür ama ağır üsluptur: zwecks der Anmeldung zum Kurs.",
      "_denetim_kimligi": "B2-25-KR02",
      "_kaynak_yolu": "/rules/1"
     },
     {
      "titleTr": "Eşleşmeler",
-     "explanationTr": "Neden: aufgrund/wegen ↔ weil/da ↔ deshalb. Karşıtlık: trotz ↔ obwohl ↔ trotzdem. Amaç: zur/zwecks ↔ um … zu/damit ↔ dafür. Yöntem: durch/mithilfe ↔ indem ↔ dadurch. Koşul: bei/im Falle ↔ wenn/falls ↔ sonst.",
+     "explanationTr": "Neden: aufgrund/wegen ↔ weil/da ↔ deshalb. Karşıtlık: trotz ↔ obwohl ↔ trotzdem. Amaç: zur/zwecks ↔ um … zu/damit ↔ dafür. Yöntem: durch/mithilfe ↔ indem ↔ dadurch. Koşul: bei/im Falle ↔ wenn/falls; sonst ise ters koşuldur (aksi halde): Wenn du dich nicht anmeldest, kannst du nicht teilnehmen → Melde dich an, sonst kannst du nicht teilnehmen.",
      "formula": "Mithilfe einer App lernt sie Wörter. ↔ Sie lernt Wörter, indem sie eine App benutzt.",
      "noteTr": "infolge: sonuç doğuran olay (Unfall, Sturm).",
      "_denetim_kimligi": "B2-25-KR03",
@@ -14836,7 +14852,8 @@
     {
      "wrong": "Zwecks der Anmeldung zu …",
      "correct": "Zwecks Anmeldung …",
-     "explanationTr": "zwecks artikelsiz, tek başına.",
+     "explanationTr": "Gramer hatası değil: zwecks Genitiv alır, artikelli kullanım da mümkündür (zwecks der Anmeldung zum Kurs) ama ağır durur. Kısa idari dil: Zwecks Anmeldung …; daha nötr: Zur Anmeldung …",
+     "kind": "style",
      "_denetim_kimligi": "B2-25-ERR03",
      "_kaynak_yolu": "/commonErrors/2"
     },
@@ -15198,7 +15215,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-23",
     "B2-01",
@@ -15225,9 +15242,9 @@
    "rules": [
     {
      "titleTr": "Eşzaman",
-     "explanationTr": "während, solange (aynı süre boyunca), wenn/als.",
+     "explanationTr": "während (çakışma), solange (… sürdüğü müddetçe), wenn/als.",
      "formula": "Solange ich arbeite, bleibt das Handy aus.",
-     "noteTr": "solange: iki eylem aynı süreyi kapsar.",
+     "noteTr": "solange: ana cümledeki durum, yan cümledeki durum sürdüğü müddetçe geçerlidir (süre sınırı / koşul). während'da ise iki olayın süreleri eşit olmak zorunda değil, yalnız çakışırlar: Während ich frühstückte, klingelte das Telefon.",
      "_denetim_kimligi": "B2-26-KR01",
      "_kaynak_yolu": "/rules/0"
     },
@@ -15235,13 +15252,13 @@
      "titleTr": "Öncelik / sonralık",
      "explanationTr": "nachdem, sobald (hemen ardından); bevor/ehe (önce); bis (… -e kadar).",
      "formula": "Sobald ich zu Hause bin, rufe ich dich an. · Warte, bis ich komme.",
-     "noteTr": "nachdem/sobald geçmişte: yan cümle bir zaman öncede (Plusquam. / Perfekt).",
+     "noteTr": "nachdem geçmişte: standart dilde yan cümle bir zaman öncede (Plusquam. / Perfekt). sobald'da bu zorunlu değildir: hem Sobald der Film angefangen hatte, schlief er ein hem Sobald der Film begann, schlief er ein doğrudur.",
      "_denetim_kimligi": "B2-26-KR02",
      "_kaynak_yolu": "/rules/1"
     },
     {
      "titleTr": "seit / seitdem",
-     "explanationTr": "Geçmişte başlayıp süren durum. Almanca şimdiki zaman, Türkçe '-den beri … -yor'.",
+     "explanationTr": "Geçmişte başlayıp süren durum: bugün de sürüyorsa Almanca çoğu zaman şimdiki zaman, Türkçe '-den beri … -yor'. Başlangıç bir olaysa yan cümlede Perfekt olabilir: Seit ich angekommen bin, arbeite ich hier. Geçmişteki bir bakış noktasında Präteritum/Plusquamperfekt: Seit er umgezogen war, ging es ihm besser.",
      "formula": "Seit ich in Berlin wohne, fahre ich Fahrrad.",
      "noteTr": "seit + Dativ (edat) ↔ seit(dem) + yan cümle.",
      "_denetim_kimligi": "B2-26-KR03",
@@ -15264,7 +15281,7 @@
       ],
       [
        "solange",
-       "aynı süre",
+       "… sürdüğü müddetçe",
        "Solange es regnet, …"
       ],
       [
@@ -15440,7 +15457,7 @@
     {
      "wrong": "Nachdem er aß, ging er.",
      "correct": "Nachdem er gegessen hatte, ging er.",
-     "explanationTr": "Öncelik: Plusquamperfekt.",
+     "explanationTr": "Standart dilde açık öncelik: Plusquamperfekt (Nachdem er gegessen hatte, ging er).",
      "_denetim_kimligi": "B2-26-ERR03",
      "_kaynak_yolu": "/commonErrors/2",
      "_tekrar": [
@@ -16988,7 +17005,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-32",
     "B2-12"
@@ -17021,15 +17038,15 @@
     },
     {
      "titleTr": "Bağlantı sesleri",
-     "explanationTr": "Öğeler arasında -s-, -n-, -en-, -er-, -e- gelebilir; kurala değil alışkanlığa bağlıdır.",
+     "explanationTr": "Öğeler arasında -s-, -n-, -en-, -er-, -e- gelebilir; kısmen yapım ekine (aşağıdaki not), kısmen sözlüksel geleneğe bağlıdır; emin değilsen sözlüğe bak.",
      "formula": "Arbeit-s-platz · Sonne-n-brille · Kind-er-garten · Hund-e-hütte",
-     "noteTr": "-ung, -heit, -keit, -ion, -tät'ten sonra hep -s-: Wohnungsmarkt.",
+     "noteTr": "-ung, -heit, -keit, -ion, -tät'ten sonra -s- çok yaygındır: Wohnungsmarkt, Gesundheitsamt, Qualitätskontrolle. Son öğe birleşiğin cinsini belirler.",
      "_denetim_kimligi": "B2-29-KR02",
      "_kaynak_yolu": "/rules/1"
     },
     {
      "titleTr": "Türetme",
-     "explanationTr": "İsim ekleri: -ung, -heit, -keit, -schaft (die); -nis (das/die), -tum (das), -er (der). Sıfat ekleri: -bar (yapılabilir), -los (-sız), -voll (dolu), -haft, -ig, -lich.",
+     "explanationTr": "İsim ekleri: -ung, -heit, -keit, -schaft (die); -nis (das Ergebnis / die Erlaubnis), -tum (çoğunlukla das: das Eigentum, das Wachstum; bazıları der: der Reichtum, der Irrtum), -er (kişi ya da araç bildirince der: der Lehrer, der Wecker). Artikeli sözlükten doğrula. Sıfat ekleri: -bar (yapılabilir), -los (-sız), -voll (dolu), -haft, -ig, -lich.",
      "formula": "die Freundschaft · das Ergebnis · der Reichtum · arbeitslos · wertvoll",
      "noteTr": "un- olumsuzluk: unmöglich, unbekannt.",
      "_denetim_kimligi": "B2-29-KR03",

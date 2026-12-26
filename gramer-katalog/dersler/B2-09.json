@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "B1-19",
     "B2-03"
@@ -34,8 +34,8 @@
   ],
   "rules": [
     {
-      "titleTr": "Olasılık ölçeği",
-      "explanationTr": "muss (~%90) > dürfte (~%75) > kann/könnte (~%50) ; kann nicht = imkânsız.",
+      "titleTr": "Çıkarım dereceleri",
+      "explanationTr": "muss: güçlü çıkarım (neredeyse eminim); dürfte: ihtiyatlı, muhtemel çıkarım; kann / könnte: olasılık; kann nicht: olanaksızlık çıkarımı. Bu bir sabit ölçek değildir; bağlam, kanıt ve wohl / sicher gibi sözcükler yorumu değiştirir.",
       "formula": "Er muss zu Hause sein. · Sie dürfte schon da sein. · Das könnte stimmen.",
       "noteTr": "Türkçe: '-malı (tahmin)', 'muhtemelen', 'olabilir'."
     },
@@ -195,13 +195,14 @@
     {
       "wrong": "Das muss nicht stimmen! (imkânsız anlamında)",
       "correct": "Das kann nicht stimmen!",
-      "explanationTr": "İmkânsızlık: kann nicht."
+      "explanationTr": "İmkânsızlık: kann nicht.",
+      "kind": "context"
     }
   ],
   "memoryAids": [
     {
       "type": "rule",
-      "textTr": "muss > dürfte > könnte > kann nicht; soll = duymuşlar; will = kendisi diyor."
+      "textTr": "muss (güçlü çıkarım) · dürfte (muhtemel) · könnte (olası) · kann nicht (olanaksız); soll = duymuşlar; will = kendisi diyor."
     },
     {
       "type": "image",

@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "B2-06",
     "A1-02"
@@ -42,7 +42,7 @@
       "titleTr": "İşlem ↔ durum",
       "explanationTr": "werden + Partizip II: süreç (açılıyor). sein + Partizip II: sonuç (açık).",
       "formula": "Die Tür wird geöffnet. → Die Tür ist geöffnet.",
-      "noteTr": "Durum edilgeni yalnız sonuç bırakan geçişli fiillerle kurulur."
+      "noteTr": "Durum edilgeni, sonuç durumu bırakan geçişli fiillerle kurulur (geöffnet, repariert, reserviert); sonuç bırakmayan fiiller (grüßen, sehen) bunu pek almaz. Kişisiz kalıplar da vardır: Damit ist mir geholfen."
     },
     {
       "titleTr": "Perfekt ile karıştırma",
@@ -169,7 +169,8 @@
     {
       "wrong": "Die Tür wird geöffnet bis 18 Uhr.",
       "correct": "Die Tür ist bis 18 Uhr geöffnet.",
-      "explanationTr": "Süre bildiren durum: sein."
+      "explanationTr": "Kapının 18'e kadar açık durduğunu söylemek için sein: Die Tür ist bis 18 Uhr geöffnet. (Die Tür wird bis 18 Uhr geöffnet ise başka anlamdır: kapı en geç 18'de açılacak; Partizip de sona gider.)",
+      "kind": "context"
     },
     {
       "wrong": "Der Laden ist geschlossen worden seit gestern.",
@@ -190,7 +191,7 @@
   "memoryAids": [
     {
       "type": "rule",
-      "textTr": "wird = hareket var · ist = iş bitmiş, sonuç duruyor."
+      "textTr": "wird = işlem gerçekleşiyor · ist = işlem bitmiş, sonuç duruyor."
     },
     {
       "type": "image",

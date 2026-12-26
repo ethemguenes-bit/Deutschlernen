@@ -1,10 +1,10 @@
 // B2-20 … B2-24
-L({ id: "B2-20", cv: 2, related: ["B1-24", "B2-28", "B2-19"], src: "Konsekutivsätze",
+L({ id: "B2-20", cv: 3, related: ["B1-24", "B2-28", "B2-19"], src: "Konsekutivsätze",
   sub: ["sodass / so dass", "so + sıfat + dass", "solch- / derart + dass", "zu + sıfat, als dass + Konj. II", "folglich, also (zarf karşılığı)"],
   goals: ["Bir eylemin sonucunu sodass ve so … dass ile anlatır.", "Ölçünün sonucu engellediğini zu … als dass + Konjunktiv II ile ifade eder.", "Sonuç yan cümlesini zarf (deshalb, folglich) ile ana cümleye çevirir."],
   rules: [
     ["sodass / so … dass", "sodass: bütün olayın sonucu. so + sıfat/zarf + dass: belli bir ölçünün sonucu.", "Es regnete stark, sodass wir zu Hause blieben. · Es regnete so stark, dass wir zu Hause blieben.", "Yan cümle: fiil sonda. so dass ayrı da yazılabilir."],
-    ["solch- / derart", "İsimle: solch- / so ein + isim, dass. Vurgulu: derart … dass.", "Er hatte solchen Hunger, dass er zwei Teller aß. · Sie war derart müde, dass sie einschlief.", "Türkçe: 'öyle … ki'."],
+    ["solch- / derart", "İsimle: solch- / so ein + isim, dass. Vurgulu: derart … dass.", "Er hatte solchen Hunger, dass er zwei Teller Suppe aß. · Sie war derart müde, dass sie einschlief.", "Türkçe: 'öyle … ki'."],
     ["zu … als dass", "Ölçü fazla olduğu için sonuç gerçekleşmez; yan cümlede Konjunktiv II.", "Das Wasser ist zu kalt, als dass man baden könnte.", "= so kalt, dass man nicht baden kann."]
   ],
   tables: [["Sonuç bildirme", ["Yapı", "Örnek"], [["sodass", "…, sodass das Spiel ausfiel."], ["so + sıfat + dass", "Er war so müde, dass er einschlief."], ["solch- + isim + dass", "Es war solch ein Lärm, dass …"], ["derart … dass", "Er war derart nervös, dass …"], ["zu … als dass", "zu teuer, als dass ich es kaufen könnte."], ["deshalb / folglich", "…, folglich fiel das Spiel aus."]]]],
@@ -53,13 +53,13 @@ L({ id: "B2-20", cv: 2, related: ["B1-24", "B2-28", "B2-19"], src: "Konsekutivs�
   rev: [["recall", "O kadar yorgundu ki hemen uyudu.", "Er war so müde, dass er sofort einschlief."], ["recognition", "Çok yağmur yağdı, öyle ki maç iptal edildi.", "Es regnete stark, sodass das Spiel abgesagt wurde."], ["production", "Daire kiralayamayacağımız kadar pahalı.", "Die Wohnung ist zu teuer, als dass wir sie mieten könnten."], ["contrast", "sodass / so … dass", "Er arbeitete viel, sodass er müde war. / Er arbeitete so viel, dass er müde war."]]
 });
 
-L({ id: "B2-21", related: ["B1-17", "A2-23", "B2-22"], src: "Konditionalsätze",
+L({ id: "B2-21", cv: 2, related: ["B1-17", "A2-23", "B2-22"], src: "Konditionalsätze",
   sub: ["wenn / falls", "sofern (resmî, kısıtlayıcı)", "vorausgesetzt, dass / unter der Bedingung, dass", "im Fall, dass / für den Fall, dass", "bağlaçsız koşul: Sollte …"],
-  goals: ["Koşulun niteliğine göre wenn, falls, sofern, vorausgesetzt seçer.", "Olasılığı düşük koşulları sollte ya da falls ile anlatır.", "Koşulu bei + isim ya da im Falle + Genitiv ile isim öbeğine çevirir."],
+  goals: ["Koşulun niteliğine göre wenn, falls, sofern, vorausgesetzt seçer.", "Temkinli ya da resmî koşulları sollte ya da falls ile anlatır.", "Koşulu bei + isim ya da im Falle + Genitiv ile isim öbeğine çevirir."],
   rules: [
     ["wenn / falls", "wenn: genel koşul (ve zaman). falls: koşulun gerçekleşmesi belirsiz.", "Wenn ich Zeit habe, komme ich. · Falls es regnet, nimm einen Schirm mit.", "Türkçe: '-ırsa / olur da'."],
     ["sofern / vorausgesetzt", "sofern: '… olduğu sürece', resmî kısıtlama. vorausgesetzt, (dass): ön şart.", "Sofern nichts dazwischenkommt, beginnen wir um neun. · Wir fahren, vorausgesetzt, das Wetter ist gut.", "vorausgesetzt + V2 ya da + dass (fiil sonda)."],
-    ["Diğer biçimler", "im Fall(e), dass / für den Fall, dass; bağlaçsız: Sollte … (olası değilse). İsim öbeği: bei + Dativ, im Falle + Genitiv.", "Sollten Sie Fragen haben, rufen Sie an. · Bei Fragen rufen Sie an.", "Bağlaçsız koşulda fiil başta."]
+    ["Diğer biçimler", "im Fall(e), dass / für den Fall, dass; bağlaçsız: Sollte … (temkinli, resmî koşul: olur da …). İsim öbeği: bei + Dativ, im Falle + Genitiv.", "Sollten Sie Fragen haben, rufen Sie an. · Bei Fragen rufen Sie an.", "Bağlaçsız koşulda fiil başta."]
   ],
   tables: [["Koşul bağlaçları", ["Bağlaç", "Nüans", "Örnek"], [["wenn", "genel", "Wenn es regnet, …"], ["falls", "belirsiz", "Falls es regnet, …"], ["sofern", "resmî, kısıtlayıcı", "Sofern es möglich ist, …"], ["vorausgesetzt, dass", "ön şart", "vorausgesetzt, dass du hilfst"], ["für den Fall, dass", "önlem", "für den Fall, dass er anruft"], ["Sollte …", "olasılık düşük", "Sollte es regnen, …"]]]],
   ex: [
@@ -76,7 +76,7 @@ L({ id: "B2-21", related: ["B1-17", "A2-23", "B2-22"], src: "Konditionalsätze",
   ],
   cmp: [
     ["wenn / falls", [["Wenn ich nach Hause komme, rufe ich dich an.", "Eve gelince seni ararım."], ["Falls ich nach Hause komme, rufe ich dich an.", "Eve gelirsem seni ararım."]], "wenn zaman da olabilir; falls yalnız koşul."],
-    ["falls / Sollte", [["Falls es regnet, bleiben wir drinnen.", "Yağmur yağarsa içeride kalırız."], ["Sollte es regnen, bleiben wir drinnen.", "Olur da yağmur yağarsa içeride kalırız."]], "Sollte daha resmî ve daha az olası."]
+    ["falls / Sollte", [["Falls es regnet, bleiben wir drinnen.", "Yağmur yağarsa içeride kalırız."], ["Sollte es regnen, bleiben wir drinnen.", "Olur da yağmur yağarsa içeride kalırız."]], "Sollte daha resmî ve temkinlidir; olasılığın düşük olduğunu her zaman söylemez."]
   ],
   err: [
     ["Falls es regnet, wir bleiben zu Hause.", "Falls es regnet, bleiben wir zu Hause.", "Ana cümle fiille başlar."],
@@ -84,7 +84,7 @@ L({ id: "B2-21", related: ["B1-17", "A2-23", "B2-22"], src: "Konditionalsätze",
     ["Sollten Sie haben Fragen, …", "Sollten Sie Fragen haben, …", "Bağlaçsız: mastar sonda."],
     ["vorausgesetzt, dass das Wetter ist gut", "vorausgesetzt, dass das Wetter gut ist", "dass: fiil sonda."]
   ],
-  mem: [["rule", "falls = belki · sofern = … olduğu sürece · vorausgesetzt = şartıyla · Sollte = olur da."], ["image", "Koşul ölçeği: wenn (normal) → falls (belki) → Sollte (pek sanmam ama)."]],
+  mem: [["rule", "falls = belki · sofern = … olduğu sürece · vorausgesetzt = şartıyla · Sollte = olur da."], ["image", "wenn (genel koşul) · falls (belki) · Sollte (temkinli, resmî: olur da …). Sollten Sie Fragen haben, rufen Sie an = Sorunuz olursa arayın. Bu bir olasılık yüzdesi bildirmez."]],
   q: [
     gap("___ du Hilfe brauchst, sag Bescheid.", "belirsiz koşul", ["Falls", "Wenn"], "falls."),
     gap("___ es möglich ist, antworten wir sofort. (resmî)", "kısıtlama", ["Sofern", "Wenn", "Falls"], "sofern."),
@@ -161,13 +161,13 @@ L({ id: "B2-22", cv: 2, related: ["B1-25", "B2-21", "B2-25"], src: "Konzessivsä
   rev: [["recall", "Zor olsa da devam ediyorum.", "Auch wenn es schwierig ist, mache ich weiter."], ["recognition", "Param olsa bile bunu almazdım.", "Selbst wenn ich Geld hätte, würde ich das nicht kaufen."], ["production", "Soğuktu, yine de yüzmeye gittik.", "Es war kalt, trotzdem gingen wir schwimmen."], ["contrast", "Yağmasına rağmen / yağsa da", "Obwohl es regnet, … / Auch wenn es regnet, …"]]
 });
 
-L({ id: "B2-23", cv: 2, related: ["A2-17", "B1-26", "B2-20"], src: "Proportionalsätze",
+L({ id: "B2-23", cv: 3, related: ["A2-17", "B1-26", "B2-20"], src: "Proportionalsätze",
   sub: ["je + Komparativ: yan cümle, fiil sonda", "desto / umso + Komparativ: ana cümle, V2", "je mehr / je weniger", "isimle: je mehr Zeit", "kısa biçim: je früher, desto besser"],
   goals: ["İki değişkenin birlikte arttığını ya da azaldığını je … desto/umso ile anlatır.", "je-cümlesinde fiili sona, desto-cümlesinde fiili özneden önce koyar.", "Komparativ'i isimle ve sıfat ekiyle (je mehr Zeit, desto bessere Noten) kullanır."],
   rules: [
     ["Yapı", "Je + Komparativ + … + fiil (sonda), desto/umso + Komparativ + fiil + özne.", "Je mehr ich übe, desto sicherer werde ich.", "Türkçe: 'ne kadar … -rsa, o kadar …'."],
     ["İsim ve sıfat", "Komparativ isimle birlikte öne gelir; isim önündeki sıfat çekilir.", "Je mehr Bücher du liest, desto größer wird dein Wortschatz. · Je besser die Vorbereitung, desto bessere Ergebnisse.", "mehr ve weniger çekimsiz."],
-    ["Kısa biçim", "Fiilsiz kalıplar konuşmada yaygın.", "Je früher, desto besser. · Je mehr, desto lustiger.", "umso = desto; umso daha çok resmî/yazı dilinde."]
+    ["Kısa biçim", "Fiilsiz kalıplar konuşmada yaygın.", "Je früher, desto besser. · Je mehr, desto lustiger.", "umso = desto; ikisi de standarttır."]
   ],
   tables: [["je … desto", ["Kısım", "Sıra", "Örnek"], [["je + Komparativ", "yan cümle: fiil sonda", "Je länger ich warte, …"], ["desto + Komparativ", "fiil + özne", "… desto nervöser werde ich."], ["umso", "= desto", "… umso besser verstehe ich."], ["kısa", "fiilsiz", "Je früher, desto besser."]]]],
   ex: [
@@ -192,7 +192,7 @@ L({ id: "B2-23", cv: 2, related: ["A2-17", "B1-26", "B2-20"], src: "Proportional
     ["Je viel ich lerne, desto gut verstehe ich.", "Je mehr ich lerne, desto besser verstehe ich.", "Komparativ gerekir."],
     ["Je länger, desto mehr besser.", "Je länger, desto besser.", "Çift Komparativ olmaz."]
   ],
-  mem: [["rule", "je … fiil SONDA, desto … fiil ÖNDE."], ["image", "Terazi: bir kefe (je) inerken öteki (desto) kalkar."]],
+  mem: [["rule", "je-cümlesi: fiil SONDA; desto/umso-cümlesi: desto + karşılaştırma öbeği birinci öğe, fiil hemen arkasında (V2): Je mehr ich übe, desto sicherer spreche ich."], ["image", "Terazi: bir kefe (je) inerken öteki (desto) kalkar."]],
   q: [
     gap("Je mehr ich lese, ___ besser verstehe ich.", "desto/umso", ["desto", "umso"], "desto."),
     gap("Je länger wir warten, desto ___ wird es. (teuer)", "Komparativ", ["teurer"], "teuer → teurer."),
@@ -215,13 +215,13 @@ L({ id: "B2-23", cv: 2, related: ["A2-17", "B1-26", "B2-20"], src: "Proportional
   rev: [["recall", "Ne kadar çok pratik yaparsam o kadar güven kazanırım.", "Je mehr ich übe, desto sicherer werde ich."], ["recognition", "Ne kadar erken o kadar iyi.", "Je früher, desto besser."], ["production", "Yükseldikçe hava soğur.", "Je höher man steigt, desto kälter wird es."], ["contrast", "desto / umso", "Je mehr, desto besser. / Je mehr, umso besser."]]
 });
 
-L({ id: "B2-24", related: ["B2-12", "B1-27", "C1-13"], src: "Funktionsverbgefüge",
+L({ id: "B2-24", cv: 2, related: ["B2-12", "B1-27", "C1-13"], src: "Funktionsverbgefüge",
   sub: ["isim + fiil kalıbı (zur Verfügung stehen)", "anlamı isim taşır, fiil işlevseldir", "tek fiil karşılığı (in Betracht ziehen = erwägen)", "edilgen anlamlı kalıplar (zur Diskussion kommen)", "resmî üslup"],
   goals: ["Sık kullanılan isim-fiil kalıplarını tanır ve tek fiil karşılıklarını bilir.", "Kalıplardaki edat ve artikel biçimini (zur, in, zum) doğru kullanır.", "Resmî yazılarda bu kalıpları uygun bağlamda kullanır."],
   rules: [
-    ["Yapı", "Anlam isimde, fiil (stellen, bringen, kommen, nehmen, treffen) yalnız işlev taşır.", "eine Entscheidung treffen = entscheiden · einen Antrag stellen = beantragen", "Kalıp olarak öğren: fiil değiştirilemez."],
+    ["Yapı", "Anlamın büyük kısmı isimdedir; fiil (stellen, bringen, kommen, nehmen, treffen) anlamca zayıflar ama başlangıç, durum ya da etkenlik gibi farkları taşır: in Kraft treten (başlamak) / in Kraft sein (durum) / in Kraft setzen (yürürlüğe koymak).", "eine Entscheidung treffen = entscheiden · einen Antrag stellen = beantragen", "Kalıp olarak öğren: fiil çoğu zaman sabittir; bazı kalıplarda iki fiil de olur: eine Entscheidung treffen / fällen."],
     ["Edatlı kalıplar", "zur Verfügung stehen/stellen, in Betracht ziehen, zum Ausdruck bringen, in Kraft treten, zur Sprache bringen.", "Wir stellen Ihnen ein Zimmer zur Verfügung.", "Artikel çoğu zaman kaynaşmıştır: zur, zum, im."],
-    ["Etken / edilgen", "bringen/stellen: etken (bir şeyi bir duruma getirmek). kommen/finden: edilgen anlam.", "etwas zur Sprache bringen (konuyu açmak) ↔ zur Sprache kommen (konu açılmak) · Anwendung finden = angewendet werden", "Resmî ve idari dilde yaygın."]
+    ["Etken / edilgen", "bringen/stellen: etken (bir şeyi bir duruma getirmek). kommen/finden: çoğu zaman edilgen ya da süreç anlamı (Anwendung finden ≈ angewendet werden). Her kalıbı tek tek öğren.", "etwas zur Sprache bringen (konuyu açmak) ↔ zur Sprache kommen (konu açılmak) · Anwendung finden = angewendet werden", "Resmî ve idari dilde yaygın."]
   ],
   tables: [["Sık kalıplar", ["Kalıp", "Tek fiil", "Türkçe"], [["eine Entscheidung treffen", "entscheiden", "karar vermek"], ["einen Antrag stellen", "beantragen", "başvuru yapmak"], ["in Betracht ziehen", "erwägen", "göz önünde bulundurmak"], ["zur Verfügung stehen", "verfügbar sein", "hazır olmak"], ["zum Ausdruck bringen", "ausdrücken", "ifade etmek"], ["Kritik üben an", "kritisieren", "eleştirmek"], ["in Kraft treten", "gültig werden", "yürürlüğe girmek"]]]],
   ex: [

@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "B2-12",
     "B1-05",
@@ -37,17 +37,17 @@
       "titleTr": "Üç biçim",
       "explanationTr": "Edat + isim (resmî), bağlaç + yan cümle, zarf + ana cümle (V2).",
       "formula": "Aufgrund des Regens … · Weil es regnete, … · Es regnete, deshalb …",
-      "noteTr": "Anlam aynı, söz dizimi ve üslup farklı."
+      "noteTr": "Anlam çoğunlukla aynı, söz dizimi ve üslup farklı; dönüştürürken özneyi, zamanı ve anlamın yönünü koru."
     },
     {
       "titleTr": "Genitiv edatları",
       "explanationTr": "aufgrund, infolge, wegen, trotz, zwecks, mithilfe, anlässlich, während + Genitiv.",
       "formula": "infolge des Unfalls · zwecks Klärung · mithilfe eines Wörterbuchs",
-      "noteTr": "zwecks çoğu zaman artikelsiz: zwecks Anmeldung."
+      "noteTr": "zwecks çoğu zaman artikelsiz: zwecks Anmeldung. Artikelli Genitiv de mümkündür ama ağır üsluptur: zwecks der Anmeldung zum Kurs."
     },
     {
       "titleTr": "Eşleşmeler",
-      "explanationTr": "Neden: aufgrund/wegen ↔ weil/da ↔ deshalb. Karşıtlık: trotz ↔ obwohl ↔ trotzdem. Amaç: zur/zwecks ↔ um … zu/damit ↔ dafür. Yöntem: durch/mithilfe ↔ indem ↔ dadurch. Koşul: bei/im Falle ↔ wenn/falls ↔ sonst.",
+      "explanationTr": "Neden: aufgrund/wegen ↔ weil/da ↔ deshalb. Karşıtlık: trotz ↔ obwohl ↔ trotzdem. Amaç: zur/zwecks ↔ um … zu/damit ↔ dafür. Yöntem: durch/mithilfe ↔ indem ↔ dadurch. Koşul: bei/im Falle ↔ wenn/falls; sonst ise ters koşuldur (aksi halde): Wenn du dich nicht anmeldest, kannst du nicht teilnehmen → Melde dich an, sonst kannst du nicht teilnehmen.",
       "formula": "Mithilfe einer App lernt sie Wörter. ↔ Sie lernt Wörter, indem sie eine App benutzt.",
       "noteTr": "infolge: sonuç doğuran olay (Unfall, Sturm)."
     }
@@ -201,7 +201,8 @@
     {
       "wrong": "Zwecks der Anmeldung zu …",
       "correct": "Zwecks Anmeldung …",
-      "explanationTr": "zwecks artikelsiz, tek başına."
+      "explanationTr": "Gramer hatası değil: zwecks Genitiv alır, artikelli kullanım da mümkündür (zwecks der Anmeldung zum Kurs) ama ağır durur. Kısa idari dil: Zwecks Anmeldung …; daha nötr: Zur Anmeldung …",
+      "kind": "style"
     },
     {
       "wrong": "Mithilfe von einem Wörterbuch er übersetzte.",

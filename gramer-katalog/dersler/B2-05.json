@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 3,
+  "contentVersion": 4,
   "prerequisiteIds": [
     "B2-04",
     "B1-16"
@@ -179,7 +179,8 @@
     {
       "wrong": "Sie sieht aus, als ob sie krank ist. (yazı dilinde)",
       "correct": "Sie sieht aus, als ob sie krank wäre.",
-      "explanationTr": "Gerçek dışı: Konj. II. Konuşmada als ob + Indikativ da duyulur."
+      "explanationTr": "Gerçek dışı: Konj. II. Konuşmada als ob + Indikativ da duyulur.",
+      "kind": "style"
     },
     {
       "wrong": "Er lacht, als ob nichts passiert hätte.",
@@ -190,7 +191,7 @@
   "memoryAids": [
     {
       "type": "rule",
-      "textTr": "als ob → fiil sonda · als → fiil hemen arkada · fiil hep Konj. II."
+      "textTr": "als ob → fiil sonda · als → fiil hemen arkada · fiil çoğunlukla Konj. II (güvenli seçim); resmî dilde Konj. I de olur: als ob er krank sei."
     },
     {
       "type": "image",
@@ -358,9 +359,11 @@
       "sourceDe": "Sie sieht aus, als ob sie krank ist.",
       "acceptedAnswers": [
         "Sie sieht aus, als ob sie krank wäre.",
-        "Sie sieht aus, als wäre sie krank."
+        "Sie sieht aus, als wäre sie krank.",
+        "Sie sieht aus, als ob sie krank sei.",
+        "Sie sieht aus, als sei sie krank."
       ],
-      "explanationTr": "Konj. II."
+      "explanationTr": "Yazıda gerçek dışı benzetme: Konj. II (resmî dilde Konj. I de olur)."
     },
     {
       "id": "B2-05-Q13",
@@ -371,9 +374,13 @@
         "Er tut so, als ob er alles wüsste.",
         "Er tut so, als wüsste er alles.",
         "Sie tut so, als ob sie alles wüsste.",
-        "Sie tut so, als wüsste sie alles."
+        "Sie tut so, als wüsste sie alles.",
+        "Er tut so, als ob er alles wisse.",
+        "Er tut so, als wisse er alles.",
+        "Sie tut so, als ob sie alles wisse.",
+        "Sie tut so, als wisse sie alles."
       ],
-      "explanationTr": "als ob / als + wüsste."
+      "explanationTr": "als ob / als + wüsste (resmî dilde Konj. I wisse da olur)."
     }
   ],
   "production": [

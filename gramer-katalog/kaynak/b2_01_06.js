@@ -53,13 +53,13 @@ L({ id: "B2-01", related: ["B1-03", "B2-09", "B2-26"], src: "Futur II",
   rev: [["recall", "Yarına kadar raporu yazmış olacağım.", "Bis morgen werde ich den Bericht geschrieben haben."], ["recognition", "Herhalde trafikte kalmıştır.", "Er wird wohl im Stau gestanden haben."], ["production", "Saat sekizde misafirler gitmiş olacak.", "Um acht Uhr werden die Gäste gegangen sein."], ["contrast", "Yazacağım / yazmış olacağım", "Ich werde schreiben. / Ich werde geschrieben haben."]]
 });
 
-L({ id: "B2-02", cv: 2, related: ["B2-03", "B1-16", "C1-06"], src: "Konjunktiv I",
+L({ id: "B2-02", cv: 3, related: ["B2-03", "B1-16", "C1-06"], src: "Konjunktiv I",
   sub: ["Konjunktiv I biçimleri (gövde + -e)", "sein: sei, seiest, seien", "haben, werden, Modalverben", "3. tekil kişi en sık biçim", "Konjunktiv I ile Indikativ aynıysa"],
   goals: ["Konjunktiv I'i mastar gövdesi + -e, -est, -e, -en, -et, -en ekleriyle kurar.", "sein'in düzensiz biçimlerini (sei, seien) ve 3. tekil kişideki ayırt edici biçimleri tanır.", "Konjunktiv I'in haber ve resmî metinlerde aktarılan söz için kullanıldığını bilir."],
   rules: [
     ["Biçim", "Mastar gövdesi + -e, -est, -e, -en, -et, -en. Gövde ünlüsü değişmez (er fahre, er gebe).", "kommen → er komme · geben → er gebe · können → er könne", "En belirgin biçim 3. tekil kişidir: er komme (Indikativ: er kommt)."],
     ["sein", "sein düzensizdir ve bütün kişilerde Indikativ'den farklıdır.", "ich sei, du sei(e)st, er sei, wir seien, ihr seiet, sie seien", "Perfekt: er sei gekommen · er habe gemacht."],
-    ["Kullanım", "Konjunktiv I başkasının sözünü tarafsız aktarır (haber, rapor). Konuşan doğruluğu üstlenmez.", "Der Minister sagt, er habe keine Zeit.", "Bazı kalıplarda dilek: Es lebe die Freiheit! Gott sei Dank!"]
+    ["Kullanım", "Konjunktiv I bir sözün başkasına ait olduğunu işaretler (haber, rapor). Bu tek başına şüphe ya da ret bildirmez; konuşan yalnız aktardığını gösterir. Günlük dilde dolaylı anlatımda Indikativ de standarttır: Er sagt, dass er morgen kommt.", "Der Minister sagt, er habe keine Zeit.", "Bazı kalıplarda dilek: Es lebe die Freiheit! Gott sei Dank!"]
   ],
   tables: [["Konjunktiv I", ["Kişi", "sein", "haben", "kommen", "können"], [["ich", "sei", "habe", "komme", "könne"], ["du", "seist", "habest", "kommest", "könnest"], ["er/sie/es", "sei", "habe", "komme", "könne"], ["wir", "seien", "haben", "kommen", "können"], ["ihr", "seiet", "habet", "kommet", "könnet"], ["sie/Sie", "seien", "haben", "kommen", "können"]], "Koyu fark: 3. tekil (habe ↔ hat, komme ↔ kommt)."]],
   ex: [
@@ -75,13 +75,13 @@ L({ id: "B2-02", cv: 2, related: ["B2-03", "B1-16", "C1-06"], src: "Konjunktiv I
     ["Gott sei Dank!", "Allaha şükür!", "Kalıplaşmış dilek."]
   ],
   cmp: [
-    ["Indikativ / Konjunktiv I", [["Er sagt: „Ich bin krank.“", "„Hastayım“ diyor."], ["Er sagt, er sei krank.", "Hasta olduğunu söylüyor."]], "Konjunktiv I: aktarılan söz, konuşan doğruluğu üstlenmez."],
+    ["Indikativ / Konjunktiv I", [["Er sagt: „Ich bin krank.“", "„Hastayım“ diyor."], ["Er sagt, er sei krank.", "Hasta olduğunu söylüyor."]], "Konjunktiv I: söz başkasına ait olarak işaretlenir (doğruluk konusunda yargı bildirmez)."],
     ["habe / hat", [["Sie sagt, sie habe Zeit.", "Vakti olduğunu söylüyor (aktarım)."], ["Sie hat Zeit.", "Vakti var (gerçek)."]], "3. tekilde fark açıkça görünür."]
   ],
   err: [
     ["Er sagt, er sein krank.", "Er sagt, er sei krank.", "sein'in Konjunktiv I biçimi sei; mastar kullanılmaz."],
     ["Sie sagt, sie habt keine Zeit.", "Sie sagt, sie habe keine Zeit.", "Konjunktiv I: gövde + -e → habe."],
-    ["Er sagt, er kommt morgen. (resmî haber)", "Er sagt, er komme morgen.", "Resmî aktarımda Konjunktiv I."],
+    ["Er sagt, er kommt morgen. (resmî haber)", "Er sagt, er komme morgen.", "Resmî aktarımda Konjunktiv I.", "style"],
     ["Sie sagten, sie seiet müde.", "Sie sagten, sie seien müde.", "3. çoğul: seien."]
   ],
   mem: [["rule", "Konjunktiv I = mastar gövdesi + -e: er komme, er habe, er könne; istisna: er sei."], ["image", "Haber spikeri: „er sei …“ der, sözü kendine mal etmez."]],
@@ -107,13 +107,13 @@ L({ id: "B2-02", cv: 2, related: ["B2-03", "B1-16", "C1-06"], src: "Konjunktiv I
   rev: [["recall", "Hasta olduğunu söylüyor.", "Er sagt, er sei krank."], ["recognition", "Vakti olmadığını iddia ediyor.", "Sie behauptet, sie habe keine Zeit."], ["production", "Sorunun çözülebileceğini düşünüyor.", "Er meint, man könne das Problem lösen."], ["contrast", "Vakti var / vakti olduğunu söylüyor", "Sie hat Zeit. / Sie sagt, sie habe Zeit."]]
 });
 
-L({ id: "B2-03", cv: 2, related: ["B2-02", "B1-16", "C1-06"], src: "Indirekte Rede",
+L({ id: "B2-03", cv: 3, related: ["B2-02", "B1-16", "C1-06"], src: "Indirekte Rede",
   sub: ["zaman ilişkisi: şimdi, geçmiş, gelecek", "Konjunktiv I ile Indikativ aynıysa Konjunktiv II", "zamir ve zaman/yer zarfı dönüşümü", "dolaylı soru (ob, W-sözcüğü)", "dolaylı emir (sollen / mögen)"],
   goals: ["Doğrudan sözü dolaylı anlatıma çevirirken zamirleri ve zaman zarflarını uyarlar.", "Üç zaman ilişkisini (sei / sei gewesen / werde) doğru kurar; Konjunktiv I görünmezse Konjunktiv II'ye geçer.", "Dolaylı soru ve emri ob, W-sözcüğü ve sollen ile aktarır."],
   rules: [
-    ["Zaman", "Aktarım anındaki zamana göre: eşzaman → Konj. I şimdiki (er sei); öncelik → Konj. I geçmiş (er sei gewesen, er habe gemacht); sonralık → werde + mastar.", "Er sagt, er arbeite / er habe gearbeitet / er werde arbeiten.", "Ana cümlenin zamanı (sagt / sagte) bu seçimi değiştirmez."],
-    ["Yedek biçim", "Konjunktiv I Indikativ ile aynıysa (özellikle çoğulda: sie haben) Konjunktiv II kullanılır: sie hätten, sie würden kommen.", "Sie sagen, sie hätten keine Zeit.", "Günlük konuşmada çoğu zaman Indikativ ya da würde kullanılır."],
-    ["Soru ve emir", "Evet/hayır sorusu → ob; W-sorusu → W-sözcüğü; emir → sollen (rica: mögen).", "Er fragt, ob ich komme. · Sie sagt, ich solle warten.", "Zamirleri ve hier/heute/morgen gibi zarfları bakış açısına göre değiştir: heute → an diesem Tag."]
+    ["Zaman", "Zaman, aktarılan sözün söylendiği ana göre seçilir: o anla eşzaman → Konj. I şimdiki (er arbeite gerade); o andan önce → Konj. I geçmiş (er habe am Sonntag gearbeitet); o andan sonra → werde + mastar (er werde am Dienstag arbeiten).", "Er sagt, er arbeite / er habe gearbeitet / er werde arbeiten.", "Ana cümlenin zamanı (sagt / sagte) bu seçimi değiştirmez."],
+    ["Yedek biçim", "Konjunktiv I Indikativ ile aynıysa (özellikle çoğulda: sie haben), aktarımı belirginleştirmek için yazıda çoğunlukla Konjunktiv II ya da würde kullanılır: sie hätten, sie würden kommen.", "Sie sagen, sie hätten keine Zeit.", "Günlük konuşmada çoğu zaman Indikativ ya da würde kullanılır."],
+    ["Soru ve emir", "Evet/hayır sorusu → ob; W-sorusu → W-sözcüğü; emir → sollen (rica: mögen).", "Er fragt, ob ich komme. · Sie sagt, ich solle warten.", "Zamirleri ve hier/heute/morgen gibi zarfları yalnız bakış açısı değiştiyse değiştir: başka bir günün sözünü aktarıyorsan heute → an diesem Tag; aynı gün aktarıyorsan heute kalabilir."]
   ],
   tables: [["Dolaylı anlatım", ["Doğrudan", "Dolaylı", "İlişki"], [["„Ich bin müde.“", "Er sagt, er sei müde.", "eşzaman"], ["„Ich war müde.“", "Er sagt, er sei müde gewesen.", "öncelik"], ["„Ich habe gegessen.“", "Er sagt, er habe gegessen.", "öncelik"], ["„Ich werde kommen.“", "Er sagt, er werde kommen.", "sonralık"], ["„Wir haben Zeit.“", "Sie sagen, sie hätten Zeit.", "Konj. II yedek"], ["„Komm!“", "Er sagt, ich solle kommen.", "emir"]]]],
   ex: [
@@ -134,7 +134,7 @@ L({ id: "B2-03", cv: 2, related: ["B2-02", "B1-16", "C1-06"], src: "Indirekte Re
   ],
   err: [
     ["Er sagte, er war krank gewesen sei.", "Er sagte, er sei krank gewesen.", "Öncelik: sei gewesen."],
-    ["Sie sagen, sie haben keine Zeit. (resmî)", "Sie sagen, sie hätten keine Zeit.", "Konj. I görünmüyor → hätten."],
+    ["Sie sagen, sie haben keine Zeit. (resmî)", "Sie sagen, sie hätten keine Zeit.", "Konj. I görünmüyor → hätten.", "style"],
     ["Er fragte, ob kommst du morgen.", "Er fragte, ob ich morgen komme.", "Dolaylı soru: fiil sonda, zamir değişir."],
     ["Sie sagte: „Ich komme morgen.“ → Sie sagte, ich komme morgen.", "Sie sagte, sie komme am nächsten Tag.", "Zamir ve zaman zarfı dönüşür."]
   ],
@@ -215,7 +215,7 @@ L({ id: "B2-04", cv: 2, related: ["B1-16", "B1-17", "B2-05"], src: "Konjunktiv I
   rev: [["recall", "Bunu bilseydim daha erken gelirdim.", "Wenn ich das gewusst hätte, wäre ich früher gekommen."], ["recognition", "Keşke daha çok çalışsaydım!", "Hätte ich nur mehr gelernt!"], ["production", "Beni aramalıydın.", "Du hättest mich anrufen sollen."], ["contrast", "Vaktim olsa gelirdim (şimdi) / olsaydı gelirdim (o zaman)", "Wenn ich Zeit hätte, käme ich. / Wenn ich Zeit gehabt hätte, wäre ich gekommen."]]
 });
 
-L({ id: "B2-05", cv: 3, related: ["B1-16", "B2-04", "B1-26"], src: "Irreale Vergleichssätze",
+L({ id: "B2-05", cv: 4, related: ["B1-16", "B2-04", "B1-26"], src: "Irreale Vergleichssätze",
   sub: ["als ob / als wenn + Konj. II (fiil sonda)", "als + Konj. II (fiil hemen arkada)", "eşzaman ve öncelik (wäre / wäre gewesen)", "so tun, als ob", "Konjunktiv I ile benzetme (resmî)"],
   goals: ["Gerçek olmayan benzetmeleri als ob / als wenn ve als + fiil ile kurar.", "Eşzaman için şimdiki, öncelik için geçmiş Konjunktiv II seçer.", "so tun, als ob; aussehen, als ob; sich fühlen, als ob kalıplarını kullanır."],
   rules: [
@@ -243,10 +243,10 @@ L({ id: "B2-05", cv: 3, related: ["B1-16", "B2-04", "B1-26"], src: "Irreale Verg
   err: [
     ["Er tut so, als ob er wäre müde.", "Er tut so, als ob er müde wäre.", "als ob: fiil sonda."],
     ["Er tut so, als er wäre müde.", "Er tut so, als wäre er müde.", "als + fiil + özne."],
-    ["Sie sieht aus, als ob sie krank ist. (yazı dilinde)", "Sie sieht aus, als ob sie krank wäre.", "Gerçek dışı: Konj. II. Konuşmada als ob + Indikativ da duyulur."],
+    ["Sie sieht aus, als ob sie krank ist. (yazı dilinde)", "Sie sieht aus, als ob sie krank wäre.", "Gerçek dışı: Konj. II. Konuşmada als ob + Indikativ da duyulur.", "style"],
     ["Er lacht, als ob nichts passiert hätte.", "Er lacht, als ob nichts passiert wäre.", "passieren sein ile."]
   ],
-  mem: [["rule", "als ob → fiil sonda · als → fiil hemen arkada · fiil hep Konj. II."], ["image", "Sahnede bir oyuncu: 'so tun, als ob' – rol yapıyor."]],
+  mem: [["rule", "als ob → fiil sonda · als → fiil hemen arkada · fiil çoğunlukla Konj. II (güvenli seçim); resmî dilde Konj. I de olur: als ob er krank sei."], ["image", "Sahnede bir oyuncu: 'so tun, als ob' – rol yapıyor."]],
   q: [
     gap("Er tut so, als ob er reich ___. (sein)", "Konj. II", ["wäre"], "wäre.", { ist: "Gerçek dışı: wäre." }),
     gap("Sie redet, als ___ sie alles. (wissen)", "als + fiil", ["wüsste"], "als wüsste sie."),
@@ -259,8 +259,8 @@ L({ id: "B2-05", cv: 3, related: ["B1-16", "B2-04", "B1-26"], src: "Irreale Verg
     tr("als ile (ob'suz) yeniden yaz.", "Sie tut so, als ob sie müde wäre.", ["Sie tut so, als wäre sie müde."], "als + wäre."),
     tr("als ob ile yeniden yaz.", "Er redet, als hätte er alles allein gemacht.", ["Er redet, als ob er alles allein gemacht hätte."], "Fiil sonda."),
     fix("Er tut so, als ob er wäre der Chef.", ["Er tut so, als ob er der Chef wäre."], "Fiil sonda."),
-    fix("Sie sieht aus, als ob sie krank ist.", ["Sie sieht aus, als ob sie krank wäre.", "Sie sieht aus, als wäre sie krank."], "Konj. II."),
-    tl("Her şeyi biliyormuş gibi davranıyor.", ["Er tut so, als ob er alles wüsste.", "Er tut so, als wüsste er alles.", "Sie tut so, als ob sie alles wüsste.", "Sie tut so, als wüsste sie alles."], "als ob / als + wüsste.")
+    fix("Sie sieht aus, als ob sie krank ist.", ["Sie sieht aus, als ob sie krank wäre.", "Sie sieht aus, als wäre sie krank.", "Sie sieht aus, als ob sie krank sei.", "Sie sieht aus, als sei sie krank."], "Yazıda gerçek dışı benzetme: Konj. II (resmî dilde Konj. I de olur)."),
+    tl("Her şeyi biliyormuş gibi davranıyor.", ["Er tut so, als ob er alles wüsste.", "Er tut so, als wüsste er alles.", "Sie tut so, als ob sie alles wüsste.", "Sie tut so, als wüsste sie alles.", "Er tut so, als ob er alles wisse.", "Er tut so, als wisse er alles.", "Sie tut so, als ob sie alles wisse.", "Sie tut so, als wisse sie alles."], "als ob / als + wüsste (resmî dilde Konj. I wisse da olur).")
   ],
   prod: [
     ["writing", "Abartılı davranan birini anlat: en az dört gerçek dışı benzetme.", "Mein Nachbar tut so, als ob ihm die ganze Straße gehören würde. Er redet, als wäre er Bürgermeister. Morgens sieht er aus, als hätte er die ganze Nacht gearbeitet. Und er lacht, als ob alles ein Witz wäre.", "Komşum bütün sokak kendisininmiş gibi davranıyor. Belediye başkanıymış gibi konuşuyor. Sabahları bütün gece çalışmış gibi görünüyor. Ve her şey şakaymış gibi gülüyor.", ["Dört benzetme", "als ob / als sırası", "Zaman ilişkisi"]],

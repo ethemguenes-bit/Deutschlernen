@@ -1,11 +1,11 @@
 // B2-25 … B2-29
-L({ id: "B2-25", cv: 2, related: ["B2-12", "B2-13", "B1-05"], src: "Präpositionen und Konnektoren",
+L({ id: "B2-25", cv: 3, related: ["B2-12", "B2-13", "B1-05"], src: "Präpositionen und Konnektoren",
   sub: ["aufgrund / infolge / wegen ↔ weil, da", "trotz ↔ obwohl / trotzdem", "zwecks / zur ↔ um … zu, damit", "mithilfe / durch ↔ indem", "bei / im Falle ↔ wenn, falls"],
   goals: ["Aynı mantıksal ilişkiyi edat, bağlaç ve zarfla üç ayrı biçimde ifade eder.", "Genitiv isteyen resmî edatları (aufgrund, infolge, zwecks, mithilfe) doğru çeker.", "Üslup gereği resmî metinde edat, konuşmada bağlaç seçer."],
   rules: [
-    ["Üç biçim", "Edat + isim (resmî), bağlaç + yan cümle, zarf + ana cümle (V2).", "Aufgrund des Regens … · Weil es regnete, … · Es regnete, deshalb …", "Anlam aynı, söz dizimi ve üslup farklı."],
-    ["Genitiv edatları", "aufgrund, infolge, wegen, trotz, zwecks, mithilfe, anlässlich, während + Genitiv.", "infolge des Unfalls · zwecks Klärung · mithilfe eines Wörterbuchs", "zwecks çoğu zaman artikelsiz: zwecks Anmeldung."],
-    ["Eşleşmeler", "Neden: aufgrund/wegen ↔ weil/da ↔ deshalb. Karşıtlık: trotz ↔ obwohl ↔ trotzdem. Amaç: zur/zwecks ↔ um … zu/damit ↔ dafür. Yöntem: durch/mithilfe ↔ indem ↔ dadurch. Koşul: bei/im Falle ↔ wenn/falls ↔ sonst.", "Mithilfe einer App lernt sie Wörter. ↔ Sie lernt Wörter, indem sie eine App benutzt.", "infolge: sonuç doğuran olay (Unfall, Sturm)."]
+    ["Üç biçim", "Edat + isim (resmî), bağlaç + yan cümle, zarf + ana cümle (V2).", "Aufgrund des Regens … · Weil es regnete, … · Es regnete, deshalb …", "Anlam çoğunlukla aynı, söz dizimi ve üslup farklı; dönüştürürken özneyi, zamanı ve anlamın yönünü koru."],
+    ["Genitiv edatları", "aufgrund, infolge, wegen, trotz, zwecks, mithilfe, anlässlich, während + Genitiv.", "infolge des Unfalls · zwecks Klärung · mithilfe eines Wörterbuchs", "zwecks çoğu zaman artikelsiz: zwecks Anmeldung. Artikelli Genitiv de mümkündür ama ağır üsluptur: zwecks der Anmeldung zum Kurs."],
+    ["Eşleşmeler", "Neden: aufgrund/wegen ↔ weil/da ↔ deshalb. Karşıtlık: trotz ↔ obwohl ↔ trotzdem. Amaç: zur/zwecks ↔ um … zu/damit ↔ dafür. Yöntem: durch/mithilfe ↔ indem ↔ dadurch. Koşul: bei/im Falle ↔ wenn/falls; sonst ise ters koşuldur (aksi halde): Wenn du dich nicht anmeldest, kannst du nicht teilnehmen → Melde dich an, sonst kannst du nicht teilnehmen.", "Mithilfe einer App lernt sie Wörter. ↔ Sie lernt Wörter, indem sie eine App benutzt.", "infolge: sonuç doğuran olay (Unfall, Sturm)."]
   ],
   tables: [["İlişki ve biçim", ["İlişki", "Edat", "Bağlaç", "Zarf"], [["neden", "aufgrund / wegen", "weil / da", "deshalb / daher"], ["karşıtlık", "trotz", "obwohl", "trotzdem / dennoch"], ["amaç", "zur / zwecks", "um … zu / damit", "dafür / dazu"], ["yöntem", "durch / mithilfe", "indem", "dadurch"], ["koşul", "bei / im Falle", "wenn / falls", "sonst (olumsuz)"], ["zaman", "nach / vor / während", "nachdem / bevor / während", "danach / davor / währenddessen"]]]],
   ex: [
@@ -27,7 +27,7 @@ L({ id: "B2-25", cv: 2, related: ["B2-12", "B2-13", "B1-05"], src: "Präposition
   err: [
     ["Aufgrund dem Regen …", "Aufgrund des Regens …", "Genitiv."],
     ["Trotz es regnete, …", "Obwohl es regnete, …", "trotz edat, cümle alamaz."],
-    ["Zwecks der Anmeldung zu …", "Zwecks Anmeldung …", "zwecks artikelsiz, tek başına."],
+    ["Zwecks der Anmeldung zu …", "Zwecks Anmeldung …", "Gramer hatası değil: zwecks Genitiv alır, artikelli kullanım da mümkündür (zwecks der Anmeldung zum Kurs) ama ağır durur. Kısa idari dil: Zwecks Anmeldung …; daha nötr: Zur Anmeldung …", "style"],
     ["Mithilfe von einem Wörterbuch er übersetzte.", "Mithilfe eines Wörterbuchs übersetzte er.", "Hata fiilin yerinde: V2. mithilfe + Genitiv da mithilfe von + Dativ da doğrudur."]
   ],
   mem: [["rule", "Her ilişki için üçlü: edat (isim) · bağlaç (fiil sonda) · zarf (V2)."], ["image", "Aynı anlamın üç kıyafeti: resmî, günlük, yazı."]],
@@ -53,15 +53,15 @@ L({ id: "B2-25", cv: 2, related: ["B2-12", "B2-13", "B1-05"], src: "Präposition
   rev: [["recall", "Grev nedeniyle birçok uçuş iptal edildi.", "Aufgrund des Streiks fielen viele Flüge aus."], ["recognition", "Bir sözlük yardımıyla metni çevirdi.", "Mithilfe eines Wörterbuchs hat er den Text übersetzt."], ["production", "Gecikme durumunda sizi bilgilendiririz.", "Im Falle einer Verspätung informieren wir Sie."], ["contrast", "Soğuğa rağmen / soğuk olmasına rağmen", "Trotz der Kälte … / Obwohl es kalt war, …"]]
 });
 
-L({ id: "B2-26", cv: 2, related: ["B1-23", "B1-22", "B2-01"], src: "Temporalsätze",
+L({ id: "B2-26", cv: 3, related: ["B1-23", "B1-22", "B2-01"], src: "Temporalsätze",
   sub: ["solange: süre boyunca", "sobald / sowie: … olur olmaz", "ehe = bevor", "seit / seitdem: başlangıçtan beri", "bis: … -e kadar", "zaman uyumu (eşzaman, öncelik, sonralık)"],
   goals: ["Zaman bağlaçlarını eşzaman, öncelik ve sonralık ilişkisine göre seçer.", "solange, sobald, seit(dem), bis, ehe bağlaçlarını doğru anlamda kullanır.", "Yan cümle ile ana cümle arasında zaman uyumunu (Plusquamperfekt, Perfekt) korur."],
   rules: [
-    ["Eşzaman", "während, solange (aynı süre boyunca), wenn/als.", "Solange ich arbeite, bleibt das Handy aus.", "solange: iki eylem aynı süreyi kapsar."],
-    ["Öncelik / sonralık", "nachdem, sobald (hemen ardından); bevor/ehe (önce); bis (… -e kadar).", "Sobald ich zu Hause bin, rufe ich dich an. · Warte, bis ich komme.", "nachdem/sobald geçmişte: yan cümle bir zaman öncede (Plusquam. / Perfekt)."],
-    ["seit / seitdem", "Geçmişte başlayıp süren durum. Almanca şimdiki zaman, Türkçe '-den beri … -yor'.", "Seit ich in Berlin wohne, fahre ich Fahrrad.", "seit + Dativ (edat) ↔ seit(dem) + yan cümle."]
+    ["Eşzaman", "während (çakışma), solange (… sürdüğü müddetçe), wenn/als.", "Solange ich arbeite, bleibt das Handy aus.", "solange: ana cümledeki durum, yan cümledeki durum sürdüğü müddetçe geçerlidir (süre sınırı / koşul). während'da ise iki olayın süreleri eşit olmak zorunda değil, yalnız çakışırlar: Während ich frühstückte, klingelte das Telefon."],
+    ["Öncelik / sonralık", "nachdem, sobald (hemen ardından); bevor/ehe (önce); bis (… -e kadar).", "Sobald ich zu Hause bin, rufe ich dich an. · Warte, bis ich komme.", "nachdem geçmişte: standart dilde yan cümle bir zaman öncede (Plusquam. / Perfekt). sobald'da bu zorunlu değildir: hem Sobald der Film angefangen hatte, schlief er ein hem Sobald der Film begann, schlief er ein doğrudur."],
+    ["seit / seitdem", "Geçmişte başlayıp süren durum: bugün de sürüyorsa Almanca çoğu zaman şimdiki zaman, Türkçe '-den beri … -yor'. Başlangıç bir olaysa yan cümlede Perfekt olabilir: Seit ich angekommen bin, arbeite ich hier. Geçmişteki bir bakış noktasında Präteritum/Plusquamperfekt: Seit er umgezogen war, ging es ihm besser.", "Seit ich in Berlin wohne, fahre ich Fahrrad.", "seit + Dativ (edat) ↔ seit(dem) + yan cümle."]
   ],
-  tables: [["Zaman bağlaçları", ["Bağlaç", "İlişki", "Örnek"], [["während", "eşzaman", "Während ich koche, …"], ["solange", "aynı süre", "Solange es regnet, …"], ["sobald", "hemen ardından", "Sobald er kommt, …"], ["nachdem", "sonra", "Nachdem wir gegessen hatten, …"], ["bevor / ehe", "önce", "Bevor du gehst, …"], ["bis", "-e kadar", "…, bis der Bus kommt."], ["seit(dem)", "-den beri", "Seitdem sie hier wohnt, …"]]]],
+  tables: [["Zaman bağlaçları", ["Bağlaç", "İlişki", "Örnek"], [["während", "eşzaman", "Während ich koche, …"], ["solange", "… sürdüğü müddetçe", "Solange es regnet, …"], ["sobald", "hemen ardından", "Sobald er kommt, …"], ["nachdem", "sonra", "Nachdem wir gegessen hatten, …"], ["bevor / ehe", "önce", "Bevor du gehst, …"], ["bis", "-e kadar", "…, bis der Bus kommt."], ["seit(dem)", "-den beri", "Seitdem sie hier wohnt, …"]]]],
   ex: [
     ["Solange ich arbeite, bleibt das Handy aus.", "Çalıştığım sürece telefon kapalı kalır.", "solange."],
     ["Sobald ich zu Hause bin, rufe ich dich an.", "Eve varır varmaz seni ararım.", "sobald."],
@@ -81,7 +81,7 @@ L({ id: "B2-26", cv: 2, related: ["B1-23", "B1-22", "B2-01"], src: "Temporalsät
   err: [
     ["Seit ich in Berlin gewohnt habe, fahre ich Rad. (hâlâ oturuyor)", "Seit ich in Berlin wohne, fahre ich Rad.", "Süren durum: şimdiki zaman."],
     ["Sobald ich bin zu Hause, rufe ich an.", "Sobald ich zu Hause bin, rufe ich an.", "Fiil sonda."],
-    ["Nachdem er aß, ging er.", "Nachdem er gegessen hatte, ging er.", "Öncelik: Plusquamperfekt."],
+    ["Nachdem er aß, ging er.", "Nachdem er gegessen hatte, ging er.", "Standart dilde açık öncelik: Plusquamperfekt (Nachdem er gegessen hatte, ging er)."],
     ["Ich warte, bis du nicht kommst.", "Ich warte, bis du kommst.", "Türkçedeki 'gelmeyinceye kadar' gibi olumsuzluk eklenmez; bis sınırı zaten verir."]
   ],
   mem: [["rule", "solange = süre · sobald = anında sonra · seit = başlangıç · bis = bitiş."], ["image", "Zaman çizgisi: seit |———| bis; sobald ⚡ hemen ardından."]],
@@ -215,13 +215,13 @@ L({ id: "B2-28", cv: 2, related: ["B1-26", "B2-20", "B2-25"], src: "Textkonnekto
   rev: [["recall", "Daire pahalı; yine de kiralamak istiyorum.", "Die Wohnung ist teuer; dennoch möchte ich sie mieten."], ["recognition", "Bu bir sorun değil, aksine bir fırsat.", "Das ist kein Problem, vielmehr ist es eine Chance."], ["production", "Önce metni okuyun, ardından soruları cevaplayın.", "Zunächst lesen Sie den Text, anschließend beantworten Sie die Fragen."], ["contrast", "ama / ise (karşılaştırma)", "Er ist reich, aber unglücklich. / Er ist reich, sein Bruder hingegen arm."]]
 });
 
-L({ id: "B2-29", cv: 2, related: ["B1-32", "B2-12", "A1-17"], src: "Wortbildung: Komposition und Derivation",
+L({ id: "B2-29", cv: 3, related: ["B1-32", "B2-12", "A1-17"], src: "Wortbildung: Komposition und Derivation",
   sub: ["birleşik isim: son öğe artikeli belirler", "bağlantı sesleri (-s-, -n-, -en-, -er-)", "üç ve daha fazla öğeli birleşikler", "türetme ekleri: -ung, -heit, -keit, -schaft, -nis", "sıfat ekleri: -bar, -los, -voll, -haft, -ig"],
   goals: ["Birleşik isimleri öğelerine ayırır ve artikelini son öğeden belirler.", "Yaygın bağlantı seslerini (Arbeitszeit, Sonnenbrille) tanır.", "Türetme eklerinin anlamını ve artikelini (die Freundschaft, das Ergebnis) bilir."],
   rules: [
     ["Birleşik isim", "Son öğe (Grundwort) anlam türünü ve artikeli belirler; önceki öğeler niteler.", "die Arbeit + die Zeit + die Regelung → die Arbeitszeitregelung", "der Hausschlüssel: bir anahtar türü; das Schlüsselhaus olsaydı bir ev türü olurdu."],
-    ["Bağlantı sesleri", "Öğeler arasında -s-, -n-, -en-, -er-, -e- gelebilir; kurala değil alışkanlığa bağlıdır.", "Arbeit-s-platz · Sonne-n-brille · Kind-er-garten · Hund-e-hütte", "-ung, -heit, -keit, -ion, -tät'ten sonra hep -s-: Wohnungsmarkt."],
-    ["Türetme", "İsim ekleri: -ung, -heit, -keit, -schaft (die); -nis (das/die), -tum (das), -er (der). Sıfat ekleri: -bar (yapılabilir), -los (-sız), -voll (dolu), -haft, -ig, -lich.", "die Freundschaft · das Ergebnis · der Reichtum · arbeitslos · wertvoll", "un- olumsuzluk: unmöglich, unbekannt."]
+    ["Bağlantı sesleri", "Öğeler arasında -s-, -n-, -en-, -er-, -e- gelebilir; kısmen yapım ekine (aşağıdaki not), kısmen sözlüksel geleneğe bağlıdır; emin değilsen sözlüğe bak.", "Arbeit-s-platz · Sonne-n-brille · Kind-er-garten · Hund-e-hütte", "-ung, -heit, -keit, -ion, -tät'ten sonra -s- çok yaygındır: Wohnungsmarkt, Gesundheitsamt, Qualitätskontrolle. Son öğe birleşiğin cinsini belirler."],
+    ["Türetme", "İsim ekleri: -ung, -heit, -keit, -schaft (die); -nis (das Ergebnis / die Erlaubnis), -tum (çoğunlukla das: das Eigentum, das Wachstum; bazıları der: der Reichtum, der Irrtum), -er (kişi ya da araç bildirince der: der Lehrer, der Wecker). Artikeli sözlükten doğrula. Sıfat ekleri: -bar (yapılabilir), -los (-sız), -voll (dolu), -haft, -ig, -lich.", "die Freundschaft · das Ergebnis · der Reichtum · arbeitslos · wertvoll", "un- olumsuzluk: unmöglich, unbekannt."]
   ],
   tables: [["Ekler ve artikeller", ["Ek", "Artikel / tür", "Örnek"], [["-ung", "die", "die Wohnung"], ["-heit / -keit", "die", "die Freiheit, die Möglichkeit"], ["-schaft", "die", "die Mannschaft"], ["-nis", "das (çoğu)", "das Ergebnis"], ["-tum", "das (çoğu)", "das Eigentum"], ["-bar", "sıfat: yapılabilir", "lesbar"], ["-los", "sıfat: -sız", "arbeitslos"], ["-voll", "sıfat: dolu", "wertvoll"]]]],
   ex: [

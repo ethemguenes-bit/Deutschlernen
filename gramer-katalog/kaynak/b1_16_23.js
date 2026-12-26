@@ -1,5 +1,5 @@
 // B1-16 … B1-23
-L({ id: "B1-16", cv: 2, related: ["A2-25", "B1-17", "A2-04"], src: "Konjunktiv II",
+L({ id: "B1-16", cv: 3, related: ["A2-25", "B1-17", "A2-04"], src: "Konjunktiv II",
   sub: ["würde + mastar", "kendi biçimleri: wäre, hätte, könnte, müsste, dürfte, sollte, wüsste", "tavsiye: An deiner Stelle würde ich …", "Du solltest …", "gerçek / varsayım ayrımı"],
   goals: ["Konjunktiv II'yi çoğu fiilde würde + mastar ile kurar.", "sein, haben ve modal fiillerde kendi biçimleri (wäre, hätte, könnte …) kullanır.", "Tavsiye ve varsayım için An deiner Stelle würde ich …, Du solltest …, Ich würde gern … kalıplarını kullanır."],
   rules: [
@@ -22,15 +22,15 @@ L({ id: "B1-16", cv: 2, related: ["A2-25", "B1-17", "A2-04"], src: "Konjunktiv I
   ],
   cmp: [
     ["Gerçek / varsayım", [["Ich habe ein Auto.", "Arabam var."], ["Ich hätte gern ein Auto.", "Arabam olsun isterdim."]], "Konjunktiv II gerçek olmayan durum."],
-    ["würde / kendi biçimi", [["Ich würde gern helfen.", "Yardım etmek isterdim."], ["Ich könnte helfen.", "Yardım edebilirdim."]], "Modallarda würde kullanılmaz."]
+    ["würde / kendi biçimi", [["Ich würde gern helfen.", "Yardım etmek isterdim."], ["Ich könnte helfen.", "Yardım edebilirdim."]], "Modallarda genellikle kendi biçim kullanılır (könnte, müsste); würde + Modal pek doğal değildir."]
   ],
   err: [
-    ["Ich würde gern ein Auto haben. (doğal söyleyiş olarak)", "Ich hätte gern ein Auto.", "Gramer bakımından mümkün, ama haben ile hätte çok daha doğal."],
+    ["Ich würde gern ein Auto haben. (doğal söyleyiş olarak)", "Ich hätte gern ein Auto.", "Gramer bakımından mümkün, ama haben ile hätte çok daha doğal.", "style"],
     ["An deiner Stelle ich würde zum Arzt gehen.", "An deiner Stelle würde ich zum Arzt gehen.", "Fiil ikinci."],
     ["Du würdest mehr schlafen sollen.", "Du solltest mehr schlafen.", "Tavsiye: solltest."],
     ["Das würde toll sein.", "Das wäre toll.", "sein → wäre."]
   ],
-  mem: [["rule", "Modal, sein, haben: kendi biçimi; geri kalan her şey: würde + mastar."], ["image", "Konjunktiv II bir hayal balonu: çoğu biçimdeki iki nokta (wäre, hätte, könnte, würde) balonun ipi; sollte ve wollte Umlaut almaz."]],
+  mem: [["rule", "Modal, sein, haben: çoğunlukla kendi biçimi (wäre, hätte, könnte). Sık birkaç güçlü fiilde de kendi biçim yaygındır: wüsste, käme, ginge, gäbe, fände. Diğer çoğu fiilde würde + mastar pratik ve doğaldır."], ["image", "Konjunktiv II bir hayal balonu: çoğu biçimdeki iki nokta (wäre, hätte, könnte, würde) balonun ipi; sollte ve wollte Umlaut almaz."]],
   q: [
     gap("Ich ___ gern nach Japan reisen.", "Konjunktiv II", ["würde"], "würde + mastar."),
     gap("An deiner Stelle ___ ich zum Arzt gehen.", "Konjunktiv II", ["würde"], "würde."),
@@ -53,13 +53,13 @@ L({ id: "B1-16", cv: 2, related: ["A2-25", "B1-17", "A2-04"], src: "Konjunktiv I
   rev: [["recall", "Senin yerinde olsam doktora giderdim.", "An deiner Stelle würde ich zum Arzt gehen."], ["recognition", "Bu iyi bir fikir olurdu.", "Das wäre eine gute Idee."], ["production", "Daha çok su içmelisin.", "Du solltest mehr Wasser trinken."], ["contrast", "Arabam var. / Arabam olsun isterdim.", "Ich habe ein Auto. / Ich hätte gern ein Auto."]]
 });
 
-L({ id: "B1-17", related: ["B1-16", "A2-23", "B1-21"], src: "Irreale Konditionalsätze",
+L({ id: "B1-17", cv: 2, related: ["B1-16", "A2-23", "B1-21"], src: "Irreale Konditionalsätze",
   sub: ["Wenn + Konjunktiv II, Konjunktiv II", "dilek: Wenn ich nur …! / Ich wünschte, …", "wenn'siz yapı: Hätte ich Zeit, …", "geçmişte: hätte / wäre + Partizip II", "gerçek koşul ile fark"],
   goals: ["Gerçek dışı koşul cümlesini iki tarafta Konjunktiv II ile kurar.", "Dilek kalıplarını kullanır (Wenn ich doch mehr Zeit hätte! / Ich wünschte, ich wäre …).", "Geçmişe ait gerçek dışı koşulu hätte/wäre + Partizip II ile tanır ve kurar."],
   rules: [
     ["Şimdi / gelecek", "Wenn-cümlesi ve ana cümle Konjunktiv II'dedir. wenn önde ise ana cümle fiille başlar.", "Wenn ich Zeit hätte, würde ich dich besuchen.", "Gerçek koşul: Wenn ich Zeit habe, besuche ich dich."],
     ["Dilek", "Wenn ich doch / nur … + Konjunktiv II + ! veya Ich wünschte, … (ana cümle düzeni).", "Wenn ich nur mehr Geld hätte! · Ich wünschte, ich könnte fliegen.", "wenn düşebilir: Hätte ich doch mehr Zeit!"],
-    ["Geçmiş", "Olmamış bir geçmiş için: hätte / wäre + Partizip II.", "Wenn ich das gewusst hätte, wäre ich gekommen.", "Türkçe: bilseydim gelirdim / bilmiş olsaydım gelmiştim."]
+    ["Geçmiş", "Olmamış bir geçmiş için: hätte / wäre + Partizip II.", "Wenn ich das gewusst hätte, wäre ich gekommen.", "Türkçe: bilseydim (bilmiş olsaydım) gelirdim. Karışık zaman da olur: Wenn ich früher mehr gelernt hätte, könnte ich heute besser Deutsch sprechen (geçmişteki koşul, bugünkü sonuç)."]
   ],
   tables: [["Koşul türleri", ["Tür", "Örnek", "Türkçe"], [["Gerçek", "Wenn es regnet, bleibe ich zu Hause.", "Yağmur yağarsa evde kalırım."], ["Gerçek dışı (şimdi)", "Wenn ich reich wäre, würde ich reisen.", "Zengin olsam seyahat ederdim."], ["Gerçek dışı (geçmiş)", "Wenn ich Zeit gehabt hätte, wäre ich gekommen.", "Vaktim olsaydı gelirdim."], ["Dilek", "Wenn ich nur Urlaub hätte!", "Keşke iznim olsa!"]]]],
   ex: [
@@ -107,12 +107,12 @@ L({ id: "B1-17", related: ["B1-16", "A2-23", "B1-21"], src: "Irreale Konditional
   rev: [["recall", "Vaktim olsa seni ziyaret ederdim.", "Wenn ich Zeit hätte, würde ich dich besuchen."], ["recognition", "Keşke daha iyi Almanca bilsem.", "Ich wünschte, ich könnte besser Deutsch."], ["production", "Bunu daha önce bilseydim sana yardım ederdim.", "Wenn ich das früher gewusst hätte, hätte ich dir geholfen."], ["contrast", "Vaktim olursa gelirim. / Vaktim olsa gelirdim.", "Wenn ich Zeit habe, komme ich. / Wenn ich Zeit hätte, würde ich kommen."]]
 });
 
-L({ id: "B1-18", related: ["B1-03", "B1-19", "B1-20"], src: "Passiv",
+L({ id: "B1-18", cv: 2, related: ["B1-03", "B1-19", "B1-20"], src: "Passiv",
   sub: ["werden + Partizip II", "eylem önemli, yapan önemsiz", "von + Dativ (yapan)", "Aktiv nesnesi → Passiv öznesi", "man ile karşılaştırma"],
   goals: ["Präsens'te süreç edilgenini werden + Partizip II ile kurar.", "Etken cümleyi edilgene çevirir: nesne özne olur, fiil çekimi yeni özneye uyar.", "Yapanı gerektiğinde von + Dativ ile ekler; man ile edilgeni karşılaştırır."],
   rules: [
     ["Kuruluş", "werden (çekimli, 2. sırada) + Partizip II (sonda).", "Das Haus wird gebaut.", "ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."],
-    ["Dönüşüm", "Etken cümlenin Akkusativ nesnesi edilgen cümlenin öznesi (Nominativ) olur. Yapan ya düşer ya da von + Dativ ile eklenir.", "Der Mechaniker repariert das Auto. → Das Auto wird (vom Mechaniker) repariert.", "Çoğul özne: Die Briefe werden verschickt."],
+    ["Dönüşüm", "Birçok geçişli eylem fiilinde etken cümlenin Akkusativ nesnesi edilgen cümlenin öznesi (Nominativ) olur: Der Brief wird geschrieben. Dativ nesne Dativ kalır: Dem Kind wird geholfen. Yapan ya düşer ya da von + Dativ ile eklenir. Her fiil edilgen yapılmaz (haben, bekommen, kennen gibi).", "Der Mechaniker repariert das Auto. → Das Auto wird (vom Mechaniker) repariert.", "Çoğul özne: Die Briefe werden verschickt."],
     ["Ne zaman?", "Süreçler, talimatlar, haberler, kurallar: kim yaptığının önemli olmadığı durumlar.", "Hier wird nicht geraucht.", "man ile aynı anlam: Man raucht hier nicht."]
   ],
   tables: [["Etken / edilgen", ["Etken (Aktiv)", "Edilgen (Passiv)"], [["Man baut hier ein Haus.", "Hier wird ein Haus gebaut."], ["Der Arzt untersucht den Patienten.", "Der Patient wird vom Arzt untersucht."], ["Die Firma liefert die Möbel.", "Die Möbel werden von der Firma geliefert."], ["Man spricht hier Deutsch.", "Hier wird Deutsch gesprochen."]]]],
@@ -215,7 +215,7 @@ L({ id: "B1-19", related: ["B1-18", "B1-01", "A2-02"], src: "Passiv",
   rev: [["recall", "Ev 1900'de inşa edildi.", "Das Haus wurde 1900 gebaut."], ["recognition", "Bisikletim çalındı.", "Mein Fahrrad ist gestohlen worden."], ["production", "Fail dün gözaltına alındı.", "Der Täter wurde gestern festgenommen."], ["contrast", "Doktor oldu. / Ameliyat edildi.", "Er ist Arzt geworden. / Er ist operiert worden."]]
 });
 
-L({ id: "B1-20", related: ["B1-18", "A1-19", "B1-19"], src: "Passiv mit Modalverb",
+L({ id: "B1-20", cv: 2, related: ["B1-18", "A1-19", "B1-19"], src: "Passiv mit Modalverb",
   sub: ["modal + Partizip II + werden", "müssen / können / dürfen / sollen", "geçmiş: musste … werden", "yan cümlede sıra", "kurallar ve talimatlar"],
   goals: ["Modal fiille edilgeni kurar: Das muss repariert werden.", "Präteritum'da modal + Partizip II + werden kullanır (musste … werden).", "Yan cümlede çekimli modalı sona koyar (…, dass das repariert werden muss)."],
   rules: [
@@ -246,7 +246,7 @@ L({ id: "B1-20", related: ["B1-18", "A1-19", "B1-19"], src: "Passiv mit Modalver
     ["Die Formulare muss abgegeben werden.", "Die Formulare müssen abgegeben werden.", "Çoğul: müssen."],
     ["…, weil das Auto muss repariert werden.", "…, weil das Auto repariert werden muss.", "Yan cümle: modal sonda."]
   ],
-  mem: [["rule", "Son iki kelime: Partizip + werden. Modal ikinci sırada (yan cümlede en sonda)."], ["image", "Bir tren: muss (lokomotif) … repariert (vagon) werden (son vagon)."]],
+  mem: [["rule", "Fiil kümesi: Partizip + werden. Modal ana cümlede ikinci sırada, yan cümlede temel sırada en sonda."], ["image", "Bir tren: muss (lokomotif) … repariert (vagon) werden (son vagon)."]],
   q: [
     gap("Das Auto muss repariert ___.", "mastar", ["werden"], "werden.", { wird: "Modalden sonra mastar: werden." }),
     gap("Hier darf nicht ___ werden. (rauchen)", "Partizip II", ["geraucht"], "geraucht."),
@@ -323,12 +323,12 @@ L({ id: "B1-21", related: ["A2-23", "B1-01", "B1-22"], src: "Temporalsätze: als
   rev: [["recall", "Almanya'ya geldiğimde hiç Almanca konuşmuyordum.", "Als ich nach Deutschland kam, sprach ich kein Deutsch."], ["recognition", "Nineme her gittiğimde pasta yapardı.", "Immer wenn ich Oma besuchte, backte sie Kuchen."], ["production", "Çocukken İzmir'de oturuyorduk.", "Als ich ein Kind war, wohnten wir in Izmir."], ["contrast", "Vardığında beni ara. / Ne zaman varacağını söyle.", "Ruf mich an, wenn du ankommst. / Sag mir, wann du ankommst."]]
 });
 
-L({ id: "B1-22", cv: 2, related: ["B1-02", "B1-21", "A2-21"], src: "Temporalsätze: bevor, nachdem",
+L({ id: "B1-22", cv: 3, related: ["B1-02", "B1-21", "A2-21"], src: "Temporalsätze: bevor, nachdem",
   sub: ["bevor: -meden önce", "nachdem: -dikten sonra", "nachdem'de zaman kayması", "vor / nach + isim", "bevor ile aynı zaman"],
   goals: ["bevor ile önceki eylemi anlatır (Bevor ich esse, wasche ich mir die Hände).", "nachdem ile zaman kaymasını uygular: Perfekt → Präsens, Plusquamperfekt → Präteritum.", "Yan cümleyi edat öbeğine (vor dem Essen, nach der Arbeit) çevirir."],
   rules: [
     ["bevor", "Ana cümledeki olay önce gelir; bevor-cümlesi sonra olanı söyler. İki cümle çoğu zaman aynı zaman kipindedir.", "Bevor ich esse, wasche ich mir die Hände.", "Türkçe: -meden önce."],
-    ["nachdem", "nachdem-cümlesindeki olay önce olmuştur ve bir zaman daha geçmiştedir: Perfekt + Präsens/Futur, Plusquamperfekt + Präteritum/Perfekt.", "Nachdem ich gegessen habe, gehe ich spazieren. · Nachdem ich gegessen hatte, ging ich spazieren.", "Türkçe: -dikten sonra."],
+    ["nachdem", "nachdem-cümlesindeki olay önce olmuştur; standart dilde bu, bir zaman basamağı geride gösterilir: Perfekt + Präsens/Futur, Plusquamperfekt + Präteritum/Perfekt. Konuşmada Perfekt + Perfekt de olur: Nachdem sie den Brief gelesen hat, hat sie ihn weggeworfen.", "Nachdem ich gegessen habe, gehe ich spazieren. · Nachdem ich gegessen hatte, ging ich spazieren.", "Türkçe: -dikten sonra."],
     ["Edat öbeği", "bevor ↔ vor + Dativ, nachdem ↔ nach + Dativ.", "Bevor ich arbeite … = Vor der Arbeit … · Nachdem ich gegessen habe … = Nach dem Essen …", "ohne … zu / statt … zu gibi bir bevor … zu yapısı yoktur: ✗ Bevor zu essen, … → Bevor ich esse, … / Vor dem Essen …"]
   ],
   tables: [["nachdem: zaman kayması", ["nachdem-cümlesi", "Ana cümle", "Örnek"], [["Perfekt", "Präsens", "Nachdem er angekommen ist, ruft er an."], ["Plusquamperfekt", "Präteritum", "Nachdem er angekommen war, rief er an."], ["Plusquamperfekt", "Perfekt", "Nachdem er angekommen war, hat er angerufen."]]]],
@@ -350,11 +350,11 @@ L({ id: "B1-22", cv: 2, related: ["B1-02", "B1-21", "A2-21"], src: "Temporalsät
   ],
   err: [
     ["Nachdem ich esse, gehe ich spazieren.", "Nachdem ich gegessen habe, gehe ich spazieren.", "nachdem: bir zaman öncesi."],
-    ["Nachdem sie angekommen ist, rief sie an.", "Nachdem sie angekommen war, rief sie an.", "Präteritum ana cümle → Plusquamperfekt."],
+    ["Nachdem sie angekommen ist, rief sie an.", "Nachdem sie angekommen war, rief sie an.", "Standart dilde Präteritum ana cümle → Plusquamperfekt."],
     ["Bevor ich esse, ich wasche mir die Hände.", "Bevor ich esse, wasche ich mir die Hände.", "Fiil + özne."],
     ["Vor ich esse, wasche ich mir die Hände.", "Bevor ich esse, wasche ich mir die Hände.", "Bağlaç bevor; vor edattır."]
   ],
-  mem: [["rule", "nachdem bir basamak geri: Präsens ↔ Perfekt, Präteritum ↔ Plusquamperfekt."], ["image", "bevor = kapıdan girmeden önce; nachdem = kapıdan girdikten sonra."]],
+  mem: [["rule", "Yazıda güvenli eşleşme: nachdem bir basamak geri: Präsens ↔ Perfekt, Präteritum ↔ Plusquamperfekt. Bu yalnız nachdem içindir; sobald, als, während zaman kaydırmaz: Sobald der Film begann, schlief er ein."], ["image", "bevor = kapıdan girmeden önce; nachdem = kapıdan girdikten sonra."]],
   q: [
     gap("___ ich esse, wasche ich mir die Hände.", "-meden önce", ["Bevor"], "bevor.", { Vor: "Bağlaç: bevor." }),
     gap("Nachdem ich gegessen ___, gehe ich spazieren.", "yardımcı fiil", ["habe"], "Perfekt → Präsens."),
@@ -377,12 +377,12 @@ L({ id: "B1-22", cv: 2, related: ["B1-02", "B1-21", "A2-21"], src: "Temporalsät
   rev: [["recall", "Yemekten önce ellerimi yıkarım.", "Bevor ich esse, wasche ich mir die Hände."], ["recognition", "Sınavı geçtikten sonra kutladı.", "Nachdem sie die Prüfung bestanden hatte, feierte sie."], ["production", "İşten sonra spor salonuna giderim.", "Nach der Arbeit gehe ich ins Fitnessstudio."], ["contrast", "Duş almadan önce … / Spor yaptıktan sonra …", "Bevor ich dusche, mache ich Sport. / Nachdem ich Sport gemacht habe, dusche ich."]]
 });
 
-L({ id: "B1-23", cv: 2, related: ["B1-21", "B1-22", "A2-12"], src: "Temporalsätze",
+L({ id: "B1-23", cv: 3, related: ["B1-21", "B1-22", "A2-12"], src: "Temporalsätze",
   sub: ["während: -iken (aynı anda)", "seit / seitdem: -den beri", "bis: -e kadar", "sobald: -er -mez", "solange: -dığı sürece"],
   goals: ["während, seit(dem), bis, sobald, solange ile zaman yan cümlesi kurar.", "seit(dem) cümlesinde süren durum için Präsens kullanır.", "Bağlaçları edat karşılıklarından (während des Essens, seit einem Jahr, bis Montag) ayırır."],
   rules: [
-    ["Eşzamanlılık", "während: iki olay aynı anda. solange: bir durum sürdüğü müddetçe.", "Während ich koche, hört mein Mann Musik.", "während karşıtlık da bildirebilir: Er ist fleißig, während sein Bruder faul ist."],
-    ["Başlangıç ve son", "seit / seitdem: bir başlangıçtan beri (süren durum: Präsens). bis: bir sona kadar.", "Seit ich in Berlin wohne, fahre ich Fahrrad. · Warte, bis ich zurückkomme.", "Türkçe: -den beri / -e kadar."],
+    ["Eşzamanlılık", "während: iki olay zamanda çakışır; kısa bir olay uzun olanın içinde de olabilir: Während ich frühstückte, klingelte das Telefon. solange: bir durum sürdüğü müddetçe (süre bir sınır ya da koşul): Solange du Fieber hast, bleibst du zu Hause.", "Während ich koche, hört mein Mann Musik.", "während karşıtlık da bildirebilir: Er ist fleißig, während sein Bruder faul ist."],
+    ["Başlangıç ve son", "seit / seitdem: bir başlangıçtan beri (bugün de süren durum için çoğu zaman Präsens; yan cümledeki olay bitmişse Perfekt: Seit ich angekommen bin, arbeite ich hier). bis: bir sona kadar.", "Seit ich in Berlin wohne, fahre ich Fahrrad. · Warte, bis ich zurückkomme.", "Türkçe: -den beri / -e kadar."],
     ["Hemen sonra", "sobald: bir olay olur olmaz.", "Sobald ich ankomme, rufe ich dich an.", "Fiil hepsinde sonda; yan cümle başta ise ana cümle fiille başlar."]
   ],
   tables: [["Zaman bağlaçları", ["Bağlaç", "Anlam", "Örnek"], [["während", "-iken", "Während ich koche, …"], ["seit / seitdem", "-den beri", "Seit ich hier wohne, …"], ["bis", "-e kadar", "…, bis der Bus kommt."], ["sobald", "-er -mez", "Sobald ich Zeit habe, …"], ["solange", "-dığı sürece", "Solange du Fieber hast, …"]]]],
@@ -408,7 +408,7 @@ L({ id: "B1-23", cv: 2, related: ["B1-21", "B1-22", "A2-12"], src: "Temporalsät
     ["Warte hier, bis ich komme zurück.", "Warte hier, bis ich zurückkomme.", "Fiil sonda."],
     ["Während ich koche, mein Mann hört Musik.", "Während ich koche, hört mein Mann Musik.", "Ana cümle fiille başlar."]
   ],
-  mem: [["rule", "seit = bugüne kadar süren çizgi → Präsens."], ["image", "sobald bir düğme: basar basmaz olur."]],
+  mem: [["rule", "seit = bugüne kadar süren çizgi → durum hâlâ sürüyorsa çoğu zaman Präsens. Geçmişe bakarken Präteritum da olur: Damals wohnte ich seit zwei Jahren dort."], ["image", "sobald bir düğme: basar basmaz olur."]],
   q: [
     gap("___ ich koche, hört mein Mann Musik.", "-iken", ["Während"], "während."),
     gap("Seit ich in Berlin wohne, ___ ich Fahrrad. (fahren)", "Präsens", ["fahre"], "Süren durum: Präsens.", { "bin gefahren": "Süren durum için Präsens." }),

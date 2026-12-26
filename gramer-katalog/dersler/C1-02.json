@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "B2-16",
     "B1-04"
@@ -35,20 +35,20 @@
     {
       "titleTr": "Yapı",
       "explanationTr": "Sol niteleme (artikel, sıfat, ortaç) + çekirdek isim + sağ niteleme (Genitiv, edat öbeği, ilgi cümlesi).",
-      "formula": "die neuen Regeln [für Studierende] [der Universität]",
+      "formula": "die neuen Regeln [der Universität] [für Studierende]",
       "noteTr": "Çekirdek isim fiil uyumunu belirler."
     },
     {
       "titleTr": "Genitiv zinciri",
-      "explanationTr": "Her yeni Genitiv bir öncekini niteler. İkiden fazlası ağırlaşır.",
+      "explanationTr": "Genitiv zincirinde her Genitiv çoğunlukla hemen önündeki ismi niteler. İkiden fazlası ağırlaşır. Sağ nitelemelerin hangi isme bağlandığı belirsiz olabilir: die neuen Regeln für Studierende der Universität (üniversitenin öğrencileri mi, üniversitenin kuralları mı?); netlik için sırayı değiştir: die neuen Regeln der Universität für Studierende.",
       "formula": "die Folgen der Änderung des Vertrags",
       "noteTr": "Sadeleştirme: die Folgen, wenn der Vertrag geändert wird."
     },
     {
       "titleTr": "Edatlı niteleme",
-      "explanationTr": "Fiilin edatı isimde de kalır: Angst haben vor → die Angst vor …",
+      "explanationTr": "Fiilin edatı çoğu zaman isimde de kalır: Angst haben vor → die Angst vor …, teilnehmen an → die Teilnahme an. Ama her zaman değil: sich interessieren für → das Interesse an (für da olur). İsmin edatını sözlükle birlikte öğren.",
       "formula": "das Interesse an Politik · die Teilnahme an der Sitzung",
-      "noteTr": "Edatın istediği hâl değişmez."
+      "noteTr": "Edat değişirse hâl de değişebilir: sich interessieren für + Akk. → das Interesse an + Dat. / für + Akk.; teilnehmen an + Dat. → die Teilnahme an + Dat.; sich bewerben um + Akk. → die Bewerbung um + Akk."
     }
   ],
   "tables": [
@@ -179,7 +179,7 @@
     {
       "wrong": "das Interesse für Politik von jungen Menschen …",
       "correct": "das Interesse junger Menschen an Politik …",
-      "explanationTr": "Genitiv ve edat sırası; an Politik."
+      "explanationTr": "Yazıda Genitiv tamlayan isimden hemen sonra gelir (junger Menschen), edat öbeği sonra. Interesse an daha yaygın; Interesse für da standarttır."
     },
     {
       "wrong": "die Angst von Prüfungen",
@@ -199,7 +199,7 @@
     },
     {
       "type": "tip",
-      "textTr": "Fiilin edatını isme taşı: Angst vor, Interesse an, Teilnahme an."
+      "textTr": "Çoğu zaman fiilin edatı isme geçer (Angst vor, Teilnahme an); istisnayı ezberle: sich interessieren für → Interesse an."
     }
   ],
   "practice": [
@@ -290,9 +290,10 @@
       "stemDe": "das Interesse junger Menschen ___ Politik",
       "hintTr": "edat",
       "acceptedAnswers": [
-        "an"
+        "an",
+        "für"
       ],
-      "explanationTr": "Interesse an."
+      "explanationTr": "Interesse an (yaygın) / Interesse für."
     },
     {
       "id": "C1-02-Q06",

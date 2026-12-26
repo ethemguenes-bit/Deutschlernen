@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "prerequisiteIds": [
     "B1-11",
     "A2-20"
@@ -34,7 +34,7 @@
   "rules": [
     {
       "titleTr": "was",
-      "explanationTr": "alles, etwas, nichts, vieles, weniges, das, das Einzige, das Beste (üstünlük) + was. Bütün cümleye gönderme de was.",
+      "explanationTr": "alles, nichts, vieles, weniges, das, das Einzige, das Beste (üstünlük) + was. etwas'tan sonra was ve das ikisi de olur. Üstünlükten sonra was çok daha yaygın ve önerilir; das da belgelenmiştir (das Beste, das ich kenne). Bütün cümleye gönderme hep was: Er kam zu spät, was mich ärgerte. Somut bir isimde das: das Buch, das ich lese.",
       "formula": "Alles, was du sagst, ist wichtig. · Das ist das Beste, was ich je gegessen habe. · Er kam zu spät, was mich ärgerte.",
       "noteTr": "das Buch, das … (belirli isim) ↔ alles, was … (belirsiz)."
     },
@@ -48,7 +48,7 @@
       "titleTr": "wo (yer)",
       "explanationTr": "Yer isimlerinden sonra wo ya da edat + ilgi zamiri.",
       "formula": "die Stadt, wo ich wohne = die Stadt, in der ich wohne",
-      "noteTr": "Şehir/ülke adlarında yalnız wo: in Berlin, wo …"
+      "noteTr": "Yer ilişkisinde şehir/ülke adlarından sonra wo doğaldır: in Berlin, wo ich wohne, … Başka ilişkilerde normal ilgi zamiri gelir: Berlin, das eine große Stadt ist, … / Berlin, in dessen Zentrum ich arbeite, …"
     }
   ],
   "tables": [
@@ -179,12 +179,14 @@
     {
       "wrong": "Das ist das Beste, das ich kenne.",
       "correct": "Das ist das Beste, was ich kenne.",
-      "explanationTr": "Sıfatlaşmış üstünlük + was."
+      "explanationTr": "Gramer hatası sayılmaz: das da belgelenmiştir. Ama isimleşmiş üstünlükten sonra was çok daha yaygın ve önerilir.",
+      "kind": "style"
     },
     {
       "wrong": "Das ist etwas, über was ich nicht spreche.",
       "correct": "Das ist etwas, worüber ich nicht spreche.",
-      "explanationTr": "Yazı dilinde worüber."
+      "explanationTr": "Yazı dilinde worüber.",
+      "kind": "style"
     },
     {
       "wrong": "Er kam spät, das mich ärgerte.",
@@ -224,9 +226,10 @@
       "stemDe": "Das ist das Beste, ___ mir passiert ist.",
       "hintTr": "üstünlük",
       "acceptedAnswers": [
-        "was"
+        "was",
+        "das"
       ],
-      "explanationTr": "was."
+      "explanationTr": "was (yaygın ve önerilen); das da mümkündür."
     },
     {
       "id": "B2-18-Q03",

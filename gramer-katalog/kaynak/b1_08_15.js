@@ -1,11 +1,11 @@
 // B1-08 … B1-12, B1-14, B1-15 (B1-13 pilot)
-L({ id: "B1-08", related: ["B1-09", "B1-10", "A2-22"], src: "Relativsätze",
+L({ id: "B1-08", cv: 2, related: ["B1-09", "B1-10", "A2-22"], src: "Relativsätze",
   sub: ["ilgi zamiri = artikel biçimi", "cins ve sayı ismin kendisinden", "fiil sonda", "virgül iki yanda", "Türkçe '-en / -an' sıfat-fiili"],
   goals: ["Nominativ ilgi zamirleriyle (der, die, das, die) ilgi cümlesi kurar.", "İlgi zamirinin cinsini ve sayısını önceki isimden alır.", "İlgi cümlesinde çekimli fiili sona koyar ve virgülleri doğru yerleştirir."],
   rules: [
     ["Yapı", "İlgi cümlesi bir ismi açıklar. İlgi zamiri cins ve sayıyı isimden, hâli ilgi cümlesindeki görevinden alır. Nominativ'de zamir özne olur.", "Der Mann, der dort steht, ist mein Onkel.", "Nominativ ilgi zamirleri belirli artikelle aynıdır: der, die, das, die."],
     ["Fiil sonda", "İlgi cümlesi bir yan cümledir; çekimli fiil sona gider.", "…, die in Köln wohnt.", "Ayrılabilen fiil birleşir: …, der um 8 Uhr abfährt."],
-    ["Virgül ve yer", "İlgi cümlesi virgülle ayrılır; ismin hemen arkasına gelir. Cümle ortadaysa iki tarafına virgül konur.", "Die Frau, die mir geholfen hat, heißt Maria.", "Türkçe karşılığı çoğu zaman '-en / -an': orada duran adam."]
+    ["Virgül ve yer", "İlgi cümlesi virgülle ayrılır; çoğunlukla ismin hemen arkasına gelir. Ana cümlenin sonundaki fiilden sonraya da kayabilir: Ich habe einen Mann getroffen, der Deutsch lernt. Cümle ortadaysa iki tarafına virgül konur.", "Die Frau, die mir geholfen hat, heißt Maria.", "Türkçe karşılığı çoğu zaman '-en / -an': orada duran adam."]
   ],
   tables: [["Nominativ ilgi zamiri", ["İsim", "Zamir", "Örnek"], [["der Mann", "der", "der Mann, der dort steht"], ["die Frau", "die", "die Frau, die mir hilft"], ["das Kind", "das", "das Kind, das weint"], ["die Leute (çoğul)", "die", "die Leute, die hier wohnen"]]]],
   ex: [
@@ -30,7 +30,7 @@ L({ id: "B1-08", related: ["B1-09", "B1-10", "A2-22"], src: "Relativsätze",
     ["Das Kind das weint heißt Can.", "Das Kind, das weint, heißt Can.", "Virgüller."],
     ["Ich kenne einen Mann, was Türkisch spricht.", "Ich kenne einen Mann, der Türkisch spricht.", "İsimden sonra der/die/das."]
   ],
-  mem: [["rule", "Zamirin cinsi soldaki isimden, hâli sağdaki fiilden gelir."], ["image", "İlgi cümlesi bir etiket: ismin arkasına virgülle yapıştırılır."]],
+  mem: [["rule", "Zamirin cinsi ve sayısı soldaki isimden, hâli ilgi cümlesindeki görevinden gelir (fiil ya da edat belirler): der Mann, der dort steht / den ich sehe / mit dem ich spreche."], ["image", "İlgi cümlesi bir etiket: ismin arkasına virgülle yapıştırılır."]],
   q: [
     gap("Der Mann, ___ dort steht, ist mein Onkel.", "ilgi zamiri", ["der"], "der: eril özne."),
     gap("Ich habe eine Freundin, ___ in Köln wohnt.", "ilgi zamiri", ["die"], "die.", { der: "die Freundin dişil: die." }),
@@ -215,12 +215,12 @@ L({ id: "B1-11", cv: 2, related: ["B1-10", "A2-14", "B1-28"], src: "Relativsätz
   rev: [["recall", "Bu doğduğum şehir.", "Das ist die Stadt, in der ich geboren bin."], ["recognition", "Beklediğim otobüs gelmiyor.", "Der Bus, auf den ich warte, kommt nicht."], ["production", "Birlikte çalıştığım iş arkadaşı çok iyi.", "Der Kollege, mit dem ich arbeite, ist sehr nett."], ["contrast", "tanıdığım iş arkadaşı / birlikte çalıştığım iş arkadaşı", "der Kollege, den ich kenne / der Kollege, mit dem ich arbeite"]]
 });
 
-L({ id: "B1-12", cv: 2, related: ["A2-28", "B1-13", "B1-15"], src: "Infinitiv mit zu",
-  sub: ["fiil + zu: versuchen, beschließen, bitten, empfehlen", "isim + zu: die Möglichkeit, die Zeit, die Lust", "sıfat + zu: Es ist leicht / möglich", "dass-cümlesi ile değiştirme", "özne aynı olmalı"],
+L({ id: "B1-12", cv: 3, related: ["A2-28", "B1-13", "B1-15"], src: "Infinitiv mit zu",
+  sub: ["fiil + zu: versuchen, beschließen, bitten, empfehlen", "isim + zu: die Möglichkeit, die Zeit, die Lust", "sıfat + zu: Es ist leicht / möglich", "dass-cümlesi ile değiştirme", "mastarın yapanı ana cümlede olmalı"],
   goals: ["zu-mastar öbeğini fiil, isim ve sıfat kalıplarından sonra sistemli kullanır.", "zu-mastarı dass-cümlesine (ve tersine) çevirir; öznelerin aynı veya çıkarılabilir olmasına dikkat eder.", "Perfekt mastarı (gemacht zu haben) tanır."],
   rules: [
     ["Üç kaynak", "Fiiller (versuchen, vergessen, beschließen, vorhaben, bitten, raten, empfehlen, erlauben), isimler (die Möglichkeit, die Absicht, die Zeit, die Gelegenheit) ve sıfatlı kalıplar (Es ist wichtig / leicht / verboten) zu-mastar alır.", "Ich habe beschlossen, umzuziehen.", "Ayrılabilen fiil: umzuziehen; modal fiilden sonra zu yok."],
-    ["dass ↔ zu", "Ana cümle ile yan cümlenin öznesi aynıysa ya da yan cümlenin öznesi ana cümlede nesne olarak geçiyorsa zu-mastar kullanılabilir.", "Ich hoffe, dass ich bald komme. → Ich hoffe, bald zu kommen.", "Özneler farklıysa dass gerekir: Ich hoffe, dass du kommst."],
+    ["dass ↔ zu", "Ana cümle ile yan cümlenin öznesi aynıysa ya da yan cümlenin öznesi ana cümlede nesne olarak geçiyorsa zu-mastar kullanılabilir.", "Ich hoffe, dass ich bald komme. → Ich hoffe, bald zu kommen.", "zu-mastarın yazılmayan öznesi ana cümlenin öznesi ya da nesnesi olabilir: Ich hoffe, bald zu kommen (ich). Ich bitte dich, pünktlich zu kommen (du). Sie erlaubt mir, ihr Auto zu benutzen (ich). Yapan kişi ana cümlede hiç geçmiyorsa dass gerekir: Ich hoffe, dass du kommst."],
     ["Perfekt mastar", "Önce olmuş bir şeyi anlatırken: Partizip II + zu haben / zu sein.", "Ich freue mich, Sie kennengelernt zu haben.", "Er behauptet, krank gewesen zu sein."]
   ],
   tables: [["Kalıplar", ["Tür", "Örnek"], [["Fiil", "Er hat versprochen, pünktlich zu sein."], ["Fiil + nesne", "Ich bitte dich, leiser zu sprechen."], ["İsim", "Ich habe keine Zeit, das Buch zu lesen."], ["Sıfat", "Es ist verboten, hier zu rauchen."], ["Perfekt", "Ich bin froh, die Prüfung bestanden zu haben."]]]],
@@ -238,15 +238,15 @@ L({ id: "B1-12", cv: 2, related: ["A2-28", "B1-13", "B1-15"], src: "Infinitiv mi
   ],
   cmp: [
     ["dass / zu", [["Ich hoffe, dass ich die Prüfung bestehe.", "Sınavı geçmeyi umuyorum."], ["Ich hoffe, die Prüfung zu bestehen.", "Sınavı geçmeyi umuyorum."]], "Özne aynı: zu-mastar daha kısa ve doğal."],
-    ["Farklı özne", [["Ich hoffe, dass du kommst.", "Gelmeni umuyorum."], ["Ich hoffe zu kommen.", "Gelmeyi umuyorum."]], "Farklı öznede zu-mastar kullanılamaz."]
+    ["Farklı özne", [["Ich hoffe, dass du kommst.", "Gelmeni umuyorum."], ["Ich hoffe zu kommen.", "Gelmeyi umuyorum."]], "hoffen'de yapan kişi (du) ana cümlede geçmiyor: zu-mastar kullanılamaz, dass gerekir."]
   ],
   err: [
-    ["Ich hoffe, du zu kommen.", "Ich hoffe, dass du kommst.", "Farklı özne: dass."],
+    ["Ich hoffe, du zu kommen.", "Ich hoffe, dass du kommst.", "Yapan kişi (du) ana cümlede yok: dass."],
     ["Ich habe beschlossen, zu umziehen.", "Ich habe beschlossen, umzuziehen.", "Ayrılabilen fiil: umzuziehen."],
     ["Es ist verboten, zu parken hier.", "Es ist verboten, hier zu parken.", "zu + mastar sonda."],
     ["Ich freue mich, Sie zu kennengelernt haben.", "Ich freue mich, Sie kennengelernt zu haben.", "Partizip + zu haben."]
   ],
-  mem: [["rule", "Aynı özne → zu; farklı özne → dass."], ["image", "zu-mastar bir kuyruk: öbeğin en sonuna takılır."]],
+  mem: [["rule", "Mastarı yapan kişi ana cümlede (özne ya da nesne olarak) var mı? Evet → zu olabilir; hayır → dass."], ["image", "zu-mastar bir kuyruk: öbeğin en sonuna takılır."]],
   q: [
     gap("Ich habe beschlossen, nach Hamburg ___. (umziehen)", "zu-mastar", ["umzuziehen"], "um-zu-ziehen."),
     gap("Der Arzt hat mir geraten, weniger zu ___.", "mastar", ["arbeiten"], "zu arbeiten."),
@@ -269,12 +269,12 @@ L({ id: "B1-12", cv: 2, related: ["A2-28", "B1-13", "B1-15"], src: "Infinitiv mi
   rev: [["recall", "Hamburg'a taşınmaya karar verdim.", "Ich habe beschlossen, nach Hamburg umzuziehen."], ["recognition", "Buraya park etmek yasak.", "Es ist verboten, hier zu parken."], ["production", "Sizinle tanışmış olmaktan memnunum.", "Ich freue mich, Sie kennengelernt zu haben."], ["contrast", "Gelmeyi umuyorum. / Gelmeni umuyorum.", "Ich hoffe zu kommen. / Ich hoffe, dass du kommst."]]
 });
 
-L({ id: "B1-14", related: ["B1-13", "A2-22", "B1-24"], src: "Finalsätze",
+L({ id: "B1-14", cv: 2, related: ["B1-13", "A2-22", "B1-24"], src: "Finalsätze",
   sub: ["damit + fiil sonda", "farklı özne → damit", "aynı özne → um … zu (tercih)", "damit + können", "wozu? sorusu"],
   goals: ["damit ile amaç yan cümlesi kurar; fiili sona koyar.", "Özneler farklıysa damit, aynıysa tercihen um … zu kullanır.", "damit'i 'bu sayede / ki' anlamında doğru bağlamda kullanır."],
   rules: [
     ["Yapı", "damit bir yan cümle bağlacıdır: çekimli fiil sonda.", "Ich spreche langsam, damit du mich verstehst.", "Soru: Wozu? / Warum? (Ne için?)"],
-    ["damit / um … zu", "İki cümlenin öznesi farklıysa yalnız damit kullanılır. Aynıysa ikisi de olur, um … zu daha doğaldır.", "Ich lerne, damit ich die Prüfung bestehe. = Ich lerne, um die Prüfung zu bestehen.", "damit cümlesinde müssen/wollen kullanılmaz; amaç zaten var. können sık görülür."],
+    ["damit / um … zu", "İki cümlenin öznesi farklıysa yalnız damit kullanılır. Aynıysa ikisi de olur, um … zu daha doğaldır.", "Ich lerne, damit ich die Prüfung bestehe. = Ich lerne, um die Prüfung zu bestehen.", "damit cümlesinde modal fiil anlam gerekiyorsa kullanılabilir: Ich helfe dir, damit du nicht allein arbeiten musst. können çok sık görülür (damit ich … kann). wollen ise amaçla çakıştığı için çoğu zaman gereksiz durur."],
     ["damit (zarf) karışıklığı", "damit aynı zamanda 'onunla' anlamında zarf olabilir: Was machst du damit? Bağlaç damit'ten sonra fiil sondadır.", "Ich gebe dir Geld, damit du einkaufen kannst.", "Türkçe: '… -sın diye / -mesi için'."]
   ],
   tables: [["um … zu / damit", ["Durum", "Örnek"], [["Aynı özne", "Ich spare, um ein Auto zu kaufen."], ["Aynı özne (damit de olur)", "Ich spare, damit ich ein Auto kaufen kann."], ["Farklı özne", "Ich spare, damit meine Kinder studieren können."], ["Farklı özne (um … zu YANLIŞ)", "✗ Ich spare, um meine Kinder zu studieren."]]]],
@@ -285,7 +285,7 @@ L({ id: "B1-14", related: ["B1-13", "A2-22", "B1-24"], src: "Finalsätze",
     ["Ich schreibe es auf, damit ich es nicht vergesse.", "Unutmamak için not ediyorum.", "Aynı özne de olur."],
     ["Der Lehrer erklärt es noch einmal, damit alle es verstehen.", "Öğretmen herkes anlasın diye bir daha açıklıyor.", "alle verstehen."],
     ["Ich rufe dich an, damit du Bescheid weißt.", "Haberin olsun diye seni arıyorum.", "weißt sonda."],
-    ["Sie bringt das Kind zur Oma, damit sie in Ruhe arbeiten kann.", "Rahat çalışabilmek için çocuğu nineye götürüyor.", "kann sonda."],
+    ["Sie bringt das Kind zur Oma, damit sie selbst in Ruhe arbeiten kann.", "Rahat çalışabilmek için çocuğu nineye götürüyor.", "kann sonda."],
     ["Wozu brauchst du das Geld? – Damit ich die Miete bezahlen kann.", "Parayı ne için istiyorsun? – Kirayı ödeyebilmek için.", "Wozu? cevabı."],
     ["Ich stelle den Wecker, damit ich nicht verschlafe.", "Uyuyakalmayayım diye alarmı kuruyorum.", "Aynı özne."],
     ["Wir haben einen Zaun gebaut, damit der Hund nicht wegläuft.", "Köpek kaçmasın diye bir çit yaptık.", "weglaufen birleşik."]
@@ -297,7 +297,7 @@ L({ id: "B1-14", related: ["B1-13", "A2-22", "B1-24"], src: "Finalsätze",
   err: [
     ["Ich spare, um meine Kinder studieren zu können.", "Ich spare, damit meine Kinder studieren können.", "Farklı özne: damit."],
     ["Ich spreche langsam, damit du verstehst mich.", "Ich spreche langsam, damit du mich verstehst.", "Fiil sonda."],
-    ["Ich lerne, damit ich muss die Prüfung bestehen.", "Ich lerne, damit ich die Prüfung bestehe.", "damit cümlesinde müssen yok; fiil sonda."],
+    ["Ich lerne, damit ich muss die Prüfung bestehen.", "Ich lerne, damit ich die Prüfung bestehe.", "Asıl hata sıra: damit yan cümlesinde çekimli fiil sona gider (…, damit ich die Prüfung bestehen muss). Burada müssen anlamca da gereksiz: amaç sınavı geçmek."],
     ["Ich lerne, damit die Prüfung zu bestehen.", "Ich lerne, um die Prüfung zu bestehen.", "damit + zu olmaz."]
   ],
   mem: [["rule", "Başka biri için amaç → damit; kendin için → um … zu."], ["image", "damit bir köprü: senden başkasına uzanır."]],
@@ -323,13 +323,13 @@ L({ id: "B1-14", related: ["B1-13", "A2-22", "B1-24"], src: "Finalsätze",
   rev: [["recall", "Beni anlaman için yavaş konuşuyorum.", "Ich spreche langsam, damit du mich verstehst."], ["recognition", "Çocuklarımız okuyabilsin diye para biriktiriyoruz.", "Wir sparen, damit unsere Kinder studieren können."], ["production", "Haberin olsun diye seni arıyorum.", "Ich rufe dich an, damit du Bescheid weißt."], ["contrast", "Sınavı geçmek için … / Sınavı geçsin diye …", "Ich lerne, um die Prüfung zu bestehen. / Ich helfe ihm, damit er die Prüfung besteht."]]
 });
 
-L({ id: "B1-15", cv: 3, related: ["B1-12", "B1-13", "B1-25"], src: "Infinitivkonstruktionen mit ohne und statt",
+L({ id: "B1-15", cv: 4, related: ["B1-12", "B1-13", "B1-25"], src: "Infinitivkonstruktionen mit ohne und statt",
   sub: ["ohne … zu: -meden, -madan", "statt / anstatt … zu: -mek yerine", "ohne dass / statt dass (farklı özne)", "zu-mastar sonda"],
   goals: ["ohne … zu ile 'bir şeyi yapmadan' anlamını kurar.", "statt … zu ile 'bir şeyi yapmak yerine' anlamını kurar.", "Özneler farklıysa ohne dass / statt dass kullanır."],
   rules: [
     ["ohne … zu", "Beklenen bir eylemin olmadığını gösterir: -meden / -madan.", "Er ging, ohne sich zu verabschieden.", "ohne + zu-mastar sonda."],
     ["statt … zu", "Bir eylem yerine başka bir eylem: -mek yerine. anstatt da aynı anlamdadır.", "Statt zu lernen, sieht er fern.", "Statt + isim (Genitiv) de olur: statt eines Autos (B1-05)."],
-    ["Farklı özne", "Özne farklıysa ohne dass / statt dass + fiil sonda.", "Er hat das Auto genommen, ohne dass ich es wusste.", "Aynı öznede de ohne dass mümkün ama zu daha doğal."]
+    ["Farklı özne", "Yapan kişi açıkça farklıysa ohne dass / statt dass + fiil sonda.", "Er hat das Auto genommen, ohne dass ich es wusste.", "Aynı öznede de ohne dass mümkün ama zu daha doğal."]
   ],
   tables: [["Üç zu-yapısı", ["Bağlaç", "Anlam", "Örnek"], [["um … zu", "-mek için", "Ich lerne, um die Prüfung zu bestehen."], ["ohne … zu", "-meden", "Er ging, ohne zu bezahlen."], ["statt … zu", "-mek yerine", "Statt zu arbeiten, schläft er."]]]],
   ex: [

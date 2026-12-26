@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "consolidation",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "A2-28",
     "A2-22"
@@ -24,7 +24,7 @@
     "isim + zu: die Möglichkeit, die Zeit, die Lust",
     "sıfat + zu: Es ist leicht / möglich",
     "dass-cümlesi ile değiştirme",
-    "özne aynı olmalı"
+    "mastarın yapanı ana cümlede olmalı"
   ],
   "objectivesTr": [
     "zu-mastar öbeğini fiil, isim ve sıfat kalıplarından sonra sistemli kullanır.",
@@ -42,7 +42,7 @@
       "titleTr": "dass ↔ zu",
       "explanationTr": "Ana cümle ile yan cümlenin öznesi aynıysa ya da yan cümlenin öznesi ana cümlede nesne olarak geçiyorsa zu-mastar kullanılabilir.",
       "formula": "Ich hoffe, dass ich bald komme. → Ich hoffe, bald zu kommen.",
-      "noteTr": "Özneler farklıysa dass gerekir: Ich hoffe, dass du kommst."
+      "noteTr": "zu-mastarın yazılmayan öznesi ana cümlenin öznesi ya da nesnesi olabilir: Ich hoffe, bald zu kommen (ich). Ich bitte dich, pünktlich zu kommen (du). Sie erlaubt mir, ihr Auto zu benutzen (ich). Yapan kişi ana cümlede hiç geçmiyorsa dass gerekir: Ich hoffe, dass du kommst."
     },
     {
       "titleTr": "Perfekt mastar",
@@ -161,14 +161,14 @@
           "tr": "Gelmeyi umuyorum."
         }
       ],
-      "explanationTr": "Farklı öznede zu-mastar kullanılamaz."
+      "explanationTr": "hoffen'de yapan kişi (du) ana cümlede geçmiyor: zu-mastar kullanılamaz, dass gerekir."
     }
   ],
   "commonErrors": [
     {
       "wrong": "Ich hoffe, du zu kommen.",
       "correct": "Ich hoffe, dass du kommst.",
-      "explanationTr": "Farklı özne: dass."
+      "explanationTr": "Yapan kişi (du) ana cümlede yok: dass."
     },
     {
       "wrong": "Ich habe beschlossen, zu umziehen.",
@@ -189,7 +189,7 @@
   "memoryAids": [
     {
       "type": "rule",
-      "textTr": "Aynı özne → zu; farklı özne → dass."
+      "textTr": "Mastarı yapan kişi ana cümlede (özne ya da nesne olarak) var mı? Evet → zu olabilir; hayır → dass."
     },
     {
       "type": "image",

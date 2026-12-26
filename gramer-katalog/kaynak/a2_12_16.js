@@ -1,10 +1,10 @@
 // A2-12 … A2-16
-L({ id: "A2-12", cv: 2, related: ["A1-25", "A2-10"], src: "Temporale Präpositionen und Adverbien",
+L({ id: "A2-12", cv: 3, related: ["A1-25", "A2-10"], src: "Temporale Präpositionen und Adverbien",
   sub: ["seit / vor / nach + Dativ", "ab / bis", "während'e giriş", "schon, noch, erst", "noch nicht / nicht mehr"],
   goals: ["seit, vor, nach, ab, bis, während edatlarıyla zaman ilişkisini kurar.", "vor ile geçmişteki bir anı, seit ile süreyi ayırt eder.", "schon, noch, erst, noch nicht, nicht mehr zarflarını doğru anlamda kullanır."],
   rules: [
-    ["seit / vor / nach", "seit (+ Dativ): -den beri, Präsens ile. vor (+ Dativ): önce: vor einem Jahr. nach (+ Dativ): sonra: nach dem Kurs.", "seit einem Jahr · vor einem Jahr · nach dem Kurs", "vor + süre geçmişi gösterir: Ich bin vor drei Jahren gekommen."],
-    ["ab / bis / während", "ab: -den itibaren (gelecek/başlangıç): ab Montag. bis: -e kadar. während: süresince (yazıda + Genitiv: während des Urlaubs; konuşmada Dativ da duyulur).", "ab · bis · während", "während ayrıntılı olarak B1'de."],
+    ["seit / vor / nach", "seit (+ Dativ): -den beri; bugün de süren durumda çoğu zaman Präsens ile (Seit gestern habe ich nichts gegessen gibi geçmiş zaman da mümkündür). vor (+ Dativ): önce: vor einem Jahr. nach (+ Dativ): sonra: nach dem Kurs.", "seit einem Jahr · vor einem Jahr · nach dem Kurs", "vor + süre geçmişi gösterir: Ich bin vor drei Jahren gekommen."],
+    ["ab / bis / während", "ab: -den itibaren, bir başlangıç sınırı: ab Montag (gelecek), ab 2020 änderte sich vieles (geçmiş). bis: -e kadar. während: süresince (yazıda + Genitiv: während des Urlaubs; konuşmada Dativ da duyulur).", "ab · bis · während", "während ayrıntılı olarak B1'de."],
     ["schon / noch / erst", "schon: zaten, şimdiden (beklenenden erken/çok). noch: hâlâ, daha. erst: ancak, daha yeni (beklenenden geç/az). noch nicht: henüz değil. nicht mehr: artık değil.", "schon fertig · noch nicht fertig · erst um zehn", "erst 'ilk önce' anlamında da kullanılır: Erst essen wir, dann gehen wir."]
   ],
   tables: [["Zaman zarfları", ["Zarf", "Anlam", "Örnek"], [["schon", "zaten / şimdiden", "Ich bin schon fertig."], ["noch", "hâlâ", "Er schläft noch."], ["erst", "ancak / daha yeni", "Sie ist erst fünf."], ["noch nicht", "henüz … değil", "Ich habe noch nicht gegessen."], ["nicht mehr", "artık … değil", "Ich rauche nicht mehr."], ["schon mal", "hiç / daha önce", "Warst du schon mal in Rom?"]]]],
@@ -22,7 +22,7 @@ L({ id: "A2-12", cv: 2, related: ["A1-25", "A2-10"], src: "Temporale Präpositio
     ["Er arbeitet nicht mehr hier.", "Artık burada çalışmıyor.", "nicht mehr."]
   ],
   cmp: [
-    ["seit / vor", [["Ich lerne seit einem Jahr Deutsch.", "Bir yıldır Almanca öğreniyorum."], ["Ich habe vor einem Jahr angefangen.", "Bir yıl önce başladım."]], "seit süre (Präsens); vor geçmiş an (Perfekt)."],
+    ["seit / vor", [["Ich lerne seit einem Jahr Deutsch.", "Bir yıldır Almanca öğreniyorum."], ["Ich habe vor einem Jahr angefangen.", "Bir yıl önce başladım."]], "seit süre (süren durumda çoğu zaman Präsens); vor geçmiş an (Perfekt)."],
     ["schon / erst", [["Es ist schon zehn Uhr.", "Saat on olmuş bile (geç kaldık)."], ["Es ist erst zehn Uhr.", "Saat daha on (vakit var)."]], "schon: beklenenden erken/çok; erst: beklenenden geç/az."],
     ["noch nicht / nicht mehr", [["Er ist noch nicht da.", "Henüz gelmedi."], ["Er ist nicht mehr da.", "Artık burada değil."]], "noch nicht: gelecekte olacak; nicht mehr: önceden vardı, şimdi yok."]
   ],
@@ -30,7 +30,7 @@ L({ id: "A2-12", cv: 2, related: ["A1-25", "A2-10"], src: "Temporale Präpositio
     ["Ich bin seit zwei Jahren nach Deutschland gekommen.", "Ich bin vor zwei Jahren nach Deutschland gekommen.", "Geçmişteki an: vor."],
     ["Ich lerne vor einem Jahr Deutsch.", "Ich lerne seit einem Jahr Deutsch.", "Süren durum: seit."],
     ["Ich habe nicht noch gegessen.", "Ich habe noch nicht gegessen.", "Sıra: noch nicht."],
-    ["Der Bus kommt schon um zehn. (geç anlamında)", "Der Bus kommt erst um zehn.", "Geç: erst."]
+    ["Der Bus kommt schon um zehn. (geç anlamında)", "Der Bus kommt erst um zehn.", "Geç: erst.", "context"]
   ],
   mem: [["rule", "seit = -dir (hâlâ), vor = önce (bitti)."], ["image", "schon erken kalkan bir horoz, erst geç gelen bir otobüs."]],
   q: [
@@ -55,13 +55,13 @@ L({ id: "A2-12", cv: 2, related: ["A1-25", "A2-10"], src: "Temporale Präpositio
   rev: [["recall", "İki yıldır burada oturuyorum.", "Ich wohne seit zwei Jahren hier."], ["recognition", "Otobüs ancak onda geliyor.", "Der Bus kommt erst um zehn."], ["production", "Henüz yemek yemedim.", "Ich habe noch nicht gegessen."], ["contrast", "Henüz gelmedi. / Artık burada değil.", "Er ist noch nicht da. / Er ist nicht mehr da."]]
 });
 
-L({ id: "A2-13", cv: 2, related: ["A1-13", "A2-06", "A2-14"], src: "Reflexivpronomen und reflexive Verben",
+L({ id: "A2-13", cv: 3, related: ["A1-13", "A2-06", "A2-14"], src: "Reflexivpronomen und reflexive Verben",
   sub: ["mich, dich, sich, uns, euch, sich", "gerçek dönüşlü fiiller (sich freuen)", "dönüşlü kullanılabilen fiiller (sich waschen)", "Dativ dönüşlü: mir, dir (sich die Hände waschen)", "Perfekt: haben"],
   goals: ["Dönüşlü zamirleri bütün kişilerde kullanır; üçüncü kişide sich'i seçer.", "Sık dönüşlü fiilleri (sich freuen, sich anmelden, sich beeilen, sich setzen) cümlede kullanır.", "Başka bir Akkusativ nesne varsa dönüşlü zamirin Dativ'e geçtiğini bilir (Ich wasche mir die Hände)."],
   rules: [
     ["Zamirler", "ich → mich, du → dich, er/sie/es → sich, wir → uns, ihr → euch, sie/Sie → sich.", "Ich freue mich. · Er freut sich. · Sie freuen sich.", "Resmî Sie'de bile sich küçük harf: Setzen Sie sich!"],
     ["Fiil türleri", "Bazı fiiller yalnız dönüşlü kullanılır (sich beeilen, sich erholen, sich bedanken). sich freuen de çoğunlukla dönüşlüdür; ama Das freut mich (bu beni sevindiriyor) da doğrudur. Bazıları hem dönüşlü hem nesneli kullanılır: Ich wasche mich. / Ich wasche das Auto.", "sich freuen · sich waschen", "Türkçedeki -n- / -l- ekleriyle örtüşmeyebilir: sich anmelden = kaydolmak, sich erkälten = üşütmek."],
-    ["Dativ dönüşlü", "Cümlede başka bir Akkusativ nesne varsa dönüşlü zamir Dativ olur: ich → mir, du → dir; diğerleri aynı.", "Ich wasche mir die Hände. · Du putzt dir die Zähne.", "Perfekt hep haben: Ich habe mich gefreut."]
+    ["Dativ dönüşlü", "Sık kalıp: cümlede başka bir Akkusativ nesne varsa dönüşlü zamir çoğunlukla Dativ olur: ich → mir, du → dir; diğerleri aynı. Ama asıl belirleyici fiilin yapısıdır: Ich vertraue mir (tek nesne, yine Dativ); Ich stelle mich vor (kendimi tanıtıyorum) / Ich stelle mir etwas vor (bir şeyi hayal ediyorum).", "Ich wasche mir die Hände. · Du putzt dir die Zähne.", "Perfekt hep haben: Ich habe mich gefreut."]
   ],
   tables: [["Dönüşlü zamirler", ["", "Akkusativ", "Dativ"], [["ich", "mich", "mir"], ["du", "dich", "dir"], ["er / sie / es", "sich", "sich"], ["wir", "uns", "uns"], ["ihr", "euch", "euch"], ["sie / Sie", "sich", "sich"]]], ["Sık dönüşlü fiiller", ["Fiil", "Türkçe"], [["sich freuen (auf/über)", "sevinmek, dört gözle beklemek"], ["sich anmelden", "kaydolmak"], ["sich beeilen", "acele etmek"], ["sich setzen", "oturmak"], ["sich erkälten", "üşütmek"], ["sich duschen", "duş almak"], ["sich vorstellen", "kendini tanıtmak"], ["sich treffen", "buluşmak"]]]],
   ex: [
@@ -79,10 +79,10 @@ L({ id: "A2-13", cv: 2, related: ["A1-13", "A2-06", "A2-14"], src: "Reflexivpron
   ],
   cmp: [
     ["Dönüşlü / nesneli", [["Ich wasche mich.", "Yıkanıyorum."], ["Ich wasche das Baby.", "Bebeği yıkıyorum."]], "Aynı fiil: nesne kendisiyse mich."],
-    ["mich / mir", [["Ich wasche mich.", "Yıkanıyorum."], ["Ich wasche mir die Haare.", "Saçımı yıkıyorum."]], "Başka bir Akkusativ (die Haare) varsa dönüşlü zamir Dativ."]
+    ["mich / mir", [["Ich wasche mich.", "Yıkanıyorum."], ["Ich wasche mir die Haare.", "Saçımı yıkıyorum."]], "Başka bir Akkusativ (die Haare) varsa dönüşlü zamir çoğunlukla Dativ. Akk./Dat. farkı yalnız ich ve du'da görünür."]
   ],
   err: [
-    ["Er freut ihn. (kendisi seviniyor)", "Er freut sich.", "Kendisi seviniyorsa üçüncü kişi dönüşlü zamiri sich gelir. Er freut ihn başka anlamdır: o, onu sevindiriyor."],
+    ["Er freut ihn. (kendisi seviniyor)", "Er freut sich.", "Kendisi seviniyorsa üçüncü kişi dönüşlü zamiri sich gelir. Geçişli freuen genellikle cansız bir özneyle kurulur: Das freut ihn (bu onu sevindiriyor). Er freut sich über das Geschenk (hediyeye seviniyor)."],
     ["Ich wasche mich die Hände.", "Ich wasche mir die Hände.", "Akk. nesne varsa: mir."],
     ["Ich bin mich erkältet.", "Ich habe mich erkältet.", "Dönüşlü fiiller haben ile."],
     ["Setzen Sie Sich!", "Setzen Sie sich!", "sich hep küçük harf."]
@@ -165,12 +165,12 @@ L({ id: "A2-14", cv: 2, related: ["A2-09", "A2-10", "A2-13", "B1-27"], src: "Ver
   rev: [["recall", "Otobüsü bekliyorum.", "Ich warte auf den Bus."], ["recognition", "Futbolla ilgileniyor.", "Er interessiert sich für Fußball."], ["production", "Bir kursa katılıyorum.", "Ich nehme an einem Kurs teil."], ["contrast", "Hafta sonunu dört gözle bekliyorum. / Ziyaretine sevindim.", "Ich freue mich auf das Wochenende. / Ich freue mich über deinen Besuch."]]
 });
 
-L({ id: "A2-15", cv: 2, related: ["A1-18", "A2-16", "B1-06"], src: "Adjektivdeklination: schwache Flexion",
+L({ id: "A2-15", cv: 3, related: ["A1-18", "A2-16", "B1-06"], src: "Adjektivdeklination: schwache Flexion",
   sub: ["der/die/das + sıfat-e", "eril Akkusativ -en", "Dativ hep -en", "çoğul hep -en", "dieser, welcher, jeder de aynı"],
   goals: ["Belirli artikelden sonra sıfata -e ya da -en ekler.", "Nominativ'de ve dişil/nötr Akkusativ'de -e; diğer bütün durumlarda -en kullanır.", "dieser, jeder, welcher'den sonra da aynı ekleri uygular."],
   rules: [
     ["Temel kural", "Belirli artikel hâli zaten gösterdiği için sıfat yalnız -e ya da -en alır.", "der rote Mantel · den roten Mantel", "Sıfat yalnız isimden önce ek alır: Der Mantel ist rot (ek yok)."],
-    ["-e nerede?", "Beş yerde -e: Nominativ tekil (der/die/das …-e) ve Akkusativ dişil ve nötr (die/das …-e). Geri kalan her yerde -en.", "-e: Nom. tekil + Akk. die/das", "Eril Akkusativ (den …-en), bütün Dativ ve bütün çoğul -en."],
+    ["-e nerede?", "Beş yerde -e: Nominativ tekil (der/die/das …-e) ve Akkusativ dişil ve nötr (die/das …-e). Geri kalan her yerde -en.", "-e: Nom. tekil + Akk. die/das", "Belirli artikelden sonra: eril Akkusativ (den …-en), bütün Dativ ve bütün çoğul -en."],
     ["Aynı ekleri alan kelimeler", "dieser, jener, jeder, welcher, alle (çoğul) ve belirli artikelle aynı davranır.", "dieser neue Film · welchen roten Mantel · alle neuen Bücher", null]
   ],
   tables: [["Belirli artikelden sonra", ["", "Eril", "Dişil", "Nötr", "Çoğul"], [["Nom.", "der rote Mantel", "die rote Jacke", "das rote Hemd", "die roten Schuhe"], ["Akk.", "den roten Mantel", "die rote Jacke", "das rote Hemd", "die roten Schuhe"], ["Dat.", "dem roten Mantel", "der roten Jacke", "dem roten Hemd", "den roten Schuhen"]], "Kalın yazılmasa da kural: beş -e, gerisi -en."]],
@@ -197,7 +197,7 @@ L({ id: "A2-15", cv: 2, related: ["A1-18", "A2-16", "B1-06"], src: "Adjektivdekl
     ["im alte Haus", "im alten Haus", "Dativ: -en."],
     ["Der Mantel ist rote.", "Der Mantel ist rot.", "İsimden önce değilse ek yok."]
   ],
-  mem: [["image", "'Beş -e' tablosu bir ayakkabı gibi: Nominativ'in üç tekil hücresi ve Akkusativ'in die/das hücresi -e; geri kalanı -en."], ["rule", "Dativ'de ve çoğulda hiç düşünme: -en."]],
+  mem: [["image", "'Beş -e' tablosu bir ayakkabı gibi: Nominativ'in üç tekil hücresi ve Akkusativ'in die/das hücresi -e; geri kalanı -en."], ["rule", "Belirli artikelden (der, dieser, jeder …) sonra Dativ'de ve çoğulda hiç düşünme: -en. Artikelsiz sıfat başka ek alır: mit gutem Wetter, gute Freunde (B1-06)."]],
   q: [
     gap("Ich nehme den ___ Mantel. (rot)", "Akk. eril", ["roten"], "-en.", { rote: "Eril Akkusativ: -en." }),
     gap("Der ___ Kollege ist nett. (neu)", "Nom. eril", ["neue"], "-e.", { neuen: "Nominativ tekil: -e." }),
@@ -220,7 +220,7 @@ L({ id: "A2-15", cv: 2, related: ["A1-18", "A2-16", "B1-06"], src: "Adjektivdekl
   rev: [["recall", "Kırmızı paltoyu alıyorum.", "Ich nehme den roten Mantel."], ["recognition", "Yeni ayakkabılar rahat.", "Die neuen Schuhe sind bequem."], ["production", "Eski evde oturuyoruz.", "Wir wohnen im alten Haus."], ["contrast", "Kırmızı palto güzel. / Kırmızı paltoyu alıyorum.", "Der rote Mantel ist schön. / Ich kaufe den roten Mantel."]]
 });
 
-L({ id: "A2-16", cv: 2, related: ["A2-15", "A1-14", "B1-06"], src: "Adjektivdeklination: gemischte Flexion",
+L({ id: "A2-16", cv: 3, related: ["A2-15", "A1-14", "B1-06"], src: "Adjektivdeklination: gemischte Flexion",
   sub: ["ein/kein/mein + sıfat", "ein roter Mantel (-er)", "ein rotes Hemd (-es)", "eine rote Jacke (-e)", "Dativ ve çoğul -en"],
   goals: ["ein, kein ve iyelik artikelinden sonra sıfat eklerini seçer.", "Artikel cinsiyeti göstermeyince sıfatın -er (eril) ve -es (nötr) ile gösterdiğini bilir.", "Dativ ve çoğulda (meine neuen Schuhe) -en kullanır."],
   rules: [
@@ -252,7 +252,7 @@ L({ id: "A2-16", cv: 2, related: ["A2-15", "A1-14", "B1-06"], src: "Adjektivdekl
     ["Ich habe einen neue Job.", "Ich habe einen neuen Job.", "Akk. eril: -en."],
     ["in einer große Stadt", "in einer großen Stadt", "Dativ: -en."]
   ],
-  mem: [["rule", "ein suskun kalınca sıfat konuşur: deR → eiN gutER; daS → eiN gutES."], ["image", "Dativ ve çoğul yine kolay: -en."]],
+  mem: [["rule", "ein suskun kalınca sıfat konuşur: deR → eiN gutER; daS → eiN gutES."], ["image", "ein-, kein- ve iyelik sözcüklerinden sonra Dativ ve çoğul yine kolay: -en (einem roten, meine roten). Artikelsizse güçlü ek: mit rotem, rote Äpfel."]],
   q: [
     gap("Das ist ein ___ Film. (gut)", "Nom. eril", ["guter"], "-er.", { gute: "ein + eril Nominativ: guter." }),
     gap("Er hat ein ___ Auto. (neu)", "Akk. nötr", ["neues"], "-es.", { neue: "ein + nötr: neues." }),

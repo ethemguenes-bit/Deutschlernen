@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "B2-12",
     "B2-13"
@@ -34,7 +34,7 @@
   "rules": [
     {
       "titleTr": "Nominalstil",
-      "explanationTr": "Yan cümlenin fiili isme dönüşür, bağlaç yerine edat gelir. Bilgi yoğunlaşır, metin resmîleşir.",
+      "explanationTr": "Yan cümlenin fiili çoğu zaman isme dönüşür, bağlaç yerine edat gelir. Bilgi yoğunlaşır, metin resmîleşir. Her dönüşümde birebir karşılık yoktur; anlam, zaman ve yapan korunmalıdır: Nach Abschluss der Arbeiten → nachdem die Arbeiten abgeschlossen sind / waren (bağlama göre). Resmî bir metin de kısa ve fiilli cümlelerle yazılabilir.",
       "formula": "wenn der Antrag abgelehnt wird → bei Ablehnung des Antrags",
       "noteTr": "Yasa, yönetmelik, rapor ve bilim dilinde yaygın."
     },
@@ -46,7 +46,7 @@
     },
     {
       "titleTr": "Özne ve nesne",
-      "explanationTr": "Fiilin nesnesi Genitiv olur; faili von/durch ile verilir.",
+      "explanationTr": "Fiilin Akkusativ nesnesi çoğu zaman Genitiv olur; faili von/durch ile verilir. Dativ nesne genellikle edatla kalır: Er hilft den Kindern → die Hilfe für die Kinder.",
       "formula": "Die Stadt baut die Brücke. → der Bau der Brücke durch die Stadt",
       "noteTr": "Özne-geçişsiz fiilde özne Genitiv olur: die Ankunft des Zuges."
     }
@@ -194,7 +194,8 @@
     {
       "wrong": "Bei Ablehnung von dem Antrag …",
       "correct": "Bei Ablehnung des Antrags …",
-      "explanationTr": "Resmî üslupta Genitiv beklenir."
+      "explanationTr": "Resmî üslupta Genitiv beklenir.",
+      "kind": "style"
     },
     {
       "wrong": "Nach Abschluss der Arbeiten sind beendet, …",

@@ -33,10 +33,10 @@
      "konu": 28,
      "kural": 85,
      "tablo": 31,
-     "ornek_cumle": 285,
+     "ornek_cumle": 288,
      "karsitlik_cumlesi": 126,
      "sik_hata": 113,
-     "alistirma": 364,
+     "alistirma": 365,
      "uretim_ornegi": 56,
      "tekrar_karti": 113,
      "kaynak_atfi": 56
@@ -51,7 +51,7 @@
      "alistirma": 364,
      "uretim_ornegi": 56,
      "tekrar_karti": 114,
-     "kaynak_atfi": 56
+     "kaynak_atfi": 57
     },
     "B1": {
      "konu": 34,
@@ -63,7 +63,7 @@
      "alistirma": 442,
      "uretim_ornegi": 68,
      "tekrar_karti": 138,
-     "kaynak_atfi": 73
+     "kaynak_atfi": 74
     },
     "B2": {
      "konu": 29,
@@ -94,20 +94,20 @@
     "konu": 144,
     "kural": 441,
     "tablo": 150,
-    "ornek_cumle": 1473,
+    "ornek_cumle": 1476,
     "karsitlik_cumlesi": 618,
     "sik_hata": 582,
-    "alistirma": 1872,
+    "alistirma": 1873,
     "uretim_ornegi": 288,
     "tekrar_karti": 584,
-    "kaynak_atfi": 296
+    "kaynak_atfi": 298
    },
    "kisa_ders": 24,
    "kisa_ders_ornek_cumle": 184,
    "wegweiser": 14,
    "wegweiser_ornek_cumle": 68,
-   "tekrar_eden_cumle_grubu": 757,
-   "tekrarlarda_gecen_kayit": 1824,
+   "tekrar_eden_cumle_grubu": 758,
+   "tekrarlarda_gecen_kayit": 1825,
    "C2": "C2 seviyesi v111 sürümünde uygulamadan kaldırıldı; C2 gramer konusu yok (0)."
   },
   "bolum": "A1 (tam dersler + kısa dersler)",
@@ -187,7 +187,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [],
    "relatedTopicIds": [
     "A1-02",
@@ -202,7 +202,7 @@
    "objectivesTr": [
     "Özne zamirlerini (ich, du, er, sie, es, wir, ihr, sie, Sie) tanır ve kullanır.",
     "Samimi du / ihr ile resmî Sie hitabını doğru yerde seçer.",
-    "sie (o, kadın), sie (onlar) ve Sie (siz) biçimlerini fiil ekinden ayırt eder; şeyler için zamiri artikele göre seçer."
+    "sie (o, kadın), sie (onlar) ve Sie (siz) biçimlerini fiil biçiminden ve bağlamdan ayırt eder; şeyler için zamiri artikele göre seçer."
    ],
    "rules": [
     {
@@ -217,7 +217,7 @@
      "titleTr": "er/sie/es: artikele göre",
      "explanationTr": "Şeyler için de zamir artikele göre seçilir: der Tisch → er, die Lampe → sie, das Buch → es.",
      "formula": "der → er · die → sie · das → es",
-     "noteTr": "das Mädchen dilbilgisel olarak nötrdür (es); konuşmada sie de duyulur.",
+     "noteTr": "das Mädchen dilbilgisel olarak nötrdür; hemen ardından gelen gönderimde çoğunlukla es kullanılır. Kişinin kendisi öne çıktığında, özellikle sonraki cümlelerde, sie de kullanılır: Das Mädchen heißt Lara. Sie ist zehn Jahre alt.",
      "_denetim_kimligi": "A1-01-KR02",
      "_kaynak_yolu": "/rules/1"
     },
@@ -998,7 +998,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A1-01"
    ],
@@ -1013,8 +1013,8 @@
     "yaş, açlık, zaman kalıpları"
    ],
    "objectivesTr": [
-    "sein ve haben fiillerini bütün kişilerde çekimler.",
-    "Kimlik, meslek ve durum için sein; sahiplik için haben kullanır.",
+    "sein ve haben fiillerini Präsens'te bütün kişilerde çekimler.",
+    "Kimlik, meslek, yaş, yer ve durum için sein; sahiplik ve Hunger / Durst / Zeit gibi isim kalıpları için haben kullanır.",
     "Türkçedeki '-im var' ve yaş, açlık, zaman kalıplarını doğru fiille kurar."
    ],
    "rules": [
@@ -1170,7 +1170,7 @@
     },
     {
      "de": "Das ist mein Bruder. Er hat eine Wohnung in Köln.",
-     "tr": "Bu benim kardeşim. Köln'de bir dairesi var.",
+     "tr": "Bu benim erkek kardeşim (ya da ağabeyim). Köln'de bir dairesi var.",
      "analysisTr": "sein (Das ist) ve haben (Er hat) yan yana.",
      "_denetim_kimligi": "A1-02-EX11",
      "_kaynak_yolu": "/examples/10"
@@ -1218,8 +1218,8 @@
        ]
       },
       {
-       "de": "Er hat einen Arzt.",
-       "tr": "Onun bir doktoru var.",
+       "de": "Er hat ein Auto.",
+       "tr": "Onun bir arabası var.",
        "_denetim_kimligi": "A1-02-CT02-2",
        "_kaynak_yolu": "/contrasts/1/items/1"
       }
@@ -1272,7 +1272,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "Türkçede 'var' diyorsan çoğu zaman haben: Param var → Ich habe Geld. '-im / -sın' diyorsan (kimlik, durum) sein: Öğretmenim → Ich bin Lehrer.",
+     "textTr": "Türkçede 'var' diyorsan çoğu zaman haben: Param var → Ich habe Geld. '-im / -sın' ile kimlik, meslek ya da durum söylüyorsan sein: Öğretmenim → Ich bin Lehrer. Dikkat: 'acıktım, susadım' Almancada haben ile: Ich habe Hunger / Durst.",
      "_denetim_kimligi": "A1-02-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -2046,7 +2046,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A1-01"
    ],
@@ -2070,7 +2070,7 @@
      "titleTr": "Kök + ek",
      "explanationTr": "Mastardan -en (ya da -n) atılır, köke kişi eki eklenir: lern-en → ich lerne, du lernst, er lernt, wir lernen, ihr lernt, sie/Sie lernen.",
      "formula": "Stamm + -e · -st · -t · -en · -t · -en",
-     "noteTr": "wir ve sie/Sie biçimi mastarla aynıdır.",
+     "noteTr": "wir ve sie/Sie biçimi mastarla aynıdır. -eln / -ern ile biten fiillerde mastardan yalnız -n atılır: wandern → wir wandern, du wanderst; sammeln → wir sammeln, ich sammle (ich biçiminde e düşer).",
      "_denetim_kimligi": "A1-03-KR01",
      "_kaynak_yolu": "/rules/0"
     },
@@ -2318,7 +2318,7 @@
     },
     {
      "type": "image",
-     "textTr": "-t ile biten kök ikinci bir t ile yan yana gelince söylenemez; araya bir -e- koyarız: arbeit-e-t.",
+     "textTr": "-t ya da -d ile biten kök kişi eki -t / -st ile yan yana gelince söylemek zorlaşır; araya bir -e- girer: arbeit-e-t, du arbeit-e-st, er find-e-t.",
      "_denetim_kimligi": "A1-03-MA02",
      "_kaynak_yolu": "/memoryAids/1"
     }
@@ -3984,7 +3984,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A1-03"
    ],
@@ -4007,7 +4007,7 @@
    "rules": [
     {
      "titleTr": "Fiil ikinci öğe",
-     "explanationTr": "Bildirme cümlesinde çekimli fiil her zaman ikinci öğedir. Birinci öğe özne, zaman, yer ya da nesne olabilir.",
+     "explanationTr": "Nötr bildirme cümlesinde çekimli fiil ikinci öğedir (V2). Birinci öğe özne, zaman, yer ya da nesne olabilir.",
      "formula": "Position 1 + finites Verb + …",
      "noteTr": "Öğe bir kelime grubu olabilir: Am Montag (1) arbeite (2) ich.",
      "_denetim_kimligi": "A1-05-KR01",
@@ -4164,7 +4164,7 @@
        "_kaynak_yolu": "/contrasts/0/items/1"
       }
      ],
-     "explanationTr": "Anlam aynı; fiil hep ikinci, özne yer değiştirir.",
+     "explanationTr": "Anlam aynı; bildirme cümlesinde fiil ikinci öğede kalır, özne yer değiştirir.",
      "_denetim_kimligi": "A1-05-CT01",
      "_kaynak_yolu": "/contrasts/0"
     },
@@ -4608,7 +4608,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A1-05"
    ],
@@ -4624,7 +4624,7 @@
    ],
    "objectivesTr": [
     "Sık soru sözcüklerini anlamlarıyla tanır.",
-    "W-sorusunu soru sözcüğü + çekimli fiil + özne sırasıyla kurar.",
+    "W-sorusunu soru öğesi + çekimli fiil + diğer öğeler sırasıyla kurar; soru öğesi özne değilse özne çoğunlukla fiilden sonra gelir (Wo wohnst du? · Wer kommt? · Wie viele Kinder hast du?).",
     "wo / wohin / woher ve wie viel / wie viele ayrımını yapar."
    ],
    "rules": [
@@ -4908,7 +4908,7 @@
     },
     {
      "type": "image",
-     "textTr": "W-sorusu bir tren: lokomotif soru sözcüğü, ilk vagon fiil, sonra özne.",
+     "textTr": "W-sorusu bir tren: lokomotif soru öğesi (wo, wie viele Kinder …), ilk vagon çekimli fiil, sonra diğerleri. Soru öğesi özneyse (Wer kommt?) ayrı bir özne vagonu yoktur.",
      "_denetim_kimligi": "A1-06-MA02",
      "_kaynak_yolu": "/memoryAids/1"
     }
@@ -5270,7 +5270,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "A1-05"
    ],
@@ -5308,8 +5308,8 @@
     {
      "titleTr": "doch",
      "explanationTr": "Olumsuz soruya (nicht / kein içeren) olumlu cevap doch ile verilir.",
-     "formula": "Hast du keine Zeit? – Doch!",
-     "noteTr": "Türkçede 'Var, var!' gibi; ja burada yanlış anlaşılır.",
+     "formula": "Hast du keine Zeit? – Doch, ich habe Zeit. / – Nein, ich habe keine Zeit.",
+     "noteTr": "Türkçede 'Var, var!' gibi; ja burada yanlış anlaşılır. Gerçek konuşmada kısa bir cümleyle netleştirmek en güvenlisidir: Doch, ich komme. / Nein, ich komme nicht.",
      "_denetim_kimligi": "A1-07-KR03",
      "_kaynak_yolu": "/rules/2"
     }
@@ -5887,7 +5887,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [],
    "relatedTopicIds": [
     "A1-09",
@@ -5902,7 +5902,7 @@
    "objectivesTr": [
     "İsimleri artikelleriyle birlikte öğrenmenin gerekliliğini anlar.",
     "der, die, das'ı yalın hâlde doğru kullanır; çoğulda die'yi seçer.",
-    "Güvenilir birkaç ipucunu (-ung, -heit, -keit → die; -chen, -lein → das) uygular."
+    "Birkaç yardımcı ipucunu (yapım ekleri -ung, -heit, -keit → die; küçültme ekleri -chen, -lein → das) uygular ve yeni isimleri artikel ve çoğuluyla öğrenir."
    ],
    "rules": [
     {
@@ -5923,7 +5923,7 @@
     },
     {
      "titleTr": "İpuçları",
-     "explanationTr": "Güvenilir sonekler: -ung, -heit, -keit, -schaft, -ion → die; -chen, -lein → das. Haftanın günleri, aylar ve mevsimler genellikle der.",
+     "explanationTr": "Yapım ekleri: -ung, -heit, -keit, -schaft, -ion çoğunlukla die; küçültme ekleri -chen, -lein → das. Yalnız son harflerin benzemesi yetmez: der Spion, das Stadion, der Kuchen. Haftanın günleri, aylar ve mevsimler genellikle der.",
      "formula": "die Wohnung · das Mädchen · der Montag",
      "noteTr": "Bunlar yardımcıdır; istisnaları olan ipuçlarını (ör. -e → çoğu zaman die) kesin kural sanma.",
      "_denetim_kimligi": "A1-08-KR03",
@@ -6649,7 +6649,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "A1-08"
    ],
@@ -6673,7 +6673,7 @@
      "titleTr": "ein / eine",
      "explanationTr": "Belirsiz artikel: eril ve nötr ein, dişil eine.",
      "formula": "ein Tisch · eine Lampe · ein Buch",
-     "noteTr": "Yeni bir şeyden ilk kez söz edince ein/eine; bilinen şeyden der/die/das.",
+     "noteTr": "Belirli olmayan bir örnekten söz edince ein/eine; konuşan ve dinleyen için hangisi olduğu belli olan şeyden der/die/das. Bu, ilk kez anılsa da olabilir: Mach bitte die Tür zu! (odanın kapısı)",
      "_denetim_kimligi": "A1-09-KR01",
      "_kaynak_yolu": "/rules/0"
     },
@@ -6896,6 +6896,7 @@
      "wrong": "Ich bin ein Lehrer. (yalnız meslek)",
      "correct": "Ich bin Lehrer.",
      "explanationTr": "Mesleği nötr biçimde söylerken genellikle artikel kullanılmaz: Ich bin Lehrer. Ich bin ein Lehrer gramer hatası değildir, ama yalın meslek bildiriminde daha az doğaldır; çoğu zaman bir sınıflandırma ya da vurgu taşır.",
+     "kind": "style",
      "_denetim_kimligi": "A1-09-ERR01",
      "_kaynak_yolu": "/commonErrors/0"
     },
@@ -6923,6 +6924,7 @@
      "wrong": "Ich trinke ein Wasser. (genel olarak)",
      "correct": "Ich trinke Wasser.",
      "explanationTr": "Madde adı genel anlamda artikelsiz; 'ein Wasser' bir şişe/bardak sipariş anlamında olur.",
+     "kind": "context",
      "_denetim_kimligi": "A1-09-ERR04",
      "_kaynak_yolu": "/commonErrors/3",
      "_tekrar": [
@@ -7539,7 +7541,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A1-08"
    ],
@@ -7557,7 +7559,7 @@
    "objectivesTr": [
     "Almancadaki beş temel çoğul yapısını tanır.",
     "Sözlükteki çoğul bilgisini (der Tisch, -e) okur.",
-    "Bazı güvenilir eğilimleri uygular: -ung → -en, dişil -e → -n, -er/-el ile biten eril/nötr → çoğu zaman eksiz."
+    "Bazı yaygın eğilimleri uygular: -ung → -en, dişil -e → -n, -er/-el ile biten eril/nötr → çoğu zaman eksiz."
    ],
    "rules": [
     {
@@ -7815,7 +7817,7 @@
     },
     {
      "type": "image",
-     "textTr": "-ung'ların hepsi -en kuyruğu takar: Wohnungen, Zeitungen, Rechnungen.",
+     "textTr": "Yapım eki -ung ile biten isimler -en kuyruğu takar: Wohnungen, Zeitungen, Rechnungen. Ama yalnız harfler benziyorsa dikkat: der Sprung → die Sprünge. Her ismi artikel ve çoğuluyla kaydet.",
      "_denetim_kimligi": "A1-10-MA02",
      "_kaynak_yolu": "/memoryAids/1"
     }
@@ -8161,7 +8163,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A1-05",
     "A1-08"
@@ -8184,7 +8186,7 @@
    "rules": [
     {
      "titleTr": "Özne",
-     "explanationTr": "Fiili çekimleyen öğe öznedir ve Nominativ'dedir. Özne kişi için wer?, şey için was? sorusunun cevabıdır.",
+     "explanationTr": "Özne Nominativ'dedir; çekimli fiil öznenin kişi ve sayısına uyar: Der Bus kommt. / Die Busse kommen. Özne kişi için wer?, şey için was? sorusunun cevabıdır.",
      "formula": "Wer kommt? – Der Lehrer. · Was kommt? – Der Bus.",
      "noteTr": "Özne her zaman ilk sırada olmak zorunda değildir: Heute kommt der Bus.",
      "_denetim_kimligi": "A1-11-KR01",
@@ -8782,7 +8784,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A1-09",
     "A1-11"
@@ -9073,7 +9075,7 @@
     },
     {
      "type": "question",
-     "textTr": "Fiile 'neyi / kimi?' diye sor. Cevap eril tekil bir isimse artikeli çek: der → den, ein → einen. İsmin kendisine -n ekleme.",
+     "textTr": "Fiile 'neyi / kimi?' diye sor. Cevap eril tekil bir isimse artikeli çek: der → den, ein → einen. İsmin kendisi çoğunlukla değişmez (den Tisch, den Mann). Ama bir grup eril isim, zayıf eril isimler, -(e)n alır: der Junge → den Jungen, der Kunde → den Kunden (B1-07).",
      "_denetim_kimligi": "A1-12-MA02",
      "_kaynak_yolu": "/memoryAids/1"
     }
@@ -9466,7 +9468,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A1-01",
     "A1-12"
@@ -9902,7 +9904,8 @@
       "an"
      ],
      "acceptedAnswers": [
-      "Ich rufe dich morgen an."
+      "Ich rufe dich morgen an.",
+      "Morgen rufe ich dich an."
      ],
      "explanationTr": "Zamir fiile yakın; ön ek sonda.",
      "_denetim_kimligi": "A1-13-Q08",
@@ -10271,7 +10274,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A1-12"
    ],
@@ -10295,7 +10298,7 @@
      "titleTr": "Kök: sahip",
      "explanationTr": "Kök sahibi gösterir: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie → ihr, Sie → Ihr.",
      "formula": "er → sein · sie → ihr",
-     "noteTr": "Türkçede 'onun' tek; Almancada sahip erkekse sein, kadınsa ihr.",
+     "noteTr": "Türkçede 'onun' tek; Almancada kökü sahibin zamiri belirler: er/es → sein, sie (o, tekil) → ihr, sie (onlar) → ihr, Sie → Ihr. Bu dilbilgisel cinsiyettir: der Hund → sein Futter, das Kind → sein Spielzeug, die Katze → ihr Futter. Eki sahip olunan isim belirler.",
      "_denetim_kimligi": "A1-14-KR01",
      "_kaynak_yolu": "/rules/0"
     },
@@ -11658,7 +11661,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "A1-09",
     "A1-12"
@@ -11849,7 +11852,7 @@
        "_kaynak_yolu": "/contrasts/0/items/1"
       }
      ],
-     "explanationTr": "İsim olumsuzsa kein; sıfat, fiil ya da belirli isim olumsuzsa nicht.",
+     "explanationTr": "Belirsiz ya da artikelsiz isim olumsuzsa kein; sıfat, fiil ya da belirli / iyelikli isim olumsuzsa nicht.",
      "_denetim_kimligi": "A1-15-CT01",
      "_kaynak_yolu": "/contrasts/0"
     },
@@ -11900,6 +11903,7 @@
      "wrong": "Ich habe nicht ein Auto.",
      "correct": "Ich habe kein Auto.",
      "explanationTr": "Nötr olumsuzlukta nicht ein yerine kein kullanılır. (Sayıya vurgu yapılırken nicht ein mümkündür: Ich habe nicht ein Auto, sondern zwei.)",
+     "kind": "context",
      "_denetim_kimligi": "A1-15-ERR03",
      "_kaynak_yolu": "/commonErrors/2",
      "_tekrar": [
@@ -11928,7 +11932,7 @@
     },
     {
      "type": "image",
-     "textTr": "Türkçedeki 'yok' kelimesini duyunca ismin önüne kein koy: Param yok → kein Geld.",
+     "textTr": "Türkçedeki 'yok' çoğu zaman kein ile karşılanır: Param yok → Ich habe kein Geld. Ama belirli kişi ya da şey için nicht: Peter ist nicht da. (Peter yok / burada değil.)",
      "_denetim_kimligi": "A1-15-MA02",
      "_kaynak_yolu": "/memoryAids/1"
     }
@@ -12889,7 +12893,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "A1-10"
    ],
@@ -12911,7 +12915,7 @@
    "rules": [
     {
      "titleTr": "Sayılar",
-     "explanationTr": "21–99 arasında birler önce, onlar sonra söylenir ve tek kelime yazılır: 21 einundzwanzig, 35 fünfunddreißig. Yüzler: hundert, zweihundert.",
+     "explanationTr": "13–19: dreizehn … neunzehn (sechzehn ve siebzehn kısalır). Onluklar: zwanzig, dreißig (-ßig), vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig. 21–99 arasında birler sıfır değilse önce birler, sonra und ve onlar gelir; hepsi tek kelime yazılır: 21 einundzwanzig, 35 fünfunddreißig. Tam onluklarda birler yoktur: 30 dreißig. Yüzler ve bin: 100 (ein)hundert, 101 hunderteins, 250 zweihundertfünfzig, 1000 (ein)tausend.",
      "formula": "Einer + und + Zehner",
      "noteTr": "Türkçenin tersi: 'yirmi bir' değil 'bir ve yirmi'.",
      "_denetim_kimligi": "A1-17-KR01",
@@ -12929,7 +12933,7 @@
      "titleTr": "Miktar",
      "explanationTr": "Ölçü ve kap adlarından sonra madde adı doğrudan gelir: ein Kilo Äpfel, eine Flasche Wasser, zwei Stück Kuchen.",
      "formula": "Maß + Stoff (ohne von)",
-     "noteTr": "Kilo, Liter, Gramm, Stück çoğulda değişmez: zwei Kilo. Flasche, Tasse çoğul alır: zwei Flaschen.",
+     "noteTr": "Miktar bildirirken Kilo, Liter, Gramm, Stück değişmez: zwei Kilo Äpfel, drei Stück Kuchen. Flasche, Tasse çoğul alır: zwei Flaschen. Bu kural ölçü kullanımına özgüdür; bağımsız isim olarak çoğul biçimler de vardır: die Kilos, die Stücke.",
      "_denetim_kimligi": "A1-17-KR03",
      "_kaynak_yolu": "/rules/2"
     }
@@ -13033,32 +13037,46 @@
      ]
     },
     {
+     "de": "Mein Opa ist siebzig.",
+     "tr": "Dedem yetmiş yaşında.",
+     "analysisTr": "Tam onluk: siebzig (sieben değil, -en düşer).",
+     "_denetim_kimligi": "A1-17-EX07",
+     "_kaynak_yolu": "/examples/6"
+    },
+    {
+     "de": "Das Fahrrad kostet zweihundertneunzig Euro.",
+     "tr": "Bisiklet iki yüz doksan avro.",
+     "analysisTr": "Yüzler önce: zweihundert + neunzig.",
+     "_denetim_kimligi": "A1-17-EX08",
+     "_kaynak_yolu": "/examples/7"
+    },
+    {
      "de": "Zwei Flaschen Wasser, bitte.",
      "tr": "İki şişe su lütfen.",
      "analysisTr": "Flasche → Flaschen.",
-     "_denetim_kimligi": "A1-17-EX07",
-     "_kaynak_yolu": "/examples/6"
+     "_denetim_kimligi": "A1-17-EX09",
+     "_kaynak_yolu": "/examples/8"
     },
     {
      "de": "Wie viele Stunden arbeitest du? – Acht.",
      "tr": "Kaç saat çalışıyorsun? – Sekiz.",
      "analysisTr": "wie viele + çoğul.",
-     "_denetim_kimligi": "A1-17-EX08",
-     "_kaynak_yolu": "/examples/7"
+     "_denetim_kimligi": "A1-17-EX10",
+     "_kaynak_yolu": "/examples/9"
     },
     {
      "de": "Meine Telefonnummer ist null eins sieben fünf …",
      "tr": "Telefon numaram sıfır bir yedi beş …",
      "analysisTr": "Numaralar rakam rakam.",
-     "_denetim_kimligi": "A1-17-EX09",
-     "_kaynak_yolu": "/examples/8"
+     "_denetim_kimligi": "A1-17-EX11",
+     "_kaynak_yolu": "/examples/10"
     },
     {
      "de": "Der Termin ist um Viertel vor zehn.",
      "tr": "Randevu ona çeyrek kala.",
      "analysisTr": "Viertel vor = 9.45.",
-     "_denetim_kimligi": "A1-17-EX10",
-     "_kaynak_yolu": "/examples/9"
+     "_denetim_kimligi": "A1-17-EX12",
+     "_kaynak_yolu": "/examples/11"
     }
    ],
    "contrasts": [
@@ -13379,6 +13397,19 @@
      "explanationTr": "Viertel vor zehn = 9.45.",
      "_denetim_kimligi": "A1-17-Q13",
      "_kaynak_yolu": "/practice/12"
+    },
+    {
+     "id": "A1-17-Q14",
+     "type": "gap_fill",
+     "promptTr": "Boşluğu doldur.",
+     "stemDe": "Meine Mutter ist ___ Jahre alt. (60)",
+     "hintTr": "60'ı yazıyla yaz.",
+     "acceptedAnswers": [
+      "sechzig"
+     ],
+     "explanationTr": "Onluk: sechzig (sechs değil sech-). Tam onlukta birler ve und yoktur.",
+     "_denetim_kimligi": "A1-17-Q14",
+     "_kaynak_yolu": "/practice/13"
     }
    ],
    "production": [
@@ -13820,7 +13851,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "A1-02"
    ],
@@ -14075,7 +14106,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "Sıfat ismin önünde değilse ek almaz.",
+     "textTr": "Sıfat yüklem (Das Zimmer ist klein) ya da zarf görevindeyse (Er fährt schnell) ek almaz. İsmin önünde ya da isimleşmişse çekim eki alır: ein kleines Zimmer, der Kranke (ileri konu).",
      "_denetim_kimligi": "A1-18-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -16586,7 +16617,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A1-19",
     "A1-20"
@@ -16620,7 +16651,7 @@
      "titleTr": "Orta alan",
      "explanationTr": "Özne (başta değilse), nesne, zaman, yer gibi öğeler iki parantez arasına girer.",
      "formula": "Ich kann [morgen um acht] kommen.",
-     "noteTr": "Türkçede fiil hep sonda; Almancada fiilin yalnız ikinci parçası sonda.",
+     "noteTr": "Türkçede fiil çoğunlukla sonda; Almanca temel cümlede fiilin yalnız ikinci parçası sonda.",
      "_denetim_kimligi": "A1-21-KR02",
      "_kaynak_yolu": "/rules/1"
     },
@@ -16877,7 +16908,7 @@
     },
     {
      "type": "rule",
-     "textTr": "Fiilin iki parçası varsa ikinci parça hep sona.",
+     "textTr": "Fiilin iki parçası varsa ikinci parça sağ parantezde, temel A1 cümlesinde sona gider. (İleride arkasına bir öğe gelebilir: Ich habe mehr gearbeitet als du.)",
      "_denetim_kimligi": "A1-21-MA02",
      "_kaynak_yolu": "/memoryAids/1"
     }
@@ -16914,7 +16945,8 @@
       "an"
      ],
      "acceptedAnswers": [
-      "Wir rufen dich heute Abend an."
+      "Wir rufen dich heute Abend an.",
+      "Heute Abend rufen wir dich an."
      ],
      "explanationTr": "rufen … an.",
      "_denetim_kimligi": "A1-21-Q02",
@@ -17234,7 +17266,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A1-03",
     "A1-20"
@@ -17520,7 +17552,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "du-emri: özneyi ve kişi ekini at, değişmiş kökü koru: du nimmst → Nimm!, du liest → Lies!, du kommst → Komm!",
+     "textTr": "du-emri: özneyi ve kişi ekini at. e → i / ie değişimi korunur: du nimmst → Nimm!, du liest → Lies! a → ä değişimi korunmaz: du fährst → Fahr!, du schläfst → Schlaf! sein → Sei!",
      "_denetim_kimligi": "A1-22-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -17871,7 +17903,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "intro",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "A1-12"
    ],
@@ -18199,7 +18231,7 @@
     },
     {
      "type": "image",
-     "textTr": "wem? = kime? Türkçedeki -e hâli çoğu zaman Dativ'e karşılık gelir.",
+     "textTr": "wem? = kime? Türkçedeki -e hâli çoğu zaman Dativ'e karşılık gelir, ama ölçüt Türkçe ek değil Almanca fiil ya da edattır: Ich komme mit dem Bus (otobüsle: Türkçede 'ile', Almancada mit + Dativ). Bazı eril isimler Dativ'de -n alır: Ich helfe dem Kunden (B1-07).",
      "_denetim_kimligi": "A1-23-MA02",
      "_kaynak_yolu": "/memoryAids/1"
     }
@@ -18554,7 +18586,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "intro",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A1-23",
     "A1-06"
@@ -18572,7 +18604,7 @@
     "Dativ edatları"
    ],
    "objectivesTr": [
-    "Nereye sorusunda nach (şehir, ülke), zu (kişi, kurum) ve in (bina, kapalı alan) ayrımını yapar.",
+    "Nereye sorusunda nach (şehir, artikelsiz ülke), zu (kişi, kurum, hedef) ve in (bir yerin içine, artikelli ülke) seçimini temel durumlarda yapar.",
     "Nerede sorusunda in ve bei; nereden sorusunda aus ve von kullanır.",
     "Sık birleşmeleri (zum, zur, im, beim, vom) doğru yazar."
    ],
@@ -18903,7 +18935,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "Şehre nach, kişiye zu, binanın içine in.",
+     "textTr": "Başlangıç ipucu: şehre / artikelsiz ülkeye nach, kişiye ve kuruma zu, bir yerin içine in. Seçimi yer türü kadar ne anlatmak istediğin de belirler: zur Schule gehen (okula gitmek) ve in die Schule gehen (okula gitmek; okula başlamak / içeri girmek) ikisi de doğrudur.",
      "_denetim_kimligi": "A1-24-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -19536,7 +19568,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "intro",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A1-17",
     "A1-23"
@@ -19562,7 +19594,7 @@
      "titleTr": "um / am / im",
      "explanationTr": "um + saat: um acht Uhr. am + gün, tarih, gün bölümü: am Montag, am 3. Mai, am Abend. im + ay, mevsim: im Juli, im Winter.",
      "formula": "um 8 · am Montag · im Juli",
-     "noteTr": "Gece istisnası: in der Nacht. Hafta sonu: am Wochenende.",
+     "noteTr": "Gece istisnası: in der Nacht. Hafta sonu: am Wochenende. Bayramlar: zu Weihnachten, zu Ostern (güneyde ve Avusturya'da an Weihnachten / an Ostern da standarttır).",
      "_denetim_kimligi": "A1-25-KR01",
      "_kaynak_yolu": "/rules/0"
     },
@@ -19701,11 +19733,18 @@
      "_kaynak_yolu": "/examples/8"
     },
     {
+     "de": "Zu Weihnachten besuchen wir unsere Familie.",
+     "tr": "Noelde ailemizi ziyaret ediyoruz.",
+     "analysisTr": "Bayram zamanı: zu Weihnachten.",
+     "_denetim_kimligi": "A1-25-EX10",
+     "_kaynak_yolu": "/examples/9"
+    },
+    {
      "de": "Mein Geburtstag ist am 12. Mai.",
      "tr": "Doğum günüm 12 Mayıs'ta.",
      "analysisTr": "am + tarih (am zwölften Mai).",
-     "_denetim_kimligi": "A1-25-EX10",
-     "_kaynak_yolu": "/examples/9"
+     "_denetim_kimligi": "A1-25-EX11",
+     "_kaynak_yolu": "/examples/10"
     }
    ],
    "contrasts": [
@@ -19938,7 +19977,8 @@
       "kalt"
      ],
      "acceptedAnswers": [
-      "Im Winter ist es kalt."
+      "Im Winter ist es kalt.",
+      "Es ist im Winter kalt."
      ],
      "explanationTr": "im + mevsim; fiil ikinci.",
      "_denetim_kimligi": "A1-25-Q08",
@@ -20131,7 +20171,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A1-05",
     "A1-16"
@@ -20150,7 +20190,7 @@
    "objectivesTr": [
     "und, oder, aber, denn, sondern ile iki ana cümleyi bağlar.",
     "Bu bağlaçlardan sonra fiilin yine ikinci öğede kaldığını bilir (…, denn ich bin müde).",
-    "aber ve denn'den önce virgül koyar; und / oder ile çoğu zaman koymaz."
+    "aber, denn ve sondern'den önce virgül koyar; und / oder iki ana cümleyi bağlarken virgül isteğe bağlıdır, öğeleri bağlarken (Brot und Milch) virgül yoktur."
    ],
    "rules": [
     {
@@ -20171,7 +20211,7 @@
     },
     {
      "titleTr": "Virgül",
-     "explanationTr": "aber, denn, sondern'den önce virgül konur. und / oder ile iki tam cümle bağlanırken virgül isteğe bağlıdır.",
+     "explanationTr": "aber, denn, sondern'den önce virgül konur. und / oder ile iki tam cümle bağlanırken virgül isteğe bağlıdır. Bu bağlaçlar yalnız cümleleri değil öğeleri de bağlayabilir; o zaman virgül konmaz: Ich kaufe Brot und Milch.",
      "formula": "Ich komme, aber ich bin spät.",
      "_denetim_kimligi": "A1-26-KR03",
      "_kaynak_yolu": "/rules/2"
@@ -21007,7 +21047,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "A1-12",
     "A1-02"
@@ -21264,7 +21304,7 @@
     },
     {
      "type": "image",
-     "textTr": "es bir boş sandalye tutucusu: yağmurun yağdırıcısı yok, ama cümlenin öznesi olmalı.",
+     "textTr": "Hava fiilindeki es biçimsel öznedir: yağmurun yağdırıcısı yok, ama cümlenin öznesi olmalı; başka öğe başa gelince de kalır: Heute regnet es. (Edilgendeki yer tutucu es farklıdır, başa başka öğe gelince düşer: Heute wird getanzt, C1-09.)",
      "_denetim_kimligi": "A1-27-MA02",
      "_kaynak_yolu": "/memoryAids/1"
     }
@@ -21418,7 +21458,8 @@
       "vielleicht"
      ],
      "acceptedAnswers": [
-      "Morgen schneit es vielleicht."
+      "Morgen schneit es vielleicht.",
+      "Es schneit morgen vielleicht."
      ],
      "explanationTr": "Morgen (1) schneit (2) es.",
      "_denetim_kimligi": "A1-27-Q08",
@@ -21620,7 +21661,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "intro",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "A1-02",
     "A1-21"
@@ -21640,7 +21681,7 @@
    "objectivesTr": [
     "Günlük geçmiş olayları haben / sein + Partizip II ile anlatır.",
     "Düzenli fiillerin Partizip'ini (gemacht, gearbeitet) ve sık düzensiz fiilleri (gegessen, gefahren) kullanır.",
-    "Hareket ve durum değişimi fiillerinde sein seçer (Ich bin gefahren)."
+    "Geçişsiz yer değiştirme ve durum değişimi fiillerinin çoğunda sein seçer (Ich bin gefahren); çoğu fiilin haben aldığını bilir."
    ],
    "rules": [
     {

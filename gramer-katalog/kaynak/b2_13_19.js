@@ -1,10 +1,10 @@
 // B2-13 … B2-15, B2-17 … B2-19 (B2-16 2. aşamada yazıldı)
-L({ id: "B2-13", cv: 2, related: ["B2-12", "B1-22", "C1-01"], src: "Verbalisierung",
+L({ id: "B2-13", cv: 3, related: ["B2-12", "B1-22", "C1-01"], src: "Verbalisierung",
   sub: ["isim öbeği → yan cümle", "nach / vor / bei → nachdem / bevor / wenn, als", "wegen / trotz → weil / obwohl", "zur / zum → um … zu / damit", "Genitiv → özne ya da nesne"],
   goals: ["Edat + isim öbeklerini uygun bağlaçla yan cümleye açar.", "İsimdeki gizli özneyi ve zamanı yan cümlede açıkça gösterir.", "Resmî metni günlük dile çevirirken fiilli üslubu kullanır."],
   rules: [
-    ["Edat → bağlaç", "nach → nachdem (zaman kayması!), vor → bevor, bei → wenn/als, während → während, wegen → weil, trotz → obwohl, zu → um … zu / damit, durch → indem.", "Nach dem Essen … → Nachdem wir gegessen hatten, …", "nachdem: ana cümle Präteritum ise yan cümle Plusquamperfekt."],
-    ["Özne ve nesne", "Genitiv nesne ya da özne olur; iyelik zamiri özneye döner.", "die Reparatur des Autos → (jemand) repariert das Auto · seine Ankunft → er kommt an", "Edilgen de olabilir: Nach der Reparatur des Autos … → Nachdem das Auto repariert worden war, …"],
+    ["Edat → bağlaç", "nach → nachdem (zaman kayması!), vor → bevor, bei → wenn/als, während → während, wegen → weil, trotz → obwohl, zu → um … zu / damit, durch → indem.", "Nach dem Essen … → Nachdem wir gegessen hatten, …", "nachdem: standart dilde ana cümle Präteritum ise yan cümle Plusquamperfekt (Präsens ise Perfekt). Diğer bağlaçlarda (bevor, wenn/als, während) zaman kaydırılmaz."],
+    ["Özne ve nesne", "Genitiv nesne ya da özne olabilir; iyelik zamiri çoğunlukla özneye döner. Anlamı ve yapanı koruyan biçimi seç.", "die Reparatur des Autos → (jemand) repariert das Auto · seine Ankunft → er kommt an", "Edilgen de olabilir: Nach der Reparatur des Autos … → Nachdem das Auto repariert worden war, …"],
     ["Sıfat → zarf", "İsim önündeki sıfat fiilin yanında zarfa döner.", "die schnelle Antwort → er antwortet schnell", "Bkz. B2-12 (ters yön)."]
   ],
   tables: [["İsim öbeği → yan cümle", ["İsim öbeği", "Yan cümle"], [["Nach dem Studium …", "Nachdem ich studiert hatte, …"], ["Vor der Prüfung …", "Bevor ich die Prüfung schrieb, …"], ["Bei schlechtem Wetter …", "Wenn das Wetter schlecht ist, …"], ["Wegen der Verspätung …", "Weil der Zug Verspätung hatte, …"], ["Trotz des Lärms …", "Obwohl es laut war, …"], ["Zur Vorbereitung …", "Um mich vorzubereiten, …"], ["Durch tägliches Üben …", "Indem man täglich übt, …"]]]],
@@ -53,12 +53,12 @@ L({ id: "B2-13", cv: 2, related: ["B2-12", "B1-22", "C1-01"], src: "Verbalisieru
   rev: [["recall", "Vardıktan sonra aradı.", "Nachdem er angekommen war, rief er an."], ["recognition", "Yağmur yağarsa evde kalırız.", "Wenn es regnet, bleiben wir zu Hause."], ["production", "Telaffuzunu geliştirmek için her gün çalışıyor.", "Um die Aussprache zu verbessern, übt er täglich."], ["contrast", "trotz + isim / obwohl + cümle", "Trotz der Kälte … / Obwohl es kalt war, …"]]
 });
 
-L({ id: "B2-14", related: ["B1-33", "B2-15", "B2-16"], src: "Partizip I",
+L({ id: "B2-14", cv: 2, related: ["B1-33", "B2-15", "B2-16"], src: "Partizip I",
   sub: ["mastar + -d (lachend, wartend)", "sıfat eki (der wartende Gast)", "eşzaman ve etken anlam", "ilgi cümlesine dönüşüm", "zarf olarak: lachend kam sie herein"],
   goals: ["Partizip I'i mastar + -d ile kurar ve sıfat ekiyle kullanır.", "Partizip I'in etken ve eşzaman anlamını ilgi cümlesiyle eşleştirir.", "Partizip I'i zarf olarak (lächelnd, singend) kullanır."],
   rules: [
     ["Biçim", "Mastar + -d: lachen → lachend, schlafen → schlafend. sein → seiend (nadir), tun → tuend.", "ein schlafendes Kind · die steigenden Preise", "Sıfat gibi çekilir: der wartende Gast, mit wartenden Gästen."],
-    ["Anlam", "Etken ve eşzamanlı: şu an yapılan eylem. İlgi cümlesine çevrilir.", "die wartenden Gäste = die Gäste, die warten", "Türkçe: '-en / -an' (bekleyen misafirler)."],
+    ["Anlam", "Etken ve eşzamanlı: cümlenin anlattığı zamanda süren eylem (konuşma anı değil). İlgi cümlesine çevrilir: die damals lebende Frau = die Frau, die damals lebte. Bazıları sıfatlaşmıştır: spannend, reizend.", "die wartenden Gäste = die Gäste, die warten", "Türkçe: '-en / -an' (bekleyen misafirler)."],
     ["Zarf", "Çekimsiz kullanılırsa eylemin nasıl yapıldığını anlatır.", "Sie kam lachend herein. · Er antwortete zögernd.", "Bazı Partizip I'ler sıfatlaşmıştır: spannend, dringend, überzeugend."]
   ],
   tables: [["Partizip I", ["Mastar", "Partizip I", "Örnek"], [["warten", "wartend", "die wartenden Kunden"], ["schlafen", "schlafend", "ein schlafendes Baby"], ["steigen", "steigend", "steigende Preise"], ["kommen", "kommend", "in der kommenden Woche"], ["lächeln", "lächelnd", "Sie grüßte lächelnd."], ["folgen", "folgend", "die folgenden Fragen"]]]],
@@ -84,7 +84,7 @@ L({ id: "B2-14", related: ["B1-33", "B2-15", "B2-16"], src: "Partizip I",
     ["Sie kam lachende herein.", "Sie kam lachend herein.", "Zarf çekimsiz."],
     ["die gesteigten Preise (artan)", "die steigenden Preise", "Süren eylem: Partizip I."]
   ],
-  mem: [["rule", "Partizip I = mastar + d + sıfat eki: wartend → der wartende Gast."], ["image", "-end = 'şu anda -en': lachend = gülen."]],
+  mem: [["rule", "Partizip I = mastar + d + sıfat eki: wartend → der wartende Gast."], ["image", "-end = 'o sırada -en': lachend = gülen."]],
   q: [
     gap("Die ___ Gäste sind ungeduldig. (warten)", "Partizip I + ek", ["wartenden"], "wartenden."),
     gap("Ein ___ Baby lag im Bett. (schlafen)", "nötr", ["schlafendes"], "schlafendes."),
@@ -107,13 +107,13 @@ L({ id: "B2-14", related: ["B1-33", "B2-15", "B2-16"], src: "Partizip I",
   rev: [["recall", "Bekleyen misafirler yorgun.", "Die wartenden Gäste sind müde."], ["recognition", "Lütfen aşağıdaki soruları cevaplayın.", "Bitte beantworten Sie die folgenden Fragen."], ["production", "Odaya gülerek girdi.", "Sie kam lachend ins Zimmer."], ["contrast", "kaynayan / pişmiş çorba", "die kochende Suppe / die gekochte Suppe"]]
 });
 
-L({ id: "B2-15", cv: 2, related: ["B2-14", "B2-07", "B2-16"], src: "Partizip II als Attribut",
+L({ id: "B2-15", cv: 3, related: ["B2-14", "B2-07", "B2-16"], src: "Partizip II als Attribut",
   sub: ["Partizip II + sıfat eki", "edilgen anlam (geçişli fiiller)", "tamamlanmış hareket (sein'li fiiller)", "ilgi cümlesine dönüşüm", "sıfatlaşmış Partizip II"],
   goals: ["Partizip II'yi isim önünde sıfat ekiyle kullanır.", "Geçişli fiillerde edilgen, sein'li fiillerde tamamlanmış etken anlamı ayırt eder.", "Partizip II nitelemesini ilgi cümlesine ve tersine çevirir."],
   rules: [
     ["Biçim", "Partizip II + sıfat eki.", "das reparierte Auto · ein gekochtes Ei · die gestern gelieferten Pakete", "Ek, normal sıfat çekimine uyar."],
     ["Edilgen anlam", "Geçişli fiillerde: üzerinde iş yapılmış şey.", "das reparierte Auto = das Auto, das repariert worden ist", "Türkçe: '-miş / -ılmış' (tamir edilmiş araba)."],
-    ["Tamamlanmış hareket", "sein ile çekilen değişim fiillerinde: olmuş, bitmiş durum.", "der angekommene Zug = der Zug, der angekommen ist · das gefallene Laub", "Her sein-fiili olmaz: *der gegangene Mann (doğal değil)."]
+    ["Tamamlanmış hareket", "sein ile çekilen değişim fiillerinde: olmuş, bitmiş durum.", "der angekommene Zug = der Zug, der angekommen ist · das gefallene Laub", "Her sein-fiili otomatik olmaz: tek başına der gegangene Mann doğal durmaz; uygun tamlayıcıyla olur: die ins Ausland gegangenen Fachkräfte. Durum değişimi bildiren fiiller en doğal olanlardır: der angekommene Zug, das eingeschlafene Kind."]
   ],
   tables: [["Partizip II nitelemesi", ["Partizip II", "Örnek", "İlgi cümlesi"], [["repariert", "das reparierte Auto", "das repariert worden ist"], ["gekocht", "ein gekochtes Ei", "das gekocht worden ist"], ["verloren", "der verlorene Schlüssel", "den man verloren hat / der verloren gegangen ist"], ["angekommen", "der angekommene Zug", "der angekommen ist"], ["gestohlen", "das gestohlene Fahrrad", "das gestohlen worden ist"]]]],
   ex: [
@@ -215,13 +215,13 @@ L({ id: "B2-17", related: ["B1-04", "B1-11", "B1-08"], src: "Relativsatz im Geni
   rev: [["recall", "Bu, oğlu burada okuyan kadın.", "Das ist die Frau, deren Sohn hier studiert."], ["recognition", "Arabası çalınan adam polisi arıyor.", "Der Mann, dessen Auto gestohlen wurde, ruft die Polizei."], ["production", "Yardımıyla bunu başardığım meslektaşım …", "Mein Kollege, mit dessen Hilfe ich das geschafft habe, …"], ["contrast", "kızı … olan adam / kadın", "der Mann, dessen Tochter … / die Frau, deren Tochter …"]]
 });
 
-L({ id: "B2-18", related: ["B1-11", "B1-28", "C1-16"], src: "Relativsätze mit was und wo",
+L({ id: "B2-18", cv: 2, related: ["B1-11", "B1-28", "C1-16"], src: "Relativsätze mit was und wo",
   sub: ["alles, etwas, nichts, vieles + was", "das, das Einzige, das Beste + was", "bütün cümleye gönderme: was", "wo(r) + edat (worüber, wofür)", "yer: wo / in dem; zaman: als, wo (günlük)"],
   goals: ["Belirsiz zamirler ve sıfatlaşmış üstünlük derecelerinden sonra was kullanır.", "Edatlı fiillerle wo(r) + edat ilgi zamirini kurar.", "Yer bildiren ilgi cümlesinde wo ile in dem/in der seçeneğini bilir."],
   rules: [
-    ["was", "alles, etwas, nichts, vieles, weniges, das, das Einzige, das Beste (üstünlük) + was. Bütün cümleye gönderme de was.", "Alles, was du sagst, ist wichtig. · Das ist das Beste, was ich je gegessen habe. · Er kam zu spät, was mich ärgerte.", "das Buch, das … (belirli isim) ↔ alles, was … (belirsiz)."],
+    ["was", "alles, nichts, vieles, weniges, das, das Einzige, das Beste (üstünlük) + was. etwas'tan sonra was ve das ikisi de olur. Üstünlükten sonra was çok daha yaygın ve önerilir; das da belgelenmiştir (das Beste, das ich kenne). Bütün cümleye gönderme hep was: Er kam zu spät, was mich ärgerte. Somut bir isimde das: das Buch, das ich lese.", "Alles, was du sagst, ist wichtig. · Das ist das Beste, was ich je gegessen habe. · Er kam zu spät, was mich ärgerte.", "das Buch, das … (belirli isim) ↔ alles, was … (belirsiz)."],
     ["wo(r) + edat", "was'tan sonra edat gerekiyorsa: wo + edat (ünlüyle başlayan edatta wor-).", "Das ist etwas, worüber ich nicht sprechen möchte.", "worüber, wofür, womit, woran, wovon."],
-    ["wo (yer)", "Yer isimlerinden sonra wo ya da edat + ilgi zamiri.", "die Stadt, wo ich wohne = die Stadt, in der ich wohne", "Şehir/ülke adlarında yalnız wo: in Berlin, wo …"]
+    ["wo (yer)", "Yer isimlerinden sonra wo ya da edat + ilgi zamiri.", "die Stadt, wo ich wohne = die Stadt, in der ich wohne", "Yer ilişkisinde şehir/ülke adlarından sonra wo doğaldır: in Berlin, wo ich wohne, … Başka ilişkilerde normal ilgi zamiri gelir: Berlin, das eine große Stadt ist, … / Berlin, in dessen Zentrum ich arbeite, …"]
   ],
   tables: [["was / wo", ["Öncül", "İlgi sözcüğü", "Örnek"], [["alles / nichts / etwas", "was", "Alles, was er sagt, …"], ["das Beste / das Einzige", "was", "Das Einzige, was fehlt, …"], ["bütün cümle", "was", "…, was mich freut."], ["was + edat", "wo(r)-", "etwas, worauf ich mich freue"], ["yer", "wo / in dem", "das Dorf, wo ich geboren bin"]]]],
   ex: [
@@ -242,14 +242,14 @@ L({ id: "B2-18", related: ["B1-11", "B1-28", "C1-16"], src: "Relativsätze mit w
   ],
   err: [
     ["Alles, das du sagst, ist richtig.", "Alles, was du sagst, ist richtig.", "alles + was."],
-    ["Das ist das Beste, das ich kenne.", "Das ist das Beste, was ich kenne.", "Sıfatlaşmış üstünlük + was."],
-    ["Das ist etwas, über was ich nicht spreche.", "Das ist etwas, worüber ich nicht spreche.", "Yazı dilinde worüber."],
+    ["Das ist das Beste, das ich kenne.", "Das ist das Beste, was ich kenne.", "Gramer hatası sayılmaz: das da belgelenmiştir. Ama isimleşmiş üstünlükten sonra was çok daha yaygın ve önerilir.", "style"],
+    ["Das ist etwas, über was ich nicht spreche.", "Das ist etwas, worüber ich nicht spreche.", "Yazı dilinde worüber.", "style"],
     ["Er kam spät, das mich ärgerte.", "Er kam spät, was mich ärgerte.", "Cümleye gönderme: was."]
   ],
   mem: [["rule", "Belirsiz (alles, nichts, etwas, das Beste) → was; edat lazımsa wo(r)-."], ["image", "was = içi boş kutu: ne olduğu belli değil."]],
   q: [
     gap("Alles, ___ er erzählt, ist wahr.", "alles", ["was"], "alles + was.", { das: "alles'ten sonra was." }),
-    gap("Das ist das Beste, ___ mir passiert ist.", "üstünlük", ["was"], "was."),
+    gap("Das ist das Beste, ___ mir passiert ist.", "üstünlük", ["was", "das"], "was (yaygın ve önerilen); das da mümkündür."),
     gap("Es gibt etwas, ___ ich mich freue. (sich freuen auf)", "wo(r) + edat", ["worauf"], "worauf."),
     gap("Die Stadt, ___ ich geboren bin, ist schön.", "yer", ["wo", "in der"], "wo / in der."),
     gap("Er hat gelogen, ___ mich enttäuscht.", "cümleye gönderme", ["was"], "was."),
@@ -269,7 +269,7 @@ L({ id: "B2-18", related: ["B1-11", "B1-28", "C1-16"], src: "Relativsätze mit w
   rev: [["recall", "Söylediğin her şey önemli.", "Alles, was du sagst, ist wichtig."], ["recognition", "Bu, konuşmamız gereken bir şey.", "Das ist etwas, worüber wir sprechen müssen."], ["production", "Doğduğum köy küçük.", "Das Dorf, wo ich geboren bin, ist klein."], ["contrast", "Okuduğum kitap / okuduğum her şey", "Das Buch, das ich lese … / Alles, was ich lese …"]]
 });
 
-L({ id: "B2-19", cv: 2, related: ["B1-15", "B2-13", "B1-24"], src: "Modalsätze",
+L({ id: "B2-19", cv: 3, related: ["B1-15", "B2-13", "B1-24"], src: "Modalsätze",
   sub: ["indem: yöntem/araç", "dadurch, dass", "ohne dass / ohne … zu", "statt dass / anstatt … zu", "wobei (eşlik eden durum)"],
   goals: ["Bir sonuca nasıl ulaşıldığını indem ve dadurch, dass ile anlatır.", "ohne dass / ohne … zu ve statt dass / statt … zu arasında özneye göre seçim yapar.", "durch + isim öbeğini indem-cümlesine çevirir."],
   rules: [
@@ -300,7 +300,7 @@ L({ id: "B2-19", cv: 2, related: ["B1-15", "B2-13", "B1-24"], src: "Modalsätze"
     ["Statt lernen, sieht er fern.", "Statt zu lernen, sieht er fern.", "statt … zu."],
     ["Er ging, ohne zu ich es merkte.", "Er ging, ohne dass ich es merkte.", "Farklı özne: ohne dass."]
   ],
-  mem: [["rule", "Wie? → indem · ohne/statt: özne aynıysa zu, farklıysa dass."], ["image", "indem = bir alet çantası: bu aletle (yöntemle) işi yapıyorsun."]],
+  mem: [["rule", "Wie? → indem · ohne/statt: temel kural: yapan aynıysa zu, açıkça farklıysa dass. Kişisiz cümlede yapan bağlamdan anlaşılabilir."], ["image", "indem = bir alet çantası: bu aletle (yöntemle) işi yapıyorsun."]],
   q: [
     gap("Sie lernt, ___ sie jeden Tag Podcasts hört.", "yöntem", ["indem"], "indem.", { damit: "Amaç değil yöntem: indem." }),
     gap("Er ging, ohne sich ___ verabschieden.", "aynı özne", ["zu"], "ohne … zu."),

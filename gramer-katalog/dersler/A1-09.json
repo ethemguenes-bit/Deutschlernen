@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 3,
+  "contentVersion": 4,
   "prerequisiteIds": [
     "A1-08"
   ],
@@ -33,7 +33,7 @@
       "titleTr": "ein / eine",
       "explanationTr": "Belirsiz artikel: eril ve nötr ein, dişil eine.",
       "formula": "ein Tisch · eine Lampe · ein Buch",
-      "noteTr": "Yeni bir şeyden ilk kez söz edince ein/eine; bilinen şeyden der/die/das."
+      "noteTr": "Belirli olmayan bir örnekten söz edince ein/eine; konuşan ve dinleyen için hangisi olduğu belli olan şeyden der/die/das. Bu, ilk kez anılsa da olabilir: Mach bitte die Tür zu! (odanın kapısı)"
     },
     {
       "titleTr": "Çoğulda yok",
@@ -185,7 +185,8 @@
     {
       "wrong": "Ich bin ein Lehrer. (yalnız meslek)",
       "correct": "Ich bin Lehrer.",
-      "explanationTr": "Mesleği nötr biçimde söylerken genellikle artikel kullanılmaz: Ich bin Lehrer. Ich bin ein Lehrer gramer hatası değildir, ama yalın meslek bildiriminde daha az doğaldır; çoğu zaman bir sınıflandırma ya da vurgu taşır."
+      "explanationTr": "Mesleği nötr biçimde söylerken genellikle artikel kullanılmaz: Ich bin Lehrer. Ich bin ein Lehrer gramer hatası değildir, ama yalın meslek bildiriminde daha az doğaldır; çoğu zaman bir sınıflandırma ya da vurgu taşır.",
+      "kind": "style"
     },
     {
       "wrong": "Das sind eine Äpfel.",
@@ -200,7 +201,8 @@
     {
       "wrong": "Ich trinke ein Wasser. (genel olarak)",
       "correct": "Ich trinke Wasser.",
-      "explanationTr": "Madde adı genel anlamda artikelsiz; 'ein Wasser' bir şişe/bardak sipariş anlamında olur."
+      "explanationTr": "Madde adı genel anlamda artikelsiz; 'ein Wasser' bir şişe/bardak sipariş anlamında olur.",
+      "kind": "context"
     }
   ],
   "memoryAids": [

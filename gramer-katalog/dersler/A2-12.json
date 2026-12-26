@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "A1-25",
     "A2-10"
@@ -33,13 +33,13 @@
   "rules": [
     {
       "titleTr": "seit / vor / nach",
-      "explanationTr": "seit (+ Dativ): -den beri, Präsens ile. vor (+ Dativ): önce: vor einem Jahr. nach (+ Dativ): sonra: nach dem Kurs.",
+      "explanationTr": "seit (+ Dativ): -den beri; bugün de süren durumda çoğu zaman Präsens ile (Seit gestern habe ich nichts gegessen gibi geçmiş zaman da mümkündür). vor (+ Dativ): önce: vor einem Jahr. nach (+ Dativ): sonra: nach dem Kurs.",
       "formula": "seit einem Jahr · vor einem Jahr · nach dem Kurs",
       "noteTr": "vor + süre geçmişi gösterir: Ich bin vor drei Jahren gekommen."
     },
     {
       "titleTr": "ab / bis / während",
-      "explanationTr": "ab: -den itibaren (gelecek/başlangıç): ab Montag. bis: -e kadar. während: süresince (yazıda + Genitiv: während des Urlaubs; konuşmada Dativ da duyulur).",
+      "explanationTr": "ab: -den itibaren, bir başlangıç sınırı: ab Montag (gelecek), ab 2020 änderte sich vieles (geçmiş). bis: -e kadar. während: süresince (yazıda + Genitiv: während des Urlaubs; konuşmada Dativ da duyulur).",
       "formula": "ab · bis · während",
       "noteTr": "während ayrıntılı olarak B1'de."
     },
@@ -162,7 +162,7 @@
           "tr": "Bir yıl önce başladım."
         }
       ],
-      "explanationTr": "seit süre (Präsens); vor geçmiş an (Perfekt)."
+      "explanationTr": "seit süre (süren durumda çoğu zaman Präsens); vor geçmiş an (Perfekt)."
     },
     {
       "titleTr": "schon / erst",
@@ -212,7 +212,8 @@
     {
       "wrong": "Der Bus kommt schon um zehn. (geç anlamında)",
       "correct": "Der Bus kommt erst um zehn.",
-      "explanationTr": "Geç: erst."
+      "explanationTr": "Geç: erst.",
+      "kind": "context"
     }
   ],
   "memoryAids": [

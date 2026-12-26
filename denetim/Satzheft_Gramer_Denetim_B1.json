@@ -33,10 +33,10 @@
      "konu": 28,
      "kural": 85,
      "tablo": 31,
-     "ornek_cumle": 285,
+     "ornek_cumle": 288,
      "karsitlik_cumlesi": 126,
      "sik_hata": 113,
-     "alistirma": 364,
+     "alistirma": 365,
      "uretim_ornegi": 56,
      "tekrar_karti": 113,
      "kaynak_atfi": 56
@@ -51,7 +51,7 @@
      "alistirma": 364,
      "uretim_ornegi": 56,
      "tekrar_karti": 114,
-     "kaynak_atfi": 56
+     "kaynak_atfi": 57
     },
     "B1": {
      "konu": 34,
@@ -63,7 +63,7 @@
      "alistirma": 442,
      "uretim_ornegi": 68,
      "tekrar_karti": 138,
-     "kaynak_atfi": 73
+     "kaynak_atfi": 74
     },
     "B2": {
      "konu": 29,
@@ -94,20 +94,20 @@
     "konu": 144,
     "kural": 441,
     "tablo": 150,
-    "ornek_cumle": 1473,
+    "ornek_cumle": 1476,
     "karsitlik_cumlesi": 618,
     "sik_hata": 582,
-    "alistirma": 1872,
+    "alistirma": 1873,
     "uretim_ornegi": 288,
     "tekrar_karti": 584,
-    "kaynak_atfi": 296
+    "kaynak_atfi": 298
    },
    "kisa_ders": 24,
    "kisa_ders_ornek_cumle": 184,
    "wegweiser": 14,
    "wegweiser_ornek_cumle": 68,
-   "tekrar_eden_cumle_grubu": 757,
-   "tekrarlarda_gecen_kayit": 1824,
+   "tekrar_eden_cumle_grubu": 758,
+   "tekrarlarda_gecen_kayit": 1825,
    "C2": "C2 seviyesi v111 sürümünde uygulamadan kaldırıldı; C2 gramer konusu yok (0)."
   },
   "bolum": "B1 (tam dersler + kısa dersler)",
@@ -193,7 +193,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A2-03",
     "A2-04",
@@ -235,7 +235,7 @@
     },
     {
      "titleTr": "Karışık fiiller ve kullanım",
-     "explanationTr": "Hem ünlü değişir hem -te alır: denken → dachte, bringen → brachte, wissen → wusste, kennen → kannte. Präteritum yazılı anlatımın zamanıdır; konuşmada sein, haben ve modallar dışında genellikle Perfekt kullanılır.",
+     "explanationTr": "Hem ünlü değişir hem -te alır: denken → dachte, bringen → brachte, wissen → wusste, kennen → kannte. Präteritum yazılı anlatıda (hikâye, haber, rapor) yaygındır. Gündelik konuşmada Perfekt çok yaygındır; sein, haben ve modallarda, ayrıca dachte, wusste, fand, gab, ging gibi bazı sık fiillerde konuşmada da Präteritum duyulur. Seçimi bağlam ve bölge de etkiler (kuzeyde konuşmada Präteritum daha sık).",
      "formula": "Er dachte an sie. · Ich wusste es nicht.",
      "noteTr": "Masal, roman, haber ve raporlarda Präteritum çok sık görülür.",
      "_denetim_kimligi": "B1-01-KR03",
@@ -421,7 +421,7 @@
        "_kaynak_yolu": "/contrasts/0/items/1"
       }
      ],
-     "explanationTr": "Anlam aynı; Perfekt konuşmada, Präteritum yazıda yaygındır.",
+     "explanationTr": "Anlam aynı; Perfekt konuşmada, Präteritum yazıda daha yaygındır. Bu bir eğilimdir, hata ölçütü değil.",
      "_denetim_kimligi": "B1-01-CT01",
      "_kaynak_yolu": "/contrasts/0"
     },
@@ -458,6 +458,7 @@
      "wrong": "Ich ginge ins Kino. (geçmiş anlamında)",
      "correct": "Ich ging ins Kino.",
      "explanationTr": "ich biçiminde ek yok; ginge Konjunktiv II'dir.",
+     "kind": "context",
      "_denetim_kimligi": "B1-01-ERR02",
      "_kaynak_yolu": "/commonErrors/1"
     },
@@ -811,7 +812,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-01",
     "A2-02"
@@ -844,15 +845,15 @@
     },
     {
      "titleTr": "Anlam",
-     "explanationTr": "Geçmişte bir noktadan önce bitmiş olayı gösterir.",
+     "explanationTr": "Geçmişteki bir başvuru noktasından önce olanı gösterir: bitmiş bir olay ya da o ana kadar sürmüş bir durum: Sie hatte schon zwei Stunden gewartet, als der Bus endlich kam.",
      "formula": "Als ich ankam, war der Zug schon abgefahren.",
-     "noteTr": "Tek başına pek kullanılmaz; hep başka bir geçmiş olaya göre önceliği gösterir.",
+     "noteTr": "Başka bir geçmiş olaya göre önceliği gösterir; o olay her zaman aynı cümlede söylenmez, bağlamdan da anlaşılabilir.",
      "_denetim_kimligi": "B1-02-KR02",
      "_kaynak_yolu": "/rules/1"
     },
     {
      "titleTr": "nachdem",
-     "explanationTr": "nachdem cümlesinde önceki olay Plusquamperfekt'te, ana cümle Präteritum'da (ya da Perfekt'te).",
+     "explanationTr": "Standart dilde nachdem cümlesi ana cümleden bir zaman basamağı öncedir: ana cümle Präteritum ise nachdem cümlesi Plusquamperfekt; ana cümle Präsens ise Perfekt. İki tarafın da Perfekt olduğu konuşma cümleleri de görülür: Nachdem sie den Brief gelesen hat, hat sie ihn weggeworfen. Önceliği nachdem zaten gösterir; bu eşleşme yazıda ve sınavda güvenli seçimdir.",
      "formula": "Nachdem er gegessen hatte, ging er spazieren.",
      "noteTr": "Ayrıntı: B1-22.",
      "_denetim_kimligi": "B1-02-KR03",
@@ -1027,7 +1028,7 @@
     {
      "wrong": "Nachdem er gegessen hat, ging er.",
      "correct": "Nachdem er gegessen hatte, ging er.",
-     "explanationTr": "nachdem + Plusquamperfekt.",
+     "explanationTr": "Standart dilde Präteritum ana cümleyle nachdem + Plusquamperfekt (hat + Präteritum karışımı yazıda hatalı sayılır).",
      "_denetim_kimligi": "B1-02-ERR01",
      "_kaynak_yolu": "/commonErrors/0",
      "_tekrar": [
@@ -1168,7 +1169,7 @@
      ],
      "explanationTr": "nachdem + Plusquamperfekt; ana cümle V2.",
      "optionFeedbackTr": {
-      "b": "nachdem cümlesinde Plusquamperfekt gerekir.",
+      "b": "Standart dilde Präteritum ana cümleyle nachdem cümlesinde Plusquamperfekt gerekir.",
       "c": "Ana cümlede fiil önce: fuhren wir."
      },
      "_denetim_kimligi": "B1-02-Q06",
@@ -2019,7 +2020,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "A2-07",
     "A1-08"
@@ -2044,7 +2045,7 @@
    "rules": [
     {
      "titleTr": "Artikel",
-     "explanationTr": "Eril ve nötr: des / eines + isim-(e)s. Dişil ve çoğul: der / einer + isim (eksiz).",
+     "explanationTr": "Eril ve nötr: des / eines + isim-(e)s (des Vaters, des Kindes); zayıf eril isimler -(e)n alır: des Studenten (B1-07); birkaç karma isim -ns: des Namens. Dişil: der / einer + isim (eksiz): der Frau. Çoğul: der + isim (eksiz): der Kinder; belirsiz çoğulda ein yoktur: meiner Kinder, guter Kinder.",
      "formula": "das Auto des Vaters · die Tasche der Frau",
      "noteTr": "Tek heceli isimler genellikle -es alır: des Mannes, des Kindes; çok heceliler -s: des Lehrers.",
      "_denetim_kimligi": "B1-04-KR01",
@@ -2052,7 +2053,7 @@
     },
     {
      "titleTr": "Özel isimler",
-     "explanationTr": "İsme -s eklenir ve isim öne gelir; kesme işareti yok. -s/-x/-z ile biten isimlerde kesme işareti.",
+     "explanationTr": "İsme -s eklenir ve isim öne gelir; kesme işareti yok: Annas Auto. İsim yazıda s sesiyle bitiyorsa (-s, -ss, -ß, -x, -z, -tz, -ce) ve artikel yoksa -s yerine kesme işareti konur: Hans' Hund, Max' Auto, Beatrice' Mann.",
      "formula": "Annas Auto · Peters Bruder · Hans' Hund",
      "noteTr": "Türkçe 'Anna'nın arabası' gibi.",
      "_denetim_kimligi": "B1-04-KR02",
@@ -2273,7 +2274,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "Eril ve nötr çift işaret: des … -s. Dişil ve çoğul tek işaret: der.",
+     "textTr": "Eril ve nötr (güçlü) çift işaret: des … -s. Dişil ve çoğul tek işaret: der. n-isimler hariç: des Studenten.",
      "_denetim_kimligi": "B1-04-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -2617,7 +2618,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-04",
     "A2-10"
@@ -2651,7 +2652,7 @@
     },
     {
      "titleTr": "Konuşma dili",
-     "explanationTr": "Günlük konuşmada wegen ve trotz çoğu zaman Dativ ile duyulur: wegen dem Wetter. Yazıda ve sınavda Genitiv kullan.",
+     "explanationTr": "Günlük konuşmada wegen ve trotz çoğu zaman Dativ ile duyulur: wegen dem Wetter. Resmî yazıda ve sınavda Genitiv güvenli seçimdir. Bazı kalıplarda Dativ ya da von standarttır: trotz allem, innerhalb von zwei Wochen, wegen Umbau(s) (artikelsiz).",
      "formula": "wegen des Wetters (yazı) / wegen dem Wetter (konuşma)",
      "noteTr": "Zamir: wegen mir konuşma dilidir; standart biçim meinetwegen, deinetwegen.",
      "_denetim_kimligi": "B1-05-KR02",
@@ -2861,9 +2862,10 @@
      ]
     },
     {
-     "wrong": "Trotz dem Regen … (yazılı sınav)",
+     "wrong": "Trotz dem Regen … (resmî yazı)",
      "correct": "Trotz des Regens …",
-     "explanationTr": "Yazıda Genitiv.",
+     "explanationTr": "Gramer hatası değil, üslup: resmî yazıda Genitiv beklenir; konuşmada trotz dem Regen da duyulur.",
+     "kind": "style",
      "_denetim_kimligi": "B1-05-ERR02",
      "_kaynak_yolu": "/commonErrors/1"
     },
@@ -3243,7 +3245,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "consolidation",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A2-15",
     "A2-16",
@@ -3551,7 +3553,7 @@
     },
     {
      "type": "image",
-     "textTr": "Genitiv'de sıfat hep '-en' paltosunu giyer: des alten, der alten, eines alten.",
+     "textTr": "Artikelden sonra Genitiv'de sıfat hep '-en' paltosunu giyer: des alten, der alten, eines alten. Artikelsizse eril/nötr -en (wegen schlechten Wetters), dişil/çoğul -er (trotz großer Probleme).",
      "_denetim_kimligi": "B1-06-MA02",
      "_kaynak_yolu": "/memoryAids/1"
     }
@@ -3886,7 +3888,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A2-07",
     "B1-04"
@@ -4152,7 +4154,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "Kolay liste: Junge, Kollege, Kunde, Nachbar, Mensch, Student, Herr, Name – Nominativ dışında hep -n.",
+     "textTr": "Kolay liste: Junge, Kollege, Kunde, Mensch, Student, Herr – Nominativ tekil dışında -(e)n: den/dem/des Studenten. Name, Gedanke, Glaube karma: Genitiv -ns (des Namens). Nachbar'da Genitiv'de des Nachbars da görülür.",
      "_denetim_kimligi": "B1-07-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -4530,7 +4532,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A2-22",
     "A1-11"
@@ -4571,7 +4573,7 @@
     },
     {
      "titleTr": "Virgül ve yer",
-     "explanationTr": "İlgi cümlesi virgülle ayrılır; ismin hemen arkasına gelir. Cümle ortadaysa iki tarafına virgül konur.",
+     "explanationTr": "İlgi cümlesi virgülle ayrılır; çoğunlukla ismin hemen arkasına gelir. Ana cümlenin sonundaki fiilden sonraya da kayabilir: Ich habe einen Mann getroffen, der Deutsch lernt. Cümle ortadaysa iki tarafına virgül konur.",
      "formula": "Die Frau, die mir geholfen hat, heißt Maria.",
      "noteTr": "Türkçe karşılığı çoğu zaman '-en / -an': orada duran adam.",
      "_denetim_kimligi": "B1-08-KR03",
@@ -4791,7 +4793,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "Zamirin cinsi soldaki isimden, hâli sağdaki fiilden gelir.",
+     "textTr": "Zamirin cinsi ve sayısı soldaki isimden, hâli ilgi cümlesindeki görevinden gelir (fiil ya da edat belirler): der Mann, der dort steht / den ich sehe / mit dem ich spreche.",
      "_denetim_kimligi": "B1-08-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -6948,7 +6950,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "consolidation",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A2-28",
     "A2-22"
@@ -6963,7 +6965,7 @@
     "isim + zu: die Möglichkeit, die Zeit, die Lust",
     "sıfat + zu: Es ist leicht / möglich",
     "dass-cümlesi ile değiştirme",
-    "özne aynı olmalı"
+    "mastarın yapanı ana cümlede olmalı"
    ],
    "objectivesTr": [
     "zu-mastar öbeğini fiil, isim ve sıfat kalıplarından sonra sistemli kullanır.",
@@ -6983,7 +6985,7 @@
      "titleTr": "dass ↔ zu",
      "explanationTr": "Ana cümle ile yan cümlenin öznesi aynıysa ya da yan cümlenin öznesi ana cümlede nesne olarak geçiyorsa zu-mastar kullanılabilir.",
      "formula": "Ich hoffe, dass ich bald komme. → Ich hoffe, bald zu kommen.",
-     "noteTr": "Özneler farklıysa dass gerekir: Ich hoffe, dass du kommst.",
+     "noteTr": "zu-mastarın yazılmayan öznesi ana cümlenin öznesi ya da nesnesi olabilir: Ich hoffe, bald zu kommen (ich). Ich bitte dich, pünktlich zu kommen (du). Sie erlaubt mir, ihr Auto zu benutzen (ich). Yapan kişi ana cümlede hiç geçmiyorsa dass gerekir: Ich hoffe, dass du kommst.",
      "_denetim_kimligi": "B1-12-KR02",
      "_kaynak_yolu": "/rules/1"
     },
@@ -7155,7 +7157,7 @@
        "_kaynak_yolu": "/contrasts/1/items/1"
       }
      ],
-     "explanationTr": "Farklı öznede zu-mastar kullanılamaz.",
+     "explanationTr": "hoffen'de yapan kişi (du) ana cümlede geçmiyor: zu-mastar kullanılamaz, dass gerekir.",
      "_denetim_kimligi": "B1-12-CT02",
      "_kaynak_yolu": "/contrasts/1"
     }
@@ -7164,7 +7166,7 @@
     {
      "wrong": "Ich hoffe, du zu kommen.",
      "correct": "Ich hoffe, dass du kommst.",
-     "explanationTr": "Farklı özne: dass.",
+     "explanationTr": "Yapan kişi (du) ana cümlede yok: dass.",
      "_denetim_kimligi": "B1-12-ERR01",
      "_kaynak_yolu": "/commonErrors/0",
      "_tekrar": [
@@ -7207,7 +7209,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "Aynı özne → zu; farklı özne → dass.",
+     "textTr": "Mastarı yapan kişi ana cümlede (özne ya da nesne olarak) var mı? Evet → zu olabilir; hayır → dass.",
      "_denetim_kimligi": "B1-12-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -7549,7 +7551,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-12"
    ],
@@ -7589,7 +7591,7 @@
     },
     {
      "titleTr": "Örtük özne ve damit",
-     "explanationTr": "um … zu öbeğinin öznesi yazılmaz; ana cümlenin öznesiyle aynı kişi olarak anlaşılır. Amacı başka biri gerçekleştirecekse damit + yan cümle kullanılır (fiil sonda).",
+     "explanationTr": "um … zu öbeğinin öznesi yazılmaz; temel kullanımda ana cümlenin öznesiyle aynı kişi olarak anlaşılır. Amacı açıkça başka biri gerçekleştirecekse damit + yan cümle güvenli seçimdir (fiil sonda). Kişisiz ve edilgen cümlelerde yapan bağlamdan anlaşılır: Um die Prüfung zu bestehen, muss regelmäßig gelernt werden.",
      "formula": "Ich spreche langsam, damit du mich verstehst.",
      "noteTr": "Özne aynıyken damit de mümkündür (Ich lerne, damit ich die Prüfung bestehe); um … zu daha kısa ve yaygındır.",
      "_denetim_kimligi": "B1-13-KR03",
@@ -7765,8 +7767,7 @@
        "_denetim_kimligi": "B1-13-CT02-1",
        "_kaynak_yolu": "/contrasts/1/items/0",
        "_tekrar": [
-        "B1-14-ERR04:dogru",
-        "B1-34-CT02-1"
+        "B1-14-ERR04:dogru"
        ]
       },
       {
@@ -8269,7 +8270,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-13",
     "A2-22"
@@ -8304,7 +8305,7 @@
      "titleTr": "damit / um … zu",
      "explanationTr": "İki cümlenin öznesi farklıysa yalnız damit kullanılır. Aynıysa ikisi de olur, um … zu daha doğaldır.",
      "formula": "Ich lerne, damit ich die Prüfung bestehe. = Ich lerne, um die Prüfung zu bestehen.",
-     "noteTr": "damit cümlesinde müssen/wollen kullanılmaz; amaç zaten var. können sık görülür.",
+     "noteTr": "damit cümlesinde modal fiil anlam gerekiyorsa kullanılabilir: Ich helfe dir, damit du nicht allein arbeiten musst. können çok sık görülür (damit ich … kann). wollen ise amaçla çakıştığı için çoğu zaman gereksiz durur.",
      "_denetim_kimligi": "B1-14-KR02",
      "_kaynak_yolu": "/rules/1"
     },
@@ -8405,7 +8406,7 @@
      ]
     },
     {
-     "de": "Sie bringt das Kind zur Oma, damit sie in Ruhe arbeiten kann.",
+     "de": "Sie bringt das Kind zur Oma, damit sie selbst in Ruhe arbeiten kann.",
      "tr": "Rahat çalışabilmek için çocuğu nineye götürüyor.",
      "analysisTr": "kann sonda.",
      "_denetim_kimligi": "B1-14-EX07",
@@ -8504,7 +8505,7 @@
     {
      "wrong": "Ich lerne, damit ich muss die Prüfung bestehen.",
      "correct": "Ich lerne, damit ich die Prüfung bestehe.",
-     "explanationTr": "damit cümlesinde müssen yok; fiil sonda.",
+     "explanationTr": "Asıl hata sıra: damit yan cümlesinde çekimli fiil sona gider (…, damit ich die Prüfung bestehen muss). Burada müssen anlamca da gereksiz: amaç sınavı geçmek.",
      "_denetim_kimligi": "B1-14-ERR03",
      "_kaynak_yolu": "/commonErrors/2"
     },
@@ -8515,8 +8516,7 @@
      "_denetim_kimligi": "B1-14-ERR04",
      "_kaynak_yolu": "/commonErrors/3",
      "_tekrar": [
-      "B1-13-CT02-1",
-      "B1-34-CT02-1"
+      "B1-13-CT02-1"
      ]
     }
    ],
@@ -8873,7 +8873,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "B1-12"
    ],
@@ -8912,7 +8912,7 @@
     },
     {
      "titleTr": "Farklı özne",
-     "explanationTr": "Özne farklıysa ohne dass / statt dass + fiil sonda.",
+     "explanationTr": "Yapan kişi açıkça farklıysa ohne dass / statt dass + fiil sonda.",
      "formula": "Er hat das Auto genommen, ohne dass ich es wusste.",
      "noteTr": "Aynı öznede de ohne dass mümkün ama zu daha doğal.",
      "_denetim_kimligi": "B1-15-KR03",
@@ -9493,7 +9493,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A2-25",
     "A2-04"
@@ -9722,7 +9722,7 @@
        "_kaynak_yolu": "/contrasts/1/items/1"
       }
      ],
-     "explanationTr": "Modallarda würde kullanılmaz.",
+     "explanationTr": "Modallarda genellikle kendi biçim kullanılır (könnte, müsste); würde + Modal pek doğal değildir.",
      "_denetim_kimligi": "B1-16-CT02",
      "_kaynak_yolu": "/contrasts/1"
     }
@@ -9732,6 +9732,7 @@
      "wrong": "Ich würde gern ein Auto haben. (doğal söyleyiş olarak)",
      "correct": "Ich hätte gern ein Auto.",
      "explanationTr": "Gramer bakımından mümkün, ama haben ile hätte çok daha doğal.",
+     "kind": "style",
      "_denetim_kimligi": "B1-16-ERR01",
      "_kaynak_yolu": "/commonErrors/0",
      "_tekrar": [
@@ -9772,7 +9773,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "Modal, sein, haben: kendi biçimi; geri kalan her şey: würde + mastar.",
+     "textTr": "Modal, sein, haben: çoğunlukla kendi biçimi (wäre, hätte, könnte). Sık birkaç güçlü fiilde de kendi biçim yaygındır: wüsste, käme, ginge, gäbe, fände. Diğer çoğu fiilde würde + mastar pratik ve doğaldır.",
      "_denetim_kimligi": "B1-16-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -10121,7 +10122,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-16",
     "A2-23"
@@ -10164,7 +10165,7 @@
      "titleTr": "Geçmiş",
      "explanationTr": "Olmamış bir geçmiş için: hätte / wäre + Partizip II.",
      "formula": "Wenn ich das gewusst hätte, wäre ich gekommen.",
-     "noteTr": "Türkçe: bilseydim gelirdim / bilmiş olsaydım gelmiştim.",
+     "noteTr": "Türkçe: bilseydim (bilmiş olsaydım) gelirdim. Karışık zaman da olur: Wenn ich früher mehr gelernt hätte, könnte ich heute besser Deutsch sprechen (geçmişteki koşul, bugünkü sonuç).",
      "_denetim_kimligi": "B1-17-KR03",
      "_kaynak_yolu": "/rules/2"
     }
@@ -10727,7 +10728,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-03",
     "A2-01",
@@ -10761,7 +10762,7 @@
     },
     {
      "titleTr": "Dönüşüm",
-     "explanationTr": "Etken cümlenin Akkusativ nesnesi edilgen cümlenin öznesi (Nominativ) olur. Yapan ya düşer ya da von + Dativ ile eklenir.",
+     "explanationTr": "Birçok geçişli eylem fiilinde etken cümlenin Akkusativ nesnesi edilgen cümlenin öznesi (Nominativ) olur: Der Brief wird geschrieben. Dativ nesne Dativ kalır: Dem Kind wird geholfen. Yapan ya düşer ya da von + Dativ ile eklenir. Her fiil edilgen yapılmaz (haben, bekommen, kennen gibi).",
      "formula": "Der Mechaniker repariert das Auto. → Das Auto wird (vom Mechaniker) repariert.",
      "noteTr": "Çoğul özne: Die Briefe werden verschickt.",
      "_denetim_kimligi": "B1-18-KR02",
@@ -11946,7 +11947,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-18",
     "A1-19"
@@ -12210,7 +12211,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "Son iki kelime: Partizip + werden. Modal ikinci sırada (yan cümlede en sonda).",
+     "textTr": "Fiil kümesi: Partizip + werden. Modal ana cümlede ikinci sırada, yan cümlede temel sırada en sonda.",
      "_denetim_kimligi": "B1-20-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -13153,7 +13154,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-02",
     "A2-21"
@@ -13186,7 +13187,7 @@
     },
     {
      "titleTr": "nachdem",
-     "explanationTr": "nachdem-cümlesindeki olay önce olmuştur ve bir zaman daha geçmiştedir: Perfekt + Präsens/Futur, Plusquamperfekt + Präteritum/Perfekt.",
+     "explanationTr": "nachdem-cümlesindeki olay önce olmuştur; standart dilde bu, bir zaman basamağı geride gösterilir: Perfekt + Präsens/Futur, Plusquamperfekt + Präteritum/Perfekt. Konuşmada Perfekt + Perfekt de olur: Nachdem sie den Brief gelesen hat, hat sie ihn weggeworfen.",
      "formula": "Nachdem ich gegessen habe, gehe ich spazieren. · Nachdem ich gegessen hatte, ging ich spazieren.",
      "noteTr": "Türkçe: -dikten sonra.",
      "_denetim_kimligi": "B1-22-KR02",
@@ -13373,7 +13374,7 @@
     {
      "wrong": "Nachdem sie angekommen ist, rief sie an.",
      "correct": "Nachdem sie angekommen war, rief sie an.",
-     "explanationTr": "Präteritum ana cümle → Plusquamperfekt.",
+     "explanationTr": "Standart dilde Präteritum ana cümle → Plusquamperfekt.",
      "_denetim_kimligi": "B1-22-ERR02",
      "_kaynak_yolu": "/commonErrors/1",
      "_tekrar": [
@@ -13410,7 +13411,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "nachdem bir basamak geri: Präsens ↔ Perfekt, Präteritum ↔ Plusquamperfekt.",
+     "textTr": "Yazıda güvenli eşleşme: nachdem bir basamak geri: Präsens ↔ Perfekt, Präteritum ↔ Plusquamperfekt. Bu yalnız nachdem içindir; sobald, als, während zaman kaydırmaz: Sobald der Film begann, schlief er ein.",
      "_denetim_kimligi": "B1-22-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -13768,7 +13769,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-21",
     "A2-12"
@@ -13793,7 +13794,7 @@
    "rules": [
     {
      "titleTr": "Eşzamanlılık",
-     "explanationTr": "während: iki olay aynı anda. solange: bir durum sürdüğü müddetçe.",
+     "explanationTr": "während: iki olay zamanda çakışır; kısa bir olay uzun olanın içinde de olabilir: Während ich frühstückte, klingelte das Telefon. solange: bir durum sürdüğü müddetçe (süre bir sınır ya da koşul): Solange du Fieber hast, bleibst du zu Hause.",
      "formula": "Während ich koche, hört mein Mann Musik.",
      "noteTr": "während karşıtlık da bildirebilir: Er ist fleißig, während sein Bruder faul ist.",
      "_denetim_kimligi": "B1-23-KR01",
@@ -13801,7 +13802,7 @@
     },
     {
      "titleTr": "Başlangıç ve son",
-     "explanationTr": "seit / seitdem: bir başlangıçtan beri (süren durum: Präsens). bis: bir sona kadar.",
+     "explanationTr": "seit / seitdem: bir başlangıçtan beri (bugün de süren durum için çoğu zaman Präsens; yan cümledeki olay bitmişse Perfekt: Seit ich angekommen bin, arbeite ich hier). bis: bir sona kadar.",
      "formula": "Seit ich in Berlin wohne, fahre ich Fahrrad. · Warte, bis ich zurückkomme.",
      "noteTr": "Türkçe: -den beri / -e kadar.",
      "_denetim_kimligi": "B1-23-KR02",
@@ -14034,7 +14035,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "seit = bugüne kadar süren çizgi → Präsens.",
+     "textTr": "seit = bugüne kadar süren çizgi → durum hâlâ sürüyorsa çoğu zaman Präsens. Geçmişe bakarken Präteritum da olur: Damals wohnte ich seit zwei Jahren dort.",
      "_denetim_kimligi": "B1-23-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -15030,7 +15031,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A2-21",
     "A2-26"
@@ -15077,8 +15078,8 @@
      "_kaynak_yolu": "/rules/2"
     },
     {
-     "titleTr": "Beklenen / beklenmeyen sonuç",
-     "explanationTr": "weil beklenen sonucun nedenini, obwohl beklentiye aykırı sonucu bildirir. deshalb beklenen sonucu, trotzdem beklenmeyen sonucu başlatır.",
+     "titleTr": "Neden – sonuç / beklentiye aykırılık",
+     "explanationTr": "weil / da nedeni bildirir, deshalb / deswegen sonucu başlatır. obwohl ve trotzdem ise görünen bir beklentiye aykırı durumu bildirir: obwohl yan cümlede (fiil sonda), trotzdem ana cümlede (fiil ikinci).",
      "formula": "weil ↔ obwohl · deshalb ↔ trotzdem",
      "noteTr": "Es regnet. Deshalb bleibe ich zu Hause. / Es regnet. Trotzdem gehe ich raus.",
      "_denetim_kimligi": "B1-25-KR04",
@@ -15254,7 +15255,7 @@
        ]
       }
      ],
-     "explanationTr": "Dizim aynı (fiil sonda) ama anlam ters: beklenen sonuç / beklenmeyen sonuç.",
+     "explanationTr": "Dizim aynı (fiil sonda) ama anlam ters: weil neden, obwohl beklentiye aykırılık.",
      "_denetim_kimligi": "B1-25-CT02",
      "_kaynak_yolu": "/contrasts/1"
     },
@@ -15274,7 +15275,7 @@
        "_kaynak_yolu": "/contrasts/2/items/1"
       }
      ],
-     "explanationTr": "İkisi de ana cümlede ve fiil ikinci sırada; deshalb beklenen, trotzdem beklenmeyen sonucu başlatır.",
+     "explanationTr": "İkisi de ana cümlede ve fiil ikinci sırada; deshalb sonucu, trotzdem beklentiye aykırı durumu başlatır.",
      "_denetim_kimligi": "B1-25-CT03",
      "_kaynak_yolu": "/contrasts/2"
     }
@@ -15314,7 +15315,7 @@
     {
      "wrong": "Ich gehe raus, weil es regnet. (kastedilen: yağmura rağmen)",
      "correct": "Ich gehe raus, obwohl es regnet.",
-     "explanationTr": "weil beklenen nedeni bildirir; beklentiye aykırılık için obwohl.",
+     "explanationTr": "weil nedeni bildirir; beklentiye aykırılık için obwohl.",
      "_denetim_kimligi": "B1-25-ERR04",
      "_kaynak_yolu": "/commonErrors/3",
      "_tekrar": [
@@ -15731,7 +15732,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A2-26",
     "A1-05"
@@ -15767,7 +15768,7 @@
      "titleTr": "zwar … aber",
      "explanationTr": "Bir şeyi kabul edip karşıt bir şey ekler: gerçi … ama.",
      "formula": "Die Wohnung ist zwar klein, aber sie ist billig.",
-     "noteTr": "zwar orta alanda; aber sıfır konumda.",
+     "noteTr": "zwar çoğunlukla orta alanda, Vorfeld'de de olabilir (sonra V2): Zwar ist die Wohnung klein, aber sie ist günstig. aber sıfır konumda. nicht nur … sondern auch ve je … desto ile virgül konur: Je länger ich hier lebe, desto mehr gefällt es mir.",
      "_denetim_kimligi": "B1-26-KR02",
      "_kaynak_yolu": "/rules/1"
     },
@@ -17127,7 +17128,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A2-14",
     "A2-13"
@@ -17585,7 +17586,8 @@
       "Heimat"
      ],
      "acceptedAnswers": [
-      "Ich denke oft an meine Heimat."
+      "Ich denke oft an meine Heimat.",
+      "Oft denke ich an meine Heimat."
      ],
      "explanationTr": "denken an + Akk.",
      "_denetim_kimligi": "B1-27-Q09",
@@ -21038,7 +21040,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-27",
     "A2-24"
@@ -21300,7 +21302,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "Şey → da/wo; kişi → edat + zamir. Ünlüde araya r: darauf, worüber.",
+     "textTr": "Şey ve olay → da/wo; kişi → edat + zamir (auf ihn, mit ihr, Auf wen?). Ünlüde araya r: darauf, worüber. Konuşmada kişi için de da- duyulabilir, ama yazıda edat + zamir güvenlidir.",
      "_denetim_kimligi": "B1-28-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -21642,7 +21644,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A2-13",
     "A2-08"
@@ -21667,7 +21669,7 @@
    "rules": [
     {
      "titleTr": "Akk. / Dat.",
-     "explanationTr": "Dönüşlü zamir tek nesneyse Akkusativ (mich, dich). Başka bir Akkusativ nesne de varsa dönüşlü zamir Dativ olur (mir, dir).",
+     "explanationTr": "Sık kalıp: dönüşlü zamir tek nesneyse çoğunlukla Akkusativ (mich, dich); başka bir Akkusativ nesne de varsa Dativ olur (mir, dir). Belirleyici fiilin yapısıdır: helfen, vertrauen gibi Dativ fiilleri tek nesneyle de Dativ alır (Ich vertraue mir); sich vorstellen iki yapıda farklı anlamdadır (Ich stelle mich vor / Ich stelle mir das vor).",
      "formula": "Ich wasche mich. · Ich wasche mir die Hände.",
      "noteTr": "Fark yalnız ich ve du'da görünür: er/sie/es/sie hep sich, wir uns, ihr euch.",
      "_denetim_kimligi": "B1-29-KR01",
@@ -21907,6 +21909,7 @@
      "wrong": "Ich putze meine Zähne. (doğal söyleyiş olarak)",
      "correct": "Ich putze mir die Zähne.",
      "explanationTr": "Gramer bakımından mümkün, ama vücut parçalarında Dativ dönüşlü zamir + artikel çok daha doğal.",
+     "kind": "style",
      "_denetim_kimligi": "B1-29-ERR03",
      "_kaynak_yolu": "/commonErrors/2"
     },
@@ -22275,7 +22278,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A2-27",
     "A2-12"
@@ -22300,7 +22303,7 @@
    "rules": [
     {
      "titleTr": "Zarf türleri",
-     "explanationTr": "Zaman (heute, bald, oft), yer (hier, oben, draußen), tarz (gern, schnell, allein), neden (deshalb, trotzdem). Orta alanda eğilim: zaman – neden – tarz – yer (A2-27).",
+     "explanationTr": "Zaman (heute, bald, oft), yer (hier, oben, draußen), tarz (gern, allein; zarf görevinde sıfat: schnell), neden/sonuç (deshalb = bu nedenle), karşıtlık/ödünleme (trotzdem = buna rağmen). Orta alanda nötr sıra eğilimi: zaman – neden – tarz – yer (A2-27); vurgu bu sırayı değiştirebilir.",
      "formula": "Ich fahre morgen deshalb allein dorthin.",
      "noteTr": "Bu bir eğilimdir; vurgu sırayı değiştirebilir.",
      "_denetim_kimligi": "B1-30-KR01",
@@ -22316,7 +22319,7 @@
     },
     {
      "titleTr": "1. konum",
-     "explanationTr": "Herhangi bir öğe 1. konuma gelebilir: vurgu ya da bağlantı için. Fiil her zaman ikinci kalır, özne fiilin arkasına geçer.",
+     "explanationTr": "Herhangi bir öğe 1. konuma gelebilir: vurgu ya da bağlantı için. Bildirme cümlesinde fiil ikinci kalır, özne fiilin arkasına geçer.",
      "formula": "Am Wochenende arbeite ich nicht. · Das weiß ich nicht.",
      "noteTr": "Bilinen bilgi (das, dort, dann) 1. konumda bağlantı kurar.",
      "_denetim_kimligi": "B1-30-KR03",
@@ -22909,7 +22912,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A1-16",
     "B1-30"
@@ -22950,7 +22953,7 @@
     },
     {
      "titleTr": "kein / doch",
-     "explanationTr": "Belirsiz veya artikelsiz isimde kein. Olumsuz bir soruya 'evet' derken doch.",
+     "explanationTr": "Belirsiz veya artikelsiz isimde kein; belirli ya da iyelikli isimde nicht (Das ist nicht mein Auto). Olumsuz bir soruya 'evet' derken doch.",
      "formula": "Hast du keine Zeit? – Doch, ich habe Zeit.",
      "noteTr": "Ja burada yanlış olur.",
      "_denetim_kimligi": "B1-31-KR03",
@@ -23164,7 +23167,8 @@
     {
      "wrong": "Ich habe nicht ein Auto.",
      "correct": "Ich habe kein Auto.",
-     "explanationTr": "Belirsiz isim: kein.",
+     "explanationTr": "Belirsiz isim: kein. Sayıya vurgu yapılıyorsa nicht ein mümkündür: Ich habe nicht ein Auto, sondern zwei.",
+     "kind": "context",
      "_denetim_kimligi": "B1-31-ERR04",
      "_kaynak_yolu": "/commonErrors/3",
      "_tekrar": [
@@ -24145,7 +24149,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "intro",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A2-01",
     "B1-06"
@@ -24170,7 +24174,7 @@
    "rules": [
     {
      "titleTr": "Partizip I",
-     "explanationTr": "Mastar + -d: weinen → weinend. Eylem o anda sürüyor, isim eylemi yapıyor.",
+     "explanationTr": "Mastar + -d: weinen → weinend. Eylem cümlenin anlattığı zamanla aynı anda sürüyor ve isim eylemi yapıyor (etken): die damals in Berlin lebende Frau = die Frau, die damals in Berlin lebte.",
      "formula": "das weinende Kind = das Kind, das weint",
      "noteTr": "Türkçe '-en / -an': ağlayan çocuk.",
      "_denetim_kimligi": "B1-33-KR01",
@@ -24178,7 +24182,7 @@
     },
     {
      "titleTr": "Partizip II",
-     "explanationTr": "Eylem bitmiş ya da isim eylemden etkilenmiş (edilgen).",
+     "explanationTr": "Geçişli fiilde isim eylemden etkilenmiştir (edilgen): das gekochte Ei. sein ile Perfekt yapan fiilde isim eylemi yapmış ve bitirmiştir (etken): der angekommene Zug = der Zug, der angekommen ist.",
      "formula": "das gekochte Ei = das Ei, das gekocht wurde",
      "noteTr": "Türkçe '-miş / -lmış': haşlanmış yumurta.",
      "_denetim_kimligi": "B1-33-KR02",
@@ -24323,7 +24327,7 @@
      "items": [
       {
        "de": "das kochende Wasser",
-       "tr": "kaynayan su (şu an)",
+       "tr": "kaynayan su (o sırada kaynıyor)",
        "_denetim_kimligi": "B1-33-CT01-1",
        "_kaynak_yolu": "/contrasts/0/items/0"
       },
@@ -24405,7 +24409,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "-end = '-en/-an' (şu an yapıyor); ge-…-t/-en = '-miş' (yapılmış).",
+     "textTr": "-end = '-en/-an' (o sırada yapıyor); Partizip II = '-miş': geçişli fiilde edilgen (das bezahlte Ticket: ödenmiş), sein alan fiilde etken (der angekommene Zug: gelmiş). Her Partizip II ge- almaz: repariert, bezahlt.",
      "_denetim_kimligi": "B1-33-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -24744,7 +24748,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-12",
     "B1-11",
@@ -24758,13 +24762,13 @@
    "subtopics": [
     "yan cümle önce ve sonra virgül",
     "ilgi cümlesi iki yanda",
-    "zu-mastarda zorunlu virgül: um, ohne, statt; isme ve işaret sözcüğüne bağlı",
+    "zu-mastarda virgül: genişletilmiş mastar öbeği, um / ohne / statt, tek sözcüklü mastar, çok parçalı yüklem",
     "und / oder önünde virgül yok (sayımda)",
     "doğrudan konuşma: „…“"
    ],
    "objectivesTr": [
     "Ana ve yan cümle arasına virgül koyar; ortadaki yan ve ilgi cümlesini iki virgülle ayırır.",
-    "zu-mastarda virgülün zorunlu olduğu durumları uygular (um/ohne/statt, isme bağlı, işaret sözcüğü).",
+    "zu-mastarda virgülün zorunlu olduğu (genişletilmiş öbek, um/ohne/statt), isteğe bağlı olduğu (tek sözcüklü mastar) ve konmadığı (çok parçalı yüklem) durumları ayırır.",
     "Sayımda und/oder önüne virgül koymaz; doğrudan konuşmayı Almanca tırnak ve noktalama ile yazar."
    ],
    "rules": [
@@ -24778,9 +24782,9 @@
     },
     {
      "titleTr": "zu-mastar",
-     "explanationTr": "Virgül zorunlu: um, ohne, statt, anstatt, außer, als ile başlıyorsa; bir isme bağlıysa (die Möglichkeit, … zu); işaret sözcüğü varsa (es, daran, darauf). Diğer durumlarda isteğe bağlı.",
-     "formula": "Ich lerne, um die Prüfung zu bestehen. · Ich denke daran, dich anzurufen.",
-     "noteTr": "Ich versuche(,) pünktlich zu sein. — virgül isteğe bağlı.",
+     "explanationTr": "Resmî kurala (2024) göre zu-mastar öbeği bir yan cümle gibi virgülle ayrılır: başka sözcüklerle genişletilmişse (Ich versuche, pünktlich zu sein. Ich habe vergessen, dich anzurufen.) ve her zaman um, ohne, statt, anstatt, außer, als ile başlıyorsa. Tek sözcüklü (genişletilmemiş) mastarda virgül isteğe bağlıdır: Ich versuche(,) abzunehmen. zu-mastar çekimli fiille birlikte çok parçalı bir yüklem oluşturuyorsa virgül konmaz: Du brauchst nicht zu kommen. Er scheint zu schlafen. Der Antrag ist einzureichen.",
+     "formula": "Ich lerne, um die Prüfung zu bestehen. · Ich versuche, jeden Tag Deutsch zu lernen. · Ich versuche(,) abzunehmen.",
+     "noteTr": "Eski (2006) kuralda genişletilmiş mastarda da virgül çoğu zaman isteğe bağlıydı; bu artık güncel değildir.",
      "_denetim_kimligi": "B1-34-KR02",
      "_kaynak_yolu": "/rules/1"
     },
@@ -24971,23 +24975,19 @@
      "titleTr": "Zorunlu / isteğe bağlı (zu)",
      "items": [
       {
-       "de": "Ich lerne, um die Prüfung zu bestehen.",
-       "tr": "um … zu: zorunlu",
+       "de": "Ich versuche, pünktlich zu sein.",
+       "tr": "genişletilmiş mastar: virgül zorunlu",
        "_denetim_kimligi": "B1-34-CT02-1",
-       "_kaynak_yolu": "/contrasts/1/items/0",
-       "_tekrar": [
-        "B1-13-CT02-1",
-        "B1-14-ERR04:dogru"
-       ]
+       "_kaynak_yolu": "/contrasts/1/items/0"
       },
       {
-       "de": "Ich versuche(,) pünktlich zu sein.",
-       "tr": "isteğe bağlı",
+       "de": "Ich versuche(,) abzunehmen.",
+       "tr": "tek sözcüklü mastar: virgül isteğe bağlı",
        "_denetim_kimligi": "B1-34-CT02-2",
        "_kaynak_yolu": "/contrasts/1/items/1"
       }
      ],
-     "explanationTr": "um/ohne/statt, isim ve işaret sözcüğünde zorunlu.",
+     "explanationTr": "Genişletilmiş öbekte ve um/ohne/statt ile virgül zorunlu; tek sözcüklü mastarda isteğe bağlı; çok parçalı yüklemde (Du brauchst nicht zu kommen) virgül yok.",
      "_denetim_kimligi": "B1-34-CT02",
      "_kaynak_yolu": "/contrasts/1"
     }
@@ -25037,7 +25037,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "Fiil sona gidiyorsa virgül kapıyı açar: …, dass … / …, weil … / …, der …",
+     "textTr": "Yan cümleyi virgül ayırır; çoğu zaman fiil sona gider: …, dass … / …, weil … / …, der … Ama bağlaçsız yan cümleler de virgül alır: Hätte ich Zeit, käme ich. Ich glaube, er kommt.",
      "_denetim_kimligi": "B1-34-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -25127,25 +25127,25 @@
     {
      "id": "B1-34-Q04",
      "type": "multiple_choice",
-     "promptTr": "Hangisinde virgül ZORUNLU?",
+     "promptTr": "Hangisinde virgül KONMAZ?",
      "options": [
       {
        "id": "a",
-       "text": "Er ging, ohne zu bezahlen."
+       "text": "Du brauchst nicht zu kommen."
       },
       {
        "id": "b",
-       "text": "Ich versuche, pünktlich zu sein."
+       "text": "Er ging(,) ohne zu bezahlen."
       },
       {
        "id": "c",
-       "text": "Er hofft, bald zu kommen."
+       "text": "Ich versuche(,) pünktlich zu sein."
       }
      ],
      "correctOptionIds": [
       "a"
      ],
-     "explanationTr": "ohne … zu: zorunlu; diğerlerinde isteğe bağlı.",
+     "explanationTr": "brauchen + zu çok parçalı yüklem: virgül yok. ohne … zu ve genişletilmiş zu-mastar öbeğinde virgül zorunludur: Er ging, ohne zu bezahlen. Ich versuche, pünktlich zu sein.",
      "_denetim_kimligi": "B1-34-Q04",
      "_kaynak_yolu": "/practice/3"
     },
@@ -25411,13 +25411,22 @@
      "_kaynak_yolu": "/sourceRefs/1"
     },
     {
+     "sourceId": "REGELWERK",
+     "scope": "external_reference",
+     "locator": "Amtliches Regelwerk der deutschen Rechtschreibung (2024), grammis'te yayımlanan metin: 2.3 Komma bei Nebensätzen (https://grammis.ids-mannheim.de/rechtschreibung/6203) — § 73 E1 (genişletilmiş zu-mastar yan cümlesi virgülle ayrılır), E2 (genişletilmemiş zu-mastar: iki yorum, virgül serbest), E4 (çok parçalı yüklemde virgül yok)",
+     "url": "https://grammis.ids-mannheim.de/rechtschreibung/6203",
+     "checkedOn": "2026-12-26",
+     "_denetim_kimligi": "B1-34-SRC03",
+     "_kaynak_yolu": "/sourceRefs/2"
+    },
+    {
      "sourceId": "DUDEN",
      "scope": "external_reference",
      "locator": "Duden, Rechtschreibregeln: Komma (https://www.duden.de/sprachwissen/rechtschreibregeln/komma) — yan cümleler (§ 73), zu-mastar (D 117), sayım ve und/oder (D 100–104), aber/doch/sondern",
      "url": "https://www.duden.de/sprachwissen/rechtschreibregeln/komma",
      "checkedOn": "2026-12-25",
-     "_denetim_kimligi": "B1-34-SRC03",
-     "_kaynak_yolu": "/sourceRefs/2"
+     "_denetim_kimligi": "B1-34-SRC04",
+     "_kaynak_yolu": "/sourceRefs/3"
     },
     {
      "sourceId": "DUDEN",
@@ -25425,8 +25434,8 @@
      "locator": "Duden, Rechtschreibregeln: Anführungszeichen (https://www.duden.de/sprachwissen/rechtschreibregeln/anfuehrungszeichen) — doğrudan konuşmadan sonra virgül (§ 79 E1)",
      "url": "https://www.duden.de/sprachwissen/rechtschreibregeln/anfuehrungszeichen",
      "checkedOn": "2026-12-25",
-     "_denetim_kimligi": "B1-34-SRC04",
-     "_kaynak_yolu": "/sourceRefs/3"
+     "_denetim_kimligi": "B1-34-SRC05",
+     "_kaynak_yolu": "/sourceRefs/4"
     }
    ],
    "reviewStatus": {
@@ -28380,11 +28389,10 @@
   },
   {
    "cumle": "Ich lerne, um die Prüfung zu bestehen.",
-   "adet": 3,
+   "adet": 2,
    "kimlikler": [
     "B1-13-CT02-1",
-    "B1-14-ERR04:dogru",
-    "B1-34-CT02-1"
+    "B1-14-ERR04:dogru"
    ]
   },
   {

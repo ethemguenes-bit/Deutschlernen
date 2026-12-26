@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "B2-02",
     "B1-16"
@@ -34,13 +34,13 @@
   "rules": [
     {
       "titleTr": "Zaman",
-      "explanationTr": "Aktarım anındaki zamana göre: eşzaman → Konj. I şimdiki (er sei); öncelik → Konj. I geçmiş (er sei gewesen, er habe gemacht); sonralık → werde + mastar.",
+      "explanationTr": "Zaman, aktarılan sözün söylendiği ana göre seçilir: o anla eşzaman → Konj. I şimdiki (er arbeite gerade); o andan önce → Konj. I geçmiş (er habe am Sonntag gearbeitet); o andan sonra → werde + mastar (er werde am Dienstag arbeiten).",
       "formula": "Er sagt, er arbeite / er habe gearbeitet / er werde arbeiten.",
       "noteTr": "Ana cümlenin zamanı (sagt / sagte) bu seçimi değiştirmez."
     },
     {
       "titleTr": "Yedek biçim",
-      "explanationTr": "Konjunktiv I Indikativ ile aynıysa (özellikle çoğulda: sie haben) Konjunktiv II kullanılır: sie hätten, sie würden kommen.",
+      "explanationTr": "Konjunktiv I Indikativ ile aynıysa (özellikle çoğulda: sie haben), aktarımı belirginleştirmek için yazıda çoğunlukla Konjunktiv II ya da würde kullanılır: sie hätten, sie würden kommen.",
       "formula": "Sie sagen, sie hätten keine Zeit.",
       "noteTr": "Günlük konuşmada çoğu zaman Indikativ ya da würde kullanılır."
     },
@@ -48,7 +48,7 @@
       "titleTr": "Soru ve emir",
       "explanationTr": "Evet/hayır sorusu → ob; W-sorusu → W-sözcüğü; emir → sollen (rica: mögen).",
       "formula": "Er fragt, ob ich komme. · Sie sagt, ich solle warten.",
-      "noteTr": "Zamirleri ve hier/heute/morgen gibi zarfları bakış açısına göre değiştir: heute → an diesem Tag."
+      "noteTr": "Zamirleri ve hier/heute/morgen gibi zarfları yalnız bakış açısı değiştiyse değiştir: başka bir günün sözünü aktarıyorsan heute → an diesem Tag; aynı gün aktarıyorsan heute kalabilir."
     }
   ],
   "tables": [
@@ -188,7 +188,8 @@
     {
       "wrong": "Sie sagen, sie haben keine Zeit. (resmî)",
       "correct": "Sie sagen, sie hätten keine Zeit.",
-      "explanationTr": "Konj. I görünmüyor → hätten."
+      "explanationTr": "Konj. I görünmüyor → hätten.",
+      "kind": "style"
     },
     {
       "wrong": "Er fragte, ob kommst du morgen.",

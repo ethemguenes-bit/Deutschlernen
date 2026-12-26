@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "prerequisiteIds": [
     "B1-01",
     "A2-02"
@@ -40,13 +40,13 @@
     },
     {
       "titleTr": "Anlam",
-      "explanationTr": "Geçmişte bir noktadan önce bitmiş olayı gösterir.",
+      "explanationTr": "Geçmişteki bir başvuru noktasından önce olanı gösterir: bitmiş bir olay ya da o ana kadar sürmüş bir durum: Sie hatte schon zwei Stunden gewartet, als der Bus endlich kam.",
       "formula": "Als ich ankam, war der Zug schon abgefahren.",
-      "noteTr": "Tek başına pek kullanılmaz; hep başka bir geçmiş olaya göre önceliği gösterir."
+      "noteTr": "Başka bir geçmiş olaya göre önceliği gösterir; o olay her zaman aynı cümlede söylenmez, bağlamdan da anlaşılabilir."
     },
     {
       "titleTr": "nachdem",
-      "explanationTr": "nachdem cümlesinde önceki olay Plusquamperfekt'te, ana cümle Präteritum'da (ya da Perfekt'te).",
+      "explanationTr": "Standart dilde nachdem cümlesi ana cümleden bir zaman basamağı öncedir: ana cümle Präteritum ise nachdem cümlesi Plusquamperfekt; ana cümle Präsens ise Perfekt. İki tarafın da Perfekt olduğu konuşma cümleleri de görülür: Nachdem sie den Brief gelesen hat, hat sie ihn weggeworfen. Önceliği nachdem zaten gösterir; bu eşleşme yazıda ve sınavda güvenli seçimdir.",
       "formula": "Nachdem er gegessen hatte, ging er spazieren.",
       "noteTr": "Ayrıntı: B1-22."
     }
@@ -179,7 +179,7 @@
     {
       "wrong": "Nachdem er gegessen hat, ging er.",
       "correct": "Nachdem er gegessen hatte, ging er.",
-      "explanationTr": "nachdem + Plusquamperfekt."
+      "explanationTr": "Standart dilde Präteritum ana cümleyle nachdem + Plusquamperfekt (hat + Präteritum karışımı yazıda hatalı sayılır)."
     },
     {
       "wrong": "Als ich kam, hatte der Zug schon abgefahren.",
@@ -289,7 +289,7 @@
       ],
       "explanationTr": "nachdem + Plusquamperfekt; ana cümle V2.",
       "optionFeedbackTr": {
-        "b": "nachdem cümlesinde Plusquamperfekt gerekir.",
+        "b": "Standart dilde Präteritum ana cümleyle nachdem cümlesinde Plusquamperfekt gerekir.",
         "c": "Ana cümlede fiil önce: fuhren wir."
       }
     },

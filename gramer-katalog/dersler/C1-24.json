@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "C1-01",
     "C1-11",
@@ -35,13 +35,13 @@
   "rules": [
     {
       "titleTr": "Samimi / konuşma",
-      "explanationTr": "du, parçacıklar (mal, halt), kısaltmalar (hab, gibt's), weil + V2, Perfekt.",
+      "explanationTr": "du, parçacıklar (mal, halt), kısaltmalar (hab, gibt's), konuşmada weil + V2 (standart yazıda weil + fiil sonda), Perfekt.",
       "formula": "Kannst du mal kurz schauen? Ich hab grad keine Zeit.",
       "noteTr": "Yazıda bilinçli üslup olarak kullanılabilir."
     },
     {
       "titleTr": "Resmî / iş",
-      "explanationTr": "Sie, Konj. II ile rica, hazır kalıplar, Nominalstil, Präteritum.",
+      "explanationTr": "Sie, Konj. II ile rica, hazır kalıplar, yer yer Nominalstil. Perfekt de uygundur: Ich habe Ihre Nachricht erhalten. Hitap kurum kültürüne de bağlıdır.",
       "formula": "Hiermit bestätige ich den Erhalt Ihrer Nachricht.",
       "noteTr": "Hitap: Sehr geehrte/r …; kapanış: Mit freundlichen Grüßen."
     },
@@ -180,7 +180,8 @@
     {
       "wrong": "Hallo Frau Dr. Lang, ich hab Ihre Mail bekommen.",
       "correct": "Sehr geehrte Frau Dr. Lang, ich habe Ihre Nachricht erhalten.",
-      "explanationTr": "Resmî yazıda kısaltma yok."
+      "explanationTr": "Resmî yazıda kısaltma yok.",
+      "kind": "style"
     },
     {
       "wrong": "Die Ergebnisse zeigen halt, dass die Methode wirkt.",

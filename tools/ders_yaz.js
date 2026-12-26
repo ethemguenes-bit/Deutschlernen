@@ -12,7 +12,7 @@ const GER_REF = { sourceId: 'GER', scope: 'framework', locator: 'CEFR Companion 
 function kaynakRefs(id, src) {
   const k = KD.konular[id];
   const G = n => `https://grammis.ids-mannheim.de/systematische-grammatik/${n}`;
-  const dis = ((k && k.dis) || []).map(x => ({ sourceId: x.sourceId, scope: 'external_reference', locator: `${x.baslik} (${x.url}) — ${x.not}`, url: x.url, checkedOn: KD.tarih }));
+  const dis = ((k && k.dis) || []).map(x => ({ sourceId: x.sourceId, scope: 'external_reference', locator: `${x.baslik} (${x.url}) — ${x.not}`, url: x.url, checkedOn: x.tarih || KD.tarih }));
   if (!k || k.tur === 'yok') return [{ sourceId: 'IDS', scope: 'rule_reference_to_check', locator: `grammis, Systematische Grammatik: ${src} — bu konuya ayrılmış sayfa bulunamadı (${KD.tarih} taraması); ${dis.length ? 'aşağıdaki grammis dışı kaynaklarla karşılaştırıldı' : 'başka kaynakla doğrulanmalı'}`, checkedOn: null }, GER_REF, ...dis];
   const url = G(k.sayfa);
   const scope = { konu: 'rule_reference', bolum: 'section_reference', kismi: 'partial_reference' }[k.tur];
@@ -42,7 +42,7 @@ function L(d) {
     tables: (d.tables || []).map(([titleTr, head, rows, noteTr]) => ({ titleTr, head, rows, ...(noteTr ? { noteTr } : {}) })),
     examples: d.ex.map(([de, tr, analysisTr]) => ({ de, tr, analysisTr })),
     contrasts: d.cmp.map(([titleTr, items, explanationTr]) => ({ titleTr, items: items.map(([de, tr]) => ({ de, tr })), explanationTr })),
-    commonErrors: d.err.map(([wrong, correct, explanationTr]) => ({ wrong, correct, explanationTr })),
+    commonErrors: d.err.map(([wrong, correct, explanationTr, kind]) => (kind ? { wrong, correct, explanationTr, kind } : { wrong, correct, explanationTr })),
     memoryAids: d.mem.map(([type, textTr]) => ({ type, textTr })),
     practice: d.q.map((q, i) => ({ id: `${t.id}-Q${pad(i + 1)}`, ...q })),
     production: d.prod.map(([type, promptTr, sampleDe, sampleTr, rubric], i) => ({ id: `${t.id}-P${pad(i + 1)}`, type, promptTr, sampleDe, sampleTr, rubric })),
@@ -55,5 +55,11 @@ function L(d) {
 }
 const files = fs.existsSync(SRC) ? fs.readdirSync(SRC).filter(f => f.endsWith('.js')).sort() : [];
 for (const f of files) vm.runInNewContext(fs.readFileSync(path.join(SRC, f), 'utf8'), { L, mc, gap, ord, tr, fix, tl, vk }, { filename: f });
-for (const l of out) fs.writeFileSync(path.join(OUT, l.id + '.json'), JSON.stringify(l, null, 2) + '\n');
+// ZUM ek alıştırmaları (zum alanı) kaynak dosyalarda değil, üretilmiş ders dosyasında tutulur: yeniden yazarken korunur.
+for (const l of out) {
+  const f = path.join(OUT, l.id + '.json');
+  const eski = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null;
+  if (eski && eski.zum) l.zum = eski.zum;
+  fs.writeFileSync(f, JSON.stringify(l, null, 2) + '\n');
+}
 console.log(out.length + ' ders yazıldı: ' + out.map(l => l.id).join(', '));

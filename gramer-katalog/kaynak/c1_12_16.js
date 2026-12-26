@@ -1,5 +1,5 @@
 // C1-12 … C1-16
-L({ id: "C1-12", cv: 2, related: ["B1-31", "C1-11", "C1-20"], src: "Fokuspartikeln",
+L({ id: "C1-12", cv: 3, related: ["B1-31", "C1-11", "C1-20"], src: "Fokuspartikeln",
   sub: ["nur / lediglich / bloß: kısıtlama", "auch / sogar / selbst: ekleme, beklenmedik dahil etme", "ausgerechnet / gerade: şaşırtıcı seçim", "erst / schon: zaman beklentisi", "kapsam: parçacığın konumu anlamı değiştirir"],
   goals: ["Odak parçacıklarının neyi odakladığını konuma göre belirler.", "nur/lediglich, sogar/selbst, ausgerechnet gibi parçacıkların örtük anlamlarını ayırt eder.", "Aynı cümlede parçacığın yerini değiştirerek farklı anlamlar üretir."],
   rules: [
@@ -25,7 +25,7 @@ L({ id: "C1-12", cv: 2, related: ["B1-31", "C1-11", "C1-20"], src: "Fokuspartike
     ["sogar / nur", [["Sogar Peter kam.", "Peter bile geldi."], ["Nur Peter kam.", "Yalnız Peter geldi."]], "Ekleme / kısıtlama."]
   ],
   err: [
-    ["Nur ich habe gestern einen Apfel gegessen. (anlam: yalnızca elma yedim)", "Ich habe gestern nur einen Apfel gegessen.", "Parçacık odaklanan öğenin önünde olmalı."],
+    ["Nur ich habe gestern einen Apfel gegessen. (anlam: yalnızca elma yedim)", "Ich habe gestern nur einen Apfel gegessen.", "nur odakladığı öğenin önüne gelir: nur ich (başka kimse değil); nur einen Apfel (başka bir şey değil; vurguyla: yalnız BİR elma). Yalnız elma yediysen, hiç başka şey yemediysen: Ich habe gestern nur Äpfel gegessen."],
     ["Er kam erst schon um zehn.", "Er kam erst um zehn.", "erst ve schon zıt; biri seçilir."],
     ["Lediglich bloß einer kam.", "Lediglich einer kam. / Bloß einer kam.", "Aynı anlamlı iki parçacık birden olmaz."],
     ["Sogar hat der Chef mitgeholfen.", "Sogar der Chef hat mitgeholfen.", "sogar odaklanan öğeyle birlikte Vorfeld'de."]
@@ -53,11 +53,11 @@ L({ id: "C1-12", cv: 2, related: ["B1-31", "C1-11", "C1-20"], src: "Fokuspartike
   rev: [["recall", "Raporu sadece o okudu.", "Nur sie hat den Bericht gelesen."], ["recognition", "Arabam tam da bugün bozuldu (sitem).", "Ausgerechnet heute ist mein Auto kaputt."], ["production", "Müdür bile yardım etti.", "Sogar der Chef hat mitgeholfen."], ["contrast", "Yalnız Anna aradı / Anna sadece aradı (gelmedi)", "Nur Anna hat angerufen. / Anna hat nur angerufen."]]
 });
 
-L({ id: "C1-13", cv: 2, related: ["B2-24", "C1-01", "C1-24"], src: "Funktionsverbgefüge",
+L({ id: "C1-13", cv: 3, related: ["B2-24", "C1-01", "C1-24"], src: "Funktionsverbgefüge",
   sub: ["in Kraft treten / setzen", "zur Sprache bringen / kommen", "in Anspruch nehmen", "zur Verfügung stellen / stehen", "Entscheidung treffen, Kritik üben, Bezug nehmen", "etken / edilgen anlamlı çiftler"],
   goals: ["Resmî metinlerdeki ileri isim-fiil kalıplarını anlar ve doğru edatla kullanır.", "Etken (bringen, setzen, stellen) ve edilgen/süreç anlamlı (kommen, treten, stehen) çiftleri ayırt eder.", "Kalıbı tek fiille sadeleştirir ya da tersini yapar."],
   rules: [
-    ["Yapı", "Anlam isimdedir; fiil (bringen, kommen, nehmen, stellen, treten) dilbilgisel çerçeveyi verir.", "zur Sprache bringen = ansprechen", "İsim çoğu zaman artikelsiz ya da kaynaşmış edatla gelir."],
+    ["Yapı", "Anlamın büyük kısmı isimdedir; fiil (bringen, kommen, nehmen, stellen, treten) dilbilgisel çerçeveyi ve başlangıç / durum / etkenlik farkını verir.", "zur Sprache bringen = ansprechen", "İsim çoğu zaman artikelsiz ya da kaynaşmış edatla gelir."],
     ["Etken / edilgen çiftler", "bringen/setzen/stellen: biri bir şeyi yapar. kommen/treten/stehen: süreç ya da durum.", "Er bringt das Thema zur Sprache. → Das Thema kommt zur Sprache.", "Edilgen yapı yerine kullanılabilir."],
     ["Üslup", "Resmî, kurumsal; bazen sürecin aşamasını vurgular (in Gang kommen = başlamak).", "Das Gesetz tritt am 1. Mai in Kraft.", "Aşırı kullanım metni ağırlaştırır."]
   ],
@@ -107,11 +107,11 @@ L({ id: "C1-13", cv: 2, related: ["B2-24", "C1-01", "C1-24"], src: "Funktionsver
   rev: [["recall", "Yeni yasa 1 Mayıs'ta yürürlüğe giriyor.", "Das neue Gesetz tritt am 1. Mai in Kraft."], ["recognition", "Danışmanlıktan yararlanabilirsiniz (isim-fiil kalıbıyla).", "Sie können die Beratung in Anspruch nehmen."], ["production", "Sorun gündeme getirildi.", "Das Problem wurde zur Sprache gebracht."], ["contrast", "Konuyu gündeme getirdi / Konu gündeme geldi", "Er brachte das Thema zur Sprache. / Das Thema kam zur Sprache."]]
 });
 
-L({ id: "C1-14", cv: 2, related: ["B2-28", "B2-25", "C1-15"], src: "Konnektoren",
+L({ id: "C1-14", cv: 3, related: ["B2-28", "B2-25", "C1-15"], src: "Konnektoren",
   sub: ["zumal: ek ve güçlendirici neden", "insofern / insofern als: sınırlayıcı onay", "indessen / indes: oysa, bu arada", "demgegenüber / hingegen: karşıtlık", "mithin / folglich / somit: sonuç", "zwar … aber / doch: ödünleme"],
   goals: ["İleri bağlayıcıları mantıksal ilişkilerine göre seçer.", "Bağlaç (fiil sonda) ile bağlayıcı zarf (V2) ayrımını uygular.", "Yakın anlamlı bağlayıcılar arasındaki nüansı (zumal ↔ weil, mithin ↔ deshalb) açıklar."],
   rules: [
-    ["Söz dizimi", "zumal, insofern als: yan cümle bağlacı (fiil sonda). indessen, demgegenüber, mithin, insofern: zarf (V2).", "…, zumal es spät ist. · Mithin ist der Vertrag ungültig.", "indessen yan cümle bağlacı olarak da kullanılabilir (eski/resmî)."],
+    ["Söz dizimi", "zumal, insofern … als, wohingegen: yan cümle bağlacı (fiil sonda): Das stimmt insofern, als die Zahlen bestätigt wurden. indessen, demgegenüber, mithin, insofern, gleichwohl: zarf (V2): Gleichwohl blieb die Frage offen.", "…, zumal es spät ist. · Mithin ist der Vertrag ungültig.", "indessen yan cümle bağlacı olarak da kullanılabilir (eski/resmî)."],
     ["Nüans", "zumal: zaten var olan bir nedene ek, güçlendirici neden. insofern: ‘bu açıdan’. demgegenüber: iki durum karşılaştırması. mithin: mantıksal sonuç (resmî).", "Wir sollten gehen, zumal es schon spät ist.", "zumal ≈ vor allem weil."],
     ["Ödünleme", "zwar … aber/doch: karşı görüşü kısmen kabul edip asıl görüşe geçmek.", "Das Angebot ist zwar günstig, aber die Qualität ist schlecht.", "Tartışma metinlerinde temel kalıp."]
   ],
@@ -161,7 +161,7 @@ L({ id: "C1-14", cv: 2, related: ["B2-28", "B2-25", "C1-15"], src: "Konnektoren"
   rev: [["recall", "Üstelik geç olduğu için gitmeliyiz.", "Wir sollten gehen, zumal es schon spät ist."], ["recognition", "Dolayısıyla başvuru geçersiz (resmî sonuç).", "Mithin ist der Antrag ungültig."], ["production", "Bu açıdan haklısın.", "Insofern hast du recht."], ["contrast", "Hasta olduğum için evde kalıyorum / Üstelik bir de hasta olduğum için evde kalıyorum", "Ich bleibe zu Hause, weil ich krank bin. / Ich bleibe zu Hause, zumal ich auch noch krank bin."]]
 });
 
-L({ id: "C1-15", cv: 2, related: ["B2-21", "C1-14", "C1-17"], src: "Restriktivsätze",
+L({ id: "C1-15", cv: 3, related: ["B2-21", "C1-14", "C1-17"], src: "Restriktivsätze",
   sub: ["soweit / sofern: … olduğu sürece/ölçüde", "es sei denn: … olmadıkça", "außer wenn / außer dass", "insofern als: … olması bakımından", "nur dass: tek fark … olması"],
   goals: ["Sınırlama ve istisna bildiren bağlaçları anlamlarına göre seçer.", "es sei denn'in ana cümle düzenini (V2) ve diğer bağlaçların fiil sonda yapısını uygular.", "Bir kuralı istisnasıyla birlikte resmî ve günlük üslupta ifade eder."],
   rules: [
@@ -192,7 +192,7 @@ L({ id: "C1-15", cv: 2, related: ["B2-21", "C1-14", "C1-17"], src: "Restriktivs�
     ["Das Hotel war schön, nur dass es war laut.", "Das Hotel war schön, nur dass es laut war.", "nur dass: fiil sonda."],
     ["Es sei denn regnet es, wir kommen.", "Wir kommen, es sei denn, es regnet.", "es sei denn ana cümleden sonra gelir."]
   ],
-  mem: [["rule", "es sei denn = 'olmadıkça', ardından düz cümle (V2)."], ["tip", "Soweit ich weiß = Bildiğim kadarıyla: hazır kalıp."]],
+  mem: [["rule", "es sei denn = '… olmadıkça / -mazsa', ardından düz cümle (V2): Ich fahre morgen, es sei denn, ich werde krank = Hastalanmazsam yarın giderim. dass ile de olur: …, es sei denn, dass jemand widerspricht."], ["tip", "Soweit ich weiß = Bildiğim kadarıyla: hazır kalıp."]],
   q: [
     mc("„Ich komme, ___ ich werde krank.“", ["es sei denn,", "sofern", "außer dass"], 0, "es sei denn + V2."),
     mc("„Soweit ich weiß, …“ ne demektir?", ["Bildiğim kadarıyla …", "Bilmediğim için …", "Bilsem de …"], 0, "Bilgi sınırı."),
@@ -215,7 +215,7 @@ L({ id: "C1-15", cv: 2, related: ["B2-21", "C1-14", "C1-17"], src: "Restriktivs�
   rev: [["recall", "Hasta olmadığım sürece yarın geleceğim.", "Ich komme morgen, es sei denn, ich werde krank."], ["recognition", "Bildiğim kadarıyla tatilde.", "Soweit ich weiß, ist er im Urlaub."], ["production", "Otel güzeldi, yalnız çok gürültülüydü.", "Das Hotel war schön, nur dass es sehr laut war."], ["contrast", "Bilgim olduğu kadarıyla doğru / Bu doğruysa planı değiştiririz", "Soweit ich informiert bin, ist das richtig. / Sofern das richtig ist, ändern wir den Plan."]]
 });
 
-L({ id: "C1-16", cv: 2, related: ["B2-18", "B2-28", "C1-23"], src: "Weiterführende Relativsätze",
+L({ id: "C1-16", cv: 3, related: ["B2-18", "B2-28", "C1-23"], src: "Weiterführende Relativsätze",
   sub: ["was: bütün önermeye gönderme", "weshalb / weswegen: … yüzünden", "wodurch / womit / worüber: wo(r) + edat", "virgül ve fiil sonda", "bağımsız cümleyle karşılaştırma"],
   goals: ["Önceki cümlenin tamamına gönderme yapan ilgi cümlelerini kurar.", "Edat gerektiren fiillerde wo(r) + edat biçimini doğru seçer.", "Bu yapıları iki ayrı cümleyle (das, deshalb) karşılaştırır."],
   rules: [
@@ -242,7 +242,7 @@ L({ id: "C1-16", cv: 2, related: ["B2-18", "B2-28", "C1-23"], src: "Weiterführe
   ],
   err: [
     ["Er kam zu spät, das mich ärgerte.", "Er kam zu spät, was mich ärgerte.", "Önermeye was."],
-    ["Sie hat bestanden, über was sich alle freuten.", "Sie hat bestanden, worüber sich alle freuten.", "Yazı dilinde wo(r) + edat."],
+    ["Sie hat bestanden, über was sich alle freuten.", "Sie hat bestanden, worüber sich alle freuten.", "Yazı dilinde wo(r) + edat.", "style"],
     ["Der Zug fiel aus, weshalb nahmen wir ein Taxi.", "Der Zug fiel aus, weshalb wir ein Taxi nahmen.", "Fiil sonda."],
     ["Er gewann, womit niemand rechnete damit.", "Er gewann, womit niemand rechnete.", "Edat tekrarlanmaz."]
   ],
