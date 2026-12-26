@@ -80,3 +80,64 @@ ASUMAN BİRİNCİ'YE NEFES OL
 ```
 Tek bir paylaşım bir hayata nefes olabilir. Lütfen #AsumanBirinciyeNefesOl etiketiyle paylaşın. 🤍
 ```
+
+---
+
+# İki bölümlük sürüm için kısa metinler
+
+## Bölüm 1/2: X
+```
+"Yavaş yavaş ölüme doğru giden bir süreç." (1/2)
+
+Öğretmen Asuman Birinci 28 Mayıs 2024'ten beri cezaevinde. Eşi Eyüp Birinci'ye göre içeri girdiğinden beri tedavi göremedi, sevk edilmedi. Vitamin istediğinde aldığı cevap: "Ben vitamin yazmam."
+
+#AsumanBirinciyeNefesOl
+```
+
+## Bölüm 2/2: X
+```
+"Her gün daha kötüye doğru gidiyor." (2/2)
+
+Eşi Eyüp Birinci'ye göre Asuman Birinci çok halsiz, yerinden kalkamıyor, arkadaşlarının desteğiyle ayakta duruyor. 3 çocuk annesi.
+
+Aile tedavisinin bir an önce yapılmasını istiyor.
+
+#AsumanBirinciyeNefesOl
+```
+
+## Bölüm 1/2: Instagram / TikTok / Facebook
+```
+"Yavaş yavaş ölüme doğru giden bir süreç." 🫁 (1/2)
+
+Öğretmen ve 3 çocuk annesi Asuman Birinci 28 Mayıs 2024'ten beri cezaevinde. Eşi Eyüp Birinci anlatıyor:
+▪️ "İçeri girdikten beri hiç tedavileri göremedi."
+▪️ "Kurum doktoru herhangi bir şey yapmadı, sevki yapmadı."
+▪️ Vitamin istediğinde: "Ben vitamin yazmam."
+
+2. bölüm profilde. Bu sese ses olun. 🤍
+İfadeler Eyüp Birinci'ye aittir.
+
+#AsumanBirinciyeNefesOl #hastamahpuslar #insanhakları #hastahakları #kadınhakları #yaşamhakkı #adaletterazisi
+```
+
+## Bölüm 2/2: Instagram / TikTok / Facebook
+```
+"Her gün daha kötüye doğru gidiyor." 💔 (2/2)
+
+Eşi Eyüp Birinci'ye göre Asuman Birinci:
+▪️ "Çok halsiz, yerinden kalkamıyor."
+▪️ "Arkadaşlarının desteğiyle ancak yaşamını devam ettirebiliyor."
+▪️ "3 tane çocuğu var; çocukları düşünmekten perişan oldu."
+
+Aile, tedavisinin bir an önce yapılmasını istiyor.
+Tek bir paylaşım bir hayata nefes olabilir. 🤍
+İfadeler Eyüp Birinci'ye aittir.
+
+#AsumanBirinciyeNefesOl #hastamahpuslar #insanhakları #hastahakları #kadınhakları #yaşamhakkı #adaletterazisi
+```
+
+## YouTube Shorts başlıkları
+```
+Bölüm 1: "Ben Vitamin Yazmam" | Asuman Birinci'ye Nefes Ol (1/2)
+Bölüm 2: "Her Gün Daha Kötüye" | Asuman Birinci'ye Nefes Ol (2/2)
+```
