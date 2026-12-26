@@ -24,7 +24,7 @@ ALL = [  # (başla, bitir, altyazı, damga)
  (69.0, 74.22, 'Yoksa Türkiye bu ayıptan, bu ölümlerin artmasıyla kesinlikle kurtulamayacaktır.', None),
  (74.67, 82.25, "Dolayısıyla burada Tayfun Kahraman'ın özellikle, öncelikle bir tahliyesinin en azından olmasını talep ediyoruz.", 'TAHLİYE')]
 PART = os.environ.get('PART', '')
-SEG = {'': ALL, '1': ALL[:2], '2': ALL[2:]}[ALL and PART]
+SEG = {'': ALL[:5], '1': ALL[:2], '2': ALL[2:5]}[PART]   # Tayfun Kahraman kesiti (ALL[5]) kullanıcı isteğiyle çıkarıldı
 if PART: OUT = f'{HERE}/335_agir_hasta_mahpus_bolum{PART}.mp4'; SC = SC + PART; os.makedirs(SC, exist_ok=True)
 KEYS = {'1400', '335', 'ağır', 'ölümü', 'kaybediyorlar.', 'idare', 'edemiyor,', 'ayıptan,', 'ölümlerin', 'Kahraman\'ın', 'tahliyesinin', 'değerlendirilmelidir.', 'yardıma'}
 OFF = [0.0]
@@ -61,7 +61,10 @@ def window(t):
     global NFR
     if NFR is None: NFR = len([f for f in os.listdir(SC) if f.endswith('.jpg')])
     k = min(int(t * FPS), NFR - 1); im = Image.open(f'{SC}/{k + 1:05d}.jpg').convert('RGB')
-    st, _ = src_time(t); return im, im.crop(crop_for(st)).resize((WS, WS), Image.LANCZOS)
+    st, _ = src_time(t); kz = ap(st, 36, 8)
+    bx = (int(550 + (600 - 550) * kz), int(380 + (475 - 380) * kz), int(740 + (890 - 740) * kz), int(515 + (680 - 515) * kz))   # kürsüdeki fotoğraf bulanıklaştırılır
+    im.paste(im.crop(bx).filter(ImageFilter.GaussianBlur(18)), bx[:2])
+    return im, im.crop(crop_for(st)).resize((WS, WS), Image.LANCZOS)
 
 def ecg(d, t, y0, amp, col):
     xs = np.arange(40, 1041, 3); tau = t - (1040 - xs) / 280; per = 0.95; ph = np.mod(tau, per)
@@ -133,7 +136,7 @@ def end_card(r):
          (1.2, 740, 'Basın toplantısındaki talepler:', M('Bold', 38), (190, 190, 196)),
          (1.6, 820, '▪ Tedavileri sağlansın', M('SemiBold', 46), WH), (2.0, 890, '▪ Hastane sevkleri hızlandırılsın', M('SemiBold', 46), WH),
          (2.4, 960, '▪ Adli Tıp süreçleri hızlandırılsın', M('SemiBold', 46), WH),
-         (3.2, 1120, 'TAYFUN KAHRAMAN', AN(110), RED), (3.5, 1235, 'TAHLİYE EDİLSİN', AN(110), WH)])
+         (3.2, 1120, 'İNSAN HAYATI', AN(110), RED), (3.5, 1235, 'ESAS ALINSIN', AN(110), WH)])
     for t0, y, s, f, c in L:
         a = ease(ap(r, t0, 0.45))
         if a > 0:

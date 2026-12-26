@@ -8,7 +8,7 @@ Cezaevlerinde 1.400 hasta mahpus var, 335'i çok ağır hasta.
 
 YENİ PARTİ Kocaeli Milletvekili ve kalp damar cerrahı Prof. Dr. Mühip Kanko: "Bir kısmı son aşamaya gelmiş, ölümü beklenen insanlar."
 
-Tedavi, sevk, Adli Tıp. Ve Tayfun Kahraman'ın tahliyesi.
+Tedavi, sevk, Adli Tıp. İnsan hayatı esas alınsın.
 
 @adalet_bakanlik
 ```
@@ -26,12 +26,12 @@ YENİ PARTİ Kocaeli Milletvekili Prof. Dr. Mühip Kanko, TBMM'deki basın topla
 Talepleri:
 ✔️ Hasta mahpusların tedavileri sağlansın
 ✔️ Hastane sevkleri ve Adli Tıp süreçleri hızlandırılsın
-✔️ Tayfun Kahraman tahliye edilsin
+✔️ İnsan hayatını esas alan bir yaklaşım benimsensin
 
 Adalet yalnızca hukuki değil, vicdani bir meseledir.
 İfadeler konuşmacıya aittir.
 
-#hastamahpuslar #TayfunKahraman #insanhakları #hastahakları #yaşamhakkı #adalet #adaletterazisi
+#hastamahpuslar #insanhakları #hastahakları #yaşamhakkı #adalet #adaletterazisi
 ```
 
 ## Facebook
@@ -40,11 +40,11 @@ Cezaevlerinde 1.400 hasta mahpus var, 335'i çok ağır hasta.
 
 YENİ PARTİ Kocaeli Milletvekili ve TBMM Sağlık Komisyonu üyesi Prof. Dr. Mühip Kanko, TBMM'de düzenlenen basın toplantısında bu rakamları paylaştı. Kanko'ya göre ağır hasta mahpusların bir kısmı kendi ihtiyaçlarını karşılayamıyor, bir kısmı ise son aşamada. Bazıları cezaevinde, bazıları da tahliyeden sonraki 30-90 gün içinde hayatını kaybediyor.
 
-Kanko, hasta mahpusların tedavilerinin sağlanmasını, sevk ve Adli Tıp süreçlerinin hızlandırılmasını ve Tayfun Kahraman'ın tahliye edilmesini talep etti.
+Kanko, hasta mahpusların tedavilerinin sağlanmasını, sevk ve Adli Tıp süreçlerinin hızlandırılmasını talep etti.
 
 İfadeler konuşmacıya aittir. Kaynak: [kaynak]
 
-#hastamahpuslar #TayfunKahraman #insanhakları
+#hastamahpuslar #insanhakları
 ```
 
 ## YouTube Shorts
@@ -54,17 +54,17 @@ Cezaevlerinde 335 Ağır Hasta Mahpus | Prof. Dr. Mühip Kanko
 ```
 **Açıklama:**
 ```
-YENİ PARTİ Kocaeli Milletvekili Prof. Dr. Mühip Kanko, TBMM'deki basın toplantısında cezaevlerinde 1.400 hasta mahpus bulunduğunu, bunların 335'inin çok ağır hasta olduğunu söyledi. Hasta mahpusların tedavilerinin sağlanmasını, sevk ve Adli Tıp süreçlerinin hızlandırılmasını ve Tayfun Kahraman'ın tahliyesini talep etti.
+YENİ PARTİ Kocaeli Milletvekili Prof. Dr. Mühip Kanko, TBMM'deki basın toplantısında cezaevlerinde 1.400 hasta mahpus bulunduğunu, bunların 335'inin çok ağır hasta olduğunu söyledi. Hasta mahpusların tedavilerinin sağlanmasını, sevk ve Adli Tıp süreçlerinin hızlandırılmasını talep etti.
 İfadeler konuşmacıya aittir. Kaynak: [kaynak]
 
-#hastamahpuslar #TayfunKahraman #shorts
+#hastamahpuslar #shorts
 ```
 
 ## TikTok
 ```
 1.400 hasta mahpus, 335'i ağır hasta. 🫀
 "Bir kısmı son aşamaya gelmiş, ölümü beklenen insanlar." – Prof. Dr. Mühip Kanko
-#hastamahpuslar #TayfunKahraman #insanhakları #keşfet
+#hastamahpuslar #insanhakları #keşfet
 ```
 
 ## Hikâye (story) metni
