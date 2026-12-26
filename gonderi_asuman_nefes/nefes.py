@@ -15,8 +15,8 @@ def M(w, s): return MS(w, s)
 def AN(s): return ImageFont.truetype(FD + 'Anton-Regular.ttf', s)
 def ap(t, a, d): return float(np.clip((t - a) / d, 0, 1))
 def ease(x): return 1 - (1 - x) ** 3
-SEG = [  # (başla, bitir, altyazı, damga)
- (86.75, 91.75, 'BIG:YAVAŞ YAVAŞ|ÖLÜME DOĞRU', None, 'Eşimin tedavisinin yapılmasını istiyoruz. Çünkü yavaş yavaş ölüme doğru giden bir süreç.'),
+ALL = [  # (başla, bitir, altyazı, damga)
+ (86.75, 91.75, 'BIG:Eşimin tedavisinin yapılmasını istiyoruz.@1.9@YAVAŞ YAVAŞ|ÖLÜME DOĞRU', None, 'Eşimin tedavisinin yapılmasını istiyoruz. Çünkü yavaş yavaş ölüme doğru giden bir süreç.'),
  (4.93, 10.6, '28 Mayıs 2024 tarihinde Antalya … cezaevine konulan Asuman Birinci\'nin eşiyim.', '28 MAYIS 2024', None),
  (26.15, 29.9, 'İçeri girdikten beri hiç tedavileri göremedi.', 'TEDAVİ YOK', None),
  (42.98, 46.6, 'Kurum doktoru herhangi bir şey yapmadı, sevki yapmadı.', 'SEVK YOK', None),
@@ -24,7 +24,11 @@ SEG = [  # (başla, bitir, altyazı, damga)
  (67.1, 75.95, 'Şu an içeride şahsi işlerini bile görmekte zorlanıyor. Çok halsiz, yerinden kalkamıyor. Arkadaşlarının desteğiyle ancak yaşamını devam ettirebiliyor.', 'YERİNDEN KALKAMIYOR', None),
  (100.1, 105.7, 'Şimdi eşim de yavaş yavaş ciddi bir işkence içerisinde yaşam mücadelesi veriyor.', None, None),
  (106.2, 112.3, 'Bir an önce tedavisinin yapılmasını istiyoruz. 3 tane çocuğu var; zaten bu çocukları düşünmekten kendisi perişan oldu.', '3 ÇOCUK ANNESİ', None),
- (112.7, 115.62, 'Bir de hastalıkla mücadele ediyor. Her gün daha kötüye doğru gidiyor.', 'HER GÜN DAHA KÖTÜ', None)]
+ (112.7, 115.62, 'Bir de hastalıkla mücadele ediyor. Her gün daha kötüye doğru gidiyor.', 'HER GÜN DAHA KÖTÜ', None),
+ (112.7, 115.62, 'BIG:Bir de hastalıkla mücadele ediyor.@1.45@HER GÜN|DAHA KÖTÜYE', None, None)]
+PART = os.environ.get('PART', '')
+SEG = {'': ALL[:9], '1': ALL[0:5], '2': [ALL[9], ALL[5], ALL[6], ALL[7]]}[PART]
+if PART: OUT = f'{HERE}/asuman_birinci_nefes_ol_bolum{PART}.mp4'; SC = SC + PART; os.makedirs(SC, exist_ok=True)
 KEYS = {'ölüme', 'tedavileri', 'göremedi.', 'sevki', 'yazmam"', 'düşürdüm', 'kalkamıyor.', 'işkence', 'çocuğu', 'kötüye', 'tedavisinin', 'halsiz,'}
 OFF = [0.0]
 for a, b, *_ in SEG: OFF.append(round(OFF[-1] + b - a, 3))
@@ -40,8 +44,9 @@ def chunks(text):
 CAPS = []   # (t0, t1, text, big)
 for i, (a, b, cap, st, full) in enumerate(SEG):
     if cap.startswith('BIG:'):
-        CAPS.append((OFF[i], OFF[i] + 1.9, 'Eşimin tedavisinin yapılmasını istiyoruz.', False))
-        CAPS.append((OFF[i] + 1.9, OFF[i + 1], cap[4:], True)); continue
+        pre, tb, big = cap[4:].split('@'); tb = float(tb)
+        CAPS.append((OFF[i], OFF[i] + tb, pre, False))
+        CAPS.append((OFF[i] + tb, OFF[i + 1], big, True)); continue
     cs = chunks(cap); tot = sum(len(c) for c in cs); t = OFF[i]
     for c in cs:
         d = (b - a) * len(c) / tot; CAPS.append((t, t + d, c, False)); t += d
@@ -121,7 +126,7 @@ def frame(t):
     # monitör şeridi
     d.line([(40, 1660), (1040, 1660)], fill=(255, 255, 255, 40), width=1)
     d.ellipse([40, 1688, 64, 1712], fill=RED + (255 if int(t * 2) % 2 == 0 else 120,)); d.text((76, 1700), 'ASUMAN BİRİNCİ', font=M('Black', 30), fill=RED + (255 if int(t * 2) % 2 == 0 else 150,), anchor='lm')
-    d.text((1040, 1700), 'Ailesine göre sağlık durumu kritik', font=M('Medium', 26), fill=(200, 200, 205, 255), anchor='rm')
+    d.text((1040, 1700), ('BÖLÜM ' + PART + '/2 · ' if PART else '') + 'Ailesine göre sağlık durumu kritik', font=M('Medium', 26), fill=(200, 200, 205, 255), anchor='rm')
     ecg(d, t, 1830, 70, RED)
     im = im.convert('RGB')
     if t < 0.35: im = Image.blend(Image.new('RGB', im.size, (0, 0, 0)), im, 0.4 + 0.6 * ap(t, 0, 0.35))
@@ -134,7 +139,8 @@ def end_card(r):
     im = Image.new('RGBA', (W, H), (5, 5, 7, 255)); d = ImageDraw.Draw(im)
     L = [(0.2, 520, 'ASUMAN BİRİNCİ', AN(110), WH), (0.7, 640, 'Öğretmen · 3 çocuk annesi', M('Bold', 44), (210, 210, 215)),
          (1.3, 780, "28 Mayıs 2024'ten beri cezaevinde.", M('SemiBold', 44), WH),
-         (1.9, 850, 'Eşine göre tedavisi yapılmıyor,', M('SemiBold', 44), WH), (2.3, 920, 'her gün daha kötüye gidiyor.', M('SemiBold', 44), WH),
+         (1.9, 850, 'Eşine göre tedavisi yapılmıyor,' if PART != '1' else 'Eşine göre tedavi göremiyor,', M('SemiBold', 44), WH),
+         (2.3, 920, 'her gün daha kötüye gidiyor.' if PART != '1' else 'sevk edilmiyor.', M('SemiBold', 44), WH),
          (3.1, 1090, 'TEDAVİSİ YAPILSIN.', AN(120), RED), (3.9, 1220, "Asuman Birinci'ye nefes ol.", M('Black', 52), WH)]
     for t0, y, s, f, c in L:
         a = ease(ap(r, t0, 0.45))
