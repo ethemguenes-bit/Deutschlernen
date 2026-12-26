@@ -16,13 +16,16 @@ def M(w, s): return MS(w, s)
 def AN(s): return ImageFont.truetype(FD + 'Anton-Regular.ttf', s)
 def ap(t, a, d): return float(np.clip((t - a) / d, 0, 1))
 def ease(x): return 1 - (1 - x) ** 3
-SEG = [  # (başla, bitir, altyazı, damga)
+ALL = [  # (başla, bitir, altyazı, damga)
  (14.9, 18.1, 'Şu anda cezaevinde 1400 tane hasta mahpus var.', None),
  (20.96, 35.2, "Bunlardan 335 tanesi çok ağır derecede hasta. Ağır hastalık ne demek biliyor musunuz? Bir kısmı kendi başına artık idare edemiyor, mutlaka yardıma ihtiyacı var. Bir kısmı da artık son aşamaya gelmiş, ölümü beklenen insanlar.", 'ÖLÜMÜ BEKLENEN İNSANLAR'),
  (35.99, 49.74, 'Dolayısıyla baktığımızda bu insanların bir kısmı hemen cezaevinde hayatlarını kaybediyorlar. Bir kısmı ise cezaevinden çıktıktan sonra 30, 60 veya 90 günlük dönemde hayatlarını kaybediyorlar.', '30 · 60 · 90 GÜN'),
  (53.84, 56.58, 'Hasta mahpuslar özel olarak değerlendirilmelidir.', None),
  (69.0, 74.22, 'Yoksa Türkiye bu ayıptan, bu ölümlerin artmasıyla kesinlikle kurtulamayacaktır.', None),
  (74.67, 82.25, "Dolayısıyla burada Tayfun Kahraman'ın özellikle, öncelikle bir tahliyesinin en azından olmasını talep ediyoruz.", 'TAHLİYE')]
+PART = os.environ.get('PART', '')
+SEG = {'': ALL, '1': ALL[:2], '2': ALL[2:]}[ALL and PART]
+if PART: OUT = f'{HERE}/335_agir_hasta_mahpus_bolum{PART}.mp4'; SC = SC + PART; os.makedirs(SC, exist_ok=True)
 KEYS = {'1400', '335', 'ağır', 'ölümü', 'kaybediyorlar.', 'idare', 'edemiyor,', 'ayıptan,', 'ölümlerin', 'Kahraman\'ın', 'tahliyesinin', 'değerlendirilmelidir.', 'yardıma'}
 OFF = [0.0]
 for a, b, *_ in SEG: OFF.append(round(OFF[-1] + b - a, 3))
@@ -93,7 +96,7 @@ def counters(d, t, y=60):
     d.text((790, y + 70), f'{n2}', font=AN(120), fill=RED + (255,), anchor='mm')
     d.text((790, y + 160), 'ağır hasta', font=M('Bold', 34), fill=RED + (255,), anchor='mm')
     d.line([(540, y + 20), (540, y + 180)], fill=(255, 255, 255, 60), width=2)
-    d.text((W / 2, y + 222), 'Konuşmacının aktardığı istatistik', font=M('Medium', 24), fill=(160, 160, 166, 255), anchor='mm')
+    d.text((W / 2, y + 222), ('BÖLÜM ' + PART + '/2 · ' if PART else '') + 'Konuşmacının aktardığı istatistik', font=M('Medium', 24), fill=(160, 160, 166, 255), anchor='mm')
 
 def frame(t):
     if t >= CUT: return end_card(t - CUT)
@@ -125,10 +128,12 @@ def frame(t):
 def end_card(r):
     im = Image.new('RGBA', (W, H), (5, 5, 7, 255)); d = ImageDraw.Draw(im)
     L = [(0.1, 470, '1.400 HASTA MAHPUS', AN(96), WH), (0.5, 580, "335'İ AĞIR HASTA", AN(96), RED),
+         ] + ([(1.3, 800, '"Bir kısmı son aşamaya gelmiş,', M('SemiBold', 50), WH), (1.7, 875, 'ölümü beklenen insanlar."', M('SemiBold', 50), WH),
+               (2.3, 960, 'Prof. Dr. Mühip Kanko', M('Bold', 36), (190, 190, 196)), (3.0, 1140, 'SESSİZ KALMAYIN', AN(110), RED)] if PART == '1' else [
          (1.2, 740, 'Basın toplantısındaki talepler:', M('Bold', 38), (190, 190, 196)),
          (1.6, 820, '▪ Tedavileri sağlansın', M('SemiBold', 46), WH), (2.0, 890, '▪ Hastane sevkleri hızlandırılsın', M('SemiBold', 46), WH),
          (2.4, 960, '▪ Adli Tıp süreçleri hızlandırılsın', M('SemiBold', 46), WH),
-         (3.2, 1120, 'TAYFUN KAHRAMAN', AN(110), RED), (3.5, 1235, 'TAHLİYE EDİLSİN', AN(110), WH)]
+         (3.2, 1120, 'TAYFUN KAHRAMAN', AN(110), RED), (3.5, 1235, 'TAHLİYE EDİLSİN', AN(110), WH)])
     for t0, y, s, f, c in L:
         a = ease(ap(r, t0, 0.45))
         if a > 0:
