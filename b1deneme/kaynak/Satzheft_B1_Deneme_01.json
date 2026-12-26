@@ -1,0 +1,3123 @@
+{
+  "schema_version": "1.0.0",
+  "exam_id": "satzheft-b1-mock-001",
+  "title": "Satzheft B1 – Modellprüfung 01",
+  "edition": "2026-12-26",
+  "level": "B1",
+  "language": "de-DE",
+  "audience": "Erwachsene",
+  "notice_de": "Eigenständiger Übungstest von Satzheft. Keine offizielle Goethe-, telc- oder DTZ-Prüfung. Die Aufgaben sind neu erstellt.",
+  "notice_tr": "Özgün karma deneme sınavı; Goethe, telc veya DTZ tarafından hazırlanmış/onaylanmış resmî sınav değildir. Sınav süreleri ve değerlendirme ölçütleri Satzheft için önerilmiştir.",
+  "source_policy": "Yalnız sınav yapıları ve beceri türleri referans alındı. Soru, metin, seçenek, dinleme senaryosu ve örnek cevaplar özgün yazıldı.",
+  "format_sources": [
+    {
+      "provider": "Goethe-Institut",
+      "url": "https://www.goethe.de/ins/de/de/m/prf/gzb1/inf.html",
+      "used": "Lesen, Hören, Schreiben, Sprechen; metin türleri ve modüler yapı; sunum ve ortak plan"
+    },
+    {
+      "provider": "telc",
+      "url": "https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/",
+      "used": "Sprachbausteine, okuma, dinleme, yazılı ve sözlü iletişim"
+    },
+    {
+      "provider": "g.a.s.t.",
+      "url": "https://www.gast.de/de/forschung-entwicklung/entwicklung/auftraege/deutsch-test-fuer-zuwanderer-dtz/der-dtz-auf-einen-blick",
+      "used": "Göçmenlerin günlük yaşam ortamları, kendini tanıtma, görsel anlatım ve birlikte plan"
+    },
+    {
+      "provider": "g.a.s.t.",
+      "url": "https://www.gast.de/de/forschung-entwicklung/entwicklung/auftraege/deutsch-test-fuer-zuwanderer-dtz/faq",
+      "used": "DTZ yapısı hakkında ek bilgi; resmî süre ve değerlendirme kurallarını bu karma sınava taşımadık"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lesen",
+      "title_de": "Lesen",
+      "recommended_minutes": 65,
+      "max_raw_points": 30,
+      "parts": [
+        {
+          "id": "L1",
+          "title_de": "Teil 1 – Eine Nachricht lesen",
+          "instructions_de": "Lesen Sie den Text. Entscheiden Sie bei den Aufgaben 1–6: Richtig oder falsch?",
+          "stimuli": [
+            {
+              "id": "L1t",
+              "title_de": "Janas erster Monat im Nachbarschaftsgarten",
+              "text_de": "Hallo Mira!\nSeit Anfang April helfe ich in unserem Nachbarschaftsgarten mit. Ich hatte zuerst gedacht, dass ich dort eigenes Gemüse anbauen könnte. Tatsächlich kümmern wir uns alle zusammen um dieselben Beete. Die Ernte wird unter den Helferinnen und Helfern verteilt. Wer noch nie gegärtnert hat, bekommt am ersten Samstag eine kurze Einführung. Man muss dafür nichts bezahlen.\nIch arbeite normalerweise mittwochs nach Feierabend im Garten. Letzte Woche habe ich jedoch am Sonntag mitgeholfen, weil mein Kollege am Mittwoch krank war und ich länger im Büro bleiben musste. Über eine Nachrichtengruppe können wir unsere Termine tauschen.\nFür nächsten Monat planen wir ein Sommerfest. Jede Person soll etwas zu essen mitbringen, Getränke organisiert der Verein. Bei schlechtem Wetter findet das Fest im Gemeindehaus statt. Ich freue mich besonders darauf, endlich die Menschen aus der anderen Gartengruppe kennenzulernen. Übrigens: Wer nur einmal ausprobieren möchte, ob ihm die Arbeit gefällt, darf an einem offenen Samstag kommen. Erst danach muss man sich entscheiden, ob man Mitglied werden will.\nLiebe Grüße\nJana"
+            }
+          ],
+          "questions": [
+            {
+              "id": "L01",
+              "type": "true_false",
+              "prompt_de": "Im Garten hat jede Person ein eigenes Beet.",
+              "options": [
+                {
+                  "id": "r",
+                  "text_de": "Richtig"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Falsch"
+                }
+              ],
+              "answer_id": "f",
+              "explanation_tr": "Jana, tüm üyelerin aynı ortak sebze yataklarıyla ilgilendiğini söylüyor.",
+              "stimulus_id": "L1t",
+              "points": 1
+            },
+            {
+              "id": "L02",
+              "type": "true_false",
+              "prompt_de": "Anfänger können kostenlos eine Einführung bekommen.",
+              "options": [
+                {
+                  "id": "r",
+                  "text_de": "Richtig"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Falsch"
+                }
+              ],
+              "answer_id": "r",
+              "explanation_tr": "İlk cumartesi verilen tanıtım ücretsizdir.",
+              "stimulus_id": "L1t",
+              "points": 1
+            },
+            {
+              "id": "L03",
+              "type": "true_false",
+              "prompt_de": "Jana arbeitet jede Woche am Sonntag im Garten.",
+              "options": [
+                {
+                  "id": "r",
+                  "text_de": "Richtig"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Falsch"
+                }
+              ],
+              "answer_id": "f",
+              "explanation_tr": "Normalde çarşamba, geçen hafta istisna olarak pazar çalıştı.",
+              "stimulus_id": "L1t",
+              "points": 1
+            },
+            {
+              "id": "L04",
+              "type": "true_false",
+              "prompt_de": "Die Helfer können ihre Termine untereinander ändern.",
+              "options": [
+                {
+                  "id": "r",
+                  "text_de": "Richtig"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Falsch"
+                }
+              ],
+              "answer_id": "r",
+              "explanation_tr": "Mesaj grubu üzerinden tarihler değiştirilebilir.",
+              "stimulus_id": "L1t",
+              "points": 1
+            },
+            {
+              "id": "L05",
+              "type": "true_false",
+              "prompt_de": "Zum Sommerfest müssen alle ihre Getränke selbst mitbringen.",
+              "options": [
+                {
+                  "id": "r",
+                  "text_de": "Richtig"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Falsch"
+                }
+              ],
+              "answer_id": "f",
+              "explanation_tr": "İçecekleri dernek düzenler, yiyecek getirilir.",
+              "stimulus_id": "L1t",
+              "points": 1
+            },
+            {
+              "id": "L06",
+              "type": "true_false",
+              "prompt_de": "Interessierte dürfen den Garten testen, bevor sie Mitglied werden.",
+              "options": [
+                {
+                  "id": "r",
+                  "text_de": "Richtig"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Falsch"
+                }
+              ],
+              "answer_id": "r",
+              "explanation_tr": "Açık cumartesiye gelip üyelik kararını daha sonra verebilirler.",
+              "stimulus_id": "L1t",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "L2",
+          "title_de": "Teil 2 – Zwei Berichte",
+          "instructions_de": "Lesen Sie die beiden Texte. Wählen Sie jeweils a, b oder c.",
+          "stimuli": [
+            {
+              "id": "L2a",
+              "title_de": "Für kleine Reparaturen gemeinsam anpacken",
+              "text_de": "Im Stadtteil Lindenfeld hat vor einem halben Jahr eine offene Werkstatt begonnen. Jeden zweiten Donnerstag können Bewohner kaputte Alltagsgegenstände mitbringen. Ehrenamtliche zeigen ihnen, wie sie einfache Fehler selbst finden. So lernen die Besucher, statt ihre Dinge sofort wegzuwerfen, zunächst eine Reparatur zu versuchen. Nicht alles lässt sich dort reparieren. Bei Geräten, deren Reparatur gefährlich wäre, empfehlen die Helfer einen Fachbetrieb. Für die Nutzung der Werkstatt gibt es keinen festen Preis; Spenden helfen, Werkzeuge und Material zu kaufen. Inzwischen kommen auch viele Jugendliche. Deshalb möchte das Team im Frühjahr zusätzlich einen Workshop anbieten, in dem junge Leute den Umgang mit Werkzeug lernen."
+            },
+            {
+              "id": "L2b",
+              "title_de": "Ein neuer Weg zur Arbeit",
+              "text_de": "Das Unternehmen Nordlicht hat seine Beschäftigten gebeten, vier Wochen lang häufiger ohne Auto zur Arbeit zu kommen. Dafür durften sie kostenlos Leihfahrräder benutzen. Auch wer mit dem Zug kam, konnte sein Fahrrad sicher auf dem Firmengelände abstellen. Das Projekt war freiwillig. Von den 120 Mitarbeitenden nahmen 48 teil. Einige fuhren zum ersten Mal seit Jahren wieder Rad. Andere wechselten wegen der schlechten Busverbindung nach der ersten Woche zurück zum Auto. Besonders positiv fanden die Teilnehmenden, dass es morgens weniger voll auf dem Parkplatz war. Nach dem Versuch will die Firma die Abstellplätze behalten. Die kostenlose Fahrradleihe wird jedoch zunächst beendet, weil der Vertrag mit dem Verleiher ausläuft."
+            }
+          ],
+          "questions": [
+            {
+              "id": "L07",
+              "type": "single_choice",
+              "prompt_de": "Wobei hilft die Werkstatt den Besuchern?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Sie verkauft neue Haushaltsgeräte."
+                },
+                {
+                  "id": "b",
+                  "text_de": "Sie lernen, einfache Schäden selbst zu beheben."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Sie können jedes Gerät kostenlos abgeben."
+                }
+              ],
+              "answer_id": "b",
+              "explanation_tr": "Açık atölye, ziyaretçilere basit arızaları kendilerinin bulup onarmayı öğretir.",
+              "stimulus_id": "L2a",
+              "points": 1
+            },
+            {
+              "id": "L08",
+              "type": "single_choice",
+              "prompt_de": "Was geschieht mit Geräten, deren Reparatur riskant ist?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Die Helfer raten zu einem Fachbetrieb."
+                },
+                {
+                  "id": "b",
+                  "text_de": "Die Werkstatt wirft sie sofort weg."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Sie werden von Jugendlichen repariert."
+                }
+              ],
+              "answer_id": "a",
+              "explanation_tr": "Tehlikeli onarımlar için Fachbetrieb tavsiye ediliyor.",
+              "stimulus_id": "L2a",
+              "points": 1
+            },
+            {
+              "id": "L09",
+              "type": "single_choice",
+              "prompt_de": "Was ist für das Frühjahr geplant?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Ein Laden für neue Werkzeuge."
+                },
+                {
+                  "id": "b",
+                  "text_de": "Ein fester Eintrittspreis."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Ein Kurs für junge Menschen."
+                }
+              ],
+              "answer_id": "c",
+              "explanation_tr": "İlkbaharda gençler için alet kullanma atölyesi planlanıyor.",
+              "stimulus_id": "L2a",
+              "points": 1
+            },
+            {
+              "id": "L10",
+              "type": "single_choice",
+              "prompt_de": "Was war das Ziel des Firmenprojekts?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Mehr Parkplätze zu bauen."
+                },
+                {
+                  "id": "b",
+                  "text_de": "Mehr Menschen für Arbeitswege ohne Auto zu gewinnen."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Neue Mitarbeiter für den Zugverkehr zu finden."
+                }
+              ],
+              "answer_id": "b",
+              "explanation_tr": "Çalışanlardan dört hafta daha sık arabasız işe gelmeleri istendi.",
+              "stimulus_id": "L2b",
+              "points": 1
+            },
+            {
+              "id": "L11",
+              "type": "single_choice",
+              "prompt_de": "Warum nutzten manche wieder das Auto?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Die Fahrräder waren nicht mehr kostenlos."
+                },
+                {
+                  "id": "b",
+                  "text_de": "Die Parkplätze wurden geschlossen."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Die Busverbindung war ungünstig."
+                }
+              ],
+              "answer_id": "c",
+              "explanation_tr": "Bazı çalışanlar kötü otobüs bağlantısı nedeniyle tekrar arabaya geçti.",
+              "stimulus_id": "L2b",
+              "points": 1
+            },
+            {
+              "id": "L12",
+              "type": "single_choice",
+              "prompt_de": "Was bleibt nach dem Projekt erhalten?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Die Fahrradabstellplätze."
+                },
+                {
+                  "id": "b",
+                  "text_de": "Die kostenlose Leihmöglichkeit."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Die Pflicht zur Teilnahme."
+                }
+              ],
+              "answer_id": "a",
+              "explanation_tr": "Firma bisiklet park yerlerini koruyacak.",
+              "stimulus_id": "L2b",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "L3",
+          "title_de": "Teil 3 – Passende Angebote finden",
+          "instructions_de": "Lesen Sie die Situationen und Anzeigen. Ordnen Sie jeder Situation genau eine Anzeige (a–j) zu. Eine Anzeige darf höchstens einmal verwendet werden. X bedeutet: Es gibt kein passendes Angebot. X darf mehrfach vorkommen.",
+          "stimuli": [
+            {
+              "id": "L3ads",
+              "title_de": "Anzeigen A–J",
+              "text_de": "A | Kochabend für Berufstätige\nDonnerstags 19–21 Uhr. Schnelle vegetarische Gerichte, Zutaten inbegriffen. Anmeldung erforderlich.\n\nB | Bücherbus im Viertel\nDienstags hält unser Bus am Rathaus. Bücher können kostenlos mit Bibliotheksausweis ausgeliehen werden.\n\nC | Fahrrad-Fit\nSamstag 9–12 Uhr: Bremsen prüfen, Reifen wechseln, kleine Reparaturen üben. Eigenes Rad mitbringen.\n\nD | Deutsch sprechen im Café\nMontags 18 Uhr: Gespräche über Alltag und Arbeit. Für A2–B2, kostenlos. Kein Grammatikunterricht.\n\nE | Schwimmen für Kinder\nAnfängerkurs für Sechs- bis Achtjährige, mittwochs 16 Uhr. Hallenbad Ost.\n\nF | Digitale Hilfe für Erwachsene\nFreitags 15–17 Uhr: Fragen zu E-Mail, Smartphone und Onlineformularen. Keine Computerkenntnisse nötig.\n\nG | Familienausflug in den Wald\nSonntag 10 Uhr, kurze geführte Wanderung für Eltern mit Kindern ab vier Jahren. Anmeldung online.\n\nH | Wohnungsbörse\nOnline-Anzeigen für freie Wohnungen und WG-Zimmer. Angebote täglich aktualisiert.\n\nI | Möbelbörse am Samstag\nGebrauchte Stühle, Tische und Regale günstig kaufen. Abholung selbst organisieren.\n\nJ | Keramik am Abend\nMittwochs 19 Uhr. Vier Wochen lang eigene Tassen und Schalen herstellen. Material kostet extra."
+            }
+          ],
+          "questions": [
+            {
+              "id": "L13",
+              "type": "matching",
+              "prompt_de": "Nadia möchte nach der Arbeit mit anderen Menschen Deutsch reden.",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Kochabend für Berufstätige"
+                },
+                {
+                  "id": "b",
+                  "text_de": "Bücherbus im Viertel"
+                },
+                {
+                  "id": "c",
+                  "text_de": "Fahrrad-Fit"
+                },
+                {
+                  "id": "d",
+                  "text_de": "Deutsch sprechen im Café"
+                },
+                {
+                  "id": "e",
+                  "text_de": "Schwimmen für Kinder"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Digitale Hilfe für Erwachsene"
+                },
+                {
+                  "id": "g",
+                  "text_de": "Familienausflug in den Wald"
+                },
+                {
+                  "id": "h",
+                  "text_de": "Wohnungsbörse"
+                },
+                {
+                  "id": "i",
+                  "text_de": "Möbelbörse am Samstag"
+                },
+                {
+                  "id": "j",
+                  "text_de": "Keramik am Abend"
+                },
+                {
+                  "id": "x",
+                  "text_de": "Keine passende Anzeige"
+                }
+              ],
+              "answer_id": "d",
+              "explanation_tr": "Montag akşamı A2–B2 düzeyinde ücretsiz konuşma buluşması.",
+              "stimulus_id": "L3ads",
+              "points": 1
+            },
+            {
+              "id": "L14",
+              "type": "matching",
+              "prompt_de": "Ben möchte lernen, sein eigenes Fahrrad selbst in Ordnung zu bringen.",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Kochabend für Berufstätige"
+                },
+                {
+                  "id": "b",
+                  "text_de": "Bücherbus im Viertel"
+                },
+                {
+                  "id": "c",
+                  "text_de": "Fahrrad-Fit"
+                },
+                {
+                  "id": "d",
+                  "text_de": "Deutsch sprechen im Café"
+                },
+                {
+                  "id": "e",
+                  "text_de": "Schwimmen für Kinder"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Digitale Hilfe für Erwachsene"
+                },
+                {
+                  "id": "g",
+                  "text_de": "Familienausflug in den Wald"
+                },
+                {
+                  "id": "h",
+                  "text_de": "Wohnungsbörse"
+                },
+                {
+                  "id": "i",
+                  "text_de": "Möbelbörse am Samstag"
+                },
+                {
+                  "id": "j",
+                  "text_de": "Keramik am Abend"
+                },
+                {
+                  "id": "x",
+                  "text_de": "Keine passende Anzeige"
+                }
+              ],
+              "answer_id": "c",
+              "explanation_tr": "Fahrrad-Fit kendi bisikletinde küçük onarımları öğretir.",
+              "stimulus_id": "L3ads",
+              "points": 1
+            },
+            {
+              "id": "L15",
+              "type": "matching",
+              "prompt_de": "Leyla sucht preiswerte gebrauchte Regale für ihre Wohnung.",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Kochabend für Berufstätige"
+                },
+                {
+                  "id": "b",
+                  "text_de": "Bücherbus im Viertel"
+                },
+                {
+                  "id": "c",
+                  "text_de": "Fahrrad-Fit"
+                },
+                {
+                  "id": "d",
+                  "text_de": "Deutsch sprechen im Café"
+                },
+                {
+                  "id": "e",
+                  "text_de": "Schwimmen für Kinder"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Digitale Hilfe für Erwachsene"
+                },
+                {
+                  "id": "g",
+                  "text_de": "Familienausflug in den Wald"
+                },
+                {
+                  "id": "h",
+                  "text_de": "Wohnungsbörse"
+                },
+                {
+                  "id": "i",
+                  "text_de": "Möbelbörse am Samstag"
+                },
+                {
+                  "id": "j",
+                  "text_de": "Keramik am Abend"
+                },
+                {
+                  "id": "x",
+                  "text_de": "Keine passende Anzeige"
+                }
+              ],
+              "answer_id": "i",
+              "explanation_tr": "Mobilya pazarında ikinci el raftan söz ediliyor.",
+              "stimulus_id": "L3ads",
+              "points": 1
+            },
+            {
+              "id": "L16",
+              "type": "matching",
+              "prompt_de": "Ein Vater möchte mit seiner fünfjährigen Tochter am Sonntag in der Natur etwas unternehmen.",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Kochabend für Berufstätige"
+                },
+                {
+                  "id": "b",
+                  "text_de": "Bücherbus im Viertel"
+                },
+                {
+                  "id": "c",
+                  "text_de": "Fahrrad-Fit"
+                },
+                {
+                  "id": "d",
+                  "text_de": "Deutsch sprechen im Café"
+                },
+                {
+                  "id": "e",
+                  "text_de": "Schwimmen für Kinder"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Digitale Hilfe für Erwachsene"
+                },
+                {
+                  "id": "g",
+                  "text_de": "Familienausflug in den Wald"
+                },
+                {
+                  "id": "h",
+                  "text_de": "Wohnungsbörse"
+                },
+                {
+                  "id": "i",
+                  "text_de": "Möbelbörse am Samstag"
+                },
+                {
+                  "id": "j",
+                  "text_de": "Keramik am Abend"
+                },
+                {
+                  "id": "x",
+                  "text_de": "Keine passende Anzeige"
+                }
+              ],
+              "answer_id": "g",
+              "explanation_tr": "Aile orman gezisi dört yaş üzeri çocuklara uygundur ve pazardır.",
+              "stimulus_id": "L3ads",
+              "points": 1
+            },
+            {
+              "id": "L17",
+              "type": "matching",
+              "prompt_de": "Omar will freitagabends einen Fortgeschrittenenkurs im Schwimmen für Erwachsene besuchen.",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Kochabend für Berufstätige"
+                },
+                {
+                  "id": "b",
+                  "text_de": "Bücherbus im Viertel"
+                },
+                {
+                  "id": "c",
+                  "text_de": "Fahrrad-Fit"
+                },
+                {
+                  "id": "d",
+                  "text_de": "Deutsch sprechen im Café"
+                },
+                {
+                  "id": "e",
+                  "text_de": "Schwimmen für Kinder"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Digitale Hilfe für Erwachsene"
+                },
+                {
+                  "id": "g",
+                  "text_de": "Familienausflug in den Wald"
+                },
+                {
+                  "id": "h",
+                  "text_de": "Wohnungsbörse"
+                },
+                {
+                  "id": "i",
+                  "text_de": "Möbelbörse am Samstag"
+                },
+                {
+                  "id": "j",
+                  "text_de": "Keramik am Abend"
+                },
+                {
+                  "id": "x",
+                  "text_de": "Keine passende Anzeige"
+                }
+              ],
+              "answer_id": "x",
+              "explanation_tr": "Yüzme kursu sadece 6–8 yaş çocuklar ve başlangıç düzeyi içindir.",
+              "stimulus_id": "L3ads",
+              "points": 1
+            },
+            {
+              "id": "L18",
+              "type": "matching",
+              "prompt_de": "Sara braucht Hilfe beim Ausfüllen eines Onlineformulars.",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Kochabend für Berufstätige"
+                },
+                {
+                  "id": "b",
+                  "text_de": "Bücherbus im Viertel"
+                },
+                {
+                  "id": "c",
+                  "text_de": "Fahrrad-Fit"
+                },
+                {
+                  "id": "d",
+                  "text_de": "Deutsch sprechen im Café"
+                },
+                {
+                  "id": "e",
+                  "text_de": "Schwimmen für Kinder"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Digitale Hilfe für Erwachsene"
+                },
+                {
+                  "id": "g",
+                  "text_de": "Familienausflug in den Wald"
+                },
+                {
+                  "id": "h",
+                  "text_de": "Wohnungsbörse"
+                },
+                {
+                  "id": "i",
+                  "text_de": "Möbelbörse am Samstag"
+                },
+                {
+                  "id": "j",
+                  "text_de": "Keramik am Abend"
+                },
+                {
+                  "id": "x",
+                  "text_de": "Keine passende Anzeige"
+                }
+              ],
+              "answer_id": "f",
+              "explanation_tr": "Dijital yardım, çevrimiçi formları da kapsıyor.",
+              "stimulus_id": "L3ads",
+              "points": 1
+            },
+            {
+              "id": "L19",
+              "type": "matching",
+              "prompt_de": "Marek möchte eine Wohnung finden und sucht aktuelle Mietangebote.",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Kochabend für Berufstätige"
+                },
+                {
+                  "id": "b",
+                  "text_de": "Bücherbus im Viertel"
+                },
+                {
+                  "id": "c",
+                  "text_de": "Fahrrad-Fit"
+                },
+                {
+                  "id": "d",
+                  "text_de": "Deutsch sprechen im Café"
+                },
+                {
+                  "id": "e",
+                  "text_de": "Schwimmen für Kinder"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Digitale Hilfe für Erwachsene"
+                },
+                {
+                  "id": "g",
+                  "text_de": "Familienausflug in den Wald"
+                },
+                {
+                  "id": "h",
+                  "text_de": "Wohnungsbörse"
+                },
+                {
+                  "id": "i",
+                  "text_de": "Möbelbörse am Samstag"
+                },
+                {
+                  "id": "j",
+                  "text_de": "Keramik am Abend"
+                },
+                {
+                  "id": "x",
+                  "text_de": "Keine passende Anzeige"
+                }
+              ],
+              "answer_id": "h",
+              "explanation_tr": "Wohnungsbörse güncel boş daire ilanları sunuyor.",
+              "stimulus_id": "L3ads",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "L4",
+          "title_de": "Teil 4 – Meinungen erkennen",
+          "instructions_de": "Die Stadt diskutiert: Soll es mehr reguläre Busverbindungen geben? Lesen Sie die Beiträge. Entscheiden Sie für jede Person: Ja oder Nein.",
+          "stimuli": [
+            {
+              "id": "L4a",
+              "title_de": "Anna",
+              "text_de": "In meiner Straße fahren die Busse oft leer, besonders am späten Abend. Ich finde, man sollte die Abfahrtszeiten besser an die Nachfrage anpassen, statt das Geld für zusätzliche Busse auszugeben."
+            },
+            {
+              "id": "L4b",
+              "title_de": "Mehmet",
+              "text_de": "Auch Menschen ohne eigenes Auto müssen abends nach Hause kommen können. Wenn noch ein Bus um 23 Uhr fährt, bin ich nach meiner Spätschicht nicht auf andere angewiesen. Deshalb bin ich für zusätzliche Abendverbindungen."
+            },
+            {
+              "id": "L4c",
+              "title_de": "Rosa",
+              "text_de": "Mit einem dichteren Fahrplan könnte ich mein Auto öfter stehen lassen. Derzeit verpasse ich nach dem Sport den letzten Bus. Deshalb bin ich für zusätzliche Verbindungen."
+            },
+            {
+              "id": "L4d",
+              "title_de": "Tim",
+              "text_de": "Mehr Busse klingen gut, aber die Stadt sollte zuerst die vorhandenen Haltestellen sicherer machen. Ich halte die zusätzlichen Fahrten im Moment nicht für nötig."
+            },
+            {
+              "id": "L4e",
+              "title_de": "Lena",
+              "text_de": "Seit ich meine Mutter regelmäßig besuche, weiß ich, wie problematisch die langen Wartezeiten sind. Ein Bus pro Stunde reicht nicht. Ich würde mehr Fahrten begrüßen."
+            },
+            {
+              "id": "L4f",
+              "title_de": "Jonas",
+              "text_de": "In kleinen Wohngebieten gibt es zu wenig Fahrgäste, um mehr große Busse einzusetzen. Ein Rufbus bei Bedarf wäre sinnvoller. Den normalen Fahrplan würde ich nicht erweitern."
+            },
+            {
+              "id": "L4g",
+              "title_de": "Irina",
+              "text_de": "Ich arbeite am Wochenende. Wenn der Bus dann nur selten kommt, muss ich sehr früh los. Mehr Abfahrten würden meinen Alltag erleichtern, selbst wenn die Fahrkarte etwas teurer würde."
+            }
+          ],
+          "questions": [
+            {
+              "id": "L20",
+              "type": "yes_no",
+              "prompt_de": "Stimmt Anna für mehr reguläre Busverbindungen?",
+              "options": [
+                {
+                  "id": "j",
+                  "text_de": "Ja"
+                },
+                {
+                  "id": "n",
+                  "text_de": "Nein"
+                }
+              ],
+              "answer_id": "n",
+              "explanation_tr": "Anna ek otobüs yerine saatlerin talebe göre düzenlenmesini savunuyor.",
+              "stimulus_id": "L4a",
+              "points": 1
+            },
+            {
+              "id": "L21",
+              "type": "yes_no",
+              "prompt_de": "Stimmt Mehmet für mehr reguläre Busverbindungen?",
+              "options": [
+                {
+                  "id": "j",
+                  "text_de": "Ja"
+                },
+                {
+                  "id": "n",
+                  "text_de": "Nein"
+                }
+              ],
+              "answer_id": "j",
+              "explanation_tr": "Mehmet gece vardiyası sonrası ek/geç bağlantıyı destekliyor.",
+              "stimulus_id": "L4b",
+              "points": 1
+            },
+            {
+              "id": "L22",
+              "type": "yes_no",
+              "prompt_de": "Stimmt Rosa für mehr reguläre Busverbindungen?",
+              "options": [
+                {
+                  "id": "j",
+                  "text_de": "Ja"
+                },
+                {
+                  "id": "n",
+                  "text_de": "Nein"
+                }
+              ],
+              "answer_id": "j",
+              "explanation_tr": "Rosa açıkça ek bağlantılardan yana.",
+              "stimulus_id": "L4c",
+              "points": 1
+            },
+            {
+              "id": "L23",
+              "type": "yes_no",
+              "prompt_de": "Stimmt Tim für mehr reguläre Busverbindungen?",
+              "options": [
+                {
+                  "id": "j",
+                  "text_de": "Ja"
+                },
+                {
+                  "id": "n",
+                  "text_de": "Nein"
+                }
+              ],
+              "answer_id": "n",
+              "explanation_tr": "Tim ek seferleri şu anda gerekli görmüyor.",
+              "stimulus_id": "L4d",
+              "points": 1
+            },
+            {
+              "id": "L24",
+              "type": "yes_no",
+              "prompt_de": "Stimmt Lena für mehr reguläre Busverbindungen?",
+              "options": [
+                {
+                  "id": "j",
+                  "text_de": "Ja"
+                },
+                {
+                  "id": "n",
+                  "text_de": "Nein"
+                }
+              ],
+              "answer_id": "j",
+              "explanation_tr": "Lena daha fazla seferi memnuniyetle karşılayacak.",
+              "stimulus_id": "L4e",
+              "points": 1
+            },
+            {
+              "id": "L25",
+              "type": "yes_no",
+              "prompt_de": "Stimmt Jonas für mehr reguläre Busverbindungen?",
+              "options": [
+                {
+                  "id": "j",
+                  "text_de": "Ja"
+                },
+                {
+                  "id": "n",
+                  "text_de": "Nein"
+                }
+              ],
+              "answer_id": "n",
+              "explanation_tr": "Jonas normal tarifenin genişletilmesini istemiyor.",
+              "stimulus_id": "L4f",
+              "points": 1
+            },
+            {
+              "id": "L26",
+              "type": "yes_no",
+              "prompt_de": "Stimmt Irina für mehr reguläre Busverbindungen?",
+              "options": [
+                {
+                  "id": "j",
+                  "text_de": "Ja"
+                },
+                {
+                  "id": "n",
+                  "text_de": "Nein"
+                }
+              ],
+              "answer_id": "j",
+              "explanation_tr": "Irina ek seferlerin hayatını kolaylaştıracağını söylüyor.",
+              "stimulus_id": "L4g",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "L5",
+          "title_de": "Teil 5 – Regeln verstehen",
+          "instructions_de": "Lesen Sie die Hinweise. Wählen Sie a, b oder c.",
+          "stimuli": [
+            {
+              "id": "L5t",
+              "title_de": "Hinweise für das Gemeinschaftshaus",
+              "text_de": "Die Räume können nach vorheriger Reservierung von 8 bis 22 Uhr genutzt werden. Der Schlüssel ist am Empfang abzuholen; außerhalb der Empfangszeiten wird er in einem Schlüsselfach hinterlegt. Den Code erhalten angemeldete Gruppen per E-Mail.\nIn den Gruppenräumen dürfen Getränke und kalte Speisen mitgebracht werden. Warme Mahlzeiten sind nur in der Küche möglich. Benutztes Geschirr ist zu spülen und zurückzustellen.\nWer die Reservierung nicht wahrnehmen kann, muss spätestens am Vortag absagen. Bei späterer Absage wird eine Gebühr von 15 Euro fällig.\nNach der Veranstaltung sind die Fenster zu schließen, das Licht auszuschalten und die Möbel an ihren ursprünglichen Platz zu stellen. Der Schlüssel kommt wieder an den Empfang oder ins Schlüsselfach."
+            }
+          ],
+          "questions": [
+            {
+              "id": "L27",
+              "type": "single_choice",
+              "prompt_de": "Wie bekommt eine angemeldete Gruppe den Schlüssel nach Schließung des Empfangs?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Sie muss bis zum nächsten Tag warten."
+                },
+                {
+                  "id": "b",
+                  "text_de": "Sie erhält einen Code für das Schlüsselfach."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Sie beantragt einen neuen Schlüssel persönlich."
+                }
+              ],
+              "answer_id": "b",
+              "explanation_tr": "Resepsiyon kapalıyken e-postayla alınan kodla anahtar kutusu açılır.",
+              "stimulus_id": "L5t",
+              "points": 1
+            },
+            {
+              "id": "L28",
+              "type": "single_choice",
+              "prompt_de": "Wo darf man warme Mahlzeiten essen?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Nur in der Küche."
+                },
+                {
+                  "id": "b",
+                  "text_de": "In jedem Gruppenraum."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Nur im Freien."
+                }
+              ],
+              "answer_id": "a",
+              "explanation_tr": "Sıcak yemek yalnız mutfakta yenebilir.",
+              "stimulus_id": "L5t",
+              "points": 1
+            },
+            {
+              "id": "L29",
+              "type": "single_choice",
+              "prompt_de": "Eine Gruppe sagt am Veranstaltungstag ab. Was passiert?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Sie kann einfach einen neuen Termin wählen, ohne Kosten."
+                },
+                {
+                  "id": "b",
+                  "text_de": "Sie verliert den Schlüssel."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Sie muss 15 Euro zahlen."
+                }
+              ],
+              "answer_id": "c",
+              "explanation_tr": "En geç bir gün önce iptal edilmezse 15 Euro ücret alınır.",
+              "stimulus_id": "L5t",
+              "points": 1
+            },
+            {
+              "id": "L30",
+              "type": "single_choice",
+              "prompt_de": "Was muss die Gruppe am Ende tun?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Die Möbel in den Flur stellen."
+                },
+                {
+                  "id": "b",
+                  "text_de": "Die Möbel wieder an ihren ursprünglichen Platz stellen."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Das Licht anlassen."
+                }
+              ],
+              "answer_id": "b",
+              "explanation_tr": "Mobilyalar ilk konumuna geri konulmalıdır.",
+              "stimulus_id": "L5t",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "task_count": 30
+    },
+    {
+      "id": "sprachbausteine",
+      "title_de": "Sprachbausteine",
+      "recommended_minutes": 30,
+      "max_raw_points": 20,
+      "parts": [
+        {
+          "id": "G1",
+          "title_de": "Teil 1 – E-Mail ergänzen",
+          "instructions_de": "Lesen Sie die E-Mail. Wählen Sie für jede Lücke 1–10 die passende Lösung a, b oder c.",
+          "stimuli": [
+            {
+              "id": "G1t",
+              "title_de": "Anfrage zu einem Abendkurs",
+              "text_de": "Sehr geehrte Frau Berger,\nvielen Dank für Ihre Nachricht, (1) ___ ich gestern erhalten habe. Ich interessiere mich (2) ___ den Abendkurs, weil ich im Moment tagsüber arbeite. (3) ___ ich den Kurs besuchen kann, muss ich zuerst meine Arbeitszeiten ändern. Mein Chef hat mir gesagt, dass er (4) ___ dabei helfen kann.\nIch habe gehört, dass man sich (5) ___ Ende des Monats anmelden muss. Könnten Sie mir bitte mitteilen, (6) ___ noch Plätze frei sind? Ich würde gern mit einer Freundin kommen. Sie hat (7) ___ zwei Wochen einen neuen Job, deshalb weiß sie noch nicht, ob sie teilnehmen kann.\nWenn wir beide Zeit haben, (8) ___ wir uns sofort anmelden. Ich freue mich (9) ___ Ihre Antwort und bedanke mich (10) ___ Voraus.\nMit freundlichen Grüßen\nNora Demir"
+            }
+          ],
+          "questions": [
+            {
+              "id": "G01",
+              "type": "single_choice",
+              "prompt_de": "Lücke 1",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "die"
+                },
+                {
+                  "id": "b",
+                  "text_de": "der"
+                },
+                {
+                  "id": "c",
+                  "text_de": "das"
+                }
+              ],
+              "answer_id": "a",
+              "explanation_tr": "Nachricht dişil, ilgi zamiri Akkusativ die.",
+              "stimulus_id": "G1t",
+              "points": 1
+            },
+            {
+              "id": "G02",
+              "type": "single_choice",
+              "prompt_de": "Lücke 2",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "an"
+                },
+                {
+                  "id": "b",
+                  "text_de": "mit"
+                },
+                {
+                  "id": "c",
+                  "text_de": "für"
+                }
+              ],
+              "answer_id": "c",
+              "explanation_tr": "sich interessieren für + Akkusativ.",
+              "stimulus_id": "G1t",
+              "points": 1
+            },
+            {
+              "id": "G03",
+              "type": "single_choice",
+              "prompt_de": "Lücke 3",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Obwohl"
+                },
+                {
+                  "id": "b",
+                  "text_de": "Bevor"
+                },
+                {
+                  "id": "c",
+                  "text_de": "Seit"
+                }
+              ],
+              "answer_id": "b",
+              "explanation_tr": "Kursa başlamadan önce çalışma saatlerini değiştirmesi gerekiyor.",
+              "stimulus_id": "G1t",
+              "points": 1
+            },
+            {
+              "id": "G04",
+              "type": "single_choice",
+              "prompt_de": "Lücke 4",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "mich"
+                },
+                {
+                  "id": "b",
+                  "text_de": "mir"
+                },
+                {
+                  "id": "c",
+                  "text_de": "ich"
+                }
+              ],
+              "answer_id": "b",
+              "explanation_tr": "helfen + Dativ: mir.",
+              "stimulus_id": "G1t",
+              "points": 1
+            },
+            {
+              "id": "G05",
+              "type": "single_choice",
+              "prompt_de": "Lücke 5",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "seit"
+                },
+                {
+                  "id": "b",
+                  "text_de": "gegenüber"
+                },
+                {
+                  "id": "c",
+                  "text_de": "bis"
+                }
+              ],
+              "answer_id": "c",
+              "explanation_tr": "Son başvuru süresi bis Ende des Monats.",
+              "stimulus_id": "G1t",
+              "points": 1
+            },
+            {
+              "id": "G06",
+              "type": "single_choice",
+              "prompt_de": "Lücke 6",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "ob"
+                },
+                {
+                  "id": "b",
+                  "text_de": "weil"
+                },
+                {
+                  "id": "c",
+                  "text_de": "damit"
+                }
+              ],
+              "answer_id": "a",
+              "explanation_tr": "Dolaylı evet/hayır sorusunda ob.",
+              "stimulus_id": "G1t",
+              "points": 1
+            },
+            {
+              "id": "G07",
+              "type": "single_choice",
+              "prompt_de": "Lücke 7",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "vor"
+                },
+                {
+                  "id": "b",
+                  "text_de": "seit"
+                },
+                {
+                  "id": "c",
+                  "text_de": "für"
+                }
+              ],
+              "answer_id": "b",
+              "explanation_tr": "İki haftadır yeni işi olduğu ifade edilir; seit süreklilik bildirir.",
+              "stimulus_id": "G1t",
+              "points": 1
+            },
+            {
+              "id": "G08",
+              "type": "single_choice",
+              "prompt_de": "Lücke 8",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "wird"
+                },
+                {
+                  "id": "b",
+                  "text_de": "werden"
+                },
+                {
+                  "id": "c",
+                  "text_de": "werdet"
+                }
+              ],
+              "answer_id": "b",
+              "explanation_tr": "Özne wir; Futur I çekimi werden wir uns anmelden.",
+              "stimulus_id": "G1t",
+              "points": 1
+            },
+            {
+              "id": "G09",
+              "type": "single_choice",
+              "prompt_de": "Lücke 9",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "an"
+                },
+                {
+                  "id": "b",
+                  "text_de": "von"
+                },
+                {
+                  "id": "c",
+                  "text_de": "auf"
+                }
+              ],
+              "answer_id": "c",
+              "explanation_tr": "Beklenen gelecek cevap: sich freuen auf + Akkusativ.",
+              "stimulus_id": "G1t",
+              "points": 1
+            },
+            {
+              "id": "G10",
+              "type": "single_choice",
+              "prompt_de": "Lücke 10",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "in den"
+                },
+                {
+                  "id": "b",
+                  "text_de": "am"
+                },
+                {
+                  "id": "c",
+                  "text_de": "im"
+                }
+              ],
+              "answer_id": "c",
+              "explanation_tr": "Kalıp: im Voraus.",
+              "stimulus_id": "G1t",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "G2",
+          "title_de": "Teil 2 – Wörter einsetzen",
+          "instructions_de": "Wählen Sie für die Lücken 11–20 Wörter aus der Liste a–o. Jedes Wort darf höchstens einmal verwendet werden. Fünf Wörter bleiben übrig. Am Satzanfang ist die Großschreibung zu beachten.",
+          "stimuli": [
+            {
+              "id": "G2t",
+              "title_de": "Information für Mitarbeitende",
+              "text_de": "Liebe Kolleginnen und Kollegen,\n(11) ___ die Firma schon vor einem Jahr neue Abstellplätze versprochen hat, ist im Hof bis heute nichts passiert. Die Hausverwaltung möchte das ändern. (12) ___ der Bauarbeiten im Hof können wir den hinteren Eingang in der nächsten Woche nicht benutzen.\nBitte benutzt den Haupteingang, (13) ___ zum Büro zu gelangen. Die Handwerker haben uns gebeten, den Hof freizuhalten, (14) ___ sie genug Platz für ihre Fahrzeuge haben.\n(15) ___ der Mittagspause könnt ihr eure Räder im alten Lagerraum abstellen. (16) ___ es dort zu voll wird, gibt es einen weiteren Platz neben dem Eingang. Dort könnt ihr eure Räder (17) ___ Aufsicht abstellen; bringt deshalb unbedingt ein Schloss mit.\nWir wissen, (18) ___ die Situation für manche unbequem ist. Der gewohnte Abstellbereich ist eine Woche gesperrt; (19) ___ müssen alle Fahrräder vorübergehend an einem anderen Platz stehen. Ab nächsten Montag stehen (20) ___ überdachte als auch offene Plätze zur Verfügung.\nViele Grüße\nEuer Organisationsteam"
+            },
+            {
+              "id": "G2bank",
+              "title_de": "Wortliste",
+              "text_de": "A obwohl · B deshalb · C sowohl · D während · E statt · F wegen · G damit · H trotzdem · I bei · J um · K ohne · L seit · M wenn · N zu · O dass"
+            }
+          ],
+          "questions": [
+            {
+              "id": "G11",
+              "type": "matching",
+              "prompt_de": "Lücke 11",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "obwohl"
+                },
+                {
+                  "id": "b",
+                  "text_de": "deshalb"
+                },
+                {
+                  "id": "c",
+                  "text_de": "sowohl"
+                },
+                {
+                  "id": "d",
+                  "text_de": "während"
+                },
+                {
+                  "id": "e",
+                  "text_de": "statt"
+                },
+                {
+                  "id": "f",
+                  "text_de": "wegen"
+                },
+                {
+                  "id": "g",
+                  "text_de": "damit"
+                },
+                {
+                  "id": "h",
+                  "text_de": "trotzdem"
+                },
+                {
+                  "id": "i",
+                  "text_de": "bei"
+                },
+                {
+                  "id": "j",
+                  "text_de": "um"
+                },
+                {
+                  "id": "k",
+                  "text_de": "ohne"
+                },
+                {
+                  "id": "l",
+                  "text_de": "seit"
+                },
+                {
+                  "id": "m",
+                  "text_de": "wenn"
+                },
+                {
+                  "id": "n",
+                  "text_de": "zu"
+                },
+                {
+                  "id": "o",
+                  "text_de": "dass"
+                }
+              ],
+              "answer_id": "a",
+              "explanation_tr": "Obwohl karşıtlığı bildirir: söz verilmiş olmasına rağmen gerçekleşmedi.",
+              "stimulus_id": "G2t",
+              "points": 1
+            },
+            {
+              "id": "G12",
+              "type": "matching",
+              "prompt_de": "Lücke 12",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "obwohl"
+                },
+                {
+                  "id": "b",
+                  "text_de": "deshalb"
+                },
+                {
+                  "id": "c",
+                  "text_de": "sowohl"
+                },
+                {
+                  "id": "d",
+                  "text_de": "während"
+                },
+                {
+                  "id": "e",
+                  "text_de": "statt"
+                },
+                {
+                  "id": "f",
+                  "text_de": "wegen"
+                },
+                {
+                  "id": "g",
+                  "text_de": "damit"
+                },
+                {
+                  "id": "h",
+                  "text_de": "trotzdem"
+                },
+                {
+                  "id": "i",
+                  "text_de": "bei"
+                },
+                {
+                  "id": "j",
+                  "text_de": "um"
+                },
+                {
+                  "id": "k",
+                  "text_de": "ohne"
+                },
+                {
+                  "id": "l",
+                  "text_de": "seit"
+                },
+                {
+                  "id": "m",
+                  "text_de": "wenn"
+                },
+                {
+                  "id": "n",
+                  "text_de": "zu"
+                },
+                {
+                  "id": "o",
+                  "text_de": "dass"
+                }
+              ],
+              "answer_id": "f",
+              "explanation_tr": "wegen + Genitiv: wegen der Bauarbeiten.",
+              "stimulus_id": "G2t",
+              "points": 1
+            },
+            {
+              "id": "G13",
+              "type": "matching",
+              "prompt_de": "Lücke 13",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "obwohl"
+                },
+                {
+                  "id": "b",
+                  "text_de": "deshalb"
+                },
+                {
+                  "id": "c",
+                  "text_de": "sowohl"
+                },
+                {
+                  "id": "d",
+                  "text_de": "während"
+                },
+                {
+                  "id": "e",
+                  "text_de": "statt"
+                },
+                {
+                  "id": "f",
+                  "text_de": "wegen"
+                },
+                {
+                  "id": "g",
+                  "text_de": "damit"
+                },
+                {
+                  "id": "h",
+                  "text_de": "trotzdem"
+                },
+                {
+                  "id": "i",
+                  "text_de": "bei"
+                },
+                {
+                  "id": "j",
+                  "text_de": "um"
+                },
+                {
+                  "id": "k",
+                  "text_de": "ohne"
+                },
+                {
+                  "id": "l",
+                  "text_de": "seit"
+                },
+                {
+                  "id": "m",
+                  "text_de": "wenn"
+                },
+                {
+                  "id": "n",
+                  "text_de": "zu"
+                },
+                {
+                  "id": "o",
+                  "text_de": "dass"
+                }
+              ],
+              "answer_id": "j",
+              "explanation_tr": "Amaç ve aynı örtük özne: um … zu.",
+              "stimulus_id": "G2t",
+              "points": 1
+            },
+            {
+              "id": "G14",
+              "type": "matching",
+              "prompt_de": "Lücke 14",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "obwohl"
+                },
+                {
+                  "id": "b",
+                  "text_de": "deshalb"
+                },
+                {
+                  "id": "c",
+                  "text_de": "sowohl"
+                },
+                {
+                  "id": "d",
+                  "text_de": "während"
+                },
+                {
+                  "id": "e",
+                  "text_de": "statt"
+                },
+                {
+                  "id": "f",
+                  "text_de": "wegen"
+                },
+                {
+                  "id": "g",
+                  "text_de": "damit"
+                },
+                {
+                  "id": "h",
+                  "text_de": "trotzdem"
+                },
+                {
+                  "id": "i",
+                  "text_de": "bei"
+                },
+                {
+                  "id": "j",
+                  "text_de": "um"
+                },
+                {
+                  "id": "k",
+                  "text_de": "ohne"
+                },
+                {
+                  "id": "l",
+                  "text_de": "seit"
+                },
+                {
+                  "id": "m",
+                  "text_de": "wenn"
+                },
+                {
+                  "id": "n",
+                  "text_de": "zu"
+                },
+                {
+                  "id": "o",
+                  "text_de": "dass"
+                }
+              ],
+              "answer_id": "g",
+              "explanation_tr": "Amaç, farklı özneler: damit sie genug Platz haben.",
+              "stimulus_id": "G2t",
+              "points": 1
+            },
+            {
+              "id": "G15",
+              "type": "matching",
+              "prompt_de": "Lücke 15",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "obwohl"
+                },
+                {
+                  "id": "b",
+                  "text_de": "deshalb"
+                },
+                {
+                  "id": "c",
+                  "text_de": "sowohl"
+                },
+                {
+                  "id": "d",
+                  "text_de": "während"
+                },
+                {
+                  "id": "e",
+                  "text_de": "statt"
+                },
+                {
+                  "id": "f",
+                  "text_de": "wegen"
+                },
+                {
+                  "id": "g",
+                  "text_de": "damit"
+                },
+                {
+                  "id": "h",
+                  "text_de": "trotzdem"
+                },
+                {
+                  "id": "i",
+                  "text_de": "bei"
+                },
+                {
+                  "id": "j",
+                  "text_de": "um"
+                },
+                {
+                  "id": "k",
+                  "text_de": "ohne"
+                },
+                {
+                  "id": "l",
+                  "text_de": "seit"
+                },
+                {
+                  "id": "m",
+                  "text_de": "wenn"
+                },
+                {
+                  "id": "n",
+                  "text_de": "zu"
+                },
+                {
+                  "id": "o",
+                  "text_de": "dass"
+                }
+              ],
+              "answer_id": "d",
+              "explanation_tr": "während der Mittagspause: öğle arası sırasında.",
+              "stimulus_id": "G2t",
+              "points": 1
+            },
+            {
+              "id": "G16",
+              "type": "matching",
+              "prompt_de": "Lücke 16",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "obwohl"
+                },
+                {
+                  "id": "b",
+                  "text_de": "deshalb"
+                },
+                {
+                  "id": "c",
+                  "text_de": "sowohl"
+                },
+                {
+                  "id": "d",
+                  "text_de": "während"
+                },
+                {
+                  "id": "e",
+                  "text_de": "statt"
+                },
+                {
+                  "id": "f",
+                  "text_de": "wegen"
+                },
+                {
+                  "id": "g",
+                  "text_de": "damit"
+                },
+                {
+                  "id": "h",
+                  "text_de": "trotzdem"
+                },
+                {
+                  "id": "i",
+                  "text_de": "bei"
+                },
+                {
+                  "id": "j",
+                  "text_de": "um"
+                },
+                {
+                  "id": "k",
+                  "text_de": "ohne"
+                },
+                {
+                  "id": "l",
+                  "text_de": "seit"
+                },
+                {
+                  "id": "m",
+                  "text_de": "wenn"
+                },
+                {
+                  "id": "n",
+                  "text_de": "zu"
+                },
+                {
+                  "id": "o",
+                  "text_de": "dass"
+                }
+              ],
+              "answer_id": "m",
+              "explanation_tr": "wenn koşulu: yer dolarsa alternatif var.",
+              "stimulus_id": "G2t",
+              "points": 1
+            },
+            {
+              "id": "G17",
+              "type": "matching",
+              "prompt_de": "Lücke 17",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "obwohl"
+                },
+                {
+                  "id": "b",
+                  "text_de": "deshalb"
+                },
+                {
+                  "id": "c",
+                  "text_de": "sowohl"
+                },
+                {
+                  "id": "d",
+                  "text_de": "während"
+                },
+                {
+                  "id": "e",
+                  "text_de": "statt"
+                },
+                {
+                  "id": "f",
+                  "text_de": "wegen"
+                },
+                {
+                  "id": "g",
+                  "text_de": "damit"
+                },
+                {
+                  "id": "h",
+                  "text_de": "trotzdem"
+                },
+                {
+                  "id": "i",
+                  "text_de": "bei"
+                },
+                {
+                  "id": "j",
+                  "text_de": "um"
+                },
+                {
+                  "id": "k",
+                  "text_de": "ohne"
+                },
+                {
+                  "id": "l",
+                  "text_de": "seit"
+                },
+                {
+                  "id": "m",
+                  "text_de": "wenn"
+                },
+                {
+                  "id": "n",
+                  "text_de": "zu"
+                },
+                {
+                  "id": "o",
+                  "text_de": "dass"
+                }
+              ],
+              "answer_id": "k",
+              "explanation_tr": "ohne Aufsicht: gözetimsiz; bu yüzden kilit öneriliyor.",
+              "stimulus_id": "G2t",
+              "points": 1
+            },
+            {
+              "id": "G18",
+              "type": "matching",
+              "prompt_de": "Lücke 18",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "obwohl"
+                },
+                {
+                  "id": "b",
+                  "text_de": "deshalb"
+                },
+                {
+                  "id": "c",
+                  "text_de": "sowohl"
+                },
+                {
+                  "id": "d",
+                  "text_de": "während"
+                },
+                {
+                  "id": "e",
+                  "text_de": "statt"
+                },
+                {
+                  "id": "f",
+                  "text_de": "wegen"
+                },
+                {
+                  "id": "g",
+                  "text_de": "damit"
+                },
+                {
+                  "id": "h",
+                  "text_de": "trotzdem"
+                },
+                {
+                  "id": "i",
+                  "text_de": "bei"
+                },
+                {
+                  "id": "j",
+                  "text_de": "um"
+                },
+                {
+                  "id": "k",
+                  "text_de": "ohne"
+                },
+                {
+                  "id": "l",
+                  "text_de": "seit"
+                },
+                {
+                  "id": "m",
+                  "text_de": "wenn"
+                },
+                {
+                  "id": "n",
+                  "text_de": "zu"
+                },
+                {
+                  "id": "o",
+                  "text_de": "dass"
+                }
+              ],
+              "answer_id": "o",
+              "explanation_tr": "wissen, dass: içerik yan cümlesi.",
+              "stimulus_id": "G2t",
+              "points": 1
+            },
+            {
+              "id": "G19",
+              "type": "matching",
+              "prompt_de": "Lücke 19",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "obwohl"
+                },
+                {
+                  "id": "b",
+                  "text_de": "deshalb"
+                },
+                {
+                  "id": "c",
+                  "text_de": "sowohl"
+                },
+                {
+                  "id": "d",
+                  "text_de": "während"
+                },
+                {
+                  "id": "e",
+                  "text_de": "statt"
+                },
+                {
+                  "id": "f",
+                  "text_de": "wegen"
+                },
+                {
+                  "id": "g",
+                  "text_de": "damit"
+                },
+                {
+                  "id": "h",
+                  "text_de": "trotzdem"
+                },
+                {
+                  "id": "i",
+                  "text_de": "bei"
+                },
+                {
+                  "id": "j",
+                  "text_de": "um"
+                },
+                {
+                  "id": "k",
+                  "text_de": "ohne"
+                },
+                {
+                  "id": "l",
+                  "text_de": "seit"
+                },
+                {
+                  "id": "m",
+                  "text_de": "wenn"
+                },
+                {
+                  "id": "n",
+                  "text_de": "zu"
+                },
+                {
+                  "id": "o",
+                  "text_de": "dass"
+                }
+              ],
+              "answer_id": "b",
+              "explanation_tr": "deshalb: alışılmış park alanı kapalı olduğu için bisikletler geçici olarak başka yere konmalı.",
+              "stimulus_id": "G2t",
+              "points": 1
+            },
+            {
+              "id": "G20",
+              "type": "matching",
+              "prompt_de": "Lücke 20",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "obwohl"
+                },
+                {
+                  "id": "b",
+                  "text_de": "deshalb"
+                },
+                {
+                  "id": "c",
+                  "text_de": "sowohl"
+                },
+                {
+                  "id": "d",
+                  "text_de": "während"
+                },
+                {
+                  "id": "e",
+                  "text_de": "statt"
+                },
+                {
+                  "id": "f",
+                  "text_de": "wegen"
+                },
+                {
+                  "id": "g",
+                  "text_de": "damit"
+                },
+                {
+                  "id": "h",
+                  "text_de": "trotzdem"
+                },
+                {
+                  "id": "i",
+                  "text_de": "bei"
+                },
+                {
+                  "id": "j",
+                  "text_de": "um"
+                },
+                {
+                  "id": "k",
+                  "text_de": "ohne"
+                },
+                {
+                  "id": "l",
+                  "text_de": "seit"
+                },
+                {
+                  "id": "m",
+                  "text_de": "wenn"
+                },
+                {
+                  "id": "n",
+                  "text_de": "zu"
+                },
+                {
+                  "id": "o",
+                  "text_de": "dass"
+                }
+              ],
+              "answer_id": "c",
+              "explanation_tr": "sowohl … als auch ikili bağlacı.",
+              "stimulus_id": "G2t",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "task_count": 20
+    },
+    {
+      "id": "hoeren",
+      "title_de": "Hören",
+      "recommended_minutes": 40,
+      "max_raw_points": 30,
+      "parts": [
+        {
+          "id": "H1",
+          "title_de": "Teil 1 – Kurze Mitteilungen",
+          "instructions_de": "Lesen Sie vor jeder Mitteilung die beiden Aufgaben. Sie hören jede Mitteilung zweimal. Wählen Sie jeweils richtig/falsch und a, b oder c.",
+          "stimuli": [],
+          "questions": [
+            {
+              "id": "H01",
+              "type": "true_false",
+              "prompt_de": "Der Zahnarzttermin findet am selben Wochentag wie ursprünglich geplant statt.",
+              "options": [
+                {
+                  "id": "r",
+                  "text_de": "Richtig"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Falsch"
+                }
+              ],
+              "answer_id": "r",
+              "explanation_tr": "Önerilen alternatif aynı gün, perşembe.",
+              "stimulus_id": "H1a",
+              "points": 1
+            },
+            {
+              "id": "H02",
+              "type": "single_choice",
+              "prompt_de": "Bis wann soll die Person gegebenenfalls zurückrufen?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Bis heute Abend."
+                },
+                {
+                  "id": "b",
+                  "text_de": "Bis morgen Mittag."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Bis Donnerstag um zehn Uhr."
+                }
+              ],
+              "answer_id": "b",
+              "explanation_tr": "Bis morgen Mittag deniyor.",
+              "stimulus_id": "H1a",
+              "points": 1
+            },
+            {
+              "id": "H03",
+              "type": "true_false",
+              "prompt_de": "Der Bus fährt heute später ab.",
+              "options": [
+                {
+                  "id": "r",
+                  "text_de": "Richtig"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Falsch"
+                }
+              ],
+              "answer_id": "f",
+              "explanation_tr": "Sadece kalkış durağı değişiyor, saat değişmiyor.",
+              "stimulus_id": "H1b",
+              "points": 1
+            },
+            {
+              "id": "H04",
+              "type": "single_choice",
+              "prompt_de": "Von welcher Haltestelle fährt der Bus heute?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "B"
+                },
+                {
+                  "id": "b",
+                  "text_de": "C"
+                },
+                {
+                  "id": "c",
+                  "text_de": "D"
+                }
+              ],
+              "answer_id": "c",
+              "explanation_tr": "Haltestelle D.",
+              "stimulus_id": "H1b",
+              "points": 1
+            },
+            {
+              "id": "H05",
+              "type": "true_false",
+              "prompt_de": "Paul soll noch Brot kaufen.",
+              "options": [
+                {
+                  "id": "r",
+                  "text_de": "Richtig"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Falsch"
+                }
+              ],
+              "answer_id": "f",
+              "explanation_tr": "Nele ekmeği zaten aldı.",
+              "stimulus_id": "H1c",
+              "points": 1
+            },
+            {
+              "id": "H06",
+              "type": "single_choice",
+              "prompt_de": "Wo kann Paul den Einkauf abgeben, wenn er später kommt?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Bei Frau Yilmaz."
+                },
+                {
+                  "id": "b",
+                  "text_de": "Im Supermarkt."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Im Sportverein."
+                }
+              ],
+              "answer_id": "a",
+              "explanation_tr": "Komşu Frau Yilmaz'a bırakması isteniyor.",
+              "stimulus_id": "H1c",
+              "points": 1
+            },
+            {
+              "id": "H07",
+              "type": "true_false",
+              "prompt_de": "Die Eintrittskarten für das Konzert gelten weiterhin.",
+              "options": [
+                {
+                  "id": "r",
+                  "text_de": "Richtig"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Falsch"
+                }
+              ],
+              "answer_id": "r",
+              "explanation_tr": "Alle Eintrittskarten bleiben gültig.",
+              "stimulus_id": "H1d",
+              "points": 1
+            },
+            {
+              "id": "H08",
+              "type": "single_choice",
+              "prompt_de": "Was dürfen die Besucher nicht mit in den Saal nehmen?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Ihre Eintrittskarten."
+                },
+                {
+                  "id": "b",
+                  "text_de": "Ihre Jacken."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Getränke."
+                }
+              ],
+              "answer_id": "c",
+              "explanation_tr": "İçecekler fuayede alınabilir, salona taşınamaz.",
+              "stimulus_id": "H1d",
+              "points": 1
+            },
+            {
+              "id": "H09",
+              "type": "true_false",
+              "prompt_de": "Der Sprachkurs beginnt an einem anderen Tag.",
+              "options": [
+                {
+                  "id": "r",
+                  "text_de": "Richtig"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Falsch"
+                }
+              ],
+              "answer_id": "f",
+              "explanation_tr": "Kurs planlandığı gibi pazartesi başlıyor, sadece sınıf değişiyor.",
+              "stimulus_id": "H1e",
+              "points": 1
+            },
+            {
+              "id": "H10",
+              "type": "single_choice",
+              "prompt_de": "Was müssen die Teilnehmenden mitbringen?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Zusätzliche Arbeitsblätter."
+                },
+                {
+                  "id": "b",
+                  "text_de": "Das Kursbuch."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Einen neuen Schlüssel."
+                }
+              ],
+              "answer_id": "b",
+              "explanation_tr": "Kendi kurs kitabını getirmeli; çalışma kâğıtları okuldan.",
+              "stimulus_id": "H1e",
+              "points": 1
+            }
+          ],
+          "tracks": [
+            {
+              "id": "H1a",
+              "title_de": "Nachricht 1",
+              "max_plays": 2,
+              "preview_seconds": 25,
+              "repeat_pause_seconds": 10,
+              "post_seconds": 15,
+              "speech_segments": [
+                {
+                  "speaker": "A",
+                  "text_de": "Guten Tag, hier ist die Zahnarztpraxis König. Ihr Termin am Donnerstag um zehn Uhr muss leider verschoben werden, weil die Ärztin an einer Fortbildung teilnimmt. Wir können Ihnen am selben Tag einen Termin um halb vier anbieten. Bitte rufen Sie uns bis morgen Mittag zurück, wenn Sie den neuen Termin nicht wahrnehmen können."
+                }
+              ]
+            },
+            {
+              "id": "H1b",
+              "title_de": "Nachricht 2",
+              "max_plays": 2,
+              "preview_seconds": 25,
+              "repeat_pause_seconds": 10,
+              "post_seconds": 15,
+              "speech_segments": [
+                {
+                  "speaker": "B",
+                  "text_de": "Achtung, Fahrgäste der Linie vier in Richtung Westpark: Wegen einer Baustelle fährt der Bus heute nicht von Haltestelle B, sondern von Haltestelle D. Die Abfahrtszeit um vierzehn Uhr zwanzig bleibt unverändert. Ihr Cityticket ist auch auf dieser Verbindung gültig. Bitte folgen Sie den Schildern zum anderen Bussteig."
+                }
+              ]
+            },
+            {
+              "id": "H1c",
+              "title_de": "Nachricht 3",
+              "max_plays": 2,
+              "preview_seconds": 25,
+              "repeat_pause_seconds": 10,
+              "post_seconds": 15,
+              "speech_segments": [
+                {
+                  "speaker": "A",
+                  "text_de": "Hallo Paul, hier ist Nele. Ich bin gerade im Supermarkt. Das Brot für unser Frühstück am Samstag habe ich schon gekauft. Du musst also nur noch Käse und Obst besorgen. Falls du später kommst, lass den Einkauf bitte bei meiner Nachbarin, Frau Yilmaz. Ich bin zwischen sechs und sieben Uhr beim Sport."
+                }
+              ]
+            },
+            {
+              "id": "H1d",
+              "title_de": "Nachricht 4",
+              "max_plays": 2,
+              "preview_seconds": 25,
+              "repeat_pause_seconds": 10,
+              "post_seconds": 15,
+              "speech_segments": [
+                {
+                  "speaker": "B",
+                  "text_de": "Liebe Besucherinnen und Besucher, der Beginn des Stadtteilkonzerts wird wegen eines technischen Problems um zwanzig Minuten verschoben. Alle Eintrittskarten bleiben gültig. Die Türen zum Saal sind bereits geöffnet. Getränke können Sie im Foyer kaufen, aber bitte nicht mit in den Saal nehmen. Vielen Dank für Ihre Geduld."
+                }
+              ]
+            },
+            {
+              "id": "H1e",
+              "title_de": "Nachricht 5",
+              "max_plays": 2,
+              "preview_seconds": 25,
+              "repeat_pause_seconds": 10,
+              "post_seconds": 15,
+              "speech_segments": [
+                {
+                  "speaker": "A",
+                  "text_de": "Guten Morgen, Herr Klein. Hier spricht Frau Roth von der Sprachschule. Der Anfängerkurs beginnt wie geplant am Montag. Da unser Aufzug repariert wird, treffen wir uns diese Woche nicht im dritten Stock, sondern in Raum zwölf im Erdgeschoss. Bringen Sie bitte Ihr Kursbuch mit. Die zusätzlichen Arbeitsblätter bekommen Sie bei uns."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "H2",
+          "title_de": "Teil 2 – Eine Information verstehen",
+          "instructions_de": "Lesen Sie die Aufgaben 11–15. Sie hören die Information einmal. Wählen Sie a, b oder c.",
+          "stimuli": [],
+          "questions": [
+            {
+              "id": "H11",
+              "type": "single_choice",
+              "prompt_de": "Für wen ist der Bibliotheksausweis kostenlos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Für alle Besucherinnen und Besucher."
+                },
+                {
+                  "id": "b",
+                  "text_de": "Für Erwachsene mit Wohnortnachweis."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Für Personen unter 18 Jahren."
+                }
+              ],
+              "answer_id": "c",
+              "explanation_tr": "18 yaşın altındaki çocuk ve gençler için ücret yok.",
+              "stimulus_id": "H2a",
+              "points": 1
+            },
+            {
+              "id": "H12",
+              "type": "single_choice",
+              "prompt_de": "Wie lange kann man die meisten Bücher zunächst ausleihen?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Vier Wochen."
+                },
+                {
+                  "id": "b",
+                  "text_de": "Sieben Tage."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Ein Kalenderjahr."
+                }
+              ],
+              "answer_id": "a",
+              "explanation_tr": "Çoğu kitap dört hafta, filmler yedi gün ödünç alınabilir.",
+              "stimulus_id": "H2a",
+              "points": 1
+            },
+            {
+              "id": "H13",
+              "type": "single_choice",
+              "prompt_de": "Was kostet im Computerbereich Geld?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Das Benutzen eines Computers."
+                },
+                {
+                  "id": "b",
+                  "text_de": "Das Ausdrucken von Seiten."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Die Suche nach einem Buch."
+                }
+              ],
+              "answer_id": "b",
+              "explanation_tr": "Bilgisayar kullanımı ücretsiz, baskı ücreti var.",
+              "stimulus_id": "H2a",
+              "points": 1
+            },
+            {
+              "id": "H14",
+              "type": "single_choice",
+              "prompt_de": "Wie nimmt man an der digitalen Sprechstunde teil?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Man reserviert online einen Termin."
+                },
+                {
+                  "id": "b",
+                  "text_de": "Man kommt am Dienstagvormittag."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Man kann am Donnerstag einfach vorbeikommen."
+                }
+              ],
+              "answer_id": "c",
+              "explanation_tr": "Perşembe 16–18 saatleri arasında randevusuz.",
+              "stimulus_id": "H2a",
+              "points": 1
+            },
+            {
+              "id": "H15",
+              "type": "single_choice",
+              "prompt_de": "Was ändert sich während der Renovierung?",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Der Eingang."
+                },
+                {
+                  "id": "b",
+                  "text_de": "Die Ausleihfristen."
+                },
+                {
+                  "id": "c",
+                  "text_de": "Die Öffnungszeiten."
+                }
+              ],
+              "answer_id": "a",
+              "explanation_tr": "Yan giriş kullanılır; açılış saatleri değişmez.",
+              "stimulus_id": "H2a",
+              "points": 1
+            }
+          ],
+          "tracks": [
+            {
+              "id": "H2a",
+              "title_de": "Information in der Stadtbibliothek",
+              "max_plays": 1,
+              "preview_seconds": 60,
+              "repeat_pause_seconds": 0,
+              "post_seconds": 45,
+              "speech_segments": [
+                {
+                  "speaker": "B",
+                  "text_de": "Herzlich willkommen in unserer Stadtbibliothek. Schön, dass sich heute so viele Menschen für unsere Angebote interessieren. Ich möchte Ihnen zuerst erklären, wie Sie einen Bibliotheksausweis bekommen. Sie benötigen einen Personalausweis oder einen Reisepass. Wenn Ihre aktuelle Adresse daraus nicht hervorgeht, bringen Sie bitte auch einen Nachweis über Ihren Wohnort mit. Ein Ausweis kostet für Erwachsene zwölf Euro pro Kalenderjahr. Kinder und Jugendliche unter achtzehn Jahren bekommen ihn kostenlos. Mit dem Ausweis können Sie Bücher, Zeitschriften und Hörbücher ausleihen. Die meisten Bücher dürfen Sie vier Wochen behalten. Wenn niemand das Buch reserviert hat, können Sie die Leihfrist online verlängern. Bei Filmen ist die Frist kürzer: sieben Tage. Vielleicht haben einige von Ihnen kein eigenes Smartphone oder keinen Computer. Im ersten Stock stehen drei Computer, die Sie während der Öffnungszeiten kostenlos nutzen können. Nur wenn Sie etwas ausdrucken möchten, bezahlen Sie pro Seite eine kleine Gebühr. Donnerstags gibt es bei uns zwischen sechzehn und achtzehn Uhr eine Sprechstunde für Menschen, die Hilfe mit digitalen Angeboten brauchen. Dafür müssen Sie keinen Termin vereinbaren. Sie können einfach vorbeikommen. Noch ein Hinweis zu unserem Eingang: Im nächsten Monat wird die Treppe vor dem Gebäude renoviert. Während dieser Zeit benutzen alle Besucher bitte den barrierefreien Seiteneingang am kleinen Parkplatz. Die Öffnungszeiten ändern sich nicht. Auf unserer Internetseite finden Sie die aktuellen Informationen und können auch nach Büchern suchen. Wenn Sie Fragen haben, helfen wir Ihnen gern am Empfang."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "H3",
+          "title_de": "Teil 3 – Ein Gespräch verstehen",
+          "instructions_de": "Lesen Sie die Aufgaben 16–22. Sie hören das Gespräch einmal. Richtig oder falsch?",
+          "stimuli": [],
+          "questions": [
+            {
+              "id": "H16",
+              "type": "true_false",
+              "prompt_de": "Der Tag der offenen Tür findet am Samstag statt.",
+              "options": [
+                {
+                  "id": "r",
+                  "text_de": "Richtig"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Falsch"
+                }
+              ],
+              "answer_id": "r",
+              "explanation_tr": "Cumartesi 14 Mart olarak belirtiyorlar.",
+              "stimulus_id": "H3a",
+              "points": 1
+            },
+            {
+              "id": "H17",
+              "type": "true_false",
+              "prompt_de": "Samira kann schon ab zehn Uhr am Empfang arbeiten.",
+              "options": [
+                {
+                  "id": "r",
+                  "text_de": "Richtig"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Falsch"
+                }
+              ],
+              "answer_id": "f",
+              "explanation_tr": "Özel randevusu var, ancak saat 12'den itibaren katılabiliyor.",
+              "stimulus_id": "H3a",
+              "points": 1
+            },
+            {
+              "id": "H18",
+              "type": "true_false",
+              "prompt_de": "Daniel möchte um halb eins eine Führung übernehmen.",
+              "options": [
+                {
+                  "id": "r",
+                  "text_de": "Richtig"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Falsch"
+                }
+              ],
+              "answer_id": "r",
+              "explanation_tr": "Um halb eins möchte ich … die Führung … übernehmen.",
+              "stimulus_id": "H3a",
+              "points": 1
+            },
+            {
+              "id": "H19",
+              "type": "true_false",
+              "prompt_de": "Der geplante Vortrag über Ausbildungsplätze findet wie vorgesehen statt.",
+              "options": [
+                {
+                  "id": "r",
+                  "text_de": "Richtig"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Falsch"
+                }
+              ],
+              "answer_id": "f",
+              "explanation_tr": "Konuşmacı hasta, sunum iptal ve yerine soru turu önerildi.",
+              "stimulus_id": "H3a",
+              "points": 1
+            },
+            {
+              "id": "H20",
+              "type": "true_false",
+              "prompt_de": "Eltern dürfen ihre Kinder beim Basteltisch allein lassen.",
+              "options": [
+                {
+                  "id": "r",
+                  "text_de": "Richtig"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Falsch"
+                }
+              ],
+              "answer_id": "f",
+              "explanation_tr": "Ebeveynler kalmalı; çocuk bakımı yok.",
+              "stimulus_id": "H3a",
+              "points": 1
+            },
+            {
+              "id": "H21",
+              "type": "true_false",
+              "prompt_de": "Für die Werkstattführung müssen sich Interessierte in eine Liste eintragen.",
+              "options": [
+                {
+                  "id": "r",
+                  "text_de": "Richtig"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Falsch"
+                }
+              ],
+              "answer_id": "r",
+              "explanation_tr": "Resepsiyonda listeye yazılmaları gerekir.",
+              "stimulus_id": "H3a",
+              "points": 1
+            },
+            {
+              "id": "H22",
+              "type": "true_false",
+              "prompt_de": "Das Mittagessen ist kostenlos.",
+              "options": [
+                {
+                  "id": "r",
+                  "text_de": "Richtig"
+                },
+                {
+                  "id": "f",
+                  "text_de": "Falsch"
+                }
+              ],
+              "answer_id": "f",
+              "explanation_tr": "Ücretsiz olan içecek; yemek satış aracından.",
+              "stimulus_id": "H3a",
+              "points": 1
+            }
+          ],
+          "tracks": [
+            {
+              "id": "H3a",
+              "title_de": "Gespräch am Arbeitsplatz",
+              "max_plays": 1,
+              "preview_seconds": 60,
+              "repeat_pause_seconds": 0,
+              "post_seconds": 45,
+              "speech_segments": [
+                {
+                  "speaker": "A",
+                  "text_de": "Hallo Daniel, hast du kurz Zeit? Ich würde gern mit dir über den Tag der offenen Tür in unserer Firma sprechen."
+                },
+                {
+                  "speaker": "B",
+                  "text_de": "Klar, Samira. Der Termin steht doch schon fest: Samstag, der vierzehnte März, von zehn bis vierzehn Uhr, oder?"
+                },
+                {
+                  "speaker": "A",
+                  "text_de": "Genau. Eigentlich sollte ich die Besucher am Empfang begrüßen. Jetzt habe ich aber um elf Uhr einen privaten Termin. Ich kann erst ab zwölf Uhr dabei sein."
+                },
+                {
+                  "speaker": "B",
+                  "text_de": "Das ist kein Problem. Ich kann von zehn bis zwölf am Empfang stehen, wenn du mich danach ablöst. Um halb eins möchte ich nämlich die Führung durch die Werkstatt übernehmen."
+                },
+                {
+                  "speaker": "A",
+                  "text_de": "Das passt gut. Übrigens hat Maria aus der Verwaltung gesagt, dass der Vortrag über unsere Ausbildungsplätze leider ausfällt. Der Kollege, der ihn halten sollte, ist krank."
+                },
+                {
+                  "speaker": "B",
+                  "text_de": "Schade. Wir könnten stattdessen eine kleine Fragerunde anbieten. Zwei Auszubildende haben schon zugesagt. Sie erzählen den Jugendlichen, wie ihr gewöhnlicher Arbeitstag aussieht."
+                },
+                {
+                  "speaker": "A",
+                  "text_de": "Prima. Und was machen wir mit den Familien, die mit kleinen Kindern kommen? Die Werkstattführung ist für sie vielleicht zu lang."
+                },
+                {
+                  "speaker": "B",
+                  "text_de": "Für die Kinder hat der Betrieb einen eigenen Tisch im Pausenraum vorbereitet. Dort können sie etwas basteln. Ihre Eltern müssen allerdings dabeibleiben. Wir können keine Betreuung anbieten."
+                },
+                {
+                  "speaker": "A",
+                  "text_de": "Gut. Die Gäste brauchen sich vorher nicht anzumelden, richtig?"
+                },
+                {
+                  "speaker": "B",
+                  "text_de": "Für den Besuch nicht. Wer an der Werkstattführung teilnehmen möchte, trägt sich am Empfang in eine Liste ein. Jede Gruppe besteht aus höchstens zehn Personen."
+                },
+                {
+                  "speaker": "A",
+                  "text_de": "Dann sollte ich am Freitag noch die Listen ausdrucken. Könntest du mir die Vorlage heute per E-Mail schicken?"
+                },
+                {
+                  "speaker": "B",
+                  "text_de": "Mache ich nach der Mittagspause. Und vergiss nicht, dass die Getränke kostenlos sind. Das Mittagessen muss jeder selbst bezahlen; dafür kommt ein Verkaufswagen auf den Hof."
+                },
+                {
+                  "speaker": "A",
+                  "text_de": "Alles klar. Ich fasse unsere Absprachen kurz für Maria zusammen. Dann wissen alle Bescheid."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "H4",
+          "title_de": "Teil 4 – Wer sagt was?",
+          "instructions_de": "Lesen Sie die Aussagen 23–30. Sie hören das Radiogespräch zweimal. Ordnen Sie jede Aussage genau der Person zu, die diese Information im Gespräch ausdrücklich nennt.",
+          "stimuli": [],
+          "questions": [
+            {
+              "id": "H23",
+              "type": "single_choice",
+              "prompt_de": "Die Initiative entstand für mich aus einer Beobachtung auf dem Wochenmarkt.",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Moderatorin / Moderator"
+                },
+                {
+                  "id": "b",
+                  "text_de": "Klara"
+                },
+                {
+                  "id": "c",
+                  "text_de": "Herr Vogt"
+                }
+              ],
+              "answer_id": "b",
+              "explanation_tr": "Klara pazardaki kalan meyveleri gördükten sonra gruba katıldığını söylüyor.",
+              "stimulus_id": "H4a",
+              "points": 1
+            },
+            {
+              "id": "H24",
+              "type": "single_choice",
+              "prompt_de": "Wir brauchen feste Abholzeiten, weil wir nicht länger öffnen können.",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Moderatorin / Moderator"
+                },
+                {
+                  "id": "b",
+                  "text_de": "Klara"
+                },
+                {
+                  "id": "c",
+                  "text_de": "Herr Vogt"
+                }
+              ],
+              "answer_id": "c",
+              "explanation_tr": "Market müdürü sabit saatin önemli olduğunu, daha uzun açık kalamayacaklarını anlatıyor.",
+              "stimulus_id": "H4a",
+              "points": 1
+            },
+            {
+              "id": "H25",
+              "type": "single_choice",
+              "prompt_de": "Neue Helfer begleiten zunächst zweimal eine erfahrene Person.",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Moderatorin / Moderator"
+                },
+                {
+                  "id": "b",
+                  "text_de": "Klara"
+                },
+                {
+                  "id": "c",
+                  "text_de": "Herr Vogt"
+                }
+              ],
+              "answer_id": "b",
+              "explanation_tr": "Klara yeni gönüllülerin önce iki kere deneyimli birine eşlik ettiğini söylüyor.",
+              "stimulus_id": "H4a",
+              "points": 1
+            },
+            {
+              "id": "H26",
+              "type": "single_choice",
+              "prompt_de": "Wir nutzen frühere Verkaufszahlen, um Bestellungen zu planen.",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Moderatorin / Moderator"
+                },
+                {
+                  "id": "b",
+                  "text_de": "Klara"
+                },
+                {
+                  "id": "c",
+                  "text_de": "Herr Vogt"
+                }
+              ],
+              "answer_id": "c",
+              "explanation_tr": "Vogt önceki haftaların satış sayılarına göre sipariş planlıyor.",
+              "stimulus_id": "H4a",
+              "points": 1
+            },
+            {
+              "id": "H27",
+              "type": "single_choice",
+              "prompt_de": "Eine Einkaufsliste hilft mir, nur das Nötige mitzunehmen.",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Moderatorin / Moderator"
+                },
+                {
+                  "id": "b",
+                  "text_de": "Klara"
+                },
+                {
+                  "id": "c",
+                  "text_de": "Herr Vogt"
+                }
+              ],
+              "answer_id": "b",
+              "explanation_tr": "Klara buzdolabına bakıp liste yaptığını ve tüketebileceği kadar aldığını belirtiyor.",
+              "stimulus_id": "H4a",
+              "points": 1
+            },
+            {
+              "id": "H28",
+              "type": "single_choice",
+              "prompt_de": "Große Sonderpackungen sparen nicht automatisch Geld.",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Moderatorin / Moderator"
+                },
+                {
+                  "id": "b",
+                  "text_de": "Klara"
+                },
+                {
+                  "id": "c",
+                  "text_de": "Herr Vogt"
+                }
+              ],
+              "answer_id": "c",
+              "explanation_tr": "Vogt, büyük paketlerden atık oluşursa tasarruf edilmediğini vurguluyor.",
+              "stimulus_id": "H4a",
+              "points": 1
+            },
+            {
+              "id": "H29",
+              "type": "single_choice",
+              "prompt_de": "Ein zentraler Sammelraum wäre eine sinnvolle Hilfe.",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Moderatorin / Moderator"
+                },
+                {
+                  "id": "b",
+                  "text_de": "Klara"
+                },
+                {
+                  "id": "c",
+                  "text_de": "Herr Vogt"
+                }
+              ],
+              "answer_id": "b",
+              "explanation_tr": "Klara merkezî bir toplama ve ayırma odasının yararlı olacağını söylüyor.",
+              "stimulus_id": "H4a",
+              "points": 1
+            },
+            {
+              "id": "H30",
+              "type": "single_choice",
+              "prompt_de": "Weitere Informationen sind auf der Website der Stadt zu finden.",
+              "options": [
+                {
+                  "id": "a",
+                  "text_de": "Moderatorin / Moderator"
+                },
+                {
+                  "id": "b",
+                  "text_de": "Klara"
+                },
+                {
+                  "id": "c",
+                  "text_de": "Herr Vogt"
+                }
+              ],
+              "answer_id": "a",
+              "explanation_tr": "Program sunucusu kapanışta belediye sitesini gösteriyor.",
+              "stimulus_id": "H4a",
+              "points": 1
+            }
+          ],
+          "tracks": [
+            {
+              "id": "H4a",
+              "title_de": "Radio: Gemeinsam Lebensmittel retten",
+              "max_plays": 2,
+              "preview_seconds": 70,
+              "repeat_pause_seconds": 25,
+              "post_seconds": 50,
+              "speech_segments": [
+                {
+                  "speaker": "A",
+                  "text_de": "Willkommen zu unserer Sendung Stadtgespräch. Heute geht es darum, wie wir weniger Lebensmittel wegwerfen können. Bei mir sind die Studentin Klara und der Marktleiter Herr Vogt. Klara, du hilfst in einer Initiative mit. Wie hat das angefangen?"
+                },
+                {
+                  "speaker": "B",
+                  "text_de": "Ich habe vor zwei Jahren mitbekommen, wie viel Obst nach dem Wochenmarkt übrig blieb. Ich wollte etwas dagegen tun und habe mich deshalb bei einer Gruppe in meiner Nachbarschaft gemeldet. Wir holen Lebensmittel ab, die noch in Ordnung sind, und verteilen sie weiter."
+                },
+                {
+                  "speaker": "C",
+                  "text_de": "Auch in meinem Markt bleibt manchmal etwas übrig. Seit einem Jahr arbeiten wir mit einer sozialen Einrichtung zusammen. Ich finde es gut, dass die Lebensmittel nicht in den Müll kommen. Für uns ist aber wichtig, dass jemand zu einer festen Uhrzeit kommt. Wir können nicht jeden Abend eine Stunde länger geöffnet bleiben."
+                },
+                {
+                  "speaker": "A",
+                  "text_de": "Das heißt, Zuverlässigkeit spielt eine große Rolle. Klara, kann eigentlich jeder bei eurer Gruppe mitmachen?"
+                },
+                {
+                  "speaker": "B",
+                  "text_de": "Ja, grundsätzlich schon. Bevor neue Helfer allein abholen, begleiten sie zweimal eine erfahrene Person. So lernen sie, was sie beachten müssen. Wir verlangen keinen Mitgliedsbeitrag. Allerdings muss man sich für einen Termin anmelden und ihn dann auch einhalten."
+                },
+                {
+                  "speaker": "A",
+                  "text_de": "Herr Vogt, wie versuchen Sie schon vor dem Ladenschluss, weniger wegzuwerfen?"
+                },
+                {
+                  "speaker": "C",
+                  "text_de": "Wir senken am Nachmittag die Preise für bestimmte Produkte. Außerdem planen wir unsere Bestellungen inzwischen nach den Verkaufszahlen der vergangenen Wochen. Früher haben wir oft einfach zu viel bestellt. Jetzt bleibt deutlich weniger übrig."
+                },
+                {
+                  "speaker": "A",
+                  "text_de": "Klara, was rätst du den Leuten zu Hause?"
+                },
+                {
+                  "speaker": "B",
+                  "text_de": "Vor dem Einkaufen schaue ich in meinen Kühlschrank und schreibe eine Liste. Früher habe ich gerne spontan eingekauft. Heute nehme ich nur das, was ich voraussichtlich verbrauche. Man kann auch kleine Reste für das Essen am nächsten Tag nutzen."
+                },
+                {
+                  "speaker": "C",
+                  "text_de": "Das finde ich gut. Ich würde außerdem dazu raten, beim Einkaufen nicht nur auf große Sonderpackungen zu achten. Wenn man vieles davon wegwerfen muss, hat man am Ende gar nichts gespart."
+                },
+                {
+                  "speaker": "A",
+                  "text_de": "Zum Schluss noch eine Frage an euch beide: Soll die Stadt solche Initiativen unterstützen?"
+                },
+                {
+                  "speaker": "B",
+                  "text_de": "Auf jeden Fall. Besonders hilfreich wäre ein zentraler Raum, in dem wir die Lebensmittel kurzfristig sammeln und sortieren können."
+                },
+                {
+                  "speaker": "C",
+                  "text_de": "Ich würde die Unterstützung ebenfalls begrüßen, vor allem wenn die Abholzeiten dadurch besser organisiert werden können."
+                },
+                {
+                  "speaker": "A",
+                  "text_de": "Vielen Dank für das Gespräch. Unsere Zuhörerinnen und Zuhörer finden weitere Informationen zu Angeboten in ihrer Nähe auf der Webseite der Stadt."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "task_count": 30
+    },
+    {
+      "id": "schreiben",
+      "title_de": "Schreiben",
+      "recommended_minutes": 60,
+      "max_raw_points": 100,
+      "parts": [
+        {
+          "id": "W",
+          "title_de": "Drei Schreibaufgaben",
+          "instructions_de": "Bearbeiten Sie alle drei Aufgaben. Die Wortzahlen sind Richtwerte. Schreiben Sie Ihre eigenen Texte.",
+          "tasks": [
+            {
+              "id": "W01",
+              "title_de": "Teil 1 – Persönliche E-Mail",
+              "prompt_de": "Ihre Freundin Amira ist vor Kurzem in eine andere Stadt gezogen. Sie möchte wissen, wie es Ihnen geht. Sie haben inzwischen einen neuen Arbeitsplatz. Schreiben Sie ihr eine E-Mail.\n• Beschreiben Sie Ihren neuen Arbeitsplatz und Ihre Aufgaben.\n• Berichten Sie, was am Anfang schwierig war.\n• Erklären Sie, was Ihnen jetzt besser gelingt.\n• Machen Sie einen Vorschlag für ein Treffen.\nSchreiben Sie ungefähr 80–100 Wörter. Achten Sie auf Anrede, Inhalt und Schluss.",
+              "max_points": 40,
+              "model_de": "Liebe Amira,\nwie geht es dir in deiner neuen Stadt? Seit drei Wochen arbeite ich in einem kleinen Versandlager. Ich kontrolliere die Bestellungen und bereite Pakete für die Abholung vor. Am Anfang war es schwierig, mir alle Abläufe zu merken, weil ich viele neue Kollegen und Geräte kennenlernen musste. Inzwischen finde ich mich gut zurecht und kann die meisten Aufgaben selbstständig erledigen. Ich habe nächste Woche am Samstag frei. Wollen wir uns am Bahnhof treffen und zusammen etwas essen? Ich würde mich sehr freuen, dich wiederzusehen.\nLiebe Grüße\nMiriam",
+              "suggested_words": 90,
+              "suggested_minutes": 20
+            },
+            {
+              "id": "W02",
+              "title_de": "Teil 2 – Meinung im Forum",
+              "prompt_de": "In einem Nachbarschaftsforum fragt jemand: „Sollte man gebrauchte Dinge lieber reparieren oder neu kaufen?“ Schreiben Sie einen Beitrag.\n• Äußern Sie Ihre Meinung.\n• Nennen Sie einen Vorteil und eine Schwierigkeit beim Reparieren.\n• Begründen Sie Ihre Position mit einem Beispiel.\nSchreiben Sie ungefähr 80 Wörter.",
+              "max_points": 40,
+              "model_de": "Meiner Meinung nach sollte man zuerst versuchen, kaputte Dinge zu reparieren. So kann man Geld sparen und produziert weniger Müll. Allerdings ist eine Reparatur manchmal teuer oder man braucht jemanden, der sich mit dem Gerät auskennt. Mein Fahrrad hatte vor Kurzem ein Problem mit den Bremsen. In einer offenen Werkstatt habe ich mit Hilfe eines Freiwilligen gelernt, wie ich sie richtig einstellen kann. Dadurch musste ich kein neues Fahrrad kaufen. Wenn ein Gegenstand aber nicht mehr sicher ist, finde ich einen Neukauf sinnvoll.",
+              "suggested_words": 80,
+              "suggested_minutes": 25
+            },
+            {
+              "id": "W03",
+              "title_de": "Teil 3 – Formelle Nachricht",
+              "prompt_de": "Sie haben am Donnerstag einen Termin bei Herrn Fischer in der Hausverwaltung, weil Sie Fragen zur Nebenkostenabrechnung haben. Sie können nicht kommen. Schreiben Sie Herrn Fischer eine kurze formelle E-Mail.\n• Entschuldigen Sie sich.\n• Erklären Sie, warum Sie den Termin nicht wahrnehmen können.\n• Bitten Sie um einen neuen Termin in der nächsten Woche.\n• Nennen Sie eine Zeit, die Ihnen passt.\nSchreiben Sie ungefähr 40–60 Wörter.",
+              "max_points": 20,
+              "model_de": "Sehr geehrter Herr Fischer,\nleider kann ich den Termin am Donnerstag nicht wahrnehmen, da ich kurzfristig länger arbeiten muss. Ich bitte um Entschuldigung. Könnten wir das Gespräch über die Nebenkostenabrechnung auf nächste Woche verschieben? Am Dienstag oder Mittwoch wäre ich ab 15 Uhr verfügbar. Vielen Dank für Ihr Verständnis.\nMit freundlichen Grüßen\nAlex Weber",
+              "suggested_words": 50,
+              "suggested_minutes": 15
+            }
+          ],
+          "rubric": [
+            {
+              "id": "content",
+              "label_tr": "Görev başarısı ve içerik",
+              "max_for_40": 16,
+              "max_for_20": 8,
+              "description": "Verilen tüm maddelere anlamlı cevap; metin türü/amaç ve hitap doğru."
+            },
+            {
+              "id": "coherence",
+              "label_tr": "Bağlantı ve metin düzeni",
+              "max_for_40": 8,
+              "max_for_20": 4,
+              "description": "Mantıklı sıra, uygun bağlaçlar, paragraf ve okunabilir bütünlük."
+            },
+            {
+              "id": "vocabulary",
+              "label_tr": "Kelime ve ifade",
+              "max_for_40": 8,
+              "max_for_20": 4,
+              "description": "Gündelik ve konuya uygun sözcükler; anlamı engellemeyen sözcük seçimleri."
+            },
+            {
+              "id": "accuracy",
+              "label_tr": "Dilbilgisi/yazım",
+              "max_for_40": 8,
+              "max_for_20": 4,
+              "description": "Anlaşılır cümleler, zaman/fiil konumu/hâl ve temel yazım; anlaşılabilir küçük hatalar puanı otomatik sıfırlamaz."
+            }
+          ],
+          "rubric_band_factors": [
+            {
+              "id": "full",
+              "factor": 1,
+              "description_tr": "Ölçüt görevin düzeyine uygun biçimde büyük ölçüde karşılanıyor."
+            },
+            {
+              "id": "partial",
+              "factor": 0.5,
+              "description_tr": "Kısmen karşılanıyor; önemli eksiklik veya anlamın zaman zaman zorlaşması."
+            },
+            {
+              "id": "poor",
+              "factor": 0,
+              "description_tr": "Ölçüt yeterince karşılanmıyor veya değerlendirilebilir yanıt yok."
+            }
+          ],
+          "manual_review": true
+        }
+      ],
+      "task_count": 3
+    },
+    {
+      "id": "sprechen",
+      "title_de": "Sprechen",
+      "recommended_minutes": 15,
+      "max_raw_points": 100,
+      "parts": [
+        {
+          "id": "P",
+          "title_de": "Vier Sprechaufgaben",
+          "instructions_de": "Üben Sie mit einer Partnerperson oder einer Gesprächsleitung. Nutzen Sie vorab bis zu 10 Minuten zum Notieren für Aufgabe 3. Sprechen Sie frei; lesen Sie keinen vorbereiteten Text vor.",
+          "tasks": [
+            {
+              "id": "P01",
+              "title_de": "Teil 1 – Sich vorstellen",
+              "prompt_de": "Stellen Sie sich kurz vor. Sprechen Sie über Ihren Wohnort oder Ihre Herkunft, Ihren Alltag, Ihre Arbeit oder Ausbildung, Sprachen und ein Hobby. Beantworten Sie zwei Rückfragen.\nFragen für die Gesprächsleitung: Was gefällt Ihnen an Ihrem Wohnort? Was möchten Sie in den nächsten Monaten lernen?",
+              "max_points": 15,
+              "model_de": "Ich heiße Deniz. Ich wohne seit zwei Jahren in einer kleinen Stadt in Deutschland. Ich arbeite in einem Lager. In meiner Freizeit koche ich gern und gehe mit meiner Familie spazieren. Meine Muttersprache ist Türkisch, und ich lerne Deutsch. In den nächsten Monaten möchte ich sicherer am Telefon sprechen.",
+              "suggested_words": null,
+              "suggested_minutes": 2
+            },
+            {
+              "id": "P02",
+              "title_de": "Teil 2 – Ein Bild beschreiben",
+              "prompt_de": "Schauen Sie sich das Bild an. Beschreiben Sie die Situation: Wo sind die Personen? Was machen sie? Wie wirken sie? Welche Gegenstände sehen Sie? Berichten Sie anschließend kurz über eine ähnliche Erfahrung oder darüber, ob Sie so ein Angebot nutzen würden.\nRückfragen: Haben Sie schon einmal etwas repariert? Wann sollte man lieber einen Fachbetrieb fragen?",
+              "max_points": 25,
+              "model_de": "Auf dem Bild sehe ich mehrere Personen in einem Raum, der wie eine Gemeinschaftswerkstatt aussieht. Zwei Personen sitzen zusammen am Tisch und sehen sich eine alte Lampe an. Auf dem Tisch liegen Werkzeuge. Im Hintergrund arbeitet noch jemand. Die Menschen wirken konzentriert und hilfsbereit. Ich würde so eine Werkstatt gern besuchen, weil ich dort etwas lernen kann. Bei gefährlichen Reparaturen würde ich einen Fachbetrieb fragen.",
+              "suggested_words": null,
+              "suggested_minutes": 3,
+              "image_ref": "sprechbild_reparatur.png",
+              "image_alt_de": "Mehrere Personen arbeiten in einer offenen Werkstatt an einer Tischlampe und mit Werkzeug."
+            },
+            {
+              "id": "P03",
+              "title_de": "Teil 3 – Kurze Präsentation und Rückfragen",
+              "prompt_de": "Wählen Sie ein Thema: A „Mit öffentlichen Verkehrsmitteln zur Arbeit“ oder B „Dinge gemeinsam nutzen statt kaufen“. Bereiten Sie eine kurze Präsentation vor.\n• Einleitung: Was ist das Thema?\n• Erzählen Sie von einer persönlichen Erfahrung.\n• Beschreiben Sie je einen Vorteil und Nachteil.\n• Sagen Sie Ihre Meinung und begründen Sie sie.\n• Beenden Sie Ihre Präsentation und beantworten Sie eine Frage.",
+              "max_points": 30,
+              "model_de": "Heute spreche ich über Dinge, die man gemeinsam nutzen kann. In meiner Nachbarschaft teilen wir zum Beispiel einen Werkzeugkasten. Früher habe ich für kleine Reparaturen selbst Werkzeuge gekauft, die ich danach kaum noch benutzt habe. Ein Vorteil ist, dass man Geld und Platz spart. Ein Nachteil ist, dass man manchmal warten muss, wenn ein anderer das Werkzeug braucht. Ich finde das Teilen sinnvoll, wenn alle pünktlich zurückgeben und sorgfältig mit den Sachen umgehen. Vielen Dank fürs Zuhören.",
+              "suggested_words": null,
+              "suggested_minutes": 5,
+              "model_followup_de": "Würden Sie auch teure Geräte teilen? – Ja, aber nur mit klaren Regeln, damit sie heil zurückgegeben werden."
+            },
+            {
+              "id": "P04",
+              "title_de": "Teil 4 – Gemeinsam etwas planen",
+              "prompt_de": "Sie möchten mit Ihrem Gesprächspartner einen kleinen Nachbarschaftstag organisieren, bei dem Menschen Gegenstände tauschen können. Planen Sie gemeinsam.\n• Wann und wo findet er statt?\n• Welche Gegenstände darf man mitbringen?\n• Wie informieren Sie die Nachbarn?\n• Wer organisiert Tische und Getränke?\n• Was machen Sie bei schlechtem Wetter?\nMachen Sie Vorschläge, reagieren Sie auf die Vorschläge und treffen Sie gemeinsam Entscheidungen.",
+              "max_points": 30,
+              "model_de": "A: Wie wäre es mit nächsten Samstag im Hof?\nB: Samstag passt mir, aber es könnte regnen. Können wir den Gemeinschaftsraum reservieren?\nA: Gute Idee. Wir sollten nur kleine Gegenstände wie Bücher oder Geschirr erlauben.\nB: Einverstanden. Ich kann die Nachbarn über unsere Nachrichtengruppe informieren.\nA: Dann kümmere ich mich um die Tische. Könntest du Wasser und Saft organisieren?\nB: Ja, das mache ich. Wir treffen uns um neun Uhr zum Aufbau.\nA: Super, dann beginnt der Tausch um zehn Uhr.",
+              "suggested_words": null,
+              "suggested_minutes": 5
+            }
+          ],
+          "rubric": [
+            {
+              "id": "task",
+              "label_tr": "Görev başarısı",
+              "weight": 0.4,
+              "description": "İstenen konuşma maddelerini ele alır; kendi deneyim, görüş ve gerekçesini anlaşılır şekilde verir."
+            },
+            {
+              "id": "interaction",
+              "label_tr": "Etkileşim ve akış",
+              "weight": 0.2,
+              "description": "Uygun soru/yanıt, sıra alma, tepki, bağlantılı konuşma; sunumda akıcı yapı ve soruyu yanıtlama."
+            },
+            {
+              "id": "language",
+              "label_tr": "Dil kullanımı",
+              "weight": 0.25,
+              "description": "Yeterli sözcük dağarcığı ve gramer, anlamı koruyan cümleler."
+            },
+            {
+              "id": "pronunciation",
+              "label_tr": "Telaffuz ve anlaşılabilirlik",
+              "weight": 0.15,
+              "description": "Konuşmanın anlaşılabilirliği; aksan tek başına hata sayılmaz."
+            }
+          ],
+          "rubric_band_factors": [
+            {
+              "id": "full",
+              "factor": 1,
+              "description_tr": "Ölçüt büyük ölçüde gerçekleşiyor."
+            },
+            {
+              "id": "partial",
+              "factor": 0.5,
+              "description_tr": "Kısmen gerçekleşiyor."
+            },
+            {
+              "id": "poor",
+              "factor": 0,
+              "description_tr": "Ölçüt gerçekleşmiyor veya değerlendirilebilir cevap yok."
+            }
+          ],
+          "manual_review": true
+        }
+      ],
+      "task_count": 4
+    }
+  ],
+  "scoring": {
+    "scale": "Puanlar her beceri için 0–100'e yuvarlanmadan normalize edilir; toplam 5 becerinin aritmetik ortalamasıdır (eşit ağırlık). Gösterim için 1 ondalık yuvarlanır.",
+    "practice_threshold": {
+      "overall_min": 60,
+      "each_section_min": 60,
+      "notice": "Satzheft çalışma hedefidir; resmî Goethe, telc veya DTZ başarı ölçütü değildir. B1 sertifikası sonucu vermez."
+    },
+    "manual_sections": [
+      "schreiben",
+      "sprechen"
+    ],
+    "objective_point_each": 1
+  },
+  "audio": {
+    "mode": "read_aloud_or_device_tts",
+    "note_tr": "Ses dosyaları kayıt olarak oluşturulmadı; eksiksiz dinleme senaryoları öğretmen tarafından okunabilir veya ek HTML'de cihazın Almanca Web Speech sesleriyle oynatılabilir. Almanca cihaz sesi ve tarayıcı desteği gerekir."
+  },
+  "content_review": {
+    "status": "AI-authored and structurally checked; no independent expert review or psychometric calibration",
+    "notice_tr": "İçerik özgün yapay zekâ taslağıdır. Almanca öğretmeni ve gerçek adaylarla pilot doğrulama yapılmadan resmî sınav eşdeğerliği veya güvenilir B1 ölçümü iddia edilmemelidir."
+  },
+  "format_profile": {
+    "type": "original_hybrid",
+    "official_simulation": false,
+    "sections_note_tr": "Goethe benzeri dört beceri omurgasına telc'den dil yapı taşları ve DTZ'den günlük yaşam odaklı görsel/kendini tanıtma görevleri eklendi. Üç ayrı resmî sınavın tam formatı değildir.",
+    "recommended_total_minutes": 210,
+    "speaking_preparation_minutes": 10,
+    "time_note_tr": "65+30+40+60+15 = 210 dakika. Konuşma hazırlığı için en fazla 10 dakika ayrıca. Dinleme süresi cihaz/sunum hızına göre değişebilir; 40 dakika öneridir."
+  },
+  "counts": {
+    "objective_questions": 80,
+    "writing_tasks": 3,
+    "speaking_tasks": 4,
+    "total": 87,
+    "listening_tracks": 8
+  }
+}
