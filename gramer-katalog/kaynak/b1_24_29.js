@@ -53,12 +53,12 @@ L({ id: "B1-24", cv: 2, related: ["A2-21", "A2-26", "B1-25"], src: "Kausale und 
   rev: [["recall", "Erken yatıyorum, çünkü yorgunum.", "Ich gehe früh ins Bett, denn ich bin müde."], ["recognition", "O kadar yorgundu ki hemen uyudu.", "Er war so müde, dass er sofort einschlief."], ["production", "Bugün gelemem. Çünkü çalışmam lazım.", "Ich kann heute nicht kommen. Ich muss nämlich arbeiten."], ["contrast", "…, weil ich müde bin. / …, denn ich bin müde.", "Ich gehe, weil ich müde bin. / Ich gehe, denn ich bin müde."]]
 });
 
-L({ id: "B1-26", related: ["A2-26", "A1-05", "B1-24"], src: "Mehrteilige Konnektoren",
+L({ id: "B1-26", cv: 2, related: ["A2-26", "A1-05", "B1-24"], src: "Mehrteilige Konnektoren",
   sub: ["sowohl … als auch", "weder … noch", "entweder … oder", "nicht nur … sondern auch", "zwar … aber", "je … desto"],
   goals: ["İkili bağlaçları (sowohl … als auch, weder … noch, entweder … oder, nicht nur … sondern auch, zwar … aber) anlamlarına göre kullanır.", "weder … noch ile olumsuzluğu tek kez ifade eder (ikinci olumsuz yok).", "je … desto + karşılaştırma ile orantı cümlesi kurar."],
   rules: [
     ["Ekleme ve seçim", "sowohl … als auch: hem … hem de. nicht nur … sondern auch: sadece … değil, … de. entweder … oder: ya … ya da. weder … noch: ne … ne de.", "Ich spreche sowohl Türkisch als auch Deutsch.", "weder … noch zaten olumsuzdur: ✗ weder … noch nicht."],
-    ["zwar … aber", "Bir şeyi kabul edip karşıt bir şey ekler: gerçi … ama.", "Die Wohnung ist zwar klein, aber sie ist billig.", "zwar orta alanda; aber sıfır konumda."],
+    ["zwar … aber", "Bir şeyi kabul edip karşıt bir şey ekler: gerçi … ama.", "Die Wohnung ist zwar klein, aber sie ist billig.", "zwar çoğunlukla orta alanda, Vorfeld'de de olabilir (sonra V2): Zwar ist die Wohnung klein, aber sie ist günstig. aber sıfır konumda. nicht nur … sondern auch ve je … desto ile virgül konur: Je länger ich hier lebe, desto mehr gefällt es mir."],
     ["je … desto", "Orantı: ne kadar …, o kadar. je-cümlesi yan cümle (fiil sonda); desto + karşılaştırma + fiil + özne.", "Je mehr ich lerne, desto besser verstehe ich.", "desto yerine umso da kullanılır."]
   ],
   tables: [["İkili bağlaçlar", ["Bağlaç", "Anlam", "Örnek"], [["sowohl … als auch", "hem … hem de", "sowohl Kaffee als auch Tee"], ["weder … noch", "ne … ne de", "weder Kaffee noch Tee"], ["entweder … oder", "ya … ya da", "entweder heute oder morgen"], ["nicht nur … sondern auch", "sadece … değil … de", "nicht nur klug, sondern auch nett"], ["zwar … aber", "gerçi … ama", "zwar teuer, aber gut"], ["je … desto", "ne kadar … o kadar", "je älter, desto klüger"]]]],
@@ -107,7 +107,7 @@ L({ id: "B1-26", related: ["A2-26", "A1-05", "B1-24"], src: "Mehrteilige Konnekt
   rev: [["recall", "Hem Türkçe hem Almanca konuşuyorum.", "Ich spreche sowohl Türkisch als auch Deutsch."], ["recognition", "Ne kahve ne çay içerim.", "Ich trinke weder Kaffee noch Tee."], ["production", "Ne kadar çok çalışırsam o kadar iyi anlıyorum.", "Je mehr ich lerne, desto besser verstehe ich."], ["contrast", "Hem kedileri hem köpekleri … / Ne kedileri ne köpekleri …", "Ich mag sowohl Katzen als auch Hunde. / Ich mag weder Katzen noch Hunde."]]
 });
 
-L({ id: "B1-27", related: ["A2-14", "B1-28", "B1-11"], src: "Verben mit Präpositionalobjekt",
+L({ id: "B1-27", cv: 2, related: ["A2-14", "B1-28", "B1-11"], src: "Verben mit Präpositionalobjekt",
   sub: ["edat sabittir, anlamla değil fiille öğrenilir", "Akkusativ edatlı: warten auf, sich freuen auf, denken an, sich kümmern um", "Dativ edatlı: teilnehmen an, sich beschäftigen mit, träumen von, Angst haben vor", "auf / über: sich freuen auf ≠ sich freuen über", "Türkçe hâl eki ile karşılaştırma"],
   goals: ["Sık edatlı fiilleri edatı ve hâliyle birlikte kullanır.", "Aynı fiilin farklı edatla farklı anlam taşıdığını bilir (sich freuen auf / über).", "Türkçedeki hâl ekinden farklı edatları (beklemek → warten auf) ezberler."],
   rules: [
@@ -149,7 +149,7 @@ L({ id: "B1-27", related: ["A2-14", "B1-28", "B1-11"], src: "Verben mit Präposi
     gap("Wir nehmen an ___ Deutschkurs teil.", "artikel", ["einem"], "an + Dativ."),
     mc("'Çocuklarla kim ilgileniyor?' hangisi?", ["Wer kümmert sich um die Kinder?", "Wer kümmert sich für die Kinder?", "Wer kümmert sich an die Kinder?"], 0, "sich kümmern um."),
     mc("'Kendine ait bir ev hayal ediyor.' hangisi?", ["Er träumt von einem eigenen Haus.", "Er träumt auf ein eigenes Haus.", "Er träumt ein eigenes Haus."], 0, "träumen von + Dat."),
-    ord("Sıraya koy: Memleketimi sık sık düşünüyorum.", ["ich", "denke", "oft", "an", "meine", "Heimat"], ["Ich denke oft an meine Heimat."], "denken an + Akk."),
+    ord("Sıraya koy: Memleketimi sık sık düşünüyorum.", ["ich", "denke", "oft", "an", "meine", "Heimat"], ["Ich denke oft an meine Heimat.", "Oft denke ich an meine Heimat."], "denken an + Akk."),
     tr("Edatlı fiille yeniden yaz (sich ärgern über).", "Der Lärm macht mich wütend.", ["Ich ärgere mich über den Lärm."], "sich ärgern über + Akk."),
     fix("Ich warte den Bus.", ["Ich warte auf den Bus."], "auf."),
     fix("Ich interessiere mich an Musik.", ["Ich interessiere mich für Musik."], "für."),
@@ -162,7 +162,7 @@ L({ id: "B1-27", related: ["A2-14", "B1-28", "B1-11"], src: "Verben mit Präposi
   rev: [["recall", "Otobüsü bekliyorum.", "Ich warte auf den Bus."], ["recognition", "Oğlum köpeklerden korkuyor.", "Mein Sohn hat Angst vor Hunden."], ["production", "Sanata ilgi duyuyor.", "Sie interessiert sich für Kunst."], ["contrast", "Tatili dört gözle bekliyorum. / Hediyeye sevindim.", "Ich freue mich auf den Urlaub. / Ich freue mich über das Geschenk."]]
 });
 
-L({ id: "B1-28", related: ["B1-27", "A2-24", "B1-11"], src: "Pronominaladverbien",
+L({ id: "B1-28", cv: 2, related: ["B1-27", "A2-24", "B1-11"], src: "Pronominaladverbien",
   sub: ["da(r) + edat: darauf, daran, damit", "wo(r) + edat: worauf, woran, womit", "ünlüyle başlayan edatta r: darüber, worüber", "kişiler için edat + zamir: auf ihn", "dass / zu öncesinde ilerletici: darauf, dass …"],
   goals: ["Şeyler ve olaylar için da(r)+edat zamir zarfı kullanır (Ich warte darauf).", "Soru için wo(r)+edat kullanır (Worauf wartest du?); kişiler için edat + zamir (Auf wen?).", "da(r)-sözcüğünü dass-cümlesi ve zu-mastar öncesinde ileri işaretleyici olarak kullanır."],
   rules: [
@@ -193,7 +193,7 @@ L({ id: "B1-28", related: ["B1-27", "A2-24", "B1-11"], src: "Pronominaladverbien
     ["Ich freue mich auf, dass du kommst.", "Ich freue mich darauf, dass du kommst.", "Edat tek başına kalmaz: darauf."],
     ["Womit sprichst du? (kişi)", "Mit wem sprichst du?", "Kişi: mit wem."]
   ],
-  mem: [["rule", "Şey → da/wo; kişi → edat + zamir. Ünlüde araya r: darauf, worüber."], ["image", "da- yerini gösteren bir ok: 'oraya' (bir şeye) işaret eder, kişiye değil."]],
+  mem: [["rule", "Şey ve olay → da/wo; kişi → edat + zamir (auf ihn, mit ihr, Auf wen?). Ünlüde araya r: darauf, worüber. Konuşmada kişi için de da- duyulabilir, ama yazıda edat + zamir güvenlidir."], ["image", "da- yerini gösteren bir ok: 'oraya' (bir şeye) işaret eder, kişiye değil."]],
   q: [
     gap("Wartest du auf den Bus? – Ja, ich warte ___.", "zamir zarfı", ["darauf"], "darauf.", { "auf ihn": "Şeyler için darauf." }),
     gap("___ wartest du? – Auf den Bus.", "soru", ["Worauf"], "worauf."),
@@ -216,11 +216,11 @@ L({ id: "B1-28", related: ["B1-27", "A2-24", "B1-11"], src: "Pronominaladverbien
   rev: [["recall", "Neyi bekliyorsun?", "Worauf wartest du?"], ["recognition", "Süt almayı unutma lütfen.", "Denk bitte daran, Milch zu kaufen."], ["production", "Buna çok sevindim.", "Ich habe mich sehr darüber gefreut."], ["contrast", "Sınavı düşünüyorum → … / Annemi düşünüyorum → …", "Ich denke daran. / Ich denke an sie."]]
 });
 
-L({ id: "B1-29", cv: 2, related: ["A2-13", "A2-08", "B1-27"], src: "Reflexive Verben",
+L({ id: "B1-29", cv: 3, related: ["A2-13", "A2-08", "B1-27"], src: "Reflexive Verben",
   sub: ["Akkusativ dönüşlü: mich, dich, sich", "Dativ dönüşlü: mir, dir, sich", "başka nesne varsa Dativ", "sich etwas wünschen / ansehen / vorstellen", "sich vorstellen: tanıtmak / hayal etmek"],
   goals: ["Cümlede başka bir Akkusativ nesne olunca dönüşlü zamirin Dativ olduğunu uygular (Ich wasche mir die Hände).", "Dativ dönüşlü fiilleri kullanır: sich etwas wünschen, sich etwas ansehen, sich etwas leisten, sich etwas merken.", "sich vorstellen'in iki anlamını ayırt eder (Ich stelle mich vor / Ich stelle mir das vor)."],
   rules: [
-    ["Akk. / Dat.", "Dönüşlü zamir tek nesneyse Akkusativ (mich, dich). Başka bir Akkusativ nesne de varsa dönüşlü zamir Dativ olur (mir, dir).", "Ich wasche mich. · Ich wasche mir die Hände.", "Fark yalnız ich ve du'da görünür: er/sie/es/sie hep sich, wir uns, ihr euch."],
+    ["Akk. / Dat.", "Sık kalıp: dönüşlü zamir tek nesneyse çoğunlukla Akkusativ (mich, dich); başka bir Akkusativ nesne de varsa Dativ olur (mir, dir). Belirleyici fiilin yapısıdır: helfen, vertrauen gibi Dativ fiilleri tek nesneyle de Dativ alır (Ich vertraue mir); sich vorstellen iki yapıda farklı anlamdadır (Ich stelle mich vor / Ich stelle mir das vor).", "Ich wasche mich. · Ich wasche mir die Hände.", "Fark yalnız ich ve du'da görünür: er/sie/es/sie hep sich, wir uns, ihr euch."],
     ["Dativ dönüşlü fiiller", "sich etwas wünschen, sich etwas ansehen, sich etwas leisten, sich etwas merken, sich etwas überlegen, sich etwas kaufen, sich die Zähne putzen.", "Ich wünsche mir ein Fahrrad.", "Vücut parçalarında Almanca iyelik yerine Dativ dönüşlü kullanır: Ich putze mir die Zähne."],
     ["sich vorstellen", "Akk.: kendini tanıtmak (Ich stelle mich vor). Dat. + Akk.: bir şeyi hayal etmek (Ich stelle mir das schwierig vor).", "Darf ich mich vorstellen? · Das kann ich mir gut vorstellen.", "Ayrılabilen fiil: vor sonda."]
   ],
@@ -245,7 +245,7 @@ L({ id: "B1-29", cv: 2, related: ["A2-13", "A2-08", "B1-27"], src: "Reflexive Ve
   err: [
     ["Ich wasche mich die Hände.", "Ich wasche mir die Hände.", "Başka Akk. nesne var: mir."],
     ["Ich wünsche mich ein Fahrrad.", "Ich wünsche mir ein Fahrrad.", "sich (Dat.) etwas wünschen."],
-    ["Ich putze meine Zähne. (doğal söyleyiş olarak)", "Ich putze mir die Zähne.", "Gramer bakımından mümkün, ama vücut parçalarında Dativ dönüşlü zamir + artikel çok daha doğal."],
+    ["Ich putze meine Zähne. (doğal söyleyiş olarak)", "Ich putze mir die Zähne.", "Gramer bakımından mümkün, ama vücut parçalarında Dativ dönüşlü zamir + artikel çok daha doğal.", "style"],
     ["Ich kann mich das nicht vorstellen.", "Ich kann mir das nicht vorstellen.", "Hayal etmek: mir."]
   ],
   mem: [["rule", "Cümlede iki nesne varsa: kişi → mir/dir, şey → Akk."], ["image", "mir = bana (bir şey ver): Ich wünsche mir … (bana bir dilek)."]],

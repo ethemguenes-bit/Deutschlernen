@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "prerequisiteIds": [
     "A1-16",
     "B1-30"
@@ -46,7 +46,7 @@
     },
     {
       "titleTr": "kein / doch",
-      "explanationTr": "Belirsiz veya artikelsiz isimde kein. Olumsuz bir soruya 'evet' derken doch.",
+      "explanationTr": "Belirsiz veya artikelsiz isimde kein; belirli ya da iyelikli isimde nicht (Das ist nicht mein Auto). Olumsuz bir soruya 'evet' derken doch.",
       "formula": "Hast du keine Zeit? – Doch, ich habe Zeit.",
       "noteTr": "Ja burada yanlış olur."
     }
@@ -191,7 +191,8 @@
     {
       "wrong": "Ich habe nicht ein Auto.",
       "correct": "Ich habe kein Auto.",
-      "explanationTr": "Belirsiz isim: kein."
+      "explanationTr": "Belirsiz isim: kein. Sayıya vurgu yapılıyorsa nicht ein mümkündür: Ich habe nicht ein Auto, sondern zwei.",
+      "kind": "context"
     }
   ],
   "memoryAids": [

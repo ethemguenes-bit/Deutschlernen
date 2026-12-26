@@ -35,7 +35,7 @@ for (const f of files) {
   ok(L.examples.length >= 8 && L.examples.every(x => NFC(x.de) && NFC(x.tr) && NFC(x.analysisTr)), id + ' en az 8 örnek (DE/TR/analiz)');
   ok(new Set(L.examples.map(x => x.de)).size === L.examples.length, id + ' örnekler tekrarsız');
   ok(L.contrasts.length >= 2 && L.contrasts.every(c => c.items.length >= 2 && c.items.every(x => NFC(x.de) && NFC(x.tr)) && NFC(c.explanationTr)), id + ' en az 2 karşılaştırma');
-  ok(L.commonErrors.length >= 3 && L.commonErrors.every(e => NFC(e.wrong) && NFC(e.correct) && NFC(e.explanationTr) && e.wrong !== e.correct), id + ' en az 3 sık hata');
+  ok(L.commonErrors.length >= 3 && L.commonErrors.every(e => NFC(e.wrong) && NFC(e.correct) && NFC(e.explanationTr) && e.wrong !== e.correct && (e.kind === undefined || ['style', 'context'].includes(e.kind))), id + ' en az 3 sık hata');
   ok(L.memoryAids.length >= 1 && L.memoryAids.every(m => NFC(m.textTr)), id + ' hafıza ipucu');
   ok((L.tables || []).every(tb => tb.head.length >= 2 && tb.rows.every(r => r.length === tb.head.length && r.every(NFC))), id + ' tablolar düzgün');
   ok(L.practice.length >= 12, id + ' en az 12 alıştırma');
@@ -48,7 +48,7 @@ for (const f of files) {
   ok(L.sourceRefs.length >= 1 && L.sourceRefs.every(s => s.sourceId && NFC(s.locator) && (s.checkedOn === null || /^\d{4}-\d{2}-\d{2}$/.test(s.checkedOn))), id + ' kaynak kaydı');
   ok(L.sourceRefs.every(s => s.checkedOn !== null || s.scope !== 'level_confirmed'), id + ' doğrulanmamış kaynak level_confirmed değil');
   ok(L.sourceRefs.every(s => !/^(rule|section|partial)_reference$/.test(s.scope) || (s.checkedOn && /^https:\/\/grammis\.ids-mannheim\.de\/systematische-grammatik\/\d+$/.test(s.url) && s.locator.includes(s.url))), id + ' kontrol edilmiş grammis atfı bağlantılı');
-  ok(L.sourceRefs.every(s => s.scope !== 'external_reference' || (['DUDEN', 'DWDS'].includes(s.sourceId) && s.checkedOn && /^https:\/\/www\.(duden|dwds)\.de\/\S+$/.test(s.url) && s.locator.includes(s.url))), id + ' grammis dışı kaynak bağlantılı ve tarihli');
+  ok(L.sourceRefs.every(s => s.scope !== 'external_reference' || ((['DUDEN', 'DWDS'].includes(s.sourceId) && /^https:\/\/www\.(duden|dwds)\.de\/\S+$/.test(s.url)) || (s.sourceId === 'REGELWERK' && /^https:\/\/grammis\.ids-mannheim\.de\/rechtschreibung\/\d+$/.test(s.url))) && s.checkedOn && s.locator.includes(s.url)), id + ' grammis dışı kaynak bağlantılı ve tarihli');
   for (const g of ['practice', 'production', 'review']) ok(new Set(L[g].map(x => x.id)).size === L[g].length && L[g].every(x => x.id.startsWith(id + '-')), id + ' ' + g + ' kimlikleri benzersiz ve konuya bağlı');
   for (const q of L.practice) {
     ok(!allQ.has(q.id), q.id + ' genel olarak benzersiz'); allQ.add(q.id);

@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "B1-23",
     "B2-01",
@@ -36,19 +36,19 @@
   "rules": [
     {
       "titleTr": "Eşzaman",
-      "explanationTr": "während, solange (aynı süre boyunca), wenn/als.",
+      "explanationTr": "während (çakışma), solange (… sürdüğü müddetçe), wenn/als.",
       "formula": "Solange ich arbeite, bleibt das Handy aus.",
-      "noteTr": "solange: iki eylem aynı süreyi kapsar."
+      "noteTr": "solange: ana cümledeki durum, yan cümledeki durum sürdüğü müddetçe geçerlidir (süre sınırı / koşul). während'da ise iki olayın süreleri eşit olmak zorunda değil, yalnız çakışırlar: Während ich frühstückte, klingelte das Telefon."
     },
     {
       "titleTr": "Öncelik / sonralık",
       "explanationTr": "nachdem, sobald (hemen ardından); bevor/ehe (önce); bis (… -e kadar).",
       "formula": "Sobald ich zu Hause bin, rufe ich dich an. · Warte, bis ich komme.",
-      "noteTr": "nachdem/sobald geçmişte: yan cümle bir zaman öncede (Plusquam. / Perfekt)."
+      "noteTr": "nachdem geçmişte: standart dilde yan cümle bir zaman öncede (Plusquam. / Perfekt). sobald'da bu zorunlu değildir: hem Sobald der Film angefangen hatte, schlief er ein hem Sobald der Film begann, schlief er ein doğrudur."
     },
     {
       "titleTr": "seit / seitdem",
-      "explanationTr": "Geçmişte başlayıp süren durum. Almanca şimdiki zaman, Türkçe '-den beri … -yor'.",
+      "explanationTr": "Geçmişte başlayıp süren durum: bugün de sürüyorsa Almanca çoğu zaman şimdiki zaman, Türkçe '-den beri … -yor'. Başlangıç bir olaysa yan cümlede Perfekt olabilir: Seit ich angekommen bin, arbeite ich hier. Geçmişteki bir bakış noktasında Präteritum/Plusquamperfekt: Seit er umgezogen war, ging es ihm besser.",
       "formula": "Seit ich in Berlin wohne, fahre ich Fahrrad.",
       "noteTr": "seit + Dativ (edat) ↔ seit(dem) + yan cümle."
     }
@@ -69,7 +69,7 @@
         ],
         [
           "solange",
-          "aynı süre",
+          "… sürdüğü müddetçe",
           "Solange es regnet, …"
         ],
         [
@@ -196,7 +196,7 @@
     {
       "wrong": "Nachdem er aß, ging er.",
       "correct": "Nachdem er gegessen hatte, ging er.",
-      "explanationTr": "Öncelik: Plusquamperfekt."
+      "explanationTr": "Standart dilde açık öncelik: Plusquamperfekt (Nachdem er gegessen hatte, ging er)."
     },
     {
       "wrong": "Ich warte, bis du nicht kommst.",

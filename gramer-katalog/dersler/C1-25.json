@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "C1-12",
     "C1-18",
@@ -48,7 +48,7 @@
     {
       "titleTr": "Olumsuzluk kapsamı",
       "explanationTr": "nicht'in yeri neyin olumsuzlandığını belirler.",
-      "formula": "Alle sind nicht gekommen. (belirsiz) · Nicht alle sind gekommen. (bazıları geldi)",
+      "formula": "Alle sind nicht gekommen. (belirsiz) · Nicht alle sind gekommen. (en az biri gelmedi)",
       "noteTr": "Yazıda açık biçimi seç."
     }
   ],
@@ -122,8 +122,8 @@
     },
     {
       "de": "Nicht alle Studenten haben bestanden.",
-      "tr": "Öğrencilerin hepsi geçmedi (bazıları geçti).",
-      "analysisTr": "Kapsam açık."
+      "tr": "Öğrencilerin hepsi geçmiş değil (en az biri geçemedi).",
+      "analysisTr": "Kapsam açık: her öğrencinin geçtiği doğru değil. Bazılarının geçtiği çoğu zaman anlaşılır ama söylenmiş olmaz; kesin söylemek için: Einige haben bestanden, aber nicht alle."
     },
     {
       "de": "Kein Student hat bestanden.",
@@ -147,7 +147,7 @@
       "items": [
         {
           "de": "Ich habe nicht alle Bücher gelesen.",
-          "tr": "Bütün kitapları okumadım (bazılarını okudum)."
+          "tr": "Bütün kitapları okumadım (hepsini değil)."
         },
         {
           "de": "Alle Bücher habe ich nicht gelesen.",
@@ -178,9 +178,10 @@
       "explanationTr": "dieser ya da isim tekrarı."
     },
     {
-      "wrong": "Alle Studenten haben nicht bestanden. (bazıları geçti)",
+      "wrong": "Alle Studenten haben nicht bestanden. (anlam: hepsi değil)",
       "correct": "Nicht alle Studenten haben bestanden.",
-      "explanationTr": "Kapsam açık."
+      "explanationTr": "Belirsiz: 'hiçbiri geçmedi' diye de okunabilir (konuşmada vurguyla ayrılır). Yazıda açık biçim: Nicht alle …",
+      "kind": "context"
     },
     {
       "wrong": "Ich sah den Mann mit dem Fernglas. (kendi dürbünümle demek istiyorum)",
@@ -230,7 +231,7 @@
     {
       "id": "C1-25-Q02",
       "type": "multiple_choice",
-      "promptTr": "„Bütün öğrenciler değil, bazıları geçti.“",
+      "promptTr": "„Öğrencilerin hepsi geçmedi; geçemeyenler var.“",
       "options": [
         {
           "id": "a",
@@ -288,7 +289,7 @@
       "id": "C1-25-Q05",
       "type": "gap_fill",
       "promptTr": "Boşluğu doldur.",
-      "stemDe": "___ alle Studenten haben bestanden. (bazıları geçti)",
+      "stemDe": "___ alle Studenten haben bestanden. (hepsi değil)",
       "hintTr": "olumsuzluk",
       "acceptedAnswers": [
         "Nicht"
@@ -361,7 +362,7 @@
       "id": "C1-25-Q11",
       "type": "error_correction",
       "promptTr": "Hatayı düzelt.",
-      "sourceDe": "Alle Studenten haben nicht bestanden. (anlam: bazıları geçti)",
+      "sourceDe": "Alle Studenten haben nicht bestanden. (anlam: hepsi değil)",
       "acceptedAnswers": [
         "Nicht alle Studenten haben bestanden."
       ],
@@ -381,7 +382,7 @@
       "id": "C1-25-Q13",
       "type": "translation",
       "promptTr": "Almancaya çevir.",
-      "sourceTr": "Bütün kitapları okumadım (bazılarını okudum).",
+      "sourceTr": "Bütün kitapları okumadım (hepsini değil).",
       "acceptedAnswers": [
         "Ich habe nicht alle Bücher gelesen."
       ],
@@ -424,7 +425,7 @@
     {
       "id": "C1-25-R02",
       "kind": "recognition",
-      "frontTr": "Öğrencilerin hepsi geçmedi (bazıları geçti).",
+      "frontTr": "Öğrencilerin hepsi geçmiş değil (en az biri geçemedi).",
       "backDe": "Nicht alle Studenten haben bestanden."
     },
     {

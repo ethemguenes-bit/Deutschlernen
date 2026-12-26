@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "B1-32",
     "B1-04"
@@ -46,7 +46,7 @@
     },
     {
       "titleTr": "Özne ve nesne",
-      "explanationTr": "Fiilin nesnesi Genitiv olur; özne iyelik zamiri ya da durch/von ile.",
+      "explanationTr": "Çoğu zaman fiilin Akkusativ nesnesi Genitiv olur; yapan iyelik zamiri ya da durch/von ile verilir: Die Stadt baut die Brücke → der Bau der Brücke durch die Stadt. Geçişsiz fiilde özne Genitiv olur: der Zug kommt an → die Ankunft des Zuges. Dönüşüm mekanik değildir: isim başka edat isteyebilir (sich interessieren für → das Interesse an), bazı bilgiler örtük kalabilir.",
       "formula": "Man repariert die Brücke. → die Reparatur der Brücke · Er kommt an. → seine Ankunft",
       "noteTr": "Sıfat isim öncesine geçer: schnell reagieren → die schnelle Reaktion."
     }
@@ -172,12 +172,14 @@
     {
       "wrong": "Nach der Ankunft von ihm … (doğal söyleyiş olarak)",
       "correct": "Nach seiner Ankunft …",
-      "explanationTr": "Gramer bakımından mümkün, ama iyelik zamiri çok daha doğal."
+      "explanationTr": "Gramer bakımından mümkün, ama iyelik zamiri çok daha doğal.",
+      "kind": "style"
     },
     {
       "wrong": "Wegen dem Streik …",
       "correct": "Wegen des Streiks …",
-      "explanationTr": "Yazı dilinde wegen + Genitiv."
+      "explanationTr": "Yazı dilinde wegen + Genitiv.",
+      "kind": "style"
     },
     {
       "wrong": "Der Entscheidung war schwer.",

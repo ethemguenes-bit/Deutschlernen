@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "B2-27",
     "C1-08"
@@ -36,7 +36,7 @@
       "titleTr": "Alanlar",
       "explanationTr": "Vorfeld | sol parantez | Mittelfeld | sağ parantez | Nachfeld.",
       "formula": "Den Bericht | hat | sie gestern | fertiggestellt | .",
-      "noteTr": "Vorfeld'de yalnız bir öğe (bir öbek) bulunur."
+      "noteTr": "Nötr V2 cümlesinde Vorfeld'de bir öğe (bir öbek) bulunur. Birden çok öğe gibi görünen işaretli kullanımlar literatürde vardır (ileri konu)."
     },
     {
       "titleTr": "Parantezler",
@@ -48,7 +48,7 @@
       "titleTr": "Nachfeld",
       "explanationTr": "Sağ parantezden sonra: yan cümleler, karşılaştırmalar (als/wie), bazen ağır edat öbekleri.",
       "formula": "Ich habe mehr gearbeitet als du. · Er hat gesagt, dass er kommt.",
-      "noteTr": "Nominativ/Akkusativ nesneler normalde Nachfeld'e çıkmaz."
+      "noteTr": "Özne (Nominativ) ve Akkusativ nesne gibi sıradan öbekler nötr cümlede Nachfeld'e çıkmaz. Sonradan ekleme (Rechtsversetzung) ayrı bir yapıdır (C1-21)."
     }
   ],
   "tables": [
@@ -195,7 +195,7 @@
     {
       "wrong": "Den Bericht gestern hat sie fertiggestellt.",
       "correct": "Den Bericht hat sie gestern fertiggestellt.",
-      "explanationTr": "İki ayrı öğe Vorfeld'de olmaz."
+      "explanationTr": "Nötr cümlede Vorfeld'de iki ayrı öğe olmaz."
     },
     {
       "wrong": "Sie ruft an ihn morgen.",
@@ -205,7 +205,7 @@
     {
       "wrong": "Ich habe gelesen das Buch.",
       "correct": "Ich habe das Buch gelesen.",
-      "explanationTr": "Akk. nesne Nachfeld'e çıkmaz."
+      "explanationTr": "Akk. nesne nötr cümlede Nachfeld'e çıkmaz."
     }
   ],
   "memoryAids": [

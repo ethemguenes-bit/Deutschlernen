@@ -1,10 +1,10 @@
 // A1-01 … A1-05 — kısa yazım biçimi (tools/ders_yaz.js)
-L({ id: "A1-01", cv: 3, related: ["A1-02", "A1-13"], src: "Personalpronomen",
+L({ id: "A1-01", cv: 4, related: ["A1-02", "A1-13"], src: "Personalpronomen",
   sub: ["ich, du, er/sie/es, wir, ihr, sie/Sie", "du / Sie hitabı", "er/sie/es artikele göre", "sie / sie / Sie"],
-  goals: ["Özne zamirlerini (ich, du, er, sie, es, wir, ihr, sie, Sie) tanır ve kullanır.", "Samimi du / ihr ile resmî Sie hitabını doğru yerde seçer.", "sie (o, kadın), sie (onlar) ve Sie (siz) biçimlerini fiil ekinden ayırt eder; şeyler için zamiri artikele göre seçer."],
+  goals: ["Özne zamirlerini (ich, du, er, sie, es, wir, ihr, sie, Sie) tanır ve kullanır.", "Samimi du / ihr ile resmî Sie hitabını doğru yerde seçer.", "sie (o, kadın), sie (onlar) ve Sie (siz) biçimlerini fiil biçiminden ve bağlamdan ayırt eder; şeyler için zamiri artikele göre seçer."],
   rules: [
     ["Zamirler", "Özne zamirleri: ich (ben), du (sen), er (o, eril), sie (o, dişil), es (o, nötr), wir (biz), ihr (siz, samimi çoğul), sie (onlar), Sie (siz, resmî).", "ich · du · er/sie/es · wir · ihr · sie/Sie", "Türkçede özne zamiri çoğu zaman düşer (Geliyorum); Almancada özne yazılır: Ich komme."],
-    ["er/sie/es: artikele göre", "Şeyler için de zamir artikele göre seçilir: der Tisch → er, die Lampe → sie, das Buch → es.", "der → er · die → sie · das → es", "das Mädchen dilbilgisel olarak nötrdür (es); konuşmada sie de duyulur."],
+    ["er/sie/es: artikele göre", "Şeyler için de zamir artikele göre seçilir: der Tisch → er, die Lampe → sie, das Buch → es.", "der → er · die → sie · das → es", "das Mädchen dilbilgisel olarak nötrdür; hemen ardından gelen gönderimde çoğunlukla es kullanılır. Kişinin kendisi öne çıktığında, özellikle sonraki cümlelerde, sie de kullanılır: Das Mädchen heißt Lara. Sie ist zehn Jahre alt."],
     ["du ve Sie", "du: aile, arkadaş, çocuk, samimi ortamlar; gençler arasında da çoğu zaman du. Sie: resmî hitap; tanımadığın yetişkinlerin çoğu, resmî yerler, iş. Resmî Sie büyük harfle yazılır; fiil üçüncü çoğul kişi biçimini alır: Sie kommen, Sie sind.", "du kommst · Sie kommen", "ihr: birden fazla kişiye samimi hitap: Kommt ihr?"],
     ["sie, sie, Sie", "sie (o, kadın) üçüncü tekil kişi biçimini alır, sie (onlar) ve Sie (siz, resmî) üçüncü çoğul kişi biçimini: sie kommt / sie kommen; sie kann / sie können; sie ist / sie sind. Düzenli fiillerde bu biçimler -t ve -en ile biter.", "sie kommt · sie kommen · Sie kommen", "Cümle başında Sie/sie ayrımı bağlamdan anlaşılır."]
   ],
@@ -56,9 +56,9 @@ L({ id: "A1-01", cv: 3, related: ["A1-02", "A1-13"], src: "Personalpronomen",
   rev: [["recall", "Adınız ne? (resmî)", "Wie heißen Sie?"], ["recognition", "Onlar Berlin'de oturuyor.", "Sie wohnen in Berlin."], ["production", "Anahtar nerede? – Masanın üstünde. (er)", "Wo ist der Schlüssel? – Er liegt auf dem Tisch."], ["contrast", "Vaktin var mı? / Vaktiniz var mı?", "Hast du Zeit? / Haben Sie Zeit?"]]
 });
 
-L({ id: "A1-02", cv: 2, related: ["A1-01", "A1-18"], src: "Verbflexion: sein und haben",
+L({ id: "A1-02", cv: 3, related: ["A1-01", "A1-18"], src: "Verbflexion: sein und haben",
   sub: ["sein çekimi", "haben çekimi", "kimlik ve sahiplik", "yaş, açlık, zaman kalıpları"],
-  goals: ["sein ve haben fiillerini bütün kişilerde çekimler.", "Kimlik, meslek ve durum için sein; sahiplik için haben kullanır.", "Türkçedeki '-im var' ve yaş, açlık, zaman kalıplarını doğru fiille kurar."],
+  goals: ["sein ve haben fiillerini Präsens'te bütün kişilerde çekimler.", "Kimlik, meslek, yaş, yer ve durum için sein; sahiplik ve Hunger / Durst / Zeit gibi isim kalıpları için haben kullanır.", "Türkçedeki '-im var' ve yaş, açlık, zaman kalıplarını doğru fiille kurar."],
   rules: [
     ["sein", "sein düzensizdir: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.", "Subjekt + sein + Name / Beruf / Adjektiv / Ort", "Kimlik, meslek, nereli olma, durum: Ich bin Lehrer. Er ist müde. Wir sind in Köln."],
     ["haben", "haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.", "Subjekt + haben + Akkusativ", "Türkçedeki '-im var' yapısı: Arabam var → Ich habe ein Auto. Nesne Akkusativ'dedir (einen Bruder)."],
@@ -76,11 +76,11 @@ L({ id: "A1-02", cv: 2, related: ["A1-01", "A1-18"], src: "Verbflexion: sein und
     ["Ich bin 35 Jahre alt.", "35 yaşındayım.", "Yaş: sein."],
     ["Habt ihr Hunger?", "Acıktınız mı?", "ihr habt."],
     ["Seid ihr zu Hause?", "Evde misiniz?", "ihr seid."],
-    ["Das ist mein Bruder. Er hat eine Wohnung in Köln.", "Bu benim kardeşim. Köln'de bir dairesi var.", "sein (Das ist) ve haben (Er hat) yan yana."]
+    ["Das ist mein Bruder. Er hat eine Wohnung in Köln.", "Bu benim erkek kardeşim (ya da ağabeyim). Köln'de bir dairesi var.", "sein (Das ist) ve haben (Er hat) yan yana."]
   ],
   cmp: [
     ["sein / haben: durum", [["Ich bin müde.", "Yorgunum."], ["Ich habe Hunger.", "Acıktım."]], "müde gibi durum sıfatlarında sein; Hunger, Durst, Zeit gibi belirli isim kalıplarında haben. Meslek gibi isim yüklemleri de sein ile kurulur: Ich bin Lehrer."],
-    ["Kimlik / sahiplik", [["Er ist Arzt.", "O doktor."], ["Er hat einen Arzt.", "Onun bir doktoru var."]], "sein kimliği ya da mesleği, haben sahipliği bildirir."]
+    ["Kimlik / sahiplik", [["Er ist Arzt.", "O doktor."], ["Er hat ein Auto.", "Onun bir arabası var."]], "sein kimliği ya da mesleği, haben sahipliği bildirir."]
   ],
   err: [
     ["Ich habe 30 Jahre alt.", "Ich bin 30 Jahre alt.", "Yaş sein ile söylenir."],
@@ -88,7 +88,7 @@ L({ id: "A1-02", cv: 2, related: ["A1-01", "A1-18"], src: "Verbflexion: sein und
     ["Er habt zwei Kinder.", "Er hat zwei Kinder.", "er ile hat."],
     ["Wir seid aus Syrien.", "Wir sind aus Syrien.", "wir ile sind; seid yalnız ihr ile."]
   ],
-  mem: [["rule", "Türkçede 'var' diyorsan çoğu zaman haben: Param var → Ich habe Geld. '-im / -sın' diyorsan (kimlik, durum) sein: Öğretmenim → Ich bin Lehrer."], ["image", "sein bir aile fotoğrafıdır, herkesin yüzü farklı: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."]],
+  mem: [["rule", "Türkçede 'var' diyorsan çoğu zaman haben: Param var → Ich habe Geld. '-im / -sın' ile kimlik, meslek ya da durum söylüyorsan sein: Öğretmenim → Ich bin Lehrer. Dikkat: 'acıktım, susadım' Almancada haben ile: Ich habe Hunger / Durst."], ["image", "sein bir aile fotoğrafıdır, herkesin yüzü farklı: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."]],
   q: [
     gap("Ich ___ müde.", "sein", ["bin"], "ich bin."),
     gap("Wir ___ zwei Kinder.", "haben", ["haben"], "wir haben."),
@@ -111,11 +111,11 @@ L({ id: "A1-02", cv: 2, related: ["A1-01", "A1-18"], src: "Verbflexion: sein und
   rev: [["recall", "Yorgun musun?", "Bist du müde?"], ["recognition", "İki çocuğumuz var.", "Wir haben zwei Kinder."], ["production", "35 yaşındayım.", "Ich bin 35 Jahre alt."], ["contrast", "Yorgunum. / Acıktım.", "Ich bin müde. / Ich habe Hunger."]]
 });
 
-L({ id: "A1-03", cv: 2, related: ["A1-04", "A1-05"], src: "Verbflexion im Präsens",
+L({ id: "A1-03", cv: 3, related: ["A1-04", "A1-05"], src: "Verbflexion im Präsens",
   sub: ["kök + kişi eki", "-t / -d köklerde -e-", "-s / -ß / -z köklerde du", "wir = mastar"],
   goals: ["Düzenli fiilleri kök + kişi eki ile bütün kişilerde çekimler.", "-t ya da -d ile biten köklerde araya -e- ekler (arbeitest, findet).", "-s, -ß, -z ile biten köklerde du biçimini yalnız -t ile kurar (heißt, tanzt)."],
   rules: [
-    ["Kök + ek", "Mastardan -en (ya da -n) atılır, köke kişi eki eklenir: lern-en → ich lerne, du lernst, er lernt, wir lernen, ihr lernt, sie/Sie lernen.", "Stamm + -e · -st · -t · -en · -t · -en", "wir ve sie/Sie biçimi mastarla aynıdır."],
+    ["Kök + ek", "Mastardan -en (ya da -n) atılır, köke kişi eki eklenir: lern-en → ich lerne, du lernst, er lernt, wir lernen, ihr lernt, sie/Sie lernen.", "Stamm + -e · -st · -t · -en · -t · -en", "wir ve sie/Sie biçimi mastarla aynıdır. -eln / -ern ile biten fiillerde mastardan yalnız -n atılır: wandern → wir wandern, du wanderst; sammeln → wir sammeln, ich sammle (ich biçiminde e düşer)."],
     ["-t / -d köklerde -e-", "Kök -t ya da -d ile bitiyorsa du, er ve ihr biçimlerinde araya -e- girer: arbeiten → du arbeitest, er arbeitet; finden → er findet.", "arbeit-e-st · arbeit-e-t", "Aynı şey öffnen, rechnen gibi bazı köklerde de olur: er öffnet."],
     ["-s / -ß / -z köklerde du", "Kök -s, -ß, -z ya da -x ile bitiyorsa du biçimine yalnız -t eklenir: heißen → du heißt, tanzen → du tanzt.", "du heiß-t (heißst değil)", null]
   ],
@@ -142,7 +142,7 @@ L({ id: "A1-03", cv: 2, related: ["A1-04", "A1-05"], src: "Verbflexion im Präse
     ["Wir lernt Deutsch.", "Wir lernen Deutsch.", "wir biçimi mastarla aynı: lernen."],
     ["Ich wohnen in Köln.", "Ich wohne in Köln.", "ich: kök + -e."]
   ],
-  mem: [["rule", "Ekleri tekerleme gibi say: ich -e, du -st, er -t, wir -en, ihr -t, sie -en."], ["image", "-t ile biten kök ikinci bir t ile yan yana gelince söylenemez; araya bir -e- koyarız: arbeit-e-t."]],
+  mem: [["rule", "Ekleri tekerleme gibi say: ich -e, du -st, er -t, wir -en, ihr -t, sie -en."], ["image", "-t ya da -d ile biten kök kişi eki -t / -st ile yan yana gelince söylemek zorlaşır; araya bir -e- girer: arbeit-e-t, du arbeit-e-st, er find-e-t."]],
   q: [
     gap("Ich ___ Deutsch.", "lernen", ["lerne"], "ich: -e."),
     gap("Er ___ heute.", "arbeiten", ["arbeitet"], "-t kökü: arbeit-e-t.", { arbeit: "Kök -t ile bitiyor: arbeitet.", arbeitt: "Araya -e- girer: arbeitet." }),
@@ -220,11 +220,11 @@ L({ id: "A1-04", cv: 2, related: ["A1-03", "A1-19"], src: "Starke Verben: Vokalw
   rev: [["recall", "Bir kitap okuyorsun.", "Du liest ein Buch."], ["recognition", "Otobüsle gidiyor.", "Er fährt mit dem Bus."], ["production", "Bir kahve alıyor. (o, kadın)", "Sie nimmt einen Kaffee."], ["contrast", "Türkçe konuşuyoruz. / Türkçe konuşuyor.", "Wir sprechen Türkisch. / Er spricht Türkisch."]]
 });
 
-L({ id: "A1-05", cv: 2, related: ["A1-06", "A1-07", "A1-26"], src: "Verbzweitstellung im Aussagesatz",
+L({ id: "A1-05", cv: 3, related: ["A1-06", "A1-07", "A1-26"], src: "Verbzweitstellung im Aussagesatz",
   sub: ["çekimli fiil ikinci öğe", "özne fiilden sonra", "öğe = kelime grubu", "zaman–yer eğilimi"],
   goals: ["Bildirme cümlesinde çekimli fiili ikinci öğeye koyar.", "Zaman, yer ya da başka bir öğe başa gelince özneyi fiilden sonraya alır (Heute arbeite ich).", "Kelime gruplarını tek öğe olarak sayar (Am Montag, mein Bruder)."],
   rules: [
-    ["Fiil ikinci öğe", "Bildirme cümlesinde çekimli fiil her zaman ikinci öğedir. Birinci öğe özne, zaman, yer ya da nesne olabilir.", "Position 1 + finites Verb + …", "Öğe bir kelime grubu olabilir: Am Montag (1) arbeite (2) ich."],
+    ["Fiil ikinci öğe", "Nötr bildirme cümlesinde çekimli fiil ikinci öğedir (V2). Birinci öğe özne, zaman, yer ya da nesne olabilir.", "Position 1 + finites Verb + …", "Öğe bir kelime grubu olabilir: Am Montag (1) arbeite (2) ich."],
     ["Özne fiilden sonra", "Birinci öğede özne yoksa çekimli fiil yine ikinci öğede kalır; özne fiilden sonra gelir. Çoğu zaman hemen arkasındadır, ama zamir gibi öğeler araya girebilir: Heute hat mir der Chef geholfen.", "Heute + arbeite + ich", "Türkçede yüklem sondadır; Almancada çekimli fiil ikinci yerdedir."],
     ["Sıra eğilimi", "Özne başta olduğunda zaman bilgisi çoğunlukla yer bilgisinden önce gelir: Ich arbeite heute in Köln.", "Subjekt + Verb + Zeit + Ort", "Bu bir eğilimdir; başka sıralar vurgu için mümkündür ve hata sayılmaz."]
   ],
@@ -242,7 +242,7 @@ L({ id: "A1-05", cv: 2, related: ["A1-06", "A1-07", "A1-26"], src: "Verbzweitste
     ["Leider habe ich keine Zeit.", "Maalesef vaktim yok.", "leider (1) habe (2) ich."]
   ],
   cmp: [
-    ["Özne başta / zaman başta", [["Wir essen um sieben.", "Saat yedide yemek yiyoruz."], ["Um sieben essen wir.", "Saat yedide yemek yiyoruz."]], "Anlam aynı; fiil hep ikinci, özne yer değiştirir."],
+    ["Özne başta / zaman başta", [["Wir essen um sieben.", "Saat yedide yemek yiyoruz."], ["Um sieben essen wir.", "Saat yedide yemek yiyoruz."]], "Anlam aynı; bildirme cümlesinde fiil ikinci öğede kalır, özne yer değiştirir."],
     ["Türkçe / Almanca sıra", [["Ich lerne heute Deutsch.", "Bugün Almanca öğreniyorum."], ["Heute lerne ich Deutsch.", "Bugün Almanca öğreniyorum."]], "Türkçede fiil sonda; Almancada iki sırada da çekimli fiil ikinci öğe."]
   ],
   err: [

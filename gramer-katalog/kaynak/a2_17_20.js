@@ -54,7 +54,7 @@ L({ id: "A2-17", cv: 2, related: ["A1-18", "A2-18"], src: "Komparation: Komparat
   rev: [["recall", "Tren otobüsten daha hızlı.", "Der Zug ist schneller als der Bus."], ["recognition", "Ağabeyim benden büyük.", "Mein Bruder ist älter als ich."], ["production", "Çayı kahveye tercih ederim.", "Ich trinke lieber Tee als Kaffee."], ["contrast", "Benden uzun. / Benim kadar uzun.", "Er ist größer als ich. / Er ist so groß wie ich."]]
 });
 
-L({ id: "A2-18", cv: 2, related: ["A2-17", "A2-15"], src: "Komparation: Superlativ",
+L({ id: "A2-18", cv: 3, related: ["A2-17", "A2-15"], src: "Komparation: Superlativ",
   sub: ["am + sıfat-sten", "-d/-t/-s/-ß/-z: -esten", "isim önünde: der/die/das …-ste", "düzensizler: am besten, am meisten, am liebsten"],
   goals: ["Yüklem ve zarf görevinde Superlativ'i am …-sten ile kurar.", "İsim önünde der/die/das …-ste biçimini belirli artikel ekleriyle kullanır.", "Düzensizleri bilir: am besten, am meisten, am liebsten, am höchsten."],
   rules: [
@@ -85,7 +85,7 @@ L({ id: "A2-18", cv: 2, related: ["A2-17", "A2-15"], src: "Komparation: Superlat
     ["Am gernsten esse ich Döner.", "Am liebsten esse ich Döner.", "gern → am liebsten."],
     ["Er ist am meist fleißig.", "Er ist am fleißigsten.", "Sıfatın kendisi -sten alır."]
   ],
-  mem: [["rule", "Yalnız başına: am …-sten. İsimle: der/die/das …-ste."], ["image", "Dağın zirvesi: hoch → höher → am höchsten."]],
+  mem: [["rule", "Yüklemde ve zarf olarak çoğunlukla am …-sten (Er läuft am schnellsten). İsimle: der/die/das …-ste. Karşılaştırılan isim akılda tutuluyorsa yüklemde de olur: Dieser Weg ist der kürzeste. Er ist der Schnellste."], ["image", "Dağın zirvesi: hoch → höher → am höchsten."]],
   q: [
     gap("Dieser Weg ist am ___. (kurz)", "Superlativ", ["kürzesten"], "-esten + Umlaut.", { kurzsten: "-z ile bitince -esten; Umlaut: kürzesten." }),
     gap("Wer läuft am ___? (schnell)", "Superlativ", ["schnellsten"], "am schnellsten."),
@@ -94,7 +94,7 @@ L({ id: "A2-18", cv: 2, related: ["A2-17", "A2-15"], src: "Komparation: Superlat
     gap("Berlin ist die ___ Stadt Deutschlands. (groß)", "isim önünde", ["größte"], "die größte."),
     mc("Doğru olan hangisi?", ["Wer hat am meisten gearbeitet?", "Wer hat am vielsten gearbeitet?", "Wer hat am mehrsten gearbeitet?"], 0, "viel → am meisten."),
     mc("Doğru olan hangisi?", ["Das ist der beste Kaffee.", "Das ist der am besten Kaffee.", "Das ist am besten Kaffee."], 0, "İsim önünde der beste."),
-    ord("Sıraya koy: En sıcak temmuzda.", ["im", "Juli", "ist", "es", "am", "heißesten"], ["Im Juli ist es am heißesten."], "am heißesten."),
+    ord("Sıraya koy: En sıcak temmuzda.", ["im", "Juli", "ist", "es", "am", "heißesten"], ["Im Juli ist es am heißesten.", "Es ist im Juli am heißesten."], "am heißesten."),
     fix("Am gernsten esse ich Döner.", ["Am liebsten esse ich Döner."], "am liebsten."),
     fix("Das ist der am besten Kaffee.", ["Das ist der beste Kaffee."], "der beste."),
     tr("Superlativ'e çevir (am …).", "Der Zug ist schneller als der Bus.", ["Der Zug ist am schnellsten."], "am schnellsten."),
@@ -108,11 +108,11 @@ L({ id: "A2-18", cv: 2, related: ["A2-17", "A2-15"], src: "Komparation: Superlat
   rev: [["recall", "Bu yol en kısası.", "Dieser Weg ist am kürzesten."], ["recognition", "En çok döner yemeyi severim.", "Am liebsten esse ich Döner."], ["production", "Bu şehrin en iyi kahvesi.", "Das ist der beste Kaffee der Stadt."], ["contrast", "Bu tren en hızlısı. / Bu en hızlı tren.", "Dieser Zug ist am schnellsten. / Das ist der schnellste Zug."]]
 });
 
-L({ id: "A2-19", cv: 2, related: ["A1-12", "A2-07", "A2-15"], src: "Artikelwörter: dieser, welcher, was für ein",
+L({ id: "A2-19", cv: 3, related: ["A1-12", "A2-07", "A2-15"], src: "Artikelwörter: dieser, welcher, was für ein",
   sub: ["dieser / diese / dieses", "welcher? (hangi)", "was für ein? (ne tür)", "der-ekleri ile çekim", "zamir olarak: dieser hier"],
   goals: ["dieser ve welcher'i belirli artikel ekleriyle çekimler (diesen, welchem).", "Seçim için welcher, tür için was für ein ile soru sorar.", "dieser'i zamir olarak da kullanır (Ich nehme diesen)."],
   rules: [
-    ["Ekler", "dieser ve welcher, der/die/das'ın son harfini alır: der → dieser, den → diesen, dem → diesem, die → diese, das → dieses.", "dies-er · dies-en · dies-em · dies-e · dies-es", "jeder (her) de aynı ekleri alır; çoğulu yok (alle)."],
+    ["Ekler", "dieser ve welcher belirli artikel gibi çekimlenir; ekleri artikelin sonuna benzer: der → dieser, den → diesen, dem → diesem, die → diese, das → dieses (-es), Genitiv des → dieses, der → dieser. Tam biçimler için tabloya bak.", "dies-er · dies-en · dies-em · dies-e · dies-es", "jeder (her) de aynı ekleri alır; çoğulu yok (alle)."],
     ["welcher / was für ein", "welcher? bilinen seçenekler arasından seçim: Welchen Termin möchten Sie? was für ein? tür veya özellik: Was für ein Auto hast du? – Einen Kombi.", "welcher → seçim · was für ein → tür", "was für ein'de ein bir sonraki ismin hâline göre çekimlenir; für hâli belirlemez."],
     ["Zamir", "dieser ve welcher isim olmadan da kullanılır: Welchen nimmst du? – Diesen hier.", "Ich nehme diesen.", "Konuşmada dieser yerine çoğu zaman der hier / der da duyulur."]
   ],
@@ -163,11 +163,11 @@ L({ id: "A2-19", cv: 2, related: ["A1-12", "A2-07", "A2-15"], src: "Artikelwört
   rev: [["recall", "Hangi randevuyu istersiniz?", "Welchen Termin möchten Sie?"], ["recognition", "Her gün bu otobüsle gidiyorum.", "Mit diesem Bus fahre ich jeden Tag."], ["production", "Nasıl bir araban var?", "Was für ein Auto hast du?"], ["contrast", "Hangi araba senin? / Nasıl bir araban var?", "Welches Auto gehört dir? / Was für ein Auto hast du?"]]
 });
 
-L({ id: "A2-20", related: ["A1-15", "A1-13"], src: "Indefinitpronomen",
+L({ id: "A2-20", cv: 2, related: ["A1-15", "A1-13"], src: "Indefinitpronomen",
   sub: ["man", "jemand / niemand", "etwas / nichts", "alle / viele / einige", "jeder"],
   goals: ["man ile genel özne kurar (Hier darf man nicht parken).", "jemand / niemand ve etwas / nichts zamirlerini kullanır.", "alle, viele, einige, jeder ile miktar bildirir ve fiili uyumlu çekimler."],
   rules: [
-    ["man", "man genel ya da belirsiz kişidir; fiil üçüncü tekil (er) gibi çekimlenir. Türkçedeki edilgen ya da 'insan' anlamına yakındır.", "man + Verb (-t)", "man yalnız özne olabilir; Akkusativ'i einen, Dativ'i einem: Das freut einen."],
+    ["man", "man genel ya da belirsiz kişidir; fiil üçüncü tekil (er) gibi çekimlenir. Türkçedeki edilgen ya da 'insan' anlamına yakındır.", "man + 3. tekil fiil (man sagt, man ist, man darf)", "man yalnız özne olabilir; Akkusativ'i einen, Dativ'i einem: Das freut einen."],
     ["jemand / niemand / etwas / nichts", "jemand (birisi), niemand (hiç kimse), etwas (bir şey), nichts (hiçbir şey). Konuşmada etwas yerine was.", "Niemand ist da. · Ich habe nichts gesehen.", "niemand ve nichts zaten olumsuzdur; ayrıca nicht eklenmez."],
     ["alle / viele / einige / jeder", "alle (herkes, hepsi), viele (birçok kişi), einige (bazıları) çoğul fiil alır. jeder (herkes, her biri) tekil fiil alır.", "Alle sind da. · Jeder kennt das.", "etwas / nichts + sıfat büyük harf ve -es: etwas Neues, nichts Besonderes."]
   ],
@@ -183,7 +183,7 @@ L({ id: "A2-20", related: ["A1-15", "A1-13"], src: "Indefinitpronomen",
     ["Wie sagt man das auf Deutsch?", "Bu Almancada nasıl denir?", "man."],
     ["Gibt es etwas Neues?", "Yeni bir şey var mı?", "etwas + Neues."],
     ["Viele Leute arbeiten auch am Samstag.", "Birçok kişi cumartesi de çalışıyor.", "viele."],
-    ["Hat jemand einen Stift?", "Kimsede kalem var mı?", "jemand."]
+    ["Hat jemand einen Stift?", "Kalemi olan var mı? / Birinde kalem var mı?", "jemand."]
   ],
   cmp: [
     ["jemand / niemand", [["Ist jemand da?", "Kimse var mı?"], ["Nein, niemand ist da.", "Hayır, kimse yok."]], "niemand kendisi olumsuz; nicht eklenmez."],
@@ -195,7 +195,7 @@ L({ id: "A2-20", related: ["A1-15", "A1-13"], src: "Indefinitpronomen",
     ["Hier dürfen man nicht parken.", "Hier darf man nicht parken.", "man + tekil fiil."],
     ["Jeder haben ein Handy.", "Jeder hat ein Handy.", "jeder + tekil fiil."]
   ],
-  mem: [["rule", "man, jeder, jemand, niemand: hepsi er gibi çekimlenir."], ["image", "niemand ve nichts kendi içinde 'hayır' taşır: üstüne nicht koyma."]],
+  mem: [["rule", "man, jeder, jemand, niemand özne olduğunda fiil er gibi üçüncü tekil çekimlenir: man ist, niemand kann, jemand kommt. Zamirlerin kendi hâl biçimleri ayrıdır: man → einen / einem; jemand → jemanden / jemandem (konuşmada eksiz de)."], ["image", "niemand ve nichts kendi içinde 'hayır' taşır: üstüne nicht koyma."]],
   q: [
     gap("___ ist zu Hause. (hiç kimse)", "zamir", ["Niemand"], "niemand."),
     gap("Hier darf ___ nicht parken.", "genel özne", ["man"], "man."),
@@ -208,7 +208,7 @@ L({ id: "A2-20", related: ["A1-15", "A1-13"], src: "Indefinitpronomen",
     fix("Niemand ist nicht zu Hause.", ["Niemand ist zu Hause."], "Çift olumsuz yok."),
     fix("Hier dürfen man nicht parken.", ["Hier darf man nicht parken."], "darf."),
     tr("Olumsuz yap (niemand).", "Jemand hat angerufen.", ["Niemand hat angerufen."], "niemand."),
-    tl("Kimsede kalem var mı?", ["Hat jemand einen Stift?", "Hat jemand einen Kuli?"], "jemand."),
+    tl("Kalemi olan var mı?", ["Hat jemand einen Stift?", "Hat jemand einen Kuli?"], "jemand."),
     tl("Birçok kişi cumartesi de çalışıyor.", ["Viele Leute arbeiten auch am Samstag.", "Viele arbeiten auch am Samstag."], "viele + çoğul.")
   ],
   prod: [

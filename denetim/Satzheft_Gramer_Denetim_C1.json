@@ -33,10 +33,10 @@
      "konu": 28,
      "kural": 85,
      "tablo": 31,
-     "ornek_cumle": 285,
+     "ornek_cumle": 288,
      "karsitlik_cumlesi": 126,
      "sik_hata": 113,
-     "alistirma": 364,
+     "alistirma": 365,
      "uretim_ornegi": 56,
      "tekrar_karti": 113,
      "kaynak_atfi": 56
@@ -51,7 +51,7 @@
      "alistirma": 364,
      "uretim_ornegi": 56,
      "tekrar_karti": 114,
-     "kaynak_atfi": 56
+     "kaynak_atfi": 57
     },
     "B1": {
      "konu": 34,
@@ -63,7 +63,7 @@
      "alistirma": 442,
      "uretim_ornegi": 68,
      "tekrar_karti": 138,
-     "kaynak_atfi": 73
+     "kaynak_atfi": 74
     },
     "B2": {
      "konu": 29,
@@ -94,20 +94,20 @@
     "konu": 144,
     "kural": 441,
     "tablo": 150,
-    "ornek_cumle": 1473,
+    "ornek_cumle": 1476,
     "karsitlik_cumlesi": 618,
     "sik_hata": 582,
-    "alistirma": 1872,
+    "alistirma": 1873,
     "uretim_ornegi": 288,
     "tekrar_karti": 584,
-    "kaynak_atfi": 296
+    "kaynak_atfi": 298
    },
    "kisa_ders": 24,
    "kisa_ders_ornek_cumle": 184,
    "wegweiser": 14,
    "wegweiser_ornek_cumle": 68,
-   "tekrar_eden_cumle_grubu": 757,
-   "tekrarlarda_gecen_kayit": 1824,
+   "tekrar_eden_cumle_grubu": 758,
+   "tekrarlarda_gecen_kayit": 1825,
    "C2": "C2 seviyesi v111 sürümünde uygulamadan kaldırıldı; C2 gramer konusu yok (0)."
   },
   "bolum": "C1 (tam dersler + kısa dersler)",
@@ -192,7 +192,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-12",
     "B2-13"
@@ -217,7 +217,7 @@
    "rules": [
     {
      "titleTr": "Nominalstil",
-     "explanationTr": "Yan cümlenin fiili isme dönüşür, bağlaç yerine edat gelir. Bilgi yoğunlaşır, metin resmîleşir.",
+     "explanationTr": "Yan cümlenin fiili çoğu zaman isme dönüşür, bağlaç yerine edat gelir. Bilgi yoğunlaşır, metin resmîleşir. Her dönüşümde birebir karşılık yoktur; anlam, zaman ve yapan korunmalıdır: Nach Abschluss der Arbeiten → nachdem die Arbeiten abgeschlossen sind / waren (bağlama göre). Resmî bir metin de kısa ve fiilli cümlelerle yazılabilir.",
      "formula": "wenn der Antrag abgelehnt wird → bei Ablehnung des Antrags",
      "noteTr": "Yasa, yönetmelik, rapor ve bilim dilinde yaygın.",
      "_denetim_kimligi": "C1-01-KR01",
@@ -233,7 +233,7 @@
     },
     {
      "titleTr": "Özne ve nesne",
-     "explanationTr": "Fiilin nesnesi Genitiv olur; faili von/durch ile verilir.",
+     "explanationTr": "Fiilin Akkusativ nesnesi çoğu zaman Genitiv olur; faili von/durch ile verilir. Dativ nesne genellikle edatla kalır: Er hilft den Kindern → die Hilfe für die Kinder.",
      "formula": "Die Stadt baut die Brücke. → der Bau der Brücke durch die Stadt",
      "noteTr": "Özne-geçişsiz fiilde özne Genitiv olur: die Ankunft des Zuges.",
      "_denetim_kimligi": "C1-01-KR03",
@@ -431,6 +431,7 @@
      "wrong": "Bei Ablehnung von dem Antrag …",
      "correct": "Bei Ablehnung des Antrags …",
      "explanationTr": "Resmî üslupta Genitiv beklenir.",
+     "kind": "style",
      "_denetim_kimligi": "C1-01-ERR01",
      "_kaynak_yolu": "/commonErrors/0"
     },
@@ -813,7 +814,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-16",
     "B1-04"
@@ -839,14 +840,14 @@
     {
      "titleTr": "Yapı",
      "explanationTr": "Sol niteleme (artikel, sıfat, ortaç) + çekirdek isim + sağ niteleme (Genitiv, edat öbeği, ilgi cümlesi).",
-     "formula": "die neuen Regeln [für Studierende] [der Universität]",
+     "formula": "die neuen Regeln [der Universität] [für Studierende]",
      "noteTr": "Çekirdek isim fiil uyumunu belirler.",
      "_denetim_kimligi": "C1-02-KR01",
      "_kaynak_yolu": "/rules/0"
     },
     {
      "titleTr": "Genitiv zinciri",
-     "explanationTr": "Her yeni Genitiv bir öncekini niteler. İkiden fazlası ağırlaşır.",
+     "explanationTr": "Genitiv zincirinde her Genitiv çoğunlukla hemen önündeki ismi niteler. İkiden fazlası ağırlaşır. Sağ nitelemelerin hangi isme bağlandığı belirsiz olabilir: die neuen Regeln für Studierende der Universität (üniversitenin öğrencileri mi, üniversitenin kuralları mı?); netlik için sırayı değiştir: die neuen Regeln der Universität für Studierende.",
      "formula": "die Folgen der Änderung des Vertrags",
      "noteTr": "Sadeleştirme: die Folgen, wenn der Vertrag geändert wird.",
      "_denetim_kimligi": "C1-02-KR02",
@@ -854,9 +855,9 @@
     },
     {
      "titleTr": "Edatlı niteleme",
-     "explanationTr": "Fiilin edatı isimde de kalır: Angst haben vor → die Angst vor …",
+     "explanationTr": "Fiilin edatı çoğu zaman isimde de kalır: Angst haben vor → die Angst vor …, teilnehmen an → die Teilnahme an. Ama her zaman değil: sich interessieren für → das Interesse an (für da olur). İsmin edatını sözlükle birlikte öğren.",
      "formula": "das Interesse an Politik · die Teilnahme an der Sitzung",
-     "noteTr": "Edatın istediği hâl değişmez.",
+     "noteTr": "Edat değişirse hâl de değişebilir: sich interessieren für + Akk. → das Interesse an + Dat. / für + Akk.; teilnehmen an + Dat. → die Teilnahme an + Dat.; sich bewerben um + Akk. → die Bewerbung um + Akk.",
      "_denetim_kimligi": "C1-02-KR03",
      "_kaynak_yolu": "/rules/2"
     }
@@ -1041,7 +1042,7 @@
     {
      "wrong": "das Interesse für Politik von jungen Menschen …",
      "correct": "das Interesse junger Menschen an Politik …",
-     "explanationTr": "Genitiv ve edat sırası; an Politik.",
+     "explanationTr": "Yazıda Genitiv tamlayan isimden hemen sonra gelir (junger Menschen), edat öbeği sonra. Interesse an daha yaygın; Interesse für da standarttır.",
      "_denetim_kimligi": "C1-02-ERR02",
      "_kaynak_yolu": "/commonErrors/1"
     },
@@ -1072,7 +1073,7 @@
     },
     {
      "type": "tip",
-     "textTr": "Fiilin edatını isme taşı: Angst vor, Interesse an, Teilnahme an.",
+     "textTr": "Çoğu zaman fiilin edatı isme geçer (Angst vor, Teilnahme an); istisnayı ezberle: sich interessieren für → Interesse an.",
      "_denetim_kimligi": "C1-02-MA02",
      "_kaynak_yolu": "/memoryAids/1"
     }
@@ -1173,9 +1174,10 @@
      "stemDe": "das Interesse junger Menschen ___ Politik",
      "hintTr": "edat",
      "acceptedAnswers": [
-      "an"
+      "an",
+      "für"
      ],
-     "explanationTr": "Interesse an.",
+     "explanationTr": "Interesse an (yaygın) / Interesse für.",
      "_denetim_kimligi": "C1-02-Q05",
      "_kaynak_yolu": "/practice/4"
     },
@@ -1419,7 +1421,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "consolidation",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-16",
     "C1-02"
@@ -1452,7 +1454,7 @@
     },
     {
      "titleTr": "Serbest ortaç grubu",
-     "explanationTr": "Cümle başında, virgülle ayrılan ortaç grubu; öznesi ana cümlenin öznesidir.",
+     "explanationTr": "Cümle başındaki ortaç grubu; genişletilmişse genellikle virgülle ayrılır (Von den Ergebnissen überrascht, änderte sie ihre Meinung), kısa gruplarda virgül konmayabilir (Laut lachend kam er ins Zimmer). Eylemsel grubun yapanı ana cümlenin öznesidir. Kurz gesagt, … gibi kalıplaşmış yorum ifadeleri bu kurala bağlı değildir.",
      "formula": "Von den Ergebnissen überrascht, änderte sie ihre Meinung.",
      "noteTr": "Özne farklıysa yapı yanlış olur.",
      "_denetim_kimligi": "C1-03-KR02",
@@ -1460,7 +1462,7 @@
     },
     {
      "titleTr": "Zaman ve çatı",
-     "explanationTr": "Partizip I: süren, etken (der lachende Junge). Partizip II: bitmiş ya da edilgen (das reparierte Auto).",
+     "explanationTr": "Partizip I: cümlenin zamanında süren, etken (der lachende Junge; die damals lebende Frau). Partizip II: geçişli fiilde edilgen/sonuç (das reparierte Auto), sein ile Perfekt yapan geçişsiz fiilde etken ve tamamlanmış (der angekommene Zug).",
      "formula": "die schlafenden Kinder · die geschlossene Tür",
      "noteTr": "Geçişsiz sein-fiillerinde Partizip II etken: der angekommene Zug.",
      "_denetim_kimligi": "C1-03-KR03",
@@ -2664,7 +2666,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-08",
     "B1-12"
@@ -2705,7 +2707,7 @@
     },
     {
      "titleTr": "brauchen + zu",
-     "explanationTr": "Yalnız olumsuz ya da nur ile: nicht müssen.",
+     "explanationTr": "Olumsuz ya da sınırlayıcı bağlamda (nicht, kein, nur, erst, kaum): nicht müssen. Du brauchst nicht zu kommen. Du brauchst nur anzurufen. Du brauchst dir keine Sorgen zu machen. Du brauchst erst morgen zu kommen. Konuşmada zu düşebilir (Du brauchst nicht kommen); yazıda zu kullan. Çok parçalı yüklem: virgül yok.",
      "formula": "Sie brauchen nicht zu kommen. = Sie müssen nicht kommen.",
      "noteTr": "Konuşmada zu düşebilir; yazı standardında zu kalır.",
      "_denetim_kimligi": "C1-05-KR03",
@@ -2903,7 +2905,7 @@
     {
      "wrong": "Du brauchst zu kommen.",
      "correct": "Du musst kommen.",
-     "explanationTr": "brauchen + zu yalnız olumsuz/nur ile.",
+     "explanationTr": "brauchen + zu olumsuz ya da sınırlayıcı bağlamda (nicht, nur, erst …) kullanılır; olumlu zorunlulukta müssen.",
      "_denetim_kimligi": "C1-05-ERR03",
      "_kaynak_yolu": "/commonErrors/2"
     },
@@ -2924,7 +2926,7 @@
     },
     {
      "type": "tip",
-     "textTr": "brauchen'i ancak 'nicht' ya da 'nur' varsa zu ile kullan.",
+     "textTr": "brauchen + zu'yu olumsuz ya da sınırlayıcı bir sözcükle kullan: nicht, kein, nur, erst, kaum.",
      "_denetim_kimligi": "C1-05-MA02",
      "_kaynak_yolu": "/memoryAids/1"
     }
@@ -3266,7 +3268,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-03",
     "B2-04"
@@ -3291,7 +3293,7 @@
    "rules": [
     {
      "titleTr": "Biçim seçimi",
-     "explanationTr": "Konj. I, Indikativ'den farklıysa kullanılır; aynıysa Konj. II'ye geçilir.",
+     "explanationTr": "Resmî dolaylı anlatımda Konj. I sık tercih edilir; Indikativ'le aynıysa aktarımı belirginleştirmek için çoğunlukla Konj. II (ya da würde) seçilir. Günlük dilde Indikativ de standarttır.",
      "formula": "er habe · sie seien · sie hätten (haben = Indikativ)",
      "noteTr": "würde + mastar da yedek biçimdir.",
      "_denetim_kimligi": "C1-06-KR01",
@@ -3464,7 +3466,7 @@
        "_kaynak_yolu": "/contrasts/0/items/1"
       }
      ],
-     "explanationTr": "Haber dilinde Konj. I mesafe gösterir.",
+     "explanationTr": "Haber dilinde Konj. I sözün kaynağını işaretler (aktarım); kendi başına şüphe bildirmez.",
      "_denetim_kimligi": "C1-06-CT01",
      "_kaynak_yolu": "/contrasts/0"
     },
@@ -3873,7 +3875,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-04",
     "B2-05"
@@ -3922,7 +3924,7 @@
     },
     {
      "titleTr": "Kıl payı",
-     "explanationTr": "beinahe / fast + Konj. II Plusquamperfekt: neredeyse olacaktı ama olmadı.",
+     "explanationTr": "beinahe / fast + Konjunktiv II der Vergangenheit: neredeyse olacaktı ama olmadı (Ich hätte beinahe den Zug verpasst). Indikativ de aynı anlamı verebilir: Ich habe den Zug fast verpasst.",
      "formula": "Ich hätte beinahe den Zug verpasst.",
      "noteTr": "Gerçekte olmadı.",
      "_denetim_kimligi": "C1-07-KR04",
@@ -4147,7 +4149,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "Şimdi: wäre/hätte/würde + mastar. Geçmiş: hätte/wäre + Partizip II.",
+     "textTr": "Şimdi: wäre, hätte, modalın Konj. II biçimi ya da würde + mastar (Ich wäre zu Hause. Ich hätte Zeit. Ich würde kommen). Geçmiş (Konjunktiv II der Vergangenheit): hätte/wäre + Partizip II (Ich wäre gekommen).",
      "_denetim_kimligi": "C1-07-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -4500,7 +4502,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-11",
     "B2-06"
@@ -4533,7 +4535,7 @@
     },
     {
      "titleTr": "İkame mastarı",
-     "explanationTr": "Modal fiil (ve lassen, sehen, hören) başka bir mastarla Perfekt'te mastar biçiminde kalır.",
+     "explanationTr": "Modal fiil ve lassen başka bir mastarla Perfekt'te mastar biçiminde kalır. sehen, hören, helfen ile hem ikame mastarı hem Partizip II görülür: Ich habe ihn kommen sehen / kommen gesehen (B2-11).",
      "formula": "Er hat kommen müssen. (gemusst değil)",
      "noteTr": "brauchen de: Er hätte nicht zu kommen brauchen (konuşmada zu düşebilir).",
      "_denetim_kimligi": "C1-08-KR02",
@@ -4656,7 +4658,7 @@
     },
     {
      "de": "Er sagt, dass er das nicht hätte tun dürfen.",
-     "tr": "Bunu yapmaya hakkı olmadığını (ama yaptığını) söylüyor.",
+     "tr": "Bunu yapmaması gerektiğini söylüyor (genellikle yaptığı anlaşılır; bu bağlamdan çıkar).",
      "analysisTr": "Oberfeld: hätte öne.",
      "_denetim_kimligi": "C1-08-EX09",
      "_kaynak_yolu": "/examples/8"
@@ -5104,7 +5106,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-06",
     "B2-07"
@@ -5129,7 +5131,7 @@
    "rules": [
     {
      "titleTr": "Öznesiz edilgen",
-     "explanationTr": "Geçişsiz fiiller de edilgen olur; özne yoktur, fiil hep 3. tekil.",
+     "explanationTr": "Eylem bildiren birçok geçişsiz fiil de edilgen olur (Hier wird gearbeitet / getanzt); özne yoktur, fiil hep 3. tekil. Her geçişsiz fiil edilgen olmaz: durum ve değişim fiilleri (sein, bleiben, ankommen, einschlafen) edilgen kurmaz.",
      "formula": "Hier wird nicht geraucht. · Gestern wurde lange diskutiert.",
      "noteTr": "Eylemin kendisi öne çıkar.",
      "_denetim_kimligi": "C1-09-KR01",
@@ -5257,7 +5259,7 @@
     {
      "de": "Uns wurde mitgeteilt, dass der Kurs ausfällt.",
      "tr": "Kursun iptal edildiği bize bildirildi.",
-     "analysisTr": "Dativ + dass-cümlesi.",
+     "analysisTr": "Dativ + dass-cümlesi; dass-cümlesi burada özne işlevindedir: Dass der Kurs ausfällt, wurde uns mitgeteilt. (Öznesiz edilgenle karşılaştır: Hier wird gearbeitet.)",
      "_denetim_kimligi": "C1-09-EX09",
      "_kaynak_yolu": "/examples/8"
     },
@@ -5329,7 +5331,8 @@
     {
      "wrong": "Heute wird es gefeiert.",
      "correct": "Heute wird gefeiert.",
-     "explanationTr": "Vorfeld doluyken yer tutucu es düşer.",
+     "explanationTr": "Yer tutucu es (Es wird heute gefeiert) Vorfeld dolunca düşer: Heute wird gefeiert. es bir şeye gönderme yapıyorsa kalır: Das Jubiläum? Heute wird es gefeiert.",
+     "kind": "context",
      "_denetim_kimligi": "C1-09-ERR02",
      "_kaynak_yolu": "/commonErrors/1",
      "_tekrar": [
@@ -5340,7 +5343,8 @@
     {
      "wrong": "Die Mitarbeiter wurden gekündigt. (yazı standardında)",
      "correct": "Den Mitarbeitern wurde gekündigt.",
-     "explanationTr": "kündigen + Dativ (kişi). Konuşmada Akkusativ de duyulur.",
+     "explanationTr": "Almanya'da standart yazıda kündigen + Dativ (kişi): Den Mitarbeitern wurde gekündigt. Avusturya'da Akkusativ standarttır, Almanya'da konuşmada duyulur. (Der Vertrag wurde gekündigt: şey Akkusativ, kişisel edilgen.)",
+     "kind": "style",
      "_denetim_kimligi": "C1-09-ERR03",
      "_kaynak_yolu": "/commonErrors/2",
      "_tekrar": [
@@ -5428,7 +5432,7 @@
     {
      "id": "C1-09-Q03",
      "type": "multiple_choice",
-     "promptTr": "Hangisi doğru?",
+     "promptTr": "Almanya'daki standart yazı dilinde hangisi doğru?",
      "options": [
       {
        "id": "a",
@@ -5717,7 +5721,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "consolidation",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-09",
     "B2-01"
@@ -5742,7 +5746,7 @@
    "rules": [
     {
      "titleTr": "Kesinlik ölçeği",
-     "explanationTr": "muss (neredeyse kesin) > dürfte / wird (muhtemel) > kann / könnte (olası) > kann nicht (olanaksız).",
+     "explanationTr": "muss: güçlü çıkarım; dürfte / wird (wohl): muhtemel; kann / könnte: olası; kann nicht: olanaksızlık çıkarımı. Bunlar eğilimdir; bağlam ve kanıt yorumu değiştirir.",
      "formula": "Er muss zu Hause sein. · Er dürfte zu Hause sein. · Er könnte zu Hause sein.",
      "noteTr": "dürfte yalnız bu anlamda Konj. II biçimindedir.",
      "_denetim_kimligi": "C1-10-KR01",
@@ -5752,7 +5756,7 @@
      "titleTr": "Geçmişe çıkarım",
      "explanationTr": "Modal (Präsens/Konj. II) + Partizip II + haben/sein.",
      "formula": "Er dürfte bereits angekommen sein.",
-     "noteTr": "Er musste angekommen sein değil: çıkarım şimdi yapılıyor.",
+     "noteTr": "Şimdi yapılan çıkarımda Präsens modal: Er muss schon angekommen sein. Geçmiş bir anlatıda o anki çıkarım için Präteritum da doğrudur: Ich sah auf die Uhr. Er musste schon angekommen sein.",
      "_denetim_kimligi": "C1-10-KR02",
      "_kaynak_yolu": "/rules/1"
     },
@@ -5954,7 +5958,8 @@
     {
      "wrong": "Er musste schon angekommen sein. (şimdiki çıkarım)",
      "correct": "Er muss schon angekommen sein.",
-     "explanationTr": "Çıkarım şimdi: Präsens modal + Perfekt mastar.",
+     "explanationTr": "Çıkarım şimdi yapılıyorsa Präsens modal + Perfekt mastar. (Geçmiş bir anlatıda o anki çıkarım için Er musste schon angekommen sein doğrudur.)",
+     "kind": "context",
      "_denetim_kimligi": "C1-10-ERR01",
      "_kaynak_yolu": "/commonErrors/0"
     },
@@ -5986,7 +5991,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "Kesinlik merdiveni: muss → wird → dürfte → könnte → kann nicht.",
+     "textTr": "Kabaca güçlüden zayıfa: muss → wird (wohl) / dürfte → könnte; kann nicht = olanaksızlık çıkarımı. Kesin bir sıra değildir; bağlam belirler.",
      "_denetim_kimligi": "C1-10-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -6332,7 +6337,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-28",
     "B1-31"
@@ -6358,7 +6363,7 @@
    "rules": [
     {
      "titleTr": "Konum",
-     "explanationTr": "Parçacıklar vurgusuzdur, Vorfeld'e çıkamaz; Mittelfeld'de bilinen öğelerden sonra, yeni bilgiden önce gelir.",
+     "explanationTr": "Modal parçacıklar çoğunlukla vurgusuzdur ve Vorfeld'e çıkamaz; Mittelfeld'de bilinen öğelerden sonra, yeni bilgiden önce gelir. Vurgulu özel kullanımlar vardır: Mach das JA nicht! Aynı sözcük başka işlevde başa gelebilir: Doch (= ama) komm mal vorbei, wenn du kannst.",
      "formula": "Komm doch mal vorbei. · Das ist ja interessant.",
      "noteTr": "Birden fazlası belli sırada: doch mal, ja doch, denn eigentlich.",
      "_denetim_kimligi": "C1-11-KR01",
@@ -6376,7 +6381,7 @@
      "titleTr": "Üslup",
      "explanationTr": "Parçacıklar konuşma ve kişisel yazışmada doğaldır; resmî metinde azdır.",
      "formula": "Könnten Sie mir mal helfen? (konuşma)",
-     "noteTr": "Raporda parçacık kullanılmaz.",
+     "noteTr": "Resmî raporda modal parçacıklar çoğu zaman tercih edilmez (yasak değil, üslup).",
      "_denetim_kimligi": "C1-11-KR03",
      "_kaynak_yolu": "/rules/2"
     }
@@ -6581,7 +6586,8 @@
     {
      "wrong": "Doch komm mal vorbei.",
      "correct": "Komm doch mal vorbei.",
-     "explanationTr": "Parçacık Vorfeld'de olmaz.",
+     "explanationTr": "Modal parçacık doch Vorfeld'e çıkmaz: Komm doch mal vorbei. (Başta doch ancak ama anlamında bağlaç gibi, önceki bir cümleye karşıtlıkla mümkündür.)",
+     "kind": "context",
      "_denetim_kimligi": "C1-11-ERR01",
      "_kaynak_yolu": "/commonErrors/0",
      "_tekrar": [
@@ -6605,6 +6611,7 @@
      "wrong": "Der Bericht ist halt fertig. (resmî rapor)",
      "correct": "Der Bericht ist fertiggestellt.",
      "explanationTr": "Resmî metinde parçacık uygunsuz.",
+     "kind": "style",
      "_denetim_kimligi": "C1-11-ERR03",
      "_kaynak_yolu": "/commonErrors/2"
     },
@@ -6977,7 +6984,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-31",
     "C1-11"
@@ -7187,7 +7194,7 @@
     {
      "wrong": "Nur ich habe gestern einen Apfel gegessen. (anlam: yalnızca elma yedim)",
      "correct": "Ich habe gestern nur einen Apfel gegessen.",
-     "explanationTr": "Parçacık odaklanan öğenin önünde olmalı.",
+     "explanationTr": "nur odakladığı öğenin önüne gelir: nur ich (başka kimse değil); nur einen Apfel (başka bir şey değil; vurguyla: yalnız BİR elma). Yalnız elma yediysen, hiç başka şey yemediysen: Ich habe gestern nur Äpfel gegessen.",
      "_denetim_kimligi": "C1-12-ERR01",
      "_kaynak_yolu": "/commonErrors/0"
     },
@@ -7582,7 +7589,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "consolidation",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-24",
     "C1-01"
@@ -7608,7 +7615,7 @@
    "rules": [
     {
      "titleTr": "Yapı",
-     "explanationTr": "Anlam isimdedir; fiil (bringen, kommen, nehmen, stellen, treten) dilbilgisel çerçeveyi verir.",
+     "explanationTr": "Anlamın büyük kısmı isimdedir; fiil (bringen, kommen, nehmen, stellen, treten) dilbilgisel çerçeveyi ve başlangıç / durum / etkenlik farkını verir.",
      "formula": "zur Sprache bringen = ansprechen",
      "noteTr": "İsim çoğu zaman artikelsiz ya da kaynaşmış edatla gelir.",
      "_denetim_kimligi": "C1-13-KR01",
@@ -8196,7 +8203,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-28",
     "B2-25"
@@ -8222,7 +8229,7 @@
    "rules": [
     {
      "titleTr": "Söz dizimi",
-     "explanationTr": "zumal, insofern als: yan cümle bağlacı (fiil sonda). indessen, demgegenüber, mithin, insofern: zarf (V2).",
+     "explanationTr": "zumal, insofern … als, wohingegen: yan cümle bağlacı (fiil sonda): Das stimmt insofern, als die Zahlen bestätigt wurden. indessen, demgegenüber, mithin, insofern, gleichwohl: zarf (V2): Gleichwohl blieb die Frage offen.",
      "formula": "…, zumal es spät ist. · Mithin ist der Vertrag ungültig.",
      "noteTr": "indessen yan cümle bağlacı olarak da kullanılabilir (eski/resmî).",
      "_denetim_kimligi": "C1-14-KR01",
@@ -8827,7 +8834,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-21",
     "C1-14"
@@ -9084,7 +9091,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "es sei denn = 'olmadıkça', ardından düz cümle (V2).",
+     "textTr": "es sei denn = '… olmadıkça / -mazsa', ardından düz cümle (V2): Ich fahre morgen, es sei denn, ich werde krank = Hastalanmazsam yarın giderim. dass ile de olur: …, es sei denn, dass jemand widerspricht.",
      "_denetim_kimligi": "C1-15-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -9440,7 +9447,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-18",
     "B2-28"
@@ -9674,6 +9681,7 @@
      "wrong": "Sie hat bestanden, über was sich alle freuten.",
      "correct": "Sie hat bestanden, worüber sich alle freuten.",
      "explanationTr": "Yazı dilinde wo(r) + edat.",
+     "kind": "style",
      "_denetim_kimligi": "C1-16-ERR02",
      "_kaynak_yolu": "/commonErrors/1"
     },
@@ -10051,7 +10059,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-17",
     "B2-03"
@@ -10316,7 +10324,7 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "wenn'i sil, fiili başa al: Sollte …, Hätte …, Wäre …",
+     "textTr": "Koşul anlamındaki wenn'i sil, fiili başa al: Regnet es, …; Sollte …, Hätte …, Wäre … (Zaman anlamındaki wenn – her … -dığında – bu biçime çevrilmez.)",
      "_denetim_kimligi": "C1-17-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
@@ -10672,7 +10680,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-17",
     "C1-02"
@@ -10941,7 +10949,7 @@
     },
     {
      "type": "tip",
-     "textTr": "Apozisyon ismin 'gölgesi'dir: aynı hâli giyer.",
+     "textTr": "Açıklayıcı apozisyon ismin 'gölgesi'dir: çoğunlukla aynı hâli giyer: mit Herrn Weber, dem Leiter der Abteilung. Unvan + ad ve als yapıları ayrı kurallara uyar.",
      "_denetim_kimligi": "C1-18-MA02",
      "_kaynak_yolu": "/memoryAids/1"
     }
@@ -11284,7 +11292,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-27",
     "C1-08"
@@ -11311,7 +11319,7 @@
      "titleTr": "Alanlar",
      "explanationTr": "Vorfeld | sol parantez | Mittelfeld | sağ parantez | Nachfeld.",
      "formula": "Den Bericht | hat | sie gestern | fertiggestellt | .",
-     "noteTr": "Vorfeld'de yalnız bir öğe (bir öbek) bulunur.",
+     "noteTr": "Nötr V2 cümlesinde Vorfeld'de bir öğe (bir öbek) bulunur. Birden çok öğe gibi görünen işaretli kullanımlar literatürde vardır (ileri konu).",
      "_denetim_kimligi": "C1-19-KR01",
      "_kaynak_yolu": "/rules/0"
     },
@@ -11327,7 +11335,7 @@
      "titleTr": "Nachfeld",
      "explanationTr": "Sağ parantezden sonra: yan cümleler, karşılaştırmalar (als/wie), bazen ağır edat öbekleri.",
      "formula": "Ich habe mehr gearbeitet als du. · Er hat gesagt, dass er kommt.",
-     "noteTr": "Nominativ/Akkusativ nesneler normalde Nachfeld'e çıkmaz.",
+     "noteTr": "Özne (Nominativ) ve Akkusativ nesne gibi sıradan öbekler nötr cümlede Nachfeld'e çıkmaz. Sonradan ekleme (Rechtsversetzung) ayrı bir yapıdır (C1-21).",
      "_denetim_kimligi": "C1-19-KR03",
      "_kaynak_yolu": "/rules/2"
     }
@@ -11535,7 +11543,7 @@
     {
      "wrong": "Den Bericht gestern hat sie fertiggestellt.",
      "correct": "Den Bericht hat sie gestern fertiggestellt.",
-     "explanationTr": "İki ayrı öğe Vorfeld'de olmaz.",
+     "explanationTr": "Nötr cümlede Vorfeld'de iki ayrı öğe olmaz.",
      "_denetim_kimligi": "C1-19-ERR02",
      "_kaynak_yolu": "/commonErrors/1",
      "_tekrar": [
@@ -11556,7 +11564,7 @@
     {
      "wrong": "Ich habe gelesen das Buch.",
      "correct": "Ich habe das Buch gelesen.",
-     "explanationTr": "Akk. nesne Nachfeld'e çıkmaz.",
+     "explanationTr": "Akk. nesne nötr cümlede Nachfeld'e çıkmaz.",
      "_denetim_kimligi": "C1-19-ERR04",
      "_kaynak_yolu": "/commonErrors/3",
      "_tekrar": [
@@ -11915,7 +11923,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "C1-19",
     "C1-12"
@@ -11942,7 +11950,7 @@
      "titleTr": "Tema – rema",
      "explanationTr": "Bilinen bilgi (tema) genellikle önce, yeni bilgi (rema) sona doğru gelir.",
      "formula": "Wer hat das gemacht? – Das hat Anna gemacht.",
-     "noteTr": "Yeni bilgi cümle sonunda vurgu alır.",
+     "noteTr": "Yeni bilgi çoğunlukla sona yakındır ve vurgu alır. Ama yalnız konum belirlemez: karşıt ya da yeni odak vurguyla Vorfeld'de de olabilir: ANNA hat das gemacht. / Das hat ANNA gemacht.",
      "_denetim_kimligi": "C1-20-KR01",
      "_kaynak_yolu": "/rules/0"
     },
@@ -11956,7 +11964,7 @@
     },
     {
      "titleTr": "Mittelfeld",
-     "explanationTr": "Zamirler önce; bilinen (belirli) isimler belirsiz/yeni isimlerden önce.",
+     "explanationTr": "Vurgusuz zamirler genellikle Mittelfeld'in başına gelir; bilinen (belirli) isimler çoğunlukla belirsiz/yeni isimlerden önce gelir. Bunlar dilbilgisel zorunluluk değil güçlü eğilimlerdir; karşıt vurgu başka sıralara izin verir.",
      "formula": "Ich habe dem Kind das Buch gegeben. · Ich habe das Buch einem Kind gegeben.",
      "noteTr": "Belirsiz yeni bilgi sona kayar.",
      "_denetim_kimligi": "C1-20-KR03",
@@ -12159,13 +12167,13 @@
    "memoryAids": [
     {
      "type": "rule",
-     "textTr": "Bilinen → yeni; zamir → isim; belirli → belirsiz.",
+     "textTr": "Eğilim: bilinen → yeni; vurgusuz zamir → isim; belirli → belirsiz. Vurgu bu sırayı değiştirebilir.",
      "_denetim_kimligi": "C1-20-MA01",
      "_kaynak_yolu": "/memoryAids/0"
     },
     {
      "type": "tip",
-     "textTr": "Soruyu sor: cevabın yeni bilgisi cümlenin sonuna doğru olmalı.",
+     "textTr": "Soruyu sor: cevabın yeni bilgisi çoğunlukla cümlenin sonuna doğru gelir (vurguyla başta da olabilir).",
      "_denetim_kimligi": "C1-20-MA02",
      "_kaynak_yolu": "/memoryAids/1"
     }
@@ -12508,7 +12516,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "C1-19",
     "C1-20"
@@ -12762,7 +12770,7 @@
     {
      "wrong": "Der Bericht, der habe ich geschickt. (resmî e-posta)",
      "correct": "Den Bericht habe ich geschickt.",
-     "explanationTr": "Resmî yazıda ayırma yok; Akk.",
+     "explanationTr": "Asıl gramer hatası hâl: der → den. Konuşmada doğru biçim: Den Bericht, den habe ich geschickt. Resmî e-postada daha sade yapı tercih edilir: Den Bericht habe ich geschickt.",
      "_denetim_kimligi": "C1-21-ERR04",
      "_kaynak_yolu": "/commonErrors/3"
     }
@@ -13126,7 +13134,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-26",
     "C1-19"
@@ -13139,7 +13147,7 @@
    "subtopics": [
     "ortak öğenin düşmesi (Ich nehme Kaffee, sie Tee.)",
     "ortak özne/fiilin bir kez yazılması",
-    "ileriye eksiltme: Ich kaufe und er bezahlt die Karten.",
+    "geriye eksiltme (Rückwärtsellipse): Ich kaufe und er bezahlt die Karten.",
     "paralellik ve hâl uyumu",
     "eksiltmenin sınırları"
    ],
@@ -13150,7 +13158,7 @@
    ],
    "rules": [
     {
-     "titleTr": "Geriye eksiltme",
+     "titleTr": "İleriye eksiltme (Vorwärtsellipse)",
      "explanationTr": "İkinci cümlede birinci cümleyle aynı olan fiil (ve gerekirse diğer öğeler) düşer.",
      "formula": "Ich nehme Kaffee, sie Tee. · Er fährt nach Rom, sie nach Paris.",
      "noteTr": "Düşen fiil aynı fiil olmalı; çekimi farklı olabilir (nehme – nimmt).",
@@ -13159,9 +13167,9 @@
     },
     {
      "titleTr": "Ortak özne",
-     "explanationTr": "und/aber/oder ile bağlanan ana cümlelerde özne ilk cümlede fiilden önceyse (Vorfeld'de) ikinci cümlede tekrar yazılmayabilir.",
+     "explanationTr": "und/aber/oder ile bağlanan ana cümlelerde ortak özne ikinci kısımda tekrar yazılmayabilir; ilk cümlede özne Vorfeld'de olmasa da: Sie kam nach Hause und kochte. Gestern kam sie nach Hause und kochte.",
      "formula": "Sie kam nach Hause und kochte das Essen.",
-     "noteTr": "Vorfeld'de özne olmayan ikinci cümlede özne tekrar edilir: … und dann kochte sie.",
+     "noteTr": "İkinci kısmın kendi Vorfeld'i doluysa (dann) özne tekrar edilir: … und dann kochte sie.",
      "_denetim_kimligi": "C1-22-KR02",
      "_kaynak_yolu": "/rules/1"
     },
@@ -13169,7 +13177,7 @@
      "titleTr": "Paralellik",
      "explanationTr": "Eksiltilen öğe her iki tarafta aynı hâlde ve görevde olmalı.",
      "formula": "Ich helfe dir und (ich) unterstütze dich.",
-     "noteTr": "Ich helfe und unterstütze dich yanlış: helfen + Dativ, unterstützen + Akk.",
+     "noteTr": "Ich helfe und unterstütze dich, ortak nesne dich olarak okunursa yanlıştır: helfen + Dativ, unterstützen + Akk. (helfen nesnesiz de kullanılabildiği için cümle ‘yardım ediyorum ve seni destekliyorum’ diye okunabilir; ortak kişi nesnesi isteniyorsa iki hâli de yaz.)",
      "_denetim_kimligi": "C1-22-KR03",
      "_kaynak_yolu": "/rules/2"
     }
@@ -13196,7 +13204,7 @@
       [
        "Ich kaufe die Karten, und er bezahlt die Karten.",
        "Ich kaufe und er bezahlt die Karten.",
-       "İleriye eksiltme, aynı hâl"
+       "Geriye eksiltme (Rückwärtsellipse), aynı hâl"
       ],
       [
        "Sie singt und sie tanzt.",
@@ -13227,7 +13235,7 @@
     {
      "de": "Er fährt nach Rom, sie nach Paris.",
      "tr": "Adam Roma'ya, kadın Paris'e gidiyor.",
-     "analysisTr": "Geriye eksiltme.",
+     "analysisTr": "İleriye eksiltme (Vorwärtsellipse): fiil ikinci kısımda düşer.",
      "_denetim_kimligi": "C1-22-EX02",
      "_kaynak_yolu": "/examples/1"
     },
@@ -13241,7 +13249,7 @@
     {
      "de": "Ich kaufe und er bezahlt die Karten.",
      "tr": "Biletleri ben alıyorum, o ödüyor.",
-     "analysisTr": "İleriye eksiltme.",
+     "analysisTr": "Geriye eksiltme (Rückwärtsellipse): ortak nesne birinci kısımda düşer.",
      "_denetim_kimligi": "C1-22-EX04",
      "_kaynak_yolu": "/examples/3"
     },
@@ -13556,7 +13564,7 @@
     {
      "id": "C1-22-Q10",
      "type": "transform",
-     "promptTr": "İleriye eksiltmeyle birleştir.",
+     "promptTr": "Geriye eksiltmeyle (Rückwärtsellipse) birleştir.",
      "sourceDe": "Ich kaufe die Karten, und er bezahlt die Karten.",
      "acceptedAnswers": [
       "Ich kaufe und er bezahlt die Karten."
@@ -13604,7 +13612,7 @@
       "Ich nehme Kaffee, sie Tee.",
       "Ich nehme Kaffee, er Tee."
      ],
-     "explanationTr": "Geriye eksiltme.",
+     "explanationTr": "İleriye eksiltme (Vorwärtsellipse).",
      "_denetim_kimligi": "C1-22-Q13",
      "_kaynak_yolu": "/practice/12"
     }
@@ -13735,7 +13743,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B2-28",
     "C1-16"
@@ -13760,9 +13768,9 @@
    "rules": [
     {
      "titleTr": "Zamir ve işaret sözcüğü",
-     "explanationTr": "er/sie/es çoğu zaman önceki cümlenin öznesine (konusuna) gönderir; dieser son anılan uygun isme.",
+     "explanationTr": "er/sie/es çoğu zaman önceki cümlenin öznesine (konusuna) gönderir; dieser çoğu zaman son anılan uygun isme. Bunlar eğilimdir: cins, sayı, konu ve vurgu gönderimi değiştirir. İki aday aynı cinsteyse ismi tekrarla: Peter rief Max an, weil Max Hilfe brauchte.",
      "formula": "Die Leitung prüfte den Vorschlag. Dieser wurde später angenommen.",
-     "noteTr": "dieser = son anılan uygun isim.",
+     "noteTr": "dieser çoğu zaman son anılan uygun isimdir (kesin bir algoritma değil).",
      "_denetim_kimligi": "C1-23-KR01",
      "_kaynak_yolu": "/rules/0"
     },
@@ -14337,7 +14345,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "C1-01",
     "C1-11",
@@ -14363,7 +14371,7 @@
    "rules": [
     {
      "titleTr": "Samimi / konuşma",
-     "explanationTr": "du, parçacıklar (mal, halt), kısaltmalar (hab, gibt's), weil + V2, Perfekt.",
+     "explanationTr": "du, parçacıklar (mal, halt), kısaltmalar (hab, gibt's), konuşmada weil + V2 (standart yazıda weil + fiil sonda), Perfekt.",
      "formula": "Kannst du mal kurz schauen? Ich hab grad keine Zeit.",
      "noteTr": "Yazıda bilinçli üslup olarak kullanılabilir.",
      "_denetim_kimligi": "C1-24-KR01",
@@ -14371,7 +14379,7 @@
     },
     {
      "titleTr": "Resmî / iş",
-     "explanationTr": "Sie, Konj. II ile rica, hazır kalıplar, Nominalstil, Präteritum.",
+     "explanationTr": "Sie, Konj. II ile rica, hazır kalıplar, yer yer Nominalstil. Perfekt de uygundur: Ich habe Ihre Nachricht erhalten. Hitap kurum kültürüne de bağlıdır.",
      "formula": "Hiermit bestätige ich den Erhalt Ihrer Nachricht.",
      "noteTr": "Hitap: Sehr geehrte/r …; kapanış: Mit freundlichen Grüßen.",
      "_denetim_kimligi": "C1-24-KR02",
@@ -14569,6 +14577,7 @@
      "wrong": "Hallo Frau Dr. Lang, ich hab Ihre Mail bekommen.",
      "correct": "Sehr geehrte Frau Dr. Lang, ich habe Ihre Nachricht erhalten.",
      "explanationTr": "Resmî yazıda kısaltma yok.",
+     "kind": "style",
      "_denetim_kimligi": "C1-24-ERR02",
      "_kaynak_yolu": "/commonErrors/1"
     },
@@ -14954,7 +14963,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "C1-12",
     "C1-18",
@@ -14997,7 +15006,7 @@
     {
      "titleTr": "Olumsuzluk kapsamı",
      "explanationTr": "nicht'in yeri neyin olumsuzlandığını belirler.",
-     "formula": "Alle sind nicht gekommen. (belirsiz) · Nicht alle sind gekommen. (bazıları geldi)",
+     "formula": "Alle sind nicht gekommen. (belirsiz) · Nicht alle sind gekommen. (en az biri gelmedi)",
      "noteTr": "Yazıda açık biçimi seç.",
      "_denetim_kimligi": "C1-25-KR03",
      "_kaynak_yolu": "/rules/2"
@@ -15097,8 +15106,8 @@
     },
     {
      "de": "Nicht alle Studenten haben bestanden.",
-     "tr": "Öğrencilerin hepsi geçmedi (bazıları geçti).",
-     "analysisTr": "Kapsam açık.",
+     "tr": "Öğrencilerin hepsi geçmiş değil (en az biri geçemedi).",
+     "analysisTr": "Kapsam açık: her öğrencinin geçtiği doğru değil. Bazılarının geçtiği çoğu zaman anlaşılır ama söylenmiş olmaz; kesin söylemek için: Einige haben bestanden, aber nicht alle.",
      "_denetim_kimligi": "C1-25-EX07",
      "_kaynak_yolu": "/examples/6",
      "_tekrar": [
@@ -15137,7 +15146,7 @@
      "items": [
       {
        "de": "Ich habe nicht alle Bücher gelesen.",
-       "tr": "Bütün kitapları okumadım (bazılarını okudum).",
+       "tr": "Bütün kitapları okumadım (hepsini değil).",
        "_denetim_kimligi": "C1-25-CT01-1",
        "_kaynak_yolu": "/contrasts/0/items/0"
       },
@@ -15185,14 +15194,14 @@
      "_kaynak_yolu": "/commonErrors/0"
     },
     {
-     "wrong": "Alle Studenten haben nicht bestanden. (bazıları geçti)",
+     "wrong": "Alle Studenten haben nicht bestanden. (anlam: hepsi değil)",
      "correct": "Nicht alle Studenten haben bestanden.",
-     "explanationTr": "Kapsam açık.",
+     "explanationTr": "Belirsiz: 'hiçbiri geçmedi' diye de okunabilir (konuşmada vurguyla ayrılır). Yazıda açık biçim: Nicht alle …",
+     "kind": "context",
      "_denetim_kimligi": "C1-25-ERR02",
      "_kaynak_yolu": "/commonErrors/1",
      "_tekrar": [
-      "C1-25-EX07",
-      "C1-25-R02"
+      "C1-25-Q11"
      ]
     },
     {
@@ -15259,7 +15268,7 @@
     {
      "id": "C1-25-Q02",
      "type": "multiple_choice",
-     "promptTr": "„Bütün öğrenciler değil, bazıları geçti.“",
+     "promptTr": "„Öğrencilerin hepsi geçmedi; geçemeyenler var.“",
      "options": [
       {
        "id": "a",
@@ -15323,7 +15332,7 @@
      "id": "C1-25-Q05",
      "type": "gap_fill",
      "promptTr": "Boşluğu doldur.",
-     "stemDe": "___ alle Studenten haben bestanden. (bazıları geçti)",
+     "stemDe": "___ alle Studenten haben bestanden. (hepsi değil)",
      "hintTr": "olumsuzluk",
      "acceptedAnswers": [
       "Nicht"
@@ -15415,13 +15424,16 @@
      "id": "C1-25-Q11",
      "type": "error_correction",
      "promptTr": "Hatayı düzelt.",
-     "sourceDe": "Alle Studenten haben nicht bestanden. (anlam: bazıları geçti)",
+     "sourceDe": "Alle Studenten haben nicht bestanden. (anlam: hepsi değil)",
      "acceptedAnswers": [
       "Nicht alle Studenten haben bestanden."
      ],
      "explanationTr": "nicht alle.",
      "_denetim_kimligi": "C1-25-Q11",
-     "_kaynak_yolu": "/practice/10"
+     "_kaynak_yolu": "/practice/10",
+     "_tekrar": [
+      "C1-25-ERR02:yanlis"
+     ]
     },
     {
      "id": "C1-25-Q12",
@@ -15439,7 +15451,7 @@
      "id": "C1-25-Q13",
      "type": "translation",
      "promptTr": "Almancaya çevir.",
-     "sourceTr": "Bütün kitapları okumadım (bazılarını okudum).",
+     "sourceTr": "Bütün kitapları okumadım (hepsini değil).",
      "acceptedAnswers": [
       "Ich habe nicht alle Bücher gelesen."
      ],
@@ -15494,7 +15506,7 @@
     {
      "id": "C1-25-R02",
      "kind": "recognition",
-     "frontTr": "Öğrencilerin hepsi geçmedi (bazıları geçti).",
+     "frontTr": "Öğrencilerin hepsi geçmiş değil (en az biri geçemedi).",
      "backDe": "Nicht alle Studenten haben bestanden.",
      "_denetim_kimligi": "C1-25-R02",
      "_kaynak_yolu": "/review/1",
@@ -16699,6 +16711,14 @@
    "kimlikler": [
     "C1-25-EX10",
     "C1-25-ERR04:dogru"
+   ]
+  },
+  {
+   "cumle": "Alle Studenten haben nicht bestanden. (anlam: hepsi değil)",
+   "adet": 2,
+   "kimlikler": [
+    "C1-25-ERR02:yanlis",
+    "C1-25-Q11"
    ]
   }
  ]

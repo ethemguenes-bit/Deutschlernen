@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 3,
+  "contentVersion": 4,
   "prerequisiteIds": [
     "A1-10"
   ],
@@ -31,7 +31,7 @@
   "rules": [
     {
       "titleTr": "Sayılar",
-      "explanationTr": "21–99 arasında birler önce, onlar sonra söylenir ve tek kelime yazılır: 21 einundzwanzig, 35 fünfunddreißig. Yüzler: hundert, zweihundert.",
+      "explanationTr": "13–19: dreizehn … neunzehn (sechzehn ve siebzehn kısalır). Onluklar: zwanzig, dreißig (-ßig), vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig. 21–99 arasında birler sıfır değilse önce birler, sonra und ve onlar gelir; hepsi tek kelime yazılır: 21 einundzwanzig, 35 fünfunddreißig. Tam onluklarda birler yoktur: 30 dreißig. Yüzler ve bin: 100 (ein)hundert, 101 hunderteins, 250 zweihundertfünfzig, 1000 (ein)tausend.",
       "formula": "Einer + und + Zehner",
       "noteTr": "Türkçenin tersi: 'yirmi bir' değil 'bir ve yirmi'."
     },
@@ -45,7 +45,7 @@
       "titleTr": "Miktar",
       "explanationTr": "Ölçü ve kap adlarından sonra madde adı doğrudan gelir: ein Kilo Äpfel, eine Flasche Wasser, zwei Stück Kuchen.",
       "formula": "Maß + Stoff (ohne von)",
-      "noteTr": "Kilo, Liter, Gramm, Stück çoğulda değişmez: zwei Kilo. Flasche, Tasse çoğul alır: zwei Flaschen."
+      "noteTr": "Miktar bildirirken Kilo, Liter, Gramm, Stück değişmez: zwei Kilo Äpfel, drei Stück Kuchen. Flasche, Tasse çoğul alır: zwei Flaschen. Bu kural ölçü kullanımına özgüdür; bağımsız isim olarak çoğul biçimler de vardır: die Kilos, die Stücke."
     }
   ],
   "tables": [
@@ -120,6 +120,16 @@
       "de": "Ich kaufe ein Kilo Tomaten.",
       "tr": "Bir kilo domates alıyorum.",
       "analysisTr": "Ölçü + madde, von yok."
+    },
+    {
+      "de": "Mein Opa ist siebzig.",
+      "tr": "Dedem yetmiş yaşında.",
+      "analysisTr": "Tam onluk: siebzig (sieben değil, -en düşer)."
+    },
+    {
+      "de": "Das Fahrrad kostet zweihundertneunzig Euro.",
+      "tr": "Bisiklet iki yüz doksan avro.",
+      "analysisTr": "Yüzler önce: zweihundert + neunzig."
     },
     {
       "de": "Zwei Flaschen Wasser, bitte.",
@@ -394,6 +404,17 @@
         "Der Termin ist um Viertel vor zehn."
       ],
       "explanationTr": "Viertel vor zehn = 9.45."
+    },
+    {
+      "id": "A1-17-Q14",
+      "type": "gap_fill",
+      "promptTr": "Boşluğu doldur.",
+      "stemDe": "Meine Mutter ist ___ Jahre alt. (60)",
+      "hintTr": "60'ı yazıyla yaz.",
+      "acceptedAnswers": [
+        "sechzig"
+      ],
+      "explanationTr": "Onluk: sechzig (sechs değil sech-). Tam onlukta birler ve und yoktur."
     }
   ],
   "production": [

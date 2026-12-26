@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "prerequisiteIds": [
     "A2-07",
     "A1-12",
@@ -35,9 +35,9 @@
   "rules": [
     {
       "titleTr": "Wo? → Dativ",
-      "explanationTr": "Bu dokuz edat bir yerin konumunu (Wo? nerede?) bildiriyorsa Dativ alır.",
+      "explanationTr": "Dokuz değişken edat (an, auf, hinter, in, neben, über, unter, vor, zwischen) mekânda bir konumu (Wo? nerede?) bildiriyorsa Dativ alır.",
       "formula": "Wo? → Präposition + Dativ: Das Buch liegt auf dem Tisch.",
-      "noteTr": "Durum fiilleri: stehen, liegen, sitzen, hängen (asılı durmak), sein, wohnen, arbeiten."
+      "noteTr": "Konum bildiren sık fiiller: stehen, liegen, sitzen, hängen (asılı durmak), sein, wohnen, arbeiten. Ama ölçüt fiil değil anlamdır: hareket fiili de bir alanın içinde kalıyorsa Dativ alır (Ich laufe im Park)."
     },
     {
       "titleTr": "Wohin? → Akkusativ",
@@ -215,7 +215,7 @@
           "tr": "Muayenehaneye gidiyorum."
         }
       ],
-      "explanationTr": "zu hedef bildirse de her zaman Dativ alır. Wo?/Wohin? seçimi yalnız bu dokuz değişken edatta yapılır."
+      "explanationTr": "zu hedef bildirse de her zaman Dativ alır. Wo?/Wohin? seçimi yalnız bu dokuz değişken edatın mekân anlamında yapılır; sabit edatlı fiillerde hâl sözlükseldir: warten auf + Akk., teilnehmen an + Dat. (B1-27)."
     }
   ],
   "commonErrors": [
@@ -252,7 +252,7 @@
     },
     {
       "type": "pair",
-      "textTr": "Koyma fiilleri (stellen, legen, hängen, setzen) zayıf fiildir ve Akkusativ ister; durum fiilleri (stehen, liegen, hängen, sitzen) güçlü fiildir ve Dativ ister."
+      "textTr": "Koyma fiilleri (stellen, legen, hängen, setzen) bir hedef bildirir, bu yüzden edat Akkusativ alır: Ich lege das Buch auf den Tisch. Durum fiilleri (stehen, liegen, hängen, sitzen) konum bildirir, edat Dativ alır: Das Buch liegt auf dem Tisch. Hâli fiil türü değil Wo? / Wohin? anlamı belirler: Ich laufe im Park / Ich laufe in den Park. (Koyma fiilinin kendi nesnesi das Buch ayrıca Akkusativ'dir.)"
     }
   ],
   "practice": [

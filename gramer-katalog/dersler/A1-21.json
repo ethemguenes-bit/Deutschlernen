@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "A1-19",
     "A1-20"
@@ -41,7 +41,7 @@
       "titleTr": "Orta alan",
       "explanationTr": "Özne (başta değilse), nesne, zaman, yer gibi öğeler iki parantez arasına girer.",
       "formula": "Ich kann [morgen um acht] kommen.",
-      "noteTr": "Türkçede fiil hep sonda; Almancada fiilin yalnız ikinci parçası sonda."
+      "noteTr": "Türkçede fiil çoğunlukla sonda; Almanca temel cümlede fiilin yalnız ikinci parçası sonda."
     },
     {
       "titleTr": "Soru ve emir",
@@ -203,7 +203,7 @@
     },
     {
       "type": "rule",
-      "textTr": "Fiilin iki parçası varsa ikinci parça hep sona."
+      "textTr": "Fiilin iki parçası varsa ikinci parça sağ parantezde, temel A1 cümlesinde sona gider. (İleride arkasına bir öğe gelebilir: Ich habe mehr gearbeitet als du.)"
     }
   ],
   "practice": [
@@ -236,7 +236,8 @@
         "an"
       ],
       "acceptedAnswers": [
-        "Wir rufen dich heute Abend an."
+        "Wir rufen dich heute Abend an.",
+        "Heute Abend rufen wir dich an."
       ],
       "explanationTr": "rufen … an."
     },

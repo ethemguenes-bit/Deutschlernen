@@ -1,9 +1,9 @@
 // A1-25 … A1-28
-L({ id: "A1-25", related: ["A1-17", "A2-12"], src: "Temporale Präpositionen",
+L({ id: "A1-25", cv: 2, related: ["A1-17", "A2-12"], src: "Temporale Präpositionen",
   sub: ["um + saat", "am + gün / gün bölümü", "im + ay / mevsim", "von … bis", "ab"],
   goals: ["Saat için um, gün ve gün bölümü için am, ay ve mevsim için im kullanır.", "Zaman aralığını von … bis ile, başlangıcı ab ile verir.", "Sık istisnaları bilir (in der Nacht, am Wochenende, zu Weihnachten)."],
   rules: [
-    ["um / am / im", "um + saat: um acht Uhr. am + gün, tarih, gün bölümü: am Montag, am 3. Mai, am Abend. im + ay, mevsim: im Juli, im Winter.", "um 8 · am Montag · im Juli", "Gece istisnası: in der Nacht. Hafta sonu: am Wochenende."],
+    ["um / am / im", "um + saat: um acht Uhr. am + gün, tarih, gün bölümü: am Montag, am 3. Mai, am Abend. im + ay, mevsim: im Juli, im Winter.", "um 8 · am Montag · im Juli", "Gece istisnası: in der Nacht. Hafta sonu: am Wochenende. Bayramlar: zu Weihnachten, zu Ostern (güneyde ve Avusturya'da an Weihnachten / an Ostern da standarttır)."],
     ["von … bis", "Başlangıç ve bitiş: von 9 bis 17 Uhr, von Montag bis Freitag.", "von … bis …", "Tek başına bis: Bis morgen! (yarına kadar / yarın görüşürüz)"],
     ["ab", "Bir noktadan itibaren: ab Montag, ab 18 Uhr.", "ab + zaman", "Yıllar edatsız: 2025 ya da im Jahr 2025 (in 2025 standart değil)."]
   ],
@@ -18,6 +18,7 @@ L({ id: "A1-25", related: ["A1-17", "A2-12"], src: "Temporale Präpositionen",
     ["Am Abend sehe ich fern.", "Akşam televizyon izliyorum.", "am + gün bölümü."],
     ["In der Nacht schlafen die Kinder.", "Gece çocuklar uyuyor.", "İstisna: in der Nacht."],
     ["Am Wochenende besuchen wir Freunde.", "Hafta sonu arkadaşları ziyaret ediyoruz.", "am Wochenende."],
+    ["Zu Weihnachten besuchen wir unsere Familie.", "Noelde ailemizi ziyaret ediyoruz.", "Bayram zamanı: zu Weihnachten."],
     ["Mein Geburtstag ist am 12. Mai.", "Doğum günüm 12 Mayıs'ta.", "am + tarih (am zwölften Mai)."]
   ],
   cmp: [
@@ -39,7 +40,7 @@ L({ id: "A1-25", related: ["A1-17", "A2-12"], src: "Temporale Präpositionen",
     gap("___ Montag habe ich Urlaub. (itibaren)", "başlangıç", ["Ab"], "ab."),
     mc("'Gece' nasıl söylenir?", ["in der Nacht", "am Nacht", "um Nacht"], 0, "İstisna: in der Nacht."),
     mc("'Hafta sonu' nasıl söylenir?", ["am Wochenende", "im Wochenende", "um Wochenende"], 0, "am Wochenende."),
-    ord("Sıraya koy: Kışın soğuk.", ["im", "Winter", "ist", "es", "kalt"], ["Im Winter ist es kalt."], "im + mevsim; fiil ikinci."),
+    ord("Sıraya koy: Kışın soğuk.", ["im", "Winter", "ist", "es", "kalt"], ["Im Winter ist es kalt.", "Es ist im Winter kalt."], "im + mevsim; fiil ikinci."),
     fix("Wir treffen uns um Freitag.", ["Wir treffen uns am Freitag."], "Gün: am."),
     fix("Am Juli habe ich Urlaub.", ["Im Juli habe ich Urlaub."], "Ay: im."),
     tr("Saati 'um' ile ekle: 19 Uhr.", "Wir essen zu Abend.", ["Wir essen um 19 Uhr zu Abend.", "Um 19 Uhr essen wir zu Abend."], "um + saat."),
@@ -53,13 +54,13 @@ L({ id: "A1-25", related: ["A1-17", "A2-12"], src: "Temporale Präpositionen",
   rev: [["recall", "Kurs sekizde başlıyor.", "Der Kurs beginnt um acht."], ["recognition", "Temmuzda Türkiye'ye gidiyoruz.", "Im Juli fahren wir in die Türkei."], ["production", "Dokuzdan beşe kadar çalışıyorum.", "Ich arbeite von neun bis fünf."], ["contrast", "Akşam okuyorum. / Gece uyuyorum.", "Am Abend lese ich. / In der Nacht schlafe ich."]]
 });
 
-L({ id: "A1-26", related: ["A1-05", "A2-21", "A2-26"], src: "Koordinierende Konjunktionen",
+L({ id: "A1-26", cv: 2, related: ["A1-05", "A2-21", "A2-26"], src: "Koordinierende Konjunktionen",
   sub: ["und, oder, aber, denn, sondern", "sıfır konum: V2 korunur", "virgül kuralı", "denn / weil"],
-  goals: ["und, oder, aber, denn, sondern ile iki ana cümleyi bağlar.", "Bu bağlaçlardan sonra fiilin yine ikinci öğede kaldığını bilir (…, denn ich bin müde).", "aber ve denn'den önce virgül koyar; und / oder ile çoğu zaman koymaz."],
+  goals: ["und, oder, aber, denn, sondern ile iki ana cümleyi bağlar.", "Bu bağlaçlardan sonra fiilin yine ikinci öğede kaldığını bilir (…, denn ich bin müde).", "aber, denn ve sondern'den önce virgül koyar; und / oder iki ana cümleyi bağlarken virgül isteğe bağlıdır, öğeleri bağlarken (Brot und Milch) virgül yoktur."],
   rules: [
     ["Sıfır konum", "und, oder, aber, denn, sondern öğe sayılmaz (sıfır konum). Sonrasındaki cümle normal V2 düzenindedir.", "…, denn + Subjekt + Verb", "Hafıza: ADUSO (aber, denn, und, sondern, oder)."],
     ["Anlamlar", "und: ve. oder: veya. aber: ama. denn: çünkü (neden, ana cümle düzeni). sondern: aksine, … değil … (olumsuzdan sonra).", "aber · denn · und · sondern · oder", "denn ile weil aynı anlam ama weil'den sonra fiil sona gider (A2-21)."],
-    ["Virgül", "aber, denn, sondern'den önce virgül konur. und / oder ile iki tam cümle bağlanırken virgül isteğe bağlıdır.", "Ich komme, aber ich bin spät.", null]
+    ["Virgül", "aber, denn, sondern'den önce virgül konur. und / oder ile iki tam cümle bağlanırken virgül isteğe bağlıdır. Bu bağlaçlar yalnız cümleleri değil öğeleri de bağlayabilir; o zaman virgül konmaz: Ich kaufe Brot und Milch.", "Ich komme, aber ich bin spät.", null]
   ],
   tables: [["Bağlaçlar", ["Bağlaç", "Anlam", "Örnek"], [["und", "ve", "Ich koche und du spülst."], ["oder", "veya", "Kommst du heute oder morgen?"], ["aber", "ama", "Ich bin müde, aber ich arbeite."], ["denn", "çünkü", "Ich bleibe zu Hause, denn ich bin krank."], ["sondern", "değil … ", "Ich trinke keinen Kaffee, sondern Tee."]]]],
   ex: [
@@ -107,7 +108,7 @@ L({ id: "A1-26", related: ["A1-05", "A2-21", "A2-26"], src: "Koordinierende Konj
   rev: [["recall", "Yorgunum ama çalışıyorum.", "Ich bin müde, aber ich arbeite."], ["recognition", "Evde kalıyorum çünkü hastayım.", "Ich bleibe zu Hause, denn ich bin krank."], ["production", "Kahve değil, çay içiyorum.", "Ich trinke keinen Kaffee, sondern Tee."], ["contrast", "denn / weil: Gelmiyorum çünkü hastayım.", "Ich komme nicht, denn ich bin krank. / Ich komme nicht, weil ich krank bin."]]
 });
 
-L({ id: "A1-27", cv: 3, related: ["A1-12", "A1-02"], src: "Das Pronomen es",
+L({ id: "A1-27", cv: 4, related: ["A1-12", "A1-02"], src: "Das Pronomen es",
   sub: ["es gibt + Akkusativ", "hava: es regnet", "saat: es ist acht", "Wie geht es dir?", "es gibt / sein farkı"],
   goals: ["Bir yerde bir şeyin var olduğunu es gibt + Akkusativ ile söyler.", "Hava ve saat ifadelerinde kişisiz es kullanır (Es regnet. Es ist acht.).", "Wie geht es dir? kalıbını ve cevaplarını kullanır."],
   rules: [
@@ -138,7 +139,7 @@ L({ id: "A1-27", cv: 3, related: ["A1-12", "A1-02"], src: "Das Pronomen es",
     ["Regnet.", "Es regnet.", "es gerekli."],
     ["Heute es ist kalt.", "Heute ist es kalt.", "Fiil ikinci öğe."]
   ],
-  mem: [["rule", "es gibt hep tekildir ve arkasından hep Akkusativ gelir: Es gibt einen …"], ["image", "es bir boş sandalye tutucusu: yağmurun yağdırıcısı yok, ama cümlenin öznesi olmalı."]],
+  mem: [["rule", "es gibt hep tekildir ve arkasından hep Akkusativ gelir: Es gibt einen …"], ["image", "Hava fiilindeki es biçimsel öznedir: yağmurun yağdırıcısı yok, ama cümlenin öznesi olmalı; başka öğe başa gelince de kalır: Heute regnet es. (Edilgendeki yer tutucu es farklıdır, başa başka öğe gelince düşer: Heute wird getanzt, C1-09.)"]],
   q: [
     gap("Hier gibt es ___ Supermarkt.", "der Supermarkt, Akk.", ["einen"], "es gibt + Akkusativ.", { ein: "es gibt Akkusativ ister: einen." }),
     gap("Es ___ zwei Bäckereien in der Straße.", "geben", ["gibt"], "Präsens'te es gibt kalıbında nesne çoğul da olsa fiil gibt.", { geben: "es gibt çoğulda da tekil kalır." }),
@@ -147,7 +148,7 @@ L({ id: "A1-27", cv: 3, related: ["A1-12", "A1-02"], src: "Das Pronomen es",
     mc("'Yağmur yağıyor.' hangisi?", ["Es regnet.", "Regnet.", "Das Regen regnet."], 0, "es gerekli."),
     mc("'Burada eczane var mı?' hangisi?", ["Gibt es hier eine Apotheke?", "Ist hier eine Apotheke gibt?", "Es gibt hier eine Apotheke?"], 0, "Gibt es …?"),
     mc("'Nasılsınız?' (resmî)", ["Wie geht es Ihnen?", "Wie geht es dir?", "Wie gehen Sie?"], 0, "Ihnen: resmî.", { 1: "dir samimidir.", 2: "Bu 'nasıl yürüyorsunuz' gibi anlaşılır." }),
-    ord("Sıraya koy: Yarın belki kar yağar.", ["morgen", "schneit", "es", "vielleicht"], ["Morgen schneit es vielleicht."], "Morgen (1) schneit (2) es."),
+    ord("Sıraya koy: Yarın belki kar yağar.", ["morgen", "schneit", "es", "vielleicht"], ["Morgen schneit es vielleicht.", "Es schneit morgen vielleicht."], "Morgen (1) schneit (2) es."),
     fix("Es gibt ein Supermarkt hier.", ["Es gibt einen Supermarkt hier.", "Es gibt hier einen Supermarkt."], "einen."),
     fix("Heute es ist kalt.", ["Heute ist es kalt."], "Fiil ikinci."),
     tr("Soruya çevir.", "Es gibt hier einen Park.", ["Gibt es hier einen Park?"], "Fiil başta."),
@@ -161,9 +162,9 @@ L({ id: "A1-27", cv: 3, related: ["A1-12", "A1-02"], src: "Das Pronomen es",
   rev: [["recall", "Burada bir süpermarket var.", "Hier gibt es einen Supermarkt."], ["recognition", "Bugün hava çok soğuk.", "Heute ist es sehr kalt."], ["production", "Burada eczane var mı?", "Gibt es hier eine Apotheke?"], ["contrast", "Burada bir park var. / Park evin arkasında.", "Hier gibt es einen Park. / Der Park ist hinter dem Haus."]]
 });
 
-L({ id: "A1-28", cv: 3, related: ["A1-21", "A2-01", "A2-02"], src: "Perfekt",
+L({ id: "A1-28", cv: 4, related: ["A1-21", "A2-01", "A2-02"], src: "Perfekt",
   sub: ["haben / sein + Partizip II", "ge-…-t (düzenli)", "ge-…-en (sık düzensiz)", "sein ile hareket ve değişim", "Partizip sonda"],
-  goals: ["Günlük geçmiş olayları haben / sein + Partizip II ile anlatır.", "Düzenli fiillerin Partizip'ini (gemacht, gearbeitet) ve sık düzensiz fiilleri (gegessen, gefahren) kullanır.", "Hareket ve durum değişimi fiillerinde sein seçer (Ich bin gefahren)."],
+  goals: ["Günlük geçmiş olayları haben / sein + Partizip II ile anlatır.", "Düzenli fiillerin Partizip'ini (gemacht, gearbeitet) ve sık düzensiz fiilleri (gegessen, gefahren) kullanır.", "Geçişsiz yer değiştirme ve durum değişimi fiillerinin çoğunda sein seçer (Ich bin gefahren); çoğu fiilin haben aldığını bilir."],
   rules: [
     ["Yapı", "Perfekt = haben / sein (çekimli, ikinci öğe) + Partizip II (cümle sonunda). Konuşma dilinde geçmiş genellikle Perfekt ile anlatılır.", "Ich habe heute gearbeitet.", "Fiil parantezi: hat … gemacht."],
     ["Partizip II", "Düzenli: ge + kök + t (machen → gemacht, kaufen → gekauft, arbeiten → gearbeitet). Sık düzensiz: ge + … + en (essen → gegessen, sehen → gesehen, fahren → gefahren, schreiben → geschrieben).", "ge-…-t · ge-…-en", "-ieren fiillerinde ve be-/ver-/er- ön eklilerde ge- yok: telefoniert, bezahlt, verstanden (A2-01)."],

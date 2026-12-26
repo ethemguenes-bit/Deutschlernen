@@ -1,0 +1,3177 @@
+{
+  "metadata": {
+    "product": "Satzheft",
+    "reviewed_version": "v145",
+    "review_date": "2026-12-26",
+    "source_app_url": "https://ethemguenes-bit.github.io/Deutschlernen/",
+    "schema_status": "Bu şema denetim alışveriş biçimidir; uygulamanın gerçek veri şeması değildir.",
+    "review_scope": "144 canlı gramer makalesinin Kural ve Akılda tut metinleri; seçili öğrenme hedefleri, tablolar, örnekler, karşılaştırmalar ve hata açıklamaları. Tüm alıştırma, cevap anahtarı, ses ve soru bankası öğeleri tek tek denetlenmedi.",
+    "limitations": [
+      "Canlı kullanıcı arayüzü incelendi; kaynak depo yazma erişimi kullanılmadı.",
+      "Önceki denetim dışa aktarım bağlantısı /denetim/ inceleme sırasında 404 döndürdü. Canlı v145 metni esas alındı.",
+      "Kaynağı olmayan maddeler bağımsız dil değerlendirmesi; kaynaklı maddelerde de bağlantının ilgili iddiayı ne ölçüde desteklediğini kontrol et.",
+      "Denetim bir Almanca öğretmeni ya da insan dilbilimci doğrulaması değildir.",
+      "Bulgu listelenmeyen ders hatasız onayı almış sayılmaz. Aynı sorun birden çok dersle bağlantılı olabilir."
+    ],
+    "lesson_counts": {
+      "A1": 28,
+      "A2": 28,
+      "B1": 34,
+      "B2": 29,
+      "C1": 25
+    },
+    "total_lessons": 144,
+    "finding_counts_by_priority": {
+      "P1": 68,
+      "P2": 31,
+      "P0": 20
+    },
+    "finding_entries": 119,
+    "lessons_with_linked_findings": 124,
+    "priorities": {
+      "P0": "Yüksek öncelik: açık kural/biçim/anlam yanlışı veya doğru yapının yanlış olarak öğretilmesi.",
+      "P1": "Düzeltme: yanıltıcı genelleme, önemli bağlam/istisna veya açıklama düzeltmesi.",
+      "P2": "Geliştirme: örnek, çeviri, pedagojik açıklama, ek kural veya sunum netliği; her zaman hata anlamına gelmez."
+    },
+    "source_status": "Kaynaklar ilgili dil konusu için başvuru noktalarıdır; her madde için birebir doğrulama iddiası değildir. Örnek cümlelerin çoğu denetim sırasında yeniden yazılmıştır."
+  },
+  "sources": {
+    "ORTH": {
+      "title": "Rat für deutsche Rechtschreibung – Amtliches Regelwerk (2024)",
+      "urls": [
+        "https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/"
+      ],
+      "relevance": "Güncel yazım normu; mastar grupları."
+    },
+    "COMMA": {
+      "title": "IDS grammis – § 73, infinite Nebensätze",
+      "urls": [
+        "https://grammis.ids-mannheim.de/rechtschreibung/6203"
+      ],
+      "relevance": "Genişletilmiş/yalın mastar ve çok parçalı yüklem ayrımı."
+    },
+    "VOR": {
+      "title": "IDS grammis – Vorfeld ve cümle alanları",
+      "urls": [
+        "https://grammis.ids-mannheim.de/terminologie/289",
+        "https://grammis.ids-mannheim.de/kontrastive-grammatik/4447"
+      ],
+      "relevance": "Vorfeld ve öbek kavramları."
+    },
+    "OBER": {
+      "title": "IDS grammis – Oberfeld",
+      "urls": [
+        "https://grammis.ids-mannheim.de/terminologie/2106"
+      ],
+      "relevance": "Ersatzinfinitiv ve yan cümle fiil sırası."
+    },
+    "FIELD": {
+      "title": "IDS grammis – Satzklammer / Stellungsfelder",
+      "urls": [
+        "https://grammis.ids-mannheim.de/kontrastive-grammatik/4473"
+      ],
+      "relevance": "Cümlenin topolojik alanları."
+    },
+    "NCASE": {
+      "title": "IDS grammis – Nominalflexion",
+      "urls": [
+        "https://grammis.ids-mannheim.de/kontrastive-grammatik/3598"
+      ],
+      "relevance": "Zayıf ve karma isim çekimi."
+    },
+    "ADJ": {
+      "title": "IDS grammis – Adjektivflexion",
+      "urls": [
+        "https://grammis.ids-mannheim.de/kontrastive-grammatik/3627"
+      ],
+      "relevance": "Sıfat çekimi."
+    },
+    "IMP": {
+      "title": "IDS grammis – Imperativ",
+      "urls": [
+        "https://grammis.ids-mannheim.de/terminologie/104"
+      ],
+      "relevance": "Emir biçimleri."
+    },
+    "WECH": {
+      "title": "IDS grammis – Wechselpräpositionen",
+      "urls": [
+        "https://grammis.ids-mannheim.de/progr%40mm/6858",
+        "https://grammis.ids-mannheim.de/sgt/2262?termini=term"
+      ],
+      "relevance": "Lokatif/direktif ayrımı ve iki hâlli edatlar."
+    },
+    "PASS": {
+      "title": "IDS grammis – Passivfähigkeit",
+      "urls": [
+        "https://grammis.ids-mannheim.de/systematische-grammatik/1136",
+        "https://grammis.ids-mannheim.de/progr%40mm/6726"
+      ],
+      "relevance": "Edilgen kurulabilen yapılar ve sınırlamalar."
+    },
+    "PERF": {
+      "title": "IDS grammis – Perfekt, haben/sein",
+      "urls": [
+        "https://grammis.ids-mannheim.de/progr%40mm/5316"
+      ],
+      "relevance": "Yardımcı fiil seçimi."
+    },
+    "PART2": {
+      "title": "IDS grammis – Partizip II",
+      "urls": [
+        "https://grammis.ids-mannheim.de/kontrastive-grammatik/3769"
+      ],
+      "relevance": "Partizip II biçimlerinin oluşumu."
+    },
+    "MOD": {
+      "title": "IDS grammis – Modalverben",
+      "urls": [
+        "https://grammis.ids-mannheim.de/systematische-grammatik/380",
+        "https://grammis.ids-mannheim.de/progr%40mm/5202"
+      ],
+      "relevance": "Modal fiiller ve möchten."
+    },
+    "SEIT": {
+      "title": "IDS grammis – seit (Präposition/Konnektor)",
+      "urls": [
+        "https://grammis.ids-mannheim.de/praepositionen/299301",
+        "https://grammis.ids-mannheim.de/konnektoren/406893"
+      ],
+      "relevance": "Süre ve geçmişteki başlangıç."
+    },
+    "TEMP": {
+      "title": "IDS grammis – Temporale Relationen",
+      "urls": [
+        "https://grammis.ids-mannheim.de/systematische-grammatik/2104"
+      ],
+      "relevance": "Zaman ilişkileri; zaman biçimi seçimine ilişkin destekleyici kaynak."
+    },
+    "REFL": {
+      "title": "IDS grammis – Reflexivpronomen",
+      "urls": [
+        "https://grammis.ids-mannheim.de/terms/view/223"
+      ],
+      "relevance": "Dönüşlülük ve hâl."
+    },
+    "INF2": {
+      "title": "IDS grammis – Infinitivkonstruktionen",
+      "urls": [
+        "https://grammis.ids-mannheim.de/fragen/3266",
+        "https://grammis.ids-mannheim.de/kontrastive-grammatik/3549"
+      ],
+      "relevance": "zu ile/olmadan mastar."
+    },
+    "APOS": {
+      "title": "IDS grammis – § 80, Apostroph",
+      "urls": [
+        "https://grammis.ids-mannheim.de/rechtschreibung/6212"
+      ],
+      "relevance": "Kesme işaretinin yazımı."
+    },
+    "GENP": {
+      "title": "IDS grammis – trotz, innerhalb, Präpositionalphrase",
+      "urls": [
+        "https://grammis.ids-mannheim.de/praepositionen/299304",
+        "https://grammis.ids-mannheim.de/praepositionen/299651",
+        "https://grammis.ids-mannheim.de/kontrastive-grammatik/5747"
+      ],
+      "relevance": "Genitiv/Dativ kullanımı ve von öbeği."
+    },
+    "INFCTRL": {
+      "title": "IDS grammis – Infinitiv ve Kontrolle",
+      "urls": [
+        "https://grammis.ids-mannheim.de/terms/view/909",
+        "https://grammis.ids-mannheim.de/systematische-grammatik/1555"
+      ],
+      "relevance": "Mastarın örtük öznesi ve kontrol ilişkileri."
+    },
+    "FINAL": {
+      "title": "IDS grammis – final",
+      "urls": [
+        "https://grammis.ids-mannheim.de/terminologie/1867"
+      ],
+      "relevance": "Amaç ilişkisi; modal fiil karşı örneği denetimde özgün oluşturuldu."
+    },
+    "PART1": {
+      "title": "IDS grammis – Partizip I",
+      "urls": [
+        "https://grammis.ids-mannheim.de/terms-evalbus/view/180"
+      ],
+      "relevance": "Partizip I tanımı; bağlamsal yorum için destekleyici kaynak."
+    },
+    "ALS": {
+      "title": "IDS grammis – kontrafaktische Vergleichssätze",
+      "urls": [
+        "https://grammis.ids-mannheim.de/systematische-grammatik/1001"
+      ],
+      "relevance": "Konjunktiv I/II ile gerçek dışı karşılaştırma."
+    },
+    "EPI": {
+      "title": "IDS grammis – epistemischer Gebrauch von Modalverben",
+      "urls": [
+        "https://grammis.ids-mannheim.de/kontrastive-grammatik/3363"
+      ],
+      "relevance": "Öznel/epistemik modal kullanım."
+    },
+    "ERS": {
+      "title": "IDS grammis – Ersatzinfinitiv",
+      "urls": [
+        "https://grammis.ids-mannheim.de/systematische-grammatik/1615"
+      ],
+      "relevance": "Çift mastar koşulları ve varyantlar."
+    },
+    "INTER": {
+      "title": "Duden – Interesse",
+      "urls": [
+        "https://www.duden.de/rechtschreibung/Interesse"
+      ],
+      "relevance": "Interesse an/ für kullanımları."
+    },
+    "VAL": {
+      "title": "IDS grammis – sich interessieren",
+      "urls": [
+        "https://grammis.ids-mannheim.de/verbs/view/400683/1"
+      ],
+      "relevance": "Fiil değerliği ve für edatı."
+    },
+    "REL": {
+      "title": "IDS grammis – Relativpronomen was/das",
+      "urls": [
+        "https://grammis.ids-mannheim.de/fragen/131"
+      ],
+      "relevance": "İlgi zamiri varyantları."
+    },
+    "ZWECK": {
+      "title": "IDS grammis – zwecks",
+      "urls": [
+        "https://grammis.ids-mannheim.de/praepositionen/299705"
+      ],
+      "relevance": "Genitiv ile kullanım."
+    },
+    "PARTCOMMA": {
+      "title": "IDS grammis – § 72",
+      "urls": [
+        "https://grammis.ids-mannheim.de/rechtschreibung/6202"
+      ],
+      "relevance": "Partizip gruplarında virgül ve bağlam."
+    },
+    "KUEND": {
+      "title": "Duden – kündigen",
+      "urls": [
+        "https://www.duden.de/rechtschreibung/kuendigen"
+      ],
+      "relevance": "Fiilin hâl yönetimi ve bölgesel kullanım."
+    },
+    "ELL": {
+      "title": "IDS grammis – Ellipse; Klein/Wilder, eksilti çalışmaları",
+      "urls": [
+        "https://grammis.ids-mannheim.de/sgt/2257",
+        "https://pure.mpg.de/rest/items/item_77164/component/file_1075574/content#page=11",
+        "https://ids-pub.bsz-bw.de/frontdoor/deliver/index/docId/8974/file/Wilder_V2_Effekte_Wortstellung_und_Ellipsen_1996.pdf#page=28"
+      ],
+      "relevance": "Eksilti, ortak bileşenler ve sözcük sırası."
+    },
+    "CEFR": {
+      "title": "Goethe-Institut – Deutschkurse, Stufen",
+      "urls": [
+        "https://www.goethe.de/de/m/spr/kur/stu.html"
+      ],
+      "relevance": "Dil düzeyi ve yetkinlik; katı bir gramer konuları listesi değildir."
+    }
+  },
+  "findings": [
+    {
+      "id": "G-001",
+      "lesson_ids": [
+        "A1-01"
+      ],
+      "priority": "P1",
+      "area": "Bu derste / Kural / Karşılaştır",
+      "observed_excerpt_or_summary": "sie biçimlerini fiil ekinden ayırt eder; Almancada özne yazılır.",
+      "issue": "Fiil eki her zaman yeterli değildir (sie ist / sind; sie kann / können). Cümle başında onlar ve resmî siz aynı biçimdedir. Emir ve eksiltili cümlelerde özne bulunmayabilir.",
+      "proposed_correction": "Tam bildirme cümlesinde özne normalde belirtilir. sie (o) üçüncü tekil; sie (onlar) ve Sie (resmî siz) üçüncü çoğul fiil biçimini alır. Son iki anlam cümle başında bağlamdan anlaşılır: Sie kommen. Emir: Komm bitte!",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-002",
+      "lesson_ids": [
+        "A1-01"
+      ],
+      "priority": "P2",
+      "area": "Kural / örnek",
+      "observed_excerpt_or_summary": "das Mädchen ... (es); konuşmada sie de duyulur.",
+      "issue": "Dilbilgisel cinsiyet ile kişi referansı arasındaki fark açıklanmalı; sie yalnız konuşma hatası gibi gösterilmemeli.",
+      "proposed_correction": "das Mädchen dilbilgisel olarak nötrdür; yakın gönderimde es sık görülür. Kızın gerçek cinsiyeti öne çıktığında (özellikle sonraki cümlelerde) sie de kullanılabilir. Das Mädchen heißt Lara. Sie ist zehn Jahre alt.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-003",
+      "lesson_ids": [
+        "A1-02"
+      ],
+      "priority": "P1",
+      "area": "Bu derste / Akılda tut",
+      "observed_excerpt_or_summary": "Kimlik, meslek ve durum için sein; sahiplik için haben kullanır.",
+      "issue": "Öğrenme hedefi çok genel; kural kutusunda açlık, susuzluk ve zaman doğru anlatılmış, fakat hafıza notu Türkçedeki -im ekini aşırı genelliyor. Präsens belirtilmemiş.",
+      "proposed_correction": "sein ve haben fiillerini Präsens'te altı kişi biçiminde çekimler. sein ile kimlik, meslek, yaş, konum ve yüklem sıfatı; haben ile sahiplik ve belirli isim kalıpları kurar: Ich bin müde / 30 Jahre alt / hungrig. Ich habe Hunger / Durst / Angst / Zeit / Schmerzen. Ich bin 30 ile Ich habe 30 Euro karşılaştırılsın.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-004",
+      "lesson_ids": [
+        "A1-02"
+      ],
+      "priority": "P2",
+      "area": "Örnekler / Karşılaştır",
+      "observed_excerpt_or_summary": "Das ist mein Bruder. → Bu benim kardeşim. / Er hat einen Arzt.",
+      "issue": "Bruder erkek kardeştir. Einen Arzt haben mümkün olsa da başlangıç seviyesi sahiplik karşılaştırmasında daha açık nesne tercih edilebilir.",
+      "proposed_correction": "Das ist mein Bruder. = Bu benim erkek kardeşim/ağabeyim. Er ist Arzt (O doktor) / Er hat ein Auto (Arabası var); ayrıca meslek için nötr Ich bin Lehrer, nitelemeli Ich bin ein guter Lehrer.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-005",
+      "lesson_ids": [
+        "A1-03"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Stamm + -e · -st · -t · -en · -t · -en; Mastardan -en (ya da -n) atılır.",
+      "issue": "-eln/-ern mastarlarda wir/sie biçimleri -n alır; ich biçiminde bazı e düşmeleri olabilir. Ayrıca -t/-d yanında kimi ünsüz + m/n kökleri de ara e alır.",
+      "proposed_correction": "Önce yaygın -en fiillerini öğret; ardından wir/sie = mastar: wir handeln, wir wandern; ich handle, du handelst; du atmest, er rechnet. -t/-d kuralını düzenli Präsens biçimleriyle sınırla.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-006",
+      "lesson_ids": [
+        "A1-03"
+      ],
+      "priority": "P2",
+      "area": "Akılda tut",
+      "observed_excerpt_or_summary": "İkinci bir t ile yan yana gelince söylenemez.",
+      "issue": "Sesbilimsel olarak mutlak yasak değil; morfolojik kolaylaştırma açıklaması yeterli.",
+      "proposed_correction": "Bazı ünsüzlerle biten köklerde -e- ara sesi kişi ekini söylemeyi kolaylaştırır: arbeiten → du arbeitest / er arbeitet / ihr arbeitet.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-007",
+      "lesson_ids": [
+        "A1-05",
+        "A1-20",
+        "A1-21",
+        "A2-21",
+        "A2-22",
+        "A2-23",
+        "B1-08",
+        "B1-20",
+        "B1-23",
+        "B1-30"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Fiil her zaman ikinci; ikinci parça hep sona; yan cümlede çekimli fiil en sonda.",
+      "issue": "Temel V2/V-son kuralı öğretilebilir, ancak ana dersler Nachfeld ve Ersatzinfinitiv istisnalarını ayrı anlatırken bazı hafıza notları bunu mutlaklaştırıyor. Yan cümle ardından dann/so geldiğinde de iki fiil bitişik olmak zorunda değil.",
+      "proposed_correction": "Nötr standart bildirme cümlesinde çekimli fiil çoğunlukla ikinci öğededir; temel yan cümlede sağ fiil parantezindedir. A1-21'in Nachfeld notunu hafıza kutularına da bağla. Örnek: Wenn du willst, dann komme ich. Ich habe mehr gearbeitet als du. …, weil ich habe arbeiten müssen (B2-11).",
+      "source_ids": [
+        "VOR",
+        "OBER"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-008",
+      "lesson_ids": [
+        "A1-06"
+      ],
+      "priority": "P1",
+      "area": "Bu derste / Akılda tut",
+      "observed_excerpt_or_summary": "W-sorusunu soru sözcüğü + çekimli fiil + özne sırasıyla kurar.",
+      "issue": "Aynı dersin kuralında doğru anlatıldığı gibi wer özne sorusuysa ayrıca özne yoktur. Soru öğesi birden çok sözcük olabilir.",
+      "proposed_correction": "W-soru öğesi + çekimli fiil + diğer öğeler; soru öğesi özne değilse özne çoğunlukla sonra gelir. Wer kommt? Wie viele Kinder hast du? Wem hilft der Mann?",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-009",
+      "lesson_ids": [
+        "A1-07"
+      ],
+      "priority": "P2",
+      "area": "Kural / Karşılaştır",
+      "observed_excerpt_or_summary": "Olumsuz soruya olumlu cevap ja değil doch.",
+      "issue": "Nötr hedef anlam için doğru; gerçek diyaloglarda ja/nein tek başına yanlış anlaşılabildiğinden açık kısa cümle öğretmek yararlı.",
+      "proposed_correction": "Kommst du nicht? – Doch, ich komme. / Nein, ich komme nicht. Üç ayrı cevap işlevi ve Türkçe çeviri ekle.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-010",
+      "lesson_ids": [
+        "A1-08"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Güvenilir sonekler ... -ion → die; -chen, -lein → das.",
+      "issue": "Yazılışın sonunda bu harflerin bulunması tek başına yeterli değildir. Ders Kuchen istisnasını not ediyor ama -ion için de morfolojik ayrım gerekli.",
+      "proposed_correction": "Gerçek yapım ekleri -ung/-heit/-keit/-schaft/-ion sık olarak dişil, küçültme ekleri -chen/-lein nötr yapar. Son harflere körü körüne bakma: der Kuchen, der Spion, das Stadion. Yeni isimleri artikel ve çoğulla öğren.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-011",
+      "lesson_ids": [
+        "A1-09"
+      ],
+      "priority": "P1",
+      "area": "Kural / Karşılaştır",
+      "observed_excerpt_or_summary": "İlk kez söz edilince ein; bilinen şeyden der/die/das.",
+      "issue": "Bu pratik ipucu belirli artikeli bağlamda tekil olarak tanımlanabilen, ortak bilgi olan veya işaret edilen şeylerde ilk kullanımda da mümkün kılar.",
+      "proposed_correction": "Belirsiz artikel, belirli olmayan örneği; belirli artikel, konuşan ve dinleyen için tanınabilir olanı gösterir. Bitte schließen Sie die Tür (kapı ilk kez anılmış olsa da hangisi olduğu belli). Da ist ein Mann. Der Mann ist mein Nachbar.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-012",
+      "lesson_ids": [
+        "A1-09",
+        "A2-25",
+        "B1-16",
+        "B1-29",
+        "B2-02",
+        "B2-03",
+        "B2-05",
+        "B2-12",
+        "C1-11"
+      ],
+      "priority": "P1",
+      "area": "Sık yapılan hatalar",
+      "observed_excerpt_or_summary": "Ich bin ein Lehrer; Das würde nett sein; Ich putze meine Zähne; Er sagt, er kommt morgen; Nach der Ankunft von ihm; Der Bericht ist halt fertig.",
+      "issue": "Satzheft bunların bir bölümünde kendisi de dilbilgisel olarak mümkün olduğunu söylüyor, ama hepsini kırmızı ✗ 'Yanlış' kutusunda gösteriyor. Bu, dilbilgisi ile üslubu karıştırıyor.",
+      "proposed_correction": "Üç ayrı değerlendirme kullan: gramer hatası / bağlama uymayan anlam / daha doğal veya daha resmî seçenek. Mevcut geçerli cümleleri yanlış diye etiketleme. Örn. Ich bin ein Lehrer (vurgu/sınıflandırma), Ich bin Lehrer (nötr meslek).",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-013",
+      "lesson_ids": [
+        "A1-10"
+      ],
+      "priority": "P2",
+      "area": "Bu derste / Akılda tut",
+      "observed_excerpt_or_summary": "beş temel çoğul yapısı ... -ung'ların hepsi -en kuyruğu takar.",
+      "issue": "Çoğul çekimini kelime bitişinden otomatik tahmine dönüştürme; gerçek yapım ekleri ve yalnızca çoğulu kullanılan isimler ayrı.",
+      "proposed_correction": "Beş yaygın son ek tipini ve Umlaut olasılığını öğren; özellikle her ismi artikel + çoğuluyla kaydet. die Wohnung – die Wohnungen; der Sprung – die Sprünge (ung harfleri burada yapım eki değil).",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-014",
+      "lesson_ids": [
+        "A1-11"
+      ],
+      "priority": "P2",
+      "area": "Kural",
+      "observed_excerpt_or_summary": "Fiili çekimleyen öğe öznedir.",
+      "issue": "Tanım ters ve mekanik; özne ve çekimli fiil kişi/sayı açısından uyumludur.",
+      "proposed_correction": "Özne çoğunlukla Nominativ'dedir; çekimli fiil öznenin kişi ve sayısına göre biçimlenir. Der Bus kommt / Die Busse kommen. sein ile isim yüklemi de Nominativ'dir.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-015",
+      "lesson_ids": [
+        "A1-12"
+      ],
+      "priority": "P0",
+      "area": "Akılda tut",
+      "observed_excerpt_or_summary": "İsmin kendisine -n ekleme.",
+      "issue": "Zayıf eril isimlerin Akkusativ'de -(e)n alması kuralını yanlış biçimde yasaklıyor. B1-07 ile doğrudan çelişki.",
+      "proposed_correction": "Çoğu isimde Akkusativ'de isim değişmez; ancak zayıf eril isimler -(e)n alır: der Junge → den Jungen, der Kunde → den Kunden. B1-07'de ayrıntılı öğrenilecek. Örn. Ich sehe den Jungen.",
+      "source_ids": [
+        "NCASE"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-016",
+      "lesson_ids": [
+        "A1-14"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Sahip erkekse sein, kadınsa ihr.",
+      "issue": "Biyolojik cinsiyetle dilbilgisel cinsiyeti karıştırıyor; es ve çoğul sie de kapsanmalı.",
+      "proposed_correction": "İyelik artikelinin kökünü önce sahip zamiri belirler: er/es → sein, sie (tekil/çoğul) → ihr, Sie → Ihr. der Hund → sein Futter; das Kind → sein Spielzeug; die Katze → ihr Futter. Eki sahip olunan ismin cinsiyeti, sayısı ve hâli belirler.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-017",
+      "lesson_ids": [
+        "A1-15",
+        "A1-16",
+        "B1-31"
+      ],
+      "priority": "P1",
+      "area": "Kural / Karşılaştır / Akılda tut",
+      "observed_excerpt_or_summary": "İsim olumsuzsa kein; yok kelimesini duyunca ismin önüne kein koy.",
+      "issue": "Belirli isimler ve hedeflenen karşıtlıklarda nicht kullanılır; 'yok' Türkçesi her zaman kein gerektirmez. Kuralın diğer bölümleri daha doğru iken hatırlatıcı aşırı kesin.",
+      "proposed_correction": "Belirsiz/artikelsiz isimleri normalde kein, belirli/iyelikli ifadeleri nicht ile olumsuzla. Peter ist nicht da. Das ist nicht mein Auto. Es gibt keine Milch. Nicht ein, sondern zwei! (sayı vurgusu).",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-018",
+      "lesson_ids": [
+        "A1-17"
+      ],
+      "priority": "P1",
+      "area": "Bu derste / Kural / Örnekler",
+      "observed_excerpt_or_summary": "0–1000 arası sayıları söyler; 21–99 arasında birler önce.",
+      "issue": "21–99 aralığının tam onluk istisnaları (30, 40 vb.) açıklanmıyor. Ders 0–1000 hedefini kapsamaya yeterli sayı biçimi vermiyor.",
+      "proposed_correction": "0–12, 13–19 (sechzehn, siebzehn), onluklar (zwanzig, dreißig, sechzig, siebzig), 21–99'da birler sıfır değilse birler-und-onlar, 100/einhundert, 101/einhunderteins, 1000/eintausend. En az her yapıdan iki örnek ve bir alıştırma ekle.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-019",
+      "lesson_ids": [
+        "A1-17"
+      ],
+      "priority": "P2",
+      "area": "Kural / Karşılaştır",
+      "observed_excerpt_or_summary": "Kilo, Liter, Gramm, Stück çoğulda değişmez.",
+      "issue": "Ölçü/sayı miktar kalıbına özgü olan davranış genel çoğul kuralı gibi anlaşılabilir.",
+      "proposed_correction": "Miktar bildiren iki ölçü adı: zwei Kilo Äpfel, zwei Liter Milch, zwei Stück Kuchen; bağımsız isim olarak die Kilos, die Stücke gibi çoğul biçimler olabilir. Kuralı ölçü kullanımına sınırla.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-020",
+      "lesson_ids": [
+        "A1-18"
+      ],
+      "priority": "P2",
+      "area": "Akılda tut",
+      "observed_excerpt_or_summary": "Sıfat ismin önünde değilse ek almaz.",
+      "issue": "Yüklem ve zarf görevindeki sıfatlar çekimsizdir; isimleşmiş sıfatlar (der Kranke) ve eksiltili isim öbekleri hariç tutulmalı.",
+      "proposed_correction": "Sıfat yüklem veya zarf görevi görüyorsa çekim eki almaz: Das Zimmer ist klein. Er fährt schnell. İsim önünde veya isimleştiğinde sıfat çekimi gerekir: ein kleines Zimmer, der Kranke (ileri konu).",
+      "source_ids": [
+        "ADJ"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-021",
+      "lesson_ids": [
+        "A1-22"
+      ],
+      "priority": "P0",
+      "area": "Akılda tut",
+      "observed_excerpt_or_summary": "du emrinde değişmiş kökü koru.",
+      "issue": "Dersin 'a → ä emirde yok' kuralıyla doğrudan çelişiyor.",
+      "proposed_correction": "du-emrinde kişi ekini çıkar; e → i/ie dönüşümü korunur (du liest → Lies!; du nimmst → Nimm!), a → ä dönüşümü korunmaz (du fährst → Fahr!; du schläfst → Schlaf!). sein → Sei!; -e bazı fiillerde gerekir ya da mümkündür.",
+      "source_ids": [
+        "IMP"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-022",
+      "lesson_ids": [
+        "A1-23"
+      ],
+      "priority": "P2",
+      "area": "Bu derste / Kural",
+      "observed_excerpt_or_summary": "den + -n; alıcı kime?",
+      "issue": "Dativ'in yalnız alıcı veya Türkçe -e anlamına gelmediği ve Dativ isteyen edatlarla da kullanıldığı erken örnekle pekiştirilebilir; zayıf isim bağlantısı eksik.",
+      "proposed_correction": "Ich helfe dem Kunden (n-çekim, B1-07). Ich komme mit dem Bus (Türkçede 'ile', Almancada Dativ). Türkçe hâl ekini değil, Almanca fiili/edatı esas al.",
+      "source_ids": [
+        "NCASE"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-023",
+      "lesson_ids": [
+        "A1-24"
+      ],
+      "priority": "P1",
+      "area": "Bu derste / Kural / Akılda tut",
+      "observed_excerpt_or_summary": "şehre nach, kişiye zu, binanın içine in.",
+      "issue": "Yön edatının seçimi yalnız yer türüne göre değil amaç/konuma göre değişir; okul gibi kurumlar zu ve in alabilir.",
+      "proposed_correction": "nach Berlin, in die Türkei, zum Arzt, zur Schule (kuruma/yöne), in die Schule (içeri/okula gitme bağlamı). Konum: in der Schule / beim Arzt. Yalnız yön örnekleriyle tüm yerleri sınıflandırma.",
+      "source_ids": [
+        "WECH"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-024",
+      "lesson_ids": [
+        "A1-25"
+      ],
+      "priority": "P2",
+      "area": "Bu derste / Kural / Örnekler",
+      "observed_excerpt_or_summary": "Sık istisnaları bilir (... zu Weihnachten).",
+      "issue": "Öğrenme hedefindeki zu Weihnachten, görülen kural ve örneklerde yok. Halb/um örneklerine tarih ve yıl tekrarını eklemek de yararlı.",
+      "proposed_correction": "zu Weihnachten, zu Ostern (bayram zamanı) için iki örnek ekle: Zu Weihnachten besuchen wir unsere Familie. Im Jahr 2026 / 2026, am 3. Mai, um 8 Uhr. Nacht için in der Nacht; am Wochenende.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-025",
+      "lesson_ids": [
+        "A1-26"
+      ],
+      "priority": "P2",
+      "area": "Bu derste / Kural",
+      "observed_excerpt_or_summary": "aber ve denn'den önce virgül koyar.",
+      "issue": "Dersin kuralında sondern de doğru verilmiş; hedefte yer almalı. Bağlaçlar yalnız iki tam ana cümleyi bağlamaz, bazıları öğeleri de bağlar.",
+      "proposed_correction": "aber, denn, sondern'den önce virgül; und/oder iki bağımsız ana cümle arasında anlamı açıklamak için isteğe bağlı virgül. Ich kaufe Brot und Milch. Ich trinke keinen Kaffee, sondern Tee.",
+      "source_ids": [
+        "ORTH"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-026",
+      "lesson_ids": [
+        "A1-27"
+      ],
+      "priority": "P2",
+      "area": "Kural",
+      "observed_excerpt_or_summary": "Hava ve saat ifadelerinde es şart; es boş sandalye tutucusu.",
+      "issue": "Dersin hava/saat örneklerinde es doğru; C1-09'da Vorfeld-es düşebilir. Bunlar aynı es türü değildir.",
+      "proposed_correction": "Es regnet → Heute regnet es (hava fiilindeki biçimsel özne kalır). Es wird getanzt → Heute wird getanzt (Vorfeld-es düşer, C1-09). Es gibt + Akk.: Hier gibt es einen Park.",
+      "source_ids": [
+        "PASS"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-027",
+      "lesson_ids": [
+        "A1-28",
+        "A2-02"
+      ],
+      "priority": "P1",
+      "area": "Bu derste / Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Hareket ve durum değişimi fiillerinde sein seçer; A'dan B'ye yer değiştirme ve durum değişimi sein alır.",
+      "issue": "Her hareket veya değişim sein almaz. Derslerde nispeten iyi ayrım var, ancak öğrenme hedefi/özet daha kesin. Geçişli kullanım ve güneydeki bölgesel standartlar tutarlı anlatılmalı.",
+      "proposed_correction": "Çoğu fiil haben alır. Birçok geçişsiz yer değiştirme ve durum değişimi fiili sein alır: gehen, kommen, einschlafen. Ama tanzen/arbeiten/sich verändern haben; Ich bin nach Mainz gefahren / Ich habe das Auto gefahren. sein, bleiben, werden ve gelingen gibi biçimleri ayrıca öğren. sitzen, stehen, liegen için bölgesel haben/sein standart varyantlarını belirt.",
+      "source_ids": [
+        "PERF"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-028",
+      "lesson_ids": [
+        "A2-01"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Ayrılabilen fiilde ge ön ekle kök arasına girer; vurgu başta değilse ge de yok.",
+      "issue": "Ayrılabilen dış ön ekin ardından ge almayan bir temel fiil gelebilir. Örn. vorbereiten veya einstudieren; sandviç kuralı genellenemez.",
+      "proposed_correction": "Ge, temel fiil normalde ge alıyorsa ayrılan ön ek ile kök arasına girer: einkaufen → eingekauft. Ama ge almayan temel fiillerde eklenmez: vorbereiten → vorbereitet; einstudieren → einstudiert. Ayrılmayan -ieren ve ön ekleri koru.",
+      "source_ids": [
+        "PART2"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-029",
+      "lesson_ids": [
+        "A2-04",
+        "A2-25"
+      ],
+      "priority": "P1",
+      "area": "Kural",
+      "observed_excerpt_or_summary": "möchte biçimlerinin ayrı geçmişi yok; wollte kullanılır / möchte aslında mögen'in Konjunktiv II'sidir.",
+      "issue": "Güncel kullanımda möchte kibar istek işlevindedir; wollte geçmiş isteği aktarabilir ama her durumda aynı nezaket tonunu korumaz. Tarihsel köken ile günümüz işlevi ayrılmalı.",
+      "proposed_correction": "möchte bugün kibar istek bildiren çekimli biçimdir (tarihsel olarak mögen'in Konjunktiv II'si). Geçmişteki isteği çoğu zaman wollte ile anlatırız: Ich wollte dich anrufen. mögen'in Präteritum'u mochte: Ich mochte das Lied.",
+      "source_ids": [
+        "MOD"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-030",
+      "lesson_ids": [
+        "A2-05"
+      ],
+      "priority": "P2",
+      "area": "Ön ekler / Partizip",
+      "observed_excerpt_or_summary": "be-, emp-, ent-, er-, ge-, miss-, ver-, zer- ayrılmaz; vurgu kökte.",
+      "issue": "Kural genel eğitim için yerinde; çok katmanlı ön eklerde vurguyla ayırma ve Partizip biçimi ayrı açıklanmalı.",
+      "proposed_correction": "Üç anlam çifti ekle: umfahren (UMfahren: fährt … um, umgefahren / umFAHren: umfährt …, umfahren); übersetzen (çeviri / nehrin öte tarafına geçirmek); unterstellen. A2 için anlam+vurgu+Präsens+Partizip kartı.",
+      "source_ids": [
+        "PART2"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-031",
+      "lesson_ids": [
+        "A2-06"
+      ],
+      "priority": "P2",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Türkçe bana/sana/ona → mir/dir/ihm-ihr.",
+      "issue": "Her Türkçe -e hâli Dativ değildir, A1-23 bunu doğru anlatıyor. 'Sana soruyorum' istisnasını tekrar ekle.",
+      "proposed_correction": "Ich helfe dir (Dativ), Ich frage dich (Akkusativ), Ich warte auf dich (edatlı Akkusativ). Fiili hâliyle öğren; Türkçe ek birebir kural değildir.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-032",
+      "lesson_ids": [
+        "A2-08",
+        "A2-27",
+        "B2-27",
+        "C1-20"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "İki zamirde Akkusativ önce; zamir isimden önce; belirli isim belirsizden önce.",
+      "issue": "Nötr vurgusuz dizilim için doğru eğilimler ancak odak/vurgu ve bağlama göre sıra değişebilir; C1'de dilbilgisel zorunluluk gibi test edilmemeli.",
+      "proposed_correction": "Vurgusuz nesne zamirlerinde nötr sıra Akk. → Dat. (Ich gebe es ihm); iki isimde sıklıkla Dat. → Akk. Bilgi yapısı ve karşıt vurgu farklı dizilimlere izin verir. Üretim sorularında birden fazla geçerli sıralamayı bağlamla değerlendirin.",
+      "source_ids": [
+        "VOR"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-033",
+      "lesson_ids": [
+        "A2-09"
+      ],
+      "priority": "P1",
+      "area": "Kural",
+      "observed_excerpt_or_summary": "fürs, ums, durchs (konuşma dilinde).",
+      "issue": "Bu birleşmeler yalnız konuşma dili değildir; standart yazıda da kullanılır. Ayrık biçimin vurgulayıcı işlevi öğretilebilir.",
+      "proposed_correction": "für das → fürs, um das → ums, durch das → durchs hem yazı hem konuşmada standart birleşimlerdir; vurgulu/belirli işaret etmede ayrı yazım gerekebilir. bis nächsten Montag / bis zum Bahnhof örneği ekle.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-034",
+      "lesson_ids": [
+        "A2-10",
+        "A2-12",
+        "B1-23",
+        "B2-26"
+      ],
+      "priority": "P0",
+      "area": "Kural / Akılda tut / Hata açıklaması",
+      "observed_excerpt_or_summary": "seit + Präsens; fiil Präsens'te kalır; seit = bugüne kadar süren çizgi.",
+      "issue": "seit bir başlangıç noktasını ve süre bağını gösterir, çekim zamanı kendi başına belirlemez. Bitmiş olay, o zamandan beri yapılmayan/gerçekleşen olaylar geçmiş zamanla; geçmiş referans noktası Präteritum/Plusquamperfekt ile anlatılabilir.",
+      "proposed_correction": "Bugün de süren durum için çoğu kez Präsens: Ich wohne seit zwei Jahren hier. Geçmiş olayın başlangıcı: Seit ich angekommen bin, arbeite ich hier. Seit gestern habe ich nichts gegessen. Geçmiş bakış: Damals wohnte ich seit zwei Jahren dort. Derslerde verilen devam eden wohnen örneğinin anlamını koru, kuralı mutlaklaştırma.",
+      "source_ids": [
+        "SEIT",
+        "TEMP"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-035",
+      "lesson_ids": [
+        "A2-11"
+      ],
+      "priority": "P0",
+      "area": "Akılda tut",
+      "observed_excerpt_or_summary": "Koyma fiilleri ... Akkusativ ister; durum fiilleri ... Dativ ister. Wo? sorusunda ok yoktur, şey olduğu yerde durur.",
+      "issue": "Ana kuraldaki hareket değil yön/konum ölçütü doğru; hafıza kutusu fiilin türünü hâl belirleyicisi gibi gösterip parkta koşma örneğiyle çelişiyor.",
+      "proposed_correction": "Mekânsal Wechselpräpositionen'da Wo? = bir yerdeki konum/hareket alanı (Dativ), Wohin? = hedef/yön (Akkusativ). Fiil tek başına hâli belirlemez: Ich laufe im Park / Ich laufe in den Park. Ich lege das Buch auf den Tisch / Ich lese im Park. Nesnenin Akkusativ hâliyle edatın hâlini ayrı göster.",
+      "source_ids": [
+        "WECH"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-036",
+      "lesson_ids": [
+        "A2-11"
+      ],
+      "priority": "P2",
+      "area": "Kural / tablo",
+      "observed_excerpt_or_summary": "Bu dokuz edat ...",
+      "issue": "Dokuz edatın hepsini başlık ya da tabloda açıkça sun; aktif kullanım için ayrı örnekler ve edatlı fiillerin istisnasına bağlantı ver.",
+      "proposed_correction": "an, auf, hinter, in, neben, über, unter, vor, zwischen. Her biri için bir Wo/Wohin çifti; sabit edatlı fiillerde hâl sözlüksel olabilir: warten auf + Akk., teilnehmen an + Dat. (B1-27).",
+      "source_ids": [
+        "WECH"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-037",
+      "lesson_ids": [
+        "A2-12"
+      ],
+      "priority": "P1",
+      "area": "Kural",
+      "observed_excerpt_or_summary": "ab: -den itibaren (gelecek/başlangıç).",
+      "issue": "ab bir başlangıç noktasını bildirir, geçmiş zamanla da kullanılabilir.",
+      "proposed_correction": "ab Montag arbeite ich … (gelecek) / Ab 2020 änderte sich vieles (geçmiş). seit süren aralığın başlangıcı; ab başlangıç sınırı; vor geçmişte önceki nokta.",
+      "source_ids": [
+        "SEIT",
+        "TEMP"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-038",
+      "lesson_ids": [
+        "A2-13",
+        "B1-29"
+      ],
+      "priority": "P0",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Dönüşlü zamir tek nesneyse Akkusativ; başka bir Akkusativ nesne varsa Dativ olur.",
+      "issue": "Hâl fiilin istemine ve anlamına bağlıdır; tek Dativ nesnesi özneye dönebilir: Ich vertraue mir. Birden çok nesneli yapı da otomatik Dativ kuralına indirgenemez.",
+      "proposed_correction": "Sık kalıp: sich waschen → Ich wasche mich; sich die Hände waschen → Ich wasche mir die Hände. Dönüşlü zamirin hâli fiilin yapısına göre öğrenilir: Ich vertraue mir; Ich stelle mich vor / Ich stelle mir etwas vor. Akk/Dat biçim farkı yalnız ich/du'da görünür. B1-29'da istem örneklerini genişlet.",
+      "source_ids": [
+        "REFL"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-039",
+      "lesson_ids": [
+        "A2-13"
+      ],
+      "priority": "P1",
+      "area": "Sık yapılan hatalar",
+      "observed_excerpt_or_summary": "Er freut ihn başka anlamdır: o, onu sevindiriyor.",
+      "issue": "Geçişli freuen için en doğal ve net örnek cansız/olay öznesiyle kurulur. Verilen biçim bağlama bağlıdır.",
+      "proposed_correction": "Er freut sich = O seviniyor. Das freut ihn = Bu onu sevindiriyor. Er freut sich über das Geschenk. Hedef anlamı açık biçimde ayır.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-040",
+      "lesson_ids": [
+        "A2-15",
+        "A2-16",
+        "B1-06"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Aynı ekleri alan kelimeler ... alle; Dativ ve çoğul yine -en.",
+      "issue": "Bütün Dativ ve çoğul -en yalnız belirli veya çekimli ein-grubu bağlamında geçerli; artikelsiz Dativ tekil -em/-er, artikelsiz çoğul Nom/Akk -e. Hafıza kutusu başlığını kapsamla sınırlamalı.",
+      "proposed_correction": "Belirli artikel/dieser vb. sonrası zayıf; ein-/kein-/iyelik sonrası karma; artikelsiz güçlü çekim. mit gutem Wetter / mit guten Freunden / gute Freunde. A2-15 ve 16'nın notlarında hangi tabloya ait olduğunu yaz.",
+      "source_ids": [
+        "ADJ"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-041",
+      "lesson_ids": [
+        "A2-19"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "dieser ve welcher, der/die/das'ın son harfini alır.",
+      "issue": "das'ın son harfi -s olsa da dieses/welches; ayrıca Genitiv çoğul/dişil der vs -er açıklaması tablo gerektiriyor.",
+      "proposed_correction": "dieser/welcher belirli artikel benzeri çekim alır: dieser, diese, dieses; diesen, diesem, dieser; Genitiv dieses/dieser. Son harf değil tam çekim tablosu. was für ein → Was für einen Film? Was für Bücher?",
+      "source_ids": [
+        "ADJ"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-042",
+      "lesson_ids": [
+        "A2-20"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "man + Verb (-t); man, jeder, jemand, niemand: hepsi er gibi çekimlenir.",
+      "issue": "Tekil fiil kullanılır ama -t zorunlu değildir: man ist, man darf, niemand kann. Zamirlerin hâl çekimi fiilin kişi uyumundan ayrı mesele.",
+      "proposed_correction": "man/jeder/jemand/niemand özne olduğunda üçüncü tekil çekimli fiil alır: Man ist …; Niemand kann …; Jemand kommt. man → einen/einem; jemand(en)/niemand(en), jemand(em)/niemand(em) biçimlerini kısa notla açıkla.",
+      "source_ids": [
+        "MOD"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-043",
+      "lesson_ids": [
+        "A2-20"
+      ],
+      "priority": "P2",
+      "area": "Örnek çeviri",
+      "observed_excerpt_or_summary": "Hat jemand einen Stift? – Kimsede kalem var mı?",
+      "issue": "Türkçe ifade doğal değil.",
+      "proposed_correction": "Hat jemand einen Stift? = Kalemi olan var mı? / Birinde kalem var mı?",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-044",
+      "lesson_ids": [
+        "A2-21",
+        "A2-23",
+        "B1-08"
+      ],
+      "priority": "P1",
+      "area": "Akılda tut / virgülde iki fiil",
+      "observed_excerpt_or_summary": "Virgülde iki fiil yan yana geliyorsa doğru yoldasın; ana cümle hemen fiille başlar; ilgi cümlesi ismin hemen arkasına gelir.",
+      "issue": "İki fiilin komşuluğu zorunlu değil: korrelat dann/so veya Nachfeld olabilir; Relativsatz sona alınabilir.",
+      "proposed_correction": "En temel yapı: Weil ich krank bin, bleibe ich zu Hause. Ama Wenn du Zeit hast, dann komm vorbei; Ich habe einen Mann getroffen, der Deutsch lernt. Kuralı nötr temel sıraya sınırla; ayrıntı B2-27/C1-19.",
+      "source_ids": [
+        "VOR"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-045",
+      "lesson_ids": [
+        "A2-24"
+      ],
+      "priority": "P2",
+      "area": "Kural",
+      "observed_excerpt_or_summary": "Dolaylı soru doğrudan sorudan daha kibardır.",
+      "issue": "Dolaylı soru otomatik olarak nezaket bildirmez; giriş cümlesi/nezaket tonu belirleyici. Dolaylı soru bir bildirim cümlesi içinde de olabilir.",
+      "proposed_correction": "Könnten Sie mir bitte sagen, wann der Zug kommt? kibar rica; Ich weiß nicht, wann der Zug kommt dolaylı soru içeren bildirme. Ob, W-öğesi, fiil konumu ve cümlenin tamamının noktalamasını ayır.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-046",
+      "lesson_ids": [
+        "A2-28",
+        "B1-12",
+        "B1-34"
+      ],
+      "priority": "P0",
+      "area": "Kural / Örnek / Hata değerlendirme",
+      "observed_excerpt_or_summary": "Virgül çoğu zaman isteğe bağlıdır. Ich versuche(,) pünktlich zu sein.",
+      "issue": "2024 resmî yazım düzenlemesine göre genişletilmiş zu-mastar yan cümlesi virgülle ayrılır. Genişletilmemiş mastar farklı yorumlara izin verir; çok parçalı yüklemde virgül yoktur. Eski genel kural güncellenmemiş.",
+      "proposed_correction": "Genişletilmiş zu-mastar yan cümlesi: Ich versuche, pünktlich zu sein. / Ich habe vergessen, dich anzurufen. Tek sözcüklü, genişletilmemiş zu-mastar iki yorumla: Ich versuche(,) abzunehmen. Çok parçalı yüklemde virgül yok: Du brauchst nicht zu kommen. Der Antrag ist einzureichen. Amtliches Regelwerk §73 E1, E2, E4 temel alınmalı. um/ohne/statt + öbekte zorunlu virgül korunur.",
+      "source_ids": [
+        "ORTH",
+        "COMMA"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-047",
+      "lesson_ids": [
+        "A2-28",
+        "C1-05"
+      ],
+      "priority": "P2",
+      "area": "Kural",
+      "observed_excerpt_or_summary": "Modal, werden, gehen, lassen, sehen, hören ile zu yok.",
+      "issue": "Başlangıç kuralı doğru; öğrenme hedeflerinde başka yaygın yapılar (bleiben, fahren, helfen, lernen) ve değişkenlik görünmüyor.",
+      "proposed_correction": "Ich bleibe stehen; Ich gehe einkaufen; Ich sehe ihn kommen; Ich helfe dir (dabei), den Koffer zu tragen / Ich helfe dir den Koffer tragen. zu ile/olmadan kullanım esas fiil ve yapıya bağlıdır. Ayrıntı C1-05.",
+      "source_ids": [
+        "INF2"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-048",
+      "lesson_ids": [
+        "B1-01"
+      ],
+      "priority": "P1",
+      "area": "Kural",
+      "observed_excerpt_or_summary": "Präteritum yazılı anlatımın zamanıdır; konuşmada sein, haben ve modallar dışında genellikle Perfekt.",
+      "issue": "Genel eğilim doğru; dachte, wusste, fand, gab, ging gibi fiiller ve bölgesel tercih konuşmada da Präteritum alabilir. Kullanım ayrımını katı sınava dönüştürme.",
+      "proposed_correction": "Gündelik konuşmada Perfekt çok yaygındır; sein/haben/modal fiillerinde ve bazı sık diğer fiillerde Präteritum da görülür. Yazılı anlatı ve haberlerde Präteritum yaygındır; seçimi bağlam ve bölge etkiler.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-049",
+      "lesson_ids": [
+        "B1-02",
+        "B1-22",
+        "B2-13",
+        "B2-26"
+      ],
+      "priority": "P1",
+      "area": "Kural / Hata açıklaması",
+      "observed_excerpt_or_summary": "nachdem cümlesi bir zaman daha geçmiştedir; ana cümle Präteritum ise Plusquamperfekt.",
+      "issue": "Öncelik zaman ilişkisini gösterir; önerilen zaman eşleşmesi yazılı anlatım için faydalı ama bağlacın anlamı önceliği zaten belirler. Eş zaman biçimlerinin her kullanımını gramer hatası saymak yanlış.",
+      "proposed_correction": "Standart anlatımda önceki olayın zamanını açıkça göstermek için Nachdem ich gegessen hatte, ging ich spazieren; Nachdem ich gegessen habe, gehe ich spazieren. Aynı geçmiş zaman biçimleri bağlamda bulunabilir: Nachdem sie den Brief gelesen hat, hat sie ihn weggeworfen. Sobald der Film begann, schlief er ein. Zamanı mekanik olarak bir basamak geri çekme.",
+      "source_ids": [
+        "TEMP"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-050",
+      "lesson_ids": [
+        "B1-02"
+      ],
+      "priority": "P1",
+      "area": "Kural",
+      "observed_excerpt_or_summary": "Geçmişte bir noktadan önce bitmiş olayı gösterir.",
+      "issue": "Plusquamperfekt yalnız bitmiş eylem değil geçmiş referans noktasından önceki olay veya sürmekte olan süreyi de anlatabilir.",
+      "proposed_correction": "Başka bir geçmiş referans noktasına göre daha önce olan durumu/eylemi verir. Sie hatte schon zwei Stunden gewartet, als der Bus endlich kam. Başka olay açıkça söylenmemişse bağlamdan anlaşılabilir.",
+      "source_ids": [
+        "TEMP"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-051",
+      "lesson_ids": [
+        "B1-04"
+      ],
+      "priority": "P0",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Eril ve nötr des/eines + isim -(e)s. Dişil ve çoğul der/einer + isim.",
+      "issue": "Çoğul belirsiz artikel einer olmaz. Zayıf ve karma isimler genellikle -(e)n/-(e)ns alır. B1-07 ile ortak kural olmalı.",
+      "proposed_correction": "Eril/nötr güçlü isim: des Vaters/des Kindes; zayıf eril: des Studenten; karma: des Namens. Dişil: der/einer Frau; çoğul: der Kinder, meiner Kinder, guter Kinder (belirsiz çoğulda ein yok).",
+      "source_ids": [
+        "NCASE"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-052",
+      "lesson_ids": [
+        "B1-04"
+      ],
+      "priority": "P1",
+      "area": "Kural / Hata açıklaması",
+      "observed_excerpt_or_summary": "Özel isimde -s; kesme işareti yok; -s/-x/-z ile biten isimlerde kesme.",
+      "issue": "s sesine ilişkin yazım listesi eksik (-ss, -ß, -tz, -ce dahil). Güncel §80 özel isimden oluşan adlandırmalarda apostrof için ayrı izin verir; kişisel iyelik kuralı korunmalı.",
+      "proposed_correction": "Annas Auto, Max’ Auto, Beatrice’ Mann. İsim s sesiyle bitiyorsa ve artikel yoksa apostrof; işletme adı gibi adlandırmalarda §80'in özel biçimlerini ayrı not olarak doğrula. Anna's Auto'yu nötr kişisel iyelikte önermeyin.",
+      "source_ids": [
+        "APOS"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-053",
+      "lesson_ids": [
+        "B1-05"
+      ],
+      "priority": "P1",
+      "area": "Kural / Hata açıklaması",
+      "observed_excerpt_or_summary": "Genitiv edatları ... trotz dem Regen yazılı sınavda yanlış; wegen mir konuşma dilidir.",
+      "issue": "Öğrencinin sınavda Genitiv'li biçimi kullanması iyi öneri; fakat Dativ ve von yapılarının tümü kullanım dışı değildir. Örn. trotz allem, innerhalb von zwei Wochen. Edat ve biçime göre varyantlar var.",
+      "proposed_correction": "wegen des Wetters / trotz des Regens (nötr resmî yazı için güvenli). trotz allem (kalıp Dativ); innerhalb von zwei Wochen; meinetwegen ve gündelik wegen mir. Lehçe/üslup ve gramer etiketleri ayrı olsun.",
+      "source_ids": [
+        "GENP"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-054",
+      "lesson_ids": [
+        "B1-06"
+      ],
+      "priority": "P0",
+      "area": "Akılda tut",
+      "observed_excerpt_or_summary": "Genitiv'de sıfat hep '-en' paltosunu giyer.",
+      "issue": "Kendi kuralında doğru belirtilen artikelsiz dişil/çoğul Genitiv -er ile çelişiyor.",
+      "proposed_correction": "Belirli ve ein-grubu artikel sonrası Genitiv sıfat eki -en: des alten Mannes, einer guten Freundin. Artikelsiz güçlü Genitiv: eril/nötr -en (wegen schlechten Wetters), dişil/çoğul -er (wegen großer Hitze / trotz großer Probleme).",
+      "source_ids": [
+        "ADJ"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-055",
+      "lesson_ids": [
+        "B1-07"
+      ],
+      "priority": "P1",
+      "area": "Akılda tut",
+      "observed_excerpt_or_summary": "Junge, Kollege, Kunde, Nachbar, Mensch, Student, Herr, Name – Nominativ dışında hep -n.",
+      "issue": "Name, Gedanke, Glaube gibi karma isimlerde Genitiv -(e)ns; Nachbar'da des Nachbars da görülebilir. Kuralla özet çelişiyor.",
+      "proposed_correction": "Zayıf eril tekil: der Student – den/dem/des Studenten. Karma: der Name – den/dem Namen – des Namens. Nachbar için sözlükteki varyantları, Herr → Herrn/Herren biçimlerini ayrı kutuda göster.",
+      "source_ids": [
+        "NCASE"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-056",
+      "lesson_ids": [
+        "B1-08",
+        "B1-09",
+        "B1-10",
+        "B1-11"
+      ],
+      "priority": "P2",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Zamirin cinsi soldaki isimden, hâli sağdaki fiilden gelir.",
+      "issue": "Hâli bazen edat veya isim/tamlama görevi belirler; öncülün cinsi ve sayısı birlikte gerekir. Nominativ → -en/an, Akkusativ → -dığı dönüşümü her Türkçe çeviride birebir değildir.",
+      "proposed_correction": "Relativpronomen: cins ve sayı öncülden, hâl ilgi cümlesindeki görev/edattan. Der Mann, der dort steht; der Mann, den ich sehe; der Mann, mit dem ich spreche. Türkçe çeviri için bağlamı kullan.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-057",
+      "lesson_ids": [
+        "B1-12"
+      ],
+      "priority": "P0",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Özneler farklıysa dass gerekir; Aynı özne → zu; farklı özne → dass.",
+      "issue": "Aynı dersin Ich bitte Sie, das Formular auszufüllen ve Sie hat mir erlaubt, ihr Auto zu benutzen örnekleriyle çelişiyor. Örtük özne ana cümlede nesne tarafından da belirlenebilir.",
+      "proposed_correction": "zu-mastarın örtük öznesi ana cümlenin öznesi, nesnesi veya bağlam tarafından belirlenebilir. Ich hoffe, bald zu kommen (ich). Ich bitte dich, pünktlich zu kommen (du). Sie erlaubt mir, ihr Auto zu benutzen (ich). Ich hoffe, dass du kommst (hope fiilinde farklı özne için dass).",
+      "source_ids": [
+        "INFCTRL",
+        "INF2"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-058",
+      "lesson_ids": [
+        "B1-13",
+        "B1-15",
+        "B2-19"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "um/ohne/statt ... zu öbeğinin öznesi ana cümlenin öznesiyle aynı kişidir; farklıysa dass.",
+      "issue": "Genel A2/B1 öğretim kuralı yararlı, fakat ileri seviyede örtük özne bağlamdan ve edilgen/kişisiz yapıdan çözülebilir. Farklı açık özne için yan cümle güvenli seçimdir.",
+      "proposed_correction": "Temel üretimde iki eylemi aynı kişi yapıyorsa um/ohne/statt … zu; açıkça farklı yapan kişi varsa damit/ohne dass/statt dass. Kişisiz genelleme: Um die Prüfung zu bestehen, muss regelmäßig gelernt werden. Mastar öbeğinin yapanı her zaman ana cümlede açık özne olarak yazılmak zorunda değil.",
+      "source_ids": [
+        "INFCTRL"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-059",
+      "lesson_ids": [
+        "B1-14"
+      ],
+      "priority": "P0",
+      "area": "Kural / Sık yapılan hatalar",
+      "observed_excerpt_or_summary": "damit cümlesinde müssen/wollen kullanılmaz; amaç zaten var.",
+      "issue": "Dilbilgisel olarak yanlış. Modal fiiller amaç cümlesinde anlam gerektiriyorsa kullanılabilir. Hata örneği Ich lerne, damit ich muss die Prüfung bestehen'de gerçek hata V-son dizilimidir; zorunluluk anlamı ayrıca doğal olmayan amaç olabilir.",
+      "proposed_correction": "damit + yan cümle, çekimli fiil sağ parantezde. Modal fiil anlam gerekiyorsa kullanılabilir: Ich helfe dir, damit du nicht allein arbeiten musst. Ich stelle Geld zurück, damit ich keine Schulden machen muss. können sık kullanılır. Aynı özneyle de damit mümkündür.",
+      "source_ids": [
+        "FINAL",
+        "MOD"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-060",
+      "lesson_ids": [
+        "B1-14"
+      ],
+      "priority": "P2",
+      "area": "Örnekler",
+      "observed_excerpt_or_summary": "Sie bringt das Kind zur Oma, damit sie in Ruhe arbeiten kann.",
+      "issue": "İkinci sie anne veya nineyi gösterebilir; öğrencinin örnekte hedefi belirsiz.",
+      "proposed_correction": "Die Mutter bringt ihr Kind zur Oma, damit das Kind dort spielen kann (farklı özne). Die Mutter bringt ihr Kind zur Oma, um in Ruhe arbeiten zu können (aynı özne).",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-061",
+      "lesson_ids": [
+        "B1-16"
+      ],
+      "priority": "P1",
+      "area": "Akılda tut",
+      "observed_excerpt_or_summary": "Modal, sein, haben: kendi biçimi; geri kalan her şey würde + mastar.",
+      "issue": "Ders bizzat wüsste, käme, ginge örneklerini veriyor. Hafıza notu yanlış genelleme.",
+      "proposed_correction": "sein/haben ve modallar çoğunlukla özel KII biçimini kullanır; wüsste, käme, ginge, gäbe, fände gibi sentetik biçimler de yaygın/bağlama göre uygun. Diğer pek çok fiilde würde + mastar pratiktir. Würde ile sentetik biçimi gramer hatası gibi karşılaştırma.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-062",
+      "lesson_ids": [
+        "B1-17",
+        "B2-04"
+      ],
+      "priority": "P1",
+      "area": "Kural / Türkçe çeviri",
+      "observed_excerpt_or_summary": "Wenn ich das gewusst hätte, wäre ich gekommen. = bilseydim gelirdim / bilmiş olsaydım gelmiştim. İki taraf da geçmiş/şimdi KII.",
+      "issue": "İkinci Türkçe çeviri koşullu gerçekleşmemiş olayı doğru karşılamıyor. Karışık zamanlı gerçek dışı koşullar mümkündür.",
+      "proposed_correction": "Bunu bilseydim (bilmiş olsaydım) gelirdim. Geçmiş olay için hätte/wäre + Partizip II; bugünkü sonuç da olabilir: Wenn ich früher mehr gelernt hätte, könnte ich heute besser Deutsch sprechen.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-063",
+      "lesson_ids": [
+        "B1-18",
+        "C1-09"
+      ],
+      "priority": "P1",
+      "area": "Kural",
+      "observed_excerpt_or_summary": "Etken cümlenin Akkusativ nesnesi edilgen cümlenin öznesi olur; geçişsiz fiiller de edilgen olur.",
+      "issue": "Her fiil ve Akkusativ nesneli kalıp edilgen yapıya uygun değildir; kişisiz edilgende özne olmayabilir. Dativ kalır; pasif yapılabilme fiilin anlamı ve kullanımına bağlıdır.",
+      "proposed_correction": "Birçok geçişli eylem fiilinde Akk. nesne Nominativ özne olur: Der Brief wird geschrieben. Dativ kalır: Dem Kind wird geholfen. Kişisiz: Hier wird gearbeitet. Her fiil aynı biçimde pasifleşmez; A1'de kuralı ezberletme değil B1/C1 karşılaştırması yap.",
+      "source_ids": [
+        "PASS"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-064",
+      "lesson_ids": [
+        "B1-23",
+        "B2-26"
+      ],
+      "priority": "P1",
+      "area": "Kural",
+      "observed_excerpt_or_summary": "während iki olay aynı anda; solange iki eylem aynı süreyi kapsar.",
+      "issue": "Olayların süreleri birebir eşit olmak zorunda değil; çakışma veya ana eylemin devamının koşulu önemli.",
+      "proposed_correction": "Während ich frühstückte, klingelte das Telefon (kısa olay uzun olay içinde). Solange ich arbeite, bleibt das Handy aus (süren sınır/koşul).",
+      "source_ids": [
+        "TEMP"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-065",
+      "lesson_ids": [
+        "B1-25"
+      ],
+      "priority": "P1",
+      "area": "Kural / Karşılaştır",
+      "observed_excerpt_or_summary": "weil beklenen sonucun nedenini, deshalb beklenen sonucu bildirir.",
+      "issue": "Nedenin beklenirliği bu bağlaçların zorunlu anlamı değil. Obwohl/trotzdem özellikle beklentiye aykırılık ilişkisi bildirir.",
+      "proposed_correction": "weil/da nedeni; deshalb/deswegen sonucu bildirir. obwohl/trotzdem görünür bir beklentiye aykırı olan durumu/sonucu ifade eder. Aynı nedenin çok farklı sonuçları olabilir.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-066",
+      "lesson_ids": [
+        "B1-26"
+      ],
+      "priority": "P1",
+      "area": "Kural",
+      "observed_excerpt_or_summary": "zwar orta alanda; aber sıfır konumda.",
+      "issue": "zwar ön alanda (Vorfeld) da kullanılabilir ve ardından V2 gelir. İkinci bağlaç gruplarında paralellik ve virgül kuralı belirtilmeli.",
+      "proposed_correction": "Die Wohnung ist zwar klein, aber günstig. Zwar ist die Wohnung klein, aber sie ist günstig. Entweder wir fahren heute oder wir fahren morgen / Entweder fahren wir heute oder morgen. je-desto virgülünü ve nicht nur … sondern auch virgülünü örnekle.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-067",
+      "lesson_ids": [
+        "B1-27",
+        "B1-28"
+      ],
+      "priority": "P2",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Edat hâli belirler; şey için da/wo, kişi için edat + zamir.",
+      "issue": "Öğrenci edatı Türkçeden çıkarmaya çalışabilir. Sabit edatlı fiillerde birlikte öğrenmek doğru; kişi/cansız ayrımı bağlamı, kişi grubu/kurum gibi sınır durumları da var.",
+      "proposed_correction": "warten auf + Akk. (Worauf? Auf den Bus. / Auf wen? Auf meine Frau.), teilnehmen an + Dat. (Woran?), sich freuen auf / über. Kişilere doğrudan gönderimde auf sie/mit ihm, olay ve nesne için darauf/damit. B1 için nötr örnekleri koru.",
+      "source_ids": [
+        "WECH"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-068",
+      "lesson_ids": [
+        "B1-30"
+      ],
+      "priority": "P1",
+      "area": "Kural",
+      "observed_excerpt_or_summary": "Zarf türleri: neden (deshalb, trotzdem).",
+      "issue": "trotzdem bağlayıcı ödünleme/karşıtlık zarfıdır; nedeni bildirmez. deshalb sonuç ilişkisi bildirir. schnell, sıfatın zarf işlevinde kullanılmasıdır.",
+      "proposed_correction": "Zaman, yer, tarz ve neden/sonuç öğelerini ayrı göster; deshalb = bu nedenle (sonuç), trotzdem = buna rağmen (ödünleme), schnell sıfatın zarf işlevi. TeKaMoLo yalnız nötr sıra eğilimi.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-069",
+      "lesson_ids": [
+        "B1-33",
+        "B2-14",
+        "B2-16",
+        "C1-03"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Partizip I eylemi o anda/şu an anlatır; dönüşüm Partizip I → Präsens etken.",
+      "issue": "Eşzamanlılık konuşma anına değil bağlamın referans zamanına göredir. Sıfatlaşmış ortaç her zaman gerçek eylem bildirmez.",
+      "proposed_correction": "Partizip I çoğunlukla referans anıyla eşzamanlı ve etken: die damals in Berlin lebende Frau = die Frau, die damals in Berlin lebte. die steigenden Preise; spannend sıfatlaşmış örnek. Partizip II de göreli öncelik/sonuç veya edilgen anlam taşır; çeviride bağlama uygun zamanı seç.",
+      "source_ids": [
+        "PART1"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-070",
+      "lesson_ids": [
+        "B1-33"
+      ],
+      "priority": "P1",
+      "area": "Akılda tut",
+      "observed_excerpt_or_summary": "ge-…-t/-en = -miş, yapılmış.",
+      "issue": "Her Partizip II ge almaz; Partizip II yalnız edilgen anlam vermez. B2-15'te doğru intransitif örnek var.",
+      "proposed_correction": "Partizip II: repariert, angekommen, gebrochen, bezahlt gibi biçimler; das bezahlte Ticket (edilgen/sonuç) ve der angekommene Zug (etken, tamamlanmış).",
+      "source_ids": [
+        "PART2"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-071",
+      "lesson_ids": [
+        "B1-34"
+      ],
+      "priority": "P2",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Fiil sona gidiyorsa virgül kapıyı açar.",
+      "issue": "Bağlaçsız koşul V1 ve içerik V2 yan cümleleri de virgül alır. Fiil konumu tek virgül testi değil.",
+      "proposed_correction": "Yan cümleler (V-son, bağlaçsız V1/V2, genişletilmiş zu-mastar) ayrılır: Hätte ich Zeit, käme ich. Ich glaube, er kommt. Ich lerne, um die Prüfung zu bestehen. §73 güncel metniyle uyumlu.",
+      "source_ids": [
+        "COMMA"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-072",
+      "lesson_ids": [
+        "B2-02",
+        "B2-03",
+        "C1-06"
+      ],
+      "priority": "P1",
+      "area": "Kural / Hata açıklaması",
+      "observed_excerpt_or_summary": "Konjunktiv I konuşan doğruluğu üstlenmez; Indikativ ile aynıysa Konj. II kullanılır.",
+      "issue": "Konj I başkasının sözünü işaretler; bu tek başına şüphe/ret anlamına gelmez. Indikativ geçerli olabilir, Konj II yazılı aktarmada açıklık için seçilen yedek biçimdir.",
+      "proposed_correction": "Resmî dolaylı anlatımda Konj I sık tercih edilir; Indikativ ile aynıysa Konj II veya würde biçimi kullanılarak aktarım belirginleştirilebilir. Günlük dilde Indikativ de standart olabilir. Er sagte, er komme morgen / Er sagte, dass er morgen kommt. Konjunktiv tek başına iddiayı yanlış saymaz.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-073",
+      "lesson_ids": [
+        "B2-03",
+        "C1-06"
+      ],
+      "priority": "P1",
+      "area": "Kural / örnek",
+      "observed_excerpt_or_summary": "Aktarım anındaki zamana göre: eşzaman, öncelik, sonralık. bugün → an diesem Tag.",
+      "issue": "Zaman ilişkisi esas olarak aktarılan sözün söylendiği anla ilgilidir; aktaranın konuştuğu andan bağımsız olabilir. Zaman/yer zamirleri yalnız bakış açısı değişiyorsa dönüştürülür.",
+      "proposed_correction": "Er sagte am Montag, er habe am Sonntag gearbeitet (önce); er arbeite gerade (eşzaman); er werde am Dienstag arbeiten (sonra). Eğer aktarım günü aynıysa heute/morgen da değişmeden kalabilir. Dönüşüm mekanik değil deiktik bağlama bağlıdır.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-074",
+      "lesson_ids": [
+        "B2-05"
+      ],
+      "priority": "P0",
+      "area": "Akılda tut / Hata açıklaması",
+      "observed_excerpt_or_summary": "als ob → fiil sonda, als → hemen arkada, fiil hep Konj. II.",
+      "issue": "Dersin kendi kuralında Konj I seçeneği doğru verilmiş; hafıza notu çelişkili. Kontrafaktik kıyaslamada Konj I ve II mümkündür; als ob + Indikativ konuşma/gerçek olasılık bağlamında görülebilir.",
+      "proposed_correction": "Gerçek dışı karşılaştırmada Konjunktiv II sık ve güvenli, Konj I de mümkündür: Er tut so, als ob er alles wüsste / wisse. Als + V1: als wüsste er alles. Indikativ'i bağlama/üsluba göre değerlendir, otomatik gramer hatası yapma.",
+      "source_ids": [
+        "ALS"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-075",
+      "lesson_ids": [
+        "B2-07"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Durum edilgeni yalnız sonuç bırakan geçişli fiillerle kurulur; wird = hareket var.",
+      "issue": "Sonuç durumu ölçütü önemli ancak her geçişli fiil durum edilgeni almaz; Dativ'li kişisiz durum örnekleri de olabilir. İşlem fiziksel hareket değildir.",
+      "proposed_correction": "Vorgangspassiv işlem/eylem: Die Tür wird geöffnet. Zustandspassiv ortaya çıkan durum: Die Tür ist geöffnet. Her fiil durum edilgenine uygun değildir; örn. grüßen normalde sonuç durumu oluşturmaz. Mir ist geholfen gibi kişisiz kalıplar ileri not. 'Hareket var' yerine 'işlem sürüyor/gerçekleşiyor' de.",
+      "source_ids": [
+        "PASS"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-076",
+      "lesson_ids": [
+        "B2-07"
+      ],
+      "priority": "P1",
+      "area": "Sık yapılan hatalar",
+      "observed_excerpt_or_summary": "Die Tür wird geöffnet bis 18 Uhr → Die Tür ist bis 18 Uhr geöffnet.",
+      "issue": "İstenen açık kalma anlamı için ikinci cümle doğru ama ilk cümle başka bağlamda işlemin son tarihini söyleyebilir. Dilbilgisi/ anlam ayrımı gerekli.",
+      "proposed_correction": "Die Tür ist bis 18 Uhr geöffnet = Kapı 18'e kadar açık. Die Tür wird bis 18 Uhr geöffnet = Kapı en geç 18'de açılacak (bağlama göre işlem). Söz dizimi ve anlamı ayrı değerlendir.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-077",
+      "lesson_ids": [
+        "B2-08"
+      ],
+      "priority": "P2",
+      "area": "Akılda tut",
+      "observed_excerpt_or_summary": "ist zu = muss (çoğu zaman).",
+      "issue": "Kural içinde olanak da doğru verilmiş; özet bunu saklamamalı.",
+      "proposed_correction": "sein + zu bağlama göre müssen/sollen veya können + Passiv: Die Rechnung ist zu zahlen. Das Problem ist leicht zu lösen. Diese Information ist nicht zu überprüfen (bağlama göre kontrol edilemez/kontrol edilmemeli).",
+      "source_ids": [
+        "MOD"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-078",
+      "lesson_ids": [
+        "B2-09",
+        "C1-10"
+      ],
+      "priority": "P0",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "muss ~%90, dürfte ~%75, kann/könnte ~%50; kesinlik merdiveni muss > wird > dürfte > könnte.",
+      "issue": "Yüzdeler sabit gramer değerleri değildir; konuşanın bağlamı, kanıtı, vurgu ve wohl/sicher gibi sözcükler olasılık yorumunu etkiler. kann nicht olasılık ölçeğinde bağımsız olumsuz çıkarım; würde/wird/dürfte katı sıralama değil.",
+      "proposed_correction": "müssen: güçlü çıkarım; dürfte: ihtiyatlı/muhtemel çıkarım; können/könnte: olasılık; kann nicht: olumsuz olanaksızlık çıkarımı. werden + wohl tahmin; sollen kaynağı başkaları; wollen öznenin iddiasını aktarır. Yüzdesiz örnek: Er muss zu Hause sein. Er dürfte zu Hause sein. Er könnte zu Hause sein. Er kann nicht zu Hause sein.",
+      "source_ids": [
+        "EPI",
+        "MOD"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-079",
+      "lesson_ids": [
+        "B2-10",
+        "B2-11",
+        "C1-08"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Sonda iki mastar görüyorsan yardımcı fiili onların önüne al; lassen, sehen, hören mastar biçiminde kalır.",
+      "issue": "Çekimli haben'in Oberfeld'e çıkması temel modal + Ersatzinfinitiv yapısında zorunlu. Her iki mastarlı küme bu kurala otomatik girmez; lassen/algı fiilleri ve helfen farklı biçimler/varyantlar gösterebilir. C1-08, B2-11'in görme/işitme için verdiği Partizip seçeneğiyle çelişiyor.",
+      "proposed_correction": "Kern modallar: Ich habe arbeiten müssen → …, weil ich habe arbeiten müssen. Modal bağımsız: …, weil ich das nicht gewollt habe. lassen: …, dass er das Auto hat reparieren lassen. sehen/hören/helfen için Ersatzinfinitiv ve izin verilen Partizip biçimlerini ayrı doğrula; birden fazla mastar gördüğün her cümleye aynı dönüşümü uygulama. B2-11'in lassen'li alternatif sıralarını ayrıca uzman/grammis ile kontrol et; henüz doğrulanmamış varyantı doğru/yanlış ilan etme.",
+      "source_ids": [
+        "ERS",
+        "OBER",
+        "FIELD"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-080",
+      "lesson_ids": [
+        "B2-12",
+        "B2-13",
+        "C1-01",
+        "C1-02"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Fiilin nesnesi Genitiv olur; özne iyelik zamiri ya da von/durch ile; fiilin edatı isme de kalır.",
+      "issue": "İsimleştirme her zaman mekanik hâl dönüşümü değildir. Genitiv özne, nesne, sahiplik veya başka ilişki bildirebilir; fiil ve isim farklı istem alabilir. Bazı bilgiler nominalleştirmede örtük kalabilir.",
+      "proposed_correction": "Die Stadt baut die Brücke → der Bau der Brücke durch die Stadt. Der Zug kommt an → die Ankunft des Zuges. Er hilft den Kindern → die Hilfe für die Kinder / die Hilfe der Person (anlama göre). sich interessieren für → Interesse an/für. Dönüşüm anlamı, yapanı ve zaman ilişkisini muhafaza etmeli.",
+      "source_ids": [
+        "INTER",
+        "VAL"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-081",
+      "lesson_ids": [
+        "B2-15"
+      ],
+      "priority": "P1",
+      "area": "Kural / örnekler",
+      "observed_excerpt_or_summary": "Her sein-fiili olmaz: *der gegangene Mann (doğal değil).",
+      "issue": "Tek başına kulağa az doğal gelebilir, ancak uygun tamlayıcıyla Partizip II geçmiş hareketi niteleyebilir (die ins Ausland gegangenen Fachkräfte). Doğallık ile gramer hatasını ayır.",
+      "proposed_correction": "sein ile Perfekt yapan bazı geçişsiz fiillerin sonuç bildiren Partizip II'si etken niteleme olur: der angekommene Zug, die ins Ausland gegangenen Fachkräfte. Das geschlafene Kind gibi her fiile otomatik uygulanmaz.",
+      "source_ids": [
+        "PART1"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-082",
+      "lesson_ids": [
+        "B2-16"
+      ],
+      "priority": "P1",
+      "area": "Kural / dönüşüm",
+      "observed_excerpt_or_summary": "Diğer öğelerin sırası korunur; Partizip I → Präsens etken; Partizip II → Passiv.",
+      "issue": "Her ilgi cümlesi anlamı değişmeden ortaç nitelemesine dönüşmez; zaman, modalite ve vurgu kaybolabilir. Etken geçmiş Partizip II mümkündür.",
+      "proposed_correction": "Önce uygun çatı/zaman ilişkisini seç. Die gestern angekommenen Gäste = die Gäste, die gestern angekommen sind. Die damals in Berlin lebende Autorin = die Autorin, die damals in Berlin lebte. Modaliteyi gerektiğinde ilgi cümlesinde bırak.",
+      "source_ids": [
+        "PART1"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-083",
+      "lesson_ids": [
+        "B2-18"
+      ],
+      "priority": "P0",
+      "area": "Kural / Sık yapılan hatalar",
+      "observed_excerpt_or_summary": "Das ist das Beste, das ich kenne. → Das ist das Beste, was ich kenne.",
+      "issue": "IDS korpus verisinde nötr isimleşmiş üstünlük biçimlerinden sonra was daha sık, ama das da belgelenmiş. etwas'tan sonra her iki biçim geçerli. Bu nedenle das biçimini kategorik yanlış işaretleme.",
+      "proposed_correction": "Alles, was ich weiß; etwas, was/das mich freut; das Beste, was (tercih edilen ve yaygın) / das ich kenne (mümkün). Bütün bir cümleye gönderme için was: Er kam zu spät, was mich ärgerte. Belirli somut isimde standart: das Buch, das ich lese.",
+      "source_ids": [
+        "REL"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-084",
+      "lesson_ids": [
+        "B2-18"
+      ],
+      "priority": "P1",
+      "area": "Kural",
+      "observed_excerpt_or_summary": "Şehir/ülke adlarında yalnız wo.",
+      "issue": "Yer bildiren ilgi cümlelerinde wo doğaldır, ama özel yer adları farklı ilişkilerde başka ilgi zamiri ve edatlı biçimler alabilir.",
+      "proposed_correction": "Yer ilişkisi: In Berlin, wo ich wohne, ...; Berlin, das eine große Stadt ist, …; Berlin, in dessen Zentrum ich arbeite, … . 'Yalnız' sözcüğünü kaldır, wo'yu yer anlamıyla sınırla.",
+      "source_ids": [
+        "REL"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-085",
+      "lesson_ids": [
+        "B2-20"
+      ],
+      "priority": "P2",
+      "area": "Örnek",
+      "observed_excerpt_or_summary": "Er hatte solchen Hunger, dass er zwei Teller aß.",
+      "issue": "Anlaşılabilir mecaz olsa da çıplak Teller öğrenci için iki fiziksel tabak yedi anlamı yaratabilir.",
+      "proposed_correction": "Er hatte solchen Hunger, dass er zwei Teller Suppe aß. = Öyle acıkmıştı ki iki tabak çorba içti. so + sıfat + dass ile sodass ayrımını koru.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-086",
+      "lesson_ids": [
+        "B2-21"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Sollte … (olası değilse); Sollte = pek sanmam ama.",
+      "issue": "Bağlaçsız sollte koşulu varsayımsal/ihtiyatlı veya resmî nezaket içerebilir; düşük olasılık sabit değildir.",
+      "proposed_correction": "Sollten Sie Fragen haben, rufen Sie an. = Sorularınız olursa arayın. Bu biçim olasılık yüzdesi bildirmez; daha temkinli, resmî bir koşuldur. falls ve wenn seçimi de bağlama göre.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-087",
+      "lesson_ids": [
+        "B2-23"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "umso daha çok resmî/yazı dilinde; desto … fiil ÖNDE.",
+      "issue": "umso ile desto arasında kesin üslup hiyerarşisi için kaynak verilmemiş. İkinci cümlede karşılaştırma öbeği ilk öğe, fiil V2; 'fiil önde' yanıltıcı.",
+      "proposed_correction": "Je + karşılaştırma öbeği + yan cümle, desto/umso + karşılaştırma öbeği + çekimli fiil (V2). Je mehr ich übe, desto/umso sicherer spreche ich. İkisi de standart; fiilsiz kalıplar Je früher, desto besser.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-088",
+      "lesson_ids": [
+        "B2-24",
+        "C1-13"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Anlam isimde, fiil yalnız işlev taşır; fiil değiştirilemez; kommen/finden edilgen anlam.",
+      "issue": "İşlev fiili anlamsal olarak zayıflayabilir, fakat sürecin başlangıcı/sürmesi ve etkenlik gibi farkları taşır. Alternatif kabul edilen eşdizimler vardır.",
+      "proposed_correction": "eine Entscheidung treffen/fällen (bağlama göre); in Kraft treten (başlama), in Kraft sein (durum), etwas in Kraft setzen (neden olmak); Anwendung finden çoğu kez angewendet werden ile eşdeğer. Sabit kalıpları tek tek öğret, hepsini aynı çatı olarak etiketleme.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-089",
+      "lesson_ids": [
+        "B2-25"
+      ],
+      "priority": "P0",
+      "area": "Sık yapılan hatalar",
+      "observed_excerpt_or_summary": "Zwecks der Anmeldung zu … → Zwecks Anmeldung …; zwecks artikelsiz, tek başına.",
+      "issue": "zwecks Genitiv alan edattır. Artikelsiz kullanım yaygın olsa da Genitiv artikelli isim öbeği dilbilgisel olarak yasak değildir. Sadece üslup tercihini yanlış işaretliyor.",
+      "proposed_correction": "Zwecks Anmeldung … (kısa idari dil); zwecks der Anmeldung zum Kurs … (artikelli Genitiv, ağır üslup). Daha nötr: Zur Anmeldung bringen Sie bitte … . Birini ötekinin gramer hatası olarak sunma.",
+      "source_ids": [
+        "ZWECK"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-090",
+      "lesson_ids": [
+        "B2-25"
+      ],
+      "priority": "P1",
+      "area": "Kural / Eşleşmeler",
+      "observed_excerpt_or_summary": "Koşul: bei/im Falle ↔ wenn/falls ↔ sonst. Anlam aynı.",
+      "issue": "sonst olumsuz karşı koşul/aksi halde ilişkisi kurar, düz wenn'in birebir eşdeğeri değildir. Dönüşümde özne, zaman ve anlam yönü korunmalı.",
+      "proposed_correction": "Wenn du dich nicht anmeldest, kannst du nicht teilnehmen. → Melde dich an, sonst kannst du nicht teilnehmen. Bei Regen findet das Konzert im Saal statt → Wenn es regnet, … . Zarf/bağlaç/edat dönüşümü bağlama göre yapılır, kör değişim yok.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-091",
+      "lesson_ids": [
+        "B2-26"
+      ],
+      "priority": "P1",
+      "area": "Kural / Sık yapılan hatalar",
+      "observed_excerpt_or_summary": "nachdem/sobald geçmişte yan cümle bir zaman öncede; Sobald … olunca; Nachdem er aß … yanlış.",
+      "issue": "sobald çoğu zaman aynı zaman biçimiyle kurulabilir; nachdem öncelik bildirir ama zaman biçimi mutlaka farklı değildir (B1-22 bağlantısı).",
+      "proposed_correction": "Sobald der Film begann, schlief er ein. Sobald der Film angefangen hatte, schlief er ein. Nachdem er gegessen hatte, ging er (tercih edilen açık öncelik). Zaman biçimlerini kullanım amacıyla karşılaştır.",
+      "source_ids": [
+        "TEMP"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-092",
+      "lesson_ids": [
+        "B2-29"
+      ],
+      "priority": "P0",
+      "area": "Kural / Örnekler",
+      "observed_excerpt_or_summary": "-tum (das); örnek: der Reichtum.",
+      "issue": "Doğrudan çelişki. -tum ekli isimler nötr veya eril olabilir.",
+      "proposed_correction": "-tum: çoğunlukla nötr (das Eigentum, das Wachstum), bazıları eril (der Reichtum, der Irrtum). -nis: das Ergebnis / die Erlaubnis. -er için kişi/araç bildiren morfolojik ek ve istisnalar ayrı; artikel sözlükten doğrulanır.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-093",
+      "lesson_ids": [
+        "B2-29"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Bağlantı sesleri kurala değil alışkanlığa bağlıdır; -ung, -heit, -keit, -ion, -tät'ten sonra hep -s-.",
+      "issue": "Fugenelement dağılımı hem morfolojik örüntü hem sözlüksel gelenek içerir. 'hep' kesinliğini kaldır; otomatik üretim yapma.",
+      "proposed_correction": "Gerçek yapım eklerinden sonra -s- çok yaygındır: Wohnungsmarkt, Gesundheitsamt, Qualitätskontrolle. Çoğul bağlantılı biçimler ve sözlüksel istisnaları sözlükte kontrol et. Son öğe birleşiğin cinsini belirler.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-094",
+      "lesson_ids": [
+        "C1-01"
+      ],
+      "priority": "P2",
+      "area": "Kural / örnek",
+      "observed_excerpt_or_summary": "Yan cümlenin fiili isme dönüşür, bağlaç yerine edat gelir; Nominalstil metni resmîleştirir.",
+      "issue": "Üslup eğilimi doğru, fakat her nominal cümlede birebir edat-bağlaç veya isim-fiil eşleşmesi bulunmaz; resmiyet her zaman nominalizasyon gerektirmez.",
+      "proposed_correction": "Dönüşümde anlam, zaman ve kaynak kişi korunur. Nach Abschluss der Arbeiten (bitirme) → nachdem die Arbeiten abgeschlossen sind/waren (bağlama göre). Kısa, doğal ve açık dil her iki üslupta da mümkündür.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-095",
+      "lesson_ids": [
+        "C1-02"
+      ],
+      "priority": "P0",
+      "area": "Kural / Sık yapılan hatalar",
+      "observed_excerpt_or_summary": "Fiilin edatı isimde de kalır; edatın istediği hâl değişmez. das Interesse für Politik … yanlış.",
+      "issue": "Fiil ve isim istemleri aynı olmak zorunda değildir; Duden Interesse an/für biçimlerini verir. Kaynak edat değişebilir. Verilen yanlış örnek düzeltilebilir üslup/sıra, mutlak dilbilgisi hatası değil.",
+      "proposed_correction": "Fiilin ve türemiş ismin edatını ayrı öğren: sich interessieren für + Akk. → das Interesse an + Dat. / für + Akk.; teilnehmen an + Dat. → die Teilnahme an + Dat.; sich bewerben um + Akk. → die Bewerbung um + Akk. Benzerlik olsa da sözlükten teyit et.",
+      "source_ids": [
+        "INTER",
+        "VAL"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-096",
+      "lesson_ids": [
+        "C1-02"
+      ],
+      "priority": "P1",
+      "area": "Kural / örnek",
+      "observed_excerpt_or_summary": "Her yeni Genitiv bir öncekini niteler; die neuen Regeln [für Studierende] [der Universität].",
+      "issue": "Sağ nitelemelerin bağlanması her zaman bitişik bir önceki isme değildir; zincirde belirsizlik olabilir. Verilen örnekte üniversite öğrencileri mi yoksa üniversitenin kuralları mı kastedildiği belirsiz.",
+      "proposed_correction": "die neuen Regeln der Universität für Studierende (üniversitenin kuralları); die neuen Regeln für Studierende der Universität (üniversitenin öğrencileri). Çekirdeği ve her nitelemenin hangi isme bağlandığını açıkla.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-097",
+      "lesson_ids": [
+        "C1-03"
+      ],
+      "priority": "P1",
+      "area": "Kural",
+      "observed_excerpt_or_summary": "Serbest ortaç grubu cümle başında, virgülle ayrılan; öznesi ana cümlenin öznesidir.",
+      "issue": "Başta genişletilmiş Partizip gruplarında virgül her zaman zorunlu değildir (§72 E3); çoğu eylemsel grup ana özneye bağlanırken Kurz gesagt gibi bağımsız sabit yorum ifadeleri vardır. Dersin kendi Laut lachend örneği virgülsüz.",
+      "proposed_correction": "Von den Ergebnissen überrascht, änderte sie ihre Meinung. / Laut lachend kam er herein. Virgül ek/bağımsızlık ve cümle benzeri işleve göre kullanılır; serbest eylemsel ortaçta kimin eylemi yaptığı açık olmalı. Kurz gesagt, das Projekt ist gescheitert kalıp yorumdur.",
+      "source_ids": [
+        "PARTCOMMA",
+        "PART1"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-098",
+      "lesson_ids": [
+        "C1-04"
+      ],
+      "priority": "P2",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "zu + Partizip I her zaman edilgen; bağlama göre zorunluluk/olanak.",
+      "issue": "Temel anlatım iyi. Olumsuz ve çok anlamlı yapılarda değerlendirme/izin/olanak anlamı bağlama göre örneklendirilmeli.",
+      "proposed_correction": "die zu prüfenden Unterlagen = kontrol edilmesi gereken belgeler; ein leicht zu bedienendes Gerät = kolayca kullanılabilen cihaz; ein nicht zu unterschätzendes Risiko = hafife alınmaması gereken risk. zu ayrı veya ayrılabilen ön ekle bitişik örnekleri koru.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-099",
+      "lesson_ids": [
+        "C1-05"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "brauchen + zu yalnız olumsuz ya da nur ile.",
+      "issue": "Yarı modal brauchen olumsuz/sınırlayıcı bağlamlarda kullanılır; nur dışında kaum, erst, kein ile de örneklenebilir; sözlü dilde zu'suz kullanım var. Yüklem grubu virgülsüz olmalı.",
+      "proposed_correction": "Du brauchst nicht zu kommen; Du brauchst nur anzurufen; Du brauchst erst morgen zu kommen; Du brauchst dir keine Sorgen zu machen. Nötr standart yazıda zu kullan; konuşmadaki zu'suz biçimi varyant olarak belirt. Çok parçalı yüklem: virgül yok.",
+      "source_ids": [
+        "MOD",
+        "COMMA"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-100",
+      "lesson_ids": [
+        "C1-07"
+      ],
+      "priority": "P1",
+      "area": "Akılda tut / Kural",
+      "observed_excerpt_or_summary": "Şimdi: wäre/hätte/würde + mastar; beinahe / fast + Konj. II Plusquamperfekt.",
+      "issue": "wäre/hätte şimdiki gerçek dışılıkta kendi çekimli fiili olarak kullanılır, doğrudan mastarla zorunlu kombinasyon değil. fast/beinahe Indikativ ile de mümkündür. 'Konjunktiv II der Vergangenheit' adı daha açık.",
+      "proposed_correction": "Şimdiki gerçek dışı durum: Ich wäre zu Hause; Ich hätte Zeit; Ich würde kommen. Geçmiş: Ich wäre gekommen/ich hätte angerufen. Ich hätte beinahe den Zug verpasst / Ich habe den Zug fast verpasst (ikisi de kıl payı gerçekleşmeyen olay anlatabilir).",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-101",
+      "lesson_ids": [
+        "C1-08"
+      ],
+      "priority": "P1",
+      "area": "Örnek çeviri / Akılda tut",
+      "observed_excerpt_or_summary": "Er sagt, dass er das nicht hätte tun dürfen. = Bunu yapmaya hakkı olmadığını (ama yaptığını) söylüyor.",
+      "issue": "Konjunktiv II geçmiş, bağlam olmadan eylemin gerçekten yapıldığını zorunlu olarak kanıtlamaz. 'Ama yaptı' sık pragmatik çıkarım, kesin bilgi değildir.",
+      "proposed_correction": "Bunu yapmaması gerektiğini / buna izin verilmeyeceğini söylüyor. Eylemin gerçekleştiği bağlamdan anlaşılabilir; varsa (bunu yaptığı biliniyor) açıklamasını örnek bağlamda belirt.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-102",
+      "lesson_ids": [
+        "C1-09"
+      ],
+      "priority": "P1",
+      "area": "Sık yapılan hatalar",
+      "observed_excerpt_or_summary": "Heute wird es gefeiert → Heute wird gefeiert.",
+      "issue": "es yer tutucuysa düşer; fakat gerçek zamir olarak bir nesneye (das Jubiläum) gönderme yapıyorsa Heute wird es gefeiert geçerli kişisel edilgen cümledir.",
+      "proposed_correction": "Vorfeld-es: Es wird heute gefeiert → Heute wird gefeiert. Referanslı es: Das Jubiläum? Heute wird es gefeiert. Bu ayrımı çizelgede açıkça göster.",
+      "source_ids": [
+        "PASS"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-103",
+      "lesson_ids": [
+        "C1-09"
+      ],
+      "priority": "P1",
+      "area": "Sık yapılan hatalar",
+      "observed_excerpt_or_summary": "Die Mitarbeiter wurden gekündigt (yazı standardı) → Den Mitarbeitern wurde gekündigt.",
+      "issue": "Duden, Akkusativ kişiyi Avusturya kullanımı, başka bölgelerde konuşma dili olarak kaydeder. Almanya nötr resmî yazısı için Dativ güvenli, Avusturya standardını yanlış ilan etme.",
+      "proposed_correction": "Almanya nötr resmî dilinde: Den Mitarbeitern wurde gekündigt. Avusturya'da / başka yerlerde konuşma dilinde: Die Mitarbeiter wurden gekündigt. Hedef varyantı etiketle. Der Vertrag wurde gekündigt ise Akk.-nesneli kişisel edilgen.",
+      "source_ids": [
+        "KUEND"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-104",
+      "lesson_ids": [
+        "C1-09"
+      ],
+      "priority": "P2",
+      "area": "Örnekler",
+      "observed_excerpt_or_summary": "Uns wurde mitgeteilt, dass der Kurs ausfällt (Dativ + dass-cümlesi).",
+      "issue": "dass içerik yan cümlesi özne işlevine geçebilir; salt gerçek öznesiz pasif örneğiyle karıştırmamak gerekir.",
+      "proposed_correction": "Dass der Kurs ausfällt, wurde uns mitgeteilt. İçerik cümlesi özne işlevinde olabilir. 'Hier wird gearbeitet' ve 'Dem Kind wird geholfen' gerçek öznesiz pasifle karşılaştır.",
+      "source_ids": [
+        "PASS"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-105",
+      "lesson_ids": [
+        "C1-10"
+      ],
+      "priority": "P0",
+      "area": "Kural / hata açıklaması",
+      "observed_excerpt_or_summary": "Er musste angekommen sein değil: çıkarım şimdi yapılıyor.",
+      "issue": "Şimdiki çıkarımda muss doğru; ancak geçmiş bir anlatı bakış açısında epistemik musste, konnte, mochte kullanılabilir. Bu örneği genel gramer hatası gibi sınıflandırma.",
+      "proposed_correction": "Şimdiki çıkarım: Er muss schon angekommen sein. Geçmiş anlatı: Ich blickte auf die Uhr. Er musste schon angekommen sein. Epistemik modalın Präsens ve Präteritum biçimleri bağlama göre işlev görür. dürfte ile kibar izin sorusu da mümkündür (Dürfte ich …?).",
+      "source_ids": [
+        "EPI"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-106",
+      "lesson_ids": [
+        "C1-11"
+      ],
+      "priority": "P1",
+      "area": "Kural / Sık yapılan hatalar",
+      "observed_excerpt_or_summary": "Parçacıklar vurgusuzdur; Doch komm mal vorbei yanlış; raporda parçacık kullanılmaz.",
+      "issue": "Modal işlevde çoğunlukla vurgusuz ve orta alandadır; ja/doch vurgulu kullanımlar ve bağlaç/zarf olarak başlangıç mümkün. 'Doch komm mal vorbei!' karşıt bağlaç olarak başka bağlamda doğaldır; resmî dilde seyrek olma gramer yasağı değil.",
+      "proposed_correction": "Komm doch mal vorbei (modalpartikel); Doch komm mal vorbei, wenn du kannst (önceki karşıt bağlama bağlanabilir). Mach das JA nicht! (uyarı/vurgulu özel kullanım). Resmî yazıda modal parçacıklar çoğu zaman tercih edilmez. İşlevi ve vurgu ayrı etiketle.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-107",
+      "lesson_ids": [
+        "C1-12"
+      ],
+      "priority": "P1",
+      "area": "Kural / hata açıklaması",
+      "observed_excerpt_or_summary": "Odak parçacığı hemen arkasındaki öğeyi odaklar; Nur ich … → Ich habe gestern nur einen Apfel gegessen (yalnızca elma).",
+      "issue": "Odak yeri vurgu, bağlam ve parçacığın konumuna göre değişir; nur einen Apfel hem tek elma sayısı hem elma dışında bir şey yememek anlamına gelebilir.",
+      "proposed_correction": "Nur ich habe den Apfel gegessen (yalnız ben). Ich habe gestern nur Äpfel gegessen (başka yiyecek yok). Ich habe gestern nur EINEN Apfel gegessen (sayı vurgusu). Kapsamı açıkça parantezle göster.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-108",
+      "lesson_ids": [
+        "C1-14"
+      ],
+      "priority": "P2",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "zumal, insofern als: yan cümle; insofern: zarf; gleichwohl, wohingegen yalnız hafıza notunda.",
+      "issue": "Öğrenme hedefi veya hatırlatıcıdaki dil öğelerinin kural ve örneklerde karşılığını kontrol et. insofern als noktalama ve kelime dizimi iki parçalı olarak gösterilmeli.",
+      "proposed_correction": "Das stimmt insofern, als die Zahlen bestätigt wurden. Zumal …; wohingegen … (yan cümle); Gleichwohl blieb die Frage offen / Demgegenüber … (V2). Her bağlayıcı için 1 örnek, anlam ve konum bilgisi ekle.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-109",
+      "lesson_ids": [
+        "C1-15"
+      ],
+      "priority": "P2",
+      "area": "Kural",
+      "observed_excerpt_or_summary": "es sei denn = ... olmadıkça.",
+      "issue": "Türkçe çeviride bağlamın ters koşulunu göstermek gerekir; es sei denn'den sonraki önerme bazen olumsuz da olabilir.",
+      "proposed_correction": "Ich fahre morgen, es sei denn, ich werde krank = Hastalanmazsam yarın giderim. Wir beginnen, es sei denn, dass jemand widerspricht. Önce koşulu, sonra istisnayı ayır.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-110",
+      "lesson_ids": [
+        "C1-17"
+      ],
+      "priority": "P2",
+      "area": "Akılda tut",
+      "observed_excerpt_or_summary": "wenn'i sil, fiili başa al.",
+      "issue": "Her wenn zaman cümlesi bağlaçsız V1 koşula eşdeğer dönüştürülemez. Burada örnekler koşul anlamında.",
+      "proposed_correction": "Yalnız koşul anlamında uygun yapı: Wenn es regnet, bleiben wir hier → Regnet es, bleiben wir hier. Sollte es regnen, … daha temkinli. Her zaman anlamlı wenn cümlesini bu biçime çevirmeyin.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-111",
+      "lesson_ids": [
+        "C1-18"
+      ],
+      "priority": "P2",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Apozisyon aynı hâli giyer.",
+      "issue": "Genellikle casus uyumu vardır, fakat her tür apposition sıkı biçimde aynı hâl çekimini göstermez; unvan/name ve adlandırma durumları farklı olabilir.",
+      "proposed_correction": "Geniş açıklayıcı apposition: Ich sprach mit Herrn Weber, dem Leiter der Abteilung. Unvan/ad ve als yapılarında tür ve çekim ayrı değerlendirilir. Virgül, ek açıklama ile ayrılmaz unvanı ayırt eder.",
+      "source_ids": [
+        "PARTCOMMA"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-112",
+      "lesson_ids": [
+        "C1-19"
+      ],
+      "priority": "P0",
+      "area": "Kural / hata açıklaması",
+      "observed_excerpt_or_summary": "Vorfeld'de yalnız bir öğe bulunur; iki ayrı öğe Vorfeld'de olmaz; Nominativ/Akkusativ nesneler normalde Nachfeld'e çıkmaz.",
+      "issue": "Nominativ öğeyi nesne diye adlandırmak hatalı. Bir Vorfeld konstituentesi nötr temel kuraldır, literatürde işaretli çoklu Vorfeld örnekleri de vardır. C1'de kesin yasak yerine kapsam açıklanmalı.",
+      "proposed_correction": "Nötr V2 cümlelerinin çoğunda Vorfeld'de tek konstituent vardır. Cümle başında birden fazla öğe gibi görünen istisnalar ve işaretli çoklu Vorfeld kullanımları açıklanabilir (ileri okuma). Nachfeld'de yan cümle, karşılaştırma ve bazı ağır öbekler; özne ve Akkusativ nesnenin sıradan öbek olarak oraya taşınması nötr değildir. Ayrı Rechtsversetzung (C1-21) ile karşılaştır.",
+      "source_ids": [
+        "VOR",
+        "FIELD"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-113",
+      "lesson_ids": [
+        "C1-20"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Yeni bilgi cümle sonunda vurgu alır; nesne başta işaretli, vurgulu.",
+      "issue": "Tema-rema ve odak yalnız doğrusal konuma bağlı değildir. Yeni bilgi veya karşıt odak Vorfeld'de de olabilir; verilen 'Wer hat das gemacht? – Das hat Anna gemacht' örneği yeni bilginin sona yakın ama sözcük olarak en son olmadığını gösterir.",
+      "proposed_correction": "Bilinen bilgi genellikle öne, yeni/önemli bilgi sona yakın gelir, fakat vurguyla öne de çıkabilir: ANNA hat das gemacht (kim?), Das hat ANNA gemacht. TeKaMoLo gibi eğilimleri mutlak doğru/yanlış olarak test etme.",
+      "source_ids": [
+        "VOR"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-114",
+      "lesson_ids": [
+        "C1-21"
+      ],
+      "priority": "P1",
+      "area": "Sık yapılan hatalar",
+      "observed_excerpt_or_summary": "Der Bericht, der habe ich geschickt. → Den Bericht habe ich geschickt; resmî yazıda ayırma yok.",
+      "issue": "Asıl dilbilgisel hata hâl uyumsuzluğu; doğal konuşmada doğru Linksversetzung Den Bericht, den habe ich geschickt. Resmî yazıda daha sade yapı tercih edilmesi ayrı konudur.",
+      "proposed_correction": "Gramer düzeltmesi: Den Bericht, den habe ich geschickt (konuşma/konu vurgusu). Nötr yazı: Den Bericht habe ich geschickt. Resmî yazıda Linksversetzung olabilir ancak üslup bakımından daha seyrektir.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-115",
+      "lesson_ids": [
+        "C1-22"
+      ],
+      "priority": "P0",
+      "area": "Kural / Örnekler",
+      "observed_excerpt_or_summary": "Geriye eksiltme: ikinci cümlede fiil düşer (Ich nehme Kaffee, sie Tee). / İleriye eksiltme: Ich kaufe und er bezahlt die Karten.",
+      "issue": "Almanca koordinasyon terminolojisinde bu iki yön ters adlandırılmış: ilk örnekte bilgi önce verilmiş, sonra düşüyor (Vorwärtsellipse/Gapping); ikinci örnekte bilgi sonra geliyor, önceki kısımda eksik (Rückwärtsellipse).",
+      "proposed_correction": "Vorwärtsellipse (ileriye, sonraki bölümde eksiltme): Ich nehme Kaffee, sie [nimmt] Tee. Rückwärtsellipse (geriye, önceki bölümde eksiltme): Ich kaufe [die Karten], und er bezahlt die Karten. İsimleri, örnek açıklamalarını ve alıştırmaları değiştir.",
+      "source_ids": [
+        "ELL"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-116",
+      "lesson_ids": [
+        "C1-22"
+      ],
+      "priority": "P1",
+      "area": "Kural / Hata açıklaması",
+      "observed_excerpt_or_summary": "Özne ilk cümlede fiilden önceyse ikinci cümlede tekrar yazılmayabilir. / Ich helfe und unterstütze dich yanlış.",
+      "issue": "İlk özneden önce zaman/yer de gelebilir: Gestern kam sie nach Hause und kochte das Essen (geçerli). Helfen nesnesiz de kullanılabildiğinden yalnızca 'her iki fiilin ortak dich nesnesi' yorumu hatalıdır, bağlamsız cümleyi bütünüyle yasaklama.",
+      "proposed_correction": "Koordine edilen ikinci yüklemin öznesi ortak ise sıklıkla eksiltilir: Gestern kam sie nach Hause und kochte. Her iki fiil için açık kişi nesnesi gerektiğinde farklı hâlleri koru: Ich helfe dir und unterstütze dich. İkinci yüklemin Vorfeld'i doluyken nötr biçimde özne tekrar edilir: … und dann kochte sie.",
+      "source_ids": [
+        "ELL"
+      ],
+      "verification_note": "İlgili kaynak başlıkları mevcut; her öneriyi bağlamı ve güncel kaynakla karşılaştır.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-117",
+      "lesson_ids": [
+        "C1-23"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "dieser son anılan uygun isim; zamir önceki özneye gönderir.",
+      "issue": "Bunlar olası tercih, kesin referans çözme algoritması değil. Cinsiyet, sayı, metin konusu ve karşıt vurgu referansı etkiler.",
+      "proposed_correction": "Die Leitung prüfte den Vorschlag. Dieser wurde angenommen (maskulin; gönderim belirgin). Peter rief Max an, weil Max Hilfe brauchte (iki eril aday varsa isim tekrarı daha kesin). dieser, letzterer veya isim tekrarını bağlama göre kullan.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-118",
+      "lesson_ids": [
+        "C1-24"
+      ],
+      "priority": "P1",
+      "area": "Kural / Akılda tut",
+      "observed_excerpt_or_summary": "Resmî iş dilinde Sie, Konj II, Nominalstil, Präteritum; konuşmada weil + V2.",
+      "issue": "Präteritum resmiyetin zorunlu işareti değildir; resmî e-posta Perfekt de kullanır. weil + V2 konuşmada görülür, standart yazı hedefinde V-son öğretilmeli. Her kurumda Sie zorunlu değildir (kurum kültürü).",
+      "proposed_correction": "Resmî yazıda açık ve uygun hitap: Sehr geehrte Frau … / Sehr geehrter Herr …; Ich habe Ihre Nachricht erhalten (Perfekt de uygun). Standart yazıda weil + V-son; konuşma dilinde V2 varyantını ayrı tanıt. Üslup seçimi ortam, ilişki ve metin türüne bağlıdır.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    },
+    {
+      "id": "G-119",
+      "lesson_ids": [
+        "C1-25"
+      ],
+      "priority": "P0",
+      "area": "Kural / Örnekler / Hata açıklaması",
+      "observed_excerpt_or_summary": "Nicht alle sind gekommen (bazıları geldi); Nicht alle Studenten haben bestanden (bazıları geçti).",
+      "issue": "Mantıken 'hepsi geçti' önermesini reddeder, en az birinin geçmediğini söyler; en az birinin geçtiğini zorunlu olarak garanti etmez (hiçbiri geçmemiş de olabilir). Günlük dilde 'bazıları geçti' çıkarımı sık olabilir.",
+      "proposed_correction": "Nicht alle Studenten haben bestanden = Her öğrencinin sınavı geçtiği doğru değil (en az bir öğrenci geçemedi). Bazılarının geçtiğini kesin ifade etmek için Einige haben bestanden, aber nicht alle. Kein Student hat bestanden = Hiçbiri geçmedi. Alle ... nicht ifadesinde kapsam bağlama/vurguya göre belirsiz kalabilir.",
+      "source_ids": [],
+      "verification_note": "Dilbilgisel/editoriyal değerlendirme; bağımsız kaynak ve uzmanla doğrulanması önerilir.",
+      "implementation_status": "pending_repository_check"
+    }
+  ],
+  "lesson_coverage": [
+    {
+      "lesson_id": "A1-01",
+      "finding_ids": [
+        "G-001",
+        "G-002"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-02",
+      "finding_ids": [
+        "G-003",
+        "G-004"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-03",
+      "finding_ids": [
+        "G-005",
+        "G-006"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-04",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "A1-05",
+      "finding_ids": [
+        "G-007"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-06",
+      "finding_ids": [
+        "G-008"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-07",
+      "finding_ids": [
+        "G-009"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-08",
+      "finding_ids": [
+        "G-010"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-09",
+      "finding_ids": [
+        "G-011",
+        "G-012"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-10",
+      "finding_ids": [
+        "G-013"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-11",
+      "finding_ids": [
+        "G-014"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-12",
+      "finding_ids": [
+        "G-015"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-13",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "A1-14",
+      "finding_ids": [
+        "G-016"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-15",
+      "finding_ids": [
+        "G-017"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-16",
+      "finding_ids": [
+        "G-017"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-17",
+      "finding_ids": [
+        "G-018",
+        "G-019"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-18",
+      "finding_ids": [
+        "G-020"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-19",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "A1-20",
+      "finding_ids": [
+        "G-007"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-21",
+      "finding_ids": [
+        "G-007"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-22",
+      "finding_ids": [
+        "G-021"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-23",
+      "finding_ids": [
+        "G-022"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-24",
+      "finding_ids": [
+        "G-023"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-25",
+      "finding_ids": [
+        "G-024"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-26",
+      "finding_ids": [
+        "G-025"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-27",
+      "finding_ids": [
+        "G-026"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A1-28",
+      "finding_ids": [
+        "G-027"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-01",
+      "finding_ids": [
+        "G-028"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-02",
+      "finding_ids": [
+        "G-027"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-03",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "A2-04",
+      "finding_ids": [
+        "G-029"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-05",
+      "finding_ids": [
+        "G-030"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-06",
+      "finding_ids": [
+        "G-031"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-07",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "A2-08",
+      "finding_ids": [
+        "G-032"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-09",
+      "finding_ids": [
+        "G-033"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-10",
+      "finding_ids": [
+        "G-034"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-11",
+      "finding_ids": [
+        "G-035",
+        "G-036"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-12",
+      "finding_ids": [
+        "G-034",
+        "G-037"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-13",
+      "finding_ids": [
+        "G-038",
+        "G-039"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-14",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "A2-15",
+      "finding_ids": [
+        "G-040"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-16",
+      "finding_ids": [
+        "G-040"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-17",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "A2-18",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "A2-19",
+      "finding_ids": [
+        "G-041"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-20",
+      "finding_ids": [
+        "G-042",
+        "G-043"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-21",
+      "finding_ids": [
+        "G-007",
+        "G-044"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-22",
+      "finding_ids": [
+        "G-007"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-23",
+      "finding_ids": [
+        "G-007",
+        "G-044"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-24",
+      "finding_ids": [
+        "G-045"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-25",
+      "finding_ids": [
+        "G-012",
+        "G-029"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-26",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "A2-27",
+      "finding_ids": [
+        "G-032"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "A2-28",
+      "finding_ids": [
+        "G-046",
+        "G-047"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-01",
+      "finding_ids": [
+        "G-048"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-02",
+      "finding_ids": [
+        "G-049",
+        "G-050"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-03",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "B1-04",
+      "finding_ids": [
+        "G-051",
+        "G-052"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-05",
+      "finding_ids": [
+        "G-053"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-06",
+      "finding_ids": [
+        "G-040",
+        "G-054"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-07",
+      "finding_ids": [
+        "G-055"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-08",
+      "finding_ids": [
+        "G-007",
+        "G-044",
+        "G-056"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-09",
+      "finding_ids": [
+        "G-056"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-10",
+      "finding_ids": [
+        "G-056"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-11",
+      "finding_ids": [
+        "G-056"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-12",
+      "finding_ids": [
+        "G-046",
+        "G-057"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-13",
+      "finding_ids": [
+        "G-058"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-14",
+      "finding_ids": [
+        "G-059",
+        "G-060"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-15",
+      "finding_ids": [
+        "G-058"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-16",
+      "finding_ids": [
+        "G-012",
+        "G-061"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-17",
+      "finding_ids": [
+        "G-062"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-18",
+      "finding_ids": [
+        "G-063"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-19",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "B1-20",
+      "finding_ids": [
+        "G-007"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-21",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "B1-22",
+      "finding_ids": [
+        "G-049"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-23",
+      "finding_ids": [
+        "G-007",
+        "G-034",
+        "G-064"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-24",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "B1-25",
+      "finding_ids": [
+        "G-065"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-26",
+      "finding_ids": [
+        "G-066"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-27",
+      "finding_ids": [
+        "G-067"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-28",
+      "finding_ids": [
+        "G-067"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-29",
+      "finding_ids": [
+        "G-012",
+        "G-038"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-30",
+      "finding_ids": [
+        "G-007",
+        "G-068"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-31",
+      "finding_ids": [
+        "G-017"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-32",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "B1-33",
+      "finding_ids": [
+        "G-069",
+        "G-070"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B1-34",
+      "finding_ids": [
+        "G-046",
+        "G-071"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-01",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "B2-02",
+      "finding_ids": [
+        "G-012",
+        "G-072"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-03",
+      "finding_ids": [
+        "G-012",
+        "G-072",
+        "G-073"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-04",
+      "finding_ids": [
+        "G-062"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-05",
+      "finding_ids": [
+        "G-012",
+        "G-074"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-06",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "B2-07",
+      "finding_ids": [
+        "G-075",
+        "G-076"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-08",
+      "finding_ids": [
+        "G-077"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-09",
+      "finding_ids": [
+        "G-078"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-10",
+      "finding_ids": [
+        "G-079"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-11",
+      "finding_ids": [
+        "G-079"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-12",
+      "finding_ids": [
+        "G-012",
+        "G-080"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-13",
+      "finding_ids": [
+        "G-049",
+        "G-080"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-14",
+      "finding_ids": [
+        "G-069"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-15",
+      "finding_ids": [
+        "G-081"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-16",
+      "finding_ids": [
+        "G-069",
+        "G-082"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-17",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "B2-18",
+      "finding_ids": [
+        "G-083",
+        "G-084"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-19",
+      "finding_ids": [
+        "G-058"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-20",
+      "finding_ids": [
+        "G-085"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-21",
+      "finding_ids": [
+        "G-086"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-22",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "B2-23",
+      "finding_ids": [
+        "G-087"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-24",
+      "finding_ids": [
+        "G-088"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-25",
+      "finding_ids": [
+        "G-089",
+        "G-090"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-26",
+      "finding_ids": [
+        "G-034",
+        "G-049",
+        "G-064",
+        "G-091"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-27",
+      "finding_ids": [
+        "G-032"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "B2-28",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "B2-29",
+      "finding_ids": [
+        "G-092",
+        "G-093"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-01",
+      "finding_ids": [
+        "G-080",
+        "G-094"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-02",
+      "finding_ids": [
+        "G-080",
+        "G-095",
+        "G-096"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-03",
+      "finding_ids": [
+        "G-069",
+        "G-097"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-04",
+      "finding_ids": [
+        "G-098"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-05",
+      "finding_ids": [
+        "G-047",
+        "G-099"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-06",
+      "finding_ids": [
+        "G-072",
+        "G-073"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-07",
+      "finding_ids": [
+        "G-100"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-08",
+      "finding_ids": [
+        "G-079",
+        "G-101"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-09",
+      "finding_ids": [
+        "G-063",
+        "G-102",
+        "G-103",
+        "G-104"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-10",
+      "finding_ids": [
+        "G-078",
+        "G-105"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-11",
+      "finding_ids": [
+        "G-012",
+        "G-106"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-12",
+      "finding_ids": [
+        "G-107"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-13",
+      "finding_ids": [
+        "G-088"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-14",
+      "finding_ids": [
+        "G-108"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-15",
+      "finding_ids": [
+        "G-109"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-16",
+      "finding_ids": [],
+      "review_status": "rule_memory_reviewed_no_specific_finding_listed"
+    },
+    {
+      "lesson_id": "C1-17",
+      "finding_ids": [
+        "G-110"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-18",
+      "finding_ids": [
+        "G-111"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-19",
+      "finding_ids": [
+        "G-112"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-20",
+      "finding_ids": [
+        "G-032",
+        "G-113"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-21",
+      "finding_ids": [
+        "G-114"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-22",
+      "finding_ids": [
+        "G-115",
+        "G-116"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-23",
+      "finding_ids": [
+        "G-117"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-24",
+      "finding_ids": [
+        "G-118"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    },
+    {
+      "lesson_id": "C1-25",
+      "finding_ids": [
+        "G-119"
+      ],
+      "review_status": "rule_memory_reviewed_findings_linked"
+    }
+  ]
+}

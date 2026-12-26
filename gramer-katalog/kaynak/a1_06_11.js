@@ -1,7 +1,7 @@
 // A1-06 … A1-11
-L({ id: "A1-06", cv: 2, related: ["A1-05", "A1-07"], src: "Interrogativsätze: W-Fragen",
+L({ id: "A1-06", cv: 3, related: ["A1-05", "A1-07"], src: "Interrogativsätze: W-Fragen",
   sub: ["wer, was, wo, wohin, woher", "wann, wie, warum", "wie viel / wie viele", "soru sözcüğü + fiil + özne"],
-  goals: ["Sık soru sözcüklerini anlamlarıyla tanır.", "W-sorusunu soru sözcüğü + çekimli fiil + özne sırasıyla kurar.", "wo / wohin / woher ve wie viel / wie viele ayrımını yapar."],
+  goals: ["Sık soru sözcüklerini anlamlarıyla tanır.", "W-sorusunu soru öğesi + çekimli fiil + diğer öğeler sırasıyla kurar; soru öğesi özne değilse özne çoğunlukla fiilden sonra gelir (Wo wohnst du? · Wer kommt? · Wie viele Kinder hast du?).", "wo / wohin / woher ve wie viel / wie viele ayrımını yapar."],
   rules: [
     ["Sıra", "W-sorusunda soru öğesi başta, çekimli fiil ikinci öğededir. Soru öğesi özne değilse özne genellikle fiilden sonra gelir: Wo wohnst du? Wer ve was özneyi soruyorsa ayrı bir özne yoktur: Wer kommt?", "W-Wort + finites Verb + …? (Wo wohnst du? · Wer kommt?)", "Türkçede soru sözcüğü cümlenin ortasında olabilir (Nerede oturuyorsun?); Almancada başa gelir."],
     ["Yer soruları", "wo? nerede (konum), wohin? nereye (yön), woher? nereden (köken).", "Wo wohnst du? · Wohin fährst du? · Woher kommst du?", "Konuşmada wohin ayrılabilir: Wo fährst du hin?"],
@@ -31,7 +31,7 @@ L({ id: "A1-06", cv: 2, related: ["A1-05", "A1-07"], src: "Interrogativsätze: W
     ["Wo fährst du? (yön)", "Wohin fährst du?", "Yön soruluyorsa wohin."],
     ["Wie viel Kinder hast du?", "Wie viele Kinder hast du?", "Sayılabilen çoğulda wie viele."]
   ],
-  mem: [["rule", "-de / -e / -den: wo / wohin / woher. 'hin' oraya gitmektir, 'her' buraya gelmektir."], ["image", "W-sorusu bir tren: lokomotif soru sözcüğü, ilk vagon fiil, sonra özne."]],
+  mem: [["rule", "-de / -e / -den: wo / wohin / woher. 'hin' oraya gitmektir, 'her' buraya gelmektir."], ["image", "W-sorusu bir tren: lokomotif soru öğesi (wo, wie viele Kinder …), ilk vagon çekimli fiil, sonra diğerleri. Soru öğesi özneyse (Wer kommt?) ayrı bir özne vagonu yoktur."]],
   q: [
     mc("'Nerelisin?' hangisi?", ["Woher kommst du?", "Wohin kommst du?", "Wo kommst du?"], 0, "Köken: woher.", { 1: "wohin yön sorar (nereye).", 2: "wo konum sorar (nerede)." }),
     gap("___ fährt der Bus? – Nach Köln.", "nereye", ["Wohin"], "Cevap bir yön: wohin.", { Wo: "Yön soruluyor: wohin." }),
@@ -54,13 +54,13 @@ L({ id: "A1-06", cv: 2, related: ["A1-05", "A1-07"], src: "Interrogativsätze: W
   rev: [["recall", "Nerelisin?", "Woher kommst du?"], ["recognition", "Otobüs nereye gidiyor?", "Wohin fährt der Bus?"], ["production", "Kaç çocuğunuz var?", "Wie viele Kinder haben Sie?"], ["contrast", "Neredesin? / Nereye gidiyorsun?", "Wo bist du? / Wohin gehst du?"]]
 });
 
-L({ id: "A1-07", cv: 3, related: ["A1-06", "A1-16"], src: "Interrogativsätze: Entscheidungsfragen",
+L({ id: "A1-07", cv: 4, related: ["A1-06", "A1-16"], src: "Interrogativsätze: Entscheidungsfragen",
   sub: ["çekimli fiil başta", "ja / nein", "doch", "kısa cevaplar"],
   goals: ["Evet-hayır sorusunu çekimli fiil başta olacak şekilde kurar.", "ja, nein ve kısa cevaplarla yanıt verir.", "Olumsuz soruya olumlu cevapta doch kullanır."],
   rules: [
     ["Fiil başta", "Nötr evet-hayır sorusunda çekimli fiil birinci sıradadır; özne çoğu zaman hemen arkasından gelir, ama araya başka öğeler girebilir: Hat dir der Chef geholfen?", "Verb + Subjekt + …?", "Türkçedeki mi/mı ekinin karşılığı fiili başa almaktır: Geliyor musun? → Kommst du?"],
     ["ja / nein", "Olumlu soruya: Ja, … / Nein, … Cevap tam cümle ya da kısa olabilir.", "Hast du Zeit? – Ja. / Nein, leider nicht.", null],
-    ["doch", "Olumsuz soruya (nicht / kein içeren) olumlu cevap doch ile verilir.", "Hast du keine Zeit? – Doch!", "Türkçede 'Var, var!' gibi; ja burada yanlış anlaşılır."]
+    ["doch", "Olumsuz soruya (nicht / kein içeren) olumlu cevap doch ile verilir.", "Hast du keine Zeit? – Doch, ich habe Zeit. / – Nein, ich habe keine Zeit.", "Türkçede 'Var, var!' gibi; ja burada yanlış anlaşılır. Gerçek konuşmada kısa bir cümleyle netleştirmek en güvenlisidir: Doch, ich komme. / Nein, ich komme nicht."]
   ],
   tables: [["Cevaplar", ["Soru", "Olumlu", "Olumsuz"], [["Kommst du?", "Ja, ich komme.", "Nein, ich komme nicht."], ["Hast du ein Auto?", "Ja, ich habe ein Auto.", "Nein, ich habe kein Auto."], ["Kommst du nicht?", "Doch, ich komme.", "Nein, ich komme nicht."]]]],
   ex: [
@@ -108,13 +108,13 @@ L({ id: "A1-07", cv: 3, related: ["A1-06", "A1-16"], src: "Interrogativsätze: E
   rev: [["recall", "Vaktin var mı?", "Hast du Zeit?"], ["recognition", "Bana yardım edebilir misin?", "Kannst du mir helfen?"], ["production", "Aç değil misin? – Açım tabii!", "Hast du keinen Hunger? – Doch!"], ["contrast", "Vaktin var. / Vaktin var mı?", "Du hast Zeit. / Hast du Zeit?"]]
 });
 
-L({ id: "A1-08", cv: 2, related: ["A1-09", "A1-10"], src: "Genus des Substantivs; Definitartikel",
+L({ id: "A1-08", cv: 3, related: ["A1-09", "A1-10"], src: "Genus des Substantivs; Definitartikel",
   sub: ["der / die / das", "artikelle öğrenme", "bazı ipuçları (-ung, -chen …)", "çoğulda die"],
-  goals: ["İsimleri artikelleriyle birlikte öğrenmenin gerekliliğini anlar.", "der, die, das'ı yalın hâlde doğru kullanır; çoğulda die'yi seçer.", "Güvenilir birkaç ipucunu (-ung, -heit, -keit → die; -chen, -lein → das) uygular."],
+  goals: ["İsimleri artikelleriyle birlikte öğrenmenin gerekliliğini anlar.", "der, die, das'ı yalın hâlde doğru kullanır; çoğulda die'yi seçer.", "Birkaç yardımcı ipucunu (yapım ekleri -ung, -heit, -keit → die; küçültme ekleri -chen, -lein → das) uygular ve yeni isimleri artikel ve çoğuluyla öğrenir."],
   rules: [
     ["Üç cinsiyet", "Almancada her ismin dilbilgisel cinsiyeti vardır: eril (der), dişil (die), nötr (das). Cinsiyet çoğu zaman anlamdan tahmin edilemez.", "der Tisch · die Lampe · das Buch", "Türkçede artikel yok; her ismi artikeliyle birlikte ezberle: 'der Tisch', yalnız 'Tisch' değil."],
     ["Çoğul", "Nominativ'de belirli artikelin çoğul biçimi bütün cinsiyetler için die'dir.", "der Tisch → die Tische · das Buch → die Bücher", "Çoğul die ile dişil die karıştırılmasın: isim biçimine bak."],
-    ["İpuçları", "Güvenilir sonekler: -ung, -heit, -keit, -schaft, -ion → die; -chen, -lein → das. Haftanın günleri, aylar ve mevsimler genellikle der.", "die Wohnung · das Mädchen · der Montag", "Bunlar yardımcıdır; istisnaları olan ipuçlarını (ör. -e → çoğu zaman die) kesin kural sanma."]
+    ["İpuçları", "Yapım ekleri: -ung, -heit, -keit, -schaft, -ion çoğunlukla die; küçültme ekleri -chen, -lein → das. Yalnız son harflerin benzemesi yetmez: der Spion, das Stadion, der Kuchen. Haftanın günleri, aylar ve mevsimler genellikle der.", "die Wohnung · das Mädchen · der Montag", "Bunlar yardımcıdır; istisnaları olan ipuçlarını (ör. -e → çoğu zaman die) kesin kural sanma."]
   ],
   tables: [["Belirli artikel (Nominativ)", ["Eril", "Dişil", "Nötr", "Çoğul"], [["der Mann", "die Frau", "das Kind", "die Kinder"], ["der Tisch", "die Lampe", "das Buch", "die Bücher"], ["der Montag", "die Wohnung", "das Mädchen", "die Wohnungen"]]]],
   ex: [
@@ -162,11 +162,11 @@ L({ id: "A1-08", cv: 2, related: ["A1-09", "A1-10"], src: "Genus des Substantivs
   rev: [["recall", "Daire büyük.", "Die Wohnung ist groß."], ["recognition", "Kızın adı Lea.", "Das Mädchen heißt Lea."], ["production", "Kitaplar pahalı.", "Die Bücher sind teuer."], ["contrast", "Lamba yeni. / Lambalar yeni.", "Die Lampe ist neu. / Die Lampen sind neu."]]
 });
 
-L({ id: "A1-09", cv: 3, related: ["A1-08", "A1-15"], src: "Indefinitartikel und Nullartikel",
+L({ id: "A1-09", cv: 4, related: ["A1-08", "A1-15"], src: "Indefinitartikel und Nullartikel",
   sub: ["ein / eine", "çoğulda artikel yok", "meslek ve uyruk", "madde adları"],
   goals: ["ein / eine'yi yalın hâlde ismin cinsiyetine göre seçer.", "Belirsiz çoğulda artikel kullanmaz.", "Meslek, uyruk ve sayılamayan madde adlarında artikelsiz kullanımı uygular."],
   rules: [
-    ["ein / eine", "Belirsiz artikel: eril ve nötr ein, dişil eine.", "ein Tisch · eine Lampe · ein Buch", "Yeni bir şeyden ilk kez söz edince ein/eine; bilinen şeyden der/die/das."],
+    ["ein / eine", "Belirsiz artikel: eril ve nötr ein, dişil eine.", "ein Tisch · eine Lampe · ein Buch", "Belirli olmayan bir örnekten söz edince ein/eine; konuşan ve dinleyen için hangisi olduğu belli olan şeyden der/die/das. Bu, ilk kez anılsa da olabilir: Mach bitte die Tür zu! (odanın kapısı)"],
     ["Çoğulda yok", "Belirsiz çoğulda artikel kullanılmaz.", "ein Kind → Kinder", "Olumsuzu: keine Kinder."],
     ["Artikelsiz (Nullartikel)", "Meslek ve uyruk sein/werden ile artikelsiz: Ich bin Lehrer. Sayılamayan madde adları genel anlamda artikelsiz: Ich trinke Wasser.", "sein + Beruf · Stoffname", "Değerlendirme bildiren bir sıfat gelince genellikle ein/eine kullanılır: Er ist ein guter Lehrer. Unvan ya da görev bildiren bazı sıfatlı ifadeler artikelsiz kalabilir: Er ist leitender Arzt."]
   ],
@@ -189,10 +189,10 @@ L({ id: "A1-09", cv: 3, related: ["A1-08", "A1-15"], src: "Indefinitartikel und 
     ["Tekil / çoğul", [["Ich habe ein Kind.", "Bir çocuğum var."], ["Ich habe Kinder.", "Çocuklarım var."]], "Çoğulda belirsiz artikel düşer."]
   ],
   err: [
-    ["Ich bin ein Lehrer. (yalnız meslek)", "Ich bin Lehrer.", "Mesleği nötr biçimde söylerken genellikle artikel kullanılmaz: Ich bin Lehrer. Ich bin ein Lehrer gramer hatası değildir, ama yalın meslek bildiriminde daha az doğaldır; çoğu zaman bir sınıflandırma ya da vurgu taşır."],
+    ["Ich bin ein Lehrer. (yalnız meslek)", "Ich bin Lehrer.", "Mesleği nötr biçimde söylerken genellikle artikel kullanılmaz: Ich bin Lehrer. Ich bin ein Lehrer gramer hatası değildir, ama yalın meslek bildiriminde daha az doğaldır; çoğu zaman bir sınıflandırma ya da vurgu taşır.", "style"],
     ["Das sind eine Äpfel.", "Das sind Äpfel.", "Belirsiz çoğulda artikel yok."],
     ["Das ist ein Tasche.", "Das ist eine Tasche.", "Tasche dişil: eine."],
-    ["Ich trinke ein Wasser. (genel olarak)", "Ich trinke Wasser.", "Madde adı genel anlamda artikelsiz; 'ein Wasser' bir şişe/bardak sipariş anlamında olur."]
+    ["Ich trinke ein Wasser. (genel olarak)", "Ich trinke Wasser.", "Madde adı genel anlamda artikelsiz; 'ein Wasser' bir şişe/bardak sipariş anlamında olur.", "context"]
   ],
   mem: [["rule", "eine'deki -e dişil işaretidir: die → eine."], ["image", "Çoğul bir kalabalık: 'bir' sayılmaz, artikel kaybolur."]],
   q: [
@@ -217,9 +217,9 @@ L({ id: "A1-09", cv: 3, related: ["A1-08", "A1-15"], src: "Indefinitartikel und 
   rev: [["recall", "Bu bir çanta.", "Das ist eine Tasche."], ["recognition", "Bunlar elma.", "Das sind Äpfel."], ["production", "O iyi bir doktor.", "Er ist ein guter Arzt."], ["contrast", "O doktor. / O çok iyi bir doktor.", "Er ist Arzt. / Er ist ein sehr guter Arzt."]]
 });
 
-L({ id: "A1-10", cv: 2, related: ["A1-08", "A1-17"], src: "Pluralbildung des Substantivs",
+L({ id: "A1-10", cv: 3, related: ["A1-08", "A1-17"], src: "Pluralbildung des Substantivs",
   sub: ["-e / ¨-e", "-er / ¨-er", "-(e)n", "-s", "eksiz / ¨"],
-  goals: ["Almancadaki beş temel çoğul yapısını tanır.", "Sözlükteki çoğul bilgisini (der Tisch, -e) okur.", "Bazı güvenilir eğilimleri uygular: -ung → -en, dişil -e → -n, -er/-el ile biten eril/nötr → çoğu zaman eksiz."],
+  goals: ["Almancadaki beş temel çoğul yapısını tanır.", "Sözlükteki çoğul bilgisini (der Tisch, -e) okur.", "Bazı yaygın eğilimleri uygular: -ung → -en, dişil -e → -n, -er/-el ile biten eril/nötr → çoğu zaman eksiz."],
   rules: [
     ["Beş tip", "Çoğul ekleri: -e (Tische), ¨-e (Stühle), -er / ¨-er (Kinder, Bücher), -(e)n (Lampen, Frauen), -s (Autos), eksiz ya da yalnız Umlaut (Lehrer, Väter).", "-e · -er · -(e)n · -s · –", "Çoğul her zaman ismin kendisiyle ezberlenir: der Tisch, die Tische."],
     ["Sözlük biçimi", "Sözlükte çoğul kısaltılır: der Tisch, -e → die Tische; das Buch, ¨-er → die Bücher; der Lehrer, - → die Lehrer.", "Tisch, -e · Buch, ¨-er · Lehrer, -", null],
@@ -248,7 +248,7 @@ L({ id: "A1-10", cv: 2, related: ["A1-08", "A1-17"], src: "Pluralbildung des Sub
     ["Die Wohnung sind teuer. (çoğul anlam)", "Die Wohnungen sind teuer.", "Çoğulda isim de değişir: Wohnungen."],
     ["drei Zimmers", "drei Zimmer", "-er ile biten nötr isim: eksiz."]
   ],
-  mem: [["rule", "Her yeni ismi üçlü kartla öğren: der Tisch – die Tische."], ["image", "-ung'ların hepsi -en kuyruğu takar: Wohnungen, Zeitungen, Rechnungen."]],
+  mem: [["rule", "Her yeni ismi üçlü kartla öğren: der Tisch – die Tische."], ["image", "Yapım eki -ung ile biten isimler -en kuyruğu takar: Wohnungen, Zeitungen, Rechnungen. Ama yalnız harfler benziyorsa dikkat: der Sprung → die Sprünge. Her ismi artikel ve çoğuluyla kaydet."]],
   q: [
     gap("Zwei ___ spielen. (Kind)", "çoğul", ["Kinder"], "Kind → Kinder.", { Kinds: "Kind'in çoğulu Kinder." }),
     gap("Die ___ sind teuer. (Wohnung)", "çoğul", ["Wohnungen"], "-ung → -en."),
@@ -271,11 +271,11 @@ L({ id: "A1-10", cv: 2, related: ["A1-08", "A1-17"], src: "Pluralbildung des Sub
   rev: [["recall", "İki çocuk oynuyor.", "Zwei Kinder spielen."], ["recognition", "Daireler pahalı.", "Die Wohnungen sind teuer."], ["production", "İki erkek kardeşim var.", "Ich habe zwei Brüder."], ["contrast", "Öğretmen geliyor. / Öğretmenler geliyor.", "Der Lehrer kommt. / Die Lehrer kommen."]]
 });
 
-L({ id: "A1-11", cv: 2, related: ["A1-12", "A1-18"], src: "Kasus: Nominativ",
+L({ id: "A1-11", cv: 3, related: ["A1-12", "A1-18"], src: "Kasus: Nominativ",
   sub: ["özne Nominativ'de", "wer? / was?", "sein / werden / bleiben + Nominativ", "Nominativ artikel tablosu"],
   goals: ["Cümlenin öznesini bulur ve Nominativ'de olduğunu bilir.", "wer? / was? sorusuyla özneyi sorar.", "sein, werden, bleiben'den sonra gelen ismin de Nominativ olduğunu bilir (Das ist der Lehrer)."],
   rules: [
-    ["Özne", "Fiili çekimleyen öğe öznedir ve Nominativ'dedir. Özne kişi için wer?, şey için was? sorusunun cevabıdır.", "Wer kommt? – Der Lehrer. · Was kommt? – Der Bus.", "Özne her zaman ilk sırada olmak zorunda değildir: Heute kommt der Bus."],
+    ["Özne", "Özne Nominativ'dedir; çekimli fiil öznenin kişi ve sayısına uyar: Der Bus kommt. / Die Busse kommen. Özne kişi için wer?, şey için was? sorusunun cevabıdır.", "Wer kommt? – Der Lehrer. · Was kommt? – Der Bus.", "Özne her zaman ilk sırada olmak zorunda değildir: Heute kommt der Bus."],
     ["Nominativ biçimleri", "Belirli: der / die / das / die. Belirsiz: ein / eine / ein / –. Olumsuz: kein / keine / kein / keine.", "der Mann · ein Mann · kein Mann", "Akkusativ'de yalnız eril değişir (den / einen); bu yüzden özneyi doğru bulmak önemlidir."],
     ["Yüklem adı", "sein, werden ve bleiben'den sonraki isim de Nominativ'dedir; öznenin kim/ne olduğunu söyler.", "Das ist der Chef. · Er wird Arzt. · Er bleibt mein Freund.", "Burada nesne yoktur; den kullanılmaz: Das ist der Chef (den Chef değil)."]
   ],

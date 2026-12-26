@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "consolidation",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "B2-09",
     "B2-01"
@@ -34,7 +34,7 @@
   "rules": [
     {
       "titleTr": "Kesinlik ölçeği",
-      "explanationTr": "muss (neredeyse kesin) > dürfte / wird (muhtemel) > kann / könnte (olası) > kann nicht (olanaksız).",
+      "explanationTr": "muss: güçlü çıkarım; dürfte / wird (wohl): muhtemel; kann / könnte: olası; kann nicht: olanaksızlık çıkarımı. Bunlar eğilimdir; bağlam ve kanıt yorumu değiştirir.",
       "formula": "Er muss zu Hause sein. · Er dürfte zu Hause sein. · Er könnte zu Hause sein.",
       "noteTr": "dürfte yalnız bu anlamda Konj. II biçimindedir."
     },
@@ -42,7 +42,7 @@
       "titleTr": "Geçmişe çıkarım",
       "explanationTr": "Modal (Präsens/Konj. II) + Partizip II + haben/sein.",
       "formula": "Er dürfte bereits angekommen sein.",
-      "noteTr": "Er musste angekommen sein değil: çıkarım şimdi yapılıyor."
+      "noteTr": "Şimdi yapılan çıkarımda Präsens modal: Er muss schon angekommen sein. Geçmiş bir anlatıda o anki çıkarım için Präteritum da doğrudur: Ich sah auf die Uhr. Er musste schon angekommen sein."
     },
     {
       "titleTr": "Aktarım",
@@ -188,7 +188,8 @@
     {
       "wrong": "Er musste schon angekommen sein. (şimdiki çıkarım)",
       "correct": "Er muss schon angekommen sein.",
-      "explanationTr": "Çıkarım şimdi: Präsens modal + Perfekt mastar."
+      "explanationTr": "Çıkarım şimdi yapılıyorsa Präsens modal + Perfekt mastar. (Geçmiş bir anlatıda o anki çıkarım için Er musste schon angekommen sein doğrudur.)",
+      "kind": "context"
     },
     {
       "wrong": "Er dürfte bereits ankommen haben.",
@@ -209,7 +210,7 @@
   "memoryAids": [
     {
       "type": "rule",
-      "textTr": "Kesinlik merdiveni: muss → wird → dürfte → könnte → kann nicht."
+      "textTr": "Kabaca güçlüden zayıfa: muss → wird (wohl) / dürfte → könnte; kann nicht = olanaksızlık çıkarımı. Kesin bir sıra değildir; bağlam belirler."
     },
     {
       "type": "tip",

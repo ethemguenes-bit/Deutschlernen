@@ -3,14 +3,14 @@
 Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
 - Bankadaki soru: **3877** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
-- Tam gramer derslerindeki alıştırma: **1872** (ders dosyalarında; konu kimliğiyle dizinde)
-- Toplam: **5749**
+- Tam gramer derslerindeki alıştırma: **1873** (ders dosyalarında; konu kimliğiyle dizinde)
+- Toplam: **5750**
 
 ## Seviyeye göre
 
 | Seviye | Banka | Ders alıştırması | Toplam |
 |---|---|---|---|
-| A1 | 639 | 364 | 1003 |
+| A1 | 639 | 365 | 1004 |
 | A2 | 635 | 364 | 999 |
 | B1 | 806 | 442 | 1248 |
 | B2 | 960 | 377 | 1337 |
@@ -36,7 +36,7 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 | hata düzeltme (tam cümle) | 286 |
 | dönüştürme (tam cümle) | 290 |
 
-Tam ders alıştırmalarının tipleri: multiple_choice 345, gap_fill 645, word_order 156, error_correction 275, transform 270, translation 181.
+Tam ders alıştırmalarının tipleri: multiple_choice 345, gap_fill 646, word_order 156, error_correction 275, transform 270, translation 181.
 
 ## Zorluğa göre (banka)
 
@@ -70,7 +70,7 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | A1-14 | Possessivartikel im Nom./Akk. | 21 | 13 | 34 | 0 |
 | A1-15 | Negation mit kein | 21 | 13 | 34 | 0 |
 | A1-16 | Negation mit nicht | 21 | 13 | 34 | 0 |
-| A1-17 | Zahlen, Uhrzeit und Mengen | 21 | 13 | 34 | 0 |
+| A1-17 | Zahlen, Uhrzeit und Mengen | 21 | 14 | 35 | 0 |
 | A1-18 | Adjektive prädikativ und adverbial | 21 | 13 | 34 | 0 |
 | A1-19 | Modalverben: Einstieg | 41 | 13 | 54 | 0 |
 | A1-20 | Trennbare Verben | 25 | 13 | 38 | 0 |

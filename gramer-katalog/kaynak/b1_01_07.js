@@ -1,11 +1,11 @@
 // B1-01 … B1-07
-L({ id: "B1-01", cv: 2, related: ["A2-03", "A2-04", "B1-02"], src: "Präteritum",
+L({ id: "B1-01", cv: 3, related: ["A2-03", "A2-04", "B1-02"], src: "Präteritum",
   sub: ["zayıf fiiller: -te", "güçlü fiiller: ünlü değişimi", "karışık fiiller: dachte, brachte, wusste", "ich / er/sie/es ekin yok", "yazıda Präteritum, konuşmada Perfekt"],
   goals: ["Sık kullanılan güçlü ve karışık fiillerin Präteritum biçimlerini tanır ve kullanır.", "ich ve er/sie/es biçimlerinin eksiz olduğunu uygular (ich kam, er kam).", "Yazılı anlatımda (hikâye, rapor) Präteritum, günlük konuşmada Perfekt seçer."],
   rules: [
     ["Zayıf fiiller", "Kök + -te + kişi eki. Kök -t/-d ile bitiyorsa -ete.", "machen → machte · arbeiten → arbeitete", "ich machte, du machtest, er machte, wir machten, ihr machtet, sie machten."],
     ["Güçlü fiiller", "Kökün ünlüsü değişir, -te eklenmez. ich ve er/sie/es biçiminde ek yoktur.", "kommen → kam · gehen → ging · sehen → sah", "wir kamen, ihr kamt, sie kamen. Biçimler ezberlenir; Partizip II ile birlikte öğrenmek kolaylaştırır."],
-    ["Karışık fiiller ve kullanım", "Hem ünlü değişir hem -te alır: denken → dachte, bringen → brachte, wissen → wusste, kennen → kannte. Präteritum yazılı anlatımın zamanıdır; konuşmada sein, haben ve modallar dışında genellikle Perfekt kullanılır.", "Er dachte an sie. · Ich wusste es nicht.", "Masal, roman, haber ve raporlarda Präteritum çok sık görülür."]
+    ["Karışık fiiller ve kullanım", "Hem ünlü değişir hem -te alır: denken → dachte, bringen → brachte, wissen → wusste, kennen → kannte. Präteritum yazılı anlatıda (hikâye, haber, rapor) yaygındır. Gündelik konuşmada Perfekt çok yaygındır; sein, haben ve modallarda, ayrıca dachte, wusste, fand, gab, ging gibi bazı sık fiillerde konuşmada da Präteritum duyulur. Seçimi bağlam ve bölge de etkiler (kuzeyde konuşmada Präteritum daha sık).", "Er dachte an sie. · Ich wusste es nicht.", "Masal, roman, haber ve raporlarda Präteritum çok sık görülür."]
   ],
   tables: [["Sık güçlü ve karışık fiiller", ["Mastar", "Präteritum (er)", "Partizip II"], [["gehen", "ging", "ist gegangen"], ["kommen", "kam", "ist gekommen"], ["sehen", "sah", "hat gesehen"], ["finden", "fand", "hat gefunden"], ["bleiben", "blieb", "ist geblieben"], ["schreiben", "schrieb", "hat geschrieben"], ["sprechen", "sprach", "hat gesprochen"], ["nehmen", "nahm", "hat genommen"], ["geben", "gab", "hat gegeben"], ["fahren", "fuhr", "ist gefahren"], ["denken", "dachte", "hat gedacht"], ["wissen", "wusste", "hat gewusst"]]]],
   ex: [
@@ -22,12 +22,12 @@ L({ id: "B1-01", cv: 2, related: ["A2-03", "A2-04", "B1-02"], src: "Präteritum"
     ["Die Polizei fand das Auto im Wald.", "Polis arabayı ormanda buldu.", "Haber dili: fand."]
   ],
   cmp: [
-    ["Konuşma / yazı", [["Ich bin gestern nach Hause gegangen.", "Dün eve gittim. (konuşma)"], ["Er ging nach Hause.", "Eve gitti. (hikâye)"]], "Anlam aynı; Perfekt konuşmada, Präteritum yazıda yaygındır."],
+    ["Konuşma / yazı", [["Ich bin gestern nach Hause gegangen.", "Dün eve gittim. (konuşma)"], ["Er ging nach Hause.", "Eve gitti. (hikâye)"]], "Anlam aynı; Perfekt konuşmada, Präteritum yazıda daha yaygındır. Bu bir eğilimdir, hata ölçütü değil."],
     ["Zayıf / güçlü", [["Er kaufte ein Brot.", "Bir ekmek aldı."], ["Er nahm ein Brot.", "Bir ekmek aldı (eline)."]], "kaufen → kaufte (-te); nehmen → nahm (ünlü değişimi, ek yok)."]
   ],
   err: [
     ["Er kamte gestern.", "Er kam gestern.", "Güçlü fiil -te almaz."],
-    ["Ich ginge ins Kino. (geçmiş anlamında)", "Ich ging ins Kino.", "ich biçiminde ek yok; ginge Konjunktiv II'dir."],
+    ["Ich ginge ins Kino. (geçmiş anlamında)", "Ich ging ins Kino.", "ich biçiminde ek yok; ginge Konjunktiv II'dir.", "context"],
     ["Sie denkte an ihn.", "Sie dachte an ihn.", "Karışık fiil: dachte."],
     ["Wir wussten es nicht und gingten nach Hause.", "Wir wussten es nicht und gingen nach Hause.", "gehen → gingen."]
   ],
@@ -54,13 +54,13 @@ L({ id: "B1-01", cv: 2, related: ["A2-03", "A2-04", "B1-02"], src: "Präteritum"
   rev: [["recall", "Dün kardeşim ziyarete geldi.", "Gestern kam mein Bruder zu Besuch."], ["recognition", "Cevabı bilmiyordum.", "Ich wusste die Antwort nicht."], ["production", "Çantasını aldı ve gitti.", "Sie nahm ihre Tasche und ging."], ["contrast", "Bir ekmek satın aldı. / Bir ekmek aldı (eline).", "Er kaufte ein Brot. / Er nahm ein Brot."]]
 });
 
-L({ id: "B1-02", related: ["B1-01", "A2-02", "B1-22"], src: "Plusquamperfekt",
+L({ id: "B1-02", cv: 2, related: ["B1-01", "A2-02", "B1-22"], src: "Plusquamperfekt",
   sub: ["hatte / war + Partizip II", "geçmişin geçmişi", "nachdem + Plusquamperfekt", "haben / sein seçimi", "Türkçe '-mişti'"],
   goals: ["Plusquamperfekt'i hatte/war + Partizip II ile kurar.", "Geçmişteki iki olaydan daha önce olanı Plusquamperfekt ile anlatır.", "nachdem yan cümlesinde Plusquamperfekt, ana cümlede Präteritum kullanır."],
   rules: [
     ["Kuruluş", "haben veya sein'ın Präteritum'u + Partizip II. haben / sein seçimi Perfekt'teki gibidir.", "Ich hatte gegessen. · Er war gegangen.", "Türkçedeki '-mişti / -dıydı' ile karşılaştırılabilir: yemiştim, gitmişti."],
-    ["Anlam", "Geçmişte bir noktadan önce bitmiş olayı gösterir.", "Als ich ankam, war der Zug schon abgefahren.", "Tek başına pek kullanılmaz; hep başka bir geçmiş olaya göre önceliği gösterir."],
-    ["nachdem", "nachdem cümlesinde önceki olay Plusquamperfekt'te, ana cümle Präteritum'da (ya da Perfekt'te).", "Nachdem er gegessen hatte, ging er spazieren.", "Ayrıntı: B1-22."]
+    ["Anlam", "Geçmişteki bir başvuru noktasından önce olanı gösterir: bitmiş bir olay ya da o ana kadar sürmüş bir durum: Sie hatte schon zwei Stunden gewartet, als der Bus endlich kam.", "Als ich ankam, war der Zug schon abgefahren.", "Başka bir geçmiş olaya göre önceliği gösterir; o olay her zaman aynı cümlede söylenmez, bağlamdan da anlaşılabilir."],
+    ["nachdem", "Standart dilde nachdem cümlesi ana cümleden bir zaman basamağı öncedir: ana cümle Präteritum ise nachdem cümlesi Plusquamperfekt; ana cümle Präsens ise Perfekt. İki tarafın da Perfekt olduğu konuşma cümleleri de görülür: Nachdem sie den Brief gelesen hat, hat sie ihn weggeworfen. Önceliği nachdem zaten gösterir; bu eşleşme yazıda ve sınavda güvenli seçimdir.", "Nachdem er gegessen hatte, ging er spazieren.", "Ayrıntı: B1-22."]
   ],
   tables: [["Çekim", ["Kişi", "haben", "sein"], [["ich", "hatte gearbeitet", "war gekommen"], ["du", "hattest gearbeitet", "warst gekommen"], ["er/sie/es", "hatte gearbeitet", "war gekommen"], ["wir", "hatten gearbeitet", "waren gekommen"], ["ihr", "hattet gearbeitet", "wart gekommen"], ["sie/Sie", "hatten gearbeitet", "waren gekommen"]]]],
   ex: [
@@ -80,7 +80,7 @@ L({ id: "B1-02", related: ["B1-01", "A2-02", "B1-22"], src: "Plusquamperfekt",
     ["Olay sırası", [["Ich aß, nachdem ich gekocht hatte.", "Yemeği pişirdikten sonra yedim."], ["Ich kochte, nachdem ich eingekauft hatte.", "Alışveriş yaptıktan sonra yemek pişirdim."]], "nachdem cümlesindeki olay her zaman öncekidir."]
   ],
   err: [
-    ["Nachdem er gegessen hat, ging er.", "Nachdem er gegessen hatte, ging er.", "nachdem + Plusquamperfekt."],
+    ["Nachdem er gegessen hat, ging er.", "Nachdem er gegessen hatte, ging er.", "Standart dilde Präteritum ana cümleyle nachdem + Plusquamperfekt (hat + Präteritum karışımı yazıda hatalı sayılır)."],
     ["Als ich kam, hatte der Zug schon abgefahren.", "Als ich kam, war der Zug schon abgefahren.", "abfahren sein alır."],
     ["Ich hatte gestern ins Kino gegangen.", "Ich bin gestern ins Kino gegangen.", "Tek olayda Perfekt; gehen sein alır."],
     ["Nachdem sie angekommen war, sie rief mich an.", "Nachdem sie angekommen war, rief sie mich an.", "Yan cümle başta: fiil + özne."]
@@ -92,7 +92,7 @@ L({ id: "B1-02", related: ["B1-01", "A2-02", "B1-22"], src: "Plusquamperfekt",
     gap("Nachdem sie die Prüfung bestanden ___, feierte sie.", "yardımcı fiil", ["hatte"], "nachdem + hatte."),
     gap("Er war noch nie in Berlin ___.", "Partizip II", ["gewesen"], "sein → gewesen."),
     gap("Sie war schon ___, als ich kam. (einschlafen)", "Partizip II", ["eingeschlafen"], "eingeschlafen."),
-    mc("'Kahvaltı ettikten sonra yola çıktık.' hangisi?", ["Nachdem wir gefrühstückt hatten, fuhren wir los.", "Nachdem wir gefrühstückt haben, fuhren wir los.", "Nachdem wir frühstückten, wir fuhren los."], 0, "nachdem + Plusquamperfekt; ana cümle V2.", { 1: "nachdem cümlesinde Plusquamperfekt gerekir.", 2: "Ana cümlede fiil önce: fuhren wir." }),
+    mc("'Kahvaltı ettikten sonra yola çıktık.' hangisi?", ["Nachdem wir gefrühstückt hatten, fuhren wir los.", "Nachdem wir gefrühstückt haben, fuhren wir los.", "Nachdem wir frühstückten, wir fuhren los."], 0, "nachdem + Plusquamperfekt; ana cümle V2.", { 1: "Standart dilde Präteritum ana cümleyle nachdem cümlesinde Plusquamperfekt gerekir.", 2: "Ana cümlede fiil önce: fuhren wir." }),
     mc("Hangisi Plusquamperfekt?", ["Wir hatten das Hotel gebucht.", "Wir haben das Hotel gebucht.", "Wir buchten das Hotel."], 0, "hatte + Partizip II."),
     ord("Sıraya koy: Vardığımda tren çoktan kalkmıştı.", ["war", "der", "Zug", "schon", "abgefahren"], ["Als ich ankam, war der Zug schon abgefahren."], "Yan cümle başta: fiil + özne.", "Als ich ankam, "),
     tr("nachdem ile birleştir (önce: essen).", "Er aß. Danach ging er spazieren.", ["Nachdem er gegessen hatte, ging er spazieren."], "nachdem + hatte gegessen."),
@@ -162,12 +162,12 @@ L({ id: "B1-03", related: ["A1-21", "A2-12", "B1-18"], src: "Futur I",
   rev: [["recall", "Seni yarın arayacağım.", "Ich werde dich morgen anrufen."], ["recognition", "Herhalde hasta.", "Er wird wohl krank sein."], ["production", "Seneye B1 sınavına gireceğim.", "Nächstes Jahr mache ich die B1-Prüfung."], ["contrast", "Doktor oluyor. / Gelecek.", "Er wird Arzt. / Er wird kommen."]]
 });
 
-L({ id: "B1-04", cv: 3, related: ["A2-07", "B1-05", "B1-06"], src: "Genitiv",
+L({ id: "B1-04", cv: 4, related: ["A2-07", "B1-05", "B1-06"], src: "Genitiv",
   sub: ["des / der / des / der", "eril ve nötr: -s / -es", "özel isimler: Annas Auto", "von + Dativ (konuşma)", "wessen?"],
   goals: ["Genitiv artikellerini (des, der, eines, einer) ve eril/nötr isimlerdeki -(e)s ekini kullanır.", "Özel isimlerde Genitiv -s ile aitlik kurar (Peters Bruder).", "Konuşmada sık görülen von + Dativ alternatifini tanır."],
   rules: [
-    ["Artikel", "Eril ve nötr: des / eines + isim-(e)s. Dişil ve çoğul: der / einer + isim (eksiz).", "das Auto des Vaters · die Tasche der Frau", "Tek heceli isimler genellikle -es alır: des Mannes, des Kindes; çok heceliler -s: des Lehrers."],
-    ["Özel isimler", "İsme -s eklenir ve isim öne gelir; kesme işareti yok. -s/-x/-z ile biten isimlerde kesme işareti.", "Annas Auto · Peters Bruder · Hans' Hund", "Türkçe 'Anna'nın arabası' gibi."],
+    ["Artikel", "Eril ve nötr: des / eines + isim-(e)s (des Vaters, des Kindes); zayıf eril isimler -(e)n alır: des Studenten (B1-07); birkaç karma isim -ns: des Namens. Dişil: der / einer + isim (eksiz): der Frau. Çoğul: der + isim (eksiz): der Kinder; belirsiz çoğulda ein yoktur: meiner Kinder, guter Kinder.", "das Auto des Vaters · die Tasche der Frau", "Tek heceli isimler genellikle -es alır: des Mannes, des Kindes; çok heceliler -s: des Lehrers."],
+    ["Özel isimler", "İsme -s eklenir ve isim öne gelir; kesme işareti yok: Annas Auto. İsim yazıda s sesiyle bitiyorsa (-s, -ss, -ß, -x, -z, -tz, -ce) ve artikel yoksa -s yerine kesme işareti konur: Hans' Hund, Max' Auto, Beatrice' Mann.", "Annas Auto · Peters Bruder · Hans' Hund", "Türkçe 'Anna'nın arabası' gibi."],
     ["Kullanım", "Genitiv yazı dilinde ve resmî dilde yaygındır. Konuşmada çoğu zaman von + Dativ kullanılır.", "das Auto von meinem Vater", "Soru: Wessen Auto ist das? (Kimin arabası?)"]
   ],
   tables: [["Genitiv", ["", "Eril", "Dişil", "Nötr", "Çoğul"], [["belirli", "des Mannes", "der Frau", "des Kindes", "der Kinder"], ["belirsiz", "eines Mannes", "einer Frau", "eines Kindes", "—"], ["iyelik", "meines Vaters", "meiner Mutter", "meines Kindes", "meiner Eltern"]]]],
@@ -194,7 +194,7 @@ L({ id: "B1-04", cv: 3, related: ["A2-07", "B1-05", "B1-06"], src: "Genitiv",
     ["Anna's Auto", "Annas Auto", "Genitiv -s isme kesme işaretsiz eklenir. Kesme işareti yalnızca s, ß, x, z ile biten isimlerde -s yerine konur: Hans' Auto."],
     ["die Tasche der Fraus", "die Tasche der Frau", "Dişil isim ek almaz."]
   ],
-  mem: [["rule", "Eril ve nötr çift işaret: des … -s. Dişil ve çoğul tek işaret: der."], ["image", "Genitiv bir ip: das Auto ← des Vaters (arkadaki sahibi gösterir)."]],
+  mem: [["rule", "Eril ve nötr (güçlü) çift işaret: des … -s. Dişil ve çoğul tek işaret: der. n-isimler hariç: des Studenten."], ["image", "Genitiv bir ip: das Auto ← des Vaters (arkadaki sahibi gösterir)."]],
   q: [
     gap("Das ist das Auto meines ___. (Vater)", "Genitiv", ["Vaters"], "meines Vaters.", { Vater: "Eril Genitiv: -s." }),
     gap("Die Tasche ___ Frau ist rot.", "artikel", ["der"], "Dişil: der.", { des: "Frau dişil: der." }),
@@ -217,12 +217,12 @@ L({ id: "B1-04", cv: 3, related: ["A2-07", "B1-05", "B1-06"], src: "Genitiv",
   rev: [["recall", "Bu babamın arabası.", "Das ist das Auto meines Vaters."], ["recognition", "Kadının çantası kırmızı.", "Die Tasche der Frau ist rot."], ["production", "Bu kimin anahtarı?", "Wessen Schlüssel ist das?"], ["contrast", "kardeşimin arabası (yazı / konuşma)", "das Auto meines Bruders / das Auto von meinem Bruder"]]
 });
 
-L({ id: "B1-05", cv: 2, related: ["B1-04", "A2-10", "B1-24"], src: "Präpositionen mit Genitiv",
+L({ id: "B1-05", cv: 3, related: ["B1-04", "A2-10", "B1-24"], src: "Präpositionen mit Genitiv",
   sub: ["wegen", "trotz", "während", "statt / anstatt", "innerhalb / außerhalb", "konuşmada wegen + Dativ"],
   goals: ["wegen, trotz, während, statt, innerhalb, außerhalb edatlarını Genitiv ile kullanır.", "wegen (sebep) ile trotz (rağmen) anlamlarını ayırt eder.", "Edat öbeği ile yan cümle karşılıklarını eşler (wegen des Regens = weil es regnet)."],
   rules: [
     ["Edatlar", "wegen (yüzünden), trotz (rağmen), während (sırasında), statt (yerine), innerhalb / außerhalb (içinde / dışında) Genitiv alır.", "wegen des Wetters · trotz des Regens · während des Kurses", "innerhalb einer Woche: bir hafta içinde."],
-    ["Konuşma dili", "Günlük konuşmada wegen ve trotz çoğu zaman Dativ ile duyulur: wegen dem Wetter. Yazıda ve sınavda Genitiv kullan.", "wegen des Wetters (yazı) / wegen dem Wetter (konuşma)", "Zamir: wegen mir konuşma dilidir; standart biçim meinetwegen, deinetwegen."],
+    ["Konuşma dili", "Günlük konuşmada wegen ve trotz çoğu zaman Dativ ile duyulur: wegen dem Wetter. Resmî yazıda ve sınavda Genitiv güvenli seçimdir. Bazı kalıplarda Dativ ya da von standarttır: trotz allem, innerhalb von zwei Wochen, wegen Umbau(s) (artikelsiz).", "wegen des Wetters (yazı) / wegen dem Wetter (konuşma)", "Zamir: wegen mir konuşma dilidir; standart biçim meinetwegen, deinetwegen."],
     ["Yan cümle karşılığı", "Edat öbeği yan cümleye dönüştürülebilir: wegen → weil, trotz → obwohl, während → während (bağlaç).", "Trotz des Regens … = Obwohl es regnet, …", "B1-24 ve B1-25 ile birlikte çalış."]
   ],
   tables: [["Genitiv edatları", ["Edat", "Anlam", "Örnek"], [["wegen", "yüzünden", "wegen des Staus"], ["trotz", "rağmen", "trotz der Kälte"], ["während", "sırasında", "während der Pause"], ["statt", "yerine", "statt eines Autos"], ["innerhalb", "içinde", "innerhalb einer Stunde"], ["außerhalb", "dışında", "außerhalb der Stadt"]]]],
@@ -244,7 +244,7 @@ L({ id: "B1-05", cv: 2, related: ["B1-04", "A2-10", "B1-24"], src: "Präposition
   ],
   err: [
     ["Wegen das Wetter bleiben wir zu Hause.", "Wegen des Wetters bleiben wir zu Hause.", "wegen + Genitiv."],
-    ["Trotz dem Regen … (yazılı sınav)", "Trotz des Regens …", "Yazıda Genitiv."],
+    ["Trotz dem Regen … (resmî yazı)", "Trotz des Regens …", "Gramer hatası değil, üslup: resmî yazıda Genitiv beklenir; konuşmada trotz dem Regen da duyulur.", "style"],
     ["Während die Pause trinke ich Kaffee.", "Während der Pause trinke ich Kaffee.", "während + Genitiv."],
     ["Trotz des Regens wir gingen raus.", "Trotz des Regens gingen wir raus.", "Edat öbeği 1. öğe: fiil ikinci."]
   ],
@@ -271,7 +271,7 @@ L({ id: "B1-05", cv: 2, related: ["B1-04", "A2-10", "B1-24"], src: "Präposition
   rev: [["recall", "Trafik yüzünden geç kaldım.", "Wegen des Staus kam ich zu spät."], ["recognition", "Yağmura rağmen yürüyüşe çıktık.", "Trotz des Regens gingen wir spazieren."], ["production", "Lütfen bir hafta içinde cevap verin.", "Bitte antworten Sie innerhalb einer Woche."], ["contrast", "Yağmur yüzünden … / Yağmura rağmen …", "Wegen des Regens … / Trotz des Regens …"]]
 });
 
-L({ id: "B1-06", related: ["A2-15", "A2-16", "B1-33"], src: "Adjektivdeklination",
+L({ id: "B1-06", cv: 2, related: ["A2-15", "A2-16", "B1-33"], src: "Adjektivdeklination",
   sub: ["belirli artikel sonrası (zayıf)", "belirsiz artikel sonrası (karışık)", "artikelsiz (güçlü)", "Genitiv biçimleri", "artikelin göstermediğini sıfat gösterir"],
   goals: ["Üç çekim türünü (der-, ein-, artikelsiz) dört hâlde ayırt eder.", "Artikelsiz isim öbeklerinde sıfatın artikel ekini aldığını uygular (kalter Kaffee, frische Milch).", "Genitiv'de sıfat ekini (-en) doğru kullanır."],
   rules: [
@@ -303,7 +303,7 @@ L({ id: "B1-06", related: ["A2-15", "A2-16", "B1-33"], src: "Adjektivdeklination
     ["das Auto des neuen Kollege", "das Auto des neuen Kollegen", "Kollege n-çekimli (B1-07)."],
     ["Mit freundliche Grüße", "Mit freundlichen Grüßen", "Çoğul Dativ: -en / -n."]
   ],
-  mem: [["rule", "Artikel sustuysa sıfat konuşur: der → -er, das → -es, dem → -em."], ["image", "Genitiv'de sıfat hep '-en' paltosunu giyer: des alten, der alten, eines alten."]],
+  mem: [["rule", "Artikel sustuysa sıfat konuşur: der → -er, das → -es, dem → -em."], ["image", "Artikelden sonra Genitiv'de sıfat hep '-en' paltosunu giyer: des alten, der alten, eines alten. Artikelsizse eril/nötr -en (wegen schlechten Wetters), dişil/çoğul -er (trotz großer Probleme)."]],
   q: [
     gap("Ich trinke gern kalt___ Kaffee.", "ek", ["en"], "Artikelsiz eril Akk.: -en."),
     gap("Frisch___ Milch ist gesund.", "ek", ["e"], "Dişil Nom.: -e."),
@@ -326,7 +326,7 @@ L({ id: "B1-06", related: ["A2-15", "A2-16", "B1-33"], src: "Adjektivdeklination
   rev: [["recall", "Soğuk kahve içmeyi severim.", "Ich trinke gern kalten Kaffee."], ["recognition", "Hava iyi olunca mangal yaparız.", "Bei gutem Wetter grillen wir."], ["production", "Saygılarımla", "Mit freundlichen Grüßen"], ["contrast", "soğuk bir kahve / soğuk kahve", "ein kalter Kaffee / kalter Kaffee"]]
 });
 
-L({ id: "B1-07", cv: 2, related: ["B1-04", "A2-07", "B1-06"], src: "n-Deklination",
+L({ id: "B1-07", cv: 3, related: ["B1-04", "A2-07", "B1-06"], src: "n-Deklination",
   sub: ["zayıf eril isimler", "-e ile bitenler: der Junge, der Kollege", "insan / hayvan: der Mensch, der Bär", "-ent, -ant, -ist: der Student, der Polizist", "der Herr, der Name"],
   goals: ["n-çekimli eril isimleri tanır: Nominativ dışında -(e)n alırlar.", "Sık n-isimleri (Kollege, Kunde, Nachbar, Mensch, Student, Herr) doğru çeker.", "Herr (Herrn) ve Name (des Namens) özel biçimlerini kullanır."],
   rules: [
@@ -358,7 +358,7 @@ L({ id: "B1-07", cv: 2, related: ["B1-04", "A2-07", "B1-06"], src: "n-Deklinatio
     ["Ich schreibe Herr Yılmaz.", "Ich schreibe Herrn Yılmaz.", "Herr → Herrn."],
     ["das Zimmer des Students", "das Zimmer des Studenten", "Gen.: -en, -s yok."]
   ],
-  mem: [["rule", "Kolay liste: Junge, Kollege, Kunde, Nachbar, Mensch, Student, Herr, Name – Nominativ dışında hep -n."], ["image", "n-isimler kuyruklu: sadece Nominativ'de kuyruksuz dolaşırlar."]],
+  mem: [["rule", "Kolay liste: Junge, Kollege, Kunde, Mensch, Student, Herr – Nominativ tekil dışında -(e)n: den/dem/des Studenten. Name, Gedanke, Glaube karma: Genitiv -ns (des Namens). Nachbar'da Genitiv'de des Nachbars da görülür."], ["image", "n-isimler kuyruklu: sadece Nominativ'de kuyruksuz dolaşırlar."]],
   q: [
     gap("Ich kenne den neuen ___ noch nicht. (Kollege)", "n-çekimi", ["Kollegen"], "Akk.: Kollegen.", { Kollege: "Akkusativ'de -n gerekir." }),
     gap("Der Verkäufer hilft dem ___. (Kunde)", "n-çekimi", ["Kunden"], "Dat.: Kunden."),

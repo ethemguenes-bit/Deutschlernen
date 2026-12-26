@@ -53,12 +53,12 @@ L({ id: "A1-20", cv: 2, related: ["A1-21", "A2-05"], src: "Trennbare Verben (Par
   rev: [["recall", "Seni ararım.", "Ich rufe dich an."], ["recognition", "Kurs dokuzda başlıyor.", "Der Kurs fängt um neun an."], ["production", "Yarın erken kalkmam lazım.", "Ich muss morgen früh aufstehen."], ["contrast", "Bugün seni ararım. / Bugün seni arayabilirim.", "Ich rufe dich heute an. / Ich kann dich heute anrufen."]]
 });
 
-L({ id: "A1-21", cv: 2, related: ["A1-19", "A1-20", "A1-28"], src: "Satzklammer (Verbalklammer)",
+L({ id: "A1-21", cv: 3, related: ["A1-19", "A1-20", "A1-28"], src: "Satzklammer (Verbalklammer)",
   sub: ["sol parantez: çekimli fiil", "sağ parantez: mastar / ön ek / Partizip", "orta alan", "soru ve emirde parantez"],
   goals: ["Ana cümlede iki parçalı fiilleri parantez biçiminde kurar.", "Diğer öğeleri iki parça arasına (orta alana) yerleştirir.", "Modal, ayrılabilen fiil ve Perfekt'te aynı düzeni tanır."],
   rules: [
     ["Parantez", "Nötr bildirme cümlesinde çekimli fiil ikinci öğede (sol parantez), fiilin ikinci parçası sağ parantezde durur. Temel A1 cümlelerinde sağ parantez sondadır; ileri yapılarda arkasına bir öğe gelebilir (Nachfeld).", "… + finites Verb + Mittelfeld + Verbteil", "Sağ parantez: modalda mastar (kommen), ayrılabilen fiilde ön ek (an), Perfekt'te Partizip (gearbeitet)."],
-    ["Orta alan", "Özne (başta değilse), nesne, zaman, yer gibi öğeler iki parantez arasına girer.", "Ich kann [morgen um acht] kommen.", "Türkçede fiil hep sonda; Almancada fiilin yalnız ikinci parçası sonda."],
+    ["Orta alan", "Özne (başta değilse), nesne, zaman, yer gibi öğeler iki parantez arasına girer.", "Ich kann [morgen um acht] kommen.", "Türkçede fiil çoğunlukla sonda; Almanca temel cümlede fiilin yalnız ikinci parçası sonda."],
     ["Soru ve emir", "Evet-hayır sorusunda ve emirde sol parantez başa gelir; sağ parantez yine sondadır.", "Kannst du morgen kommen? · Ruf mich morgen an!", null]
   ],
   tables: [["Fiil parantezi", ["1. öğe", "Sol parantez", "Orta alan", "Sağ parantez"], [["Ich", "kann", "morgen nicht", "kommen."], ["Wir", "rufen", "dich heute Abend", "an."], ["Er", "hat", "gestern lange", "gearbeitet."], ["Morgen", "muss", "ich früh", "aufstehen."], ["–", "Kannst", "du mir", "helfen?"]]]],
@@ -84,10 +84,10 @@ L({ id: "A1-21", cv: 2, related: ["A1-19", "A1-20", "A1-28"], src: "Satzklammer 
     ["Wir rufen an dich heute.", "Wir rufen dich heute an.", "Ön ek en sonda."],
     ["Morgen ich muss früh aufstehen.", "Morgen muss ich früh aufstehen.", "Sol parantez ikinci öğe."]
   ],
-  mem: [["image", "Cümle bir sandviç: iki ekmek dilimi fiilin iki parçası, arası iç malzemesi."], ["rule", "Fiilin iki parçası varsa ikinci parça hep sona."]],
+  mem: [["image", "Cümle bir sandviç: iki ekmek dilimi fiilin iki parçası, arası iç malzemesi."], ["rule", "Fiilin iki parçası varsa ikinci parça sağ parantezde, temel A1 cümlesinde sona gider. (İleride arkasına bir öğe gelebilir: Ich habe mehr gearbeitet als du.)"]],
   q: [
     ord("Sıraya koy: Yarın gelebilirim.", ["ich", "kann", "morgen", "kommen"], ["Ich kann morgen kommen.", "Morgen kann ich kommen."], "kann … kommen."),
-    ord("Sıraya koy: Bu akşam seni ararız.", ["wir", "rufen", "dich", "heute", "Abend", "an"], ["Wir rufen dich heute Abend an."], "rufen … an."),
+    ord("Sıraya koy: Bu akşam seni ararız.", ["wir", "rufen", "dich", "heute", "Abend", "an"], ["Wir rufen dich heute Abend an.", "Heute Abend rufen wir dich an."], "rufen … an."),
     ord("Sıraya koy: Dün uzun süre çalıştı.", ["er", "hat", "gestern", "lange", "gearbeitet"], ["Er hat gestern lange gearbeitet.", "Gestern hat er lange gearbeitet."], "hat … gearbeitet."),
     mc("Doğru cümle hangisi?", ["Morgen muss ich früh aufstehen.", "Morgen ich muss früh aufstehen.", "Morgen muss ich aufstehen früh."], 0, "Sol parantez ikinci, sağ parantez sonda.", { 1: "Çekimli fiil ikinci öğe olmalı.", 2: "aufstehen en sona gider." }),
     mc("'Sie hat ihre Tasche im Bus vergessen.' Sağ parantez hangisi?", ["vergessen", "hat", "im Bus"], 0, "Partizip II sağ parantezde."),
@@ -107,7 +107,7 @@ L({ id: "A1-21", cv: 2, related: ["A1-19", "A1-20", "A1-28"], src: "Satzklammer 
   rev: [["recall", "Yarın gelebilirim.", "Ich kann morgen kommen."], ["recognition", "Dün uzun süre çalıştı.", "Er hat gestern lange gearbeitet."], ["production", "Bu akşam seni ararız.", "Wir rufen dich heute Abend an."], ["contrast", "Bugün çalışmalıyım. / Bugün çalıştım.", "Ich muss heute arbeiten. / Ich habe heute gearbeitet."]]
 });
 
-L({ id: "A1-22", cv: 2, related: ["A1-20", "A1-07"], src: "Imperativ",
+L({ id: "A1-22", cv: 3, related: ["A1-20", "A1-07"], src: "Imperativ",
   sub: ["du-emri: kök (+ e)", "ihr-emri", "Sie-emri", "e → i fiiller (lies, nimm)", "sein: sei / seid / seien Sie"],
   goals: ["du, ihr ve Sie için emir biçimini kurar.", "e → i / ie fiillerinde du-emrini doğru yapar (Lies! Nimm!) ve a → ä'nın emirde olmadığını bilir (Fahr!).", "Emri bitte, doch, mal ile yumuşatır."],
   rules: [
@@ -138,7 +138,7 @@ L({ id: "A1-22", cv: 2, related: ["A1-20", "A1-07"], src: "Imperativ",
     ["Warten bitte! (resmî)", "Warten Sie bitte!", "Sie-emrinde Sie gerekir."],
     ["Nehm doch noch ein Stück!", "Nimm doch noch ein Stück!", "e → i: Nimm."]
   ],
-  mem: [["rule", "du-emri: özneyi ve kişi ekini at, değişmiş kökü koru: du nimmst → Nimm!, du liest → Lies!, du kommst → Komm!"], ["image", "Sie-emri bir soru gibi başlar ama soru işareti yoktur: Kommen Sie! (Kommen Sie? değil)"]],
+  mem: [["rule", "du-emri: özneyi ve kişi ekini at. e → i / ie değişimi korunur: du nimmst → Nimm!, du liest → Lies! a → ä değişimi korunmaz: du fährst → Fahr!, du schläfst → Schlaf! sein → Sei!"], ["image", "Sie-emri bir soru gibi başlar ama soru işareti yoktur: Kommen Sie! (Kommen Sie? değil)"]],
   q: [
     gap("___ bitte her! (kommen, du)", "du-emri", ["Komm", "Komme"], "du kommst → Komm! (Komme! de doğrudur.)", { Kommst: "Emirde -st düşer: Komm!" }),
     gap("___ den Text! (lesen, du)", "du-emri", ["Lies"], "du liest → Lies!", { Les: "e → ie kalır: Lies!", Liest: "-t düşer: Lies!" }),
@@ -161,7 +161,7 @@ L({ id: "A1-22", cv: 2, related: ["A1-20", "A1-07"], src: "Imperativ",
   rev: [["recall", "Lütfen burada bekleyin.", "Warten Sie bitte hier."], ["recognition", "Metni oku!", "Lies den Text!"], ["production", "Yarın beni ara!", "Ruf mich morgen an!"], ["contrast", "Yavaş konuş! / İyi uykular!", "Sprich langsam! / Schlaf gut!"]]
 });
 
-L({ id: "A1-23", cv: 3, related: ["A1-12", "A2-06", "A2-07"], src: "Kasus: Dativ",
+L({ id: "A1-23", cv: 4, related: ["A1-12", "A2-06", "A2-07"], src: "Kasus: Dativ",
   sub: ["dem / der / dem / den (+n)", "einem / einer / einem", "alıcı: geben, schenken", "Dativ fiilleri: helfen, danken, gehören, gefallen", "mir / dir"],
   goals: ["Dativ artikellerini (dem, der, dem, den + -n) ve belirsiz biçimleri tanır.", "Alıcıyı (kime?) Dativ'de verir: Ich gebe dem Kind ein Buch.", "Sık Dativ fiillerini (helfen, danken, gehören, gefallen) ve mir / dir zamirlerini kullanır."],
   rules: [
@@ -192,7 +192,7 @@ L({ id: "A1-23", cv: 3, related: ["A1-12", "A2-06", "A2-07"], src: "Kasus: Dativ
     ["Ich gefalle die Jacke.", "Die Jacke gefällt mir.", "Beğenilen özne, beğenen Dativ."],
     ["mit den Kinder", "mit den Kindern", "Dativ çoğulda isim -n alır."]
   ],
-  mem: [["rule", "Dativ'in kuyruğu -m ya da -r: dem, einem, der, einer. Çoğulda isim genellikle -n alır: den Kindern; zaten -n ya da -s ile bitiyorsa almaz: den Frauen, den Autos."], ["image", "wem? = kime? Türkçedeki -e hâli çoğu zaman Dativ'e karşılık gelir."]],
+  mem: [["rule", "Dativ'in kuyruğu -m ya da -r: dem, einem, der, einer. Çoğulda isim genellikle -n alır: den Kindern; zaten -n ya da -s ile bitiyorsa almaz: den Frauen, den Autos."], ["image", "wem? = kime? Türkçedeki -e hâli çoğu zaman Dativ'e karşılık gelir, ama ölçüt Türkçe ek değil Almanca fiil ya da edattır: Ich komme mit dem Bus (otobüsle: Türkçede 'ile', Almancada mit + Dativ). Bazı eril isimler Dativ'de -n alır: Ich helfe dem Kunden (B1-07)."]],
   q: [
     gap("Ich helfe ___ Mann.", "der Mann, Dativ", ["dem"], "helfen + Dativ.", { den: "helfen Dativ ister: dem." }),
     gap("Ich gebe ___ Frau das Buch.", "die Frau, alıcı", ["der"], "Dativ dişil: der.", { die: "Alıcı Dativ'de: der Frau." }),
@@ -215,9 +215,9 @@ L({ id: "A1-23", cv: 3, related: ["A1-12", "A2-06", "A2-07"], src: "Kasus: Dativ
   rev: [["recall", "Adama yardım ediyorum.", "Ich helfe dem Mann."], ["recognition", "Ceketi beğeniyorum.", "Die Jacke gefällt mir."], ["production", "Çocuğa bir kitap veriyorum.", "Ich gebe dem Kind ein Buch."], ["contrast", "Adamı görüyorum. / Adama yardım ediyorum.", "Ich sehe den Mann. / Ich helfe dem Mann."]]
 });
 
-L({ id: "A1-24", cv: 2, related: ["A1-23", "A2-10", "A2-11"], src: "Lokale Präpositionen",
+L({ id: "A1-24", cv: 3, related: ["A1-23", "A2-10", "A2-11"], src: "Lokale Präpositionen",
   sub: ["aus / von (nereden)", "in / nach / zu (nereye)", "in / bei (nerede)", "birleşmeler: zum, zur, im, beim, vom", "Dativ edatları"],
-  goals: ["Nereye sorusunda nach (şehir, ülke), zu (kişi, kurum) ve in (bina, kapalı alan) ayrımını yapar.", "Nerede sorusunda in ve bei; nereden sorusunda aus ve von kullanır.", "Sık birleşmeleri (zum, zur, im, beim, vom) doğru yazar."],
+  goals: ["Nereye sorusunda nach (şehir, artikelsiz ülke), zu (kişi, kurum, hedef) ve in (bir yerin içine, artikelli ülke) seçimini temel durumlarda yapar.", "Nerede sorusunda in ve bei; nereden sorusunda aus ve von kullanır.", "Sık birleşmeleri (zum, zur, im, beim, vom) doğru yazar."],
   rules: [
     ["Nereye?", "nach + artikelsiz şehir / ülke: nach Berlin, nach Hause. zu + kişi, kurum: zum Arzt, zur Arbeit. in + bina, ülke artikelli: in die Schule, in die Türkei.", "nach · zu · in", "nach Hause (eve) ama zu Hause (evde)."],
     ["Nerede?", "in + Dativ: im Büro, in der Stadt. bei + kişi, firma: beim Arzt, bei meiner Tante. zu Hause: evde.", "in · bei · zu Hause", "bei 'yanında / -de' demektir: Ich bin bei Oma."],
@@ -248,7 +248,7 @@ L({ id: "A1-24", cv: 2, related: ["A1-23", "A2-10", "A2-11"], src: "Lokale Präp
     ["Ich bin bei Hause.", "Ich bin zu Hause.", "Evde: zu Hause."],
     ["Ich fahre nach die Türkei.", "Ich fahre in die Türkei.", "Artikelli ülke: in die."]
   ],
-  mem: [["rule", "Şehre nach, kişiye zu, binanın içine in."], ["image", "Doktor üçlüsü: zum Arzt (gidiyorum) → beim Arzt (oradayım) → vom Arzt (dönüyorum)."]],
+  mem: [["rule", "Başlangıç ipucu: şehre / artikelsiz ülkeye nach, kişiye ve kuruma zu, bir yerin içine in. Seçimi yer türü kadar ne anlatmak istediğin de belirler: zur Schule gehen (okula gitmek) ve in die Schule gehen (okula gitmek; okula başlamak / içeri girmek) ikisi de doğrudur."], ["image", "Doktor üçlüsü: zum Arzt (gidiyorum) → beim Arzt (oradayım) → vom Arzt (dönüyorum)."]],
   q: [
     gap("Ich fahre ___ Arbeit.", "zu + der", ["zur"], "zu + der → zur.", { "nach der": "İşe: zur Arbeit." }),
     gap("Wir fliegen ___ Istanbul.", "şehir", ["nach"], "Şehir: nach.", { zu: "Şehir adıyla nach." }),

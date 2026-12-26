@@ -1,5 +1,5 @@
 // A1-13 … A1-19
-L({ id: "A1-13", cv: 2, related: ["A1-01", "A1-12", "A1-23"], src: "Personalpronomen: Akkusativ",
+L({ id: "A1-13", cv: 3, related: ["A1-01", "A1-12", "A1-23"], src: "Personalpronomen: Akkusativ",
   sub: ["mich, dich, ihn, sie, es, uns, euch, sie/Sie", "ihn ↔ den", "Akkusativ fiilleri ve edatları", "zamir konumu"],
   goals: ["Akkusativ zamirlerini tanır ve kullanır.", "Eril isim yerine ihn kullanır (den Mann → ihn).", "Akkusativ isteyen fiil ve edatlardan sonra zamiri doğru seçer (für dich, ohne mich)."],
   rules: [
@@ -39,7 +39,7 @@ L({ id: "A1-13", cv: 2, related: ["A1-01", "A1-12", "A1-23"], src: "Personalpron
     gap("Der Kaffee ist kalt. Ich trinke ___ nicht.", "der Kaffee", ["ihn"], "den Kaffee → ihn.", { es: "Kaffee eril: ihn." }),
     mc("'Beni seviyor musun?' hangisi?", ["Liebst du mich?", "Liebst du ich?", "Liebst du mir?"], 0, "ich → mich.", { 1: "Nesne Akkusativ: mich.", 2: "mir Dativ'dir." }),
     mc("Doğru olan hangisi?", ["Ohne uns geht es nicht.", "Ohne wir geht es nicht.", "Ohne unser geht es nicht."], 0, "ohne + Akk.: uns."),
-    ord("Sıraya koy: Yarın seni ararım.", ["ich", "rufe", "dich", "morgen", "an"], ["Ich rufe dich morgen an."], "Zamir fiile yakın; ön ek sonda."),
+    ord("Sıraya koy: Yarın seni ararım.", ["ich", "rufe", "dich", "morgen", "an"], ["Ich rufe dich morgen an.", "Morgen rufe ich dich an."], "Zamir fiile yakın; ön ek sonda."),
     fix("Der Tisch ist schön. Ich kaufe es.", ["Der Tisch ist schön. Ich kaufe ihn."], "der Tisch → ihn."),
     fix("Ich sehe er jeden Tag.", ["Ich sehe ihn jeden Tag."], "Nesne: ihn."),
     tr("İsmi zamirle değiştir.", "Ich kenne den Lehrer.", ["Ich kenne ihn."], "den Lehrer → ihn."),
@@ -53,11 +53,11 @@ L({ id: "A1-13", cv: 2, related: ["A1-01", "A1-12", "A1-23"], src: "Personalpron
   rev: [["recall", "Onu görüyorum. (erkek)", "Ich sehe ihn."], ["recognition", "Hediye senin için.", "Das Geschenk ist für dich."], ["production", "Pazar sizi ziyaret ediyoruz.", "Wir besuchen euch am Sonntag."], ["contrast", "O beni görüyor. / Ben onu görüyorum.", "Er sieht mich. / Ich sehe ihn."]]
 });
 
-L({ id: "A1-14", cv: 2, related: ["A1-12", "A1-15"], src: "Possessivartikel",
+L({ id: "A1-14", cv: 3, related: ["A1-12", "A1-15"], src: "Possessivartikel",
   sub: ["mein, dein, sein, ihr, unser, euer, ihr/Ihr", "Nominativ ekleri", "Akkusativ: meinen", "sein / ihr ayrımı"],
   goals: ["İyelik artikelini sahibine göre seçer (sein / ihr).", "Eki ismin cinsiyetine ve hâline göre ekler (meine Mutter, meinen Bruder).", "euer'in ekli biçimini (eure) ve resmî Ihr'i doğru yazar."],
   rules: [
-    ["Kök: sahip", "Kök sahibi gösterir: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie → ihr, Sie → Ihr.", "er → sein · sie → ihr", "Türkçede 'onun' tek; Almancada sahip erkekse sein, kadınsa ihr."],
+    ["Kök: sahip", "Kök sahibi gösterir: ich → mein, du → dein, er/es → sein, sie → ihr, wir → unser, ihr → euer, sie → ihr, Sie → Ihr.", "er → sein · sie → ihr", "Türkçede 'onun' tek; Almancada kökü sahibin zamiri belirler: er/es → sein, sie (o, tekil) → ihr, sie (onlar) → ihr, Sie → Ihr. Bu dilbilgisel cinsiyettir: der Hund → sein Futter, das Kind → sein Spielzeug, die Katze → ihr Futter. Eki sahip olunan isim belirler."],
     ["Ek: isim", "Ek, sahip olunan isme göre ein/eine gibi değişir: mein Vater, meine Mutter, mein Kind, meine Kinder. Akkusativ'de yalnız eril: meinen Vater.", "mein- + ein-Ekleri", "euer ek alınca içteki e genellikle düşer: eure Kinder, euren Sohn. euere gibi biçimler de doğrudur."],
     ["Resmî Ihr", "Resmî hitapta Ihr büyük harfle yazılır: Ist das Ihr Koffer?", "Ihr · Ihre · Ihren", null]
   ],
@@ -107,7 +107,7 @@ L({ id: "A1-14", cv: 2, related: ["A1-12", "A1-15"], src: "Possessivartikel",
   rev: [["recall", "Anahtarımı arıyorum.", "Ich suche meinen Schlüssel."], ["recognition", "Maria ve kocası geliyor.", "Maria und ihr Mann kommen."], ["production", "Bunlar sizin çocuklarınız mı? (ihr)", "Sind das eure Kinder?"], ["contrast", "Annesini ziyaret ediyor (erkek / kadın).", "Er besucht seine Mutter. / Sie besucht ihre Mutter."]]
 });
 
-L({ id: "A1-15", cv: 3, related: ["A1-09", "A1-16"], src: "Negation: kein",
+L({ id: "A1-15", cv: 4, related: ["A1-09", "A1-16"], src: "Negation: kein",
   sub: ["kein = nicht + ein", "kein-ekleri", "artikelsiz isimler", "keinen / keine / kein"],
   goals: ["Belirsiz ya da artikelsiz bir ismi kein ile olumsuz yapar.", "kein'i Nominativ ve Akkusativ'de doğru ekle kullanır.", "kein ile nicht'in hangi durumda kullanıldığını ayırt eder."],
   rules: [
@@ -129,16 +129,16 @@ L({ id: "A1-15", cv: 3, related: ["A1-09", "A1-16"], src: "Negation: kein",
     ["Wir haben keine Kinder.", "Çocuğumuz yok.", "Çoğul Akk.: keine."]
   ],
   cmp: [
-    ["kein / nicht", [["Ich habe kein Auto.", "Arabam yok."], ["Das Auto ist nicht neu.", "Araba yeni değil."]], "İsim olumsuzsa kein; sıfat, fiil ya da belirli isim olumsuzsa nicht."],
+    ["kein / nicht", [["Ich habe kein Auto.", "Arabam yok."], ["Das Auto ist nicht neu.", "Araba yeni değil."]], "Belirsiz ya da artikelsiz isim olumsuzsa kein; sıfat, fiil ya da belirli / iyelikli isim olumsuzsa nicht."],
     ["ein / kein", [["Ich habe einen Hund.", "Bir köpeğim var."], ["Ich habe keinen Hund.", "Köpeğim yok."]], "einen → keinen: aynı ek."]
   ],
   err: [
     ["Ich habe nicht Zeit.", "Ich habe keine Zeit.", "Artikelsiz isim: kein."],
     ["Er hat kein Bruder.", "Er hat keinen Bruder.", "Eril Akkusativ: keinen."],
-    ["Ich habe nicht ein Auto.", "Ich habe kein Auto.", "Nötr olumsuzlukta nicht ein yerine kein kullanılır. (Sayıya vurgu yapılırken nicht ein mümkündür: Ich habe nicht ein Auto, sondern zwei.)"],
+    ["Ich habe nicht ein Auto.", "Ich habe kein Auto.", "Nötr olumsuzlukta nicht ein yerine kein kullanılır. (Sayıya vurgu yapılırken nicht ein mümkündür: Ich habe nicht ein Auto, sondern zwei.)", "context"],
     ["Das ist nicht Problem.", "Das ist kein Problem.", "İsim olumsuz: kein."]
   ],
-  mem: [["rule", "kein = k + ein: ein ne ek alıyorsa kein de aynısını alır."], ["image", "Türkçedeki 'yok' kelimesini duyunca ismin önüne kein koy: Param yok → kein Geld."]],
+  mem: [["rule", "kein = k + ein: ein ne ek alıyorsa kein de aynısını alır."], ["image", "Türkçedeki 'yok' çoğu zaman kein ile karşılanır: Param yok → Ich habe kein Geld. Ama belirli kişi ya da şey için nicht: Peter ist nicht da. (Peter yok / burada değil.)"]],
   q: [
     gap("Ich habe ___ Auto.", "das Auto", ["kein"], "Nötr Akk.: kein."),
     gap("Er hat ___ Bruder.", "der Bruder, Akk.", ["keinen"], "Eril Akk.: keinen.", { kein: "Bruder eril nesne: keinen." }),
@@ -215,13 +215,13 @@ L({ id: "A1-16", cv: 3, related: ["A1-15", "A1-21"], src: "Negation: nicht",
   rev: [["recall", "Bugün gelmiyorum.", "Ich komme heute nicht."], ["recognition", "Köln'de oturmuyor.", "Er wohnt nicht in Köln."], ["production", "Bugün gelemem.", "Ich kann heute nicht kommen."], ["contrast", "Bu benim telefonum değil. / Bu telefon değil.", "Das ist nicht mein Handy. / Das ist kein Handy."]]
 });
 
-L({ id: "A1-17", cv: 3, related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitangaben",
+L({ id: "A1-17", cv: 4, related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitangaben",
   sub: ["sayılar: birler önce (einundzwanzig)", "resmî ve gündelik saat", "wie viel / wie viele", "ölçü ve miktar (ein Kilo Äpfel)"],
   goals: ["0–1000 arası sayıları söyler ve yazar; birleri onlardan önce söyler.", "Saati resmî ve gündelik biçimde söyler (halb acht = 7.30).", "Miktarı ölçü adlarıyla verir (ein Kilo Tomaten, zwei Flaschen Wasser)."],
   rules: [
-    ["Sayılar", "21–99 arasında birler önce, onlar sonra söylenir ve tek kelime yazılır: 21 einundzwanzig, 35 fünfunddreißig. Yüzler: hundert, zweihundert.", "Einer + und + Zehner", "Türkçenin tersi: 'yirmi bir' değil 'bir ve yirmi'."],
+    ["Sayılar", "13–19: dreizehn … neunzehn (sechzehn ve siebzehn kısalır). Onluklar: zwanzig, dreißig (-ßig), vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig. 21–99 arasında birler sıfır değilse önce birler, sonra und ve onlar gelir; hepsi tek kelime yazılır: 21 einundzwanzig, 35 fünfunddreißig. Tam onluklarda birler yoktur: 30 dreißig. Yüzler ve bin: 100 (ein)hundert, 101 hunderteins, 250 zweihundertfünfzig, 1000 (ein)tausend.", "Einer + und + Zehner", "Türkçenin tersi: 'yirmi bir' değil 'bir ve yirmi'."],
     ["Saat", "Resmî (dijital) saat: 7.30 Uhr → sieben Uhr dreißig. Gündelik: Viertel nach sieben (7.15), halb acht (7.30), Viertel vor acht (7.45).", "halb + bir sonraki saat", "halb acht 7.30'dur, 8.30 değil: 'sekize yarım var'."],
-    ["Miktar", "Ölçü ve kap adlarından sonra madde adı doğrudan gelir: ein Kilo Äpfel, eine Flasche Wasser, zwei Stück Kuchen.", "Maß + Stoff (ohne von)", "Kilo, Liter, Gramm, Stück çoğulda değişmez: zwei Kilo. Flasche, Tasse çoğul alır: zwei Flaschen."]
+    ["Miktar", "Ölçü ve kap adlarından sonra madde adı doğrudan gelir: ein Kilo Äpfel, eine Flasche Wasser, zwei Stück Kuchen.", "Maß + Stoff (ohne von)", "Miktar bildirirken Kilo, Liter, Gramm, Stück değişmez: zwei Kilo Äpfel, drei Stück Kuchen. Flasche, Tasse çoğul alır: zwei Flaschen. Bu kural ölçü kullanımına özgüdür; bağımsız isim olarak çoğul biçimler de vardır: die Kilos, die Stücke."]
   ],
   tables: [["Gündelik saat", ["Saat", "Gündelik", "Resmî"], [["7.00", "sieben (Uhr)", "sieben Uhr"], ["7.15", "Viertel nach sieben", "sieben Uhr fünfzehn"], ["7.30", "halb acht", "sieben Uhr dreißig"], ["7.45", "Viertel vor acht", "sieben Uhr fünfundvierzig"], ["7.10", "zehn nach sieben", "sieben Uhr zehn"], ["7.50", "zehn vor acht", "sieben Uhr fünfzig"]]]],
   ex: [
@@ -231,6 +231,8 @@ L({ id: "A1-17", cv: 3, related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitang
     ["Das kostet fünfunddreißig Euro.", "Bu otuz beş avro.", "fünf-und-dreißig."],
     ["Wie spät ist es? – Viertel nach drei.", "Saat kaç? – Üçü çeyrek geçiyor.", "Viertel nach."],
     ["Ich kaufe ein Kilo Tomaten.", "Bir kilo domates alıyorum.", "Ölçü + madde, von yok."],
+    ["Mein Opa ist siebzig.", "Dedem yetmiş yaşında.", "Tam onluk: siebzig (sieben değil, -en düşer)."],
+    ["Das Fahrrad kostet zweihundertneunzig Euro.", "Bisiklet iki yüz doksan avro.", "Yüzler önce: zweihundert + neunzig."],
     ["Zwei Flaschen Wasser, bitte.", "İki şişe su lütfen.", "Flasche → Flaschen."],
     ["Wie viele Stunden arbeitest du? – Acht.", "Kaç saat çalışıyorsun? – Sekiz.", "wie viele + çoğul."],
     ["Meine Telefonnummer ist null eins sieben fünf …", "Telefon numaram sıfır bir yedi beş …", "Numaralar rakam rakam."],
@@ -260,7 +262,8 @@ L({ id: "A1-17", cv: 3, related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitang
     fix("Ich kaufe ein Kilo von Tomaten.", ["Ich kaufe ein Kilo Tomaten."], "von gerekmez."),
     tr("Gündelik söyleyişle yaz.", "Es ist sieben Uhr fünfundvierzig.", ["Es ist Viertel vor acht."], "7.45 = Viertel vor acht."),
     tl("Bu otuz beş avro.", ["Das kostet fünfunddreißig Euro.", "Das kostet 35 Euro.", "Das sind fünfunddreißig Euro.", "Das sind 35 Euro.", "Das macht fünfunddreißig Euro.", "Das macht 35 Euro."], "fünfunddreißig."),
-    tl("Randevu ona çeyrek kala.", ["Der Termin ist um Viertel vor zehn."], "Viertel vor zehn = 9.45.")
+    tl("Randevu ona çeyrek kala.", ["Der Termin ist um Viertel vor zehn."], "Viertel vor zehn = 9.45."),
+    gap("Meine Mutter ist ___ Jahre alt. (60)", "60'ı yazıyla yaz.", ["sechzig"], "Onluk: sechzig (sechs değil sech-). Tam onlukta birler ve und yoktur.")
   ],
   prod: [
     ["writing", "Günlük planını saatlerle yaz: en az beş saat, gündelik biçimde (halb acht, Viertel nach …).", "Ich stehe um halb sieben auf. Um Viertel nach sieben frühstücke ich. Um acht fange ich an zu arbeiten. Um halb eins mache ich Pause. Um fünf gehe ich nach Hause.", "Altı buçukta kalkarım. Yediyi çeyrek geçe kahvaltı yaparım. Sekizde çalışmaya başlarım. On iki buçukta mola veririm. Beşte eve giderim.", ["Saatler doğru", "halb / Viertel doğru", "um + saat"]],
@@ -269,7 +272,7 @@ L({ id: "A1-17", cv: 3, related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitang
   rev: [["recall", "Saat yedi buçuk.", "Es ist halb acht."], ["recognition", "Bir kilo domates alıyorum.", "Ich kaufe ein Kilo Tomaten."], ["production", "Bu otuz beş avro.", "Das kostet fünfunddreißig Euro."], ["contrast", "7.30 / 8.30", "halb acht / halb neun"]]
 });
 
-L({ id: "A1-18", cv: 3, related: ["A1-02", "A2-15"], src: "Adjektiv: prädikativer und adverbialer Gebrauch",
+L({ id: "A1-18", cv: 4, related: ["A1-02", "A2-15"], src: "Adjektiv: prädikativer und adverbialer Gebrauch",
   sub: ["sein + sıfat", "fiil + sıfat (zarf görevi)", "ek almayan sıfat", "sehr / zu / nicht"],
   goals: ["sein ve werden'den sonra sıfatı eksiz kullanır (Das Zimmer ist klein).", "Sıfatı eksiz olarak fiili nitelemek için kullanır (Er fährt schnell).", "sehr, zu ve nicht ile sıfatın derecesini ayarlar."],
   rules: [
@@ -300,7 +303,7 @@ L({ id: "A1-18", cv: 3, related: ["A1-02", "A2-15"], src: "Adjektiv: prädikativ
     ["Das Wetter ist zu schön, wir gehen spazieren.", "Das Wetter ist sehr schön, wir gehen spazieren.", "Övgüde zu değil sehr: zu bir sorun anlatır."],
     ["Sie spricht Deutsch gute.", "Sie spricht gut Deutsch.", "gut eksiz."]
   ],
-  mem: [["rule", "Sıfat ismin önünde değilse ek almaz."], ["image", "zu bir uyarı ışığı: zu teuer, zu groß, zu spät = bir sorun var."]],
+  mem: [["rule", "Sıfat yüklem (Das Zimmer ist klein) ya da zarf görevindeyse (Er fährt schnell) ek almaz. İsmin önünde ya da isimleşmişse çekim eki alır: ein kleines Zimmer, der Kranke (ileri konu)."], ["image", "zu bir uyarı ışığı: zu teuer, zu groß, zu spät = bir sorun var."]],
   q: [
     gap("Das Zimmer ist ___. (küçük)", "sıfat", ["klein"], "sein + eksiz sıfat.", { kleines: "sein'dan sonra sıfat ek almaz." }),
     gap("Er fährt ___. (hızlı)", "zarf", ["schnell"], "Zarf görevinde eksiz."),

@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "B2-06",
     "B2-07"
@@ -34,7 +34,7 @@
   "rules": [
     {
       "titleTr": "Öznesiz edilgen",
-      "explanationTr": "Geçişsiz fiiller de edilgen olur; özne yoktur, fiil hep 3. tekil.",
+      "explanationTr": "Eylem bildiren birçok geçişsiz fiil de edilgen olur (Hier wird gearbeitet / getanzt); özne yoktur, fiil hep 3. tekil. Her geçişsiz fiil edilgen olmaz: durum ve değişim fiilleri (sein, bleiben, ankommen, einschlafen) edilgen kurmaz.",
       "formula": "Hier wird nicht geraucht. · Gestern wurde lange diskutiert.",
       "noteTr": "Eylemin kendisi öne çıkar."
     },
@@ -126,7 +126,7 @@
     {
       "de": "Uns wurde mitgeteilt, dass der Kurs ausfällt.",
       "tr": "Kursun iptal edildiği bize bildirildi.",
-      "analysisTr": "Dativ + dass-cümlesi."
+      "analysisTr": "Dativ + dass-cümlesi; dass-cümlesi burada özne işlevindedir: Dass der Kurs ausfällt, wurde uns mitgeteilt. (Öznesiz edilgenle karşılaştır: Hier wird gearbeitet.)"
     },
     {
       "de": "Bei der Feier wurde viel gelacht.",
@@ -173,12 +173,14 @@
     {
       "wrong": "Heute wird es gefeiert.",
       "correct": "Heute wird gefeiert.",
-      "explanationTr": "Vorfeld doluyken yer tutucu es düşer."
+      "explanationTr": "Yer tutucu es (Es wird heute gefeiert) Vorfeld dolunca düşer: Heute wird gefeiert. es bir şeye gönderme yapıyorsa kalır: Das Jubiläum? Heute wird es gefeiert.",
+      "kind": "context"
     },
     {
       "wrong": "Die Mitarbeiter wurden gekündigt. (yazı standardında)",
       "correct": "Den Mitarbeitern wurde gekündigt.",
-      "explanationTr": "kündigen + Dativ (kişi). Konuşmada Akkusativ de duyulur."
+      "explanationTr": "Almanya'da standart yazıda kündigen + Dativ (kişi): Den Mitarbeitern wurde gekündigt. Avusturya'da Akkusativ standarttır, Almanya'da konuşmada duyulur. (Der Vertrag wurde gekündigt: şey Akkusativ, kişisel edilgen.)",
+      "kind": "style"
     },
     {
       "wrong": "Hier werden nicht geraucht.",
@@ -246,7 +248,7 @@
     {
       "id": "C1-09-Q03",
       "type": "multiple_choice",
-      "promptTr": "Hangisi doğru?",
+      "promptTr": "Almanya'daki standart yazı dilinde hangisi doğru?",
       "options": [
         {
           "id": "a",

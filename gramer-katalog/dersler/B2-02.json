@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "B1-01",
     "B1-03"
@@ -46,7 +46,7 @@
     },
     {
       "titleTr": "Kullanım",
-      "explanationTr": "Konjunktiv I başkasının sözünü tarafsız aktarır (haber, rapor). Konuşan doğruluğu üstlenmez.",
+      "explanationTr": "Konjunktiv I bir sözün başkasına ait olduğunu işaretler (haber, rapor). Bu tek başına şüphe ya da ret bildirmez; konuşan yalnız aktardığını gösterir. Günlük dilde dolaylı anlatımda Indikativ de standarttır: Er sagt, dass er morgen kommt.",
       "formula": "Der Minister sagt, er habe keine Zeit.",
       "noteTr": "Bazı kalıplarda dilek: Es lebe die Freiheit! Gott sei Dank!"
     }
@@ -173,7 +173,7 @@
           "tr": "Hasta olduğunu söylüyor."
         }
       ],
-      "explanationTr": "Konjunktiv I: aktarılan söz, konuşan doğruluğu üstlenmez."
+      "explanationTr": "Konjunktiv I: söz başkasına ait olarak işaretlenir (doğruluk konusunda yargı bildirmez)."
     },
     {
       "titleTr": "habe / hat",
@@ -204,7 +204,8 @@
     {
       "wrong": "Er sagt, er kommt morgen. (resmî haber)",
       "correct": "Er sagt, er komme morgen.",
-      "explanationTr": "Resmî aktarımda Konjunktiv I."
+      "explanationTr": "Resmî aktarımda Konjunktiv I.",
+      "kind": "style"
     },
     {
       "wrong": "Sie sagten, sie seiet müde.",

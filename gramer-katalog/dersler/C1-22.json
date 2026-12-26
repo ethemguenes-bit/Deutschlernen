@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "B1-26",
     "C1-19"
@@ -22,7 +22,7 @@
   "subtopics": [
     "ortak öğenin düşmesi (Ich nehme Kaffee, sie Tee.)",
     "ortak özne/fiilin bir kez yazılması",
-    "ileriye eksiltme: Ich kaufe und er bezahlt die Karten.",
+    "geriye eksiltme (Rückwärtsellipse): Ich kaufe und er bezahlt die Karten.",
     "paralellik ve hâl uyumu",
     "eksiltmenin sınırları"
   ],
@@ -33,22 +33,22 @@
   ],
   "rules": [
     {
-      "titleTr": "Geriye eksiltme",
+      "titleTr": "İleriye eksiltme (Vorwärtsellipse)",
       "explanationTr": "İkinci cümlede birinci cümleyle aynı olan fiil (ve gerekirse diğer öğeler) düşer.",
       "formula": "Ich nehme Kaffee, sie Tee. · Er fährt nach Rom, sie nach Paris.",
       "noteTr": "Düşen fiil aynı fiil olmalı; çekimi farklı olabilir (nehme – nimmt)."
     },
     {
       "titleTr": "Ortak özne",
-      "explanationTr": "und/aber/oder ile bağlanan ana cümlelerde özne ilk cümlede fiilden önceyse (Vorfeld'de) ikinci cümlede tekrar yazılmayabilir.",
+      "explanationTr": "und/aber/oder ile bağlanan ana cümlelerde ortak özne ikinci kısımda tekrar yazılmayabilir; ilk cümlede özne Vorfeld'de olmasa da: Sie kam nach Hause und kochte. Gestern kam sie nach Hause und kochte.",
       "formula": "Sie kam nach Hause und kochte das Essen.",
-      "noteTr": "Vorfeld'de özne olmayan ikinci cümlede özne tekrar edilir: … und dann kochte sie."
+      "noteTr": "İkinci kısmın kendi Vorfeld'i doluysa (dann) özne tekrar edilir: … und dann kochte sie."
     },
     {
       "titleTr": "Paralellik",
       "explanationTr": "Eksiltilen öğe her iki tarafta aynı hâlde ve görevde olmalı.",
       "formula": "Ich helfe dir und (ich) unterstütze dich.",
-      "noteTr": "Ich helfe und unterstütze dich yanlış: helfen + Dativ, unterstützen + Akk."
+      "noteTr": "Ich helfe und unterstütze dich, ortak nesne dich olarak okunursa yanlıştır: helfen + Dativ, unterstützen + Akk. (helfen nesnesiz de kullanılabildiği için cümle ‘yardım ediyorum ve seni destekliyorum’ diye okunabilir; ortak kişi nesnesi isteniyorsa iki hâli de yaz.)"
     }
   ],
   "tables": [
@@ -73,7 +73,7 @@
         [
           "Ich kaufe die Karten, und er bezahlt die Karten.",
           "Ich kaufe und er bezahlt die Karten.",
-          "İleriye eksiltme, aynı hâl"
+          "Geriye eksiltme (Rückwärtsellipse), aynı hâl"
         ],
         [
           "Sie singt und sie tanzt.",
@@ -97,7 +97,7 @@
     {
       "de": "Er fährt nach Rom, sie nach Paris.",
       "tr": "Adam Roma'ya, kadın Paris'e gidiyor.",
-      "analysisTr": "Geriye eksiltme."
+      "analysisTr": "İleriye eksiltme (Vorwärtsellipse): fiil ikinci kısımda düşer."
     },
     {
       "de": "Sie kam nach Hause und kochte das Essen.",
@@ -107,7 +107,7 @@
     {
       "de": "Ich kaufe und er bezahlt die Karten.",
       "tr": "Biletleri ben alıyorum, o ödüyor.",
-      "analysisTr": "İleriye eksiltme."
+      "analysisTr": "Geriye eksiltme (Rückwärtsellipse): ortak nesne birinci kısımda düşer."
     },
     {
       "de": "Ich helfe dir und unterstütze dich.",
@@ -346,7 +346,7 @@
     {
       "id": "C1-22-Q10",
       "type": "transform",
-      "promptTr": "İleriye eksiltmeyle birleştir.",
+      "promptTr": "Geriye eksiltmeyle (Rückwärtsellipse) birleştir.",
       "sourceDe": "Ich kaufe die Karten, und er bezahlt die Karten.",
       "acceptedAnswers": [
         "Ich kaufe und er bezahlt die Karten."
@@ -382,7 +382,7 @@
         "Ich nehme Kaffee, sie Tee.",
         "Ich nehme Kaffee, er Tee."
       ],
-      "explanationTr": "Geriye eksiltme."
+      "explanationTr": "İleriye eksiltme (Vorwärtsellipse)."
     }
   ],
   "production": [

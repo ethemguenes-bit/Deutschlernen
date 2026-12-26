@@ -1,11 +1,11 @@
 // B1-30 … B1-34
-L({ id: "B1-30", related: ["A2-27", "A2-12", "B1-31"], src: "Adverbien und Stellung der Satzglieder",
+L({ id: "B1-30", cv: 2, related: ["A2-27", "A2-12", "B1-31"], src: "Adverbien und Stellung der Satzglieder",
   sub: ["zarf türleri: zaman, yer, tarz, neden", "cümle zarfları: leider, vielleicht, zum Glück, wahrscheinlich", "1. konum (Vorfeld): vurgu ve bağlantı", "orta alanda sıra", "gern / lieber / am liebsten"],
   goals: ["Zarfları türlerine göre tanır ve orta alanda doğal sıraya koyar.", "Cümle zarflarını (leider, vielleicht, zum Glück) orta alanın başında ya da 1. konumda kullanır.", "Bir öğeyi vurgulamak veya önceki cümleye bağlamak için 1. konuma taşır; fiilin ikinci kaldığını korur."],
   rules: [
-    ["Zarf türleri", "Zaman (heute, bald, oft), yer (hier, oben, draußen), tarz (gern, schnell, allein), neden (deshalb, trotzdem). Orta alanda eğilim: zaman – neden – tarz – yer (A2-27).", "Ich fahre morgen deshalb allein dorthin.", "Bu bir eğilimdir; vurgu sırayı değiştirebilir."],
+    ["Zarf türleri", "Zaman (heute, bald, oft), yer (hier, oben, draußen), tarz (gern, allein; zarf görevinde sıfat: schnell), neden/sonuç (deshalb = bu nedenle), karşıtlık/ödünleme (trotzdem = buna rağmen). Orta alanda nötr sıra eğilimi: zaman – neden – tarz – yer (A2-27); vurgu bu sırayı değiştirebilir.", "Ich fahre morgen deshalb allein dorthin.", "Bu bir eğilimdir; vurgu sırayı değiştirebilir."],
     ["Cümle zarfları", "Bütün cümle hakkında konuşanın görüşü: leider, vielleicht, wahrscheinlich, zum Glück, hoffentlich, natürlich. Orta alanın başına yakın ya da 1. konumda durur.", "Ich kann leider nicht kommen. · Leider kann ich nicht kommen.", "hoffentlich: umarım (Hoffentlich regnet es nicht)."],
-    ["1. konum", "Herhangi bir öğe 1. konuma gelebilir: vurgu ya da bağlantı için. Fiil her zaman ikinci kalır, özne fiilin arkasına geçer.", "Am Wochenende arbeite ich nicht. · Das weiß ich nicht.", "Bilinen bilgi (das, dort, dann) 1. konumda bağlantı kurar."]
+    ["1. konum", "Herhangi bir öğe 1. konuma gelebilir: vurgu ya da bağlantı için. Bildirme cümlesinde fiil ikinci kalır, özne fiilin arkasına geçer.", "Am Wochenende arbeite ich nicht. · Das weiß ich nicht.", "Bilinen bilgi (das, dort, dann) 1. konumda bağlantı kurar."]
   ],
   tables: [["1. konum değişimi", ["1. konum", "Fiil", "Geri kalan"], [["Ich", "fahre", "morgen leider allein nach Köln."], ["Morgen", "fahre", "ich leider allein nach Köln."], ["Leider", "fahre", "ich morgen allein nach Köln."], ["Nach Köln", "fahre", "ich morgen leider allein."]]]],
   ex: [
@@ -54,13 +54,13 @@ L({ id: "B1-30", related: ["A2-27", "A2-12", "B1-31"], src: "Adverbien und Stell
   rev: [["recall", "Maalesef gelemiyorum.", "Leider kann ich nicht kommen."], ["recognition", "Umarım yarın yağmur yağmaz.", "Hoffentlich regnet es morgen nicht."], ["production", "En çok döner yemeyi severim.", "Am liebsten esse ich Döner."], ["contrast", "Çay içmeyi severim. / Çayı tercih ederim.", "Ich trinke gern Tee. / Ich trinke lieber Tee."]]
 });
 
-L({ id: "B1-31", related: ["A1-16", "B1-30", "A1-26"], src: "Negation",
+L({ id: "B1-31", cv: 2, related: ["A1-16", "B1-30", "A1-26"], src: "Negation",
   sub: ["cümle olumsuzluğu: nicht sona doğru", "nicht + yüklem, mastar, Partizip, ön ek", "öğe olumsuzluğu: nicht + öğe … sondern", "kein / nicht", "doch: olumsuz soruya evet"],
   goals: ["Bütün cümleyi olumsuzlarken nicht'i sona doğru, ikinci parçaların (mastar, Partizip, ön ek, yüklem) önüne koyar.", "Tek bir öğeyi vurgulu olumsuzlarken nicht'i o öğenin önüne koyar ve sondern ile düzeltir.", "Olumsuz soruya olumlu cevapta doch kullanır."],
   rules: [
     ["Cümle olumsuzluğu", "nicht belirli nesnelerden ve zaman zarflarından sonra, ama yüklem, yön/yer öbeği, mastar, Partizip II ve ayrılabilen ön ekten önce gelir.", "Ich kaufe das Auto nicht. · Ich bin nicht müde. · Ich habe ihn nicht gesehen.", "Edatlı nesne: Ich warte nicht auf ihn."],
     ["Öğe olumsuzluğu", "Yalnız bir öğe olumsuzlanırsa nicht doğrudan o öğenin önüne gelir; çoğu zaman sondern ile devam edilir.", "Nicht ich habe das gemacht, sondern mein Bruder. · Ich fahre nicht heute, sondern morgen.", "Vurgu olumsuzlanan öğenin üzerindedir."],
-    ["kein / doch", "Belirsiz veya artikelsiz isimde kein. Olumsuz bir soruya 'evet' derken doch.", "Hast du keine Zeit? – Doch, ich habe Zeit.", "Ja burada yanlış olur."]
+    ["kein / doch", "Belirsiz veya artikelsiz isimde kein; belirli ya da iyelikli isimde nicht (Das ist nicht mein Auto). Olumsuz bir soruya 'evet' derken doch.", "Hast du keine Zeit? – Doch, ich habe Zeit.", "Ja burada yanlış olur."]
   ],
   tables: [["nicht'in yeri", ["Durum", "Örnek"], [["Belirli nesne", "Ich kenne den Mann nicht."], ["Yüklem (sıfat / isim)", "Das ist nicht teuer."], ["Yer / yön", "Er wohnt nicht in Berlin."], ["Mastar", "Ich kann heute nicht kommen."], ["Partizip II", "Ich habe es nicht gewusst."], ["Ayrılabilen ön ek", "Der Zug kommt nicht an."], ["Öğe olumsuzluğu", "Nicht heute, sondern morgen."]]]],
   ex: [
@@ -83,7 +83,7 @@ L({ id: "B1-31", related: ["A1-16", "B1-30", "A1-26"], src: "Negation",
     ["Ich habe nicht es gewusst.", "Ich habe es nicht gewusst.", "Zamir nesneden sonra."],
     ["Der Zug kommt nicht heute an. (cümle olumsuzluğu)", "Der Zug kommt heute nicht an.", "Zaman zarfından sonra, ön ekten önce."],
     ["Hast du keine Zeit? – Ja, ich habe Zeit.", "Hast du keine Zeit? – Doch, ich habe Zeit.", "doch."],
-    ["Ich habe nicht ein Auto.", "Ich habe kein Auto.", "Belirsiz isim: kein."]
+    ["Ich habe nicht ein Auto.", "Ich habe kein Auto.", "Belirsiz isim: kein. Sayıya vurgu yapılıyorsa nicht ein mümkündür: Ich habe nicht ein Auto, sondern zwei.", "context"]
   ],
   mem: [["rule", "nicht ikinci parçanın hemen önünde durur: nicht + gewusst / kommen / an / müde."], ["image", "Öğe olumsuzluğu bir parmakla gösterme: nicht HEUTE, sondern morgen."]],
   q: [
@@ -163,12 +163,12 @@ L({ id: "B1-32", cv: 2, related: ["A2-05", "B1-06", "B1-33"], src: "Wortbildung"
   rev: [["recall", "Giriş ücretsiz.", "Der Eintritt ist kostenlos."], ["recognition", "Bu iyi bir çözüm değil.", "Das ist keine gute Lösung."], ["production", "Bu su içilebilir mi?", "Ist das Wasser trinkbar?"], ["contrast", "özgürlük / imkân", "die Freiheit / die Möglichkeit"]]
 });
 
-L({ id: "B1-33", related: ["A2-01", "B1-06", "B1-32"], src: "Partizipialattribute",
+L({ id: "B1-33", cv: 2, related: ["A2-01", "B1-06", "B1-32"], src: "Partizipialattribute",
   sub: ["Partizip I: mastar + d (weinend)", "Partizip II: gekocht, geöffnet", "sıfat gibi çekilir", "Partizip I = etken, süren; Partizip II = edilgen/bitmiş", "ilgi cümlesi karşılığı"],
   goals: ["Partizip I'i (mastar + -d) ve Partizip II'yi isim önünde sıfat olarak kullanır.", "Ortaç sıfatı sıfat çekimine göre çeker (das weinende Kind, ein gekochtes Ei).", "Partizip I'in süren/etken, Partizip II'nin bitmiş/edilgen anlamını ilgi cümlesiyle eşler."],
   rules: [
-    ["Partizip I", "Mastar + -d: weinen → weinend. Eylem o anda sürüyor, isim eylemi yapıyor.", "das weinende Kind = das Kind, das weint", "Türkçe '-en / -an': ağlayan çocuk."],
-    ["Partizip II", "Eylem bitmiş ya da isim eylemden etkilenmiş (edilgen).", "das gekochte Ei = das Ei, das gekocht wurde", "Türkçe '-miş / -lmış': haşlanmış yumurta."],
+    ["Partizip I", "Mastar + -d: weinen → weinend. Eylem cümlenin anlattığı zamanla aynı anda sürüyor ve isim eylemi yapıyor (etken): die damals in Berlin lebende Frau = die Frau, die damals in Berlin lebte.", "das weinende Kind = das Kind, das weint", "Türkçe '-en / -an': ağlayan çocuk."],
+    ["Partizip II", "Geçişli fiilde isim eylemden etkilenmiştir (edilgen): das gekochte Ei. sein ile Perfekt yapan fiilde isim eylemi yapmış ve bitirmiştir (etken): der angekommene Zug = der Zug, der angekommen ist.", "das gekochte Ei = das Ei, das gekocht wurde", "Türkçe '-miş / -lmış': haşlanmış yumurta."],
     ["Çekim", "Ortaç sıfatlar normal sıfatlar gibi çekilir (A2-15, A2-16, B1-06).", "ein lachendes Kind · mit gebrochenem Arm", "Yüklem olarak çekimsiz: Das Fenster ist geöffnet."]
   ],
   tables: [["Partizip I / II", ["Fiil", "Partizip I", "Partizip II"], [["weinen", "das weinende Kind (ağlayan)", "—"], ["kochen", "das kochende Wasser (kaynayan)", "das gekochte Ei (haşlanmış)"], ["schlafen", "der schlafende Hund (uyuyan)", "—"], ["öffnen", "—", "das geöffnete Fenster (açılmış)"], ["steigen", "steigende Preise (artan)", "gestiegene Preise (artmış)"]]]],
@@ -185,7 +185,7 @@ L({ id: "B1-33", related: ["A2-01", "B1-06", "B1-32"], src: "Partizipialattribut
     ["Das ist ein gut bezahlter Job.", "Bu iyi maaşlı bir iş.", "gut + Partizip II."]
   ],
   cmp: [
-    ["Partizip I / II", [["das kochende Wasser", "kaynayan su (şu an)"], ["das gekochte Wasser", "kaynatılmış su"]], "I: süren; II: bitmiş."],
+    ["Partizip I / II", [["das kochende Wasser", "kaynayan su (o sırada kaynıyor)"], ["das gekochte Wasser", "kaynatılmış su"]], "I: süren; II: bitmiş."],
     ["Ortaç / ilgi cümlesi", [["das weinende Kind", "ağlayan çocuk"], ["das Kind, das weint", "ağlayan çocuk"]], "Aynı anlam; ortaç daha kısa."]
   ],
   err: [
@@ -194,7 +194,7 @@ L({ id: "B1-33", related: ["A2-01", "B1-06", "B1-32"], src: "Partizipialattribut
     ["die gestohlende Tasche", "die gestohlene Tasche", "Partizip II: gestohlen."],
     ["Steigenden Preise sind ein Problem.", "Steigende Preise sind ein Problem.", "Artikelsiz çoğul Nom.: -e."]
   ],
-  mem: [["rule", "-end = '-en/-an' (şu an yapıyor); ge-…-t/-en = '-miş' (yapılmış)."], ["image", "kochend su fokurduyor; gekocht su bardakta soğuyor."]],
+  mem: [["rule", "-end = '-en/-an' (o sırada yapıyor); Partizip II = '-miş': geçişli fiilde edilgen (das bezahlte Ticket: ödenmiş), sein alan fiilde etken (der angekommene Zug: gelmiş). Her Partizip II ge- almaz: repariert, bezahlt."], ["image", "kochend su fokurduyor; gekocht su bardakta soğuyor."]],
   q: [
     gap("Das ___ Kind sucht seine Mutter. (weinen)", "Partizip I", ["weinende"], "weinende."),
     gap("Ich esse gern ___ Eier. (kochen, haşlanmış)", "Partizip II", ["gekochte"], "gekochte.", { kochende: "Haşlanmış = bitmiş: gekochte." }),
@@ -217,12 +217,12 @@ L({ id: "B1-33", related: ["A2-01", "B1-06", "B1-32"], src: "Partizipialattribut
   rev: [["recall", "Ağlayan çocuk annesini arıyor.", "Das weinende Kind sucht seine Mutter."], ["recognition", "Çalınan çanta bulundu.", "Die gestohlene Tasche wurde gefunden."], ["production", "Artan fiyatlar bir sorun.", "Steigende Preise sind ein Problem."], ["contrast", "kaynayan su / kaynatılmış su", "das kochende Wasser / das gekochte Wasser"]]
 });
 
-L({ id: "B1-34", cv: 2, related: ["B1-12", "B1-11", "B1-25"], src: "Zeichensetzung: Komma",
-  sub: ["yan cümle önce ve sonra virgül", "ilgi cümlesi iki yanda", "zu-mastarda zorunlu virgül: um, ohne, statt; isme ve işaret sözcüğüne bağlı", "und / oder önünde virgül yok (sayımda)", "doğrudan konuşma: „…“"],
-  goals: ["Ana ve yan cümle arasına virgül koyar; ortadaki yan ve ilgi cümlesini iki virgülle ayırır.", "zu-mastarda virgülün zorunlu olduğu durumları uygular (um/ohne/statt, isme bağlı, işaret sözcüğü).", "Sayımda und/oder önüne virgül koymaz; doğrudan konuşmayı Almanca tırnak ve noktalama ile yazar."],
+L({ id: "B1-34", cv: 3, related: ["B1-12", "B1-11", "B1-25"], src: "Zeichensetzung: Komma",
+  sub: ["yan cümle önce ve sonra virgül", "ilgi cümlesi iki yanda", "zu-mastarda virgül: genişletilmiş mastar öbeği, um / ohne / statt, tek sözcüklü mastar, çok parçalı yüklem", "und / oder önünde virgül yok (sayımda)", "doğrudan konuşma: „…“"],
+  goals: ["Ana ve yan cümle arasına virgül koyar; ortadaki yan ve ilgi cümlesini iki virgülle ayırır.", "zu-mastarda virgülün zorunlu olduğu (genişletilmiş öbek, um/ohne/statt), isteğe bağlı olduğu (tek sözcüklü mastar) ve konmadığı (çok parçalı yüklem) durumları ayırır.", "Sayımda und/oder önüne virgül koymaz; doğrudan konuşmayı Almanca tırnak ve noktalama ile yazar."],
   rules: [
     ["Yan cümleler", "Her yan cümle (dass, weil, wenn, ob, ilgi cümlesi …) virgülle ayrılır; ortadaysa iki yanında virgül.", "Ich glaube, dass er kommt. · Der Mann, der dort steht, ist mein Onkel.", "Türkçede bu virgüller çoğu zaman yoktur; Almancada zorunludur."],
-    ["zu-mastar", "Virgül zorunlu: um, ohne, statt, anstatt, außer, als ile başlıyorsa; bir isme bağlıysa (die Möglichkeit, … zu); işaret sözcüğü varsa (es, daran, darauf). Diğer durumlarda isteğe bağlı.", "Ich lerne, um die Prüfung zu bestehen. · Ich denke daran, dich anzurufen.", "Ich versuche(,) pünktlich zu sein. — virgül isteğe bağlı."],
+    ["zu-mastar", "Resmî kurala (2024) göre zu-mastar öbeği bir yan cümle gibi virgülle ayrılır: başka sözcüklerle genişletilmişse (Ich versuche, pünktlich zu sein. Ich habe vergessen, dich anzurufen.) ve her zaman um, ohne, statt, anstatt, außer, als ile başlıyorsa. Tek sözcüklü (genişletilmemiş) mastarda virgül isteğe bağlıdır: Ich versuche(,) abzunehmen. zu-mastar çekimli fiille birlikte çok parçalı bir yüklem oluşturuyorsa virgül konmaz: Du brauchst nicht zu kommen. Er scheint zu schlafen. Der Antrag ist einzureichen.", "Ich lerne, um die Prüfung zu bestehen. · Ich versuche, jeden Tag Deutsch zu lernen. · Ich versuche(,) abzunehmen.", "Eski (2006) kuralda genişletilmiş mastarda da virgül çoğu zaman isteğe bağlıydı; bu artık güncel değildir."],
     ["Sayım ve konuşma", "Sayımda öğeler virgülle ayrılır, son öğenin önündeki und/oder önüne virgül konmaz. Doğrudan konuşma: „…“, sonra virgül: „Ich komme“, sagte er.", "Ich kaufe Brot, Käse und Milch.", "aber, sondern, doch önünde virgül zorunlu: Er ist klein, aber stark."]
   ],
   tables: [["Virgül kuralları", ["Durum", "Örnek"], [["Ana + yan", "Ich bleibe zu Hause, weil ich krank bin."], ["Yan + ana", "Wenn ich Zeit habe, komme ich."], ["Ortada ilgi cümlesi", "Das Buch, das ich lese, ist spannend."], ["um / ohne / statt + zu", "Er ging, ohne zu bezahlen."], ["Sayım", "Ich spreche Türkisch, Deutsch und Englisch."], ["aber / sondern", "Nicht heute, sondern morgen."], ["Doğrudan konuşma", "„Ich bin müde“, sagte sie."]]]],
@@ -241,7 +241,7 @@ L({ id: "B1-34", cv: 2, related: ["B1-12", "B1-11", "B1-25"], src: "Zeichensetzu
   ],
   cmp: [
     ["Sayım / iki ana cümle", [["Ich kaufe Brot, Käse und Milch.", "Ekmek, peynir ve süt alıyorum."], ["Ich koche(,) und mein Mann deckt den Tisch.", "Ben yemek yapıyorum, eşim sofrayı kuruyor."]], "Sayımda virgül yok; iki ana cümlede und önündeki virgül isteğe bağlı."],
-    ["Zorunlu / isteğe bağlı (zu)", [["Ich lerne, um die Prüfung zu bestehen.", "um … zu: zorunlu"], ["Ich versuche(,) pünktlich zu sein.", "isteğe bağlı"]], "um/ohne/statt, isim ve işaret sözcüğünde zorunlu."]
+    ["Zorunlu / isteğe bağlı (zu)", [["Ich versuche, pünktlich zu sein.", "genişletilmiş mastar: virgül zorunlu"], ["Ich versuche(,) abzunehmen.", "tek sözcüklü mastar: virgül isteğe bağlı"]], "Genişletilmiş öbekte ve um/ohne/statt ile virgül zorunlu; tek sözcüklü mastarda isteğe bağlı; çok parçalı yüklemde (Du brauchst nicht zu kommen) virgül yok."]
   ],
   err: [
     ["Ich glaube dass er kommt.", "Ich glaube, dass er kommt.", "dass önünde virgül."],
@@ -249,12 +249,12 @@ L({ id: "B1-34", cv: 2, related: ["B1-12", "B1-11", "B1-25"], src: "Zeichensetzu
     ["Ich kaufe Brot, Käse, und Milch.", "Ich kaufe Brot, Käse und Milch.", "und önünde virgül yok."],
     ["Er ging ohne zu bezahlen.", "Er ging, ohne zu bezahlen.", "ohne … zu: zorunlu virgül."]
   ],
-  mem: [["rule", "Fiil sona gidiyorsa virgül kapıyı açar: …, dass … / …, weil … / …, der …"], ["image", "Ortadaki yan cümle iki virgül arasında bir sandviç."]],
+  mem: [["rule", "Yan cümleyi virgül ayırır; çoğu zaman fiil sona gider: …, dass … / …, weil … / …, der … Ama bağlaçsız yan cümleler de virgül alır: Hätte ich Zeit, käme ich. Ich glaube, er kommt."], ["image", "Ortadaki yan cümle iki virgül arasında bir sandviç."]],
   q: [
     mc("Doğru noktalama hangisi?", ["Ich glaube, dass er morgen kommt.", "Ich glaube dass er morgen kommt.", "Ich glaube, dass, er morgen kommt."], 0, "dass önünde virgül."),
     mc("Doğru noktalama hangisi?", ["Das Buch, das ich lese, ist spannend.", "Das Buch, das ich lese ist spannend.", "Das Buch das ich lese, ist spannend."], 0, "İki virgül."),
     mc("Doğru noktalama hangisi?", ["Ich kaufe Brot, Käse und Milch.", "Ich kaufe Brot, Käse, und Milch.", "Ich kaufe Brot Käse und Milch."], 0, "und önünde virgül yok."),
-    mc("Hangisinde virgül ZORUNLU?", ["Er ging, ohne zu bezahlen.", "Ich versuche, pünktlich zu sein.", "Er hofft, bald zu kommen."], 0, "ohne … zu: zorunlu; diğerlerinde isteğe bağlı."),
+    mc("Hangisinde virgül KONMAZ?", ["Du brauchst nicht zu kommen.", "Er ging(,) ohne zu bezahlen.", "Ich versuche(,) pünktlich zu sein."], 0, "brauchen + zu çok parçalı yüklem: virgül yok. ohne … zu ve genişletilmiş zu-mastar öbeğinde virgül zorunludur: Er ging, ohne zu bezahlen. Ich versuche, pünktlich zu sein."),
     mc("Doğru doğrudan konuşma hangisi?", ["„Ich komme gleich“, sagte er.", "„Ich komme gleich.“ sagte er.", "\"Ich komme gleich\" sagte er."], 0, "Alıntıdan sonra virgül, nokta yok."),
     mc("Doğru noktalama hangisi?", ["Sie ist nicht reich, aber glücklich.", "Sie ist nicht reich aber glücklich.", "Sie ist nicht reich, aber, glücklich."], 0, "aber önünde virgül."),
     vk(fix("Ich glaube dass er kommt.", ["Ich glaube, dass er kommt."], "Virgül.")),
