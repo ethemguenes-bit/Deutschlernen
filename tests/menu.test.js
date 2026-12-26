@@ -13,7 +13,7 @@ ok(JSON.stringify(groups) === JSON.stringify(['Öğren', 'Pratik', 'Sınav hazı
 const want = {
   'Öğren': ['Öğrenme yolu', 'Gramer', 'Kelimeler', 'Fiiller', 'Hikâyeler', 'Poliglot yolu'],
   'Pratik': ['Konuşma pratiği', 'Cümleler', 'Kalıp blokları', 'Soru bankası', 'Akıllı tekrar'],
-  'Sınav hazırlığı': ['DTZ A2–B1', 'Goethe', 'telc', 'Mektuplar', 'Ön ekli fiiller', 'Sınav performansım'],
+  'Sınav hazırlığı': ['DTZ A2–B1', 'Goethe', 'telc', 'B1 Denemeleri', 'Mektuplar', 'Ön ekli fiiller', 'Sınav performansım'],
   'Araçlar': ['Cep kılavuzu', 'İlerlemem', 'Ayarlar'],
 };
 let g = null; const got = {};
