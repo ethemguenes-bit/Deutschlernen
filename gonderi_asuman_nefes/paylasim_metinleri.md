@@ -141,3 +141,31 @@ Tek bir paylaşım bir hayata nefes olabilir. 🤍
 Bölüm 1: "Ben Vitamin Yazmam" | Asuman Birinci'ye Nefes Ol (1/2)
 Bölüm 2: "Her Gün Daha Kötüye" | Asuman Birinci'ye Nefes Ol (2/2)
 ```
+
+## Bölüm 1/2: YouTube Shorts
+**Başlık:**
+```
+"Ben Vitamin Yazmam" | Asuman Birinci'ye Nefes Ol (1/2)
+```
+**Açıklama:**
+```
+Öğretmen ve 3 çocuk annesi Asuman Birinci 28 Mayıs 2024'ten beri cezaevinde. Eşi Eyüp Birinci, eşinin içeri girdiğinden beri tedavi göremediğini, kurum doktorunun sevk yapmadığını ve vitamin istediğinde "Ben vitamin yazmam" cevabını aldığını anlatıyor.
+Aile, tedavisinin bir an önce yapılmasını istiyor. 2. bölüm kanalda.
+İfadeler Eyüp Birinci'ye aittir.
+
+#AsumanBirinciyeNefesOl #hastamahpuslar #insanhakları #shorts
+```
+
+## Bölüm 2/2: YouTube Shorts
+**Başlık:**
+```
+"Her Gün Daha Kötüye" | Asuman Birinci'ye Nefes Ol (2/2)
+```
+**Açıklama:**
+```
+Eşi Eyüp Birinci'ye göre cezaevindeki öğretmen Asuman Birinci çok halsiz, yerinden kalkamıyor ve ancak arkadaşlarının desteğiyle yaşamını sürdürebiliyor. 3 çocuk annesi olan Asuman Birinci'nin ailesi, tedavisinin bir an önce yapılmasını istiyor.
+1. bölüm kanalda.
+İfadeler Eyüp Birinci'ye aittir.
+
+#AsumanBirinciyeNefesOl #hastamahpuslar #hastahakları #shorts
+```
