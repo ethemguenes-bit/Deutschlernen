@@ -1,0 +1,54 @@
+{
+ "_aciklama": "Pakete sessizce dokunulmaz: her düzeltme kaynak kimliği, alan, eski ve yeni değer ve gerekçeyle burada durur. Derleyici eski değerin kaynakla birebir aynı olduğunu denetler.",
+ "duzeltmeler": [
+  {
+   "id": "shg_a1_personalpronomen_ex01",
+   "alan": "tr",
+   "eski": "Otobüs zamanında geliyor.",
+   "yeni": "Otobüs geliyor. Zamanında.",
+   "neden": "Almanca iki cümle (Der Bus kommt. Er ist pünktlich.); çeviri ikinci cümledeki er zamirini, yani dersin konusunu kaybediyordu."
+  },
+  {
+   "id": "shg_a1_possessivartikel_q03",
+   "alan": "promptDe",
+   "eski": "Frau Kaya, ist das ___ Schlüssel?",
+   "yeni": "Frau Kaya, ist das ___ Schlüssel? (sizin, resmî)",
+   "neden": "İpucu olmadan küçük harfli ihr de doğru olabilir (Frau Kaya'ya başka bir kadının anahtarı soruluyorsa). Diğer sorulardaki gibi ipucu eklendi."
+  },
+  {
+   "id": "shg_a2_lokale_praep_q02",
+   "alan": "promptDe",
+   "eski": "Ich gehe ___ Haus. (eve)",
+   "yeni": "Ich gehe ___ Hause. (eve)",
+   "neden": "Açıklama sabit ifade nach Hause diyor; istemde Haus yazıyordu (nach Haus konuşma dilinde var ama dersin öğrettiği biçim değil)."
+  },
+  {
+   "id": "shg_a2_perfekt_sein_q03",
+   "alan": "promptDe",
+   "eski": "Ihr ___ gestern geblieben.",
+   "yeni": "Ihr ___ gestern lange geblieben.",
+   "neden": "Tümleçsiz 'Ihr seid gestern geblieben.' anlamca eksik kalıyordu."
+  },
+  {
+   "id": "shg_a2_modalpartikeln_ex01",
+   "alan": "tr",
+   "eski": "Bir pencereden baksana!",
+   "yeni": "Pencereden bir baksana!",
+   "neden": "Türkçe söz dizimi: 'bir' pencereyi değil eylemi yumuşatır."
+  },
+  {
+   "id": "shg_a2_adjektiv_nom_akk",
+   "alan": "explanationTr",
+   "eski": "İsim önündeki sıfat artikel türüne ve hâle göre ek alır. Belirli artikelden sonra çoğu Nominativ tekilde -e, eril Akkusativ'de -en; belirsiz artikel artikelin eksik cinsiyet işaretini sıfat taşır.",
+   "yeni": "İsim önündeki sıfat artikel türüne ve hâle göre ek alır. Belirli artikelden sonra çoğu Nominativ tekilde -e, eril Akkusativ'de -en olur; belirsiz artikelden sonra artikelde eksik kalan cinsiyet işaretini sıfat taşır (ein netter Mann, ein kleines Haus).",
+   "neden": "Son cümle bozuktu; anlam korunarak düzeltildi ve örnek eklendi."
+  },
+  {
+   "id": "shg_b1_lassen_q03",
+   "alan": "explanationTr",
+   "eski": "Perfekt'te mastar yerine geçen lassen kullanılır.",
+   "yeni": "Başka bir mastarla kullanılan lassen, Perfekt'te Partizip II (gelassen) yerine mastar biçiminde kalır: hat reparieren lassen.",
+   "neden": "Açıklama ters kurulmuştu: mastarın yerine değil, Partizip II'nin yerine mastar (Ersatzinfinitiv) gelir."
+  }
+ ]
+}

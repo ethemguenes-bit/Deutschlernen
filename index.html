@@ -519,6 +519,15 @@ button.a3task{width:100%;font:inherit;color:var(--ink);text-align:left}button.a3
 .a3hint{font-size:12.5px;color:var(--ink-soft);align-self:center}
 /* Sınav hazırlık Aşama 2 (sinav2.js) */
 .a2wrap{display:flex;flex-direction:column;gap:12px}
+.gek-ai{margin:0;padding:8px 11px;border-radius:12px;background:var(--amber-bg);font-size:12.5px;line-height:1.45}
+.gek-q{display:flex;flex-direction:column;gap:8px}.gek-qh{margin:0;display:flex;align-items:center;gap:6px}.gek-p{margin:0;font-size:16px;line-height:1.5}
+.gek-bad{padding:8px 10px;border-left:3px solid var(--red);background:var(--red-bg);border-radius:8px}
+.gek-in{width:100%;box-sizing:border-box;padding:10px;border:1.5px solid var(--line);border-radius:12px;background:var(--sheet);color:var(--ink);font:inherit;font-size:16px;resize:vertical}
+.gek-rule{padding:8px 10px;border-radius:10px;background:var(--accent-bg)}.gek-x{color:var(--red)}.gek-v{color:var(--green);font-weight:700}
+.gek-tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.gek-tbl{border-collapse:collapse;font-size:13.5px;min-width:100%}.gek-tbl caption{text-align:left;font-weight:700;font-size:13px;padding:4px 0}
+.gek-tbl th,.gek-tbl td{border:1px solid var(--line);padding:5px 8px;text-align:left;white-space:nowrap}.gek-tbl th{background:var(--accent-bg)}
+.gek-ex{border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--sheet)}.gek-ex summary{cursor:pointer;font-size:15.5px;font-weight:600}.gek-ex p{margin:6px 0 0;color:var(--ink-soft)}
+.chip.gek-yeni{background:var(--green-bg);color:var(--green)}.chip.gek-kismi{background:var(--amber-bg)}
 .b1card{display:flex;flex-direction:column;gap:10px}.b1card h3{margin:0}
 .b1note{margin:0;padding:9px 11px;border-radius:12px;background:var(--amber-bg);font-size:12.5px;line-height:1.45}
 .b1tbl{width:100%;border-collapse:collapse;font-size:13.5px}.b1tbl td,.b1tbl th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.b1tbl td:last-child,.b1tbl th:last-child{text-align:right;white-space:nowrap}
@@ -1203,6 +1212,8 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="telcsb.js?v=147"></script>
 <script src="b1denemeveri.js?v=147"></script>
 <script src="b1deneme.js?v=147"></script>
+<script src="gramerekdizin.js?v=147"></script>
+<script src="gramerek.js?v=147"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5753,9 +5764,10 @@ function gkListHtml() {
   const q = gkQ.trim().toLocaleLowerCase('tr');
   let list = q ? GK.topics.filter(t => (t.id + ' ' + t.de + ' ' + t.tr + ' ' + t.sub).toLocaleLowerCase('tr').includes(q)) : GK.topics.filter(t => t.lv === gkLvl());
   if (gkFavOnly) list = list.filter(t => gkFav(t.id));
-  if (!list.length) return `<div class="sheet empty">${gkFavOnly ? 'Favori gramer konun yok. Bir konunun sayfasındaki ♡ düğmesiyle ekleyebilirsin.' : 'Bu aramayla eşleşen konu yok.'}</div>`;
+  const ek = gkFavOnly ? '' : gekSearchHtml(q);
+  if (!list.length) return `<div class="sheet empty">${gkFavOnly ? 'Favori gramer konun yok. Bir konunun sayfasındaki ♡ düğmesiyle ekleyebilirsin.' : 'Bu aramayla eşleşen konu yok.'}</div>${ek}`;
   return `${q ? `<p class="muted small">${list.length} konu bulundu.</p>` : ''}<ul class="slist gk-list">${list.map(t => `<li><button data-gk="${t.id}">
-    <span class="de" lang="de"><small class="gk-id">${t.id}</small> ${esc(t.de)}</span><span class="tr">${esc(t.tr)}</span><span class="meta">${gkFav(t.id) ? '<span class="chip" aria-label="Favori">♥</span> ' : ''}${gkBadge(t)}</span></button></li>`).join('')}</ul>`;
+    <span class="de" lang="de"><small class="gk-id">${t.id}</small> ${esc(t.de)}</span><span class="tr">${esc(t.tr)}</span><span class="meta">${gkFav(t.id) ? '<span class="chip" aria-label="Favori">♥</span> ' : ''}${gkBadge(t)}</span></button></li>`).join('')}</ul>${ek}`;
 }
 function viewGrammar() {
   if (gkPr && gkTopic === gkPr.id && gkLes(gkPr.id)) return viewGkPractice();
@@ -5764,6 +5776,7 @@ function viewGrammar() {
   const next = GK.topics.find(t => t.lv === lv && !gkDone(t));
   return `<div><h3>Gramer</h3><p class="muted small">A1–C1 müfredatı: ${GK.topics.length} konu, hepsinde tam ders var, ${done} konu tamamlandı.</p></div>
     <button class="lrow" data-tab="soru"><span>❓ <b>Soru bankası</b> · ${SORU_KONU.length} konu, ${soruStat(SORU_KONU).n} soru</span>${CHEV}</button>
+    <button class="lrow" data-tab="gek"><span>➕ <b>Ek gramer pratikleri</b> · A1–B1, ${GEKD.n} kısa ders (özgün paket)</span>${CHEV}</button>
     <form class="hsearch" id="gksearch" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="gkq" type="search" value="${esc(gkQ)}" placeholder="Konu ara: Dativ, weil, A2-11 …" autocomplete="off" spellcheck="false" aria-label="Gramer konusu ara"></form>
     <div class="seg gk-seg" role="group" aria-label="Gramer seviyesi">${GK_LV.map(l => { const T = GK.topics.filter(t => t.lv === l);
       return `<button data-gklv="${l}" aria-pressed="${l === lv}">${l}<br><span class="small muted">${T.filter(gkDone).length}/${T.length}</span></button>`; }).join('')}</div>
@@ -5794,6 +5807,7 @@ function viewGkTopic(t) {
       ${t.rehber.map(r => `<a class="lrow" href="rehber.html#/s/${r}"><span>🧭 <b>Wegweiser:</b> <span lang="de">${esc(GK.rehber[r] || r)}</span></span>${CHEV}</a>`).join('')}
 </section>` : ''}
     ${gkSoruHtml(t)}
+    ${gekTopicHtml(t.id)}
     ${pre.length ? `<section class="gk-sec"><h4>Önerilen ön bilgi</h4><div class="gk-pres">${chips(pre)}</div></section>` : ''}
     ${after.length ? `<section class="gk-sec"><h4>Bu konudan sonra</h4><div class="gk-pres">${chips(after.slice(0, 8))}</div></section>` : ''}
     <p class="muted small">Seviye ataması Satzheft'in önerisidir; resmî bir GER/BAMF ataması değildir.</p>${hataBtn('gramer', t.id, t.de)}`;
@@ -6380,9 +6394,9 @@ function speakTts(text, rate) {
 
 /* ---------- rendering ---------- */
 const TAB_PARENT = { bugun: 'study', b2schmod: 'sinavb2', c1schmod: 'sinavc1', dtzdeneme: 'dtz', dtzdq: 'dtzdeneme', dtzdres: 'dtzdeneme', puanhesap: 'dtz', goetheschmod: 'goetheschreib', goetheschmodq: 'goetheschmod', dtzhoren: 'dtz', dtzlesen: 'dtz', dtzhq: 'dtzhoren', dtzlq: 'dtzlesen', dtzrueck: 'dtzsprech', dtzrueckq: 'dtzrueck', goethemein: 'goetheschreib', goethemeinq: 'goethemein', goethepraes: 'goethesprech', goethepraesq: 'goethepraes', goetherm: 'goethesprech', dtz: 'study', dtzschreib: 'dtz', dtzsprech: 'dtz', goethe: 'study', goetheschreib: 'goethe', goethesprech: 'goethe', gramer: 'study', sinavb2: 'study', sinavc1: 'study', besser: 'kelime', besserk: 'besser', bessert: 'besserk', bessers: 'besserk', onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', film: 'cumle', soru: 'study', sorut: 'soru', read: 'study', game: 'kelime' };
-Object.assign(TAB_PARENT, { b1d: 'study', b1dq: 'b1d', b1dres: 'b1d', sinavb2: 'goetheh', sinavc1: 'goetheh', telcb2: 'telc', telcc1: 'telc', telca2b1: 'telc', telcsb: 'telcb2', telcsbq: 'telcsb', sinavperf: 'study', mektup: 'study', yol: 'study', fiil: 'study', konus: 'study', tekrarm: 'study', goetheh: 'study', telc: 'study', pol: 'yol', onek: 'fiil', goethe: 'goetheh' });
+Object.assign(TAB_PARENT, { gek: 'read', gekd: 'gek', b1d: 'study', b1dq: 'b1d', b1dres: 'b1d', sinavb2: 'goetheh', sinavc1: 'goetheh', telcb2: 'telc', telcc1: 'telc', telca2b1: 'telc', telcsb: 'telcb2', telcsbq: 'telcsb', sinavperf: 'study', mektup: 'study', yol: 'study', fiil: 'study', konus: 'study', tekrarm: 'study', goetheh: 'study', telc: 'study', pol: 'yol', onek: 'fiil', goethe: 'goetheh' });
 const NAV_OF = { bugun: 'study', b2schmod: 'study', c1schmod: 'study', dtzdeneme: 'study', dtzdq: 'study', dtzdres: 'study', puanhesap: 'study', goetheschmod: 'study', goetheschmodq: 'study', dtzhoren: 'study', dtzlesen: 'study', dtzhq: 'study', dtzlq: 'study', dtzrueck: 'study', dtzrueckq: 'study', goethemein: 'study', goethemeinq: 'study', goethepraes: 'study', goethepraesq: 'study', goetherm: 'study', dtz: 'study', dtzschreib: 'study', dtzsprech: 'study', goethe: 'study', goetheschreib: 'study', goethesprech: 'study', gramer: 'study', sinavb2: 'study', sinavc1: 'study', besser: 'study', besserk: 'study', bessert: 'study', bessers: 'study', onek: 'study', onekr: 'study', onekt: 'study', onekd: 'study', pol: 'study', polst: 'study', polc: 'study', polr: 'study', insa: 'study', kilavuz: 'study', kilkonu: 'study', kilkart: 'study', tanit: 'study', tanitmetin: 'study', blok: 'study', blokdetay: 'study', kutuphane: 'study', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'study', film: 'study', soru: 'study', sorut: 'study', read: 'study', game: 'study', quiz: 'study' };
-Object.assign(NAV_OF, { b1d: 'study', b1dq: 'study', b1dres: 'study', telcb2: 'study', telcc1: 'study', telca2b1: 'study', telcsb: 'study', telcsbq: 'study', sinavperf: 'study', mektup: 'study', yol: 'study', fiil: 'study', konus: 'study', tekrarm: 'study', goetheh: 'study', telc: 'study' });
+Object.assign(NAV_OF, { gek: 'study', gekd: 'study', b1d: 'study', b1dq: 'study', b1dres: 'study', telcb2: 'study', telcc1: 'study', telca2b1: 'study', telcsb: 'study', telcsbq: 'study', sinavperf: 'study', mektup: 'study', yol: 'study', fiil: 'study', konus: 'study', tekrarm: 'study', goetheh: 'study', telc: 'study' });
 function renderHeader() {
   const hb = $('.hback'); if (hb) hb.hidden = !TAB_PARENT[tab];
   $('#hStreak').textContent = streak();
@@ -6444,6 +6458,8 @@ function render() {
   else if (tab === 'telcsbq') v.innerHTML = viewTelcSbQ();
   else if (tab === 'sinavperf') v.innerHTML = viewSinavPerf();
   else if (tab === 'b1d') v.innerHTML = viewB1D();
+  else if (tab === 'gek') v.innerHTML = viewGek();
+  else if (tab === 'gekd') v.innerHTML = viewGekD();
   else if (tab === 'b1dq') v.innerHTML = viewB1DRun();
   else if (tab === 'b1dres') v.innerHTML = viewB1DRes();
   else if (tab === 'kelime') v.innerHTML = viewKelime();
@@ -8510,6 +8526,7 @@ document.addEventListener('click', e => {
   if (besHandle(t, t.dataset.act)) return;
   if (sbHandle(t, t.dataset.act)) return;
   if (b1dHandle(t, t.dataset.act)) return;
+  if (gekHandle(t, t.dataset.act)) return;
   if (s3Handle(t, t.dataset.act)) return;
   if (s2Handle(t, t.dataset.act)) return;
   if (t.dataset.gde || t.dataset.gtr) { gameTap(t); return; }
