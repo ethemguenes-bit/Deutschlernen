@@ -877,7 +877,7 @@ Süre: [ör. 50 sn]; [İstersen: anlam bütünlüğü bozulmadan iki bölüme b�
 - Altyazı: Montserrat ExtraBold 58, kelime kelime griden beyaza; anahtar kelime kırmızı kutu.
 - Alt: zayıf ve düzensiz atan kırmızı EKG çizgisi (rakam yok).
 - Kesitler arası 0,12 sn beyaz parlama.
-- Kapanış (6 sn, siyah): sayaç rakamları + "Basın toplantısındaki talepler:" 3 madde + kırmızı/beyaz dev çağrı (ör. TAYFUN KAHRAMAN / TAHLİYE EDİLSİN). Bölünmüş 1. bölümde talepler yerine en güçlü alıntı + konuşmacı adı + kısa çağrı.
+- Kapanış (6 sn, siyah): sayaç rakamları + "Basın toplantısındaki talepler:" 3 madde + kırmızı/beyaz dev çağrı (ör. İNSAN HAYATI / ESAS ALINSIN). Bölünmüş 1. bölümde talepler yerine en güçlü alıntı + konuşmacı adı + kısa çağrı.
 - Varyant (tek kişi tanıklığı, ör. Asuman Birinci'ye Nefes Ol): sayaç yok, tam ekran dikey video, açılışta dev Anton iki satır, kapanışta kişi kartı + "TEDAVİSİ YAPILSIN."
 - Videoda hashtag yok; kayıt eskiyse SON DAKİKA/CANLI yok.""",
  gorsel=KAPAK_N("Sayaç Monitör", "Düzen: üstte iki sayaç (beyaz/kırmızı), ortada konuşmacının gerçek karesi, sol altta kırmızı damga, altta kalp çizgisi."),
