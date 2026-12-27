@@ -126,11 +126,10 @@ nav.tabs .inner{display:grid;grid-template-columns:repeat(5,1fr)}
 .sllab{font-size:12px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.05em;font-weight:600}
 .slcells{display:flex;flex-wrap:wrap;gap:5px}
 .sl{display:inline-block;font-family:var(--f-sent);font-size:16px;padding:4px 9px;border-radius:7px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink)}
-.sl-v{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
-.sl-v2{border-color:var(--accent);color:var(--accent);font-weight:600;background:var(--sheet)}
-.sl-s{background:var(--green-bg);border-color:transparent;color:var(--green)}
-.sl-c{background:var(--amber-bg);border-color:transparent;color:var(--amber);font-weight:600}
-.sl-n{background:var(--red-bg);border-color:transparent;color:var(--red)}
+.sl-v{background:var(--rl-v);border-color:var(--rl-v);color:var(--sheet);font-weight:600}
+.sl-v2{border-color:var(--rl-v);color:var(--rl-v);font-weight:600;background:var(--sheet)}
+.sl-s,.sl-c,.sl-n{border-color:transparent;color:var(--rl);background:color-mix(in srgb,var(--rl) 13%,var(--sheet))}.sl-s{--rl:var(--rl-s)}.sl-c{--rl:var(--rl-c);font-weight:600}.sl-n{--rl:var(--rl-n)}
+.sl-g{border:1.5px dashed var(--ink-soft)}
 .sllegend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--ink-soft)}
 .sllegend span{display:inline-flex;align-items:center;gap:5px}
 .sllegend i.sl{width:14px;height:14px;padding:0;border-radius:4px}
@@ -691,55 +690,75 @@ header.top .hleft{flex:1 1 auto;overflow:hidden}.hchips{flex:none}
 .gpst small{display:block;font-size:12.5px;color:var(--ink-soft)}.gpst .dk{flex:none;text-align:right;font-variant-numeric:tabular-nums}.gpst .dk b{font-size:14px;white-space:nowrap}
 .gptiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.gptiles .tile{font:inherit;color:var(--ink);text-align:left;padding:12px;min-width:0}.gptiles .tile strong{font-size:20px;white-space:nowrap}.gptiles .tile span{line-height:1.3}
 .gpweek{display:flex;flex-direction:column;gap:10px}.gpweek h2,.gpweek p{margin:0}
-/* Gramer defteri (ortak bileşen .nb): krem kareli kâğıt, spiral, Kalam el yazısı. Mavi = Almanca örnek, kırmızı = hata/düzeltme, yeşil = doğru, sarı = fosforlu kural.
-   Kâğıt açık ve koyu temada aynı kalır (gerçek defter); renkler .nb içinde yerel değişkenlerle verilir. Fontlar yerel: fonts/Kalam-*.woff2 (OFL, fonts/OFL-Kalam.txt). */
+/* Gramer defteri (ortak bileşen .nb): krem kareli kâğıt, spiral, Kalam el yazısı. Sarı = fosforlu kural; hata ✗ ve üstü çizili, doğru ✓ ile de işaretlidir.
+   Yazı tipi, boyut ve sayfa rengi ayarlanır (nbUygula): data-nbf, --nbz, data-nb. Renkler .nb içinde değişkenlerle verilir. Fontlar yerel: fonts/Kalam-*.woff2 (OFL, fonts/OFL-Kalam.txt). */
 @font-face{font-family:'Kalam';font-weight:400;font-display:swap;src:url(fonts/Kalam-Regular.woff2) format('woff2')}
 @font-face{font-family:'Kalam';font-weight:700;font-display:swap;src:url(fonts/Kalam-Bold.woff2) format('woff2')}
-.nb{--nb-ink:#214d86;--nb-de:#173f79;--nb-mut:#5e6f84;--nb-red:#af3b39;--nb-green:#316848;--nb-paper:#fffcf2;--nb-navy:#20345f;--nb-hl:#ffe793aa;
+.nb{--nb-ink:#214d86;--nb-de:#173f79;--nb-mut:#5e6f84;--nb-red:#af3b39;--nb-green:#316848;--nb-paper:#fffcf2;--nb-navy:#20345f;--nb-hl:#ffe793aa;--nb-f:'Kalam',cursive;--nb-card2:#fffcf2b0;--nb-brown:#715d45;--nb-tr:#5f6a73;--nb-bd:#557aa199;--nb-grid:#b5c7db55;--nb-note:#fff0aa;--nb-kenar:#d7918d9c;--nb-golge:0 2px 6px #433e2923,3px 4px 0 #e7e2d4,6px 6px 0 #d9d4c7;--rl-s:#1f56b5;--rl-v:#bd2b26;--rl-n:#20704a;--rl-c:#a04d00;--rl-p:#7436b0;--amber:#8a5a00;--amber-bg:#fbeecb;--paper:#fffcf2;
   --ink:var(--nb-ink);--ink-soft:var(--nb-mut);--line:#b5c7db99;--sheet:#fffcf7;--bg:#fffcf2;--accent:#214d86;--accent-bg:#e8eef4;--green:var(--nb-green);--green-bg:#dcefd9;--red:var(--nb-red);--red-bg:#fae3da;
   position:relative;isolation:isolate;border-radius:9px 5px 5px 9px;background-color:var(--nb-paper);color:var(--nb-ink);
-  background-image:linear-gradient(to right,#b5c7db55 1px,transparent 1px),linear-gradient(to bottom,#b5c7db55 1px,transparent 1px);background-size:18px 18px;
-  box-shadow:0 2px 6px #433e2923,3px 4px 0 #e7e2d4,6px 6px 0 #d9d4c7;padding:20px 16px 20px 42px;margin:0 6px 8px 4px;font:400 17px/1.48 'Kalam',cursive;display:flex;flex-direction:column;gap:0}
-.nb:before{content:"";position:absolute;inset:0 auto 0 30px;border-left:1.5px solid #d7918d9c;z-index:-1}
+  background-image:linear-gradient(to right,var(--nb-grid) 1px,transparent 1px),linear-gradient(to bottom,var(--nb-grid) 1px,transparent 1px);background-size:18px 18px;
+  box-shadow:var(--nb-golge);padding:20px 16px 20px 42px;margin:0 6px 8px 4px;font:400 calc(17px*var(--nbz,1))/1.48 var(--nb-f);display:flex;flex-direction:column;gap:0}
+.nb:before{content:"";position:absolute;inset:0 auto 0 30px;border-left:1.5px solid var(--nb-kenar);z-index:-1}
 .nb-rings{position:absolute;left:-5px;top:14px;bottom:10px;width:30px;pointer-events:none;overflow:hidden;padding-top:2px}
 .nb-rings i{display:block;width:21px;height:7px;margin:0 0 27px;position:relative;background:linear-gradient(#c4c6c5,#747b80 40%,#d7d9d7 65%,#858b8e);border-radius:8px;box-shadow:0 1px 2px #43474955}
 .nb-rings i:after{content:"";position:absolute;right:-4px;top:-2px;width:9px;height:11px;border-radius:50%;background:#bfb59e;box-shadow:inset 1px 1px 2px #6b604a80;z-index:-1}
-.nb-meta{font-size:13px;font-weight:700;letter-spacing:.045em;color:#715d45;display:flex;justify-content:space-between;align-items:center}
-.nb h1{font:700 32px/1.18 'Kalam',cursive;letter-spacing:-1px;margin:4px 0 2px;color:var(--nb-ink);align-self:flex-start;overflow-wrap:anywhere}
+.nb-meta{font-size:calc(13px*var(--nbz,1));font-weight:700;letter-spacing:.045em;color:var(--nb-brown);display:flex;justify-content:space-between;align-items:center}
+.nb h1{hyphens:auto;font:700 calc(32px*min(var(--nbz,1),1.1))/1.18 var(--nb-f);letter-spacing:-1px;margin:4px 0 2px;color:var(--nb-ink);align-self:flex-start;overflow-wrap:anywhere}
 .nb h1:after{content:"";display:block;height:4px;border-top:2px solid #b74943;border-radius:55% 43% 0 0;transform:rotate(-1.2deg)}
-.nb-sub{font-size:18px;line-height:1.3;color:#425b77;margin:0 0 6px}
+.nb-sub{font-size:calc(18px*var(--nbz,1));line-height:1.3;color:var(--nb-mut);margin:0 0 6px}
 .nb .sheet{background:none;border:0;box-shadow:none;padding:0;border-radius:0}
-.nb .gk-sec{gap:6px}.nb .gk-sec+.gk-sec{border-top:1.5px dashed #7b96b48c;margin-top:14px;padding-top:12px}
-.nb .gk-sec h4{font:700 22px/1.2 'Kalam',cursive;margin:0 0 2px;color:var(--nb-ink);align-self:flex-start}
+.nb .gk-sec{gap:6px}.nb .gk-sec+.gk-sec{border-top:1.5px dashed var(--nb-bd);margin-top:14px;padding-top:12px}
+.nb .gk-sec h4{font:700 calc(22px*var(--nbz,1))/1.2 var(--nb-f);margin:0 0 2px;color:var(--nb-ink);align-self:flex-start}
 .nb .gk-sec h4,.nb-mk{background:linear-gradient(transparent 15%,var(--nb-hl) 15%,var(--nb-hl) 87%,transparent 87%);padding:0 4px}
-.nb .gk-sec p,.nb .tips li{font-size:17px;line-height:1.45}.nb .small,.nb .muted.small,.nb .gk-sec .small{font-size:15px}.nb .muted{color:var(--nb-mut)}
-.nb .gk-sec h5{font:700 19px/1.3 'Kalam',cursive;margin:8px 0 2px;color:var(--nb-ink)}
+.nb .gk-sec p,.nb .tips li{font-size:calc(17px*var(--nbz,1));line-height:1.45}.nb .small,.nb .muted.small,.nb .gk-sec .small{font-size:calc(15px*var(--nbz,1))}.nb .muted{color:var(--nb-mut)}
+.nb .gk-sec h5{font:700 calc(19px*var(--nbz,1))/1.3 var(--nb-f);margin:8px 0 2px;color:var(--nb-ink)}
 .nb .gk-rule+.gk-rule,.nb .gk-cmp+.gk-cmp,.nb .gk-err+.gk-err,.nb .gk-prod+.gk-prod{border-top:0;margin-top:10px;padding-top:0}
-.nb .gk-f{font:700 17.5px/1.35 'Kalam',cursive;color:var(--nb-ink);background:#fffcf2b0;border:1.5px solid #315a84aa;border-radius:2px 6px 3px 5px;padding:8px 11px 7px;margin:6px 0 4px}
-.nb .de{font:400 20px/1.38 'Kalam',cursive;color:var(--nb-de)}.nb .tr{font-size:16px;line-height:1.25;color:#657079;margin-top:2px}
-.nb .gk-an{font-size:15px;color:#715d45}
+.nb .gk-f{font:700 calc(17.5px*var(--nbz,1))/1.35 var(--nb-f);color:var(--nb-ink);background:var(--nb-card2);border:1.5px solid var(--nb-bd);border-radius:2px 6px 3px 5px;padding:8px 11px 7px;margin:6px 0 4px}
+.nb .de{font:400 calc(20px*var(--nbz,1))/1.38 var(--nb-f);color:var(--nb-de)}.nb .tr{font-size:calc(16px*var(--nbz,1));line-height:1.25;color:var(--nb-tr);margin-top:2px}
+.nb .gk-an{font-size:calc(15px*var(--nbz,1));color:var(--nb-brown)}
 .nb .exlist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}.nb .exlist li{display:flex;gap:8px;align-items:flex-start;justify-content:space-between;border:0;padding:0;background:none}
-.nb .iconbtn{background:#fffcf7;border:1.3px solid #557aa1;color:var(--nb-ink);border-radius:5px 3px 6px 4px;flex:0 0 auto}
+.nb .iconbtn{background:var(--sheet);border:1.3px solid var(--nb-bd);color:var(--nb-ink);border-radius:5px 3px 6px 4px;flex:0 0 auto}
 .nb .gk-err .bad{color:var(--nb-red)}.nb .gk-err .bad .nb-x{text-decoration:line-through;text-decoration-thickness:1.5px}.nb .gk-err .good{color:var(--nb-green)}
-.nb .gk-err p.bad,.nb .gk-err p.good,.nb .gk-err p.soft{font-size:18px}
-.nb-note{position:relative;margin:4px 4px 2px 0;background:#fff0aa;box-shadow:1px 3px 4px #a28b3c27;border-radius:0 3px 3px 3px;padding:9px 12px;transform:rotate(-.6deg);color:#394f6a}
+.nb .gk-err p.bad,.nb .gk-err p.good,.nb .gk-err p.soft{font-size:calc(18px*var(--nbz,1))}
+.nb-note{position:relative;margin:4px 4px 2px 0;background:var(--nb-note);box-shadow:1px 3px 4px #a28b3c27;border-radius:0 3px 3px 3px;padding:9px 12px;transform:rotate(-.6deg);color:var(--nb-ink)}
 .nb-note:after{content:"";position:absolute;top:-5px;right:13px;width:57px;height:12px;background:#e0c99a90;transform:rotate(5deg)}
-.nb-note b{color:#a44936;font-size:19px}.nb-note ul{margin:4px 0 0;padding-left:18px}
-.nb .gk-tw{overflow-x:auto}.nb .gk-tb{border-collapse:collapse;width:100%;font:400 16px/1.3 'Kalam',cursive;color:var(--nb-ink);background:#fffcf2c0}
-.nb .gk-tb th,.nb .gk-tb td{border:1.3px solid #557aa180;padding:5px 7px;text-align:left;vertical-align:top;overflow-wrap:anywhere;hyphens:auto}.nb .gk-tb thead th{font-weight:700;background:#ffe7934d}
-.nb .gk-tb td{color:var(--nb-de)}.nb .gk-tb tbody th{font-weight:700}
-.nb .btn{font:700 17px 'Kalam',cursive;border:1.3px solid #557aa1;border-radius:5px 3px 6px 4px;background:#fffcf7;color:var(--nb-ink);min-height:44px}
+.nb-note b{color:var(--nb-red);font-size:calc(19px*var(--nbz,1))}.nb-note ul{margin:4px 0 0;padding-left:18px}
+.nb .gk-tw{overflow-x:auto}.nb .gk-tb{border-collapse:collapse;width:100%;font:400 calc(16px*var(--nbz,1))/1.3 var(--nb-f);color:var(--nb-ink);background:var(--nb-card2)}
+.nb .gk-tb th,.nb .gk-tb td{border:1.3px solid var(--nb-bd);padding:5px 7px;text-align:left;vertical-align:top;overflow-wrap:anywhere;hyphens:auto}.nb .gk-tb thead th{font-weight:700;background:var(--nb-hl)}
+.nb .gk-tb tbody tr:nth-child(even)>*{background:var(--nb-card2)}.nb .gk-tb td{color:var(--nb-de);min-width:5.5em}.nb .gk-tb tbody th{font-weight:700}
+.nb .btn{font:700 calc(17px*var(--nbz,1)) var(--nb-f);border:1.3px solid var(--nb-bd);border-radius:5px 3px 6px 4px;background:var(--sheet);color:var(--nb-ink);min-height:44px}
 .nb .btn.primary{background:var(--nb-navy);border-color:var(--nb-navy);color:#fff}
-.nb .hk-chip{font:700 15px 'Kalam',cursive;background:#fffcf7;border-color:#557aa1;color:var(--nb-ink)}.nb .hk-chip.on{background:#e8eef4}
-.nb .gk-ta,.nb input[type=text]{font:400 19px/1.45 'Kalam',cursive;color:var(--nb-de);background:#fffcf7;border:1.3px solid #557aa1;border-radius:4px 6px 3px 5px}
-.nb .gk-ta{background-image:linear-gradient(transparent 27px,#b5c7db 28px);background-size:100% 28px;line-height:28px;padding:0 8px}
-.nb details summary{cursor:pointer;font-weight:700}.nb .gk-cards li{border-bottom:1px dashed #7b96b48c;padding:6px 0;list-style:none}.nb .gk-cards{padding:0;margin:0}
-.nb .gk-note{background:none}.nb .opt{font:700 18px 'Kalam',cursive;background:#fffcf7;border:1.3px solid #557aa1;border-radius:5px 3px 6px 4px;color:var(--nb-ink)}
-.nb .opt.right{border-color:#36754b;background:#dcefd9;color:#275d3d}.nb .opt.wrong{border-color:#a34942;background:#fae3da;color:#a13932}
+.nb .hk-chip{font:700 calc(15px*var(--nbz,1)) var(--nb-f);background:var(--sheet);border-color:var(--nb-bd);color:var(--nb-ink)}.nb .hk-chip.on{background:var(--accent-bg)}
+.nb .gk-ta,.nb input[type=text]{font:400 calc(19px*var(--nbz,1))/1.45 var(--nb-f);color:var(--nb-de);background:var(--sheet);border:1.3px solid var(--nb-bd);border-radius:4px 6px 3px 5px}
+.nb .gk-ta{background-image:linear-gradient(transparent 27px,var(--line) 28px);background-size:100% 28px;line-height:28px;padding:0 8px}
+.nb details summary{cursor:pointer;font-weight:700}.nb .gk-cards li{border-bottom:1px dashed var(--nb-bd);padding:6px 0;list-style:none}.nb .gk-cards{padding:0;margin:0}
+.nb .gk-note{background:none}.nb .opt{font:700 calc(18px*var(--nbz,1)) var(--nb-f);background:var(--sheet);border:1.3px solid var(--nb-bd);border-radius:5px 3px 6px 4px;color:var(--nb-ink)}
+.nb .opt.right{border-color:var(--green);background:var(--green-bg);color:var(--green)}.nb .opt.wrong{border-color:var(--red);background:var(--red-bg);color:var(--red)}
 .nb .gk-fb.ok b{color:var(--nb-green)}.nb .gk-fb.no b{color:var(--nb-red)}.nb .gk-fb{background:none;border:0;padding:0}
-.nb .gk-tok{font:700 17px 'Kalam',cursive;background:#fffcf7;border:1.3px solid #557aa1;color:var(--nb-ink)}.nb .gk-tok.on{background:#e8eef4}
-.nb .gk-built{background:transparent;border-bottom:1.5px solid #557aa1;border-radius:0}
-.gk-jump{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--bg,var(--paper));padding:6px 0}
+.nb .gk-tok{font:700 calc(17px*var(--nbz,1)) var(--nb-f);background:var(--sheet);border:1.3px solid var(--nb-bd);color:var(--nb-ink)}.nb .gk-tok.on{background:var(--accent-bg)}
+.nb .gk-built{background:transparent;border-bottom:1.5px solid var(--nb-bd);border-radius:0}
+.nb a{color:var(--accent)}.nb{overflow-wrap:anywhere}
+:root[data-nbf="normal"] .nb{--nb-f:var(--f-ui)}:root[data-nbf="normal"] .nb h1{letter-spacing:-.01em}
+:root[data-nb="koyu"] .nb{--nb-ink:#dbe4f7;--nb-de:#b9d0ff;--nb-mut:#a3b0c6;--nb-red:#ff9f97;--nb-green:#86d5a6;--nb-paper:#1b2030;--nb-navy:#3a4ea8;--nb-hl:#6b551f99;--line:#5a6b8a80;--sheet:#232a3d;--bg:#1b2030;--paper:#1b2030;--accent:#9db8ff;--accent-bg:#2c3654;--green-bg:#1f3b2d;--red-bg:#45262a;--amber:#ffcf7a;--amber-bg:#3d3220;
+  --nb-card2:#232a3dcc;--nb-brown:#d1b993;--nb-tr:#aab4c4;--nb-bd:#7d93bd99;--nb-grid:#8fa3c81f;--nb-note:#3b3420;--nb-kenar:#a8605c99;--nb-golge:0 2px 6px #0006,3px 4px 0 #262c3d,6px 6px 0 #202534;--rl-s:#8db8ff;--rl-v:#ff9a92;--rl-n:#84d8a9;--rl-c:#ffb870;--rl-p:#d0a8ff}
+/* Cümle şeması: renk yalnız destek; her öğenin altında yazılı etiketi vardır */
+:root{--rl-s:#1f56b5;--rl-v:#bd2b26;--rl-n:#20704a;--rl-c:#a04d00;--rl-p:#7436b0}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--rl-s:#8db8ff;--rl-v:#ff9a92;--rl-n:#84d8a9;--rl-c:#ffb870;--rl-p:#d0a8ff}}
+:root[data-theme="dark"]{--rl-s:#8db8ff;--rl-v:#ff9a92;--rl-n:#84d8a9;--rl-c:#ffb870;--rl-p:#d0a8ff}
+.rl-s{--rl:var(--rl-s)}.rl-v,.rl-w{--rl:var(--rl-v)}.rl-n{--rl:var(--rl-n)}.rl-c,.rl-r{--rl:var(--rl-c)}.rl-p{--rl:var(--rl-p)}
+.gk-sema{display:flex;flex-wrap:wrap;gap:8px 6px;margin:4px 0 12px}
+.gk-sema>span{display:flex;flex-direction:column;align-items:center;max-width:100%}
+.gk-sema b{font-weight:700;font-size:calc(18px*var(--nbz,1));line-height:1.3;color:var(--rl,var(--ink));border-bottom:3px solid var(--rl,transparent);padding:2px 3px;overflow-wrap:anywhere}
+.gk-sema .rl-v b{background:color-mix(in srgb,var(--rl) 14%,transparent);border:2px solid var(--rl);border-radius:6px;padding:1px 6px}.gk-sema .rl-w b{border-bottom-style:double;border-bottom-width:5px}.gk-sema .rl-g b{border-bottom:2px dashed var(--ink)}
+.gk-sema small{font:600 calc(12.5px*var(--nbz,1))/1.25 var(--f-ui);color:var(--rl,var(--ink-soft));text-align:center;margin-top:2px;max-width:11em}
+.gk-fy{display:flex;flex-wrap:wrap;align-items:center;gap:6px 4px;font-size:calc(19px*var(--nbz,1));line-height:1.4}
+.gk-slot{min-width:44px;min-height:44px;border:2px dashed var(--rl-v);border-radius:8px;background:var(--sheet);color:var(--ink);font:inherit;padding:2px 8px}.gk-slot:disabled{opacity:1}
+.gk-slot.bos{min-width:8px;width:8px;padding:0;border:0;background:none}.gk-slot.ok{border-style:solid;border-color:var(--green);background:var(--green-bg);color:var(--green)}.gk-slot.no{border-style:solid;border-color:var(--red);background:var(--red-bg);color:var(--red);text-decoration:line-through}
+.gk-mod{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border:1px solid var(--line);border-radius:14px;background:var(--sheet)}
+.gk-mod button{min-height:48px;border:0;border-radius:10px;background:none;color:var(--ink);font:inherit;font-weight:700;padding:4px 6px}.gk-mod button small{display:block;font-weight:500;font-size:12.5px;color:var(--ink-soft)}.gk-mod [aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}.gk-mod [aria-pressed="true"] small{color:inherit}
+.nbayar{display:flex;flex-direction:column;gap:8px}.nbayar>span{font-weight:600;font-size:14px}
+.gk-jump{position:sticky;top:0;z-index:5;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;background:var(--bg,var(--paper));padding:6px 0}
 .gk-jump button{min-height:44px;padding:4px 2px;border:1px solid var(--line);border-radius:12px;background:var(--sheet);color:var(--ink);font-size:13.5px;font-weight:600}
 [id^="gks-"]{scroll-margin-top:66px}[id^="gks-"]:focus{outline:none}
 .nb-fav{font-size:20px;line-height:1}.nb-fav[aria-pressed="true"]{color:#c0392b}
@@ -839,7 +858,7 @@ em.tk{background:var(--accent-bg);color:var(--accent)} em.tc{background:var(--am
 .islots{display:flex;gap:5px;flex-wrap:wrap;align-items:flex-end}
 .islots span{display:flex;flex-direction:column;align-items:center;gap:3px}
 .islots i{font-style:normal;font-size:13px;font-weight:700;padding:6px 9px;border-radius:8px;background:var(--paper);border:1px solid var(--line)}
-.islots i.k{background:var(--red-bg);color:var(--red);border-color:transparent}.islots i.v{background:var(--red);color:var(--sheet);border-color:transparent}
+.islots i.k{background:color-mix(in srgb,var(--rl-c) 14%,var(--sheet));color:var(--rl-c);border-color:transparent}.islots i.v{background:var(--rl-v);color:var(--sheet);border-color:transparent}
 .islots small{font-size:10px;color:var(--ink-soft);font-weight:700;text-transform:uppercase}
 .iarr{font-size:12.5px;color:var(--red);font-weight:700}
 .isvg{width:100%;height:auto;display:block}.isvg.sm{max-width:220px;margin:0 auto}
@@ -1169,36 +1188,36 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="blocks.js?v=151"></script>
-<script src="kilavuz.js?v=151"></script>
-<script src="insa.js?v=151"></script>
-<script src="poliglot.js?v=151"></script>
-<script src="onek.js?v=151"></script>
-<script src="hikaye.js?v=151"></script>
-<script src="hikayepilot.js?v=151"></script>
-<script src="okumaveri.js?v=151"></script>
-<script src="gramerkatalog.js?v=151"></script>
-<script src="tekrar.js?v=151"></script>
-<script src="besser.js?v=151"></script>
-<script src="kelimeek.js?v=151"></script>
-<script src="kelimeses.js?v=151"></script>
-<script src="cumleses.js?v=151"></script>
-<script src="ileri.js?v=151"></script>
-<script src="film.js?v=151"></script>
-<script src="sorudizin.js?v=151"></script>
-<script src="sorular.js?v=151"></script>
-<script src="bugun.js?v=151"></script>
-<script src="gunplan.js?v=151"></script>
-<script src="menu.js?v=151"></script>
-<script src="sinav2veri.js?v=151"></script>
-<script src="sinav2.js?v=151"></script>
-<script src="denemeveri.js?v=151"></script>
-<script src="sinav3.js?v=151"></script>
-<script src="telcsb.js?v=151"></script>
-<script src="b1denemeveri.js?v=151"></script>
-<script src="b1deneme.js?v=151"></script>
-<script src="gramerekdizin.js?v=151"></script>
-<script src="gramerek.js?v=151"></script>
+<script src="blocks.js?v=152"></script>
+<script src="kilavuz.js?v=152"></script>
+<script src="insa.js?v=152"></script>
+<script src="poliglot.js?v=152"></script>
+<script src="onek.js?v=152"></script>
+<script src="hikaye.js?v=152"></script>
+<script src="hikayepilot.js?v=152"></script>
+<script src="okumaveri.js?v=152"></script>
+<script src="gramerkatalog.js?v=152"></script>
+<script src="tekrar.js?v=152"></script>
+<script src="besser.js?v=152"></script>
+<script src="kelimeek.js?v=152"></script>
+<script src="kelimeses.js?v=152"></script>
+<script src="cumleses.js?v=152"></script>
+<script src="ileri.js?v=152"></script>
+<script src="film.js?v=152"></script>
+<script src="sorudizin.js?v=152"></script>
+<script src="sorular.js?v=152"></script>
+<script src="bugun.js?v=152"></script>
+<script src="gunplan.js?v=152"></script>
+<script src="menu.js?v=152"></script>
+<script src="sinav2veri.js?v=152"></script>
+<script src="sinav2.js?v=152"></script>
+<script src="denemeveri.js?v=152"></script>
+<script src="sinav3.js?v=152"></script>
+<script src="telcsb.js?v=152"></script>
+<script src="b1denemeveri.js?v=152"></script>
+<script src="b1deneme.js?v=152"></script>
+<script src="gramerekdizin.js?v=152"></script>
+<script src="gramerek.js?v=152"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5430,7 +5449,7 @@ const LESSONS = [
   info: [
     { t: 'table', cols: ['', 'cm', 'cf', 'cn', 'cp'], head: ['', 'eril', 'dişil', 'nötr', 'çoğul'], rows: [
       ['Nominativ (özne)', 'der / ein', 'die / eine', 'das / ein', 'die / —'], ['Akkusativ (nesne)', '**den / einen**', 'die / eine', 'das / ein', 'die / —']] },
-    { t: 'slots', rows: [['Örnek', [['Ich', 's'], ['sehe', 'v'], ['den', 'n'], ['Mann.', 'o']]], ['', [['Der Mann', 's'], ['sieht', 'v'], ['mich.', 'n']]]] }
+    { t: 'slots', rows: [['Örnek', [['Ich', 's'], ['sehe', 'v'], ['den Mann.', 'n']]], ['', [['Der Mann', 's'], ['sieht', 'v'], ['mich.', 'n']]]] }
   ],
   ex: [['Ich kaufe einen Kaffee.', 'Bir kahve alıyorum.'], ['Siehst du den Bus?', 'Otobüsü görüyor musun?'], ['Wir haben keinen Balkon.', 'Balkonumuz yok.'], ['Ich brauche eine Tasche.', 'Bir çantaya ihtiyacım var.'], ['Er trinkt das Wasser.', 'Suyu içiyor.']],
   tips: ['Türkçedeki "-i" hâline benzer: Adamı görüyorum = Ich sehe den Mann.',
@@ -5470,7 +5489,7 @@ const LESSONS = [
   rule: 'İsim "ein"li veya artikelsizse genellikle "kein" kullanılır. Diğer her şey (fiil, sıfat, "der/die/das"lı isim) "nicht" ile olumsuz yapılır. Özel vurgu karşıtlığında başka yapılar da olabilir.',
   info: [
     { t: 'flow', rows: [['Olumsuz yapacağın şey ein/eine ile ya da artikelsiz bir isim mi?', ''], ['Evet → kein / keine / keinen', 'Ich habe ein Auto → Ich habe kein Auto.'], ['Hayır → nicht', 'Ich komme → Ich komme nicht. / Das ist teuer → Das ist nicht teuer.']] },
-    { t: 'slots', rows: [['nicht', [['Ich', 's'], ['arbeite', 'v'], ['heute', 'o'], ['nicht.', 'n']]], ['kein', [['Ich', 's'], ['habe', 'v'], ['keine', 'n'], ['Zeit.', 'o']]]] }
+    { t: 'slots', rows: [['nicht', [['Ich', 's'], ['arbeite', 'v'], ['heute', 'o'], ['nicht.', 'g']]], ['kein', [['Ich', 's'], ['habe', 'v'], ['keine', 'g'], ['Zeit.', 'n']]]] }
   ],
   ex: [['Ich spreche nicht gut Deutsch.', 'Almancam iyi değil.'], ['Das ist nicht mein Handy.', 'Bu benim telefonum değil.'], ['Ich habe keinen Hunger.', 'Aç değilim.'], ['Wir haben keine Kinder.', 'Çocuğumuz yok.'], ['Er kommt heute nicht.', 'Bugün gelmiyor.']],
   tips: ['Türkçedeki "yok" çoğu zaman "kein" olur: Vaktim yok = Ich habe keine Zeit.',
@@ -5701,7 +5720,7 @@ const LEVEL_RANK = { A1: 1, A2: 2, B1: 3, B2: 4, C1: 5, mine: 9 };
 let learnSub = 'grammar';
 let lesson = null; // {id, ans:{}, checked}
 function markup(s) { return esc(s).replace(/\*\*(.+?)\*\*/g, '<b class="hl">$1</b>'); }
-const SLOT_LABEL = { s: 'Özne', v: 'Çekimli fiil', v2: 'Fiilin 2. parçası', c: 'Bağlaç / soru kelimesi', n: 'Nesne / olumsuzluk', o: 'Diğer' };
+const SLOT_LABEL = { s: 'Özne', v: 'Çekimli fiil', v2: 'Fiilin 2. parçası', c: 'Bağlaç / soru kelimesi', n: 'Nesne', g: 'Olumsuzluk', o: 'Diğer' };
 const WECHSEL_SVG = `<svg class="ig-svg" viewBox="0 0 320 160" role="img" aria-label="Solda top kutunun içinde duruyor: Wo? Dativ, im Karton. Sağda top kutuya atılıyor: Wohin? Akkusativ, in den Karton.">
   <defs><marker id="warr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="warrhead"/></marker></defs>
   <text x="80" y="20" class="wt">Wo? → Dativ</text>
@@ -5731,7 +5750,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v151';
+const APP_VER = 'v152';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -5811,17 +5830,18 @@ function gkSoruHtml(t) {
 }
 /* Ders içi hızlı geçiş: ekranın üstünde kalır, uzun derste alıştırmaya kaydırmadan ulaşılır */
 const GK_JUMP = [['kural', 'Kural'], ['ornek', 'Örnekler'], ['alis', 'Alıştırma'], ['konus', 'Konuşma']];
-const gkJumpHtml = () => `<nav class="gk-jump" aria-label="Ders bölümleri">${GK_JUMP.map(([k, l]) => `<button data-act="gkjump" data-v="${k}">${l}</button>`).join('')}</nav>`;
+const gkJumpHtml = () => `<nav class="gk-jump" aria-label="Ders bölümleri">${GK_JUMP.filter(([k]) => k !== 'konus' || !gkHizli()).map(([k, l]) => `<button data-act="gkjump" data-v="${k}">${l}</button>`).join('')}</nav>`;
 function viewGkTopic(t) {
   const pre = t.pre.map(id => GK_BY[id]).filter(Boolean), after = GK.topics.filter(x => x.pre.includes(t.id));
   const chips = arr => arr.map(x => `<button class="gk-pre${gkDone(x) ? ' ok' : ''}" data-gk="${x.id}"><small>${x.id}</small> <span lang="de">${esc(x.de)}</span>${gkDone(x) ? ' ✓' : ''}</button>`).join('');
   const lessons = t.ders.map(id => LESSONS.find(l => l.id === id)).filter(Boolean);
   const nb = gkNb(t.id) && gkLoaded[t.lv], fav = gkFav(t.id);
-  return `<div class="row"><button class="iconbtn" data-act="gkback" aria-label="Konu listesine dön">${ICON.back}</button><span class="chip">${t.lv}</span><span class="chip">${t.id}</span>${gkBadge(t)}<button class="iconbtn nb-fav" data-act="gkfav" aria-pressed="${fav}" aria-label="${fav ? 'Favorilerden çıkar' : 'Konuyu favorilere ekle'}" style="margin-left:auto">${fav ? '♥' : '♡'}</button></div>
-    ${gkLes(t.id) ? gkJumpHtml() : ''}
+  return `<div class="row"><span class="chip">${t.id}</span>${gkBadge(t)}<button class="iconbtn nb-fav" data-act="gkfav" aria-pressed="${fav}" aria-label="${fav ? 'Favorilerden çıkar' : 'Konuyu favorilere ekle'}" style="margin-left:auto">${fav ? '♥' : '♡'}</button><button class="iconbtn" data-act="nbayar" aria-expanded="${nbAcik}" aria-label="Defter görünümü" title="Defter görünümü"><b>Aa</b></button></div>
+    ${nbAcik ? `<section class="sheet">${nbAyarHtml()}</section>` : ''}
+    ${gkLes(t.id) ? gkModHtml() + gkPosHtml(t.id) + gkJumpHtml() : ''}
     ${nb ? '' : `<div><h3 class="stitle" lang="de">${esc(t.de)}</h3><p class="muted" style="margin:0">${esc(t.tr)}</p></div>`}
     ${gkNeedL(t.lv) ? gkLessonHtml(t, gkLes(t.id)) : `<section class="sheet gk-sec">${gkLoadErr[t.lv] ? `<p>Ders dosyası yüklenemedi. İnternet bağlantını kontrol edip yeniden dene.</p><button class="btn" data-act="gkretry">Yeniden dene</button>` : '<p class="muted">Ders yükleniyor…</p>'}</section>`}
-    ${lessons.length || t.rehber.length ? `<section class="sheet gk-sec"><h4>Ek kaynaklar</h4>
+    ${gkHizli() && gkLes(t.id) ? '' : `${lessons.length || t.rehber.length ? `<section class="sheet gk-sec"><h4>Ek kaynaklar</h4>
       ${lessons.map(l => { const st = lessonStat(l.id), other = (GK_OF_LESSON[l.id] || []).filter(x => x !== t.id);
         return `<button class="lrow" data-lesson="${l.id}"><span>📘 <b>Kısa ders:</b> <span lang="de">${esc(l.title)}</span>${st ? ` <small class="muted">· test ${st.score}/${st.total}</small>` : ''}</span>${CHEV}</button>
         ${other.length ? `<p class="muted small">Bu kısa ders şu konuları da işler: ${other.join(', ')}.</p>` : ''}`; }).join('')}
@@ -5830,7 +5850,7 @@ function viewGkTopic(t) {
     ${gkSoruHtml(t)}
     ${gekTopicHtml(t.id)}
     ${pre.length ? `<section class="gk-sec"><h4>Önerilen ön bilgi</h4><div class="gk-pres">${chips(pre)}</div></section>` : ''}
-    ${after.length ? `<section class="gk-sec"><h4>Bu konudan sonra</h4><div class="gk-pres">${chips(after.slice(0, 8))}</div></section>` : ''}
+    ${after.length ? `<section class="gk-sec"><h4>Bu konudan sonra</h4><div class="gk-pres">${chips(after.slice(0, 8))}</div></section>` : ''}`}
     <p class="muted small">Seviye ataması Satzheft'in önerisidir; resmî bir GER/BAMF ataması değildir.</p>${hataBtn('gramer', t.id, t.de)}`;
 }
 /* ---------- Tam gramer dersleri (gramerdersler_<seviye>.js; kaynak gramer-katalog/dersler/*.json) ----------
@@ -5842,7 +5862,15 @@ let gkPr = null, gkFrom = null, gkFromT = null; // Gramer'e (gkFrom) ya da tek k
 const gkLoaded = {}, gkLoadingLv = {}, gkLoadErr = {}; // seviye başına; hata olunca "Yeniden dene"ye kadar tekrar denenmez
 const gkLes = id => (window.GRAMER_DERSLER || {})[id] || null;
 /* ZUM Deutsch Lernen'den uyarlanan alıştırmalar (L.zum: kaynak setleri, CC BY-SA 4.0) ders alıştırmalarından ayrı çözülür; ders ilerlemesine sayılmaz, tekrar takvimine girer. */
-const gkZum = L => (L.zum || []).flatMap(z => z.items), gkQs = L => L.practice.concat(gkZum(L)), gkSoru = (L, id) => gkQs(L).find(x => x.id === id);
+/* Fiilin yerini bul: şemada hedef fiili işaretli (v) cümlelerden üretilir. Kimlik: konu + V + örnek numarası (A1-05-V01). Ders ilerlemesine sayılmaz, tekrar takvimine girer. */
+const gkFiil = L => (L.schema || []).filter(x => x.v != null).map(x => { const ex = L.examples[x.ex], seg = []; let dogru = 0;
+  x.parts.forEach(([k, t], i) => {
+    if (i === x.v) { dogru = seg.length; const n = t.match(/[.,;:!?]+$/); if (n) seg[seg.length - 1] += n[0]; return; }
+    const o = x.parts[i - 1]; if (o && i - 1 !== x.v && o[0] === 'p') seg[seg.length - 1] += ' ' + t; else seg.push(t); }); // edat ile ismi ayrılmaz
+  seg[seg.length - 1] = seg[seg.length - 1].replace(/[.!?]+$/, ''); // cümle sonu işareti yeri ele vermesin
+  const fiil = x.parts[x.v][1].replace(/[.,;:!?]+$/, '');
+  return { id: `${L.id}-V${String(x.ex).padStart(2, '0')}`, type: 'verb_position', promptTr: `„${fiil}“ nereye gelir?`, sourceTr: ex.tr, seg, dogru, fiil, acceptedAnswers: [ex.de], explanationTr: x.titleTr + '.' }; });
+const gkZum = L => (L.zum || []).flatMap(z => z.items), gkQs = L => L.practice.concat(gkZum(L), gkFiil(L)), gkSoru = (L, id) => gkQs(L).find(x => x.id === id);
 const gkZset = (L, id) => (L.zum || []).find(z => z.items.some(x => x.id === id));
 function gkNeedL(lv) {
   if (gkLoaded[lv]) return true;
@@ -5903,19 +5931,30 @@ function gkCheck(q, raw) {
   const wf = Object.entries(q.wrongAnswerFeedbackTr || {}).find(([k]) => gkN2(gkFull(q, k)) === n2);
   return { ok: 0, fb: wf ? wf[1] : '' };
 }
-const GK_QT = { multiple_choice: 'Çoktan seçmeli', gap_fill: 'Boşluk doldurma', word_order: 'Cümle kurma', transform: 'Dönüştürme', error_correction: 'Hata düzeltme', translation: 'Çeviri', rewrite: 'Serbest yeniden yazım' };
+const GK_QT = { multiple_choice: 'Çoktan seçmeli', gap_fill: 'Boşluk doldurma', word_order: 'Cümle kurma', transform: 'Dönüştürme', error_correction: 'Hata düzeltme', translation: 'Çeviri', rewrite: 'Serbest yeniden yazım', verb_position: 'Fiilin yeri' };
 const gkTrOn = () => S.settings.gkTr !== false;
 function gkLessonHtml(t, L) {
   const st = gkSt(t.id), n = L.practice.length, ans = Object.keys(st.r).filter(k => L.practice.some(q => q.id === k)).length, ok = L.practice.filter(q => st.r[q.id] === 1).length;
   const tr = s => gkTrOn() ? `<p class="tr">${esc(s)}</p>` : '';
   const known = new Set(allSentences().map(s => s.de.trim().toLowerCase())), inCards = L.review.filter(r => known.has(r.backDe.toLowerCase())).length;
   const nb = gkNb(t.id), mk = x => nb ? `<span class="nb-mk">${x}</span>` : x;
-  const body = `<section class="sheet gk-sec gk-note"><p class="small"><b>Taslak ders.</b> Asgari içerik standardını karşılıyor (${L.examples.length} örnek, ${n} alıştırma, ${L.production.length} üretim görevi, ${L.review.length} tekrar kartı) ama henüz bağımsız dil incelemesinden geçmedi. Bir hata görürsen alttan bildirebilirsin.</p>
-      <div class="hk-flt"><button class="hk-chip${gkTrOn() ? ' on' : ''}" data-act="gktr" aria-pressed="${gkTrOn()}">Türkçe çeviriler ${gkTrOn() ? 'açık' : 'kapalı'}</button></div></section>
+  const hizli = gkHizli(), fy = gkFiil(L), yan = L.practice.concat(fy).filter(q => st.r[q.id] === 0).length;
+  const orn = l => `<ul class="exlist">${l.map(x => `<li><div><p class="de" lang="de">${esc(x.de)}</p>${tr(x.tr)}<p class="gk-an">${esc(x.analysisTr)}</p></div>${canSpeak() ? `<button class="iconbtn" data-say="${esc(x.de)}" aria-label="Dinle">${ICON.play}</button>` : ''}</li>`).join('')}</ul>`;
+  const not = `<section class="sheet gk-sec gk-note"><p class="small"><b>Taslak ders:</b> henüz bağımsız dil incelemesinden geçmedi. Hata görürsen alttan bildir.</p>
+      <div class="hk-flt"><button class="hk-chip${gkTrOn() ? ' on' : ''}" data-act="gktr" aria-pressed="${gkTrOn()}">Türkçe çeviriler ${gkTrOn() ? 'açık' : 'kapalı'}</button></div></section>`;
+  const giris = L.intro ? `<section class="sheet gk-sec"><h4>Günlük hayattan</h4><p>${esc(L.intro.sceneTr)}</p><ul class="exlist"><li><div><p class="de" lang="de">${esc(L.intro.de)}</p>${tr(L.intro.tr)}</div>${canSpeak() ? `<button class="iconbtn" data-say="${esc(L.intro.de)}" aria-label="Dinle">${ICON.play}</button>` : ''}</li></ul></section>` : '';
+  const kural = `<section class="sheet gk-sec" id="gks-kural" tabindex="-1"><h4>Kural</h4>${L.rules.map(r => `<div class="gk-rule"><h5>${mk(esc(r.titleTr || ''))}</h5><p>${esc(r.explanationTr)}</p>${r.formula ? `<p class="gk-f" lang="de">${esc(r.formula)}</p>` : ''}${r.noteTr && !hizli ? `<p class="muted small">${esc(r.noteTr)}</p>` : ''}</div>`).join('')}</section>`;
+  const sema = gkSemaHtml(L);
+  const kisa = !hizli ? '' : (q5 => `${not}${giris}${kural}${sema}
+    <section class="sheet gk-sec" id="gks-ornek" tabindex="-1"><h4>Üç örnek</h4>${orn(L.examples.slice(0, 3))}</section>
+    <section class="sheet gk-sec stack" id="gks-alis" tabindex="-1"><h4 style="margin:0">Alıştırma</h4><p class="muted small">${q5.length} soru. Önce çözmediklerin, sonra yanlışların gelir.${ans ? ` Bu derste ${ans}/${n} soru çözüldü, ${ok} doğru.` : ''}</p>
+      <button class="btn primary wide" data-act="gkphizli">${q5.length} alıştırmayı çöz</button>
+      <button class="btn wide" data-act="gkmod" data-v="ayrinti">Ayrıntılı derse geç</button><p class="muted small">Dersi tamamlamak için ${n} alıştırmanın hepsini çözmen gerekir; hızlı modda çözdüklerin de sayılır.</p></section>`)(gkHizliSec(L, st));
+  const body = kisa || `${not}${giris}
     <section class="sheet gk-sec"><h4>Bu derste</h4><ul class="tips">${L.objectivesTr.map(o => `<li>${esc(o)}</li>`).join('')}</ul></section>
-    <section class="sheet gk-sec" id="gks-kural" tabindex="-1"><h4>Kural</h4>${L.rules.map(r => `<div class="gk-rule"><h5>${mk(esc(r.titleTr || ''))}</h5><p>${esc(r.explanationTr)}</p>${r.formula ? `<p class="gk-f" lang="de">${esc(r.formula)}</p>` : ''}${r.noteTr ? `<p class="muted small">${esc(r.noteTr)}</p>` : ''}</div>`).join('')}</section>
-    <section class="sheet gk-sec" id="gks-ornek" tabindex="-1"><h4>Örnekler</h4><ul class="exlist">${L.examples.map(x => `<li><div><p class="de" lang="de">${esc(x.de)}</p>${tr(x.tr)}<p class="gk-an">${esc(x.analysisTr)}</p></div>${canSpeak() ? `<button class="iconbtn" data-say="${esc(x.de)}" aria-label="Dinle">${ICON.play}</button>` : ''}</li>`).join('')}</ul></section>
+    ${kural}${sema}
     ${(L.tables || []).map(tb => `<section class="sheet gk-sec"><h4>${esc(tb.titleTr || 'Tablo')}</h4><div class="gk-tw" tabindex="0" role="region" aria-label="${esc(tb.titleTr || 'Tablo')}"><table class="gk-tb"><thead><tr>${tb.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${tb.rows.map(r => `<tr>${r.map((c, i) => i ? `<td lang="de">${esc(c)}</td>` : `<th scope="row">${esc(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>${tb.noteTr ? `<p class="muted small">${esc(tb.noteTr)}</p>` : ''}</section>`).join('')}
+    <section class="sheet gk-sec" id="gks-ornek" tabindex="-1"><h4>Örnekler</h4>${orn(L.examples)}</section>
     <section class="sheet gk-sec"><h4>Karşılaştır</h4>${L.contrasts.map(c => `<div class="gk-cmp"><h5>${esc(c.titleTr)}</h5>${c.items.map(x => `<p class="de" lang="de">${esc(x.de)}</p>${tr(x.tr)}`).join('')}<p class="muted small">${esc(c.explanationTr)}</p></div>`).join('')}</section>
     <section class="sheet gk-sec"><h4>Sık yapılan hatalar</h4>${L.commonErrors.map(c => { const yum = c.kind === 'style' || c.kind === 'context'; const et = c.kind === 'style' ? 'Gramer hatası değil, daha az doğal' : 'Gramer hatası değil, bu anlama uymuyor';
       return yum ? `<div class="gk-err gk-yum"><p class="muted small">${et}</p><p class="soft" lang="de"><span aria-hidden="true">◐</span> ${esc(c.wrong)}</p><p class="good" lang="de"><span aria-label="Önerilen">✓</span> ${esc(c.correct)}</p><p class="muted small">${esc(c.explanationTr)}</p></div>`
@@ -5924,7 +5963,8 @@ function gkLessonHtml(t, L) {
     <section class="sheet gk-sec stack" id="gks-alis" tabindex="-1"><h4 style="margin:0">Alıştırma</h4><p class="muted small">${n} soru: ${[...new Set(L.practice.map(q => GK_QT[q.type]))].join(', ')}. Her sorudan sonra açıklama görürsün.</p>
       ${ans ? `<p class="small">Son durum: ${ans}/${n} soru cevaplandı, ${ok} doğru.${st.best != null ? ` En iyi sonuç: ${st.best}/${n}.` : ''}</p>` : ''}
       <button class="btn primary wide" data-act="gkpstart">${ans ? 'Alıştırmayı baştan çöz' : 'Alıştırmaya başla'}</button>
-      ${ans && ok < ans ? `<button class="btn wide" data-act="gkpwrong">Yalnız yanlışlarımı çöz (${ans - ok})</button>` : ''}
+      ${fy.length ? `<button class="btn wide" data-act="gkpfiil">Fiilin yerini bul (${fy.length})</button>` : ''}
+      ${yan ? `<button class="btn wide" data-act="gkpwrong">Yalnız yanlışlarımı çöz (${yan})</button>` : ''}
       ${(n => n ? `<button class="btn wide" data-act="gkpdue" data-v="${t.id}">🔁 Tekrar zamanı gelenler (${n})</button>` : '')(gkTekrarIds().filter(q => gkSrTopic(q) === t.id).length)}
       ${ans ? `<p class="muted small">Yanlış yaptığın alıştırmalar aralıklı tekrar takvimine girer (1, 3, 7, 14, 30 gün); Akıllı tekrar ekranında da görünür.</p>` : ''}</section>
     ${(L.zum || []).length ? (zq => { const za = zq.filter(q => q.id in st.r).length, zo = zq.filter(q => st.r[q.id] === 1).length;
@@ -5947,11 +5987,49 @@ function gkLessonHtml(t, L) {
   return `<article class="nb" aria-label="Gramer defteri: ${esc(t.de)}">${nbRings()}<div class="nb-meta"><span>GRAMMATIK · ${t.lv}</span><span>${ans ? `${ok}/${n} ✓` : '✎'}</span></div>
     <h1 lang="de">${esc(t.de)}</h1><p class="nb-sub">${esc(t.tr)}</p>${ans ? `<p class="small muted" style="margin:0 0 6px">İlerleme: ${ans}/${n} soru çözüldü, %${pct} doğru.</p>` : ''}${body}</article>`;
 }
+/* Ders modu: hızlı (kısa kural, şema, 3 örnek, 5 alıştırma) ve ayrıntılı aynı ders verisini kullanır */
+const gkHizli = () => S.settings.gkMod === 'hizli';
+const gkModHtml = () => `<div class="gk-mod" role="group" aria-label="Ders modu"><button data-act="gkmod" data-v="hizli" aria-pressed="${gkHizli()}">Hızlı öğren<small>yaklaşık 5 dakika</small></button><button data-act="gkmod" data-v="ayrinti" aria-pressed="${!gkHizli()}">Ayrıntılı öğren<small>dersin tamamı</small></button></div>`;
+/* Hızlı modun 5 sorusu: önce çözülmeyenler, sonra yanlışlar, sonra doğrular; türler sırayla değişir, varsa biri fiil yeri sorusudur */
+function gkHizliSec(L, st) {
+  const sira = q => q.id in st.r ? (st.r[q.id] === 0 ? 1 : 2) : 0, al = [], fy = gkFiil(L).sort((a, b) => sira(a) - sira(b))[0];
+  for (const d of [0, 1, 2]) { const g = L.practice.filter(q => q.type !== 'rewrite' && sira(q) === d), tur = [...new Set(g.map(q => q.type))].map(t => g.filter(q => q.type === t));
+    for (let i = 0; tur.some(x => x[i]); i++) for (const x of tur) if (x[i]) al.push(x[i]); }
+  return [...(fy ? [fy] : []), ...al].slice(0, 5).map(q => q.id);
+}
+const GK_ROL = { s: 'Özne', v: 'Fiil', w: 'Fiil, 2. parça', n: 'Nesne', c: 'Bağlaç', r: 'İlgi zamiri', p: 'Edat', q: 'Soru sözcüğü', g: 'Olumsuzluk' };
+const gkRolAd = (k, e) => !e ? GK_ROL[k] : !GK_ROL[k] || e.includes(GK_ROL[k]) ? e : GK_ROL[k] + ' · ' + e; // renkli öğede rol adı her zaman yazılır
+function gkSemaHtml(L) {
+  if (!(L.schema || []).length) return '';
+  return `<section class="sheet gk-sec" id="gks-sema" tabindex="-1"><h4>Cümle şeması</h4>${L.schema.map(x => `<h5>${esc(x.titleTr)}</h5><div class="gk-sema" lang="de">${x.parts.map(([k, t, e]) => `<span class="rl-${k}"><b>${esc(t)}</b>${e || GK_ROL[k] ? `<small lang="tr">${esc(gkRolAd(k, e))}</small>` : ''}</span>`).join('')}</div>`).join('')}</section>`;
+}
+/* Defter görünümü: yazı tipi, boyut, sayfa rengi (S.settings.nb = { f, z, t }) */
+const NB_F = [['el', 'El yazısı'], ['normal', 'Normal']], NB_Z = [['0.9', 'Küçük'], ['1', 'Orta'], ['1.15', 'Büyük'], ['1.3', 'Çok büyük']], NB_T = [['', 'Temaya uy'], ['acik', 'Açık'], ['koyu', 'Koyu']];
+const nbAyar = () => { const o = S.settings.nb || {}; return { f: o.f === 'normal' ? 'normal' : 'el', z: NB_Z.some(x => x[0] === o.z) ? o.z : '1', t: o.t === 'acik' || o.t === 'koyu' ? o.t : '' }; };
+const NB_MQ = matchMedia('(prefers-color-scheme: dark)');
+function nbUygula() { const o = nbAyar(), e = document.documentElement, koyu = e.dataset.theme === 'dark' || (e.dataset.theme !== 'light' && NB_MQ.matches);
+  e.dataset.nbf = o.f; e.dataset.nb = o.t || (koyu ? 'koyu' : 'acik'); e.style.setProperty('--nbz', o.z); }
+NB_MQ.addEventListener('change', nbUygula);
+let nbAcik = false;
+const nbAyarHtml = () => { const o = nbAyar(); return `<div class="nbayar"><span>Yazı tipi</span>${pills('data-nbf', NB_F, o.f)}<span>Yazı boyutu</span>${pills('data-nbz', NB_Z, o.z)}<span>Defter sayfası</span>${pills('data-nbt', NB_T, o.t)}</div>`; };
+/* Kalınan yer: bölüm sırası ve bölüm içi kaydırma (localStorage satzheft.gkpos, son 40 ders). Derse dönünce düğme olarak önerilir, ekran kendiliğinden kaymaz. */
+const GKPOS = 'satzheft.gkpos'; let gkPosT = 0;
+function gkPosYaz() {
+  if (tab !== 'read' || learnSub !== 'grammar' || !gkTopic || gkPr || lesson || gkHizli()) return;
+  const m = $('#main'), sec = [...document.querySelectorAll('.nb > .gk-sec')]; if (!sec.length || m.scrollTop < 400) return;
+  const top = m.getBoundingClientRect().top + 70; let i = sec.findIndex(x => x.getBoundingClientRect().bottom > top);
+  const o = lsJSON(GKPOS, {}); delete o[gkTopic]; // sona alınır
+  if (i >= 0 && i < sec.length - 1) o[gkTopic] = { b: i, y: Math.max(0, Math.round(top - sec[i].getBoundingClientRect().top)), ad: sec[i].querySelector('h4').textContent };
+  for (const k of Object.keys(o).slice(0, -40)) delete o[k];
+  try { localStorage.setItem(GKPOS, JSON.stringify(o)); } catch (e) {}
+}
+$('#main').addEventListener('scroll', () => { clearTimeout(gkPosT); gkPosT = setTimeout(gkPosYaz, 250); }, { passive: true });
+const gkPosHtml = id => { const o = gkHizli() ? null : lsJSON(GKPOS, {})[id]; return o ? `<button class="btn wide" data-act="gkpos">Kaldığın yerden devam et: ${esc(o.ad)}</button>` : ''; };
 function gkPrStart(id, only) {
   const L = gkLes(id); if (!L) return;
   const st = gkSt(id), g = gunNo(); gkSrGoc();
   const zum = only === 'zum' || only === 'zumwrong', pool = zum ? gkZum(L) : L.practice;
-  const qs = only === 'due' ? gkQs(L).filter(q => S.gkt[q.id] && S.gkt[q.id].d && S.gkt[q.id].d <= g).map(q => q.id) : only === true || only === 'zumwrong' ? pool.filter(q => st.r[q.id] === 0).map(q => q.id) : pool.map(q => q.id);
+  const qs = only === 'hizli' ? gkHizliSec(L, st) : only === 'fiil' ? gkFiil(L).map(q => q.id) : only === true ? L.practice.concat(gkFiil(L)).filter(q => st.r[q.id] === 0).map(q => q.id) : only === 'due' ? gkQs(L).filter(q => S.gkt[q.id] && S.gkt[q.id].d && S.gkt[q.id].d <= g).map(q => q.id) : only === 'zumwrong' ? pool.filter(q => st.r[q.id] === 0).map(q => q.id) : pool.map(q => q.id);
   if (!qs.length) { gkPr = null; render(); return; }
   gkPr = { id, qs, due: only === 'due', zum, i: 0, res: {}, sel: null, ord: [], fb: null, txt: '' };
   render(); $('#main').scrollTop = 0;
@@ -5976,7 +6054,10 @@ function viewGkPractice() {
   }
   const q = gkSoru(L, gkPr.qs[gkPr.i]), fb = gkPr.fb, done = !!fb;
   let body = '';
-  if (q.type === 'multiple_choice') body = `${q.stemDe ? `<p class="de gk-src" lang="de">${esc(q.stemDe)}</p>` : ''}<div class="opts gk-opts">${q.options.map(o => { let cls = '';
+  if (q.type === 'verb_position') body = `<p class="gk-src">${esc(q.sourceTr)}</p><p class="muted small">Kesik çizgili boş yerlerden birine dokun.</p><div class="gk-fy de" lang="de">${[...q.seg, null].map((t, i) => {
+      const dg = i === q.dogru, sc = gkPr.sel === i, yer = i ? `${q.seg[i - 1]} sonrası` : 'cümle başı';
+      return `<button class="gk-slot${done ? dg ? ' ok' : sc ? ' no' : ' bos' : ''}" data-gkslot="${i}" ${done ? 'disabled' : ''} aria-label="${esc(yer)}">${done && (dg || sc) ? `${dg ? '✓' : '✗'} ${esc(q.fiil)}` : ''}</button>${t === null ? '' : `<span>${esc(t)}</span>`}`; }).join('')}</div>`;
+  else if (q.type === 'multiple_choice') body = `${q.stemDe ? `<p class="de gk-src" lang="de">${esc(q.stemDe)}</p>` : ''}<div class="opts gk-opts">${q.options.map(o => { let cls = '';
       if (done) cls = q.correctOptionIds.includes(o.id) ? ' right' : (gkPr.sel === o.id ? ' wrong' : '');
       return `<button class="opt${cls}" data-gkopt="${o.id}" lang="de" ${done ? 'disabled' : ''}>${esc(o.text)}</button>`; }).join('')}</div>`;
   else if (q.type === 'word_order') { const toks = gkShuffle(q.tokens, q.id), used = new Set(gkPr.ord);
@@ -6010,6 +6091,13 @@ function gkRecord(q, ok) {
 }
 function gkHandle(t, a) {
   if (t.dataset.gkopt && gkPr && !gkPr.fb) { const L = gkLes(gkPr.id), q = gkSoru(L, gkPr.qs[gkPr.i]); gkPr.sel = t.dataset.gkopt; const ok = q.correctOptionIds.includes(gkPr.sel) ? 1 : 0; gkPr.fb = { ok }; gkRecord(q, ok); render(); return true; }
+  if (t.dataset.gkslot && gkPr && !gkPr.fb) { const q = gkSoru(gkLes(gkPr.id), gkPr.qs[gkPr.i]); gkPr.sel = +t.dataset.gkslot; const ok = gkPr.sel === q.dogru ? 1 : 0; gkPr.fb = { ok }; gkRecord(q, ok); render(); return true; }
+  if (t.dataset.nbf || t.dataset.nbz || t.dataset.nbt !== undefined) { const o = nbAyar(); if (t.dataset.nbf) o.f = t.dataset.nbf; else if (t.dataset.nbz) o.z = t.dataset.nbz; else o.t = t.dataset.nbt; S.settings.nb = o; nbUygula(); save(); render(); return true; }
+  if (a === 'nbayar') { nbAcik = !nbAcik; render(); return true; }
+  if (a === 'gkmod') { gkPosYaz(); S.settings.gkMod = t.dataset.v; save(); render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'gkphizli' && gkTopic) { gkPrStart(gkTopic, 'hizli'); return true; }
+  if (a === 'gkpfiil' && gkTopic) { gkPrStart(gkTopic, 'fiil'); return true; }
+  if (a === 'gkpos') { const o = lsJSON(GKPOS, {})[gkTopic], el = o && document.querySelectorAll('.nb > .gk-sec')[o.b], m = $('#main'); if (el) m.scrollTop += el.getBoundingClientRect().top - m.getBoundingClientRect().top - 70 + o.y; return true; }
   if (t.dataset.gktok && gkPr && !gkPr.fb) { gkPr.ord.push(+t.dataset.gktok); render(); return true; }
   if (t.dataset.gkun && gkPr && !gkPr.fb) { gkPr.ord.splice(+t.dataset.gkun, 1); render(); return true; }
   if (t.dataset.gkself && gkPr && gkPr.fb) { const q = gkSoru(gkLes(gkPr.id), gkPr.qs[gkPr.i]); gkPr.fb.self = +t.dataset.gkself; gkRecord(q, gkPr.fb.self); render(); return true; }
@@ -8300,6 +8388,7 @@ function viewSettings() {
     : cloud.status === 'error' ? 'Hesaba kayıt şu an yapılamıyor; ilerlemen bu cihazda saklanıyor.'
     : 'İlerlemen bu cihazın tarayıcısında saklanıyor. Düzenli yedek almanı öneririm.';
   return `
+  <section class="sheet"><h2>Gramer defteri</h2>${nbAyarHtml()}</section>
   <section class="sheet">
     <h2>Çalışma</h2>
     <div class="setrow"><div><b>Hedef seviye</b><p class="muted small">Gramer, yeni kelime ve cümleler bu seviyeden gelir.</p></div>
@@ -8651,7 +8740,8 @@ document.addEventListener('keydown', e => {
 S = loadLocal() || defaultState();
 if (sbKuyrukIsle()) save(); // Wegweiser mini testlerinin cevapları ortak kayda
 /* Wegweiser'den geri tuşuyla dönülünce sayfa önbellekten gelebilir: kaydı yeniden oku, kuyruğu işle */
-addEventListener('pageshow', e => { if (!e.persisted) return; S = loadLocal() || S; if (sbKuyrukIsle()) save(); render(); });
+addEventListener('pageshow', e => { if (!e.persisted) return; S = loadLocal() || S; nbUygula(); if (sbKuyrukIsle()) save(); render(); });
+nbUygula();
 restoreReturn();
 render();
 initCloud();

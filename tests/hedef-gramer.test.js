@@ -37,6 +37,6 @@ ok(idx.includes('${POL.length} aşama') && !idx.includes('10 aşama, 200'), 'Pol
 // Ders içi hızlı geçiş: her düğmenin hedefi var
 const J = new Function(cut(idx, 'const GK_JUMP =', '\n') + 'return GK_JUMP;')();
 ok(J.length === 4, 'dört bölüm');
-for (const [k, l] of J) ok(idx.split(`id="gks-${k}"`).length === 2, l + ' bölümü bir kez işaretli');
+for (const [k, l] of J) ok(idx.split(`id="gks-${k}"`).length === (k === 'ornek' || k === 'alis' ? 3 : 2), l + ' bölümü işaretli (hızlı ve ayrıntılı görünüm ayrı çizilir)');
 ok(idx.includes("a === 'gkjump'"), 'hızlı geçiş eylemi');
 console.log(n + ' kontrol · Bütün testler geçti');

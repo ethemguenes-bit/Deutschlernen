@@ -2,8 +2,8 @@
  "meta": {
   "dosya": "Satzheft_Gramer_Denetim_A1.json",
   "uygulama": "Satzheft",
-  "uygulama_surumu": "v145",
-  "olusturma_tarihi": "2026-12-26",
+  "uygulama_surumu": "v152",
+  "olusturma_tarihi": "2026-12-27",
   "kodlama": "UTF-8",
   "uretici": "node tools/gramer_denetim_olustur.js",
   "inceleme_durumu": "İnsan incelemesi yapılmadı (reviewStatus.human: none).",
@@ -23,7 +23,7 @@
   "koruma": "Kaynak kayıtlar değiştirilmeden aktarıldı. \"_\" ile başlayan alanlar denetim için eklendi; silindiklerinde kayıt kaynak dosyadakiyle birebir aynıdır.",
   "kaynaklar": {
    "tam_dersler": "gramer-katalog/dersler/*.json",
-   "kisa_dersler": "index.html (satır 5324…)",
+   "kisa_dersler": "index.html (satır 5388…)",
    "wegweiser": "rehber/grammatik.js, rehber/b2.js, rehber/b2extra.js, rehber/c1.js, rehber/c1extra.js",
    "quiz_sorulari": "sorubankasi.js (kısa ders ve Wegweiser mini testleri; çözülmüş hâli _quiz_sorulari alanında)"
   },
@@ -169,6 +169,68 @@
   {
    "_denetim_kimligi": "A1-01",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Kursun ilk günü; yanındaki kişiyle tanışıyorsun.",
+    "de": "Ich bin neu hier. Und du?",
+    "tr": "Ben burada yeniyim. Ya sen?"
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 0,
+     "titleTr": "Özne + fiil",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "heiße"
+      ],
+      [
+       "o",
+       "Ali."
+      ]
+     ]
+    },
+    {
+     "ex": 1,
+     "titleTr": "Soruda özne fiilden sonra",
+     "parts": [
+      [
+       "q",
+       "Woher"
+      ],
+      [
+       "v",
+       "kommst"
+      ],
+      [
+       "s",
+       "du?"
+      ]
+     ],
+     "v": 1
+    },
+    {
+     "ex": 4,
+     "titleTr": "Çoğul",
+     "parts": [
+      [
+       "s",
+       "Wir"
+      ],
+      [
+       "v",
+       "lernen"
+      ],
+      [
+       "n",
+       "Deutsch."
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-01.json",
    "_kayit_kimligi": "A1-01",
    "_katalog": {
@@ -976,6 +1038,68 @@
   {
    "_denetim_kimligi": "A1-02",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Doktorun bekleme odasında kısa bir sohbet.",
+    "de": "Ich bin müde und ich habe Durst.",
+    "tr": "Yorgunum ve susadım."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 1,
+     "titleTr": "sein: kim, ne, nasıl",
+     "parts": [
+      [
+       "s",
+       "Sie"
+      ],
+      [
+       "v",
+       "ist"
+      ],
+      [
+       "o",
+       "Krankenschwester."
+      ]
+     ]
+    },
+    {
+     "ex": 4,
+     "titleTr": "haben: sahip olmak",
+     "parts": [
+      [
+       "s",
+       "Wir"
+      ],
+      [
+       "v",
+       "haben"
+      ],
+      [
+       "n",
+       "zwei Kinder.",
+       "Akkusativ"
+      ]
+     ]
+    },
+    {
+     "ex": 3,
+     "titleTr": "Soru",
+     "parts": [
+      [
+       "v",
+       "Bist"
+      ],
+      [
+       "s",
+       "du"
+      ],
+      [
+       "o",
+       "müde?"
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-02.json",
    "_kayit_kimligi": "A1-02",
    "_katalog": {
@@ -2024,6 +2148,72 @@
   {
    "_denetim_kimligi": "A1-03",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Komşun ne yaptığını soruyor.",
+    "de": "Ich lerne jeden Tag Deutsch und mein Mann arbeitet.",
+    "tr": "Ben her gün Almanca öğreniyorum, eşim de çalışıyor."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 0,
+     "titleTr": "ich → -e",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "lerne"
+      ],
+      [
+       "n",
+       "Deutsch."
+      ]
+     ]
+    },
+    {
+     "ex": 1,
+     "titleTr": "du → -st",
+     "parts": [
+      [
+       "s",
+       "Du"
+      ],
+      [
+       "v",
+       "wohnst"
+      ],
+      [
+       "p",
+       "in"
+      ],
+      [
+       "o",
+       "Hamburg."
+      ]
+     ],
+     "v": 1
+    },
+    {
+     "ex": 2,
+     "titleTr": "er/sie/es → -t",
+     "parts": [
+      [
+       "s",
+       "Er"
+      ],
+      [
+       "v",
+       "arbeitet"
+      ],
+      [
+       "o",
+       "heute."
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-03.json",
    "_kayit_kimligi": "A1-03",
    "_katalog": {
@@ -3063,6 +3253,71 @@
   {
    "_denetim_kimligi": "A1-04",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Arkadaşın iş yerine nasıl gittiğini soruyor.",
+    "de": "Fährst du mit dem Auto? – Nein, ich nehme den Bus.",
+    "tr": "Arabayla mı gidiyorsun? – Hayır, otobüse biniyorum."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 1,
+     "titleTr": "fahren: a → ä",
+     "parts": [
+      [
+       "s",
+       "Er"
+      ],
+      [
+       "v",
+       "fährt"
+      ],
+      [
+       "p",
+       "mit"
+      ],
+      [
+       "o",
+       "dem Bus."
+      ]
+     ]
+    },
+    {
+     "ex": 0,
+     "titleTr": "lesen: e → ie",
+     "parts": [
+      [
+       "s",
+       "Du"
+      ],
+      [
+       "v",
+       "liest"
+      ],
+      [
+       "n",
+       "ein Buch."
+      ]
+     ]
+    },
+    {
+     "ex": 3,
+     "titleTr": "nehmen: e → i",
+     "parts": [
+      [
+       "s",
+       "Sie"
+      ],
+      [
+       "v",
+       "nimmt"
+      ],
+      [
+       "n",
+       "einen Kaffee."
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-04.json",
    "_kayit_kimligi": "A1-04",
    "_katalog": {
@@ -3962,6 +4217,78 @@
   {
    "_denetim_kimligi": "A1-05",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Haftalık planını anlatıyorsun.",
+    "de": "Am Samstag kaufe ich ein. Am Sonntag schlafe ich lange.",
+    "tr": "Cumartesi alışveriş yaparım. Pazar uzun uyurum."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 0,
+     "titleTr": "Özne başta",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "arbeite"
+      ],
+      [
+       "o",
+       "heute."
+      ]
+     ],
+     "v": 1
+    },
+    {
+     "ex": 1,
+     "titleTr": "Zaman başta: fiil yine 2. sırada",
+     "parts": [
+      [
+       "o",
+       "Heute"
+      ],
+      [
+       "v",
+       "arbeite"
+      ],
+      [
+       "s",
+       "ich."
+      ]
+     ],
+     "v": 1
+    },
+    {
+     "ex": 7,
+     "titleTr": "Nesne başta: fiil yine 2. sırada",
+     "parts": [
+      [
+       "n",
+       "Den Kaffee"
+      ],
+      [
+       "v",
+       "trinke"
+      ],
+      [
+       "s",
+       "ich"
+      ],
+      [
+       "p",
+       "ohne"
+      ],
+      [
+       "o",
+       "Zucker."
+      ]
+     ],
+     "v": 1
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-05.json",
    "_kayit_kimligi": "A1-05",
    "_katalog": {
@@ -4586,6 +4913,69 @@
   {
    "_denetim_kimligi": "A1-06",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Belediyede memur sana soru soruyor.",
+    "de": "Wie ist Ihr Name? Wo wohnen Sie?",
+    "tr": "Adınız nedir? Nerede oturuyorsunuz?"
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 0,
+     "titleTr": "Soru sözcüğü + fiil",
+     "parts": [
+      [
+       "q",
+       "Wo"
+      ],
+      [
+       "v",
+       "wohnst"
+      ],
+      [
+       "s",
+       "du?"
+      ]
+     ],
+     "v": 1
+    },
+    {
+     "ex": 5,
+     "titleTr": "Özne fiilden sonra",
+     "parts": [
+      [
+       "q",
+       "Wann"
+      ],
+      [
+       "v",
+       "beginnt"
+      ],
+      [
+       "s",
+       "der Kurs?"
+      ]
+     ],
+     "v": 1
+    },
+    {
+     "ex": 3,
+     "titleTr": "Wer özneyi sorar",
+     "parts": [
+      [
+       "q",
+       "Wer"
+      ],
+      [
+       "v",
+       "ist"
+      ],
+      [
+       "o",
+       "das?"
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-06.json",
    "_kayit_kimligi": "A1-06",
    "_katalog": {
@@ -5248,6 +5638,49 @@
   {
    "_denetim_kimligi": "A1-07",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Kafede arkadaşına soruyorsun.",
+    "de": "Trinkst du einen Tee? – Ja, gern!",
+    "tr": "Çay içer misin? – Evet, memnuniyetle!"
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 0,
+     "titleTr": "Fiil başta",
+     "parts": [
+      [
+       "v",
+       "Hast"
+      ],
+      [
+       "s",
+       "du"
+      ],
+      [
+       "n",
+       "Zeit?"
+      ]
+     ]
+    },
+    {
+     "ex": 2,
+     "titleTr": "Resmî soru",
+     "parts": [
+      [
+       "v",
+       "Sprechen"
+      ],
+      [
+       "s",
+       "Sie"
+      ],
+      [
+       "n",
+       "Englisch?"
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-07.json",
    "_kayit_kimligi": "A1-07",
    "_katalog": {
@@ -5867,6 +6300,70 @@
   {
    "_denetim_kimligi": "A1-08",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Yeni eve taşındın, eşyaları gösteriyorsun.",
+    "de": "Der Tisch steht hier und die Lampe steht da.",
+    "tr": "Masa burada, lamba orada duruyor."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 6,
+     "titleTr": "der: eril",
+     "parts": [
+      [
+       "s",
+       "Der Montag",
+       "Özne (der)"
+      ],
+      [
+       "v",
+       "ist"
+      ],
+      [
+       "o",
+       "mein Lieblingstag."
+      ]
+     ]
+    },
+    {
+     "ex": 4,
+     "titleTr": "die: dişil",
+     "parts": [
+      [
+       "s",
+       "Die Wohnung",
+       "Özne (die)"
+      ],
+      [
+       "v",
+       "ist"
+      ],
+      [
+       "o",
+       "groß."
+      ]
+     ]
+    },
+    {
+     "ex": 2,
+     "titleTr": "das: nötr",
+     "parts": [
+      [
+       "s",
+       "Das Auto",
+       "Özne (das)"
+      ],
+      [
+       "v",
+       "ist"
+      ],
+      [
+       "o",
+       "neu."
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-08.json",
    "_kayit_kimligi": "A1-08",
    "_katalog": {
@@ -6627,6 +7124,67 @@
   {
    "_denetim_kimligi": "A1-09",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Sokakta gördüklerini çocuğuna gösteriyorsun.",
+    "de": "Schau, da ist ein Hund! Der Hund ist klein.",
+    "tr": "Bak, orada bir köpek var! Köpek küçük."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 2,
+     "titleTr": "İlk kez geçen şey: ein, eine",
+     "parts": [
+      [
+       "o",
+       "Dort"
+      ],
+      [
+       "v",
+       "ist"
+      ],
+      [
+       "s",
+       "ein Café."
+      ]
+     ]
+    },
+    {
+     "ex": 4,
+     "titleTr": "Meslek: artikel yok",
+     "parts": [
+      [
+       "s",
+       "Sie"
+      ],
+      [
+       "v",
+       "ist"
+      ],
+      [
+       "o",
+       "Lehrerin."
+      ]
+     ]
+    },
+    {
+     "ex": 6,
+     "titleTr": "Madde adı: artikel yok",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "trinke"
+      ],
+      [
+       "n",
+       "Wasser."
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-09.json",
    "_kayit_kimligi": "A1-09",
    "_katalog": {
@@ -7521,6 +8079,51 @@
   {
    "_denetim_kimligi": "A1-10",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Pazarda alışveriş yapıyorsun.",
+    "de": "Ich möchte drei Bananen und zwei Brote, bitte.",
+    "tr": "Üç muz ve iki ekmek istiyorum lütfen."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 1,
+     "titleTr": "Çoğul özne → çoğul fiil",
+     "parts": [
+      [
+       "s",
+       "Die Stühle",
+       "Özne (çoğul)"
+      ],
+      [
+       "v",
+       "sind"
+      ],
+      [
+       "o",
+       "neu."
+      ]
+     ]
+    },
+    {
+     "ex": 4,
+     "titleTr": "Sayıdan sonra çoğul",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "habe"
+      ],
+      [
+       "n",
+       "zwei Brüder.",
+       "Nesne (çoğul)"
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-10.json",
    "_kayit_kimligi": "A1-10",
    "_katalog": {
@@ -8142,6 +8745,71 @@
   {
    "_denetim_kimligi": "A1-11",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Kapı çalıyor, evdekiler merak ediyor.",
+    "de": "Wer ist da? – Der Postbote ist da!",
+    "tr": "Kim geldi? – Postacı geldi!"
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 0,
+     "titleTr": "Wer, was → özne",
+     "parts": [
+      [
+       "s",
+       "Der Bus",
+       "Özne (Nominativ)"
+      ],
+      [
+       "v",
+       "kommt."
+      ]
+     ]
+    },
+    {
+     "ex": 1,
+     "titleTr": "Özne fiilden sonra da Nominativ",
+     "parts": [
+      [
+       "o",
+       "Heute"
+      ],
+      [
+       "v",
+       "kommt"
+      ],
+      [
+       "s",
+       "der Bus",
+       "Özne (Nominativ)"
+      ],
+      [
+       "o",
+       "spät."
+      ]
+     ],
+     "v": 1
+    },
+    {
+     "ex": 3,
+     "titleTr": "sein'den sonra Nominativ",
+     "parts": [
+      [
+       "o",
+       "Das"
+      ],
+      [
+       "v",
+       "ist"
+      ],
+      [
+       "o",
+       "der Chef.",
+       "Nominativ"
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-11.json",
    "_kayit_kimligi": "A1-11",
    "_katalog": {
@@ -8761,6 +9429,75 @@
   {
    "_denetim_kimligi": "A1-12",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Markette listene bakıyorsun.",
+    "de": "Ich brauche einen Salat und eine Gurke.",
+    "tr": "Bir marul ve bir salatalık lazım."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 0,
+     "titleTr": "Yalnız eril değişir: ein → einen",
+     "parts": [
+      [
+       "s",
+       "Ich",
+       "Özne (Nominativ)"
+      ],
+      [
+       "v",
+       "kaufe"
+      ],
+      [
+       "n",
+       "einen Apfel.",
+       "Nesne (Akkusativ)"
+      ]
+     ]
+    },
+    {
+     "ex": 4,
+     "titleTr": "Dişil değişmez",
+     "parts": [
+      [
+       "s",
+       "Sie"
+      ],
+      [
+       "v",
+       "liest"
+      ],
+      [
+       "n",
+       "die Zeitung.",
+       "Nesne (Akkusativ)"
+      ]
+     ]
+    },
+    {
+     "ex": 8,
+     "titleTr": "Nesne başta da olabilir",
+     "parts": [
+      [
+       "n",
+       "Den Film",
+       "Nesne (Akkusativ)"
+      ],
+      [
+       "v",
+       "finde"
+      ],
+      [
+       "s",
+       "ich"
+      ],
+      [
+       "o",
+       "gut."
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-12.json",
    "_kayit_kimligi": "A1-12",
    "_katalog": {
@@ -9445,6 +10182,54 @@
   {
    "_denetim_kimligi": "A1-13",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Telefonunu arıyorsun.",
+    "de": "Wo ist mein Handy? Ich finde es nicht!",
+    "tr": "Telefonum nerede? Onu bulamıyorum!"
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 0,
+     "titleTr": "Nesne zamiri",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "sehe"
+      ],
+      [
+       "n",
+       "ihn.",
+       "Nesne (Akkusativ)"
+      ]
+     ]
+    },
+    {
+     "ex": 7,
+     "titleTr": "für + Akkusativ",
+     "parts": [
+      [
+       "s",
+       "Das Geschenk"
+      ],
+      [
+       "v",
+       "ist"
+      ],
+      [
+       "p",
+       "für"
+      ],
+      [
+       "o",
+       "dich."
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-13.json",
    "_kayit_kimligi": "A1-13",
    "_katalog": {
@@ -10254,6 +11039,68 @@
   {
    "_denetim_kimligi": "A1-14",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Aile fotoğrafını gösteriyorsun.",
+    "de": "Das ist meine Mutter und das ist mein Onkel.",
+    "tr": "Bu annem, bu da dayım."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 1,
+     "titleTr": "İyelik özneyle",
+     "parts": [
+      [
+       "s",
+       "Meine Mutter"
+      ],
+      [
+       "v",
+       "wohnt"
+      ],
+      [
+       "p",
+       "in"
+      ],
+      [
+       "o",
+       "Izmir."
+      ]
+     ]
+    },
+    {
+     "ex": 2,
+     "titleTr": "Eril nesne: mein → meinen",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "suche"
+      ],
+      [
+       "n",
+       "meinen Schlüssel.",
+       "Nesne (Akkusativ)"
+      ]
+     ]
+    },
+    {
+     "ex": 4,
+     "titleTr": "er → sein, sie → ihr",
+     "parts": [
+      [
+       "s",
+       "Ali und seine Frau"
+      ],
+      [
+       "v",
+       "kommen."
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-14.json",
    "_kayit_kimligi": "A1-14",
    "_katalog": {
@@ -11638,6 +12485,57 @@
   {
    "_denetim_kimligi": "A1-15",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Arkadaşın akşam için plan soruyor.",
+    "de": "Ich habe heute keine Zeit und kein Geld.",
+    "tr": "Bugün ne vaktim ne param var."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 0,
+     "titleTr": "ein Auto → kein Auto",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "habe"
+      ],
+      [
+       "g",
+       "kein"
+      ],
+      [
+       "n",
+       "Auto."
+      ]
+     ]
+    },
+    {
+     "ex": 2,
+     "titleTr": "Eril nesne: keinen",
+     "parts": [
+      [
+       "s",
+       "Er"
+      ],
+      [
+       "v",
+       "hat"
+      ],
+      [
+       "g",
+       "keinen"
+      ],
+      [
+       "n",
+       "Bruder."
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-15.json",
    "_kayit_kimligi": "A1-15",
    "_katalog": {
@@ -12264,6 +13162,83 @@
   {
    "_denetim_kimligi": "A1-16",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Patronun seni arıyor.",
+    "de": "Ich kann heute nicht kommen. Es geht mir nicht gut.",
+    "tr": "Bugün gelemiyorum. İyi değilim."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 0,
+     "titleTr": "Bütün cümle: nicht sonda",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "komme"
+      ],
+      [
+       "o",
+       "heute"
+      ],
+      [
+       "g",
+       "nicht."
+      ]
+     ]
+    },
+    {
+     "ex": 1,
+     "titleTr": "Sıfattan önce",
+     "parts": [
+      [
+       "s",
+       "Das Zimmer"
+      ],
+      [
+       "v",
+       "ist"
+      ],
+      [
+       "g",
+       "nicht"
+      ],
+      [
+       "o",
+       "groß."
+      ]
+     ]
+    },
+    {
+     "ex": 5,
+     "titleTr": "İkinci fiilden önce",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "kann"
+      ],
+      [
+       "o",
+       "heute"
+      ],
+      [
+       "g",
+       "nicht"
+      ],
+      [
+       "w",
+       "kommen."
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-16.json",
    "_kayit_kimligi": "A1-16",
    "_katalog": {
@@ -12873,6 +13848,49 @@
   {
    "_denetim_kimligi": "A1-17",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Durakta biri saati soruyor.",
+    "de": "Es ist Viertel nach acht. Der Bus kommt um halb neun.",
+    "tr": "Saat sekizi çeyrek geçiyor. Otobüs sekiz buçukta geliyor."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 0,
+     "titleTr": "halb acht = 7.30",
+     "parts": [
+      [
+       "s",
+       "Es"
+      ],
+      [
+       "v",
+       "ist"
+      ],
+      [
+       "o",
+       "halb acht."
+      ]
+     ]
+    },
+    {
+     "ex": 5,
+     "titleTr": "Ölçü + madde, von yok",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "kaufe"
+      ],
+      [
+       "n",
+       "ein Kilo Tomaten."
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-17.json",
    "_kayit_kimligi": "A1-17",
    "_katalog": {
@@ -13831,6 +14849,51 @@
   {
    "_denetim_kimligi": "A1-18",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Yeni komşunu anlatıyorsun.",
+    "de": "Sie ist sehr nett und sie spricht langsam.",
+    "tr": "O çok nazik ve yavaş konuşuyor."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 0,
+     "titleTr": "Nasıl? sein + sıfat, ek yok",
+     "parts": [
+      [
+       "s",
+       "Das Zimmer"
+      ],
+      [
+       "v",
+       "ist"
+      ],
+      [
+       "o",
+       "klein.",
+       "sıfat"
+      ]
+     ]
+    },
+    {
+     "ex": 2,
+     "titleTr": "Nasıl yapıyor? Yine ek yok",
+     "parts": [
+      [
+       "s",
+       "Er"
+      ],
+      [
+       "v",
+       "fährt"
+      ],
+      [
+       "o",
+       "schnell.",
+       "zarf"
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-18.json",
    "_kayit_kimligi": "A1-18",
    "_katalog": {
@@ -14433,6 +15496,76 @@
   {
    "_denetim_kimligi": "A1-19",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "İş yerinde izin istiyorsun.",
+    "de": "Ich muss zum Arzt gehen. Kann ich heute früher gehen?",
+    "tr": "Doktora gitmem gerekiyor. Bugün daha erken çıkabilir miyim?"
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 0,
+     "titleTr": "Modal 2. sırada, mastar sonda",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "muss"
+      ],
+      [
+       "w",
+       "arbeiten."
+      ]
+     ]
+    },
+    {
+     "ex": 9,
+     "titleTr": "Araya her şey girer",
+     "parts": [
+      [
+       "s",
+       "Wir"
+      ],
+      [
+       "v",
+       "können"
+      ],
+      [
+       "o",
+       "morgen"
+      ],
+      [
+       "o",
+       "zusammen"
+      ],
+      [
+       "w",
+       "essen."
+      ]
+     ],
+     "v": 1
+    },
+    {
+     "ex": 1,
+     "titleTr": "Soru: modal başta",
+     "parts": [
+      [
+       "v",
+       "Kannst"
+      ],
+      [
+       "s",
+       "du"
+      ],
+      [
+       "w",
+       "schwimmen?"
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-19.json",
    "_kayit_kimligi": "A1-19",
    "_katalog": {
@@ -15855,6 +16988,79 @@
   {
    "_denetim_kimligi": "A1-20",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Sabah rutinini anlatıyorsun.",
+    "de": "Ich wache um sechs auf und mache das Fenster auf.",
+    "tr": "Altıda uyanıyorum ve pencereyi açıyorum."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 1,
+     "titleTr": "Ön ek sona gider",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "stehe"
+      ],
+      [
+       "o",
+       "jeden Tag um sechs Uhr"
+      ],
+      [
+       "w",
+       "auf."
+      ]
+     ]
+    },
+    {
+     "ex": 0,
+     "titleTr": "anrufen",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "rufe"
+      ],
+      [
+       "n",
+       "dich"
+      ],
+      [
+       "w",
+       "an."
+      ]
+     ]
+    },
+    {
+     "ex": 6,
+     "titleTr": "Modal varsa birleşir",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "muss"
+      ],
+      [
+       "o",
+       "morgen früh"
+      ],
+      [
+       "w",
+       "aufstehen."
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-20.json",
    "_kayit_kimligi": "A1-20",
    "_katalog": {
@@ -16593,6 +17799,88 @@
   {
    "_denetim_kimligi": "A1-21",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Arkadaşınla hafta sonunu planlıyorsun.",
+    "de": "Ich will am Sonntag meine Freunde sehen.",
+    "tr": "Pazar günü arkadaşlarımı görmek istiyorum."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 5,
+     "titleTr": "Modal … mastar",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "möchte"
+      ],
+      [
+       "o",
+       "am Wochenende"
+      ],
+      [
+       "n",
+       "meine Eltern"
+      ],
+      [
+       "w",
+       "besuchen."
+      ]
+     ],
+     "v": 1
+    },
+    {
+     "ex": 1,
+     "titleTr": "Fiil … ön ek",
+     "parts": [
+      [
+       "s",
+       "Wir"
+      ],
+      [
+       "v",
+       "rufen"
+      ],
+      [
+       "n",
+       "dich"
+      ],
+      [
+       "o",
+       "heute Abend"
+      ],
+      [
+       "w",
+       "an."
+      ]
+     ]
+    },
+    {
+     "ex": 2,
+     "titleTr": "haben … Partizip",
+     "parts": [
+      [
+       "s",
+       "Er"
+      ],
+      [
+       "v",
+       "hat"
+      ],
+      [
+       "o",
+       "gestern lange"
+      ],
+      [
+       "w",
+       "gearbeitet."
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-21.json",
    "_kayit_kimligi": "A1-21",
    "_katalog": {
@@ -17243,6 +18531,67 @@
   {
    "_denetim_kimligi": "A1-22",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Misafirin kapıda.",
+    "de": "Kommen Sie bitte rein und nehmen Sie Platz!",
+    "tr": "Lütfen içeri girin ve oturun!"
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 2,
+     "titleTr": "du: özne yazılmaz",
+     "parts": [
+      [
+       "v",
+       "Lies"
+      ],
+      [
+       "n",
+       "den Text!"
+      ]
+     ]
+    },
+    {
+     "ex": 0,
+     "titleTr": "Sie: özne yazılır",
+     "parts": [
+      [
+       "v",
+       "Warten"
+      ],
+      [
+       "s",
+       "Sie"
+      ],
+      [
+       "o",
+       "bitte hier."
+      ]
+     ]
+    },
+    {
+     "ex": 6,
+     "titleTr": "Ayrılan ön ek sonda",
+     "parts": [
+      [
+       "v",
+       "Ruf"
+      ],
+      [
+       "n",
+       "mich"
+      ],
+      [
+       "o",
+       "morgen"
+      ],
+      [
+       "w",
+       "an!"
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-22.json",
    "_kayit_kimligi": "A1-22",
    "_katalog": {
@@ -17881,6 +19230,75 @@
   {
    "_denetim_kimligi": "A1-23",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Otobüste yaşlı bir adama yer veriyorsun.",
+    "de": "Ich gebe dem Mann meinen Platz. Er dankt mir.",
+    "tr": "Adama yerimi veriyorum. Bana teşekkür ediyor."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 1,
+     "titleTr": "Kime? Dativ, neyi? Akkusativ",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "gebe"
+      ],
+      [
+       "n",
+       "dem Kind",
+       "Kime? (Dativ)"
+      ],
+      [
+       "n",
+       "ein Buch.",
+       "Neyi? (Akkusativ)"
+      ]
+     ]
+    },
+    {
+     "ex": 0,
+     "titleTr": "helfen hep Dativ",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "helfe"
+      ],
+      [
+       "n",
+       "dem Mann.",
+       "Kime? (Dativ)"
+      ]
+     ]
+    },
+    {
+     "ex": 4,
+     "titleTr": "gefallen: beğenen kişi Dativ",
+     "parts": [
+      [
+       "s",
+       "Die Jacke"
+      ],
+      [
+       "v",
+       "gefällt"
+      ],
+      [
+       "n",
+       "mir.",
+       "Kime? (Dativ)"
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-23.json",
    "_kayit_kimligi": "A1-23",
    "_katalog": {
@@ -18565,6 +19983,101 @@
   {
    "_denetim_kimligi": "A1-24",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Eşin telefonda nerede olduğunu soruyor.",
+    "de": "Ich bin noch bei der Arbeit. Dann gehe ich zum Supermarkt.",
+    "tr": "Hâlâ işteyim. Sonra markete gidiyorum."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 1,
+     "titleTr": "Nereye? Şehir: nach",
+     "parts": [
+      [
+       "s",
+       "Wir"
+      ],
+      [
+       "v",
+       "fliegen"
+      ],
+      [
+       "p",
+       "nach"
+      ],
+      [
+       "o",
+       "Istanbul."
+      ]
+     ]
+    },
+    {
+     "ex": 2,
+     "titleTr": "Nereye? Kişi: zu",
+     "parts": [
+      [
+       "s",
+       "Er"
+      ],
+      [
+       "v",
+       "geht"
+      ],
+      [
+       "p",
+       "zum"
+      ],
+      [
+       "o",
+       "Arzt."
+      ]
+     ]
+    },
+    {
+     "ex": 3,
+     "titleTr": "Nerede? Kişi: bei",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "bin"
+      ],
+      [
+       "p",
+       "beim"
+      ],
+      [
+       "o",
+       "Arzt."
+      ]
+     ]
+    },
+    {
+     "ex": 4,
+     "titleTr": "Nereden? aus",
+     "parts": [
+      [
+       "s",
+       "Sie"
+      ],
+      [
+       "v",
+       "kommt"
+      ],
+      [
+       "p",
+       "aus"
+      ],
+      [
+       "o",
+       "der Türkei."
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-24.json",
    "_kayit_kimligi": "A1-24",
    "_katalog": {
@@ -19547,6 +21060,93 @@
   {
    "_denetim_kimligi": "A1-25",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Doktordan randevu alıyorsun.",
+    "de": "Haben Sie am Montag um neun Uhr Zeit?",
+    "tr": "Pazartesi saat dokuzda vaktiniz var mı?"
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 0,
+     "titleTr": "Saat: um",
+     "parts": [
+      [
+       "s",
+       "Der Kurs"
+      ],
+      [
+       "v",
+       "beginnt"
+      ],
+      [
+       "p",
+       "um"
+      ],
+      [
+       "o",
+       "acht."
+      ]
+     ]
+    },
+    {
+     "ex": 1,
+     "titleTr": "Gün: am",
+     "parts": [
+      [
+       "p",
+       "Am"
+      ],
+      [
+       "o",
+       "Montag"
+      ],
+      [
+       "v",
+       "habe"
+      ],
+      [
+       "s",
+       "ich"
+      ],
+      [
+       "o",
+       "frei."
+      ]
+     ],
+     "v": 2
+    },
+    {
+     "ex": 2,
+     "titleTr": "Ay: im",
+     "parts": [
+      [
+       "p",
+       "Im"
+      ],
+      [
+       "o",
+       "Juli"
+      ],
+      [
+       "v",
+       "fahren"
+      ],
+      [
+       "s",
+       "wir"
+      ],
+      [
+       "p",
+       "in"
+      ],
+      [
+       "o",
+       "die Türkei."
+      ]
+     ],
+     "v": 2
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-25.json",
    "_kayit_kimligi": "A1-25",
    "_katalog": {
@@ -20150,6 +21750,109 @@
   {
    "_denetim_kimligi": "A1-26",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Neden dışarı çıkmadığını anlatıyorsun.",
+    "de": "Ich möchte kommen, aber ich habe keine Zeit.",
+    "tr": "Gelmek istiyorum ama vaktim yok."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 1,
+     "titleTr": "denn: sıra değişmez",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "bleibe"
+      ],
+      [
+       "o",
+       "zu Hause,"
+      ],
+      [
+       "c",
+       "denn"
+      ],
+      [
+       "s",
+       "ich"
+      ],
+      [
+       "v",
+       "bin"
+      ],
+      [
+       "o",
+       "krank."
+      ]
+     ],
+     "v": 5
+    },
+    {
+     "ex": 0,
+     "titleTr": "aber: sıra değişmez",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "bin"
+      ],
+      [
+       "o",
+       "müde,"
+      ],
+      [
+       "c",
+       "aber"
+      ],
+      [
+       "s",
+       "ich"
+      ],
+      [
+       "v",
+       "arbeite."
+      ]
+     ],
+     "v": 5
+    },
+    {
+     "ex": 4,
+     "titleTr": "kein/nicht … sondern",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "trinke"
+      ],
+      [
+       "g",
+       "keinen"
+      ],
+      [
+       "n",
+       "Kaffee,"
+      ],
+      [
+       "c",
+       "sondern"
+      ],
+      [
+       "n",
+       "Tee."
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-26.json",
    "_kayit_kimligi": "A1-26",
    "_katalog": {
@@ -21026,6 +22729,59 @@
   {
    "_denetim_kimligi": "A1-27",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Yeni mahalleni anlatıyorsun.",
+    "de": "Hier gibt es einen Park und viele Geschäfte.",
+    "tr": "Burada bir park ve birçok dükkân var."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 0,
+     "titleTr": "es gibt + Akkusativ",
+     "parts": [
+      [
+       "o",
+       "Hier"
+      ],
+      [
+       "v",
+       "gibt"
+      ],
+      [
+       "s",
+       "es"
+      ],
+      [
+       "n",
+       "einen Supermarkt.",
+       "Akkusativ"
+      ]
+     ]
+    },
+    {
+     "ex": 4,
+     "titleTr": "Hava: es",
+     "parts": [
+      [
+       "o",
+       "Heute"
+      ],
+      [
+       "v",
+       "ist"
+      ],
+      [
+       "s",
+       "es"
+      ],
+      [
+       "o",
+       "sehr kalt."
+      ]
+     ],
+     "v": 1
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-27.json",
    "_kayit_kimligi": "A1-27",
    "_katalog": {
@@ -21638,6 +23394,83 @@
   {
    "_denetim_kimligi": "A1-28",
    "_tur": "tam_ders",
+   "_giris": {
+    "sceneTr": "Pazartesi sabahı iş arkadaşın hafta sonunu soruyor.",
+    "de": "Ich habe meine Schwester besucht. Wir haben viel gelacht.",
+    "tr": "Kız kardeşimi ziyaret ettim. Çok güldük."
+   },
+   "_cumle_semasi": [
+    {
+     "ex": 0,
+     "titleTr": "haben + Partizip II",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "habe"
+      ],
+      [
+       "o",
+       "heute"
+      ],
+      [
+       "w",
+       "gearbeitet."
+      ]
+     ]
+    },
+    {
+     "ex": 3,
+     "titleTr": "Yer değiştirme: sein",
+     "parts": [
+      [
+       "s",
+       "Ich"
+      ],
+      [
+       "v",
+       "bin"
+      ],
+      [
+       "p",
+       "nach"
+      ],
+      [
+       "o",
+       "Köln"
+      ],
+      [
+       "w",
+       "gefahren."
+      ]
+     ]
+    },
+    {
+     "ex": 5,
+     "titleTr": "Soru",
+     "parts": [
+      [
+       "v",
+       "Hast"
+      ],
+      [
+       "s",
+       "du"
+      ],
+      [
+       "o",
+       "schon"
+      ],
+      [
+       "w",
+       "gefrühstückt?"
+      ]
+     ]
+    }
+   ],
    "_kaynak_dosya": "gramer-katalog/dersler/A1-28.json",
    "_kayit_kimligi": "A1-28",
    "_katalog": {
@@ -22865,7 +24698,7 @@
    "_denetim_kimligi": "KD:a1-praesens",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5325,
+   "_kaynak_satiri": 5389,
    "_kayit_kimligi": "a1-praesens",
    "_bagli_konular": [
     "A1-03",
@@ -23059,7 +24892,7 @@
    "_denetim_kimligi": "KD:a1-sein-haben",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5339,
+   "_kaynak_satiri": 5403,
    "_kayit_kimligi": "a1-sein-haben",
    "_bagli_konular": [
     "A1-02"
@@ -23309,7 +25142,7 @@
    "_denetim_kimligi": "KD:a1-artikel",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5352,
+   "_kaynak_satiri": 5416,
    "_kayit_kimligi": "a1-artikel",
    "_bagli_konular": [
     "A1-08",
@@ -23536,7 +25369,7 @@
    "_denetim_kimligi": "KD:a1-satzbau",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5366,
+   "_kaynak_satiri": 5430,
    "_kayit_kimligi": "a1-satzbau",
    "_bagli_konular": [
     "A1-05",
@@ -23823,7 +25656,7 @@
    "_denetim_kimligi": "KD:a1-akkusativ",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5383,
+   "_kaynak_satiri": 5447,
    "_kayit_kimligi": "a1-akkusativ",
    "_bagli_konular": [
     "A1-12",
@@ -23885,12 +25718,8 @@
          "v"
         ],
         [
-         "den",
+         "den Mann.",
          "n"
-        ],
-        [
-         "Mann.",
-         "o"
         ]
        ]
       ],
@@ -24046,7 +25875,7 @@
    "_denetim_kimligi": "KD:a1-modal",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5397,
+   "_kaynak_satiri": 5461,
    "_kayit_kimligi": "a1-modal",
    "_bagli_konular": [
     "A1-19",
@@ -24340,7 +26169,7 @@
    "_denetim_kimligi": "KD:a1-trennbar",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5411,
+   "_kaynak_satiri": 5475,
    "_kayit_kimligi": "a1-trennbar",
    "_bagli_konular": [
     "A1-20",
@@ -24588,7 +26417,7 @@
    "_denetim_kimligi": "KD:a1-negation",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5424,
+   "_kaynak_satiri": 5488,
    "_kayit_kimligi": "a1-negation",
    "_bagli_konular": [
     "A1-15",
@@ -24639,7 +26468,7 @@
         ],
         [
          "nicht.",
-         "n"
+         "g"
         ]
        ]
       ],
@@ -24656,11 +26485,11 @@
         ],
         [
          "keine",
-         "n"
+         "g"
         ],
         [
          "Zeit.",
-         "o"
+         "n"
         ]
        ]
       ]

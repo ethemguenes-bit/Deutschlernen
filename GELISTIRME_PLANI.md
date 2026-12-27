@@ -86,14 +86,23 @@ Bu kontroller yapısaldır. Almanca ve Türkçe metinlerin dil doğruluğu bu fa
 - Hata defteri verilen yanlış cevabın metnini göstermez, yalnız sayıyı ve bağlantıyı verir (Faz 4).
 - "Tamamlandı" ölçütü hâlâ geniş (Faz 4).
 
-## Faz 3 · Gramer dersleri
+## Faz 3 raporu · v152
 
-- Tek veri, iki görünüm: **Hızlı** (kısa kural, 3 örnek, 5 alıştırma) ve **Ayrıntılı** (tamamı).
-- Şemaya isteğe bağlı iki alan: `intro` (günlük hayattan giriş) ve `schema` (renkli cümle dizilimi). Alan yoksa ders bugünkü gibi açılır.
-- Renkler: özne mavi, fiil kırmızı, nesne yeşil, bağlaç turuncu, edat mor; her zaman yazılı etiketle. Bugün özne yeşil, fiil mavi: 24 kısa ders de aynı anda değişir. Defterde kırmızı hata, yeşil doğru demek olduğundan hatalar ayrıca ✗/✓ ve üstü çizili gösterilir.
-- Yeni soru türü: fiilin yerini seçme. Var olanlar: sıralama, düzeltme, dönüştürme, boşluk, çeviri.
-- Defter: normal yazı tipi, yazı boyutu, koyu sayfa, kalınan yeri hatırlama.
-- İçerik partileri: önce `weil / denn / deshalb` pilotu, sonra A1 → C1. Her parti kural ve cevap anahtarı denetiminden geçer, "taslak" kalır.
+### Dersler
+- 144 dersin hepsinde günlük hayattan giriş ve cümle şeması var (408 şema). Şema yeni cümle eklemez; dersin kendi örneğini kullanır.
+- Ortak sıra: giriş, hedefler, kural, cümle şeması, tablolar, örnekler ve çevirileri, karşılaştırma, hatalar, hafıza, alıştırma, konuşma ve yazma, tekrar kartları, kaynak.
+- Renkler: özne mavi, fiil kırmızı, nesne yeşil, bağlaç turuncu, edat mor; her renkli öğenin altında adı yazar. 24 kısa ders de aynı renklere geçti.
+- **Hızlı öğren:** kural, şema, 3 örnek, 5 alıştırma. **Ayrıntılı öğren:** dersin tamamı. Cevaplar aynı kayda yazılır.
+- Yeni soru türü "fiilin yerini bul": 86 derste 148 soru. Tekrar takvimine girer, dersin tamamlanma sayısını değiştirmez.
+- Defter: el yazısı ya da normal yazı, dört boyut, açık ya da koyu sayfa, kalınan yere dönüş.
+
+### Kayıtlar
+- Yeni ayarlar: `S.settings.gkMod` (ders modu), `S.settings.nb` (defter görünümü). Yeni anahtar: `satzheft.gkpos` (kalınan yer, son 40 ders). Ders ve soru kimlikleri değişmedi.
+
+### Çözülmeyenler
+- 144 giriş ve şema etiketleri yapay zekâyla yazıldı, insan incelemesinden geçmedi. Dersler "taslak" kalır; yeni içerik `denetim/` dosyalarında `_giris` ve `_cumle_semasi` alanlarındadır.
+- 58 derste fiil yeri sorusu yok: konu fiilin yeriyle ilgili değil ya da cümlede birden fazla yer mümkün.
+- Koyu temada defter artık varsayılan olarak koyu açılır; eski görünüm "Açık" seçeneğiyle geri gelir.
 
 ## Faz 4 · Kişisel öğrenme
 

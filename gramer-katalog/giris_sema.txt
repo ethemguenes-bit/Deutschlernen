@@ -1,0 +1,703 @@
+# Ders girişleri ve cümle şemaları (v152). tools/gramer_katalog_build.js bunları gramerdersler_<seviye>.js içine intro ve schema alanı olarak ekler.
+# Biçim:
+#   ## KONU
+#   > Türkçe sahne | Almanca günlük hayat cümlesi | Türkçesi
+#   ÖRNEK-NO başlık = [s özne] [v çekimli fiil] [w fiilin 2. parçası] [n nesne] [c bağlaç] [r ilgi zamiri] [p edat] [q soru sözcüğü] [g olumsuzluk] diğer
+# Örnek cümle yeniden yazılmaz: köşeli parantezler silinince dersin o numaralı örneğiyle birebir aynı olmalıdır (derleme denetler).
+# [n:Dativ dem Kind] etiketi özelleştirir. [v! bin] "Fiilin yerini bul" sorusudur; yalnız tek doğru yeri olan cümlede kullanılır. "|" düz metni iki parçaya böler.
+## A1-01
+> Kursun ilk günü; yanındaki kişiyle tanışıyorsun. | Ich bin neu hier. Und du? | Ben burada yeniyim. Ya sen?
+0 Özne + fiil = [s Ich] [v heiße] Ali.
+1 Soruda özne fiilden sonra = [q Woher] [v! kommst] [s du]?
+4 Çoğul = [s Wir] [v lernen] [n Deutsch].
+## A1-02
+> Doktorun bekleme odasında kısa bir sohbet. | Ich bin müde und ich habe Durst. | Yorgunum ve susadım.
+1 sein: kim, ne, nasıl = [s Sie] [v ist] Krankenschwester.
+4 haben: sahip olmak = [s Wir] [v haben] [n:Akkusativ zwei Kinder].
+3 Soru = [v Bist] [s du] müde?
+## A1-03
+> Komşun ne yaptığını soruyor. | Ich lerne jeden Tag Deutsch und mein Mann arbeitet. | Ben her gün Almanca öğreniyorum, eşim de çalışıyor.
+0 ich → -e = [s Ich] [v lerne] [n Deutsch].
+1 du → -st = [s Du] [v! wohnst] [p in] Hamburg.
+2 er/sie/es → -t = [s Er] [v arbeitet] heute.
+## A1-04
+> Arkadaşın iş yerine nasıl gittiğini soruyor. | Fährst du mit dem Auto? – Nein, ich nehme den Bus. | Arabayla mı gidiyorsun? – Hayır, otobüse biniyorum.
+1 fahren: a → ä = [s Er] [v fährt] [p mit] dem Bus.
+0 lesen: e → ie = [s Du] [v liest] [n ein Buch].
+3 nehmen: e → i = [s Sie] [v nimmt] [n einen Kaffee].
+## A1-05
+> Haftalık planını anlatıyorsun. | Am Samstag kaufe ich ein. Am Sonntag schlafe ich lange. | Cumartesi alışveriş yaparım. Pazar uzun uyurum.
+0 Özne başta = [s Ich] [v! arbeite] heute.
+1 Zaman başta: fiil yine 2. sırada = Heute [v! arbeite] [s ich].
+7 Nesne başta: fiil yine 2. sırada = [n Den Kaffee] [v! trinke] [s ich] [p ohne] Zucker.
+## A1-06
+> Belediyede memur sana soru soruyor. | Wie ist Ihr Name? Wo wohnen Sie? | Adınız nedir? Nerede oturuyorsunuz?
+0 Soru sözcüğü + fiil = [q Wo] [v! wohnst] [s du]?
+5 Özne fiilden sonra = [q Wann] [v! beginnt] [s der Kurs]?
+3 Wer özneyi sorar = [q Wer] [v ist] das?
+## A1-07
+> Kafede arkadaşına soruyorsun. | Trinkst du einen Tee? – Ja, gern! | Çay içer misin? – Evet, memnuniyetle!
+0 Fiil başta = [v Hast] [s du] [n Zeit]?
+2 Resmî soru = [v Sprechen] [s Sie] [n Englisch]?
+## A1-08
+> Yeni eve taşındın, eşyaları gösteriyorsun. | Der Tisch steht hier und die Lampe steht da. | Masa burada, lamba orada duruyor.
+6 der: eril = [s:Özne (der) Der Montag] [v ist] mein Lieblingstag.
+4 die: dişil = [s:Özne (die) Die Wohnung] [v ist] groß.
+2 das: nötr = [s:Özne (das) Das Auto] [v ist] neu.
+## A1-09
+> Sokakta gördüklerini çocuğuna gösteriyorsun. | Schau, da ist ein Hund! Der Hund ist klein. | Bak, orada bir köpek var! Köpek küçük.
+2 İlk kez geçen şey: ein, eine = Dort [v ist] [s ein Café].
+4 Meslek: artikel yok = [s Sie] [v ist] Lehrerin.
+6 Madde adı: artikel yok = [s Ich] [v trinke] [n Wasser].
+## A1-10
+> Pazarda alışveriş yapıyorsun. | Ich möchte drei Bananen und zwei Brote, bitte. | Üç muz ve iki ekmek istiyorum lütfen.
+1 Çoğul özne → çoğul fiil = [s:Özne (çoğul) Die Stühle] [v sind] neu.
+4 Sayıdan sonra çoğul = [s Ich] [v habe] [n:Nesne (çoğul) zwei Brüder].
+## A1-11
+> Kapı çalıyor, evdekiler merak ediyor. | Wer ist da? – Der Postbote ist da! | Kim geldi? – Postacı geldi!
+0 Wer, was → özne = [s:Özne (Nominativ) Der Bus] [v kommt].
+1 Özne fiilden sonra da Nominativ = Heute [v! kommt] [s:Özne (Nominativ) der Bus] spät.
+3 sein'den sonra Nominativ = Das [v ist] [o:Nominativ der Chef].
+## A1-12
+> Markette listene bakıyorsun. | Ich brauche einen Salat und eine Gurke. | Bir marul ve bir salatalık lazım.
+0 Yalnız eril değişir: ein → einen = [s:Özne (Nominativ) Ich] [v kaufe] [n:Nesne (Akkusativ) einen Apfel].
+4 Dişil değişmez = [s Sie] [v liest] [n:Nesne (Akkusativ) die Zeitung].
+8 Nesne başta da olabilir = [n:Nesne (Akkusativ) Den Film] [v finde] [s ich] gut.
+## A1-13
+> Telefonunu arıyorsun. | Wo ist mein Handy? Ich finde es nicht! | Telefonum nerede? Onu bulamıyorum!
+0 Nesne zamiri = [s Ich] [v sehe] [n:Nesne (Akkusativ) ihn].
+7 für + Akkusativ = [s Das Geschenk] [v ist] [p für] dich.
+## A1-14
+> Aile fotoğrafını gösteriyorsun. | Das ist meine Mutter und das ist mein Onkel. | Bu annem, bu da dayım.
+1 İyelik özneyle = [s Meine Mutter] [v wohnt] [p in] Izmir.
+2 Eril nesne: mein → meinen = [s Ich] [v suche] [n:Nesne (Akkusativ) meinen Schlüssel].
+4 er → sein, sie → ihr = [s Ali und seine Frau] [v kommen].
+## A1-15
+> Arkadaşın akşam için plan soruyor. | Ich habe heute keine Zeit und kein Geld. | Bugün ne vaktim ne param var.
+0 ein Auto → kein Auto = [s Ich] [v habe] [g kein] [n Auto].
+2 Eril nesne: keinen = [s Er] [v hat] [g keinen] [n Bruder].
+## A1-16
+> Patronun seni arıyor. | Ich kann heute nicht kommen. Es geht mir nicht gut. | Bugün gelemiyorum. İyi değilim.
+0 Bütün cümle: nicht sonda = [s Ich] [v komme] heute [g nicht].
+1 Sıfattan önce = [s Das Zimmer] [v ist] [g nicht] groß.
+5 İkinci fiilden önce = [s Ich] [v kann] heute [g nicht] [w kommen].
+## A1-17
+> Durakta biri saati soruyor. | Es ist Viertel nach acht. Der Bus kommt um halb neun. | Saat sekizi çeyrek geçiyor. Otobüs sekiz buçukta geliyor.
+0 halb acht = 7.30 = [s Es] [v ist] halb acht.
+5 Ölçü + madde, von yok = [s Ich] [v kaufe] [n ein Kilo Tomaten].
+## A1-18
+> Yeni komşunu anlatıyorsun. | Sie ist sehr nett und sie spricht langsam. | O çok nazik ve yavaş konuşuyor.
+0 Nasıl? sein + sıfat, ek yok = [s Das Zimmer] [v ist] [o:sıfat klein].
+2 Nasıl yapıyor? Yine ek yok = [s Er] [v fährt] [o:zarf schnell].
+## A1-19
+> İş yerinde izin istiyorsun. | Ich muss zum Arzt gehen. Kann ich heute früher gehen? | Doktora gitmem gerekiyor. Bugün daha erken çıkabilir miyim?
+0 Modal 2. sırada, mastar sonda = [s Ich] [v muss] [w arbeiten].
+9 Araya her şey girer = [s Wir] [v! können] morgen | zusammen [w essen].
+1 Soru: modal başta = [v Kannst] [s du] [w schwimmen]?
+## A1-20
+> Sabah rutinini anlatıyorsun. | Ich wache um sechs auf und mache das Fenster auf. | Altıda uyanıyorum ve pencereyi açıyorum.
+1 Ön ek sona gider = [s Ich] [v stehe] jeden Tag um sechs Uhr [w auf].
+0 anrufen = [s Ich] [v rufe] [n dich] [w an].
+6 Modal varsa birleşir = [s Ich] [v muss] morgen früh [w aufstehen].
+## A1-21
+> Arkadaşınla hafta sonunu planlıyorsun. | Ich will am Sonntag meine Freunde sehen. | Pazar günü arkadaşlarımı görmek istiyorum.
+5 Modal … mastar = [s Ich] [v! möchte] am Wochenende [n meine Eltern] [w besuchen].
+1 Fiil … ön ek = [s Wir] [v rufen] [n dich] heute Abend [w an].
+2 haben … Partizip = [s Er] [v hat] gestern lange [w gearbeitet].
+## A1-22
+> Misafirin kapıda. | Kommen Sie bitte rein und nehmen Sie Platz! | Lütfen içeri girin ve oturun!
+2 du: özne yazılmaz = [v Lies] [n den Text]!
+0 Sie: özne yazılır = [v Warten] [s Sie] bitte hier.
+6 Ayrılan ön ek sonda = [v Ruf] [n mich] morgen [w an]!
+## A1-23
+> Otobüste yaşlı bir adama yer veriyorsun. | Ich gebe dem Mann meinen Platz. Er dankt mir. | Adama yerimi veriyorum. Bana teşekkür ediyor.
+1 Kime? Dativ, neyi? Akkusativ = [s Ich] [v gebe] [n:Kime? (Dativ) dem Kind] [n:Neyi? (Akkusativ) ein Buch].
+0 helfen hep Dativ = [s Ich] [v helfe] [n:Kime? (Dativ) dem Mann].
+4 gefallen: beğenen kişi Dativ = [s Die Jacke] [v gefällt] [n:Kime? (Dativ) mir].
+## A1-24
+> Eşin telefonda nerede olduğunu soruyor. | Ich bin noch bei der Arbeit. Dann gehe ich zum Supermarkt. | Hâlâ işteyim. Sonra markete gidiyorum.
+1 Nereye? Şehir: nach = [s Wir] [v fliegen] [p nach] Istanbul.
+2 Nereye? Kişi: zu = [s Er] [v geht] [p zum] Arzt.
+3 Nerede? Kişi: bei = [s Ich] [v bin] [p beim] Arzt.
+4 Nereden? aus = [s Sie] [v kommt] [p aus] der Türkei.
+## A1-25
+> Doktordan randevu alıyorsun. | Haben Sie am Montag um neun Uhr Zeit? | Pazartesi saat dokuzda vaktiniz var mı?
+0 Saat: um = [s Der Kurs] [v beginnt] [p um] acht.
+1 Gün: am = [p Am] Montag [v! habe] [s ich] frei.
+2 Ay: im = [p Im] Juli [v! fahren] [s wir] [p in] die Türkei.
+## A1-26
+> Neden dışarı çıkmadığını anlatıyorsun. | Ich möchte kommen, aber ich habe keine Zeit. | Gelmek istiyorum ama vaktim yok.
+1 denn: sıra değişmez = [s Ich] [v bleibe] zu Hause, [c denn] [s ich] [v! bin] krank.
+0 aber: sıra değişmez = [s Ich] [v bin] müde, [c aber] [s ich] [v! arbeite].
+4 kein/nicht … sondern = [s Ich] [v trinke] [g keinen] [n Kaffee], [c sondern] [n Tee].
+## A1-27
+> Yeni mahalleni anlatıyorsun. | Hier gibt es einen Park und viele Geschäfte. | Burada bir park ve birçok dükkân var.
+0 es gibt + Akkusativ = Hier [v gibt] [s es] [n:Akkusativ einen Supermarkt].
+4 Hava: es = Heute [v! ist] [s es] sehr kalt.
+## A1-28
+> Pazartesi sabahı iş arkadaşın hafta sonunu soruyor. | Ich habe meine Schwester besucht. Wir haben viel gelacht. | Kız kardeşimi ziyaret ettim. Çok güldük.
+0 haben + Partizip II = [s Ich] [v habe] heute [w gearbeitet].
+3 Yer değiştirme: sein = [s Ich] [v bin] [p nach] Köln [w gefahren].
+5 Soru = [v Hast] [s du] schon [w gefrühstückt]?
+## A2-01
+> Evde yapılacaklar listesine bakıyorsun. | Ich habe gekocht und die Küche aufgeräumt. | Yemek yaptım ve mutfağı topladım.
+0 Ayrılan: ein-ge-kauft = [s Ich] [v habe] [w eingekauft].
+2 ver-: ge- almaz = [s Ich] [v habe] [n die Frage] [g nicht] [w verstanden].
+8 -ieren: ge- almaz = [s Der Mechaniker] [v hat] [n das Auto] [w repariert].
+## A2-02
+> Tatilden döndün, anlatıyorsun. | Wir sind ans Meer gefahren und haben viel geschlafen. | Denize gittik ve çok uyuduk.
+7 Yer değişti: sein = [s Sie] [v ist] [p nach] Hamburg [w gefahren].
+2 Durum değişti: sein = [s Das Kind] [v ist] sofort [w eingeschlafen].
+6 Diğer fiiller: haben = [s Ich] [v habe] den ganzen Tag [w gearbeitet].
+## A2-03
+> Dün neden gelmediğini anlatıyorsun. | Ich war krank und hatte Kopfschmerzen. | Hastaydım ve başım ağrıyordu.
+0 hatte = [s Ich] [v hatte] gestern frei.
+2 war- = [s Wir] [v waren] [p im] Urlaub.
+6 Zaman başta: fiil yine 2. = Früher [v! hatte] [s ich] [g keinen] [n Führerschein].
+## A2-04
+> Çocukluğunu anlatıyorsun. | Ich musste früh ins Bett gehen und durfte nicht fernsehen. | Erken yatmak zorundaydım ve televizyon izleyemezdim.
+0 musste … mastar = [s Ich] [v musste] länger [w arbeiten].
+2 Als Kind başta: fiil 2. = Als Kind [v! durfte] [s ich] [g nicht] | allein [w rausgehen].
+7 Soru = [v Musstest] [s du] lange [w warten]?
+## A2-05
+> Resmî bir mektup aldın ama anlamadın. | Ich verstehe diesen Brief nicht. Können Sie ihn mir erklären? | Bu mektubu anlamıyorum. Bana açıklayabilir misiniz?
+1 Ön ek ayrılmaz = [s Wir] [v besuchen] [p am] Sonntag [n unsere Oma].
+0 Partizip'te ge- yok = [s Ich] [v habe] [n den Termin] [w vergessen].
+## A2-06
+> Mağazada elbise deniyorsun. | Passt mir die Hose? – Ja, sie steht dir gut. | Pantolon bana oluyor mu? – Evet, sana yakışıyor.
+2 gefallen + Dativ = [s Das Kleid] [v gefällt] [n:Kime? (Dativ) ihr].
+0 helfen + Dativ = [v Können] [s Sie] [n:Kime? (Dativ) mir] [w helfen]?
+6 mit + Dativ = [s Ich] [v gehe] [p mit] ihnen [p ins] Kino.
+## A2-07
+> Okul toplantısından sonra anlatıyorsun. | Ich habe mit der Lehrerin und mit den Eltern gesprochen. | Öğretmenle ve velilerle konuştum.
+0 Çoğul: den … -n = [s Ich] [v spreche] [p mit] den Kindern.
+4 Dişil: -er = [s Ich] [v gebe] [n:Kime? (Dativ) meiner Tochter] [n:Neyi? (Akkusativ) Geld].
+5 Çoğul nesne: -en … -n = [s Wir] [v helfen] [n:Kime? (Dativ) unseren Nachbarn].
+## A2-08
+> Lokantada garsona sesleniyorsun. | Bringen Sie uns bitte die Speisekarte. | Bize menüyü getirin lütfen.
+1 İki isim: önce Dativ = [s Er] [v zeigt] [n:Kime? (Dativ) den Gästen] [n:Neyi? (Akkusativ) die Wohnung].
+0 Zamir + isim: önce zamir = [s Ich] [v gebe] [n:Kime? (Dativ) dir] [n:Neyi? (Akkusativ) das Buch].
+10 İki zamir: önce Akkusativ = [s Ich] [v zeige] [n:Neyi? (Akkusativ) es] [n:Kime? (Dativ) ihr].
+## A2-09
+> Doğum günü için hediye alıyorsun. | Die Blumen sind für meine Mutter. | Çiçekler annem için.
+0 für + Akkusativ = [s Das] [v ist] [p für] meinen Bruder.
+1 durch + Akkusativ = [s Wir] [v gehen] [p durch] den Park.
+6 Edatlı öge başta: fiil 2. = [p Ohne] dich [v! gehe] [s ich] [g nicht].
+## A2-10
+> Yeni tanıştığın kişiye kendini anlatıyorsun. | Ich komme aus Ankara und wohne seit einem Jahr bei meiner Tante. | Ankaralıyım ve bir yıldır teyzemde kalıyorum.
+0 mit + Dativ = [s Ich] [v fahre] [p mit] dem Bus.
+1 seit: hâlâ sürüyor, Präsens = [s Ich] [v wohne] [p seit] zwei Jahren hier.
+2 nach + Dativ başta: fiil 2. = [p Nach] dem Essen [v! trinken] [s wir] [n Tee].
+## A2-11
+> Evi topluyorsun, eşin bir şey arıyor. | Ich habe die Schlüssel auf den Tisch gelegt. Sie liegen neben der Lampe. | Anahtarları masanın üstüne koydum. Lambanın yanında duruyorlar.
+2 Wohin? Akkusativ = [s Ich] [v lege] [n das Handy] [p auf] [o:Nereye? (Akkusativ) den Schreibtisch].
+3 Wo? Dativ = [s Das Handy] [v liegt] [p auf] [o:Nerede? (Dativ) dem Schreibtisch].
+## A2-12
+> İş görüşmesinde geçmişini soruyorlar. | Ich lebe seit drei Jahren hier. Vor einem Jahr habe ich den Kurs beendet. | Üç yıldır burada yaşıyorum. Bir yıl önce kursu bitirdim.
+0 seit: hâlâ sürüyor = [s Ich] [v wohne] [p seit] zwei Jahren hier.
+1 vor: geçmişte bir an = [s Ich] [v bin] [p vor] zwei Jahren [p nach] Deutschland [w gekommen].
+3 ab: o andan sonra = [p Ab] Montag [v! arbeite] [s ich] [p in] Teilzeit.
+## A2-13
+> Hastasın, işe haber veriyorsun. | Ich fühle mich nicht gut. Ich lege mich ins Bett. | Kendimi iyi hissetmiyorum. Yatağa uzanıyorum.
+0 Akkusativ: mich = [s Ich] [v freue] [n:Dönüşlü zamir mich] [p auf] morgen.
+5 Başka nesne varsa Dativ: mir = [s Ich] [v wasche] [n:Dönüşlü zamir (Dativ) mir] [n:Nesne (Akkusativ) die Hände].
+2 Modal ile = [s Wir] [v müssen] [n:Dönüşlü zamir uns] [w beeilen].
+## A2-14
+> Durakta tanıdık birine rastlıyorsun. | Ich warte auf meine Tochter. Wir freuen uns auf den Film. | Kızımı bekliyorum. Filmi heyecanla bekliyoruz.
+0 warten auf + Akkusativ = [s Ich] [v warte] [p auf] den Bus.
+5 sprechen mit + Dativ = [s Ich] [v muss] [p mit] dem Chef [w sprechen].
+2 sich interessieren für = [s Er] [v interessiert] [n:Dönüşlü zamir sich] [p für] Fußball.
+## A2-15
+> Mağazada satıcıya gösteriyorsun. | Ich möchte die schwarze Tasche, nicht den braunen Rucksack. | Siyah çantayı istiyorum, kahverengi sırt çantasını değil.
+1 Nominativ tekil: -e = [s:Özne (Nominativ) Der neue Kollege] [v ist] nett.
+0 Eril Akkusativ: -en = [s Ich] [v nehme] [n:Nesne (Akkusativ) den roten Mantel].
+5 Çoğul: -en = [s:Özne (çoğul) Die neuen Schuhe] [v sind] bequem.
+## A2-16
+> Ev ilanlarına bakıyorsun. | Wir suchen eine helle Wohnung mit einem kleinen Balkon. | Küçük balkonlu, aydınlık bir ev arıyoruz.
+3 Eril Akkusativ: -en = [s Ich] [v habe] [n:Nesne (Akkusativ) einen neuen Job].
+2 Nötr: -es = [s Er] [v hat] [n:Nesne (Akkusativ) ein neues Auto].
+4 Dativ: hep -en = [s Sie] [v wohnt] [p in] [o:Dativ einer großen Stadt].
+## A2-17
+> İki telefonu karşılaştırıyorsun. | Dieses Handy ist billiger, aber das andere ist besser. | Bu telefon daha ucuz ama öteki daha iyi.
+0 Farklı: -er als = [s Der Zug] [v ist] [o:daha hızlı schneller] [o:-den als] der Bus.
+4 Eşit: so … wie = Heute [v! ist] [s es] [o:o kadar so] kalt [o:kadar, gibi wie] gestern.
+## A2-18
+> Aileni anlatıyorsun. | Meine kleine Schwester ist am lustigsten. | En komik olan küçük kız kardeşim.
+0 İsim yok: am -sten = [s Dieser Weg] [v ist] [o:en kısa am kürzesten].
+4 İsimle: artikel + -ste = [s Berlin] [v ist] [o:en büyük şehir die größte Stadt] Deutschlands.
+2 Zarf başta: fiil 2. = Am liebsten [v! esse] [s ich] [n Döner].
+## A2-19
+> Fırında ekmek seçiyorsun. | Welches Brot möchten Sie? – Dieses hier, bitte. | Hangi ekmeği istersiniz? – Şunu lütfen.
+0 welcher: bilinenler arasından = [q Welchen] [n Termin] [v möchten] [s Sie]?
+3 was für ein: türü sorar = [q Was für] [n ein Auto] [v hast] [s du]?
+2 dieser: artikel gibi çekilir = [s Ich] [v nehme] [n:Nesne (Akkusativ) diese Jacke].
+## A2-20
+> Eve geldin, kimse yok. | Hallo? Ist jemand da? Ich höre nichts. | Merhaba? Kimse var mı? Hiçbir şey duymuyorum.
+0 niemand: tekil fiil = [s Niemand] [v ist] zu Hause.
+1 man: tekil fiil = Hier [v! darf] [s man] [g nicht] [w parken].
+5 alle: çoğul fiil = [s Alle] [v sind] schon da.
+## A2-21
+> Neden Almanca öğrendiğini soruyorlar. | Ich lerne Deutsch, weil ich hier eine Ausbildung machen will. | Almanca öğreniyorum çünkü burada meslek eğitimi yapmak istiyorum.
+0 weil: çekimli fiil sonda = [s Ich] [v bleibe] zu Hause, [c weil] [s ich] krank [v! bin].
+8 denn: sıra değişmez, fiil 2. = [s Ich] [v bleibe] zu Hause, [c denn] [s ich] [v! bin] krank.
+1 weil başta: iki fiil virgülde buluşur = [c Weil] [s ich] krank [v bin], [v! bleibe] [s ich] zu Hause.
+3 Perfekt: yardımcı fiil en sonda = [s Ich] [v komme] zu spät, [c weil] [s der Bus] [g nicht] [w gekommen] [v! ist].
+## A2-22
+> Doktorun dediklerini eşine aktarıyorsun. | Der Arzt sagt, dass ich mehr Wasser trinken soll. | Doktor daha çok su içmem gerektiğini söylüyor.
+0 dass: fiil sonda = [s Ich] [v hoffe], [c dass] [s du] [v kommst].
+2 Araya her şey girer = [s Sie] [v sagt], [c dass] [s sie] [g keine] [n Zeit] [v! hat].
+8 Ayrılan fiil birleşir = [s Er] [v hat] [w gesagt], [c dass] [s er] später [v! anruft].
+## A2-23
+> Hafta sonu planı havaya bağlı. | Wenn die Sonne scheint, gehen wir an den See. | Güneş açarsa göle gideriz.
+1 wenn: fiil sonda = [s Ich] [v komme], [c wenn] [s ich] [n Zeit] [v! habe].
+0 wenn başta: ana cümle fiille başlar = [c Wenn] [s ich] [n Zeit] [v habe], [v! komme] [s ich].
+## A2-24
+> Garda görevliye kibarca soruyorsun. | Entschuldigung, wissen Sie, wo Gleis 5 ist? | Affedersiniz, 5. peron nerede, biliyor musunuz?
+0 Soru sözcüğü + … + fiil sonda = [v Wissen] [s Sie], [c wann] [s der Zug] [v kommt]?
+2 Evet-hayır sorusu: ob = [s Ich] [v weiß] [g nicht], [c ob] [s er] [v kommt].
+8 Araya her şey girer = [s Sie] [v fragt], [c ob] [s wir] morgen [n Zeit] [v! haben].
+## A2-25
+> Fırındasın, kibarca istiyorsun. | Guten Tag, ich hätte gern zwei Brötchen. | İyi günler, iki küçük ekmek rica ediyorum.
+0 könnte … mastar = [v Könnten] [s Sie] [n das] bitte [w wiederholen]?
+1 hätte gern = [s Ich] [v hätte] gern [n einen Kaffee].
+2 würde … mastar = [v Würden] [s Sie] bitte langsamer [w sprechen]?
+## A2-26
+> Neden geç kaldığını anlatıyorsun. | Mein Auto ist kaputt, deshalb komme ich mit dem Bus. | Arabam bozuk, bu yüzden otobüsle geliyorum.
+0 deshalb 1. sırada, fiil hemen arkasında = [s Ich] [v bin] krank, [c deshalb] [v! bleibe] [s ich] zu Hause.
+1 trotzdem de aynı = [s Es] [v regnet], [c trotzdem] [v! gehen] [s wir] spazieren.
+7 sondern: düzeltme = [s Ich] [v trinke] [g keinen] [n Kaffee], [c sondern] [n Tee].
+## A2-27
+> İşe nasıl gittiğini anlatıyorsun. | Ich fahre morgens mit dem Rad ins Büro. | Sabahları ofise bisikletle giderim.
+1 Zaman – nasıl – nereye = [s Ich] [v fahre] [o:ne zaman? heute] [o:nasıl? mit dem Bus] [o:nereye? zur Arbeit].
+0 İki zamir: önce Akkusativ = [s Ich] [v bringe] [n:Akkusativ es] [n:Dativ dir] morgen.
+4 Zaman – neden – nasıl = [s Er] [v ist] [o:ne zaman? gestern] [o:neden? wegen des Staus] [o:nasıl? zu spät] [w gekommen].
+## A2-28
+> Arkadaşını davet ediyorsun. | Hast du Zeit, am Samstag mit mir zu kochen? | Cumartesi benimle yemek yapmaya vaktin var mı?
+0 Ayrılan fiil: zu ortaya girer = [s Ich] [v versuche], früher [w aufzustehen].
+1 zu + mastar sonda = [v Hast] [s du] [n Lust], [p ins] Kino [w zu gehen]?
+9 Modal fiilde zu yok = [s Ich] [v muss] heute [w arbeiten].
+## B1-01
+> Çocuğuna eski bir anını anlatıyorsun. | Ich ging allein in den Wald und sah plötzlich ein Reh. | Tek başıma ormana gittim ve birden bir karaca gördüm.
+1 gehen → ging = [s Wir] [v gingen] [p am] Abend [p ins] Kino.
+3 Ayrılan fiil: ön ek sonda = [s Der Zug] [v fuhr] pünktlich [w ab].
+0 Zaman başta: fiil 2. = Gestern [v! kam] [s mein Bruder] zu Besuch.
+## B1-02
+> Neden evde kalamadığını anlatıyorsun. | Ich hatte den Schlüssel im Büro gelassen und konnte nicht in die Wohnung. | Anahtarı ofiste bırakmıştım ve eve giremedim.
+4 hatte + Partizip II = [s Wir] [v hatten] [n das Hotel] vorher [w gebucht].
+7 Önce olan Plusquamperfekt'te = [c Nachdem] [s wir] [w gefrühstückt] [v hatten], [v! fuhren] [s wir] [w los].
+0 sein ile: war = [c Als] [s ich] [v ankam], [v war] [s der Zug] schon [w abgefahren].
+## B1-03
+> Arkadaşın gelecek yılki planlarını soruyor. | Nächsten Monat fange ich einen neuen Job an. Das wird bestimmt spannend. | Gelecek ay yeni bir işe başlıyorum. Eminim heyecan verici olacak.
+0 Zaman sözü + Präsens yeter = Morgen [v! fahre] [s ich] [p nach] Köln.
+1 werden … mastar = [s Ich] [v werde] [n dich] morgen [w anrufen].
+3 werden + wohl: tahmin = [s Er] [v wird] wohl krank [w sein].
+## B1-04
+> Komşunun kapısındaki isimlere bakıyorsun. | Das ist die Wohnung meiner Tante und das ist das Büro ihres Mannes. | Bu teyzemin evi, bu da kocasının ofisi.
+0 Eril, nötr: -es + isim-s = [s Das] [v ist] das Auto [o:kimin? (Genitiv) meines Vaters].
+1 Dişil: der = [s Die Tasche] [o:kimin? (Genitiv) der Frau] [v ist] rot.
+3 Özel isim: -s, kesme yok = [o:kimin? Annas] [s Bruder] [v wohnt] [p in] Hamburg.
+## B1-05
+> İşe geç kaldın, mesaj yazıyorsun. | Wegen eines Unfalls steht der Bus. Ich komme später. | Bir kaza yüzünden otobüs duruyor. Daha geç geliyorum.
+0 wegen + Genitiv, fiil 2. = [p Wegen] [o:Genitiv des Staus] [v! kam] [s ich] zu spät.
+1 trotz + Genitiv, fiil 2. = [p Trotz] [o:Genitiv des Regens] [v! gingen] [s wir] spazieren.
+## B1-06
+> Pazarda alışveriş yapıyorsun. | Haben Sie frisches Brot und süße Trauben? | Taze ekmeğiniz ve tatlı üzümünüz var mı?
+0 Artikel yok: sıfat eki taşır = [s Ich] [v trinke] gern [n:Nesne (Akkusativ) kalten Kaffee].
+2 Artikelsiz Dativ: -em = [p Bei] [o:Dativ gutem Wetter] [v! grillen] [s wir].
+4 Artikelli Genitiv: -en = [s Das] [v ist] das Auto [o:Genitiv des neuen Kollegen].
+## B1-07
+> İş yerinde birini arıyorsun. | Haben Sie meinen Kollegen gesehen? Ich suche Herrn Weber. | İş arkadaşımı gördünüz mü? Bay Weber'i arıyorum.
+0 Akkusativ: -n = [s Ich] [v kenne] [n:Nesne (Akkusativ) den neuen Kollegen] noch [g nicht].
+1 Dativ: -n = [s Der Verkäufer] [v hilft] [n:Kime? (Dativ) dem Kunden].
+8 Nominativ: ek yok = [s:Özne (Nominativ) Jeder Mensch] [v braucht] [n Freunde].
+## B1-08
+> Fotoğraftaki kişileri gösteriyorsun. | Die Frau, die neben mir sitzt, ist meine Chefin. | Yanımda oturan kadın patronum.
+0 der = özne; fiil sonda = Der Mann, [r der] dort [v! steht], [v ist] mein Onkel.
+1 die: dişil özne = [s Ich] [v habe] [n eine Freundin], [r die] [p in] Köln [v! wohnt].
+2 das: nötr özne = Das Kind, [r das] [v weint], [v heißt] Can.
+## B1-09
+> Kaybettiğin eşyayı tarif ediyorsun. | Der Koffer, den ich suche, ist schwarz. | Aradığım valiz siyah.
+1 den = nesne; ayrıca özne var = Der Kuchen, [r den] [s du] [w gebacken] [v! hast], [v ist] lecker.
+3 das: nötr nesne = Das Buch, [r das] [s ich] [v lese], [v ist] spannend.
+0 Cümle sonunda = [s Das] [v ist] der Film, [r den] [s ich] gestern [w gesehen] [v! habe].
+## B1-10
+> Yardım ettiğin kişilerden söz ediyorsun. | Die Nachbarin, der ich gestern geholfen habe, hat mir Kuchen gebracht. | Dün yardım ettiğim komşu bana kek getirdi.
+0 dem: eril, nötr Dativ = [s Das] [v ist] der Freund, [r dem] [s ich] oft [v! helfe].
+1 der: dişil Dativ = Die Frau, [r der] [s ich] [n das Buch] [w geschenkt] [v habe], [v war] glücklich.
+3 denen: çoğul Dativ = Die Kollegen, [r denen] [s ich] [v vertraue], [v sind] wenige.
+## B1-11
+> Oturduğun evi anlatıyorsun. | Das Haus, in dem ich wohne, hat einen großen Garten. | Oturduğum evin büyük bir bahçesi var.
+1 Edat ilgi zamirinin önünde = Der Kollege, [p mit] [r dem] [s ich] [v! arbeite], [v ist] sehr nett.
+0 Yer: in der = [s Das] [v ist] die Stadt, [p in] [r der] [s ich] [w geboren] [v bin].
+3 Edatı fiil belirler = Der Bus, [p auf] [r den] [s ich] [v! warte], [v kommt] [g nicht].
+## B1-12
+> Yeni yıl kararlarını anlatıyorsun. | Ich habe mir vorgenommen, mehr Sport zu machen. | Daha çok spor yapmaya karar verdim.
+4 zu + mastar sonda = [s Es] [v ist] [w verboten], hier [w zu parken].
+0 Ayrılan fiil: um-zu-ziehen = [s Ich] [v habe] [w beschlossen], [p nach] Hamburg [w umzuziehen].
+3 İsimden sonra da gelir = [v Hast] [s du] [n Zeit], [n mir] kurz [w zu helfen]?
+## B1-13
+> Neden ek iş yaptığını anlatıyorsun. | Ich arbeite am Wochenende, um den Führerschein zu bezahlen. | Ehliyet parasını ödemek için hafta sonu çalışıyorum.
+0 um … zu: özne aynı, tekrar yazılmaz = [s Ich] [v lerne] [n Deutsch], [c um] [n eine Arbeit] [w zu finden].
+5 um başta: ana cümle fiille başlar = [c Um] pünktlich [w zu sein], [v! nehme] [s ich] [n ein Taxi].
+7 Özneler farklıysa damit = [s Ich] [v spreche] langsam, [c damit] [s du] [n mich] [v! verstehst].
+## B1-14
+> Çocuğunun okuluna not yazıyorsun. | Ich gebe ihm eine Jacke mit, damit er nicht friert. | Üşümesin diye yanına bir ceket veriyorum.
+0 İki ayrı özne, fiil sonda = [s Ich] [v spreche] langsam, [c damit] [s du] [n mich] [v! verstehst].
+1 Modal en sonda = [s Wir] [v sparen], [c damit] [s unsere Kinder] [w studieren] [v! können].
+## B1-15
+> Tuhaf davranan iş arkadaşını anlatıyorsun. | Er geht an mir vorbei, ohne Hallo zu sagen. | Merhaba demeden yanımdan geçip gidiyor.
+1 ohne … zu: özne aynı = [s Sie] [v hat] [n das Formular] [w unterschrieben], [c ohne] [n es] [w zu lesen].
+2 statt başta: ana cümle fiille başlar = [c Statt] [w zu lernen], [v! sieht] [s er] [w fern].
+4 Özneler farklı: ohne dass = [s Er] [v hat] [n das Auto] [w genommen], [c ohne dass] [s ich] [n es] [v! wusste].
+## B1-16
+> Arkadaşın senden tavsiye istiyor. | Ich würde mit dem Chef reden. Du könntest ihm auch schreiben. | Ben olsam patronla konuşurdum. Ona yazabilirsin de.
+0 würde … mastar = [s Ich] [v würde] gern [p nach] Japan [w reisen].
+3 sein → wäre = [s Das] [v wäre] eine gute Idee.
+1 Tavsiye: fiil 2. sırada = An deiner Stelle [v! würde] [s ich] [p zum] Arzt [w gehen].
+## B1-17
+> Piyango bileti alırken hayal kuruyorsun. | Wenn ich eine Million hätte, würde ich ein Haus am Meer kaufen. | Bir milyonum olsa deniz kenarında bir ev alırdım.
+0 wenn … hätte, würde … = [c Wenn] [s ich] [n Zeit] [v hätte], [v! würde] [s ich] [n dich] [w besuchen].
+1 wenn … wäre, würde … = [c Wenn] [s ich] reich [v wäre], [v! würde] [s ich] [p um] die Welt [w reisen].
+3 Yalnız dilek: fiil yine sonda = [c Wenn] [s ich] nur mehr [n Geld] [v! hätte]!
+## B1-18
+> Fabrikada işlerin nasıl yürüdüğünü anlatıyorsun. | Zuerst wird das Paket gewogen, dann wird es gescannt. | Önce paket tartılır, sonra taranır.
+2 wird/werden … Partizip II = [s Die Briefe] [v werden] morgen [w verschickt].
+1 Yapan kişi: von + Dativ = [s Der Patient] [v wird] [p vom] [o:yapan Arzt] [w untersucht].
+3 Yer başta: fiil 2. = Hier [v! wird] [s Deutsch] [w gesprochen].
+## B1-19
+> Bisikletin çalındı, polise anlatıyorsun. | Das Schloss wurde aufgebrochen. Zum Glück ist nichts anderes gestohlen worden. | Kilit kırıldı. Neyse ki başka bir şey çalınmadı.
+0 Präteritum: wurde … Partizip = [s Das Haus] [v wurde] 1900 [w gebaut].
+1 Perfekt: ist … worden = [s Mein Fahrrad] [v ist] [w gestohlen worden].
+## B1-20
+> Tamircide arabanın durumunu öğreniyorsun. | Die Bremsen müssen heute noch gewechselt werden. | Frenlerin bugün değiştirilmesi gerekiyor.
+1 Modal … Partizip + werden = [s Das Problem] [v kann] schnell [w gelöst werden].
+7 Yan cümlede modal en sonda = [s Ich] [v glaube], [c dass] [s der Termin] [w verschoben werden] [v! muss].
+2 Olumsuz: darf nicht = Hier [v! darf] [g nicht] [w geraucht werden].
+## B1-21
+> Almanya'ya geldiğin günü anlatıyorsun. | Als ich am Flughafen ankam, wartete mein Onkel schon. Wenn er lacht, lachen alle mit. | Havaalanına vardığımda amcam çoktan bekliyordu. O gülünce herkes güler.
+1 als: geçmişte bir kez = [c Als] [s ich] ein Kind [v war], [v! wohnten] [s wir] [p in] Izmir.
+2 wenn: geçmişte her seferinde = Immer [c wenn] [s ich] [n Oma] [v besuchte], [v! backte] [s sie] [n Kuchen].
+3 wenn: şimdi, gelecek = [c Wenn] [s ich] müde [v bin], [v! trinke] [s ich] [n Tee].
+## B1-22
+> Akşam rutinini anlatıyorsun. | Bevor ich schlafen gehe, lese ich ein paar Seiten. | Uyumaya gitmeden önce birkaç sayfa okurum.
+0 bevor: fiil sonda, ana cümle fiille = [c Bevor] [s ich] [v esse], [v! wasche] [s ich] [n mir] [n die Hände].
+1 nachdem: önce olan bir zaman geride = [c Nachdem] [s ich] [w gegessen] [v habe], [v! gehe] [s ich] spazieren.
+4 Yan cümle sonda = [v Ruf] [n mich] [w an], [c bevor] [s du] [v losfährst].
+## B1-23
+> Evde iş bölümünü anlatıyorsun. | Während ich das Bad putze, saugt mein Sohn das Wohnzimmer. | Ben banyoyu temizlerken oğlum salonu süpürüyor.
+0 während: aynı anda = [c Während] [s ich] [v koche], [v! hört] [s mein Mann] [n Musik].
+1 seit: başlangıçtan beri = [c Seit] [s ich] [p in] Berlin [v wohne], [v! fahre] [s ich] [n Fahrrad].
+3 bis: o ana kadar = [v Warte] hier, [c bis] [s ich] [v zurückkomme].
+4 sobald: olur olmaz = [c Sobald] [s ich] [v ankomme], [v! rufe] [s ich] [n dich] [w an].
+## B1-24
+> Neden taşındığını anlatıyorsun. | Die alte Wohnung war zu laut, deshalb sind wir umgezogen. | Eski ev çok gürültülüydü, bu yüzden taşındık.
+0 weil: fiil sonda = [s Ich] [v bleibe] zu Hause, [c weil] [s ich] krank [v! bin].
+2 denn: fiil 2. sırada, özne önce = [s Ich] [v gehe] früh [p ins] Bett, [c denn] [s ich] [v! bin] müde.
+4 deshalb: fiil hemen arkasında = [s Es] [v hat] stark [w geregnet], [c deshalb] [v! ist] [s das Spiel] [w ausgefallen].
+5 sodass: sonuç, fiil sonda = [s Es] [v regnete] stark, [c sodass] [s das Spiel] [w abgesagt] [v! wurde].
+## B1-25
+> Kötü havaya rağmen dışarı çıktın. | Obwohl es kalt war, haben wir draußen gegessen. | Hava soğuk olmasına rağmen dışarıda yedik.
+2 obwohl: fiil sonda = [s Sie] [v geht] spazieren, [c obwohl] [s es] [v regnet].
+0 obwohl başta: ana cümle fiille = [c Obwohl] [s ich] müde [v bin], [v! lerne] [s ich] [n Deutsch].
+1 trotzdem: fiil hemen arkasında = [s Ich] [v bin] müde. [c Trotzdem] [v! lerne] [s ich] [n Deutsch].
+## B1-26
+> Tatil yerini seçiyorsunuz. | Das Hotel ist nicht nur schön, sondern auch günstig. | Otel yalnızca güzel değil, aynı zamanda uygun fiyatlı.
+0 sowohl … als auch: ikisi de = [s Ich] [v spreche] [c sowohl] [n Türkisch] [c als auch] [n Deutsch].
+1 weder … noch: hiçbiri = [s Ich] [v trinke] [c weder] [n Kaffee] [c noch] [n Tee].
+5 je + fiil sonda, desto + fiil hemen = [c Je mehr] [s ich] [v lerne], [c desto besser] [v! verstehe] [s ich].
+## B1-27
+> Duygularını anlatıyorsun. | Ich habe mich über deine Nachricht gefreut. Ich denke oft an dich. | Mesajına sevindim. Seni sık sık düşünüyorum.
+0 warten auf + Akkusativ = [s Ich] [v warte] [p auf] den Bus.
+4 teilnehmen an + Dativ = [s Wir] [v nehmen] [p an] einem Deutschkurs [w teil].
+9 Perfekt'te edat yerini korur = [s Ich] [v habe] [n:Dönüşlü zamir mich] [p über] den Lärm [w geärgert].
+## B1-28
+> Arkadaşın dalgın görünüyor. | Woran denkst du? – An die Prüfung. Ich denke immer daran. | Ne düşünüyorsun? – Sınavı. Hep onu düşünüyorum.
+1 Nesne sorusu: wo(r)- + edat = [q Worauf] [v! wartest] [s du]?
+2 Kişi sorusu: edat + wen/wem = [p Auf] [q wen] [v wartest] [s du]? – [p Auf] meine Schwester.
+5 da(r)-, arkadan gelen cümleyi haber verir = [s Ich] [v freue] [n mich] [p darauf], [c dass] [s du] [v kommst].
+## B1-29
+> Çocuğuna sabah hatırlatıyorsun. | Wasch dich und kämm dir die Haare! | Yıkan ve saçını tara!
+0 Tek nesne: Akkusativ = [s Ich] [v wasche] [n:Dönüşlü (Akkusativ) mich].
+1 Başka nesne var: Dativ = [s Ich] [v wasche] [n:Dönüşlü (Dativ) mir] [n:Nesne (Akkusativ) die Hände].
+6 Modal ile = [n:Nesne (Akkusativ) Das] [v! kann] [s ich] [n:Dönüşlü (Dativ) mir] [g nicht] [w leisten].
+## B1-30
+> Davete cevap yazıyorsun. | Wahrscheinlich komme ich etwas später. | Muhtemelen biraz geç geleceğim.
+0 Zarf ortada = [s Ich] [v kann] [o:zarf leider] [g nicht] [w kommen].
+1 Zarf başta: özne arkaya geçer = [o:zarf Leider] [v! kann] [s ich] [g nicht] [w kommen].
+5 Nesne başta = [n Das] [v! weiß] [s ich] [g nicht].
+## B1-31
+> Yanlış anlaşılmayı düzeltiyorsun. | Ich habe nicht dich gemeint, sondern den Lärm draußen. | Seni kastetmedim, dışarıdaki gürültüyü kastettim.
+0 Bütün cümle: nicht sonda = [s Ich] [v kenne] [n den Mann] [g nicht].
+6 Tek öge: nicht hemen önünde = [s Ich] [v fahre] [g nicht] heute, [c sondern] morgen.
+2 İkinci fiilden önce = [s Ich] [v habe] [n es] [g nicht] [w gewusst].
+## B1-32
+> İlanlarda uzun kelimeler görüyorsun. | Die Wohnung ist kinderfreundlich und die Haltestelle ist ganz nah. | Ev çocuklara uygun ve durak çok yakın.
+4 isim + -los: -siz, -suz = [s Der Eintritt] [v ist] [o:kosten + los kostenlos].
+6 un- + sıfat: olumsuz = [s Der Verkäufer] [v war] sehr [o:un + freundlich unfreundlich].
+1 sıfat + -heit: isim, hep die = [s:gesund + heit Gesundheit] [v ist] das Wichtigste.
+## B1-33
+> Mutfakta çocuğunu uyarıyorsun. | Pass auf, die Pfanne ist heiß! Nimm lieber das geschnittene Brot. | Dikkat et, tava sıcak! Sen kesilmiş ekmeği al.
+0 Partizip I: şu anda yapan = [s:Özne (ağlayan çocuk) Das weinende Kind] [v sucht] [n seine Mutter].
+1 Partizip II: yapılmış = [s Ich] [v esse] gern [n:Nesne (haşlanmış yumurta) gekochte Eier].
+## B1-34
+> E-posta yazarken virgülde kararsız kalıyorsun. | Ich hoffe, dass es Ihnen gut geht, und freue mich auf Ihre Antwort. | Umarım iyisinizdir, cevabınızı bekliyorum.
+0 Yan cümleden önce virgül = [s Ich] [v glaube][o:virgül ,] [c dass] [s er] morgen [v kommt].
+2 İlgi cümlesinin iki yanında virgül = Das Buch[o:virgül ,] [r das] [s ich] [v lese][o:virgül ,] [v ist] spannend.
+3 um … zu'dan önce virgül = [s Ich] [v lerne] viel[o:virgül ,] [c um] [n die Prüfung] [w zu bestehen].
+## B2-01
+> Projenin takvimini konuşuyorsunuz. | Bis Mittwoch werden wir alle Daten gesammelt haben. | Çarşambaya kadar bütün verileri toplamış olacağız.
+0 werden … Partizip II + haben = Bis morgen [v! werde] [s ich] [n den Bericht] [w geschrieben haben].
+2 sein alan fiiller = Um acht Uhr [v! werden] [s die Gäste] schon [w gegangen sein].
+5 Tahmin: bir şey olmuş olmalı = [s Das] [v wird] ein Missverständnis [w gewesen sein].
+## B2-02
+> Haberde bir açıklama okuyorsun. | Die Stadt teilt mit, das Schwimmbad bleibe bis Mai geschlossen. | Belediye, yüzme havuzunun mayısa kadar kapalı kalacağını bildiriyor.
+0 sein → sei = [s Er] [v sagt], [s er] [v! sei] krank.
+1 haben → habe = [s Sie] [v behauptet], [s sie] [v! habe] [g keine] [n Zeit].
+8 Geçmiş: habe/sei + Partizip II = [s Er] [v sagt], [s er] [v! habe] [n das Geld] schon [w überwiesen].
+## B2-03
+> Bir telefon konuşmasını eşine aktarıyorsun. | Frau Kaya sagte, sie habe den Termin vergessen und rufe morgen noch einmal an. | Bayan Kaya randevuyu unuttuğunu, yarın tekrar arayacağını söyledi.
+1 Gelecek: werde + mastar = [s Er] [v erklärte], [s er] [v! werde] [n das Projekt] [w leiten].
+2 Indikativ ile aynıysa Konjunktiv II = [s Die Kinder] [v sagen], [s sie] [v! hätten] [n Hunger].
+3 Evet-hayır sorusu: ob, fiil sonda = [s Er] [v fragte], [c ob] [s ich] morgen [n Zeit] [v! hätte].
+## B2-04
+> Kaçan bir fırsatı konuşuyorsunuz. | Mit einer Reservierung hätten wir einen Tisch bekommen. | Rezervasyonumuz olsaydı masa bulurduk.
+0 hätte/wäre + Partizip II = [c Wenn] [s ich] [n das] [w gewusst] [v hätte], [v! wäre] [s ich] früher [w gekommen].
+1 wenn yok: fiil başa geçer = [v Hätte] [s ich] nur mehr [w gelernt]!
+3 Modal: hätte … mastar + sollen = [s Du] [v hättest] [n mich] [w anrufen sollen].
+## B2-05
+> İş arkadaşının hâlini anlatıyorsun. | Er sieht so aus, als hätte er die ganze Nacht gearbeitet. | Bütün gece çalışmış gibi görünüyor.
+0 als ob: fiil sonda = [s Er] [v tut] so, [c als ob] [s er] [n alles] [v wüsste].
+1 Yalnız als: fiil hemen arkasında = [s Sie] [v redet], [c als] [v! wäre] [s sie] die Chefin.
+## B2-06
+> Mahalledeki inşaatı anlatıyorsun. | Die alte Schule ist abgerissen worden. Im Herbst wird hier ein Park angelegt. | Eski okul yıkıldı. Sonbaharda buraya bir park yapılacak.
+2 Perfekt: ist … worden = [s Das Museum] [v ist] 1990 [w eröffnet worden].
+0 Plusquamperfekt: war … worden = [s Der Brief] [v war] bereits [w verschickt worden].
+1 Futur I: wird … werden = [s Die Brücke] [v wird] nächstes Jahr [w renoviert werden].
+6 Yan cümlede çekimli fiil en sonda = [s Ich] [v weiß], [c dass] [s der Vertrag] [w unterschrieben worden] [v! ist].
+## B2-07
+> Misafir gelmeden evi kontrol ediyorsun. | Der Kuchen ist gebacken und die Zimmer sind geputzt. | Kek pişmiş, odalar temizlenmiş durumda.
+0 Sonuç, durum: sein + Partizip II = [s Die Tür] [v ist] [w geöffnet].
+2 Zaman başta: fiil 2. = [p Am] Sonntag [v! sind] [s die Geschäfte] [w geschlossen].
+## B2-08
+> Kullanma kılavuzunu okuyorsun. | Der Akku lässt sich nicht wechseln, aber das Gerät ist abwaschbar. | Pil değiştirilemiyor ama cihaz silinerek temizlenebiliyor.
+0 sich lassen + mastar = [s Das Problem] [v lässt] [n sich] leicht [w lösen].
+2 sein + zu + mastar = [s Die Formulare] [v sind] [p bis] Montag [w abzugeben].
+4 man + etken fiil = [s Man] [v spricht] hier [n Deutsch und Türkisch].
+## B2-09
+> Komşunun evi karanlık. | Sie müssen verreist sein. Der Sohn soll in Wien wohnen. | Seyahate çıkmış olmalılar. Oğulları Viyana'da oturuyormuş.
+0 müssen: güçlü çıkarım = [s Er] [v muss] zu Hause [w sein], [s das Licht] [v brennt].
+4 sollen: başkalarının dediğine göre = [s Der neue Chef] [v soll] sehr streng [w sein].
+5 wollen: kendi iddiası = [s Er] [v will] [n nichts] davon [w gewusst haben].
+## B2-10
+> Zor geçen haftanı anlatıyorsun. | Ich habe jeden Tag Überstunden machen müssen. | Her gün fazla mesai yapmak zorunda kaldım.
+0 haben … mastar + mastar = [s Ich] [v habe] gestern lange [w arbeiten müssen].
+4 lassen da böyle = [s Er] [v hat] [n sein Fahrrad] [w reparieren lassen].
+3 Tek başına modal: Partizip = [n Das] [v! habe] [s ich] [g nicht] [w gewollt].
+## B2-11
+> Neden geciktiğini açıklıyorsun. | Tut mir leid, dass ich dich so lange habe warten lassen. | Seni bu kadar beklettiğim için üzgünüm.
+0 haben, iki mastarın önüne geçer = [s Er] [v sagt], [c dass] [s er] gestern [v hat] [w arbeiten müssen].
+10 Daha kolay yol: Präteritum = [c Weil] [s er] [w arbeiten] [v musste], [v konnte] [s er] [g nicht] [w kommen].
+## B2-12
+> Apartmandaki ilanı okuyorsun. | Wegen der Reinigung der Fenster bleibt der Eingang heute geschlossen. | Camların temizliği nedeniyle giriş bugün kapalı.
+0 ankommen → die Ankunft = [p Nach] [o:isim der Ankunft] [v! rief] [s er] [w an].
+6 Nesne → Genitiv = [s:onarmak → onarım Die Reparatur] [o:neyin? (Genitiv) der Heizung] [v dauert] zwei Tage.
+9 mastar → das = [s:mastardan isim Das Rauchen] [v ist] hier verboten.
+## B2-13
+> Resmî bir yazıyı arkadaşına sade dille anlatıyorsun. | Wenn du umziehst, musst du dich neu anmelden. | Taşınırsan yeniden kayıt yaptırman gerekir.
+0 nach der Ankunft → nachdem = [c Nachdem] [s er] [w angekommen] [v war], [v! rief] [s er] [w an].
+2 bei Regen → wenn = [c Wenn] [s es] [v regnet], [v! bleiben] [s wir] zu Hause.
+5 zur Verbesserung → um … zu = [c Um] [n die Aussprache] [w zu verbessern], [v! übt] [s er] täglich.
+## B2-14
+> Tren istasyonunda çevreni anlatıyorsun. | Vor mir steht ein telefonierender Mann mit einem bellenden Hund. | Önümde, telefonda konuşan ve köpeği havlayan bir adam duruyor.
+0 mastar + -d + sıfat eki = [s:Özne (bekleyen konuklar) Die wartenden Gäste] [v sind] müde.
+4 Zarf olarak: ek yok = [s Sie] [v kam] [o:gülerek lachend] [p ins] Zimmer.
+## B2-15
+> Kayıp eşya bürosundasın. | Ich suche einen vergessenen Rucksack mit einem abgebrochenen Griff. | Kulpu kopmuş, unutulmuş bir sırt çantası arıyorum.
+2 Partizip II + sıfat eki = [s Die Polizei] [v hat] [n:Nesne (çalınan bisiklet) das gestohlene Fahrrad] [w gefunden].
+0 Önüne zarf gelebilir = [s:Özne (dün teslim edilen paketler) Die gestern gelieferten Pakete] [v sind] hier.
+## B2-16
+> Gazetede uzun bir isim grubu görüyorsun. | Das vor zwei Jahren eröffnete Café schließt wieder. | İki yıl önce açılan kafe yeniden kapanıyor.
+0 Artikel … [araya giren] … isim = [s:artikel Die] [o:nerede? in Berlin] [o:yaşayan lebende] [s:isim Autorin] [v kommt] heute.
+1 Çözüm: das Haus, das 1900 gebaut wurde = [s:artikel Das] [o:ne zaman? 1900] [o:yapılmış gebaute] [s:isim Haus] [v wird] [w renoviert].
+## B2-17
+> Komşularını anlatıyorsun. | Das ist der Mann, dessen Tochter mit meinem Sohn zur Schule geht. | Bu, kızı oğlumla aynı okula giden adam.
+1 dessen: eril, nötr sahip = Der Mann, [r dessen] [s Auto] [w gestohlen] [v! wurde], [v ruft] [n die Polizei].
+0 deren: dişil, çoğul sahip = [s Das] [v ist] die Frau, [r deren] [s Sohn] hier [v studiert].
+## B2-18
+> Alışverişten dönüyorsun. | Ich habe alles gekauft, was auf der Liste steht. | Listede olan her şeyi aldım.
+0 alles, was = Alles, [r was] [s du] [v sagst], [v ist] wichtig.
+3 Bütün cümleye gönderme: was = [s Er] [v hat] [n die Prüfung] [w bestanden], [r was] [n mich] sehr [v! freut].
+4 Edatlı fiil: wo(r)- = [s Das] [v ist] etwas, [r worüber] [s wir] [w sprechen] [v! müssen].
+## B2-19
+> Arkadaşın nasıl kelime ezberlediğini soruyor. | Ich merke mir neue Wörter, indem ich kleine Geschichten erfinde. | Yeni kelimeleri küçük hikâyeler uydurarak aklımda tutuyorum.
+0 indem: nasıl? fiil sonda = [s Sie] [v lernt] [n Vokabeln], [c indem] [s sie] [n Karten] [v! schreibt].
+2 dadurch, dass = [p Dadurch], [c dass] [s er] täglich [v läuft], [v! ist] [s er] fit.
+4 Özneler farklı: ohne dass = [s Sie] [v hat] [n das Zimmer] [w verlassen], [c ohne dass] [n es] [s jemand] [v! bemerkte].
+## B2-20
+> Kötü geçen konseri anlatıyorsun. | Es war so voll, dass wir die Bühne nicht sehen konnten. | O kadar kalabalıktı ki sahneyi göremedik.
+0 sodass: sonuç, fiil sonda = [s Es] [v regnete] stark, [c sodass] [s das Spiel] [w abgesagt] [v! wurde].
+1 so …, dass = [s Er] [v war] [c so] müde, [c dass] [s er] sofort [v einschlief].
+5 zu …, als dass + Konjunktiv II = [s Die Wohnung] [v ist] zu teuer, [c als dass] [s wir] [n sie] [w mieten] [v! könnten].
+## B2-21
+> Komşuna anahtar bırakıyorsun. | Falls ein Paket kommt, nimm es bitte an. | Paket gelirse lütfen teslim al.
+0 falls: fiil sonda = [c Falls] [s du] [n Fragen] [v hast], [v ruf] [n mich] [w an].
+1 sofern: şu şartla ki = [c Sofern] [s nichts] [v dazwischenkommt], [v! sehen] [s wir] [n uns] morgen.
+5 Bağlaç yok: sollte başta = [v Sollten] [s Sie] [n Fragen] [w haben], [v! stehe] [s ich] [n Ihnen] gern [p zur] Verfügung.
+## B2-22
+> Maratona hazırlanıyorsun. | Auch wenn ich langsam bin, laufe ich bis zum Ziel. | Yavaş olsam da bitişe kadar koşacağım.
+0 auch wenn: -se de = [c Auch wenn] [s es] schwierig [v ist], [v! mache] [s ich] [w weiter].
+1 selbst wenn + Konjunktiv II = [c Selbst wenn] [s ich] [n Geld] [v hätte], [v! würde] [s ich] [n das] [g nicht] [w kaufen].
+4 trotzdem: fiil hemen arkasında = [s Es] [v war] kalt, [c trotzdem] [v! gingen] [s wir] schwimmen.
+## B2-23
+> Ev arıyorsun. | Je näher die Wohnung am Zentrum liegt, desto höher ist die Miete. | Ev merkeze ne kadar yakınsa kira o kadar yüksek.
+0 je + fiil sonda; desto + fiil hemen = [c Je mehr] [s ich] [v übe], [c desto sicherer] [v! werde] [s ich].
+2 desto yerine umso = [c Je älter] [s er] [v wird], [c umso ruhiger] [v! wird] [s er].
+7 Kısa biçim: fiilsiz = [c Je früher], [c desto besser].
+## B2-24
+> Toplantı notlarını yazıyorsun. | Wir haben eine Lösung gefunden und treffen morgen eine Entscheidung. | Bir çözüm bulduk ve yarın karar veriyoruz.
+1 İsim + fiil tek anlam: karar vermek = [s Wir] [v müssen] bald [n eine Entscheidung] [w treffen].
+4 Edatlı kalıp: ifade etmek = [s Er] [v brachte] [n seine Freude] [p zum] [w Ausdruck].
+5 Yürürlüğe girmek = [s Das neue Gesetz] [v tritt] [p im] Januar [p in] [w Kraft].
+## B2-25
+> Uçuş panosuna bakıyorsun. | Aufgrund des Nebels verspätet sich der Abflug. | Sis nedeniyle kalkış gecikiyor.
+0 Edat + isim (Genitiv) = [p Aufgrund] [o:Genitiv des Streiks] [v! fielen] [s viele Flüge] [w aus].
+6 Aynı anlam, yan cümle: weil = [c Weil] [s es] stark [v regnete], [v! wurde] [s das Fest] [w verschoben].
+7 Aynı anlam, ana cümle: deshalb = [s Es] [v regnete] stark, [c deshalb] [v! wurde] [s das Fest] [w verschoben].
+## B2-26
+> Taşınma gününü planlıyorsun. | Ehe der Umzugswagen kommt, müssen alle Kisten gepackt sein. | Nakliye kamyonu gelmeden bütün kutuların hazır olması gerekiyor.
+0 solange: sürdüğü sürece = [c Solange] [s ich] [v arbeite], [v! bleibt] [s das Handy] aus.
+2 ehe: -meden önce = [c Ehe] [s wir] [v losfahren], [v! tanken] [s wir].
+5 nachdem: önce olan bir zaman geride = [c Nachdem] [s er] [n das Studium] [w beendet] [v hatte], [v! zog] [s er] [p nach] München.
+## B2-27
+> Arkadaşına bir haberi anlatıyorsun. | Ich habe es ihr gestern beim Essen erzählt. | Onu ona dün yemekte anlattım.
+0 İki isim: Dativ – Akkusativ = [s Ich] [v gebe] [n:Dativ dem Kind] [n:Akkusativ das Buch].
+2 İki zamir: Akkusativ – Dativ = [s Ich] [v gebe] [n:Akkusativ es] [n:Dativ ihm].
+5 Karşılaştırma son alana gider = [s Sie] [v ist] heute schneller [w gelaufen] [o:son alan als ich].
+## B2-28
+> İki işi karşılaştırıyorsun. | Das Gehalt ist höher. Allerdings ist der Weg zur Arbeit länger. | Maaş daha yüksek. Ancak işe giden yol daha uzun.
+0 dennoch 1. sırada, fiil arkasında = [s Die Wohnung] [v ist] teuer; [c dennoch] [v! möchte] [s ich] [n sie] [w mieten].
+1 außerdem: ekleme = [s Die Lage] [v ist] gut. [c Außerdem] [v! ist] [s die Wohnung] hell.
+2 hingegen: ortada da durur = [s Er] [v arbeitet] gern [p im] Team, [s sie] [c hingegen] [v arbeitet] lieber allein.
+## B2-29
+> Resmî daireden mektup geldi. | Die Anmeldebestätigung liegt im Briefumschlag. | Kayıt belgesi zarfın içinde.
+1 Son kelime artikeli belirler: der Schlüssel = [q Wo] [v ist] [s:Haus + tür + Schlüssel der Haustürschlüssel]?
+0 Araya -s- girebilir = [s:Arbeit + s + Zeit + Regelung Die Arbeitszeitregelung] [v wurde] [w geändert].
+## C1-01
+> Belediyenin yazısını okuyorsun. | Nach Eingang Ihrer Unterlagen erhalten Sie eine Bestätigung. | Belgeleriniz ulaştıktan sonra bir onay alırsınız.
+0 İsim ağırlıklı: bei + isim = [p Bei] [o:isim Ablehnung] [o:neyin? (Genitiv) des Antrags] [v! informieren] [s wir] [n Sie] schriftlich.
+1 Fiil ağırlıklı: wenn + cümle = [c Wenn] [s der Antrag] [w abgelehnt] [v wird], [v! informieren] [s wir] [n Sie] schriftlich.
+## C1-02
+> Rapor başlığını çözmeye çalışıyorsun. | Die Kritik der Eltern am neuen Stundenplan ist verständlich. | Velilerin yeni ders programına yönelik eleştirisi anlaşılır.
+0 Çekirdek isim fiili belirler = [s:çekirdek Die Folgen] [o:neyin? der Änderung] [o:neyin? des Vertrags] [v sind] unklar.
+3 Genitiv: kimin; edat: neye = [s:çekirdek Das Interesse] [o:kimin? junger Menschen] [p an] Politik [v wächst].
+## C1-03
+> Gazete haberini okuyorsun. | Vom Applaus gerührt, verbeugte sich die Sängerin. | Alkıştan duygulanan şarkıcı selam verdi.
+0 Partizip grubu 1. sırada, fiil arkasında = [o:Partizip grubu Von den Ergebnissen überrascht], [v! änderte] [s sie] [n ihre Meinung].
+6 sein'li fiilde de = [o:Partizip grubu In Berlin angekommen], [v! rief] [s sie] sofort [n ihre Mutter] [w an].
+3 İsimden önce = [s:artikel Der] [o:kim tarafından? vom Chef] [o:övülen gelobte] [s:isim Mitarbeiter] [v bekam] [n eine Prämie].
+## C1-04
+> İş yerinde yapılacaklar listesi alıyorsun. | Hier sind die noch zu prüfenden Rechnungen. | Kontrol edilmesi gereken faturalar burada.
+4 zu + Partizip I = [s:artikel Der] [o:ödenecek zu zahlende] [s:isim Betrag] [v steht] [p auf] der Rechnung.
+2 Olabilirlik: kullanımı kolay = [s Das] [v ist] ein [o:kullanımı kolay leicht zu bedienendes] Gerät.
+## C1-05
+> Sınav kurallarını okuyorsun. | Die Taschen sind vor dem Raum abzulegen. | Çantaların salonun önüne bırakılması gerekir.
+0 sein + zu: gereklilik = [s Der Antrag] [v ist] [p bis] Freitag [w einzureichen].
+2 haben + zu: yükümlülük = [s Sie] [v haben] [n die Gebühr] [p bis] Montag [w zu zahlen].
+3 nicht brauchen + zu: gerek yok = [s Sie] [v brauchen] [g nicht] [w zu kommen].
+## C1-06
+> Radyoda bir röportajın özetini dinliyorsun. | Die Forscherin sagte, die Daten seien noch nicht vollständig und müssten geprüft werden. | Araştırmacı, verilerin henüz eksik olduğunu ve incelenmesi gerektiğini söyledi.
+0 Gelecek: werde + mastar = [s Die Sprecherin] [v erklärte], [s man] [v! werde] [n die Entscheidung] [w prüfen].
+2 Edilgen geçmiş: sei … worden = [s Die Firma] [v teilte] [w mit], [s die Produktion] [v! sei] [w eingestellt worden].
+6 Emir, tavsiye: solle = [s Der Arzt] [v sagte], [s ich] [v! solle] [n mich] [w schonen].
+## C1-07
+> Toplantıda nazikçe itiraz ediyorsun. | Ich hätte da noch eine Frage. Wäre es nicht besser, erst zu testen? | Bir sorum daha olacaktı. Önce test etmek daha iyi olmaz mıydı?
+0 Temkinli ifade = [s Es] [v wäre] denkbar, [c dass] [n sich] [s die Lage] [v ändert].
+3 Sitem: hätte … sollen = [s Du] [v hättest] [n mir] [n das] früher [w sagen sollen].
+7 als + fiil hemen arkasında = [s Er] [v tut] so, [c als] [v! wüsste] [s er] [n nichts].
+## C1-08
+> Geciken bir işi tartışıyorsunuz. | Der Schaden hätte sofort gemeldet werden müssen. | Hasarın hemen bildirilmiş olması gerekirdi.
+3 Modal + edilgen = [s Das Problem] [v muss] sofort [w gelöst werden].
+4 Yan cümlede çekimli fiil en sonda = [s Es] [v ist] klar, [c dass] [s das Problem] sofort [w gelöst werden] [v! muss].
+2 İki mastarda haben öne geçer = [s Ich] [v weiß], [c dass] [s er] [v hat] [w arbeiten müssen].
+## C1-09
+> Okul gezisinden sonra anlatıyorsun. | Im Bus wurde gesungen und viel erzählt. | Otobüste şarkı söylendi, çok şey anlatıldı.
+1 es yalnız 1. sırayı doldurur = [o:yer tutucu Es] [v wird] hier [g nicht] [w geraucht].
+2 Başka öge başta: es düşer = Hier [v! wird] [g nicht] [w geraucht].
+0 Dativ nesne Dativ kalır, özne yok = [n:Nesne (Dativ) Dem Verletzten] [v wurde] [w geholfen].
+## C1-10
+> Arkadaşın telefonu açmıyor. | Sie könnte noch schlafen. Gestern soll es spät geworden sein. | Hâlâ uyuyor olabilir. Dün geç olmuş diyorlar.
+0 dürfte: büyük olasılık = [s Er] [v dürfte] bereits [w angekommen sein].
+1 muss: kesin çıkarım = [s Das] [v muss] ein Missverständnis [w sein].
+5 soll: duyulan = [s Der Täter] [v soll] [p über] die Grenze [w geflohen sein].
+## C1-11
+> Mutfakta arkadaşınla konuşuyorsun. | Probier doch mal! Das schmeckt ja richtig gut. | Bir tatsana! Bu gerçekten çok güzelmiş.
+0 doch mal: ricayı yumuşatır = [v Komm] [o:parçacık doch mal] [w vorbei].
+3 denn: soruda merak = [q Was] [v ist] [o:parçacık denn] hier los?
+2 ja: ikimiz de biliyoruz = [s Du] [v weißt] [o:parçacık ja], [c dass] [s ich] [g keine] [n Zeit] [v habe].
+## C1-12
+> Toplantıya yalnızca bir kişi gelmiş. | Nur Herr Aydın war da. Alle anderen haben nur geschrieben. | Yalnızca Bay Aydın oradaydı. Diğerleri sadece yazdı.
+0 Kapsam özne = [o:odak Nur] [s sie] [v hat] [n den Bericht] [w gelesen].
+1 Kapsam nesne = [s Sie] [v hat] [o:odak nur] [n den Bericht] [w gelesen].
+6 Odaklı öge 1. sırada, fiil arkasında = [o:odak Erst] [p am] Abend [v! kam] [s die Antwort].
+## C1-13
+> Resmî bir e-posta yazıyorsun. | Gern nehmen wir Ihr Angebot in Anspruch und setzen uns mit Ihnen in Verbindung. | Teklifinizden memnuniyetle yararlanır ve sizinle iletişime geçeriz.
+1 kommen: edilgen anlam = [s Das Problem] [v kam] [p in] der Sitzung [p zur] [w Sprache].
+0 bringen: biri dile getiriyor = [s Das Problem] [v wurde] [p zur] Sprache [w gebracht].
+3 Yürürlükten kaldırmak = [s Die Regierung] [v setzt] [n die Regelung] [p außer] [w Kraft].
+## C1-14
+> Yazılı bir görüş hazırlıyorsun. | Der Vorschlag überzeugt mich, zumal er wenig kostet. | Öneri beni ikna ediyor, üstelik maliyeti de az.
+0 zumal: hele ki, fiil sonda = [s Wir] [v sollten] [w gehen], [c zumal] [s es] schon spät [v ist].
+7 gleichwohl: fiil hemen arkasında = [s Der Einwand] [v ist] berechtigt; [c gleichwohl] [v! halten] [s wir] [p an] dem Plan [w fest].
+8 wohingegen: fiil sonda = [s Sie] [v arbeitet] viel, [c wohingegen] [s er] kaum [n etwas] [v! tut].
+## C1-15
+> Hafta sonu planını şarta bağlıyorsun. | Wir grillen am Samstag, es sei denn, es regnet. | Yağmur yağmazsa cumartesi mangal yapıyoruz.
+0 es sei denn, + ana cümle sırası = [s Ich] [v komme] morgen, [c es sei denn], [s ich] [v werde] krank.
+1 soweit: bildiğim kadarıyla = [c Soweit] [s ich] [v weiß], [v! ist] [s er] [p im] Urlaub.
+3 außer wenn: fiil sonda = [s Wir] [v fahren] [p am] Wochenende [p ans] Meer, [c außer wenn] [s es] [v regnet].
+## C1-16
+> Günün olayını anlatıyorsun. | Der Aufzug war kaputt, weshalb wir laufen mussten. | Asansör bozuktu, bu yüzden yürümek zorunda kaldık.
+0 was = bütün cümle = [s Er] [v kam] zu spät, [r was] [n mich] [v ärgerte].
+1 weshalb: sonuç, fiil sonda = [s Der Zug] [v fiel] [w aus], [r weshalb] [s wir] [n ein Taxi] [w nehmen] [v! mussten].
+4 wo(r)- + edat = [s Er] [v gewann] [n das Spiel], [r womit] [s niemand] [w gerechnet] [v! hatte].
+## C1-17
+> Otelin bilgi yazısını okuyorsun. | Haben Sie einen Wunsch, so rufen Sie uns bitte an. | Bir isteğiniz olursa lütfen bizi arayın.
+0 wenn yok: fiil başa geçer = [v Sollte] [s es] [w regnen], [v! bleiben] [s wir] hier.
+1 Geçmiş varsayım = [v Hätte] [s ich] [n das] [w gewusst], [v! wäre] [s ich] früher [w gekommen].
+6 dass yok: fiil 2. sırada = [s Ich] [v glaube], [s sie] [v! hat] recht.
+## C1-18
+> Toplantıda bir kaygını dile getiriyorsun. | Die Sorge, dass die Kosten steigen, teilen viele. | Maliyetlerin artacağı kaygısını birçok kişi paylaşıyor.
+1 İsim + dass cümlesi = [s Die Tatsache], [c dass] [s er] [w gelogen] [v! hat], [v ist] enttäuschend.
+0 İsim + ob cümlesi = [s Die Frage], [c ob] [s wir] [v teilnehmen], [v ist] noch offen.
+4 Apposition: aynı hâl = [s Ich] [v sprach] [p mit] [o:Dativ Herrn Weber], [o:açıklama (Dativ) dem Leiter] der Abteilung.
+## C1-19
+> Uzun bir cümleyi parçalara ayırıyorsun. | Heute Morgen hat der Postbote das Paket gebracht. | Postacı paketi bu sabah getirdi.
+1 Ön alan – sol parantez – orta alan – sağ parantez = [o:ön alan Gestern] [v! hat] [s sie] [n den Bericht] [w fertiggestellt].
+3 Yan cümlede sol parantez bağlaçtır = [s Ich] [v weiß], [c dass] [s sie] [n den Bericht] gestern [w fertiggestellt] [v! hat].
+4 Son alan: sağ parantezden sonra = [s Ich] [v habe] mehr [w gearbeitet] [o:son alan als du].
+## C1-20
+> Masadaki pasta herkesin ilgisini çekiyor. | Die Torte hat meine Schwester gebacken. Den Salat habe ich gemacht. | Pastayı kız kardeşim yaptı. Salatayı ben yaptım.
+2 Olağan sıra: konu özne = [s Oma] [v hat] [n einen Kuchen] [w gebacken].
+1 Bilinen nesne başta, yeni bilgi sonda = [n:konu Den Kuchen] [v! hat] [s:yeni bilgi Oma] [w gebacken].
+7 Vurgu için Partizip başta = [w Geholfen] [v! hat] [n mir] [s niemand].
+## C1-21
+> Sokakta tanıdık birini görüyorsun. | Die Frau dort, die kenne ich vom Kurs. | Şuradaki kadın var ya, onu kurstan tanıyorum.
+0 Öge başta, zamirle tekrar edilir = [n:öne çıkan Den Herrn], [n:zamir den] [v! kenne] [s ich] schon.
+1 Zamir önce, öge en sonda = [s Ich] [v kenne] [n:zamir ihn] schon, [n:sona eklenen den Herrn].
+## C1-22
+> Lokantada sipariş veriyorsunuz. | Ich nehme die Suppe und mein Mann den Salat. | Ben çorba alıyorum, eşim de salata.
+0 Ortak fiil bir kez söylenir = [s Ich] [v nehme] [n Kaffee], [s sie] [n Tee].
+2 Ortak özne bir kez söylenir = [s Sie] [v kam] [p nach] Hause [c und] [v kochte] [n das Essen].
+## C1-23
+> Kısa bir özet yazıyorsun. | Der Verein plant ein Fest. Dieses findet im Juni statt. | Dernek bir şenlik planlıyor. Bu şenlik haziranda yapılacak.
+0 dieser: son anılan isim = [s Die Leitung] [v prüfte] [n:ilk geçiş den Vorschlag]. [s:gönderim Dieser] [v! wurde] später [w angenommen].
+2 darüber: bütün cümleye gönderme = [s Er] [v hat] [n die Prüfung] [w bestanden]. [p:gönderim Darüber] [v! freut] [s er] [n sich] sehr.
+## C1-24
+> Aynı isteği arkadaşına ve bir kuruma yazıyorsun. | Sag mir kurz Bescheid! / Bitte geben Sie uns eine kurze Rückmeldung. | Bana kısaca haber ver! / Lütfen bize kısa bir geri bildirimde bulunun.
+2 Resmî: Konjunktiv II + bitte = [v Könnten] [s Sie] [n mir] bitte [n die Unterlagen] [w zusenden]?
+3 Samimi: emir + doch mal = [v Schick] [n mir] doch mal [n die Unterlagen].
+0 Resmî kalıp: hiermit, fiil 2. = Hiermit [v! bestätige] [s ich] [n den Erhalt] Ihrer Nachricht.
+## C1-25
+> Yanlış anlaşılan bir mesajı konuşuyorsunuz. | Meinst du, Lena hat Mia gesehen, oder Mia hat Lena gesehen? | Lena mı Mia'yı görmüş, yoksa Mia mı Lena'yı?
+0 İki okuma: dürbün kimde? = [s Ich] [v sah] [n den Mann] [o:kimde? mit dem Fernglas].
+2 Tek anlam: ilgi cümlesi netleştirir = [s Ich] [v sah] [n den Mann], [r der] [n ein Fernglas] [v! hatte].
+4 dieser son anılana gider = [s Peter] [v rief] [n Max] [w an], [c weil] [s:Max dieser] [n Hilfe] [v brauchte].

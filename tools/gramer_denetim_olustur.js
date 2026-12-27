@@ -23,6 +23,9 @@ const KAT_BY = Object.fromEntries(KAT.topics.map(t => [t.id, t]));
 
 // 1. Tam dersler
 const DERS_DIR = 'gramer-katalog/dersler';
+// Giriş ve cümle şeması derlenmiş ders dosyalarından (kaynak: gramer-katalog/giris_sema.txt)
+const gsW = { window: {} }; for (const l of ['a1', 'a2', 'b1', 'b2', 'c1']) require('vm').runInNewContext(fs.readFileSync(path.join(ROOT, `gramerdersler_${l}.js`), 'utf8'), gsW);
+const GS = gsW.window.GRAMER_DERSLER;
 const tamDosyalar = fs.readdirSync(path.join(ROOT, DERS_DIR)).filter(f => /^[A-C][12]-\d+\.json$/.test(f)).sort();
 
 // 2. Kısa dersler (index.html): dizi metni olduğu gibi değerlendirilir
@@ -59,7 +62,7 @@ function tamDers(dosya) {
   (L.production || []).forEach(x => not(x.id, x.sampleDe));
   (L.review || []).forEach(x => not(x.id, x.backDe));
   (L.practice || []).forEach(x => not(x.id, x.stemDe || x.sourceDe));
-  return { _denetim_kimligi: id, _tur: 'tam_ders', _kaynak_dosya: DERS_DIR + '/' + dosya, _kayit_kimligi: id,
+  return { _denetim_kimligi: id, _tur: 'tam_ders', _giris: GS[id].intro, _cumle_semasi: GS[id].schema, _kaynak_dosya: DERS_DIR + '/' + dosya, _kayit_kimligi: id,
     _katalog: KAT_BY[id] ? { alt_konular: KAT_BY[id].sub, on_kosullar: KAT_BY[id].pre, kisa_dersler: KAT_BY[id].ders, wegweiser: KAT_BY[id].rehber } : null, ...L };
 }
 // ---------- 2. kısa ders ----------

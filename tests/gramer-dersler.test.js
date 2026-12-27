@@ -132,4 +132,30 @@ ok(api.gkCheck({ type: 'gap_fill', stemDe: 'Maria und ___ Mann kommen.', accepte
 ok(api.gkCheck({ type: 'translation', acceptedAnswers: ['Sie kommen aus Polen.'] }, 'sie kommen aus Polen.').ok === 1, 'cümle başındaki Sie/sie belirsiz: yazım notu');
 ok(api.gkCheck({ type: 'translation', acceptedAnswers: ['Ich danke Ihnen.'] }, 'ich danke ihnen').ok === 0, 'Ihnen yerine ihnen: yanlış');
 ok(api.gkCheck({ type: 'translation', acceptedAnswers: ['Hast du Zeit? – Ja. Sie auch?'] }, 'Hast du Zeit? – Ja. sie auch?').ok === 1, 'nokta/tire sonrası cümle başı: yazım notu');
+// Giriş, cümle şeması ve "fiilin yeri" soruları (Faz 3; giris_sema.txt → gramerdersler_<seviye>.js)
+{
+  const c = { window: {} }; for (const lv of ['a1', 'a2', 'b1', 'b2', 'c1']) vm.runInNewContext(fs.readFileSync(path.join(ROOT, `gramerdersler_${lv}.js`), 'utf8'), c);
+  const D = c.window.GRAMER_DERSLER, cut = (a, b) => { const i = html.indexOf(a); assert.ok(i >= 0, a); return html.slice(i, html.indexOf(b, i)); };
+  const f = new Function('S', cut('const gkFiil = L =>', '\nconst gkZum') + cut('const gkHizli =', '\nconst gkModHtml') + cut('function gkHizliSec', '\nconst GK_ROL') + cut('const GK_ROL', '\n') + cut('const gkRolAd', ' // ') + ';return { gkFiil, gkHizliSec, GK_ROL, gkRolAd };')({ settings: {} });
+  ok(Object.keys(D).length === 144, '144 ders'); const ids = new Set(), giris = new Set();
+  for (const L of Object.values(D)) {
+    ok(NFC(L.intro.sceneTr) && NFC(L.intro.de) && NFC(L.intro.tr) && !L.examples.some(x => x.de === L.intro.de), L.id + ' günlük hayat girişi örneklerden ayrı'); giris.add(L.intro.de);
+    ok(L.schema.length >= 2 && new Set(L.schema.map(x => x.ex)).size === L.schema.length, L.id + ' en az 2 şema, farklı örnekler');
+    for (const x of L.schema) { ok(x.parts.map(q => q[1]).join(' ').replace(/ ,/g, ',') === L.examples[x.ex].de && x.parts.every(([k, t, e]) => k === 'o' || (f.GK_ROL[k] && f.gkRolAd(k, e).includes(f.GK_ROL[k]))), L.id + ' şema örnekle aynı, renkli öğe etiketli: ' + x.titleTr); }
+    for (const q of f.gkFiil(L)) {
+      ok(/^[A-C][12]-\d\d-V\d\d$/.test(q.id) && !ids.has(q.id) && !allQ.has(q.id), q.id + ' kimlik benzersiz'); ids.add(q.id);
+      const n = q.seg.length, dz = s => s.replace(/[.,;:!?]/g, '').replace(/\s+/g, ' ').trim(), kur = i => dz([...q.seg.slice(0, i), q.fiil, ...q.seg.slice(i)].join(' '));
+      ok(n >= 2 && q.dogru >= 1 && q.dogru <= n && kur(q.dogru) === dz(q.acceptedAnswers[0]), q.id + ' doğru yer örnek cümleyi veriyor');
+      ok(Array.from({ length: n + 1 }, (_, i) => i).filter(i => kur(i) === dz(q.acceptedAnswers[0])).length === 1, q.id + ' tek doğru yer');
+    }
+    // Hızlı mod: 5 farklı soru; hepsi çözülünce sıra yanlışlarda
+    const a = f.gkHizliSec(L, { r: {} }); ok(a.length === 5 && new Set(a).size === 5, L.id + ' hızlı mod 5 soru');
+    const r = Object.fromEntries(L.practice.map(q => [q.id, 1])); const y = L.practice.find(q => q.type !== 'rewrite').id; r[y] = 0; for (const q of f.gkFiil(L)) r[q.id] = 1;
+    ok(f.gkHizliSec(L, { r }).slice(0, 2).includes(y), L.id + ' hızlı mod yanlışı öne alıyor');
+    { const st = { r: {} }; let tur = 0; while (tur++ < 9 && L.practice.some(q => q.type !== 'rewrite' && !(q.id in st.r))) for (const id of f.gkHizliSec(L, st)) st.r[id] = 1; ok(tur <= 5, L.id + ' hızlı modla bütün alıştırmalar bitirilebiliyor'); }
+  }
+  ok(giris.size === 144, 'girişler tekrarsız'); ok(ids.size >= 140, 'fiil yeri soruları: ' + ids.size);
+  ok(['weil', 'denn', 'deshalb'].every(b => D['B1-24'].schema.some(x => x.v != null && x.parts.some(q => q[0] === 'c' && q[1] === b))), 'weil, denn, deshalb: fiilin yeri şemada ve soruda');
+}
+
 console.log(n + ' kontrol · Bütün testler geçti');

@@ -52,6 +52,27 @@ for (const f of fs.readdirSync(LDIR).filter(f => f.endsWith('.json')).sort()) {
   if (L.status === 'published' || L.status === 'reviewed') throw new Error(id + ': insan incelemesi olmadan ' + L.status + ' olamaz');
   lessons[id] = L; byId[id].tam = 1;
 }
+// Günlük hayattan giriş (intro) ve renkli cümle şeması (schema): giris_sema.txt. Şema, dersin kendi örneklerini numarasıyla kullanır; metin birebir aynı olmalıdır.
+{
+  let L = null;
+  for (const [i, line] of fs.readFileSync(path.join(DIR, 'giris_sema.txt'), 'utf8').normalize('NFC').split('\n').entries()) {
+    const hata = m => { throw new Error('giris_sema.txt:' + (i + 1) + ' ' + m + ': ' + line); };
+    if (!line.trim() || (line[0] === '#' && line[1] !== '#')) continue;
+    if (line.startsWith('## ')) { L = lessons[line.slice(3).trim()]; if (!L || L.schema) hata('bilinmeyen ya da yinelenen konu'); L.schema = []; continue; }
+    if (line[0] === '>') { const x = line.slice(1).split(' | ').map(a => a.trim()); if (x.length !== 3 || L.intro) hata('giriş biçimi'); L.intro = { sceneTr: x[0], de: x[1], tr: x[2] }; continue; }
+    const m = line.match(/^(\d+) (.+) = (.+)$/); if (!m) hata('satır biçimi');
+    const parts = []; let v = -1;
+    for (const [, k, hedef, et, icinde, duz] of m[3].matchAll(/\[([svwncrpqgo])(!?)(?::([^\]]*?))?(?: ([^\]]+))\]|([^\[\]]+)/g)) {
+      if (k) { let [e, t] = [et, icinde]; if (et !== undefined) { const ex = L.examples[+m[1]].de, tam = et + ' ' + icinde; const w = tam.split(' '); let c = 1; while (c < w.length && !ex.includes(w.slice(c).join(' '))) c++; e = w.slice(0, c).join(' '); t = w.slice(c).join(' '); }
+        if (hedef) { if (v >= 0) hata('iki hedef fiil'); v = parts.length; } parts.push(e ? [k, t, e] : [k, t]); }
+      else for (const d of duz.split('|')) { const nok = d.match(/^([.,;:!?…]+)(.*)$/s); let kalan = d; if (nok && parts.length) { parts[parts.length - 1][1] += nok[1]; kalan = nok[2]; } if (kalan.trim()) parts.push(['o', kalan.trim()]); }
+    }
+    const ex = L.examples[+m[1]]; if (!ex) hata('örnek yok');
+    const metin = parts.map(x => x[1]).join(' ').replace(/ ,/g, ','); if (metin !== ex.de) hata('örnekle aynı değil → ' + metin + ' ≠ ' + ex.de);
+    L.schema.push({ ex: +m[1], titleTr: m[2], parts, ...(v >= 0 ? { v } : {}) });
+  }
+  for (const [id, x] of Object.entries(lessons)) if (!x.intro || !x.schema || !x.schema.length) throw new Error(id + ': giriş ya da şema yok (giris_sema.txt)');
+}
 for (const t of topics) {
   // published: incelenmiş tam ders (henüz yok) · draft: tam ders taslağı, kısa ders veya Wegweiser anlatımı var · planned: henüz yok
   t.status = t.tam || t.ders.length || t.rehber.length ? 'draft' : 'planned';
