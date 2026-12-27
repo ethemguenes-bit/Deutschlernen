@@ -1,7 +1,7 @@
 {
   "levels": {
     "A1": {
-      "texts": 15,
+      "texts": 20,
       "words": [
         61,
         71,
@@ -17,13 +17,18 @@
         92,
         77,
         89,
-        84
+        84,
+        110,
+        104,
+        90,
+        108,
+        88
       ],
-      "questions": 225,
-      "speaking": 45
+      "questions": 300,
+      "speaking": 60
     },
     "A2": {
-      "texts": 15,
+      "texts": 20,
       "words": [
         170,
         117,
@@ -39,13 +44,18 @@
         130,
         156,
         200,
-        148
+        148,
+        172,
+        143,
+        106,
+        121,
+        102
       ],
-      "questions": 225,
-      "speaking": 45
+      "questions": 300,
+      "speaking": 60
     },
     "B1": {
-      "texts": 15,
+      "texts": 20,
       "words": [
         217,
         148,
@@ -61,10 +71,15 @@
         183,
         257,
         197,
-        248
+        248,
+        271,
+        241,
+        247,
+        239,
+        197
       ],
-      "questions": 225,
-      "speaking": 45
+      "questions": 300,
+      "speaking": 60
     }
   },
   "texts": [
@@ -264,6 +279,71 @@
       "speaking": 3
     },
     {
+      "id": "OK-A1-16",
+      "level": "A1",
+      "titleDe": "Die Sonne",
+      "category": "Bilim ve doğa",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 110,
+      "sentences": 15,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-A1-17",
+      "level": "A1",
+      "titleDe": "Fußball",
+      "category": "Spor",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 104,
+      "sentences": 14,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-A1-18",
+      "level": "A1",
+      "titleDe": "Die Kuh",
+      "category": "Hayvanlar ve doğa",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 90,
+      "sentences": 13,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-A1-19",
+      "level": "A1",
+      "titleDe": "Der Sommer",
+      "category": "Hava ve mevsimler",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 108,
+      "sentences": 15,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-A1-20",
+      "level": "A1",
+      "titleDe": "Meine neue Wohnung",
+      "category": "Ev ve konut",
+      "textType": "E-posta",
+      "origin": "ozgun-ai",
+      "license": "CC BY-SA 4.0",
+      "words": 88,
+      "sentences": 14,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
       "id": "OK-A2-01",
       "level": "A2",
       "titleDe": "Ein Gang durch die Wohnung",
@@ -459,6 +539,71 @@
       "speaking": 3
     },
     {
+      "id": "OK-A2-16",
+      "level": "A2",
+      "titleDe": "Pferde",
+      "category": "Hayvanlar ve doğa",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 172,
+      "sentences": 19,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-A2-17",
+      "level": "A2",
+      "titleDe": "Die Kartoffel",
+      "category": "Yiyecek ve içecek",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 143,
+      "sentences": 17,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-A2-18",
+      "level": "A2",
+      "titleDe": "Die Polizei",
+      "category": "Güvenlik ve acil durumlar",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 106,
+      "sentences": 13,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-A2-19",
+      "level": "A2",
+      "titleDe": "Die Schokolade",
+      "category": "Yiyecek ve içecek",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 121,
+      "sentences": 13,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-A2-20",
+      "level": "A2",
+      "titleDe": "Grüße aus Hamburg",
+      "category": "Ulaşım ve seyahat",
+      "textType": "Kartpostal",
+      "origin": "ozgun-ai",
+      "license": "CC BY-SA 4.0",
+      "words": 102,
+      "sentences": 14,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
       "id": "OK-B1-01",
       "level": "B1",
       "titleDe": "Der Ramadan",
@@ -631,7 +776,7 @@
       "id": "OK-B1-14",
       "level": "B1",
       "titleDe": "Leserbrief: Autos raus aus der Innenstadt?",
-      "category": "Şehir ve ulaşım",
+      "category": "Ulaşım ve seyahat",
       "textType": "Okur mektubu",
       "origin": "ozgun-ai",
       "license": "CC BY-SA 4.0",
@@ -652,15 +797,80 @@
       "sentences": 19,
       "questions": 15,
       "speaking": 3
+    },
+    {
+      "id": "OK-B1-16",
+      "level": "B1",
+      "titleDe": "Der Klimawandel",
+      "category": "Çevre",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 271,
+      "sentences": 17,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-B1-17",
+      "level": "B1",
+      "titleDe": "Das Wasser",
+      "category": "Bilim ve doğa",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 241,
+      "sentences": 19,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-B1-18",
+      "level": "B1",
+      "titleDe": "Die Wiedervereinigung",
+      "category": "Tarih",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 247,
+      "sentences": 18,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-B1-19",
+      "level": "B1",
+      "titleDe": "Das Grundgesetz",
+      "category": "Toplum",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 239,
+      "sentences": 18,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-B1-20",
+      "level": "B1",
+      "titleDe": "Homeoffice – Traum oder Albtraum?",
+      "category": "İş hayatı",
+      "textType": "Forum yazısı",
+      "origin": "ozgun-ai",
+      "license": "CC BY-SA 4.0",
+      "words": 197,
+      "sentences": 18,
+      "questions": 15,
+      "speaking": 3
     }
   ],
   "totals": {
-    "texts": 45,
-    "questions": 675,
-    "speaking": 135,
+    "texts": 60,
+    "questions": 900,
+    "speaking": 180,
     "byOrigin": {
-      "acik-lisans-uyarlama": 35,
-      "ozgun-ai": 9,
+      "acik-lisans-uyarlama": 47,
+      "ozgun-ai": 12,
       "kamu-mali-uyarlama": 1
     }
   },

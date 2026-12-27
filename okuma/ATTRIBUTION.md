@@ -167,6 +167,64 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
 - Lisans: CC BY-SA 4.0
 
+## OK-A1-16 · Die Sonne
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Sonne](https://miniklexikon.zum.de/wiki/Sonne) (sürüm 26173)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Thomas Wickert ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin A1 için kısaltıldı ve sadeleştirildi; uzun cümleler bölündü ('Unsere Erde ist einer der acht Planeten um die Sonne herum' → 'Acht Planeten kreisen um die Sonne. Die Erde ist einer davon.').
+  - 'Die Erde würde … weit mehr als eine Million mal in die Sonne hineinpassen' → 'Mehr als eine Million Erden passen in die Sonne'; Güneş'in diğer yıldızlarla karşılaştırıldığı cümle çıkarıldı.
+  - Ayın ve gezegenlerin ışığıyla ilgili son cümle 'Der Mond hat kein eigenes Licht. Die Sonne macht ihn hell.' olarak sadeleştirildi; tireli yazım standartlaştırıldı (Sonnen-Licht → Sonnenlicht).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A1-17 · Fußball
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Fußball](https://miniklexikon.zum.de/wiki/Fu%C3%9Fball) (sürüm 28861)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin A1 için kısaltıldı ve sadeleştirildi; futbolun çok sevilen bir spor olduğu, kulüpler ve Dünya Kupası'na katılan ülkelerle ilgili cümleler çıkarıldı.
+  - 'Man nennt ihn auch Tor-Hüter' çıkarıldı; tireli yazımlar standartlaştırıldı (Sport-Art → Sportart, Tor-Wart → Torwart).
+  - Kaynakta olmayan bir açıklama eklendi: 'Nur der Torwart darf vor seinem Tor die Hände benutzen.' (Kaynak yalnızca kol ve ellerin yasak olduğunu söylüyor.)
+  - 'Fußball wurde wahrscheinlich schon vor 3000 Jahren in China erfunden' → 'Vielleicht hat man schon vor 3000 Jahren in China Fußball gespielt.'
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A1-18 · Die Kuh
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Rinder](https://miniklexikon.zum.de/wiki/Rinder) (sürüm 30150)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Thomas Wickert, Sophie Elisabeth ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Kaynak madde "Rinder" (MiniKlexikon'da "Kuh" bu maddeye yönlendirir); metin A1 için kısaltıldı ve sadeleştirildi, cümle sırası değiştirildi (inek, boğa ve buzağı başa alındı).
+  - Sığırların bir cins (Gattung) olduğu ve bufalo bilgisi çıkarıldı; 'um das Fleisch zu essen und die Milch zu nutzen' iki basit cümleye bölündü.
+  - Mısır ve buğdayın sığırlara yedirilmesiyle ilgili son cümle çıkarıldı; yazım hatası düzeltildi (Bauern-Hhof → Bauernhof); tireli yazımlar standartlaştırıldı (Haus-Rinder → Hausrinder, Jung-Tier → Jungtier).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A1-19 · Der Sommer
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Sommer](https://miniklexikon.zum.de/wiki/Sommer) (sürüm 29145)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin A1 için sadeleştirildi ('Bei uns in Europa' → 'In Europa', 'die ersten Kartoffeln und das meiste Getreide' → 'Kartoffeln und Getreide'); ilk cümle ikiye bölündü ('Es gibt vier Jahreszeiten. Der Sommer ist die wärmste.').
+  - 'auf der unteren Hälfte der Erde' → 'auf der Südhälfte der Erde'; 'fressen sich schon satt für den Winter-Schlaf oder sammeln Essen' → 'fressen viel für den Winterschlaf'.
+  - Son üç cümle 'Nach dem Sommer kommt der Herbst. Dann kommen der Winter und der Frühling.' olarak birleştirildi; tireli yazımlar standartlaştırıldı (Jahres-Zeiten → Jahreszeiten, Sommer-Monate → Sommermonate).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A1-20 · Meine neue Wohnung
+
+- Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
+- Lisans: CC BY-SA 4.0
+
 ## OK-A2-01 · Ein Gang durch die Wohnung
 
 - Kaynak: [ZUM Deutsch Lernen / ZUM-Apps – Ein Gang durch die Wohnung | Aufgaben-Reihe](https://apps.zum.de/apps/45059)
@@ -352,6 +410,63 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
   - Konuşma dilindeki 'Und das, wo ich mich …' → 'Und das, obwohl ich mich …'; yazım hatası düzeltildi (har er → hat er).
   - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
 
+## OK-A2-16 · Pferde
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Pferde](https://miniklexikon.zum.de/wiki/Pferde) (sürüm 30160)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Thomas Wickert ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin A2 için hafifçe kısaltıldı; bazı kısa cümleler birleştirildi (Hengst/Stute, Fohlen, Trab/Galopp).
+  - Ponyların omuz yüksekliği karşılaştırması, 'Groß-Pferde' ve 'Apfel-Schimmel' cümleleri çıkarıldı; 'Braune Pferde heißen Fuchs' cümlesi, renk adı tam doğru olmadığı için (Fuchs = kızıl-kahverengi at) çıkarıldı.
+  - 'Die heißen Haus-Pferde' → 'Das sind Hauspferde'; tireli yazımlar standartlaştırıldı (Pferde-Rennen → Pferderennen, hinter-einander → hintereinander).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A2-17 · Die Kartoffel
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Kartoffel](https://miniklexikon.zum.de/wiki/Kartoffel) (sürüm 28690)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Admin2 ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin A2 için hafifçe sadeleştirildi; 'Was man isst, das sind Knollen …' → 'Man isst nur die Knollen …'; 'steckt man die Stück für Stück in die Erde' → 'steckt man sie in die Erde'.
+  - 'Das Wort Kartoffel bedeutet so viel wie Erd-Knolle' cümlesi çıkarıldı; 'Das ist ein Kilogramm jede Woche' → 'etwa ein Kilogramm pro Woche' olarak önceki cümleye eklendi.
+  - 'Fritten' → 'Pommes' (daha yaygın kelime); 'erst gekocht' → 'gekocht'.
+  - Tireli yazımlar standartlaştırıldı (Erd-Apfel → Erdapfel, Erd-Boden → Erdboden, See-Fahrer → Seefahrer, Süd-Amerika → Südamerika).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A2-18 · Die Polizei
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Polizei](https://miniklexikon.zum.de/wiki/Polizei) (sürüm 29540)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin büyük ölçüde korundu; 'Polizisten sind auch für Autos, Fahrrad-Fahrer und andere auf der Straße da' → 'Polizisten kümmern sich auch um den Verkehr: um Autos, Fahrradfahrer und Fußgänger'.
+  - 'Die meisten machen das aber' → 'Die meisten tragen aber eine Uniform'; tireli yazımlar standartlaştırıldı (Fahrrad-Fahrer → Fahrradfahrer, Polizei-Auto → Polizeiauto).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A2-19 · Die Schokolade
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Schokolade](https://miniklexikon.zum.de/wiki/Schokolade) (sürüm 29307)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Edilgen cümleler etken yapıldı (Sie wird … hergestellt → Man stellt sie … her; wurden … errichtet → baute man; wird … verkauft → verkauft man).
+  - Kolomb ve denizcilerle ilgili iki cümle birleştirildi; 'aus Süd-Amerika' → 'aus Amerika' (kakao Orta ve Güney Amerika'dan gelir).
+  - 'sich … pressen und zu Pulver verarbeiten ließen' → 'man … pressen und zu Pulver machen konnte'; 'Die stellten feste Schokolade … her' → 'Dort stellte man feste Schokolade … her'; tireli yazımlar standartlaştırıldı (Kakao-Pflanze → Kakaopflanze, Rohr-Zucker → Rohrzucker).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A2-20 · Grüße aus Hamburg
+
+- Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
+- Lisans: CC BY-SA 4.0
+
 ## OK-B1-01 · Der Ramadan
 
 - Kaynak: [ZUM Deutsch Lernen / ZUM-Apps – Feiertage - Ramadan](https://apps.zum.de/apps/30674)
@@ -526,3 +641,60 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
   - Ara başlıklar kaldırıldı; nehrin seyri birkaç önemli durakla (Alpler, Bodensee, Basel, Mittelrhein, Köln, Rotterdam) özetlendi.
   - 1800 sonrası nehrin düzleştirilmesi ve 'Altrhein' bölümü sadeleştirilerek korundu.
   - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-B1-16 · Der Klimawandel
+
+- Kaynak: [Klexikon (ZUM e.V.) – Klimawandel](https://klexikon.zum.de/wiki/Klimawandel) (sürüm 170363)
+- Yazar(lar): Klexikon-Autoren: Michael Schulte, Ziko van Dijk, Patrick Kenel, Antje Lachmann, Beat Rüst, Lex Braun, Klexibot, Admin2
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Çok uzun madde (yaklaşık 1500 kelime) B1 okuma uzunluğuna kısaltıldı; ara başlıklar kaldırıldı, her bölümden ana bilgiler alındı.
+  - Sera etkisi bölümü (güneşte bekleyen araba örneği, ışınların yeryüzünü ısıtması) iki cümlede özetlendi; permafrost, orman yangınları, kısır döngü ve sonraki 'Folgen' ayrıntıları çıkarıldı.
+  - Cümle sırası değiştirildi: 2100 tahmini ile sıcaklık artışının neye bağlı olduğu en sona alındı; 'in die Atmosphäre pusten' → 'in die Luft blasen'.
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-B1-17 · Das Wasser
+
+- Kaynak: [Klexikon (ZUM e.V.) – Wasser](https://klexikon.zum.de/wiki/Wasser) (sürüm 173279)
+- Yazar(lar): Klexikon-Autoren: Michael Schulte, Ziko van Dijk, Uwe Rohwedder, Beat Rüst, Thomas Wickert, Klexibot, Admin2, Redaktion
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Çok uzun madde (yaklaşık 1500 kelime) B1 okuma uzunluğuna kısaltıldı; ara başlıklar kaldırıldı, her bölümden ana bilgiler alındı.
+  - Kaldırma kuvveti, sudaki hayvanlar, tuzlu/acı su ve diğer gezegenlerde su arama bölümleri çıkarıldı.
+  - Su döngüsü sadeleştirildi ('saugt die Sonne das Wasser als Dampf auf' → 'verdunstet das Wasser durch die Wärme der Sonne'); 'nach wenigen Tagen verdursten' bilgisi ilk bölüme alındı.
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-B1-18 · Die Wiedervereinigung
+
+- Kaynak: [Klexikon (ZUM e.V.) – Wiedervereinigung](https://klexikon.zum.de/wiki/Wiedervereinigung) (sürüm 157527)
+- Yazar(lar): Klexikon-Autoren: Michael Schulte, Ziko van Dijk, Patrick Kenel, Hauke Morisse, Astrid Mayer-Wiese, Ralf Laue, Thomas Karcher, Beat Rüst, Felix Heinimann, Klexibot, Admin2
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Madde B1 okuma uzunluğuna kısaltıldı ve kronolojik sıraya konuldu; ara başlıklar kaldırıldı; birleşmeye karşı çıkanların gerekçeleri ve Doğu'dan göçle ilgili paragraf çıkarıldı.
+  - 'Der Westen war von den USA … besetzt worden' gibi edilgen cümleler ilgi cümlesi ve etken cümleye çevrildi; beş yeni eyaletin adları çıkarıldı.
+  - 'die Löhne sind eher tiefer' → 'die Löhne sind eher niedriger'; bayramın adı resmî yazımla verildi ('Tag der Deutschen Einheit').
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-B1-19 · Das Grundgesetz
+
+- Kaynak: [Klexikon (ZUM e.V.) – Grundgesetz](https://klexikon.zum.de/wiki/Grundgesetz) (sürüm 153184)
+- Yazar(lar): Klexikon-Autoren: Michael Schulte, Ziko van Dijk, Patrick Kenel, Beat Rüst, Klexibot, Admin2
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Uzun madde B1 okuma uzunluğuna kısaltıldı; ara başlıklar kaldırıldı; 1949 öncesi anayasalar (Alman Konfederasyonu, Bismarck, Weimar) bölümü tek cümleye indirildi.
+  - Doğu Almanya, Başlangıç (Präambel), devletin organları ve 'yeni anayasa yapılabilir' bölümleri çıkarıldı.
+  - 'Man tat so, als sei das Grundgesetz nur für eine kurze Zeit da' → 'Es sollte nämlich nur für kurze Zeit gelten'; değiştirilemeyen ilkeler tek cümlede toplandı.
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-B1-20 · Homeoffice – Traum oder Albtraum?
+
+- Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
+- Lisans: CC BY-SA 4.0
