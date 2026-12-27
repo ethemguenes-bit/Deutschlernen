@@ -134,3 +134,23 @@ Kural: her kesit bir öncekini destekliyor. Kesitler haritadaki yerinden büyüy
 - **Arka plan:** koyu Türkiye haritası (il sınırları). Projelerde kullandığımız gerçek görseller ve video kareleri küçük kareler hâlinde haritaya yerleşiyor.
 - **Konum:** Her konuşmacının kesiti kendi yerinden büyüyüp ekranın ortasına geliyor. Milletvekilleri için yer TBMM (Ankara); Eyüp Birinci için cezaevinin bulunduğu il; Nur Elif haberi için Eskişehir.
 - **Zincir göstergesi:** halkalar birbirine bağlanıyor. İsim bandı her kesitte ekranda; altyazı var; yazılar yüzü kapatmıyor. Kapanışta tek bir ortak cümle.
+
+## Üretim (onaylandı; muhabir sesi çıkarıldı)
+Render kodu: `harita.py` (`CHAIN=1..8`). Çıktılar `harita_zinciri_1..8.mp4`: 1080x1920, 30 fps, 48 kHz, yaklaşık −14,5 LUFS.
+
+| # | Başlık | Süre | Kapanış |
+|---|---|---|---|
+| 1 | AĞIR HASTA MAHPUSLAR | 14,2 sn | Hasta mahpuslar özel olarak değerlendirilsin. |
+| 2 | TEDAVİ BEKLİYORLAR | 15,0 sn | Tedavi bir haktır. |
+| 3 | CEZAEVİNDE ÖLÜMLER | 15,9 sn | Her ölüm bir soru bırakıyor. |
+| 4 | ANNELER VE ÇOCUKLAR | 11,8 sn | Çocuklar annelerini bekliyor. |
+| 5 | BERAAT ETTİ, DÖNEMEDİ | 16,5 sn | Beraat edenler görevine dönsün. |
+| 6 | MAHKEME KARARLARI | 14,3 sn | Mahkeme kararları uygulansın. |
+| 7 | KAYBEDİLEN HAYATLAR | 14,0 sn | Adalet geç kalmasın. |
+| 8 | CEVAPSIZ SORULAR | 15,6 sn | Sorular cevap bekliyor. |
+
+- 4. zincir: Nur Elif haberi çıkarıldığı için iki kesitten oluşuyor.
+- Kanko'nun görüntüsünde kürsüdeki fotoğraf bulanık; Tayfun Kahraman geçmiyor.
+- Feti Yıldız kaynağındaki kanal logosu ve eski altyazılar kadrajın dışında.
+- Her kesit, bitmiş videoda otomatik dökümle kontrol edildi; kırpılan kelime yok.
+- Doğrulanacak: Eyüp Birinci'nin "zorlamaya" kelimesi otomatik dökümde net değil.
