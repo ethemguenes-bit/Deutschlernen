@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ethemguenes-bit.github.io/Deutschlernen/okuma/schema.json",
+  "title": "Satzheft okuma kütüphanesi – seviye dosyası (A1.json, A2.json, B1.json)",
+  "type": "object",
+  "required": ["level", "texts"],
+  "additionalProperties": false,
+  "properties": {
+    "level": { "enum": ["A1", "A2", "B1"] },
+    "texts": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/text" } }
+  },
+  "$defs": {
+    "nonEmpty": { "type": "string", "minLength": 1 },
+    "sentence": {
+      "type": "object", "additionalProperties": false, "required": ["de", "tr", "analysis"],
+      "properties": { "de": { "$ref": "#/$defs/nonEmpty" }, "tr": { "$ref": "#/$defs/nonEmpty" }, "analysis": { "$ref": "#/$defs/nonEmpty" } }
+    },
+    "vocabulary": {
+      "type": "object", "additionalProperties": false, "required": ["de", "forms", "tr", "example"],
+      "properties": { "de": { "$ref": "#/$defs/nonEmpty" }, "forms": { "type": "string" }, "tr": { "$ref": "#/$defs/nonEmpty" }, "example": { "$ref": "#/$defs/nonEmpty" } }
+    },
+    "mnemonic": {
+      "type": "object", "additionalProperties": false, "required": ["de", "pronunciation", "association", "story"],
+      "properties": {
+        "de": { "$ref": "#/$defs/nonEmpty" },
+        "pronunciation": { "$ref": "#/$defs/nonEmpty", "description": "Gerçek okunuş (Türkçe harflerle yaklaşık)" },
+        "association": { "$ref": "#/$defs/nonEmpty", "description": "Türkçe ses benzerliği (çağrışım; okunuş değildir)" },
+        "story": { "$ref": "#/$defs/nonEmpty", "description": "Absürt hafıza hikâyesi" }
+      }
+    },
+    "grammar": {
+      "type": "object", "additionalProperties": false, "required": ["topic", "rule", "example"],
+      "properties": { "topic": { "$ref": "#/$defs/nonEmpty" }, "rule": { "$ref": "#/$defs/nonEmpty" }, "example": { "$ref": "#/$defs/nonEmpty" } }
+    },
+    "exercise": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "type", "prompt", "answer", "explanation"],
+      "description": "Cevap anahtarı soruyla birlikte tutulur: answer + explanation (Türkçe açıklama) + evidence (kanıt cümleleri, 1'den başlar).",
+      "properties": {
+        "id": { "type": "string", "pattern": "^[RVG][1-5]$" },
+        "type": { "enum": ["multiple_choice", "true_false", "gap_fill"] },
+        "prompt": { "$ref": "#/$defs/nonEmpty" },
+        "options": { "type": "array", "minItems": 3, "uniqueItems": true, "items": { "$ref": "#/$defs/nonEmpty" } },
+        "answer": { "type": ["string", "boolean"] },
+        "accept": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/nonEmpty" } },
+        "explanation": { "$ref": "#/$defs/nonEmpty" },
+        "evidence": { "type": "array", "items": { "type": "integer", "minimum": 1 } }
+      },
+      "allOf": [
+        { "if": { "properties": { "type": { "const": "multiple_choice" } } }, "then": { "required": ["options"], "properties": { "answer": { "type": "string" } } } },
+        { "if": { "properties": { "type": { "const": "true_false" } } }, "then": { "properties": { "answer": { "type": "boolean" } } } },
+        { "if": { "properties": { "type": { "const": "gap_fill" } } }, "then": { "required": ["accept"], "properties": { "answer": { "type": "string" }, "prompt": { "pattern": "___" } } } }
+      ]
+    },
+    "five": { "type": "array", "minItems": 5, "maxItems": 5, "items": { "$ref": "#/$defs/exercise" } },
+    "speaking": {
+      "type": "object", "additionalProperties": false, "required": ["prompt", "promptTr", "sample"],
+      "properties": { "prompt": { "$ref": "#/$defs/nonEmpty" }, "promptTr": { "$ref": "#/$defs/nonEmpty" }, "sample": { "$ref": "#/$defs/nonEmpty" } }
+    },
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["publisher", "title", "sourceUrl", "author", "license", "licenseUrl", "accessedAt"],
+      "properties": {
+        "publisher": { "$ref": "#/$defs/nonEmpty" },
+        "title": { "$ref": "#/$defs/nonEmpty" },
+        "sourceUrl": { "type": "string", "pattern": "^https://" },
+        "pageUrl": { "type": "string", "pattern": "^https://" },
+        "basedOn": { "type": "string", "pattern": "^https://" },
+        "revision": { "type": "integer", "minimum": 1 },
+        "author": { "$ref": "#/$defs/nonEmpty" },
+        "license": { "enum": ["CC BY-SA 4.0", "CC BY 4.0", "CC0 1.0", "Gemeinfrei (Public Domain)"] },
+        "licenseUrl": { "type": "string", "pattern": "^https://creativecommons\\.org/" },
+        "accessedAt": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+      }
+    },
+    "factCheck": {
+      "type": "object", "additionalProperties": false, "required": ["publisher", "title", "url", "sentences", "scope"],
+      "properties": {
+        "publisher": { "$ref": "#/$defs/nonEmpty" }, "title": { "$ref": "#/$defs/nonEmpty" }, "url": { "type": "string", "pattern": "^https://" },
+        "sentences": { "type": "array", "minItems": 1, "items": { "type": "integer", "minimum": 1 } }, "scope": { "$ref": "#/$defs/nonEmpty" }
+      }
+    },
+    "text": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "level", "category", "textType", "origin", "titleDe", "titleTr", "sentences", "vocabulary", "mnemonics", "grammarAnalysis",
+        "readingQuestions", "vocabularyExercises", "grammarExercises", "speakingExercises", "imagePrompt", "source", "modifications", "license", "factChecks", "verificationStatus"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^OK-(A1|A2|B1)-\\d{2}$" },
+        "level": { "enum": ["A1", "A2", "B1"] },
+        "category": { "$ref": "#/$defs/nonEmpty" },
+        "textType": { "$ref": "#/$defs/nonEmpty" },
+        "origin": { "enum": ["acik-lisans-uyarlama", "kamu-mali-uyarlama", "ozgun-ai"], "description": "Açık lisanslı uyarlama / kamu malı eserden uyarlama / yapay zekâ özgün metni" },
+        "titleDe": { "$ref": "#/$defs/nonEmpty" },
+        "titleTr": { "$ref": "#/$defs/nonEmpty" },
+        "sentences": { "type": "array", "minItems": 5, "items": { "$ref": "#/$defs/sentence" } },
+        "vocabulary": { "type": "array", "minItems": 8, "items": { "$ref": "#/$defs/vocabulary" } },
+        "mnemonics": { "type": "array", "minItems": 3, "items": { "$ref": "#/$defs/mnemonic" } },
+        "grammarAnalysis": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/grammar" } },
+        "readingQuestions": { "$ref": "#/$defs/five" },
+        "vocabularyExercises": { "$ref": "#/$defs/five" },
+        "grammarExercises": { "$ref": "#/$defs/five" },
+        "speakingExercises": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "$ref": "#/$defs/speaking" } },
+        "imagePrompt": { "$ref": "#/$defs/nonEmpty" },
+        "source": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/source" }] },
+        "modifications": { "type": "array", "items": { "$ref": "#/$defs/nonEmpty" } },
+        "license": { "$ref": "#/$defs/nonEmpty" },
+        "factChecks": { "type": "array", "items": { "$ref": "#/$defs/factCheck" } },
+        "verificationStatus": { "$ref": "#/$defs/nonEmpty" }
+      },
+      "allOf": [
+        { "if": { "properties": { "origin": { "const": "ozgun-ai" } } }, "then": { "properties": { "source": { "type": "null" }, "modifications": { "maxItems": 0 } } },
+          "else": { "properties": { "source": { "$ref": "#/$defs/source" }, "modifications": { "minItems": 1 } } } }
+      ]
+    }
+  }
+}
