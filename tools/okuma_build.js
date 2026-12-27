@@ -86,7 +86,7 @@ for (const t of texts) {
   if (titles.has(t.titleDe)) err(t.id, 'başlık tekrar ediyor: ' + titles.get(t.titleDe)); titles.set(t.titleDe, t.id);
   for (const s of t.sentences) { const k = s.de.trim(); if (k.split(/\s+/).length > 4 && sents.has(k) && sents.get(k) !== t.id) err(t.id, 'cümle başka metinde de var: ' + k); sents.set(k, t.id); }
 }
-for (const lv of LEVELS) { const L = texts.filter(t => t.level === lv), cats = L.map(t => t.category); if (new Set(cats).size !== cats.length) warn(lv, 'aynı seviyede kategori tekrarı'); }
+for (const lv of LEVELS) { const L = texts.filter(t => t.level === lv), k = L.map(t => t.category + ' · ' + t.textType + ' · ' + t.titleDe); if (new Set(k).size !== k.length) warn(lv, 'aynı seviyede aynı kategori + tür + başlık'); }
 if (errs.length) { console.error('HATA:\n' + errs.join('\n')); process.exit(1); }
 
 const toX = (e, grp) => {

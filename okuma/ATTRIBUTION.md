@@ -61,6 +61,64 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
 - Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
 
+## OK-A1-06 · Katzen
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Katzen](https://miniklexikon.zum.de/wiki/Katzen) (sürüm 30847)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Thomas Wickert ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin A1 için kısaltıldı ve sadeleştirildi; uzun cümleler bölündü.
+  - Tireli yazımlar standart yazıma çevrildi (Säuge-Tiere → Säugetiere, Haus-Katze → Hauskatze, Wild-Katzen → Wildkatzen).
+  - Tat alma ve tüyler (Tast-Haare) ile büyük/küçük kedi listeleri çıkarıldı; son cümle "Der Tiger und der Löwe sind große Katzen." olarak özetlendi.
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A1-07 · Brot
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Brot](https://miniklexikon.zum.de/wiki/Brot) (sürüm 29995)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Sophie Elisabeth
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin A1 için sadeleştirildi; 'kneten' yerine 'machen' kullanıldı.
+  - Präteritum cümleler Präsens ve Perfekt'e çevrildi (machten → gibt es … seit, backten → haben … gebacken, kaufte → hat … gekauft).
+  - 'Wenn'li yan cümle iki ana cümleye bölündü; 'jeder große Laden' → 'jeder große Supermarkt'.
+  - Tireli yazımlar standart yazıma çevrildi (Lebens-Mittel → Lebensmittel, Back-Ofen → Backofen, Stein-Zeit → Steinzeit).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A1-08 · Der Winter
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Winter](https://miniklexikon.zum.de/wiki/Winter) (sürüm 28779)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Thomas Wickert ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin A1 için kısaltıldı ve sadeleştirildi.
+  - 'Die Strahlen der Sonne fallen nur schräg auf die Erde' → 'Die Sonne steht tief'; 'Temperaturen sinken unter null Grad' → 'Manchmal ist es unter null Grad'; 'wärmere Gebiete' → 'warme Länder'.
+  - Meteorolojik ve takvimsel kış başlangıcı ile mevsimlerin tam sırası çıkarıldı; yalnız 'Nach dem Winter kommt der Frühling' bırakıldı.
+  - Tireli yazımlar standart yazıma çevrildi (Jahres-Zeiten → Jahreszeiten, Winter-Schlaf → Winterschlaf).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A1-09 · Was hat Lisa gestern gemacht?
+
+- Kaynak: [ZUM Deutsch Lernen / ZUM-Apps – Was hat Lisa gestern gemacht? - A1 | Markieren](https://apps.zum.de/apps/34807)
+- Yazar(lar): SaginaV; Karl Kirst
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Temel aldığı içerik: https://apps.zum.de/apps/13228
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Kelime işaretleme alıştırmasının metni içerik olarak değiştirilmeden alındı; alıştırma biçimi Satzheft okuma biçimine aktarıldı.
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A1-10 · Am Bahnhof
+
+- Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
+- Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
+
 ## OK-A2-01 · Ein Gang durch die Wohnung
 
 - Kaynak: [ZUM Deutsch Lernen / ZUM-Apps – Ein Gang durch die Wohnung | Aufgaben-Reihe](https://apps.zum.de/apps/45059)
@@ -117,6 +175,63 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
   - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
 
 ## OK-A2-05 · Beim Arzt
+
+- Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
+- Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
+
+## OK-A2-06 · Das Fahrrad
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Fahrrad](https://miniklexikon.zum.de/wiki/Fahrrad) (sürüm 29184)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Thomas Wickert, Sophie Elisabeth ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin A2 için sadeleştirildi; edilgen cümleler etken yapıldı (wird angetrieben → fährt mit der Kraft unserer Muskeln; wird zusammengehalten → hält alles zusammen).
+  - Zincir ve ön tekerlek cümleleri birleştirildi; 'Alle Teile am Fahrrad müssen funktionieren' çıkarıldı.
+  - Kurallar cümlesine 'Diese Regeln' öznesi eklendi; tireli yazımlar standart yazıma çevrildi (Fahr-Rad → Fahrrad, Führer-Schein → Führerschein, Bürger-Steig → Bürgersteig).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A2-07 · Ein Brief und sein Weg
+
+- Kaynak: [ZUM Deutsch Lernen / ZUM-Apps – Ein Brief und sein Weg | Lückentext](https://apps.zum.de/apps/39175)
+- Yazar(lar): Karl Kirst
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Boşluk doldurma alıştırmasının boşlukları doğru cevaplarla dolduruldu; yönergeler ve örnek satırı çıkarıldı.
+  - İki kez geçen 'Zuletzt' bir yerde 'Dann' olarak değiştirildi; 'Dann … oder er wird … abgegeben' tek cümlede birleştirildi; 'Und dann' → 'Dort'.
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A2-08 · Der Apfel
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Apfel](https://miniklexikon.zum.de/wiki/Apfel) (sürüm 28762)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin A2 için hafifçe sadeleştirildi; 'befinden sich' → 'sind', 'sind zu finden' → 'findet man'.
+  - 'Immer mehr Äpfel werden von Südamerika … gebracht und hier verkauft' → 'Viele Äpfel kommen mit großen Schiffen aus Südamerika zu uns'; 'reifen' → 'werden reif'; 'werden eingelagert' → 'lagert man'.
+  - Tireli yazımlar standart yazıma çevrildi (Obst-Baum → Obstbaum, Kern-Obst → Kernobst, Süd-Amerika → Südamerika, Kühl-Häuser → Kühlhäuser).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A2-09 · Die Schule
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Schule](https://miniklexikon.zum.de/wiki/Schule) (sürüm 29673)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin A2 için sadeleştirildi; 'Gymnasium' telaffuz notu çıkarıldı.
+  - Kinder-Arbeit bölümündeki üç cümle 'weil'li tek cümlede birleştirildi; 'Weil sie nicht zur Schule gehen, werden sie … arm bleiben' → 'Ohne Schule bleiben diese Kinder vermutlich ihr ganzes Leben arm'.
+  - 'Die Schule war damals etwas für sehr wenige Schüler … Die Eltern mussten dafür sehr reich sein' → 'Nur Kinder von reichen Eltern konnten eine Schule besuchen'.
+  - Tireli yazımlar standart yazıma çevrildi (Kinder-Garten → Kindergarten, Grund-Schule → Grundschule, Berufs-Schule → Berufsschule, Schul-Pflicht → Schulpflicht, Kinder-Arbeit → Kinderarbeit).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A2-10 · Wohnung zu vermieten
 
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
 - Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
@@ -178,6 +293,62 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
   - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
 
 ## OK-B1-05 · Das Vorstellungsgespräch
+
+- Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
+- Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
+
+## OK-B1-06 · Müll und Recycling
+
+- Kaynak: [Klexikon (ZUM e.V.) – Abfall](https://klexikon.zum.de/wiki/Abfall) (sürüm 174200)
+- Yazar(lar): Klexikon-Autoren: Michael Schulte, Ziko van Dijk, Patrick Kenel, Jan Tietje, Janina Behrendt, Tim Herb, Thomas Karcher, Beat Rüst, Klexibot, Admin2
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin B1 için kısaltıldı ve sadeleştirildi; 'Für Abfall hält man Dinge …' → 'Abfall sind Dinge …'.
+  - Sağlık ve Orta Çağ salgınları bölümü, Restmüll'ün yakılması ve İsviçre'deki uygulama çıkarıldı.
+  - Biyoatık, cam, kâğıt ve PET paragrafları kısaltılarak birleştirildi; 'Wird eine Flasche … eingeschmolzen' → 'Wenn man die Flasche einschmilzt …'.
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-B1-07 · Die Olympischen Spiele
+
+- Kaynak: [Klexikon (ZUM e.V.) – Olympische Spiele](https://klexikon.zum.de/wiki/Olympische_Spiele) (sürüm 168290)
+- Yazar(lar): Klexikon-Autoren: Michael Schulte, Ziko van Dijk, Patrick Kenel, Uwe Rohwedder, Thomas Karcher, Beat Rüst, Josef Först, Felix Heinimann, Klexibot, Admin2
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin B1 için kısaltıldı; Uluslararası Olimpiyat Komitesi'nin gelirleri, Polo örneği, Gençlik Oyunları ve Kış Oyunları'nın tarihi çıkarıldı.
+  - 'Er dachte, es sei besser, wenn …' → 'Er fand es besser, wenn …'; savaş yılları ve Tokyo 2020 tek cümlelere özetlendi.
+  - 'dazwischen alle vier Jahre die Winterspiele' → 'jeweils zwei Jahre danach die Winterspiele'.
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-B1-08 · Das Internet
+
+- Kaynak: [Klexikon (ZUM e.V.) – Internet](https://klexikon.zum.de/wiki/Internet) (sürüm 160385)
+- Yazar(lar): Klexikon-Autoren: Michael Schulte, Ziko van Dijk, Uwe Rohwedder, Ralf Laue, Beat Rüst, Rupert Thurner, Felix Heinimann, Klexibot, Admin2, Rudi Muench
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin B1 için kısaltıldı ve sadeleştirildi; bağlantıları çizme örneği, çevrimiçi depolama ve uygulamaların ayrıntılı listesi çıkarıldı.
+  - 'nahm er einem anderen Computer Arbeit ab' → 'übernahm er Arbeit von einem anderen'; 'So sind sie durch ihre Kunden leichter erreichbar' → 'damit ihre Kunden sie leichter erreichen'.
+  - WWW ve e-posta paragrafları kısaltıldı; 'vier und eine halbe Milliarde' → 'viereinhalb Milliarden'.
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-B1-09 · Mein Morgen in der Pflege
+
+- Kaynak: [ZUM Deutsch Lernen / ZUM-Apps – Mein Morgen in der Pflege | Lückentext](https://apps.zum.de/apps/48944)
+- Yazar(lar): Ralf Klötzke; Karl Kirst (Bearbeitung)
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Temel aldığı içerik: https://apps.zum.de/apps/1613
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Sürükle-bırak alıştırmasının boşlukları doğru cevaplarla dolduruldu; metin içerik olarak değiştirilmedi.
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-B1-10 · Ein Termin beim Bürgeramt
 
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
 - Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)

@@ -490,6 +490,500 @@
       "license": "Satzheft özgün metin (lisans kararı proje sahibine ait)",
       "factChecks": [],
       "verificationStatus": "Yapay zekâ ile yazılmış özgün metin; kişiler ve olaylar kurgusal. Dil kontrolü: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-B1-06",
+      "level": "B1",
+      "category": "Çevre",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Müll und Recycling",
+      "titleTr": "Çöp ve geri dönüşüm",
+      "sentences": [
+        { "de": "Abfall sind Dinge, die man nicht mehr braucht und loswerden will.", "tr": "Atık, artık ihtiyaç duyulmayan ve kurtulmak istenen şeylerdir.", "analysis": "İlgi cümlesi (Relativsatz): 'die' Dinge'ye gönderme yapar; çekimli fiil (will) sonda." },
+        { "de": "Dazu gehören zum Beispiel zerbrochene Tassen, kaputtes Spielzeug oder volle Windeln.", "tr": "Örneğin kırık fincanlar, bozuk oyuncaklar ya da dolu bezler bunlara dahildir.", "analysis": "dazu gehören = bunlara dahil olmak. Partizip II sıfat olarak: zerbrochen → zerbrochene Tassen." },
+        { "de": "In Deutschland sagt man zu Abfall auch Müll, in Österreich auch Mist und in der Schweiz Kehricht.", "tr": "Almanya'da atığa Müll da denir; Avusturya'da Mist, İsviçre'de Kehricht denir.", "analysis": "zu etwas … sagen = bir şeye … demek. Ülke adlarının çoğu artikelsizdir, ama: die Schweiz → in der Schweiz." },
+        { "de": "Vieles kann man aber wiederverwenden.", "tr": "Ama birçok şey yeniden kullanılabilir.", "analysis": "'Vieles' (birçok şey) nesnedir ve başa alınmış." },
+        { "de": "Eine Glasflasche zum Beispiel kann man auswaschen und neu befüllen.", "tr": "Örneğin bir cam şişe yıkanıp yeniden doldurulabilir.", "analysis": "Modal fiil (kann) + iki mastar: auswaschen und befüllen." },
+        { "de": "Wenn man die Flasche einschmilzt und daraus eine neue Flasche formt, nennt man das Recycling.", "tr": "Şişe eritilip ondan yeni bir şişe yapılırsa buna geri dönüşüm denir.", "analysis": "wenn yan cümlesi: iki fiil de (einschmilzt, formt) yan cümlenin sonunda. Ayrılabilen fiil yan cümlede bitişik: einschmilzt." },
+        { "de": "Abfall hat also oft noch einen Wert, deshalb spricht man auch von Wertstoffen.", "tr": "Yani atığın çoğu zaman hâlâ bir değeri vardır; bu yüzden 'değerli maddeler'den de söz edilir.", "analysis": "deshalb + fiil 2. sırada. sprechen von + Dativ: von Wertstoffen (çoğul Dativ -n)." },
+        { "de": "Was man wirklich nicht mehr brauchen kann, ist Restmüll.", "tr": "Gerçekten artık kullanılamayan şey ise karışık çöptür.", "analysis": "'Was' ile başlayan yan cümle öznedir; ana cümle fiille (ist) devam eder." },
+        { "de": "Am besten kauft man so ein, dass möglichst wenig Abfall entsteht.", "tr": "En iyisi, mümkün olduğunca az atık oluşacak şekilde alışveriş yapmaktır.", "analysis": "so …, dass = …acak şekilde. dass yan cümlesinde fiil (entsteht) sonda." },
+        { "de": "So braucht man auch weniger Erdöl und andere Rohstoffe, von denen es nicht unendlich viel gibt.", "tr": "Böylece daha az petrol ve sonsuz miktarda bulunmayan diğer ham maddeler gerekir.", "analysis": "Edatlı ilgi cümlesi: von + denen (çoğul Dativ ilgi zamiri)." },
+        { "de": "Gemüse- und Obstreste aus der Küche gehören wie das Laub aus dem Garten in die Biotonne.", "tr": "Mutfaktaki sebze ve meyve artıkları, bahçedeki yapraklar gibi biyoatık kutusuna gider.", "analysis": "Gemüse- und Obstreste: ortak ikinci parça (-reste) bir kez yazılır. in + Akkusativ (yön): in die Biotonne." },
+        { "de": "Im Kompostierwerk wird daraus neue Erde.", "tr": "Kompost tesisinde bunlardan yeni toprak elde edilir.", "analysis": "werden = olmak, dönüşmek (burada edilgen değil): daraus wird neue Erde." },
+        { "de": "Altglas, Altpapier und Alu-Dosen kann man in Fabriken zu neuen Produkten verarbeiten.", "tr": "Eski cam, eski kâğıt ve alüminyum kutular fabrikalarda yeni ürünlere dönüştürülebilir.", "analysis": "verarbeiten zu + Dativ = …e işlemek, dönüştürmek." },
+        { "de": "Aus PET-Flaschen kann man sogar Fleece-Pullis herstellen.", "tr": "PET şişelerden polar kazak bile üretilebilir.", "analysis": "sogar = hatta, bile. herstellen = üretmek." },
+        { "de": "In Deutschland gibt es außerdem die „Gelbe Tonne“ für Verpackungen wie Shampoo-Flaschen und Milchtüten.", "tr": "Almanya'da ayrıca şampuan şişeleri ve süt kutuları gibi ambalajlar için 'Sarı Kutu' vardır.", "analysis": "für + Akkusativ. wie = gibi (örnek verir)." },
+        { "de": "Knapp die Hälfte davon kann man wiederverwerten, der Rest wird verbrannt.", "tr": "Bunların yarıya yakını geri dönüştürülebilir, kalanı yakılır.", "analysis": "Edilgen: wird + Partizip II (verbrannt). knapp die Hälfte = yarıya yakını." },
+        { "de": "Kaputte elektronische Geräte und giftige Stoffe gehören nicht in die normale Mülltonne, sondern in eine besondere Sammlung.", "tr": "Bozuk elektronik cihazlar ve zehirli maddeler normal çöp kutusuna değil, özel bir toplama noktasına gider.", "analysis": "nicht …, sondern … = …değil, …dır. Olumsuz kısımdan sonra doğrusu 'sondern' ile verilir." },
+        { "de": "Giftige Abfälle nennt man oft „Sondermüll“.", "tr": "Zehirli atıklara çoğu zaman 'özel atık' denir.", "analysis": "nennen + iki Akkusativ: etwas Sondermüll nennen." }
+      ],
+      "vocabulary": [
+        { "de": "der Abfall", "forms": "die Abfälle", "tr": "atık, çöp", "example": "Bitte wirf den Abfall in den Mülleimer." },
+        { "de": "loswerden", "forms": "er wird los, ist losgeworden", "tr": "…den kurtulmak", "example": "Ich will meine alten Möbel loswerden." },
+        { "de": "wiederverwenden", "forms": "er verwendet wieder, hat wiederverwendet", "tr": "yeniden kullanmak", "example": "Diese Tüte kann man wiederverwenden." },
+        { "de": "einschmelzen", "forms": "es schmilzt ein, hat eingeschmolzen", "tr": "eritmek", "example": "Altes Glas wird eingeschmolzen." },
+        { "de": "der Wert", "forms": "die Werte", "tr": "değer", "example": "Der Ring hat einen hohen Wert." },
+        { "de": "der Restmüll", "forms": "çoğulu yok", "tr": "karışık (geri dönüşmeyen) çöp", "example": "Der Restmüll kommt in die graue Tonne." },
+        { "de": "entstehen", "forms": "es entsteht, ist entstanden", "tr": "oluşmak, ortaya çıkmak", "example": "Beim Kochen entsteht viel Abfall." },
+        { "de": "der Rohstoff", "forms": "die Rohstoffe", "tr": "ham madde", "example": "Holz ist ein wichtiger Rohstoff." },
+        { "de": "die Biotonne", "forms": "die Biotonnen", "tr": "biyoatık kutusu", "example": "Kartoffelschalen gehören in die Biotonne." },
+        { "de": "die Verpackung", "forms": "die Verpackungen", "tr": "ambalaj", "example": "Die Verpackung ist größer als das Produkt." },
+        { "de": "verbrennen", "forms": "er verbrennt, hat verbrannt", "tr": "yakmak", "example": "Im Garten darf man keinen Müll verbrennen." },
+        { "de": "giftig", "forms": "", "tr": "zehirli", "example": "Diese Pilze sind giftig." },
+        { "de": "das Gerät", "forms": "die Geräte", "tr": "cihaz, alet", "example": "Das Gerät ist kaputt." },
+        { "de": "die Sammlung", "forms": "die Sammlungen", "tr": "toplama (yeri); koleksiyon", "example": "Batterien gehören in eine besondere Sammlung." }
+      ],
+      "mnemonics": [
+        { "de": "der Abfall", "pronunciation": "apfal", "association": "'ap, fal!'", "story": "Falcı fincana bakıp 'Ap! Fal bitti!' diyor ve telveyi doğruca çöpe (Abfall) döküyor." },
+        { "de": "die Tonne", "pronunciation": "tone", "association": "ton", "story": "Çöp kutusu (Tonne) bir ton ağırlığında; ama çöpçü onu serçe parmağıyla kaldırıp kamyona atıyor." },
+        { "de": "die Verpackung", "pronunciation": "ferpakung", "association": "paket", "story": "Kocaman bir paket (Verpackung) geliyor; kat kat ambalajı açınca içinden yalnızca bir silgi çıkıyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "İlgi cümlesi (Relativsatz)", "rule": "İlgi zamiri (der/die/das/die; Dativ çoğul: denen) isme gönderme yapar; ilgi cümlesinde çekimli fiil sonda. Edat varsa zamirin önüne gelir: von denen.", "example": "Abfall sind Dinge, die man nicht mehr braucht." },
+        { "topic": "Edilgen (Passiv) Präsens", "rule": "werden + Partizip II. İşi kimin yaptığı önemli olmadığında kullanılır.", "example": "Der Rest wird verbrannt." },
+        { "topic": "nicht …, sondern …", "rule": "Olumsuz bir ifadeden sonra doğru bilgi 'sondern' ile verilir; 'aber' bu anlamda kullanılmaz.", "example": "Giftige Stoffe gehören nicht in die Mülltonne, sondern in eine besondere Sammlung." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wie sagt man in Österreich auch zu Abfall?", "options": ["Mist", "Kehricht", "Restmüll"], "answer": "Mist", "explanation": "Avusturya'da 'Mist', İsviçre'de 'Kehricht' denir.", "evidence": [3] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Was passiert beim Recycling mit einer Glasflasche?", "options": ["Sie wird eingeschmolzen und neu geformt.", "Sie wird nur ausgewaschen.", "Sie kommt in die Biotonne."], "answer": "Sie wird eingeschmolzen und neu geformt.", "explanation": "Şişe eritilip yeniden biçimlendirilirse buna Recycling denir; sadece yıkamak yeniden kullanımdır.", "evidence": [5, 6] },
+        { "id": "R3", "type": "true_false", "prompt": "Wer wenig Abfall produziert, braucht auch weniger Erdöl.", "answer": true, "explanation": "Doğru: Az atık oluşursa daha az petrol ve ham madde gerekir.", "evidence": [9, 10] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Was wird im Kompostierwerk aus Bioabfall?", "options": ["neue Erde", "neues Glas", "neues Papier"], "answer": "neue Erde", "explanation": "'Im Kompostierwerk wird daraus neue Erde.'", "evidence": [11, 12] },
+        { "id": "R5", "type": "true_false", "prompt": "Man kann alle Verpackungen aus der Gelben Tonne wiederverwerten.", "answer": false, "explanation": "Yanlış: Yarıya yakını geri dönüştürülebilir, kalanı yakılır.", "evidence": [16] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „der Abfall“?", "options": ["atık, çöp", "ambalaj", "ham madde"], "answer": "atık, çöp", "explanation": "der Abfall = atık; die Verpackung = ambalaj; der Rohstoff = ham madde. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „das Gerät“:", "options": ["die Geräte", "die Geräter", "die Geräts"], "answer": "die Geräte", "explanation": "das Gerät → die Geräte (-e). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Obst- und Gemüsereste gehören in die ___. (biyoatık kutusu)", "answer": "Biotonne", "accept": ["Biotonne"], "explanation": "die Biotonne = biyoatık kutusu. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was bedeutet „giftig“?", "options": ["zehirli", "hediyelik", "pahalı"], "answer": "zehirli", "explanation": "giftig = zehirli. Dikkat: İngilizce 'gift' (hediye) ile karıştırma; Almancada das Gift = zehir. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Verpackung (Artikel)", "options": ["die", "der", "das"], "answer": "die", "explanation": "-ung ile biten isimler dişildir: die Verpackung. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "Abfall sind Dinge, ___ man nicht mehr braucht.", "options": ["die", "der", "was"], "answer": "die", "explanation": "Dinge çoğul → ilgi zamiri 'die'. |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Der Rest ___ verbrannt. (werden)", "answer": "wird", "accept": ["wird"], "explanation": "Tekil özne → wird + Partizip II. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Giftige Stoffe gehören nicht in die Mülltonne, ___ in eine besondere Sammlung.", "options": ["sondern", "aber", "oder"], "answer": "sondern", "explanation": "'nicht …, sondern …' kalıbı. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Am besten kauft man so ein, ___ wenig Abfall entsteht.", "options": ["dass", "weil", "ob"], "answer": "dass", "explanation": "'so …, dass' sonuç/şekil bildirir. |" },
+        { "id": "G5", "type": "multiple_choice", "prompt": "Rohstoffe, von ___ es nicht unendlich viel gibt.", "options": ["denen", "die", "dem"], "answer": "denen", "explanation": "von + Dativ çoğul ilgi zamiri: denen. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Wie trennst du deinen Müll?", "promptTr": "Çöplerini nasıl ayırıyorsun?", "sample": "Ich trenne Papier, Glas und Plastik. Bioabfall kommt in die Biotonne." },
+        { "prompt": "Was kann man tun, um weniger Müll zu produzieren?", "promptTr": "Daha az çöp üretmek için ne yapılabilir?", "sample": "Man kann mit einer eigenen Tasche einkaufen und weniger Verpackungen kaufen." },
+        { "prompt": "Gibt es in deinem Land Mülltrennung?", "promptTr": "Senin ülkende çöp ayrıştırma var mı?", "sample": "In meiner Stadt gibt es Container für Glas und Papier, aber nicht überall." }
+      ],
+      "imagePrompt": "Flat illustration of colourful recycling bins in a German courtyard: brown bio bin, blue paper bin, yellow bin for packaging, glass containers, a person sorting waste, no text",
+      "source": {
+        "publisher": "Klexikon (ZUM e.V.)",
+        "title": "Abfall",
+        "sourceUrl": "https://klexikon.zum.de/wiki/Abfall",
+        "revision": 174200,
+        "author": "Klexikon-Autoren: Michael Schulte, Ziko van Dijk, Patrick Kenel, Jan Tietje, Janina Behrendt, Tim Herb, Thomas Karcher, Beat Rüst, Klexibot, Admin2",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin B1 için kısaltıldı ve sadeleştirildi; 'Für Abfall hält man Dinge …' → 'Abfall sind Dinge …'.",
+        "Sağlık ve Orta Çağ salgınları bölümü, Restmüll'ün yakılması ve İsviçre'deki uygulama çıkarıldı.",
+        "Biyoatık, cam, kâğıt ve PET paragrafları kısaltılarak birleştirildi; 'Wird eine Flasche … eingeschmolzen' → 'Wenn man die Flasche einschmilzt …'.",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "Klexikon", "title": "Abfall", "url": "https://klexikon.zum.de/wiki/Abfall", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 174200)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-B1-07",
+      "level": "B1",
+      "category": "Spor",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Die Olympischen Spiele",
+      "titleTr": "Olimpiyat Oyunları",
+      "sentences": [
+        { "de": "Die Olympischen Spiele sind die wichtigsten und berühmtesten Sportwettkämpfe der Welt.", "tr": "Olimpiyat Oyunları dünyanın en önemli ve en ünlü spor yarışmalarıdır.", "analysis": "Superlativ: die wichtigsten, die berühmtesten. der Welt: dişil Genitiv." },
+        { "de": "Alle vier Jahre finden die Sommerspiele statt, jeweils zwei Jahre danach die Winterspiele.", "tr": "Yaz Oyunları dört yılda bir yapılır, Kış Oyunları da her seferinde iki yıl sonra.", "analysis": "Ayrılabilen fiil: stattfinden → finden … statt. 'alle vier Jahre' = dört yılda bir." },
+        { "de": "Daher gibt es alle zwei Jahre Olympische Spiele.", "tr": "Bu yüzden iki yılda bir Olimpiyat Oyunları vardır.", "analysis": "daher = bu yüzden; fiil 2. sırada." },
+        { "de": "Von der Eröffnung bis zur Abschlussfeier dauern die Spiele gut zwei Wochen.", "tr": "Açılıştan kapanış törenine kadar oyunlar iki haftadan biraz fazla sürer.", "analysis": "von … bis zu + Dativ. 'gut zwei Wochen' = iki haftayı aşkın." },
+        { "de": "Zu den Sommerspielen reisen etwa 10.000 Sportlerinnen und Sportler an.", "tr": "Yaz Oyunları'na yaklaşık 10.000 kadın ve erkek sporcu gelir.", "analysis": "anreisen: ayrılabilen fiil (reisen … an)." },
+        { "de": "Das Gastgeberland freut sich darüber, muss aber auch viel Geld ausgeben, zum Beispiel für neue Hallen und Stadien.", "tr": "Ev sahibi ülke buna sevinir, ama örneğin yeni salonlar ve stadyumlar için çok para harcamak zorundadır.", "analysis": "sich freuen über + Akkusativ → darüber (buna). das Stadion → die Stadien." },
+        { "de": "Bei den Sommerspielen gibt es mehr Sportarten als bei den Winterspielen.", "tr": "Yaz Oyunları'nda Kış Oyunları'ndan daha fazla spor dalı vardır.", "analysis": "Karşılaştırma: mehr … als." },
+        { "de": "2024 in Paris waren es 32 Sportarten, 2026 in Mailand und Cortina d’Ampezzo acht.", "tr": "2024'te Paris'te 32, 2026'da Milano ve Cortina d'Ampezzo'da sekiz spor dalı vardı.", "analysis": "'es waren' + çoğul isim: … vardı. Yıl sayıları edatsız kullanılır: 2024 (im Jahr 2024)." },
+        { "de": "Außerdem gibt es die Paralympischen Spiele und die Special Olympics für Menschen mit Behinderung.", "tr": "Ayrıca engelli insanlar için Paralimpik Oyunlar ve Özel Olimpiyatlar vardır.", "analysis": "mit + Dativ: mit Behinderung." },
+        { "de": "Olympische Spiele gab es schon im Altertum.", "tr": "Olimpiyat Oyunları İlk Çağ'da da vardı.", "analysis": "Präteritum: es gab." },
+        { "de": "Die alten Griechen schickten ihre stärksten und schnellsten Männer nach Olympia, um den Gott Zeus zu ehren.", "tr": "Eski Yunanlılar en güçlü ve en hızlı erkeklerini tanrı Zeus'u onurlandırmak için Olympia'ya gönderirdi.", "analysis": "um … zu + mastar = …mek için (amaç). Präteritum: schicken → schickten." },
+        { "de": "Etwa um das Jahr 400 nach Christus hörten die Spiele auf.", "tr": "Oyunlar yaklaşık MS 400 yılında sona erdi.", "analysis": "aufhören: Präteritum'da da ayrılır → hörten … auf." },
+        { "de": "Seit 1896 gibt es wieder Olympische Spiele.", "tr": "1896'dan beri yeniden Olimpiyat Oyunları yapılıyor.", "analysis": "seit + şimdiki zaman: hâlâ süren durum." },
+        { "de": "Der Franzose Pierre de Coubertin gründete damals das Internationale Olympische Komitee.", "tr": "Fransız Pierre de Coubertin o zaman Uluslararası Olimpiyat Komitesi'ni kurdu.", "analysis": "Präteritum: gründen → gründete (gövde -d ile bitince -ete)." },
+        { "de": "Er fand es besser, wenn junge Menschen ihre Kräfte im Sport messen als im Krieg.", "tr": "Gençlerin güçlerini savaşta değil sporda ölçmelerini daha iyi buluyordu.", "analysis": "etwas besser finden, wenn … = …mesini daha iyi bulmak. finden → fand." },
+        { "de": "Die ersten Spiele der Neuzeit fanden in Athen statt.", "tr": "Yeni Çağ'ın ilk oyunları Atina'da yapıldı.", "analysis": "Präteritum: stattfinden → fanden … statt." },
+        { "de": "Während der beiden Weltkriege fielen die Spiele aus, zum Beispiel 1916, 1940 und 1944.", "tr": "İki dünya savaşı sırasında oyunlar yapılamadı; örneğin 1916, 1940 ve 1944'te.", "analysis": "während + Genitiv: während der Weltkriege. ausfallen → fielen … aus." },
+        { "de": "2020 mussten die Spiele in Tokio wegen der Corona-Krise um ein Jahr verschoben werden.", "tr": "2020'de Tokyo'daki oyunlar korona krizi yüzünden bir yıl ertelenmek zorunda kaldı.", "analysis": "Modal fiilli edilgen: mussten + Partizip II + werden. wegen + Genitiv." }
+      ],
+      "vocabulary": [
+        { "de": "der Wettkampf", "forms": "die Wettkämpfe", "tr": "yarışma", "example": "Morgen hat sie einen wichtigen Wettkampf." },
+        { "de": "stattfinden", "forms": "es findet statt, hat stattgefunden", "tr": "gerçekleşmek, yapılmak", "example": "Das Konzert findet im Park statt." },
+        { "de": "die Eröffnung", "forms": "die Eröffnungen", "tr": "açılış", "example": "Zur Eröffnung kommen viele Gäste." },
+        { "de": "die Abschlussfeier", "forms": "die Abschlussfeiern", "tr": "kapanış töreni, mezuniyet töreni", "example": "Die Abschlussfeier ist am Freitag." },
+        { "de": "das Gastgeberland", "forms": "die Gastgeberländer", "tr": "ev sahibi ülke", "example": "Das Gastgeberland gewinnt oft viele Medaillen." },
+        { "de": "ausgeben", "forms": "er gibt aus, hat ausgegeben", "tr": "(para) harcamak", "example": "Wie viel Geld gibst du im Monat für Essen aus?" },
+        { "de": "die Sportart", "forms": "die Sportarten", "tr": "spor dalı", "example": "Schwimmen ist meine Lieblingssportart." },
+        { "de": "die Behinderung", "forms": "die Behinderungen", "tr": "engel(lilik)", "example": "Menschen mit Behinderung brauchen manchmal Hilfe." },
+        { "de": "das Altertum", "forms": "çoğulu yok", "tr": "İlk Çağ, Antik Çağ", "example": "Im Altertum war Athen eine wichtige Stadt." },
+        { "de": "ehren", "forms": "er ehrt, hat geehrt", "tr": "onurlandırmak", "example": "Die Stadt ehrt ihre Sportler mit einem Fest." },
+        { "de": "aufhören", "forms": "er hört auf, hat aufgehört", "tr": "sona ermek, bırakmak", "example": "Der Regen hört bald auf." },
+        { "de": "gründen", "forms": "er gründet, hat gegründet", "tr": "kurmak", "example": "Sie hat eine eigene Firma gegründet." },
+        { "de": "der Krieg", "forms": "die Kriege", "tr": "savaş", "example": "Viele Menschen flüchten vor dem Krieg." },
+        { "de": "ausfallen", "forms": "es fällt aus, ist ausgefallen", "tr": "iptal olmak, yapılmamak", "example": "Der Unterricht fällt heute aus." },
+        { "de": "verschieben", "forms": "er verschiebt, hat verschoben", "tr": "ertelemek", "example": "Wir müssen das Treffen auf Montag verschieben." }
+      ],
+      "mnemonics": [
+        { "de": "der Krieg", "pronunciation": "kriik", "association": "kırık", "story": "Savaş (Krieg) bittiğinde şehirde kırık camlar ve kırık kalpler kalmıştı; sporcular yeniden bir araya gelmek için yarışmaları başlattı." },
+        { "de": "ehren", "pronunciation": "eerın", "association": "Eren", "story": "Eren adlı atlet, Zeus'u onurlandırmak (ehren) için Atina'dan Olympia'ya kadar hiç durmadan koşuyor." },
+        { "de": "verschieben", "pronunciation": "ferşiibın", "association": "şube", "story": "Bankanın şube müdürü, bütün kasabanın davetli olduğu düğünü bir yıl ertelemeye (verschieben) karar veriyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "um … zu + mastar", "rule": "Amaç bildirir (…mek için). İki cümlenin öznesi aynı olmalıdır; 'zu' mastarın hemen önüne gelir.", "example": "Die Griechen schickten ihre Männer nach Olympia, um Zeus zu ehren." },
+        { "topic": "Präteritum: anlatı geçmiş zamanı", "rule": "Yazılı anlatımda geçmiş çoğunlukla Präteritum ile anlatılır. Düzenli: gründete, schickten. Düzensiz: fand, fielen aus, fanden statt.", "example": "Pierre de Coubertin gründete das Komitee." },
+        { "topic": "Modal fiilli edilgen", "rule": "Modal fiil + Partizip II + werden (sonda). Präteritum: mussten … verschoben werden.", "example": "Die Spiele mussten verschoben werden." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wie oft gibt es Olympische Spiele?", "options": ["alle zwei Jahre", "jedes Jahr", "alle acht Jahre"], "answer": "alle zwei Jahre", "explanation": "Yaz ve Kış Oyunları sırayla yapıldığı için iki yılda bir oyun vardır.", "evidence": [2, 3] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Wie viele Sportler reisen etwa zu den Sommerspielen an?", "options": ["10.000", "1.000", "100.000"], "answer": "10.000", "explanation": "'Zu den Sommerspielen reisen etwa 10.000 Sportlerinnen und Sportler an.'", "evidence": [5] },
+        { "id": "R3", "type": "true_false", "prompt": "Bei den Winterspielen gibt es mehr Sportarten als bei den Sommerspielen.", "answer": false, "explanation": "Yanlış: Yaz Oyunları'nda daha çok spor dalı vardır (2024'te 32, 2026'da 8).", "evidence": [7, 8] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Warum schickten die alten Griechen ihre Sportler nach Olympia?", "options": ["um den Gott Zeus zu ehren", "um Geld zu verdienen", "um eine neue Stadt zu bauen"], "answer": "um den Gott Zeus zu ehren", "explanation": "Zeus'u onurlandırmak için.", "evidence": [11] },
+        { "id": "R5", "type": "true_false", "prompt": "Die Spiele von 2020 in Tokio wurden um ein Jahr verschoben.", "answer": true, "explanation": "Doğru: Korona krizi yüzünden bir yıl ertelendi.", "evidence": [18] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „verschieben“?", "options": ["ertelemek", "iptal etmek", "kazanmak"], "answer": "ertelemek", "explanation": "verschieben = ertelemek; absagen = iptal etmek; gewinnen = kazanmak. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „der Wettkampf“:", "options": ["die Wettkämpfe", "die Wettkampfe", "die Wettkampfen"], "answer": "die Wettkämpfe", "explanation": "der Kampf → die Kämpfe (a → ä). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Die Sommerspiele ___ alle vier Jahre statt. (stattfinden)", "answer": "finden", "accept": ["finden"], "explanation": "stattfinden ayrılır: finden … statt. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Das Gastgeberland ist das Land, ...", "options": ["in dem die Spiele stattfinden", "aus dem die meisten Sportler kommen", "das die meisten Medaillen gewinnt"], "answer": "in dem die Spiele stattfinden", "explanation": "Gastgeber = ev sahibi; oyunlar o ülkede yapılır. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Eröffnung (Artikel)", "options": ["die", "der", "das"], "answer": "die", "explanation": "-ung ile biten isimler dişildir. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "Die Griechen kamen nach Olympia, ___ Zeus zu ehren.", "options": ["um", "damit", "für"], "answer": "um", "explanation": "Amaç + aynı özne → um … zu. |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Coubertin ___ das Olympische Komitee. (gründen, Präteritum)", "answer": "gründete", "accept": ["gründete"], "explanation": "gründen → gründete. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Die Spiele mussten verschoben ___.", "options": ["werden", "worden", "wurden"], "answer": "werden", "explanation": "Modal fiilli edilgende sonda 'werden' (mastar) durur. |" },
+        { "id": "G4", "type": "gap_fill", "prompt": "Um 400 nach Christus ___ die Spiele auf. (aufhören, Präteritum)", "answer": "hörten", "accept": ["hörten"], "explanation": "aufhören → hörten … auf. |" },
+        { "id": "G5", "type": "multiple_choice", "prompt": "Während ___ Weltkriege fielen die Spiele aus.", "options": ["der", "den", "die"], "answer": "der", "explanation": "während + Genitiv; çoğul Genitiv artikeli 'der'. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Welche Sportart siehst du bei Olympia am liebsten?", "promptTr": "Olimpiyatlarda en çok hangi spor dalını izlersin?", "sample": "Am liebsten sehe ich Leichtathletik, besonders den 100-Meter-Lauf." },
+        { "prompt": "Sollte deine Stadt einmal Olympische Spiele veranstalten? Warum (nicht)?", "promptTr": "Senin şehrin bir gün Olimpiyat Oyunları düzenlemeli mi? Neden (değil)?", "sample": "Ich finde nicht, denn die Spiele kosten zu viel Geld und die Mieten steigen." },
+        { "prompt": "Treibst du selbst Sport?", "promptTr": "Kendin spor yapar mısın?", "sample": "Ja, ich gehe zweimal pro Woche schwimmen, um fit zu bleiben." }
+      ],
+      "imagePrompt": "Flat illustration of an Olympic stadium opening ceremony with athletes of many nations, an ancient Greek runner on a vase-style panel in a corner, no rings logo, no text",
+      "source": {
+        "publisher": "Klexikon (ZUM e.V.)",
+        "title": "Olympische Spiele",
+        "sourceUrl": "https://klexikon.zum.de/wiki/Olympische_Spiele",
+        "revision": 168290,
+        "author": "Klexikon-Autoren: Michael Schulte, Ziko van Dijk, Patrick Kenel, Uwe Rohwedder, Thomas Karcher, Beat Rüst, Josef Först, Felix Heinimann, Klexibot, Admin2",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin B1 için kısaltıldı; Uluslararası Olimpiyat Komitesi'nin gelirleri, Polo örneği, Gençlik Oyunları ve Kış Oyunları'nın tarihi çıkarıldı.",
+        "'Er dachte, es sei besser, wenn …' → 'Er fand es besser, wenn …'; savaş yılları ve Tokyo 2020 tek cümlelere özetlendi.",
+        "'dazwischen alle vier Jahre die Winterspiele' → 'jeweils zwei Jahre danach die Winterspiele'.",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "Klexikon", "title": "Olympische Spiele", "url": "https://klexikon.zum.de/wiki/Olympische_Spiele", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 168290)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-B1-08",
+      "level": "B1",
+      "category": "Teknoloji ve medya",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Das Internet",
+      "titleTr": "İnternet",
+      "sentences": [
+        { "de": "Das Internet ist ein großes Netz aus Computern auf der ganzen Welt.", "tr": "İnternet bütün dünyadaki bilgisayarlardan oluşan büyük bir ağdır.", "analysis": "aus + Dativ çoğul: aus Computern. auf der ganzen Welt = bütün dünyada." },
+        { "de": "Das Wort kommt aus dem Englischen: „net“ bedeutet „Netz“ und „inter“ bedeutet „zwischen“.", "tr": "Kelime İngilizceden gelir: 'net' ağ, 'inter' arasında demektir.", "analysis": "Dil adları isimleşince büyük yazılır: aus dem Englischen." },
+        { "de": "Etwa viereinhalb Milliarden Menschen nutzen das Internet.", "tr": "Yaklaşık dört buçuk milyar insan interneti kullanır.", "analysis": "viereinhalb = dört buçuk. nutzen + Akkusativ." },
+        { "de": "Es ist um das Jahr 1970 entstanden.", "tr": "1970 yılı civarında ortaya çıktı.", "analysis": "Perfekt 'sein' ile: entstehen → ist entstanden (durum değişikliği)." },
+        { "de": "Damals gab es nur wenige Computer, und die meisten gehörten Universitäten in den USA.", "tr": "O zamanlar yalnızca az sayıda bilgisayar vardı ve çoğu ABD'deki üniversitelere aitti.", "analysis": "gehören + Dativ: Universitäten (Dativ çoğul). die USA çoğuldur: in den USA." },
+        { "de": "Weil Computer sehr teuer waren, sollten sie nicht unbenutzt bleiben.", "tr": "Bilgisayarlar çok pahalı olduğu için boş durmamaları gerekiyordu.", "analysis": "weil yan cümlesi önde → ana cümle fiille (sollten) başlar." },
+        { "de": "Deshalb verband man sie über das Telefonnetz: Wenn ein Computer wenig zu tun hatte, übernahm er Arbeit von einem anderen.", "tr": "Bu yüzden onları telefon ağı üzerinden bağladılar: Bir bilgisayarın az işi olduğunda başka birinin işini üstlenirdi.", "analysis": "Präteritum: verbinden → verband, übernehmen → übernahm. wenn burada geçmişte tekrarlanan durumu anlatır." },
+        { "de": "Ab 1990 konnten auch normale Menschen einen Internetzugang kaufen und „online gehen“.", "tr": "1990'dan itibaren sıradan insanlar da internet bağlantısı satın alıp 'çevrimiçi olabildi'.", "analysis": "ab + yıl = …den itibaren. können → konnten (Präteritum)." },
+        { "de": "Der am häufigsten genutzte Dienst ist das „World Wide Web“, kurz WWW.", "tr": "En sık kullanılan hizmet 'World Wide Web', kısaca WWW'dir.", "analysis": "Partizip II sıfat olarak: genutzt → der … genutzte Dienst. am häufigsten = en sık." },
+        { "de": "Es wurde 1993 für alle Menschen freigegeben.", "tr": "1993'te herkesin kullanımına açıldı.", "analysis": "Edilgen Präteritum: wurde + Partizip II." },
+        { "de": "Im WWW werden Informationen auf Webseiten veröffentlicht, die Texte, Bilder, Töne und Videos enthalten können.", "tr": "WWW'de bilgiler metin, resim, ses ve video içerebilen web sayfalarında yayımlanır.", "analysis": "Edilgen Präsens (werden veröffentlicht) + ilgi cümlesi (die … enthalten können)." },
+        { "de": "Die meisten Seiten sind über Links mit anderen Seiten verknüpft.", "tr": "Sayfaların çoğu bağlantılarla başka sayfalara bağlıdır.", "analysis": "sein + Partizip II = durum edilgeni (Zustandspassiv): sind verknüpft." },
+        { "de": "Um in diesem riesigen Angebot etwas zu finden, braucht man Suchmaschinen.", "tr": "Bu devasa içerikte bir şey bulmak için arama motorları gerekir.", "analysis": "um … zu cümlesi önde → ana cümle fiille (braucht) başlar." },
+        { "de": "Seit etwa 1995 schicken sich viele Menschen E-Mails, also elektronische Briefe.", "tr": "Yaklaşık 1995'ten beri birçok insan birbirine e-posta, yani elektronik mektup gönderiyor.", "analysis": "sich (birbirine) burada karşılıklılık bildirir." },
+        { "de": "Dafür braucht jeder Benutzer eine E-Mail-Adresse und ein Passwort.", "tr": "Bunun için her kullanıcının bir e-posta adresine ve bir parolaya ihtiyacı vardır.", "analysis": "dafür = bunun için. jeder + tekil isim." },
+        { "de": "Auch Behörden, Banken und Firmen bieten ihre Dienste im Internet an, damit ihre Kunden sie leichter erreichen.", "tr": "Resmî daireler, bankalar ve şirketler de müşterileri onlara daha kolay ulaşsın diye hizmetlerini internette sunar.", "analysis": "damit = …sın diye (özneler farklı). Yan cümlede fiil sonda." },
+        { "de": "Seit 2005 gibt es Smartphones, mit denen man auch unterwegs im Internet sein kann.", "tr": "2005'ten beri, yolda da internete girilebilen akıllı telefonlar var.", "analysis": "Edatlı ilgi cümlesi: mit denen (çoğul Dativ)." },
+        { "de": "Für sie gibt es immer mehr Apps, zum Beispiel für Nachrichten oder Telefonate.", "tr": "Bunlar için örneğin mesajlaşma ya da telefon görüşmeleri için giderek daha fazla uygulama var.", "analysis": "immer mehr = giderek daha fazla. für + Akkusativ: für sie." }
+      ],
+      "vocabulary": [
+        { "de": "das Netz", "forms": "die Netze", "tr": "ağ", "example": "Das Handy hat hier kein Netz." },
+        { "de": "nutzen", "forms": "er nutzt, hat genutzt", "tr": "kullanmak, yararlanmak", "example": "Ich nutze das Internet jeden Tag." },
+        { "de": "entstehen", "forms": "es entsteht, ist entstanden", "tr": "ortaya çıkmak", "example": "Die Stadt ist im Mittelalter entstanden." },
+        { "de": "gehören", "forms": "es gehört, hat gehört", "tr": "(+ Dativ) …e ait olmak", "example": "Das Auto gehört meinem Vater." },
+        { "de": "verbinden", "forms": "er verbindet, hat verbunden", "tr": "bağlamak", "example": "Eine Brücke verbindet die beiden Städte." },
+        { "de": "der Zugang", "forms": "die Zugänge", "tr": "erişim, giriş", "example": "Hast du Zugang zum Internet?" },
+        { "de": "der Dienst", "forms": "die Dienste", "tr": "hizmet", "example": "Die Bank bietet einen neuen Dienst an." },
+        { "de": "veröffentlichen", "forms": "er veröffentlicht, hat veröffentlicht", "tr": "yayımlamak", "example": "Die Zeitung veröffentlicht den Artikel morgen." },
+        { "de": "enthalten", "forms": "es enthält, hat enthalten", "tr": "içermek", "example": "Der Saft enthält viel Zucker." },
+        { "de": "die Suchmaschine", "forms": "die Suchmaschinen", "tr": "arama motoru", "example": "Ich suche die Adresse mit einer Suchmaschine." },
+        { "de": "der Benutzer", "forms": "die Benutzer", "tr": "kullanıcı", "example": "Jeder Benutzer braucht ein Passwort." },
+        { "de": "das Passwort", "forms": "die Passwörter", "tr": "parola, şifre", "example": "Ich habe mein Passwort vergessen." },
+        { "de": "die Behörde", "forms": "die Behörden", "tr": "resmî daire, kurum", "example": "Für den Antrag muss ich zur Behörde gehen." },
+        { "de": "anbieten", "forms": "er bietet an, hat angeboten", "tr": "sunmak, teklif etmek", "example": "Darf ich Ihnen einen Kaffee anbieten?" },
+        { "de": "unterwegs", "forms": "", "tr": "yolda, dışarıda", "example": "Ich bin gerade unterwegs und rufe dich später an." }
+      ],
+      "mnemonics": [
+        { "de": "die Suchmaschine", "pronunciation": "zuuhmaşiine", "association": "su makinesi", "story": "Arama motoru (Suchmaschine) bir su makinesi gibi çalışıyor: soruyu içine atıyorsun, cevaplar fıskiye gibi fışkırıyor." },
+        { "de": "die Behörde", "pronunciation": "bəhörde", "association": "'behey!'", "story": "Resmî dairedeki (Behörde) memur, sıra bekleyen adama 'Behey adam, bu formu internetten doldursana!' diye sesleniyor." },
+        { "de": "unterwegs", "pronunciation": "untırveeks", "association": "un tırı", "story": "Un yüklü bir tır yoldayken (unterwegs) şoför telefonundan internete girip yolu soruyor; un çuvalları bile haritaya bakıyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "Edatlı ilgi cümlesi", "rule": "Edat ilgi zamirinin önüne gelir ve zamirin hâlini belirler: mit denen (Dativ çoğul), für die (Akkusativ).", "example": "Es gibt Smartphones, mit denen man unterwegs im Internet sein kann." },
+        { "topic": "damit ve um … zu", "rule": "İki cümlenin öznesi aynıysa 'um … zu', farklıysa 'damit' kullanılır.", "example": "Firmen bieten Dienste an, damit ihre Kunden sie leichter erreichen." },
+        { "topic": "Edilgen: Präsens ve Präteritum", "rule": "Präsens: wird/werden + Partizip II. Präteritum: wurde/wurden + Partizip II. Durum edilgeni: sein + Partizip II (sind verknüpft).", "example": "Das WWW wurde 1993 freigegeben." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Was bedeutet das englische Wort „inter“?", "options": ["zwischen", "Netz", "Computer"], "answer": "zwischen", "explanation": "'„inter“ bedeutet „zwischen“.'", "evidence": [2] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Wem gehörten die meisten Computer um 1970?", "options": ["Universitäten in den USA", "Banken in Europa", "normalen Familien"], "answer": "Universitäten in den USA", "explanation": "O zamanlar bilgisayarların çoğu ABD'deki üniversitelerindi.", "evidence": [5] },
+        { "id": "R3", "type": "true_false", "prompt": "Ab 1990 konnten auch normale Menschen online gehen.", "answer": true, "explanation": "Doğru: 1990'dan itibaren herkes internet bağlantısı satın alabildi.", "evidence": [8] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Wozu braucht man Suchmaschinen?", "options": ["um im WWW etwas zu finden", "um E-Mails zu schreiben", "um Computer zu verbinden"], "answer": "um im WWW etwas zu finden", "explanation": "Devasa içerikte bir şey bulmak için arama motoru gerekir.", "evidence": [13] },
+        { "id": "R5", "type": "true_false", "prompt": "Für E-Mails braucht man kein Passwort.", "answer": false, "explanation": "Yanlış: Her kullanıcının e-posta adresine ve parolaya ihtiyacı var.", "evidence": [15] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „unterwegs“?", "options": ["yolda, dışarıda", "evde", "uykuda"], "answer": "yolda, dışarıda", "explanation": "unterwegs = yolda, hareket hâlinde. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „das Passwort“:", "options": ["die Passwörter", "die Passwortes", "die Passwörte"], "answer": "die Passwörter", "explanation": "das Wort → die Wörter; birleşik isimde de: die Passwörter. |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Im WWW werden Informationen auf ___ veröffentlicht. (web sayfaları)", "answer": "Webseiten", "accept": ["Webseiten", "Internetseiten"], "explanation": "die Webseite, die Webseiten = web sayfası. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was bedeutet „die Behörde“?", "options": ["resmî daire", "işyeri", "mağaza"], "answer": "resmî daire", "explanation": "die Behörde = resmî kurum, daire. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Dienst (Artikel)", "options": ["der", "die", "das"], "answer": "der", "explanation": "der Dienst, die Dienste: eril isim. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "Es gibt Smartphones, mit ___ man im Internet sein kann.", "options": ["denen", "die", "dem"], "answer": "denen", "explanation": "mit + Dativ çoğul ilgi zamiri: denen. |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Das WWW ___ 1993 freigegeben. (werden, Präteritum)", "answer": "wurde", "accept": ["wurde"], "explanation": "Edilgen Präteritum, tekil özne: wurde. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Banken bieten Dienste im Internet an, ___ ihre Kunden sie leichter erreichen.", "options": ["damit", "um", "dass"], "answer": "damit", "explanation": "Özneler farklı (Banken / Kunden) ve amaç var → damit. |" },
+        { "id": "G4", "type": "gap_fill", "prompt": "Im WWW ___ Informationen veröffentlicht. (werden)", "answer": "werden", "accept": ["werden"], "explanation": "Çoğul özne (Informationen) → werden. |" },
+        { "id": "G5", "type": "multiple_choice", "prompt": "___ etwas zu finden, braucht man Suchmaschinen.", "options": ["Um", "Damit", "Für"], "answer": "Um", "explanation": "Mastarlı amaç cümlesi: Um … zu. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Wofür nutzt du das Internet?", "promptTr": "İnterneti ne için kullanırsın?", "sample": "Ich nutze das Internet vor allem für Nachrichten, Musik und zum Deutschlernen." },
+        { "prompt": "Wie viele Stunden am Tag bist du online?", "promptTr": "Günde kaç saat çevrimiçisin?", "sample": "Ich bin etwa drei Stunden am Tag online, meistens am Abend." },
+        { "prompt": "Welche Vorteile und Nachteile hat das Internet?", "promptTr": "İnternetin avantajları ve dezavantajları neler?", "sample": "Ein Vorteil ist, dass man schnell Informationen findet. Ein Nachteil ist, dass nicht alle Informationen stimmen." }
+      ],
+      "imagePrompt": "Flat illustration of a glowing world map connected by lines between computers, a 1970s university computer room on one side and a person with a smartphone on a train on the other, no text",
+      "source": {
+        "publisher": "Klexikon (ZUM e.V.)",
+        "title": "Internet",
+        "sourceUrl": "https://klexikon.zum.de/wiki/Internet",
+        "revision": 160385,
+        "author": "Klexikon-Autoren: Michael Schulte, Ziko van Dijk, Uwe Rohwedder, Ralf Laue, Beat Rüst, Rupert Thurner, Felix Heinimann, Klexibot, Admin2, Rudi Muench",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin B1 için kısaltıldı ve sadeleştirildi; bağlantıları çizme örneği, çevrimiçi depolama ve uygulamaların ayrıntılı listesi çıkarıldı.",
+        "'nahm er einem anderen Computer Arbeit ab' → 'übernahm er Arbeit von einem anderen'; 'So sind sie durch ihre Kunden leichter erreichbar' → 'damit ihre Kunden sie leichter erreichen'.",
+        "WWW ve e-posta paragrafları kısaltıldı; 'vier und eine halbe Milliarde' → 'viereinhalb Milliarden'.",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "Klexikon", "title": "Internet", "url": "https://klexikon.zum.de/wiki/Internet", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 160385)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı. Akıllı telefonların 2005'ten beri var olduğu bilgisi kaynak maddeden alındı; tarih tartışmalı olabilir, uzman kontrolü önerilir. Dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-B1-09",
+      "level": "B1",
+      "category": "İş hayatı",
+      "textType": "Kişisel anlatım",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Mein Morgen in der Pflege",
+      "titleTr": "Bakım işinde sabahım",
+      "sentences": [
+        { "de": "Bevor ich in das Patientenzimmer gehe, desinfiziere ich mir die Hände.", "tr": "Hasta odasına girmeden önce ellerimi dezenfekte ederim.", "analysis": "bevor yan cümlesinde fiil (gehe) sonda; ana cümle fiille başlar. 'mir die Hände': vücut bölümlerinde Dativ zamir." },
+        { "de": "Ich begrüße den Patienten morgens mit einem „Guten Morgen!“.", "tr": "Hastayı sabahları 'Günaydın!' diyerek selamlarım.", "analysis": "der Patient n-çekimine girer: Akkusativ/Dativ'de den/dem Patienten." },
+        { "de": "Danach frage ich, wie es ihm geht und wie er geschlafen hat.", "tr": "Ardından nasıl olduğunu ve nasıl uyuduğunu sorarım.", "analysis": "Dolaylı soru: wie + yan cümle, fiil sonda (geht, geschlafen hat)." },
+        { "de": "Ich messe den Blutdruck und den Puls.", "tr": "Tansiyonu ve nabzı ölçerim.", "analysis": "messen düzensiz: ich messe, er misst." },
+        { "de": "Um zu wissen, ob der Patient Fieber hat, messe ich seine Temperatur.", "tr": "Hastanın ateşi olup olmadığını bilmek için ateşini ölçerim.", "analysis": "um … zu + ob'lu dolaylı soru iç içe. ob = -ıp -madığı." },
+        { "de": "Um seine Atmung zu bewerten, messe ich seine Atemfrequenz und Sauerstoffsättigung.", "tr": "Solunumunu değerlendirmek için solunum sayısını ve oksijen doygunluğunu ölçerim.", "analysis": "um … zu önde → ana cümle fiille (messe) başlar." },
+        { "de": "Ich frage, ob der Patient Schmerzen hat.", "tr": "Hastanın ağrısı olup olmadığını sorarım.", "analysis": "Evet/hayır sorusu dolaylı olunca 'ob' ile başlar." },
+        { "de": "Anschließend unterstütze ich den Patienten bei der Körperpflege.", "tr": "Ardından hastaya kişisel bakımında yardım ederim.", "analysis": "unterstützen + Akkusativ (den Patienten); bei + Dativ: bei der Körperpflege." },
+        { "de": "Zum Waschen benötige ich zuerst Waschlappen und dann Handtücher.", "tr": "Yıkamak için önce sabunlama bezi, sonra havlu gerekir.", "analysis": "zum + isimleşmiş mastar = …mek için: zum Waschen." },
+        { "de": "Nun hat der Patient Hunger und ich bringe dem Patienten das Frühstück in das Zimmer.", "tr": "Artık hasta acıkmıştır ve ona kahvaltıyı odaya getiririm.", "analysis": "bringen + Dativ (kime) + Akkusativ (ne): dem Patienten das Frühstück." },
+        { "de": "Ich frage, ob der Patient Hilfe beim Essen und Trinken benötigt.", "tr": "Hastanın yemek ve içmekte yardıma ihtiyacı olup olmadığını sorarım.", "analysis": "beim = bei dem; beim Essen = yemek sırasında." },
+        { "de": "Anschließend wünsche ich ihm einen guten Appetit.", "tr": "Ardından ona afiyet olsun derim.", "analysis": "wünschen + Dativ + Akkusativ: ihm einen guten Appetit." },
+        { "de": "Beim Verlassen des Zimmers desinfiziere ich mir erneut die Hände.", "tr": "Odadan çıkarken ellerimi yeniden dezenfekte ederim.", "analysis": "beim + isimleşmiş mastar = …ırken. des Zimmers: nötr Genitiv." }
+      ],
+      "vocabulary": [
+        { "de": "die Pflege", "forms": "çoğulu yok", "tr": "bakım", "example": "Sie arbeitet seit fünf Jahren in der Pflege." },
+        { "de": "desinfizieren", "forms": "er desinfiziert, hat desinfiziert", "tr": "dezenfekte etmek", "example": "Bitte desinfizieren Sie Ihre Hände." },
+        { "de": "der Patient", "forms": "die Patienten", "tr": "hasta", "example": "Der Patient wartet im Zimmer 12." },
+        { "de": "begrüßen", "forms": "er begrüßt, hat begrüßt", "tr": "selamlamak", "example": "Der Chef begrüßt die neuen Kollegen." },
+        { "de": "messen", "forms": "er misst, hat gemessen", "tr": "ölçmek", "example": "Die Ärztin misst das Fieber." },
+        { "de": "der Blutdruck", "forms": "çoğulu yok", "tr": "tansiyon", "example": "Mein Blutdruck ist zu hoch." },
+        { "de": "das Fieber", "forms": "çoğulu yok", "tr": "ateş (hastalık)", "example": "Das Kind hat 39 Grad Fieber." },
+        { "de": "die Atmung", "forms": "çoğulu yok", "tr": "solunum", "example": "Nach dem Laufen ist die Atmung schnell." },
+        { "de": "der Schmerz", "forms": "die Schmerzen", "tr": "ağrı", "example": "Ich habe Schmerzen im Rücken." },
+        { "de": "unterstützen", "forms": "er unterstützt, hat unterstützt", "tr": "desteklemek, yardım etmek", "example": "Meine Familie unterstützt mich." },
+        { "de": "die Körperpflege", "forms": "çoğulu yok", "tr": "kişisel bakım", "example": "Zur Körperpflege gehört auch Zähneputzen." },
+        { "de": "der Waschlappen", "forms": "die Waschlappen", "tr": "sabunlama bezi, kese bezi", "example": "Der Waschlappen liegt neben dem Waschbecken." },
+        { "de": "das Handtuch", "forms": "die Handtücher", "tr": "havlu", "example": "Kannst du mir ein Handtuch geben?" },
+        { "de": "benötigen", "forms": "er benötigt, hat benötigt", "tr": "ihtiyaç duymak", "example": "Für den Antrag benötigen Sie einen Ausweis." },
+        { "de": "erneut", "forms": "", "tr": "yeniden", "example": "Bitte versuchen Sie es erneut." }
+      ],
+      "mnemonics": [
+        { "de": "messen", "pronunciation": "mesın", "association": "mesai", "story": "Hemşire mesai başlar başlamaz koridordaki herkesin, hatta saksıdaki çiçeğin bile ateşini ölçüyor (messen)." },
+        { "de": "das Handtuch", "pronunciation": "hanttuh", "association": "han + 'tuh!'", "story": "Kervansaray hanında havlu (Handtuch) bulamayan yolcu 'Tuh!' diyor ve kendini perdeyle kuruluyor." },
+        { "de": "der Waschlappen", "pronunciation": "vaşlapın", "association": "lap lap", "story": "Hemşire köpüklü bezle (Waschlappen) hastanın sırtını lap lap diye siliyor; banyo bir anda köpük denizi oluyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "bevor yan cümlesi", "rule": "bevor = …den önce. Yan cümlede çekimli fiil sonda; yan cümle öndeyse ana cümle fiille başlar.", "example": "Bevor ich ins Zimmer gehe, desinfiziere ich mir die Hände." },
+        { "topic": "Dolaylı soru: ob / wie", "rule": "Evet/hayır sorusu dolaylı olunca 'ob', W-sorusu dolaylı olunca soru kelimesiyle başlar; fiil sonda.", "example": "Ich frage, ob der Patient Schmerzen hat." },
+        { "topic": "um … zu ve zum + mastar", "rule": "Amaç: um … zu + mastar (Um seine Atmung zu bewerten …) ya da kısaca zum + isimleşmiş mastar (zum Waschen).", "example": "Um zu wissen, ob er Fieber hat, messe ich seine Temperatur." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Was macht die Pflegekraft, bevor sie ins Zimmer geht?", "options": ["Sie desinfiziert sich die Hände.", "Sie misst den Blutdruck.", "Sie bringt das Frühstück."], "answer": "Sie desinfiziert sich die Hände.", "explanation": "Odaya girmeden önce ellerini dezenfekte ediyor.", "evidence": [1] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Warum misst sie die Temperatur?", "options": ["um zu wissen, ob der Patient Fieber hat", "um den Puls zu prüfen", "um die Atmung zu bewerten"], "answer": "um zu wissen, ob der Patient Fieber hat", "explanation": "Ateşi olup olmadığını öğrenmek için.", "evidence": [5] },
+        { "id": "R3", "type": "true_false", "prompt": "Die Pflegekraft hilft dem Patienten bei der Körperpflege.", "answer": true, "explanation": "Doğru: 'Anschließend unterstütze ich den Patienten bei der Körperpflege.'", "evidence": [8] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Was braucht sie zum Waschen zuerst?", "options": ["Waschlappen", "Handtücher", "Seife"], "answer": "Waschlappen", "explanation": "Önce sabunlama bezi, sonra havlu.", "evidence": [9] },
+        { "id": "R5", "type": "true_false", "prompt": "Beim Verlassen des Zimmers desinfiziert sie sich nicht mehr die Hände.", "answer": false, "explanation": "Yanlış: Odadan çıkarken ellerini yeniden dezenfekte ediyor.", "evidence": [13] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „messen“?", "options": ["ölçmek", "yıkamak", "getirmek"], "answer": "ölçmek", "explanation": "messen = ölçmek; waschen = yıkamak; bringen = getirmek. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „das Handtuch“:", "options": ["die Handtücher", "die Handtuchs", "die Handtuche"], "answer": "die Handtücher", "explanation": "das Tuch → die Tücher (u → ü + -er). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Ich messe den Blutdruck und den ___. (nabız)", "answer": "Puls", "accept": ["Puls"], "explanation": "der Puls = nabız. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was bedeutet „unterstützen“?", "options": ["desteklemek, yardım etmek", "beklemek", "uyandırmak"], "answer": "desteklemek, yardım etmek", "explanation": "unterstützen = desteklemek. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Patient (Artikel)", "options": ["der", "die", "das"], "answer": "der", "explanation": "der Patient, die Patienten (kadın: die Patientin). |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "___ ich ins Zimmer gehe, desinfiziere ich mir die Hände.", "options": ["Bevor", "Nachdem", "Ob"], "answer": "Bevor", "explanation": "'Odaya girmeden önce' → Bevor. |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Ich frage, ___ der Patient Schmerzen hat. (-ıp -madığını)", "answer": "ob", "accept": ["ob"], "explanation": "Dolaylı evet/hayır sorusu → ob. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "___ seine Atmung zu bewerten, messe ich die Atemfrequenz.", "options": ["Um", "Damit", "Weil"], "answer": "Um", "explanation": "Mastarlı amaç cümlesi: Um … zu. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Ich bringe ___ Patienten das Frühstück.", "options": ["dem", "den", "der"], "answer": "dem", "explanation": "Kime? → Dativ: dem Patienten (n-çekimi). |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Ich ___ seine Temperatur. (messen)", "answer": "messe", "accept": ["messe"], "explanation": "ich → messe. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Wie sieht dein Morgen bei der Arbeit aus?", "promptTr": "İşte sabahın nasıl geçiyor?", "sample": "Zuerst lese ich meine E-Mails, dann habe ich eine kurze Besprechung mit dem Team." },
+        { "prompt": "Was ist in einem Pflegeberuf besonders wichtig?", "promptTr": "Bakım mesleğinde özellikle ne önemlidir?", "sample": "Man muss geduldig und freundlich sein und genau arbeiten." },
+        { "prompt": "Warst du schon einmal im Krankenhaus? Wie war es?", "promptTr": "Hiç hastanede kaldın mı? Nasıldı?", "sample": "Ja, letztes Jahr. Die Pflegekräfte waren sehr nett, aber das Essen war nicht so gut." }
+      ],
+      "imagePrompt": "Calm flat illustration of a nurse in a hospital room in the morning: disinfecting hands at the door, measuring a patient's blood pressure, a breakfast tray on the table, no text",
+      "source": {
+        "publisher": "ZUM Deutsch Lernen / ZUM-Apps",
+        "title": "Mein Morgen in der Pflege | Lückentext",
+        "sourceUrl": "https://apps.zum.de/apps/48944",
+        "pageUrl": "https://deutsch-lernen.zum.de/wiki/Station%C3%A4re_Pflege_-_Alltag_%28Interaktive_%C3%9Cbungen%29",
+        "author": "Ralf Klötzke; Karl Kirst (Bearbeitung)",
+        "basedOn": "https://apps.zum.de/apps/1613",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Sürükle-bırak alıştırmasının boşlukları doğru cevaplarla dolduruldu; metin içerik olarak değiştirilmedi.",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "ZUM Deutsch Lernen / ZUM-Apps", "title": "Mein Morgen in der Pflege | Lückentext", "url": "https://apps.zum.de/apps/48944", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], "scope": "Metin kaynak alıştırmayla karşılaştırıldı." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-B1-10",
+      "level": "B1",
+      "category": "Resmî işler",
+      "textType": "Hikâye",
+      "origin": "ozgun-ai",
+      "titleDe": "Ein Termin beim Bürgeramt",
+      "titleTr": "Nüfus müdürlüğünde bir randevu",
+      "sentences": [
+        { "de": "Seit drei Wochen wohnt Elif Demir in Leipzig, aber sie hat sich noch nicht angemeldet.", "tr": "Elif Demir üç haftadır Leipzig'de oturuyor ama henüz adres kaydını yaptırmadı.", "analysis": "seit + şimdiki zaman: hâlâ süren durum. Dönüşlü fiil Perfekt'te: hat sich angemeldet." },
+        { "de": "In Deutschland muss man sich innerhalb von zwei Wochen nach dem Umzug beim Bürgeramt anmelden.", "tr": "Almanya'da taşındıktan sonra iki hafta içinde nüfus müdürlüğüne kayıt yaptırmak gerekir.", "analysis": "innerhalb von + Dativ = … içinde. Modal fiil + dönüşlü fiil: muss man sich … anmelden." },
+        { "de": "Deshalb hat sie online einen Termin gebucht, der erst heute frei war.", "tr": "Bu yüzden internetten ancak bugün için boş olan bir randevu aldı.", "analysis": "İlgi cümlesi: der → einen Termin (eril). erst = ancak." },
+        { "de": "Sie hat ihren Reisepass, den Mietvertrag und die Wohnungsgeberbestätigung mitgenommen.", "tr": "Pasaportunu, kira sözleşmesini ve ev sahibi onay belgesini yanına aldı.", "analysis": "Ayrılabilen fiil Perfekt: mitnehmen → mitgenommen." },
+        { "de": "Im Wartebereich zieht sie eine Nummer und setzt sich.", "tr": "Bekleme salonunda bir numara alıp oturuyor.", "analysis": "sich setzen = oturmak (hareket); sitzen = oturuyor olmak (durum)." },
+        { "de": "Nach zwanzig Minuten erscheint ihre Nummer auf dem Bildschirm.", "tr": "Yirmi dakika sonra numarası ekranda beliriyor.", "analysis": "nach + Dativ (zaman). auf + Dativ (yer): auf dem Bildschirm." },
+        { "de": "Die Sachbearbeiterin ist freundlich, aber sie spricht sehr schnell.", "tr": "Memur kadın nazik ama çok hızlı konuşuyor.", "analysis": "'aber' ana cümleleri bağlar; fiilin yeri değişmez." },
+        { "de": "„Könnten Sie bitte etwas langsamer sprechen?“, fragt Elif höflich.", "tr": "Elif kibarca 'Biraz daha yavaş konuşabilir misiniz?' diye soruyor.", "analysis": "Konjunktiv II (könnten) kibar rica bildirir. langsamer: karşılaştırma derecesi." },
+        { "de": "Die Frau lächelt und erklärt alles noch einmal.", "tr": "Kadın gülümsüyor ve her şeyi bir kez daha açıklıyor.", "analysis": "noch einmal = bir kez daha." },
+        { "de": "Sie prüft die Dokumente und tippt Elifs Daten in den Computer.", "tr": "Belgeleri kontrol ediyor ve Elif'in bilgilerini bilgisayara giriyor.", "analysis": "Özel isimlerde Genitiv -s: Elifs Daten. in + Akkusativ (yön)." },
+        { "de": "Dann fragt sie, ob Elif einer Religionsgemeinschaft angehört, weil das für die Kirchensteuer wichtig ist.", "tr": "Sonra kilise vergisi için önemli olduğundan Elif'in bir dinî topluluğa üye olup olmadığını soruyor.", "analysis": "ob'lu dolaylı soru + weil yan cümlesi; ikisinde de fiil sonda. angehören + Dativ: einer Religionsgemeinschaft." },
+        { "de": "Elif hatte diese Frage nicht erwartet, aber sie antwortet ruhig.", "tr": "Elif bu soruyu beklememişti ama sakin bir şekilde cevap veriyor.", "analysis": "Plusquamperfekt: hatte + Partizip II; anlatılan andan daha önceki durumu anlatır." },
+        { "de": "Nach zehn Minuten bekommt sie eine Meldebestätigung.", "tr": "On dakika sonra bir kayıt belgesi alıyor.", "analysis": "bekommen = almak (Türkçedeki 'olmak' değil!)." },
+        { "de": "„Bewahren Sie dieses Papier gut auf, Sie brauchen es zum Beispiel für die Bank“, sagt die Sachbearbeiterin.", "tr": "'Bu kâğıdı iyi saklayın, örneğin banka için ona ihtiyacınız olacak' diyor memur.", "analysis": "Sie-emir kipi: Bewahren Sie … auf! Ayrılabilen fiil, önek sonda." },
+        { "de": "Elif bedankt sich und verlässt erleichtert das Amt.", "tr": "Elif teşekkür ediyor ve rahatlamış olarak daireden çıkıyor.", "analysis": "sich bedanken = teşekkür etmek. erleichtert: Partizip II zarf olarak." },
+        { "de": "Draußen schreibt sie ihrer Schwester: „Geschafft! Jetzt bin ich offiziell Leipzigerin.“", "tr": "Dışarıda kız kardeşine yazıyor: 'Başardım! Artık resmen Leipzigliyim.'", "analysis": "schreiben + Dativ: ihrer Schwester. Şehir adı + -er/-erin = o şehirden kişi." }
+      ],
+      "vocabulary": [
+        { "de": "sich anmelden", "forms": "er meldet sich an, hat sich angemeldet", "tr": "kaydolmak, adres kaydı yaptırmak", "example": "Ich muss mich beim Bürgeramt anmelden." },
+        { "de": "der Umzug", "forms": "die Umzüge", "tr": "taşınma", "example": "Der Umzug war sehr anstrengend." },
+        { "de": "das Bürgeramt", "forms": "die Bürgerämter", "tr": "nüfus/vatandaşlık müdürlüğü", "example": "Das Bürgeramt öffnet um acht Uhr." },
+        { "de": "buchen", "forms": "er bucht, hat gebucht", "tr": "rezervasyon/randevu almak", "example": "Wir haben ein Hotel am Meer gebucht." },
+        { "de": "der Reisepass", "forms": "die Reisepässe", "tr": "pasaport", "example": "Mein Reisepass ist noch fünf Jahre gültig." },
+        { "de": "der Mietvertrag", "forms": "die Mietverträge", "tr": "kira sözleşmesi", "example": "Bitte lesen Sie den Mietvertrag genau." },
+        { "de": "der Bildschirm", "forms": "die Bildschirme", "tr": "ekran", "example": "Der Bildschirm von meinem Laptop ist kaputt." },
+        { "de": "die Sachbearbeiterin", "forms": "die Sachbearbeiterinnen", "tr": "(kadın) memur, dosya sorumlusu", "example": "Die Sachbearbeiterin hat meinen Antrag geprüft." },
+        { "de": "höflich", "forms": "", "tr": "kibar", "example": "Er fragt immer sehr höflich." },
+        { "de": "prüfen", "forms": "er prüft, hat geprüft", "tr": "kontrol etmek, incelemek", "example": "Die Polizei prüft die Papiere." },
+        { "de": "angehören", "forms": "er gehört an, hat angehört", "tr": "(+ Dativ) …e üye olmak", "example": "Sie gehört keiner Partei an." },
+        { "de": "erwarten", "forms": "er erwartet, hat erwartet", "tr": "beklemek (ummak)", "example": "Ich erwarte morgen ein Paket." },
+        { "de": "aufbewahren", "forms": "er bewahrt auf, hat aufbewahrt", "tr": "saklamak, muhafaza etmek", "example": "Bewahren Sie die Rechnung gut auf." },
+        { "de": "erleichtert", "forms": "", "tr": "rahatlamış", "example": "Nach der Prüfung war ich sehr erleichtert." }
+      ],
+      "mnemonics": [
+        { "de": "erleichtert", "pronunciation": "erlayhtırt", "association": "'lay lay'", "story": "Elif daireden rahatlamış (erleichtert) olarak çıkıyor ve kaldırımda 'lay lay lom' diye şarkı söyleyerek dans ediyor." },
+        { "de": "der Bildschirm", "pronunciation": "biltşirm", "association": "'bil, şirin!'", "story": "Ekranda (Bildschirm) numara yerine şirin bir kedi çıkıyor; bekleyenler 'Bil bakalım kimin sırası?' diye gülüşüyor." },
+        { "de": "prüfen", "pronunciation": "prüüfın", "association": "pürüz", "story": "Memur belgeleri öyle dikkatle inceliyor (prüfen) ki kâğıttaki en küçük pürüzü bile büyüteçle buluyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "Konjunktiv II ile kibar rica", "rule": "Könnten Sie …? / Würden Sie …? kalıpları Können Sie …?'den daha kibardır. Asıl fiil mastar olarak sonda.", "example": "Könnten Sie bitte etwas langsamer sprechen?" },
+        { "topic": "Dolaylı soru: ob", "rule": "Evet/hayır sorusu başka bir cümlenin içine girince 'ob' ile başlar ve fiil sona gider.", "example": "Sie fragt, ob Elif einer Religionsgemeinschaft angehört." },
+        { "topic": "Plusquamperfekt", "rule": "hatte/war + Partizip II. Geçmişteki bir olaydan daha önce olanı anlatır.", "example": "Elif hatte diese Frage nicht erwartet." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wie lange wohnt Elif schon in Leipzig?", "options": ["seit drei Wochen", "seit zwei Tagen", "seit drei Jahren"], "answer": "seit drei Wochen", "explanation": "'Seit drei Wochen wohnt Elif Demir in Leipzig.'", "evidence": [1] },
+        { "id": "R2", "type": "true_false", "prompt": "In Deutschland muss man sich innerhalb von zwei Wochen nach dem Umzug anmelden.", "answer": true, "explanation": "Doğru: Taşındıktan sonra iki hafta içinde kayıt gerekir.", "evidence": [2] },
+        { "id": "R3", "type": "multiple_choice", "prompt": "Was hat Elif NICHT mitgenommen?", "options": ["ihren Arbeitsvertrag", "ihren Reisepass", "den Mietvertrag"], "answer": "ihren Arbeitsvertrag", "explanation": "Pasaportunu, kira sözleşmesini ve ev sahibi onayını aldı; iş sözleşmesinden söz edilmiyor.", "evidence": [4] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Warum bittet Elif, langsamer zu sprechen?", "options": ["Die Sachbearbeiterin spricht sehr schnell.", "Die Sachbearbeiterin ist unfreundlich.", "Die Sachbearbeiterin spricht sehr leise."], "answer": "Die Sachbearbeiterin spricht sehr schnell.", "explanation": "Memur nazik ama çok hızlı konuşuyor.", "evidence": [7, 8] },
+        { "id": "R5", "type": "true_false", "prompt": "Elif bekommt ihre Meldebestätigung erst nächste Woche.", "answer": false, "explanation": "Yanlış: On dakika sonra belgeyi alıyor.", "evidence": [13] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „höflich“?", "options": ["kibar", "sinirli", "yorgun"], "answer": "kibar", "explanation": "höflich = kibar; unhöflich = kaba. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „der Reisepass“:", "options": ["die Reisepässe", "die Reisepasse", "die Reisepässen"], "answer": "die Reisepässe", "explanation": "der Pass → die Pässe (a → ä). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Elif hat online einen ___ gebucht. (randevu)", "answer": "Termin", "accept": ["Termin"], "explanation": "der Termin = randevu. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was bedeutet „erleichtert“?", "options": ["rahatlamış", "şaşırmış", "korkmuş"], "answer": "rahatlamış", "explanation": "erleichtert = rahatlamış; überrascht = şaşırmış. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Bildschirm (Artikel)", "options": ["der", "die", "das"], "answer": "der", "explanation": "Birleşik isimde artikel son kelimeden: der Schirm → der Bildschirm. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "___ Sie bitte etwas langsamer sprechen?", "options": ["Könnten", "Konnten", "Könntet"], "answer": "Könnten", "explanation": "Kibar rica: Konjunktiv II 'Könnten Sie …?'. 'Konnten' geçmiş zamandır. |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Sie fragt, ___ Elif einer Religionsgemeinschaft angehört. (-ıp -madığını)", "answer": "ob", "accept": ["ob"], "explanation": "Dolaylı evet/hayır sorusu → ob. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Elif ___ diese Frage nicht erwartet.", "options": ["hatte", "wurde", "war"], "answer": "hatte", "explanation": "Plusquamperfekt: hatte + Partizip II (erwarten 'haben' alır). |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Sie hat einen Termin gebucht, ___ erst heute frei war.", "options": ["der", "den", "die"], "answer": "der", "explanation": "der Termin, ilgi cümlesinde özne → der. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "In Deutschland muss man ___ beim Bürgeramt anmelden. (dönüşlü zamir)", "answer": "sich", "accept": ["sich"], "explanation": "man → sich. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Warst du schon einmal bei einer Behörde? Wie war es?", "promptTr": "Hiç bir resmî daireye gittin mi? Nasıldı?", "sample": "Ja, ich war beim Ausländeramt. Ich musste lange warten, aber am Ende hat alles geklappt." },
+        { "prompt": "Was machst du, wenn jemand zu schnell spricht?", "promptTr": "Biri çok hızlı konuştuğunda ne yaparsın?", "sample": "Ich frage höflich: „Könnten Sie das bitte wiederholen?“" },
+        { "prompt": "Welche Dokumente braucht man in deinem Land für eine Anmeldung?", "promptTr": "Senin ülkende adres kaydı için hangi belgeler gerekir?", "sample": "Man braucht einen Ausweis und eine Bestätigung vom Vermieter." }
+      ],
+      "imagePrompt": "Flat illustration of a German citizens' office waiting area with number display screens, a young woman holding a passport and documents talking to a friendly clerk at a desk, no readable text",
+      "source": null,
+      "modifications": [],
+      "license": "Satzheft özgün metin (lisans kararı proje sahibine ait)",
+      "factChecks": [],
+      "verificationStatus": "Yapay zekâ ile yazılmış özgün metin; kişiler ve olaylar kurgusal. Dil kontrolü: uzman incelemesi bekliyor."
     }
   ]
 }

@@ -441,6 +441,465 @@
       "license": "Satzheft özgün metin (lisans kararı proje sahibine ait)",
       "factChecks": [],
       "verificationStatus": "Yapay zekâ ile yazılmış özgün metin; kişiler ve olaylar kurgusal. Dil kontrolü: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A1-06",
+      "level": "A1",
+      "category": "Hayvanlar ve doğa",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Katzen",
+      "titleTr": "Kediler",
+      "sentences": [
+        { "de": "Katzen sind Säugetiere.", "tr": "Kediler memelidir.", "analysis": "Özne çoğul (Katzen) → sind. Çoğul isimde artikel yoksa genel bir bilgi verilir." },
+        { "de": "Sie fressen fast nur Fleisch.", "tr": "Neredeyse yalnızca et yerler.", "analysis": "fressen hayvanlar için 'yemek' demektir; çoğulda düzenli: sie fressen. 'fast nur' = neredeyse yalnızca." },
+        { "de": "Es gibt viele Katzenarten.", "tr": "Pek çok kedi türü vardır.", "analysis": "'es gibt' + Akkusativ = …var. Katze + n + Art: birleşik isim, artikel son kelimeden gelir (die Art → die Katzenart)." },
+        { "de": "Bei uns leben in der Natur nur Wildkatzen und Luchse.", "tr": "Bizde doğada yalnızca yaban kedileri ve vaşaklar yaşar.", "analysis": "Zaman/yer bilgisi başta (Bei uns) olunca fiil yine 2. sırada, özne fiilden sonra gelir." },
+        { "de": "Viele Menschen haben eine Hauskatze.", "tr": "Birçok insanın bir ev kedisi vardır.", "analysis": "haben + Akkusativ: die Hauskatze → eine Hauskatze (dişil isimde Akkusativ değişmez)." },
+        { "de": "Die Hauskatze ist zahm und nicht gefährlich.", "tr": "Ev kedisi uysaldır ve tehlikeli değildir.", "analysis": "sein + sıfat: sıfat çekimsiz kalır. Sıfatı 'nicht' olumsuzlar." },
+        { "de": "Katzen haben große Augen.", "tr": "Kedilerin büyük gözleri vardır.", "analysis": "Artikelsiz çoğulda sıfat -e alır: große Augen." },
+        { "de": "Sie sehen auch mit wenig Licht gut.", "tr": "Az ışıkta da iyi görürler.", "analysis": "mit + Dativ. 'wenig' (az) sayılamayan isimle kullanılır: wenig Licht." },
+        { "de": "Katzen hören sehr gut.", "tr": "Kediler çok iyi duyar.", "analysis": "Fiil + sehr gut: zarf fiilden sonra gelir." },
+        { "de": "Sie können ihre Ohren drehen.", "tr": "Kulaklarını döndürebilirler.", "analysis": "Modal fiil (können) 2. sırada, asıl fiil (drehen) mastar hâlinde sonda." },
+        { "de": "Aber sie riechen nicht so gut.", "tr": "Ama koku almaları o kadar iyi değildir.", "analysis": "'aber' bağlacı fiilin yerini değiştirmez (0. konum). 'nicht so gut' = o kadar iyi değil." },
+        { "de": "Katzen haben starke Zähne und Krallen.", "tr": "Kedilerin güçlü dişleri ve pençeleri vardır.", "analysis": "der Zahn → die Zähne (ünlü değişimi + -e)." },
+        { "de": "Der Tiger und der Löwe sind große Katzen.", "tr": "Kaplan ve aslan da büyük kedilerdir.", "analysis": "İki tekil özne 'und' ile bağlanınca fiil çoğul olur: sind." }
+      ],
+      "vocabulary": [
+        { "de": "die Katze", "forms": "die Katzen", "tr": "kedi", "example": "Die Katze schläft auf dem Sofa." },
+        { "de": "das Fleisch", "forms": "çoğulu yok", "tr": "et", "example": "Ich esse heute kein Fleisch." },
+        { "de": "fressen", "forms": "er frisst, hat gefressen", "tr": "(hayvan) yemek", "example": "Der Hund frisst sein Futter." },
+        { "de": "die Art", "forms": "die Arten", "tr": "tür", "example": "Es gibt viele Arten von Vögeln." },
+        { "de": "zahm", "forms": "", "tr": "uysal, evcil", "example": "Das Pferd ist sehr zahm." },
+        { "de": "gefährlich", "forms": "", "tr": "tehlikeli", "example": "Der Fluss ist hier gefährlich." },
+        { "de": "das Auge", "forms": "die Augen", "tr": "göz", "example": "Meine Schwester hat blaue Augen." },
+        { "de": "das Ohr", "forms": "die Ohren", "tr": "kulak", "example": "Mein Ohr tut weh." },
+        { "de": "drehen", "forms": "er dreht, hat gedreht", "tr": "döndürmek, çevirmek", "example": "Dreh bitte den Schlüssel!" },
+        { "de": "der Zahn", "forms": "die Zähne", "tr": "diş", "example": "Ich putze jeden Abend die Zähne." },
+        { "de": "die Kralle", "forms": "die Krallen", "tr": "pençe, tırnak", "example": "Die Katze hat scharfe Krallen." },
+        { "de": "der Löwe", "forms": "die Löwen", "tr": "aslan", "example": "Der Löwe schläft im Zoo." }
+      ],
+      "mnemonics": [
+        { "de": "die Katze", "pronunciation": "katse", "association": "kaçsa", "story": "Fare bir kaçsa, kedi (Katze) bıyıklarını dikip hemen peşinden fırlıyor." },
+        { "de": "fressen", "pronunciation": "fresın", "association": "fren", "story": "Kedi mutfağa öyle hızlı dalıyor ki fren yapamadan tabağa düşüyor ve bütün eti yiyor (fressen)." },
+        { "de": "das Ohr", "pronunciation": "oor", "association": "orman", "story": "Ormanda bir yaprak hışırdayınca kedi kulaklarını (Ohren) radar gibi o tarafa çeviriyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "fressen ve essen", "rule": "İnsan için essen, hayvan için fressen kullanılır. İkisi de düzensizdir: du isst / er isst, du frisst / er frisst.", "example": "Die Katze frisst Fleisch, aber ich esse Gemüse." },
+        { "topic": "Modal fiil können", "rule": "können 2. sırada çekimlenir (ich kann, er kann, sie können), asıl fiil mastar olarak cümlenin sonuna gider.", "example": "Katzen können ihre Ohren drehen." },
+        { "topic": "es gibt + Akkusativ", "rule": "'es gibt' bir şeyin var olduğunu söyler; özne her zaman 'es', fiil hep 'gibt'tir.", "example": "Es gibt viele Katzenarten." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Was fressen Katzen?", "options": ["fast nur Fleisch", "vor allem Gras", "nur Obst"], "answer": "fast nur Fleisch", "explanation": "Metinde 'Sie fressen fast nur Fleisch.' yazıyor.", "evidence": [2] },
+        { "id": "R2", "type": "true_false", "prompt": "Die Hauskatze ist sehr gefährlich.", "answer": false, "explanation": "Yanlış: Ev kedisi uysaldır ve tehlikeli değildir.", "evidence": [6] },
+        { "id": "R3", "type": "multiple_choice", "prompt": "Was können Katzen mit ihren Ohren machen?", "options": ["sie drehen", "sie schließen", "sie falten"], "answer": "sie drehen", "explanation": "Kediler kulaklarını döndürebilir.", "evidence": [10] },
+        { "id": "R4", "type": "true_false", "prompt": "Katzen riechen sehr gut.", "answer": false, "explanation": "Yanlış: Kedilerin koku alma duyusu o kadar iyi değildir.", "evidence": [11] },
+        { "id": "R5", "type": "multiple_choice", "prompt": "Welches Tier ist auch eine Katze?", "options": ["der Löwe", "der Wolf", "der Bär"], "answer": "der Löwe", "explanation": "Metne göre kaplan ve aslan büyük kedilerdir.", "evidence": [13] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „zahm“?", "options": ["uysal, evcil", "vahşi", "hızlı"], "answer": "uysal, evcil", "explanation": "zahm = uysal; vahşi = wild. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "___ Auge (Artikel)", "options": ["der", "die", "das"], "answer": "das", "explanation": "das Auge, die Augen: nötr isim. |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Katzen haben starke ___. (dişler)", "answer": "Zähne", "accept": ["Zähne"], "explanation": "der Zahn → die Zähne. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Plural von „das Ohr“:", "options": ["die Ohren", "die Öhre", "die Ohrs"], "answer": "die Ohren", "explanation": "das Ohr → die Ohren (-en eki). |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "Was bedeutet „gefährlich“?", "options": ["tehlikeli", "güvenli", "yorgun"], "answer": "tehlikeli", "explanation": "gefährlich = tehlikeli; die Gefahr = tehlike. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "gap_fill", "prompt": "Die Katze ___ Fleisch. (fressen)", "answer": "frisst", "accept": ["frisst"], "explanation": "er/sie/es → frisst (e → i değişimi). |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Katzen ___ ihre Ohren drehen. (können)", "answer": "können", "accept": ["können"], "explanation": "Çoğul özne → können; asıl fiil sonda. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Bei uns ___ es Wildkatzen.", "options": ["gibt", "hat", "ist"], "answer": "gibt", "explanation": "'es gibt' kalıbı: Bei uns gibt es … |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Katzen riechen ___ so gut.", "options": ["nicht", "kein", "keine"], "answer": "nicht", "explanation": "Fiili ve sıfatı 'nicht' olumsuzlar; 'kein' isimle kullanılır. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Wir ___ eine Hauskatze. (haben)", "answer": "haben", "accept": ["haben"], "explanation": "wir → haben. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Magst du Katzen oder Hunde lieber?", "promptTr": "Kedileri mi köpekleri mi daha çok seversin?", "sample": "Ich mag Katzen lieber. Sie sind ruhig und schön." },
+        { "prompt": "Wie sieht eine Katze aus?", "promptTr": "Bir kedi neye benzer?", "sample": "Eine Katze hat große Augen, spitze Ohren und vier Beine." },
+        { "prompt": "Welche großen Katzen kennst du?", "promptTr": "Hangi büyük kedileri tanıyorsun?", "sample": "Ich kenne den Tiger, den Löwen und den Leoparden." }
+      ],
+      "imagePrompt": "Friendly flat illustration of a house cat with big eyes sitting on a windowsill at dusk, a small tiger and lion silhouette in a picture frame on the wall, soft colors, no text",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Katzen",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/Katzen",
+        "revision": 30847,
+        "author": "MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Thomas Wickert ve anonim katkıda bulunanlar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin A1 için kısaltıldı ve sadeleştirildi; uzun cümleler bölündü.",
+        "Tireli yazımlar standart yazıma çevrildi (Säuge-Tiere → Säugetiere, Haus-Katze → Hauskatze, Wild-Katzen → Wildkatzen).",
+        "Tat alma ve tüyler (Tast-Haare) ile büyük/küçük kedi listeleri çıkarıldı; son cümle \"Der Tiger und der Löwe sind große Katzen.\" olarak özetlendi.",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Katzen", "url": "https://miniklexikon.zum.de/wiki/Katzen", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 30847)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A1-07",
+      "level": "A1",
+      "category": "Yiyecek ve içecek",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Brot",
+      "titleTr": "Ekmek",
+      "sentences": [
+        { "de": "Brot ist ein Lebensmittel.", "tr": "Ekmek bir gıdadır.", "analysis": "sein + isim: Brot ist ein … Sayılamayan isim olarak 'Brot' artikelsiz kullanılabilir." },
+        { "de": "Man macht einen Teig aus Mehl, Wasser und Salz.", "tr": "Un, su ve tuzdan bir hamur yapılır.", "analysis": "man + 3. tekil fiil (macht) = 'yapılır'. aus + Dativ: neyden yapıldığını söyler." },
+        { "de": "Dann braucht man noch Hefe.", "tr": "Sonra bir de maya gerekir.", "analysis": "'Dann' başta → fiil 2. sırada, özne (man) fiilden sonra. 'noch' = ayrıca, bir de." },
+        { "de": "Die Hefe macht kleine Blasen im Teig.", "tr": "Maya hamurda küçük kabarcıklar yapar.", "analysis": "im = in dem (Dativ, yer). Artikelsiz çoğulda sıfat -e: kleine Blasen." },
+        { "de": "Der Teig muss dann ruhen.", "tr": "Hamurun sonra dinlenmesi gerekir.", "analysis": "müssen 2. sırada, asıl fiil (ruhen) sonda." },
+        { "de": "Danach backt man das Brot im Backofen.", "tr": "Ardından ekmek fırında pişirilir.", "analysis": "'Danach' başta → fiil 2. sırada. backen: er backt (bäckt de denir)." },
+        { "de": "Brot gibt es schon seit der Steinzeit.", "tr": "Ekmek Taş Devri'nden beri vardır.", "analysis": "'es gibt' kalıbında nesne (Brot) başa alınabilir. seit + Dativ: …den beri." },
+        { "de": "Die Menschen haben es auf heißen Steinen gebacken.", "tr": "İnsanlar onu sıcak taşlar üzerinde pişirmiş.", "analysis": "Perfekt: haben + Partizip II (gebacken) sonda. auf + Dativ (yer): auf heißen Steinen." },
+        { "de": "Frisches Brot riecht sehr gut.", "tr": "Taze ekmek çok güzel kokar.", "analysis": "Artikelsiz nötr isimde sıfat -es alır: frisches Brot." },
+        { "de": "Wir riechen frisches Brot und bekommen Hunger.", "tr": "Taze ekmeğin kokusunu alırız ve acıkırız.", "analysis": "'und' iki ana cümleyi bağlar; ikinci kısımda özne tekrar edilmeyebilir." },
+        { "de": "Früher hat man Brot in der Bäckerei gekauft.", "tr": "Eskiden ekmek fırından alınırdı.", "analysis": "Perfekt: hat … gekauft. in + Dativ (yer): in der Bäckerei." },
+        { "de": "Heute gibt es Brot in jedem großen Supermarkt.", "tr": "Bugün her büyük süpermarkette ekmek var.", "analysis": "in + Dativ: in jedem großen Supermarkt (jed- + sıfat -en)." }
+      ],
+      "vocabulary": [
+        { "de": "das Brot", "forms": "die Brote", "tr": "ekmek", "example": "Ich kaufe ein Brot." },
+        { "de": "das Lebensmittel", "forms": "die Lebensmittel", "tr": "gıda, yiyecek", "example": "Wir kaufen Lebensmittel im Supermarkt." },
+        { "de": "der Teig", "forms": "die Teige", "tr": "hamur", "example": "Der Teig ist weich." },
+        { "de": "das Mehl", "forms": "çoğulu yok", "tr": "un", "example": "Für den Kuchen brauche ich Mehl." },
+        { "de": "das Salz", "forms": "die Salze", "tr": "tuz", "example": "Die Suppe braucht noch Salz." },
+        { "de": "die Hefe", "forms": "çoğulu yok", "tr": "maya", "example": "Ohne Hefe wird das Brot flach." },
+        { "de": "backen", "forms": "er backt / bäckt, hat gebacken", "tr": "(fırında) pişirmek", "example": "Am Sonntag backe ich einen Kuchen." },
+        { "de": "der Backofen", "forms": "die Backöfen", "tr": "fırın", "example": "Der Backofen ist heiß." },
+        { "de": "der Stein", "forms": "die Steine", "tr": "taş", "example": "Im Garten liegen viele Steine." },
+        { "de": "frisch", "forms": "", "tr": "taze", "example": "Das Obst ist frisch." },
+        { "de": "der Hunger", "forms": "çoğulu yok", "tr": "açlık", "example": "Ich habe Hunger." },
+        { "de": "die Bäckerei", "forms": "die Bäckereien", "tr": "fırın (dükkân)", "example": "Die Bäckerei öffnet um sechs Uhr." }
+      ],
+      "mnemonics": [
+        { "de": "das Mehl", "pronunciation": "meel", "association": "melek", "story": "Bir melek kanatlarını silkeleyince her yere un (Mehl) yağıyor; fırıncı hepsini toplayıp hamur yapıyor." },
+        { "de": "die Hefe", "pronunciation": "heefe", "association": "heves", "story": "Hamur mayayı (Hefe) görünce öyle heveslenir ki kabarıp tavana kadar çıkar." },
+        { "de": "backen", "pronunciation": "bakın", "association": "Bakın!", "story": "Fırıncı 'Bakın!' diye bağırıp fırından (backen) masa büyüklüğünde bir ekmek çıkarıyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "man + 3. tekil", "rule": "'man' genel özneyi anlatır (Türkçedeki edilgen '-ılır' gibi). Fiil er/sie/es biçiminde çekilir.", "example": "Man macht einen Teig." },
+        { "topic": "Modal fiil müssen", "rule": "müssen = zorunda olmak. Çekim: ich muss, du musst, er muss; asıl fiil mastar olarak sonda.", "example": "Der Teig muss ruhen." },
+        { "topic": "Perfekt: haben + Partizip II", "rule": "Geçmişi anlatırken çoğu fiil haben + Partizip II alır. Partizip cümlenin sonundadır: gekauft, gebacken.", "example": "Früher hat man Brot in der Bäckerei gekauft." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Woraus macht man den Teig?", "options": ["aus Mehl, Wasser und Salz", "aus Milch und Zucker", "aus Reis und Öl"], "answer": "aus Mehl, Wasser und Salz", "explanation": "Hamur un, su ve tuzdan yapılır.", "evidence": [2] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Was macht die Hefe?", "options": ["kleine Blasen im Teig", "den Teig salzig", "den Teig dunkel"], "answer": "kleine Blasen im Teig", "explanation": "Maya hamurda küçük kabarcıklar yapar.", "evidence": [4] },
+        { "id": "R3", "type": "true_false", "prompt": "Man backt das Brot im Backofen.", "answer": true, "explanation": "Doğru: 'Danach backt man das Brot im Backofen.'", "evidence": [6] },
+        { "id": "R4", "type": "true_false", "prompt": "Brot gibt es erst seit hundert Jahren.", "answer": false, "explanation": "Yanlış: Ekmek Taş Devri'nden beri var.", "evidence": [7] },
+        { "id": "R5", "type": "multiple_choice", "prompt": "Wo gibt es heute Brot?", "options": ["in jedem großen Supermarkt", "nur in der Apotheke", "nur auf dem Markt"], "answer": "in jedem großen Supermarkt", "explanation": "Bugün her büyük süpermarkette ekmek bulunur.", "evidence": [12] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „das Mehl“?", "options": ["un", "tuz", "maya"], "answer": "un", "explanation": "das Mehl = un; das Salz = tuz; die Hefe = maya. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "___ Teig (Artikel)", "options": ["der", "die", "das"], "answer": "der", "explanation": "der Teig, die Teige: eril isim. |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Man backt das Brot im ___. (fırın)", "answer": "Backofen", "accept": ["Backofen", "Ofen"], "explanation": "der Backofen (kısaca: der Ofen) = fırın. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Plural von „die Bäckerei“:", "options": ["die Bäckereien", "die Bäckereie", "die Bäckerein"], "answer": "die Bäckereien", "explanation": "-ei ile biten isimler çoğulda -en alır: die Bäckereien. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "Was bedeutet „Hunger bekommen“?", "options": ["acıkmak", "susamak", "yorulmak"], "answer": "acıkmak", "explanation": "Hunger bekommen = acıkmak; Durst bekommen = susamak. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "gap_fill", "prompt": "Man ___ einen Teig. (machen)", "answer": "macht", "accept": ["macht"], "explanation": "man → 3. tekil: macht. |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Der Teig ___ ruhen. (müssen)", "answer": "muss", "accept": ["muss"], "explanation": "er/sie/es → muss. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Die Menschen haben Brot auf heißen Steinen ___.", "options": ["gebacken", "gebackt", "backen"], "answer": "gebacken", "explanation": "backen düzensizdir: Partizip II 'gebacken'. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Früher ___ man Brot in der Bäckerei gekauft.", "options": ["hat", "ist", "wird"], "answer": "hat", "explanation": "kaufen Perfekt'te 'haben' alır: hat gekauft. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Frisches Brot ___ gut. (riechen)", "answer": "riecht", "accept": ["riecht"], "explanation": "Tekil özne → riecht. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Isst du gern Brot?", "promptTr": "Ekmek yemeyi sever misin?", "sample": "Ja, ich esse gern Brot, besonders frisches Brot." },
+        { "prompt": "Was isst du zum Frühstück?", "promptTr": "Kahvaltıda ne yersin?", "sample": "Ich esse Brot mit Käse und Oliven und trinke Tee." },
+        { "prompt": "Wo kaufst du Brot?", "promptTr": "Ekmeği nereden alırsın?", "sample": "Ich kaufe Brot in der Bäckerei neben meinem Haus." }
+      ],
+      "imagePrompt": "Warm flat illustration of a baker taking a round loaf of bread out of an oven, a bowl of dough, flour and salt on the table, a small stone-age scene with hot stones in a corner inset, no text",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Brot",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/Brot",
+        "revision": 29995,
+        "author": "MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Sophie Elisabeth",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin A1 için sadeleştirildi; 'kneten' yerine 'machen' kullanıldı.",
+        "Präteritum cümleler Präsens ve Perfekt'e çevrildi (machten → gibt es … seit, backten → haben … gebacken, kaufte → hat … gekauft).",
+        "'Wenn'li yan cümle iki ana cümleye bölündü; 'jeder große Laden' → 'jeder große Supermarkt'.",
+        "Tireli yazımlar standart yazıma çevrildi (Lebens-Mittel → Lebensmittel, Back-Ofen → Backofen, Stein-Zeit → Steinzeit).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Brot", "url": "https://miniklexikon.zum.de/wiki/Brot", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 29995)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A1-08",
+      "level": "A1",
+      "category": "Hava ve mevsimler",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Der Winter",
+      "titleTr": "Kış",
+      "sentences": [
+        { "de": "Der Winter ist eine der vier Jahreszeiten.", "tr": "Kış dört mevsimden biridir.", "analysis": "'eine der vier …' = dörtten biri. 'der' burada çoğul Genitiv'dir: der Jahreszeiten." },
+        { "de": "Im Winter ist der Tag kurz und die Nacht lang.", "tr": "Kışın gün kısa, gece uzundur.", "analysis": "im = in dem; mevsimlerle 'im' kullanılır: im Winter, im Sommer." },
+        { "de": "Die Sonne steht tief.", "tr": "Güneş alçaktadır.", "analysis": "stehen burada 'bulunmak' anlamında. tief = alçak, derin." },
+        { "de": "Darum ist es im Winter kalt.", "tr": "Bu yüzden kışın hava soğuktur.", "analysis": "'Darum' (bu yüzden) başta → fiil 2. sırada. Hava durumu için özne 'es'tir." },
+        { "de": "Oft liegt Nebel.", "tr": "Sık sık sis olur.", "analysis": "'Oft' başta → fiil (liegt) 2. sırada, özne (Nebel) sonra." },
+        { "de": "Manchmal ist es unter null Grad.", "tr": "Bazen hava sıfırın altındadır.", "analysis": "unter null Grad = sıfırın altında. 'Grad' sayıyla tekil kalır: zehn Grad." },
+        { "de": "Dann wird das Wasser in den Seen zu Eis.", "tr": "O zaman göllerdeki su buz olur.", "analysis": "werden zu + Dativ = …e dönüşmek. in den Seen: çoğul Dativ (-n)." },
+        { "de": "Statt Regen fällt oft Schnee.", "tr": "Yağmur yerine sık sık kar yağar.", "analysis": "statt = yerine. Özne (Schnee) fiilden sonra gelmiş, çünkü başta 'Statt Regen' var." },
+        { "de": "Viele Tiere halten Winterschlaf.", "tr": "Birçok hayvan kış uykusuna yatar.", "analysis": "Winterschlaf halten = kış uykusuna yatmak (kalıp)." },
+        { "de": "Manche Vögel fliegen in warme Länder.", "tr": "Bazı kuşlar sıcak ülkelere uçar.", "analysis": "in + Akkusativ (yön): in warme Länder. das Land → die Länder." },
+        { "de": "Bei uns dauert der Winter von Dezember bis Februar.", "tr": "Bizde kış aralıktan şubata kadar sürer.", "analysis": "von … bis … = …den …e kadar. dauern = sürmek." },
+        { "de": "In Australien ist dann Sommer.", "tr": "O sırada Avustralya'da yaz vardır.", "analysis": "Ülke adlarıyla çoğunlukla artikel kullanılmaz: in Australien." },
+        { "de": "Nach dem Winter kommt der Frühling.", "tr": "Kıştan sonra ilkbahar gelir.", "analysis": "nach + Dativ: nach dem Winter." }
+      ],
+      "vocabulary": [
+        { "de": "die Jahreszeit", "forms": "die Jahreszeiten", "tr": "mevsim", "example": "Meine Lieblingsjahreszeit ist der Sommer." },
+        { "de": "kurz", "forms": "", "tr": "kısa", "example": "Der Film ist kurz." },
+        { "de": "kalt", "forms": "", "tr": "soğuk", "example": "Das Wasser ist kalt." },
+        { "de": "der Nebel", "forms": "die Nebel", "tr": "sis", "example": "Am Morgen gibt es oft Nebel." },
+        { "de": "das Grad", "forms": "die Grade (aber: zehn Grad)", "tr": "derece", "example": "Heute sind es fünf Grad." },
+        { "de": "das Eis", "forms": "çoğulu yok", "tr": "buz; dondurma", "example": "Im Winter ist der See voller Eis." },
+        { "de": "der Schnee", "forms": "çoğulu yok", "tr": "kar", "example": "Die Kinder spielen im Schnee." },
+        { "de": "der Regen", "forms": "çoğulu yok", "tr": "yağmur", "example": "Ich gehe im Regen nach Hause." },
+        { "de": "der Vogel", "forms": "die Vögel", "tr": "kuş", "example": "Der Vogel singt im Baum." },
+        { "de": "das Land", "forms": "die Länder", "tr": "ülke", "example": "Deutschland ist ein großes Land." },
+        { "de": "dauern", "forms": "er dauert, hat gedauert", "tr": "sürmek", "example": "Der Kurs dauert zwei Stunden." },
+        { "de": "der Frühling", "forms": "die Frühlinge", "tr": "ilkbahar", "example": "Im Frühling blühen die Blumen." }
+      ],
+      "mnemonics": [
+        { "de": "der Nebel", "pronunciation": "neebıl", "association": "nebat şekeri", "story": "Sis (Nebel) o kadar yoğun ki bütün kasaba nebat şekeri gibi bembeyaz görünüyor." },
+        { "de": "der Vogel", "pronunciation": "foogıl", "association": "'fok, gel!'", "story": "Çocuk 'Fok, gel!' diye bağırıyor ama fok yerine sıcak ülkelere giden bir kuş (Vogel) gelip kulağına cik cik diyor." },
+        { "de": "das Eis", "pronunciation": "ays", "association": "ayaz", "story": "Ayaz bastırınca göldeki su tek gecede buz (Eis) tutuyor ve ördekler kayak yapmaya başlıyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "im + mevsim / ay", "rule": "Mevsimler ve aylarla 'im' (in dem) kullanılır: im Winter, im Dezember. Günlerle 'am' kullanılır: am Montag.", "example": "Im Winter ist es kalt." },
+        { "topic": "Hava durumu: es", "rule": "Hava ile ilgili cümlelerde özne 'es'tir: es ist kalt, es regnet, es schneit.", "example": "Manchmal ist es unter null Grad." },
+        { "topic": "Devrik cümle (fiil 2. sırada)", "rule": "Cümle zaman ya da yer bilgisiyle başlarsa çekimli fiil yine 2. sırada kalır, özne fiilden sonra gelir.", "example": "Oft liegt Nebel." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "true_false", "prompt": "Im Winter ist die Nacht kurz.", "answer": false, "explanation": "Yanlış: Kışın gün kısa, gece uzundur.", "evidence": [2] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Was fällt im Winter oft statt Regen?", "options": ["Schnee", "Sand", "Blätter"], "answer": "Schnee", "explanation": "'Statt Regen fällt oft Schnee.'", "evidence": [8] },
+        { "id": "R3", "type": "multiple_choice", "prompt": "Was machen viele Tiere im Winter?", "options": ["Sie halten Winterschlaf.", "Sie fahren ans Meer.", "Sie bauen Häuser aus Schnee."], "answer": "Sie halten Winterschlaf.", "explanation": "Birçok hayvan kış uykusuna yatar.", "evidence": [9] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Wie lange dauert der Winter bei uns?", "options": ["von Dezember bis Februar", "von März bis Mai", "von Juni bis August"], "answer": "von Dezember bis Februar", "explanation": "Bizde kış aralıktan şubata kadar sürer.", "evidence": [11] },
+        { "id": "R5", "type": "true_false", "prompt": "In Australien ist im Dezember Sommer.", "answer": true, "explanation": "Doğru: Bizde kış olduğunda Avustralya'da yazdır.", "evidence": [11, 12] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „der Nebel“?", "options": ["sis", "bulut", "fırtına"], "answer": "sis", "explanation": "der Nebel = sis; die Wolke = bulut; der Sturm = fırtına. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „der Vogel“:", "options": ["die Vögel", "die Vogels", "die Vogeln"], "answer": "die Vögel", "explanation": "der Vogel → die Vögel (o → ö). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Nach dem Winter kommt der ___. (ilkbahar)", "answer": "Frühling", "accept": ["Frühling"], "explanation": "der Frühling = ilkbahar. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "___ Jahreszeit (Artikel)", "options": ["die", "der", "das"], "answer": "die", "explanation": "Birleşik isimde artikel son kelimeden gelir: die Zeit → die Jahreszeit. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "Das Gegenteil von „kalt“:", "options": ["warm", "kurz", "lang"], "answer": "warm", "explanation": "kalt (soğuk) ↔ warm (sıcak). |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "___ Winter ist es kalt.", "options": ["Im", "In", "Am"], "answer": "Im", "explanation": "Mevsimlerle 'im' kullanılır. |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Oft ___ Nebel. (liegen)", "answer": "liegt", "accept": ["liegt"], "explanation": "Tekil özne (Nebel) → liegt; fiil 2. sırada. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Manche Vögel ___ in warme Länder.", "options": ["fliegen", "fliegt", "fliege"], "answer": "fliegen", "explanation": "Çoğul özne → fliegen. |" },
+        { "id": "G4", "type": "gap_fill", "prompt": "Das Wasser ___ zu Eis. (werden)", "answer": "wird", "accept": ["wird"], "explanation": "er/sie/es → wird (düzensiz). |" },
+        { "id": "G5", "type": "multiple_choice", "prompt": "___ ist im Winter oft kalt.", "options": ["Es", "Er", "Sie"], "answer": "Es", "explanation": "Hava durumunda özne 'es'tir. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Magst du den Winter?", "promptTr": "Kışı sever misin?", "sample": "Ja, ich mag den Winter, weil ich Schnee schön finde." },
+        { "prompt": "Was machst du im Winter gern?", "promptTr": "Kışın ne yapmayı seversin?", "sample": "Im Winter trinke ich gern Tee und lese Bücher." },
+        { "prompt": "Wie ist das Wetter heute?", "promptTr": "Bugün hava nasıl?", "sample": "Heute ist es kalt und es regnet." }
+      ],
+      "imagePrompt": "Calm flat illustration of a snowy village in winter with a frozen lake, a hedgehog sleeping in leaves, birds flying south in the sky, low sun on the horizon, no text",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Winter",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/Winter",
+        "revision": 28779,
+        "author": "MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Thomas Wickert ve anonim katkıda bulunanlar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin A1 için kısaltıldı ve sadeleştirildi.",
+        "'Die Strahlen der Sonne fallen nur schräg auf die Erde' → 'Die Sonne steht tief'; 'Temperaturen sinken unter null Grad' → 'Manchmal ist es unter null Grad'; 'wärmere Gebiete' → 'warme Länder'.",
+        "Meteorolojik ve takvimsel kış başlangıcı ile mevsimlerin tam sırası çıkarıldı; yalnız 'Nach dem Winter kommt der Frühling' bırakıldı.",
+        "Tireli yazımlar standart yazıma çevrildi (Jahres-Zeiten → Jahreszeiten, Winter-Schlaf → Winterschlaf).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Winter", "url": "https://miniklexikon.zum.de/wiki/Winter", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 28779)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A1-09",
+      "level": "A1",
+      "category": "Günlük yaşam",
+      "textType": "Hikâye",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Was hat Lisa gestern gemacht?",
+      "titleTr": "Lisa dün ne yaptı?",
+      "sentences": [
+        { "de": "Am Morgen hat Lisa Kaffee getrunken.", "tr": "Sabah Lisa kahve içti.", "analysis": "Perfekt: hat + getrunken (trinken düzensiz). 'Am Morgen' başta → fiil (hat) 2. sırada." },
+        { "de": "Dann hat sie von 9 bis 18 Uhr gearbeitet.", "tr": "Sonra saat 9'dan 18'e kadar çalıştı.", "analysis": "Partizip II: ge-arbeit-et (gövde -t ile bitince -et)." },
+        { "de": "Um 12 Uhr hat Lisa eine Pause gemacht.", "tr": "Saat 12'de Lisa mola verdi.", "analysis": "Saatlerle 'um' kullanılır. eine Pause machen = mola vermek." },
+        { "de": "Am Nachmittag hat sie viele Nachrichten geschrieben.", "tr": "Öğleden sonra birçok mesaj yazdı.", "analysis": "schreiben → geschrieben (düzensiz, -en ile biter)." },
+        { "de": "Von 18.30 Uhr bis 19.00 Uhr hat Lisa im Supermarkt eingekauft.", "tr": "18.30'dan 19.00'a kadar Lisa süpermarkette alışveriş yaptı.", "analysis": "Ayrılabilen fiil: ein|kaufen → ein-ge-kauft ('ge' önekle fiilin arasına girer)." },
+        { "de": "Dann hat sie mit ihrer Tochter einen Spaziergang gemacht.", "tr": "Sonra kızıyla yürüyüşe çıktı.", "analysis": "mit + Dativ: mit ihrer Tochter (dişil Dativ -er)." },
+        { "de": "Am Abend hat Lisa ihre Lieblingsserie geschaut.", "tr": "Akşam Lisa en sevdiği diziyi izledi.", "analysis": "Lieblings- + isim = en sevilen …: die Lieblingsserie." },
+        { "de": "Danach hat sie 8 Stunden geschlafen.", "tr": "Ardından 8 saat uyudu.", "analysis": "schlafen → geschlafen (Partizip'te ünlü değişmez)." }
+      ],
+      "vocabulary": [
+        { "de": "der Kaffee", "forms": "die Kaffees", "tr": "kahve", "example": "Ich trinke morgens einen Kaffee." },
+        { "de": "trinken", "forms": "er trinkt, hat getrunken", "tr": "içmek", "example": "Wir trinken Tee." },
+        { "de": "arbeiten", "forms": "er arbeitet, hat gearbeitet", "tr": "çalışmak", "example": "Mein Vater arbeitet in einer Bank." },
+        { "de": "die Pause", "forms": "die Pausen", "tr": "mola, ara", "example": "Um zehn Uhr haben wir Pause." },
+        { "de": "die Nachricht", "forms": "die Nachrichten", "tr": "mesaj; haber", "example": "Ich schreibe dir eine Nachricht." },
+        { "de": "schreiben", "forms": "er schreibt, hat geschrieben", "tr": "yazmak", "example": "Sie schreibt einen Brief." },
+        { "de": "einkaufen", "forms": "er kauft ein, hat eingekauft", "tr": "alışveriş yapmak", "example": "Am Samstag kaufe ich ein." },
+        { "de": "die Tochter", "forms": "die Töchter", "tr": "kız evlat", "example": "Meine Tochter ist fünf Jahre alt." },
+        { "de": "der Spaziergang", "forms": "die Spaziergänge", "tr": "yürüyüş, gezinti", "example": "Nach dem Essen machen wir einen Spaziergang." },
+        { "de": "die Lieblingsserie", "forms": "die Lieblingsserien", "tr": "en sevilen dizi", "example": "Meine Lieblingsserie kommt heute Abend." },
+        { "de": "schauen", "forms": "er schaut, hat geschaut", "tr": "bakmak, izlemek", "example": "Wir schauen einen Film." },
+        { "de": "schlafen", "forms": "er schläft, hat geschlafen", "tr": "uyumak", "example": "Das Baby schläft." }
+      ],
+      "mnemonics": [
+        { "de": "die Tochter", "pronunciation": "tohtır", "association": "tohum", "story": "Lisa'nın kızı (Tochter) bahçeye bir tohum ekiyor ve sabah kalktıklarında evin önünde dev bir ayçiçeği buluyorlar." },
+        { "de": "der Spaziergang", "pronunciation": "şpatsiirgang", "association": "spa", "story": "Lisa spa'ya gideceğine kızıyla uzun bir yürüyüşe (Spaziergang) çıkıyor; dönüşte ayakları köpük köpük." },
+        { "de": "schlafen", "pronunciation": "şlaafın", "association": "şal", "story": "Lisa kalın bir şala sarınıp 8 saat uyuyor (schlafen); şal bile horlamaya başlıyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "Perfekt: haben + Partizip II", "rule": "Geçmişte yapılanları anlatırken 'haben' 2. sırada çekimlenir, Partizip II cümlenin sonuna gider.", "example": "Lisa hat Kaffee getrunken." },
+        { "topic": "Partizip II biçimleri", "rule": "Düzenli fiiller: ge- + gövde + -t (gemacht, geschaut, gearbeitet). Düzensiz fiiller: ge- + gövde + -en (getrunken, geschrieben, geschlafen).", "example": "Sie hat viele Nachrichten geschrieben." },
+        { "topic": "Ayrılabilen fiillerde Partizip", "rule": "Önek başta kalır, 'ge' önekle fiilin arasına girer: einkaufen → eingekauft.", "example": "Lisa hat im Supermarkt eingekauft." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Was hat Lisa am Morgen getrunken?", "options": ["Kaffee", "Tee", "Saft"], "answer": "Kaffee", "explanation": "'Am Morgen hat Lisa Kaffee getrunken.'", "evidence": [1] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Wann hat Lisa eine Pause gemacht?", "options": ["um 12 Uhr", "um 9 Uhr", "um 18 Uhr"], "answer": "um 12 Uhr", "explanation": "'Um 12 Uhr hat Lisa eine Pause gemacht.'", "evidence": [3] },
+        { "id": "R3", "type": "true_false", "prompt": "Lisa hat am Nachmittag im Supermarkt eingekauft.", "answer": false, "explanation": "Yanlış: Öğleden sonra mesaj yazdı; alışverişi 18.30–19.00 arasında yaptı.", "evidence": [4, 5] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Mit wem hat Lisa einen Spaziergang gemacht?", "options": ["mit ihrer Tochter", "mit ihrer Mutter", "mit ihrem Hund"], "answer": "mit ihrer Tochter", "explanation": "Kızıyla yürüyüşe çıktı.", "evidence": [6] },
+        { "id": "R5", "type": "multiple_choice", "prompt": "Wie lange hat Lisa geschlafen?", "options": ["8 Stunden", "6 Stunden", "10 Stunden"], "answer": "8 Stunden", "explanation": "'Danach hat sie 8 Stunden geschlafen.'", "evidence": [8] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „die Nachricht“?", "options": ["mesaj, haber", "posta kutusu", "toplantı"], "answer": "mesaj, haber", "explanation": "die Nachricht = mesaj; die Nachrichten (TV) = haberler. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „die Tochter“:", "options": ["die Töchter", "die Tochters", "die Tochtern"], "answer": "die Töchter", "explanation": "die Tochter → die Töchter (o → ö). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Lisa hat mit ihrer Tochter einen ___ gemacht. (yürüyüş)", "answer": "Spaziergang", "accept": ["Spaziergang"], "explanation": "der Spaziergang = yürüyüş; einen Spaziergang machen. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "___ Pause (Artikel)", "options": ["die", "der", "das"], "answer": "die", "explanation": "die Pause, die Pausen: dişil isim. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "Was bedeutet „einkaufen“?", "options": ["alışveriş yapmak", "satmak", "ödemek"], "answer": "alışveriş yapmak", "explanation": "einkaufen = alışveriş yapmak; verkaufen = satmak; bezahlen = ödemek. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "gap_fill", "prompt": "Lisa hat Kaffee ___. (trinken)", "answer": "getrunken", "accept": ["getrunken"], "explanation": "trinken düzensiz: getrunken. |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Sie hat von 9 bis 18 Uhr ___. (arbeiten)", "answer": "gearbeitet", "accept": ["gearbeitet"], "explanation": "Gövde -t ile bitiyor → ge-arbeit-et. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Lisa hat im Supermarkt ___.", "options": ["eingekauft", "geeinkauft", "einkauft"], "answer": "eingekauft", "explanation": "Ayrılabilen fiilde 'ge' ortaya girer: ein-ge-kauft. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Am Abend ___ Lisa ihre Lieblingsserie geschaut.", "options": ["hat", "ist", "wird"], "answer": "hat", "explanation": "schauen Perfekt'te 'haben' alır. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Sie hat viele Nachrichten ___. (schreiben)", "answer": "geschrieben", "accept": ["geschrieben"], "explanation": "schreiben düzensiz: geschrieben. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Was hast du gestern gemacht?", "promptTr": "Dün ne yaptın?", "sample": "Gestern habe ich gearbeitet und am Abend habe ich gekocht." },
+        { "prompt": "Was trinkst du am Morgen?", "promptTr": "Sabahları ne içersin?", "sample": "Am Morgen trinke ich Tee." },
+        { "prompt": "Was ist deine Lieblingsserie?", "promptTr": "En sevdiğin dizi hangisi?", "sample": "Meine Lieblingsserie ist eine Krimiserie." }
+      ],
+      "imagePrompt": "Simple flat illustration showing a woman's day as a timeline: coffee in the morning, office desk, lunch break, phone messages, supermarket, walk with her daughter in a park, TV series in the evening, sleeping, no text",
+      "source": {
+        "publisher": "ZUM Deutsch Lernen / ZUM-Apps",
+        "title": "Was hat Lisa gestern gemacht? - A1 | Markieren",
+        "sourceUrl": "https://apps.zum.de/apps/34807",
+        "pageUrl": "https://deutsch-lernen.zum.de/wiki/Perfekt_-_A1_-_A2_%28Interaktive_%C3%9Cbungen%29",
+        "author": "SaginaV; Karl Kirst",
+        "basedOn": "https://apps.zum.de/apps/13228",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Kelime işaretleme alıştırmasının metni içerik olarak değiştirilmeden alındı; alıştırma biçimi Satzheft okuma biçimine aktarıldı.",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "ZUM Deutsch Lernen / ZUM-Apps", "title": "Was hat Lisa gestern gemacht? - A1 | Markieren", "url": "https://apps.zum.de/apps/34807", "sentences": [1, 2, 3, 4, 5, 6, 7, 8], "scope": "Metin kaynak alıştırmayla karşılaştırıldı." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A1-10",
+      "level": "A1",
+      "category": "Ulaşım ve seyahat",
+      "textType": "Diyalog",
+      "origin": "ozgun-ai",
+      "titleDe": "Am Bahnhof",
+      "titleTr": "Garda",
+      "sentences": [
+        { "de": "Reisender: Entschuldigung, wann fährt der nächste Zug nach Köln?", "tr": "Yolcu: Affedersiniz, Köln'e bir sonraki tren ne zaman kalkıyor?", "analysis": "W-sorusu: soru kelimesi (wann) + fiil (fährt) + özne. nach + şehir adı = …e." },
+        { "de": "Mitarbeiterin: Der nächste Zug fährt um 14:20 Uhr.", "tr": "Görevli: Bir sonraki tren 14:20'de kalkıyor.", "analysis": "fahren düzensiz: er fährt. Saatle 'um'." },
+        { "de": "Reisender: Von welchem Gleis fährt er?", "tr": "Yolcu: Hangi perondan kalkıyor?", "analysis": "von + Dativ: von welchem Gleis (das Gleis → welchem). 'er' = der Zug." },
+        { "de": "Mitarbeiterin: Von Gleis 7.", "tr": "Görevli: 7. perondan.", "analysis": "Kısa cevapta fiil düşebilir." },
+        { "de": "Reisender: Muss ich umsteigen?", "tr": "Yolcu: Aktarma yapmam gerekiyor mu?", "analysis": "Evet/hayır sorusu fiille başlar. müssen + mastar (umsteigen) sonda." },
+        { "de": "Mitarbeiterin: Nein, der Zug fährt direkt nach Köln.", "tr": "Görevli: Hayır, tren doğrudan Köln'e gidiyor.", "analysis": "direkt = aktarmasız, doğrudan." },
+        { "de": "Reisender: Wie lange dauert die Fahrt?", "tr": "Yolcu: Yolculuk ne kadar sürüyor?", "analysis": "'Wie lange' süre sorar. dauern = sürmek." },
+        { "de": "Mitarbeiterin: Etwa zwei Stunden.", "tr": "Görevli: Yaklaşık iki saat.", "analysis": "etwa = yaklaşık." },
+        { "de": "Reisender: Was kostet eine Fahrkarte?", "tr": "Yolcu: Bir bilet ne kadar?", "analysis": "Fiyat sorusu: Was kostet …? / Wie viel kostet …?" },
+        { "de": "Mitarbeiterin: Eine einfache Fahrt kostet 39 Euro.", "tr": "Görevli: Tek yön 39 avro.", "analysis": "eine einfache Fahrt = tek yön (gidiş-dönüş: hin und zurück)." },
+        { "de": "Reisender: Gut, dann nehme ich eine Fahrkarte, bitte.", "tr": "Yolcu: Tamam, o zaman bir bilet alayım lütfen.", "analysis": "'dann' başta → fiil (nehme) 2. sırada. nehmen: ich nehme, du nimmst." },
+        { "de": "Mitarbeiterin: Hier, bitte. Gute Reise!", "tr": "Görevli: Buyurun. İyi yolculuklar!", "analysis": "Gute Reise! = İyi yolculuklar! (Akkusativ'den gelen kalıp dilek)." },
+        { "de": "Reisender: Danke schön!", "tr": "Yolcu: Çok teşekkürler!", "analysis": "Danke schön = çok teşekkür ederim." }
+      ],
+      "vocabulary": [
+        { "de": "der Zug", "forms": "die Züge", "tr": "tren", "example": "Der Zug kommt pünktlich." },
+        { "de": "das Gleis", "forms": "die Gleise", "tr": "peron, ray", "example": "Der Zug fährt von Gleis 3." },
+        { "de": "fahren", "forms": "er fährt, ist gefahren", "tr": "(araçla) gitmek; kalkmak", "example": "Ich fahre mit dem Bus." },
+        { "de": "nächste", "forms": "", "tr": "bir sonraki", "example": "Wir nehmen den nächsten Bus." },
+        { "de": "umsteigen", "forms": "er steigt um, ist umgestiegen", "tr": "aktarma yapmak", "example": "In Frankfurt muss ich umsteigen." },
+        { "de": "direkt", "forms": "", "tr": "doğrudan, aktarmasız", "example": "Der Bus fährt direkt zum Flughafen." },
+        { "de": "die Fahrt", "forms": "die Fahrten", "tr": "yolculuk", "example": "Die Fahrt war lang." },
+        { "de": "dauern", "forms": "er dauert, hat gedauert", "tr": "sürmek", "example": "Der Film dauert zwei Stunden." },
+        { "de": "die Fahrkarte", "forms": "die Fahrkarten", "tr": "bilet", "example": "Ich kaufe eine Fahrkarte am Automaten." },
+        { "de": "kosten", "forms": "es kostet, hat gekostet", "tr": "(fiyatı) tutmak", "example": "Das Buch kostet zehn Euro." },
+        { "de": "einfach", "forms": "", "tr": "tek yön; basit", "example": "Einmal einfach nach Bonn, bitte." },
+        { "de": "die Reise", "forms": "die Reisen", "tr": "seyahat, yolculuk", "example": "Die Reise nach Izmir war schön." }
+      ],
+      "mnemonics": [
+        { "de": "die Fahrkarte", "pronunciation": "faarkarte", "association": "fark etti", "story": "Kondüktör, yolcunun biletinin (Fahrkarte) aslında bir pizza kuponu olduğunu hemen fark etti." },
+        { "de": "dauern", "pronunciation": "dauırn", "association": "davul", "story": "Yolculuk o kadar uzun sürüyor (dauern) ki sıkılan yolcular vagonda davul çalıp halay çekmeye başlıyor." },
+        { "de": "kosten", "pronunciation": "kostın", "association": "kostüm", "story": "Bilet bir kostüm kadar tutuyor (kosten); yolcu üstündeki süper kahraman kostümünü verip bileti alıyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "W-soruları", "rule": "Soru kelimesi başta, çekimli fiil 2. sırada, özne fiilden sonra gelir: wann, wo, wie lange, was.", "example": "Wann fährt der nächste Zug?" },
+        { "topic": "Evet/hayır soruları", "rule": "Çekimli fiil cümlenin başına gelir. Modal fiil varsa asıl fiil sonda kalır.", "example": "Muss ich umsteigen?" },
+        { "topic": "fahren: düzensiz fiil", "rule": "du fährst, er/sie/es fährt (a → ä). Şehirlere 'nach' ile gidilir: nach Köln, nach Berlin.", "example": "Der Zug fährt direkt nach Köln." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wohin möchte der Reisende fahren?", "options": ["nach Köln", "nach Bonn", "nach Berlin"], "answer": "nach Köln", "explanation": "Yolcu Köln'e giden treni soruyor.", "evidence": [1] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Um wie viel Uhr fährt der nächste Zug?", "options": ["um 14:20 Uhr", "um 12:40 Uhr", "um 16:20 Uhr"], "answer": "um 14:20 Uhr", "explanation": "'Der nächste Zug fährt um 14:20 Uhr.'", "evidence": [2] },
+        { "id": "R3", "type": "multiple_choice", "prompt": "Von welchem Gleis fährt der Zug?", "options": ["von Gleis 7", "von Gleis 1", "von Gleis 17"], "answer": "von Gleis 7", "explanation": "'Von Gleis 7.'", "evidence": [4] },
+        { "id": "R4", "type": "true_false", "prompt": "Der Reisende muss umsteigen.", "answer": false, "explanation": "Yanlış: Tren doğrudan Köln'e gidiyor.", "evidence": [5, 6] },
+        { "id": "R5", "type": "true_false", "prompt": "Die Fahrt dauert etwa zwei Stunden.", "answer": true, "explanation": "Doğru: 'Etwa zwei Stunden.'", "evidence": [7, 8] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „das Gleis“?", "options": ["peron, ray", "istasyon", "bilet gişesi"], "answer": "peron, ray", "explanation": "das Gleis = peron, ray; der Bahnhof = istasyon. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „der Zug“:", "options": ["die Züge", "die Zugs", "die Zugen"], "answer": "die Züge", "explanation": "der Zug → die Züge (u → ü). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Ich kaufe eine ___ für den Zug. (bilet)", "answer": "Fahrkarte", "accept": ["Fahrkarte", "Fahrkarten"], "explanation": "die Fahrkarte = bilet. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was bedeutet „umsteigen“?", "options": ["aktarma yapmak", "inmek", "binmek"], "answer": "aktarma yapmak", "explanation": "umsteigen = aktarma yapmak; aussteigen = inmek; einsteigen = binmek. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "„Gute Reise!“ bedeutet:", "options": ["İyi yolculuklar!", "Afiyet olsun!", "Geçmiş olsun!"], "answer": "İyi yolculuklar!", "explanation": "Gute Reise! = İyi yolculuklar! |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "gap_fill", "prompt": "Der Zug ___ um 14:20 Uhr. (fahren)", "answer": "fährt", "accept": ["fährt"], "explanation": "er/sie/es → fährt (a → ä). |" },
+        { "id": "G2", "type": "multiple_choice", "prompt": "___ fährt der nächste Zug? – Um 14:20 Uhr.", "options": ["Wann", "Wo", "Wer"], "answer": "Wann", "explanation": "Saat sorulduğu için 'Wann'. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "___ ich umsteigen?", "options": ["Muss", "Musst", "Müssen"], "answer": "Muss", "explanation": "ich → muss. |" },
+        { "id": "G4", "type": "gap_fill", "prompt": "Wie lange ___ die Fahrt? (dauern)", "answer": "dauert", "accept": ["dauert"], "explanation": "Tekil özne (die Fahrt) → dauert. |" },
+        { "id": "G5", "type": "multiple_choice", "prompt": "Ich fahre ___ Köln.", "options": ["nach", "in", "zu"], "answer": "nach", "explanation": "Şehir adlarıyla yön bildirirken 'nach' kullanılır. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Wohin fährst du gern?", "promptTr": "Nereye gitmeyi seversin?", "sample": "Ich fahre gern nach Hamburg, denn dort wohnt meine Schwester." },
+        { "prompt": "Fährst du lieber mit dem Zug oder mit dem Bus?", "promptTr": "Trenle mi otobüsle mi gitmeyi tercih edersin?", "sample": "Ich fahre lieber mit dem Zug. Er ist schnell." },
+        { "prompt": "Wie fragst du am Bahnhof nach dem Zug?", "promptTr": "Garda trenle ilgili nasıl soru sorarsın?", "sample": "Entschuldigung, wann fährt der nächste Zug nach München?" }
+      ],
+      "imagePrompt": "Flat illustration of a train station information desk, a traveller with a backpack asking a staff member, a departure board showing platform 7 in the background, no readable text",
+      "source": null,
+      "modifications": [],
+      "license": "Satzheft özgün metin (lisans kararı proje sahibine ait)",
+      "factChecks": [],
+      "verificationStatus": "Yapay zekâ ile yazılmış özgün metin; kişiler ve olaylar kurgusal. Dil kontrolü: uzman incelemesi bekliyor."
     }
   ]
 }

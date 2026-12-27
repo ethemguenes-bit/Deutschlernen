@@ -1,4 +1,4 @@
-# Satzheft okuma kütüphanesi (pilot)
+# Satzheft okuma kütüphanesi
 
 Açık lisanslı Almanca okuma metinleri. Uygulamada **Öğren › Hikâyeler** listesinde görünür.
 
@@ -7,6 +7,8 @@ Açık lisanslı Almanca okuma metinleri. Uygulamada **Öğren › Hikâyeler** 
 | Dosya | Ne işe yarar |
 |---|---|
 | `A1.json`, `A2.json`, `B1.json` | Kaynak veri: her seviyede metinler. Elle düzenlenen tek yer burası. |
+| `kaynak/<ID>.txt` | Yeni metinlerin kısa yazım biçimi (biçim açıklaması: `tools/okuma_yaz.js` başı). `node tools/okuma_yaz.js` bunları seviye dosyalarına aktarır. |
+| `kaynak/_meta.json` | Klexikon / MiniKlexikon maddelerinin sürüm numarası ve yazar listesi; sitelerin API yanıtından üretildi. |
 | `schema.json` | JSON Schema 2020-12. Denetim: `python3 okuma/validate.py` |
 | `ARASTIRMA.md` | Kaynak ve lisans araştırması: hangi site kabul edildi, hangisi neden dışarıda kaldı |
 | `zum-adaylar.json` | ZUM Deutsch Lernen'de lisansı doğrulanan aday metinler |
@@ -25,5 +27,5 @@ NC, ND ve lisansı belirsiz içerik kabul edilmez. Goethe, telc, DW, Hueber ve K
 ## Yeni metin eklerken
 
 1. Lisansı kaynağın kendi sayfasında doğrula (ZUM: H5P metadata; Klexikon/MiniKlexikon: sayfa altı lisans + sürüm numarası).
-2. Metni ilgili seviye dosyasına ekle; kimlik `OK-<seviye>-<iki haneli sıra>`.
-3. `node tools/okuma_build.js` → `python3 okuma/validate.py` → `node tests/okuma.test.js`.
+2. Metni `okuma/kaynak/OK-<seviye>-<sıra>.txt` olarak yaz (ya da doğrudan seviye dosyasına ekle).
+3. `node tools/okuma_yaz.js` → `node tools/okuma_build.js` → `python3 okuma/validate.py` → `node tests/okuma.test.js`.

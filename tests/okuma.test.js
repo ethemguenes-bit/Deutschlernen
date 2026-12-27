@@ -3,17 +3,20 @@ const fs = require('fs'), path = require('path'), vm = require('vm'), { execFile
 const ROOT = path.join(__dirname, '..'), rd = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 let n = 0; const ok = (c, m) => { n++; if (!c) { console.error('✗ ' + m); process.exit(1); } };
 
-const gen = ['okumaveri.js', 'okuma/sources.json', 'okuma/licenses.json', 'okuma/validation-report.json', 'okuma/ATTRIBUTION.md'];
+const gen = ['okuma/A1.json', 'okuma/A2.json', 'okuma/B1.json', 'okumaveri.js', 'okuma/sources.json', 'okuma/licenses.json', 'okuma/validation-report.json', 'okuma/ATTRIBUTION.md'];
 const before = gen.map(rd);
+execFileSync('node', [path.join(ROOT, 'tools', 'okuma_yaz.js')], { stdio: 'pipe' });
 execFileSync('node', [path.join(ROOT, 'tools', 'okuma_build.js')], { stdio: 'pipe' });
-gen.forEach((f, i) => ok(rd(f) === before[i], f + ' güncel değil: node tools/okuma_build.js'));
+gen.forEach((f, i) => ok(rd(f) === before[i], f + ' güncel değil: node tools/okuma_yaz.js && node tools/okuma_build.js'));
 
 try { execFileSync('python3', ['-I', path.join(ROOT, 'okuma', 'validate.py')], { stdio: 'pipe' }); ok(true, ''); }
 catch (e) { if (e.code === 'ENOENT' || /No module named/.test(String(e.stderr))) console.log('(JSON Schema denetimi atlandı: python3/jsonschema yok)'); else ok(false, 'JSON Schema: ' + e.stdout); }
 
 const ctx = { window: {} }; vm.runInNewContext(rd('okumaveri.js'), ctx); const T = ctx.window.OKUMA_TEXTS;
-ok(Array.isArray(T) && T.length === 15, '15 pilot metin');
-for (const lv of ['A1', 'A2', 'B1']) ok(T.filter(t => t.lv === lv).length === 5, lv + ': 5 metin');
+ok(Array.isArray(T) && T.length >= 15, 'en az 15 metin');
+for (const lv of ['A1', 'A2', 'B1']) ok(T.filter(t => t.lv === lv).length >= 5, lv + ': en az 5 metin');
+const kaynak = fs.readdirSync(path.join(ROOT, 'okuma', 'kaynak')).filter(f => /^OK-.*\.txt$/.test(f));
+for (const f of kaynak) ok(T.some(t => t.id + '.txt' === f), f + ': okumaveri.js içinde');
 const P = (() => { const c = { window: {} }; vm.runInNewContext(rd('hikayepilot.js'), c); return c.window.PILOT_STORIES; })();
 const ids = new Set(P.map(p => p.id)); for (const t of T) ok(!ids.has(t.id), t.id + ': pilot hikâye kimliğiyle çakışıyor');
 
@@ -48,7 +51,7 @@ for (const t of T) {
   }
 }
 const rep = JSON.parse(rd('okuma/validation-report.json'));
-ok(rep.errors.length === 0 && rep.totals.questions === 225, 'doğrulama raporu: hata yok, 225 soru');
+ok(rep.errors.length === 0 && rep.totals.questions === T.length * 15, 'doğrulama raporu: hata yok, metin başına 15 soru');
 const att = rd('okuma/ATTRIBUTION.md'); for (const t of T) ok(att.includes(t.id), t.id + ': ATTRIBUTION kaydı');
 
 // Uygulama bağlantısı

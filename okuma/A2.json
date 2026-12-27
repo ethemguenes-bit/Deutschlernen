@@ -480,6 +480,483 @@
       "license": "Satzheft özgün metin (lisans kararı proje sahibine ait)",
       "factChecks": [],
       "verificationStatus": "Yapay zekâ ile yazılmış özgün metin; kişiler kurgusal. Tıbbi tavsiye değildir. Dil kontrolü: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A2-06",
+      "level": "A2",
+      "category": "Ulaşım ve seyahat",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Das Fahrrad",
+      "titleTr": "Bisiklet",
+      "sentences": [
+        { "de": "Das Fahrrad ist ein Fahrzeug.", "tr": "Bisiklet bir taşıttır.", "analysis": "sein + isim. Birleşik isim: fahren + das Zeug → das Fahrzeug." },
+        { "de": "Meistens fährt es nur mit der Kraft unserer Muskeln.", "tr": "Çoğunlukla yalnızca kaslarımızın gücüyle gider.", "analysis": "mit + Dativ: mit der Kraft. 'unserer Muskeln' çoğul Genitiv'dir (kaslarımızın)." },
+        { "de": "Es gibt aber auch Fahrräder mit Elektroantrieb.", "tr": "Ama elektrikli motorlu bisikletler de vardır.", "analysis": "'aber' cümlenin ortasında da durabilir. das Fahrrad → die Fahrräder." },
+        { "de": "Ein Fahrrad hat meistens zwei Räder, einen Sattel und einen Lenker.", "tr": "Bir bisikletin çoğunlukla iki tekerleği, bir selesi ve bir gidonu vardır.", "analysis": "haben + Akkusativ: der Sattel → einen Sattel (eril Akkusativ -en)." },
+        { "de": "Ein Rahmen aus Metallrohren hält alles zusammen.", "tr": "Metal borulardan yapılmış bir çerçeve her şeyi bir arada tutar.", "analysis": "Ayrılabilen fiil: zusammen|halten → hält … zusammen. aus + Dativ: malzeme." },
+        { "de": "Zwei Pedale bewegen eine Kette, und die Kette dreht das hintere Rad.", "tr": "İki pedal bir zinciri hareket ettirir, zincir de arka tekerleği döndürür.", "analysis": "'und' iki ana cümleyi bağlar; her ikisinde fiil 2. sırada." },
+        { "de": "Mit dem Lenker bestimmt man die Richtung.", "tr": "Gidonla yön belirlenir.", "analysis": "'Mit dem Lenker' başta → fiil (bestimmt) 2. sırada, özne (man) sonra." },
+        { "de": "Für ein Auto braucht man einen Führerschein, für ein Fahrrad nicht.", "tr": "Araba için ehliyet gerekir, bisiklet için gerekmez.", "analysis": "für + Akkusativ. İkinci kısımda tekrar eden fiil düşmüş: (braucht man) nicht." },
+        { "de": "Aber das Fahrrad muss verkehrssicher sein.", "tr": "Ama bisikletin trafik açısından güvenli olması gerekir.", "analysis": "müssen + mastar (sein) sonda." },
+        { "de": "Besonders wichtig sind die Bremsen und das Licht.", "tr": "Özellikle frenler ve ışık önemlidir.", "analysis": "Sıfat (wichtig) başa alınmış; özne çoğul olduğu için sind." },
+        { "de": "Ein Helm schützt den Kopf bei einem Unfall.", "tr": "Kask kaza anında başı korur.", "analysis": "schützen + Akkusativ: den Kopf. bei + Dativ: bei einem Unfall." },
+        { "de": "Wenn es dunkel ist, trägt man am besten helle Kleidung.", "tr": "Hava karanlıksa en iyisi açık renkli giysiler giymektir.", "analysis": "wenn yan cümlesinde fiil sonda (ist); ana cümle fiille (trägt) başlar. am besten = en iyisi." },
+        { "de": "Wenn es einen Radfahrstreifen gibt, muss man dort fahren und nicht auf der Straße.", "tr": "Bisiklet şeridi varsa yolda değil orada sürmek gerekir.", "analysis": "Yan cümlede 'gibt' sonda. Ana cümle modal fiille başlıyor: muss man … fahren." },
+        { "de": "Kinder bis acht Jahre dürfen nur auf dem Bürgersteig fahren.", "tr": "Sekiz yaşına kadar çocuklar yalnızca kaldırımda sürebilir.", "analysis": "dürfen = izinli olmak. bis + yaş: bis acht Jahre." },
+        { "de": "Kinder ab zehn Jahren sollen auf der Straße fahren.", "tr": "On yaşından büyük çocukların yolda sürmesi gerekir.", "analysis": "sollen = (kurala göre) -meli. ab + Dativ: ab zehn Jahren." },
+        { "de": "Diese Regeln sind aber nicht in jedem Land gleich.", "tr": "Ama bu kurallar her ülkede aynı değildir.", "analysis": "in jedem Land: jed- Dativ nötr -em." }
+      ],
+      "vocabulary": [
+        { "de": "das Fahrzeug", "forms": "die Fahrzeuge", "tr": "taşıt, araç", "example": "Auf der Straße fahren viele Fahrzeuge." },
+        { "de": "der Muskel", "forms": "die Muskeln", "tr": "kas", "example": "Nach dem Sport tun mir die Muskeln weh." },
+        { "de": "das Rad", "forms": "die Räder", "tr": "tekerlek; bisiklet", "example": "Das Auto hat vier Räder." },
+        { "de": "der Sattel", "forms": "die Sättel", "tr": "sele, eyer", "example": "Der Sattel ist zu hoch." },
+        { "de": "der Lenker", "forms": "die Lenker", "tr": "gidon", "example": "Halt den Lenker mit beiden Händen fest!" },
+        { "de": "die Kette", "forms": "die Ketten", "tr": "zincir", "example": "Die Kette von meinem Fahrrad ist kaputt." },
+        { "de": "die Richtung", "forms": "die Richtungen", "tr": "yön", "example": "In welche Richtung müssen wir gehen?" },
+        { "de": "der Führerschein", "forms": "die Führerscheine", "tr": "ehliyet", "example": "Mein Bruder macht gerade den Führerschein." },
+        { "de": "die Bremse", "forms": "die Bremsen", "tr": "fren", "example": "Die Bremsen müssen gut funktionieren." },
+        { "de": "der Helm", "forms": "die Helme", "tr": "kask", "example": "Ich fahre nie ohne Helm." },
+        { "de": "schützen", "forms": "er schützt, hat geschützt", "tr": "korumak", "example": "Die Jacke schützt vor Regen." },
+        { "de": "der Unfall", "forms": "die Unfälle", "tr": "kaza", "example": "Gestern gab es einen Unfall auf der Kreuzung." },
+        { "de": "hell", "forms": "", "tr": "aydınlık; açık renkli", "example": "Das Zimmer ist hell und groß." },
+        { "de": "der Bürgersteig", "forms": "die Bürgersteige", "tr": "kaldırım", "example": "Die Kinder gehen auf dem Bürgersteig." }
+      ],
+      "mnemonics": [
+        { "de": "die Kette", "pronunciation": "kete", "association": "kete (çörek)", "story": "Bisikletin zinciri (Kette) kopunca tamirci yerine bir kete takıyor; tekerlek döndükçe sokak kete kokuyor." },
+        { "de": "der Sattel", "pronunciation": "zatıl", "association": "'satılık mı?'", "story": "Bisikletin selesi (Sattel) o kadar rahat ki geçen herkes 'Satılık mı?' diye soruyor." },
+        { "de": "die Bremse", "pronunciation": "bremze", "association": "prenses", "story": "Prenses bisikletle yokuştan inerken frene (Bremse) asılıyor ve tacı uçup bir kuşun yuvasına konuyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "Modal fiiller: müssen, dürfen, sollen", "rule": "müssen = zorunlu olmak, dürfen = izinli olmak, sollen = kurala/başkasının isteğine göre -meli. Modal fiil 2. sırada, asıl fiil sonda.", "example": "Kinder bis acht Jahre dürfen nur auf dem Bürgersteig fahren." },
+        { "topic": "wenn yan cümlesi", "rule": "wenn (-se/-ince) ile başlayan yan cümlede çekimli fiil sona gider. Yan cümle öndeyse ana cümle fiille başlar.", "example": "Wenn es dunkel ist, trägt man helle Kleidung." },
+        { "topic": "Akkusativ: ein → einen", "rule": "Eril isimler Akkusativ'de 'einen' alır; dişil (eine) ve nötr (ein) değişmez. 'kein' de aynı: keinen Führerschein.", "example": "Ein Fahrrad hat einen Sattel und einen Lenker." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Woraus ist der Rahmen?", "options": ["aus Metallrohren", "aus Holz", "aus Plastik"], "answer": "aus Metallrohren", "explanation": "'Ein Rahmen aus Metallrohren hält alles zusammen.'", "evidence": [5] },
+        { "id": "R2", "type": "true_false", "prompt": "Für ein Fahrrad braucht man einen Führerschein.", "answer": false, "explanation": "Yanlış: Araba için ehliyet gerekir, bisiklet için gerekmez.", "evidence": [8] },
+        { "id": "R3", "type": "multiple_choice", "prompt": "Was ist am Fahrrad besonders wichtig?", "options": ["die Bremsen und das Licht", "der Sattel und die Farbe", "die Klingel und der Korb"], "answer": "die Bremsen und das Licht", "explanation": "'Besonders wichtig sind die Bremsen und das Licht.'", "evidence": [10] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Was trägt man am besten, wenn es dunkel ist?", "options": ["helle Kleidung", "schwarze Kleidung", "eine Sonnenbrille"], "answer": "helle Kleidung", "explanation": "Karanlıkta açık renkli giysiler en iyisidir.", "evidence": [12] },
+        { "id": "R5", "type": "true_false", "prompt": "Kinder ab zehn Jahren sollen auf der Straße fahren.", "answer": true, "explanation": "Doğru: 'Kinder ab zehn Jahren sollen auf der Straße fahren.'", "evidence": [15] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „die Bremse“?", "options": ["fren", "zil", "pedal"], "answer": "fren", "explanation": "die Bremse = fren; die Klingel = zil; das Pedal = pedal. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „das Rad“:", "options": ["die Räder", "die Rads", "die Raden"], "answer": "die Räder", "explanation": "das Rad → die Räder (a → ä + -er). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Ein ___ schützt den Kopf. (kask)", "answer": "Helm", "accept": ["Helm", "Fahrradhelm"], "explanation": "der Helm = kask. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "___ Unfall (Artikel)", "options": ["der", "die", "das"], "answer": "der", "explanation": "der Unfall, die Unfälle: eril isim. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "Das Gegenteil von „hell“:", "options": ["dunkel", "leicht", "schnell"], "answer": "dunkel", "explanation": "hell (aydınlık) ↔ dunkel (karanlık). |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "gap_fill", "prompt": "Das Fahrrad ___ verkehrssicher sein. (müssen)", "answer": "muss", "accept": ["muss"], "explanation": "er/sie/es → muss. |" },
+        { "id": "G2", "type": "multiple_choice", "prompt": "Kinder bis acht Jahre ___ nur auf dem Bürgersteig fahren.", "options": ["dürfen", "darf", "dürft"], "answer": "dürfen", "explanation": "Çoğul özne → dürfen. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Wenn es dunkel ___, trägt man helle Kleidung.", "options": ["ist", "es ist", "sein"], "answer": "ist", "explanation": "wenn yan cümlesinde fiil sonda: Wenn es dunkel ist. |" },
+        { "id": "G4", "type": "gap_fill", "prompt": "Ein Fahrrad hat ___ Sattel. (ein)", "answer": "einen", "accept": ["einen"], "explanation": "der Sattel → Akkusativ: einen Sattel. |" },
+        { "id": "G5", "type": "multiple_choice", "prompt": "Für ein Fahrrad braucht man ___ Führerschein.", "options": ["keinen", "nicht", "kein"], "answer": "keinen", "explanation": "İsmi 'kein' olumsuzlar; eril Akkusativ → keinen. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Fährst du Fahrrad?", "promptTr": "Bisiklete biner misin?", "sample": "Ja, ich fahre am Wochenende oft Fahrrad im Park." },
+        { "prompt": "Was ist beim Fahrradfahren wichtig?", "promptTr": "Bisiklet sürerken ne önemlidir?", "sample": "Man muss einen Helm tragen, und die Bremsen müssen funktionieren." },
+        { "prompt": "Wie kommst du zur Arbeit oder zur Schule?", "promptTr": "İşe ya da okula nasıl gidiyorsun?", "sample": "Ich fahre mit dem Bus, aber im Sommer nehme ich das Fahrrad." }
+      ],
+      "imagePrompt": "Clean flat illustration of a bicycle with labelled-looking parts (no letters): saddle, handlebar, chain, brakes and light, a child with a helmet riding on a bike lane, no text",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Fahrrad",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/Fahrrad",
+        "revision": 29184,
+        "author": "MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Thomas Wickert, Sophie Elisabeth ve anonim katkıda bulunanlar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin A2 için sadeleştirildi; edilgen cümleler etken yapıldı (wird angetrieben → fährt mit der Kraft unserer Muskeln; wird zusammengehalten → hält alles zusammen).",
+        "Zincir ve ön tekerlek cümleleri birleştirildi; 'Alle Teile am Fahrrad müssen funktionieren' çıkarıldı.",
+        "Kurallar cümlesine 'Diese Regeln' öznesi eklendi; tireli yazımlar standart yazıma çevrildi (Fahr-Rad → Fahrrad, Führer-Schein → Führerschein, Bürger-Steig → Bürgersteig).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Fahrrad", "url": "https://miniklexikon.zum.de/wiki/Fahrrad", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 29184)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A2-07",
+      "level": "A2",
+      "category": "İletişim",
+      "textType": "Süreç anlatımı",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Ein Brief und sein Weg",
+      "titleTr": "Bir mektup ve yolculuğu",
+      "sentences": [
+        { "de": "So wird ein Brief geschrieben.", "tr": "Bir mektup böyle yazılır.", "analysis": "Edilgen (Passiv): werden + Partizip II. Kimin yaptığı önemli değil, işlem önemli." },
+        { "de": "Zuerst wird Papier auf den Tisch gelegt.", "tr": "Önce masaya kâğıt konur.", "analysis": "auf + Akkusativ (yön): auf den Tisch. legen → gelegt." },
+        { "de": "Dann wird ein Stift in die Hand genommen.", "tr": "Sonra ele bir kalem alınır.", "analysis": "nehmen → genommen (düzensiz). in + Akkusativ: in die Hand." },
+        { "de": "Jetzt wird zuerst die Anrede geschrieben und dann der ganze Brief.", "tr": "Şimdi önce hitap, sonra bütün mektup yazılır.", "analysis": "İkinci kısımda 'wird … geschrieben' tekrar edilmemiş." },
+        { "de": "Zuletzt wird der Brief unterschrieben.", "tr": "En sonunda mektup imzalanır.", "analysis": "unterschreiben ayrılmayan fiildir: Partizip'te 'ge' almaz → unterschrieben." },
+        { "de": "Jetzt wird das Blatt mit dem Text in einen Briefumschlag gelegt.", "tr": "Şimdi metnin yazılı olduğu kâğıt bir zarfa konur.", "analysis": "mit + Dativ: mit dem Text. in + Akkusativ: in einen Briefumschlag." },
+        { "de": "Auf den Briefumschlag werden die Adressen von Empfänger und Absender geschrieben.", "tr": "Zarfın üzerine alıcının ve gönderenin adresleri yazılır.", "analysis": "Çoğul özne (die Adressen) → werden." },
+        { "de": "Dann wird eine Briefmarke auf den Briefumschlag geklebt.", "tr": "Sonra zarfa bir pul yapıştırılır.", "analysis": "kleben → geklebt (düzenli)." },
+        { "de": "Danach wird der Brief in einen Briefkasten geworfen oder in einer Post abgegeben.", "tr": "Ardından mektup bir posta kutusuna atılır ya da bir postaneye teslim edilir.", "analysis": "werfen → geworfen; abgeben → abgegeben ('ge' ortada). in einen (yön, Akk.) / in einer (yer, Dat.)." },
+        { "de": "Von der Post wird der Brief zur Empfängeradresse gebracht.", "tr": "Mektup posta tarafından alıcı adresine götürülür.", "analysis": "Edilgende işi yapan 'von + Dativ' ile söylenir: von der Post." },
+        { "de": "Dort wird der Briefumschlag geöffnet und der Brief wird gelesen.", "tr": "Orada zarf açılır ve mektup okunur.", "analysis": "öffnen → geöffnet; lesen → gelesen." }
+      ],
+      "vocabulary": [
+        { "de": "der Brief", "forms": "die Briefe", "tr": "mektup", "example": "Ich schreibe meiner Oma einen Brief." },
+        { "de": "das Papier", "forms": "die Papiere", "tr": "kâğıt", "example": "Hast du ein Blatt Papier für mich?" },
+        { "de": "der Stift", "forms": "die Stifte", "tr": "kalem", "example": "Mein Stift schreibt nicht mehr." },
+        { "de": "die Anrede", "forms": "die Anreden", "tr": "hitap", "example": "Die Anrede in einem formellen Brief ist „Sehr geehrte …“." },
+        { "de": "unterschreiben", "forms": "er unterschreibt, hat unterschrieben", "tr": "imzalamak", "example": "Bitte unterschreiben Sie hier." },
+        { "de": "der Briefumschlag", "forms": "die Briefumschläge", "tr": "zarf", "example": "Der Brief passt nicht in den Briefumschlag." },
+        { "de": "der Empfänger", "forms": "die Empfänger", "tr": "alıcı", "example": "Der Empfänger wohnt in Ankara." },
+        { "de": "der Absender", "forms": "die Absender", "tr": "gönderen", "example": "Auf dem Brief steht kein Absender." },
+        { "de": "die Briefmarke", "forms": "die Briefmarken", "tr": "pul", "example": "Eine Briefmarke für Deutschland, bitte." },
+        { "de": "kleben", "forms": "er klebt, hat geklebt", "tr": "yapıştırmak", "example": "Ich klebe das Foto in mein Heft." },
+        { "de": "der Briefkasten", "forms": "die Briefkästen", "tr": "posta kutusu", "example": "Der Briefkasten ist an der Ecke." },
+        { "de": "abgeben", "forms": "er gibt ab, hat abgegeben", "tr": "teslim etmek", "example": "Ich gebe das Paket in der Post ab." },
+        { "de": "öffnen", "forms": "er öffnet, hat geöffnet", "tr": "açmak", "example": "Kannst du bitte das Fenster öffnen?" }
+      ],
+      "mnemonics": [
+        { "de": "die Briefmarke", "pronunciation": "briifmarke", "association": "marka", "story": "Pul (Briefmarke) o kadar ünlü bir marka ki zarfa yapışınca mektup kendini vitrin mankeni gibi havalı hissediyor." },
+        { "de": "kleben", "pronunciation": "kleebın", "association": "kelebek", "story": "Bir kelebek kanadını pul gibi zarfa yapıştırıyor (kleben) ve mektupla birlikte Ankara'ya uçuyor." },
+        { "de": "der Absender", "pronunciation": "apzendır", "association": "'Ap, sen de!'", "story": "Postacı 'Ap, sen de bir mektup gönder!' diye bağırıyor; gönderen (Absender) adını zarfın köşesine kocaman yazıyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "Edilgen (Vorgangspassiv) Präsens", "rule": "werden + Partizip II: ich werde, du wirst, er/sie/es wird, wir/sie werden. Partizip II cümlenin sonunda.", "example": "Der Brief wird geschrieben." },
+        { "topic": "Edilgende işi yapan: von + Dativ", "rule": "İşi kimin yaptığı söylenecekse 'von + Dativ' kullanılır.", "example": "Von der Post wird der Brief gebracht." },
+        { "topic": "Sıra bildiren zarflar", "rule": "zuerst (önce), dann (sonra), danach (ardından), zuletzt (en sonunda). Başa gelince fiil 2. sırada kalır.", "example": "Zuerst wird Papier auf den Tisch gelegt." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Was wird zuerst geschrieben?", "options": ["die Anrede", "die Adresse", "die Unterschrift"], "answer": "die Anrede", "explanation": "'Jetzt wird zuerst die Anrede geschrieben.'", "evidence": [4] },
+        { "id": "R2", "type": "true_false", "prompt": "Der Brief wird vor der Anrede unterschrieben.", "answer": false, "explanation": "Yanlış: Önce hitap ve mektup yazılır, en sonunda imza atılır.", "evidence": [4, 5] },
+        { "id": "R3", "type": "multiple_choice", "prompt": "Was wird auf den Briefumschlag geschrieben?", "options": ["die Adressen von Empfänger und Absender", "der ganze Brief", "nur das Datum"], "answer": "die Adressen von Empfänger und Absender", "explanation": "Zarfa alıcının ve gönderenin adresleri yazılır.", "evidence": [7] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Was wird auf den Briefumschlag geklebt?", "options": ["eine Briefmarke", "ein Foto", "eine Rechnung"], "answer": "eine Briefmarke", "explanation": "Zarfa bir pul yapıştırılır.", "evidence": [8] },
+        { "id": "R5", "type": "true_false", "prompt": "Die Post bringt den Brief zur Empfängeradresse.", "answer": true, "explanation": "Doğru: 'Von der Post wird der Brief zur Empfängeradresse gebracht.'", "evidence": [10] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „der Absender“?", "options": ["gönderen", "alıcı", "postacı"], "answer": "gönderen", "explanation": "der Absender = gönderen; der Empfänger = alıcı. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „der Briefkasten“:", "options": ["die Briefkästen", "die Briefkastens", "die Briefkasten"], "answer": "die Briefkästen", "explanation": "der Kasten → die Kästen (a → ä). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Ich klebe eine ___ auf den Umschlag. (pul)", "answer": "Briefmarke", "accept": ["Briefmarke", "Marke"], "explanation": "die Briefmarke = pul. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was bedeutet „unterschreiben“?", "options": ["imzalamak", "silmek", "okumak"], "answer": "imzalamak", "explanation": "unterschreiben = imzalamak; die Unterschrift = imza. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Briefumschlag (Artikel)", "options": ["der", "die", "das"], "answer": "der", "explanation": "Birleşik isimde artikel son kelimeden: der Umschlag → der Briefumschlag. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "gap_fill", "prompt": "Der Brief ___ geschrieben. (werden)", "answer": "wird", "accept": ["wird"], "explanation": "Tekil özne → wird + Partizip II. |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Die Adressen ___ auf den Umschlag geschrieben. (werden)", "answer": "werden", "accept": ["werden"], "explanation": "Çoğul özne → werden. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Die Briefmarke wird auf den Umschlag ___.", "options": ["geklebt", "kleben", "klebt"], "answer": "geklebt", "explanation": "Edilgende Partizip II kullanılır: geklebt. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Der Brief wird ___ der Post gebracht.", "options": ["von", "mit", "bei"], "answer": "von", "explanation": "Edilgende işi yapan 'von + Dativ' ile söylenir. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Der Brief wird jetzt ___. (lesen)", "answer": "gelesen", "accept": ["gelesen"], "explanation": "lesen → gelesen. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Schreibst du noch Briefe?", "promptTr": "Hâlâ mektup yazıyor musun?", "sample": "Nein, ich schreibe meistens E-Mails oder Nachrichten." },
+        { "prompt": "Wie schickst du Nachrichten an deine Familie?", "promptTr": "Ailene mesajları nasıl gönderirsin?", "sample": "Ich schicke meiner Familie Sprachnachrichten mit dem Handy." },
+        { "prompt": "Wie wird Tee gemacht? Erkläre es mit dem Passiv.", "promptTr": "Çay nasıl yapılır? Edilgen yapıyla anlat.", "sample": "Zuerst wird Wasser gekocht. Dann wird der Tee in die Kanne gegeben. Zuletzt wird er getrunken." }
+      ],
+      "imagePrompt": "Flat step-by-step illustration of a letter's journey: writing at a desk, folding into an envelope, sticking a stamp, a yellow post box, a mail van, a person opening the letter, no text",
+      "source": {
+        "publisher": "ZUM Deutsch Lernen / ZUM-Apps",
+        "title": "Ein Brief und sein Weg | Lückentext",
+        "sourceUrl": "https://apps.zum.de/apps/39175",
+        "pageUrl": "https://deutsch-lernen.zum.de/wiki/Ein_Brief_und_das_Passiv_%28Interaktive_%C3%9Cbungen%29",
+        "author": "Karl Kirst",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Boşluk doldurma alıştırmasının boşlukları doğru cevaplarla dolduruldu; yönergeler ve örnek satırı çıkarıldı.",
+        "İki kez geçen 'Zuletzt' bir yerde 'Dann' olarak değiştirildi; 'Dann … oder er wird … abgegeben' tek cümlede birleştirildi; 'Und dann' → 'Dort'.",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "ZUM Deutsch Lernen / ZUM-Apps", "title": "Ein Brief und sein Weg | Lückentext", "url": "https://apps.zum.de/apps/39175", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], "scope": "Metin kaynak alıştırmayla karşılaştırıldı." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A2-08",
+      "level": "A2",
+      "category": "Yiyecek ve içecek",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Der Apfel",
+      "titleTr": "Elma",
+      "sentences": [
+        { "de": "Der Apfel ist eine Frucht.", "tr": "Elma bir meyvedir.", "analysis": "sein + isim. die Frucht = (botanik) meyve; das Obst = meyve (genel, sayılamaz)." },
+        { "de": "Zuerst wachsen am Obstbaum Blüten.", "tr": "Önce meyve ağacında çiçekler büyür.", "analysis": "'Zuerst' başta → fiil 2. sırada. am = an dem." },
+        { "de": "Wenn Insekten die Blüten bestäuben, wachsen daraus Äpfel.", "tr": "Böcekler çiçekleri tozlaştırınca bunlardan elmalar oluşur.", "analysis": "wenn yan cümlesinde fiil (bestäuben) sonda; ana cümle fiille (wachsen) başlar. daraus = ondan, bunlardan." },
+        { "de": "Im Inneren des Apfels findet man kleine Kerne.", "tr": "Elmanın içinde küçük çekirdekler bulunur.", "analysis": "des Apfels: eril Genitiv (-s). im Inneren = içinde." },
+        { "de": "Deshalb gehören Äpfel wie Birnen zum Kernobst.", "tr": "Bu yüzden elmalar da armutlar gibi çekirdekli meyvelere girer.", "analysis": "gehören zu + Dativ = …e ait olmak, …in arasında olmak. 'Deshalb' başta → fiil 2. sırada." },
+        { "de": "Äpfel können eine rote, gelbe oder grüne Schale haben.", "tr": "Elmaların kabuğu kırmızı, sarı ya da yeşil olabilir.", "analysis": "eine + sıfat -e (dişil Akkusativ): eine rote Schale." },
+        { "de": "Die Schale kann man essen.", "tr": "Kabuk yenebilir.", "analysis": "Nesne (Die Schale) başa alınmış; özne (man) fiilden sonra." },
+        { "de": "Direkt unter der Schale sind die meisten Vitamine.", "tr": "Vitaminlerin çoğu kabuğun hemen altındadır.", "analysis": "unter + Dativ (yer). die meisten = çoğu." },
+        { "de": "Bei uns ist der Apfel das beliebteste Obst.", "tr": "Bizde elma en sevilen meyvedir.", "analysis": "Üstünlük derecesi (Superlativ): beliebt → das beliebteste." },
+        { "de": "Man kann Äpfel gut transportieren und muss sie vor dem Essen nicht schälen.", "tr": "Elmalar kolay taşınır ve yemeden önce soyulmaları gerekmez.", "analysis": "'nicht müssen' = gerekmemek. vor + Dativ (zaman): vor dem Essen." },
+        { "de": "Viele Äpfel kommen mit großen Schiffen aus Südamerika zu uns.", "tr": "Birçok elma büyük gemilerle Güney Amerika'dan bize gelir.", "analysis": "mit + Dativ çoğul (-n): mit großen Schiffen. aus + Dativ: aus Südamerika." },
+        { "de": "Äpfel werden im Sommer und im Herbst reif.", "tr": "Elmalar yazın ve sonbaharda olgunlaşır.", "analysis": "werden + sıfat = …olmak, …leşmek: reif werden." },
+        { "de": "Danach lagert man sie oft in großen Kühlhäusern.", "tr": "Sonra çoğunlukla büyük soğuk hava depolarında saklanırlar.", "analysis": "in + Dativ çoğul: das Kühlhaus → die Kühlhäuser; Dativ çoğulda -n eklenir: in großen Kühlhäusern." },
+        { "de": "Deshalb kann man das ganze Jahr frische Äpfel kaufen.", "tr": "Bu yüzden bütün yıl taze elma alınabilir.", "analysis": "'das ganze Jahr' Akkusativ'de süre bildirir (bütün yıl boyunca)." }
+      ],
+      "vocabulary": [
+        { "de": "die Frucht", "forms": "die Früchte", "tr": "meyve", "example": "Die Banane ist eine süße Frucht." },
+        { "de": "der Obstbaum", "forms": "die Obstbäume", "tr": "meyve ağacı", "example": "Im Garten stehen drei Obstbäume." },
+        { "de": "die Blüte", "forms": "die Blüten", "tr": "çiçek (ağaçta)", "example": "Im April hat der Baum viele Blüten." },
+        { "de": "das Insekt", "forms": "die Insekten", "tr": "böcek", "example": "Bienen sind nützliche Insekten." },
+        { "de": "der Kern", "forms": "die Kerne", "tr": "çekirdek", "example": "Die Kirsche hat einen harten Kern." },
+        { "de": "die Birne", "forms": "die Birnen", "tr": "armut; ampul", "example": "Die Birne ist süß und weich." },
+        { "de": "die Schale", "forms": "die Schalen", "tr": "kabuk; kâse", "example": "Die Schale der Banane ist gelb." },
+        { "de": "das Vitamin", "forms": "die Vitamine", "tr": "vitamin", "example": "Orangen haben viel Vitamin C." },
+        { "de": "beliebt", "forms": "", "tr": "sevilen, popüler", "example": "Fußball ist in Deutschland sehr beliebt." },
+        { "de": "schälen", "forms": "er schält, hat geschält", "tr": "soymak", "example": "Ich schäle die Kartoffeln." },
+        { "de": "das Schiff", "forms": "die Schiffe", "tr": "gemi", "example": "Das Schiff fährt nach Istanbul." },
+        { "de": "reif", "forms": "", "tr": "olgun", "example": "Die Tomaten sind noch nicht reif." }
+      ],
+      "mnemonics": [
+        { "de": "die Birne", "pronunciation": "birne", "association": "'bir ne?'", "story": "Armut (Birne) ağaçtan düşünce elmaya dönüp 'Bir ne oldu şimdi?' diye soruyor." },
+        { "de": "die Schale", "pronunciation": "şaale", "association": "şal", "story": "Elma soğuk depoda üşümesin diye kabuğunu (Schale) şal gibi sıkıca sarıyor." },
+        { "de": "der Kern", "pronunciation": "kern", "association": "kervan", "story": "Elmanın içine minicik bir kervan girmiş; develerin yükü hep çekirdek (Kerne)." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "wenn yan cümlesi", "rule": "Yan cümlede çekimli fiil sona gider. Yan cümle öndeyse ana cümle fiille başlar (Wenn …, wachsen …).", "example": "Wenn Insekten die Blüten bestäuben, wachsen daraus Äpfel." },
+        { "topic": "Üstünlük derecesi (Superlativ)", "rule": "Sıfat + -(e)ste: beliebt → der/die/das beliebteste; groß → der größte. Yüklemde: am beliebtesten.", "example": "Der Apfel ist das beliebteste Obst." },
+        { "topic": "Genitiv: des / der", "rule": "Eril ve nötr isimler Genitiv'de 'des' ve -s/-es alır (des Apfels); dişil ve çoğul 'der' alır.", "example": "Im Inneren des Apfels sind kleine Kerne." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Was wächst zuerst am Obstbaum?", "options": ["Blüten", "Kerne", "Blätter"], "answer": "Blüten", "explanation": "'Zuerst wachsen am Obstbaum Blüten.'", "evidence": [2] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Wer bestäubt die Blüten?", "options": ["Insekten", "Vögel", "Menschen"], "answer": "Insekten", "explanation": "Çiçekleri böcekler tozlaştırır.", "evidence": [3] },
+        { "id": "R3", "type": "true_false", "prompt": "Die Schale vom Apfel kann man nicht essen.", "answer": false, "explanation": "Yanlış: 'Die Schale kann man essen.'", "evidence": [7] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Wo sind die meisten Vitamine?", "options": ["direkt unter der Schale", "in den Kernen", "in der Mitte"], "answer": "direkt unter der Schale", "explanation": "Vitaminlerin çoğu kabuğun hemen altındadır.", "evidence": [8] },
+        { "id": "R5", "type": "true_false", "prompt": "Man kann das ganze Jahr frische Äpfel kaufen.", "answer": true, "explanation": "Doğru: Elmalar soğuk depolarda saklandığı için bütün yıl taze elma bulunur.", "evidence": [13, 14] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „die Birne“?", "options": ["armut", "şeftali", "erik"], "answer": "armut", "explanation": "die Birne = armut (ve ampul); der Pfirsich = şeftali; die Pflaume = erik. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „die Frucht“:", "options": ["die Früchte", "die Fruchten", "die Frucht"], "answer": "die Früchte", "explanation": "die Frucht → die Früchte (u → ü + -e). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Einen Apfel muss man vor dem Essen nicht ___. (soymak)", "answer": "schälen", "accept": ["schälen"], "explanation": "schälen = soymak. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "„reif“ bedeutet:", "options": ["olgun", "çürük", "ekşi"], "answer": "olgun", "explanation": "reif = olgun; faul = çürük; sauer = ekşi. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Schiff (Artikel)", "options": ["das", "der", "die"], "answer": "das", "explanation": "das Schiff, die Schiffe: nötr isim. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "Der Apfel ist das ___ Obst.", "options": ["beliebteste", "beliebter", "beliebt"], "answer": "beliebteste", "explanation": "Superlativ: das beliebteste. |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Wenn Insekten die Blüten ___, wachsen Äpfel. (bestäuben)", "answer": "bestäuben", "accept": ["bestäuben"], "explanation": "wenn yan cümlesinde fiil sonda ve özneye göre çekimli: Insekten → bestäuben. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Deshalb ___ man das ganze Jahr Äpfel kaufen.", "options": ["kann", "können", "kannst"], "answer": "kann", "explanation": "man → kann; 'Deshalb'dan sonra fiil 2. sırada. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Im Inneren ___ Apfels sind Kerne.", "options": ["des", "der", "dem"], "answer": "des", "explanation": "der Apfel → Genitiv: des Apfels. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Äpfel ___ eine rote, gelbe oder grüne Schale haben. (können)", "answer": "können", "accept": ["können"], "explanation": "Çoğul özne → können. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Welches Obst isst du am liebsten?", "promptTr": "En çok hangi meyveyi yersin?", "sample": "Am liebsten esse ich Kirschen, aber Äpfel mag ich auch." },
+        { "prompt": "Wo kaufst du Obst?", "promptTr": "Meyveyi nereden alırsın?", "sample": "Ich kaufe Obst meistens auf dem Markt, weil es dort frisch ist." },
+        { "prompt": "Isst du Äpfel mit oder ohne Schale?", "promptTr": "Elmayı kabuklu mu kabuksuz mu yersin?", "sample": "Ich esse Äpfel mit Schale, denn unter der Schale sind viele Vitamine." }
+      ],
+      "imagePrompt": "Bright flat illustration of an apple tree with blossoms and a bee, red, yellow and green apples, a cut apple showing seeds, a cargo ship and a cold storage building in the background, no text",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Apfel",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/Apfel",
+        "revision": 28762,
+        "author": "MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin A2 için hafifçe sadeleştirildi; 'befinden sich' → 'sind', 'sind zu finden' → 'findet man'.",
+        "'Immer mehr Äpfel werden von Südamerika … gebracht und hier verkauft' → 'Viele Äpfel kommen mit großen Schiffen aus Südamerika zu uns'; 'reifen' → 'werden reif'; 'werden eingelagert' → 'lagert man'.",
+        "Tireli yazımlar standart yazıma çevrildi (Obst-Baum → Obstbaum, Kern-Obst → Kernobst, Süd-Amerika → Südamerika, Kühl-Häuser → Kühlhäuser).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Apfel", "url": "https://miniklexikon.zum.de/wiki/Apfel", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 28762)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A2-09",
+      "level": "A2",
+      "category": "Eğitim",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Die Schule",
+      "titleTr": "Okul",
+      "sentences": [
+        { "de": "In einer Schule gibt es Unterricht.", "tr": "Okulda ders yapılır.", "analysis": "'es gibt' + Akkusativ. in + Dativ: in einer Schule." },
+        { "de": "Im Unterricht lernen die Schüler etwas, und die Lehrer bringen es ihnen bei.", "tr": "Derste öğrenciler bir şey öğrenir, öğretmenler de onlara bunu öğretir.", "analysis": "beibringen: kime (Dativ: ihnen) neyi (Akkusativ: es) öğretmek. Önek 'bei' sonda." },
+        { "de": "Es gibt verschiedene Schulen.", "tr": "Farklı okullar vardır.", "analysis": "Artikelsiz çoğulda sıfat -e: verschiedene Schulen." },
+        { "de": "In vielen Ländern gehört auch der Kindergarten zur Schule.", "tr": "Birçok ülkede anaokulu da okula dahildir.", "analysis": "gehören zu + Dativ: zur = zu der." },
+        { "de": "Danach gehen die Kinder in die Grundschule.", "tr": "Ardından çocuklar ilkokula gider.", "analysis": "in + Akkusativ (yön): in die Grundschule." },
+        { "de": "Ältere Schüler besuchen zum Beispiel ein Gymnasium oder eine Berufsschule.", "tr": "Daha büyük öğrenciler örneğin bir liseye ya da meslek okuluna gider.", "analysis": "besuchen + Akkusativ (doğrudan nesne, edat yok). ältere = daha büyük (alt → älter)." },
+        { "de": "In vielen Ländern müssen alle jungen Menschen eine Schule besuchen.", "tr": "Birçok ülkede bütün gençlerin okula gitmesi zorunludur.", "analysis": "alle + sıfat -en: alle jungen Menschen." },
+        { "de": "Das nennt man Schulpflicht.", "tr": "Buna zorunlu eğitim denir.", "analysis": "'Das nennt man …' = Buna … denir. Nesne (Das) başta." },
+        { "de": "In anderen Ländern können Kinder auch zu Hause lernen, aber das ist selten.", "tr": "Başka ülkelerde çocuklar evde de öğrenebilir, ama bu nadirdir.", "analysis": "zu Hause = evde (yer); nach Hause = eve (yön)." },
+        { "de": "In manchen Ländern sind die Familien sehr arm.", "tr": "Bazı ülkelerde aileler çok yoksuldur.", "analysis": "manche = bazı; Dativ çoğul: in manchen Ländern." },
+        { "de": "Dort können viele Kinder nicht zur Schule gehen, weil sie arbeiten müssen.", "tr": "Orada birçok çocuk çalışmak zorunda olduğu için okula gidemez.", "analysis": "weil yan cümlesinde çekimli fiil (müssen) en sonda, mastar ondan önce." },
+        { "de": "Das nennt man Kinderarbeit.", "tr": "Buna çocuk işçiliği denir.", "analysis": "Aynı kalıp: Das nennt man …" },
+        { "de": "Ohne Schule bleiben diese Kinder vermutlich ihr ganzes Leben arm.", "tr": "Okulsuz bu çocuklar muhtemelen bütün hayatları boyunca yoksul kalır.", "analysis": "ohne + Akkusativ. 'ihr ganzes Leben' süre bildiren Akkusativ." },
+        { "de": "Schulen gab es schon vor vielen tausend Jahren.", "tr": "Okullar binlerce yıl önce de vardı.", "analysis": "Präteritum: es gibt → es gab. vor + Dativ (zaman): vor vielen tausend Jahren." },
+        { "de": "Aber damals war die Schule sehr teuer.", "tr": "Ama o zamanlar okul çok pahalıydı.", "analysis": "Präteritum: sein → war." },
+        { "de": "Nur Kinder von reichen Eltern konnten eine Schule besuchen.", "tr": "Yalnızca zengin ailelerin çocukları okula gidebiliyordu.", "analysis": "Präteritum: können → konnten. von + Dativ çoğul: von reichen Eltern." }
+      ],
+      "vocabulary": [
+        { "de": "die Schule", "forms": "die Schulen", "tr": "okul", "example": "Meine Schule ist in der Stadtmitte." },
+        { "de": "der Unterricht", "forms": "çoğulu yok", "tr": "ders (öğretim)", "example": "Der Unterricht beginnt um acht Uhr." },
+        { "de": "der Schüler", "forms": "die Schüler", "tr": "öğrenci (okul)", "example": "Die Schüler schreiben heute einen Test." },
+        { "de": "beibringen", "forms": "er bringt bei, hat beigebracht", "tr": "öğretmek", "example": "Meine Mutter hat mir Kochen beigebracht." },
+        { "de": "verschieden", "forms": "", "tr": "farklı, çeşitli", "example": "Wir haben verschiedene Meinungen." },
+        { "de": "die Grundschule", "forms": "die Grundschulen", "tr": "ilkokul", "example": "Meine Tochter geht in die Grundschule." },
+        { "de": "das Gymnasium", "forms": "die Gymnasien", "tr": "lise (üniversiteye hazırlayan)", "example": "Nach der Grundschule geht er aufs Gymnasium." },
+        { "de": "die Berufsschule", "forms": "die Berufsschulen", "tr": "meslek okulu", "example": "In der Berufsschule lernt sie Theorie." },
+        { "de": "besuchen", "forms": "er besucht, hat besucht", "tr": "(okula) gitmek; ziyaret etmek", "example": "Wir besuchen am Sonntag unsere Oma." },
+        { "de": "die Pflicht", "forms": "die Pflichten", "tr": "zorunluluk, görev", "example": "Wählen ist ein Recht, keine Pflicht." },
+        { "de": "selten", "forms": "", "tr": "nadir, seyrek", "example": "Ich esse selten Fleisch." },
+        { "de": "arm", "forms": "", "tr": "yoksul", "example": "Die Familie ist arm, aber glücklich." },
+        { "de": "reich", "forms": "", "tr": "zengin", "example": "Er ist reich und hat drei Autos." },
+        { "de": "teuer", "forms": "", "tr": "pahalı", "example": "Die Wohnung ist zu teuer." }
+      ],
+      "mnemonics": [
+        { "de": "die Pflicht", "pronunciation": "pfliht", "association": "flit", "story": "Okula gitmek zorunluluk (Pflicht); çocuk sabah sivrisinekleri flit ile kovup sınıfa koşuyor." },
+        { "de": "selten", "pronunciation": "zeltın", "association": "zeytin", "story": "Bizim evde zeytinin bitmesi çok nadirdir (selten); dolapta her zaman üç kavanoz zeytin bekler." },
+        { "de": "beibringen", "pronunciation": "baybringın", "association": "Bay Bey", "story": "Bay Bey adlı öğretmen o kadar sabırlı ki kediye bile çarpım tablosunu öğretiyor (beibringen)." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "weil yan cümlesi", "rule": "weil (çünkü, -dığı için) yan cümlesinde çekimli fiil en sona gider. Modal fiil varsa: … arbeiten müssen.", "example": "Viele Kinder gehen nicht zur Schule, weil sie arbeiten müssen." },
+        { "topic": "Präteritum: sein, geben, können", "rule": "Geçmişi anlatırken bu fiiller çoğunlukla Präteritum kullanılır: war, gab, konnte(n).", "example": "Damals war die Schule sehr teuer." },
+        { "topic": "beibringen + Dativ + Akkusativ", "rule": "Kime öğretildiği Dativ, ne öğretildiği Akkusativ'dir. Önek 'bei' cümlenin sonuna gider.", "example": "Die Lehrer bringen den Kindern Deutsch bei." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wohin gehen die Kinder nach dem Kindergarten?", "options": ["in die Grundschule", "ins Gymnasium", "in die Berufsschule"], "answer": "in die Grundschule", "explanation": "'Danach gehen die Kinder in die Grundschule.'", "evidence": [4, 5] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Was ist die Schulpflicht?", "options": ["Alle jungen Menschen müssen eine Schule besuchen.", "Alle Lehrer müssen jeden Tag arbeiten.", "Alle Kinder müssen zu Hause lernen."], "answer": "Alle jungen Menschen müssen eine Schule besuchen.", "explanation": "Zorunlu eğitim: bütün gençler okula gitmek zorundadır.", "evidence": [7, 8] },
+        { "id": "R3", "type": "true_false", "prompt": "In anderen Ländern lernen sehr viele Kinder zu Hause.", "answer": false, "explanation": "Yanlış: Evde öğrenmek mümkün ama nadirdir.", "evidence": [9] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Warum können manche Kinder nicht zur Schule gehen?", "options": ["Sie müssen arbeiten.", "Die Schule ist zu weit.", "Sie sind zu jung."], "answer": "Sie müssen arbeiten.", "explanation": "Çok yoksul ailelerin çocukları çalışmak zorunda kalır.", "evidence": [10, 11] },
+        { "id": "R5", "type": "true_false", "prompt": "Früher war die Schule sehr teuer.", "answer": true, "explanation": "Doğru: 'Aber damals war die Schule sehr teuer.'", "evidence": [15] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „selten“?", "options": ["nadir", "sık", "her zaman"], "answer": "nadir", "explanation": "selten = nadir; oft = sık; immer = her zaman. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „das Gymnasium“:", "options": ["die Gymnasien", "die Gymnasiums", "die Gymnasiumen"], "answer": "die Gymnasien", "explanation": "-ium ile biten isimler: das Gymnasium → die Gymnasien. |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Die Lehrer ___ den Schülern etwas bei. (öğretmek)", "answer": "bringen", "accept": ["bringen"], "explanation": "beibringen: bringen … bei; çoğul özne → bringen. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Das Gegenteil von „arm“:", "options": ["reich", "teuer", "alt"], "answer": "reich", "explanation": "arm (yoksul) ↔ reich (zengin). |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Unterricht (Artikel)", "options": ["der", "die", "das"], "answer": "der", "explanation": "der Unterricht: eril isim. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "Viele Kinder gehen nicht zur Schule, weil sie arbeiten ___.", "options": ["müssen", "müsst", "musst"], "answer": "müssen", "explanation": "sie (onlar) → müssen; weil yan cümlesinde en sonda. |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Früher ___ die Schule sehr teuer. (sein, Präteritum)", "answer": "war", "accept": ["war"], "explanation": "sein → Präteritum: war. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Schulen ___ es schon vor tausend Jahren.", "options": ["gab", "gibt", "gegeben"], "answer": "gab", "explanation": "Geçmiş zaman: es gab. |" },
+        { "id": "G4", "type": "gap_fill", "prompt": "Ältere Schüler ___ ein Gymnasium. (besuchen)", "answer": "besuchen", "accept": ["besuchen"], "explanation": "Çoğul özne → besuchen. |" },
+        { "id": "G5", "type": "multiple_choice", "prompt": "Die Lehrerin bringt ___ Kindern Deutsch bei.", "options": ["den", "die", "der"], "answer": "den", "explanation": "Kime? → Dativ çoğul: den Kindern. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Welche Schule hast du besucht?", "promptTr": "Hangi okula gittin?", "sample": "Ich habe in Izmir ein Gymnasium besucht." },
+        { "prompt": "Was war dein Lieblingsfach?", "promptTr": "En sevdiğin ders hangisiydi?", "sample": "Mein Lieblingsfach war Mathematik." },
+        { "prompt": "Wie ist die Schule in deinem Land?", "promptTr": "Senin ülkende okul nasıl?", "sample": "In meinem Land gibt es zwölf Jahre Schulpflicht." }
+      ],
+      "imagePrompt": "Flat illustration of a classroom with a teacher and pupils of different ages, a kindergarten, a primary school and a vocational school building in a row outside the window, no text",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Schule",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/Schule",
+        "revision": 29673,
+        "author": "MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin A2 için sadeleştirildi; 'Gymnasium' telaffuz notu çıkarıldı.",
+        "Kinder-Arbeit bölümündeki üç cümle 'weil'li tek cümlede birleştirildi; 'Weil sie nicht zur Schule gehen, werden sie … arm bleiben' → 'Ohne Schule bleiben diese Kinder vermutlich ihr ganzes Leben arm'.",
+        "'Die Schule war damals etwas für sehr wenige Schüler … Die Eltern mussten dafür sehr reich sein' → 'Nur Kinder von reichen Eltern konnten eine Schule besuchen'.",
+        "Tireli yazımlar standart yazıma çevrildi (Kinder-Garten → Kindergarten, Grund-Schule → Grundschule, Berufs-Schule → Berufsschule, Schul-Pflicht → Schulpflicht, Kinder-Arbeit → Kinderarbeit).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Schule", "url": "https://miniklexikon.zum.de/wiki/Schule", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 29673)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A2-10",
+      "level": "A2",
+      "category": "Ev ve konut",
+      "textType": "İlan / duyuru",
+      "origin": "ozgun-ai",
+      "titleDe": "Wohnung zu vermieten",
+      "titleTr": "Kiralık daire",
+      "sentences": [
+        { "de": "Schöne 2-Zimmer-Wohnung in Bremen-Findorff zu vermieten.", "tr": "Bremen-Findorff'ta güzel, iki odalı kiralık daire.", "analysis": "'zu vermieten' = kiralık. İlan dilinde fiil ve artikel sık düşer." },
+        { "de": "Die Wohnung liegt im dritten Stock und hat 58 Quadratmeter.", "tr": "Daire üçüncü kattadır ve 58 metrekaredir.", "analysis": "Sıra sayısı + Dativ: im dritten Stock (-en). liegen = bulunmak." },
+        { "de": "Sie hat ein Wohnzimmer, ein Schlafzimmer, eine Küche und ein Bad mit Dusche.", "tr": "Bir oturma odası, bir yatak odası, bir mutfak ve duşlu bir banyosu vardır.", "analysis": "Sie = die Wohnung. mit + Dativ: mit Dusche (ilan dilinde artikelsiz)." },
+        { "de": "Es gibt einen kleinen Balkon mit Blick auf den Park.", "tr": "Parka bakan küçük bir balkon var.", "analysis": "ein + sıfat, eril Akkusativ: einen kleinen Balkon. Blick auf + Akkusativ." },
+        { "de": "Die Küche ist neu, aber ohne Waschmaschine.", "tr": "Mutfak yeni, ama çamaşır makinesi yok.", "analysis": "ohne + Akkusativ: ohne Waschmaschine." },
+        { "de": "Einen Aufzug gibt es leider nicht.", "tr": "Ne yazık ki asansör yok.", "analysis": "Nesne başa alınmış: Einen Aufzug gibt es nicht. (= Es gibt keinen Aufzug.)" },
+        { "de": "Die Miete beträgt 650 Euro warm, dazu kommen 1.300 Euro Kaution.", "tr": "Kira ısınma dahil 650 avro, buna 1.300 avro depozito eklenir.", "analysis": "betragen = tutmak (resmî). 'warm' = ısınma ve aidat dahil kira." },
+        { "de": "Die Wohnung ist ab dem 1. März frei.", "tr": "Daire 1 Mart'tan itibaren boştur.", "analysis": "ab + Dativ: ab dem ersten März." },
+        { "de": "Haustiere sind nicht erlaubt.", "tr": "Evcil hayvan yasaktır.", "analysis": "erlaubt = izinli; nicht erlaubt = yasak." },
+        { "de": "Der Supermarkt und die Straßenbahn sind nur fünf Minuten entfernt.", "tr": "Süpermarket ve tramvay yalnızca beş dakika uzaklıktadır.", "analysis": "entfernt = uzak, uzaklıkta. İki özne → sind." },
+        { "de": "Bei Interesse schreiben Sie bitte eine E-Mail an Frau Kaya.", "tr": "İlgilenenler lütfen Bayan Kaya'ya e-posta yazsın.", "analysis": "Sie-emir kipi: schreiben Sie! an + Akkusativ: an Frau Kaya." },
+        { "de": "Sehr geehrte Frau Kaya, ich interessiere mich für Ihre Wohnung.", "tr": "Sayın Bayan Kaya, dairenizle ilgileniyorum.", "analysis": "Dönüşlü fiil: sich interessieren für + Akkusativ → ich interessiere mich." },
+        { "de": "Ich arbeite als Krankenpfleger und habe keine Haustiere.", "tr": "Hemşire olarak çalışıyorum ve evcil hayvanım yok.", "analysis": "als + meslek (artikelsiz). keine + çoğul: keine Haustiere." },
+        { "de": "Kann ich die Wohnung am Samstag besichtigen?", "tr": "Daireyi cumartesi günü görebilir miyim?", "analysis": "Evet/hayır sorusu modal fiille başlar. Günlerle 'am'." },
+        { "de": "Mit freundlichen Grüßen, Tarek Haddad", "tr": "Saygılarımla, Tarek Haddad", "analysis": "Resmî e-posta kapanışı: Mit freundlichen Grüßen." }
+      ],
+      "vocabulary": [
+        { "de": "die Wohnung", "forms": "die Wohnungen", "tr": "daire, ev", "example": "Unsere Wohnung hat drei Zimmer." },
+        { "de": "vermieten", "forms": "er vermietet, hat vermietet", "tr": "kiraya vermek", "example": "Herr Lang vermietet seine Wohnung." },
+        { "de": "der Stock", "forms": "die Stockwerke", "tr": "kat", "example": "Wir wohnen im zweiten Stock." },
+        { "de": "der Quadratmeter", "forms": "die Quadratmeter", "tr": "metrekare", "example": "Das Zimmer hat 20 Quadratmeter." },
+        { "de": "der Balkon", "forms": "die Balkone / die Balkons", "tr": "balkon", "example": "Im Sommer frühstücken wir auf dem Balkon." },
+        { "de": "der Aufzug", "forms": "die Aufzüge", "tr": "asansör", "example": "Der Aufzug ist kaputt." },
+        { "de": "die Miete", "forms": "die Mieten", "tr": "kira", "example": "Die Miete ist jeden Monat am Ersten fällig." },
+        { "de": "die Kaution", "forms": "die Kautionen", "tr": "depozito", "example": "Die Kaution bekommt man am Ende zurück." },
+        { "de": "frei", "forms": "", "tr": "boş; serbest", "example": "Ist der Platz hier frei?" },
+        { "de": "erlaubt", "forms": "", "tr": "izinli, serbest", "example": "Rauchen ist hier nicht erlaubt." },
+        { "de": "entfernt", "forms": "", "tr": "uzaklıkta", "example": "Der Bahnhof ist zwei Kilometer entfernt." },
+        { "de": "sich interessieren für", "forms": "er interessiert sich, hat sich interessiert", "tr": "…ile ilgilenmek", "example": "Ich interessiere mich für Musik." },
+        { "de": "besichtigen", "forms": "er besichtigt, hat besichtigt", "tr": "gezip görmek", "example": "Wir besichtigen morgen das Museum." }
+      ],
+      "mnemonics": [
+        { "de": "die Miete", "pronunciation": "miite", "association": "mide", "story": "Kira (Miete) ödeme günü yaklaşınca Tarek'in midesi kazınmaya başlıyor; midesi bile 'Ödedin mi?' diye guruldar." },
+        { "de": "die Kaution", "pronunciation": "kautsyoon", "association": "kavun", "story": "Ev sahibi depozito (Kaution) olarak para yerine bir kamyon kavun istiyor; Tarek balkonu kavunla dolduruyor." },
+        { "de": "besichtigen", "pronunciation": "bezihtigın", "association": "bez", "story": "Tarek daireyi gezerken (besichtigen) elinde bir bezle her köşeyi silip bakıyor; ev sahibi şaşkın." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "Sıra sayıları + Dativ", "rule": "Sıra sayıları sıfat gibi çekilir: im dritten Stock, ab dem ersten März. Yazıda nokta konur: der 1. März.", "example": "Die Wohnung liegt im dritten Stock." },
+        { "topic": "Dönüşlü fiil: sich interessieren für", "rule": "Dönüşlü zamir özneye göre değişir: ich interessiere mich, du interessierst dich, er interessiert sich. für + Akkusativ.", "example": "Ich interessiere mich für Ihre Wohnung." },
+        { "topic": "Akkusativ'de ein + sıfat", "rule": "Eril isim Akkusativ'de: einen + sıfat -en (einen kleinen Balkon). Olumsuz: keinen Aufzug.", "example": "Es gibt einen kleinen Balkon." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wie groß ist die Wohnung?", "options": ["58 Quadratmeter", "85 Quadratmeter", "50 Quadratmeter"], "answer": "58 Quadratmeter", "explanation": "'Die Wohnung … hat 58 Quadratmeter.'", "evidence": [2] },
+        { "id": "R2", "type": "true_false", "prompt": "Die Wohnung hat einen Aufzug.", "answer": false, "explanation": "Yanlış: 'Einen Aufzug gibt es leider nicht.'", "evidence": [6] },
+        { "id": "R3", "type": "multiple_choice", "prompt": "Wie viel kostet die Miete?", "options": ["650 Euro warm", "1.300 Euro warm", "560 Euro kalt"], "answer": "650 Euro warm", "explanation": "Kira ısınma dahil 650 avro; 1.300 avro depozitodur.", "evidence": [7] },
+        { "id": "R4", "type": "true_false", "prompt": "Man darf in der Wohnung eine Katze haben.", "answer": false, "explanation": "Yanlış: 'Haustiere sind nicht erlaubt.'", "evidence": [9] },
+        { "id": "R5", "type": "multiple_choice", "prompt": "Was möchte Tarek am Samstag machen?", "options": ["die Wohnung besichtigen", "den Mietvertrag unterschreiben", "umziehen"], "answer": "die Wohnung besichtigen", "explanation": "Tarek daireyi cumartesi görmek istiyor.", "evidence": [14] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „die Miete“?", "options": ["kira", "depozito", "fatura"], "answer": "kira", "explanation": "die Miete = kira; die Kaution = depozito; die Rechnung = fatura. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „der Aufzug“:", "options": ["die Aufzüge", "die Aufzugs", "die Aufzugen"], "answer": "die Aufzüge", "explanation": "der Aufzug → die Aufzüge (u → ü). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Die Wohnung liegt im dritten ___. (kat)", "answer": "Stock", "accept": ["Stock", "Stockwerk"], "explanation": "der Stock / das Stockwerk = kat. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was bedeutet „besichtigen“?", "options": ["gezip görmek", "kiralamak", "temizlemek"], "answer": "gezip görmek", "explanation": "besichtigen = (ev, müze) gezip görmek; mieten = kiralamak. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "„Haustiere sind nicht erlaubt“ bedeutet:", "options": ["Evcil hayvan yasak.", "Evcil hayvan zorunlu.", "Evcil hayvan ücretsiz."], "answer": "Evcil hayvan yasak.", "explanation": "nicht erlaubt = izin yok, yasak. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "Die Wohnung liegt im ___ Stock.", "options": ["dritten", "dritte", "drei"], "answer": "dritten", "explanation": "im (in dem) + sıra sayısı -en: im dritten Stock. |" },
+        { "id": "G2", "type": "multiple_choice", "prompt": "Es gibt einen ___ Balkon.", "options": ["kleinen", "kleine", "kleiner"], "answer": "kleinen", "explanation": "einen + sıfat -en (eril Akkusativ). |" },
+        { "id": "G3", "type": "gap_fill", "prompt": "Ich interessiere ___ für Ihre Wohnung. (dönüşlü zamir)", "answer": "mich", "accept": ["mich"], "explanation": "ich → mich. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Es gibt ___ Aufzug.", "options": ["keinen", "nicht", "kein"], "answer": "keinen", "explanation": "İsmi 'kein' olumsuzlar; eril Akkusativ → keinen. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "___ ich die Wohnung am Samstag besichtigen? (können)", "answer": "Kann", "accept": ["Kann"], "explanation": "ich → kann; soru fiille başlar. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Wie wohnst du?", "promptTr": "Nasıl bir evde oturuyorsun?", "sample": "Ich wohne in einer kleinen Wohnung im ersten Stock." },
+        { "prompt": "Was ist dir bei einer Wohnung wichtig?", "promptTr": "Bir evde senin için ne önemli?", "sample": "Mir ist ein Balkon wichtig, und die Miete darf nicht zu hoch sein." },
+        { "prompt": "Wie viele Zimmer hat deine Wohnung?", "promptTr": "Evin kaç odalı?", "sample": "Meine Wohnung hat zwei Zimmer, eine Küche und ein Bad." }
+      ],
+      "imagePrompt": "Flat illustration of a small apartment floor plan feel: living room, bedroom, kitchen and bathroom, a small balcony facing a park, a tram stop nearby, a man reading an advert on his phone, no readable text",
+      "source": null,
+      "modifications": [],
+      "license": "Satzheft özgün metin (lisans kararı proje sahibine ait)",
+      "factChecks": [],
+      "verificationStatus": "Yapay zekâ ile yazılmış özgün metin; kişiler ve olaylar kurgusal. Dil kontrolü: uzman incelemesi bekliyor."
     }
   ]
 }
