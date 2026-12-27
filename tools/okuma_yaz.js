@@ -24,7 +24,7 @@ const ROOT = path.join(__dirname, '..'), DIR = path.join(ROOT, 'okuma'), KDIR = 
 const META = JSON.parse(fs.readFileSync(path.join(KDIR, '_meta.json'), 'utf8'));
 const BYSA = 'https://creativecommons.org/licenses/by-sa/4.0/deed.de', ON = '2026-12-27';
 const ADDED = 'Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.';
-const AI_LIC = 'Satzheft özgün metin (lisans kararı proje sahibine ait)';
+const AI_LIC = 'CC BY-SA 4.0'; // özgün metinler kütüphanenin geri kalanıyla aynı lisansla yayımlanır (proje sahibinin kararı, 2026-12-27)
 const SEC = { metin: 'sentences', kelime: 'vocabulary', cagrisim: 'mnemonics', gramer: 'grammarAnalysis', oku: 'readingQuestions', kelimeal: 'vocabularyExercises', grameral: 'grammarExercises', konusma: 'speakingExercises' };
 const range = s => s.split(',').flatMap(p => { const [a, b] = p.trim().split('-').map(Number); return b ? Array.from({ length: b - a + 1 }, (_, i) => a + i) : [a]; });
 const metaSrc = key => {

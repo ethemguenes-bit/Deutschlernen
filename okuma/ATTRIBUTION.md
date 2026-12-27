@@ -59,7 +59,7 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 ## OK-A1-05 · Einladung zum Hoffest
 
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
-- Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
+- Lisans: CC BY-SA 4.0
 
 ## OK-A1-06 · Katzen
 
@@ -117,7 +117,7 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 ## OK-A1-10 · Am Bahnhof
 
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
-- Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
+- Lisans: CC BY-SA 4.0
 
 ## OK-A1-11 · Der Geburtstag
 
@@ -148,7 +148,7 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 ## OK-A1-13 · Ich bin krank
 
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
-- Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
+- Lisans: CC BY-SA 4.0
 
 ## OK-A1-14 · Woher kommst du?
 
@@ -165,7 +165,7 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 ## OK-A1-15 · Maras Woche
 
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
-- Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
+- Lisans: CC BY-SA 4.0
 
 ## OK-A2-01 · Ein Gang durch die Wohnung
 
@@ -225,7 +225,7 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 ## OK-A2-05 · Beim Arzt
 
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
-- Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
+- Lisans: CC BY-SA 4.0
 
 ## OK-A2-06 · Das Fahrrad
 
@@ -282,7 +282,7 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 ## OK-A2-10 · Wohnung zu vermieten
 
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
-- Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
+- Lisans: CC BY-SA 4.0
 
 ## OK-A2-11 · Die Feuerwehr
 
@@ -411,7 +411,7 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 ## OK-B1-05 · Das Vorstellungsgespräch
 
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
-- Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
+- Lisans: CC BY-SA 4.0
 
 ## OK-B1-06 · Müll und Recycling
 
@@ -467,7 +467,7 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 ## OK-B1-10 · Ein Termin beim Bürgeramt
 
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
-- Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
+- Lisans: CC BY-SA 4.0
 
 ## OK-B1-11 · Der Euro
 
@@ -512,7 +512,7 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 ## OK-B1-14 · Leserbrief: Autos raus aus der Innenstadt?
 
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
-- Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
+- Lisans: CC BY-SA 4.0
 
 ## OK-B1-15 · Der Rhein
 

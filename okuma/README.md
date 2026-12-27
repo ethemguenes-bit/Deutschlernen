@@ -20,7 +20,9 @@ Uygulamanın yüklediği `okumaveri.js` de aynı komutla üretilir. Test: `node 
 
 - `acik-lisans-uyarlama`: CC BY-SA 4.0 / CC BY 4.0 / CC0 kaynaktan uyarlama. `source` alanı (yayıncı, sayfa, yazarlar, lisans bağlantısı, erişim tarihi) ve `modifications` listesi zorunlu. CC BY-SA kaynaktan yapılan uyarlama da CC BY-SA 4.0 lisanslıdır.
 - `kamu-mali-uyarlama`: telif süresi dolmuş eserden uyarlama. Kaynak künyesi zorunlu.
-- `ozgun-ai`: yapay zekâ ile yazılmış özgün metin. `source` her zaman `null`; uydurma kaynak yazılmaz.
+- `ozgun-ai`: yapay zekâ ile yazılmış özgün metin. `source` her zaman `null`; uydurma kaynak yazılmaz. Bu metinler de kütüphanenin geri kalanı gibi CC BY-SA 4.0 lisanslıdır (proje sahibinin kararı, 2026-12-27).
+
+Kelime sayısı rehber aralığın biraz altında kalan birkaç metin (A2-07, B1-02, B1-09, B1-10) proje sahibinin onayıyla bu hâliyle tutuluyor; derleme aracı bunlar için yalnızca uyarı verir.
 
 NC, ND ve lisansı belirsiz içerik kabul edilmez. Goethe, telc, DW, Hueber ve Klett içeriği kullanılmaz. Derleme aracı bu kuralları denetler; biri bozulursa durur.
 

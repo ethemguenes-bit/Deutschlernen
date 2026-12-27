@@ -116,7 +116,7 @@ fs.writeFileSync(path.join(ROOT, 'okumaveri.js'), js);
 const sources = texts.filter(t => t.source).map(t => ({ id: t.id, titleDe: t.titleDe, origin: t.origin, ...t.source, modifications: t.modifications }));
 fs.writeFileSync(path.join(DIR, 'sources.json'), JSON.stringify(sources, null, 2) + '\n');
 const lic = {};
-for (const t of texts) { const k = t.source ? t.source.license : t.license; (lic[k] = lic[k] || { count: 0, texts: [], url: t.source ? t.source.licenseUrl : null }).count++; lic[k].texts.push(t.id); }
+for (const t of texts) { const k = t.source ? t.source.license : t.license; (lic[k] = lic[k] || { count: 0, texts: [], url: OPEN[k] || (t.source ? t.source.licenseUrl : null) }).count++; lic[k].texts.push(t.id); }
 fs.writeFileSync(path.join(DIR, 'licenses.json'), JSON.stringify({ accepted: Object.keys(OPEN).concat(['Gemeinfrei (Public Domain)']), rejected: ['CC BY-NC*', 'CC BY-ND*', 'Alle Rechte vorbehalten', 'belirsiz lisans'], used: lic }, null, 2) + '\n');
 for (const lv of LEVELS) { const L = report.texts.filter(x => x.level === lv); report.levels[lv] = { texts: L.length, words: L.map(x => x.words), questions: L.length * 15, speaking: L.length * 3 }; }
 report.totals = { texts: texts.length, questions: texts.length * 15, speaking: texts.length * 3,
