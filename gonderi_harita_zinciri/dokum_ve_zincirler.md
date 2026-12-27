@@ -154,3 +154,29 @@ Render kodu: `harita.py` (`CHAIN=1..8`). Çıktılar `harita_zinciri_1..8.mp4`: 
 - Feti Yıldız kaynağındaki kanal logosu ve eski altyazılar kadrajın dışında.
 - Her kesit, bitmiş videoda otomatik dökümle kontrol edildi; kırpılan kelime yok.
 - Doğrulanacak: Eyüp Birinci'nin "zorlamaya" kelimesi otomatik dökümde net değil.
+
+## Konu ayrımı düzeltmesi (izleyici yorumu üzerine)
+Kural: bir zincirde yalnızca aynı mağdur grubunun konuşmaları yer alır. Farklı gruplar (KHK, askerî öğrenciler, hasta mahpuslar) aynı videoda kullanılmaz.
+
+Değişiklikler:
+- **Kaldırılan zincirler:**
+  - Eski 7 (KHK + hasta mahpus): kaldırıldı.
+  - 9 ve 10 (askerî öğrenciler + KHK/genel): kaldırıldı.
+  - Eski 8 (vitamin + soru önergeleri): kaldırıldı.
+- **3. zincir – Cezaevinde Ölümler (14,9 sn):** yalnızca hasta mahpus konuşmaları.
+  1. Kanko: "Bir kısmı hemen cezaevinde hayatlarını kaybediyorlar."
+  2. Eyüp Birinci: "…Çünkü yavaş yavaş ölüme doğru giden bir süreç."
+  3. Kanko: "Yoksa Türkiye bu ayıptan… kurtulamayacaktır."
+- **4. zincir – Yardıma Muhtaçlar (15,1 sn):**
+  1. Eyüp Birinci: "Eşim şu anda içeride şahsi işlerini bile görmekte zorlanıyor. Çok halsiz, yerinden kalkamıyor."
+  2. Kanko: "Bir kısmı kendi başına artık idare edemiyor. Mutlaka yardıma ihtiyacı var."
+  3. Eyüp Birinci: "Bir de hastalıkla mücadele ediyor. Her gün daha kötüye doğru gidiyor."
+- **7. zincir – Sevk Bekliyorlar (12,3 sn):**
+  1. Eyüp Birinci: "Kurum doktoru herhangi bir şey yapmadı, sevki yapmadı."
+  2. Kanko: "Onların hastaneye götürülmesi, tedavi edilmeleri, Adli Tıp Kurumu süreçlerinin hızlandırılması…"
+- **Değişmeyenler:**
+  - 1, 2: hasta mahpuslar.
+  - 5: KHK ve beraat.
+  - 6: AİHM kararları.
+
+Güncel set: 7 video (1–7). Elif Esen'in tek başına videosu `gonderi_elif_esen/` klasöründe duruyor.
