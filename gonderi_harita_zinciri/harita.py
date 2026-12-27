@@ -22,18 +22,19 @@ def eio(x): return x * x * (3 - 2 * x)
 SRC = dict(
     kanko=R + 'gonderi_335_hasta_mahpus/kaynak.mp4', eyup=R + 'gonderi_asuman_nefes/kaynak.mp4',
     gerger=R + 'video_tbmm_soru_onergeleri/soru_onergeleri_cevapsiz.mp4', beraat=R + 'video_beraat_edenler/beraat_50sn_hep_kaybederiz.mp4',
-    feti=R + 'gonderi_feti_yildiz/kaynak.mp4')
+    feti=R + 'gonderi_feti_yildiz/kaynak.mp4', esen=R + 'gonderi_elif_esen/kaynak.mp4')
 WHO = dict(
     kanko=('Prof. Dr. Mühip Kanko', 'YENİ PARTİ Kocaeli Milletvekili', 'ANKARA · TBMM'),
     eyup=('Eyüp Birinci', 'Eşi Asuman Birinci için konuşuyor', 'ANTALYA · CEZAEVİ ÖNÜ'),
     gerger=('Ömer Faruk Gergerlioğlu', 'Milletvekili · TBMM Genel Kurulu', 'ANKARA · TBMM'),
     beraat=('Milletvekili', 'TBMM Genel Kurulu', 'ANKARA · TBMM'),
-    feti=('Feti Yıldız', 'MHP · TBMM Genel Kurulu', 'ANKARA · TBMM'))
+    feti=('Feti Yıldız', 'MHP · TBMM Genel Kurulu', 'ANKARA · TBMM'),
+    esen=('Elif Esen', 'Milletvekili · TBMM Genel Kurulu', 'ANKARA · TBMM'))
 def crop_box(sp, st):
     if sp == 'kanko':
         k = ap(st, 36, 8); cx = 548 + 44 * k; s = 440 + 250 * k; y0 = 105 * (1 - k)
         return (int(cx - s / 2), int(y0), int(cx + s / 2), int(y0 + s))
-    return dict(eyup=(0, 40, 464, 504), gerger=(80, 290, 1000, 1210), beraat=(300, 625, 775, 1100), feti=(60, 165, 670, 775))[sp]
+    return dict(eyup=(0, 40, 464, 504), gerger=(80, 290, 1000, 1210), beraat=(300, 625, 775, 1100), feti=(60, 165, 670, 775), esen=(50, 0, 670, 620))[sp]
 
 C = {  # zincir: başlık, kesitler (konuşmacı, başla, bitir, altyazı), kapanış
  '1': ('AĞIR HASTA MAHPUSLAR', [('kanko', 20.86, 25.3, 'Bunlardan 335 tanesi çok ağır derecede hasta.'),
@@ -57,6 +58,10 @@ C = {  # zincir: başlık, kesitler (konuşmacı, başla, bitir, altyazı), kapa
        ('feti', 5.43, 7.6, 'İnsan adalet duygusuyla doğar.')], 'Adalet|geç kalmasın.'),
  '8': ('CEVAPSIZ SORULAR', [('eyup', 59.4, 64.25, '"B12 vitamini yazın" dediğinde de "Ben vitamin yazmam" dedi. "Biz ne yapacağız içeride?"'),
        ('gerger', 43.19, 51.95, 'Kendisine tüm milletvekillerinin soru önergelerine niye cevap vermediğini, Meclisi niye umursamadığını sordum, cevap veremedi.')], 'Sorular|cevap bekliyor.'),
+ '9': ('BİREYSEL SORUMLULUK', [('esen', 23.69, 30.46, 'Ancak her sanığın bireysel ceza sorumluluğunun titizlikle belirlenmesi hukuk devletinin gereğidir.'),
+       ('feti', 20.3, 26.5, 'Temel hak ve özgürlüklerin güvencesi sadece ve sadece yüce yargıdır.')], 'Her sanık için|bireysel sorumluluk.'),
+ '10': ('DOSYALAR YENİDEN', [('esen', 11.43, 20.1, 'Askerî öğrencilerin, erlerin ve kursiyer teğmenlerin aileleri, dosyaların yeniden adaletle değerlendirilmesini talep ediyorlar.'),
+       ('beraat', 25.1, 28.29, 'Bu insanların üzerine giderse hep insan kaybederiz.')], 'Dosyalar|adaletle değerlendirilsin.'),
 }
 CH = os.environ.get('CHAIN', '1'); TITLE, CL, CLOSE = C[CH]
 SC = SCR + f'r{CH}/'; os.makedirs(SC, exist_ok=True)
