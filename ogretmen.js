@@ -15,7 +15,7 @@ function ogrZayif() {
   return Object.entries(n).filter(([k]) => GK_BY[k]).sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1)).slice(0, 5).map(x => x[0]);
 }
 async function ogrIstek(yol, govde, kod = ogrAyar().kod) {
-  let r; try { r = await fetch(OGR_SUNUCU.replace(/\/$/, '') + yol, { method: govde ? 'POST' : 'GET', headers: { authorization: 'Bearer ' + kod, ...(govde ? { 'content-type': 'application/json' } : {}) }, ...(govde ? { body: JSON.stringify(govde) } : {}), signal: AbortSignal.timeout(75000), referrerPolicy: 'no-referrer', credentials: 'omit' }); } catch (e) { return { hata: 'ag' }; }
+  let r; try { r = await fetch(OGR_SUNUCU.replace(/\/$/, '') + yol, { method: govde ? 'POST' : 'GET', headers: { authorization: 'Bearer ' + kod, ...(govde ? { 'content-type': 'application/json' } : {}) }, ...(govde ? { body: JSON.stringify(govde) } : {}), ...(AbortSignal.timeout ? { signal: AbortSignal.timeout(75000) } : {}), referrerPolicy: 'no-referrer', credentials: 'omit' }); } catch (e) { return { hata: 'ag' }; }
   try { const o = await r.json(); return r.ok || o.hata ? o : { hata: 'sunucu' }; } catch (e) { return { hata: 'sunucu' }; }
 }
 async function ogrDurum(kod) {

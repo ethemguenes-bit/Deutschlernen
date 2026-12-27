@@ -226,7 +226,7 @@ function b1dSpeak(T, done) {
   const segs = window.B1D_KEY[b1dCur().ex].tracks[T.id], tok = {}, rate = 0.95;
   B1P.tok = tok; const live = () => B1P && B1P.tok === tok;
   // Uzun cümleler bazı tarayıcılarda yarıda kesilir: cümle cümle oku, konuşmacı sırasını koru.
-  const parts = segs.flatMap(g => g.text_de.split(/(?<=[.!?])\s+(?=[A-ZÄÖÜ„])/).map(t => ({ sp: g.speaker, t })));
+  const parts = segs.flatMap(g => g.text_de.replace(/([.!?])\s+(?=[A-ZÄÖÜ„])/g, '$1\u0000').split('\u0000').map(t => ({ sp: g.speaker, t })));
   const expect = T.words / (2.7 * rate), t0 = Date.now();
   let started = false, ended = false;
   const finish = (ok, why) => { if (ended || !live()) return; ended = true; clearTimeout(B1P.guard); done(ok, why); };

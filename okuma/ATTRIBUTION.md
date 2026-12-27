@@ -248,6 +248,7 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 - Erişim: 2026-12-27
 - Uyarlamanın lisansı: CC BY-SA 4.0
 - Değişiklikler:
+  - Düzeltme: tek hücre 'Wabe' yerine 'Kammer' olarak anıldı; Wabe, hücrelerin oluşturduğu bütündür.
   - Cümleler A2 için birleştirildi ve yeniden düzenlendi; tireli yazımlar standart yazıma çevrildi (Hinter-Leib → Hinterleib, Bienen-Stock → Nest).
   - 'Den Honig würgen sie wieder heraus …' cümlesi çıkarıldı; 'In ihrem Körper machen sie daraus Honig' olarak sadeleştirildi.
   - 'dunkel-braun' renk bilgisi çıkarıldı.
@@ -516,6 +517,7 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 - Erişim: 2026-12-27
 - Uyarlamanın lisansı: CC BY-SA 4.0
 - Değişiklikler:
+  - Düzeltme: 'Der Osten gehörte zur Sowjetunion' → 'stand unter der Kontrolle der Sowjetunion' (Doğu Berlin Sovyet işgal bölgesiydi, Sovyetler Birliği'nin parçası değildi).
   - Yaklaşık 570 kelimelik madde B1 için yaklaşık 300 kelimeye kısaltıldı ve yeniden düzenlendi.
   - Macaristan üzerinden kaçış bölümü çıkarıldı.
   - Eklendi: '3. Oktober 1990' tarihi (Klexikon 'Wiedervereinigung' maddesine göre).

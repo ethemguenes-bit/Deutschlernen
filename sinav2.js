@@ -15,7 +15,7 @@ function s2Stop() { try { if (speech.synth) speech.synth.cancel(); if (speech.tt
 /* ---------- ses: cümle cümle, diyalogda iki ses ---------- */
 function s2Parts(t, it, ii) {
   if (Array.isArray(it.x)) return it.x.map(([w, x]) => ({ t: x, v: w === 'A' ? 0 : 1, d: 1 }));
-  return it.x.split(/(?<=\D[.!?:])(?<!\bDr\.)\s+/).map(x => ({ t: x, v: t.n === 4 ? ii % 2 : 0 }));
+  return it.x.replace(/(\D[.!?:])\s+/g, (m, a, i, t) => a === 'r.' && /(^|\W)D$/.test(t.slice(0, i)) ? m : a + '\u0000').split('\u0000').map(x => ({ t: x, v: t.n === 4 ? ii % 2 : 0 }));
 }
 function s2Speak(parts, slow, onEnd) {
   const rate = (S.settings.rate || 0.9) * (slow ? 0.8 : 1);
@@ -153,7 +153,7 @@ function viewS2RueckQ() {
 /* ---------- Goethe B1 Schreiben 2: görüş yazısı ---------- */
 const S2_PH = [['Ich bin der Meinung, dass …', 'Ich bin der Meinung, dass '], ['Meiner Meinung nach …', 'Meiner Meinung nach '], ['Einerseits … andererseits …', 'Einerseits '], ['Andererseits …', 'Andererseits '], ['Zum Beispiel …', 'zum Beispiel '], ['Außerdem …', 'Außerdem '], ['Deshalb finde ich …', 'Deshalb finde ich '], ['Zusammenfassend …', 'Zusammenfassend kann man sagen, dass ']];
 function s2GChecks(text) {
-  const low = ' ' + text.toLowerCase() + ' ', sents = text.split(/(?<=[.!?])\s+/).filter(x => x.trim()), lastS = (sents[sents.length - 1] || '').toLowerCase(), w = s2Words(text).length;
+  const low = ' ' + text.toLowerCase() + ' ', sents = cumleBol(text).filter(x => x.trim()), lastS = (sents[sents.length - 1] || '').toLowerCase(), w = s2Words(text).length;
   return [
     [/(ich finde|meiner meinung nach|ich bin (nicht )?(ganz )?(der|derselben) meinung|ich denke|ich glaube|ich sehe das|ich stimme|für mich|ich verstehe)/.test(low), 'Kendi görüşün (Ich finde …, Meiner Meinung nach …)'],
     [/\b(weil|denn|da|deshalb|darum|deswegen)\b/.test(low), 'Bir neden (weil, denn, deshalb)'],
@@ -267,7 +267,7 @@ function s2Handle(t, a) {
   if (a === 's2gdone') { const g = s2St().gm[S2G]; if (!g || !s2Words(g.text || '').length) { toast('Önce birkaç cümle yaz'); return true; } g.done = 1; markAct(); save(); render(); $('#main').scrollTop = 0; window.scrollTo(0, 0); return true; }
   if (a === 's2gredo') { delete s2St().gm[S2G]; save(); render(); return true; }
   /* sunum */
-  if (a === 's2pall' && S2P) { const p = G_PRAES.find(x => x.id === S2P.id); s2Speak(p.s.flatMap(x => x.split(/(?<=[.!?])\s+/)).map(x => ({ t: x, v: 0 })), false); return true; }
+  if (a === 's2pall' && S2P) { const p = G_PRAES.find(x => x.id === S2P.id); s2Speak(p.s.flatMap(x => cumleBol(x)).map(x => ({ t: x, v: 0 })), false); return true; }
   if (a === 's2prun' && S2P) { s2Stop(); S2P = { id: S2P.id, run: true, step: 0, start: Date.now(), hint: false }; render(); return true; }
   if (a === 's2phint' && S2P) { S2P.hint = !S2P.hint; render(); return true; }
   if (a === 's2pnext' && S2P) { if (S2P.step < 4) { S2P.step++; S2P.hint = false; render(); return true; } S2P.fin = Date.now() - S2P.start; S2P.run = false; s2St().gp[S2P.id] = 1; markAct(); save(); render(); return true; }

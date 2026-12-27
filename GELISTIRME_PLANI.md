@@ -178,10 +178,30 @@ Teknik plan ve kurulum adımları: [`sunucu/ogretmen/README.md`](sunucu/ogretmen
 - Android uygulamasında mikrofon izni yoktur; orada cevap yazılır.
 - Mikrofon yalnız taklit konuşma tanımayla denendi.
 
-## Faz 7 · Son denetim
+## Faz 7 raporu · v156
 
-- Açılış süresi, klavye ve ekran okuyucu, kontrast, renk körlüğü, 320 px, eski cihazlar, sürüm geçişi.
-- Seviye başına örneklemle dil denetimi (`inceleme/` listesi) ve öğretmen incelemesi için dışa aktarım.
+### Erişilebilirlik ve eski cihazlar
+- Klavye ve ekran okuyucu: içeriğe geç bağlantısı, ekran değişince başlığa ve cevaptan sonra geri bildirime odak, pencerede odak tuzağı ve kapanınca geri dönüş, ekrana göre sayfa başlığı, etiketsiz kutulara etiket, başlık düzeyleri.
+- Kontrast: açık temada yeşil, kırmızı ve kehribar koyulaştırıldı. Doğru/yanlış artık ✓/✗ ile de gösterilir (kırmızı–yeşil renk körlüğü benzetimiyle bakıldı).
+- Eski Safari'de sınav bölümlerini tümüyle durduran düzenli ifadeler kaldırıldı; `color-mix` bilmeyen tarayıcı için yedek renkler eklendi.
+- Yazı tipleri uygulamanın içine alındı: çevrimdışı çalışır, Google'a istek gitmez.
+
+### Açılış
+- Hikâye ve okuma metinleri yalnız açıldığında yüklenir; yüklenemezse "Yeniden dene" çıkar. Yavaş telefon benzetiminde (işlemci 6 kat yavaş, yaklaşık 4 Mbit/s) ilk ziyaret 3,5–3,7 saniyeden 3,1–3,2 saniyeye indi. Asıl süreyi büyük `index.html` alır; onu bölmek ayrı bir iştir.
+
+### Dil denetimi (yapay zekâ okuması; uzman onayı değildir)
+- Baştan sona okunan: 25 özgün hikâye, 60 okuma metni, mesleki kalıp ve diyaloglar, hafıza kartlarının örnek cümleleri. Örneklem: 70 soru ve 5 ders (seviye başına 14 + 1).
+- Düzeltilen: yaklaşık 30 yer. Önemlileri: OK-A2-15'te anlamı ters çeviri (Ona → Bana âşık); OK-B1-04'te tarih yanlışı (Doğu Berlin Sovyetler Birliği'nin parçası değildi); OK-A2-02'de Wabe/hücre karışması; bağlamı olmayan üç soru (SB-03103–03105); "Afedersiniz" yazımı; B2 ve C1 hikâyelerinde bozuk Türkçe cümleler.
+- Öğretmen listesi (`inceleme/`): eski 15 ders ve 100 soru aynı kaldı, eski işaretler korunur; 26 yeni kart eklendi (okuma metni, mesleki diyalog ve kalıp, hafıza kartı).
+
+### Kayıtlar
+- Kayıt biçimi ve kimlikler değişmedi. v152 ve v155'ten v156'ya geçiş, ilerleme kaydıyla sınandı.
+
+### Çözülmeyenler
+- Hiçbir öğretmen ya da dil uzmanı içeriği incelemedi. 3877 sorunun ve 144 dersin bu turda yalnız örneklemi okundu.
+- Gerçek ekran okuyucu (TalkBack, VoiceOver) ve gerçek eski telefon kullanılmadı; axe-core ve tarayıcı benzetimiyle bakıldı.
+- Bazı bilgi metinlerindeki sayılar kaynağın tarihinden kalmadır (örneğin OK-B1-08'de internet kullanan kişi sayısı).
+- Konuşma öğretmeni (Faz 6) hâlâ kapalı; sunucu kurulmadı.
 
 ---
 

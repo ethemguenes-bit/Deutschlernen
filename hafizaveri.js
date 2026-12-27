@@ -37,7 +37,7 @@ die Suppe|di: zupı|sopa|🍲🪵👵|Nine _çorbayı_ *sopayla* karıştırıyo
 das Salz|das zalts|salsa|🧂💃🕺|_Tuzluk_ *salsa* yapıyor, her dönüşünde yemeğe biraz tuz düşüyor.
 der Zucker|de:r tsukır|çukur|🍬🕳️🐜|Karınca _şeker_ dolu *çukura* düşmüş: “Sakın beni kurtarmayın!”
 der Reis|de:r rays|reis|🍚⛵🧔|*Reis* gemisiyle _pirinç_ denizine açılmış, kürek yerine kaşık çekiyor.|Ich koche heute Reis mit Gemüse.|Bugün sebzeli pilav yapıyorum.
-die Birne|di: birnı|birine|🍐🤕💕|_Armut_ ağaçtan *birine* düşmüş, ikisi de ilk görüşte âşık olmuş.|Diese Birne ist noch hart.|Bu armut daha sert.
+die Birne|di: birnı|birine|🍐🤕💕|_Armut_ ağaçtan *birine* düşmüş, ikisi de ilk görüşte âşık olmuş.|Diese Birne ist noch hart.|Bu armut hâlâ sert.
 die Hose|di: ho:zı|hoca|👖🐴👳|Nasreddin *Hoca* _pantolonunu_ eşeğe giydirmiş, iki paça daha arıyor.
 der Rock|de:r rok|rok|👗🎸🤘|_Etek_ gitarı kapmış, *rok* konserinde sahneyi sallıyor.|Der Rock ist mir zu kurz.|Etek bana fazla kısa.
 der Mantel|de:r mantıl|mantı|🧥🥟🥶|_Paltonun_ cepleri sıcak *mantı* dolu; üşüyen elini sokup bir tane atıştırıyor.|Zieh den Mantel an, es ist kalt.|Paltonu giy, hava soğuk.

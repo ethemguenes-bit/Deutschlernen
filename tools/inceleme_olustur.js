@@ -1,6 +1,7 @@
 // Öğretmen inceleme listesi: sabit tohumla rastgele örneklem → inceleme/index.html (tek dosya, çevrimdışı çalışır)
 // Çalıştırma: node tools/inceleme_olustur.js
 // Örneklem: her seviyeden (A1–C1) 3 tam gramer dersi + soru tipine göre dengeli 20 soru bankası sorusu.
+// Ayrıca: okuma metni (seviye başına 1 özgün hikâye + A1–B1'de 1 okuma metni), mesleki diyalog ve kalıplar (A1–B2), 10 hafıza kartı.
 // Aynı tohum aynı listeyi verir; yeni bir tur için TOHUM değiştirilir.
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const ROOT = path.join(__dirname, '..');
@@ -43,10 +44,34 @@ for (const lv of LEVELS) {
     items.push({ k: 'soru', id: e.id, lv, gk: e.gk, gkAd: KB[e.gk] ? KB[e.gk].de + ' · ' + KB[e.gk].tr : e.gk, tip: TIP_AD[e.tip] || e.tip, y: e.y || '', q: e.q, o: e.o || [], a: e.a, x: e.acik || '' });
 }
 
-const ders = items.filter(i => i.k === 'ders').length, soru = items.length - ders;
+// Faz 7: yeni içerik türleri. Kendi rastgele dizisi vardır; yukarıdaki ders ve soru örneklemi (ve öğretmenin eski işaretleri) değişmez.
+const R2 = rng(TOHUM + 7), pick2 = (arr, n) => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(R2() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a.slice(0, n); };
+for (const f of ['hikayepilot.js', 'okumaveri.js', 'meslekveri.js', 'hafizaveri.js']) yukle(f);
+const KOKEN = { 'acik-lisans-uyarlama': 'açık lisanslı metinden uyarlama', 'kamu-mali-uyarlama': 'kamu malı metinden uyarlama', 'ozgun-ai': 'yapay zekâ ile yazılmış özgün metin' };
+const metin = (x, koken) => ({ k: 'metin', id: x.id, lv: x.lv, tip: 'Okuma metni', de: x.t, q: x.t, tr: x.tt, koken, s: x.s.map(s => [s[0], s[1]]),
+  so: (x.x || []).filter(q => q.q && !q.sb && (!q.grp || q.grp === 'oku')).slice(0, 5).map(q => ({ q: q.q, c: q.b === true ? 'Doğru' : q.b === false ? 'Yanlış' : [].concat(q.a || []).join(' · ') })) });
+for (const lv of LEVELS) {
+  for (const x of pick2(ctx.window.PILOT_STORIES.filter(x => x.lv === lv), 1)) items.push({ ...metin(x, KOKEN['ozgun-ai']), id: 'H-' + x.id }); // gramer konusu kimlikleriyle (A1-03 …) çakışmasın
+  for (const x of pick2(ctx.window.OKUMA_TEXTS.filter(x => x.lv === lv), 1)) items.push(metin(x, KOKEN[x.og] || x.og));
+}
+// Mesleki Almanca: seviye başına 1 diyalog ve 8 kalıp (biçim: meslekveri.js başındaki açıklama; kimlikler meslek.js ile aynı)
+const DLG = [], KAL = []; { let m = null, sec = '', d = null, ns = 0, nd = 0;
+  for (const raw of ctx.window.MESLEK_RAW.split('\n')) { const l = raw.trim(); if (!l) continue; const p = l.split('|');
+    if (l[0] === '=') { m = { id: p[0].slice(1), ad: p[2] }; ns = nd = 0; sec = ''; }
+    else if (l === '>k' || l === '>s') sec = l[1];
+    else if (l.startsWith('>d ')) { sec = 'd'; d = { k: 'dialog', id: m.id + ':d' + nd++, lv: p[0].slice(3), tip: 'Mesleki diyalog · ' + m.ad, de: p[1], q: p[1], tr: p[2], koken: KOKEN['ozgun-ai'], s: [] }; DLG.push(d); }
+    else if (sec === 'd') { const r = /^([AB]): (.+)\|(.+)$/.exec(l); if (r) d.s.push([r[1] + ': ' + r[2], r[3]]); }
+    else if (sec === 's') KAL.push({ id: m.id + ':s' + ns++, lv: p[0], tr: p[1], de: p[2] }); } }
+for (const lv of LEVELS.slice(0, 4)) {
+  for (const d of pick2(DLG.filter(d => d.lv === lv), 1)) items.push(d);
+  items.push({ k: 'kalip', id: 'kalip-' + lv, lv, tip: 'Mesleki kalıplar', de: 'Mesleki kalıplar · ' + lv, q: 'Mesleki kalıplar ' + lv, tr: 'İş yerinde kullanılan hazır cümleler', koken: KOKEN['ozgun-ai'], s: pick2(KAL.filter(x => x.lv === lv), 8).map(x => [x.de, x.tr]) });
+}
+for (const l of pick2(ctx.window.HAFIZA_RAW.trim().split('\n'), 10)) { const p = l.split('|'); items.push({ k: 'hafiza', id: 'haf-' + p[0].replace(/\s+/g, '-'), lv: 'Hafıza kartları', tip: 'Hafıza kartı', de: p[0], q: p[0], tr: p[2], ok: p[1], em: p[3], hik: p[4], ex: p[5] ? [p[5], p[6]] : null }); }
+
+const ders = items.filter(i => i.k === 'ders').length, soru = items.filter(i => i.k === 'soru').length, ek = items.length - ders - soru;
 const tpl = fs.readFileSync(path.join(__dirname, 'inceleme_sablon.html'), 'utf8');
 const html = tpl.replace('/*VERI*/null', JSON.stringify({ surum, tarih: new Date().toISOString().slice(0, 10), tohum: TOHUM, items }).replace(/</g, '\\u003c'))
-  .replace(/{{DERS}}/g, ders).replace(/{{SORU}}/g, soru).replace(/{{SURUM}}/g, surum);
+  .replace(/{{DERS}}/g, ders).replace(/{{SORU}}/g, soru).replace(/{{EK}}/g, ek).replace(/{{SURUM}}/g, surum);
 fs.mkdirSync(path.join(ROOT, 'inceleme'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'inceleme', 'index.html'), html);
-console.log(`inceleme/index.html: ${ders} ders, ${soru} soru (${surum}, tohum ${TOHUM})`);
+console.log(`inceleme/index.html: ${ders} ders, ${soru} soru, ${ek} metin/diyalog/kart (${surum}, tohum ${TOHUM})`);

@@ -130,3 +130,4 @@ const att = ['# ATTRIBUTION – Satzheft okuma kütüphanesi', '', 'Bu dosya `no
 fs.writeFileSync(path.join(DIR, 'ATTRIBUTION.md'), att.join('\n'));
 console.log('okumaveri.js', out.length, 'metin', Math.round(js.length / 1024) + ' KB');
 if (warns.length) console.log('UYARI:\n' + warns.join('\n'));
+require('./hikaye_dizin.js');

@@ -234,7 +234,7 @@ function viewS3GS() {
 
 /* ---------- Goethe B2 / C1 Schreiben modül denemesi (2 görev · 75 dk) ---------- */
 function s3AChecks(T, text) {
-  const t = (text || '').trim(), low = ' ' + t.toLowerCase() + ' ', w = s2Words(t).length, sents = t.split(/(?<=[.!?])\s+/).filter(Boolean), lastS = (sents[sents.length - 1] || '').toLowerCase();
+  const t = (text || '').trim(), low = ' ' + t.toLowerCase() + ' ', w = s2Words(t).length, sents = cumleBol(t).filter(Boolean), lastS = (sents[sents.length - 1] || '').toLowerCase();
   const r = [[w >= T.goal * 0.85, `Uzunluk: ${w} kelime (hedef ≈${T.goal})`]];
   if (T.kind === 'formal') r.push([/^sehr geehrte[rs]?\b/i.test(t), 'Resmî hitap (Sehr geehrte …)'], [/mit freundlichen grüßen|freundliche grüße/.test(low), 'Resmî selam (Mit freundlichen Grüßen)'],
     [/(vorschlag|schlage|könnte|würde|alternativ|bitte)/.test(low), 'Öneri ya da rica var']);

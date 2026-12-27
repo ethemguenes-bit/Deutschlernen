@@ -31,3 +31,4 @@ for (const lv of ['A1', 'A2', 'B1', 'B2', 'C1']) {
 const js = `// OTOMATİK ÜRETİLDİ: node tools/pilot_build.js — elle düzenleme; kaynak hikaye-pilot/*.json\nwindow.PILOT_STORIES = ${JSON.stringify(out)};\n`;
 fs.writeFileSync(path.join(__dirname, '..', 'hikayepilot.js'), js);
 console.log('hikayepilot.js', out.length, 'hikaye', Math.round(js.length / 1024) + ' KB');
+require('./hikaye_dizin.js');

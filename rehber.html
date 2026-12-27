@@ -31,9 +31,12 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
+<style>/* Yazı tipleri siteden gelir (fonts/, SIL OFL 1.1): internetsiz de çalışır, dış sunucuya istek gitmez */
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/bricolage-grotesque-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/bricolage-grotesque-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/newsreader-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/newsreader-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
 <style>
 /* Wegweiser: Almanca rehber. Koyu yeşil başlık, açık kâğıt zemin, bölümler için renkli kutucuklar. */
 :root{
@@ -114,7 +117,7 @@ main{padding-block:16px 40px}
 .tile .ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:22px;background:color-mix(in srgb,var(--hue) 16%,var(--surface));border:1px solid color-mix(in srgb,var(--hue) 30%,transparent)}
 .tile b{font-size:15px;line-height:1.2;font-weight:700;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
 .tile span{font-size:13px;color:var(--soft);line-height:1.25}
-.tile em{margin-top:auto;font-style:normal;font-size:12px;font-weight:600;color:color-mix(in srgb,var(--hue) 75%,var(--ink))}
+.tile em{margin-top:auto;font-style:normal;font-size:12px;font-weight:600;color:color-mix(in srgb,var(--hue) 55%,var(--ink))}
 .searchlink{display:flex;align-items:center;gap:10px;padding:12px 14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);color:var(--soft)}
 .searchlink svg{width:18px;height:18px}
 
@@ -161,7 +164,7 @@ body.hide-tr .ph:not(.open) .t::after{content:'Türkçesi için dokun';display:b
 /* Banner & Optionen */
 .banner{display:flex;align-items:center;gap:12px;padding:16px;border-radius:var(--r);background:var(--accent);color:var(--accent-ink);font-weight:700;box-shadow:var(--shadow)}
 .banner span{flex:1}
-.banner small{display:block;font-weight:500;opacity:.85}
+.banner small{display:block;font-weight:500;opacity:.95}
 .banner svg{width:20px;height:20px}
 .opts3{display:grid;gap:10px}
 .opt{display:flex;gap:14px;align-items:center;padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
@@ -334,8 +337,8 @@ body.hide-tr .ph:not(.open) .t::after{content:'Türkçesi için dokun';display:b
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script>
-<script src="tekrar.js?v=155"></script>
-<script src="kelimeek.js?v=155"></script>
+<script src="tekrar.js?v=156"></script>
+<script src="kelimeek.js?v=156"></script>
 <script src="rehber/sinavveri.js"></script>
 <script src="rehber/sinav.js"></script>
 <script>
@@ -483,7 +486,7 @@ function say(text, btn) {
   if (btn && btn === sayBtnEl) { speechSynthesis.cancel(); sayReset(); return; }  // ikinci dokunuş: durdur
   speechSynthesis.cancel(); sayReset();
   const clean = text.replace(/…/g, '').replace(/\s\/\s/g, ', ').replace(/\(.*?\)/g, '').replace(/\s+/g, ' ').trim();
-  const parts = []; for (const sent of clean.split(/(?<=[.!?:;])\s+/)) { if (sent.length <= 220) parts.push(sent); else parts.push(...sent.split(/(?<=,)\s+/)); }
+  const parts = []; for (const sent of clean.replace(/([.!?:;])\s+/g, '$1\u0000').split('\u0000')) { if (sent.length <= 220) parts.push(sent); else parts.push(...sent.replace(/,\s+/g, ',\u0000').split('\u0000')); }
   if (btn) { sayBtnEl = btn; btn.dataset.label = btn.dataset.label || btn.innerHTML; btn.innerHTML = '■ Durdur'; btn.setAttribute('aria-pressed', 'true'); }
   setTimeout(() => {
     parts.filter(Boolean).forEach((t, k, a) => {
@@ -985,7 +988,7 @@ function renderVerb(spec) {
     <p class="muted small" style="margin:-6px 2px 0">${esc(TENSE_TR[tense] || '')}</p>
     <section class="card"><table class="ctab">${rows.map((f, i) => { const line = tense === 'Imperativ' ? f : `${pron[i].split('/')[0]} ${f}`; return `<tr><td class="p">${esc(pron[i])}</td><td class="f" lang="de">${esc(f)}</td><td class="a">${sayBtn(line)}</td></tr>`; }).join('')}</table></section>
     ${c.both ? `<div class="note"><b>sein / haben anlama göre değişir:</b>${c.auxEx ? `<ul class="auxex">${c.auxEx.map(x => `<li lang="de">${esc(x)}</li>`).join('')}</ul>` : ' Yer değiştirme anlamında <i>sein</i>, nesneyle kullanıldığında <i>haben</i>.'}<span class="muted small">Tablo ${c.aux === 's' ? 'sein' : 'haben'} ile gösteriliyor.</span></div>` : ''}
-    <a class="muted small" style="align-self:center;padding:8px" href="https://github.com/ethemguenes-bit/Deutschlernen/issues/new?title=${encodeURIComponent('[fiil] ' + v.spec)}&body=${encodeURIComponent(`İçerik türü: fiil\nKimlik: ${v.spec}\nZaman: ${tense}\nSürüm: v155\n\nSorun nedir?\n\nDoğrusu ne olmalı?\n`)}" target="_blank" rel="noopener">⚑ Hata bildir</a>
+    <a class="muted small" style="align-self:center;padding:8px" href="https://github.com/ethemguenes-bit/Deutschlernen/issues/new?title=${encodeURIComponent('[fiil] ' + v.spec)}&body=${encodeURIComponent(`İçerik türü: fiil\nKimlik: ${v.spec}\nZaman: ${tense}\nSürüm: v156\n\nSorun nedir?\n\nDoğrusu ne olmalı?\n`)}" target="_blank" rel="noopener">⚑ Hata bildir</a>
   </main>`;
 }
 

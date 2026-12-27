@@ -72,7 +72,7 @@ function snvCheck(text, kind, target) {
   return out;
 }
 function snvPoints(task) { // görev metnini maddelere ayır
-  const i = task.indexOf(':'), src = i > 0 ? task.slice(i + 1).split(/,|;/) : task.split(/(?<=[.!?])\s+/);
+  const i = task.indexOf(':'), src = i > 0 ? task.slice(i + 1).split(/,|;/) : task.replace(/([.!?])\s+/g, '$1\u0000').split('\u0000');
   return src.map(x => x.replace(/[.\s]+$/, '').trim()).filter(x => x.length > 2);
 }
 const snvCheckHtml = c => `<ul class="list">${c.map(x => `<li class="snvc ${x.ok ? 'ok' : ''}"><b aria-label="${x.ok ? 'tamam' : 'eksik'}">${x.ok ? '✓' : '!'}</b><span><b>${esc(x.t)}</b>${x.tip ? `<small>${esc(x.tip)}</small>` : ''}</span></li>`).join('')}</ul>`;

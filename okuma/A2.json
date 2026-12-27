@@ -120,7 +120,7 @@
         { "de": "Man nennt sie Imker.", "tr": "Bu insanlara arıcı denir.", "analysis": "'jemanden X nennen' = birine X demek. sie = bu insanlar (Akkusativ)." },
         { "de": "Eine Honigbiene kann so schnell fliegen wie ein Radfahrer.", "tr": "Bir bal arısı bir bisikletli kadar hızlı uçabilir.", "analysis": "Modal fiil + mastar: kann … fliegen. Eşitlik: so schnell wie." },
         { "de": "Die Bienen bauen ein Nest aus vielen kleinen Kammern.", "tr": "Arılar birçok küçük hücreden oluşan bir yuva yapar.", "analysis": "aus + Dativ: aus vielen kleinen Kammern (Dativ çoğul -n)." },
-        { "de": "Diese Kammern heißen Waben, und jede Wabe hat sechs Ecken.", "tr": "Bu hücrelere petek denir ve her peteğin altı köşesi vardır.", "analysis": "'jede' = her (dişil, tekil). Fiil tekil: hat." },
+        { "de": "Zusammen bilden die Kammern eine Wabe, und jede Kammer hat sechs Ecken.", "tr": "Bu hücreler birlikte bir petek oluşturur ve her hücrenin altı köşesi vardır.", "analysis": "'jede' = her (dişil, tekil). Fiil tekil: hat." },
         { "de": "Bienen fliegen gern zu Blüten und holen dort Nektar und Pollen.", "tr": "Arılar çiçeklere uçmayı sever ve oradan nektar ve polen alır.", "analysis": "'gern' + fiil = … yapmayı sevmek. zu + Dativ: zu Blüten." },
         { "de": "In ihrem Körper machen sie daraus Honig.", "tr": "Bundan vücutlarında bal yaparlar.", "analysis": "'daraus' = bundan (aus + das). Başta 'In ihrem Körper' → fiil ikinci." },
         { "de": "Mit dem Honig wollen die Bienen eigentlich ihre Jungen füttern.", "tr": "Arılar aslında balla yavrularını beslemek ister.", "analysis": "'wollen' + mastar. 'die Jungen' = yavrular (sıfattan isim)." },
@@ -154,7 +154,7 @@
         { "id": "R1", "type": "multiple_choice", "prompt": "Wie viele Beine hat eine Biene?", "options": ["sechs", "vier", "acht"], "answer": "sechs", "explanation": "'Sie haben sechs Beine und vier Flügel.'", "evidence": [2] },
         { "id": "R2", "type": "true_false", "prompt": "Alle Bienen leben in einem Volk.", "answer": false, "explanation": "Yanlış: Türlerin çoğu tek yaşar; sadece bazıları koloni hâlinde yaşar.", "evidence": [4, 5] },
         { "id": "R3", "type": "multiple_choice", "prompt": "Wie heißen die Menschen, die Bienen züchten?", "options": ["Imker", "Bäcker", "Jäger"], "answer": "Imker", "explanation": "'Man nennt sie Imker.'", "evidence": [6, 7] },
-        { "id": "R4", "type": "multiple_choice", "prompt": "Wie viele Ecken hat eine Wabe?", "options": ["sechs", "vier", "acht"], "answer": "sechs", "explanation": "'… jede Wabe hat sechs Ecken.'", "evidence": [10] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Wie viele Ecken hat eine Kammer?", "options": ["sechs", "vier", "acht"], "answer": "sechs", "explanation": "'… jede Kammer hat sechs Ecken.'", "evidence": [10] },
         { "id": "R5", "type": "true_false", "prompt": "Der Imker gibt den Bienen Zucker.", "answer": true, "explanation": "Doğru: Balı alır, karşılığında şeker verir.", "evidence": [14, 15] }
       ],
       "vocabularyExercises": [
@@ -188,6 +188,7 @@
         "accessedAt": "2026-12-27"
       },
       "modifications": [
+        "Düzeltme: tek hücre 'Wabe' yerine 'Kammer' olarak anıldı; Wabe, hücrelerin oluşturduğu bütündür.",
         "Cümleler A2 için birleştirildi ve yeniden düzenlendi; tireli yazımlar standart yazıma çevrildi (Hinter-Leib → Hinterleib, Bienen-Stock → Nest).",
         "'Den Honig würgen sie wieder heraus …' cümlesi çıkarıldı; 'In ihrem Körper machen sie daraus Honig' olarak sadeleştirildi.",
         "'dunkel-braun' renk bilgisi çıkarıldı.",
@@ -407,7 +408,7 @@
       "titleDe": "Beim Arzt",
       "titleTr": "Doktorda",
       "sentences": [
-        { "de": "Ärztin: Guten Morgen, Herr Demir. Was fehlt Ihnen?", "tr": "Doktor: Günaydın Bay Demir. Nesiniz var? (Neyiniz var?)", "analysis": "'Was fehlt Ihnen?' doktorun kalıp sorusu; kişi Dativ'de (Ihnen)." },
+        { "de": "Ärztin: Guten Morgen, Herr Demir. Was fehlt Ihnen?", "tr": "Doktor: Günaydın Bay Demir. Neyiniz var?", "analysis": "'Was fehlt Ihnen?' doktorun kalıp sorusu; kişi Dativ'de (Ihnen)." },
         { "de": "Herr Demir: Guten Morgen. Ich habe seit gestern starke Halsschmerzen.", "tr": "Bay Demir: Günaydın. Dünden beri boğazım çok ağrıyor.", "analysis": "'seit gestern' = dünden beri; Präsens ile. die Halsschmerzen çoğul kullanılır." },
         { "de": "Ärztin: Haben Sie auch Fieber?", "tr": "Doktor: Ateşiniz de var mı?", "analysis": "Evet/hayır sorusu fiille başlar. das Fieber artikelsiz: Fieber haben." },
         { "de": "Herr Demir: Ja, heute Nacht habe ich Fieber gemessen: 38,5 Grad.", "tr": "Bay Demir: Evet, bu gece ateşimi ölçtüm: 38,5 derece.", "analysis": "Perfekt: habe … gemessen (messen, düzensiz). 'heute Nacht' = bu gece / dün gece." },
@@ -1181,7 +1182,7 @@
         { "de": "Darum gibt es weder in heißen, trockenen Wüsten noch in der Nähe vom Nordpol und Südpol Wälder.", "tr": "Bu yüzden ne sıcak, kurak çöllerde ne de Kuzey ve Güney Kutbu'nun yakınında orman vardır.", "analysis": "weder … noch … = ne … ne de …" },
         { "de": "Auch in den höchsten Gebirgen gibt es keine Wälder.", "tr": "En yüksek dağlarda da orman yoktur.", "analysis": "Superlativ: die höchsten (hoch → höchst-)." },
         { "de": "In der Natur wachsen in einem Wald meist viele verschiedene Baumarten.", "tr": "Doğada bir ormanda çoğunlukla birçok farklı ağaç türü büyür.", "analysis": "meist = çoğunlukla." },
-        { "de": "Wenn ein Wald nur aus einer Baumart besteht, zum Beispiel aus Tannen, dann haben ihn meist Menschen so gepflanzt.", "tr": "Bir orman, örneğin yalnızca köknarlardan oluşuyorsa, onu çoğunlukla insanlar böyle dikmiştir.", "analysis": "bestehen aus + Dativ = …den oluşmak. 'dann' ana cümleyi başlatır." },
+        { "de": "Wenn ein Wald nur aus einer Baumart besteht, zum Beispiel aus Tannen, dann haben ihn meist Menschen so gepflanzt.", "tr": "Bir orman yalnızca tek bir ağaç türünden, örneğin köknardan oluşuyorsa onu çoğunlukla insanlar böyle dikmiştir.", "analysis": "bestehen aus + Dativ = …den oluşmak. 'dann' ana cümleyi başlatır." },
         { "de": "In Wäldern leben viele Tiere.", "tr": "Ormanlarda pek çok hayvan yaşar.", "analysis": "in + Dativ çoğul: die Wälder → in Wäldern (Dativ çoğulda -n eklenir)." },
         { "de": "Einige sind groß, zum Beispiel Hirsche oder Wildschweine.", "tr": "Bazıları büyüktür, örneğin geyikler ya da yaban domuzları.", "analysis": "einige = bazıları." },
         { "de": "Die meisten Tiere sind aber eher klein.", "tr": "Ama hayvanların çoğu daha çok küçüktür.", "analysis": "die meisten = çoğu. eher = daha çok, oldukça." },
@@ -1386,7 +1387,7 @@
         { "de": "Ich freue mich schon sehr darauf.", "tr": "Şimdiden çok heyecanlıyım.", "analysis": "sich freuen auf + Akkusativ → darauf (buna)." },
         { "de": "Er meint, seine Ex-Freundin hat sich immer über solche Ausflüge beschwert.", "tr": "Dediğine göre eski kız arkadaşı böyle gezilerden hep şikâyet edermiş.", "analysis": "sich beschweren über + Akkusativ = …den şikâyet etmek." },
         { "de": "Also, das würde ich nie!", "tr": "Ben asla yapmam bunu!", "analysis": "würde + (mastar düşmüş: tun) = yapardım; burada 'asla yapmam' anlamında." },
-        { "de": "Ich glaube fest, er hat sich ein bisschen in mich verliebt.", "tr": "Ona biraz âşık olduğundan eminim.", "analysis": "sich verlieben in + Akkusativ = …e âşık olmak." },
+        { "de": "Ich glaube fest, er hat sich ein bisschen in mich verliebt.", "tr": "Bana biraz âşık olduğundan eminim.", "analysis": "sich verlieben in + Akkusativ = …e âşık olmak." },
         { "de": "Als wir uns gestern voneinander verabschiedet haben, hat er mir ganz lange in die Augen geschaut.", "tr": "Dün vedalaşırken gözlerimin içine uzun uzun baktı.", "analysis": "als = …dığında (geçmişte bir kez olan olay). Yan cümlede fiil sonda." },
         { "de": "Echt schön!", "tr": "Gerçekten çok güzel!", "analysis": "echt = gerçekten (konuşma dili)." },
         { "de": "Und das, obwohl ich mich noch letzte Woche so sehr mit Jörg gestritten hatte.", "tr": "Üstelik daha geçen hafta Jörg'le o kadar kavga etmiştim.", "analysis": "obwohl = -e rağmen. Plusquamperfekt: hatte … gestritten." },
@@ -1580,7 +1581,7 @@
       "titleTr": "Patates",
       "sentences": [
         { "de": "Die Kartoffel ist eine Pflanze.", "tr": "Patates bir bitkidir.", "analysis": "die Pflanze → eine Pflanze." },
-        { "de": "In einigen Gegenden nennt man die Kartoffel auch Erdapfel.", "tr": "Bazı bölgelerde patatese 'Erdapfel' (yer elması) da denir.", "analysis": "nennen + iki Akkusativ: die Kartoffel … Erdapfel." },
+        { "de": "In einigen Gegenden nennt man die Kartoffel auch Erdapfel.", "tr": "Bazı bölgelerde patatese 'Erdapfel' (toprak elması) da denir.", "analysis": "nennen + iki Akkusativ: die Kartoffel … Erdapfel." },
         { "de": "Die eigentliche Pflanze ist grün und giftig.", "tr": "Asıl bitki yeşil ve zehirlidir.", "analysis": "die eigentliche = asıl, gerçek." },
         { "de": "Auch die Früchte kann man nicht essen.", "tr": "Meyveleri de yenmez.", "analysis": "Nesne (die Früchte) başta; modal fiil 2., mastar sonda." },
         { "de": "Man isst nur die Knollen, die im Erdboden wachsen.", "tr": "Yalnızca toprağın içinde büyüyen yumrular yenir.", "analysis": "İlgi cümlesi: die Knollen, die … wachsen." },
@@ -1684,7 +1685,7 @@
         { "de": "Die Polizei gehört zum Staat.", "tr": "Polis devlete bağlıdır.", "analysis": "gehören zu + Dativ: zum = zu dem." },
         { "de": "Sie sorgt dafür, dass sich alle an die Regeln in einem Land halten.", "tr": "Bir ülkede herkesin kurallara uymasını sağlar.", "analysis": "sorgen dafür, dass … = …mesini sağlamak. sich halten an + Akkusativ = …e uymak." },
         { "de": "Diese Regeln sind vor allem Gesetze.", "tr": "Bu kurallar başta yasalardır.", "analysis": "vor allem = özellikle, başta." },
-        { "de": "Die Polizei nimmt zum Beispiel Leute fest, wenn sie andere verletzt haben.", "tr": "Polis örneğin başkalarını yaralamış kişileri tutuklar.", "analysis": "festnehmen ayrılır: nimmt … fest. wenn yan cümlesi, Perfekt." },
+        { "de": "Die Polizei nimmt zum Beispiel Leute fest, wenn sie andere verletzt haben.", "tr": "Polis örneğin başkalarını yaralamış kişileri gözaltına alır.", "analysis": "festnehmen ayrılır: nimmt … fest. wenn yan cümlesi, Perfekt." },
         { "de": "Die Polizei bestimmt aber nicht, ob jemand ins Gefängnis gehen muss.", "tr": "Ama birinin hapse girip girmeyeceğine polis karar vermez.", "analysis": "ob = -ıp -madığı. Yan cümlede modal fiil (muss) en sonda." },
         { "de": "Das macht ein Gericht.", "tr": "Buna mahkeme karar verir.", "analysis": "das = bunu (önceki cümleye gönderme)." },
         { "de": "Polizisten kümmern sich auch um den Verkehr: um Autos, Fahrradfahrer und Fußgänger.", "tr": "Polisler trafikle de ilgilenir: arabalarla, bisikletlilerle ve yayalarla.", "analysis": "sich kümmern um + Akkusativ = …ile ilgilenmek." },
@@ -1693,7 +1694,7 @@
         { "de": "Manche Polizisten tragen keine Uniform.", "tr": "Bazı polisler üniforma giymez.", "analysis": "tragen = giymek; taşımak. kein + dişil: keine Uniform." },
         { "de": "Die meisten tragen aber eine Uniform.", "tr": "Ama çoğu üniforma giyer.", "analysis": "die meisten = çoğu." },
         { "de": "Sie sind dann mit dem Polizeiauto oder mit dem Fahrrad unterwegs.", "tr": "O zaman polis arabasıyla ya da bisikletle dolaşırlar.", "analysis": "unterwegs sein = yolda olmak, dolaşmak." },
-        { "de": "Manche gehen auch einfach zu Fuß.", "tr": "Bazıları da düpedüz yaya gezer.", "analysis": "zu Fuß gehen = yürüyerek gitmek." }
+        { "de": "Manche gehen auch einfach zu Fuß.", "tr": "Bazıları da yürüyerek dolaşır.", "analysis": "zu Fuß gehen = yürüyerek gitmek." }
       ],
       "vocabulary": [
         { "de": "die Polizei", "forms": "die Polizeien", "tr": "polis (teşkilat)", "example": "Ruf sofort die Polizei!" },

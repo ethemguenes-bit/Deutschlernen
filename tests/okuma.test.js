@@ -56,8 +56,8 @@ const att = rd('okuma/ATTRIBUTION.md'); for (const t of T) ok(att.includes(t.id)
 
 // Uygulama bağlantısı
 const html = rd('index.html'), sw = rd('sw.js'), ver = (html.match(/APP_VER\s*=\s*'v?(\d+)/) || [])[1];
-ok(new RegExp(`<script src="okumaveri\\.js\\?v=${ver}"></script>`).test(html), 'index.html okumaveri.js betiğini yüklüyor');
-ok(html.indexOf('okumaveri.js') > html.indexOf('hikayepilot.js?v='), 'okumaveri.js pilot hikâyelerden sonra yükleniyor');
+ok(new RegExp(`<script src="hikayedizin\\.js\\?v=${ver}"></script>`).test(html) && !/<script src="(okumaveri|hikayepilot)\.js/.test(html) && /\['hikayepilot\.js', 'okumaveri\.js'\]\[st\.dosya\]/.test(html), 'açılışta yalnız dizin; metin dosyası hikâye açılınca yükleniyor');
+{ const c = { window: {} }; vm.runInNewContext(rd('hikayedizin.js'), c); const D = c.window.HIKAYE_DIZIN, H = [...P.map(p => [p, 0]), ...T.map(p => [p, 1])]; ok(D.length === H.length, 'dizin uzunluğu'); H.forEach(([p, i], k) => ok(D[k][0] === p.id && D[k][1] === p.lv && D[k][2] === p.t && D[k][4] === p.cat && D[k][7] === p.v.length && D[k][8] === i, p.id + ': dizin metinle aynı')); }
 ok(/window\.OKUMA_TEXTS/.test(html) && /function hkLicHtml/.test(html), 'hikâye listesi ve lisans kutusu bağlı');
 ok(/id="hksel-\$\{k\}"/.test(html) && /hksel-cat/.test(html) && /hksel-ty/.test(html), 'kategori ve metin türü filtreleri');
 ok(sw.includes("'./okumaveri.js'"), 'sw.js çevrimdışı listesinde okumaveri.js');

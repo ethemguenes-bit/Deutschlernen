@@ -186,7 +186,7 @@ A2|Bu masa maalesef rezerve.|Dieser Tisch ist leider reserviert.
 A2|Yanında patates mi pilav mı istersiniz?|Möchten Sie dazu Kartoffeln oder Reis?
 A2|Dört numaralı masa ödemek istiyor.|Tisch vier möchte bezahlen.
 B1|Bu yemekte fındık var, alerjiniz var mı?|In diesem Gericht sind Nüsse. Haben Sie eine Allergie?
-B1|Size taze pişirilmiş balığı tavsiye ederim.|Ich empfehle Ihnen den Fisch, der frisch zubereitet wird.
+B1|Size taze hazırlanan balığı tavsiye ederim.|Ich empfehle Ihnen den Fisch, der frisch zubereitet wird.
 B1|Çorba soğuksa hemen yenisini getiririm.|Wenn die Suppe kalt ist, bringe ich Ihnen sofort eine neue.
 B1|Beklettiğimiz için özür dileriz.|Entschuldigen Sie bitte die lange Wartezeit.
 B2|Telafi olarak size birer kahve ikram etmek isteriz.|Als Entschädigung möchten wir Sie gern auf einen Kaffee einladen.
@@ -209,7 +209,7 @@ A: Natürlich. Das macht 38 Euro 50.|Tabii. 38 euro 50 sent ediyor.
 B: Machen Sie bitte 42.|42 yapın lütfen.
 A: Vielen Dank und einen schönen Abend!|Çok teşekkürler, iyi akşamlar!
 >d B1|Eine Allergie|Alerji|Garson|Misafir|A
-B: Entschuldigung, ich habe eine Nussallergie. Was kann ich essen?|Afedersiniz, fındık alerjim var. Ne yiyebilirim?
+B: Entschuldigung, ich habe eine Nussallergie. Was kann ich essen?|Affedersiniz, fındık alerjim var. Ne yiyebilirim?
 A: Gut, dass Sie das sagen. Ich hole die Karte, auf der alle Allergene stehen.|Söylemeniz iyi oldu. Bütün alerjenlerin yazdığı kartı getiriyorum.
 B: Danke. Ist in der Soße vom Hähnchen etwas mit Nüssen?|Teşekkürler. Tavuğun sosunda fındıklı bir şey var mı?
 A: Ich bin nicht sicher, deshalb frage ich lieber in der Küche nach.|Emin değilim, o yüzden mutfağa sorsam daha iyi.
@@ -217,7 +217,7 @@ B: Das ist nett von Ihnen.|Çok naziksiniz.
 A: Der Koch sagt, dass die Soße Mandeln enthält. Er kann das Gericht aber ohne Soße zubereiten.|Aşçı, sosun badem içerdiğini söylüyor. Ama yemeği sossuz hazırlayabilir.
 B: Dann nehme ich es so. Vielen Dank!|O zaman öyle alıyorum. Çok teşekkürler!
 >d B2|Eine Beschwerde|Bir şikâyet|Servis şefi|Misafir|A
-B: Entschuldigen Sie, wir warten seit einer Stunde, und jetzt ist das Fleisch auch noch roh.|Afedersiniz, bir saattir bekliyoruz, üstüne et de çiğ geldi.
+B: Entschuldigen Sie, wir warten seit einer Stunde, und jetzt ist das Fleisch auch noch roh.|Affedersiniz, bir saattir bekliyoruz, üstüne et de çiğ geldi.
 A: Das ist mir sehr unangenehm. Ich nehme den Teller sofort zurück.|Bu beni çok üzdü. Tabağı hemen geri alıyorum.
 B: So etwas darf bei diesen Preisen einfach nicht passieren.|Bu fiyatlara böyle bir şey olmamalı.
 A: Da haben Sie vollkommen recht. Heute ist ein Kollege ausgefallen, aber das ist keine Ausrede.|Tamamen haklısınız. Bugün bir arkadaşımız gelemedi ama bu mazeret değil.
@@ -274,7 +274,7 @@ B: Danke schön.|Teşekkür ederim.
 A: Brauchen Sie den Kassenbon?|Fişe ihtiyacınız var mı?
 B: Ja, bitte. Auf Wiedersehen!|Evet, lütfen. Hoşça kalın!
 >d A2|Wo finde ich …?|… nerede bulurum?|Market çalışanı|Müşteri|A
-B: Entschuldigung, wo finde ich den Reis?|Afedersiniz, pirinci nerede bulurum?
+B: Entschuldigung, wo finde ich den Reis?|Affedersiniz, pirinci nerede bulurum?
 A: Der Reis steht im dritten Gang neben den Nudeln.|Pirinç üçüncü koridorda, makarnaların yanında.
 B: Dort war ich schon. Da ist keiner mehr.|Orada baktım. Hiç kalmamış.
 A: Warten Sie bitte kurz. Ich sehe im Lager nach.|Lütfen biraz bekleyin. Depoya bakıyorum.
@@ -568,7 +568,7 @@ B: Im ersten Stock rechts.|Birinci katta, sağda.
 >d A2|Den Termin verschieben|Randevuyu erteleme|Vatandaş|Görevli|A
 A: Guten Morgen, ich möchte meinen Termin am Montag verschieben.|Günaydın, pazartesi günkü randevumu ertelemek istiyorum.
 B: Wie ist Ihr Aktenzeichen?|Dosya numaranız nedir?
-A: Entschuldigung, was bedeutet „Aktenzeichen“?|Afedersiniz, "Aktenzeichen" ne demek?
+A: Entschuldigung, was bedeutet „Aktenzeichen“?|Affedersiniz, "Aktenzeichen" ne demek?
 B: Das ist die Nummer oben rechts auf unserem Brief.|Mektubumuzun sağ üstündeki numara.
 A: Ah, ich sehe sie. Sie ist 34-218.|Ah, görüyorum. 34-218.
 B: Danke. Passt Ihnen Donnerstag um zehn Uhr?|Teşekkürler. Perşembe saat on size uyar mı?

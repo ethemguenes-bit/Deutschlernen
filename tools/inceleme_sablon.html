@@ -52,11 +52,11 @@ button.b.pri{background:var(--accent);color:#fff}
 <body>
 <div class="wrap">
   <h1>Satzheft · Öğretmen inceleme listesi</h1>
-  <p class="muted small">Uygulama sürümü {{SURUM}} · {{DERS}} gramer dersi + {{SORU}} soru · her seviyeden (A1–C1) rastgele seçildi</p>
+  <p class="muted small">Uygulama sürümü {{SURUM}} · {{DERS}} gramer dersi + {{SORU}} soru + {{EK}} metin, diyalog ve kart · her seviyeden (A1–C1) rastgele seçildi</p>
 
   <div class="card">
     <h3>Bu liste ne için?</h3>
-    <p>Satzheft'teki gramer dersleri ve sorular yapay zekâ yardımıyla hazırlandı ve şimdiye kadar yalnız otomatik testlerden geçti. <b>Hiçbir öğretmen ya da dil uzmanı tarafından incelenmedi.</b> Bu liste, içeriğin bir bölümünü rastgele seçerek bir uzmanın kontrol etmesini sağlar. Buradaki hata oranı, bütün içeriğin ne kadar güvenilir olduğu hakkında fikir verir.</p>
+    <p>Satzheft'teki dersler, sorular, mesleki diyaloglar ve hafıza kartları yapay zekâ yardımıyla hazırlandı; okuma metinlerinin bir bölümü açık lisanslı kaynaklardan uyarlandı (kartında yazar). İçerik şimdiye kadar otomatik testlerden ve yapay zekânın kendi örneklem okumasından geçti. <b>Hiçbir öğretmen ya da dil uzmanı tarafından incelenmedi.</b> Bu liste, içeriğin bir bölümünü rastgele seçerek bir uzmanın kontrol etmesini sağlar. Buradaki hata oranı, bütün içeriğin ne kadar güvenilir olduğu hakkında fikir verir.</p>
     <h4>Nasıl yapılır?</h4>
     <ol>
       <li>Her kartı okuyun. Almanca dil bilgisi, örnek cümleler, Türkçe açıklamalar ve cevap anahtarı doğru mu?</li>
@@ -93,6 +93,8 @@ const VERI = /*VERI*/null;
 const KEY = 'satzheft.inceleme.' + VERI.tohum;
 const DERS_OLC = [['kural', 'Kural anlatımı Almanca dil bilgisine göre doğru'], ['ornek', 'Örnek cümleler doğru ve doğal'], ['tr', 'Türkçe açıklamalar doğru ve anlaşılır'], ['alistirma', 'Alıştırma cevapları doğru, başka doğru cevap atlanmamış'], ['seviye', 'Konu bu seviyeye uygun']];
 const SORU_OLC = [['icerik', 'Soru, cevap anahtarı ve açıklama doğru'], ['seviye', 'Soru bu seviyeye uygun']];
+const METIN_OLC = [['de', 'Almanca doğru ve doğal'], ['tr', 'Türkçe çeviri anlamı doğru veriyor'], ['seviye', 'Metin bu seviyeye uygun']];
+const HAF_OLC = [['okunus', 'Yaklaşık okunuş doğru yönlendiriyor'], ['ornek', 'Örnek cümle ve çevirisi doğru'], ['cagrisim', 'Çağrışım yanlış öğrenmeye yol açmıyor, rahatsız edici değil']];
 const DEG = [['ok', '✓ Doğru', 'v-ok'], ['no', '✗ Hatalı', 'v-no'], ['q', '? Emin değilim', 'v-q']];
 const SEV = [['ok', 'Uygun', 'v-ok'], ['dusuk', 'Daha alt seviye', 'v-q'], ['yuksek', 'Daha üst seviye', 'v-q']];
 let S = {}; try { S = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) {}
@@ -114,7 +116,7 @@ function dersHtml(it) {
     <h3 lang="de">${esc(it.de)}</h3><p class="muted" style="margin:0">${esc(it.tr)}</p>
     ${it.obj.length ? `<h4>Hedefler</h4><ul>${it.obj.map(o => `<li>${esc(o)}</li>`).join('')}</ul>` : ''}
     <h4>Kurallar</h4>${it.rules.map(r => `<div class="rule"><b>${esc(r.t)}</b><br>${esc(r.e)}${r.f ? `<br><span class="f" lang="de">${esc(r.f)}</span>` : ''}${r.n ? `<br><span class="small muted">${esc(r.n)}</span>` : ''}</div>`).join('')}
-    ${t ? `<h4>${esc(t.titleTr || 'Tablo')}</h4><div class="tbl"><table lang="de"><thead><tr>${t.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}
+    ${t ? `<h4>${esc(t.titleTr || 'Tablo')}</h4><div class="tbl" tabindex="0" role="region" aria-label="Tablo"><table lang="de"><thead><tr>${t.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}
     <h4>Örnekler</h4><ul>${it.ex.map(e => `<li><span class="de" lang="de">${esc(e.de)}</span><br><span class="small">${esc(e.tr)}</span>${e.a ? ` <span class="small muted">· ${esc(e.a)}</span>` : ''}</li>`).join('')}</ul>
     ${it.err.length ? `<h4>Sık yapılan hatalar</h4><ul>${it.err.map(e => `<li><span class="wrong" lang="de">${esc(e.w)}</span> → <span class="right" lang="de">${esc(e.c)}</span><br><span class="small muted">${esc(e.e)}</span></li>`).join('')}</ul>` : ''}
     <h4>Alıştırmalardan örnek (cevaplarıyla)</h4><ol>${it.pr.map(q => `<li><span class="small">${esc(q.p)}</span>${q.s ? `<br><span class="de" lang="de">${blank(q.s)}</span>` : ''}${q.o.length ? `<br>${q.o.map(o => `<span class="opt${q.c.includes(o) ? ' c' : ''}" lang="de">${esc(o)}</span>`).join('')}` : ''}<br><span class="small">Kabul edilen cevap: <b lang="de">${q.c.map(esc).join(' · ') || '—'}</b></span>${q.x ? `<br><span class="small muted">${esc(q.x)}</span>` : ''}</li>`).join('')}</ol>
@@ -130,7 +132,21 @@ function soruHtml(it) {
     ${it.x ? `<p class="small muted" style="margin:2px 0 0">Açıklama: ${esc(it.x)}</p>` : ''}
     ${rateHtml(it, SORU_OLC)}</div>`;
 }
-const olcOf = it => it.k === 'ders' ? DERS_OLC : SORU_OLC;
+function metinHtml(it) {
+  return `<div class="card" id="c-${it.id}"><div class="head"><span class="chip">${it.lv}</span><span class="chip">${esc(it.id)}</span><span class="chip">${esc(it.tip)}</span></div>
+    <h3${it.k === 'kalip' ? '' : ' lang="de"'}>${esc(it.de)}</h3><p class="muted small" style="margin:0">${esc(it.tr)} · ${esc(it.koken)}</p>
+    <ol>${it.s.map(s => `<li><span class="de" lang="de">${esc(s[0])}</span><br><span class="small">${esc(s[1])}</span></li>`).join('')}</ol>
+    ${(it.so || []).length ? `<h4>Anlama soruları</h4><ul>${it.so.map(q => `<li><span lang="de">${esc(q.q)}</span><br><span class="small">Cevap: <b>${esc(q.c)}</b></span></li>`).join('')}</ul>` : ''}
+    ${rateHtml(it, METIN_OLC)}</div>`;
+}
+function hafHtml(it) {
+  return `<div class="card" id="c-${it.id}"><div class="head"><span class="chip">${esc(it.tip)}</span></div>
+    <h3 lang="de">${esc(it.de)}</h3><p class="small" style="margin:0">Yaklaşık okunuş: [${esc(it.ok)}] · Türkçe çağrışım: <b>${esc(it.tr)}</b></p>
+    <p>${esc(it.em)} ${esc(it.hik).replace(/\*(.+?)\*/g, '<b>$1</b>').replace(/_(.+?)_/g, '<u>$1</u>')} <span class="small muted">(altı çizili: anlam)</span></p>
+    ${it.ex ? `<p style="margin:0"><span class="de" lang="de">${esc(it.ex[0])}</span><br><span class="small">${esc(it.ex[1])}</span></p>` : '<p class="small muted" style="margin:0">Örnek cümle uygulamada kelime listesinden gelir; bu ölçütü boş bırakmak yerine “Emin değilim” seçebilirsiniz.</p>'}
+    ${rateHtml(it, HAF_OLC)}</div>`;
+}
+const olcOf = it => ({ ders: DERS_OLC, soru: SORU_OLC, hafiza: HAF_OLC })[it.k] || METIN_OLC;
 const bitti = it => olcOf(it).every(([k]) => (S[it.id] || {})[k]);
 function cardState(it) {
   const c = document.getElementById('c-' + it.id); if (!c) return; const s = S[it.id] || {};
@@ -148,8 +164,10 @@ function render() {
   let h = '';
   for (const lv of ['A1', 'A2', 'B1', 'B2', 'C1']) {
     const L = VERI.items.filter(i => i.lv === lv); if (!L.length) continue;
-    h += `<h2>${lv}</h2>` + L.filter(i => i.k === 'ders').map(dersHtml).join('') + `<h4>${lv} · soru bankasından ${L.filter(i => i.k === 'soru').length} soru</h4>` + L.filter(i => i.k === 'soru').map(soruHtml).join('');
+    h += `<h2>${lv}</h2>` + L.filter(i => i.k === 'ders').map(dersHtml).join('') + `<h4>${lv} · soru bankasından ${L.filter(i => i.k === 'soru').length} soru</h4>` + L.filter(i => i.k === 'soru').map(soruHtml).join('')
+      + (L.some(i => i.s) ? `<h4>${lv} · okuma metinleri ve mesleki Almanca</h4>` : '') + L.filter(i => i.s).map(metinHtml).join('');
   }
+  h += '<h2>Hafıza kartları</h2>' + VERI.items.filter(i => i.k === 'hafiza').map(hafHtml).join('');
   document.getElementById('liste').innerHTML = h; VERI.items.forEach(cardState); durum();
 }
 document.addEventListener('change', e => {
