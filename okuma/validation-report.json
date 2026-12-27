@@ -1,7 +1,7 @@
 {
   "levels": {
     "A1": {
-      "texts": 10,
+      "texts": 15,
       "words": [
         61,
         71,
@@ -12,13 +12,18 @@
         80,
         80,
         63,
-        77
+        77,
+        96,
+        92,
+        77,
+        89,
+        84
       ],
-      "questions": 150,
-      "speaking": 30
+      "questions": 225,
+      "speaking": 45
     },
     "A2": {
-      "texts": 10,
+      "texts": 15,
       "words": [
         170,
         117,
@@ -29,13 +34,18 @@
         98,
         111,
         134,
-        125
+        125,
+        164,
+        130,
+        156,
+        200,
+        148
       ],
-      "questions": 150,
-      "speaking": 30
+      "questions": 225,
+      "speaking": 45
     },
     "B1": {
-      "texts": 10,
+      "texts": 15,
       "words": [
         217,
         148,
@@ -46,10 +56,15 @@
         216,
         214,
         129,
-        175
+        175,
+        235,
+        183,
+        257,
+        197,
+        248
       ],
-      "questions": 150,
-      "speaking": 30
+      "questions": 225,
+      "speaking": 45
     }
   },
   "texts": [
@@ -184,6 +199,71 @@
       "speaking": 3
     },
     {
+      "id": "OK-A1-11",
+      "level": "A1",
+      "titleDe": "Der Geburtstag",
+      "category": "Kutlamalar ve bayramlar",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 96,
+      "sentences": 13,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-A1-12",
+      "level": "A1",
+      "titleDe": "Der Bauernhof",
+      "category": "Hayvanlar ve doğa",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 92,
+      "sentences": 13,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-A1-13",
+      "level": "A1",
+      "titleDe": "Ich bin krank",
+      "category": "Sağlık",
+      "textType": "Kısa mesaj",
+      "origin": "ozgun-ai",
+      "license": "Satzheft özgün metin (lisans kararı proje sahibine ait)",
+      "words": 77,
+      "sentences": 13,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-A1-14",
+      "level": "A1",
+      "titleDe": "Woher kommst du?",
+      "category": "Tanışma",
+      "textType": "Diyalog",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 89,
+      "sentences": 12,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-A1-15",
+      "level": "A1",
+      "titleDe": "Maras Woche",
+      "category": "Zaman ve takvim",
+      "textType": "Hikâye",
+      "origin": "ozgun-ai",
+      "license": "Satzheft özgün metin (lisans kararı proje sahibine ait)",
+      "words": 84,
+      "sentences": 12,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
       "id": "OK-A2-01",
       "level": "A2",
       "titleDe": "Ein Gang durch die Wohnung",
@@ -310,6 +390,71 @@
       "license": "Satzheft özgün metin (lisans kararı proje sahibine ait)",
       "words": 125,
       "sentences": 15,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-A2-11",
+      "level": "A2",
+      "titleDe": "Die Feuerwehr",
+      "category": "Güvenlik ve acil durumlar",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 164,
+      "sentences": 17,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-A2-12",
+      "level": "A2",
+      "titleDe": "Hamburg",
+      "category": "Almanya'da yaşam",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 130,
+      "sentences": 15,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-A2-13",
+      "level": "A2",
+      "titleDe": "Der Wald",
+      "category": "Hayvanlar ve doğa",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 156,
+      "sentences": 15,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-A2-14",
+      "level": "A2",
+      "titleDe": "Mein Morgen mit zwei Katern",
+      "category": "Günlük yaşam",
+      "textType": "Hikâye",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 200,
+      "sentences": 18,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-A2-15",
+      "level": "A2",
+      "titleDe": "Eine unglaubliche Geschichte",
+      "category": "Arkadaşlık ve ilişkiler",
+      "textType": "Telefon konuşması",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 148,
+      "sentences": 17,
       "questions": 15,
       "speaking": 3
     },
@@ -442,15 +587,80 @@
       "sentences": 16,
       "questions": 15,
       "speaking": 3
+    },
+    {
+      "id": "OK-B1-11",
+      "level": "B1",
+      "titleDe": "Der Euro",
+      "category": "Ekonomi ve para",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 235,
+      "sentences": 19,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-B1-12",
+      "level": "B1",
+      "titleDe": "Das Ehrenamt",
+      "category": "Toplum",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 183,
+      "sentences": 17,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-B1-13",
+      "level": "B1",
+      "titleDe": "Die Demokratie",
+      "category": "Toplum",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 257,
+      "sentences": 19,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-B1-14",
+      "level": "B1",
+      "titleDe": "Leserbrief: Autos raus aus der Innenstadt?",
+      "category": "Şehir ve ulaşım",
+      "textType": "Okur mektubu",
+      "origin": "ozgun-ai",
+      "license": "Satzheft özgün metin (lisans kararı proje sahibine ait)",
+      "words": 197,
+      "sentences": 17,
+      "questions": 15,
+      "speaking": 3
+    },
+    {
+      "id": "OK-B1-15",
+      "level": "B1",
+      "titleDe": "Der Rhein",
+      "category": "Coğrafya",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "license": "CC BY-SA 4.0",
+      "words": 248,
+      "sentences": 19,
+      "questions": 15,
+      "speaking": 3
     }
   ],
   "totals": {
-    "texts": 30,
-    "questions": 450,
-    "speaking": 90,
+    "texts": 45,
+    "questions": 675,
+    "speaking": 135,
     "byOrigin": {
-      "acik-lisans-uyarlama": 23,
-      "ozgun-ai": 6,
+      "acik-lisans-uyarlama": 35,
+      "ozgun-ai": 9,
       "kamu-mali-uyarlama": 1
     }
   },

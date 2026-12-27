@@ -900,6 +900,453 @@
       "license": "Satzheft özgün metin (lisans kararı proje sahibine ait)",
       "factChecks": [],
       "verificationStatus": "Yapay zekâ ile yazılmış özgün metin; kişiler ve olaylar kurgusal. Dil kontrolü: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A1-11",
+      "level": "A1",
+      "category": "Kutlamalar ve bayramlar",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Der Geburtstag",
+      "titleTr": "Doğum günü",
+      "sentences": [
+        { "de": "Der Geburtstag ist ein besonderer Tag.", "tr": "Doğum günü özel bir gündür.", "analysis": "ein + sıfat, eril Nominativ: ein besonderer Tag (-er)." },
+        { "de": "An diesem Tag ist man geboren.", "tr": "İnsan bu günde doğmuştur.", "analysis": "an + Dativ (gün): an diesem Tag. geboren sein = doğmuş olmak." },
+        { "de": "Der erste Geburtstag ist ein Jahr nach der Geburt.", "tr": "İlk doğum günü doğumdan bir yıl sonradır.", "analysis": "nach + Dativ: nach der Geburt." },
+        { "de": "In vielen Ländern feiert man den Geburtstag.", "tr": "Birçok ülkede doğum günü kutlanır.", "analysis": "man + 3. tekil fiil. den Geburtstag: eril Akkusativ." },
+        { "de": "Man ist mit Freunden und mit der Familie zusammen.", "tr": "İnsan arkadaşlarıyla ve ailesiyle bir araya gelir.", "analysis": "mit + Dativ: mit Freunden (çoğul -n), mit der Familie." },
+        { "de": "Es gibt ein besonderes Essen.", "tr": "Özel bir yemek olur.", "analysis": "ein + sıfat, nötr Akkusativ: ein besonderes Essen (-es)." },
+        { "de": "Oft gibt es einen Geburtstagskuchen.", "tr": "Çoğu zaman bir doğum günü pastası olur.", "analysis": "es gibt + Akkusativ: einen Kuchen." },
+        { "de": "Auf dem Kuchen sind Kerzen.", "tr": "Pastanın üzerinde mumlar vardır.", "analysis": "auf + Dativ (yer): auf dem Kuchen." },
+        { "de": "Für jedes Jahr gibt es eine Kerze.", "tr": "Her yıl için bir mum vardır.", "analysis": "für + Akkusativ: für jedes Jahr." },
+        { "de": "Kinder freuen sich besonders auf Geschenke.", "tr": "Çocuklar özellikle hediyeleri dört gözle bekler.", "analysis": "sich freuen auf + Akkusativ = gelecekteki bir şeyi sevinçle beklemek." },
+        { "de": "Manchmal gibt es eine Party mit Freunden.", "tr": "Bazen arkadaşlarla bir parti olur.", "analysis": "'Manchmal' başta → fiil 2. sırada." },
+        { "de": "Runde Geburtstage feiert man besonders gern, zum Beispiel den 20. oder den 50. Geburtstag.", "tr": "Yuvarlak doğum günleri, örneğin 20. ya da 50. yaş, özellikle severek kutlanır.", "analysis": "Nesne başa alınmış. den 20. = den zwanzigsten (sıra sayısı)." },
+        { "de": "Früher hat man vor allem den Geburtstag von Königen gefeiert.", "tr": "Eskiden özellikle kralların doğum günü kutlanırdı.", "analysis": "Perfekt: hat … gefeiert. von + Dativ çoğul: von Königen." }
+      ],
+      "vocabulary": [
+        { "de": "der Geburtstag", "forms": "die Geburtstage", "tr": "doğum günü", "example": "Wann hast du Geburtstag?" },
+        { "de": "besonder-", "forms": "", "tr": "özel", "example": "Heute ist ein besonderer Tag." },
+        { "de": "geboren", "forms": "", "tr": "doğmuş", "example": "Ich bin 1995 in Izmir geboren." },
+        { "de": "die Geburt", "forms": "die Geburten", "tr": "doğum", "example": "Nach der Geburt war die Mutter müde." },
+        { "de": "feiern", "forms": "er feiert, hat gefeiert", "tr": "kutlamak", "example": "Wir feiern am Samstag." },
+        { "de": "zusammen", "forms": "", "tr": "birlikte", "example": "Wir essen zusammen." },
+        { "de": "der Kuchen", "forms": "die Kuchen", "tr": "pasta, kek", "example": "Der Kuchen schmeckt sehr gut." },
+        { "de": "die Kerze", "forms": "die Kerzen", "tr": "mum", "example": "Auf dem Tisch steht eine Kerze." },
+        { "de": "das Geschenk", "forms": "die Geschenke", "tr": "hediye", "example": "Das Geschenk ist für dich." },
+        { "de": "die Party", "forms": "die Partys", "tr": "parti", "example": "Kommst du zu meiner Party?" },
+        { "de": "rund", "forms": "", "tr": "yuvarlak", "example": "Der Tisch ist rund." },
+        { "de": "der König", "forms": "die Könige", "tr": "kral", "example": "Der König wohnt in einem Schloss." }
+      ],
+      "mnemonics": [
+        { "de": "die Kerze", "pronunciation": "kertse", "association": "kertenkele", "story": "Pastadaki yedi mumu (Kerzen) bir kertenkele tek nefeste üfleyip söndürüyor; herkes alkışlıyor." },
+        { "de": "das Geschenk", "pronunciation": "geşenk", "association": "'geç şenlik'", "story": "Hediye (Geschenk) o kadar geç geldi ki şenlik bitmişti; çocuk yine de paketi sevinçle açıyor." },
+        { "de": "feiern", "pronunciation": "fayırn", "association": "fayans", "story": "Doğum gününü kutlarken (feiern) herkes mutfaktaki fayansların üzerinde kayarak dans ediyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "sich freuen auf + Akkusativ", "rule": "Gelecekte olacak bir şeyi sevinçle beklemeyi anlatır. Dönüşlü zamir özneye göre değişir: ich freue mich, er freut sich.", "example": "Kinder freuen sich auf Geschenke." },
+        { "topic": "ein + sıfat (Nominativ / Akkusativ)", "rule": "Eril: ein besonderer Tag (Nom.) / einen besonderen Tag (Akk.); nötr: ein besonderes Essen; dişil: eine besondere Party.", "example": "Es gibt ein besonderes Essen." },
+        { "topic": "Perfekt: haben + Partizip II", "rule": "Geçmişi anlatırken haben 2. sırada, Partizip II sonda: gefeiert, gemacht.", "example": "Früher hat man den Geburtstag von Königen gefeiert." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wann ist der erste Geburtstag?", "options": ["ein Jahr nach der Geburt", "am Tag der Geburt", "zehn Jahre nach der Geburt"], "answer": "ein Jahr nach der Geburt", "explanation": "'Der erste Geburtstag ist ein Jahr nach der Geburt.'", "evidence": [3] },
+        { "id": "R2", "type": "true_false", "prompt": "Oft gibt es einen Geburtstagskuchen.", "answer": true, "explanation": "Doğru: Çoğu zaman bir doğum günü pastası olur.", "evidence": [7] },
+        { "id": "R3", "type": "multiple_choice", "prompt": "Wie viele Kerzen gibt es auf dem Kuchen?", "options": ["eine Kerze für jedes Jahr", "immer zehn Kerzen", "nur eine Kerze"], "answer": "eine Kerze für jedes Jahr", "explanation": "Her yıl için bir mum vardır.", "evidence": [9] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Worauf freuen sich Kinder besonders?", "options": ["auf Geschenke", "auf die Schule", "auf das Aufräumen"], "answer": "auf Geschenke", "explanation": "Çocuklar özellikle hediyeleri bekler.", "evidence": [10] },
+        { "id": "R5", "type": "true_false", "prompt": "Früher hat man vor allem den Geburtstag von Kindern gefeiert.", "answer": false, "explanation": "Yanlış: Eskiden özellikle kralların doğum günü kutlanırdı.", "evidence": [13] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „die Kerze“?", "options": ["mum", "pasta", "hediye"], "answer": "mum", "explanation": "die Kerze = mum; der Kuchen = pasta; das Geschenk = hediye. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „das Geschenk“:", "options": ["die Geschenke", "die Geschenken", "die Geschenks"], "answer": "die Geschenke", "explanation": "das Geschenk → die Geschenke (-e). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Am Geburtstag gibt es oft einen ___. (pasta)", "answer": "Kuchen", "accept": ["Kuchen", "Geburtstagskuchen"], "explanation": "der Kuchen = pasta, kek. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "„feiern“ bedeutet:", "options": ["kutlamak", "uyumak", "çalışmak"], "answer": "kutlamak", "explanation": "feiern = kutlamak; die Feier = kutlama. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Geburtstag (Artikel)", "options": ["der", "die", "das"], "answer": "der", "explanation": "Birleşik isimde artikel son kelimeden: der Tag → der Geburtstag. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "Ich freue mich schon ___ meinen Geburtstag nächste Woche.", "options": ["auf", "an", "in"], "answer": "auf", "explanation": "Gelecekteki bir şey için: sich freuen auf + Akkusativ. |" },
+        { "id": "G2", "type": "multiple_choice", "prompt": "Man ___ den Geburtstag.", "options": ["feiert", "feiern", "feierst"], "answer": "feiert", "explanation": "man → 3. tekil: feiert. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Früher hat man den Geburtstag von Königen ___.", "options": ["gefeiert", "feiert", "gefeiern"], "answer": "gefeiert", "explanation": "Düzenli fiil: ge- + feier + -t. |" },
+        { "id": "G4", "type": "gap_fill", "prompt": "Oft gibt es ___ Kuchen. (ein)", "answer": "einen", "accept": ["einen"], "explanation": "der Kuchen → Akkusativ: einen Kuchen. |" },
+        { "id": "G5", "type": "multiple_choice", "prompt": "Es gibt ein ___ Essen.", "options": ["besonderes", "besonderer", "besondere"], "answer": "besonderes", "explanation": "Nötr isim (das Essen), ein ile: -es. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Wann hast du Geburtstag?", "promptTr": "Doğum günün ne zaman?", "sample": "Ich habe im Mai Geburtstag, am zwölften Mai." },
+        { "prompt": "Wie feierst du deinen Geburtstag?", "promptTr": "Doğum gününü nasıl kutlarsın?", "sample": "Ich feiere mit meiner Familie. Wir essen zusammen und es gibt Kuchen." },
+        { "prompt": "Was ist ein gutes Geschenk?", "promptTr": "İyi bir hediye nedir?", "sample": "Ein Buch oder Blumen sind ein gutes Geschenk." }
+      ],
+      "imagePrompt": "Cheerful flat illustration of a birthday table with a cake with seven candles, presents and balloons, family and friends around a child, no text",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Geburtstag",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/Geburtstag",
+        "revision": 29692,
+        "author": "MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin A1 için sadeleştirildi; 'An unserem Geburtstag sind wir geboren worden' → 'Der Geburtstag ist ein besonderer Tag. An diesem Tag ist man geboren.'",
+        "'nullter Geburtstag' açıklaması çıkarıldı; 'so viele Kerzen, wie der Mensch alt ist' → 'Für jedes Jahr gibt es eine Kerze.'",
+        "Antik Çağ bölümü tek cümleye indirildi (Herrscher → Könige; Yunan ve Roma tanrıları çıkarıldı); tireli yazımlar standart yazıma çevrildi (Geburtstags-Kuchen → Geburtstagskuchen).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Geburtstag", "url": "https://miniklexikon.zum.de/wiki/Geburtstag", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 29692)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A1-12",
+      "level": "A1",
+      "category": "Hayvanlar ve doğa",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Der Bauernhof",
+      "titleTr": "Çiftlik",
+      "sentences": [
+        { "de": "Auf einem Bauernhof gibt es ein Bauernhaus, einen Stall und eine Scheune.", "tr": "Bir çiftlikte bir çiftlik evi, bir ahır ve bir samanlık vardır.", "analysis": "es gibt + Akkusativ: ein Bauernhaus (nötr), einen Stall (eril), eine Scheune (dişil)." },
+        { "de": "Im Bauernhaus wohnt der Bauer mit seiner Familie.", "tr": "Çiftlik evinde çiftçi ailesiyle oturur.", "analysis": "mit + Dativ: mit seiner Familie (dişil -er)." },
+        { "de": "Im Stall leben die Tiere.", "tr": "Hayvanlar ahırda yaşar.", "analysis": "im = in dem: Wo? sorusuna Dativ." },
+        { "de": "In der Scheune sind Heu, Stroh und Maschinen.", "tr": "Samanlıkta kuru ot, saman ve makineler vardır.", "analysis": "in + Dativ dişil: in der Scheune." },
+        { "de": "Auf dem Bauernhof wächst Gemüse für die Menschen.", "tr": "Çiftlikte insanlar için sebze yetişir.", "analysis": "wachsen: er/es wächst (a → ä)." },
+        { "de": "Kartoffeln und Getreide sind für die Menschen oder für die Tiere.", "tr": "Patates ve tahıl insanlar ya da hayvanlar içindir.", "analysis": "für + Akkusativ: für die Menschen." },
+        { "de": "Gras ist Futter für die Tiere.", "tr": "Ot hayvanlar için yemdir.", "analysis": "Sayılamayan isimler (Gras, Futter) artikelsiz kullanılabilir." },
+        { "de": "Die Kühe geben Milch.", "tr": "İnekler süt verir.", "analysis": "die Kuh → die Kühe." },
+        { "de": "Hühner legen Eier.", "tr": "Tavuklar yumurtlar.", "analysis": "Eier legen = yumurtlamak. das Ei → die Eier." },
+        { "de": "Schweine und Hühner geben auch Fleisch.", "tr": "Domuzlar ve tavuklar et de verir.", "analysis": "'auch' fiilden sonra gelir." },
+        { "de": "Heute sind die meisten Bauernhöfe viel größer als früher.", "tr": "Bugün çiftliklerin çoğu eskisinden çok daha büyüktür.", "analysis": "Karşılaştırma: groß → größer als. 'viel' karşılaştırmayı güçlendirir." },
+        { "de": "Der Bauer arbeitet mit vielen Maschinen.", "tr": "Çiftçi birçok makineyle çalışır.", "analysis": "mit + Dativ çoğul: mit vielen Maschinen." },
+        { "de": "Eine Melkmaschine melkt mehrere Kühe gleichzeitig.", "tr": "Bir sağım makinesi birkaç ineği aynı anda sağar.", "analysis": "mehrere = birkaç. gleichzeitig = aynı anda." }
+      ],
+      "vocabulary": [
+        { "de": "der Bauernhof", "forms": "die Bauernhöfe", "tr": "çiftlik", "example": "Mein Onkel hat einen Bauernhof." },
+        { "de": "der Bauer", "forms": "die Bauern", "tr": "çiftçi", "example": "Der Bauer arbeitet auf dem Feld." },
+        { "de": "der Stall", "forms": "die Ställe", "tr": "ahır", "example": "Die Pferde stehen im Stall." },
+        { "de": "die Scheune", "forms": "die Scheunen", "tr": "samanlık, ambar", "example": "In der Scheune ist viel Heu." },
+        { "de": "das Heu", "forms": "çoğulu yok", "tr": "kuru ot", "example": "Die Kühe fressen im Winter Heu." },
+        { "de": "das Gemüse", "forms": "çoğulu yok", "tr": "sebze", "example": "Ich esse jeden Tag Gemüse." },
+        { "de": "das Getreide", "forms": "çoğulu yok", "tr": "tahıl", "example": "Aus Getreide macht man Mehl." },
+        { "de": "das Futter", "forms": "çoğulu yok", "tr": "(hayvan) yemi", "example": "Der Hund wartet auf sein Futter." },
+        { "de": "die Kuh", "forms": "die Kühe", "tr": "inek", "example": "Die Kuh steht auf der Wiese." },
+        { "de": "das Huhn", "forms": "die Hühner", "tr": "tavuk", "example": "Das Huhn legt ein Ei." },
+        { "de": "das Ei", "forms": "die Eier", "tr": "yumurta", "example": "Zum Frühstück esse ich ein Ei." },
+        { "de": "das Schwein", "forms": "die Schweine", "tr": "domuz", "example": "Auf dem Hof leben zehn Schweine." },
+        { "de": "die Maschine", "forms": "die Maschinen", "tr": "makine", "example": "Die Maschine ist sehr laut." }
+      ],
+      "mnemonics": [
+        { "de": "die Kuh", "pronunciation": "kuu", "association": "kuzu", "story": "Küçük kuzu ineğin (Kuh) yanına gelip 'Bana da biraz süt ver!' diye meliyor." },
+        { "de": "die Scheune", "pronunciation": "şoyne", "association": "'şoy ne?'", "story": "Samanlıkta (Scheune) bir tıkırtı duyan çiftçi 'Şoy ne?' diye bağırıyor; samanların arasından bir tavuk çıkıyor." },
+        { "de": "das Futter", "pronunciation": "futır", "association": "futbol", "story": "İnekler yemi (Futter) futbol topu gibi birbirine paslayıp sonra afiyetle yiyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "Wo? → in / auf + Dativ", "rule": "Yer sorusunda (Wo?) in ve auf Dativ alır: im Stall, in der Scheune, auf dem Bauernhof.", "example": "Im Stall leben die Tiere." },
+        { "topic": "Çoğul biçimleri", "rule": "Almancada çoğul eki değişir: die Kuh → die Kühe, das Huhn → die Hühner, das Ei → die Eier, der Hof → die Höfe.", "example": "Die Kühe geben Milch." },
+        { "topic": "İyelik: sein / seine / seiner", "rule": "sein (onun, eril sahip) isme göre çekilir. mit + Dativ dişil: mit seiner Familie.", "example": "Der Bauer wohnt mit seiner Familie im Bauernhaus." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wer wohnt im Bauernhaus?", "options": ["der Bauer mit seiner Familie", "die Kühe", "die Hühner"], "answer": "der Bauer mit seiner Familie", "explanation": "'Im Bauernhaus wohnt der Bauer mit seiner Familie.'", "evidence": [2] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Was ist in der Scheune?", "options": ["Heu, Stroh und Maschinen", "Kühe und Schweine", "Milch und Eier"], "answer": "Heu, Stroh und Maschinen", "explanation": "Samanlıkta kuru ot, saman ve makineler vardır.", "evidence": [4] },
+        { "id": "R3", "type": "true_false", "prompt": "Gras ist Futter für die Tiere.", "answer": true, "explanation": "Doğru: 'Gras ist Futter für die Tiere.'", "evidence": [7] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Was geben die Kühe?", "options": ["Milch", "Eier", "Wolle"], "answer": "Milch", "explanation": "'Die Kühe geben Milch.'", "evidence": [8] },
+        { "id": "R5", "type": "true_false", "prompt": "Heute sind die Bauernhöfe kleiner als früher.", "answer": false, "explanation": "Yanlış: Bugün çiftliklerin çoğu eskisinden çok daha büyük.", "evidence": [11] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „die Scheune“?", "options": ["samanlık, ambar", "ahır", "çiftlik evi"], "answer": "samanlık, ambar", "explanation": "die Scheune = samanlık; der Stall = ahır. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „die Kuh“:", "options": ["die Kühe", "die Kuhs", "die Kuhen"], "answer": "die Kühe", "explanation": "die Kuh → die Kühe (u → ü + -e). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Hühner legen ___. (yumurtalar)", "answer": "Eier", "accept": ["Eier"], "explanation": "das Ei → die Eier. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "___ Huhn (Artikel)", "options": ["das", "der", "die"], "answer": "das", "explanation": "das Huhn, die Hühner: nötr isim. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "Was bedeutet „das Futter“?", "options": ["yem", "saman", "süt"], "answer": "yem", "explanation": "das Futter = hayvan yemi; das Stroh = saman. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "Die Tiere leben ___ Stall.", "options": ["im", "in", "ins"], "answer": "im", "explanation": "Wo? → Dativ: im (in dem) Stall. |" },
+        { "id": "G2", "type": "multiple_choice", "prompt": "Der Bauer wohnt mit ___ Familie im Bauernhaus.", "options": ["seiner", "sein", "seine"], "answer": "seiner", "explanation": "mit + Dativ, dişil isim → seiner. |" },
+        { "id": "G3", "type": "gap_fill", "prompt": "Die Kühe ___ Milch. (geben)", "answer": "geben", "accept": ["geben"], "explanation": "Çoğul özne → geben. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Auf dem Bauernhof gibt es ___ Stall.", "options": ["einen", "ein", "eine"], "answer": "einen", "explanation": "der Stall → Akkusativ: einen Stall. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Heute sind die Bauernhöfe viel ___ als früher. (groß)", "answer": "größer", "accept": ["größer"], "explanation": "groß → größer (a/o/u → ä/ö/ü + -er). |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Warst du schon einmal auf einem Bauernhof?", "promptTr": "Hiç bir çiftliğe gittin mi?", "sample": "Ja, als Kind war ich oft auf dem Bauernhof von meinem Opa." },
+        { "prompt": "Welche Tiere gibt es auf einem Bauernhof?", "promptTr": "Bir çiftlikte hangi hayvanlar vardır?", "sample": "Es gibt Kühe, Hühner, Schafe und manchmal Pferde." },
+        { "prompt": "Trinkst du gern Milch?", "promptTr": "Süt içmeyi sever misin?", "sample": "Nein, ich trinke nicht gern Milch, aber ich esse gern Käse." }
+      ],
+      "imagePrompt": "Friendly flat illustration of a farm with a farmhouse, a barn with hay, a stable with cows, pigs and chickens, a vegetable field and a tractor, no text",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Bauernhof",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/Bauernhof",
+        "revision": 30165,
+        "author": "MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Sophie Elisabeth ve anonim katkıda bulunanlar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin A1 için sadeleştirildi; uzun ilk cümle dört kısa cümleye bölündü.",
+        "Edilgen cümleler etken yapıldı (wird angebaut → wächst); kesimle ilgili cümle (werden geschlachtet) ve biçerdöver cümlesi çıkarıldı; 'Hühner geben Eier' → 'Hühner legen Eier'.",
+        "Tireli yazımlar standart yazıma çevrildi (Bauern-Hof → Bauernhof, Melk-Maschinen → Melkmaschine).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Bauernhof", "url": "https://miniklexikon.zum.de/wiki/Bauernhof", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 30165)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A1-13",
+      "level": "A1",
+      "category": "Sağlık",
+      "textType": "Kısa mesaj",
+      "origin": "ozgun-ai",
+      "titleDe": "Ich bin krank",
+      "titleTr": "Hastayım",
+      "sentences": [
+        { "de": "Liebe Frau Schneider,", "tr": "Sevgili Bayan Schneider,", "analysis": "Kadına hitap: Liebe Frau …; erkeğe: Lieber Herr … Hitaptan sonra virgül konur, sonraki satır küçük harfle başlar." },
+        { "de": "ich bin heute leider krank.", "tr": "bugün maalesef hastayım.", "analysis": "leider = maalesef. sein + sıfat: krank sein." },
+        { "de": "Ich habe Fieber und Kopfschmerzen.", "tr": "Ateşim ve baş ağrım var.", "analysis": "haben + Akkusativ: Fieber haben. Kopfschmerzen çoğunlukla çoğul kullanılır." },
+        { "de": "Deshalb kann ich nicht zum Deutschkurs kommen.", "tr": "Bu yüzden Almanca kursuna gelemiyorum.", "analysis": "deshalb → fiil (kann) 2. sırada; asıl fiil (kommen) sonda. zum = zu dem." },
+        { "de": "Ich gehe heute Nachmittag zum Arzt.", "tr": "Bugün öğleden sonra doktora gidiyorum.", "analysis": "zu + Dativ (kişiye/yere gitmek): zum Arzt." },
+        { "de": "Können Sie mir bitte die Hausaufgaben schicken?", "tr": "Bana ödevleri gönderebilir misiniz lütfen?", "analysis": "Rica sorusu modal fiille başlar. mir = bana (Dativ)." },
+        { "de": "Vielen Dank und viele Grüße, Murat Aydın", "tr": "Çok teşekkürler, selamlar, Murat Aydın", "analysis": "Yarı resmî kapanış: Viele Grüße." },
+        { "de": "Lieber Herr Aydın,", "tr": "Sevgili Bay Aydın,", "analysis": "Erkeğe hitap: Lieber (eril -er)." },
+        { "de": "gute Besserung!", "tr": "geçmiş olsun!", "analysis": "Hasta birine söylenen kalıp dilek." },
+        { "de": "Die Hausaufgaben sind im Buch auf Seite 34, Übung 2 und 3.", "tr": "Ödevler kitapta, sayfa 34'te, alıştırma 2 ve 3.", "analysis": "im Buch / auf Seite: Dativ (yer). Seite ve Übung sayıyla artikelsiz." },
+        { "de": "Morgen schreiben wir keinen Test, keine Sorge.", "tr": "Yarın sınav yapmıyoruz, merak etmeyin.", "analysis": "kein + isim olumsuzlar: keinen Test (eril Akkusativ). Keine Sorge! = Merak etme!" },
+        { "de": "Bleiben Sie zu Hause und trinken Sie viel Tee.", "tr": "Evde kalın ve bol çay için.", "analysis": "Sie-emir kipi: fiil + Sie (Bleiben Sie!)." },
+        { "de": "Viele Grüße, Anna Schneider", "tr": "Selamlar, Anna Schneider", "analysis": "Kapanıştan sonra virgül, sonra ad." }
+      ],
+      "vocabulary": [
+        { "de": "krank", "forms": "", "tr": "hasta", "example": "Mein Sohn ist heute krank." },
+        { "de": "das Fieber", "forms": "çoğulu yok", "tr": "ateş (hastalık)", "example": "Ich habe hohes Fieber." },
+        { "de": "die Kopfschmerzen", "forms": "(çoğunlukla çoğul)", "tr": "baş ağrısı", "example": "Ich habe starke Kopfschmerzen." },
+        { "de": "deshalb", "forms": "", "tr": "bu yüzden", "example": "Es regnet, deshalb bleibe ich zu Hause." },
+        { "de": "der Kurs", "forms": "die Kurse", "tr": "kurs", "example": "Der Kurs beginnt um neun Uhr." },
+        { "de": "der Arzt", "forms": "die Ärzte", "tr": "doktor", "example": "Ich muss zum Arzt gehen." },
+        { "de": "die Hausaufgabe", "forms": "die Hausaufgaben", "tr": "ev ödevi", "example": "Die Hausaufgabe ist leicht." },
+        { "de": "schicken", "forms": "er schickt, hat geschickt", "tr": "göndermek", "example": "Ich schicke dir ein Foto." },
+        { "de": "die Seite", "forms": "die Seiten", "tr": "sayfa", "example": "Lies bitte Seite zehn." },
+        { "de": "die Übung", "forms": "die Übungen", "tr": "alıştırma", "example": "Macht bitte Übung vier." },
+        { "de": "der Test", "forms": "die Tests", "tr": "sınav, test", "example": "Der Test war schwer." },
+        { "de": "die Sorge", "forms": "die Sorgen", "tr": "endişe, kaygı", "example": "Mach dir keine Sorgen!" },
+        { "de": "bleiben", "forms": "er bleibt, ist geblieben", "tr": "kalmak", "example": "Ich bleibe heute zu Hause." }
+      ],
+      "mnemonics": [
+        { "de": "krank", "pronunciation": "krank", "association": "'kırankırık'", "story": "Murat hasta (krank) olunca kendini kırankırık hissediyor; yorganın altından yalnızca burnu görünüyor." },
+        { "de": "die Sorge", "pronunciation": "zorge", "association": "zor", "story": "Öğretmen 'Keine Sorge, test zor değil!' diye yazıyor; endişe (Sorge) bir anda balon gibi sönüyor." },
+        { "de": "schicken", "pronunciation": "şikın", "association": "şık", "story": "Öğretmen ödevleri şık, kurdeleli bir zarfla gönderiyor (schicken); Murat ödev yapmaya bile seviniyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "Mektupta hitap: Liebe / Lieber", "rule": "Kadına 'Liebe Frau …', erkeğe 'Lieber Herr …' denir. Resmî: Sehr geehrte Frau … / Sehr geehrter Herr … Virgülden sonra küçük harfle devam edilir.", "example": "Liebe Frau Schneider, ich bin heute leider krank." },
+        { "topic": "Modal fiil können", "rule": "ich kann, du kannst, er kann, wir/Sie können. Olumsuz: kann nicht. Kibar rica: Können Sie …?", "example": "Deshalb kann ich nicht zum Deutschkurs kommen." },
+        { "topic": "Sie-emir kipi", "rule": "Fiil başta, ardından 'Sie' gelir: Bleiben Sie!, Trinken Sie!", "example": "Bleiben Sie zu Hause und trinken Sie viel Tee." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Was hat Murat?", "options": ["Fieber und Kopfschmerzen", "Bauchschmerzen", "Zahnschmerzen"], "answer": "Fieber und Kopfschmerzen", "explanation": "'Ich habe Fieber und Kopfschmerzen.'", "evidence": [3] },
+        { "id": "R2", "type": "true_false", "prompt": "Murat geht heute zum Deutschkurs.", "answer": false, "explanation": "Yanlış: Hasta olduğu için kursa gelemiyor.", "evidence": [4] },
+        { "id": "R3", "type": "multiple_choice", "prompt": "Wann geht Murat zum Arzt?", "options": ["heute Nachmittag", "morgen früh", "am Wochenende"], "answer": "heute Nachmittag", "explanation": "'Ich gehe heute Nachmittag zum Arzt.'", "evidence": [5] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Wo sind die Hausaufgaben?", "options": ["im Buch auf Seite 34", "im Heft auf Seite 43", "im Internet"], "answer": "im Buch auf Seite 34", "explanation": "Ödevler kitapta, sayfa 34'te.", "evidence": [10] },
+        { "id": "R5", "type": "true_false", "prompt": "Morgen schreibt der Kurs einen Test.", "answer": false, "explanation": "Yanlış: 'Morgen schreiben wir keinen Test.'", "evidence": [11] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "„Gute Besserung!“ bedeutet:", "options": ["Geçmiş olsun!", "İyi yolculuklar!", "Tebrikler!"], "answer": "Geçmiş olsun!", "explanation": "Gute Besserung! hasta birine söylenir. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „der Arzt“:", "options": ["die Ärzte", "die Arzte", "die Ärzten"], "answer": "die Ärzte", "explanation": "der Arzt → die Ärzte (a → ä + -e). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Ich habe Fieber. Ich bin ___. (hasta)", "answer": "krank", "accept": ["krank"], "explanation": "krank = hasta; gesund = sağlıklı. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was bedeutet „die Hausaufgabe“?", "options": ["ev ödevi", "ev işi", "ev adresi"], "answer": "ev ödevi", "explanation": "die Hausaufgabe = ev ödevi; die Hausarbeit = ev işi. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Übung (Artikel)", "options": ["die", "der", "das"], "answer": "die", "explanation": "-ung ile biten isimler dişildir. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "___ Frau Schneider,", "options": ["Liebe", "Lieber", "Liebes"], "answer": "Liebe", "explanation": "Kadına hitap: Liebe. |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Ich ___ nicht zum Kurs kommen. (können)", "answer": "kann", "accept": ["kann"], "explanation": "ich → kann. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "___ Sie mir bitte die Hausaufgaben schicken?", "options": ["Können", "Kannst", "Kann"], "answer": "Können", "explanation": "Sie → können. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Morgen schreiben wir ___ Test.", "options": ["keinen", "nicht", "kein"], "answer": "keinen", "explanation": "der Test, eril Akkusativ olumsuz: keinen. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Deshalb ___ ich zum Arzt. (gehen)", "answer": "gehe", "accept": ["gehe"], "explanation": "deshalb'dan sonra fiil 2. sırada: gehe ich. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Was machst du, wenn du krank bist?", "promptTr": "Hasta olunca ne yaparsın?", "sample": "Ich bleibe im Bett, trinke Tee und schlafe viel." },
+        { "prompt": "Was sagst du zu einer kranken Person?", "promptTr": "Hasta birine ne dersin?", "sample": "Ich sage: „Gute Besserung!“" },
+        { "prompt": "Du kannst heute nicht zur Arbeit kommen. Was schreibst du deinem Chef?", "promptTr": "Bugün işe gidemiyorsun. Şefine ne yazarsın?", "sample": "Lieber Herr Wolf, ich bin leider krank und kann heute nicht kommen. Viele Grüße" }
+      ],
+      "imagePrompt": "Flat illustration of a man in bed with a thermometer and a cup of tea typing a message on his phone, a German course textbook on the bedside table, no readable text",
+      "source": null,
+      "modifications": [],
+      "license": "Satzheft özgün metin (lisans kararı proje sahibine ait)",
+      "factChecks": [],
+      "verificationStatus": "Yapay zekâ ile yazılmış özgün metin; kişiler ve olaylar kurgusal. Dil kontrolü: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A1-14",
+      "level": "A1",
+      "category": "Tanışma",
+      "textType": "Diyalog",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Woher kommst du?",
+      "titleTr": "Nerelisin?",
+      "sentences": [
+        { "de": "Susanne: Hallo, ich bin Susanne.", "tr": "Susanne: Merhaba, ben Susanne.", "analysis": "Kendini tanıtma: Ich bin … / Ich heiße …" },
+        { "de": "Marie: Hallo, ich bin Marie. Woher kommst du, Susanne?", "tr": "Marie: Merhaba, ben Marie. Nerelisin, Susanne?", "analysis": "woher = nereden. W-sorusu: soru kelimesi + fiil + özne." },
+        { "de": "Susanne: Ich komme aus Österreich, aus Wien. Und du? Woher kommst du?", "tr": "Susanne: Avusturya'dan, Viyana'dan geliyorum. Ya sen? Nerelisin?", "analysis": "kommen aus + ülke/şehir. 'Und du?' = Ya sen?" },
+        { "de": "Marie: Ich komme aus Tschechien.", "tr": "Marie: Çekya'dan geliyorum.", "analysis": "Ülke adlarının çoğu artikelsizdir: aus Tschechien." },
+        { "de": "Susanne: Ah, aus Tschechien! Wohnst du in Prag?", "tr": "Susanne: Aa, Çekya'dan! Prag'da mı oturuyorsun?", "analysis": "Evet/hayır sorusu fiille başlar: Wohnst du …?" },
+        { "de": "Marie: Ja, ich wohne in Prag.", "tr": "Marie: Evet, Prag'da oturuyorum.", "analysis": "wohnen in + şehir." },
+        { "de": "Susanne: Was machst du hier in Berlin?", "tr": "Susanne: Burada, Berlin'de ne yapıyorsun?", "analysis": "was = ne. machen: du machst." },
+        { "de": "Marie: Ich lerne Deutsch.", "tr": "Marie: Almanca öğreniyorum.", "analysis": "Dil adları artikelsiz: Deutsch lernen." },
+        { "de": "Susanne: Toll! Welche Sprachen sprichst du noch?", "tr": "Susanne: Harika! Başka hangi dilleri konuşuyorsun?", "analysis": "welche + çoğul isim. sprechen: du sprichst (e → i). noch = başka, daha." },
+        { "de": "Marie: Ich spreche Tschechisch, Englisch und ein bisschen Russisch. Und du?", "tr": "Marie: Çekçe, İngilizce ve biraz Rusça konuşuyorum. Ya sen?", "analysis": "ein bisschen = biraz." },
+        { "de": "Susanne: Ich spreche Deutsch, Englisch und auch ein bisschen Russisch.", "tr": "Susanne: Ben Almanca, İngilizce ve ayrıca biraz Rusça konuşuyorum.", "analysis": "auch = de/da, ayrıca." },
+        { "de": "Marie: Du sprichst Russisch! Interessant!", "tr": "Marie: Rusça konuşuyorsun! İlginç!", "analysis": "Ünlem cümlesinde de fiil 2. sırada." }
+      ],
+      "vocabulary": [
+        { "de": "woher", "forms": "", "tr": "nereden", "example": "Woher kommt dein Freund?" },
+        { "de": "kommen", "forms": "er kommt, ist gekommen", "tr": "gelmek", "example": "Ich komme aus der Türkei." },
+        { "de": "wohnen", "forms": "er wohnt, hat gewohnt", "tr": "oturmak, ikamet etmek", "example": "Wir wohnen in Hamburg." },
+        { "de": "machen", "forms": "er macht, hat gemacht", "tr": "yapmak", "example": "Was machst du heute?" },
+        { "de": "lernen", "forms": "er lernt, hat gelernt", "tr": "öğrenmek", "example": "Ich lerne jeden Tag Deutsch." },
+        { "de": "die Sprache", "forms": "die Sprachen", "tr": "dil", "example": "Wie viele Sprachen sprichst du?" },
+        { "de": "sprechen", "forms": "er spricht, hat gesprochen", "tr": "konuşmak", "example": "Sprechen Sie Türkisch?" },
+        { "de": "ein bisschen", "forms": "", "tr": "biraz", "example": "Ich spreche ein bisschen Englisch." },
+        { "de": "toll", "forms": "", "tr": "harika", "example": "Das Konzert war toll!" },
+        { "de": "interessant", "forms": "", "tr": "ilginç", "example": "Das Buch ist sehr interessant." },
+        { "de": "noch", "forms": "", "tr": "daha, başka; hâlâ", "example": "Möchtest du noch Tee?" }
+      ],
+      "mnemonics": [
+        { "de": "sprechen", "pronunciation": "şprehın", "association": "şipşak", "story": "Marie üç dili şipşak konuşuyor (sprechen); kafede garson hangi dilde sipariş alacağını şaşırıyor." },
+        { "de": "woher", "pronunciation": "vohee", "association": "'vay, hey!'", "story": "'Vay! Hey! Nereden (woher) geliyorsun?' diye bağıran Susanne, Marie'nin valizindeki Prag etiketini görüyor." },
+        { "de": "ein bisschen", "pronunciation": "ayn bishın", "association": "bisküvi", "story": "Susanne 'Ben de biraz (ein bisschen) Rusça konuşuyorum' diyor ve Marie'ye bir bisküvi uzatıyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "W-soruları: woher, wo, was, welche", "rule": "Soru kelimesi başta, fiil 2. sırada: Woher kommst du? Wo wohnst du? Was machst du? Welche Sprachen sprichst du?", "example": "Woher kommst du, Susanne?" },
+        { "topic": "sprechen: e → i", "rule": "Bazı fiillerde du ve er/sie/es biçiminde ünlü değişir: ich spreche, du sprichst, er spricht.", "example": "Du sprichst Russisch!" },
+        { "topic": "kommen aus / wohnen in", "rule": "Geldiğin yer: kommen aus + ülke/şehir. Oturduğun yer: wohnen in + şehir/ülke.", "example": "Ich komme aus Österreich. Ich wohne in Prag." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Woher kommt Susanne?", "options": ["aus Österreich", "aus Tschechien", "aus Deutschland"], "answer": "aus Österreich", "explanation": "'Ich komme aus Österreich, aus Wien.'", "evidence": [3] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Wo wohnt Marie?", "options": ["in Prag", "in Wien", "in Berlin"], "answer": "in Prag", "explanation": "'Ja, ich wohne in Prag.'", "evidence": [6] },
+        { "id": "R3", "type": "multiple_choice", "prompt": "Was macht Marie in Berlin?", "options": ["Sie lernt Deutsch.", "Sie arbeitet.", "Sie macht Urlaub."], "answer": "Sie lernt Deutsch.", "explanation": "'Ich lerne Deutsch.'", "evidence": [8] },
+        { "id": "R4", "type": "true_false", "prompt": "Marie spricht ein bisschen Russisch.", "answer": true, "explanation": "Doğru: Çekçe, İngilizce ve biraz Rusça konuşuyor.", "evidence": [10] },
+        { "id": "R5", "type": "true_false", "prompt": "Susanne spricht kein Russisch.", "answer": false, "explanation": "Yanlış: Susanne de biraz Rusça konuşuyor.", "evidence": [11] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „ein bisschen“?", "options": ["biraz", "çok", "hiç"], "answer": "biraz", "explanation": "ein bisschen = biraz; viel = çok; gar nicht = hiç. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „die Sprache“:", "options": ["die Sprachen", "die Spraches", "die Sprache"], "answer": "die Sprachen", "explanation": "die Sprache → die Sprachen (-n). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "___ kommst du? – Aus Wien. (nereden)", "answer": "Woher", "accept": ["Woher"], "explanation": "woher = nereden. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "„Toll!“ bedeutet:", "options": ["Harika!", "Maalesef!", "Dikkat!"], "answer": "Harika!", "explanation": "toll = harika; leider = maalesef; Achtung = dikkat. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Sprache (Artikel)", "options": ["die", "der", "das"], "answer": "die", "explanation": "die Sprache: dişil isim. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "gap_fill", "prompt": "Du ___ Russisch! (sprechen)", "answer": "sprichst", "accept": ["sprichst"], "explanation": "du → sprichst (e → i). |" },
+        { "id": "G2", "type": "multiple_choice", "prompt": "___ wohnst du? – In Prag.", "options": ["Wo", "Woher", "Wohin"], "answer": "Wo", "explanation": "Oturulan yer sorulur: Wo? |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Ich komme ___ Österreich.", "options": ["aus", "in", "nach"], "answer": "aus", "explanation": "Geldiğin ülke: aus. |" },
+        { "id": "G4", "type": "gap_fill", "prompt": "Ich ___ in Prag. (wohnen)", "answer": "wohne", "accept": ["wohne"], "explanation": "ich → wohne. |" },
+        { "id": "G5", "type": "multiple_choice", "prompt": "___ Sprachen sprichst du?", "options": ["Welche", "Welcher", "Welches"], "answer": "Welche", "explanation": "Çoğul isimle: welche. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Woher kommst du?", "promptTr": "Nerelisin?", "sample": "Ich komme aus der Türkei, aus Bursa." },
+        { "prompt": "Welche Sprachen sprichst du?", "promptTr": "Hangi dilleri konuşuyorsun?", "sample": "Ich spreche Türkisch, ein bisschen Englisch und jetzt auch Deutsch." },
+        { "prompt": "Wo wohnst du?", "promptTr": "Nerede oturuyorsun?", "sample": "Ich wohne in Köln." }
+      ],
+      "imagePrompt": "Flat illustration of two young women meeting in a Berlin café and chatting, small flags-free speech bubbles with simple icons of Vienna and Prague landmarks, no text",
+      "source": {
+        "publisher": "ZUM Deutsch Lernen / ZUM-Apps",
+        "title": "Dialog üben (A1)",
+        "sourceUrl": "https://apps.zum.de/apps/24292",
+        "pageUrl": "https://deutsch-lernen.zum.de/wiki/Sich_vorstellen_-_2_-_Wortschatz_und_Dialoge_%28Interaktive_%C3%9Cbungen%29",
+        "author": "Karl Kirst",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Sürükle-bırak alıştırmasının boşlukları doğru cevaplarla dolduruldu; konuşmacı kısaltmaları (S:, M:) adlarla yazıldı.",
+        "Başlık 'Woher kommst du?' olarak verildi; diyalog içerik olarak değiştirilmedi.",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "ZUM Deutsch Lernen / ZUM-Apps", "title": "Dialog üben (A1)", "url": "https://apps.zum.de/apps/24292", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "scope": "Metin kaynak alıştırmayla karşılaştırıldı." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A1-15",
+      "level": "A1",
+      "category": "Zaman ve takvim",
+      "textType": "Hikâye",
+      "origin": "ozgun-ai",
+      "titleDe": "Maras Woche",
+      "titleTr": "Mara'nın haftası",
+      "sentences": [
+        { "de": "Mara hat eine volle Woche.", "tr": "Mara'nın dolu bir haftası var.", "analysis": "eine + sıfat, dişil Akkusativ: eine volle Woche." },
+        { "de": "Am Montag arbeitet sie von acht bis vier Uhr.", "tr": "Pazartesi sekizden dörde kadar çalışıyor.", "analysis": "Günlerle 'am'. von … bis … = …den …e kadar." },
+        { "de": "Am Dienstagabend geht sie zum Deutschkurs.", "tr": "Salı akşamı Almanca kursuna gidiyor.", "analysis": "Gün + günün bölümü bitişik yazılır: Dienstagabend." },
+        { "de": "Am Mittwoch hat sie um 15 Uhr einen Termin beim Zahnarzt.", "tr": "Çarşamba günü saat 15'te dişçide randevusu var.", "analysis": "Saatlerle 'um'. beim = bei dem (kişinin yanında/yerinde)." },
+        { "de": "Am Donnerstag besucht sie ihre Oma.", "tr": "Perşembe günü büyükannesini ziyaret ediyor.", "analysis": "besuchen + Akkusativ: ihre Oma." },
+        { "de": "Sie bringt Blumen und Kuchen mit.", "tr": "Çiçek ve pasta götürüyor.", "analysis": "Ayrılabilen fiil: mitbringen → bringt … mit." },
+        { "de": "Am Freitag geht sie mit Kollegen ins Kino.", "tr": "Cuma günü iş arkadaşlarıyla sinemaya gidiyor.", "analysis": "ins = in das (yön, Akkusativ)." },
+        { "de": "Am Samstagvormittag kauft sie auf dem Markt ein.", "tr": "Cumartesi öğleden önce pazardan alışveriş yapıyor.", "analysis": "einkaufen → kauft … ein. auf dem Markt: Dativ (yer)." },
+        { "de": "Am Nachmittag räumt sie die Wohnung auf.", "tr": "Öğleden sonra evi topluyor.", "analysis": "aufräumen → räumt … auf." },
+        { "de": "Am Sonntag schläft sie lange.", "tr": "Pazar günü geç saate kadar uyuyor.", "analysis": "schlafen: sie schläft (a → ä)." },
+        { "de": "Dann frühstückt sie mit ihrem Freund.", "tr": "Sonra erkek arkadaşıyla kahvaltı yapıyor.", "analysis": "mit + Dativ eril: mit ihrem Freund." },
+        { "de": "Am Abend ist sie müde, aber glücklich.", "tr": "Akşam yorgun ama mutlu.", "analysis": "sein + iki sıfat, 'aber' ile bağlanmış." }
+      ],
+      "vocabulary": [
+        { "de": "die Woche", "forms": "die Wochen", "tr": "hafta", "example": "Die Woche hat sieben Tage." },
+        { "de": "der Montag", "forms": "die Montage", "tr": "pazartesi", "example": "Am Montag habe ich frei." },
+        { "de": "der Termin", "forms": "die Termine", "tr": "randevu", "example": "Ich habe morgen einen Termin." },
+        { "de": "der Zahnarzt", "forms": "die Zahnärzte", "tr": "dişçi", "example": "Der Zahnarzt ist sehr nett." },
+        { "de": "die Oma", "forms": "die Omas", "tr": "büyükanne, nine", "example": "Meine Oma wohnt in Antalya." },
+        { "de": "mitbringen", "forms": "er bringt mit, hat mitgebracht", "tr": "(yanında) getirmek, götürmek", "example": "Ich bringe Kuchen mit." },
+        { "de": "der Kollege", "forms": "die Kollegen", "tr": "iş arkadaşı", "example": "Mein Kollege heißt Jonas." },
+        { "de": "das Kino", "forms": "die Kinos", "tr": "sinema", "example": "Gehen wir heute ins Kino?" },
+        { "de": "der Markt", "forms": "die Märkte", "tr": "pazar", "example": "Auf dem Markt ist das Obst frisch." },
+        { "de": "aufräumen", "forms": "er räumt auf, hat aufgeräumt", "tr": "toplamak, düzenlemek", "example": "Ich räume mein Zimmer auf." },
+        { "de": "frühstücken", "forms": "er frühstückt, hat gefrühstückt", "tr": "kahvaltı yapmak", "example": "Wir frühstücken um acht." },
+        { "de": "müde", "forms": "", "tr": "yorgun", "example": "Nach der Arbeit bin ich müde." },
+        { "de": "glücklich", "forms": "", "tr": "mutlu", "example": "Die Kinder sind glücklich." }
+      ],
+      "mnemonics": [
+        { "de": "der Termin", "pronunciation": "termiin", "association": "termos", "story": "Mara dişçi randevusuna (Termin) giderken yanına kocaman bir termos çay alıyor; bekleme salonunda herkese ikram ediyor." },
+        { "de": "aufräumen", "pronunciation": "aufroymın", "association": "'of, Roma!'", "story": "Mara evi toplarken (aufräumen) 'Of! Burası Roma harabesi gibi!' diyor ve çorapların altından bir sütun çıkıyor." },
+        { "de": "müde", "pronunciation": "müüde", "association": "müjde", "story": "'Müjde, hafta bitti!' diye bağıran Mara o kadar yorgun (müde) ki koltuğa oturur oturmaz uyuyakalıyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "am + gün / um + saat", "rule": "Günlerle ve günün bölümleriyle 'am' (am Montag, am Abend), saatlerle 'um' (um 15 Uhr) kullanılır.", "example": "Am Mittwoch hat sie um 15 Uhr einen Termin." },
+        { "topic": "Ayrılabilen fiiller", "rule": "Önek (mit-, ein-, auf-) cümlenin sonuna gider: mitbringen → Sie bringt Blumen mit.", "example": "Am Nachmittag räumt sie die Wohnung auf." },
+        { "topic": "gehen + zu / in", "rule": "Kişiye ya da kuruma: zum Arzt, zum Deutschkurs. Kapalı bir mekâna: ins Kino, in die Schule.", "example": "Am Freitag geht sie ins Kino." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wann geht Mara zum Deutschkurs?", "options": ["am Dienstagabend", "am Montagmorgen", "am Freitag"], "answer": "am Dienstagabend", "explanation": "'Am Dienstagabend geht sie zum Deutschkurs.'", "evidence": [3] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Was hat Mara am Mittwoch?", "options": ["einen Termin beim Zahnarzt", "einen Deutschtest", "eine Party"], "answer": "einen Termin beim Zahnarzt", "explanation": "Çarşamba günü dişçide randevusu var.", "evidence": [4] },
+        { "id": "R3", "type": "true_false", "prompt": "Mara besucht am Donnerstag ihre Oma.", "answer": true, "explanation": "Doğru: 'Am Donnerstag besucht sie ihre Oma.'", "evidence": [5] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Wo kauft Mara am Samstag ein?", "options": ["auf dem Markt", "im Supermarkt", "im Internet"], "answer": "auf dem Markt", "explanation": "'Am Samstagvormittag kauft sie auf dem Markt ein.'", "evidence": [8] },
+        { "id": "R5", "type": "true_false", "prompt": "Am Sonntag steht Mara sehr früh auf.", "answer": false, "explanation": "Yanlış: Pazar günü geç saate kadar uyuyor.", "evidence": [10] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „aufräumen“?", "options": ["toplamak, düzenlemek", "uyanmak", "alışveriş yapmak"], "answer": "toplamak, düzenlemek", "explanation": "aufräumen = toplamak; aufwachen = uyanmak; einkaufen = alışveriş yapmak. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „der Markt“:", "options": ["die Märkte", "die Markte", "die Markts"], "answer": "die Märkte", "explanation": "der Markt → die Märkte (a → ä + -e). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Am Mittwoch hat Mara einen ___ beim Zahnarzt. (randevu)", "answer": "Termin", "accept": ["Termin"], "explanation": "der Termin = randevu. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Das Gegenteil von „müde“:", "options": ["wach", "glücklich", "voll"], "answer": "wach", "explanation": "müde (yorgun, uykulu) ↔ wach (uyanık, dinç). |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Kino (Artikel)", "options": ["das", "der", "die"], "answer": "das", "explanation": "das Kino, die Kinos: nötr isim. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "___ Montag arbeitet sie.", "options": ["Am", "Um", "Im"], "answer": "Am", "explanation": "Günlerle 'am'. |" },
+        { "id": "G2", "type": "multiple_choice", "prompt": "Sie hat ___ 15 Uhr einen Termin.", "options": ["um", "am", "im"], "answer": "um", "explanation": "Saatlerle 'um'. |" },
+        { "id": "G3", "type": "gap_fill", "prompt": "Am Samstag kauft sie auf dem Markt ___. (einkaufen)", "answer": "ein", "accept": ["ein"], "explanation": "einkaufen ayrılır: kauft … ein. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Am Freitag geht sie mit Kollegen ___ Kino.", "options": ["ins", "im", "in"], "answer": "ins", "explanation": "Yön (Wohin?) → in das = ins. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Sie ___ Blumen und Kuchen mit. (mitbringen)", "answer": "bringt", "accept": ["bringt"], "explanation": "sie → bringt … mit. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Was machst du am Wochenende?", "promptTr": "Hafta sonu ne yaparsın?", "sample": "Am Samstag kaufe ich ein und am Sonntag besuche ich meine Familie." },
+        { "prompt": "Wann hast du Deutschkurs?", "promptTr": "Almanca kursun ne zaman?", "sample": "Ich habe am Montag und am Mittwoch Deutschkurs." },
+        { "prompt": "Was ist dein Lieblingstag? Warum?", "promptTr": "En sevdiğin gün hangisi? Neden?", "sample": "Mein Lieblingstag ist der Freitag, weil dann das Wochenende beginnt." }
+      ],
+      "imagePrompt": "Flat illustration of a weekly planner with small scenes for each day: office, language class, dentist, visiting grandmother with flowers, cinema, market, cleaning, Sunday breakfast, no readable text",
+      "source": null,
+      "modifications": [],
+      "license": "Satzheft özgün metin (lisans kararı proje sahibine ait)",
+      "factChecks": [],
+      "verificationStatus": "Yapay zekâ ile yazılmış özgün metin; kişiler ve olaylar kurgusal. Dil kontrolü: uzman incelemesi bekliyor."
     }
   ]
 }

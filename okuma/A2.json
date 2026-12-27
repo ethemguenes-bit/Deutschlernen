@@ -957,6 +957,515 @@
       "license": "Satzheft özgün metin (lisans kararı proje sahibine ait)",
       "factChecks": [],
       "verificationStatus": "Yapay zekâ ile yazılmış özgün metin; kişiler ve olaylar kurgusal. Dil kontrolü: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A2-11",
+      "level": "A2",
+      "category": "Güvenlik ve acil durumlar",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Die Feuerwehr",
+      "titleTr": "İtfaiye",
+      "sentences": [
+        { "de": "Die Feuerwehr hilft Menschen bei einem Feuer, bei einem Unfall oder bei einem Sturm.", "tr": "İtfaiye yangında, kazada ya da fırtınada insanlara yardım eder.", "analysis": "helfen + Dativ: Menschen. bei + Dativ: bei einem Feuer." },
+        { "de": "In einem Notfall ruft man die Feuerwehr und den Rettungswagen über das Telefon an.", "tr": "Acil bir durumda itfaiye ve ambulans telefonla aranır.", "analysis": "anrufen ayrılır: ruft … an. anrufen + Akkusativ: den Rettungswagen." },
+        { "de": "Die Notrufnummer ist immer 112.", "tr": "Acil çağrı numarası her zaman 112'dir.", "analysis": "Numaralar rakam rakam okunur: eins-eins-zwei." },
+        { "de": "Am Telefon sagt man, was passiert ist und wie viele Menschen Hilfe brauchen.", "tr": "Telefonda ne olduğu ve kaç kişinin yardıma ihtiyacı olduğu söylenir.", "analysis": "Dolaylı W-soruları: was …, wie viele …; fiil sonda (passiert ist, brauchen)." },
+        { "de": "Dann kommen die Feuerwehrleute mit dem Feuerwehrauto oder mit einem Rettungswagen.", "tr": "Sonra itfaiyeciler itfaiye aracıyla ya da bir ambulansla gelir.", "analysis": "die Feuerwehrleute: der Feuerwehrmann'ın çoğulu." },
+        { "de": "Oft schaffen sie das in wenigen Minuten.", "tr": "Bunu çoğu zaman birkaç dakikada başarırlar.", "analysis": "schaffen = başarmak, yetişmek. in + Dativ çoğul: in wenigen Minuten." },
+        { "de": "Auf dem Land kann es etwas länger dauern, weil der Weg länger ist als in der Stadt.", "tr": "Kırsalda biraz daha uzun sürebilir, çünkü yol şehirdekinden uzundur.", "analysis": "weil yan cümlesinde çekimli fiil (ist) sona gider; karşılaştırma kısmı 'als in der Stadt' fiilin arkasına çıkarılabilir." },
+        { "de": "Die erste richtige Feuerwehr gab es bei den Römern.", "tr": "İlk gerçek itfaiye Romalılarda vardı.", "analysis": "Präteritum: es gab. bei + Dativ çoğul: bei den Römern." },
+        { "de": "In der großen Stadt Rom standen viele Häuser dicht nebeneinander.", "tr": "Büyük Roma şehrinde birçok ev birbirine çok yakın dururdu.", "analysis": "Präteritum: stehen → standen." },
+        { "de": "So konnte schnell ein großes Feuer entstehen.", "tr": "Böylece hızla büyük bir yangın çıkabiliyordu.", "analysis": "können → konnte (Präteritum). Asıl fiil (entstehen) sonda." },
+        { "de": "Auch im Mittelalter war die Feuerwehr wichtig.", "tr": "Orta Çağ'da da itfaiye önemliydi.", "analysis": "sein → war." },
+        { "de": "Damals waren die meisten Häuser aus Holz und Stroh.", "tr": "O zamanlar evlerin çoğu tahtadan ve samandandı.", "analysis": "aus + Dativ: malzeme." },
+        { "de": "Ein Feuer konnte deshalb schnell eine ganze Stadt zerstören.", "tr": "Bu yüzden bir yangın hızla bütün bir şehri yok edebiliyordu.", "analysis": "deshalb cümlenin ortasında da durabilir." },
+        { "de": "Heute löscht die Feuerwehr nicht nur Feuer.", "tr": "Bugün itfaiye yalnızca yangın söndürmez.", "analysis": "nicht nur = yalnızca … değil." },
+        { "de": "Sie pumpt zum Beispiel Wasser aus einem Keller.", "tr": "Örneğin bir bodrumdan su pompalar.", "analysis": "aus + Dativ: aus einem Keller." },
+        { "de": "Oder sie hilft Katzen, wenn sie nicht allein vom Baum herunterkommen.", "tr": "Ya da kendi başlarına ağaçtan inemeyen kedilere yardım eder.", "analysis": "wenn yan cümlesinde ayrılabilen fiil bitişik ve sonda: herunterkommen." },
+        { "de": "Auch der Rettungsdienst gehört zur Feuerwehr.", "tr": "Acil sağlık hizmeti de itfaiyeye bağlıdır.", "analysis": "gehören zu + Dativ: zur = zu der." }
+      ],
+      "vocabulary": [
+        { "de": "die Feuerwehr", "forms": "die Feuerwehren", "tr": "itfaiye", "example": "Die Feuerwehr kommt sofort." },
+        { "de": "das Feuer", "forms": "die Feuer", "tr": "ateş, yangın", "example": "Das Feuer ist sehr groß." },
+        { "de": "der Sturm", "forms": "die Stürme", "tr": "fırtına", "example": "Der Sturm war in der Nacht sehr stark." },
+        { "de": "der Notfall", "forms": "die Notfälle", "tr": "acil durum", "example": "Im Notfall rufen Sie 112 an." },
+        { "de": "der Rettungswagen", "forms": "die Rettungswagen", "tr": "ambulans", "example": "Der Rettungswagen bringt den Mann ins Krankenhaus." },
+        { "de": "anrufen", "forms": "er ruft an, hat angerufen", "tr": "telefonla aramak", "example": "Ich rufe dich heute Abend an." },
+        { "de": "passieren", "forms": "es passiert, ist passiert", "tr": "olmak, meydana gelmek", "example": "Was ist passiert?" },
+        { "de": "schaffen", "forms": "er schafft, hat geschafft", "tr": "başarmak, yetişmek", "example": "Ich schaffe den Bus noch." },
+        { "de": "das Mittelalter", "forms": "çoğulu yok", "tr": "Orta Çağ", "example": "Die Burg ist aus dem Mittelalter." },
+        { "de": "das Holz", "forms": "die Hölzer", "tr": "tahta, odun", "example": "Der Tisch ist aus Holz." },
+        { "de": "zerstören", "forms": "er zerstört, hat zerstört", "tr": "yıkmak, yok etmek", "example": "Der Sturm hat das Dach zerstört." },
+        { "de": "löschen", "forms": "er löscht, hat gelöscht", "tr": "söndürmek; silmek", "example": "Die Feuerwehr löscht das Feuer." },
+        { "de": "der Keller", "forms": "die Keller", "tr": "bodrum", "example": "Im Keller steht mein Fahrrad." },
+        { "de": "herunterkommen", "forms": "er kommt herunter, ist heruntergekommen", "tr": "aşağı inmek", "example": "Komm bitte vom Baum herunter!" }
+      ],
+      "mnemonics": [
+        { "de": "löschen", "pronunciation": "löşın", "association": "loş", "story": "İtfaiye yangını söndürünce (löschen) bütün mahalle bir anda loş kalıyor; yalnızca itfaiye aracının ışıkları yanıp sönüyor." },
+        { "de": "der Keller", "pronunciation": "kelır", "association": "keler", "story": "İtfaiyeciler bodrumdaki (Keller) suyu pompalayınca içinden şaşkın bir keler çıkıp merdivenlerden kaçıyor." },
+        { "de": "der Sturm", "pronunciation": "ştuurm", "association": "stor perde", "story": "Fırtına (Sturm) o kadar güçlü ki bütün stor perdeleri uçurtma gibi gökyüzüne kaldırıyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "Dolaylı W-soruları", "rule": "Soru başka bir cümlenin içine girince soru kelimesiyle başlar ve fiil sona gider.", "example": "Man sagt, was passiert ist und wie viele Menschen Hilfe brauchen." },
+        { "topic": "Präteritum: es gab, war, standen, konnte", "rule": "Yazılı anlatımda geçmiş çoğunlukla Präteritum'la anlatılır; sein, haben, geben ve modal fiiller konuşmada da sık kullanılır.", "example": "Die erste richtige Feuerwehr gab es bei den Römern." },
+        { "topic": "Yan cümlede ayrılabilen fiil", "rule": "wenn/weil yan cümlesinde ayrılabilen fiil ayrılmaz, bitişik olarak sona gider: herunterkommen.", "example": "Sie hilft Katzen, wenn sie nicht allein herunterkommen." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Welche Nummer wählt man im Notfall?", "options": ["112", "110", "911"], "answer": "112", "explanation": "'Die Notrufnummer ist immer 112.'", "evidence": [3] },
+        { "id": "R2", "type": "true_false", "prompt": "Auf dem Land kommt die Feuerwehr manchmal später.", "answer": true, "explanation": "Doğru: Kırsalda yol daha uzun olduğu için biraz daha uzun sürebilir.", "evidence": [7] },
+        { "id": "R3", "type": "multiple_choice", "prompt": "Wo gab es die erste richtige Feuerwehr?", "options": ["bei den Römern", "bei den Griechen", "im Mittelalter"], "answer": "bei den Römern", "explanation": "'Die erste richtige Feuerwehr gab es bei den Römern.'", "evidence": [8] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Warum waren Feuer im Mittelalter so gefährlich?", "options": ["Die Häuser waren aus Holz und Stroh.", "Es gab kein Wasser.", "Die Städte waren sehr klein."], "answer": "Die Häuser waren aus Holz und Stroh.", "explanation": "Evlerin çoğu tahta ve samandandı.", "evidence": [12, 13] },
+        { "id": "R5", "type": "true_false", "prompt": "Die Feuerwehr hilft heute nur bei Feuer.", "answer": false, "explanation": "Yanlış: Bodrumdan su pompalar, kedileri kurtarır; acil sağlık hizmeti de ona bağlıdır.", "evidence": [14, 15, 16] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „löschen“?", "options": ["söndürmek", "yakmak", "kurtarmak"], "answer": "söndürmek", "explanation": "löschen = söndürmek; verbrennen = yakmak; retten = kurtarmak. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „der Notfall“:", "options": ["die Notfälle", "die Notfalle", "die Notfalls"], "answer": "die Notfälle", "explanation": "der Fall → die Fälle (a → ä + -e). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Die Feuerwehr pumpt Wasser aus dem ___. (bodrum)", "answer": "Keller", "accept": ["Keller"], "explanation": "der Keller = bodrum. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was ist ein Rettungswagen?", "options": ["ambulans", "itfaiye merdiveni", "polis arabası"], "answer": "ambulans", "explanation": "retten = kurtarmak; der Rettungswagen = ambulans. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Feuer (Artikel)", "options": ["das", "der", "die"], "answer": "das", "explanation": "das Feuer: nötr isim. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "Man sagt, was passiert ___.", "options": ["ist", "hat", "wird"], "answer": "ist", "explanation": "passieren Perfekt'te 'sein' alır; dolaylı soruda fiil sonda: was passiert ist. |" },
+        { "id": "G2", "type": "multiple_choice", "prompt": "Früher ___ ein Feuer schnell eine ganze Stadt zerstören.", "options": ["konnte", "kann", "könnt"], "answer": "konnte", "explanation": "Geçmiş zaman, tekil özne: konnte. |" },
+        { "id": "G3", "type": "gap_fill", "prompt": "Die meisten Häuser ___ aus Holz. (sein, Präteritum)", "answer": "waren", "accept": ["waren"], "explanation": "Çoğul özne → waren. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Sie hilft Katzen, wenn sie nicht allein vom Baum ___.", "options": ["herunterkommen", "kommen herunter", "herunterkommt"], "answer": "herunterkommen", "explanation": "Yan cümlede ayrılabilen fiil bitişik ve sonda; sie (çoğul) → herunterkommen. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Die erste Feuerwehr ___ es bei den Römern. (geben, Präteritum)", "answer": "gab", "accept": ["gab"], "explanation": "es gibt → es gab. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Hast du schon einmal die Feuerwehr gesehen? Was ist passiert?", "promptTr": "Hiç itfaiye gördün mü? Ne olmuştu?", "sample": "Ja, in unserer Straße hat ein Auto gebrannt. Die Feuerwehr war sehr schnell da." },
+        { "prompt": "Welche Nummer ruft man in deinem Land im Notfall an?", "promptTr": "Senin ülkende acil durumda hangi numara aranır?", "sample": "In der Türkei ruft man auch die 112 an." },
+        { "prompt": "Was sagst du am Telefon bei einem Notruf?", "promptTr": "Acil aramada telefonda ne söylersin?", "sample": "Ich sage, wo ich bin, was passiert ist und wie viele Menschen Hilfe brauchen." }
+      ],
+      "imagePrompt": "Flat illustration of a red fire engine and an ambulance arriving at a house, firefighters pumping water from a flooded cellar and rescuing a cat from a tree, no text",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Feuerwehr",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/Feuerwehr",
+        "revision": 29457,
+        "author": "MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Sophie Elisabeth ve anonim katkıda bulunanlar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin A2 için hafifçe sadeleştirildi; 'erreicht man … über das Telefon' → 'ruft man … an'.",
+        "Kaynağın son cümlesi (Rettungsdienst'in kazalarda yardım etmesi) çıkarıldı; 'dicht aneinander' → 'dicht nebeneinander', 'hilft Katzen von Bäumen' → 'hilft Katzen, wenn sie nicht allein vom Baum herunterkommen'.",
+        "Kırsal bölgedeki gecikme iki cümleden 'weil'li tek cümleye indirildi; 'aus Holz und Stroh gebaut' → 'aus Holz und Stroh'.",
+        "Tireli yazımlar standart yazıma çevrildi (Rettungs-Wagen → Rettungswagen, Notruf-Nummer → Notrufnummer, Mittel-Alter → Mittelalter, Feuerwehr-Leute → Feuerwehrleute).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Feuerwehr", "url": "https://miniklexikon.zum.de/wiki/Feuerwehr", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 29457)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A2-12",
+      "level": "A2",
+      "category": "Almanya'da yaşam",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Hamburg",
+      "titleTr": "Hamburg",
+      "sentences": [
+        { "de": "Hamburg ist eine Stadt im Norden von Deutschland.", "tr": "Hamburg, Almanya'nın kuzeyinde bir şehirdir.", "analysis": "im Norden = kuzeyde. von + Dativ: von Deutschland." },
+        { "de": "Sie liegt an der Elbe und ist für ihren großen Hafen bekannt.", "tr": "Elbe Nehri kıyısındadır ve büyük limanıyla tanınır.", "analysis": "an + Dativ (nehir kıyısı): an der Elbe. bekannt für + Akkusativ." },
+        { "de": "In Hamburg leben fast zwei Millionen Menschen.", "tr": "Hamburg'da yaklaşık iki milyon insan yaşar.", "analysis": "fast = neredeyse. die Million → zwei Millionen." },
+        { "de": "Nur Berlin ist in Deutschland noch größer.", "tr": "Almanya'da yalnızca Berlin ondan daha büyüktür.", "analysis": "groß → größer (karşılaştırma). 'noch' karşılaştırmayı vurgular." },
+        { "de": "Hamburg ist über tausend Jahre alt.", "tr": "Hamburg bin yıldan daha eskidir.", "analysis": "über = …den fazla." },
+        { "de": "Im Mittelalter war die Stadt Mitglied der Hanse.", "tr": "Orta Çağ'da şehir Hansa Birliği'nin üyesiydi.", "analysis": "der Hanse: dişil Genitiv. Präteritum: war." },
+        { "de": "Die Hanse war ein mächtiger Bund von Kaufleuten und Städten.", "tr": "Hansa, tüccarların ve şehirlerin güçlü bir birliğiydi.", "analysis": "ein + sıfat, eril Nominativ: ein mächtiger Bund." },
+        { "de": "Heute ist Hamburg ein eigenes Bundesland.", "tr": "Bugün Hamburg ayrı bir eyalettir.", "analysis": "ein + sıfat, nötr Nominativ: ein eigenes Bundesland." },
+        { "de": "Der Erste Bürgermeister und der Senat regieren die Stadt.", "tr": "Şehri Birinci Belediye Başkanı ve Senato yönetir.", "analysis": "İki özne → çoğul fiil: regieren." },
+        { "de": "Der Senat ist in Hamburg die Regierung.", "tr": "Senato Hamburg'da hükümettir.", "analysis": "Kurum adları artikelli kullanılır: der Senat, die Regierung." },
+        { "de": "Der Hamburger Hafen ist der größte Hafen in Deutschland und einer der größten der Welt.", "tr": "Hamburg Limanı Almanya'nın en büyük limanı ve dünyanın en büyüklerinden biridir.", "analysis": "Superlativ: der größte. einer der größten (Häfen) = en büyüklerinden biri." },
+        { "de": "Außerdem gibt es in Hamburg Werften.", "tr": "Ayrıca Hamburg'da tersaneler vardır.", "analysis": "außerdem = ayrıca; fiil 2. sırada." },
+        { "de": "Dort baut man neue Schiffe.", "tr": "Orada yeni gemiler yapılır.", "analysis": "man + 3. tekil fiil." },
+        { "de": "Am Hafen gibt es auch ein großes Flugzeugwerk und viele andere Fabriken.", "tr": "Limanda ayrıca büyük bir uçak fabrikası ve birçok başka fabrika vardır.", "analysis": "am = an dem (yer)." },
+        { "de": "Dort stellt man zum Beispiel Produkte aus Erdöl, Gummi oder Kaffee her.", "tr": "Orada örneğin petrolden, kauçuktan ya da kahveden ürünler üretilir.", "analysis": "herstellen ayrılır: stellt … her." }
+      ],
+      "vocabulary": [
+        { "de": "der Norden", "forms": "çoğulu yok", "tr": "kuzey", "example": "Ich wohne im Norden der Stadt." },
+        { "de": "der Fluss", "forms": "die Flüsse", "tr": "nehir", "example": "Der Fluss ist sehr breit." },
+        { "de": "der Hafen", "forms": "die Häfen", "tr": "liman", "example": "Das Schiff liegt im Hafen." },
+        { "de": "bekannt", "forms": "", "tr": "tanınmış, bilinen", "example": "Die Stadt ist für ihr Essen bekannt." },
+        { "de": "die Million", "forms": "die Millionen", "tr": "milyon", "example": "Istanbul hat mehr als 15 Millionen Einwohner." },
+        { "de": "das Mitglied", "forms": "die Mitglieder", "tr": "üye", "example": "Ich bin Mitglied in einem Sportverein." },
+        { "de": "mächtig", "forms": "", "tr": "güçlü, kudretli", "example": "Der König war sehr mächtig." },
+        { "de": "die Kaufleute", "forms": "(çoğul; tekil: der Kaufmann / die Kauffrau)", "tr": "tüccarlar", "example": "Die Kaufleute verkaufen Stoffe und Gewürze." },
+        { "de": "das Bundesland", "forms": "die Bundesländer", "tr": "eyalet", "example": "Deutschland hat 16 Bundesländer." },
+        { "de": "der Bürgermeister", "forms": "die Bürgermeister", "tr": "belediye başkanı", "example": "Der Bürgermeister eröffnet das Fest." },
+        { "de": "regieren", "forms": "er regiert, hat regiert", "tr": "yönetmek", "example": "Die Partei regiert seit vier Jahren." },
+        { "de": "die Werft", "forms": "die Werften", "tr": "tersane", "example": "In der Werft baut man Schiffe." },
+        { "de": "die Fabrik", "forms": "die Fabriken", "tr": "fabrika", "example": "Mein Vater arbeitet in einer Fabrik." },
+        { "de": "herstellen", "forms": "er stellt her, hat hergestellt", "tr": "üretmek", "example": "Die Firma stellt Möbel her." }
+      ],
+      "mnemonics": [
+        { "de": "der Hafen", "pronunciation": "haafın", "association": "Hafize", "story": "Hafize teyze her sabah limana (Hafen) gidip gemilere mendil sallıyor; kaptanlar da kornayla cevap veriyor." },
+        { "de": "mächtig", "pronunciation": "mehtih", "association": "mehteran", "story": "Hansa o kadar güçlüydü (mächtig) ki tüccar gemileri limana mehteran takımı eşliğinde giriyordu." },
+        { "de": "regieren", "pronunciation": "regiirın", "association": "rejisör", "story": "Belediye başkanı şehri yönetirken (regieren) bir film rejisörü gibi megafonla 'Motor! Kamera! Belediye!' diye bağırıyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "Superlativ ve 'einer der …'", "rule": "der/die/das + sıfat -ste (der größte Hafen). 'Einer der größten Häfen' = en büyük limanlardan biri; ardından çoğul Genitiv gelir.", "example": "Der Hamburger Hafen ist einer der größten der Welt." },
+        { "topic": "an / im + yer", "rule": "Nehir ve deniz kıyısı için 'an + Dativ' (an der Elbe); yönler için 'im' (im Norden).", "example": "Hamburg liegt an der Elbe, im Norden von Deutschland." },
+        { "topic": "bekannt für + Akkusativ", "rule": "Bir şeyle tanınmak: bekannt für + Akkusativ. İyelik özneye göre: die Stadt → ihr(en).", "example": "Hamburg ist für ihren großen Hafen bekannt." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wo liegt Hamburg?", "options": ["im Norden von Deutschland", "im Süden von Deutschland", "im Osten von Deutschland"], "answer": "im Norden von Deutschland", "explanation": "'Hamburg ist eine Stadt im Norden von Deutschland.'", "evidence": [1] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Wofür ist Hamburg bekannt?", "options": ["für den großen Hafen", "für die hohen Berge", "für den alten Flughafen"], "answer": "für den großen Hafen", "explanation": "Hamburg büyük limanıyla tanınır.", "evidence": [2] },
+        { "id": "R3", "type": "true_false", "prompt": "Hamburg ist die größte Stadt in Deutschland.", "answer": false, "explanation": "Yanlış: Berlin daha büyüktür.", "evidence": [4] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Was war die Hanse?", "options": ["ein Bund von Kaufleuten und Städten", "ein großes Schiff", "ein Fluss im Norden"], "answer": "ein Bund von Kaufleuten und Städten", "explanation": "'Die Hanse war ein mächtiger Bund von Kaufleuten und Städten.'", "evidence": [7] },
+        { "id": "R5", "type": "true_false", "prompt": "In Hamburg baut man Schiffe.", "answer": true, "explanation": "Doğru: Hamburg'daki tersanelerde yeni gemiler yapılır.", "evidence": [12, 13] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „der Hafen“?", "options": ["liman", "nehir", "köprü"], "answer": "liman", "explanation": "der Hafen = liman; der Fluss = nehir; die Brücke = köprü. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „der Fluss“:", "options": ["die Flüsse", "die Flusse", "die Flüssen"], "answer": "die Flüsse", "explanation": "der Fluss → die Flüsse (u → ü + -e). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Hamburg ist ein eigenes ___. (eyalet)", "answer": "Bundesland", "accept": ["Bundesland"], "explanation": "das Bundesland = eyalet. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was bedeutet „herstellen“?", "options": ["üretmek", "satmak", "taşımak"], "answer": "üretmek", "explanation": "herstellen = üretmek; verkaufen = satmak; transportieren = taşımak. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Fabrik (Artikel)", "options": ["die", "der", "das"], "answer": "die", "explanation": "die Fabrik, die Fabriken: dişil isim. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "Der Hamburger Hafen ist der ___ Hafen in Deutschland.", "options": ["größte", "größer", "große"], "answer": "größte", "explanation": "Superlativ: der größte. |" },
+        { "id": "G2", "type": "multiple_choice", "prompt": "Er ist einer der größten Häfen ___ Welt.", "options": ["der", "die", "den"], "answer": "der", "explanation": "die Welt → Genitiv: der Welt. |" },
+        { "id": "G3", "type": "gap_fill", "prompt": "Im Mittelalter ___ Hamburg Mitglied der Hanse. (sein, Präteritum)", "answer": "war", "accept": ["war"], "explanation": "sein → war. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Hamburg liegt ___ der Elbe.", "options": ["an", "auf", "in"], "answer": "an", "explanation": "Nehir kıyısı: an + Dativ. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Dort stellt man Produkte aus Kaffee ___. (herstellen)", "answer": "her", "accept": ["her"], "explanation": "herstellen ayrılır: stellt … her. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Warst du schon einmal in einer Hafenstadt?", "promptTr": "Hiç bir liman şehrinde bulundun mu?", "sample": "Ja, ich war in Izmir. Dort gibt es einen großen Hafen." },
+        { "prompt": "Welche Stadt in deinem Land ist für etwas Besonderes bekannt?", "promptTr": "Senin ülkende hangi şehir özel bir şeyle tanınır?", "sample": "Gaziantep ist für ihr Essen bekannt, besonders für Baklava." },
+        { "prompt": "Wohnst du lieber am Meer oder in den Bergen?", "promptTr": "Denize yakın mı yoksa dağlarda mı yaşamayı tercih edersin?", "sample": "Ich wohne lieber am Meer, weil ich gern schwimme." }
+      ],
+      "imagePrompt": "Flat illustration of the port of Hamburg on the Elbe with container ships, cranes, a shipyard and red-brick warehouses, seagulls in the sky, no text",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Hamburg",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/Hamburg",
+        "revision": 29003,
+        "author": "MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin A2 için hafifçe sadeleştirildi; 'Verein von Kauf-Leuten' → 'Bund von Kaufleuten'.",
+        "'macht man … Sachen' → 'stellt man … Produkte her'; 'am Fluss Elbe' → 'an der Elbe'; 'Mitglied in der Hanse' → 'Mitglied der Hanse'.",
+        "Edilgen cümleler etken yapıldı (Regiert wird Hamburg vom … → Der Erste Bürgermeister und der Senat regieren …; Da werden neue Schiffe gebaut → Dort baut man neue Schiffe).",
+        "Tireli yazımlar standart yazıma çevrildi (Mittel-Alter → Mittelalter, Bundes-Land → Bundesland, Bürger-Meister → Bürgermeister, Flugzeug-Werk → Flugzeugwerk).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Hamburg", "url": "https://miniklexikon.zum.de/wiki/Hamburg", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 29003)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A2-13",
+      "level": "A2",
+      "category": "Hayvanlar ve doğa",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Der Wald",
+      "titleTr": "Orman",
+      "sentences": [
+        { "de": "Ein Wald ist ein Stück Land, auf dem viele Bäume stehen.", "tr": "Orman, üzerinde çok sayıda ağaç bulunan bir toprak parçasıdır.", "analysis": "Edatlı ilgi cümlesi: auf dem (das Land → dem). Fiil (stehen) sonda." },
+        { "de": "Es gibt viele verschiedene Arten von Wald.", "tr": "Pek çok farklı orman türü vardır.", "analysis": "von + Dativ: Arten von Wald." },
+        { "de": "Deshalb ist nicht immer klar, was genau ein Wald ist.", "tr": "Bu yüzden ormanın tam olarak ne olduğu her zaman açık değildir.", "analysis": "'was' ile başlayan yan cümle öznedir; fiil sonda." },
+        { "de": "Ein Wald sollte eine gewisse Größe haben, und die Bäume sollten eher hoch sein.", "tr": "Bir ormanın belli bir büyüklüğü olmalı ve ağaçlar oldukça yüksek olmalıdır.", "analysis": "sollte(n): sollen'in Konjunktiv II'si = -meli (öneri, beklenti)." },
+        { "de": "Zwischen den Bäumen sollte es auch keine zu großen Lücken geben.", "tr": "Ağaçların arasında da çok büyük boşluklar olmamalıdır.", "analysis": "es gibt + kein: es sollte keine … geben." },
+        { "de": "Wälder wachsen überall dort, wo genug Regen fällt.", "tr": "Ormanlar yeterince yağmur yağan her yerde büyür.", "analysis": "dort, wo … = …dığı yerde. wo yan cümlesinde fiil sonda." },
+        { "de": "Außerdem darf es nicht zu heiß oder zu kalt sein.", "tr": "Ayrıca hava çok sıcak ya da çok soğuk olmamalıdır.", "analysis": "nicht dürfen = -mamalı. zu + sıfat = fazla …" },
+        { "de": "Darum gibt es weder in heißen, trockenen Wüsten noch in der Nähe vom Nordpol und Südpol Wälder.", "tr": "Bu yüzden ne sıcak, kurak çöllerde ne de Kuzey ve Güney Kutbu'nun yakınında orman vardır.", "analysis": "weder … noch … = ne … ne de …" },
+        { "de": "Auch in den höchsten Gebirgen gibt es keine Wälder.", "tr": "En yüksek dağlarda da orman yoktur.", "analysis": "Superlativ: die höchsten (hoch → höchst-)." },
+        { "de": "In der Natur wachsen in einem Wald meist viele verschiedene Baumarten.", "tr": "Doğada bir ormanda çoğunlukla birçok farklı ağaç türü büyür.", "analysis": "meist = çoğunlukla." },
+        { "de": "Wenn ein Wald nur aus einer Baumart besteht, zum Beispiel aus Tannen, dann haben ihn meist Menschen so gepflanzt.", "tr": "Bir orman, örneğin yalnızca köknarlardan oluşuyorsa, onu çoğunlukla insanlar böyle dikmiştir.", "analysis": "bestehen aus + Dativ = …den oluşmak. 'dann' ana cümleyi başlatır." },
+        { "de": "In Wäldern leben viele Tiere.", "tr": "Ormanlarda pek çok hayvan yaşar.", "analysis": "in + Dativ çoğul: die Wälder → in Wäldern (Dativ çoğulda -n eklenir)." },
+        { "de": "Einige sind groß, zum Beispiel Hirsche oder Wildschweine.", "tr": "Bazıları büyüktür, örneğin geyikler ya da yaban domuzları.", "analysis": "einige = bazıları." },
+        { "de": "Die meisten Tiere sind aber eher klein.", "tr": "Ama hayvanların çoğu daha çok küçüktür.", "analysis": "die meisten = çoğu. eher = daha çok, oldukça." },
+        { "de": "Manche leben auf Bäumen oder haben dort ihre Nester.", "tr": "Bazıları ağaçlarda yaşar ya da yuvalarını orada yapar.", "analysis": "das Nest → die Nester." }
+      ],
+      "vocabulary": [
+        { "de": "der Wald", "forms": "die Wälder", "tr": "orman", "example": "Am Sonntag gehen wir im Wald spazieren." },
+        { "de": "der Baum", "forms": "die Bäume", "tr": "ağaç", "example": "Vor dem Haus steht ein großer Baum." },
+        { "de": "die Größe", "forms": "die Größen", "tr": "büyüklük; beden", "example": "Welche Größe haben Sie?" },
+        { "de": "die Lücke", "forms": "die Lücken", "tr": "boşluk", "example": "Im Text ist eine Lücke." },
+        { "de": "trocken", "forms": "", "tr": "kuru, kurak", "example": "Die Wäsche ist schon trocken." },
+        { "de": "die Wüste", "forms": "die Wüsten", "tr": "çöl", "example": "Die Sahara ist eine große Wüste." },
+        { "de": "das Gebirge", "forms": "die Gebirge", "tr": "sıradağlar", "example": "Die Alpen sind ein hohes Gebirge." },
+        { "de": "die Tanne", "forms": "die Tannen", "tr": "köknar", "example": "Zu Weihnachten kaufen viele Familien eine Tanne." },
+        { "de": "pflanzen", "forms": "er pflanzt, hat gepflanzt", "tr": "dikmek (bitki)", "example": "Wir pflanzen einen Apfelbaum." },
+        { "de": "der Hirsch", "forms": "die Hirsche", "tr": "geyik", "example": "Im Wald haben wir einen Hirsch gesehen." },
+        { "de": "das Wildschwein", "forms": "die Wildschweine", "tr": "yaban domuzu", "example": "Wildschweine suchen nachts Futter." },
+        { "de": "das Nest", "forms": "die Nester", "tr": "yuva", "example": "Der Vogel baut ein Nest." },
+        { "de": "bestehen aus", "forms": "es besteht aus, hat bestanden aus", "tr": "…den oluşmak", "example": "Das Team besteht aus fünf Personen." }
+      ],
+      "mnemonics": [
+        { "de": "die Tanne", "pronunciation": "tane", "association": "'bir tane'", "story": "Ormanda yalnızca bir tane köknar (Tanne) var sanıyorsun; arkasına bakınca binlercesinin sıra sıra dizildiğini görüyorsun." },
+        { "de": "der Hirsch", "pronunciation": "hirş", "association": "hırs", "story": "Geyik (Hirsch) boynuzlarını öyle hırsla sallıyor ki dallardaki bütün kuş yuvaları beşik gibi sallanıyor." },
+        { "de": "die Lücke", "pronunciation": "lüke", "association": "lüks", "story": "Ağaçların arasındaki boşluğa (Lücke) birisi lüks bir çadır kurmuş; sincaplar içeride kahve içiyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "weder … noch …", "rule": "İki şeyi birlikte olumsuzlar: ne … ne de … Cümlede ayrıca 'nicht' ya da 'kein' kullanılmaz.", "example": "Es gibt weder in Wüsten noch am Nordpol Wälder." },
+        { "topic": "Edatlı ilgi cümlesi", "rule": "Edat ilgi zamirinin önüne gelir ve hâli belirler: auf dem (das Land, Dativ).", "example": "Ein Wald ist ein Stück Land, auf dem viele Bäume stehen." },
+        { "topic": "sollte / darf nicht", "rule": "sollte(n) = olması beklenir, -meli (yumuşak). nicht dürfen = olmamalı, izin yok.", "example": "Die Bäume sollten eher hoch sein." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wo wachsen Wälder?", "options": ["wo genug Regen fällt", "nur in hohen Gebirgen", "nur am Meer"], "answer": "wo genug Regen fällt", "explanation": "'Wälder wachsen überall dort, wo genug Regen fällt.'", "evidence": [6] },
+        { "id": "R2", "type": "true_false", "prompt": "In Wüsten gibt es viele Wälder.", "answer": false, "explanation": "Yanlış: Sıcak, kurak çöllerde orman yoktur.", "evidence": [8] },
+        { "id": "R3", "type": "multiple_choice", "prompt": "Wer hat einen Wald mit nur einer Baumart meist gepflanzt?", "options": ["Menschen", "Vögel", "der Wind"], "answer": "Menschen", "explanation": "Tek tür ağaçtan oluşan ormanı çoğunlukla insanlar dikmiştir.", "evidence": [11] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Welche großen Tiere leben im Wald?", "options": ["Hirsche und Wildschweine", "Löwen und Tiger", "Kühe und Schafe"], "answer": "Hirsche und Wildschweine", "explanation": "'Einige sind groß, zum Beispiel Hirsche oder Wildschweine.'", "evidence": [13] },
+        { "id": "R5", "type": "true_false", "prompt": "Die meisten Tiere im Wald sind eher klein.", "answer": true, "explanation": "Doğru: 'Die meisten Tiere sind aber eher klein.'", "evidence": [14] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „die Wüste“?", "options": ["çöl", "orman", "dağ"], "answer": "çöl", "explanation": "die Wüste = çöl; der Wald = orman; der Berg = dağ. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „der Wald“:", "options": ["die Wälder", "die Walde", "die Walds"], "answer": "die Wälder", "explanation": "der Wald → die Wälder (a → ä + -er). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Vögel haben ihre ___ auf Bäumen. (yuvalar)", "answer": "Nester", "accept": ["Nester"], "explanation": "das Nest → die Nester. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Das Gegenteil von „trocken“:", "options": ["nass", "heiß", "hoch"], "answer": "nass", "explanation": "trocken (kuru) ↔ nass (ıslak). |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Gebirge (Artikel)", "options": ["das", "der", "die"], "answer": "das", "explanation": "das Gebirge: nötr isim (ama der Berg). |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "Es gibt weder in Wüsten ___ am Nordpol Wälder.", "options": ["noch", "oder", "und"], "answer": "noch", "explanation": "weder … noch … kalıbı. |" },
+        { "id": "G2", "type": "multiple_choice", "prompt": "Ein Wald ist ein Stück Land, auf ___ viele Bäume stehen.", "options": ["dem", "der", "den"], "answer": "dem", "explanation": "das Land, auf + Dativ (Wo?) → dem. |" },
+        { "id": "G3", "type": "gap_fill", "prompt": "Die Bäume ___ eher hoch sein. (sollen, Konjunktiv II)", "answer": "sollten", "accept": ["sollten"], "explanation": "Çoğul özne → sollten. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Wälder wachsen dort, ___ genug Regen fällt.", "options": ["wo", "wohin", "was"], "answer": "wo", "explanation": "Yer bildiren yan cümle: dort, wo … |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Der Wald besteht nur ___ Tannen. (edat)", "answer": "aus", "accept": ["aus"], "explanation": "bestehen aus + Dativ. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Gehst du gern im Wald spazieren?", "promptTr": "Ormanda yürüyüş yapmayı sever misin?", "sample": "Ja, im Herbst gehe ich gern im Wald spazieren, weil die Blätter so schön sind." },
+        { "prompt": "Gibt es in deiner Nähe einen Wald?", "promptTr": "Yakınında bir orman var mı?", "sample": "Ja, zehn Minuten von meiner Wohnung gibt es einen kleinen Wald." },
+        { "prompt": "Welche Tiere hast du schon im Wald gesehen?", "promptTr": "Ormanda hangi hayvanları gördün?", "sample": "Ich habe schon Eichhörnchen, Vögel und einmal einen Hirsch gesehen." }
+      ],
+      "imagePrompt": "Peaceful flat illustration of a mixed forest with tall trees, a deer and a wild boar between the trunks, birds' nests in the branches, a small inset of a desert and a snowy pole without trees, no text",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Wald",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/Wald",
+        "revision": 28707,
+        "author": "MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Thomas Wickert ve anonim katkıda bulunanlar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin A2 için hafifçe sadeleştirildi; 'deutlich' → 'klar', 'in der Nähe von Nordpol' → 'in der Nähe vom Nordpol'.",
+        "Son iki cümle sadeleştirildi ('Manche leben auf Bäumen oder haben dort ihre Nester.'); 'Gestrüpp und Unterholz' cümlesi çıkarıldı; 'findet man Wälder weder …' → 'gibt es weder … Wälder'.",
+        "Tireli yazımlar standart yazıma çevrildi (Baum-Art → Baumart, Wild-Schweine → Wildschweine).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Wald", "url": "https://miniklexikon.zum.de/wiki/Wald", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 28707)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A2-14",
+      "level": "A2",
+      "category": "Günlük yaşam",
+      "textType": "Hikâye",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Mein Morgen mit zwei Katern",
+      "titleTr": "İki erkek kediyle sabahım",
+      "sentences": [
+        { "de": "Am Morgen klingelt mein Wecker um 5 Uhr.", "tr": "Sabah çalar saatim saat 5'te çalar.", "analysis": "Zaman bilgisi başta → fiil (klingelt) 2. sırada." },
+        { "de": "Ich stehe auf, gehe ins Badezimmer, putze mir die Zähne, dusche und ziehe mich an.", "tr": "Kalkarım, banyoya giderim, dişlerimi fırçalarım, duş alırım ve giyinirim.", "analysis": "aufstehen, anziehen ayrılır. sich anziehen (Akk.: mich), sich die Zähne putzen (Dativ: mir)." },
+        { "de": "Dann gehe ich die Treppe hinunter ins Erdgeschoss und mache mir in der Küche Frühstück.", "tr": "Sonra merdivenden zemin kata inerim ve mutfakta kendime kahvaltı hazırlarım.", "analysis": "die Treppe hinuntergehen: Akkusativ + yön zarfı. mir = kendime (Dativ)." },
+        { "de": "Ich hole die Zeitung herein und setze mich an den Tisch.", "tr": "Gazeteyi içeri alırım ve masaya otururum.", "analysis": "sich setzen an + Akkusativ (yön): an den Tisch." },
+        { "de": "Da höre ich ein Geräusch an der Terrassentür.", "tr": "O sırada teras kapısında bir ses duyarım.", "analysis": "an + Dativ (yer): an der Terrassentür." },
+        { "de": "Ich öffne die Tür und lasse meinen Kater herein.", "tr": "Kapıyı açar ve erkek kedimi içeri alırım.", "analysis": "hereinlassen: lasse … herein. mein → meinen (eril Akkusativ)." },
+        { "de": "Der Kater will Futter, also füttere ich ihn.", "tr": "Kedi mama istiyor, ben de onu beslerim.", "analysis": "also = bu yüzden, o hâlde; ardından fiil 2. sırada. ihn = onu (eril Akkusativ)." },
+        { "de": "Ich setze mich hin und will frühstücken – da höre ich „Miau!“.", "tr": "Oturur ve kahvaltı yapmak isterim – o anda 'Miyav!' duyarım.", "analysis": "sich hinsetzen = oturmak. Modal fiil (will) + mastar sonda." },
+        { "de": "Ich stehe wieder auf, lasse den anderen Kater herein und füttere auch ihn.", "tr": "Yine kalkarım, diğer kediyi içeri alırım ve onu da beslerim.", "analysis": "der andere → den anderen (eril Akkusativ)." },
+        { "de": "Dann setzen sich beide Katzen neben mich und schauen mich vorwurfsvoll an: Ihr Futternapf ist leer!", "tr": "Sonra iki kedi de yanıma oturur ve bana sitemle bakar: Mama kapları boş!", "analysis": "neben + Akkusativ (yön): neben mich. anschauen ayrılır: schauen … an." },
+        { "de": "Ich hole neues Katzenfutter aus dem Abstellraum und fülle den Napf.", "tr": "Kilerden yeni kedi maması getirir ve kabı doldururum.", "analysis": "aus + Dativ: aus dem Abstellraum." },
+        { "de": "Ich mache mir einen Kaffee und setze mich hin.", "tr": "Kendime bir kahve yapar ve otururum.", "analysis": "sich (Dativ) etwas machen = kendine bir şey yapmak." },
+        { "de": "Wieder schauen mich die Katzen vorwurfsvoll an: Sie wollen nach draußen!", "tr": "Kediler yine sitemle bana bakar: Dışarı çıkmak istiyorlar!", "analysis": "nach draußen = dışarıya (yön)." },
+        { "de": "Ich öffne die Terrassentür, und die Katzen laufen in den Garten.", "tr": "Teras kapısını açarım ve kediler bahçeye koşar.", "analysis": "in + Akkusativ (yön): in den Garten." },
+        { "de": "Mein Kaffee ist schon kalt, also koche ich mir neuen Kaffee.", "tr": "Kahvem çoktan soğumuş, o yüzden kendime yeni kahve yaparım.", "analysis": "schon = çoktan. also + fiil 2. sırada." },
+        { "de": "Da kratzt es an der Tür: Die Kater wollen zurück.", "tr": "Derken kapı tırmalanır: Kediler geri dönmek istiyor.", "analysis": "'es kratzt' = tırmalanıyor (özne belirsiz). zurückwollen = geri dönmek istemek." },
+        { "de": "Ich lasse beide herein und schließe die Tür.", "tr": "İkisini de içeri alıp kapıyı kapatırım.", "analysis": "schließen = kapatmak; öffnen = açmak." },
+        { "de": "Endlich frühstücke ich und lese die Zeitung, und die Katzen schlafen auf dem Ofen.", "tr": "Sonunda kahvaltımı yapar ve gazete okurum; kediler de sobanın üstünde uyur.", "analysis": "endlich = sonunda (beklenen bir şey). auf + Dativ (yer): auf dem Ofen." }
+      ],
+      "vocabulary": [
+        { "de": "der Wecker", "forms": "die Wecker", "tr": "çalar saat", "example": "Mein Wecker klingelt um sechs." },
+        { "de": "klingeln", "forms": "er klingelt, hat geklingelt", "tr": "çalmak (zil)", "example": "Es klingelt an der Tür." },
+        { "de": "sich anziehen", "forms": "er zieht sich an, hat sich angezogen", "tr": "giyinmek", "example": "Ich ziehe mich schnell an." },
+        { "de": "die Treppe", "forms": "die Treppen", "tr": "merdiven", "example": "Die Treppe ist sehr steil." },
+        { "de": "das Erdgeschoss", "forms": "die Erdgeschosse", "tr": "zemin kat", "example": "Die Küche ist im Erdgeschoss." },
+        { "de": "das Geräusch", "forms": "die Geräusche", "tr": "ses, gürültü", "example": "Ich höre ein komisches Geräusch." },
+        { "de": "hereinlassen", "forms": "er lässt herein, hat hereingelassen", "tr": "içeri almak", "example": "Lass bitte den Hund herein!" },
+        { "de": "der Kater", "forms": "die Kater", "tr": "erkek kedi", "example": "Unser Kater heißt Felix." },
+        { "de": "füttern", "forms": "er füttert, hat gefüttert", "tr": "beslemek, yem vermek", "example": "Die Kinder füttern die Enten." },
+        { "de": "der Futternapf", "forms": "die Futternäpfe", "tr": "mama kabı", "example": "Der Futternapf ist schon wieder leer." },
+        { "de": "leer", "forms": "", "tr": "boş", "example": "Die Flasche ist leer." },
+        { "de": "vorwurfsvoll", "forms": "", "tr": "sitemli, suçlayıcı", "example": "Sie sieht mich vorwurfsvoll an." },
+        { "de": "kratzen", "forms": "er kratzt, hat gekratzt", "tr": "tırmalamak, kaşımak", "example": "Die Katze kratzt am Sofa." },
+        { "de": "schließen", "forms": "er schließt, hat geschlossen", "tr": "kapatmak", "example": "Bitte schließ das Fenster." }
+      ],
+      "mnemonics": [
+        { "de": "der Kater", "pronunciation": "kaatır", "association": "katır", "story": "Erkek kedi (Kater) katır gibi inatçı: mama gelene kadar kapının önünden bir santim bile kımıldamıyor." },
+        { "de": "der Wecker", "pronunciation": "vekır", "association": "vekil", "story": "Çalar saat (Wecker) sabah beşte bir vekil gibi kürsüye çıkıp uzun bir nutuk atıyor; kimse uyuyamıyor." },
+        { "de": "füttern", "pronunciation": "fütırn", "association": "fütursuzca", "story": "Kediler hiç fütursuzca üçüncü kez mama istiyor; ben de söylene söylene onları besliyorum (füttern)." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "Dönüşlü fiiller: Akkusativ ve Dativ", "rule": "Tek nesne varsa zamir Akkusativ'dir (ich ziehe mich an, ich setze mich). Başka bir nesne varsa zamir Dativ olur (ich putze mir die Zähne, ich mache mir Kaffee).", "example": "Ich putze mir die Zähne und ziehe mich an." },
+        { "topic": "Ayrılabilen fiiller", "rule": "aufstehen, hereinlassen, anschauen, hinsetzen: önek cümlenin sonuna gider.", "example": "Ich lasse meinen Kater herein." },
+        { "topic": "Eril Akkusativ: den / meinen / ihn", "rule": "Eril isimler ve zamirler Akkusativ'de değişir: der Kater → den Kater, mein → meinen, er → ihn.", "example": "Der Kater will Futter, also füttere ich ihn." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wann klingelt der Wecker?", "options": ["um 5 Uhr", "um 7 Uhr", "um 6 Uhr"], "answer": "um 5 Uhr", "explanation": "'Am Morgen klingelt mein Wecker um 5 Uhr.'", "evidence": [1] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Was hört die Person an der Terrassentür?", "options": ["ein Geräusch", "eine Klingel", "ein Telefon"], "answer": "ein Geräusch", "explanation": "'Da höre ich ein Geräusch an der Terrassentür.'", "evidence": [5] },
+        { "id": "R3", "type": "true_false", "prompt": "Die Person hat nur einen Kater.", "answer": false, "explanation": "Yanlış: İki erkek kedisi var; ikincisini de içeri alıyor.", "evidence": [9] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Warum schauen die Katzen zuerst vorwurfsvoll?", "options": ["Der Futternapf ist leer.", "Der Kaffee ist kalt.", "Die Zeitung liegt auf dem Boden."], "answer": "Der Futternapf ist leer.", "explanation": "'Ihr Futternapf ist leer!'", "evidence": [10] },
+        { "id": "R5", "type": "true_false", "prompt": "Am Ende schlafen die Katzen auf dem Ofen.", "answer": true, "explanation": "Doğru: Kediler sobanın üstünde uyuyor.", "evidence": [18] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „der Wecker“?", "options": ["çalar saat", "kapı zili", "duvar saati"], "answer": "çalar saat", "explanation": "der Wecker = çalar saat; wecken = uyandırmak. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „das Geräusch“:", "options": ["die Geräusche", "die Geräuscher", "die Geräuschen"], "answer": "die Geräusche", "explanation": "das Geräusch → die Geräusche (-e). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Der Futternapf ist ___. (boş)", "answer": "leer", "accept": ["leer"], "explanation": "leer = boş; voll = dolu. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "„füttern“ bedeutet:", "options": ["beslemek, yem vermek", "sevmek", "yıkamak"], "answer": "beslemek, yem vermek", "explanation": "füttern = (hayvana) yem vermek; das Futter = yem. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Treppe (Artikel)", "options": ["die", "der", "das"], "answer": "die", "explanation": "die Treppe, die Treppen: dişil isim. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "gap_fill", "prompt": "Ich ziehe ___ an. (dönüşlü zamir)", "answer": "mich", "accept": ["mich"], "explanation": "Tek nesne → Akkusativ: mich. |" },
+        { "id": "G2", "type": "multiple_choice", "prompt": "Ich putze ___ die Zähne.", "options": ["mir", "mich", "mein"], "answer": "mir", "explanation": "Başka bir nesne (die Zähne) var → dönüşlü zamir Dativ: mir. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Ich lasse ___ Kater herein.", "options": ["meinen", "mein", "meinem"], "answer": "meinen", "explanation": "der Kater, Akkusativ → meinen. |" },
+        { "id": "G4", "type": "gap_fill", "prompt": "Ich ___ auf und gehe ins Badezimmer. (aufstehen)", "answer": "stehe", "accept": ["stehe"], "explanation": "aufstehen ayrılır: ich stehe … auf. |" },
+        { "id": "G5", "type": "multiple_choice", "prompt": "Der Kater will Futter, also füttere ich ___.", "options": ["ihn", "ihm", "er"], "answer": "ihn", "explanation": "füttern + Akkusativ → ihn. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Wie sieht dein Morgen aus?", "promptTr": "Sabahın nasıl geçer?", "sample": "Ich stehe um sieben auf, dusche und trinke einen Tee." },
+        { "prompt": "Hast du ein Haustier? Was will es am Morgen?", "promptTr": "Evcil hayvanın var mı? Sabahları ne ister?", "sample": "Ja, ich habe einen Hund. Er will sofort nach draußen." },
+        { "prompt": "Was frühstückst du?", "promptTr": "Kahvaltıda ne yersin?", "sample": "Ich esse Brot mit Käse, Tomaten und Oliven." }
+      ],
+      "imagePrompt": "Funny flat illustration of a person in a kitchen at dawn trying to eat breakfast while two tomcats stare reproachfully next to an empty food bowl, a terrace door and garden behind, no text",
+      "source": {
+        "publisher": "ZUM Deutsch Lernen / ZUM-Apps",
+        "title": "Wohnen - Räume und Tätigkeiten im Haus | Aufgaben-Reihe",
+        "sourceUrl": "https://apps.zum.de/apps/45054",
+        "pageUrl": "https://deutsch-lernen.zum.de/wiki/Wohnen_-_R%C3%A4ume_und_T%C3%A4tigkeiten_%28Interaktive_%C3%9Cbungen%29",
+        "author": "Anja Antons; Karl Kirst",
+        "basedOn": "https://apps.zum.de/apps/43171",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "'Mein Morgen' metni A2 okuma uzunluğuna kısaltıldı; kısa cümleler yer yer birleştirildi.",
+        "Kedilerin bahçede elma ağacının çevresinde koşması ve kedilerin teker teker eve dönmesi tek cümlede özetlendi ('Da kratzt es an der Tür: Die Kater wollen zurück.').",
+        "Başlık 'Mein Morgen mit zwei Katern' olarak verildi; yazım hatası düzeltildi (Ich setzte mich hin → ich setze mich hin).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "ZUM Deutsch Lernen / ZUM-Apps", "title": "Wohnen - Räume und Tätigkeiten im Haus | Aufgaben-Reihe", "url": "https://apps.zum.de/apps/45054", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18], "scope": "Metin kaynak alıştırmayla karşılaştırıldı." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A2-15",
+      "level": "A2",
+      "category": "Arkadaşlık ve ilişkiler",
+      "textType": "Telefon konuşması",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Eine unglaubliche Geschichte",
+      "titleTr": "İnanılmaz bir hikâye",
+      "sentences": [
+        { "de": "Am Mittwoch habe ich zufällig Johannes auf der Straße wiedergesehen.", "tr": "Çarşamba günü Johannes'i tesadüfen sokakta yeniden gördüm.", "analysis": "Perfekt: habe … wiedergesehen (ayrılabilen fiil: wieder-ge-sehen)." },
+        { "de": "Unglaublich! Nach so langer Zeit!", "tr": "İnanılmaz! O kadar uzun zaman sonra!", "analysis": "nach + Dativ: nach so langer Zeit (dişil Dativ -er)." },
+        { "de": "Er hat sich gleich mit mir verabredet.", "tr": "Hemen benimle buluşma ayarladı.", "analysis": "sich verabreden mit + Dativ = biriyle buluşmak için sözleşmek." },
+        { "de": "Gestern waren wir dann in einem Café.", "tr": "Dün de bir kafedeydik.", "analysis": "Präteritum: sein → waren." },
+        { "de": "Wir haben uns lange über die alten Zeiten unterhalten.", "tr": "Eski günler hakkında uzun uzun sohbet ettik.", "analysis": "sich unterhalten über + Akkusativ = …hakkında sohbet etmek. wir → uns." },
+        { "de": "Und ich habe mich noch genauso gut mit ihm verstanden wie früher.", "tr": "Ve onunla hâlâ eskisi kadar iyi anlaştım.", "analysis": "sich verstehen mit + Dativ = biriyle anlaşmak. genauso … wie = tam … kadar." },
+        { "de": "So ein netter Typ!", "tr": "Ne kadar hoş biri!", "analysis": "Ünlem: So ein + sıfat + isim!" },
+        { "de": "Stell dir vor, am Wochenende will er sich schon wieder mit mir treffen.", "tr": "Düşünsene, hafta sonu yine benimle buluşmak istiyor.", "analysis": "sich etwas vorstellen: Stell dir vor! = Düşünsene! sich treffen mit = buluşmak." },
+        { "de": "Er will mit mir eine Wanderung in den Bergen machen.", "tr": "Benimle dağlarda bir yürüyüş yapmak istiyor.", "analysis": "in + Dativ çoğul (yer): in den Bergen." },
+        { "de": "Ich freue mich schon sehr darauf.", "tr": "Şimdiden çok heyecanlıyım.", "analysis": "sich freuen auf + Akkusativ → darauf (buna)." },
+        { "de": "Er meint, seine Ex-Freundin hat sich immer über solche Ausflüge beschwert.", "tr": "Dediğine göre eski kız arkadaşı böyle gezilerden hep şikâyet edermiş.", "analysis": "sich beschweren über + Akkusativ = …den şikâyet etmek." },
+        { "de": "Also, das würde ich nie!", "tr": "Ben asla yapmam bunu!", "analysis": "würde + (mastar düşmüş: tun) = yapardım; burada 'asla yapmam' anlamında." },
+        { "de": "Ich glaube fest, er hat sich ein bisschen in mich verliebt.", "tr": "Ona biraz âşık olduğundan eminim.", "analysis": "sich verlieben in + Akkusativ = …e âşık olmak." },
+        { "de": "Als wir uns gestern voneinander verabschiedet haben, hat er mir ganz lange in die Augen geschaut.", "tr": "Dün vedalaşırken gözlerimin içine uzun uzun baktı.", "analysis": "als = …dığında (geçmişte bir kez olan olay). Yan cümlede fiil sonda." },
+        { "de": "Echt schön!", "tr": "Gerçekten çok güzel!", "analysis": "echt = gerçekten (konuşma dili)." },
+        { "de": "Und das, obwohl ich mich noch letzte Woche so sehr mit Jörg gestritten hatte.", "tr": "Üstelik daha geçen hafta Jörg'le o kadar kavga etmiştim.", "analysis": "obwohl = -e rağmen. Plusquamperfekt: hatte … gestritten." },
+        { "de": "Erinnerst du dich noch an Jörg?", "tr": "Jörg'ü hatırlıyor musun?", "analysis": "sich erinnern an + Akkusativ = …i hatırlamak. du → dich." }
+      ],
+      "vocabulary": [
+        { "de": "zufällig", "forms": "", "tr": "tesadüfen", "example": "Ich habe sie zufällig im Bus getroffen." },
+        { "de": "wiedersehen", "forms": "er sieht wieder, hat wiedergesehen", "tr": "yeniden görmek", "example": "Ich möchte dich bald wiedersehen." },
+        { "de": "sich verabreden", "forms": "er verabredet sich, hat sich verabredet", "tr": "buluşma ayarlamak", "example": "Wir haben uns für Freitag verabredet." },
+        { "de": "sich unterhalten", "forms": "er unterhält sich, hat sich unterhalten", "tr": "sohbet etmek", "example": "Wir unterhalten uns über Musik." },
+        { "de": "sich verstehen", "forms": "er versteht sich, hat sich verstanden", "tr": "anlaşmak", "example": "Ich verstehe mich gut mit meiner Schwester." },
+        { "de": "nett", "forms": "", "tr": "hoş, iyi kalpli", "example": "Deine Nachbarin ist sehr nett." },
+        { "de": "sich treffen", "forms": "er trifft sich, hat sich getroffen", "tr": "buluşmak", "example": "Wir treffen uns um acht vor dem Kino." },
+        { "de": "die Wanderung", "forms": "die Wanderungen", "tr": "doğa yürüyüşü", "example": "Die Wanderung dauert vier Stunden." },
+        { "de": "der Ausflug", "forms": "die Ausflüge", "tr": "gezi", "example": "Am Sonntag machen wir einen Ausflug." },
+        { "de": "sich beschweren", "forms": "er beschwert sich, hat sich beschwert", "tr": "şikâyet etmek", "example": "Der Gast beschwert sich über das Essen." },
+        { "de": "sich verlieben", "forms": "er verliebt sich, hat sich verliebt", "tr": "âşık olmak", "example": "Sie hat sich in einen Musiker verliebt." },
+        { "de": "sich verabschieden", "forms": "er verabschiedet sich, hat sich verabschiedet", "tr": "vedalaşmak", "example": "Ich muss mich jetzt verabschieden." },
+        { "de": "sich streiten", "forms": "er streitet sich, hat sich gestritten", "tr": "kavga etmek, tartışmak", "example": "Die Kinder streiten sich oft." },
+        { "de": "sich erinnern", "forms": "er erinnert sich, hat sich erinnert", "tr": "hatırlamak", "example": "Ich erinnere mich gut an meine Schulzeit." }
+      ],
+      "mnemonics": [
+        { "de": "die Wanderung", "pronunciation": "vandırung", "association": "van (minibüs)", "story": "Johannes doğa yürüyüşüne (Wanderung) bir minibüsle (van) geliyor ve dağın tepesine kadar arabayla çıkmayı teklif ediyor." },
+        { "de": "zufällig", "pronunciation": "tsuufelih", "association": "su falı", "story": "Kafede tesadüfen (zufällig) bir falcıyla karşılaşıyorlar; falcı kahve yerine bardaktaki suya bakıp 'Aşk görüyorum!' diyor." },
+        { "de": "sich beschweren", "pronunciation": "beşveerın", "association": "'beş ver!'", "story": "Eski kız arkadaş her gezide 'Beş dakika mola ver!' diye şikâyet ediyormuş (sich beschweren); sonunda dağa teleferikle çıkmışlar." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "Dönüşlü zamirler (Akkusativ)", "rule": "ich → mich, du → dich, er/sie/es → sich, wir → uns, ihr → euch, sie/Sie → sich.", "example": "Wir haben uns lange unterhalten." },
+        { "topic": "Sabit edatlı fiiller ve da-kelimeleri", "rule": "sich freuen auf, sich beschweren über, sich verlieben in, sich erinnern an (+ Akk.). Edatın nesnesi bir şeyse 'da(r) + edat' kullanılır: darauf, darüber.", "example": "Ich freue mich schon sehr darauf." },
+        { "topic": "als: geçmişte bir kez", "rule": "Geçmişte bir kez olan olay için 'als', tekrarlanan ya da gelecekteki olaylar için 'wenn' kullanılır. Yan cümlede fiil sonda.", "example": "Als wir uns verabschiedet haben, hat er mir in die Augen geschaut." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wo hat die Sprecherin Johannes wiedergesehen?", "options": ["auf der Straße", "im Café", "in den Bergen"], "answer": "auf der Straße", "explanation": "'Am Mittwoch habe ich zufällig Johannes auf der Straße wiedergesehen.'", "evidence": [1] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Was haben die beiden gestern im Café gemacht?", "options": ["Sie haben sich über alte Zeiten unterhalten.", "Sie haben sich gestritten.", "Sie haben zusammen gearbeitet."], "answer": "Sie haben sich über alte Zeiten unterhalten.", "explanation": "Kafede eski günler hakkında uzun uzun sohbet ettiler.", "evidence": [4, 5] },
+        { "id": "R3", "type": "true_false", "prompt": "Johannes möchte am Wochenende mit ihr wandern.", "answer": true, "explanation": "Doğru: Hafta sonu dağlarda yürüyüş yapmak istiyor.", "evidence": [8, 9] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Worüber hat sich die Ex-Freundin von Johannes beschwert?", "options": ["über Ausflüge", "über das Essen", "über das Wetter"], "answer": "über Ausflüge", "explanation": "'seine Ex-Freundin hat sich immer über solche Ausflüge beschwert.'", "evidence": [11] },
+        { "id": "R5", "type": "true_false", "prompt": "Die Sprecherin hat sich letzte Woche mit Johannes gestritten.", "answer": false, "explanation": "Yanlış: Geçen hafta Jörg'le kavga etmişti.", "evidence": [16] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „zufällig“?", "options": ["tesadüfen", "bilerek", "yavaşça"], "answer": "tesadüfen", "explanation": "zufällig = tesadüfen; absichtlich = bilerek. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „der Ausflug“:", "options": ["die Ausflüge", "die Ausfluge", "die Ausflügen"], "answer": "die Ausflüge", "explanation": "der Ausflug → die Ausflüge (u → ü + -e). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Er will mit mir eine ___ in den Bergen machen. (doğa yürüyüşü)", "answer": "Wanderung", "accept": ["Wanderung"], "explanation": "die Wanderung = doğa yürüyüşü; wandern = yürüyüş yapmak. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was bedeutet „sich verabschieden“?", "options": ["vedalaşmak", "buluşmak", "tanışmak"], "answer": "vedalaşmak", "explanation": "sich verabschieden = vedalaşmak; sich treffen = buluşmak; sich kennenlernen = tanışmak. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Wanderung (Artikel)", "options": ["die", "der", "das"], "answer": "die", "explanation": "-ung ile biten isimler dişildir. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "gap_fill", "prompt": "Wir haben ___ lange unterhalten. (dönüşlü zamir)", "answer": "uns", "accept": ["uns"], "explanation": "wir → uns. |" },
+        { "id": "G2", "type": "multiple_choice", "prompt": "Ich freue mich schon sehr ___.", "options": ["darauf", "dafür", "davon"], "answer": "darauf", "explanation": "sich freuen auf → darauf. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Seine Ex-Freundin hat sich immer ___ solche Ausflüge beschwert.", "options": ["über", "auf", "an"], "answer": "über", "explanation": "sich beschweren über + Akkusativ. |" },
+        { "id": "G4", "type": "gap_fill", "prompt": "Erinnerst du ___ noch an Jörg? (dönüşlü zamir)", "answer": "dich", "accept": ["dich"], "explanation": "du → dich. |" },
+        { "id": "G5", "type": "multiple_choice", "prompt": "___ wir uns gestern verabschiedet haben, hat er mir in die Augen geschaut.", "options": ["Als", "Wenn", "Wann"], "answer": "Als", "explanation": "Geçmişte bir kez olan olay → als. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Hast du schon einmal zufällig einen alten Freund getroffen?", "promptTr": "Hiç tesadüfen eski bir arkadaşınla karşılaştın mı?", "sample": "Ja, letztes Jahr habe ich im Supermarkt einen Schulfreund getroffen." },
+        { "prompt": "Worauf freust du dich am Wochenende?", "promptTr": "Hafta sonu neyi dört gözle bekliyorsun?", "sample": "Ich freue mich auf ein Picknick mit meinen Freunden." },
+        { "prompt": "Worüber beschwerst du dich manchmal?", "promptTr": "Bazen neden şikâyet edersin?", "sample": "Ich beschwere mich manchmal über das Wetter und über laute Nachbarn." }
+      ],
+      "imagePrompt": "Flat illustration of a smiling young woman talking excitedly on the phone at home, thought bubbles showing a café meeting with an old friend and a mountain hike, no text",
+      "source": {
+        "publisher": "ZUM Deutsch Lernen / ZUM-Apps",
+        "title": "Eine unglaubliche Geschichte - Reflexivpronomen",
+        "sourceUrl": "https://apps.zum.de/apps/43745",
+        "pageUrl": "https://deutsch-lernen.zum.de/wiki/Reflexivpronomen_%28Interaktive_%C3%9Cbungen%29",
+        "author": "Arslan Matkarimov 2; Karl Kirst",
+        "basedOn": "https://apps.zum.de/apps/35358",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Boşluk doldurma alıştırmasındaki dönüşlü zamirler dolduruldu; yönerge, baştaki '… Und dann' ve sondaki yarım cümle ('damals als …') çıkarıldı.",
+        "Konuşma dilindeki 'Und das, wo ich mich …' → 'Und das, obwohl ich mich …'; yazım hatası düzeltildi (har er → hat er).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "ZUM Deutsch Lernen / ZUM-Apps", "title": "Eine unglaubliche Geschichte - Reflexivpronomen", "url": "https://apps.zum.de/apps/43745", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17], "scope": "Metin kaynak alıştırmayla karşılaştırıldı." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
     }
   ]
 }

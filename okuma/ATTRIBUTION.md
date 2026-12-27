@@ -119,6 +119,54 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
 - Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
 
+## OK-A1-11 · Der Geburtstag
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Geburtstag](https://miniklexikon.zum.de/wiki/Geburtstag) (sürüm 29692)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin A1 için sadeleştirildi; 'An unserem Geburtstag sind wir geboren worden' → 'Der Geburtstag ist ein besonderer Tag. An diesem Tag ist man geboren.'
+  - 'nullter Geburtstag' açıklaması çıkarıldı; 'so viele Kerzen, wie der Mensch alt ist' → 'Für jedes Jahr gibt es eine Kerze.'
+  - Antik Çağ bölümü tek cümleye indirildi (Herrscher → Könige; Yunan ve Roma tanrıları çıkarıldı); tireli yazımlar standart yazıma çevrildi (Geburtstags-Kuchen → Geburtstagskuchen).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A1-12 · Der Bauernhof
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Bauernhof](https://miniklexikon.zum.de/wiki/Bauernhof) (sürüm 30165)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Sophie Elisabeth ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin A1 için sadeleştirildi; uzun ilk cümle dört kısa cümleye bölündü.
+  - Edilgen cümleler etken yapıldı (wird angebaut → wächst); kesimle ilgili cümle (werden geschlachtet) ve biçerdöver cümlesi çıkarıldı; 'Hühner geben Eier' → 'Hühner legen Eier'.
+  - Tireli yazımlar standart yazıma çevrildi (Bauern-Hof → Bauernhof, Melk-Maschinen → Melkmaschine).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A1-13 · Ich bin krank
+
+- Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
+- Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
+
+## OK-A1-14 · Woher kommst du?
+
+- Kaynak: [ZUM Deutsch Lernen / ZUM-Apps – Dialog üben (A1)](https://apps.zum.de/apps/24292)
+- Yazar(lar): Karl Kirst
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Sürükle-bırak alıştırmasının boşlukları doğru cevaplarla dolduruldu; konuşmacı kısaltmaları (S:, M:) adlarla yazıldı.
+  - Başlık 'Woher kommst du?' olarak verildi; diyalog içerik olarak değiştirilmedi.
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A1-15 · Maras Woche
+
+- Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
+- Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
+
 ## OK-A2-01 · Ein Gang durch die Wohnung
 
 - Kaynak: [ZUM Deutsch Lernen / ZUM-Apps – Ein Gang durch die Wohnung | Aufgaben-Reihe](https://apps.zum.de/apps/45059)
@@ -236,6 +284,74 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
 - Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
 
+## OK-A2-11 · Die Feuerwehr
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Feuerwehr](https://miniklexikon.zum.de/wiki/Feuerwehr) (sürüm 29457)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Sophie Elisabeth ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin A2 için hafifçe sadeleştirildi; 'erreicht man … über das Telefon' → 'ruft man … an'.
+  - Kaynağın son cümlesi (Rettungsdienst'in kazalarda yardım etmesi) çıkarıldı; 'dicht aneinander' → 'dicht nebeneinander', 'hilft Katzen von Bäumen' → 'hilft Katzen, wenn sie nicht allein vom Baum herunterkommen'.
+  - Kırsal bölgedeki gecikme iki cümleden 'weil'li tek cümleye indirildi; 'aus Holz und Stroh gebaut' → 'aus Holz und Stroh'.
+  - Tireli yazımlar standart yazıma çevrildi (Rettungs-Wagen → Rettungswagen, Notruf-Nummer → Notrufnummer, Mittel-Alter → Mittelalter, Feuerwehr-Leute → Feuerwehrleute).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A2-12 · Hamburg
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Hamburg](https://miniklexikon.zum.de/wiki/Hamburg) (sürüm 29003)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin A2 için hafifçe sadeleştirildi; 'Verein von Kauf-Leuten' → 'Bund von Kaufleuten'.
+  - 'macht man … Sachen' → 'stellt man … Produkte her'; 'am Fluss Elbe' → 'an der Elbe'; 'Mitglied in der Hanse' → 'Mitglied der Hanse'.
+  - Edilgen cümleler etken yapıldı (Regiert wird Hamburg vom … → Der Erste Bürgermeister und der Senat regieren …; Da werden neue Schiffe gebaut → Dort baut man neue Schiffe).
+  - Tireli yazımlar standart yazıma çevrildi (Mittel-Alter → Mittelalter, Bundes-Land → Bundesland, Bürger-Meister → Bürgermeister, Flugzeug-Werk → Flugzeugwerk).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A2-13 · Der Wald
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Wald](https://miniklexikon.zum.de/wiki/Wald) (sürüm 28707)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Thomas Wickert ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin A2 için hafifçe sadeleştirildi; 'deutlich' → 'klar', 'in der Nähe von Nordpol' → 'in der Nähe vom Nordpol'.
+  - Son iki cümle sadeleştirildi ('Manche leben auf Bäumen oder haben dort ihre Nester.'); 'Gestrüpp und Unterholz' cümlesi çıkarıldı; 'findet man Wälder weder …' → 'gibt es weder … Wälder'.
+  - Tireli yazımlar standart yazıma çevrildi (Baum-Art → Baumart, Wild-Schweine → Wildschweine).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A2-14 · Mein Morgen mit zwei Katern
+
+- Kaynak: [ZUM Deutsch Lernen / ZUM-Apps – Wohnen - Räume und Tätigkeiten im Haus | Aufgaben-Reihe](https://apps.zum.de/apps/45054)
+- Yazar(lar): Anja Antons; Karl Kirst
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Temel aldığı içerik: https://apps.zum.de/apps/43171
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - 'Mein Morgen' metni A2 okuma uzunluğuna kısaltıldı; kısa cümleler yer yer birleştirildi.
+  - Kedilerin bahçede elma ağacının çevresinde koşması ve kedilerin teker teker eve dönmesi tek cümlede özetlendi ('Da kratzt es an der Tür: Die Kater wollen zurück.').
+  - Başlık 'Mein Morgen mit zwei Katern' olarak verildi; yazım hatası düzeltildi (Ich setzte mich hin → ich setze mich hin).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A2-15 · Eine unglaubliche Geschichte
+
+- Kaynak: [ZUM Deutsch Lernen / ZUM-Apps – Eine unglaubliche Geschichte - Reflexivpronomen](https://apps.zum.de/apps/43745)
+- Yazar(lar): Arslan Matkarimov 2; Karl Kirst
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Temel aldığı içerik: https://apps.zum.de/apps/35358
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Boşluk doldurma alıştırmasındaki dönüşlü zamirler dolduruldu; yönerge, baştaki '… Und dann' ve sondaki yarım cümle ('damals als …') çıkarıldı.
+  - Konuşma dilindeki 'Und das, wo ich mich …' → 'Und das, obwohl ich mich …'; yazım hatası düzeltildi (har er → hat er).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
 ## OK-B1-01 · Der Ramadan
 
 - Kaynak: [ZUM Deutsch Lernen / ZUM-Apps – Feiertage - Ramadan](https://apps.zum.de/apps/30674)
@@ -352,3 +468,61 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
 - Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
+
+## OK-B1-11 · Der Euro
+
+- Kaynak: [Klexikon (ZUM e.V.) – Euro](https://klexikon.zum.de/wiki/Euro) (sürüm 173075)
+- Yazar(lar): Klexikon-Autoren: Michael Schulte, Ziko van Dijk, Patrick Kenel, Uwe Rohwedder, Paul Rohwedder, Klexibot, Admin2
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin B1 için sadeleştirildi; avro bölgesindeki 21 ülkenin ve AB dışındaki altı ülkenin tam listesi çıkarıldı (yalnız örnekler bırakıldı).
+  - Madeni paraların renk ve resim ayrıntıları kısaltıldı; 'Die andere Seite ist von Land zu Land verschieden' korunarak tek cümlede özetlendi.
+  - 1999'da avroya geçen on bir ülkenin listesi ve madeni paralardaki harita/küre ayrıntıları çıkarıldı; 'Eine Seite der Münzen ist überall gleich' özet cümlesi eklendi.
+  - 'Der Euro ist keine Währung eines bestimmten Landes, sondern wurde von der EU erfunden' → 'Die EU hat den Euro erfunden'; Bulgaristan bilgisi son cümleye alındı.
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-B1-12 · Das Ehrenamt
+
+- Kaynak: [Klexikon (ZUM e.V.) – Ehrenamt](https://klexikon.zum.de/wiki/Ehrenamt) (sürüm 160354)
+- Yazar(lar): Klexikon-Autoren: Ziko van Dijk, Patrick Kenel, Beat Rüst, Lex Braun, Felix Heinimann, Admin2
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin B1 için sadeleştirildi; Klexikon'un kendi gönüllü çalışmasına dair örnek ve devletten izin alma bilgisi çıkarıldı.
+  - 'Früher bezeichnete man … als Ehrenamt' → 'Früher nannte man … ein Ehrenamt'; 'Das ist eher Freiwilligenarbeit' cümlesi çıkarıldı; 'gutmütige Menschen' → 'Andere'.
+  - Seçim yardımcıları örneği çıkarıldı; 'Wenn man sich für ein Ehrenamt entscheidet …' → 'Wer ein Ehrenamt übernimmt …'; yazım hatası düzeltildi (Ehrenarmt → Ehrenamt).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-B1-13 · Die Demokratie
+
+- Kaynak: [Klexikon (ZUM e.V.) – Demokratie](https://klexikon.zum.de/wiki/Demokratie) (sürüm 165475)
+- Yazar(lar): Klexikon-Autoren: Michael Schulte, Ziko van Dijk, Dieter Hannig, Uwe Rohwedder, Vera Ihrig, Beat Rüst, Uwe Schützenmeister, Klexibot, Admin2
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Uzun madde B1 okuma uzunluğuna kısaltıldı; cumhuriyet/monarşi örnekleri, belediye meclisleri, halk oylaması ve bütçe bölümleri çıkarıldı.
+  - Ara başlıklar kaldırıldı; kuvvetler ayrılığı ve özgür seçim bölümleri birkaç cümlede özetlendi ('Wenn viele Wähler ihre Stimme für jemanden abgeben' → 'Wer viele Stimmen bekommt').
+  - Çocuklar bölümü kısaltıldı; çocuk ve gençlik meclisleri cümlesi korundu.
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-B1-14 · Leserbrief: Autos raus aus der Innenstadt?
+
+- Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
+- Lisans: Satzheft özgün metin (lisans kararı proje sahibine ait)
+
+## OK-B1-15 · Der Rhein
+
+- Kaynak: [Klexikon (ZUM e.V.) – Rhein](https://klexikon.zum.de/wiki/Rhein) (sürüm 153383)
+- Yazar(lar): Klexikon-Autoren: Michael Schulte, Ziko van Dijk, Uwe Rohwedder, Ulrich, Beat Rüst, Felix Heinimann, Klexibot, Admin2
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Uzun madde B1 okuma uzunluğuna kısaltıldı; Hochrhein/Oberrhein ayrıntıları, savaklar, bağcılık, sanayi ve Ren deltası bölümleri büyük ölçüde çıkarıldı.
+  - Ara başlıklar kaldırıldı; nehrin seyri birkaç önemli durakla (Alpler, Bodensee, Basel, Mittelrhein, Köln, Rotterdam) özetlendi.
+  - 1800 sonrası nehrin düzleştirilmesi ve 'Altrhein' bölümü sadeleştirilerek korundu.
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
