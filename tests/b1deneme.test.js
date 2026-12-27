@@ -104,7 +104,7 @@ ok(r.L.pts === 17 && Math.abs(r.overall - (100 * 17 / 30 + 400) / 5) < 1e-9 && r
 
 // Uygulama bağlantıları
 const idx = rd('index.html'), sw = rd('sw.js');
-ok(idx.includes("['b1d', '📝', 'B1 Denemeleri', 'go', /^b1d/]"), 'Sınav hazırlığı menüsünde B1 Denemeleri');
+ok(require('fs').readFileSync(require('path').join(__dirname, '..', 'menu.js'), 'utf8').includes("['b1d', '📝', 'B1 Denemeleri', 'go', /^b1d/"), 'Sınav hazırlığı menüsünde B1 Denemeleri');
 ok(rd('b1denemeveri.js').includes('Satzheft B1 · Deneme 01 (özgün karma)'), 'deneme adı');
 for (const t of ['b1d', 'b1dq', 'b1dres']) ok(idx.includes(`tab === '${t}'`), t + ' ekranı render içinde');
 ok(idx.includes('if (b1dHandle(t, t.dataset.act)) return;'), 'tıklama işleyicisi bağlı');

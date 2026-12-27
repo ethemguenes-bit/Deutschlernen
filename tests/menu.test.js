@@ -1,33 +1,42 @@
-// Ana menü yapısı: Ana sayfa · Öğren · Pratik · Sınav hazırlığı · Araçlar. Her menü öğesinin bir ekranı olmalı;
+// Ana menü yapısı: Bugün · Gramer · Pratik · Sınav · Profil. Her menü öğesinin bir ekranı olmalı;
 // eski bölümler (Ön ekli fiiller, Poliglot yolu, Kalıp blokları, eski "Gramer ve fiiller") kaybolmamalı.
 // Çalıştırma: node tests/menu.test.js
 const fs = require('fs'), path = require('path'), assert = require('assert');
 const ROOT = path.join(__dirname, '..'), rd = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 const idx = rd('index.html'), reh = rd('rehber.html');
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
-const tab = 'x', learnSub = 'grammar';
-const src = idx.slice(idx.indexOf('const SIDE_SEC = ['), idx.indexOf('];', idx.indexOf('const SIDE_SEC = [')) + 2);
-const SIDE = new Function('tab', 'learnSub', src + 'return SIDE_SEC;')(tab, learnSub);
-const groups = SIDE.filter(x => x.length === 1).map(x => x[0]);
-ok(JSON.stringify(groups) === JSON.stringify(['Öğren', 'Pratik', 'Sınav hazırlığı', 'Araçlar']), 'menü grupları: ' + groups.join(', '));
+// v151: menü tek listeden (menu.js); alt çubuk, merkez sayfaları ve sol menü bunu okur
+const mj = rd('menu.js');
+const M = (tab, learnSub) => new Function('tab', 'learnSub', 'TAB_PARENT', 'lsJSON', mj + ';return { MENU, menuOn, navKok, ustTab };')(tab, learnSub, TP, () => ({}));
+const TP = new Function(idx.slice(idx.indexOf('const TAB_PARENT = {'), idx.indexOf('function renderHeader()')) + ';return TAB_PARENT;')();
+const MENU = M('study', 'grammar').MENU, SIDE = MENU.flatMap(m => m.items);
 const want = {
-  'Öğren': ['Öğrenme yolu', 'Gramer', 'Kelimeler', 'Fiiller', 'Ön ekli fiiller', 'Hikâyeler', 'Poliglot yolu'],
-  'Pratik': ['Konuşma pratiği', 'Cümleler', 'Kalıp blokları', 'Soru bankası', 'Akıllı tekrar'],
-  'Sınav hazırlığı': ['DTZ A2–B1', 'Goethe', 'telc', 'B1 Denemeleri', 'Mektuplar', 'Sınav performansım'],
-  'Araçlar': ['Cep kılavuzu', 'İlerlemem', 'Ayarlar'],
+  'Bugün': ['Günlük plan', 'Öğrenme yolu', 'Akıllı tekrar'],
+  'Gramer': ['Dersler A1–C1', 'Soru bankası', 'Ek gramer pratikleri'],
+  'Pratik': ['Kelimeler', 'Fiiller', 'Ön ekli fiiller', 'Hikâyeler', 'Konuşma pratiği', 'Cümleler', 'Kalıp blokları', 'Poliglot yolu'],
+  'Sınav': ['DTZ A2–B1', 'Goethe', 'telc', 'B1 Denemeleri', 'Mektup yazma', 'Sınav performansım'],
+  'Profil': ['Öğrenme ilerlemesi', 'Hata defterim', 'Kartlarım', 'Favorilerim', 'İstatistikler', 'Ayarlar'],
 };
-let g = null; const got = {};
-for (const x of SIDE) { if (x.length === 1) { g = x[0]; got[g] = []; } else if (g) got[g].push(x[2]); }
-for (const k in want) ok(JSON.stringify(got[k]) === JSON.stringify(want[k]), `${k}: ${(got[k] || []).join(', ')}`);
-ok(SIDE[0][2] === 'Ana sayfa', 'ilk öğe Ana sayfa');
-// Her öğenin hedefi var
-for (const x of SIDE.filter(y => y.length > 1 && y[3])) {
-  if (x[3] === 'act') ok(idx.includes(`a === '${x[0]}'`), `${x[2]}: "${x[0]}" eylemi işleniyor`);
+ok(JSON.stringify(MENU.map(m => m.ad)) === JSON.stringify(Object.keys(want)), 'beş ana bölüm');
+for (const m of MENU) ok(JSON.stringify(m.items.map(x => x[2])) === JSON.stringify(want[m.ad]), m.ad + ': ' + m.items.map(x => x[2]).join(', '));
+ok(new Set(SIDE.map(x => x[0])).size === SIDE.length, 'menü kimlikleri tekil');
+ok(idx.includes('data-tab="search" aria-label="Ara"') && idx.includes('data-go="kilavuz" aria-label="Cep kılavuzu"'), 'Ara ve Cep kılavuzu üst çubukta');
+// Her öğenin ekranı var, doğru ana bölümde görünür ve menüde yalnız kendisi seçili olur
+for (const m of MENU) for (const x of m.items) {
+  if (x[3] === 'href') continue;
+  if (x[3] === 'act') { ok(idx.includes(`a === '${x[0]}'`), `${x[2]}: "${x[0]}" eylemi işleniyor`); }
   else ok(idx.includes(`tab === '${x[0]}'`), `${x[2]}: "${x[0]}" ekranı render içinde`);
+  const [t, ls] = x[0] === 'sgram' ? ['read', 'grammar'] : x[0] === 'shikaye' ? ['read', 'stories'] : [x[0], 'grammar'], o = M(t, ls);
+  ok(o.navKok() === m.k, `${x[2]} → ${m.ad}`);
+  ok(SIDE.filter(y => o.menuOn(MENU.flatMap(q => q.items).find(z => z[0] === y[0]) && o.MENU.flatMap(q => q.items).find(z => z[0] === y[0]))).map(y => y[0]).join() === x[0], `${x[2]}: menüde yalnız o seçili`);
 }
+// render içindeki her ekran geri tuşuyla bir ana bölüme ulaşır
+{ const T = [...new Set([...idx.slice(idx.indexOf('function render() {'), idx.indexOf('function afterRender()')).matchAll(/tab === '([a-z0-9]+)'/g)].map(x => x[1]))].filter(t => !['rehber', 'sinav', 'gramer'].includes(t));
+  ok(T.length > 70, 'ekran listesi okundu: ' + T.length);
+  for (const t of T) { let x = t, k = 0; while (x && !MENU.some(m => m.k === x) && x !== 'read' && k++ < 9) x = TP[x]; ok(x, `${t}: geri tuşu ana bölüme ulaşıyor`); } }
 // Eski bölümler yerinde
 for (const [t, w] of [['onek', 'Ön ekli fiiller'], ['pol', 'Poliglot yolu'], ['blok', 'Kalıp blokları'], ['tanit', 'Kendimi tanıtıyorum'], ['sinavb2', 'B2'], ['sinavc1', 'C1']])
-  ok(idx.includes(`go:${t}'`) || idx.includes(`data-go="${t}"`), `${w} yeni menüden açılıyor`);
+  ok(SIDE.some(x => x[0] === t) || idx.includes(`go:${t}'`) || idx.includes(`data-go="${t}"`), `${w} yeni menüden açılıyor`);
 ok(idx.includes("else if (tab === 'gramer') { tab = 'read'; learnSub = 'grammar';"), 'eski "Gramer ve fiiller" adresi Gramer\'e yönleniyor');
 ok(idx.includes('rehber.html#/s/wortschatz'), 'B1 Wortschatz bağlantısı Kelimeler\'de');
 ok(idx.includes('Wegweiser gramer anlatımları'), 'Wegweiser gramer anlatımları Gramer\'de');
@@ -51,8 +60,8 @@ for (const id of ['briefe', 'briefe/kalip', 'b2briefe', 'beruf', 'c1briefe', 'gr
 for (const id of ['briefe', 'b2briefe', 'beruf', 'c1briefe', 'grafik']) ok(reh.includes(`{ id: '${id}', lvl:`), 'rehber bölümü var: ' + id);
 ok(reh.includes('#/s/briefe/kalip'), 'rehber: B1 mektup kalıpları adresi');
 ok(mk.includes("'href:rehber.html#/sinav'") && mk.includes("'go:dtzschreib'") && mk.includes("'go:goetheschreib'"), 'Mektuplar → süreli yazma ve sınav Schreiben sayfaları');
-ok(idx.includes("mektup: 'study', yol:") && idx.includes("else if (tab === 'mektup') v.innerHTML = viewMektup();"), 'Mektuplar: ekran ve geri tuşu');
-const kon = idx.slice(idx.indexOf('function viewKonus()'), idx.indexOf('function kisiselPlan()'));
+ok(TP.mektup === 'sinavm' && idx.includes("else if (tab === 'mektup') v.innerHTML = viewMektup();"), 'Mektuplar: ekran ve geri tuşu');
+const kon = idx.slice(idx.indexOf('function viewKonus()'), idx.indexOf('function viewTekrarM()'));
 for (const id of ['b2praes', 'b2problem', 'b2disk', 'b2red', 'c1praes', 'c1zitate', 'c1themen', 'c1red']) ok(kon.includes(`'${id}')`), 'Konuşma → rehber ' + id);
 for (const id of ['b2nvv', 'b2konn', 'c1nvv', 'idiom', 'partikeln', 'redew', 'sprich']) ok(idx.includes(`['${id}', `) && reh.includes(`{ id: '${id}', lvl:`), 'Kelimeler → rehber ' + id);
 ok(!idx.includes('const QUICK = {'), 'kullanılmayan QUICK listesi kaldırıldı');
@@ -67,7 +76,7 @@ ok(tl.includes("'go:telcb2'") && tl.includes("'go:telcc1'"), 'telc B2/C1 kendi s
 const fx = idx.slice(idx.indexOf('function viewSinavFix('), idx.indexOf('function wgGet('));
 ok(/deneme: G \? exRow\([^\n]*schmod/.test(fx), 'Goethe Schreiben modül denemesi yalnız Goethe sayfasında');
 ok(idx.includes("else if (tab === 'telcb2') v.innerHTML = viewSinavFix('b2', 'telc');") && idx.includes("else if (tab === 'sinavperf') v.innerHTML = viewSinavPerf();"), 'telc ve performans ekranları render içinde');
-ok(idx.includes("telcb2: 'telc', telcc1: 'telc', telca2b1: 'telc',") && idx.includes(" sinavperf: 'study',"), 'geri tuşu: telc B2/C1 → telc, performans → ana sayfa');
+ok(idx.includes("telcb2: 'telc', telcc1: 'telc', telca2b1: 'telc',") && TP.sinavperf === 'sinavm', 'geri tuşu: telc B2/C1 → telc, performans → Sınav');
 const pf = idx.slice(idx.indexOf('function viewSinavPerf()'), idx.indexOf('\n}\n', idx.indexOf('function viewSinavPerf()')));
 for (const k of ['s3.hist', 's2.best', 's3.gs', 's3.adv', "wgGet('denemeler'", "wgGet('yazilar'", 'soruYanlis()', 'zayifKonular()']) ok(pf.includes(k), 'performans: ' + k);
 ok(!/localStorage\.setItem|save\(\)/.test(pf), 'performans sayfası veri yazmıyor');

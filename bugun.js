@@ -1,5 +1,6 @@
 // "Bugün çalış": kelime, cümle, Poliglot ve kalıp tekrarlarını tek günlük akışta toplar.
-// Her kart kendi bölümündeki kaydı günceller; burada ayrı bir ilerleme tutulmaz (yalnız bugünkü sıra: satzheft.plan).
+// Her kart kendi bölümündeki kaydı günceller; burada ayrı bir ilerleme tutulmaz (yalnız bugünkü sıra: satzheft.plan kelime ve cümle, satzheft.plan.s konuşma).
+// Günlük planın adımları ve dakikaları gunplan.js'te.
 // Kart: { t: 'w' kelime | 's' cümle | 'p' Poliglot | 'b' kalıp | 'd' Daha iyi söyle, id, ph: 'rev' | 'new' | 'say', intro?, re? }
 const BG_KEY = 'satzheft.plan';
 const BG_LVL = ['A1', 'A2', 'B1', 'B2', 'C1'], BG_MIN = [5, 10, 15, 20, 30];
@@ -9,7 +10,7 @@ let bg = null, bgOpen = false, bgHeard = null, bgMic = null, bgEdit = false;
 
 function bgPlan() {
   const p = S.settings.plan || {}, l = S.settings.level;
-  return { lvl: BG_LVL.includes(p.lvl) ? p.lvl : BG_LVL.includes(l) ? l : BG_LVL.includes(S.settings.kelLvl) ? S.settings.kelLvl : 'A1', min: BG_MIN.includes(p.min) ? p.min : 15 };
+  return { lvl: BG_LVL.includes(p.lvl) ? p.lvl : BG_LVL.includes(l) ? l : BG_LVL.includes(S.settings.kelLvl) ? S.settings.kelLvl : 'A1', min: BG_MIN.includes(p.min) ? p.min : 15, on: ['g', 'k', 's'].includes(p.on) ? p.on : '' };
 }
 const bgWid = w => hash(w.de + '|' + w.tr);
 let bgKelMap = null;
@@ -38,8 +39,9 @@ function bgDue() {
   for (const x of besDue()) add('d', x.id, besS()[x.id].due || 0);
   return [...m.values()].sort((a, b) => a.due - b.due);
 }
+/* min: bu adımın dakikası (kart temposu dakikada yaklaşık 1,6 birim) */
 function bgBuild(min) {
-  const P = bgPlan(), M = min || P.min, due = bgDue(), cap = Math.round(M * 1.4);
+  const P = bgPlan(), M = Math.max(3, Math.round(min * 1.6)), due = bgDue(), cap = Math.round(M * 1.4);
   const rev = due.slice(0, cap).map(({ t, id }) => ({ t, id, ph: 'rev', ...(t === 'b' ? { k: Math.floor(Math.random() * BLK[id].parts.length) } : t === 'd' ? { k: Math.floor(Math.random() * BES_T[id].ex.length) } : {}) }));
   let nw = Math.round(M * 0.4), ns = Math.max(1, Math.round(M * 0.27));
   if (due.length > cap * 2) { nw = Math.ceil(nw / 2); ns = Math.ceil(ns / 2); } // tekrar biriktiyse daha az yeni
@@ -50,19 +52,30 @@ function bgBuild(min) {
   const words = from.flatMap(l => KEL.filter(w => w.lvl === l)).filter(w => !srs[bgWid(w)] && !mine[bgWid(w)]).slice(0, nw).map(w => ({ t: 'w', id: bgWid(w), ph: 'new', intro: 1 }));
   const all = allSentences().filter(s => deckOn(s.deck) && !cardOf(s.id));
   const sents = [...all.filter(s => s.custom), ...from.flatMap(l => all.filter(s => !s.custom && levelOfDeck(s.deck) === l))].slice(0, ns).map(s => ({ t: 's', id: s.id, ph: 'new', intro: 1 }));
-  const talk = [...rev, ...sents].filter(x => x.t !== 'w' && x.t !== 'd');
-  const say = shuffle(talk.slice()).slice(0, M <= 5 ? 2 : 3).map(x => ({ t: x.t, id: x.id, k: x.k, ph: 'say' }));
-  return { d: dayKey(), min: M, q: [...shuffle(rev), ...words, ...sents, ...say], i: 0, ok: 0, bad: 0, nw: words.length, ns: sents.length, nr: rev.length, say: say.length };
+  return { d: dayKey(), tur: 'k', min, q: [...shuffle(rev), ...words, ...sents], i: 0, ok: 0, bad: 0, nw: words.length, ns: sents.length, nr: rev.length };
 }
-function bgLoad() { const p = lsJSON(BG_KEY, null); return p && p.d === dayKey() && Array.isArray(p.q) ? p : null; }
-function bgStore() { try { localStorage.setItem(BG_KEY, JSON.stringify(bg)); } catch (e) {} }
-function bgDrop() { bg = null; bgOpen = false; bgHeard = null; try { localStorage.removeItem(BG_KEY); } catch (e) {} }
-function bgLeft() { const p = bgLoad(); return p ? Math.max(0, p.q.length - p.i) : bgBuild().q.length; }
-function bgStart(min) {
+/* Konuşma adımı: bugün görülen ve daha önce öğrenilen cümleler, Poliglot ve kalıplar; yetmezse hedef seviyeden yeni cümle (önce dinletilir). Tekrar takvimini değiştirmez. */
+function bgBuildKonus(min) {
+  const n = Math.max(3, min * 2), P = bgPlan(), k = bgLoad('k'), var_ = new Set(), q = [];
+  const ekle = (l, intro) => { for (const x of l) { if (q.length >= n) return; const id = x.t + x.id; if (var_.has(id)) continue; var_.add(id); q.push({ ...x, ph: 'say', ...(intro ? { intro: 1 } : {}) }); } };
+  const all = allSentences().filter(s => deckOn(s.deck));
+  ekle(shuffle((k ? k.q : []).filter(x => x.t !== 'w' && x.t !== 'd').map(x => ({ t: x.t, id: x.id, k: x.k }))).slice(0, Math.ceil(n / 2)));
+  ekle(shuffle([...all.filter(s => (cardOf(s.id) || {}).s === 2).map(s => ({ t: 's', id: s.id })), ...POL_ALL.filter(x => (polSt(x.id).s || 0) >= 2).map(x => ({ t: 'p', id: x.id })),
+    ...BLOCKS.filter(b => blkState(b.id).st >= 3).map(b => ({ t: 'b', id: b.id, k: Math.floor(Math.random() * b.parts.length) }))]));
+  ekle(all.filter(s => levelOfDeck(s.deck) === P.lvl && !cardOf(s.id)).map(s => ({ t: 's', id: s.id })), true);
+  return { d: dayKey(), tur: 's', min, q, i: 0, ok: 0, bad: 0, nw: 0, ns: 0, nr: 0, say: q.length };
+}
+const bgKey = tur => tur === 's' ? BG_KEY + '.s' : BG_KEY;
+function bgLoad(tur = 'k') { const p = lsJSON(bgKey(tur), null); return p && p.d === dayKey() && Array.isArray(p.q) ? p : null; }
+function bgStore() { try { localStorage.setItem(bgKey(bg.tur), JSON.stringify(bg)); } catch (e) {} }
+function bgDrop() { bg = null; bgOpen = false; bgHeard = null; try { for (const k of [BG_KEY, bgKey('s'), GP_KEY]) localStorage.removeItem(k); } catch (e) {} }
+/* Ayar değişti: verilen cevaplar zaten kayıtlı; bitmemiş oturumlar yeni ayara göre kurulur, bitmişler tamam kalır */
+function bgAyar() { for (const tur of ['k', 's']) { const p = bgLoad(tur); if (p && p.i < p.q.length) try { localStorage.removeItem(bgKey(tur)); } catch (e) {} } bg = null; }
+function bgStart(tur = 'k', min) {
   if (!S.settings.plan) { S.settings.plan = bgPlan(); save(); }
-  const p = min ? null : bgLoad();
-  bg = p && p.i < p.q.length ? p : bgBuild(min);
-  if (!bg.q.length) { bg = null; toast('Şu an çalışılacak kart yok'); return; }
+  const p = min ? null : bgLoad(tur), dk = min || gpPlan().m[tur];
+  bg = p && p.i < p.q.length ? p : tur === 's' ? bgBuildKonus(dk) : bgBuild(dk);
+  if (!bg.q.length) { bgStore(); bg = null; toast('Şu an çalışılacak kart yok'); render(); return; } // boş oturum: adım tamam sayılır
   bgOpen = false; bgHeard = null; sess = null; quiz = null; tab = 'bugun'; bgStore(); bgArrive(); render(); $('#main').scrollTop = 0;
 }
 /* Silinmiş kartları atla; tanıtım ve dinleme kartlarında sesi çal */
@@ -99,7 +112,7 @@ function bgGrade(it, ok) {
   return again;
 }
 function bgInsert(it, gap) { // konuşma bölümünün önüne, birkaç kart sonraya
-  let end = bg.q.findIndex((x, k) => k > bg.i && x.ph === 'say'); if (end < 0) end = bg.q.length;
+  let end = bg.q.findIndex((x, k) => k > bg.i && x.ph === 'say'); if (end < 0 || bg.tur === 's') end = bg.q.length;
   bg.q.splice(Math.max(bg.i + 1, Math.min(bg.i + gap, end)), 0, it);
 }
 function bgNext() {
@@ -123,10 +136,10 @@ function viewBugun() {
   if (!bg) return '';
   if (bg.i >= bg.q.length) {
     const all = bg.ok + bg.bad;
-    return `<section class="sheet stack bgend"><div class="bgparty" aria-hidden="true">🎉</div><h2>Bugünü tamamladın</h2>
-      <div class="bgstats"><div><b>${streak()}</b><span>gün seri</span></div><div><b>${bg.nw + bg.ns}</b><span>yeni</span></div><div><b>${all ? '%' + Math.round(100 * bg.ok / all) : '–'}</b><span>doğru</span></div></div>
-      <p class="muted" style="margin:0">Bugünkü kartlar, unutmadan hemen önce yeniden karşına çıkacak. Yarın görüşürüz.</p>
-      <button class="btn primary wide" data-act="bghome">Ana sayfa</button><button class="btn wide" data-act="bgmore">5 dakika daha çalış</button></section>`;
+    return `<section class="sheet stack bgend"><div class="bgparty" aria-hidden="true">🎉</div><h2>${gpAdimlar().every(a => a.ok) ? 'Bugünkü hedef tamam' : bg.tur === 's' ? 'Konuşma adımı bitti' : 'Kelime adımı bitti'}</h2>
+      <div class="bgstats"><div><b>${streak()}</b><span>gün seri</span></div>${bg.tur === 's' ? `<div><b>${bg.q.filter(x => !x.intro).length}</b><span>cümle söyledin</span></div>` : `<div><b>${bg.nw + bg.ns}</b><span>yeni</span></div><div><b>${all ? '%' + Math.round(100 * bg.ok / all) : '–'}</b><span>doğru</span></div>`}</div>
+      <p class="muted" style="margin:0">${bg.tur === 's' ? 'Konuşma cümleleri tekrar takvimini değiştirmez.' : 'Kartlar tekrar günleri gelince yeniden karşına çıkar.'}</p>
+      ${gpDevam()}<button class="btn wide" data-act="bghome">Bugün ekranına dön</button>${bg.tur === 's' ? '' : '<button class="btn wide" data-act="bgmore">5 dakika daha çalış</button>'}</section>`;
   }
   const it = bg.q[bg.i], x = bgText(it); if (!x) return '';
   const de = it.t === 'w' ? artHtml(x.de) : esc(x.de), im = it.t === 'w' && kbildI(x.de), img = im ? `<img class="bgimg" src="rehber/img/kelime/${im}" alt="">` : '';
@@ -149,33 +162,14 @@ function viewBugun() {
       : `${SR && ask === 'tr-de' ? `<button class="btn wide bgbtn" data-act="bgmic" aria-pressed="${!!bgMic}">${bgMic ? '● Dinliyorum…' : '🎤 Söyle'}</button>` : ''}<button class="btn primary wide bgbtn" data-act="bgflip">Cevabı göster</button>`;
   return head + `<section class="kflip"${bgOpen ? '' : ' data-bgflip'}>${tag(hint)}${bgOpen || ask !== 'de-tr' ? (ask === 'listen' && !bgOpen ? '' : img) : ''}${front}${bgOpen ? `<hr>${back}${ek}${heard}<div class="row" style="justify-content:center">${say}</div>` : ''}</section>${foot}`;
 }
-/* Günün grameri: yarım kalan ders, yoksa hedef seviyedeki sıradaki konu; tekrar zamanı gelen gramer soruları (banka + ders) */
-function bgGram() {
-  const yarim = gkYarim(), t = yarim || gkSiradaki(bgPlan().lvl), n = soruTekrar().length + gkTekrarIds().length;
-  const row = (at, e, k, b) => `<button class="bggram" ${at}><i aria-hidden="true" style="font-style:normal">${e}</i><span><small>${k}</small>${b}</span>${CHEV}</button>`;
-  return (t ? row(`data-gk="${t.id}"`, '📚', `${yarim ? 'Kaldığın gramer dersi' : 'Günün grameri'} · ${t.id}${yarim ? ` · ${gkCevap(t.id)} soru çözüldü` : ''}`, `<b lang="de">${esc(t.de)}</b>`) : '')
-    + (n ? row('data-go="tekrarm"', '🔁', 'Tekrar zamanı geldi', `<b>${n} gramer sorusu</b>`) : '');
-}
-/* Ana sayfadaki kart */
-function bgCard(nx) {
-  const p = bgLoad(), P = bgPlan(), act = lsJSON('satzheft.act', {}), q = p || bgBuild(), done = p && p.i >= p.q.length, going = p && !done, first = !S.settings.plan;
-  const dn = ['Pz', 'Pt', 'Sa', 'Ça', 'Pe', 'Cu', 'Ct'], days = [];
-  for (let i = 6; i >= 0; i--) { const d = new Date(); d.setDate(d.getDate() - i); const k = dayKey(d.getTime()), on = act[k] || (S.days[k] && S.days[k].n); days.push(`<li class="${on ? 'on' : ''}${i ? '' : ' now'}"><i>${on ? '✓' : ''}</i>${dn[d.getDay()]}</li>`); }
-  const edit = first || bgEdit ? `<div class="bgset"><span>Seviyen</span>${pills('data-bglvl', BG_LVL.map(l => [l, l]), P.lvl)}<span>Günde kaç dakika?</span>${pills('data-bgmin', BG_MIN.map(m => [String(m), m + ' dk']), String(P.min))}</div>` : '';
-  const chips = [[q.nr, '🔁', 'tekrar'], [q.nw, '⚡', 'yeni kelime'], [q.ns, '💬', 'yeni cümle'], [q.say, '🗣️', 'konuşma']].filter(x => x[0]).map(x => `<span>${x[1]} ${x[0]} ${x[2]}</span>`).join('');
-  const story = nx ? `<button class="bgstory" data-act="hknext"><b lang="de">${esc(nx.title)}</b><small>Sıradaki hikaye · ${esc(nx.level)} · ${esc(nx.titleTr)}</small></button>` : '';
-  return `<section class="bgcard" aria-label="Bugün çalış"><div class="bgtop"><div><span class="bgbadge">📅 ${done ? 'Bugün tamam ✓' : 'Bugün çalış'}</span><p>${done ? 'Yarın yeni kartların hazır olacak.' : going ? `${p.q.length - p.i} kart kaldı` : chips ? `<span class="bgchips">${chips}</span>` : 'Şu an bekleyen kart yok'}</p></div>${first ? '' : `<button class="bgedit" data-act="bgedit" aria-expanded="${bgEdit}">${P.lvl} · ${P.min} dk ▾</button>`}</div>
-    ${edit}${bgGram()}${story}<button class="bggo" data-act="${done ? 'bgmore' : 'bgstart'}">${done ? '5 dakika daha' : going ? '▶ Devam et' : '▶ Çalışmaya başla'}</button>
-    <ol class="bgweek" aria-label="Son 7 gün">${days.join('')}</ol></section>`;
-}
 function bgHandle(t, a) {
-  if (t.dataset.bglvl || t.dataset.bgmin) {
-    const p = bgPlan(); if (t.dataset.bglvl) { p.lvl = t.dataset.bglvl; hedefDegisti(); } else p.min = +t.dataset.bgmin;
-    const old = bgLoad(); if (!(old && old.i >= old.q.length)) bgDrop(); // verilen cevaplar zaten kayıtlı; kalan sıra yeni ayara göre kurulur
-    S.settings.plan = p; bgEdit = true; save(); render(); return true; }
+  if (t.dataset.bglvl || t.dataset.bgmin || t.dataset.bgon !== undefined) {
+    const p = bgPlan(); if (t.dataset.bglvl) { p.lvl = t.dataset.bglvl; hedefDegisti(); } else if (t.dataset.bgmin) p.min = +t.dataset.bgmin; else p.on = t.dataset.bgon;
+    bgAyar(); S.settings.plan = p; bgEdit = true; save(); render(); return true; }
   if (!a || !a.startsWith('bg')) return false;
-  if (a === 'bgstart') { bgEdit = false; bgStart(); return true; }
-  if (a === 'bgmore') { bgStart(5); return true; }
+  if (a === 'bgstart') { bgEdit = false; bgStart('k'); return true; }
+  if (a === 'bgkonus') { bgEdit = false; bgStart('s'); return true; }
+  if (a === 'bgmore') { bgStart('k', 5); return true; }
   if (a === 'bgedit') { bgEdit = !bgEdit; render(); return true; }
   if (a === 'bghome') { bgMicStop(); if (speech.synth) speech.synth.cancel(); tab = 'study'; render(); $('#main').scrollTop = 0; return true; }
   if (tab !== 'bugun' || !bg || !bg.q[bg.i]) return true;

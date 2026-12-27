@@ -165,7 +165,7 @@ function soruCevap(v) {
   else { if (T.built.length < T.opts.length) return; const u = soruNorm(T.built.map(i => T.opts[i]).join(' ')).toLowerCase(); ok = q.a.some(a => soruNorm(a).toLowerCase() === u); }
   T.done = true; T.dogru = ok; if (ok) T.ok++; else T.wrong.push(q.id);
   soruKaydet(q.id, ok);
-  markAct(); save(); render();
+  goalAdd(T.w === 'tekrar' || T.w === 'wrong' || T.w === 'gk:' + gpPlan().z ? 'h' : 'g'); save(); render(); // günlük plan sayacı
   const b = $('#soruNext'); if (b) { b.focus({ preventScroll: true }); b.scrollIntoView({ block: 'nearest' }); }
 }
 function soruIleri() { const T = soruT; if (!T || !T.done) return; T.i++; if (T.i < T.ids.length) soruHazir(); render(); $('#main').scrollTop = 0; const i = $('#soruIn'); if (i) i.focus({ preventScroll: true }); }

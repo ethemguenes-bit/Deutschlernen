@@ -14,12 +14,12 @@ Başlangıç: v149, 27.12.2026. Her faz ayrı sürümdür. Yayına (`main`) yaln
 
 | Katman | Dosya | Not |
 |---|---|---|
-| Uygulama | `index.html` (8.700 satır, 0,68 MB) | Menü `SIDE_SEC`, ekran seçimi `render()`, geri tuşu `TAB_PARENT`, kayıt `S` |
-| Günlük akış | `bugun.js` | Kart sırası `bgBuild`, hedef `bgPlan()` = `S.settings.plan` |
+| Uygulama | `index.html` (8.700 satır, 0,68 MB) | Ekran seçimi `render()`, geri tuşu `TAB_PARENT`, kayıt `S` |
+| Günlük akış | `bugun.js` (kart oturumları), `gunplan.js` (günlük plan, Bugün ekranı), `menu.js` (menü ve bölüm sayfaları) | Kart sırası `bgBuild`, hedef `bgPlan()` = `S.settings.plan` |
 | Tekrar | `tekrar.js`, `sorular.js`, `index.html` | Kelime 1-3-7-16-35 gün; gramer 1-3-7-14-30 gün; cümle SM-2 benzeri |
 | Gramer | `gramerkatalog.js`, `gramerdersler_*.js` | 144 konu; kaynak `gramer-katalog/dersler/*.json`; seviye dosyası ilk açılışta iner |
 | Rehber | `rehber.html`, `rehber/*.js` | Ayrı sayfa; cevapları kuyrukla ana kayda gelir |
-| Çevrimdışı | `sw.js` | 70 kabuk dosyası, 4,7 MB; resim ve sesler ayrı önbellekte |
+| Çevrimdışı | `sw.js` | 72 kabuk dosyası, 4,7 MB; resim ve sesler ayrı önbellekte |
 
 Uygulama statik bir sitedir; sunucusu yoktur. Faz 6 bu yüzden ayrı altyapı ister.
 
@@ -59,13 +59,32 @@ Bu kontroller yapısaldır. Almanca ve Türkçe metinlerin dil doğruluğu bu fa
 
 ---
 
-## Faz 2 · Menü ve günlük ekran
+## Faz 2 raporu · v151
 
-- Alt menü beş bölüm: **Bugün · Gramer · Pratik · Sınav · Profil**. Pratik, Sınav ve Profil birer merkez sayfası olur. Ara ve Cep kılavuzu üst çubuğa gelir.
-- Talimatta yeri yazmayanlar: Soru bankası → Gramer ("Ek alıştırmalar"), Akıllı tekrar → Bugün. Masaüstü menüsü aynı beş gruba iner; menü ve alt çubuk tek listeden üretilir.
-- Bugün: hedef, süre, kalınan ders, gramer ilerlemesi, bekleyen tekrar, zayıf konular, seri, haftalık gelişim.
-- Günlük plan `kisiselPlan` ile `bgBuild` birleştirilerek kurulur. 15 dakika: 5 gramer, 3 hata, 4 kelime, 3 konuşma; diğer süreler aynı oranla, tekrar biriktiyse hata payı artar.
-- **Bitti sayılması için:** her eski ekrana en çok iki dokunuşla ulaşılır; eski adresler ve geri tuşu çalışır.
+### Menü
+- Telefonda altta beş sabit bölüm: Bugün, Gramer, Pratik, Sınav, Profil. Açılır (☰) menü kaldırıldı; menüdeki her ekran en çok iki dokunuş uzakta.
+- Ara ve Cep kılavuzu üst çubukta. Arama artık bölüm adlarını ve 144 gramer konusunu da buluyor.
+- Masaüstünde sol menü aynı beş grupla duruyor; yalnız açık bölümün grubu açık gelir.
+- Alt çubuk, bölüm sayfaları ve sol menü tek listeden üretilir (`menu.js`).
+- Yeni ekranlar: Öğrenme ilerlemesi (İstatistikler'den ayrıldı), Hata defterim, Favorilerim. Hiçbir eğitim içeriği silinmedi.
+- Hafıza teknikleri ve Mesleki Almanca "hazırlanıyor" olarak görünür ve açılmaz (Faz 5).
+
+### Günlük plan (`gunplan.js`)
+- 15 dakikalık temel dağılım 5 gramer, 3 hata, 4 kelime, 3 konuşma. Süre, öncelik, bekleyen tekrar ve kart sayısı dağılımı değiştirir; toplam her zaman seçilen süredir.
+- Bekleyen soru yoksa hata adımı zayıf konudan gelir; o da yoksa süre diğer adımlara kalır.
+- Plan günde bir kez kurulur ve gün içinde değişmez. Adımlar gerçek cevaplardan işaretlenir. Seri ile günlük hedef ayrı gösterilir.
+- Kelime ve konuşma ayrı oturumdur. Konuşma, tekrar takvimini değiştirmez.
+- Akıllı tekrar ekranı ayrı bir plan hesaplamaz, bu planı gösterir.
+
+### Kayıtlar
+- Yeni anahtarlar: `satzheft.gun` (günün planı), `satzheft.plan.s` (konuşma oturumu), `satzheft.sgopen` (sol menü). `satzheft.goal` sayaçlarına `g` ve `h` eklendi. `S.settings.plan` içine isteğe bağlı `on` (öncelik) eklendi. Eski kayıtlar değiştirilmeden okunur.
+
+### Çözülmeyenler
+- Dakikalar tahmindir; adımlar süreyle değil cevap ve kart sayısıyla tamamlanır.
+- Bir adım bittikten sonra süre değiştirilirse biten kart oturumu tamam kalır.
+- Konuşma adımı söyleneni puanlamaz.
+- Hata defteri verilen yanlış cevabın metnini göstermez, yalnız sayıyı ve bağlantıyı verir (Faz 4).
+- "Tamamlandı" ölçütü hâlâ geniş (Faz 4).
 
 ## Faz 3 · Gramer dersleri
 

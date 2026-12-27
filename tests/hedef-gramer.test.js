@@ -25,11 +25,11 @@ ok(!/settings\.gk\b(?!')/.test(idx.replace(/\/\*[\s\S]*?\*\//g, '')), 'settings.
   ok(m.gkCevap('A1-04') === 1, 'ZUM ek alıştırmaları ders ilerlemesine sayılmaz');
   ok(m.gkSiradaki('A1').id === 'A1-02', 'sıradaki konu');
   ok(mk({ settings: {} }).gkYarim() === null, 'yeni kullanıcıda kalınan ders yok'); }
-ok(bg.includes('${bgGram()}') && bg.includes('gkYarim()') && bg.includes('gkTekrarIds().length'), 'ana sayfadaki planda gramer ve gramer tekrarları');
+ok(/gkYarim\(\) \|\| gkSiradaki\(P\.lvl\)/.test(rd('gunplan.js')) && rd('gunplan.js').includes('gkTekrarIds().length'), 'günlük planda gramer ve gramer tekrarları');
 
 // Sayaçlar gerçek veriden
 ok(GK.topics.length === 144 && new Set(GK.topics.map(t => t.id)).size === 144, '144 konu, kimlikler tekil');
-const st = cut(idx, 'function viewStats()', '/* settings */');
+const st = cut(idx, 'function viewIlerleme()', '/* stats */');
 ok(st.includes('${GK.topics.filter(gkDone).length} / ${GK.topics.length}') && !/LESSONS\.length\} gramer dersi/.test(st), 'ilerleme ekranı bütün müfredatı sayar');
 ok(cut(idx, 'function sectionProgressHtml()', '\n}\n').includes("'Gramer'"), 'Bölümler listesinde gramer');
 ok(idx.includes('${POL.length} aşama') && !idx.includes('10 aşama, 200'), 'Poliglot sayısı veriden');
