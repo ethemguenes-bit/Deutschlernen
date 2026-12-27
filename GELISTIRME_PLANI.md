@@ -154,10 +154,29 @@ Bu kontroller yapısaldır. Almanca ve Türkçe metinlerin dil doğruluğu bu fa
 - Konuşma tanıma yalnız kayıtlı cümleyle karşılaştırır, telaffuzu puanlamaz; tarayıcı desteği ve internet ister.
 - Hikâye metinlerinde sesi olmayan yaklaşık 900 eski cümlede cihazın sesi kullanılır.
 
-## Faz 6 · Yapay zekâ konuşma öğretmeni
+## Faz 6 raporu · v155
 
-- Önce teknik plan: küçük bir sunucu işlevi (anahtar yalnız sunucuda), kullanıcı başına sınır, aylık bütçe tavanı, saklanan veri ve onay metni.
-- Barındırma ve ödeme hesabı açılmadan uygulamada çalışan özellik gibi gösterilmez.
+Teknik plan ve kurulum adımları: [`sunucu/ogretmen/README.md`](sunucu/ogretmen/README.md).
+
+### Durum
+- Sunucu ve uygulama ekranı yazıldı, **sunucu kurulmadı**. `OGR_SUNUCU` boş olduğundan bölüm uygulamada görünmez; "hazırlanıyor" yazısı da yoktur.
+- Açılması için Cloudflare ve Anthropic Console hesabı, API anahtarı ve aylık bütçe kararı gerekir.
+
+### Hazır olanlar
+- On durum: tanışma, günlük sohbet, restoran, market, doktor, ev görüşmesi, paket teslimi, iş görüşmesi, resmî kurum, sık hatalara göre pratik.
+- Her yanıtta bir soru, düzeltilmiş cümle, Türkçe neden ve ilgili gramer dersi. Yazarak ya da mikrofonla cevap; tanınan metin göndermeden önce düzeltilebilir.
+- Sık hatalar pratiği konularını hata defterinden ve öğretmenin son 30 gündeki düzeltmelerinden alır.
+- Güvenlik: anahtar yalnız sunucuda, kişiye özel erişim kodu, günlük mesaj sınırı, çağrıdan önce ayrılan aylık bütçe, girdi ve çıktı denetimi, onay metni.
+- Yeni kayıt alanı `S.ogr` yalnız konu kimliği ve tarih tutar. Servis çalışanı sunucu yanıtlarını önbelleğe almaz.
+
+### Sınananlar
+- `tests/ogretmen.test.js`: erişim, sınırlar, bütçe, hata durumları, depoda anahtar bulunmaması.
+- Tarayıcı, yerel Worker ve **taklit** model uç noktasıyla uçtan uca deneme.
+
+### Çözülmeyenler
+- Gerçek modelle hiç denenmedi: düzeltmelerin doğruluğu, seviyeye uygunluk, yanıt süresi ve gerçek maliyet bilinmiyor.
+- Android uygulamasında mikrofon izni yoktur; orada cevap yazılır.
+- Mikrofon yalnız taklit konuşma tanımayla denendi.
 
 ## Faz 7 · Son denetim
 

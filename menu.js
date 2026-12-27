@@ -20,6 +20,7 @@ const MENU = [
     ['cumle', '💬', 'Cümleler', 'go', /^(cumle|list|film|quiz)$/, 'Cümle ezberi ve alıştırmalar'],
     ['blok', '🧱', 'Kalıp blokları', 'go', /^(blok|blokdetay|insa|kutuphane)$/, 'Hazır kalıplarla cümle kur'],
     ['pol', '🌍', 'Poliglot yolu', 'go', /^pol/, 'Temel cümleleri dinle ve söyle'],
+    ...(typeof OGR_ACIK !== 'undefined' && OGR_ACIK ? [['ogretmen', '🧑‍🏫', 'Konuşma öğretmeni', 'go', /^ogretmen$/, 'Yapay zekâ ile yazılı ve sesli pratik']] : []), // sunucu kurulmadan görünmez (ogretmen.js)
     ['meslek', '💼', 'Mesleki Almanca', 'go', /^(meslekm?|mesdia)$/, 'Kargo, restoran, sağlık, iş görüşmesi …'],
     ['hafiza', '💡', 'Hafıza teknikleri', 'go', /^hafiza[kt]?$/, 'Ses benzerliği ve komik hikâyeler'],
   ] },

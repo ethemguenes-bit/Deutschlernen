@@ -1,0 +1,17 @@
+{
+  "name": "satzheft-ogretmen",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "konular": "node konular_uret.mjs",
+    "kod": "node kod_uret.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.25.0"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  }
+}
