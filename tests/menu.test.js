@@ -13,7 +13,7 @@ const MENU = M('study', 'grammar').MENU, SIDE = MENU.flatMap(m => m.items);
 const want = {
   'Bugün': ['Günlük plan', 'Öğrenme yolu', 'Akıllı tekrar'],
   'Gramer': ['Dersler A1–C1', 'Soru bankası', 'Ek gramer pratikleri'],
-  'Pratik': ['Kelimeler', 'Fiiller', 'Ön ekli fiiller', 'Hikâyeler', 'Konuşma pratiği', 'Cümleler', 'Kalıp blokları', 'Poliglot yolu'],
+  'Pratik': ['Kelimeler', 'Fiiller', 'Ön ekli fiiller', 'Hikâyeler', 'Konuşma pratiği', 'Cümleler', 'Kalıp blokları', 'Poliglot yolu', 'Mesleki Almanca', 'Hafıza teknikleri'],
   'Sınav': ['DTZ A2–B1', 'Goethe', 'telc', 'B1 Denemeleri', 'Mektup yazma', 'Sınav performansım'],
   'Profil': ['Öğrenme ilerlemesi', 'Hata defterim', 'Haftalık rapor ve öneri', 'Hedef ve seviye testi', 'Başarı rozetleri', 'Kartlarım', 'Favorilerim', 'İstatistikler', 'Ayarlar'],
 };

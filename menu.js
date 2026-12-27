@@ -20,6 +20,8 @@ const MENU = [
     ['cumle', '💬', 'Cümleler', 'go', /^(cumle|list|film|quiz)$/, 'Cümle ezberi ve alıştırmalar'],
     ['blok', '🧱', 'Kalıp blokları', 'go', /^(blok|blokdetay|insa|kutuphane)$/, 'Hazır kalıplarla cümle kur'],
     ['pol', '🌍', 'Poliglot yolu', 'go', /^pol/, 'Temel cümleleri dinle ve söyle'],
+    ['meslek', '💼', 'Mesleki Almanca', 'go', /^(meslekm?|mesdia)$/, 'Kargo, restoran, sağlık, iş görüşmesi …'],
+    ['hafiza', '💡', 'Hafıza teknikleri', 'go', /^hafiza[kt]?$/, 'Ses benzerliği ve komik hikâyeler'],
   ] },
   { k: 'sinavm', ad: 'Sınav', ic: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.5h6V4M9 12l2 2 4-4"/>', alt: 'Her sınavın görevleri kendi sayfasında', items: [
     ['dtz', '🇩🇪', 'DTZ A2–B1', 'go', /^dtz/],
@@ -67,7 +69,6 @@ function viewMerkez(k) {
   const rows = m.items.map(x => { const p = x[0] === 'kartlar' ? (st.kelime.cards ? st.kelime.cards + ' kart' : '') : P[x[0]] != null ? '%' + P[x[0]] : '';
     return `<button class="exrow" ${menuAt(x)}><span class="e" aria-hidden="true">${x[1]}</span><span class="l">${x[2]}${x[5] ? `<br><span class="muted small">${x[5]}</span>` : ''}</span><small>${p}</small>${CHEV}</button>`; }).join('');
   let bas = '', son = '';
-  if (k === 'pratik') son = H('Hazırlanıyor') + exRow('💡', 'Hafıza teknikleri', '', 'hazırlanıyor') + exRow('💼', 'Mesleki Almanca', '', 'hazırlanıyor');
   if (k === 'sinavm') son = H('Deneme sınavları') + exRow('🇩🇪', 'DTZ deneme sınavı · 4 bölüm', 'go:dtzdeneme') + exRow('🎓', 'Goethe B1 · yalnız Schreiben modülü', 'go:goetheschmod', '60 dk') + exRow('📘', 'Goethe B2 · yalnız Schreiben modülü', 'go:b2schmod', '75 dk') + exRow('📕', 'Goethe C1 · yalnız Schreiben modülü', 'go:c1schmod', '75 dk')
     + `<p class="exnote">Bu uygulamadaki görevler ve denemeler resmî sınav sorusu değildir. telc için deneme sınavı henüz yok.</p>`;
   if (k === 'profil') bas = `<div class="tiles"><div class="tile"><strong>${streak()}</strong><span>gün seri</span></div><div class="tile"><strong>${GK.topics.filter(gkDone).length}</strong><span>/ ${GK.topics.length} gramer konusu çalışıldı</span></div><div class="tile"><strong>${st.kelime.n}</strong><span>kelime çalışıldı</span></div><div class="tile"><strong>${st.cumle.n}</strong><span>cümle öğrenildi</span></div></div>`;

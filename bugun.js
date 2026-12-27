@@ -90,16 +90,21 @@ function bgAsk(it) {
   if (it.t === 'w') return lsJSON('wg.dir', 'de') === 'de' ? 'de-tr' : 'tr-de';
   const d = S.settings.dir; return d === 'listen' && !canSpeak() ? 'tr-de' : d;
 }
+/* Kelime cevabı: ortak tekrar takvimi (hafıza testi de kullanır) */
+function bgKelNot(id, ok, re) {
+  const now = Date.now();
+  const w = bgWord(id), srs = lsJSON('wg.srs', {}), cards = lsJSON('wg.cards', {});
+  const r = srs[id] || (srs[id] = { box: 0, due: 0 }); if (!bgKelMap.has(id)) { r.de = w.de; r.tr = w.tr; }
+  TEKRAR.next(r, ok);
+  if (cards[id]) TEKRAR.next(cards[id], ok); else if (!ok) cards[id] = { de: w.de, tr: w.tr, box: 0, due: now, t: now };
+  try { localStorage.setItem('wg.srs', JSON.stringify(srs)); localStorage.setItem('wg.cards', JSON.stringify(cards));
+    if (ok) { const ks = lsJSON('satzheft.kseen', {}); ks[w.de] = 1; localStorage.setItem('satzheft.kseen', JSON.stringify(ks)); } } catch (e) {}
+  if (!re) goalAdd('k');
+}
 function bgGrade(it, ok) {
   const now = Date.now(); let again = !ok;
   if (it.t === 'w') {
-    const w = bgWord(it.id), srs = lsJSON('wg.srs', {}), cards = lsJSON('wg.cards', {});
-    const r = srs[it.id] || (srs[it.id] = { box: 0, due: 0 }); if (!bgKelMap.has(it.id)) { r.de = w.de; r.tr = w.tr; }
-    TEKRAR.next(r, ok);
-    if (cards[it.id]) TEKRAR.next(cards[it.id], ok); else if (!ok) cards[it.id] = { de: w.de, tr: w.tr, box: 0, due: now, t: now };
-    try { localStorage.setItem('wg.srs', JSON.stringify(srs)); localStorage.setItem('wg.cards', JSON.stringify(cards));
-      if (ok) { const ks = lsJSON('satzheft.kseen', {}); ks[w.de] = 1; localStorage.setItem('satzheft.kseen', JSON.stringify(ks)); } } catch (e) {}
-    if (!it.re) goalAdd('k');
+    bgKelNot(it.id, ok, it.re);
   } else if (it.t === 's') {
     const prev = cardOf(it.id), t = today(); if (!prev) t.nw++;
     if (!prev || !ok || prev.s !== 2 || prev.d <= now) S.cards[it.id] = schedule(prev, ok ? 3 : 1, now);

@@ -130,12 +130,29 @@ Bu kontroller yapısaldır. Almanca ve Türkçe metinlerin dil doğruluğu bu fa
 - Haftalık raporda cevap ve kelime sayıları v153'ten itibaren tutulur.
 - Kategori konu düzeyindedir: bir konudaki tek tek soruların kategorisi elle incelenmedi.
 - Testin seviye önerisi gerçek öğrencilerle ölçülmedi; seviye başına yalnız 5 soruya dayanır.
-- "İş hayatında Almanca" hedefi şimdilik yalnız iş yazışması örneklerini önerir (modüller Faz 5).
 
-## Faz 5 · Hafıza teknikleri ve mesleki Almanca
+## Faz 5 raporu · v154
 
-- Hafıza kartı mevcut kelimeye bağlanır (artikel, çoğul, resim, ses yeniden yazılmaz). Eklenenler: ses benzerliği, hikâye, hatırlama testi. "Türkçe çağrışım" ile "gerçek okunuş" ayrı kutudadır.
-- Mesleki modüller: önce Kargo ve posta pilotu, sonra lojistik, restoran, market, inşaat, sağlık, iş görüşmesi, resmî kurumlar. Cep kılavuzundaki uygun cümleler kimlikle kullanılır. Depodaki ayrı DHL uygulaması (`dhl/`) içerik kaynağı olarak incelenir.
+### Mesleki Almanca
+- Sekiz modül: Kargo ve posta, Lojistik, Restoran, Market, İnşaat, Sağlık, İş görüşmesi, Resmî kurumlar. Her biri A1–B2; toplam 160 kelime, 128 konuşma kalıbı, 32 diyalog.
+- Diyalog iki biçimde çalışılır: baştan sona dinleme (iki ayrı ses) ve rol yapma. Rol yaparken sıra gelince cümlenin yalnız Türkçesi görünür; mikrofonla ya da sesli söylenip cevap açılır.
+- Her modül ilgili gramer konularına ve cep kılavuzundaki durumlara bağlanır. Kalıplar tek düğmeyle cümle tekrarına eklenir.
+
+### Hafıza teknikleri
+- 56 kart: kelime, artikel, çoğul, anlam, Türkçe çağrışım, komik hikâye, görsel, örnek cümle ve çevirisi, ses. Çağrışım ile gerçek okunuş ayrı kutudadır.
+- Görsel, emoji sahnesidir; kelime resmi olanlarda resim de görünür. Gramer derslerine görsel eklenmedi.
+- Hatırlama testi yalnız açılmış kartlardan sorar. Sonuç, kelime desteleriyle ortak tekrar takvimine (`wg.srs`) yazılır; ipucuyla bilinen cevap yazılmaz.
+
+### Kayıtlar ve sesler
+- Yeni alanlar: `S.mes`, `S.haf`. Kelime ve kalıp kartları `S.kil` içinde `mes:` önekiyle durur. Eski kayıtlar değişmedi.
+- 483 cümle ve kelime için ses kaydı var (yaklaşık 12 MB). Ses ilk çalındığında iner, sonra internetsiz de çalar.
+- `dhl/` klasörü yalnız yönlendirme sayfası olduğundan içerik kaynağı olarak kullanılamadı.
+
+### Çözülmeyenler
+- Diyalog, kalıp, çağrışım ve hikâyeleri yapay zekâ yazdı; öğretmen ya da meslek uzmanı incelemedi. Ekranlarda yazıyor.
+- Okunuşlar yaklaşık Türkçe yazımdır; ölçü ses kaydıdır.
+- Konuşma tanıma yalnız kayıtlı cümleyle karşılaştırır, telaffuzu puanlamaz; tarayıcı desteği ve internet ister.
+- Hikâye metinlerinde sesi olmayan yaklaşık 900 eski cümlede cihazın sesi kullanılır.
 
 ## Faz 6 · Yapay zekâ konuşma öğretmeni
 

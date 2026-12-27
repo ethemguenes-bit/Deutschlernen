@@ -1,6 +1,7 @@
 // Seslendirilecek cümlelerin listesi: sayfayı Playwright'ta açar, uygulamanın kendi verisinden cümleleri alır ve JSON yazar.
 //   node tools/cumle_listesi.js > liste.json      (tools/cumle_ses_uret.py bunu kendisi çağırır)
-// Kapsam: cümle desteleri (BUILTIN), kelime örnek cümleleri (KELIME_EK, ILERI_EK), hikâye cümleleri (STORIES).
+// Kapsam: cümle desteleri (BUILTIN), kelime örnek cümleleri (KELIME_EK, ILERI_EK), hikâye cümleleri (STORIES),
+// mesleki modüller (MESLEK: kelime, kalıp, diyalog) ve hafıza kartlarının örnekleri (HAFIZA).
 const { chromium } = require('playwright');
 const http = require('http'), fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..');
@@ -25,6 +26,9 @@ server.listen(0, async () => {
       return {
         deste: BUILTIN.map(x => s(x.de)),
         ornek: [...Object.values(window.KELIME_EK || {}).map(v => s(v[1])), ...Object.values(window.ILERI_EK || {}).map(v => s(v[0]))],
+        // [cümle, ses]: K = Katja (kadın), C = Conrad (erkek)
+        meslek: MESLEK.flatMap(m => [...m.k.filter(x => !(window.KELIME_SES || {})[x.de]).map(x => [x.de, 'C']), ...m.s.map(x => [x.de, 'C']), ...m.d.flatMap(d => d.l.map(l => [l.de, d.ses[l.k === 'A' ? 0 : 1]]))]),
+        hafiza: HAFIZA.map(x => s(x.ex && x.ex[0])),
         hikaye: STORIES.flatMap(st => (st.sents || []).map(x => s(Array.isArray(x) ? x[0] : x))),
       };
     });

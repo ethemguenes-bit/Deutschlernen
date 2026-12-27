@@ -52,7 +52,7 @@ function ksHedefIs(k, lv, w) {
     gunluk: [['Poliglot yolunda bir aşama çalış', 'go:pol'], ['Günlük hayat cümlelerini dinle', 'href:rehber.html#/s/alltag'], ['Bir hikâye oku ve sorularını çöz', 'act:shikaye']],
     konus: [['Kendini sesli tanıt', 'go:tanit'], ['Kalıp bloklarını sesli kur', 'go:blok'], ['Konuşma pratiğinden bir görev seç', 'go:konus']],
     gramer: [['Soru bankasında karışık test çöz', 'go:soru'], [ust ? 'Akıllı tekrardaki soruları bitir' : 'Ek gramer pratiklerinden 2 ders çöz', ust ? 'go:tekrarm' : 'go:gek']],
-    is: [['İş yazışması örneklerini incele', 'href:rehber.html#/s/beruf']],
+    is: [['Mesleki Almanca’dan bir diyalog canlandır', 'go:meslek'], ['İş yazışması örneklerini incele', 'href:rehber.html#/s/beruf']],
     dtz: [['DTZ Hören setlerinden birini çöz', 'go:dtzhoren'], ['DTZ Lesen setlerinden birini çöz', 'go:dtzlesen'], ['DTZ mektubu yaz', 'go:dtzschreib'], ['DTZ konuşma görevi çalış', 'go:dtzsprech']],
     goethe: ust ? [[`Goethe ${ust.toUpperCase()} görevlerinden birini çalış`, 'go:sinav' + ust]] : [['Goethe B1 sunumu hazırla', 'go:goethepraes'], ['Goethe B1 yazma görevi çöz', 'go:goetheschreib']],
     telc: [[`telc ${ust ? ust.toUpperCase() : 'A2·B1'} görevlerinden birini çalış`, 'go:telc' + (ust || 'a2b1')]] }[k];
@@ -143,7 +143,7 @@ function viewHedef() {
   const h = ksHedefler(), lv = bgPlan().lvl;
   return exHead('🎯', 'var(--accent-bg)', 'Hedef ve seviye testi', `Hedef seviyen ${lv}`) + ksSonucHtml()
     + `<section class="sheet stack"><h2 style="margin:0">Neden öğreniyorsun?</h2><p class="muted small" style="margin:0">Birden fazla seçebilirsin. Haftalık öneri buna göre kurulur.</p><div class="kshd">${KS_HEDEF.map(([k, ic, ad]) => `<button class="hk-chip${h.includes(k) ? ' on' : ''}" data-act="kshedef" data-v="${k}" aria-pressed="${h.includes(k)}">${h.includes(k) ? '✓' : ic} ${ad}</button>`).join('')}</div>
-      ${h.includes('is') ? '<p class="muted small" style="margin:0">Mesleki Almanca modülleri hazırlanıyor. Şimdilik iş yazışması örnekleri önerilir.</p>' : ''}<button class="btn wide" data-go="haftam">Bu haftanın önerisini gör</button></section>
+      <button class="btn wide" data-go="haftam">Bu haftanın önerisini gör</button></section>
     <section class="sheet stack"><h2 style="margin:0">${S.tespit ? 'Testi yeniden çöz' : 'Seviye ve eksik konu testi'}</h2><p style="margin:0">5 ile 25 arası soru. Cevaplarına göre bir üst ya da alt seviyeye geçer.</p><p class="muted small" style="margin:0">Nereden başlayalım?</p>${GK_LV.length ? `<div class="lpills">${GK_LV.map(l => `<button data-act="tsbasla" data-v="${l}">${l === 'A1' ? 'A1 · yeni başlıyorum' : l}</button>`).join('')}</div>` : ''}<p class="muted small" style="margin:0">${S.tespit ? '' : TS_NOT}</p></section>`;
 }
 /* Ana ekrandaki isteğe bağlı davet: test çözülünce ya da "Şimdi değil" denince kaybolur */

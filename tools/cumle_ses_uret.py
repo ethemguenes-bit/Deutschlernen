@@ -10,6 +10,7 @@ import asyncio, json, os, re, subprocess, sys, unicodedata
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 SES_DIR = 'ses/cumle'
 VOICE, RATE = 'de-DE-ConradNeural', '-10%'
+KADIN = 'de-DE-KatjaNeural'  # mesleki diyaloglarda ikinci konuşan
 
 
 def anahtar(t):
@@ -28,11 +29,16 @@ def cumleler():
     js = subprocess.run(['node', os.path.join(ROOT, 'tools', 'cumle_listesi.js')], capture_output=True, text=True, check=True).stdout
     d = json.loads(js)
     out = {}
-    for grup in ('deste', 'ornek', 'hikaye'):
+    global kadin
+    kadin = set()
+    for grup in ('deste', 'ornek', 'hikaye', 'hafiza', 'meslek'):
         for t in d[grup]:
+            t, ses = t if isinstance(t, list) else (t, 'C')
             k = anahtar(t)
             if k and k not in out:
                 out[k] = fnv64(k)
+                if ses == 'K':
+                    kadin.add(k)
     return out
 
 
@@ -48,7 +54,7 @@ async def uret(liste):
         async with sem:
             for deneme in range(4):
                 try:
-                    await edge_tts.Communicate(metin, VOICE, rate=RATE, proxy=proxy).save(yol)
+                    await edge_tts.Communicate(metin, KADIN if metin in kadin else VOICE, rate=RATE, proxy=proxy).save(yol)
                     if os.path.getsize(yol) > 1000:
                         return
                 except Exception:
@@ -74,7 +80,7 @@ def main():
     var = sorted(h for h in hashler if os.path.exists(os.path.join(d, h + '.mp3')))
     with open(os.path.join(ROOT, 'cumleses.js'), 'w', encoding='utf-8') as f:
         f.write('// OTOMATİK ÜRETİLDİ: tools/cumle_ses_uret.py — elle düzenlemeyin. Cümle sesleri: ses/cumle/<hash>.mp3,\n')
-        f.write('// Microsoft Edge "Conrad" sesi. Hash index.html → cumleHash(); listede olmayan cümlelerde tarayıcının Almanca sesi kullanılır.\n')
+        f.write('// Microsoft Edge "Conrad" sesi (mesleki diyaloglarda ikinci konuşan "Katja"). Hash index.html → cumleHash(); listede olmayan cümlelerde tarayıcının Almanca sesi kullanılır.\n')
         f.write("window.CUMLE_SES = new Set('" + ' '.join(var) + "'.split(' '));\n")
     print('cümle:', len(liste), 'sesli:', len(var))
     if hatalar:
