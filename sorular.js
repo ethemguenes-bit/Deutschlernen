@@ -46,7 +46,8 @@ const SB_GK = {}; for (const g in SORU_DIZIN.gk) for (const id of SORU_DIZIN.gk[
    Aralıklı tekrar: yanlış cevaplanan soru ertesi gün tekrara gelir; zamanı gelen tekrarda doğru cevaplandıkça
    aralık 3 → 7 → 14 → 30 güne uzar, sonra öğrenildi sayılıp takvimden çıkar. Yeniden yanlış yapılırsa baştan başlar. */
 // SR_GUN, gunNo ve srAdim tekrar.js'te (Wegweiser sayfası da aynı kuralı kullanır)
-function soruKaydet(id, ok, t) {
+function soruKaydet(id, ok, t, o) { // o: { v: verilen cevap, tip, y } hata defteri için
+  if (typeof hdYaz === 'function') { hdYaz(id, ok, o); ksCevap(ok, t || undefined); }
   if (!S.soru) S.soru = {}; return srAdim(S.soru[id] || (S.soru[id] = { k: 0, w: 0, s: 0 }), ok, t ? gunNo(t) : gunNo());
 }
 /* Wegweiser mini test kuyruğunu ortak kayda işle (cevap gününe göre); işlenen soru sayısını döndürür */
@@ -64,7 +65,7 @@ const soruTakvim = () => Object.keys(S.soru || {}).filter(id => SORU_TUM.has(id)
 function konuDurum() {
   const m = {}, at = g => m[g] || (m[g] = { gk: g, n: 0, ok: 0, bw: 0, dw: 0 });
   for (const [id, x] of Object.entries(S.soru || {})) { const g = SB_GK[id]; if (!g) continue; const o = at(g); o.n++; if (x.s) o.ok++; else o.bw++; }
-  for (const [g, d] of Object.entries(S.gkd || {})) for (const v of Object.values(d.r || {})) { const o = at(g); o.n++; if (v === 1) o.ok++; else o.dw++; }
+  for (const [g, d] of Object.entries(S.gkd || {})) for (const v of Object.values(d.r || {})) { if (v === 2) continue; const o = at(g); o.n++; if (v === 1) o.ok++; else o.dw++; }
   return Object.values(m).map(o => ({ ...o, p: o.ok / o.n }));
 }
 /* Zayıf konu: en az 4 cevap ve başarı %70'in altında; en zayıf önce */
@@ -102,16 +103,17 @@ function soruBasla(w) {
     const zf = id => !soruZor || (SORU_BANKASI[id] || {}).zor === soruZor, ZA = ['', ' · kolay', ' · orta', ' · zor'][soruZor];
     const l = soruSeviye(w === 'mixall' ? '' : soruLvl).filter(zf); ids = shuffle(l).sort((a, b) => p(a) - p(b)).slice(0, 20); shuffle(ids); ad = (w === 'mixall' ? 'Bütün seviyeler' : soruLvl) + ' karışık test' + ZA;
   } else if (w === 'wrong') { ids = shuffle(soruYanlis()).slice(0, 20); ad = 'Yanlışlarım'; }
+  else if (w.startsWith('kat:')) { const c = w.slice(4); ids = hdAcik().filter(x => x.k === c && hdBanka(x.id)).map(x => x.id).slice(0, 20); ad = (HD_KAT.find(x => x[0] === c) || [])[2] + ' yanlışların'; }
   else if (w === 'tekrar') { ids = soruTekrar().slice(0, 20); ad = 'Tekrar zamanı gelenler'; }
   else if (w.startsWith('gk:')) { const g = GK_BY[w.slice(3)]; if (!g) return; ids = shuffle(soruGk(g.id).slice()).slice(0, 20); ad = g.id + ' · ' + g.de; kural = g.sub; }
   else { const k = SORU_KONU.find(x => x.id === w); if (!k) return; ids = shuffle(k.ids.slice()); ad = k.ad; kural = k.kural; ders = k.ders; }
-  if (!ids.length) { toast(w === 'tekrar' ? 'Bugün tekrar zamanı gelen soru yok.' : w === 'wrong' ? 'Yanlış sorun kalmadı, tebrikler!' : 'Bu seçimde soru yok.'); if (tab !== 'tekrarm') tab = 'soru'; render(); return; }
+  if (!ids.length) { toast(w === 'tekrar' ? 'Bugün tekrar zamanı gelen soru yok.' : w === 'wrong' || w.startsWith('kat:') ? 'Yanlış sorun kalmadı, tebrikler!' : 'Bu seçimde soru yok.'); if (tab !== 'tekrarm') tab = w.startsWith('kat:') ? 'hata' : 'soru'; render(); return; }
   sess = null; quiz = null;
-  soruT = { w, ad, kural, ders, ids, i: 0, ok: 0, wrong: [] };
+  soruT = { w, ad, kural, ders, ids, i: 0, ok: 0, wrong: [], ben: [], benOk: 0, itz: 0 };
   soruHazir(); tab = 'sorut'; render(); $('#main').scrollTop = 0;
 }
 function soruHazir() {
-  const T = soruT, q = soruMap()[T.ids[T.i]]; T.done = false; T.not = ''; T.sel = null; T.built = []; T.txt = ''; T.opts = [];
+  const T = soruT, q = soruMap()[T.ids[T.i]]; T.done = false; T.not = ''; T.it = false; T.sel = null; T.built = []; T.txt = ''; T.opts = [];
   if (!q) return;
   if (q.t === 'sec') T.opts = shuffle(q.o.slice());
   if (q.t === 'duz') T.txt = q.q; // hatalı cümle kutuya gelir, öğrenci üzerinde düzeltir
@@ -156,6 +158,25 @@ function soruDolu(q) {
 }
 /* Seslendirme için: dolu cümle, parantez içi Türkçe ipuçları olmadan */
 const soruSes = q => /→|=/.test(q.q) ? q.a[0] : soruDolu(q).replace(/\s*\([^)]*\)/g, '').replace(/\s*–\s*/g, ' ').replace(/ ([.,!?])/g, '$1').trim();
+/* Yanlıştan sonra aynı yapıdan farklı bir cümle sorulur: sıradaki sorularda aynı alt konu varsa öne alınır, yoksa bankadan eklenir (T.ben: eklenenler, puana girmez; en çok 5) */
+function soruBenzer(T, q) {
+  const m = soruMap(), puan = id => { const x = m[id]; return !x || id === q.id || x.gk !== q.gk ? 0 : 1 + (x.k.id === q.k.id ? 2 : 0) + (x.t === q.t ? 1 : 0); };
+  const j = T.ids.findIndex((id, i) => i > T.i && puan(id) > 2);
+  if (j > 0) { T.ids.splice(T.i + 1, 0, ...T.ids.splice(j, 1)); return true; }
+  if (T.ben.length >= 5 || T.ben.includes(q.id)) return false;
+  const y = shuffle(soruGk(q.gk).filter(id => !T.ids.includes(id) && puan(id))).sort((a, b) => puan(b) - puan(a))[0]; if (!y) return false;
+  T.ids.splice(T.i + 1, 0, y); T.ben.push(y); return true;
+}
+/* "Cevabım da doğru olabilir": yazılan cevap listede yok ama hata da gösterilemiyor. Kayıt geri alınır, cevap hata defterinde ayrı listelenir. */
+const soruItirazOlur = (T, q) => T.done && !T.dogru && !T.it && !T.not && (q.t === 'don' || q.t === 'yaz' || q.t === 'kur' || q.t === 'duz');
+function soruItiraz() {
+  const T = soruT, q = T && soruMap()[T.ids[T.i]]; if (!q || !soruItirazOlur(T, q)) return;
+  if (T.geri) S.soru[q.id] = T.geri; else delete S.soru[q.id];
+  S.hata[q.id].u = 1; T.it = true; T.wrong = T.wrong.filter(x => x !== q.id);
+  if (T.ben.includes(q.id)) T.ben = T.ben.filter(x => x !== q.id); T.itz++;
+  if (T.ekli) { const e = T.ids[T.i + 1]; if (T.ben.includes(e)) { T.ids.splice(T.i + 1, 1); T.ben = T.ben.filter(x => x !== e); } }
+  save(); render();
+}
 function soruCevap(v) {
   const T = soruT; if (!T || T.done) return;
   const q = soruMap()[T.ids[T.i]]; let ok;
@@ -163,26 +184,29 @@ function soruCevap(v) {
   else if (q.t === 'yaz') { if (!v.trim()) return; T.txt = v; const r = soruYazKontrol(q, v); ok = r.ok; T.not = r.not; }
   else if (q.t === 'duz' || q.t === 'don') { if (!v.trim()) return; T.txt = v; const r = soruCumleKontrol(q, v); ok = r.ok; T.not = r.not; }
   else { if (T.built.length < T.opts.length) return; const u = soruNorm(T.built.map(i => T.opts[i]).join(' ')).toLowerCase(); ok = q.a.some(a => soruNorm(a).toLowerCase() === u); }
-  T.done = true; T.dogru = ok; if (ok) T.ok++; else T.wrong.push(q.id);
-  soruKaydet(q.id, ok);
-  goalAdd(T.w === 'tekrar' || T.w === 'wrong' || T.w === 'gk:' + gpPlan().z ? 'h' : 'g'); save(); render(); // günlük plan sayacı
+  T.done = true; T.dogru = ok; const ben = T.ben.includes(q.id); if (ok) { if (ben) T.benOk++; else T.ok++; } else T.wrong.push(q.id);
+  T.geri = soruSt(q.id) ? { ...soruSt(q.id) } : null; T.ekli = !ok && soruBenzer(T, q);
+  const verilen = q.t === 'sec' ? T.opts[v] : q.t === 'kur' ? T.built.map(i => T.opts[i]).join(' ') : T.txt.trim();
+  soruKaydet(q.id, ok, 0, { v: verilen, tip: q.t, y: !ok && ((T.not && !/değiştirmedin/.test(T.not)) || (q.t !== 'sec' && q.t !== 'kur' && q.a.some(a => soruDuz(a) === soruDuz(soruNorm(T.txt))))) });
+  goalAdd(T.w === 'tekrar' || T.w === 'wrong' || T.w.startsWith('kat:') || T.w === 'gk:' + gpPlan().z ? 'h' : 'g'); save(); render(); // günlük plan sayacı
   const b = $('#soruNext'); if (b) { b.focus({ preventScroll: true }); b.scrollIntoView({ block: 'nearest' }); }
 }
 function soruIleri() { const T = soruT; if (!T || !T.done) return; T.i++; if (T.i < T.ids.length) soruHazir(); render(); $('#main').scrollTop = 0; const i = $('#soruIn'); if (i) i.focus({ preventScroll: true }); }
 function viewSoruT() {
   const T = soruT; if (!T) { tab = 'soru'; return viewSoru(); }
-  const n = T.ids.length, m = soruMap(), gk = T.w.startsWith('gk:') ? T.w.slice(3) : '';
-  const geri = gk ? `data-gk="${gk}"` : 'data-tab="soru"'; // müfredat konusundan açılan test oraya döner
+  const n = T.ids.length, puan = n - T.ben.length - T.itz, m = soruMap(), gk = T.w.startsWith('gk:') ? T.w.slice(3) : '';
+  const geri = gk ? `data-gk="${gk}"` : T.w.startsWith('kat:') || T.w === 'wrong' ? 'data-go="hata"' : 'data-tab="soru"'; // müfredat konusundan açılan test oraya döner
   const top = `<div class="sbar"><button class="iconbtn" ${geri} aria-label="Testi bitir">${ICON.close}</button><div class="meter" aria-hidden="true"><i style="width:${Math.round(100 * Math.min(T.i, n) / n)}%"></i></div><span class="cnt">${Math.min(T.i + 1, n)} / ${n}</span></div>`;
   const dersBtn = T.ders ? `<button class="btn wide" data-soruders="${T.ders}">Konu anlatımını aç</button>` : '';
   if (T.i >= n) {
     const ki = SORU_KONU.findIndex(k => k.id === T.w), nx = ki < 0 ? null : SORU_KONU[ki + 1];
     return top + `<section class="sheet stack"><h3>${esc(T.ad)} · bitti</h3>
-      <div class="today"><div class="${T.ok === n ? 'n-rev' : ''}"><strong>${T.ok} / ${n}</strong><span>doğru</span></div><div class="n-rev"><strong>%${Math.round(100 * T.ok / n)}</strong><span>başarı</span></div><div class="${T.wrong.length ? 'n-learn' : ''}"><strong>${T.wrong.length}</strong><span>yanlış</span></div></div>
+      <div class="today"><div class="${T.ok === puan ? 'n-rev' : ''}"><strong>${T.ok} / ${puan}</strong><span>doğru</span></div><div class="n-rev"><strong>%${Math.round(100 * T.ok / (puan || 1))}</strong><span>başarı</span></div><div class="${T.wrong.length ? 'n-learn' : ''}"><strong>${T.wrong.length}</strong><span>yanlış</span></div></div>
+      ${T.ben.length ? `<p class="small" style="margin:0">Yanlıştan sonra sorulan benzer sorular: <b>${T.benOk} / ${T.ben.length}</b> doğru. Puana katılmadı.</p>` : ''}${T.itz ? `<p class="small" style="margin:0">${T.itz} cevabın "doğru olabilir" diye ayrıldı; yanlış sayılmadı.</p>` : ''}
       ${T.wrong.length ? `<p class="muted small" style="margin:0">🔁 Yanlış yaptığın ${T.wrong.length} soru tekrar takvimine girdi: yarın yeniden sorulacak, doğru cevapladıkça aralık uzayacak (3, 7, 14, 30 gün).</p>` : ''}
       ${T.wrong.length ? `<div class="qwrong"><div class="lang">Tekrar bak</div>${T.wrong.map(id => `<div class="qwr"><b lang="de">${esc(soruDolu(m[id]))}</b><span>${esc(m[id].n)}</span></div>`).join('')}</div>` : '<p class="muted" style="margin:0">Hepsi doğru, tebrikler!</p>'}
-      ${T.wrong.length ? '<button class="btn primary wide" data-sorugo="wrong">Yanlışlarımı çöz</button>' : nx ? `<button class="btn primary wide" data-sorugo="${nx.id}">Sıradaki: ${esc(nx.ad)}</button>` : ''}
-      <button class="btn wide" data-sorugo="${T.w}">Yeniden çöz</button>${dersBtn}<button class="btn wide" ${geri}>${gk ? 'Konuya dön' : 'Konulara dön'}</button></section>`;
+      ${T.wrong.length ? '<button class="btn primary wide" data-sorugo="wrong">Yanlışlarımı çöz</button><button class="btn wide" data-go="hata">Hata defterini aç</button>' : nx ? `<button class="btn primary wide" data-sorugo="${nx.id}">Sıradaki: ${esc(nx.ad)}</button>` : ''}
+      <button class="btn wide" data-sorugo="${T.w}">Yeniden çöz</button>${dersBtn}<button class="btn wide" ${geri}>${gk ? 'Konuya dön' : geri.includes('hata') ? 'Hata defterine dön' : 'Konulara dön'}</button></section>`;
   }
   const q = m[T.ids[T.i]], tek = T.w === q.k.id;
   let body;
@@ -205,10 +229,11 @@ function viewSoruT() {
       ${T.done ? '' : `<button class="btn primary wide" data-sorukur="1" ${T.built.length < T.opts.length ? 'disabled' : ''}>Kontrol et</button>`}`;
   }
   const umlaut = T.done && !T.dogru && !T.not && (q.t === 'yaz' || q.t === 'duz' || q.t === 'don') && q.a.some(a => soruDuz(a) === soruDuz(soruNorm(T.txt)));
-  const fb = T.done ? `<div class="qfb ${T.dogru ? 'good' : 'bad'}"><b>${T.dogru ? 'Doğru!' : 'Doğrusu:'}</b> <span lang="de">${esc(T.dogru && q.t === 'sec' ? '' : soruDolu(q))}</span></div>
+  const fb = T.done ? `<div class="qfb ${T.dogru ? 'good' : T.it ? '' : 'bad'}"><b>${T.dogru ? 'Doğru!' : T.it ? 'Kayıtlı cevap:' : 'Doğrusu:'}</b> <span lang="de">${esc(T.dogru && q.t === 'sec' ? '' : soruDolu(q))}</span></div>
       <p style="margin:0"><b>Neden?</b> ${esc(q.n)}${umlaut ? ' <b>Harfler doğru; büyük/küçük harfe ve ä, ö, ü, ß işaretlerine dikkat.</b>' : ''}${T.not ? ` <b>${esc(T.not)}</b>` : ''}</p>
+      ${T.dogru ? '' : T.it ? '<p class="small" style="margin:0">Cevabın yanlış sayılmadı. Hata defterinde "Emin olmadığın cevaplar" altında duruyor.</p>' : `<div class="row" style="gap:8px">${GK_BY[q.gk] ? `<button class="gk-pre" data-act="hdkonu" data-v="${q.gk}"><small>${q.gk}</small> <span lang="de">${esc(GK_BY[q.gk].de)}</span></button>` : ''}${soruItirazOlur(T, q) ? '<button class="linkbtn" data-act="soruitz">Cevabım da doğru olabilir</button>' : ''}</div>${T.ekli ? '<p class="muted small" style="margin:0">Sırada aynı yapıdan farklı bir cümle var.</p>' : ''}`}
       <div class="row" style="gap:8px">${canSpeak() ? `<button class="btn" data-say="${esc(soruSes(q))}">${ICON.play} Dinle</button>` : ''}<button class="btn primary" id="soruNext" data-sorunext="1" style="flex:1">${T.i + 1 < n ? 'Sonraki' : 'Sonuç'}</button></div>${typeof hataBtn === 'function' ? hataBtn('soru', q.id, q.k.id + ' · ' + q.q + ' → ' + q.a[0]) : ''}` : '';
-  return top + `<section class="sheet stack"><span class="chip" style="align-self:flex-start" lang="de">${esc(q.k.lvl)} · ${esc(q.k.ad)}</span>${body}${fb}</section>
+  return top + `<section class="sheet stack"><span class="chip" style="align-self:flex-start" lang="de">${esc(q.k.lvl)} · ${esc(q.k.ad)}</span>${T.ben.includes(q.id) ? '<span class="muted small">Aynı yapı, farklı cümle</span>' : ''}${body}${fb}</section>
     <details class="how"${tek && !T.i && !T.done ? ' open' : ''}><summary>Kural</summary><p style="margin:8px 0 0">${esc(q.k.kural)}</p></details>`;
 }
 /* index.html'deki tıklama yöneticisi çağırır; işlediyse true döner */
@@ -221,6 +246,7 @@ function soruClick(t) {
   if (d.soruadd !== undefined) { if (T && !T.done && !T.built.includes(+d.soruadd)) { T.built.push(+d.soruadd); render(); } return true; }
   if (d.sorurm !== undefined) { if (T && !T.done) { if (+d.sorurm) T.built.splice(+d.sorurm, 1); render(); } return true; }
   if (d.soruders) { lesson = { id: d.soruders, ans: {}, checked: false }; learnSub = 'grammar'; reader = null; tab = 'read'; render(); $('#main').scrollTop = 0; return true; }
+  if (d.act === 'soruitz') { soruItiraz(); return true; }
   if (d.sorukur) { soruCevap(); return true; }
   if (d.sorunext) { soruIleri(); return true; }
   return false;

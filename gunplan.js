@@ -56,18 +56,22 @@ function gpHafta() {
   return { bu, n, once };
 }
 function viewHome() {
-  const P = bgPlan(), L = gpAdimlar(), ok = L.filter(a => a.ok).length, hep = ok === L.length, first = !S.settings.plan, last = lastRehber(), nx = hkNextStory(), W = gpHafta(), zk = zayifKonular().slice(0, 3), bek = gpSoruN();
+  const ON = ksOneriler().filter(x => !x.oz);
+  const P = bgPlan(), L = gpAdimlar(), ok = L.filter(a => a.ok).length, hep = ok === L.length && (ksGun({ t: 1 }), true), first = !S.settings.plan, last = lastRehber(), nx = hkNextStory(), W = gpHafta(), zk = zayifKonular().slice(0, 3), bek = gpSoruN();
   const T = GK.topics.filter(t => t.lv === P.lvl), td = T.filter(gkDone).length, tum = GK.topics.filter(gkDone).length;
   const edit = first || bgEdit ? `<div class="bgset"><span>Hedef seviyen</span>${pills('data-bglvl', BG_LVL.map(l => [l, l]), P.lvl)}<span>Günde kaç dakika?</span>${pills('data-bgmin', BG_MIN.map(m => [String(m), m + ' dk']), String(P.min))}<span>Neye öncelik verelim?</span>${pills('data-bgon', GP_ON, P.on)}</div>` : '';
   return `<section class="hhero"><img src="rehber/img/ui/brandenburger-tor.jpg" alt="" decoding="async"><div><b>Hedefin <u>${esc(P.lvl)}</u></b><span>Günde ${P.min} dakika</span></div></section>
     <section class="bgcard gpcard" aria-label="Bugünkü plan"><div class="bgtop"><div><h2>${hep ? 'Bugünkü hedef tamam' : 'Bugünkü planın'}</h2><p>${ok} / ${L.length} adım · ${P.min} dakika</p></div>${first ? '' : `<button class="bgedit" data-act="bgedit" aria-expanded="${bgEdit}">Ayarla ▾</button>`}</div>
       ${edit}${gpListe(L)}${hep ? '<button class="btn wide" data-act="bgmore">5 dakika daha kart çalış</button>' : gpDevam(L)}</section>
+    ${ksDavet()}
     <div class="gptiles"><div class="tile"><strong>${streak()}</strong><span>gün seri</span></div><button class="tile" data-go="tekrarm"><strong>${bek}</strong><span>soru tekrar bekliyor</span></button><button class="tile" data-go="yol"><strong>${td} / ${T.length}</strong><span>${P.lvl} gramer konusu</span></button></div>
     <section class="sheet gpweek"><h2>Haftalık gelişim</h2><ol class="bgweek" aria-label="Son 7 gün">${W.bu.map(x => `<li class="${x.on ? 'on' : ''}${x.bugun ? ' now' : ''}"><i>${x.on ? '✓' : ''}</i>${x.ad}</li>`).join('')}</ol>
-      <p class="small">Son 7 günde <b>${W.n} gün</b> çalıştın${W.once ? `, önceki 7 günde ${W.once} gün` : ''}. Toplam ${tum} / ${GK.topics.length} gramer konusu tamamlandı.</p></section>
+      <p class="small">Son 7 günde <b>${W.n} gün</b> çalıştın${W.once ? `, önceki 7 günde ${W.once} gün` : ''}. Toplam ${tum} / ${GK.topics.length} gramer konusu çalışıldı, ${ksPek(GK.topics)} konu pekişti.</p>
+      ${exRow('🗓️', 'Bu haftanın önerisi', 'go:haftam', ON.length ? `${ON.filter(x => x.ok).length} / ${ON.length}` : '')}</section>
     ${zk.length ? `<div class="exlh">Geliştirilmesi gereken konular</div>${zk.map(gpZayif).join('')}` : ''}
     <div class="exlh">Devam et</div>
     ${exRow('🗺️', 'Öğrenme yolu', 'go:yol', P.lvl)}
+    ${exRow('❔', 'Günün sorusu', 'go:gunsoru')}
     ${nx ? `<button class="exrow" data-act="hknext"><span class="e" aria-hidden="true">📖</span><span class="l"><span lang="de">${esc(nx.title)}</span><br><span class="muted small">Sıradaki hikâye · ${esc(nx.level)}</span></span>${CHEV}</button>` : ''}
     ${last ? `<a class="exrow" href="rehber.html?devam${esc(last.h)}"><span class="e" aria-hidden="true">🔖</span><span class="l">${esc(last.t)}<br><span class="muted small">Rehber'de kaldığın yer</span></span>${CHEV}</a>` : ''}
     <details class="how"><summary>Nasıl çalışmalıyım?</summary>

@@ -21,4 +21,5 @@ ok(!shell.includes('gramerdersler'), 'seviye ders dosyaları SHELL listesinde de
 ok(!fs.existsSync(path.join(__dirname, '..', 'gramerdersler.js')), 'eski tek ders dosyası kaldırıldı');
 ok(sw.includes('carryLessons(c)'), 'SW kurulumda eski önbellekteki seviyeleri yeni sürüme taşıyor');
 ok(sw.includes('new Request(stampJs(u)'), 'SW önbelleğe aynı ?v= adresiyle alıyor');
+{ const h = require('fs').readFileSync(require('path').join(__dirname, '..', 'index.html'), 'utf8'), sw = require('fs').readFileSync(require('path').join(__dirname, '..', 'sw.js'), 'utf8'); ok(/gkLoaded\[lv\] = true; gkSakla\(\)/.test(h) && h.includes("caches.open('satzheft-' + APP_VER)") && /VERSION = 'satzheft-v\d+'/.test(sw), 'açılan ders dosyası çevrimdışı önbelleğe ekleniyor'); }
 console.log(n + ' kontrol · Bütün testler geçti');

@@ -104,14 +104,33 @@ Bu kontroller yapısaldır. Almanca ve Türkçe metinlerin dil doğruluğu bu fa
 - 58 derste fiil yeri sorusu yok: konu fiilin yeriyle ilgili değil ya da cümlede birden fazla yer mümkün.
 - Koyu temada defter artık varsayılan olarak koyu açılır; eski görünüm "Açık" seçeneğiyle geri gelir.
 
-## Faz 4 · Kişisel öğrenme
+## Faz 4 raporu · v153
 
-- Hata kaydı: verilen cevap, doğru cevap, neden, konu ve kategori. Mevcut `S.soru` ve `S.gkt` takvimleri korunur; kayıt ayrı alanda ve sınırlı sayıda tutulur.
-- Hata defteri 8 kategori; kategori konu kimliğinden çıkar, tek yerde eşlenir. Yanlıştan sonra aynı konudan farklı bir soru gelir.
-- "Cevabım da doğru olabilir" seçeneği: listede olmayan cevap hata defterine kesin yanlış olarak yazılmaz.
-- Tamamlama ölçüsü: **çalışıldı** ve **pekişti** ayrılır; eski "tamam" kayıtları çalışıldı olarak kalır.
-- İsteğe bağlı kısa tespit testi (resmî seviye sınavı değildir), hedef seçimi, haftalık öneri ve rapor, rozetler. Günlük hedef ile seri ayrı hesaplanır.
-- İçe aktarmadan önce otomatik yedek ve onay.
+### Hata defteri
+- Yanlışlar sekiz kategoride: Dativ ve Akkusativ, Artikel, Fiil çekimi, Cümle sırası, Bağlaçlar, Edatlar, Kelime seçimi, Yazım. Kategori soru tipinden ve konudan çıkar; 144 konunun eşlemesi `hata.js` içindedir.
+- Her kayıtta verilen cevap, doğrusu, nedeni ve konu bağlantısı var. Yanlış bir kategori ya da ders halinde yeniden çözülebilir.
+- Yanlıştan sonra aynı yapıdan farklı bir cümle sorulur (bir testte en çok 5 ek soru; puana katılmaz).
+- "Cevabım da doğru olabilir": yazılan cevap kayıtlı cevaplarla eşleşmiyorsa ve bilinen bir hata değilse kayıt geri alınır, cevap ayrı listede durur.
+
+### Kişisel öğrenme
+- Konu durumu: çalışıldı, pekişti, tekrar et. Eski "tamam" kayıtları çalışıldı olarak kaldı. Pekişti: ders bitti, en az 10 farklı soru, son cevapların en az %80'i doğru.
+- İsteğe bağlı seviye ve eksik konu testi: 5–25 soru, mevcut bankadan. Resmî sınav olmadığı ekranda yazar; tekrar takvimini ve hata defterini değiştirmez.
+- Yedi hedef, haftalık öneri, haftalık rapor, 144 konuluk harita, 12 rozet, paylaşılabilir günün sorusu.
+- Yedek içe aktarma: iki kayıt karşılaştırılır, onay istenir, eski kayıt saklanır ve geri dönülebilir.
+
+### Bulunan ve düzeltilen hata
+- İlk ziyarette açılan ders, service worker henüz devrede olmadığı için önbelleğe girmiyordu ve internetsiz açılmıyordu (v152'de de vardı). Ders dosyası artık ayrıca önbelleğe ekleniyor.
+
+### Kayıtlar
+- Yeni alanlar: `S.hata`, `S.tespit`, `S.rozet`, `S.settings.hedef`, `S.settings.tsGec`. Yeni anahtarlar: `satzheft.gunluk`, `satzheft.hafta`, `satzheft.gsoru` (yedeğe girer), `satzheft.yedek` (girmez). `S.gkd[..].r` değeri 2: itiraz edilen cevap.
+- İlerlemeyi sıfırlama artık ders alıştırması cevaplarını da siler; önceden kalıyordu. Yazılan metinler kalır.
+
+### Çözülmeyenler
+- v153 öncesi yanlışlarda verilen cevap yok; yalnız soru, doğrusu ve nedeni görünür. Wegweiser mini testlerinden gelen yanlışlarda da öyle.
+- Haftalık raporda cevap ve kelime sayıları v153'ten itibaren tutulur.
+- Kategori konu düzeyindedir: bir konudaki tek tek soruların kategorisi elle incelenmedi.
+- Testin seviye önerisi gerçek öğrencilerle ölçülmedi; seviye başına yalnız 5 soruya dayanır.
+- "İş hayatında Almanca" hedefi şimdilik yalnız iş yazışması örneklerini önerir (modüller Faz 5).
 
 ## Faz 5 · Hafıza teknikleri ve mesleki Almanca
 

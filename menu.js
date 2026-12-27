@@ -31,7 +31,10 @@ const MENU = [
   ] },
   { k: 'profil', ad: 'Profil', ic: '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>', alt: 'İlerlemen, hataların ve ayarların', items: [
     ['ilerleme', '📈', 'Öğrenme ilerlemesi', 'go', /^ilerleme$/, 'Bölümler ve seviyeler'],
-    ['hata', '📕', 'Hata defterim', 'go', /^hata$/, 'Yanlışların ve zayıf konuların'],
+    ['hata', '📕', 'Hata defterim', 'go', /^hatak?$/, 'Yanlışların ve zayıf konuların'],
+    ['haftam', '🗓️', 'Haftalık rapor ve öneri', 'go', /^haftam$/, 'Bu hafta ne çalışmalısın?'],
+    ['hedef', '🎯', 'Hedef ve seviye testi', 'go', /^(hedef|tespit)$/, 'Hedeflerin ve kısa seviye testi'],
+    ['rozet', '🏅', 'Başarı rozetleri', 'go', /^rozet$/, 'Kazandıkların ve sıradakiler'],
     ['kartlar', '⭐', 'Kartlarım', 'href', /^$/, 'Kaydettiğin kelimeler'],
     ['favori', '❤️', 'Favorilerim', 'go', /^favori$/, 'Gramer konuları ve hikâyeler'],
     ['stats', '📊', 'İstatistikler', 'tab', /^stats$/, 'Son 30 gün ve tekrar tahmini'],
@@ -67,7 +70,7 @@ function viewMerkez(k) {
   if (k === 'pratik') son = H('Hazırlanıyor') + exRow('💡', 'Hafıza teknikleri', '', 'hazırlanıyor') + exRow('💼', 'Mesleki Almanca', '', 'hazırlanıyor');
   if (k === 'sinavm') son = H('Deneme sınavları') + exRow('🇩🇪', 'DTZ deneme sınavı · 4 bölüm', 'go:dtzdeneme') + exRow('🎓', 'Goethe B1 · yalnız Schreiben modülü', 'go:goetheschmod', '60 dk') + exRow('📘', 'Goethe B2 · yalnız Schreiben modülü', 'go:b2schmod', '75 dk') + exRow('📕', 'Goethe C1 · yalnız Schreiben modülü', 'go:c1schmod', '75 dk')
     + `<p class="exnote">Bu uygulamadaki görevler ve denemeler resmî sınav sorusu değildir. telc için deneme sınavı henüz yok.</p>`;
-  if (k === 'profil') bas = `<div class="tiles"><div class="tile"><strong>${streak()}</strong><span>gün seri</span></div><div class="tile"><strong>${GK.topics.filter(gkDone).length}</strong><span>/ ${GK.topics.length} gramer konusu</span></div><div class="tile"><strong>${st.kelime.n}</strong><span>kelime çalışıldı</span></div><div class="tile"><strong>${st.cumle.n}</strong><span>cümle öğrenildi</span></div></div>`;
+  if (k === 'profil') bas = `<div class="tiles"><div class="tile"><strong>${streak()}</strong><span>gün seri</span></div><div class="tile"><strong>${GK.topics.filter(gkDone).length}</strong><span>/ ${GK.topics.length} gramer konusu çalışıldı</span></div><div class="tile"><strong>${st.kelime.n}</strong><span>kelime çalışıldı</span></div><div class="tile"><strong>${st.cumle.n}</strong><span>cümle öğrenildi</span></div></div>`;
   return exHead(k === 'pratik' ? '💬' : k === 'sinavm' ? '🎓' : '👤', 'var(--accent-bg)', k === 'sinavm' ? 'Sınav hazırlığı' : k === 'profil' ? 'Profilim' : m.ad, m.alt) + bas + rows + son;
 }
 /* Favoriler: gramer konuları ve hikâyeler, bütün seviyeler */
@@ -76,14 +79,4 @@ function viewFavori() {
   return exHead('❤️', 'var(--red-bg)', 'Favorilerim', `${g.length} gramer konusu · ${h.length} hikâye`)
     + H('Gramer konuları') + (g.map(t => gkRow(t.id)).join('') || '<p class="exnote">Favori konun yok. Bir dersin üstündeki ♡ düğmesiyle ekleyebilirsin.</p>')
     + H('Hikâyeler') + (h.map(s => `<button class="exrow" data-act="favhik" data-v="${esc(s.id)}"><span class="e" aria-hidden="true">📖</span><span class="l" lang="de">${esc(s.title)}</span><small>${esc(s.level)}</small>${CHEV}</button>`).join('') || '<p class="exnote">Favori hikâyen yok. Hikâyedeki 🤍 işaretine dokunarak ekleyebilirsin.</p>');
-}
-/* Hata defteri: mevcut kayıtlardan okur, ayrı kayıt tutmaz */
-function viewHata() {
-  const yan = soruYanlis().length, H = t => `<div class="exlh">${t}</div>`, zk = zayifKonular().slice(0, 5), zc = weakCards().length;
-  const d = Object.entries(S.gkd || {}).map(([id, x]) => [id, Object.values(x.r || {}).filter(v => v === 0).length]).filter(([id, n]) => n && GK_BY[id]).sort((a, b) => b[1] - a[1]);
-  return exHead('📕', 'var(--red-bg)', 'Hata defterim', 'Son cevabı yanlış olanlar; doğru çözünce listeden çıkar')
-    + H('Gramer soruları') + exRow('❓', 'Yanlış cevapladığın sorular', yan ? 'act:soruwrong' : '', yan ? yan + ' soru' : 'yanlış yok')
-    + H('Ders alıştırmaları') + (d.map(([id, n]) => `<button class="exrow" data-gk="${id}"><span class="e" aria-hidden="true">📘</span><span class="l" lang="de">${esc(GK_BY[id].de)}</span><small>${n} yanlış</small>${CHEV}</button>`).join('') || '<p class="exnote">Ders alıştırmalarında bekleyen yanlışın yok.</p>')
-    + H('Zayıf konular') + (zk.map(gpZayif).join('') || '<p class="exnote">Zayıf konu görünmüyor. Bir konu, en az 4 cevap verip %70\'in altında kalınca burada listelenir.</p>')
-    + H('Cümleler') + exRow('💬', 'Zayıf cümleler', zc ? 'act:weak' : '', zc ? zc + ' cümle' : 'zayıf cümle yok');
 }

@@ -15,7 +15,7 @@ const want = {
   'Gramer': ['Dersler A1–C1', 'Soru bankası', 'Ek gramer pratikleri'],
   'Pratik': ['Kelimeler', 'Fiiller', 'Ön ekli fiiller', 'Hikâyeler', 'Konuşma pratiği', 'Cümleler', 'Kalıp blokları', 'Poliglot yolu'],
   'Sınav': ['DTZ A2–B1', 'Goethe', 'telc', 'B1 Denemeleri', 'Mektup yazma', 'Sınav performansım'],
-  'Profil': ['Öğrenme ilerlemesi', 'Hata defterim', 'Kartlarım', 'Favorilerim', 'İstatistikler', 'Ayarlar'],
+  'Profil': ['Öğrenme ilerlemesi', 'Hata defterim', 'Haftalık rapor ve öneri', 'Hedef ve seviye testi', 'Başarı rozetleri', 'Kartlarım', 'Favorilerim', 'İstatistikler', 'Ayarlar'],
 };
 ok(JSON.stringify(MENU.map(m => m.ad)) === JSON.stringify(Object.keys(want)), 'beş ana bölüm');
 for (const m of MENU) ok(JSON.stringify(m.items.map(x => x[2])) === JSON.stringify(want[m.ad]), m.ad + ': ' + m.items.map(x => x[2]).join(', '));
