@@ -149,6 +149,13 @@ function viewBugun() {
       : `${SR && ask === 'tr-de' ? `<button class="btn wide bgbtn" data-act="bgmic" aria-pressed="${!!bgMic}">${bgMic ? '● Dinliyorum…' : '🎤 Söyle'}</button>` : ''}<button class="btn primary wide bgbtn" data-act="bgflip">Cevabı göster</button>`;
   return head + `<section class="kflip"${bgOpen ? '' : ' data-bgflip'}>${tag(hint)}${bgOpen || ask !== 'de-tr' ? (ask === 'listen' && !bgOpen ? '' : img) : ''}${front}${bgOpen ? `<hr>${back}${ek}${heard}<div class="row" style="justify-content:center">${say}</div>` : ''}</section>${foot}`;
 }
+/* Günün grameri: yarım kalan ders, yoksa hedef seviyedeki sıradaki konu; tekrar zamanı gelen gramer soruları (banka + ders) */
+function bgGram() {
+  const yarim = gkYarim(), t = yarim || gkSiradaki(bgPlan().lvl), n = soruTekrar().length + gkTekrarIds().length;
+  const row = (at, e, k, b) => `<button class="bggram" ${at}><i aria-hidden="true" style="font-style:normal">${e}</i><span><small>${k}</small>${b}</span>${CHEV}</button>`;
+  return (t ? row(`data-gk="${t.id}"`, '📚', `${yarim ? 'Kaldığın gramer dersi' : 'Günün grameri'} · ${t.id}${yarim ? ` · ${gkCevap(t.id)} soru çözüldü` : ''}`, `<b lang="de">${esc(t.de)}</b>`) : '')
+    + (n ? row('data-go="tekrarm"', '🔁', 'Tekrar zamanı geldi', `<b>${n} gramer sorusu</b>`) : '');
+}
 /* Ana sayfadaki kart */
 function bgCard(nx) {
   const p = bgLoad(), P = bgPlan(), act = lsJSON('satzheft.act', {}), q = p || bgBuild(), done = p && p.i >= p.q.length, going = p && !done, first = !S.settings.plan;
@@ -158,12 +165,12 @@ function bgCard(nx) {
   const chips = [[q.nr, '🔁', 'tekrar'], [q.nw, '⚡', 'yeni kelime'], [q.ns, '💬', 'yeni cümle'], [q.say, '🗣️', 'konuşma']].filter(x => x[0]).map(x => `<span>${x[1]} ${x[0]} ${x[2]}</span>`).join('');
   const story = nx ? `<button class="bgstory" data-act="hknext"><b lang="de">${esc(nx.title)}</b><small>Sıradaki hikaye · ${esc(nx.level)} · ${esc(nx.titleTr)}</small></button>` : '';
   return `<section class="bgcard" aria-label="Bugün çalış"><div class="bgtop"><div><span class="bgbadge">📅 ${done ? 'Bugün tamam ✓' : 'Bugün çalış'}</span><p>${done ? 'Yarın yeni kartların hazır olacak.' : going ? `${p.q.length - p.i} kart kaldı` : chips ? `<span class="bgchips">${chips}</span>` : 'Şu an bekleyen kart yok'}</p></div>${first ? '' : `<button class="bgedit" data-act="bgedit" aria-expanded="${bgEdit}">${P.lvl} · ${P.min} dk ▾</button>`}</div>
-    ${edit}${story}<button class="bggo" data-act="${done ? 'bgmore' : 'bgstart'}">${done ? '5 dakika daha' : going ? '▶ Devam et' : '▶ Çalışmaya başla'}</button>
+    ${edit}${bgGram()}${story}<button class="bggo" data-act="${done ? 'bgmore' : 'bgstart'}">${done ? '5 dakika daha' : going ? '▶ Devam et' : '▶ Çalışmaya başla'}</button>
     <ol class="bgweek" aria-label="Son 7 gün">${days.join('')}</ol></section>`;
 }
 function bgHandle(t, a) {
   if (t.dataset.bglvl || t.dataset.bgmin) {
-    const p = bgPlan(); if (t.dataset.bglvl) p.lvl = t.dataset.bglvl; else p.min = +t.dataset.bgmin;
+    const p = bgPlan(); if (t.dataset.bglvl) { p.lvl = t.dataset.bglvl; hedefDegisti(); } else p.min = +t.dataset.bgmin;
     const old = bgLoad(); if (!(old && old.i >= old.q.length)) bgDrop(); // verilen cevaplar zaten kayıtlı; kalan sıra yeni ayara göre kurulur
     S.settings.plan = p; bgEdit = true; save(); render(); return true; }
   if (!a || !a.startsWith('bg')) return false;

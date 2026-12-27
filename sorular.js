@@ -79,7 +79,7 @@ const soruGkSerbest = lv => Object.keys(SORU_DIZIN.gk).filter(g => g.startsWith(
 const soruSeviye = lv => [...(lv ? SORU_KONU.filter(k => k.lvl === lv) : SORU_KONU).flatMap(k => k.ids), ...(lv ? soruGkSerbest(lv) : ['A1', 'A2', 'B1', 'B2', 'C1'].flatMap(soruGkSerbest)).flatMap(x => x.ids)];
 
 function viewSoru() {
-  if (!soruLvl) soruLvl = ['A1', 'A2', 'B1', 'B2', 'C1'].includes(S.settings.level) ? S.settings.level : 'A1';
+  if (!soruLvl) soruLvl = bgPlan().lvl; // hedef seviye
   const all = soruStat(SORU_KONU), ks = soruKonular(), st = soruStat([{ ids: soruSeviye(soruLvl) }]), yan = soruYanlis().length, tk = soruTekrar().length;
   return secHead('Soru bankası', `Gramer · ${SORU_KONU.length} konu, ${SORU_TUM.size} soru · ${all.ok} doğru`)
     + pills('data-sorulvl', ['A1', 'A2', 'B1', 'B2', 'C1'].map(x => [x, x]), soruLvl)
