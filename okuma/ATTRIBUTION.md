@@ -225,6 +225,62 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
 - Lisans: CC BY-SA 4.0
 
+## OK-A1-21 · Hühner
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Hühner](https://miniklexikon.zum.de/wiki/H%C3%BChner) (sürüm 30146)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin A1 için kısaltıldı ve sadeleştirildi; 'Geflügel', 'Gockel' ve 'Glucke' bilgileri çıkarıldı.
+  - 'Wenn wir vom Huhn sprechen, meinen wir fast immer unser Haus-Huhn' → 'Meistens meinen wir das Haushuhn'; 'Auf der Welt gibt es drei-mal so viele Hühner wie Menschen' korundu, 'Die Haushühner sind das häufigste Haus-Tier' çıkarıldı.
+  - Tireli yazımlar standartlaştırıldı (Haus-Huhn → Haushuhn, drei-mal → dreimal, herum laufen → herumlaufen).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A1-22 · Der Frühling
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Frühling](https://miniklexikon.zum.de/wiki/Fr%C3%BChling) (sürüm 29301)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin büyük ölçüde korundu; 'Die Menschen fanden den Frühling schon immer sehr wichtig' cümlesinden sonraki iki nokta ayrı cümle yapıldı ('Man musste … nicht mehr …').
+  - 'sich ins warme Haus verkriechen' → 'im warmen Haus bleiben'; son üç cümle 'Nach dem Frühling kommt der Sommer, dann der Herbst und der Winter.' olarak birleştirildi; tireli yazım standartlaştırıldı (Jahres-Zeiten → Jahreszeiten).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A1-23 · Die Bücherei
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Bücherei](https://miniklexikon.zum.de/wiki/B%C3%BCcherei) (sürüm 24183)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin büyük ölçüde korundu; 'Der kann etwas kosten' → 'Der Ausweis kostet manchmal etwas'.
+  - 'Man darf sie also für einige Tage oder Wochen behalten' ve 'Behalten darf man die Bücher nicht' cümleleri sadeleştirildi ('Man darf sie einige Wochen behalten. Danach bringt man sie zurück.').
+  - Son cümle etken yapıldı ('Manchmal werden auch Geschichten vorgelesen' → 'Manchmal liest dort jemand Geschichten vor').
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A1-24 · Die Tomate
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Tomate](https://miniklexikon.zum.de/wiki/Tomate) (sürüm 30333)
+- Yazar(lar): MiniKlexikon-Autoren: Beat Rüst, Admin2
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin büyük ölçüde korundu; 'Sie wuchs früher nur in Süd-Amerika' → 'Früher wuchs sie nur in Amerika' (domates Orta ve Güney Amerika kökenlidir).
+  - 'Den muss man an einem Stab fest-binden' → 'Man bindet ihn an einem Stab fest'; polen cümlesi sadeleştirildi.
+  - Tireli yazımlar standartlaştırıldı (See-Fahrer → Seefahrer, auf-schneiden → aufschneiden, Tomaten-Sträucher → Tomatensträucher).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A1-25 · Auf dem Markt
+
+- Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
+- Lisans: CC BY-SA 4.0
+
 ## OK-A2-01 · Ein Gang durch die Wohnung
 
 - Kaynak: [ZUM Deutsch Lernen / ZUM-Apps – Ein Gang durch die Wohnung | Aufgaben-Reihe](https://apps.zum.de/apps/45059)
@@ -467,6 +523,63 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
 - Lisans: CC BY-SA 4.0
 
+## OK-A2-21 · Der Mond
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Mond](https://miniklexikon.zum.de/wiki/Mond) (sürüm 28708)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Thomas Wickert ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin A2 için kısaltıldı ve sadeleştirildi; ayın evreleri (dolunay, yeni ay) iki cümlede özetlendi.
+  - 'Vor 50 Jahren waren die ersten Menschen auf dem Mond' → 'Im Jahr 1969 waren die ersten Menschen auf dem Mond' (madde birkaç yıl önce yazıldığı için yıl açıkça verildi).
+  - 'Er ist dann ziemlich groß und nahe der Erde' ve gündüz ayın görünmesiyle ilgili cümle sadeleştirildi; tireli yazımlar standartlaştırıldı (Voll-Mond → Vollmond, Leer-Mond → Neumond (daha yaygın terim), Mond-Landungen → Mondlandungen).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A2-22 · Die Milch
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Milch](https://miniklexikon.zum.de/wiki/Milch) (sürüm 29112)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin büyük ölçüde korundu; 'Sie befindet sich im Euter des Mutter-Tiers am Bauch' → 'Sie ist im Euter am Bauch des Muttertiers'.
+  - 'halten sich die Menschen viele Kühe, vor allem der Milch wegen' → 'halten die Menschen viele Kühe, vor allem wegen der Milch'.
+  - Soya sütü cümlesi düzeltildi: kaynakta 'aus dem Fett der Soja-Pflanze' yazıyor; metinde 'aus Sojabohnen' denildi (soya sütü soya fasulyesinden yapılır). Tireli yazımlar standartlaştırıldı (Säuge-Tier → Säugetier, Kuh-Milch → Kuhmilch, Land-Wirtschaft → Landwirtschaft).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A2-23 · Der Zoo
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Zoo](https://miniklexikon.zum.de/wiki/Zoo) (sürüm 30260)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin büyük ölçüde korundu; edilgen cümleler etken yapıldı (Die Tiere werden … gepflegt → Tierpfleger pflegen …; wurde … gebaut → baute man).
+  - 'Der Sinn davon war, die Leute zu Unterhalten' → 'Er sollte die Menschen unterhalten' (yazım hatası da düzeltildi); 'Die bekommen dort manchmal auch Junge' → 'Manche bekommen dort auch Junge'.
+  - Tireli yazım standartlaştırıldı (Tier-Park → Tierpark).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A2-24 · Weihnachten
+
+- Kaynak: [MiniKlexikon (ZUM e.V.) – Weihnachten](https://miniklexikon.zum.de/wiki/Weihnachten) (sürüm 28711)
+- Yazar(lar): MiniKlexikon-Autoren: Michael Schulte, Karl Kirst, Beat Rüst, Thomas Karcher ve anonim katkıda bulunanlar
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin büyük ölçüde korundu; 'Es soll auch Engel gegeben haben, und Hirten waren dabei' → 'Nach der Geschichte waren auch Engel und Hirten dabei'.
+  - 'Dies ist die Weihnachts-Geschichte. Sie steht in der Bibel.' tek cümlede birleştirildi; 'Darauf freuen sich viele Kinder am meisten' korundu.
+  - Tireli yazımlar standartlaştırıldı (Tannen-Baum → Tannenbaum, Weihnachts-Lieder → Weihnachtslieder, Gottes-Dienste → Gottesdienste, Jesus-Baby → Jesuskind).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-A2-25 · Mein erster Arbeitstag
+
+- Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
+- Lisans: CC BY-SA 4.0
+
 ## OK-B1-01 · Der Ramadan
 
 - Kaynak: [ZUM Deutsch Lernen / ZUM-Apps – Feiertage - Ramadan](https://apps.zum.de/apps/30674)
@@ -698,3 +811,55 @@ Bu dosya `node tools/okuma_build.js` ile üretilir; elle düzenlemeyin.
 
 - Yapay zekâ ile yazılmış özgün Satzheft metni; açık lisanslı bir kaynağa dayanmaz.
 - Lisans: CC BY-SA 4.0
+
+## OK-B1-21 · Die Zeitung
+
+- Kaynak: [Klexikon (ZUM e.V.) – Zeitung](https://klexikon.zum.de/wiki/Zeitung) (sürüm 159355)
+- Yazar(lar): Klexikon-Autoren: Michael Schulte, Ziko van Dijk, Uwe Rohwedder, Christian Kahle, Beat Rüst, Kathrin Wiemer, Klexibot, Admin2
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin büyük ölçüde korundu; bazı edilgen cümleler etken yapıldı (Zusammengestellt wird die Zeitung in der Redaktion → In der Redaktion stellt man die Zeitung zusammen; können … gekauft werden → kann man … kaufen).
+  - 'Normalerweise meint man mit einer Zeitung Gedrucktes' ve 'Ein Zeitungsartikel ist ein einzelner Beitrag …' cümleleri sadeleştirildi; ücretsiz gazetelerle ilgili iki paragraf birleştirildi.
+  - 'Reklame' → 'Werbung' (günümüzde daha yaygın kelime); 'die Reklame-Kunden das schlecht fänden' → 'die Werbekunden das nicht gut fänden'.
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-B1-22 · Das Krankenhaus
+
+- Kaynak: [Klexikon (ZUM e.V.) – Krankenhaus](https://klexikon.zum.de/wiki/Krankenhaus) (sürüm 158873)
+- Yazar(lar): Klexikon-Autoren: Michael Schulte, Ziko van Dijk, Patrick Kenel, Uwe Rohwedder, Beat Rüst, Klexibot
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin B1 için hafifçe kısaltıldı; ara başlık kaldırıldı; 'Ärztehaus', 'Gesundheitszentrum' gibi başka adlar ve Aachen Üniversite Hastanesi'nin Avrupa'nın en büyüğü olduğu bilgisi çıkarıldı (karşılaştırma ölçütü belirsiz).
+  - 'Krankenschwestern und Krankenpfleger' → 'Pflegekräfte' (günümüzde yaygın terim; Almanya'da meslek adı 'Pflegefachfrau/Pflegefachmann').
+  - Bazı edilgen cümleler etken yapıldı; 'Dafür leben sie länger' → 'Deshalb leben die Menschen länger'.
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-B1-23 · Die Gewerkschaft
+
+- Kaynak: [Klexikon (ZUM e.V.) – Gewerkschaft](https://klexikon.zum.de/wiki/Gewerkschaft) (sürüm 165318)
+- Yazar(lar): Klexikon-Autoren: Patrick Kenel, Ralf Laue, Felix Heinimann, Admin2
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Metin büyük ölçüde korundu; ara başlık kaldırıldı; 'für einen Verein, eine Stadt oder eine Kirche' örnekleri kısaltıldı.
+  - Sendikaların Almanya'da hangi partilere yakın olduğu ve diğer ülkelerdeki siyasi bağlarıyla ilgili son iki cümle çıkarıldı (siyasi değerlendirme içerdiği için).
+  - Uzun cümleler bölündü; 'Viele Arbeiter wollten das nicht mehr hinnehmen' → 'Viele Arbeiter wollten das nicht länger akzeptieren'.
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.
+
+## OK-B1-24 · Die Europäische Union
+
+- Kaynak: [Klexikon (ZUM e.V.) – Europäische Union](https://klexikon.zum.de/wiki/Europ%C3%A4ische_Union) (sürüm 157569)
+- Yazar(lar): Klexikon-Autoren: Michael Schulte, Ziko van Dijk, Patrick Kenel, Uwe Rohwedder, J. Patrick Fischer, Vera Ihrig, Thomas Karcher, Beat Rüst, Felix Heinimann, Klexibot
+- Lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+- Erişim: 2026-12-27
+- Uyarlamanın lisansı: CC BY-SA 4.0
+- Değişiklikler:
+  - Madde B1 okuma uzunluğuna kısaltıldı; ara başlıklar kaldırıldı; 1995 sonrası katılan on üç ülkenin listesi çıkarıldı.
+  - 'Im Moment hat die Europäische Union 27 Mitgliedsstaaten' → 'Heute hat die EU 27 Mitgliedstaaten'; 'Längere Zeit wollte Frankreich nicht …' cümlesi çıkarıldı.
+  - Bazı edilgen cümleler etken yapıldı (werden … geschaffen → macht man; gegründet wurde → gründete man).
+  - Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi.

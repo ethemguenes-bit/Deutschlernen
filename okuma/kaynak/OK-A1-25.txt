@@ -1,0 +1,64 @@
+id: OK-A1-25
+kat: Alışveriş
+tur: Diyalog
+koken: ozgun-ai
+de: Auf dem Markt
+tr: Pazarda
+gorsel: Colourful flat illustration of a weekly market stall with vegetables and fruit, a friendly vendor weighing tomatoes, a customer with a basket paying with coins, no readable text or price tags
+## metin
+Verkäufer: Guten Morgen! Was darf es sein? | Satıcı: Günaydın! Ne arzu edersiniz? | 'Was darf es sein?' satıcıların kalıp sorusudur.
+Kundin: Guten Morgen! Ich hätte gern ein Kilo Tomaten. | Müşteri: Günaydın! Bir kilo domates istiyorum. | Ich hätte gern … = … rica ediyorum (kibar istek).
+Verkäufer: Gern. Sonst noch etwas? | Satıcı: Tabii. Başka bir şey? | Sonst noch etwas? = Başka bir şey?
+Kundin: Ja, zwei Gurken und eine Paprika, bitte. | Müşteri: Evet, iki salatalık ve bir biber lütfen. | die Gurke → zwei Gurken.
+Verkäufer: Rot, gelb oder grün? | Satıcı: Kırmızı mı, sarı mı, yeşil mi? | Renk sıfatları: rot, gelb, grün.
+Kundin: Rot, bitte. Was kosten die Äpfel? | Müşteri: Kırmızı lütfen. Elmalar ne kadar? | Was kosten …? (çoğul) / Was kostet …? (tekil)
+Verkäufer: Ein Kilo kostet drei Euro. | Satıcı: Kilosu üç avro. | ein Kilo → kostet (tekil).
+Kundin: Dann nehme ich ein Kilo Äpfel. | Müşteri: O zaman bir kilo elma alıyorum. | dann = o zaman. nehmen: ich nehme.
+Verkäufer: Möchten Sie auch Erdbeeren? Sie sind heute sehr süß. | Satıcı: Çilek de ister misiniz? Bugün çok tatlılar. | möchten = istemek (kibar).
+Kundin: Nein, danke. Das ist alles. | Müşteri: Hayır, teşekkürler. Hepsi bu kadar. | Das ist alles = Hepsi bu.
+Verkäufer: Das macht zusammen neun Euro fünfzig. | Satıcı: Hepsi dokuz avro elli ediyor. | Das macht … = Tutarı …
+Kundin: Hier sind zehn Euro. | Müşteri: Buyurun, on avro. | Hier sind … = Buyurun …
+Verkäufer: Und fünfzig Cent zurück. Vielen Dank und schönes Wochenende! | Satıcı: Elli sent de para üstü. Çok teşekkürler, iyi hafta sonları! | zurück = para üstü.
+## kelime
+der Markt | die Märkte | pazar | Am Samstag gehe ich auf den Markt.
+der Verkäufer | die Verkäufer | satıcı | Der Verkäufer ist sehr nett.
+die Kundin | die Kundinnen | (kadın) müşteri | Die Kundin bezahlt.
+das Kilo | die Kilos | kilo | Ein Kilo Kartoffeln, bitte.
+die Gurke | die Gurken | salatalık | Die Gurke ist grün.
+die Paprika | die Paprikas | biber | Ich koche mit Paprika.
+der Apfel | die Äpfel | elma | Der Apfel ist rot.
+die Erdbeere | die Erdbeeren | çilek | Erdbeeren sind süß.
+kosten | es kostet, hat gekostet | …tutmak | Was kostet das?
+nehmen | er nimmt, hat genommen | almak | Ich nehme den Kaffee.
+süß | - | tatlı | Die Kirschen sind sehr süß.
+zusammen | - | birlikte, toplam | Das macht zusammen zehn Euro.
+## cagrisim
+die Gurke | gurke | 'gurk gurk' | Satıcı salatalıkları (Gurken) tartarken terazi 'gurk gurk' diye ses çıkarıyor.
+die Erdbeere | eertbeere | 'er de bere' | Pazarcı erkenden bere takmış; berenin üstünde kocaman bir çilek (Erdbeere) duruyor.
+zusammen | tsuzamın | 'su, zaman' | Su da, zaman da, para da… Satıcı her şeyi birlikte (zusammen) hesaplayıp hepsini tek fişe yazıyor.
+## gramer
+Kibar istek: Ich hätte gern … / Ich möchte … | Alışverişte kibar istek kalıpları. Ardından Akkusativ gelir. | Ich hätte gern ein Kilo Tomaten.
+Fiyat sorma | Tekil: Was kostet die Gurke? Çoğul: Was kosten die Äpfel? Ödeme: Das macht … Euro. | Was kosten die Äpfel?
+Miktar + isim | ein Kilo Tomaten, zwei Gurken, eine Paprika: ölçüden sonra artikel kullanılmaz. | Dann nehme ich ein Kilo Äpfel.
+## oku
+mc | Wie viele Tomaten kauft die Kundin? | *ein Kilo ~ zwei Kilo ~ ein halbes Kilo | 'Ich hätte gern ein Kilo Tomaten.' | 2
+mc | Welche Farbe hat die Paprika? | *rot ~ grün ~ gelb | 'Rot, bitte.' | 5,6
+mc | Was kostet ein Kilo Äpfel? | *drei Euro ~ neun Euro fünfzig ~ zehn Euro | 'Ein Kilo kostet drei Euro.' | 7
+tf | Die Kundin kauft auch Erdbeeren. | - | Yanlış: 'Nein, danke. Das ist alles.' | 9,10
+tf | Die Kundin bekommt fünfzig Cent zurück. | + | Doğru: On avro verip elli sent para üstü alıyor. | 12,13
+## kelimeal
+mc | Was bedeutet „die Gurke“? | *salatalık ~ havuç ~ patlıcan | die Gurke = salatalık; die Karotte = havuç; die Aubergine = patlıcan. | 
+mc | Plural von „der Apfel“: | *die Äpfel ~ die Apfels ~ die Apfeln | der Apfel → die Äpfel (a → ä). | 
+gap | Die Erdbeeren sind heute sehr ___. (tatlı) | süß | süß = tatlı; sauer = ekşi. | 
+mc | „Sonst noch etwas?“ bedeutet: | *Başka bir şey? ~ Ne kadar? ~ Hepsi bu mu? | Satıcının kalıp sorusu. | 
+mc | ___ Markt (Artikel) | *der ~ die ~ das | der Markt: eril isim. | 
+## grameral
+mc | Was ___ die Äpfel? | *kosten ~ kostet ~ kostest | Çoğul özne → kosten. | 
+gap | Dann ___ ich ein Kilo Äpfel. (nehmen) | nehme | ich → nehme. | 
+mc | Ich hätte gern ___ Kilo Tomaten. | *ein ~ einen ~ eine | das Kilo → ein Kilo. | 
+mc | ___ Sie auch Erdbeeren? | *Möchten ~ Möchtest ~ Möchte | Sie (kibar) → möchten. | 
+gap | Das ___ zusammen neun Euro fünfzig. (machen) | macht | das → macht. | 
+## konusma
+Gehst du gern auf den Markt? | Pazara gitmeyi sever misin? | Ja, am Samstag kaufe ich auf dem Markt Obst und Gemüse.
+Was kaufst du oft? | Sık ne alırsın? | Ich kaufe oft Tomaten, Brot und Käse.
+Was kostet ein Kilo Tomaten in deiner Stadt? | Şehrinde bir kilo domates ne kadar? | Ein Kilo Tomaten kostet ungefähr zwei Euro.

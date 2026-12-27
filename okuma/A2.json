@@ -1945,6 +1945,486 @@
       "license": "CC BY-SA 4.0",
       "factChecks": [],
       "verificationStatus": "Yapay zekâ ile yazılmış özgün metin; kişiler ve olaylar kurgusal. Dil kontrolü: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A2-21",
+      "level": "A2",
+      "category": "Bilim ve doğa",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Der Mond",
+      "titleTr": "Ay",
+      "sentences": [
+        { "de": "Ein Mond ist ein Himmelskörper, der um einen Planeten fliegt.", "tr": "Uydu (ay), bir gezegenin etrafında dolaşan bir gök cismidir.", "analysis": "İlgi cümlesi: der … fliegt. um + Akkusativ." },
+        { "de": "Mit „dem Mond“ meinen wir normalerweise den Mond der Erde.", "tr": "'Ay' derken normalde Dünya'nın uydusunu kastederiz.", "analysis": "der Erde: dişil Genitiv." },
+        { "de": "Aber auch andere Planeten haben Monde.", "tr": "Ama başka gezegenlerin de uyduları vardır.", "analysis": "der Mond → die Monde." },
+        { "de": "Nur Merkur und Venus haben keinen Mond.", "tr": "Yalnızca Merkür ve Venüs'ün uydusu yoktur.", "analysis": "kein → keinen (eril Akkusativ)." },
+        { "de": "In der Nacht kann man den Mond von der Erde aus gut sehen.", "tr": "Gece Ay, Dünya'dan iyi görülebilir.", "analysis": "von … aus = …den (bakış noktası)." },
+        { "de": "Am Tag ist das Sonnenlicht meistens zu hell.", "tr": "Gündüz güneş ışığı çoğu zaman fazla parlaktır.", "analysis": "zu + sıfat = fazla, aşırı." },
+        { "de": "Der Mond hat kein eigenes Licht.", "tr": "Ay'ın kendi ışığı yoktur.", "analysis": "kein + nötr: kein eigenes Licht." },
+        { "de": "Wir sehen ihn nur, weil die Sonne ihn anstrahlt.", "tr": "Onu yalnızca Güneş ışık tuttuğu için görürüz.", "analysis": "weil yan cümlesinde ayrılabilen fiil bitişik ve sonda: anstrahlt." },
+        { "de": "Der Mond dreht sich in etwa einem Monat einmal um die Erde.", "tr": "Ay yaklaşık bir ayda bir kez Dünya'nın etrafında döner.", "analysis": "sich drehen um + Akkusativ." },
+        { "de": "Deshalb sehen wir ihn nicht immer gleich.", "tr": "Bu yüzden onu hep aynı görmeyiz.", "analysis": "deshalb + fiil 2. sırada." },
+        { "de": "Wenn er ganz hell ist, nennen wir das Vollmond.", "tr": "Tamamen aydınlık olduğunda buna dolunay deriz.", "analysis": "wenn yan cümlesi önde → ana cümle fiille başlar." },
+        { "de": "Dann wird der helle Teil jeden Tag schmaler, bis man fast nichts mehr sieht: Das ist Neumond.", "tr": "Sonra aydınlık kısım her gün incelir ve neredeyse hiçbir şey görünmez olur: Bu yeni aydır.", "analysis": "schmal → schmaler. bis = …e kadar (yan cümle)." },
+        { "de": "Danach wird der Streifen wieder breiter, bis wieder Vollmond ist.", "tr": "Ardından şerit yeniden genişler ve yine dolunay olur.", "analysis": "breit → breiter." },
+        { "de": "Im Jahr 1969 waren die ersten Menschen auf dem Mond.", "tr": "1969 yılında ilk insanlar Ay'a ayak bastı.", "analysis": "Yıl: im Jahr 1969 ya da yalnızca 1969." },
+        { "de": "Der Astronaut Neil Armstrong hat ihn als Erster betreten.", "tr": "Ay'a ilk ayak basan astronot Neil Armstrong'dur.", "analysis": "als Erster = ilk olarak, ilk kişi." },
+        { "de": "Ein paar Jahre später gab es keine Mondlandungen mit Menschen mehr.", "tr": "Birkaç yıl sonra artık insanlı Ay inişleri yapılmadı.", "analysis": "kein … mehr = artık hiç … yok." }
+      ],
+      "vocabulary": [
+        { "de": "der Mond", "forms": "die Monde", "tr": "ay, uydu", "example": "Heute Nacht ist Vollmond." },
+        { "de": "der Himmelskörper", "forms": "die Himmelskörper", "tr": "gök cismi", "example": "Die Sonne ist ein Himmelskörper." },
+        { "de": "der Planet", "forms": "die Planeten", "tr": "gezegen", "example": "Die Erde ist ein Planet." },
+        { "de": "die Nacht", "forms": "die Nächte", "tr": "gece", "example": "Die Nacht war sehr kalt." },
+        { "de": "hell", "forms": "", "tr": "aydınlık, parlak", "example": "Das Licht ist sehr hell." },
+        { "de": "eigen", "forms": "", "tr": "kendi, kendine ait", "example": "Ich habe ein eigenes Zimmer." },
+        { "de": "anstrahlen", "forms": "er strahlt an, hat angestrahlt", "tr": "ışık tutmak, aydınlatmak", "example": "Die Lampe strahlt das Bild an." },
+        { "de": "sich drehen", "forms": "er dreht sich, hat sich gedreht", "tr": "dönmek", "example": "Die Erde dreht sich um die Sonne." },
+        { "de": "der Vollmond", "forms": "die Vollmonde", "tr": "dolunay", "example": "Bei Vollmond kann ich nicht schlafen." },
+        { "de": "schmal", "forms": "", "tr": "dar, ince", "example": "Die Straße ist sehr schmal." },
+        { "de": "breit", "forms": "", "tr": "geniş", "example": "Der Fluss ist breit." },
+        { "de": "der Astronaut", "forms": "die Astronauten", "tr": "astronot", "example": "Sie möchte Astronautin werden." },
+        { "de": "betreten", "forms": "er betritt, hat betreten", "tr": "(bir yere) adım atmak, girmek", "example": "Bitte den Rasen nicht betreten!" }
+      ],
+      "mnemonics": [
+        { "de": "schmal", "pronunciation": "şmaal", "association": "'şimal' (kuzey)", "story": "Şimale (kuzeye) giden yol öyle dar (schmal) ki iki araba yan yana geçemiyor." },
+        { "de": "betreten", "pronunciation": "betreetın", "association": "'beton'", "story": "Astronot Ay'a ayak basınca (betreten) ayağının altında beton değil, yumuşacık toz buluyor." },
+        { "de": "sich drehen", "pronunciation": "dreeın", "association": "'dere'", "story": "Ay, Dünya'nın etrafında dönerken (sich drehen) ışığı derenin suyunda dans ediyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "weil ve wenn", "rule": "weil = çünkü (neden), wenn = …dığında / …se (zaman, koşul). İkisinde de fiil sonda.", "example": "Wir sehen ihn nur, weil die Sonne ihn anstrahlt." },
+        { "topic": "Karşılaştırma: werden + -er", "rule": "Bir değişim: wird schmaler (incelir), wird breiter (genişler).", "example": "Danach wird der Streifen wieder breiter." },
+        { "topic": "kein … mehr", "rule": "'artık hiç … yok': Es gab keine Mondlandungen mehr.", "example": "Ein paar Jahre später gab es keine Mondlandungen mit Menschen mehr." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Welche Planeten haben keinen Mond?", "options": ["Merkur und Venus", "Mars und Jupiter", "die Erde und der Mars"], "answer": "Merkur und Venus", "explanation": "'Nur Merkur und Venus haben keinen Mond.'", "evidence": [4] },
+        { "id": "R2", "type": "true_false", "prompt": "Der Mond hat ein eigenes Licht.", "answer": false, "explanation": "Yanlış: Güneş onu aydınlattığı için görürüz.", "evidence": [7, 8] },
+        { "id": "R3", "type": "multiple_choice", "prompt": "Wie lange braucht der Mond ungefähr für eine Runde um die Erde?", "options": ["einen Monat", "einen Tag", "ein Jahr"], "answer": "einen Monat", "explanation": "'in etwa einem Monat einmal um die Erde'", "evidence": [9] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Wann ist Vollmond?", "options": ["wenn der Mond ganz hell ist", "wenn man ihn nicht sieht", "wenn die Sonne scheint"], "answer": "wenn der Mond ganz hell ist", "explanation": "'Wenn er ganz hell ist, nennen wir das Vollmond.'", "evidence": [11] },
+        { "id": "R5", "type": "true_false", "prompt": "Neil Armstrong war der erste Mensch auf dem Mond.", "answer": true, "explanation": "Doğru: 1969'da Ay'a ilk ayak basan oydu.", "evidence": [14, 15] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „schmal“?", "options": ["dar, ince", "geniş", "yüksek"], "answer": "dar, ince", "explanation": "schmal (dar) ↔ breit (geniş). |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „die Nacht“:", "options": ["die Nächte", "die Nachte", "die Nachts"], "answer": "die Nächte", "explanation": "die Nacht → die Nächte (a → ä + -e). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Der erste Mensch auf dem Mond war ein ___. (astronot)", "answer": "Astronaut", "accept": ["Astronaut"], "explanation": "der Astronaut = astronot. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was bedeutet „betreten“?", "options": ["adım atmak, girmek", "terk etmek", "uçmak"], "answer": "adım atmak, girmek", "explanation": "betreten = bir yere ayak basmak. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Planet (Artikel)", "options": ["der", "die", "das"], "answer": "der", "explanation": "der Planet: eril isim. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "Wir sehen den Mond nur, weil die Sonne ihn ___.", "options": ["anstrahlt", "strahlt an", "anstrahlen"], "answer": "anstrahlt", "explanation": "weil yan cümlesi: fiil bitişik ve sonda. |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Merkur und Venus haben ___ Mond. (olumsuz)", "answer": "keinen", "accept": ["keinen"], "explanation": "der Mond, Akkusativ → keinen. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Danach wird der Streifen wieder ___.", "options": ["breiter", "breit als", "am breitesten"], "answer": "breiter", "explanation": "Değişim: wird breiter. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "___ er ganz hell ist, nennen wir das Vollmond.", "options": ["Wenn", "Weil", "Ob"], "answer": "Wenn", "explanation": "Zaman/koşul → wenn. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Der Mond dreht ___ um die Erde. (dönüşlü zamir)", "answer": "sich", "accept": ["sich"], "explanation": "er → sich. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Schaust du gern nachts den Mond an?", "promptTr": "Geceleri Ay'a bakmayı sever misin?", "sample": "Ja, besonders bei Vollmond sitze ich gern auf dem Balkon." },
+        { "prompt": "Möchtest du einmal ins Weltall fliegen? Warum (nicht)?", "promptTr": "Bir gün uzaya gitmek ister misin? Neden (istemezsin)?", "sample": "Ja, ich möchte die Erde von oben sehen." },
+        { "prompt": "Gibt es in deiner Sprache Lieder oder Sprichwörter über den Mond?", "promptTr": "Senin dilinde Ay hakkında şarkılar ya da atasözleri var mı?", "sample": "Ja, im Türkischen sagt man zum Beispiel „ay yüzlü“ für ein schönes Gesicht." }
+      ],
+      "imagePrompt": "Flat illustration of the Moon phases in a row from full moon to new moon over a night sky, the Earth small in a corner, an astronaut's footprint on the lunar surface, no text",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Mond",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/Mond",
+        "revision": 28708,
+        "author": "MiniKlexikon-Autoren: Michael Schulte, Beat Rüst, Thomas Wickert ve anonim katkıda bulunanlar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin A2 için kısaltıldı ve sadeleştirildi; ayın evreleri (dolunay, yeni ay) iki cümlede özetlendi.",
+        "'Vor 50 Jahren waren die ersten Menschen auf dem Mond' → 'Im Jahr 1969 waren die ersten Menschen auf dem Mond' (madde birkaç yıl önce yazıldığı için yıl açıkça verildi).",
+        "'Er ist dann ziemlich groß und nahe der Erde' ve gündüz ayın görünmesiyle ilgili cümle sadeleştirildi; tireli yazımlar standartlaştırıldı (Voll-Mond → Vollmond, Leer-Mond → Neumond (daha yaygın terim), Mond-Landungen → Mondlandungen).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Mond", "url": "https://miniklexikon.zum.de/wiki/Mond", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 28708)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A2-22",
+      "level": "A2",
+      "category": "Yiyecek ve içecek",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Die Milch",
+      "titleTr": "Süt",
+      "sentences": [
+        { "de": "Milch kann man trinken.", "tr": "Süt içilebilir.", "analysis": "man + kann + mastar." },
+        { "de": "Sie kommt von Säugetieren.", "tr": "Memelilerden gelir.", "analysis": "von + Dativ çoğul: von Säugetieren." },
+        { "de": "Sie ist im Euter am Bauch des Muttertiers.", "tr": "Anne hayvanın karnındaki memede bulunur.", "analysis": "des Muttertiers: nötr Genitiv (-s)." },
+        { "de": "Eigentlich ist die Milch für die Jungtiere.", "tr": "Aslında süt yavrular içindir.", "analysis": "eigentlich = aslında." },
+        { "de": "Wir melken aber auch Tiere, weil wir die Milch nutzen wollen.", "tr": "Ama sütü kullanmak istediğimiz için hayvanları sağarız da.", "analysis": "weil yan cümlesi: fiiller sonda (nutzen wollen)." },
+        { "de": "Mit Milch meinen wir meistens Kuhmilch.", "tr": "Süt derken çoğunlukla inek sütünü kastederiz.", "analysis": "meinen mit = …le kastetmek." },
+        { "de": "In der Landwirtschaft halten die Menschen viele Kühe, vor allem wegen der Milch.", "tr": "Tarımda insanlar özellikle süt için çok sayıda inek besler.", "analysis": "wegen + Genitiv: wegen der Milch." },
+        { "de": "Menschen trinken aber auch Milch von Schafen und Ziegen.", "tr": "İnsanlar koyun ve keçi sütü de içer.", "analysis": "von + Dativ çoğul." },
+        { "de": "Milch ist gesund, auch weil sie Kalzium enthält.", "tr": "Süt sağlıklıdır; bunun bir nedeni de kalsiyum içermesidir.", "analysis": "enthalten = içermek; weil-cümlesinde sonda." },
+        { "de": "Dieser Stoff ist wichtig für unsere Knochen.", "tr": "Bu madde kemiklerimiz için önemlidir.", "analysis": "für + Akkusativ." },
+        { "de": "Manche Menschen vertragen aber keine Milch.", "tr": "Ama bazı insanlar sütü kaldıramaz.", "analysis": "vertragen = (bünye) kaldırmak." },
+        { "de": "Sie können zum Beispiel Sojamilch trinken.", "tr": "Onlar örneğin soya sütü içebilir.", "analysis": "Modal fiil + mastar sonda." },
+        { "de": "Sojamilch ist nur so ähnlich wie Milch.", "tr": "Soya sütü süte yalnızca benzer.", "analysis": "so ähnlich wie = …e benzer." },
+        { "de": "Man macht sie aus Sojabohnen.", "tr": "Soya fasulyesinden yapılır.", "analysis": "aus + Dativ: malzeme." },
+        { "de": "Aus Milch kann man viele andere Lebensmittel machen.", "tr": "Sütten pek çok başka gıda yapılabilir.", "analysis": "viele andere + çoğul." },
+        { "de": "Am bekanntesten sind Butter, Käse und Sahne.", "tr": "En bilinenleri tereyağı, peynir ve kremadır.", "analysis": "bekannt → am bekanntesten." },
+        { "de": "Man braucht Milch auch für Eis.", "tr": "Dondurma için de süt gerekir.", "analysis": "brauchen für = …için gerekmek." }
+      ],
+      "vocabulary": [
+        { "de": "die Milch", "forms": "çoğulu yok", "tr": "süt", "example": "Ich trinke Milch zum Frühstück." },
+        { "de": "das Säugetier", "forms": "die Säugetiere", "tr": "memeli", "example": "Der Hund ist ein Säugetier." },
+        { "de": "der Bauch", "forms": "die Bäuche", "tr": "karın", "example": "Mein Bauch tut weh." },
+        { "de": "melken", "forms": "er melkt, hat gemolken", "tr": "sağmak", "example": "Der Bauer melkt die Kühe." },
+        { "de": "die Ziege", "forms": "die Ziegen", "tr": "keçi", "example": "Die Ziege frisst Gras." },
+        { "de": "das Schaf", "forms": "die Schafe", "tr": "koyun", "example": "Das Schaf hat weiße Wolle." },
+        { "de": "gesund", "forms": "", "tr": "sağlıklı", "example": "Obst ist gesund." },
+        { "de": "der Knochen", "forms": "die Knochen", "tr": "kemik", "example": "Der Hund spielt mit einem Knochen." },
+        { "de": "vertragen", "forms": "er verträgt, hat vertragen", "tr": "(bünye) kaldırmak, tahammül etmek", "example": "Ich vertrage keinen Kaffee." },
+        { "de": "ähnlich", "forms": "", "tr": "benzer", "example": "Die Schwestern sind sich sehr ähnlich." },
+        { "de": "das Lebensmittel", "forms": "die Lebensmittel", "tr": "gıda, yiyecek", "example": "Lebensmittel kauft man im Supermarkt." },
+        { "de": "die Butter", "forms": "çoğulu yok", "tr": "tereyağı", "example": "Ich esse Brot mit Butter." },
+        { "de": "die Sahne", "forms": "çoğulu yok", "tr": "krema", "example": "Möchtest du Sahne zum Kuchen?" }
+      ],
+      "mnemonics": [
+        { "de": "melken", "pronunciation": "melkın", "association": "'melek'", "story": "Çiftçi inek sağarken (melken) öyle sakin ki köylüler ona 'melek çoban' diyor." },
+        { "de": "die Ziege", "pronunciation": "tsiige", "association": "'çiğ'", "story": "Keçi (Ziege) bahçedeki çiğ lahanaları tek tek yiyip bitiriyor." },
+        { "de": "der Knochen", "pronunciation": "knohın", "association": "'konak'", "story": "Köpek kemiğini (Knochen) eski konağın bahçesine gömüyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "wegen + Genitiv", "rule": "'yüzünden, için': wegen der Milch, wegen des Wetters. Günlük konuşmada Dativ de duyulur.", "example": "Die Menschen halten viele Kühe, vor allem wegen der Milch." },
+        { "topic": "weil ile neden", "rule": "Yan cümlede çekimli fiil en sonda: …, weil sie Kalzium enthält.", "example": "Milch ist gesund, auch weil sie Kalzium enthält." },
+        { "topic": "Superlativ: am …sten", "rule": "bekannt → bekannter → am bekanntesten.", "example": "Am bekanntesten sind Butter, Käse und Sahne." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Für wen ist die Milch eigentlich?", "options": ["für die Jungtiere", "für die Bauern", "für die Katzen"], "answer": "für die Jungtiere", "explanation": "'Eigentlich ist die Milch für die Jungtiere.'", "evidence": [4] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Warum halten Menschen viele Kühe?", "options": ["vor allem wegen der Milch", "wegen der Wolle", "wegen der Eier"], "answer": "vor allem wegen der Milch", "explanation": "'vor allem wegen der Milch'", "evidence": [7] },
+        { "id": "R3", "type": "true_false", "prompt": "Milch ist gesund, weil sie Kalzium enthält.", "answer": true, "explanation": "Doğru: Kalsiyum kemikler için önemlidir.", "evidence": [9, 10] },
+        { "id": "R4", "type": "true_false", "prompt": "Alle Menschen vertragen Milch gut.", "answer": false, "explanation": "Yanlış: Bazı insanlar sütü kaldıramaz.", "evidence": [11] },
+        { "id": "R5", "type": "multiple_choice", "prompt": "Was kann man aus Milch machen?", "options": ["Butter, Käse und Sahne", "Brot und Nudeln", "Saft und Tee"], "answer": "Butter, Käse und Sahne", "explanation": "'Am bekanntesten sind Butter, Käse und Sahne.'", "evidence": [16] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „melken“?", "options": ["sağmak", "beslemek", "kesmek"], "answer": "sağmak", "explanation": "melken = sağmak; füttern = beslemek. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „das Schaf“:", "options": ["die Schafe", "die Schäfe", "die Schafen"], "answer": "die Schafe", "explanation": "das Schaf → die Schafe (-e). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Kalzium ist wichtig für unsere ___. (kemikler)", "answer": "Knochen", "accept": ["Knochen"], "explanation": "der Knochen → die Knochen. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was bedeutet „ähnlich“?", "options": ["benzer", "farklı", "aynı"], "answer": "benzer", "explanation": "ähnlich = benzer; anders = farklı; gleich = aynı. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Butter (Artikel)", "options": ["die", "der", "das"], "answer": "die", "explanation": "die Butter: dişil isim. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "Die Menschen halten viele Kühe, vor allem wegen ___ Milch.", "options": ["der", "die", "den"], "answer": "der", "explanation": "wegen + Genitiv: die Milch → der Milch. |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Milch ist gesund, weil sie Kalzium ___. (enthalten)", "answer": "enthält", "accept": ["enthält"], "explanation": "sie → enthält; weil-cümlesinde sonda. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Am ___ sind Butter, Käse und Sahne.", "options": ["bekanntesten", "bekannter", "bekannt"], "answer": "bekanntesten", "explanation": "am + -sten. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Manche Menschen ___ keine Milch.", "options": ["vertragen", "verträgt", "vertragt"], "answer": "vertragen", "explanation": "Çoğul özne → vertragen. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Aus Milch ___ man viele Lebensmittel machen. (können)", "answer": "kann", "accept": ["kann"], "explanation": "man → kann. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Trinkst du gern Milch?", "promptTr": "Süt içmeyi sever misin?", "sample": "Nein, aber ich esse gern Joghurt und Käse." },
+        { "prompt": "Welche Lebensmittel aus Milch isst man in deinem Land?", "promptTr": "Senin ülkende sütten yapılan hangi yiyecekler yenir?", "sample": "In der Türkei isst man viel Joghurt, Ayran und Weißkäse." },
+        { "prompt": "Kennst du jemanden, der keine Milch verträgt?", "promptTr": "Süt kaldıramayan birini tanıyor musun?", "sample": "Ja, mein Bruder verträgt keine Milch. Er trinkt Hafermilch." }
+      ],
+      "imagePrompt": "Flat illustration of a dairy theme: a cow on a meadow, a goat and a sheep, a glass of milk, butter, cheese, cream and an ice cream cone on a table, a carton of soy milk beside, no text or brands",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Milch",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/Milch",
+        "revision": 29112,
+        "author": "MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin büyük ölçüde korundu; 'Sie befindet sich im Euter des Mutter-Tiers am Bauch' → 'Sie ist im Euter am Bauch des Muttertiers'.",
+        "'halten sich die Menschen viele Kühe, vor allem der Milch wegen' → 'halten die Menschen viele Kühe, vor allem wegen der Milch'.",
+        "Soya sütü cümlesi düzeltildi: kaynakta 'aus dem Fett der Soja-Pflanze' yazıyor; metinde 'aus Sojabohnen' denildi (soya sütü soya fasulyesinden yapılır). Tireli yazımlar standartlaştırıldı (Säuge-Tier → Säugetier, Kuh-Milch → Kuhmilch, Land-Wirtschaft → Landwirtschaft).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Milch", "url": "https://miniklexikon.zum.de/wiki/Milch", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 29112)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı. Soya sütünün yapımıyla ilgili kaynak cümlesi düzeltilerek verildi. Dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A2-23",
+      "level": "A2",
+      "category": "Hayvanlar ve doğa",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Der Zoo",
+      "titleTr": "Hayvanat bahçesi",
+      "sentences": [
+        { "de": "In einem Zoo leben Tiere in Gehegen.", "tr": "Hayvanat bahçesinde hayvanlar çitle çevrili alanlarda yaşar.", "analysis": "in + Dativ çoğul: in Gehegen." },
+        { "de": "Die Besucher können sich die Tiere dort anschauen.", "tr": "Ziyaretçiler orada hayvanları seyredebilir.", "analysis": "sich (Dativ) etwas anschauen = bir şeye bakmak, seyretmek." },
+        { "de": "Tierpfleger pflegen und füttern die Tiere.", "tr": "Hayvan bakıcıları hayvanlara bakar ve onları besler.", "analysis": "İki fiil, bir özne: pflegen und füttern." },
+        { "de": "Das Wort kommt von „Zoologischer Garten“.", "tr": "Kelime 'Zoologischer Garten'dan (zoolojik bahçe) gelir.", "analysis": "kommen von = …den gelmek." },
+        { "de": "Ein anderes Wort ist „Tierpark“.", "tr": "Başka bir kelime de 'Tierpark'tır.", "analysis": "ein anderes + nötr isim." },
+        { "de": "Der erste moderne Zoo entstand vor etwa 200 Jahren in London.", "tr": "İlk modern hayvanat bahçesi yaklaşık 200 yıl önce Londra'da kuruldu.", "analysis": "entstehen → entstand (Präteritum)." },
+        { "de": "Er sollte die Menschen unterhalten.", "tr": "İnsanları eğlendirmesi amaçlanıyordu.", "analysis": "sollen → sollte (amaç, niyet)." },
+        { "de": "Darum baute man ihn mitten in der Stadt.", "tr": "Bu yüzden şehrin ortasına kuruldu.", "analysis": "darum + fiil 2. sırada. mitten in = …nin ortasında." },
+        { "de": "Der Londoner Zoo wurde ein Vorbild für viele andere Zoos.", "tr": "Londra Hayvanat Bahçesi pek çok başka hayvanat bahçesine örnek oldu.", "analysis": "werden → wurde (oldu). Şehir adı + -er: Londoner." },
+        { "de": "Heute sollen Zoos den Menschen nicht nur Tiere zeigen.", "tr": "Bugün hayvanat bahçelerinin insanlara yalnızca hayvan göstermesi beklenmiyor.", "analysis": "zeigen + Dativ (kişi) + Akkusativ (şey)." },
+        { "de": "Man möchte auch mehr über die Tiere lernen.", "tr": "Hayvanlar hakkında daha fazla şey öğrenmek de isteniyor.", "analysis": "lernen über + Akkusativ." },
+        { "de": "Außerdem leben in Zoos manchmal Tiere, die in der Natur vom Aussterben bedroht sind.", "tr": "Ayrıca hayvanat bahçelerinde bazen doğada nesli tükenme tehlikesi altında olan hayvanlar yaşar.", "analysis": "İlgi cümlesi: die … bedroht sind (fiil sonda)." },
+        { "de": "Manche bekommen dort auch Junge.", "tr": "Bazıları orada yavru da yapar.", "analysis": "Junge bekommen = yavrulamak." },
+        { "de": "In guten Zoos haben die Tiere heute viel mehr Platz als früher, aber viele Menschen finden, dass sie immer noch zu wenig Platz haben.", "tr": "İyi hayvanat bahçelerinde hayvanların bugün eskisinden çok daha fazla yeri var, ama birçok insan hâlâ çok az yerleri olduğunu düşünüyor.", "analysis": "finden, dass … = …dığını düşünmek. zu wenig = çok az." }
+      ],
+      "vocabulary": [
+        { "de": "der Zoo", "forms": "die Zoos", "tr": "hayvanat bahçesi", "example": "Am Sonntag gehen wir in den Zoo." },
+        { "de": "das Gehege", "forms": "die Gehege", "tr": "(hayvan) çitli alan, kafes alanı", "example": "Die Affen sind im Gehege." },
+        { "de": "der Besucher", "forms": "die Besucher", "tr": "ziyaretçi", "example": "Das Museum hat viele Besucher." },
+        { "de": "sich anschauen", "forms": "er schaut sich an, hat sich angeschaut", "tr": "seyretmek, bakmak", "example": "Wir schauen uns die Löwen an." },
+        { "de": "pflegen", "forms": "er pflegt, hat gepflegt", "tr": "bakmak, ilgilenmek", "example": "Sie pflegt ihre kranke Mutter." },
+        { "de": "füttern", "forms": "er füttert, hat gefüttert", "tr": "beslemek", "example": "Bitte die Tiere nicht füttern!" },
+        { "de": "entstehen", "forms": "es entsteht, ist entstanden", "tr": "ortaya çıkmak, oluşmak", "example": "Hier entsteht ein neues Haus." },
+        { "de": "unterhalten", "forms": "er unterhält, hat unterhalten", "tr": "eğlendirmek", "example": "Der Clown unterhält die Kinder." },
+        { "de": "das Vorbild", "forms": "die Vorbilder", "tr": "örnek, model", "example": "Mein Vater ist mein Vorbild." },
+        { "de": "aussterben", "forms": "es stirbt aus, ist ausgestorben", "tr": "(neslini) tükenmek", "example": "Die Dinosaurier sind ausgestorben." },
+        { "de": "bedroht", "forms": "", "tr": "tehdit altında", "example": "Viele Tiere sind bedroht." },
+        { "de": "der Platz", "forms": "die Plätze", "tr": "yer, alan; meydan", "example": "Im Bus ist kein Platz mehr." }
+      ],
+      "mnemonics": [
+        { "de": "das Gehege", "pronunciation": "geheege", "association": "'gece eğe'", "story": "Gece bekçisi, kafesin (Gehege) kilidini bir eğeyle düzeltirken maymunlar onu merakla izliyor." },
+        { "de": "füttern", "pronunciation": "fütırn", "association": "'fıtık'", "story": "Bakıcı, zürafayı beslerken (füttern) o kadar uzanıyor ki az kalsın fıtık oluyor." },
+        { "de": "das Vorbild", "pronunciation": "foorbilt", "association": "'forvet bildi'", "story": "Genç futbolcu için örnek (Vorbild), golü her zaman bilen yıldız forvet." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "sollen", "rule": "Bir amaç ya da beklenti: Er sollte die Menschen unterhalten (amaç buydu). Bugün: Zoos sollen … (bekleniyor).", "example": "Heute sollen Zoos den Menschen nicht nur Tiere zeigen." },
+        { "topic": "İlgi cümlesi (çoğul)", "rule": "die Tiere, die … bedroht sind: çoğul ilgi zamiri 'die', fiil sonda.", "example": "In Zoos leben Tiere, die vom Aussterben bedroht sind." },
+        { "topic": "nicht nur … sondern auch / auch", "rule": "'yalnızca … değil, … da': Zoos sollen nicht nur Tiere zeigen. Man möchte auch … lernen.", "example": "Heute sollen Zoos den Menschen nicht nur Tiere zeigen." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wer pflegt und füttert die Tiere?", "options": ["Tierpfleger", "die Besucher", "die Kinder"], "answer": "Tierpfleger", "explanation": "'Tierpfleger pflegen und füttern die Tiere.'", "evidence": [3] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Wo entstand der erste moderne Zoo?", "options": ["in London", "in Berlin", "in Paris"], "answer": "in London", "explanation": "'Der erste moderne Zoo entstand … in London.'", "evidence": [6] },
+        { "id": "R3", "type": "true_false", "prompt": "Der erste Zoo sollte die Menschen unterhalten.", "answer": true, "explanation": "Doğru: 'Er sollte die Menschen unterhalten.'", "evidence": [7] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Was sollen Zoos heute auch tun?", "options": ["mehr über die Tiere lernen", "nur Tiere zeigen", "Tiere verkaufen"], "answer": "mehr über die Tiere lernen", "explanation": "'Man möchte auch mehr über die Tiere lernen.'", "evidence": [10, 11] },
+        { "id": "R5", "type": "true_false", "prompt": "Alle Menschen finden, dass die Tiere im Zoo genug Platz haben.", "answer": false, "explanation": "Yanlış: Birçok insan hâlâ çok az yerleri olduğunu düşünüyor.", "evidence": [14] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „füttern“?", "options": ["beslemek", "yıkamak", "eğitmek"], "answer": "beslemek", "explanation": "füttern = beslemek. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „der Platz“:", "options": ["die Plätze", "die Platze", "die Platzen"], "answer": "die Plätze", "explanation": "der Platz → die Plätze (a → ä + -e). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Viele Tiere sind vom Aussterben ___. (tehdit altında)", "answer": "bedroht", "accept": ["bedroht"], "explanation": "bedroht = tehdit altında. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was ist ein „Besucher“?", "options": ["ziyaretçi", "bakıcı", "satıcı"], "answer": "ziyaretçi", "explanation": "der Besucher = ziyaretçi; der Pfleger = bakıcı. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Vorbild (Artikel)", "options": ["das", "der", "die"], "answer": "das", "explanation": "das Bild → das Vorbild (son kelimenin artikeli). |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "In Zoos leben Tiere, ___ vom Aussterben bedroht sind.", "options": ["die", "der", "das"], "answer": "die", "explanation": "Çoğul ilgi zamiri: die. |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Der erste Zoo ___ die Menschen unterhalten. (sollen, Präteritum)", "answer": "sollte", "accept": ["sollte"], "explanation": "er → sollte. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Darum baute man ihn ___ in der Stadt.", "options": ["mitten", "mit", "mittel"], "answer": "mitten", "explanation": "mitten in = …nin tam ortasında. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Die Besucher können sich die Tiere ___.", "options": ["anschauen", "schauen an", "anschaut"], "answer": "anschauen", "explanation": "Modal fiil + mastar (bitişik) sonda. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Der Londoner Zoo ___ ein Vorbild für viele Zoos. (werden, Präteritum)", "answer": "wurde", "accept": ["wurde"], "explanation": "werden → wurde. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Warst du schon einmal in einem Zoo? Welche Tiere hast du gesehen?", "promptTr": "Hiç hayvanat bahçesine gittin mi? Hangi hayvanları gördün?", "sample": "Ja, ich war im Zoo in Istanbul und habe Giraffen und Elefanten gesehen." },
+        { "prompt": "Findest du Zoos gut oder schlecht? Warum?", "promptTr": "Hayvanat bahçelerini iyi mi kötü mü buluyorsun? Neden?", "sample": "Ich finde gute Zoos wichtig, weil sie bedrohte Tiere schützen." },
+        { "prompt": "Welches Tier möchtest du gern einmal sehen?", "promptTr": "Bir gün hangi hayvanı görmek isterdin?", "sample": "Ich möchte gern einmal einen Panda sehen." }
+      ],
+      "imagePrompt": "Flat illustration of a modern zoo: a large green enclosure with giraffes and an elephant, a zookeeper feeding a baby animal, visitors with children looking from a path, no text or signs",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Zoo",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/Zoo",
+        "revision": 30260,
+        "author": "MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin büyük ölçüde korundu; edilgen cümleler etken yapıldı (Die Tiere werden … gepflegt → Tierpfleger pflegen …; wurde … gebaut → baute man).",
+        "'Der Sinn davon war, die Leute zu Unterhalten' → 'Er sollte die Menschen unterhalten' (yazım hatası da düzeltildi); 'Die bekommen dort manchmal auch Junge' → 'Manche bekommen dort auch Junge'.",
+        "Tireli yazım standartlaştırıldı (Tier-Park → Tierpark).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Zoo", "url": "https://miniklexikon.zum.de/wiki/Zoo", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 30260)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A2-24",
+      "level": "A2",
+      "category": "Kutlamalar ve bayramlar",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Weihnachten",
+      "titleTr": "Noel",
+      "sentences": [
+        { "de": "Weihnachten ist ein großes Fest der Christen.", "tr": "Noel, Hristiyanların büyük bir bayramıdır.", "analysis": "der Christen: çoğul Genitiv." },
+        { "de": "Sie feiern die Geburt von Jesus.", "tr": "İsa'nın doğumunu kutlarlar.", "analysis": "feiern + Akkusativ." },
+        { "de": "Seine Eltern waren Maria und Josef.", "tr": "Annesi ve babası Meryem ve Yusuf'tu.", "analysis": "Präteritum: waren." },
+        { "de": "Nach der Geschichte waren auch Engel und Hirten dabei.", "tr": "Anlatıya göre melekler ve çobanlar da oradaydı.", "analysis": "nach + Dativ = …e göre. dabei sein = orada bulunmak." },
+        { "de": "Das war vor etwa 2000 Jahren.", "tr": "Bu, yaklaşık 2000 yıl önceydi.", "analysis": "vor + Dativ (zaman) = …önce." },
+        { "de": "Diese Weihnachtsgeschichte steht in der Bibel.", "tr": "Bu Noel hikâyesi İncil'de yazılıdır.", "analysis": "stehen = (kitapta) yazmak." },
+        { "de": "Bei uns ist Weihnachten im Winter, am 25. Dezember.", "tr": "Bizde Noel kışın, 25 Aralık'tadır.", "analysis": "im Winter, am 25. Dezember." },
+        { "de": "Am 24. Dezember ist der Heilige Abend, und viele Familien feiern schon an diesem Tag.", "tr": "24 Aralık Noel arifesidir ve birçok aile daha o gün kutlar.", "analysis": "an diesem Tag = o gün." },
+        { "de": "An Weihnachten schmückt man einen Tannenbaum und zündet Kerzen an.", "tr": "Noel'de bir çam ağacı süslenir ve mumlar yakılır.", "analysis": "anzünden ayrılır: zündet … an." },
+        { "de": "Manche Familien singen Weihnachtslieder.", "tr": "Bazı aileler Noel şarkıları söyler.", "analysis": "das Lied → die Lieder." },
+        { "de": "Viele Leute machen sich auch Geschenke.", "tr": "Pek çok insan birbirine hediye de verir.", "analysis": "sich (Dativ) Geschenke machen = birbirine hediye vermek." },
+        { "de": "Darauf freuen sich viele Kinder am meisten.", "tr": "Çocukların çoğu en çok bunu dört gözle bekler.", "analysis": "sich freuen auf → darauf. am meisten = en çok." },
+        { "de": "In den Kirchen gibt es besondere Gottesdienste und Konzerte.", "tr": "Kiliselerde özel ayinler ve konserler olur.", "analysis": "in + Dativ çoğul: in den Kirchen." },
+        { "de": "Die Geschichte erzählt, dass später drei Könige zum Jesuskind kamen.", "tr": "Hikâyeye göre daha sonra üç kral İsa bebeği görmeye geldi.", "analysis": "dass yan cümlesi: kamen sonda." },
+        { "de": "Dieses Fest ist am 6. Januar und heißt „Heilige Drei Könige“.", "tr": "Bu bayram 6 Ocak'tadır ve adı 'Üç Kral Yortusu'dur.", "analysis": "dieses + nötr: dieses Fest." }
+      ],
+      "vocabulary": [
+        { "de": "Weihnachten", "forms": "(genelde artikelsiz)", "tr": "Noel", "example": "Frohe Weihnachten!" },
+        { "de": "das Fest", "forms": "die Feste", "tr": "bayram, şenlik", "example": "Das Fest war sehr schön." },
+        { "de": "die Geburt", "forms": "die Geburten", "tr": "doğum", "example": "Wir feiern die Geburt des Babys." },
+        { "de": "der Engel", "forms": "die Engel", "tr": "melek", "example": "Auf dem Bild ist ein Engel." },
+        { "de": "der Hirte", "forms": "die Hirten", "tr": "çoban", "example": "Der Hirte passt auf die Schafe auf." },
+        { "de": "die Bibel", "forms": "die Bibeln", "tr": "İncil, Kutsal Kitap", "example": "Die Geschichte steht in der Bibel." },
+        { "de": "schmücken", "forms": "er schmückt, hat geschmückt", "tr": "süslemek", "example": "Wir schmücken das Zimmer für die Party." },
+        { "de": "die Kerze", "forms": "die Kerzen", "tr": "mum", "example": "Die Kerze brennt." },
+        { "de": "anzünden", "forms": "er zündet an, hat angezündet", "tr": "yakmak (ateş)", "example": "Kannst du die Kerze anzünden?" },
+        { "de": "das Lied", "forms": "die Lieder", "tr": "şarkı", "example": "Wir singen ein Lied." },
+        { "de": "das Geschenk", "forms": "die Geschenke", "tr": "hediye", "example": "Danke für das Geschenk!" },
+        { "de": "die Kirche", "forms": "die Kirchen", "tr": "kilise", "example": "Die Kirche ist sehr alt." },
+        { "de": "der König", "forms": "die Könige", "tr": "kral", "example": "Der König wohnt im Schloss." }
+      ],
+      "mnemonics": [
+        { "de": "die Kerze", "pronunciation": "kertse", "association": "'kertenkele'", "story": "Kertenkele, mumun (Kerze) sıcaklığına gelip yanına kıvrılıyor ve uyuyakalıyor." },
+        { "de": "schmücken", "pronunciation": "şmükın", "association": "'şimşek'", "story": "Çocuklar ağacı öyle çok ışıkla süslüyor (schmücken) ki salon şimşek çakmış gibi aydınlanıyor." },
+        { "de": "der Engel", "pronunciation": "engıl", "association": "'engel'", "story": "Küçük melek (Engel) uçmaya çalışırken pencereye takılıyor: 'Bu engel de nereden çıktı?'" }
+      ],
+      "grammarAnalysis": [
+        { "topic": "Tarih ve zaman", "rule": "am 25. Dezember (gün), im Winter (mevsim), an Weihnachten (bayram; güneyde 'zu Weihnachten').", "example": "Bei uns ist Weihnachten im Winter, am 25. Dezember." },
+        { "topic": "Ayrılabilen fiiller", "rule": "anzünden: Man zündet Kerzen an. Önek cümlenin sonuna gider.", "example": "An Weihnachten zündet man Kerzen an." },
+        { "topic": "sich freuen auf → darauf", "rule": "Gelecekteki bir şeyi dört gözle beklemek. Şeyden söz ederken: darauf.", "example": "Darauf freuen sich viele Kinder am meisten." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Was feiern die Christen an Weihnachten?", "options": ["die Geburt von Jesus", "das neue Jahr", "den Frühling"], "answer": "die Geburt von Jesus", "explanation": "'Sie feiern die Geburt von Jesus.'", "evidence": [2] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Wann ist der Heilige Abend?", "options": ["am 24. Dezember", "am 25. Dezember", "am 6. Januar"], "answer": "am 24. Dezember", "explanation": "'Am 24. Dezember ist der Heilige Abend.'", "evidence": [8] },
+        { "id": "R3", "type": "true_false", "prompt": "An Weihnachten schmückt man einen Tannenbaum.", "answer": true, "explanation": "Doğru: Çam ağacı süslenir ve mumlar yakılır.", "evidence": [9] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Worauf freuen sich viele Kinder am meisten?", "options": ["auf die Geschenke", "auf die Kirche", "auf den Schnee"], "answer": "auf die Geschenke", "explanation": "Hediyeleri en çok dört gözle beklerler.", "evidence": [11, 12] },
+        { "id": "R5", "type": "true_false", "prompt": "Das Fest „Heilige Drei Könige“ ist am 25. Dezember.", "answer": false, "explanation": "Yanlış: 6 Ocak'tadır.", "evidence": [15] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „die Kerze“?", "options": ["mum", "hediye", "yıldız"], "answer": "mum", "explanation": "die Kerze = mum; das Geschenk = hediye; der Stern = yıldız. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „das Lied“:", "options": ["die Lieder", "die Liede", "die Lieds"], "answer": "die Lieder", "explanation": "das Lied → die Lieder (-er). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Wir ___ den Tannenbaum mit Kugeln und Sternen. (süslemek)", "answer": "schmücken", "accept": ["schmücken"], "explanation": "schmücken = süslemek. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was ist ein „Hirte“?", "options": ["çoban", "kral", "rahip"], "answer": "çoban", "explanation": "der Hirte = çoban; der König = kral; der Priester = rahip. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Geschenk (Artikel)", "options": ["das", "der", "die"], "answer": "das", "explanation": "das Geschenk: nötr isim. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "gap_fill", "prompt": "An Weihnachten zündet man Kerzen ___. (anzünden)", "answer": "an", "accept": ["an"], "explanation": "anzünden ayrılır: zündet … an. |" },
+        { "id": "G2", "type": "multiple_choice", "prompt": "Darauf freuen ___ viele Kinder am meisten.", "options": ["sich", "ihnen", "sie"], "answer": "sich", "explanation": "Dönüşlü zamir (çoğul): sich. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Weihnachten ist ___ 25. Dezember.", "options": ["am", "im", "um"], "answer": "am", "explanation": "Tarihle: am. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Die Geschichte erzählt, dass drei Könige zum Jesuskind ___.", "options": ["kamen", "kommen", "kam"], "answer": "kamen", "explanation": "dass yan cümlesi, geçmiş, çoğul: kamen (sonda). |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Seine Eltern ___ Maria und Josef. (sein, Präteritum)", "answer": "waren", "accept": ["waren"], "explanation": "Çoğul → waren. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Welche großen Feste feiert man in deinem Land?", "promptTr": "Senin ülkende hangi büyük bayramlar kutlanır?", "sample": "In der Türkei feiern wir das Zuckerfest und das Opferfest." },
+        { "prompt": "Wie feierst du dein Lieblingsfest?", "promptTr": "En sevdiğin bayramı nasıl kutlarsın?", "sample": "Ich besuche meine Familie, wir essen zusammen und die Kinder bekommen Geschenke." },
+        { "prompt": "Machst du an Festen gern Geschenke?", "promptTr": "Bayramlarda hediye vermeyi sever misin?", "sample": "Ja, ich schenke meinen Neffen gern Bücher." }
+      ],
+      "imagePrompt": "Warm flat illustration of a family living room at Christmas: a decorated fir tree with candles, wrapped presents, a family singing together, snow outside the window, no text",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Weihnachten",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/Weihnachten",
+        "revision": 28711,
+        "author": "MiniKlexikon-Autoren: Michael Schulte, Karl Kirst, Beat Rüst, Thomas Karcher ve anonim katkıda bulunanlar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin büyük ölçüde korundu; 'Es soll auch Engel gegeben haben, und Hirten waren dabei' → 'Nach der Geschichte waren auch Engel und Hirten dabei'.",
+        "'Dies ist die Weihnachts-Geschichte. Sie steht in der Bibel.' tek cümlede birleştirildi; 'Darauf freuen sich viele Kinder am meisten' korundu.",
+        "Tireli yazımlar standartlaştırıldı (Tannen-Baum → Tannenbaum, Weihnachts-Lieder → Weihnachtslieder, Gottes-Dienste → Gottesdienste, Jesus-Baby → Jesuskind).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Weihnachten", "url": "https://miniklexikon.zum.de/wiki/Weihnachten", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 28711)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A2-25",
+      "level": "A2",
+      "category": "İş hayatı",
+      "textType": "Kişisel anlatım",
+      "origin": "ozgun-ai",
+      "titleDe": "Mein erster Arbeitstag",
+      "titleTr": "İlk iş günüm",
+      "sentences": [
+        { "de": "Gestern war mein erster Arbeitstag in einer Bäckerei in Bremen.", "tr": "Dün Bremen'deki bir fırında ilk iş günümdü.", "analysis": "Präteritum: war. in + Dativ: in einer Bäckerei." },
+        { "de": "Ich bin schon um fünf Uhr aufgestanden, denn ich musste um sechs Uhr anfangen.", "tr": "Daha saat beşte kalktım, çünkü saat altıda başlamam gerekiyordu.", "analysis": "Perfekt (sein): bin aufgestanden. denn = çünkü." },
+        { "de": "Ich war sehr nervös und habe kaum gefrühstückt.", "tr": "Çok gergindim ve neredeyse hiç kahvaltı etmedim.", "analysis": "kaum = neredeyse hiç." },
+        { "de": "Meine Chefin, Frau Becker, hat mich freundlich begrüßt.", "tr": "Şefim Bayan Becker beni güler yüzle karşıladı.", "analysis": "begrüßen + Akkusativ: mich." },
+        { "de": "Dann hat mir meine Kollegin Ana alles gezeigt: die Kasse, die Kaffeemaschine und das Lager.", "tr": "Sonra iş arkadaşım Ana bana her şeyi gösterdi: kasayı, kahve makinesini ve depoyu.", "analysis": "zeigen + Dativ (mir) + Akkusativ (alles)." },
+        { "de": "Am Vormittag waren sehr viele Kunden im Laden.", "tr": "Öğleden önce dükkânda çok sayıda müşteri vardı.", "analysis": "am Vormittag = öğleden önce." },
+        { "de": "Einmal habe ich einem Kunden zu wenig Geld zurückgegeben.", "tr": "Bir kere bir müşteriye eksik para üstü verdim.", "analysis": "zurückgeben + Dativ (einem Kunden). zu wenig = eksik." },
+        { "de": "Das war mir sehr peinlich!", "tr": "Çok utandım!", "analysis": "peinlich sein + Dativ: Das ist mir peinlich." },
+        { "de": "Aber der Kunde hat nur gelacht und gesagt: „Kein Problem, das passiert.“", "tr": "Ama müşteri sadece güldü ve 'Sorun değil, olur böyle şeyler' dedi.", "analysis": "Perfekt: hat gelacht, hat gesagt." },
+        { "de": "In der Mittagspause haben Ana und ich zusammen Kaffee getrunken.", "tr": "Öğle arasında Ana ile birlikte kahve içtik.", "analysis": "trinken → getrunken." },
+        { "de": "Sie kommt auch aus der Türkei, aus Izmir, und wir haben viel gelacht.", "tr": "O da Türkiye'den, İzmir'den geliyor; çok güldük.", "analysis": "kommen aus + Dativ: aus der Türkei." },
+        { "de": "Um 14 Uhr war meine Schicht zu Ende.", "tr": "Saat 14'te vardiyam bitti.", "analysis": "zu Ende sein = bitmek." },
+        { "de": "Ich war müde, aber auch stolz.", "tr": "Yorgundum ama aynı zamanda gururluydum.", "analysis": "stolz = gururlu." },
+        { "de": "Morgen arbeite ich wieder, und ich freue mich schon darauf.", "tr": "Yarın yine çalışıyorum ve şimdiden dört gözle bekliyorum.", "analysis": "sich freuen auf → darauf." }
+      ],
+      "vocabulary": [
+        { "de": "der Arbeitstag", "forms": "die Arbeitstage", "tr": "iş günü", "example": "Mein Arbeitstag beginnt um acht." },
+        { "de": "die Bäckerei", "forms": "die Bäckereien", "tr": "fırın", "example": "Ich kaufe Brot in der Bäckerei." },
+        { "de": "aufstehen", "forms": "er steht auf, ist aufgestanden", "tr": "kalkmak", "example": "Ich stehe um sieben auf." },
+        { "de": "anfangen", "forms": "er fängt an, hat angefangen", "tr": "başlamak", "example": "Der Film fängt um acht an." },
+        { "de": "nervös", "forms": "", "tr": "gergin, sinirli", "example": "Vor der Prüfung bin ich nervös." },
+        { "de": "die Chefin", "forms": "die Chefinnen", "tr": "(kadın) şef, patron", "example": "Die Chefin ist sehr nett." },
+        { "de": "begrüßen", "forms": "er begrüßt, hat begrüßt", "tr": "selamlamak, karşılamak", "example": "Er begrüßt die Gäste." },
+        { "de": "die Kollegin", "forms": "die Kolleginnen", "tr": "(kadın) iş arkadaşı", "example": "Meine Kollegin hilft mir." },
+        { "de": "die Kasse", "forms": "die Kassen", "tr": "kasa", "example": "Bitte zahlen Sie an der Kasse." },
+        { "de": "der Kunde", "forms": "die Kunden", "tr": "müşteri", "example": "Der Kunde möchte zwei Brötchen." },
+        { "de": "zurückgeben", "forms": "er gibt zurück, hat zurückgegeben", "tr": "geri vermek", "example": "Ich gebe dir das Buch morgen zurück." },
+        { "de": "peinlich", "forms": "", "tr": "utandırıcı, mahcup edici", "example": "Das ist mir peinlich." },
+        { "de": "die Schicht", "forms": "die Schichten", "tr": "vardiya", "example": "Ich arbeite in der Frühschicht." },
+        { "de": "stolz", "forms": "", "tr": "gururlu", "example": "Ich bin stolz auf dich." }
+      ],
+      "mnemonics": [
+        { "de": "peinlich", "pronunciation": "paynlih", "association": "'peynir'", "story": "Müşteriye peynirli poğaça yerine yanlışlıkla peynir verince çok utanıyorum (peinlich)." },
+        { "de": "die Schicht", "pronunciation": "şiht", "association": "'şık'", "story": "Vardiyam (Schicht) başlarken önlüğümü giyiyorum; aynada kendimi çok şık buluyorum." },
+        { "de": "stolz", "pronunciation": "ştolts", "association": "'iş, toz'", "story": "Bütün gün işte toz içinde kaldım ama akşam kendimle gurur duyuyorum (stolz)." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "Perfekt: haben ve sein", "rule": "Hareket/durum değişikliği fiilleri sein alır (bin aufgestanden), diğerleri haben (hat begrüßt, haben getrunken).", "example": "Ich bin schon um fünf Uhr aufgestanden." },
+        { "topic": "Dativ ve Akkusativ birlikte", "rule": "geben, zeigen gibi fiiller: kişi Dativ, şey Akkusativ.", "example": "Dann hat mir meine Kollegin alles gezeigt." },
+        { "topic": "Duygu ifadeleri", "rule": "Das ist mir peinlich. Ich bin stolz. Ich freue mich darauf. Ich bin nervös.", "example": "Das war mir sehr peinlich!" }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wo arbeitet die Erzählerin?", "options": ["in einer Bäckerei in Bremen", "in einem Café in Izmir", "in einem Supermarkt in Berlin"], "answer": "in einer Bäckerei in Bremen", "explanation": "'mein erster Arbeitstag in einer Bäckerei in Bremen'", "evidence": [1] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Warum ist sie um fünf Uhr aufgestanden?", "options": ["Sie musste um sechs Uhr anfangen.", "Sie wollte joggen.", "Ihr Kind war krank."], "answer": "Sie musste um sechs Uhr anfangen.", "explanation": "'denn ich musste um sechs Uhr anfangen.'", "evidence": [2] },
+        { "id": "R3", "type": "true_false", "prompt": "Einmal hat sie einem Kunden zu viel Geld zurückgegeben.", "answer": false, "explanation": "Yanlış: Eksik para üstü verdi.", "evidence": [7] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Woher kommt die Kollegin Ana?", "options": ["aus Izmir", "aus Bremen", "aus Ankara"], "answer": "aus Izmir", "explanation": "'Sie kommt auch aus der Türkei, aus Izmir.'", "evidence": [11] },
+        { "id": "R5", "type": "true_false", "prompt": "Nach der Arbeit war sie müde, aber stolz.", "answer": true, "explanation": "Doğru: 'Ich war müde, aber auch stolz.'", "evidence": [13] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „peinlich“?", "options": ["utandırıcı", "komik", "tehlikeli"], "answer": "utandırıcı", "explanation": "peinlich = utandırıcı; lustig = komik; gefährlich = tehlikeli. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „der Kunde“:", "options": ["die Kunden", "die Kunde", "die Kundes"], "answer": "die Kunden", "explanation": "der Kunde → die Kunden (-n). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Bitte zahlen Sie an der ___. (kasa)", "answer": "Kasse", "accept": ["Kasse"], "explanation": "die Kasse = kasa. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was bedeutet „die Schicht“?", "options": ["vardiya", "mola", "maaş"], "answer": "vardiya", "explanation": "die Schicht = vardiya; die Pause = mola; das Gehalt = maaş. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Bäckerei (Artikel)", "options": ["die", "der", "das"], "answer": "die", "explanation": "-ei ile biten isimler dişildir. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "Ich ___ schon um fünf Uhr aufgestanden.", "options": ["bin", "habe", "war"], "answer": "bin", "explanation": "aufstehen → sein: bin aufgestanden. |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Dann hat ___ meine Kollegin alles gezeigt. (ich, Dativ)", "answer": "mir", "accept": ["mir"], "explanation": "zeigen + Dativ: ich → mir. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "In der Pause haben wir Kaffee ___.", "options": ["getrunken", "getrinkt", "trinken"], "answer": "getrunken", "explanation": "trinken → getrunken. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Das war ___ sehr peinlich!", "options": ["mir", "mich", "ich"], "answer": "mir", "explanation": "peinlich sein + Dativ: mir. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Morgen arbeite ich wieder, und ich freue mich schon ___. (buna)", "answer": "darauf", "accept": ["darauf"], "explanation": "sich freuen auf → darauf. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Wie war dein erster Tag in der Schule oder bei der Arbeit?", "promptTr": "Okulda ya da işte ilk günün nasıldı?", "sample": "Ich war sehr nervös, aber meine Kollegen waren sehr nett." },
+        { "prompt": "Was war dir schon einmal peinlich?", "promptTr": "Hiç ne zaman utandın?", "sample": "Ich habe einmal meine Lehrerin „Mama“ genannt. Das war mir peinlich." },
+        { "prompt": "Arbeitest du lieber früh am Morgen oder später am Tag?", "promptTr": "Sabah erkenden mi, günün ilerleyen saatlerinde mi çalışmayı tercih edersin?", "sample": "Ich arbeite lieber früh, dann habe ich am Nachmittag frei." }
+      ],
+      "imagePrompt": "Friendly flat illustration of a young woman on her first day in a bakery shop: a colleague showing her the coffee machine, a boss with an apron, bread on shelves, a clock showing early morning, no readable text",
+      "source": null,
+      "modifications": [],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [],
+      "verificationStatus": "Yapay zekâ ile yazılmış özgün metin; kişiler ve olaylar kurgusal. Dil kontrolü: uzman incelemesi bekliyor."
     }
   ]
 }

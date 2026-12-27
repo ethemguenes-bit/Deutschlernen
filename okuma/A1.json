@@ -1821,6 +1821,469 @@
       "license": "CC BY-SA 4.0",
       "factChecks": [],
       "verificationStatus": "Yapay zekâ ile yazılmış özgün metin; kişiler ve olaylar kurgusal. Dil kontrolü: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A1-21",
+      "level": "A1",
+      "category": "Hayvanlar ve doğa",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Hühner",
+      "titleTr": "Tavuklar",
+      "sentences": [
+        { "de": "Hühner sind Vögel.", "tr": "Tavuklar kuştur.", "analysis": "Çoğul özne → sind." },
+        { "de": "Meistens meinen wir das Haushuhn.", "tr": "Çoğunlukla evcil tavuğu kastederiz.", "analysis": "meinen = kastetmek." },
+        { "de": "Das Männchen heißt Hahn.", "tr": "Erkeğine horoz denir.", "analysis": "heißen = adı … olmak." },
+        { "de": "Das Weibchen ist die Henne.", "tr": "Dişisi tavuktur (Henne).", "analysis": "das Weibchen = (hayvan) dişi." },
+        { "de": "Die Jungtiere heißen Küken.", "tr": "Yavrulara civciv denir.", "analysis": "das Küken → die Küken (çoğul değişmez)." },
+        { "de": "Eine Henne kann ungefähr sechs Eier in der Woche legen.", "tr": "Bir tavuk haftada yaklaşık altı yumurta yumurtlayabilir.", "analysis": "können + mastar sonda. das Ei → die Eier." },
+        { "de": "Hühner haben Federn wie alle Vögel.", "tr": "Tavukların bütün kuşlar gibi tüyleri vardır.", "analysis": "wie = gibi." },
+        { "de": "Aber sie können nur schlecht fliegen.", "tr": "Ama ancak kötü uçabilirler.", "analysis": "schlecht = kötü." },
+        { "de": "Sie bleiben meistens auf dem Boden.", "tr": "Çoğunlukla yerde kalırlar.", "analysis": "auf + Dativ (yer): auf dem Boden." },
+        { "de": "Hähne sind etwas schwerer als Hennen.", "tr": "Horozlar tavuklardan biraz daha ağırdır.", "analysis": "schwer → schwerer als." },
+        { "de": "Auf der Welt gibt es dreimal so viele Hühner wie Menschen.", "tr": "Dünyada insanlardan üç kat fazla tavuk vardır.", "analysis": "dreimal so viele … wie … = …in üç katı." },
+        { "de": "Die Menschen essen die Eier.", "tr": "İnsanlar yumurtaları yer.", "analysis": "essen: sie essen." },
+        { "de": "Sie essen auch gern das Fleisch der Hühner.", "tr": "Tavuk etini de severek yerler.", "analysis": "gern = severek. der Hühner: çoğul Genitiv." },
+        { "de": "Wenn Hühner frei herumlaufen, fressen sie Gras, Körner, Würmer und Insekten.", "tr": "Tavuklar serbestçe dolaştıklarında ot, tane, solucan ve böcek yerler.", "analysis": "wenn yan cümlesi önde → ana cümle fiille başlar." }
+      ],
+      "vocabulary": [
+        { "de": "das Huhn", "forms": "die Hühner", "tr": "tavuk", "example": "Das Huhn legt ein Ei." },
+        { "de": "der Vogel", "forms": "die Vögel", "tr": "kuş", "example": "Der Vogel singt im Baum." },
+        { "de": "der Hahn", "forms": "die Hähne", "tr": "horoz", "example": "Der Hahn kräht am Morgen." },
+        { "de": "die Henne", "forms": "die Hennen", "tr": "(dişi) tavuk", "example": "Die Henne sitzt auf den Eiern." },
+        { "de": "das Küken", "forms": "die Küken", "tr": "civciv", "example": "Das Küken ist gelb." },
+        { "de": "das Ei", "forms": "die Eier", "tr": "yumurta", "example": "Ich esse ein Ei zum Frühstück." },
+        { "de": "die Woche", "forms": "die Wochen", "tr": "hafta", "example": "Ich arbeite fünf Tage in der Woche." },
+        { "de": "die Feder", "forms": "die Federn", "tr": "tüy", "example": "Die Feder ist weich." },
+        { "de": "fliegen", "forms": "er fliegt, ist geflogen", "tr": "uçmak", "example": "Der Vogel fliegt hoch." },
+        { "de": "der Boden", "forms": "die Böden", "tr": "yer, zemin", "example": "Das Buch liegt auf dem Boden." },
+        { "de": "das Fleisch", "forms": "çoğulu yok", "tr": "et", "example": "Isst du gern Fleisch?" },
+        { "de": "der Wurm", "forms": "die Würmer", "tr": "solucan", "example": "Der Vogel frisst einen Wurm." }
+      ],
+      "mnemonics": [
+        { "de": "der Hahn", "pronunciation": "haan", "association": "han", "story": "Horoz (Hahn) eski kervansarayın, yani hanın damına çıkıp her sabah bütün yolcuları uyandırıyor." },
+        { "de": "das Ei", "pronunciation": "ay", "association": "ay", "story": "Gökyüzündeki dolunay, kocaman beyaz bir yumurtaya (Ei) benziyor." },
+        { "de": "die Feder", "pronunciation": "feedır", "association": "'fedai'", "story": "Fedai, tavuğun tüyünü (Feder) şapkasına takıp gururla yürüyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "Hayvanlarda erkek, dişi ve yavru", "rule": "der Hahn (erkek), die Henne (dişi), das Küken (yavru). Yavrular çoğu zaman nötrdür: das Küken, das Kalb, das Fohlen.", "example": "Das Männchen heißt Hahn." },
+        { "topic": "können + mastar", "rule": "Modal fiil 2. sırada, asıl fiil mastar hâlinde sonda.", "example": "Eine Henne kann sechs Eier in der Woche legen." },
+        { "topic": "Çoğul: -er ve ünlü değişimi", "rule": "das Huhn → die Hühner, das Ei → die Eier, der Wurm → die Würmer.", "example": "Wenn Hühner frei herumlaufen, fressen sie Würmer." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wie heißt das männliche Huhn?", "options": ["Hahn", "Henne", "Küken"], "answer": "Hahn", "explanation": "'Das Männchen heißt Hahn.'", "evidence": [3] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Wie viele Eier legt eine Henne ungefähr in der Woche?", "options": ["sechs", "zwei", "zwölf"], "answer": "sechs", "explanation": "'ungefähr sechs Eier in der Woche'", "evidence": [6] },
+        { "id": "R3", "type": "true_false", "prompt": "Hühner können sehr gut fliegen.", "answer": false, "explanation": "Yanlış: Ancak kötü uçabilirler ve çoğunlukla yerde kalırlar.", "evidence": [8, 9] },
+        { "id": "R4", "type": "true_false", "prompt": "Es gibt mehr Hühner als Menschen auf der Welt.", "answer": true, "explanation": "Doğru: İnsanlardan üç kat fazla tavuk var.", "evidence": [11] },
+        { "id": "R5", "type": "multiple_choice", "prompt": "Was fressen Hühner, wenn sie frei herumlaufen?", "options": ["Gras, Körner, Würmer und Insekten", "nur Brot", "Fleisch und Fisch"], "answer": "Gras, Körner, Würmer und Insekten", "explanation": "Serbest dolaşınca ot, tane, solucan ve böcek yerler.", "evidence": [14] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „das Küken“?", "options": ["civciv", "horoz", "yumurta"], "answer": "civciv", "explanation": "das Küken = civciv; der Hahn = horoz; das Ei = yumurta. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „das Ei“:", "options": ["die Eier", "die Eis", "die Eie"], "answer": "die Eier", "explanation": "das Ei → die Eier (-er). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Hühner haben ___ wie alle Vögel. (tüyler)", "answer": "Federn", "accept": ["Federn"], "explanation": "die Feder → die Federn. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was bedeutet „fliegen“?", "options": ["uçmak", "yüzmek", "koşmak"], "answer": "uçmak", "explanation": "fliegen = uçmak; schwimmen = yüzmek; laufen = koşmak. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Huhn (Artikel)", "options": ["das", "der", "die"], "answer": "das", "explanation": "das Huhn: nötr isim (ama der Hahn, die Henne). |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "gap_fill", "prompt": "Eine Henne ___ sechs Eier in der Woche legen. (können)", "answer": "kann", "accept": ["kann"], "explanation": "sie → kann. |" },
+        { "id": "G2", "type": "multiple_choice", "prompt": "Hähne sind etwas ___ als Hennen.", "options": ["schwerer", "schwer", "schwerste"], "answer": "schwerer", "explanation": "Karşılaştırma: schwerer als. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Plural von „das Huhn“:", "options": ["die Hühner", "die Huhne", "die Huhns"], "answer": "die Hühner", "explanation": "das Huhn → die Hühner (u → ü + -er). |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Wenn Hühner frei herumlaufen, ___ sie Gras.", "options": ["fressen", "sie fressen", "frisst"], "answer": "fressen", "explanation": "Yan cümle önde → ana cümle fiille başlar; çoğul: fressen. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Die Menschen ___ die Eier. (essen)", "answer": "essen", "accept": ["essen"], "explanation": "sie (çoğul) → essen. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Isst du gern Eier? Wie?", "promptTr": "Yumurta yemeyi sever misin? Nasıl?", "sample": "Ja, ich esse gern Spiegeleier mit Sucuk." },
+        { "prompt": "Hast du schon einmal Hühner gesehen? Wo?", "promptTr": "Hiç tavuk gördün mü? Nerede?", "sample": "Ja, im Dorf von meiner Oma gibt es viele Hühner." },
+        { "prompt": "Welche Tiere gibt es auf einem Bauernhof?", "promptTr": "Bir çiftlikte hangi hayvanlar vardır?", "sample": "Es gibt Hühner, Kühe, Schafe und Pferde." }
+      ],
+      "imagePrompt": "Cheerful flat illustration of a farmyard with a rooster, a hen with fluffy chicks, eggs in a nest, hens pecking grains and a worm on the grass, no text",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Hühner",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/H%C3%BChner",
+        "revision": 30146,
+        "author": "MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin A1 için kısaltıldı ve sadeleştirildi; 'Geflügel', 'Gockel' ve 'Glucke' bilgileri çıkarıldı.",
+        "'Wenn wir vom Huhn sprechen, meinen wir fast immer unser Haus-Huhn' → 'Meistens meinen wir das Haushuhn'; 'Auf der Welt gibt es drei-mal so viele Hühner wie Menschen' korundu, 'Die Haushühner sind das häufigste Haus-Tier' çıkarıldı.",
+        "Tireli yazımlar standartlaştırıldı (Haus-Huhn → Haushuhn, drei-mal → dreimal, herum laufen → herumlaufen).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Hühner", "url": "https://miniklexikon.zum.de/wiki/H%C3%BChner", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 30146)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A1-22",
+      "level": "A1",
+      "category": "Hava ve mevsimler",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Der Frühling",
+      "titleTr": "İlkbahar",
+      "sentences": [
+        { "de": "Der Frühling ist eine von vier Jahreszeiten.", "tr": "İlkbahar dört mevsimden biridir.", "analysis": "eine von + Dativ çoğul: eine von vier Jahreszeiten." },
+        { "de": "Er beginnt ungefähr am 20. März und dauert bis zum 21. Juni.", "tr": "Yaklaşık 20 Mart'ta başlar ve 21 Haziran'a kadar sürer.", "analysis": "am + tarih. bis zum = …e kadar." },
+        { "de": "Im Frühling wachsen und blühen die Pflanzen wieder.", "tr": "İlkbaharda bitkiler yeniden büyür ve çiçek açar.", "analysis": "im Frühling = ilkbaharda." },
+        { "de": "Nach dem Winter wird die Landschaft wieder grün.", "tr": "Kıştan sonra doğa yeniden yeşerir.", "analysis": "werden + sıfat = …olmak, …laşmak." },
+        { "de": "Viele Tiere bekommen Junge.", "tr": "Birçok hayvan yavrular.", "analysis": "Junge bekommen = yavrulamak." },
+        { "de": "Die Bauern mähen die Wiesen und machen Heu.", "tr": "Çiftçiler çayırları biçer ve saman yapar.", "analysis": "die Wiese → die Wiesen." },
+        { "de": "Für die Menschen war der Frühling schon immer sehr wichtig.", "tr": "İlkbahar insanlar için her zaman çok önemliydi.", "analysis": "Präteritum: war." },
+        { "de": "Man musste sich nicht mehr warm anziehen.", "tr": "Artık kalın giyinmek gerekmiyordu.", "analysis": "nicht mehr müssen = artık gerekmemek." },
+        { "de": "Man musste auch nicht mehr im warmen Haus bleiben.", "tr": "Sıcak evde kalmak da artık gerekmiyordu.", "analysis": "in + Dativ: im warmen Haus." },
+        { "de": "Darum hat man den Anfang vom Frühling groß gefeiert.", "tr": "Bu yüzden ilkbaharın başlangıcı büyük bir şekilde kutlanırdı.", "analysis": "Perfekt: hat … gefeiert." },
+        { "de": "Nach dem Frühling kommt der Sommer, dann der Herbst und der Winter.", "tr": "İlkbahardan sonra yaz, sonra sonbahar ve kış gelir.", "analysis": "nach + Dativ." }
+      ],
+      "vocabulary": [
+        { "de": "der Frühling", "forms": "die Frühlinge", "tr": "ilkbahar", "example": "Im Frühling ist es warm." },
+        { "de": "die Jahreszeit", "forms": "die Jahreszeiten", "tr": "mevsim", "example": "Der Winter ist eine Jahreszeit." },
+        { "de": "beginnen", "forms": "er beginnt, hat begonnen", "tr": "başlamak", "example": "Die Schule beginnt um acht." },
+        { "de": "dauern", "forms": "es dauert, hat gedauert", "tr": "sürmek", "example": "Der Kurs dauert drei Monate." },
+        { "de": "blühen", "forms": "es blüht, hat geblüht", "tr": "çiçek açmak", "example": "Die Rosen blühen im Garten." },
+        { "de": "die Pflanze", "forms": "die Pflanzen", "tr": "bitki", "example": "Die Pflanze braucht Wasser." },
+        { "de": "grün", "forms": "", "tr": "yeşil", "example": "Das Gras ist grün." },
+        { "de": "das Tier", "forms": "die Tiere", "tr": "hayvan", "example": "Ich mag Tiere." },
+        { "de": "die Wiese", "forms": "die Wiesen", "tr": "çayır", "example": "Die Kinder spielen auf der Wiese." },
+        { "de": "das Heu", "forms": "çoğulu yok", "tr": "kuru ot, saman", "example": "Das Pferd frisst Heu." },
+        { "de": "sich anziehen", "forms": "er zieht sich an, hat sich angezogen", "tr": "giyinmek", "example": "Zieh dich warm an!" },
+        { "de": "feiern", "forms": "er feiert, hat gefeiert", "tr": "kutlamak", "example": "Wir feiern Geburtstag." }
+      ],
+      "mnemonics": [
+        { "de": "blühen", "pronunciation": "blüün", "association": "'bulut'", "story": "İlkbaharda ağaçlar öyle çok çiçek açıyor (blühen) ki dallar pembe bir bulut gibi görünüyor." },
+        { "de": "die Wiese", "pronunciation": "viize", "association": "vize", "story": "Çayırdaki (Wiese) kuzular sınır kapısındaki vize kuyruğunda bekliyormuş gibi sıra sıra dizilmiş." },
+        { "de": "das Heu", "pronunciation": "hoy", "association": "'hoy!'", "story": "Çoban 'Hoy!' diye bağırınca bütün koyunlar samanın (Heu) başına koşuyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "werden + sıfat", "rule": "Bir değişimi anlatır: grün werden = yeşermek, warm werden = ısınmak.", "example": "Nach dem Winter wird die Landschaft wieder grün." },
+        { "topic": "Tarihler: am / bis zum", "rule": "Belli bir gün: am 20. März. Bitiş: bis zum 21. Juni.", "example": "Er beginnt am 20. März und dauert bis zum 21. Juni." },
+        { "topic": "nicht mehr", "rule": "'Artık … değil': Man musste nicht mehr … = Artık gerekmiyordu.", "example": "Man musste sich nicht mehr warm anziehen." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wann beginnt der Frühling ungefähr?", "options": ["am 20. März", "am 1. Januar", "am 21. Juni"], "answer": "am 20. März", "explanation": "'Er beginnt ungefähr am 20. März.'", "evidence": [2] },
+        { "id": "R2", "type": "true_false", "prompt": "Im Frühling wachsen und blühen die Pflanzen.", "answer": true, "explanation": "Doğru: 'Im Frühling wachsen und blühen die Pflanzen wieder.'", "evidence": [3] },
+        { "id": "R3", "type": "multiple_choice", "prompt": "Was machen die Bauern im Frühling?", "options": ["Sie mähen die Wiesen und machen Heu.", "Sie ernten Äpfel.", "Sie fahren in den Urlaub."], "answer": "Sie mähen die Wiesen und machen Heu.", "explanation": "'Die Bauern mähen die Wiesen und machen Heu.'", "evidence": [6] },
+        { "id": "R4", "type": "true_false", "prompt": "Im Frühling muss man sich sehr warm anziehen.", "answer": false, "explanation": "Yanlış: Artık kalın giyinmek gerekmiyor.", "evidence": [8] },
+        { "id": "R5", "type": "multiple_choice", "prompt": "Was kommt nach dem Frühling?", "options": ["der Sommer", "der Winter", "der Herbst"], "answer": "der Sommer", "explanation": "'Nach dem Frühling kommt der Sommer.'", "evidence": [11] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „blühen“?", "options": ["çiçek açmak", "solmak", "sulamak"], "answer": "çiçek açmak", "explanation": "blühen = çiçek açmak. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „die Wiese“:", "options": ["die Wiesen", "die Wiese", "die Wiesens"], "answer": "die Wiesen", "explanation": "die Wiese → die Wiesen (-n). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Die Kinder spielen auf der ___. (çayır)", "answer": "Wiese", "accept": ["Wiese"], "explanation": "die Wiese = çayır. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was bedeutet „feiern“?", "options": ["kutlamak", "çalışmak", "uyumak"], "answer": "kutlamak", "explanation": "feiern = kutlamak. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Frühling (Artikel)", "options": ["der", "die", "das"], "answer": "der", "explanation": "Mevsim adları erildir: der Frühling, der Sommer … |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "Nach dem Winter ___ die Landschaft wieder grün.", "options": ["wird", "werden", "ist werden"], "answer": "wird", "explanation": "Tekil özne → wird. |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Der Frühling beginnt ___ 20. März. (edat + artikel)", "answer": "am", "accept": ["am"], "explanation": "Tarihle: am. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Man musste sich ___ mehr warm anziehen.", "options": ["nicht", "kein", "nie"], "answer": "nicht", "explanation": "nicht mehr = artık … değil. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "___ Frühling blühen die Pflanzen.", "options": ["Im", "Am", "Um"], "answer": "Im", "explanation": "Mevsimle 'im'. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Die Bauern ___ Heu. (machen)", "answer": "machen", "accept": ["machen"], "explanation": "sie (çoğul) → machen. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Was machst du gern im Frühling?", "promptTr": "İlkbaharda ne yapmayı seversin?", "sample": "Im Frühling gehe ich gern im Park spazieren." },
+        { "prompt": "Welche Blumen blühen im Frühling in deinem Land?", "promptTr": "Senin ülkende ilkbaharda hangi çiçekler açar?", "sample": "In der Türkei blühen im Frühling Tulpen." },
+        { "prompt": "Feiert man in deinem Land den Frühlingsanfang?", "promptTr": "Senin ülkende baharın gelişi kutlanır mı?", "sample": "Ja, im März feiern viele Menschen Nevruz." }
+      ],
+      "imagePrompt": "Fresh flat illustration of spring: blooming trees and flowers on a green meadow, a sheep with a lamb, a farmer mowing grass and hay bales, people without coats, no text",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Frühling",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/Fr%C3%BChling",
+        "revision": 29301,
+        "author": "MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin büyük ölçüde korundu; 'Die Menschen fanden den Frühling schon immer sehr wichtig' cümlesinden sonraki iki nokta ayrı cümle yapıldı ('Man musste … nicht mehr …').",
+        "'sich ins warme Haus verkriechen' → 'im warmen Haus bleiben'; son üç cümle 'Nach dem Frühling kommt der Sommer, dann der Herbst und der Winter.' olarak birleştirildi; tireli yazım standartlaştırıldı (Jahres-Zeiten → Jahreszeiten).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Frühling", "url": "https://miniklexikon.zum.de/wiki/Fr%C3%BChling", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 29301)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A1-23",
+      "level": "A1",
+      "category": "Eğitim",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Die Bücherei",
+      "titleTr": "Kütüphane",
+      "sentences": [
+        { "de": "Eine Bücherei oder Bibliothek hat sehr viele Bücher.", "tr": "Bir kütüphanede çok sayıda kitap vardır.", "analysis": "Bücherei ve Bibliothek aynı anlamdadır. das Buch → die Bücher." },
+        { "de": "Dort gibt es aber auch Zeitungen, Filme und Musik.", "tr": "Orada gazeteler, filmler ve müzik de bulunur.", "analysis": "es gibt + Akkusativ." },
+        { "de": "Es gibt große und kleine Büchereien.", "tr": "Büyük ve küçük kütüphaneler vardır.", "analysis": "Artikelsiz çoğulda sıfat -e alır: große, kleine." },
+        { "de": "Manche sind nur für Kinder und Familien.", "tr": "Bazıları yalnızca çocuklar ve aileler içindir.", "analysis": "für + Akkusativ." },
+        { "de": "Wer Bücher mitnehmen will, braucht einen Ausweis.", "tr": "Kitap götürmek isteyen kişinin bir karta ihtiyacı vardır.", "analysis": "Wer …, … = …en kişi. der Ausweis → einen Ausweis." },
+        { "de": "Der Ausweis kostet manchmal etwas.", "tr": "Kart bazen ücretlidir.", "analysis": "kosten = …tutmak, ücretli olmak." },
+        { "de": "Mit dem Ausweis darf man Bücher ausleihen.", "tr": "Kartla kitap ödünç alınabilir.", "analysis": "ausleihen = ödünç almak. dürfen + mastar sonda." },
+        { "de": "Man darf sie einige Wochen behalten.", "tr": "Kitaplar birkaç hafta tutulabilir.", "analysis": "sie = die Bücher. einige Wochen = birkaç hafta." },
+        { "de": "Danach bringt man sie zurück.", "tr": "Sonra geri getirilir.", "analysis": "zurückbringen ayrılır: bringt … zurück." },
+        { "de": "Büchereien für Kinder haben oft gemütliche Sessel, Kissen oder Matten.", "tr": "Çocuk kütüphanelerinde çoğu zaman rahat koltuklar, yastıklar ya da minderler olur.", "analysis": "gemütlich = rahat, sıcak." },
+        { "de": "Dort kann man sich zum Lesen hinsetzen.", "tr": "Orada okumak için oturulabilir.", "analysis": "zum Lesen = okumak için. sich hinsetzen = oturmak." },
+        { "de": "Manchmal liest dort jemand Geschichten vor.", "tr": "Bazen orada biri hikâye okur.", "analysis": "vorlesen ayrılır: liest … vor (sesli okumak)." }
+      ],
+      "vocabulary": [
+        { "de": "die Bücherei", "forms": "die Büchereien", "tr": "kütüphane", "example": "Die Bücherei ist am Samstag offen." },
+        { "de": "die Bibliothek", "forms": "die Bibliotheken", "tr": "kütüphane", "example": "Ich lerne in der Bibliothek." },
+        { "de": "das Buch", "forms": "die Bücher", "tr": "kitap", "example": "Das Buch ist spannend." },
+        { "de": "die Zeitung", "forms": "die Zeitungen", "tr": "gazete", "example": "Mein Vater liest jeden Tag die Zeitung." },
+        { "de": "der Film", "forms": "die Filme", "tr": "film", "example": "Der Film ist lustig." },
+        { "de": "mitnehmen", "forms": "er nimmt mit, hat mitgenommen", "tr": "yanında götürmek", "example": "Nimm einen Regenschirm mit!" },
+        { "de": "der Ausweis", "forms": "die Ausweise", "tr": "kimlik, kart", "example": "Bitte zeigen Sie Ihren Ausweis." },
+        { "de": "kosten", "forms": "es kostet, hat gekostet", "tr": "…tutmak, fiyatı olmak", "example": "Was kostet das Buch?" },
+        { "de": "ausleihen", "forms": "er leiht aus, hat ausgeliehen", "tr": "ödünç almak", "example": "Ich leihe zwei Bücher aus." },
+        { "de": "behalten", "forms": "er behält, hat behalten", "tr": "elinde tutmak, saklamak", "example": "Du kannst das Buch behalten." },
+        { "de": "zurückbringen", "forms": "er bringt zurück, hat zurückgebracht", "tr": "geri getirmek", "example": "Ich bringe das Buch morgen zurück." },
+        { "de": "gemütlich", "forms": "", "tr": "rahat, sıcak, samimi", "example": "Das Café ist sehr gemütlich." },
+        { "de": "vorlesen", "forms": "er liest vor, hat vorgelesen", "tr": "sesli okumak", "example": "Die Mutter liest eine Geschichte vor." }
+      ],
+      "mnemonics": [
+        { "de": "ausleihen", "pronunciation": "auslayın", "association": "'aslan'", "story": "Küçük Ali kütüphaneden aslanlar hakkında bir kitap ödünç alıyor (ausleihen) ve bütün hafta aslan gibi kükrüyor." },
+        { "de": "der Ausweis", "pronunciation": "ausvays", "association": "'aus! vay!'", "story": "Görevli 'Kartın (Ausweis) bitmiş!' deyince Mehmet 'Vay!' diye bağırıyor." },
+        { "de": "gemütlich", "pronunciation": "gemüütlih", "association": "'gemi'", "story": "Kütüphanenin çocuk köşesi o kadar rahat (gemütlich) ki minderler sallanan bir geminin güvertesi gibi." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "Ayrılabilen fiiller", "rule": "mitnehmen, ausleihen, zurückbringen, vorlesen: Önek cümlenin sonuna gider. Modal fiille birlikte bitişik kalır.", "example": "Danach bringt man sie zurück." },
+        { "topic": "dürfen", "rule": "İzin bildirir: man darf = …abilir, izin var. Asıl fiil sonda.", "example": "Mit dem Ausweis darf man Bücher ausleihen." },
+        { "topic": "man", "rule": "'Genel olarak insanlar' anlamında; 3. tekil fiil alır ve Türkçeye çoğu zaman edilgen çevrilir.", "example": "Man darf sie einige Wochen behalten." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Was gibt es in einer Bücherei außer Büchern?", "options": ["Zeitungen, Filme und Musik", "Essen und Getränke", "Kleidung"], "answer": "Zeitungen, Filme und Musik", "explanation": "'Dort gibt es aber auch Zeitungen, Filme und Musik.'", "evidence": [2] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Was braucht man, wenn man Bücher mitnehmen will?", "options": ["einen Ausweis", "ein Fahrrad", "einen Computer"], "answer": "einen Ausweis", "explanation": "'Wer Bücher mitnehmen will, braucht einen Ausweis.'", "evidence": [5] },
+        { "id": "R3", "type": "true_false", "prompt": "Der Ausweis ist immer kostenlos.", "answer": false, "explanation": "Yanlış: Kart bazen ücretlidir.", "evidence": [6] },
+        { "id": "R4", "type": "true_false", "prompt": "Man darf die Bücher für immer behalten.", "answer": false, "explanation": "Yanlış: Birkaç hafta tutulur, sonra geri getirilir.", "evidence": [8, 9] },
+        { "id": "R5", "type": "multiple_choice", "prompt": "Was gibt es oft in Büchereien für Kinder?", "options": ["gemütliche Sessel, Kissen oder Matten", "Spielautomaten", "ein Schwimmbad"], "answer": "gemütliche Sessel, Kissen oder Matten", "explanation": "Rahat koltuklar, yastıklar ve minderler.", "evidence": [10] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „ausleihen“?", "options": ["ödünç almak", "satın almak", "hediye etmek"], "answer": "ödünç almak", "explanation": "ausleihen = ödünç almak; kaufen = satın almak; schenken = hediye etmek. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „das Buch“:", "options": ["die Bücher", "die Buche", "die Buchs"], "answer": "die Bücher", "explanation": "das Buch → die Bücher (u → ü + -er). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Mit dem ___ darf man Bücher ausleihen. (kart)", "answer": "Ausweis", "accept": ["Ausweis"], "explanation": "der Ausweis = kimlik, kart. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was bedeutet „vorlesen“?", "options": ["sesli okumak", "yazmak", "dinlemek"], "answer": "sesli okumak", "explanation": "vorlesen = sesli okumak. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Zeitung (Artikel)", "options": ["die", "der", "das"], "answer": "die", "explanation": "-ung ile biten isimler dişildir. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "gap_fill", "prompt": "Danach bringt man die Bücher ___. (zurückbringen)", "answer": "zurück", "accept": ["zurück"], "explanation": "zurückbringen ayrılır: bringt … zurück. |" },
+        { "id": "G2", "type": "multiple_choice", "prompt": "Mit dem Ausweis ___ man Bücher ausleihen.", "options": ["darf", "dürfen", "darfst"], "answer": "darf", "explanation": "man → darf. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Wer Bücher mitnehmen will, braucht ___ Ausweis.", "options": ["einen", "ein", "eine"], "answer": "einen", "explanation": "der Ausweis, Akkusativ → einen. |" },
+        { "id": "G4", "type": "gap_fill", "prompt": "Manchmal ___ dort jemand Geschichten vor. (vorlesen)", "answer": "liest", "accept": ["liest"], "explanation": "vorlesen: er liest … vor (e → ie). |" },
+        { "id": "G5", "type": "multiple_choice", "prompt": "Es gibt ___ und kleine Büchereien.", "options": ["große", "großen", "großer"], "answer": "große", "explanation": "Artikelsiz çoğul, Akkusativ → große. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Gehst du gern in die Bücherei?", "promptTr": "Kütüphaneye gitmeyi sever misin?", "sample": "Ja, ich gehe jeden Samstag in die Bücherei." },
+        { "prompt": "Was liest du gern?", "promptTr": "Ne okumayı seversin?", "sample": "Ich lese gern Krimis und Comics." },
+        { "prompt": "Hat dir jemand als Kind Geschichten vorgelesen?", "promptTr": "Çocukken biri sana hikâye okur muydu?", "sample": "Ja, meine Oma hat mir jeden Abend Märchen vorgelesen." }
+      ],
+      "imagePrompt": "Cozy flat illustration of a public library: tall bookshelves, a counter with a library card, a children's corner with colourful cushions and a librarian reading a story to kids, no readable text",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Bücherei",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/B%C3%BCcherei",
+        "revision": 24183,
+        "author": "MiniKlexikon-Autoren: Michael Schulte, Beat Rüst ve anonim katkıda bulunanlar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin büyük ölçüde korundu; 'Der kann etwas kosten' → 'Der Ausweis kostet manchmal etwas'.",
+        "'Man darf sie also für einige Tage oder Wochen behalten' ve 'Behalten darf man die Bücher nicht' cümleleri sadeleştirildi ('Man darf sie einige Wochen behalten. Danach bringt man sie zurück.').",
+        "Son cümle etken yapıldı ('Manchmal werden auch Geschichten vorgelesen' → 'Manchmal liest dort jemand Geschichten vor').",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Bücherei", "url": "https://miniklexikon.zum.de/wiki/B%C3%BCcherei", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 24183)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A1-24",
+      "level": "A1",
+      "category": "Yiyecek ve içecek",
+      "textType": "Bilgi metni",
+      "origin": "acik-lisans-uyarlama",
+      "titleDe": "Die Tomate",
+      "titleTr": "Domates",
+      "sentences": [
+        { "de": "Die Tomate ist eine Pflanze.", "tr": "Domates bir bitkidir.", "analysis": "die Pflanze → eine Pflanze." },
+        { "de": "Früher wuchs sie nur in Amerika.", "tr": "Eskiden yalnızca Amerika'da yetişirdi.", "analysis": "Präteritum: wachsen → wuchs." },
+        { "de": "Vor vielen hundert Jahren haben Seefahrer sie zu uns gebracht.", "tr": "Yüzlerce yıl önce denizciler onu bize getirdi.", "analysis": "Perfekt: haben … gebracht." },
+        { "de": "Heute essen wir sehr viele Tomaten.", "tr": "Bugün çok domates yiyoruz.", "analysis": "wir essen." },
+        { "de": "Es gibt einige tausend Sorten.", "tr": "Birkaç bin çeşit vardır.", "analysis": "die Sorte → die Sorten." },
+        { "de": "Tomaten wachsen an einem Strauch.", "tr": "Domatesler bir fidede (çalıda) yetişir.", "analysis": "an + Dativ: an einem Strauch." },
+        { "de": "Man bindet ihn an einem Stab fest.", "tr": "Fide bir sopaya bağlanır.", "analysis": "festbinden ayrılır: bindet … fest. ihn = den Strauch." },
+        { "de": "An manchen Zweigen wachsen Blüten.", "tr": "Bazı dallarda çiçekler büyür.", "analysis": "an + Dativ çoğul: an manchen Zweigen." },
+        { "de": "Insekten bringen Pollen von einer Blüte zur anderen.", "tr": "Böcekler polenleri bir çiçekten diğerine taşır.", "analysis": "von … zu … = …den …e." },
+        { "de": "Pollen sind sehr kleine Körnchen, fein wie Staub.", "tr": "Polenler toz gibi ince, çok küçük tanelerdir.", "analysis": "fein wie = … gibi ince." },
+        { "de": "Dann wächst an der Blüte eine Tomate.", "tr": "Sonra çiçeğin yerinde bir domates büyür.", "analysis": "wachsen: es wächst (a → ä)." },
+        { "de": "In den Tomaten sind Samen.", "tr": "Domateslerin içinde tohumlar vardır.", "analysis": "der Samen → die Samen." },
+        { "de": "Wir sehen sie, wenn wir eine Tomate aufschneiden.", "tr": "Bir domatesi kesip açtığımızda onları görürüz.", "analysis": "wenn yan cümlesinde ayrılabilen fiil bitişik ve sonda." },
+        { "de": "Aus den Samen wachsen neue Tomatensträucher.", "tr": "Tohumlardan yeni domates fideleri büyür.", "analysis": "aus + Dativ çoğul." }
+      ],
+      "vocabulary": [
+        { "de": "die Tomate", "forms": "die Tomaten", "tr": "domates", "example": "Ich kaufe ein Kilo Tomaten." },
+        { "de": "die Pflanze", "forms": "die Pflanzen", "tr": "bitki", "example": "Die Pflanze ist groß." },
+        { "de": "wachsen", "forms": "er wächst, ist gewachsen", "tr": "büyümek, yetişmek", "example": "Im Garten wachsen Blumen." },
+        { "de": "die Sorte", "forms": "die Sorten", "tr": "çeşit, tür", "example": "Welche Sorte Äpfel magst du?" },
+        { "de": "der Strauch", "forms": "die Sträucher", "tr": "çalı, fide", "example": "Vor dem Haus steht ein Strauch." },
+        { "de": "der Stab", "forms": "die Stäbe", "tr": "sopa, çubuk", "example": "Der Stab ist aus Holz." },
+        { "de": "der Zweig", "forms": "die Zweige", "tr": "dal", "example": "Der Vogel sitzt auf dem Zweig." },
+        { "de": "die Blüte", "forms": "die Blüten", "tr": "çiçek (bitkideki)", "example": "Die Blüten sind gelb." },
+        { "de": "das Insekt", "forms": "die Insekten", "tr": "böcek", "example": "Die Biene ist ein Insekt." },
+        { "de": "klein", "forms": "", "tr": "küçük", "example": "Die Körnchen sind sehr klein." },
+        { "de": "der Samen", "forms": "die Samen", "tr": "tohum", "example": "Ich pflanze die Samen in die Erde." },
+        { "de": "aufschneiden", "forms": "er schneidet auf, hat aufgeschnitten", "tr": "kesip açmak", "example": "Sie schneidet das Brot auf." }
+      ],
+      "mnemonics": [
+        { "de": "der Strauch", "pronunciation": "ştrauh", "association": "'iştah'", "story": "Domates fidesindeki (Strauch) kıpkırmızı domatesler insanın iştahını kabartıyor." },
+        { "de": "der Samen", "pronunciation": "zaamın", "association": "'saman'", "story": "Çiftçi tohumları (Samen) yanlışlıkla samanın içine düşürüyor ve bütün gün saman yığınında arıyor." },
+        { "de": "die Sorte", "pronunciation": "zorte", "association": "'zorla'", "story": "Pazarcı yüzlerce domates çeşidini (Sorte) müşteriye zorla tattırıyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "Präteritum ve Perfekt", "rule": "Yazıda geçmiş sık Präteritum ile (wuchs), konuşmada Perfekt ile (haben gebracht) anlatılır.", "example": "Früher wuchs sie nur in Amerika." },
+        { "topic": "an + Dativ", "rule": "Bir şeyin üzerinde/yanında (dokunarak) durmak: an einem Strauch, an einem Stab, an manchen Zweigen.", "example": "Tomaten wachsen an einem Strauch." },
+        { "topic": "wenn", "rule": "'Ne zaman ki, …dığında' — yan cümlede fiil sonda.", "example": "Wir sehen sie, wenn wir eine Tomate aufschneiden." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wo wuchs die Tomate früher?", "options": ["nur in Amerika", "nur in Europa", "nur in Afrika"], "answer": "nur in Amerika", "explanation": "'Früher wuchs sie nur in Amerika.'", "evidence": [2] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Wer hat die Tomate zu uns gebracht?", "options": ["Seefahrer", "Bauern", "Kinder"], "answer": "Seefahrer", "explanation": "'haben Seefahrer sie zu uns gebracht.'", "evidence": [3] },
+        { "id": "R3", "type": "true_false", "prompt": "Es gibt nur wenige Sorten Tomaten.", "answer": false, "explanation": "Yanlış: Birkaç bin çeşit var.", "evidence": [5] },
+        { "id": "R4", "type": "multiple_choice", "prompt": "Wer bringt die Pollen von einer Blüte zur anderen?", "options": ["Insekten", "der Regen", "die Menschen"], "answer": "Insekten", "explanation": "'Insekten bringen Pollen von einer Blüte zur anderen.'", "evidence": [9] },
+        { "id": "R5", "type": "true_false", "prompt": "Aus den Samen wachsen neue Tomatensträucher.", "answer": true, "explanation": "Doğru: Tohumlardan yeni fideler büyür.", "evidence": [14] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „der Samen“?", "options": ["tohum", "yaprak", "kök"], "answer": "tohum", "explanation": "der Samen = tohum; das Blatt = yaprak; die Wurzel = kök. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „die Tomate“:", "options": ["die Tomaten", "die Tomates", "die Tomate"], "answer": "die Tomaten", "explanation": "die Tomate → die Tomaten (-n). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Die Biene ist ein ___. (böcek)", "answer": "Insekt", "accept": ["Insekt"], "explanation": "das Insekt = böcek. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "Was bedeutet „die Sorte“?", "options": ["çeşit", "fiyat", "renk"], "answer": "çeşit", "explanation": "die Sorte = çeşit; der Preis = fiyat; die Farbe = renk. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Strauch (Artikel)", "options": ["der", "die", "das"], "answer": "der", "explanation": "der Strauch: eril isim. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "gap_fill", "prompt": "Früher ___ die Tomate nur in Amerika. (wachsen, Präteritum)", "answer": "wuchs", "accept": ["wuchs"], "explanation": "wachsen → wuchs. |" },
+        { "id": "G2", "type": "multiple_choice", "prompt": "Man bindet ihn an einem Stab ___.", "options": ["fest", "an", "auf"], "answer": "fest", "explanation": "festbinden → bindet … fest. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Dann ___ an der Blüte eine Tomate.", "options": ["wächst", "wachst", "wachsen"], "answer": "wächst", "explanation": "es → wächst. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "Wir sehen die Samen, wenn wir eine Tomate ___.", "options": ["aufschneiden", "schneiden auf", "aufschneidet"], "answer": "aufschneiden", "explanation": "Yan cümlede ayrılabilen fiil bitişik ve sonda; wir → aufschneiden. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Seefahrer ___ sie zu uns gebracht. (haben)", "answer": "haben", "accept": ["haben"], "explanation": "Perfekt, çoğul → haben. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Isst du gern Tomaten? Wie?", "promptTr": "Domates yemeyi sever misin? Nasıl?", "sample": "Ja, ich esse gern Tomaten mit Käse zum Frühstück." },
+        { "prompt": "Welches Gemüse kaufst du oft?", "promptTr": "Hangi sebzeyi sık alırsın?", "sample": "Ich kaufe oft Tomaten, Gurken und Paprika." },
+        { "prompt": "Hast du schon einmal etwas im Garten gepflanzt?", "promptTr": "Hiç bahçeye bir şey ektin mi?", "sample": "Ja, ich habe Tomaten und Petersilie auf dem Balkon." }
+      ],
+      "imagePrompt": "Bright flat illustration of a tomato plant tied to a wooden stick, yellow flowers with a bee, red tomatoes and one tomato cut open showing seeds, no text",
+      "source": {
+        "publisher": "MiniKlexikon (ZUM e.V.)",
+        "title": "Tomate",
+        "sourceUrl": "https://miniklexikon.zum.de/wiki/Tomate",
+        "revision": 30333,
+        "author": "MiniKlexikon-Autoren: Beat Rüst, Admin2",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+        "accessedAt": "2026-12-27"
+      },
+      "modifications": [
+        "Metin büyük ölçüde korundu; 'Sie wuchs früher nur in Süd-Amerika' → 'Früher wuchs sie nur in Amerika' (domates Orta ve Güney Amerika kökenlidir).",
+        "'Den muss man an einem Stab fest-binden' → 'Man bindet ihn an einem Stab fest'; polen cümlesi sadeleştirildi.",
+        "Tireli yazımlar standartlaştırıldı (See-Fahrer → Seefahrer, auf-schneiden → aufschneiden, Tomaten-Sträucher → Tomatensträucher).",
+        "Türkçe çeviri, gramer açıklamaları, kelime listesi, alıştırmalar ve hafıza çağrışımları Satzheft tarafından eklendi."
+      ],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [
+        { "publisher": "MiniKlexikon", "title": "Tomate", "url": "https://miniklexikon.zum.de/wiki/Tomate", "sentences": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], "scope": "Bilgiler kaynak maddeyle karşılaştırıldı (sürüm 30333)." }
+      ],
+      "verificationStatus": "Lisans ve kaynak doğrulandı; dil ve didaktik kontrol: uzman incelemesi bekliyor."
+    },
+    {
+      "id": "OK-A1-25",
+      "level": "A1",
+      "category": "Alışveriş",
+      "textType": "Diyalog",
+      "origin": "ozgun-ai",
+      "titleDe": "Auf dem Markt",
+      "titleTr": "Pazarda",
+      "sentences": [
+        { "de": "Verkäufer: Guten Morgen! Was darf es sein?", "tr": "Satıcı: Günaydın! Ne arzu edersiniz?", "analysis": "'Was darf es sein?' satıcıların kalıp sorusudur." },
+        { "de": "Kundin: Guten Morgen! Ich hätte gern ein Kilo Tomaten.", "tr": "Müşteri: Günaydın! Bir kilo domates istiyorum.", "analysis": "Ich hätte gern … = … rica ediyorum (kibar istek)." },
+        { "de": "Verkäufer: Gern. Sonst noch etwas?", "tr": "Satıcı: Tabii. Başka bir şey?", "analysis": "Sonst noch etwas? = Başka bir şey?" },
+        { "de": "Kundin: Ja, zwei Gurken und eine Paprika, bitte.", "tr": "Müşteri: Evet, iki salatalık ve bir biber lütfen.", "analysis": "die Gurke → zwei Gurken." },
+        { "de": "Verkäufer: Rot, gelb oder grün?", "tr": "Satıcı: Kırmızı mı, sarı mı, yeşil mi?", "analysis": "Renk sıfatları: rot, gelb, grün." },
+        { "de": "Kundin: Rot, bitte. Was kosten die Äpfel?", "tr": "Müşteri: Kırmızı lütfen. Elmalar ne kadar?", "analysis": "Was kosten …? (çoğul) / Was kostet …? (tekil)" },
+        { "de": "Verkäufer: Ein Kilo kostet drei Euro.", "tr": "Satıcı: Kilosu üç avro.", "analysis": "ein Kilo → kostet (tekil)." },
+        { "de": "Kundin: Dann nehme ich ein Kilo Äpfel.", "tr": "Müşteri: O zaman bir kilo elma alıyorum.", "analysis": "dann = o zaman. nehmen: ich nehme." },
+        { "de": "Verkäufer: Möchten Sie auch Erdbeeren? Sie sind heute sehr süß.", "tr": "Satıcı: Çilek de ister misiniz? Bugün çok tatlılar.", "analysis": "möchten = istemek (kibar)." },
+        { "de": "Kundin: Nein, danke. Das ist alles.", "tr": "Müşteri: Hayır, teşekkürler. Hepsi bu kadar.", "analysis": "Das ist alles = Hepsi bu." },
+        { "de": "Verkäufer: Das macht zusammen neun Euro fünfzig.", "tr": "Satıcı: Hepsi dokuz avro elli ediyor.", "analysis": "Das macht … = Tutarı …" },
+        { "de": "Kundin: Hier sind zehn Euro.", "tr": "Müşteri: Buyurun, on avro.", "analysis": "Hier sind … = Buyurun …" },
+        { "de": "Verkäufer: Und fünfzig Cent zurück. Vielen Dank und schönes Wochenende!", "tr": "Satıcı: Elli sent de para üstü. Çok teşekkürler, iyi hafta sonları!", "analysis": "zurück = para üstü." }
+      ],
+      "vocabulary": [
+        { "de": "der Markt", "forms": "die Märkte", "tr": "pazar", "example": "Am Samstag gehe ich auf den Markt." },
+        { "de": "der Verkäufer", "forms": "die Verkäufer", "tr": "satıcı", "example": "Der Verkäufer ist sehr nett." },
+        { "de": "die Kundin", "forms": "die Kundinnen", "tr": "(kadın) müşteri", "example": "Die Kundin bezahlt." },
+        { "de": "das Kilo", "forms": "die Kilos", "tr": "kilo", "example": "Ein Kilo Kartoffeln, bitte." },
+        { "de": "die Gurke", "forms": "die Gurken", "tr": "salatalık", "example": "Die Gurke ist grün." },
+        { "de": "die Paprika", "forms": "die Paprikas", "tr": "biber", "example": "Ich koche mit Paprika." },
+        { "de": "der Apfel", "forms": "die Äpfel", "tr": "elma", "example": "Der Apfel ist rot." },
+        { "de": "die Erdbeere", "forms": "die Erdbeeren", "tr": "çilek", "example": "Erdbeeren sind süß." },
+        { "de": "kosten", "forms": "es kostet, hat gekostet", "tr": "…tutmak", "example": "Was kostet das?" },
+        { "de": "nehmen", "forms": "er nimmt, hat genommen", "tr": "almak", "example": "Ich nehme den Kaffee." },
+        { "de": "süß", "forms": "", "tr": "tatlı", "example": "Die Kirschen sind sehr süß." },
+        { "de": "zusammen", "forms": "", "tr": "birlikte, toplam", "example": "Das macht zusammen zehn Euro." }
+      ],
+      "mnemonics": [
+        { "de": "die Gurke", "pronunciation": "gurke", "association": "'gurk gurk'", "story": "Satıcı salatalıkları (Gurken) tartarken terazi 'gurk gurk' diye ses çıkarıyor." },
+        { "de": "die Erdbeere", "pronunciation": "eertbeere", "association": "'er de bere'", "story": "Pazarcı erkenden bere takmış; berenin üstünde kocaman bir çilek (Erdbeere) duruyor." },
+        { "de": "zusammen", "pronunciation": "tsuzamın", "association": "'su, zaman'", "story": "Su da, zaman da, para da… Satıcı her şeyi birlikte (zusammen) hesaplayıp hepsini tek fişe yazıyor." }
+      ],
+      "grammarAnalysis": [
+        { "topic": "Kibar istek: Ich hätte gern … / Ich möchte …", "rule": "Alışverişte kibar istek kalıpları. Ardından Akkusativ gelir.", "example": "Ich hätte gern ein Kilo Tomaten." },
+        { "topic": "Fiyat sorma", "rule": "Tekil: Was kostet die Gurke? Çoğul: Was kosten die Äpfel? Ödeme: Das macht … Euro.", "example": "Was kosten die Äpfel?" },
+        { "topic": "Miktar + isim", "rule": "ein Kilo Tomaten, zwei Gurken, eine Paprika: ölçüden sonra artikel kullanılmaz.", "example": "Dann nehme ich ein Kilo Äpfel." }
+      ],
+      "readingQuestions": [
+        { "id": "R1", "type": "multiple_choice", "prompt": "Wie viele Tomaten kauft die Kundin?", "options": ["ein Kilo", "zwei Kilo", "ein halbes Kilo"], "answer": "ein Kilo", "explanation": "'Ich hätte gern ein Kilo Tomaten.'", "evidence": [2] },
+        { "id": "R2", "type": "multiple_choice", "prompt": "Welche Farbe hat die Paprika?", "options": ["rot", "grün", "gelb"], "answer": "rot", "explanation": "'Rot, bitte.'", "evidence": [5, 6] },
+        { "id": "R3", "type": "multiple_choice", "prompt": "Was kostet ein Kilo Äpfel?", "options": ["drei Euro", "neun Euro fünfzig", "zehn Euro"], "answer": "drei Euro", "explanation": "'Ein Kilo kostet drei Euro.'", "evidence": [7] },
+        { "id": "R4", "type": "true_false", "prompt": "Die Kundin kauft auch Erdbeeren.", "answer": false, "explanation": "Yanlış: 'Nein, danke. Das ist alles.'", "evidence": [9, 10] },
+        { "id": "R5", "type": "true_false", "prompt": "Die Kundin bekommt fünfzig Cent zurück.", "answer": true, "explanation": "Doğru: On avro verip elli sent para üstü alıyor.", "evidence": [12, 13] }
+      ],
+      "vocabularyExercises": [
+        { "id": "V1", "type": "multiple_choice", "prompt": "Was bedeutet „die Gurke“?", "options": ["salatalık", "havuç", "patlıcan"], "answer": "salatalık", "explanation": "die Gurke = salatalık; die Karotte = havuç; die Aubergine = patlıcan. |" },
+        { "id": "V2", "type": "multiple_choice", "prompt": "Plural von „der Apfel“:", "options": ["die Äpfel", "die Apfels", "die Apfeln"], "answer": "die Äpfel", "explanation": "der Apfel → die Äpfel (a → ä). |" },
+        { "id": "V3", "type": "gap_fill", "prompt": "Die Erdbeeren sind heute sehr ___. (tatlı)", "answer": "süß", "accept": ["süß"], "explanation": "süß = tatlı; sauer = ekşi. |" },
+        { "id": "V4", "type": "multiple_choice", "prompt": "„Sonst noch etwas?“ bedeutet:", "options": ["Başka bir şey?", "Ne kadar?", "Hepsi bu mu?"], "answer": "Başka bir şey?", "explanation": "Satıcının kalıp sorusu. |" },
+        { "id": "V5", "type": "multiple_choice", "prompt": "___ Markt (Artikel)", "options": ["der", "die", "das"], "answer": "der", "explanation": "der Markt: eril isim. |" }
+      ],
+      "grammarExercises": [
+        { "id": "G1", "type": "multiple_choice", "prompt": "Was ___ die Äpfel?", "options": ["kosten", "kostet", "kostest"], "answer": "kosten", "explanation": "Çoğul özne → kosten. |" },
+        { "id": "G2", "type": "gap_fill", "prompt": "Dann ___ ich ein Kilo Äpfel. (nehmen)", "answer": "nehme", "accept": ["nehme"], "explanation": "ich → nehme. |" },
+        { "id": "G3", "type": "multiple_choice", "prompt": "Ich hätte gern ___ Kilo Tomaten.", "options": ["ein", "einen", "eine"], "answer": "ein", "explanation": "das Kilo → ein Kilo. |" },
+        { "id": "G4", "type": "multiple_choice", "prompt": "___ Sie auch Erdbeeren?", "options": ["Möchten", "Möchtest", "Möchte"], "answer": "Möchten", "explanation": "Sie (kibar) → möchten. |" },
+        { "id": "G5", "type": "gap_fill", "prompt": "Das ___ zusammen neun Euro fünfzig. (machen)", "answer": "macht", "accept": ["macht"], "explanation": "das → macht. |" }
+      ],
+      "speakingExercises": [
+        { "prompt": "Gehst du gern auf den Markt?", "promptTr": "Pazara gitmeyi sever misin?", "sample": "Ja, am Samstag kaufe ich auf dem Markt Obst und Gemüse." },
+        { "prompt": "Was kaufst du oft?", "promptTr": "Sık ne alırsın?", "sample": "Ich kaufe oft Tomaten, Brot und Käse." },
+        { "prompt": "Was kostet ein Kilo Tomaten in deiner Stadt?", "promptTr": "Şehrinde bir kilo domates ne kadar?", "sample": "Ein Kilo Tomaten kostet ungefähr zwei Euro." }
+      ],
+      "imagePrompt": "Colourful flat illustration of a weekly market stall with vegetables and fruit, a friendly vendor weighing tomatoes, a customer with a basket paying with coins, no readable text or price tags",
+      "source": null,
+      "modifications": [],
+      "license": "CC BY-SA 4.0",
+      "factChecks": [],
+      "verificationStatus": "Yapay zekâ ile yazılmış özgün metin; kişiler ve olaylar kurgusal. Dil kontrolü: uzman incelemesi bekliyor."
     }
   ]
 }
