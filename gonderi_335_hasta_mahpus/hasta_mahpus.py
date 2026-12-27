@@ -63,7 +63,7 @@ def window(t):
     k = min(int(t * FPS), NFR - 1); im = Image.open(f'{SC}/{k + 1:05d}.jpg').convert('RGB')
     st, _ = src_time(t); kz = ap(st, 36, 8)
     bx = (int(550 + (600 - 550) * kz), int(380 + (475 - 380) * kz), int(740 + (890 - 740) * kz), int(515 + (680 - 515) * kz))   # kürsüdeki fotoğraf bulanıklaştırılır
-    im.paste(im.crop(bx).filter(ImageFilter.GaussianBlur(18)), bx[:2])
+    # kürsüdeki fotoğraf artık bulanıklaştırılmıyor (kullanıcı isteği: yüz görünsün, isim geçmesin)
     return im, im.crop(crop_for(st)).resize((WS, WS), Image.LANCZOS)
 
 def ecg(d, t, y0, amp, col):

@@ -130,7 +130,7 @@ def clip_frame(i, k):
     if c['sp'] == 'kanko':   # kürsüdeki fotoğraf bulanık
         kz = ap(st, 36, 8)
         bx = (int(550 + 50 * kz), int(380 + 95 * kz), int(740 + 150 * kz), int(515 + 165 * kz))
-        im.paste(im.crop(bx).filter(ImageFilter.GaussianBlur(18)), bx[:2])
+        pass   # fotoğraf bulanıklaştırılmıyor (kullanıcı isteği)
     return im.crop(crop_box(c['sp'], st))
 @lru_cache(16)
 def avatar(sp, s=86):
