@@ -205,6 +205,18 @@ Teknik plan ve kurulum adımları: [`sunucu/ogretmen/README.md`](sunucu/ogretmen
 
 ---
 
+## Sınav bölümü, adım 1 · v158
+
+- Sınav kartı ve "Hemen soru çöz" (`sinavev.js`), Bugün ekranında ve Sınav bölümünde.
+- Düzeltilen eski hata: DTZ Lesen Teil 2 ilanlarında şıklar karışıyordu, açıklama ise a/b harfini söylüyordu. Sıra artık sabit (`sinav2.js`).
+- Sıradaki: Goethe B1 Lesen ve Hören içeriği (adım 2), daha çok DTZ seti (adım 3).
+
+### Çözülmeyenler
+- Goethe B1 Lesen ve Hören içeriği yok. DTZ havuzu 50 okuma ve 40 dinleme sorusudur; çok çözen kişide sorular tekrar eder.
+- Dinleme, cihazın seslendirmesiyle okunur; kayıtlı ses yok. Gerçek telefonda denenmedi.
+
+---
+
 ## Testleri çalıştırma
 
 Şu altı test veri dosyalarını yerinde yeniden üretir; birbirleriyle ya da başka testlerle aynı anda çalıştırılmamalı: `b1deneme`, `gramer-ek`, `gramer-katalog`, `hikaye-pilot`, `okuma`, `soru-bankasi`.

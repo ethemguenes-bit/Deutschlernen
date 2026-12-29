@@ -61,6 +61,7 @@ function viewHome() {
   const T = GK.topics.filter(t => t.lv === P.lvl), td = T.filter(gkDone).length, tum = GK.topics.filter(gkDone).length;
   const edit = first || bgEdit ? `<div class="bgset"><span>Hedef seviyen</span>${pills('data-bglvl', BG_LVL.map(l => [l, l]), P.lvl)}<span>Günde kaç dakika?</span>${pills('data-bgmin', BG_MIN.map(m => [String(m), m + ' dk']), String(P.min))}<span>Neye öncelik verelim?</span>${pills('data-bgon', GP_ON, P.on)}</div>` : '';
   return `<section class="hhero"><img src="rehber/img/ui/brandenburger-tor.jpg" alt="" decoding="async"><div><b>Hedefin <u>${esc(P.lvl)}</u></b><span>Günde ${P.min} dakika</span></div></section>
+    ${viewSe()}
     <section class="bgcard gpcard" aria-label="Bugünkü plan"><div class="bgtop"><div><h2>${hep ? 'Bugünkü hedef tamam' : 'Bugünkü planın'}</h2><p>${ok} / ${L.length} adım · ${P.min} dakika</p></div>${first ? '' : `<button class="bgedit" data-act="bgedit" aria-expanded="${bgEdit}">Ayarla ▾</button>`}</div>
       ${edit}${gpListe(L)}${hep ? '<button class="btn wide" data-act="bgmore">5 dakika daha kart çalış</button>' : gpDevam(L)}</section>
     ${ksDavet()}

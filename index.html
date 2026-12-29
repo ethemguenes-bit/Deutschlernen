@@ -574,6 +574,9 @@ button.a3task{width:100%;font:inherit;color:var(--ink);text-align:left}button.a3
 @keyframes a2w{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
 .a2aud small{display:block;font-size:12px;opacity:.9;margin-top:4px}.a2aud .sp{margin-left:auto;font:inherit;font-size:12px;font-weight:800;border:0;color:inherit;background:rgba(255,255,255,.2);padding:6px 9px;border-radius:8px}
 .a2qq{display:flex;flex-direction:column;gap:8px}
+.setiles{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.setiles .tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 2px;min-width:0;border:1px solid var(--line);border-radius:12px;background:var(--sheet);color:var(--ink);font:inherit;text-align:center}
+.setiles .tile b{font-size:12.5px}.setiles .tile small{font-size:11.5px;color:var(--ink-soft)}.setiles .tile:disabled{border-style:dashed}@media(max-width:359px){.setiles{grid-template-columns:1fr 1fr}}
+.secard input[type=date]{width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--sheet);color:var(--ink);font:inherit}
 .a2q{margin:0;font-family:var(--f-sent);font-size:17.5px;line-height:1.35;font-weight:600;color:var(--ink)}
 .a2opt{display:flex;align-items:center;gap:10px;width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:14px;background:var(--sheet);color:var(--ink);font:inherit;font-size:15px;text-align:left}
 .a2opt.ad{font-size:13.5px;line-height:1.45;align-items:flex-start}
@@ -686,8 +689,8 @@ header.top .hleft{flex:1 1 auto;overflow:hidden}.hchips{flex:none}
 .hhero b u{text-decoration:none;background:linear-gradient(transparent 78%,var(--gold) 78%,var(--gold) 92%,transparent 92%)}
 .hhero span{display:block;font-size:12.5px;color:var(--ink-soft);margin-top:6px}
 @media (min-width:700px){.hhero{height:140px;margin-inline:0;border-radius:0 0 20px 20px;border:1px solid var(--line);border-top:0}.hhero b{font-size:30px}.hhero b br{display:none}.hhero div{padding:28px 24px;width:58%}}
-.gpcard h2{margin:0;font-size:19px;text-transform:none;letter-spacing:0;color:var(--ink)}.gpcard .bgtop p{margin:2px 0 0}
-.home .gpcard{margin-top:-38px;position:relative;z-index:2}
+.gpcard h2,.secard h2{margin:0;font-size:19px;text-transform:none;letter-spacing:0;color:var(--ink)}.gpcard .bgtop p,.secard .bgtop p{margin:2px 0 0}
+.home .secard{margin-top:-38px;position:relative;z-index:2}
 .gplist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}.gplist li+li{border-top:1px solid var(--line)}
 .gpst{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;padding:8px 0;border:0;background:none;color:var(--ink);font:inherit;text-align:left}
 .gpst>i{width:36px;height:36px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--accent-bg);font-style:normal;font-size:17px}
@@ -1219,43 +1222,44 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script><script src="rehber/kelimebild3.js"></script>
-<script src="blocks.js?v=157"></script>
-<script src="kilavuz.js?v=157"></script>
-<script src="insa.js?v=157"></script>
-<script src="poliglot.js?v=157"></script>
-<script src="onek.js?v=157"></script>
-<script src="hikaye.js?v=157"></script>
-<script src="hikayedizin.js?v=157"></script>
-<script src="gramerkatalog.js?v=157"></script>
-<script src="tekrar.js?v=157"></script>
-<script src="besser.js?v=157"></script>
-<script src="kelimeek.js?v=157"></script>
-<script src="kelimeses.js?v=157"></script>
-<script src="cumleses.js?v=157"></script>
-<script src="ileri.js?v=157"></script>
-<script src="film.js?v=157"></script>
-<script src="sorudizin.js?v=157"></script>
-<script src="sorular.js?v=157"></script>
-<script src="bugun.js?v=157"></script>
-<script src="gunplan.js?v=157"></script>
-<script src="hata.js?v=157"></script>
-<script src="kisisel.js?v=157"></script>
-<script src="meslekveri.js?v=157"></script>
-<script src="meslek.js?v=157"></script>
-<script src="hafizaveri.js?v=157"></script>
-<script src="hafiza.js?v=157"></script>
-<script src="ogretmen.js?v=157"></script>
-<script src="erisim.js?v=157"></script>
-<script src="menu.js?v=157"></script>
-<script src="sinav2veri.js?v=157"></script>
-<script src="sinav2.js?v=157"></script>
-<script src="denemeveri.js?v=157"></script>
-<script src="sinav3.js?v=157"></script>
-<script src="telcsb.js?v=157"></script>
-<script src="b1denemeveri.js?v=157"></script>
-<script src="b1deneme.js?v=157"></script>
-<script src="gramerekdizin.js?v=157"></script>
-<script src="gramerek.js?v=157"></script>
+<script src="blocks.js?v=158"></script>
+<script src="kilavuz.js?v=158"></script>
+<script src="insa.js?v=158"></script>
+<script src="poliglot.js?v=158"></script>
+<script src="onek.js?v=158"></script>
+<script src="hikaye.js?v=158"></script>
+<script src="hikayedizin.js?v=158"></script>
+<script src="gramerkatalog.js?v=158"></script>
+<script src="tekrar.js?v=158"></script>
+<script src="besser.js?v=158"></script>
+<script src="kelimeek.js?v=158"></script>
+<script src="kelimeses.js?v=158"></script>
+<script src="cumleses.js?v=158"></script>
+<script src="ileri.js?v=158"></script>
+<script src="film.js?v=158"></script>
+<script src="sorudizin.js?v=158"></script>
+<script src="sorular.js?v=158"></script>
+<script src="bugun.js?v=158"></script>
+<script src="gunplan.js?v=158"></script>
+<script src="hata.js?v=158"></script>
+<script src="kisisel.js?v=158"></script>
+<script src="meslekveri.js?v=158"></script>
+<script src="meslek.js?v=158"></script>
+<script src="hafizaveri.js?v=158"></script>
+<script src="hafiza.js?v=158"></script>
+<script src="ogretmen.js?v=158"></script>
+<script src="erisim.js?v=158"></script>
+<script src="menu.js?v=158"></script>
+<script src="sinav2veri.js?v=158"></script>
+<script src="sinav2.js?v=158"></script>
+<script src="denemeveri.js?v=158"></script>
+<script src="sinav3.js?v=158"></script>
+<script src="telcsb.js?v=158"></script>
+<script src="b1denemeveri.js?v=158"></script>
+<script src="b1deneme.js?v=158"></script>
+<script src="sinavev.js?v=158"></script>
+<script src="gramerekdizin.js?v=158"></script>
+<script src="gramerek.js?v=158"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5805,7 +5809,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v157';
+const APP_VER = 'v158';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -6587,7 +6591,7 @@ function speakTts(text, rate) {
 }
 
 /* ---------- rendering ---------- */
-const TAB_PARENT = { bugun: 'study', ogretmen: 'pratik', meslek: 'pratik', meslekm: 'meslek', mesdia: 'meslekm', hafiza: 'pratik', hafizak: 'hafiza', hafizat: 'hafiza', hatak: 'hata', tespit: 'hedef', gunsoru: 'study', b2schmod: 'sinavb2', c1schmod: 'sinavc1', dtzdeneme: 'dtz', dtzdq: 'dtzdeneme', dtzdres: 'dtzdeneme', puanhesap: 'dtz', goetheschmod: 'goetheschreib', goetheschmodq: 'goetheschmod', dtzhoren: 'dtz', dtzlesen: 'dtz', dtzhq: 'dtzhoren', dtzlq: 'dtzlesen', dtzrueck: 'dtzsprech', dtzrueckq: 'dtzrueck', goethemein: 'goetheschreib', goethemeinq: 'goethemein', goethepraes: 'goethesprech', goethepraesq: 'goethepraes', goetherm: 'goethesprech', dtz: 'study', dtzschreib: 'dtz', dtzsprech: 'dtz', goethe: 'study', goetheschreib: 'goethe', goethesprech: 'goethe', gramer: 'study', sinavb2: 'study', sinavc1: 'study', besser: 'kelime', besserk: 'besser', bessert: 'besserk', bessers: 'besserk', onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', film: 'cumle', soru: 'study', sorut: 'soru', read: 'study', game: 'kelime' };
+const TAB_PARENT = { bugun: 'study', hq: 'study', ogretmen: 'pratik', meslek: 'pratik', meslekm: 'meslek', mesdia: 'meslekm', hafiza: 'pratik', hafizak: 'hafiza', hafizat: 'hafiza', hatak: 'hata', tespit: 'hedef', gunsoru: 'study', b2schmod: 'sinavb2', c1schmod: 'sinavc1', dtzdeneme: 'dtz', dtzdq: 'dtzdeneme', dtzdres: 'dtzdeneme', puanhesap: 'dtz', goetheschmod: 'goetheschreib', goetheschmodq: 'goetheschmod', dtzhoren: 'dtz', dtzlesen: 'dtz', dtzhq: 'dtzhoren', dtzlq: 'dtzlesen', dtzrueck: 'dtzsprech', dtzrueckq: 'dtzrueck', goethemein: 'goetheschreib', goethemeinq: 'goethemein', goethepraes: 'goethesprech', goethepraesq: 'goethepraes', goetherm: 'goethesprech', dtz: 'study', dtzschreib: 'dtz', dtzsprech: 'dtz', goethe: 'study', goetheschreib: 'goethe', goethesprech: 'goethe', gramer: 'study', sinavb2: 'study', sinavc1: 'study', besser: 'kelime', besserk: 'besser', bessert: 'besserk', bessers: 'besserk', onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', film: 'cumle', soru: 'study', sorut: 'soru', read: 'study', game: 'kelime' };
 Object.assign(TAB_PARENT, { gek: 'read', gekd: 'gek', b1d: 'study', b1dq: 'b1d', b1dres: 'b1d', sinavb2: 'goetheh', sinavc1: 'goetheh', telcb2: 'telc', telcc1: 'telc', telca2b1: 'telc', telcsb: 'telcb2', telcsbq: 'telcsb', sinavperf: 'study', mektup: 'study', yol: 'study', fiil: 'study', konus: 'study', tekrarm: 'study', goetheh: 'study', telc: 'study', pol: 'yol', onek: 'fiil', goethe: 'goetheh' });
 /* v151: üst ekranlar beş ana bölüme bağlı (MENU, menu.js) */
 Object.assign(TAB_PARENT, { soru: 'read', kelime: 'pratik', fiil: 'pratik', onek: 'pratik', pol: 'pratik', konus: 'pratik', cumle: 'pratik', blok: 'pratik', quiz: 'cumle',
@@ -6699,6 +6703,7 @@ function ekranCiz() {
   else if (tab === 'hafizak') v.innerHTML = viewHafizaK();
   else if (tab === 'hafizat') v.innerHTML = viewHafizaT();
   else if (tab === 'gunsoru') v.innerHTML = viewGunSoru();
+  else if (tab === 'hq') v.innerHTML = viewHq();
   else if (tab === 'ilerleme') v.innerHTML = viewIlerleme();
   else v.innerHTML = viewSettings();
   afterRender();
@@ -8693,6 +8698,7 @@ document.addEventListener('click', e => {
   if (sbHandle(t, t.dataset.act)) return;
   if (b1dHandle(t, t.dataset.act)) return;
   if (gekHandle(t, t.dataset.act)) return;
+  if (seHandle(t, t.dataset.act)) return;
   if (s3Handle(t, t.dataset.act)) return;
   if (s2Handle(t, t.dataset.act)) return;
   if (t.dataset.gde || t.dataset.gtr) { gameTap(t); return; }

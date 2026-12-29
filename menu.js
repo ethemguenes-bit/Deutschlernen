@@ -59,7 +59,7 @@ function navKok() {
   return 'study';
 }
 function navGit(k) {
-  bgMicStop(); hideWord(); stopStory(); gkFrom = gkFromT = null;
+  s2Stop(); bgMicStop(); hideWord(); stopStory(); gkFrom = gkFromT = null;
   if (k === 'gram') { tab = 'read'; learnSub = 'grammar'; reader = null; lesson = null; gkPr = null; gkTopic = null; } else tab = k;
   render(); $('#main').scrollTop = 0;
 }
@@ -70,6 +70,7 @@ function viewMerkez(k) {
   const rows = m.items.map(x => { const p = x[0] === 'kartlar' ? (st.kelime.cards ? st.kelime.cards + ' kart' : '') : P[x[0]] != null ? '%' + P[x[0]] : '';
     return `<button class="exrow" ${menuAt(x)}><span class="e" aria-hidden="true">${x[1]}</span><span class="l">${x[2]}${x[5] ? `<br><span class="muted small">${x[5]}</span>` : ''}</span><small>${p}</small>${CHEV}</button>`; }).join('');
   let bas = '', son = '';
+  if (k === 'sinavm') bas = viewSe();
   if (k === 'sinavm') son = H('Deneme sınavları') + exRow('🇩🇪', 'DTZ deneme sınavı · 4 bölüm', 'go:dtzdeneme') + exRow('🎓', 'Goethe B1 · yalnız Schreiben modülü', 'go:goetheschmod', '60 dk') + exRow('📘', 'Goethe B2 · yalnız Schreiben modülü', 'go:b2schmod', '75 dk') + exRow('📕', 'Goethe C1 · yalnız Schreiben modülü', 'go:c1schmod', '75 dk')
     + `<p class="exnote">Bu uygulamadaki görevler ve denemeler resmî sınav sorusu değildir. telc için deneme sınavı henüz yok.</p>`;
   if (k === 'profil') bas = `<div class="tiles"><div class="tile"><strong>${streak()}</strong><span>gün seri</span></div><div class="tile"><strong>${GK.topics.filter(gkDone).length}</strong><span>/ ${GK.topics.length} gramer konusu çalışıldı</span></div><div class="tile"><strong>${st.kelime.n}</strong><span>kelime çalışıldı</span></div><div class="tile"><strong>${st.cumle.n}</strong><span>cümle öğrenildi</span></div></div>`;

@@ -42,7 +42,7 @@ function s2Start(kind, set, mode, teile, dn) {
   const D = dn != null ? window.DTZ_DN[dn][kind] : s2Data(kind)[set], steps = [], ord = {};
   teile.forEach(ti => { const t = D.teile[ti]; t.items.forEach((it, ii) => { steps.push({ ti, ii }); it.qs.forEach((q, qi) => {
     const n = q.rf ? 2 : (q.o || t.m).length, id = [...Array(n).keys()];
-    ord[`${ti}.${ii}.${qi}`] = q.rf || t.m || t.typ === 'yn' ? id : t.typ === 'board' ? s2Shuf([0, 1]).concat(2) : s2Shuf(id);
+    ord[`${ti}.${ii}.${qi}`] = q.rf || t.m || t.typ === 'yn' || t.typ === 'ads' ? id /* ilanlarda açıklama a/b harfini söyler: sıra sabit */ : t.typ === 'board' ? s2Shuf([0, 1]).concat(2) : s2Shuf(id);
   }); }); });
   S2 = { kind, set, dn: dn != null ? dn : null, mode, teile, steps, ord, i: 0, ans: {}, plays: {}, slow: false, playing: null, done: false, end: mode === 'e' && kind === 'l' ? Date.now() + (teile.length > 1 ? 45 : 9 * teile.length) * 60000 : 0 };
   tab = dn != null ? 'dtzdq' : kind === 'h' ? 'dtzhq' : 'dtzlq'; render(); $('#main').scrollTop = 0;
