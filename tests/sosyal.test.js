@@ -3,10 +3,10 @@
 const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path'), assert = require('assert'), os = require('os');
 const ROOT = path.join(__dirname, '..', 'sosyal'), PW = 'cok-gizli-ana-sifre', tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'kasa-'));
 const T = { '.html': 'text/html', '.js': 'text/javascript', '.png': 'image/png', '.webmanifest': 'application/manifest+json' };
-const srv = http.createServer((q, r) => { let f = q.url.split('?')[0].slice(1) || 'index.html'; f = path.join(ROOT, path.basename(f)); if (!fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': T[path.extname(f)] }); r.end(fs.readFileSync(f)); });
+const srv = http.createServer((q, r) => { let f = path.join(ROOT, '..', path.normalize(q.url.split('?')[0]).replace('sosyal/barkod-ocr', 'barkod/ocr')); if (f.endsWith('/')) f += 'index.html'; if (!fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': T[path.extname(f)] }); r.end(fs.readFileSync(f)); });
 const dump = () => new Promise(ok => { const o = indexedDB.open('sosyal-kasa'); o.onsuccess = async () => { const d = o.result, all = {}; for (const s of ['meta', 'records', 'media']) all[s] = await new Promise(k => { const g = d.transaction(s).objectStore(s).getAll(); g.onsuccess = () => k(g.result); }); d.close(); const dec = u => new TextDecoder('latin1').decode(u); ok({ n: all.records.length, m: all.media.length, text: all.records.map(dec).join('') + all.media.map(dec).join('') + JSON.stringify(all.meta) }); }; });
 (async () => {
-  await new Promise(k => srv.listen(0, '127.0.0.1', k)); const URL_ = `http://127.0.0.1:${srv.address().port}/`;
+  await new Promise(k => srv.listen(0, '127.0.0.1', k)); const URL_ = `http://127.0.0.1:${srv.address().port}/sosyal/`;
   const b = await chromium.launch(), errs = [];
   const open = async o => { const c = await b.newContext({ acceptDownloads: true, permissions: ['clipboard-read', 'clipboard-write'], ...o }), p = await c.newPage(); p.setDefaultTimeout(10000); p.on('pageerror', e => errs.push(e.message)); p.on('console', m => m.type() === 'error' && errs.push(m.text())); await p.goto(URL_); return p; };
   const shot = (p, n) => process.env.SHOT && p.screenshot({ path: path.join(process.env.SHOT, n + '.png') });
@@ -61,6 +61,12 @@ const dump = () => new Promise(ok => { const o = indexedDB.open('sosyal-kasa'); 
     await w.click('[data-tab=settings]'); await w.evaluate(() => { T.yes = false; }); await w.click('#main [data-act=backup]'); await w.waitForTimeout(500); assert(!await w.evaluate(() => T.done)); await w.evaluate(() => { T.yes = true; });
     await w.click('#main [data-act=backup]'); await w.getByText('Yedek kaydedildi').waitFor(); const ab = path.join(tmp, 'a.kasa'); fs.writeFileSync(ab, Buffer.from(await w.evaluate(() => btoa(T.o.join(''))), 'base64'));
     await res(ab, PW); await q.locator('#app').waitFor(); await q.click('[data-tab=accounts]'); assert.equal(await q.locator('.acc').count(), 2);
+    // Görselden ekle: uydurma adreslerle çizilmiş hesap listesi okunur; aynı görsel ikinci kez seçilince kayıtlılar işaretsiz gelir
+    const M = [['Ayşe Günes', 'aysegunes40@example.com'], ['misafir oyun', '66oyunoyun@example.com'], ['Kitap Kulübü', 'kitap.kulubu@example.com']], im = path.join(tmp, 'liste.png'), ip = await b.newPage({ viewport: { width: 1080, height: 700 } });
+    await ip.setContent(`<body style="margin:0;font-family:sans-serif;background:#fff">${M.map(([a, m], i) => `<div style="padding:26px 40px 26px 170px;position:relative;border-bottom:6px solid #eef"><i style="position:absolute;left:46px;top:40px;width:80px;height:80px;border-radius:50%;background:#1a62c6"></i><div style="font-size:40px">${a}</div><div style="font-size:34px;color:#555">${m}<span style="position:absolute;right:40px">${i + 11}</span></div></div>`).join('')}`); await ip.screenshot({ path: im }); await ip.close();
+    await w.click('[data-tab=accounts]'); await w.setInputFiles('#ocrFile', im); await w.locator('#om2').waitFor({ timeout: 60000 }); await shot(w, 'tel-gorsel'); assert.deepEqual(await w.locator('[id^=om]').evaluateAll(l => l.map(x => x.value)), M.map(m => m[1])); assert.deepEqual(await w.locator('[id^=on]').evaluateAll(l => l.map(x => x.value)), M.map(m => m[0]));
+    assert(await w.evaluate(() => document.querySelector('#dlg').scrollWidth <= document.querySelector('#dlg').clientWidth)); await w.click('#fGo'); await w.locator('#dlg').waitFor({ state: 'hidden' }); assert.equal(await w.locator('.acc').count(), 5);
+    await w.setInputFiles('#ocrFile', im); await w.locator('#ok2').waitFor({ timeout: 60000 }); assert.equal(await w.locator('#dlg input:checked').count(), 0); await act(w, 'close'); await w.click('#ask .go');
     // Silme
     await p.click('[data-tab=settings]'); await act(p, 'wipe'); await p.fill('#ask input', PW + '2'); await p.click('#ask .go'); await p.locator('#pw2').waitFor(); x = await p.evaluate(dump); assert.equal(x.n + x.m, 0);
     assert.deepEqual(errs.filter(e => !/^Error: (Bu dosya sağlam|Ana şifre yanlış)/.test(e)), []); // beklenen iki hata dışında

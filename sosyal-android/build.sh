@@ -8,8 +8,11 @@ set -e
 cd "$(dirname "$0")"
 : "${KASA_KEYSTORE:?KASA_KEYSTORE gerekli}" "${KASA_KEYPASS:?KASA_KEYPASS gerekli}"
 SDK=/usr/lib/android-sdk; JAR=$SDK/platforms/android-23/android.jar
-rm -rf build && mkdir -p build/classes build/assets/web
+rm -rf build && mkdir -p build/classes build/assets/web/ocr build/assets/web/barkod-ocr
 cp ../sosyal/index.html ../sosyal/icon-192.png build/assets/web/
+# yazı okuyucu (görselden ekle)
+cp ../sosyal/ocr/*.js build/assets/web/ocr/
+cp ../barkod/ocr/* build/assets/web/barkod-ocr/
 aapt package -f -M AndroidManifest.xml -S res -A build/assets -I "$JAR" -F build/unsigned.apk
 javac -source 8 -target 8 -nowarn -encoding UTF-8 -bootclasspath "$JAR" -cp "$JAR" -d build/classes src/com/ethemguenes/sosyalkasa/*.java
 java -jar $SDK/build-tools/debian/lib/dx.jar --dex --min-sdk-version=24 --output=build/classes.dex build/classes

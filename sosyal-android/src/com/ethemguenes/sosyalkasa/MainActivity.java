@@ -91,10 +91,11 @@ public class MainActivity extends Activity {
         // blob: ve data: adreslerini tarayıcı kendi çözer; geri kalan her istek ya paketten gelir ya da boş 404 alır.
         String scheme = u.getScheme();
         if (!"https".equals(scheme) && !"http".equals(scheme)) return null;
-        String p = u.getLastPathSegment();
-        if ("https".equals(scheme) && HOST.equals(u.getHost()) && ("index.html".equals(p) || "icon-192.png".equals(p))) try {
-            InputStream in = getAssets().open("web/" + p);
-            return new WebResourceResponse(p.endsWith(".html") ? "text/html" : "image/png", p.endsWith(".html") ? "utf-8" : null, in);
+        String p = u.getPath();
+        if ("https".equals(scheme) && HOST.equals(u.getHost()) && p != null && !p.contains("..")) try {
+            InputStream in = getAssets().open("web" + p);
+            boolean png = p.endsWith(".png");
+            return new WebResourceResponse(png ? "image/png" : p.endsWith(".js") ? "text/javascript" : "text/html", png ? null : "utf-8", in);
         } catch (IOException ignored) {}
         return new WebResourceResponse("text/plain", "utf-8", 404, "Not Found", Collections.<String, String>emptyMap(), new ByteArrayInputStream(new byte[0]));
     }
