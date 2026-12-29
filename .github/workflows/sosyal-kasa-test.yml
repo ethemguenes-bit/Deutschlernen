@@ -12,6 +12,7 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
       - name: Derle
         env: { KASA_KEYPASS: gecici-deneme }
         run: |
@@ -19,6 +20,9 @@ jobs:
           export KASA_KEYSTORE=$RUNNER_TEMP/deneme.jks
           keytool -genkeypair -keystore $KASA_KEYSTORE -storepass $KASA_KEYPASS -alias kasa -keyalg RSA -keysize 2048 -validity 100 -dname CN=Deneme
           env PATH=/usr/bin:$PATH ./sosyal-android/build.sh
+          # kullanıcıya verilmiş önceki sürüm (1.1), güncelleme denemesi için aynı anahtarla
+          git worktree add $RUNNER_TEMP/eski e1e37a8
+          env PATH=/usr/bin:$PATH $RUNNER_TEMP/eski/sosyal-android/build.sh
       - name: Sanal telefon
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules; sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
@@ -34,7 +38,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Dene
-        run: node sosyal-android/cihaz-testi.js sosyal-android/build/Sosyal-Kasa.apk
+        run: node sosyal-android/cihaz-testi.js sosyal-android/build/Sosyal-Kasa.apk $RUNNER_TEMP/eski/sosyal-android/build/Sosyal-Kasa.apk
       - name: Ekranlar
         if: always()
         run: for f in ekran-*.png; do convert "$f" -resize 360x "${f%.png}.jpg"; echo "@@$f"; base64 -w0 "${f%.png}.jpg"; echo; done

@@ -58,6 +58,13 @@ main{padding-block:24px 80px}
 .tools{margin-bottom:18px}.tools select{width:auto;flex:1 1 140px}
 .note{background:var(--soft);border-radius:8px;padding:12px 14px;margin-bottom:18px}
 /* hesaplar */
+.grp{border:1px solid var(--line);border-radius:12px;margin-bottom:14px}
+.grp summary{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:12px 16px;min-height:60px;cursor:pointer;list-style:none;border-radius:12px}
+.grp summary::-webkit-details-marker{display:none}.grp summary::before{content:"";flex:none;width:9px;height:9px;border:solid var(--go);border-width:0 3px 3px 0;transform:rotate(-45deg);margin-right:4px}.grp[open] summary::before{transform:rotate(45deg)}
+.grp summary b,.grp summary b+span{display:block;overflow-wrap:anywhere}
+.grp .in{padding:4px 16px 16px;display:grid;gap:14px}.grp .in>button{justify-self:start}
+.newrow{border:1px solid var(--line);border-radius:10px;padding:12px;display:grid;gap:10px}
+.plats{display:flex;flex-wrap:wrap;gap:8px}.plats button{display:flex;align-items:center;gap:8px;padding:6px 12px}
 .accs{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
 .acc,.post{border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
 .acc>div{padding:14px 16px}.acc .top{display:flex;gap:12px;align-items:center;background:var(--soft)}
@@ -220,7 +227,7 @@ async function cleanMedia(s) {
 }
 function freeUrls() { urls.forEach(u => URL.revokeObjectURL(u)); urls = []; }
 function lock(msg) {
-  S = null; dirty = false; freeUrls(); F = { q: '', acc: '', status: '', kind: '' };
+  S = null; dirty = false; openG.clear(); freeUrls(); F = { q: '', acc: '', status: '', kind: '' };
   for (const d of ['ask', 'dlg']) { $(d).close(); $(d).replaceChildren(); }
   $('main').replaceChildren(); start(msg);
 }
@@ -292,6 +299,7 @@ const KIND = { image: 'Görüntü', video: 'Video', short: 'Reels / Shorts', sto
 const pl = a => PLAT[a.platform] || PLAT.other;
 const plName = a => a.platform === 'other' && a.platformName ? a.platformName : pl(a)[0];
 const mark = (a, s = '') => `<span class="mark ${s}" style="background:${pl(a)[2]}" title="${esc(plName(a))}">${esc(pl(a)[1])}</span>`;
+const mailKey = a => low(a.email).trim(), openG = new Map();
 const accName = a => a.channel || a.username || a.email || plName(a);
 const isLate = p => p.status === 'planned' && p.date && p.date < nowLocal();
 const opts = (o, v) => Object.entries(o).map(([k, t]) => `<option value="${k}"${k === v ? ' selected' : ''}>${esc(Array.isArray(t) ? t[0] : t)}</option>`).join('');
@@ -310,7 +318,7 @@ const backupNote = () => {
 };
 function viewAccounts() {
   $('main').innerHTML = backupNote() + `<div class="row head"><h2>Hesaplar</h2><span class="row">${OCR ? '<button data-act="fromImg">Görselden ekle</button>' : ''}<button class="go" data-act="newAcc">Hesap ekle</button></span></div>` +
-    (S.accounts.length ? `<div class="row tools"><input id="q" type="search" class="grow" placeholder="Hesap, kanal, e-posta ara" aria-label="Hesaplarda ara" autocomplete="off" value="${esc(F.q)}"></div><div class="accs" id="list"></div>`
+    (S.accounts.length ? `<div class="row tools"><input id="q" type="search" class="grow" placeholder="Hesap, kanal, e-posta ara" aria-label="Hesaplarda ara" autocomplete="off" value="${esc(F.q)}"></div><div id="list"></div>`
       : `<div class="empty"><h3>Henüz hesap yok</h3><p class="mut">Instagram, YouTube, TikTok veya başka bir hesabını ekleyerek başla.</p></div>`);
   if (!S.accounts.length) return;
   $('q').oninput = e => { F.q = e.target.value; listAccounts(); }; listAccounts();
@@ -318,7 +326,7 @@ function viewAccounts() {
 function listAccounts() {
   const q = low(F.q), pwN = {}; S.accounts.forEach(a => { if (a.password) pwN[a.password] = (pwN[a.password] || 0) + 1; });
   const l = S.accounts.filter(a => low([plName(a), a.channel, a.username, a.email, a.phone, a.url, a.notes].join(' ')).includes(q)).sort((a, b) => plName(a).localeCompare(plName(b), 'tr') || accName(a).localeCompare(accName(b), 'tr'));
-  $('list').innerHTML = l.map(a => {
+  const card = a => {
     const kv = (lab, key, secret) => a[key] ? `<div class="kv"><span>${lab}</span><b data-val="${key}">${secret ? '••••••••' : esc(a[key])}</b><span class="row">${secret ? `<button class="mini" data-act="show" data-key="${key}" aria-label="${lab}: göster">Göster</button>` : ''}<button class="mini" data-act="copy" data-key="${key}" aria-label="${lab}: kopyala">Kopyala</button></span></div>` : '';
     const h = a.hist || [], cur = h.at(-1), prev = h.at(-2), d = cur && prev ? cur.n - prev.n : 0, n = S.posts.filter(p => p.accounts.includes(a.id)).length, u = a.url && safeUrl(a.url);
     return `<article class="acc" data-id="${a.id}"><div class="top">${mark(a)}<div><h3>${esc(accName(a))}</h3><p class="mut">${esc(plName(a))}${a.active === false ? ', kullanılmıyor' : ''}</p></div></div><div>
@@ -327,6 +335,14 @@ function listAccounts() {
     ${pwN[a.password] > 1 ? `<p class="warn">Bu şifre ${pwN[a.password]} hesapta aynı. Her hesaba ayrı şifre ver.</p>` : a.password && a.password.length < 10 ? '<p class="warn">Bu şifre kısa. En az 12 karakter kullan.</p>' : ''}
     ${a.notes ? `<p class="text mut" style="padding-top:8px">${esc(a.notes)}</p>` : ''}</div>
     <div class="row foot"><button class="mini" data-act="editAcc">Düzenle</button><button class="mini" data-act="accPosts">Paylaşımlar (${n})</button>${u ? `<a class="btn mini row" style="color:inherit;text-decoration:none" href="${esc(u)}" target="_blank" rel="noopener noreferrer">Profili aç</a>` : ''}</div></article>`;
+  };
+  // Bir e-postayla birçok hesap açılmış olabilir: hesaplar e-postaya göre toplanır, e-postanın kendi kaydı en üstte durur
+  const g = new Map(); for (const a of l) { const k = mailKey(a); g.has(k) ? g.get(k).push(a) : g.set(k, [a]); }
+  const gs = [...g].sort(([a], [b]) => !a - !b || a.localeCompare(b, 'tr'));
+  $('list').innerHTML = gs.map(([k, as]) => {
+    as.sort((x, y) => (y.platform === 'email') - (x.platform === 'email')); const soc = as.filter(a => a.platform !== 'email'), open = !!q || (openG.get(k) ?? gs.length <= 3);
+    return `<details class="grp" data-mail="${esc(k)}"${open ? ' open' : ''}><summary data-act="grp"><span class="grow"><b>${k ? esc(as[0].email.trim()) : 'E-postası yazılmamış hesaplar'}</b><span class="mut">${soc.length ? soc.length + ' sosyal medya hesabı' : 'Bağlı sosyal medya hesabı yok'}</span></span><span class="row" style="gap:4px">${soc.slice(0, 8).map(a => mark(a, 's')).join('')}${soc.length > 8 ? `<span class="mut">+${soc.length - 8}</span>` : ''}</span></summary>
+    <div class="in">${k ? `<button data-act="addTo">Bu e-postaya hesap ekle</button>` : ''}<div class="accs">${as.map(card).join('')}</div></div></details>`;
   }).join('') || '<p class="mut">Aramana uyan hesap yok.</p>';
 }
 function viewPosts() {
@@ -413,7 +429,29 @@ function editAcc(a) {
     if (v('aL') && !safeUrl(v('aL'))) { $('fErr').textContent = 'Profil bağlantısı geçerli bir web adresi değil.'; return; }
     const r = { ...a, platform: v('aP'), platformName: v('aPN'), channel: v('aC'), username: v('aU'), email: v('aE'), phone: v('aT'), password: $('aS').value, codes: v('aK'), url: v('aL'), notes: v('aN'), active: $('aA').checked, hist: [...a.hist] };
     const fo = v('aF'); if (fo !== '' && +fo !== r.hist.at(-1)?.n) r.hist.push({ d: Date.now(), n: +fo });
-    await working($('fGo'), 'Kaydediliyor…', () => saveRec(r)); closeDlg(true); render(); toast('Hesap kaydedildi');
+    // E-postanın kendi adresi değiştiyse ona bağlı hesaplar da istenirse yeni adrese geçer
+    const linked = !n && a.platform === 'email' && a.email && r.email && mailKey(a) !== mailKey(r) ? S.accounts.filter(x => x.id !== a.id && mailKey(x) === mailKey(a)) : [];
+    const move = linked.length && await ask(`Bu e-postaya bağlı ${linked.length} hesapta da adres değiştirilsin mi? Vazgeçersen onlar eski adreste kalır.`, 'Hepsinde değiştir');
+    await working($('fGo'), 'Kaydediliyor…', () => saveRec(r, ...(move ? linked.map(x => ({ ...x, email: r.email })) : []))); openG.set(mailKey(r), true); closeDlg(true); render(); toast('Hesap kaydedildi');
+  });
+}
+// Bir e-postaya tek seferde birden çok hesap: her platform düğmesi bir satır ekler (aynı platform iki kez de olur)
+function addMany(key) {
+  const mail = S.accounts.find(a => mailKey(a) === key).email.trim(), have = S.accounts.filter(a => mailKey(a) === key && a.platform !== 'email').length, raw = 'autocapitalize="off" autocorrect="off" spellcheck="false"'; let n = 0;
+  openDlg(`<form id="f"><h2>Hesap ekle</h2><p style="overflow-wrap:anywhere"><b>${esc(mail)}</b>${have ? `, şu an ${have} hesap bağlı` : ''}</p><p>Bu e-postayla açılmış hesapların platformlarına dokun. Aynı platforma iki kez dokunursan iki hesap eklenir.</p>
+  <div class="plats">${Object.entries(PLAT).filter(([k]) => k !== 'email').map(([k, v]) => `<button type="button" data-p="${k}">${mark({ platform: k }, 's')}${esc(v[0])}</button>`).join('')}</div><div id="rows" style="display:grid;gap:12px"></div>
+  <p class="err" id="fErr" role="alert"></p><div class="row end"><button type="button" data-act="close">Vazgeç</button><button class="go" id="fGo" disabled>Kaydet</button></div></form>`);
+  const rows = $('rows'), sync = () => { const c = rows.children.length; $('fGo').disabled = !c; $('fGo').textContent = c ? `${c} hesabı kaydet` : 'Kaydet'; dirty = !!c; };
+  document.querySelector('.plats').onclick = e => {
+    const p = e.target.closest('[data-p]')?.dataset.p; if (!p) return; const i = n++, d = document.createElement('div'); d.className = 'newrow'; d.dataset.p = p;
+    d.innerHTML = `<div class="row">${mark({ platform: p }, 's')}<b class="grow">${esc(PLAT[p][0])}</b><button type="button" class="mini" data-x>Çıkar</button></div><div class="two">${p === 'other' ? fld('Platformun adı', 'nN' + i, '') : ''}${fld('Hesap adı (kullanıcı adı)', 'nU' + i, '', raw)}${fld('Kanal / sayfa adı', 'nC' + i, '')}</div><div><label for="nS${i}">Şifre</label><div class="row" style="margin-top:4px"><input class="grow" style="width:auto" id="nS${i}" type="password" autocomplete="new-password" ${raw}><button type="button" class="mini" data-s>Göster</button></div></div>`;
+    d.dataset.i = i; rows.append(d); sync(); $(p === 'other' ? 'nN' + i : 'nU' + i).focus();
+  };
+  rows.onclick = e => { const d = e.target.closest('.newrow'); if (!d) return; if ('x' in e.target.dataset) { d.remove(); sync(); } else if ('s' in e.target.dataset) { const q = $('nS' + d.dataset.i), on = q.type === 'password'; q.type = on ? 'text' : 'password'; e.target.textContent = on ? 'Gizle' : 'Göster'; } };
+  $('f').onsubmit = guard(async e => {
+    e.preventDefault(); if (busy || !rows.children.length) return; const v = i => $(i)?.value.trim() || '';
+    const recs = [...rows.children].map((d, j) => { const i = d.dataset.i; return { id: uid(), t: 'a', platform: d.dataset.p, platformName: v('nN' + i), channel: v('nC' + i), username: v('nU' + i), email: mail, password: $('nS' + i).value, created: Date.now() + j, hist: [], active: true }; });
+    await working($('fGo'), 'Kaydediliyor…', () => saveRec(...recs)); openG.set(key, true); closeDlg(true); render(); toast(recs.length + ' hesap kaydedildi');
   });
 }
 function genPw() {
@@ -626,6 +664,8 @@ document.addEventListener('click', guard(async e => {
     case 'close': closeDlg(); break;
     case 'newAcc': editAcc(); break;
     case 'editAcc': editAcc(a); break;
+    case 'grp': { const d = b.closest('details'); openG.set(d.dataset.mail, !d.open); break; }
+    case 'addTo': addMany(b.closest('details').dataset.mail); break;
     case 'fromImg': $('ocrFile').click(); break;
     case 'accPosts': tab = 'posts'; F = { q: '', acc: id, status: '', kind: '' }; render(); scrollTo(0, 0); break;
     case 'show': { const v = b.closest('.kv').querySelector('[data-val]'), on = b.textContent === 'Göster'; v.textContent = on ? a[b.dataset.key] : '••••••••'; b.textContent = on ? 'Gizle' : 'Göster'; break; }

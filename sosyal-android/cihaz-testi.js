@@ -25,6 +25,11 @@ async function tap(re, what) { await until(() => {
 const focus = () => sh('dumpsys window | grep mCurrentFocus');
 const unlock = async () => { await until(() => js(`!lock.hidden && !!lockText.textContent && !fresh`), 'kilit ekranı'); await js(`pw1.value='${PW}'; lockGo.click()`); await until(() => js(`!app.hidden && !!S`), 'kilit açma'); };
 (async () => {
+  if (process.argv[3]) { // güncelleme: eski sürümde girilen kayıtlar, yeni APK üzerine kurulunca duruyor mu?
+    const ver = () => sh(`dumpsys package ${PKG} | grep versionName`); adb('install', process.argv[3]); const old = ver(); sh(`am start -W -n ${PKG}/.MainActivity`); await connect(); await until(() => js(`fresh && lockText.textContent.length>40`), 'eski sürüm');
+    await js(`pw1.value=pw2.value='${PW}'; ack.checked=true; lockGo.click()`); await until(() => js(`!app.hidden && !!S`), 'eski sürümde kasa'); await js(`document.querySelector('[data-act=newAcc]').click(); aC.value='Eski Kayıt'; aE.value='eski@example.com'; aS.value='Eski-Parola-1'; fGo.click()`); await until(() => js(`S.accounts.length===1 && !dlg.open`), 'eski sürümde hesap'); await sleep(1500);
+    adb('install', '-r', process.argv[2]); assert.notEqual(ver(), old); sh(`am start -W -n ${PKG}/.MainActivity`); await connect(); await unlock(); assert.equal(await js(`S.accounts[0].channel+S.accounts[0].password+S.bad`), 'Eski KayıtEski-Parola-10'); assert(await js(`!!document.querySelector('.grp .acc')`)); ok(`üzerine kurunca kayıtlar duruyor (${old} → ${ver()})`); sh('pm clear ' + PKG);
+  }
   adb('install', '-r', process.argv[2]); sh('logcat -c'); sh(`am start -W -n ${PKG}/.MainActivity`); await connect();
   await until(() => js(`typeof KasaApp==='object' && isSecureContext && lockText.textContent.length>40`), 'ilk ekran'); await sleep(1500); shot('1-kilit'); ok('internet izni olmadan sayfa açıldı; WebView ' + await js(`navigator.userAgent.match(/Chrome\\/[\\d.]+/)[0]`));
   await js(`pw1.value=pw2.value='${PW}'; ack.checked=true; lockGo.click()`); await until(() => js(`!app.hidden`), 'kasa kurma'); ok('kasa kuruldu');
