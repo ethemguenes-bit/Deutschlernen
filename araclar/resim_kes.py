@@ -28,7 +28,7 @@ def tek(w, yol):
     im.crop(((im.width - k) // 2, (im.height - k) // 2, (im.width + k) // 2, (im.height + k) // 2)).resize((480, 480), Image.LANCZOS).save(os.path.join(OUT, f'yz_{i + 1:03d}.webp'), 'WEBP', quality=80, method=6); print(f'yz_{i + 1:03d}', w)
 def liste():
     m = {w: f'yz_{i + 1:03d}.webp' for i, (w, _) in enumerate(L) if os.path.exists(os.path.join(OUT, f'yz_{i + 1:03d}.webp'))}
-    open(os.path.join(R, 'rehber/kelimebild3.js'), 'w', encoding='utf-8').write('// ÜRETİLDİ: araclar/resim_kes.py — elle düzenleme. Resimler yapay zekâ (ChatGPT) ile üretildi; bkz. img/kelime/LISANS.txt\nObject.assign(window.KELIME_BILD, ' + json.dumps(m, ensure_ascii=False, indent=0) + ');\n')
+    open(os.path.join(R, 'rehber/kelimebild3.js'), 'w', encoding='utf-8').write('// ÜRETİLDİ: araclar/resim_kes.py — elle düzenleme. Resimler yapay zekâ ile üretildi; bkz. img/kelime/LISANS.txt\nObject.assign(window.KELIME_BILD, ' + json.dumps(m, ensure_ascii=False, indent=0) + ');\n')
     p = os.path.join(R, 'sw.js'); t = open(p, encoding='utf-8').read(); yeni = '  ...`' + ' '.join(m.values()) + "`.split(' ').map(f => './rehber/img/kelime/' + f),\n"
     t = re.sub(r"  \.\.\.`yz_[^\n]*\n", '', t); i = t.index("\n", t.index("  ...`e_auf.webp")) + 1
     open(p, 'w', encoding='utf-8').write(t[:i] + yeni + t[i:])
