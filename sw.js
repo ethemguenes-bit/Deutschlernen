@@ -68,7 +68,7 @@ self.addEventListener('fetch', e => {
   if (/\/zikirmatik(\/|$)/.test(new URL(req.url).pathname)) return;
   // Barkod oluşturucu ayrı bir uygulamadır (barkod/ klasörü, kendi service worker'ı); ona karışma.
   if (/\/barkod(\/|$)/.test(new URL(req.url).pathname)) return;
-  // Sosyal Kasa ayrı bir uygulamadır (sosyal/ klasörü, kendi service worker'ı); ona karışma.
+  // sosyal/ yalnız Sosyal Kasa'nın yeni adresine yönlendirir; ona karışma.
   if (/\/sosyal(\/|$)/.test(new URL(req.url).pathname)) return;
   // Sayfa (index.html, rehber.html) ve rehber/*.js: önbellekteki kopya hemen verilir, arka planda sunucudan tazelenir
   // (stale-while-revalidate). Eskiden önce sunucuya soruluyordu; her açılış bir gidiş-dönüş, zayıf bağlantıda saniyeler
