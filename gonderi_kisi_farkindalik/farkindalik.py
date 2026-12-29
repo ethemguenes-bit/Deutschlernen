@@ -53,17 +53,17 @@ def band(im):
 
 def quote_panel(im, t):
     """Kaynaktaki kademeli yazının üstüne tam cümle, 0. karede okunur."""
-    reg = im.crop((0, 470, W, 1000)).filter(ImageFilter.GaussianBlur(16))
-    im.paste(reg, (0, 470))
+    reg = im.crop((0, 460, W, 1250)).filter(ImageFilter.GaussianBlur(18))
+    im.paste(reg, (0, 460))
     ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
-    d.rounded_rectangle([50, 490, W - 50, 985], 28, fill=(14, 14, 18, 200))
-    d.rounded_rectangle([86, 522, 86 + 470, 576], 8, fill=RED + (255,))
-    d.text((104, 528), 'ONUN MEKTUBUNDAN', font=MS('ExtraBold', 34), fill='white')
+    d.rounded_rectangle([50, 480, W - 50, 1225], 28, fill=(14, 14, 18, 225))
+    d.rounded_rectangle([86, 518, 86 + 470, 572], 8, fill=RED + (255,))
+    d.text((104, 524), 'ONUN MEKTUBUNDAN', font=MS('ExtraBold', 34), fill='white')
     lines = ['"Bir elim yatağa kelepçeli,', 'bir elimde seruma', 'takılı yattım."']
-    y = 600
+    y = 640
     for ln in lines:
-        d.text((W // 2, y), ln, font=CV(92), fill='white', anchor='ma'); y += 108
-    d.text((W // 2, y + 22), 'Asuman Birinci, eşine yazdığı mektupta', font=MS('Medium', 30), fill=(210, 210, 210), anchor='ma')
+        d.text((W // 2, y), ln, font=CV(104), fill='white', anchor='ma'); y += 130
+    d.text((W // 2, y + 40), 'Asuman Birinci, eşine yazdığı mektupta', font=MS('Medium', 30), fill=(210, 210, 210), anchor='ma')
     im.paste(ov, (0, 0), ov)
 
 def end_card(t):
