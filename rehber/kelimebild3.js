@@ -53,5 +53,10 @@ Object.assign(window.KELIME_BILD, {
 "durch": "yz_052.webp",
 "gegenüber": "yz_053.webp",
 "versprechen": "yz_054.webp",
-"sich vorbereiten auf": "yz_145.webp"
+"der Kundenservice": "yz_081.webp",
+"sich vorbereiten auf": "yz_145.webp",
+"die Anleitung": "yz_163.webp",
+"die Berufsausbildung": "yz_294.webp",
+"die Hausaufgabenbetreuung": "yz_298.webp",
+"der Korrespondent": "yz_305.webp"
 });
