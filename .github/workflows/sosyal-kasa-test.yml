@@ -3,7 +3,7 @@ name: Sosyal Kasa cihaz testi
 on:
   push:
     branches: [claude/bold-franklin-umhggb]
-    paths: [sosyal-android/**, .github/workflows/sosyal-kasa-test.yml]
+    paths: [sosyal/**, sosyal-android/**, .github/workflows/sosyal-kasa-test.yml]
 permissions:
   contents: read
 jobs:
