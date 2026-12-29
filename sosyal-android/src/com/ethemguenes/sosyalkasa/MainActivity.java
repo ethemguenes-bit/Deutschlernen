@@ -49,6 +49,10 @@ public class MainActivity extends Activity {
         getWindow().setStatusBarColor(0xFF0B4A52);
         // Son uygulamalar ekranında içerik görünmesin (Android 13+).
         if (Build.VERSION.SDK_INT >= 33) try { Activity.class.getMethod("setRecentsScreenshotEnabled", boolean.class).invoke(this, false); } catch (Exception ignored) {}
+        openWeb();
+    }
+
+    private void openWeb() {
         web = new WebView(this);
         web.setBackgroundColor(0xFF0B4A52);
         // Telefonun otomatik doldurma hizmeti (ör. Google) şifreleri kaydetmeyi önermesin: IMPORTANT_FOR_AUTOFILL_NO_EXCLUDE_DESCENDANTS.
@@ -63,6 +67,19 @@ public class MainActivity extends Activity {
         web.addJavascriptInterface(new Bridge(), "KasaApp");
         web.setWebViewClient(new WebViewClient() {
             @Override public WebResourceResponse shouldInterceptRequest(WebView v, WebResourceRequest r) { return serve(r.getUrl()); }
+            /**
+             * API 26+ (derleme paketinde olmadığı için @Override yok). Android bellek için sayfanın çizim işlemini kapatabilir,
+             * en çok da dosya seçici açıkken. Karşılanmazsa bütün uygulama kapanır; burada sayfa yeniden, kilitli açılır.
+             */
+            public boolean onRenderProcessGone(WebView v, android.webkit.RenderProcessGoneDetail d) {
+                android.util.Log.w("SosyalKasa", "sayfa işlemi kapandı, yeniden açılıyor");
+                if (v != web) return true;
+                pending = null; abortOut();
+                ((android.view.ViewGroup) v.getParent()).removeView(v); v.destroy();
+                openWeb();
+                toast("Telefonun belleği doldu, kasa kilitlendi. Kaydettiklerin duruyor.");
+                return true;
+            }
             @Override public boolean shouldOverrideUrlLoading(WebView v, String url) {
                 // Profil ve paylaşım bağlantıları telefonun tarayıcısında açılır; bu pencerede başka sayfa açılmaz.
                 if (url.startsWith("https://") || url.startsWith("http://"))
@@ -109,7 +126,10 @@ public class MainActivity extends Activity {
                 closeOut();
                 try { outUri = d.getData(); out = getContentResolver().openOutputStream(outUri); ok = out != null; } catch (Exception ignored) {}
             }
-            web.evaluateJavascript("window.kasaSaveReady&&kasaSaveReady(" + ok + ")", null);
+            // Sayfa bu arada yeniden açıldıysa bekleyen kayıt yoktur: boş dosya bırakma
+            web.evaluateJavascript("window.kasaSaveReady?(kasaSaveReady(" + ok + "),true):false", new ValueCallback<String>() {
+                public void onReceiveValue(String v) { if (!"true".equals(v)) abortOut(); }
+            });
             return;
         }
         if (req != REQ_PICK || pending == null) return;
@@ -126,6 +146,13 @@ public class MainActivity extends Activity {
     private synchronized boolean closeOut() {
         if (out == null) return false;
         try { out.close(); return true; } catch (IOException e) { return false; } finally { out = null; }
+    }
+
+    private synchronized void abortOut() {
+        if (out == null && outUri == null) return;
+        closeOut();
+        try { android.provider.DocumentsContract.deleteDocument(getContentResolver(), outUri); } catch (Exception ignored) {}
+        outUri = null;
     }
 
     /** Sayfanın kullandığı köprü. WebView blob dosyalarını indiremediği için dosyalar parça parça buradan yazılır. */
@@ -145,12 +172,9 @@ public class MainActivity extends Activity {
                 try { out.write(Base64.decode(base64, Base64.DEFAULT)); return true; } catch (Exception e) { return false; }
             }
         }
-        @JavascriptInterface public boolean finish() { return closeOut(); }
+        @JavascriptInterface public boolean finish() { boolean ok = closeOut(); if (ok) outUri = null; return ok; }
         /** Yarım kalan dosyayı siler. */
-        @JavascriptInterface public void abort() {
-            closeOut();
-            try { if (outUri != null) android.provider.DocumentsContract.deleteDocument(getContentResolver(), outUri); } catch (Exception ignored) {}
-        }
+        @JavascriptInterface public void abort() { abortOut(); }
         @JavascriptInterface public void copy(final String text, final boolean secret) {
             ui.post(new Runnable() { public void run() {
                 ClipData c = ClipData.newPlainText("Sosyal Kasa", text);

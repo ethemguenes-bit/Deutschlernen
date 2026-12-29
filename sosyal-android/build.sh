@@ -14,7 +14,8 @@ cp ../sosyal/index.html ../sosyal/icon-192.png build/assets/web/
 cp ../sosyal/ocr/*.js build/assets/web/ocr/
 cp ../barkod/ocr/* build/assets/web/barkod-ocr/
 aapt package -f -M AndroidManifest.xml -S res -A build/assets -I "$JAR" -F build/unsigned.apk
-javac -source 8 -target 8 -nowarn -encoding UTF-8 -bootclasspath "$JAR" -cp "$JAR" -d build/classes src/com/ethemguenes/sosyalkasa/*.java
+javac -source 8 -target 8 -nowarn -encoding UTF-8 -bootclasspath "$JAR" -cp "$JAR" -d build/classes -sourcepath stubs src/com/ethemguenes/sosyalkasa/*.java
+rm -rf build/classes/android # yalnız derleme için gereken taslak sınıflar
 java -jar $SDK/build-tools/debian/lib/dx.jar --dex --min-sdk-version=24 --output=build/classes.dex build/classes
 (cd build && zip -q unsigned.apk classes.dex)
 zipalign -f -p 4 build/unsigned.apk build/aligned.apk

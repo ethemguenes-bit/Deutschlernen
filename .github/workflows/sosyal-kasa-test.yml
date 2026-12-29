@@ -8,6 +8,7 @@ permissions:
   contents: read
 jobs:
   cihaz:
+    strategy: { fail-fast: false, matrix: { telefon: [1, 2, 3] } }
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
