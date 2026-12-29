@@ -137,6 +137,10 @@ Buradaki `zikirmatik/` yalnızca yeni adrese yönlendirir.
 
 Numaradan Code 128 barkod üretir (ör. paket numarası), barkodu PNG olarak indirir ve fotoğraftan barkod okur. Fotoğrafta barkod yoksa numarayı yazıdan okur (Tesseract.js, `barkod/ocr/`, Apache-2.0); 00 ile başlayan 20 haneli SSCC numaralarında GS1 kontrol hanesini denetler. Ana ekrana eklenebilir, internetsiz de çalışır. Barkod okuyucu: ZXing (`barkod/zxing.min.js`, Apache-2.0, `barkod/ZXING-LICENSE.txt`).
 
+## Sosyal Kasa (`sosyal/`)
+
+Sosyal medya hesaplarını (platform, hesap ve kanal adı, e-posta, şifre, yedek kodlar, takipçi sayısı) ve paylaşımları (görüntü, video, açıklama, etiket, durum, zaman, sonuçlar) tutan kapalı devre uygulama. Sunucusu yoktur: kayıtlar yalnız tarayıcının IndexedDB'sinde, ana şifreyle şifreli durur (PBKDF2-SHA256 600.000 tur, AES-256-GCM); sayfanın dışarıya bağlanması CSP ile kapalıdır. Ana şifre unutulursa kayıtlar açılamaz. Yedek (`.kasa`) şifreli tek dosyadır, **bu depoya konmaz**. Dosyalar değişince `sosyal/sw.js` içindeki sürümü yükselt. Test: `node tests/sosyal.test.js` (Playwright gerekir).
+
 ## Satzheft Android uygulaması (`satzheft-android/`)
 
 Satzheft'i internetsiz çalışan bir Android uygulaması olarak paketler. Bütün sayfalar APK'nın içinde ve yalnız telefondan erişilen küçük bir sunucuyla açılır; dış bağlantılar (ör. Wikimedia fotoğrafları) tarayıcıda açılır. Android WebView'de tarayıcı seslendirmesi olmadığı için `android-tts.js` köprüsü `speechSynthesis`'i telefonun Almanca TextToSpeech sesine bağlar. Telefonun geri tuşu uygulamanın geri düğmesine basar. Paket adı `com.ethemguenes.satzheft.offline`: yayındaki uygulamayla çakışmaz. Mikrofonla cevap verme bu pakette çalışmaz; ilerleme yalnız o telefonda kalır.

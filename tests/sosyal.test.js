@@ -1,0 +1,60 @@
+// Sosyal Kasa uçtan uca test: kasa kurma, kayıt, şifreli saklama, kilit, yedek ve geri yükleme.
+// Çalıştırma: node tests/sosyal.test.js   (SHOT=<klasör> verilirse ekran görüntüsü de alır)
+const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path'), assert = require('assert'), os = require('os');
+const ROOT = path.join(__dirname, '..', 'sosyal'), PW = 'cok-gizli-ana-sifre', tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'kasa-'));
+const T = { '.html': 'text/html', '.js': 'text/javascript', '.png': 'image/png', '.webmanifest': 'application/manifest+json' };
+const srv = http.createServer((q, r) => { let f = q.url.split('?')[0].slice(1) || 'index.html'; f = path.join(ROOT, path.basename(f)); if (!fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': T[path.extname(f)] }); r.end(fs.readFileSync(f)); });
+const dump = () => new Promise(ok => { const o = indexedDB.open('sosyal-kasa'); o.onsuccess = async () => { const d = o.result, all = {}; for (const s of ['meta', 'records', 'media']) all[s] = await new Promise(k => { const g = d.transaction(s).objectStore(s).getAll(); g.onsuccess = () => k(g.result); }); d.close(); const dec = u => new TextDecoder('latin1').decode(u); ok({ n: all.records.length, m: all.media.length, text: all.records.map(dec).join('') + all.media.map(dec).join('') + JSON.stringify(all.meta) }); }; });
+(async () => {
+  await new Promise(k => srv.listen(0, '127.0.0.1', k)); const URL_ = `http://127.0.0.1:${srv.address().port}/`;
+  const b = await chromium.launch(), errs = [];
+  const open = async o => { const c = await b.newContext({ acceptDownloads: true, permissions: ['clipboard-read', 'clipboard-write'], ...o }), p = await c.newPage(); p.on('pageerror', e => errs.push(e.message)); p.on('console', m => m.type() === 'error' && errs.push(m.text())); await p.goto(URL_); return p; };
+  const shot = (p, n) => process.env.SHOT && p.screenshot({ path: path.join(process.env.SHOT, n + '.png') });
+  const act = (p, a) => p.locator(`[data-act=${a}]`).first().click();
+  try {
+    const p = await open({ viewport: { width: 1100, height: 800 } });
+    await p.locator('#pw2').waitFor(); await shot(p, 'kilit');
+    await p.fill('#pw1', 'kisa'); await p.click('#lockGo'); assert.match(await p.textContent('#lockErr'), /10 karakter/);
+    await p.fill('#pw1', PW); await p.fill('#pw2', PW); await p.check('#ack'); await p.click('#lockGo'); await p.locator('#app').waitFor();
+    // Hesaplar (biri HTML içeren adla: işaretleme çalışmamalı)
+    for (const [pl, ch, us, n] of [['instagram', '<img src=x onerror=alert(1)>', 'atolye', 1200], ['youtube', 'Atölye Kanalı', 'atolyetv', 540]]) {
+      await act(p, 'newAcc'); await p.selectOption('#aP', pl); await p.fill('#aC', ch); await p.fill('#aU', us); await p.fill('#aE', 'ornek@example.com'); await p.fill('#aS', 'AYNI-parola-55'); await p.fill('#aF', String(n)); await p.click('#fGo'); await p.locator('#dlg').waitFor({ state: 'hidden' });
+    }
+    assert.equal(await p.locator('.acc').count(), 2); assert.equal(await p.locator('.acc img').count(), 0); assert.equal(await p.locator('.warn').count(), 2);
+    assert(!(await p.textContent('#main')).includes('AYNI-parola')); await act(p, 'show'); assert((await p.textContent('#main')).includes('AYNI-parola-55'));
+    await p.locator('[data-act=copy][data-key=password]').first().click(); await p.waitForTimeout(100); assert.equal(await p.evaluate(() => navigator.clipboard.readText()), 'AYNI-parola-55');
+    await act(p, 'editAcc'); await p.fill('#aF', '1350'); await p.click('#fGo'); await p.locator('#dlg').waitFor({ state: 'hidden' }); assert.match(await p.textContent('.acc'), /\+150/); await shot(p, 'hesaplar');
+    // Paylaşım: 4 MB'tan büyük (parçalı) görüntü
+    const big = Buffer.concat([fs.readFileSync(path.join(ROOT, 'icon-512.png')), Buffer.alloc(9e6, 'GIZLIMEDYA')]), bf = path.join(tmp, 'foto.png'); fs.writeFileSync(bf, big);
+    await p.click('[data-tab=posts]'); await act(p, 'newPost'); await p.fill('#pT', 'Yeni tablo'); await p.fill('#pC', 'Gizli açıklama metni'); await p.fill('#pH', '#hat'); await p.locator('[name=acc]').first().check(); await p.setInputFiles('#pFile', bf); await p.locator('#pM img').waitFor();
+    await p.selectOption('#pS', 'planned'); await p.click('#fGo'); assert.match(await p.textContent('#fErr'), /zaman seç/); await p.fill('#pD', '2020-01-01T10:00'); await shot(p, 'form'); await p.click('#fGo'); await p.locator('#dlg').waitFor({ state: 'hidden' });
+    assert.match(await p.textContent('#main'), /zamanı geçti/); await shot(p, 'paylasimlar');
+    await act(p, 'openPost'); await p.locator('.view img').waitFor(); assert(await p.locator('.view img').evaluate(i => i.decode().then(() => i.naturalWidth === 512)));
+    let [d] = await Promise.all([p.waitForEvent('download'), p.click('.view a')]); assert(fs.readFileSync(await d.path()).equals(big), 'medya bayt bayt aynı'); await act(p, 'markDone'); await p.locator('.tag.done').first().waitFor(); await act(p, 'close');
+    // Diskte açık metin yok
+    let x = await p.evaluate(dump); assert.equal(x.n, 3); assert.equal(x.m, 3); for (const w of ['AYNI-parola', 'ornek@example', 'atolye', 'GIZLIMEDYA', 'Yeni tablo', PW]) assert(!x.text.includes(w), 'açık metin: ' + w);
+    // Yedek
+    await p.click('[data-tab=settings]'); await shot(p, 'ayarlar'); [d] = await Promise.all([p.waitForEvent('download'), p.click('#main [data-act=backup]')]); const bk = path.join(tmp, 'y.kasa'); await d.saveAs(bk); assert(!fs.readFileSync(bk, 'latin1').includes('AYNI-parola'));
+    // Ana şifre değişimi, kilit, yanlış ve doğru şifre
+    await act(p, 'changePw'); const i = p.locator('#ask input'); await i.nth(0).fill(PW); await i.nth(1).fill(PW + '2'); await i.nth(2).fill(PW + '2'); await p.click('#ask .go'); await p.getByText('Ana şifre değişti').waitFor();
+    await p.click('#lockBtn'); assert.equal(await p.textContent('#main'), ''); await p.fill('#pw1', PW); await p.click('#lockGo'); await p.getByText('Ana şifre yanlış').waitFor(); await p.fill('#pw1', PW + '2'); await p.click('#lockGo'); await p.locator('#app').waitFor();
+    // Dışarıya bağlantı kapalı
+    assert.equal(await p.evaluate(() => fetch('/').then(() => 'açık', () => 'kapalı')), 'kapalı'); errs.splice(0, errs.length, ...errs.filter(e => !/Content Security Policy|Fetch API/.test(e)));
+    // Yeni cihaz (telefon): bozuk yedek reddedilir, sağlam yedek eski şifreyle açılır
+    const q = await open({ viewport: { width: 390, height: 800 } }), cut = path.join(tmp, 'k.kasa'), flip = path.join(tmp, 'f.kasa'); const raw = fs.readFileSync(bk); fs.writeFileSync(cut, raw.subarray(0, raw.length - 50)); const fl = Buffer.from(raw); fl[fl.length - 100] ^= 1; fs.writeFileSync(flip, fl);
+    await q.locator('#pw2').waitFor(); await q.setInputFiles('#restoreFile', cut); await q.getByText('sağlam bir Sosyal Kasa yedeği değil').waitFor();
+    const res = async (f, pw) => { await q.setInputFiles('#restoreFile', f); await q.fill('#ask input', pw); await q.click('#ask .go'); };
+    await res(bk, 'yanlis-sifre'); await q.getByText('Ana şifre yanlış').waitFor(); await res(flip, PW); await q.getByText('sağlam bir Sosyal Kasa yedeği değil').waitFor(); assert(await q.locator('#lock').isVisible());
+    await res(bk, PW); await q.locator('.acc').first().waitFor(); assert.equal(await q.locator('.acc').count(), 2);
+    for (const t of ['accounts', 'posts', 'settings']) { await q.click(`[data-tab=${t}]`); assert(await q.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'yatay taşma: ' + t); await q.waitForTimeout(t === 'accounts' ? 3600 : 0); await shot(q, 'tel-' + t); }
+    await q.click('[data-tab=posts]'); await act(q, 'openPost'); await q.locator('.view img').waitFor(); await shot(q, 'tel-detay');
+    await act(q, 'delPost'); await q.click('#ask .go'); await q.locator('.empty').waitFor(); x = await q.evaluate(dump); assert.equal(x.m, 0);
+    // Kaydedilmemiş form uyarısı ve otomatik kilit
+    await act(q, 'newPost'); await q.fill('#pT', 'x'); await act(q, 'close'); assert(await q.locator('#ask').isVisible()); await q.click('#askNo'); assert(await q.locator('#pT').isVisible());
+    await q.evaluate(() => { lastAct = 0; checkIdle(); }); assert(await q.locator('#lock').isVisible()); assert(!await q.locator('#dlg').isVisible());
+    // Silme
+    await p.click('[data-tab=settings]'); await act(p, 'wipe'); await p.fill('#ask input', PW + '2'); await p.click('#ask .go'); await p.locator('#pw2').waitFor(); x = await p.evaluate(dump); assert.equal(x.n + x.m, 0);
+    assert.deepEqual(errs.filter(e => !/^Error: (Bu dosya sağlam|Ana şifre yanlış)/.test(e)), []); // beklenen iki hata dışında
+    console.log('Sosyal Kasa: tamam');
+  } finally { await b.close(); srv.close(); fs.rmSync(tmp, { recursive: true, force: true }); }
+})().catch(e => { console.error(e); process.exit(1); });
