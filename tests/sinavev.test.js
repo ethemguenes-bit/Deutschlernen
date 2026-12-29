@@ -10,12 +10,12 @@ const c = { Date: FD, S: { settings: {} }, tab: 'study', sess: null, quiz: null,
   soruKaydet: (id, d) => { kayit.push([id, d]); c.S.soru = c.S.soru || {}; c.srAdim(c.S.soru[id] || (c.S.soru[id] = {}), d); } };
 c.scrollTo = () => {}; c.window = c; vm.createContext(c);
 const i0 = html.indexOf('function shuffle(a)');
-vm.runInContext([html.slice(i0, html.indexOf('\n', i0)), rd('tekrar.js'), rd('sinav2veri.js'), rd('denemeveri.js'), rd('goetheveri.js'), rd('sinav2.js'), rd('sorubankasi.js'),
+vm.runInContext([html.slice(i0, html.indexOf('\n', i0)), rd('tekrar.js'), rd('sinav2veri.js'), rd('dtzveri.js'), rd('denemeveri.js'), rd('goetheveri.js'), rd('sinav2.js'), rd('sorubankasi.js'),
   'const sbHazir = () => !window.bankaYok, sbYukle = () => Promise.reject(), MM = Object.fromEntries(Object.entries(SORU_BANKASI).map(([id, e]) => [id, { id, t: e.tip === "mc" ? "sec" : "x", q: e.q, a: e.a, o: e.o, n: e.acik, gk: e.gk }])), soruMap = () => MM;',
   rd('sinavev.js'), 'Object.assign(this,{hqSetler,hqKur,hqSoru,hqBasla,hqCevap,hqSec,hqSira,seIlerleme,seKalan,seEx,viewHq,viewSe,seHandle,srAdim,gunNo,hq:()=>HQ});'].join('\n'), c);
 const B = c.SORU_BANKASI, metin = x => `${x.kind}${x.set}.${x.ti}.${x.ii}`;
 // Havuz: bütün DTZ set soruları, deneme sınavları hariç
-ok(c.hqSetler('dtz', true).length === 90 && c.hqSetler('dtz', false).length === 50, 'DTZ havuzu 50 Lesen + 40 Hören');
+ok(c.hqSetler('dtz', true).length === 210 && c.hqSetler('dtz', false).length === 110, 'DTZ havuzu 110 Lesen + 100 Hören');
 const G = c.hqSetler('goethe', true), GT = (x, D) => D[x.set].teile[x.ti].n; ok(['gl', 'gh', 'l', 'h'].every(k => G.some(x => x.kind === k)) && G.every(x => ({ gl: [2, 4, 5], gh: [1], l: [3, 4], h: [1, 2, 3] })[x.kind].includes(GT(x, { gl: c.GOETHE_L, gh: c.GOETHE_H, l: c.DTZ_L, h: c.DTZ_H }[x.kind]))), 'Goethe: kısa metinli bölümler'); ok(!c.hqSetler('goethe', false).some(x => x.kind.endsWith('h')), 'ses yoksa Goethe dinleme yok');
 // Her set sorusunun cevabı seçeneklerde ve nedeni var
 for (const x of [...c.hqSetler('dtz', true), ...G]) { const z = c.hqSoru(x); ok(z.o[z.a] && z.neden && z.soru, x.key); }
@@ -40,7 +40,7 @@ c.S.settings.sinav = 'dtz'; c.hqBasla(); { const H = c.hq(); ok(H.q.length === 1
   ok(H.ok === 1 && H.wrong.length === 9, 'ikinci dokunuş sayılmaz'); ok(kayit.length === 5 && gol.length === 5 && Object.keys(c.S.hs).length === 5, 'gramer ortak kayda, set soruları S.hs');
   ok(c.S.hsg.n === 10 && c.S.hsg.t === 10, 'günlük sayaç'); ok(c.viewHq().includes('1 / 10') && c.viewHq().includes('10 soru daha'), 'sonuç'); }
 { const w = Object.keys(c.S.hs).filter(k => c.S.hs[k].d); now += 864e5; const l = [...Array(6)].flatMap(() => c.hqKur('dtz', true)).map(x => x.key); ok(w.some(k => l.includes(k)), 'yanlışlar ertesi gün geri gelir'); }
-c.S.s2 = { best: { 'l0-2': 5 } }; c.S.hs = { 'l0-2.0.0': { s: 1 }, 'l0-3.0.0': { s: 1 }, 'h0-0.0.0': { s: 0 } }; ok(c.seIlerleme('l').join() === '6,50' && c.seIlerleme('h').join() === '0,40', 'ilerleme iki kez sayılmaz');
+c.S.s2 = { best: { 'l0-2': 5 } }; c.S.hs = { 'l0-2.0.0': { s: 1 }, 'l0-3.0.0': { s: 1 }, 'h0-0.0.0': { s: 0 } }; ok(c.seIlerleme('l').join() === '6,125' && c.seIlerleme('h').join() === '0,100', 'ilerleme iki kez sayılmaz');
 // Tarih
 c.S.settings.sinavT = '2027-01-24'; ok(c.seKalan() === 10, 'kalan gün'); ok(c.seKalan('2027-01-14') === 0 && c.seKalan('2027-01-10') === -4 && c.seKalan('') === null && c.seKalan('x') === null, 'bugün, geçmiş, boş, bozuk');
 c.S.settings.sinav = 'goethe'; ok(c.viewSe().includes('goethelesen') && c.viewSe().includes('goethehoren') && !c.viewSe().includes('henüz yok'), 'Goethe kartı');

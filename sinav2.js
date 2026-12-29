@@ -13,7 +13,7 @@ const goethePuan = ok => Math.round(ok * 3.33);
 // Aşama 3 denemesinde (S2.dn) sorular denemeveri.js'ten gelir.
 const s2D = () => S2.dn != null ? window.DTZ_DN[S2.dn][S2.kind] : s2Data(S2.kind)[S2.set];
 const s2Shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-const s2L = n => 'abcdefghij'[n], s2Harf = (t, i) => t.typ === 'anz' && i === t.m.length - 1 ? '0' : s2L(i); // 0: uygun ilan yok
+const s2L = n => 'abcdefghij'[n], s2Harf = (t, i) => t.typ === 'anz' && i === t.m.length - 1 ? t.nix || '0' : s2L(i); // 0 (DTZ: X): uygun ilan yok
 const s2Fmt = s => { const neg = s < 0; s = Math.abs(s); return (neg ? '−' : '') + Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
 const s2TT = end => { const s = Math.round((end - Date.now()) / 1000); return s > 0 ? '⏱ ' + s2Fmt(s) : '⏱ Süre doldu'; };
 const s2Words = t => (t.match(/[A-Za-zÄÖÜäöüß0-9-]+/g) || []);
@@ -128,7 +128,7 @@ function viewS2List(kind) {
     ${D.teile.map((t, ti) => { const b = s.best[`${kind}${set}-${ti}`], n = t.items.reduce((a, it) => a + it.qs.length, 0);
       return `<button class="a2teil" data-s2teil="${kind}:${ti}"><span class="n">${t.n}</span><span class="t"><b lang="de">${esc(t.ad)}</b><small>${esc(t.tr)} · ${n} soru</small></span><span class="st${b === n ? '' : ' no'}">${b == null ? `0 / ${n}` : `${b === n ? '✓ ' : ''}${b} / ${n}`}</span></button>`; }).join('')}
     <button class="a2big" data-act="s2full" data-k="${kind}">▶ Tam ${s2Ad(kind)} testi · ${topN} soru${s.best[`${kind}${set}-all`] != null ? ` · en iyi ${s.best[`${kind}${set}-all`]}` : ''}</button>
-    <p class="a2info">${G ? 'Metinler ve sorular bu uygulama için yapay zekâ ile yazıldı; resmî sınav sorusu değildir ve uzman incelemesinden geçmedi. Bölüm ve soru sayısı Goethe-Institut\'un B1 model sınavına göre.' + (H ? ' Dinleme metinlerini cihazın sesi okur.' : '') : 'Metin ve sorular bu uygulama için yazıldı; resmî sınav sorusu değildir. Biçim g.a.s.t.\'ın DTZ açıklamasına göre.'}</p>`;
+    <p class="a2info">${G ? 'Metinler ve sorular bu uygulama için yapay zekâ ile yazıldı; resmî sınav sorusu değildir ve uzman incelemesinden geçmedi. Bölüm ve soru sayısı Goethe-Institut\'un B1 model sınavına göre.' + (H ? ' Dinleme metinlerini cihazın sesi okur.' : '') : 'Metinler ve sorular bu uygulama için yapay zekâ ile yazıldı; resmî sınav sorusu değildir ve uzman incelemesinden geçmedi. Biçim Goethe-Institut\'un DTZ model sınavına göre.' + (!H && set < 2 ? ' Set 1 ve 2\'de Teil 2 ve Teil 4 sınavdakinden farklı ve daha kısadır; gerçek biçim için Set 3, 4 ve 5\'i çöz.' : '')}</p>`;
 }
 
 /* ---------- Sprechen 1B / 2B: Rückfragen ---------- */

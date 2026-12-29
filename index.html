@@ -559,7 +559,7 @@ button.a3task{width:100%;font:inherit;color:var(--ink);text-align:left}button.a3
 .a2info{margin:0;font-size:12.5px;line-height:1.45;color:var(--ink-soft)}
 .a2intro{margin:0;padding:9px 12px;border-radius:12px;background:var(--accent-bg);font-weight:700;font-size:14px}
 .exseg.two{grid-template-columns:1fr 1fr}
-.a2sets{display:flex;gap:8px}.a2sets button{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font:inherit;font-size:13px;font-weight:700;background:var(--sheet);color:var(--ink)}.a2sets button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.a2sets{display:flex;flex-wrap:wrap;gap:8px}.a2sets button{white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font:inherit;font-size:13px;font-weight:700;background:var(--sheet);color:var(--ink)}.a2sets button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 .a2teil{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--sheet);color:var(--ink);font:inherit;text-align:left}
 .a2teil .n{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:14px;background:var(--accent-bg);color:var(--accent);flex:none}
 .a2teil .t{flex:1;min-width:0}.a2teil b{display:block;font-size:14.5px}.a2teil small{font-size:12px;color:var(--ink-soft)}
@@ -590,7 +590,7 @@ button.a3task{width:100%;font:inherit;color:var(--ink);text-align:left}button.a3
 .a2tr .who{display:inline-block;font-family:var(--f-ui,inherit);font-style:normal;font-size:11px;font-weight:800;padding:1px 6px;border-radius:6px;margin-right:6px;background:var(--accent-bg);color:var(--accent)}.a2tr .who.B{background:var(--gold-bg);color:var(--amber)}
 .a2tip{margin:0;padding:10px 12px;border-radius:12px;background:var(--amber-bg);font-size:13px;line-height:1.5;color:var(--ink)}.a2tip.sm{padding:7px 10px;font-size:12.5px}
 .a2board{border-radius:14px;overflow:hidden;background:#20263d;color:#eef1ff;font-size:13px}.a2board .h{padding:9px 12px;font-weight:800;letter-spacing:.06em;background:#2f4fd8;color:#fff;font-size:12px}
-.a2board .r{display:flex;gap:10px;padding:7px 12px;border-top:1px solid rgba(255,255,255,.08)}.a2board .r b{width:62px;flex:none;color:#f2c14e}.a2board .r.hl{background:rgba(98,211,161,.28);color:#fff;font-weight:700}
+.a2board .r{display:flex;gap:10px;padding:7px 12px;border-top:1px solid rgba(255,255,255,.08)}.a2board .r b{width:82px;flex:none;color:#f2c14e}.a2board .r.hl{background:rgba(98,211,161,.28);color:#fff;font-weight:700}
 .a2let{padding:14px;border-radius:14px;background:var(--sheet);border:1px solid var(--line);font-family:var(--f-sent);font-size:15px;line-height:1.95;color:var(--ink)}
 .a2gap{display:inline-block;min-width:44px;padding:0 8px;border-radius:8px;border:1.5px dashed var(--accent);color:var(--accent);font-family:var(--f-ui,inherit);font-weight:800;font-size:13px;line-height:24px;text-align:center}
 .a2gap.ok{border:1.5px solid var(--green);background:var(--green-bg);color:var(--green)}.a2gap.bad{border:1.5px solid var(--red);background:var(--red-bg);color:var(--red)}.a2gap.sel{border-style:solid;background:var(--accent-bg)}
@@ -1222,45 +1222,46 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script><script src="rehber/kelimebild3.js"></script>
-<script src="blocks.js?v=159"></script>
-<script src="kilavuz.js?v=159"></script>
-<script src="insa.js?v=159"></script>
-<script src="poliglot.js?v=159"></script>
-<script src="onek.js?v=159"></script>
-<script src="hikaye.js?v=159"></script>
-<script src="hikayedizin.js?v=159"></script>
-<script src="gramerkatalog.js?v=159"></script>
-<script src="tekrar.js?v=159"></script>
-<script src="besser.js?v=159"></script>
-<script src="kelimeek.js?v=159"></script>
-<script src="kelimeses.js?v=159"></script>
-<script src="cumleses.js?v=159"></script>
-<script src="ileri.js?v=159"></script>
-<script src="film.js?v=159"></script>
-<script src="sorudizin.js?v=159"></script>
-<script src="sorular.js?v=159"></script>
-<script src="bugun.js?v=159"></script>
-<script src="gunplan.js?v=159"></script>
-<script src="hata.js?v=159"></script>
-<script src="kisisel.js?v=159"></script>
-<script src="meslekveri.js?v=159"></script>
-<script src="meslek.js?v=159"></script>
-<script src="hafizaveri.js?v=159"></script>
-<script src="hafiza.js?v=159"></script>
-<script src="ogretmen.js?v=159"></script>
-<script src="erisim.js?v=159"></script>
-<script src="menu.js?v=159"></script>
-<script src="sinav2veri.js?v=159"></script>
-<script src="goetheveri.js?v=159"></script>
-<script src="sinav2.js?v=159"></script>
-<script src="denemeveri.js?v=159"></script>
-<script src="sinav3.js?v=159"></script>
-<script src="telcsb.js?v=159"></script>
-<script src="b1denemeveri.js?v=159"></script>
-<script src="b1deneme.js?v=159"></script>
-<script src="sinavev.js?v=159"></script>
-<script src="gramerekdizin.js?v=159"></script>
-<script src="gramerek.js?v=159"></script>
+<script src="blocks.js?v=160"></script>
+<script src="kilavuz.js?v=160"></script>
+<script src="insa.js?v=160"></script>
+<script src="poliglot.js?v=160"></script>
+<script src="onek.js?v=160"></script>
+<script src="hikaye.js?v=160"></script>
+<script src="hikayedizin.js?v=160"></script>
+<script src="gramerkatalog.js?v=160"></script>
+<script src="tekrar.js?v=160"></script>
+<script src="besser.js?v=160"></script>
+<script src="kelimeek.js?v=160"></script>
+<script src="kelimeses.js?v=160"></script>
+<script src="cumleses.js?v=160"></script>
+<script src="ileri.js?v=160"></script>
+<script src="film.js?v=160"></script>
+<script src="sorudizin.js?v=160"></script>
+<script src="sorular.js?v=160"></script>
+<script src="bugun.js?v=160"></script>
+<script src="gunplan.js?v=160"></script>
+<script src="hata.js?v=160"></script>
+<script src="kisisel.js?v=160"></script>
+<script src="meslekveri.js?v=160"></script>
+<script src="meslek.js?v=160"></script>
+<script src="hafizaveri.js?v=160"></script>
+<script src="hafiza.js?v=160"></script>
+<script src="ogretmen.js?v=160"></script>
+<script src="erisim.js?v=160"></script>
+<script src="menu.js?v=160"></script>
+<script src="sinav2veri.js?v=160"></script>
+<script src="dtzveri.js?v=160"></script>
+<script src="goetheveri.js?v=160"></script>
+<script src="sinav2.js?v=160"></script>
+<script src="denemeveri.js?v=160"></script>
+<script src="sinav3.js?v=160"></script>
+<script src="telcsb.js?v=160"></script>
+<script src="b1denemeveri.js?v=160"></script>
+<script src="b1deneme.js?v=160"></script>
+<script src="sinavev.js?v=160"></script>
+<script src="gramerekdizin.js?v=160"></script>
+<script src="gramerek.js?v=160"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5810,7 +5811,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v159';
+const APP_VER = 'v160';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);

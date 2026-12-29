@@ -1,6 +1,6 @@
 /* Sınav kartı ve "Hemen soru çöz" (v158).
    Kart Bugün ekranında ve Sınav bölümünün başında durur: DTZ ya da Goethe B1 seçimi, isteğe bağlı sınav tarihi, bölümler.
-   "Hemen soru çöz": tek dokunuşla 10 karışık soru. Yeni soru yazılmadı: DTZ Hören/Lesen setleri (sinav2veri.js) ve soru bankasının seçmeli gramer soruları kullanılır.
+   "Hemen soru çöz": tek dokunuşla 10 karışık soru. Yeni soru yazılmadı: DTZ Hören/Lesen setleri (sinav2veri.js, dtzveri.js) ve soru bankasının seçmeli gramer soruları kullanılır.
    Deneme sınavlarının soruları (denemeveri.js) buraya girmez; denemeden önce görülmesinler.
    Kayıt: S.settings.sinav = 'dtz' | 'goethe' | 'yok', S.settings.sinavT = 'YYYY-AA-GG'; S.hs = { 'l0-2.1.0': { k, w, s, t, b, d } } (soru bankasıyla aynı tekrar kuralı: srAdim);
    S.hsg = { d: gün, n: o gün çözülen, t: toplam }. Gramer soruları ortak kayda (S.soru, hata defteri) yazılır. */
@@ -12,6 +12,7 @@ function hqSetler(ex, ses) {
   const out = [];
   for (const kind of (ex === 'goethe' ? ['gl', 'gh', 'l', 'h'] : ['l', 'h']).filter(k => ses || !s2Hor(k))) s2Data(kind).forEach((D, set) => D.teile.forEach((t, ti) => {
     if (ex === 'goethe' && !(kind === 'gl' ? t.n === 2 || t.n > 3 : kind === 'gh' ? t.n === 1 : kind === 'l' ? t.n === 3 || t.n === 4 : t.n < 4)) return;
+    if (t.typ === 'anz') return; // 8 ilanlı eşleştirme tek soru için uzun
     t.items.forEach((it, ii) => it.qs.forEach((q, qi) => out.push({ kind, set, ti, ii, qi, key: `${kind}${set}-${ti}.${ii}.${qi}` })));
   }));
   return out;

@@ -4,7 +4,7 @@ const ROOT = path.join(__dirname, '..'), rd = f => fs.readFileSync(path.join(ROO
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
 const c = { S: { settings: {} }, tab: '', esc: x => String(x), save() {}, render() {}, toast() {}, markAct() {}, canSpeak: () => true, speech: {}, setInterval() {}, setTimeout: () => 0, clearTimeout() {}, scrollTo() {}, CHEV: '', exHead: (a, b, t, s) => t + s, $: () => ({}), document: { addEventListener() {} } };
 c.window = c; vm.createContext(c);
-vm.runInContext([rd('sinav2veri.js'), rd('denemeveri.js'), rd('goetheveri.js'), rd('sinav2.js'), 'Object.assign(this,{s2Start,s2Handle,viewS2Task,viewS2List,goethePuan,s2Parts,s2Data,s2:()=>S2,sil:()=>{S2=null}});'].join('\n'), c);
+vm.runInContext([rd('sinav2veri.js'), rd('dtzveri.js'), rd('denemeveri.js'), rd('goetheveri.js'), rd('sinav2.js'), 'Object.assign(this,{s2Start,s2Handle,viewS2Task,viewS2List,goethePuan,s2Parts,s2Data,s2:()=>S2,sil:()=>{S2=null}});'].join('\n'), c);
 // Biçim: Goethe model sınavındaki bölüm, soru ve süre sayıları
 const BIC = { gl: [6, 6, 7, 7, 4], gh: [10, 5, 7, 8] }, soru = t => t.items.flatMap(i => i.qs);
 const gor = new Set();
