@@ -18,9 +18,9 @@ async function js(expression) {
 }
 const shot = n => { const f = `ekran-${n}.png`; fs.writeFileSync(f, adb('exec-out', 'screencap', '-p')); };
 const ok = t => console.log('TAMAM', t);
-async function tap(re, what, dy = 0) { await until(() => {
+async function tap(re, what) { await until(() => {
   sh('uiautomator dump /sdcard/u.xml'); const x = sh('cat /sdcard/u.xml');
-  for (const n of x.match(/<node [^>]*>/g) || []) { const t = (n.match(/ text="([^"]*)"/) || [])[1] || (n.match(/content-desc="([^"]*)"/) || [])[1] || ''; const b = n.match(/bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/); if (re.test(t) && b) { sh(`input tap ${(+b[1] + +b[3]) >> 1} ${((+b[2] + +b[4]) >> 1) + dy}`); return true; } }
+  for (const n of x.match(/<node [^>]*>/g) || []) { const t = (n.match(/ text="([^"]*)"/) || [])[1] || (n.match(/content-desc="([^"]*)"/) || [])[1] || ''; const b = n.match(/bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/); if (re.test(t) && b) { sh(`input tap ${(+b[1] + +b[3]) >> 1} ${(+b[2] + +b[4]) >> 1}`); return true; } }
 }, what); }
 const focus = () => sh('dumpsys window | grep mCurrentFocus');
 const unlock = async () => { await until(() => js(`!lock.hidden && !!lockText.textContent && !fresh`), 'kilit ekranı'); await js(`pw1.value='${PW}'; lockGo.click()`); await until(() => js(`!app.hidden && !!S`), 'kilit açma'); };
@@ -38,7 +38,7 @@ const unlock = async () => { await until(() => js(`!lock.hidden && !!lockText.te
   await js(`document.querySelector('[data-tab=settings]').click(); document.querySelector('#main [data-act=backup]').click()`); await until(() => /documentsui/i.test(focus()), 'kayıt yeri seçici'); await sleep(1500); shot('4-kayit-yeri'); await tap(/^(save|kaydet)$/i, 'Kaydet düğmesi');
   await until(() => js(`S.settings.lastBackup>0`), 'yedek'); const f = sh('ls /sdcard/Download/*.kasa /sdcard/*/*.kasa 2>/dev/null').split('\n')[0]; adb('pull', f, 'yedek.kasa'); const raw = fs.readFileSync('yedek.kasa'); assert.equal(raw.subarray(0, 6).toString(), 'KASA1\n'); assert(raw.length > 9e6); assert(!raw.includes('Parola-Deneme')); ok('şifreli yedek yazıldı: ' + raw.length + ' bayt');
   sh(`pm clear ${PKG}`); sh(`am start -W -n ${PKG}/.MainActivity`); await connect(); await until(() => js(`fresh && lockText.textContent.length>40`), 'boş kasa'); await js(`lockRestore.click()`); await until(() => /documentsui/i.test(focus()), 'dosya seçici'); await sleep(1500); shot('5-dosya-sec'); 
-  for (let k = 0; k < 6 && /documentsui/i.test(focus()); k++) { await tap(/\.kasa$/, 'yedek dosyası', k % 2 ? -250 : 0); await sleep(3000); } assert(focus().includes(PKG), 'dosya seçilemedi: ' + focus());
+  for (let k = 0; k < 6 && /documentsui/i.test(focus()); k++) { await tap(/^sosyal-kasa.*\.kasa$/, 'yedek dosyası'); await sleep(3000); } assert(focus().includes(PKG), 'dosya seçilemedi: ' + focus());
   await until(() => js(`ask.id==='ask'?ask.open:document.getElementById('ask').open`), 'yedek şifresi penceresi'); await js(`document.querySelector('#ask input').value='${PW}'; document.querySelector('#ask .go').click()`); await until(() => js(`!!S && S.accounts.length===1 && S.posts.length===1`), 'geri yükleme'); ok('yedek geri yüklendi');
   await js(`document.querySelector('[data-tab=accounts]').click(); document.querySelector('.acc a').click()`); await until(() => !focus().includes(PKG), 'bağlantı'); ok('bağlantı dışarıda açıldı: ' + focus().slice(-60));
   sh(`am start -n ${PKG}/.MainActivity`); await sleep(2000); assert(await js(`!!S`)); sh('input keyevent 4'); await until(() => !focus().includes(PKG), 'geri ile çıkış'); ok('geri tuşu uygulamayı arka plana aldı');
