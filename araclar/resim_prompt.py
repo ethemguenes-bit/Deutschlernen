@@ -7,7 +7,7 @@ POS = ['top left', 'top centre', 'top right', 'middle left', 'centre', 'middle r
 HEAD = ('Create one square image (1:1, highest resolution available): a 3×3 grid of 9 separate square pictures, all exactly the same size, '
         'separated by straight, plain white lines. Style for all 9: friendly 3D animated-cartoon illustration, warm natural light, rich colours, '
         'one clear subject per picture, simple background, easy to recognise at small size. Keep every subject fully inside its own square. '
-        'Absolutely no text, letters, numbers, captions, logos or watermarks anywhere.\n\nThe 9 pictures, in this exact order:\n')
+        'Clothes, shoes, bags and devices are plain, without brand marks or brand-like shapes. Absolutely no text, letters, numbers, captions, logos or watermarks anywhere.\n\nThe 9 pictures, in this exact order:\n')
 def prompt(b): return HEAD + '\n'.join(f'{i + 1}. ({POS[i]}) {s}' for i, (_, s) in enumerate(b))
 S = [{'no': i // 9 + 1, 'kelimeler': [w for w, _ in L[i:i + 9]], 'prompt': prompt(L[i:i + 9])} for i in range(0, len(L), 9)]
 if __name__ == '__main__':
