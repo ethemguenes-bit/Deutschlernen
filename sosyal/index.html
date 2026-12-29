@@ -13,7 +13,9 @@
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <style>
-:root{color-scheme:light dark;--teal:#0b4a52;--bg:light-dark(#fff,#0c1719);--soft:light-dark(#e6f1ef,#16282b);--ink:light-dark(#10211f,#e9f2f0);--mut:light-dark(#4d605e,#a3b8b5);--line:light-dark(#c4d5d2,#2c4246);--go:light-dark(#c23a17,#ff8a66);--goink:light-dark(#fff,#2a0d04);--ok:light-dark(#17684a,#7fd6ae)}
+/* light-dark() eski WebView sürümlerinde yok; renkler bu yüzden ortam sorgusuyla */
+:root{color-scheme:light dark;--teal:#0b4a52;--bg:#fff;--soft:#e6f1ef;--ink:#10211f;--mut:#4d605e;--line:#c4d5d2;--go:#c23a17;--goink:#fff;--ok:#17684a}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1719;--soft:#16282b;--ink:#e9f2f0;--mut:#a3b8b5;--line:#2c4246;--go:#ff8a66;--goink:#2a0d04;--ok:#7fd6ae}}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html,body{margin:0;min-height:100%}
@@ -93,6 +95,7 @@ dialog>form,dialog>div{padding:20px;display:grid;gap:14px}
 .stats{display:flex;flex-wrap:wrap;gap:6px 24px}
 .set{display:grid;gap:12px;padding-block:22px;border-top:1px solid var(--line);max-width:680px}.set>button{justify-self:start}
 #toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:8px;font-weight:600;max-width:calc(100vw - 32px);border:0;margin:0;right:auto;top:auto;width:max-content}
+#toast:empty{display:none}
 </style>
 </head>
 <body>
@@ -133,7 +136,7 @@ const fmtSize = n => n < 1e6 ? Math.max(1, Math.round(n / 1e3)) + ' KB' : n < 1e
 const low = s => String(s || '').toLocaleLowerCase('tr');
 const safeUrl = u => { try { const x = new URL(/^[a-z][a-z0-9+.-]*:/i.test(u) ? u : 'https://' + u); return /^https?:$/.test(x.protocol) ? x.href : ''; } catch { return ''; } };
 let toastT;
-function toast(t) { const e = $('toast'); e.textContent = t; try { e.hidePopover(); } catch {} try { e.showPopover(); } catch {} clearTimeout(toastT); toastT = setTimeout(() => { try { e.hidePopover(); } catch {} }, 3500); }
+function toast(t) { const e = $('toast'); e.textContent = t; try { e.hidePopover(); } catch {} try { e.showPopover(); } catch {} clearTimeout(toastT); toastT = setTimeout(() => { try { e.hidePopover(); } catch {} e.textContent = ''; }, 3500); }
 
 /* ---------- veritabanı (yalnız bu cihaz) ---------- */
 const CHUNK = 4 * 1024 * 1024;
