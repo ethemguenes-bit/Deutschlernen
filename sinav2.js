@@ -11,7 +11,9 @@ const s2SoruN = D => D.teile.reduce((a, t) => a + t.items.reduce((b, it) => b + 
 /* Goethe modül puanı: doğru sayısı × 3,33, yuvarlanır (Durchführungsbestimmungen B1) */
 const goethePuan = ok => Math.round(ok * 3.33);
 // Aşama 3 denemesinde (S2.dn) sorular denemeveri.js'ten gelir.
-const s2D = () => S2.dn != null ? window.DTZ_DN[S2.dn][S2.kind] : s2Data(S2.kind)[S2.set];
+/* Denemenin bir bölümü. v: kaydın sürümü; v161'den önceki Lesen kayıtları (v yok) eski Teil 2 ve 4'e göredir. */
+const DN_V = 2, dnBol = (dn, k, v) => { const D = window.DTZ_DN[dn]; return k === 'l' && v !== DN_V && D.lEski || D[k]; };
+const s2D = () => S2.dn != null ? dnBol(S2.dn, S2.kind, S2.v) : s2Data(S2.kind)[S2.set];
 const s2Shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const s2L = n => 'abcdefghij'[n], s2Harf = (t, i) => t.typ === 'anz' && i === t.m.length - 1 ? t.nix || '0' : s2L(i); // 0 (DTZ: X): uygun ilan yok
 const s2Fmt = s => { const neg = s < 0; s = Math.abs(s); return (neg ? '−' : '') + Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
@@ -46,12 +48,12 @@ function s2Speak(parts, slow, onEnd) {
 
 /* ---------- Hören / Lesen çalışması ---------- */
 function s2Start(kind, set, mode, teile, dn) {
-  const D = dn != null ? window.DTZ_DN[dn][kind] : s2Data(kind)[set], steps = [], ord = {};
+  const D = dn != null ? dnBol(dn, kind, DN_V) : s2Data(kind)[set], steps = [], ord = {};
   teile.forEach(ti => { const t = D.teile[ti]; t.items.forEach((it, ii) => { steps.push({ ti, ii }); it.qs.forEach((q, qi) => {
     const n = q.rf ? 2 : (q.o || t.m).length, id = [...Array(n).keys()];
     ord[`${ti}.${ii}.${qi}`] = q.rf || t.m || t.typ === 'yn' || t.typ === 'ads' ? id /* ilanlarda açıklama a/b harfini söyler: sıra sabit */ : t.typ === 'board' ? s2Shuf([0, 1]).concat(2) : s2Shuf(id);
   }); }); });
-  S2 = { kind, set, dn: dn != null ? dn : null, mode, teile, steps, ord, i: 0, ans: {}, plays: {}, slow: false, playing: null, done: false, end: mode === 'e' && !s2Hor(kind) ? Date.now() + s2Dk(kind, D, teile) * 60000 : 0 }; s2Sakla();
+  S2 = { kind, set, dn: dn != null ? dn : null, ...(dn != null ? { v: DN_V } : {}), mode, teile, steps, ord, i: 0, ans: {}, plays: {}, slow: false, playing: null, done: false, end: mode === 'e' && !s2Hor(kind) ? Date.now() + s2Dk(kind, D, teile) * 60000 : 0 }; s2Sakla();
   tab = dn != null ? 'dtzdq' : S2_TAB[kind][1]; render(); $('#main').scrollTop = 0;
 }
 /* Yarım kalan Goethe çalışması kayıtta durur (sınav gibi modda modül 40–65 dk): S.s2.cur */

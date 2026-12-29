@@ -205,6 +205,66 @@ window.G_SMOD = [
   t3: { t: 'Sie haben am Donnerstag einen Termin bei Ihrer Ärztin, Frau Dr. Keller. Sie können nicht kommen. Schreiben Sie an die Praxis. Entschuldigen Sie sich und bitten Sie um einen neuen Termin.',
     ex: 'Sehr geehrte Frau Dr. Keller,\nleider kann ich meinen Termin am Donnerstag um 10 Uhr nicht wahrnehmen, weil ich kurzfristig arbeiten muss. Bitte entschuldigen Sie. Könnten Sie mir einen neuen Termin in der nächsten Woche geben?\nMit freundlichen Grüßen\nIvan Petrov' } }
 ];
+
+/* Lesen Teil 2 ve Teil 4, resmî biçimde (v161): 8 ilan (a–h) + X; bilgi metni + 3 Richtig/Falsch. Biçim: DTZ Modellsatz (Goethe-Institut, 2009); metinler özgün.
+   Eski bölümler lEski'de durur: v161'den önce çözülmüş ya da yarım kalmış denemelerin cevapları onlara göre kayıtlıdır (dnBol, sinav2.js). */
+const S = (q, a, tip) => ({ qs: [{ q, a, h: null, tip }] }), NIX = 'Keine passende Anzeige';
+const T2 = (m, items) => ({ n: 2, ad: 'Anzeigen', tr: '8 ilan · hangisi kime uygun?', typ: 'anz', nix: 'X', intro: 'Welche Anzeige passt zu welcher Situation? Für eine Situation gibt es keine passende Anzeige (X).', m: [...m, NIX], items });
+const T4 = (x, qs) => ({ n: 4, ad: 'Informationstext', tr: 'Bilgi metni · doğru mu yanlış mı?', items: [{ x, qs }] });
+const YENI = [[
+  T2(['Familienwanderung im Harz: Samstag, 9 Uhr ab Hauptbahnhof. Kinder fahren kostenlos mit.',
+    'Gitarrenlehrer gibt Unterricht für Kinder ab 6 Jahren, nur am Vormittag.',
+    'Computer leicht gemacht: E-Mails schreiben, im Internet suchen. Für alle, die noch nie am Computer gearbeitet haben.',
+    'Ferienjob für Schüler ab 15: Regale einräumen im Supermarkt, drei Wochen im Juli.',
+    'Sozialkaufhaus „Zweite Chance“ holt gut erhaltene Möbel kostenlos bei Ihnen ab.',
+    'Programmieren für Fortgeschrittene: Java und Python, 10 Abende. Vorkenntnisse nötig.',
+    'Mieterverein: Beratung zu Mietvertrag und Nebenkosten, montags und mittwochs 16–19 Uhr.',
+    'Schöne Zweizimmerwohnung mit Balkon in ruhiger Lage zu vermieten. Hausverwaltung Schmidt.'], [
+    S('Frau Aziz ist 60 und möchte lernen, wie man E-Mails schreibt.', 2, 'Hiç bilgisayar kullanmamış kişiler için kurs. „Fortgeschrittene“ = ileri seviye, o ona uymaz.'),
+    S('Der Vermieter von Herrn Popov möchte plötzlich viel mehr Geld für Heizung und Wasser.', 6, '„Nebenkosten“ = yan giderler (ısınma, su). „Beratung“ = danışmanlık.'),
+    S('Jonas (16) möchte im Sommer Geld verdienen.', 3, '15 yaşından büyük öğrenciler için tatil işi.'),
+    S('Die Tochter von Frau Lim möchte Gitarre lernen. Sie ist bis 15 Uhr in der Schule.', 8, 'Gitar ilanı var, ama ders yalnız sabahları („nur am Vormittag“). Bu yüzden uygun ilan yok.'),
+    S('Familie Koch hat neue Möbel gekauft. Die alten sind noch gut, sie möchte sie weggeben.', 4, '„abholen“ = gelip almak: eski mobilyaları evden ücretsiz alıyorlar.')]),
+  T4(`Paketstation: So holen Sie Ihr Paket ab
+
+Was ist eine Paketstation?
+An der Paketstation können Sie Ihre Pakete rund um die Uhr abholen, auch an Sonn- und Feiertagen. Sie bezahlen dafür nichts extra.
+Anmeldung
+Melden Sie sich zuerst im Internet oder in einer Filiale an. Sie bekommen dann eine Kundennummer. Diese Nummer schreiben Sie bei jeder Bestellung in Ihre Adresse.
+Abholung
+Wenn Ihr Paket da ist, schicken wir Ihnen eine Nachricht auf Ihr Handy. Darin steht ein Code mit vier Zahlen. Geben Sie den Code an der Station ein, dann öffnet sich das Fach. Eine andere Person darf das Paket für Sie abholen, wenn sie den Code hat.
+Wichtig
+Das Paket bleibt sieben Tage in der Station. Danach geht es an den Absender zurück. Sehr große Pakete passen nicht in die Fächer. Diese bekommen Sie in der nächsten Filiale. Dort brauchen Sie Ihren Ausweis.`, [
+    RF('Auch am Sonntag kann man ein Paket an der Station abholen.', 0, 'rund um die Uhr abholen, auch an Sonn- und Feiertagen', '„rund um die Uhr“ = günün 24 saati.'),
+    RF('Man muss sein Paket immer selbst abholen.', 1, 'Eine andere Person darf das Paket für Sie abholen', 'Kodu bilen başka biri de alabiliyor.'),
+    RF('Nach sieben Tagen kommt das Paket in die nächste Filiale.', 1, 'Danach geht es an den Absender zurück', '„Absender“ = gönderen. Şubeye giden, yalnız çok büyük paketler.')])], [
+  T2(['Sprachcafé: Jeden Mittwoch um 18 Uhr treffen sich Deutsche und Zugewanderte zum Plaudern. Kostenlos, ohne Anmeldung.',
+    'Seniorenheim Lindenhof: Freie Zimmer mit Balkon, Besuch jederzeit möglich.',
+    'Pflegedienst Sonne: Wir pflegen kranke und ältere Menschen in ihrer eigenen Wohnung.',
+    'Tanzschule Rhythmus: Kurse für Kinder, montags bis freitags 15–17 Uhr.',
+    'Malermeister Koch: Wände, Decken, Türen, sauber und preiswert.',
+    'Übersetzungsbüro Klar: Wir übersetzen Ihre Zeugnisse und Dokumente.',
+    'Kunstkurs: Malen mit Öl für Erwachsene, samstags 10–13 Uhr.',
+    'Flohmarkt für Babysachen: Sonntag, 10–14 Uhr im Gemeindehaus. Kleidung, Spielzeug, Kinderwagen.'], [
+    S('Frau Moreno spricht schon gut Deutsch, hat aber keine deutschen Freunde.', 0, '„plaudern“ = sohbet etmek: hem konuşma hem insan tanıma.'),
+    S('Herr Tran zieht in eine neue Wohnung. Die Wände sind sehr schmutzig.', 4, '„Malermeister“ = boyacı ustası. „Kunstkurs“ resim kursu, duvar boyamıyor.'),
+    S('Elena und ihr Mann möchten zusammen tanzen lernen.', 8, 'Dans okulu var, ama yalnız çocuklar için. Bu yüzden uygun ilan yok.'),
+    S('Der Vater von Herrn Weiß ist krank. Er braucht Hilfe, möchte aber zu Hause bleiben.', 2, '„in ihrer eigenen Wohnung“ = kendi evinde bakım. „Seniorenheim“ huzurevi.'),
+    S('Familie Sahin bekommt ein Kind und möchte nicht viel Geld ausgeben.', 7, '„Flohmarkt“ = bit pazarı: ikinci el bebek eşyası.')]),
+  T4(`Richtig heizen und lüften: Tipps für Mieter
+
+Warum ist Lüften wichtig?
+Beim Kochen, Duschen und Schlafen entsteht viel feuchte Luft. Wenn sie in der Wohnung bleibt, kann an den Wänden Schimmel wachsen. Schimmel ist schlecht für die Gesundheit.
+So lüften Sie richtig
+Öffnen Sie die Fenster mehrmals am Tag für fünf bis zehn Minuten ganz. Stellen Sie die Heizung in dieser Zeit aus. Lassen Sie die Fenster im Winter nicht stundenlang ein wenig offen. Das kostet viel Energie, und die Wände werden kalt.
+So heizen Sie richtig
+Im Wohnzimmer sind 20 Grad genug, im Schlafzimmer reichen 17 Grad. Machen Sie die Heizung nicht ganz aus, wenn Sie zur Arbeit gehen. Stellen Sie große Möbel nicht direkt an kalte Wände.
+Schimmel entdeckt?
+Informieren Sie sofort Ihren Vermieter, am besten schriftlich, und machen Sie Fotos.`, [
+    RF('Man soll die Fenster im Winter den ganzen Tag ein bisschen offen lassen.', 1, 'Lassen Sie die Fenster im Winter nicht stundenlang ein wenig offen', '„stundenlang“ = saatlerce. Doğrusu: kısa süre ama tamamen açmak.'),
+    RF('Das Schlafzimmer darf kälter sein als das Wohnzimmer.', 0, 'im Schlafzimmer reichen 17 Grad', 'Oturma odası 20, yatak odası 17 derece. „reichen“ = yetmek.'),
+    RF('Wenn man Schimmel findet, soll man dem Vermieter Bescheid sagen.', 0, 'Informieren Sie sofort Ihren Vermieter', '„Bescheid sagen“ = „informieren“ = haber vermek.')])]];
+window.DTZ_DN.forEach((D, i) => { D.lEski = D.l; D.l = { ...D.l, teile: D.l.teile.map(t => YENI[i].find(y => y.n === t.n) || t) }; });
 })();
 
 /* ---------------- Goethe B2 / C1 · Schreiben modül denemesi (2 görev · 75 dk) ----------------

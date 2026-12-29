@@ -72,7 +72,7 @@ function viewS3Start() {
     <button class="a2big" data-act="s3start">▶ ${c && c.ph !== 'r' ? 'Yeni deneme başlat' : 'Denemeyi başlat'}</button>
     ${s.hist.length ? `<div class="exlh">Önceki denemeler</div>${s.hist.slice(-6).reverse().map((h, i) => `<button class="a3hist" data-s3hist="${s.hist.length - 1 - i}"><span>${new Date(h.d).toLocaleDateString('tr-TR', { day: 'numeric', month: 'short' })} · ${esc((D[h.dn] || {}).ad || '')}</span><small>H+L ${h.hl}/45 · S ${h.s}/20 · P ${h.p}/100</small><b class="${['u', 'a2', ''][h.g]}">${S3_LV[h.g]}</b></button>`).join('')}` : ''}
     ${exRow('🧮', 'Puan hesaplayıcı', 'go:puanhesap', 'DTZ · Goethe')}
-    <p class="a2info">Metin ve sorular bu uygulama için yazıldı; resmî sınav sorusu değildir. Alıştırma setlerinden farklıdır.</p>`;
+    <p class="a2info">Metin ve sorular bu uygulama için yapay zekâ ile yazıldı; resmî sınav sorusu değildir ve uzman incelemesinden geçmedi. Alıştırma setlerinden farklıdır.</p>`;
 }
 
 /* ---------- deneme sürerken ---------- */
@@ -140,8 +140,8 @@ function s3Bar(t, v, max, b1, a2, note) {
   const lv = s3Lv(v, b1, a2), cl = ['u', 'a2', ''][lv];
   return `<div class="a3bar"><div class="h">${t}<span class="${cl}">${v} / ${max} · ${S3_LV[lv]}</span></div><div class="tr"><i class="${cl}" style="width:${Math.min(100, 100 * v / max)}%"></i><b style="left:${100 * b1 / max}%"></b></div><small>${note}</small></div>`;
 }
-function s3Wrong(dn, k, ans) {
-  const D = s3Dn()[dn][k], out = [];
+function s3Wrong(dn, k, ans, v) {
+  const D = dnBol(dn, k, v), out = [];
   D.teile.forEach((t, ti) => t.items.forEach((it, ii) => it.qs.forEach((q, qi) => { const a = ans[`${ti}.${ii}.${qi}`]; if (a !== q.a) out.push({ t, q, a, qi }); })));
   return out;
 }
@@ -152,8 +152,8 @@ function viewS3Res(h) {
   const sug = [];
   if (h.s < 15) sug.push(exRow('✍️', 'Schreiben: mektup çalış', 'go:dtzschreib', `${15 - h.s} puan eksik`));
   if (h.p < 75) sug.push(exRow('🗣️', 'Sprechen: Rückfragen ve resim', 'go:dtzsprech', `${75 - h.p} puan eksik`));
-  per.filter(x => x.r < 1).slice(0, 2).forEach(x => { const t = D[x.k].teile[x.ti]; sug.push(exRow(x.k === 'h' ? '🎧' : '📰', `${x.k === 'h' ? 'Hören' : 'Lesen'} Teil ${t.n} · <span lang="de">${esc(t.ad)}</span>`, 'go:' + (x.k === 'h' ? 'dtzhoren' : 'dtzlesen'), `${x.a} / ${x.b}`)); });
-  const wr = s.showWrong ? ['h', 'l'].flatMap(k => s3Wrong(h.dn, k, h.ans[k] || {}).map(w => ({ ...w, k }))) : [];
+  per.filter(x => x.r < 1).slice(0, 2).forEach(x => { const t = dnBol(h.dn, x.k, h.v).teile[x.ti]; sug.push(exRow(x.k === 'h' ? '🎧' : '📰', `${x.k === 'h' ? 'Hören' : 'Lesen'} Teil ${t.n} · <span lang="de">${esc(t.ad)}</span>`, 'go:' + (x.k === 'h' ? 'dtzhoren' : 'dtzlesen'), `${x.a} / ${x.b}`)); });
+  const wr = s.showWrong ? ['h', 'l'].flatMap(k => s3Wrong(h.dn, k, h.ans[k] || {}, h.v).map(w => ({ ...w, k }))) : [];
   return `<div class="a3badge${E.g ? '' : ' u'}"><small>Tahmini sonuç · ${esc(D.ad)}</small><big>${S3_LV[E.g]}</big><small>Sprechen ${S3_LV[E.P]} · Hören+Lesen ${S3_LV[E.H]} · Schreiben ${S3_LV[E.W]}</small></div>
     ${s3Bar('🎧📰 Hören + Lesen', h.hl, 45, 33, 20, `B1 sınırı 33 · A2 20 · Hören ${h.h}/20, Lesen ${h.l}/25`)}
     ${s3Bar('✍️ Schreiben', h.s, 20, 15, 7, 'B1 sınırı 15 · A2 7 · senin değerlendirmen')}
@@ -262,14 +262,14 @@ function viewS3Adv() {
 
 /* ---------- tıklamalar ---------- */
 function s3Finish(c) {
-  const s = s3St(), sc = c.sc, h = { d: Date.now(), dn: c.dn, h: sc.h.ok, l: sc.l.ok, hl: sc.h.ok + sc.l.ok, s: s3SScore(c), p: s3PScore(c), per: { h: sc.h.per, l: sc.l.per }, ans: { h: sc.h.ans, l: sc.l.ans } };
+  const s = s3St(), sc = c.sc, h = { d: Date.now(), dn: c.dn, h: sc.h.ok, l: sc.l.ok, hl: sc.h.ok + sc.l.ok, s: s3SScore(c), p: s3PScore(c), per: { h: sc.h.per, l: sc.l.per }, ans: { h: sc.h.ans, l: sc.l.ans }, v: sc.l.v };
   h.g = dtzErgebnis(h.hl, h.s, h.p).g; s.hist.push(h); if (s.hist.length > 20) s.hist.shift();
   c.ph = 'r'; s.showWrong = false; s.cur = null; markAct(); save();
 }
 function s3RunDone() {
   const c = s3Cur(); if (!c || !S2 || S2.dn == null) return;
   const D = s2D(), r = s2Score(), per = D.teile.map((_, ti) => r.per[ti] || [0, D.teile[ti].items.reduce((a, it) => a + it.qs.length, 0)]);
-  c.sc = c.sc || {}; c.sc[S2.kind] = { ok: r.ok, per, ans: S2.ans }; c.run = null; S2 = null;
+  c.sc = c.sc || {}; c.sc[S2.kind] = { ok: r.ok, per, ans: S2.ans, v: S2.v }; c.run = null; S2 = null;
   c.ph = c.ph === 'h' ? 'l' : 's'; c.brk = true; save(); tab = 'dtzdq'; render(); $('#main').scrollTop = 0; window.scrollTo(0, 0);
 }
 function s3Handle(t, a) {
@@ -292,7 +292,7 @@ function s3Handle(t, a) {
   if (a === 's3start') { const s = s3St(); s.cur = { dn: s.sel || 0, ph: 'h', brk: true, sc: {}, s: {}, p: { i: 0, r: {} } }; S2 = null; save(); s2Go('dtzdq'); return true; }
   if (a === 's3resume') { s2Go('dtzdq'); return true; }
   if (a === 's3go') { const c = s3Cur(); c.brk = false;
-    if (c.ph === 'h' || c.ph === 'l') { s2Start(c.ph, 0, 'e', s3Dn()[c.dn][c.ph].teile.map((_, i) => i), c.dn); c.run = S2; save(); return true; }
+    if (c.ph === 'h' || c.ph === 'l') { s2Start(c.ph, 0, 'e', dnBol(c.dn, c.ph, DN_V).teile.map((_, i) => i), c.dn); c.run = S2; save(); return true; }
     if (c.ph === 's') c.s = { start: Date.now(), task: null, ck: [] };
     if (c.ph === 'p') { c.p = { i: 0, start: Date.now(), r: {} }; save(); render(); $('#main').scrollTop = 0; s3Say(); return true; }
     save(); render(); $('#main').scrollTop = 0; return true; }
