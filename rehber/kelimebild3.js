@@ -58,5 +58,12 @@ Object.assign(window.KELIME_BILD, {
 "die Anleitung": "yz_163.webp",
 "die Berufsausbildung": "yz_294.webp",
 "die Hausaufgabenbetreuung": "yz_298.webp",
-"der Korrespondent": "yz_305.webp"
+"die Begabung": "yz_299.webp",
+"wissbegierig": "yz_300.webp",
+"die Zensur": "yz_301.webp",
+"der Influencer": "yz_302.webp",
+"der Faktencheck": "yz_303.webp",
+"die Filterblase": "yz_304.webp",
+"der Korrespondent": "yz_305.webp",
+"das Streaming": "yz_306.webp"
 });
