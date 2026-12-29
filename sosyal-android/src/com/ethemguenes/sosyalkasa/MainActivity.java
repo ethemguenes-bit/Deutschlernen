@@ -50,6 +50,8 @@ public class MainActivity extends Activity {
         // Son uygulamalar ekranında içerik görünmesin (Android 13+).
         if (Build.VERSION.SDK_INT >= 33) try { Activity.class.getMethod("setRecentsScreenshotEnabled", boolean.class).invoke(this, false); } catch (Exception ignored) {}
         openWeb();
+        // Android uygulamayı arka planda (ör. dosya seçerken) kapattıysa buraya kayıtlı durumla dönülür
+        if (b != null) toast("Android uygulamayı arka planda kapattı. Kasayı açıp son işlemi yeniden yap.");
     }
 
     private void openWeb() {
