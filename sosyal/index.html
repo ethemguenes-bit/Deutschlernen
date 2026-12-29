@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Kapalı devre: connect-src 'none' sayfanın dışarıya veri göndermesini tarayıcı düzeyinde engeller. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' blob: data:; media-src blob:; manifest-src 'self'; worker-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b4a52">
+<title>Sosyal Kasa</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{color-scheme:light dark;--teal:#0b4a52;--bg:light-dark(#fff,#0c1719);--soft:light-dark(#e6f1ef,#16282b);--ink:light-dark(#10211f,#e9f2f0);--mut:light-dark(#4d605e,#a3b8b5);--line:light-dark(#c4d5d2,#2c4246);--go:light-dark(#c23a17,#ff8a66);--goink:light-dark(#fff,#2a0d04);--ok:light-dark(#17684a,#7fd6ae)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0;min-height:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3,p{margin:0}h1{font-size:26px;line-height:1.1;letter-spacing:-.02em}h2{font-size:24px;line-height:1.15;letter-spacing:-.01em}h3{font-size:18px;line-height:1.25;overflow-wrap:anywhere}
+button,input,select,textarea{font:inherit;color:inherit}
+button,.btn{min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-weight:600;cursor:pointer}
+button:hover{border-color:var(--mut)}
+.go{background:var(--go);color:var(--goink);border-color:transparent}
+.del{color:var(--go)}
+.mini{min-height:44px;padding:4px 10px;font-size:14px}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+input,select,textarea{width:100%;min-height:44px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+textarea{min-height:110px;resize:vertical}
+label,.lab{display:block;font-weight:600;font-size:14px}
+label>input,label>select,label>textarea{margin-top:4px;font-weight:400;font-size:16px}
+.mut{color:var(--mut);font-size:14px}.err{color:var(--go);font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.grow{flex:1 1 180px}
+.wrap{max-width:1180px;margin:auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+/* kilit ekranı */
+#lock{min-height:100dvh;background:var(--teal);color:#fff;display:grid;place-items:center;padding:24px 16px}
+#lock form{width:100%;max-width:400px;display:grid;gap:14px}
+#lock h1{font-size:40px}#lock .mut{color:#c5dedb}#lock .err{color:#ffc3b0}
+#lock input{background:#fff;color:#10211f;border-color:#fff}
+#lock button{background:transparent;color:#fff;border-color:#6d9a9b}#lock .go{background:#ff8a66;color:#2a0d04;border:0}
+#lock svg{width:92px;height:92px}
+/* üst */
+header{background:var(--teal);color:#fff;padding-top:env(safe-area-inset-top);position:sticky;top:0;z-index:2}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;padding-top:10px}
+header h1{flex:1;font-size:22px}
+nav{display:flex;gap:4px;order:3;flex-basis:100%}
+nav button,#lockBtn{background:transparent;border:0;border-radius:0;color:#cfe4e1}
+nav button{flex:1;padding:8px 4px;border-bottom:4px solid transparent}
+nav button[aria-current=page]{color:#fff;border-color:#ff8a66}
+@media(min-width:720px){nav{order:0;flex-basis:auto}nav button{padding:14px 16px 10px}header .wrap{padding-top:0}}
+main{padding-block:24px 80px}
+.head{margin-bottom:16px;justify-content:space-between}
+.tools{margin-bottom:18px}.tools select{width:auto;flex:1 1 140px}
+.note{background:var(--soft);border-radius:8px;padding:12px 14px;margin-bottom:18px}
+/* hesaplar */
+.accs{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.acc,.post{border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.acc>div{padding:14px 16px}.acc .top{display:flex;gap:12px;align-items:center;background:var(--soft)}
+.mark{flex:none;width:42px;height:42px;border-radius:10px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px}
+.mark.s{width:26px;height:26px;border-radius:6px;font-size:10px}
+.kv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;align-items:center;padding-block:4px;border-bottom:1px solid var(--line)}
+.kv span:first-child{grid-column:1/-1;font-size:13px;color:var(--mut)}
+.kv b{font-weight:500;overflow-wrap:anywhere;white-space:pre-wrap}
+.acc .foot{margin-top:auto}
+.warn{font-size:14px;color:var(--go);padding-top:8px}
+.big{font-size:24px;font-weight:700;letter-spacing:-.02em}
+/* paylaşımlar */
+.posts{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.post{padding:0;text-align:left;font-weight:400;background:var(--bg);align-items:stretch;justify-content:flex-start}
+.post .pic{aspect-ratio:4/3;background:var(--soft);display:grid;place-items:center;color:var(--mut);position:relative;padding:0}
+.post img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.post .in{padding:12px 14px;display:grid;gap:6px;align-content:start}
+.cap{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;font-size:15px}
+.tag{font-size:13px;font-weight:700;padding:2px 9px;border-radius:5px;background:var(--soft);white-space:nowrap}
+.tag.planned{background:var(--teal);color:#fff}.tag.late{background:var(--go);color:var(--goink)}.tag.done{color:var(--ok)}
+.tagv{position:absolute;right:8px;bottom:8px;background:#000b;color:#fff;font-size:13px;padding:2px 8px;border-radius:5px;z-index:1}
+.empty{padding:56px 16px;text-align:center;background:var(--soft);border-radius:12px;display:grid;gap:12px;justify-items:center}
+/* pencereler */
+dialog{border:0;border-radius:14px;padding:0;width:min(640px,calc(100vw - 20px));max-height:calc(100dvh - 20px);background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#041416b8}
+dialog>form,dialog>div{padding:20px;display:grid;gap:14px}
+.two{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.end{position:sticky;bottom:0;background:var(--bg);padding-block:12px;margin-bottom:-20px;border-top:1px solid var(--line);justify-content:flex-end}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chips label{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:8px;padding:6px 12px;min-height:44px;font-weight:500;overflow-wrap:anywhere}
+.chips input{width:20px;height:20px;min-height:0;margin:0;flex:none;accent-color:var(--go)}
+.media{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}
+.media>div{border:1px solid var(--line);border-radius:8px;padding:8px;font-size:13px;overflow-wrap:anywhere}
+.media img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:5px;display:block}
+.view img,.view video{max-width:100%;max-height:62vh;display:block;margin:0 auto 8px;border-radius:8px;background:#000}
+.text{white-space:pre-wrap;overflow-wrap:anywhere}
+.stats{display:flex;flex-wrap:wrap;gap:6px 24px}
+.set{display:grid;gap:12px;padding-block:22px;border-top:1px solid var(--line);max-width:680px}.set>button{justify-self:start}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:8px;font-weight:600;max-width:calc(100vw - 32px);border:0;margin:0;right:auto;top:auto;width:max-content}
+</style>
+</head>
+<body>
+<div id="lock"><form id="lockForm" autocomplete="off">
+  <svg viewBox="0 0 92 92" aria-hidden="true"><path d="M27 42V29a19 19 0 0 1 38 0v13" fill="none" stroke="#fff" stroke-width="8"/><rect x="12" y="38" width="68" height="48" rx="10" fill="#ff8a66"/><path d="M12 62h68v14a10 10 0 0 1-10 10H22a10 10 0 0 1-10-10z" fill="#e8694a"/><circle cx="46" cy="58" r="7" fill="#0b4a52"/><path d="M43 60h6l2 14H41z" fill="#0b4a52"/></svg>
+  <h1>Sosyal Kasa</h1>
+  <p class="mut" id="lockText"></p>
+  <label>Ana şifre<input id="pw1" type="password" autocomplete="off" required></label>
+  <label id="pw2L" hidden>Ana şifre (tekrar)<input id="pw2" type="password" autocomplete="off"></label>
+  <label id="ackL" hidden class="row" style="flex-wrap:nowrap;display:flex"><input id="ack" type="checkbox" style="width:22px;min-height:22px;height:22px;flex:none;margin:0"> <span>Ana şifreyi unutursam kayıtların geri getirilemeyeceğini anladım.</span></label>
+  <p class="err" id="lockErr" role="alert"></p>
+  <button class="go" id="lockGo">Aç</button>
+  <button type="button" id="lockRestore">Yedekten geri yükle</button>
+</form></div>
+<div id="app" hidden>
+  <header><div class="wrap"><h1>Sosyal Kasa</h1>
+    <nav aria-label="Bölümler"><button data-tab="accounts">Hesaplar</button><button data-tab="posts">Paylaşımlar</button><button data-tab="settings">Ayarlar</button></nav>
+    <button id="lockBtn">Kilitle</button></div></header>
+  <main class="wrap" id="main"></main>
+</div>
+<dialog id="dlg"></dialog><dialog id="ask"></dialog>
+<div id="toast" popover="manual" role="status"></div>
+<input type="file" id="restoreFile" hidden>
+<script>
+'use strict';
+/* ---------- yardımcılar ---------- */
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+const uid = () => Date.now().toString(36).padStart(9, '0') + '-' + [...crypto.getRandomValues(new Uint8Array(9))].map(b => b.toString(36).padStart(2, '0')).join('');
+const te = new TextEncoder(), td = new TextDecoder();
+const b64 = u8 => { let s = ''; for (let i = 0; i < u8.length; i += 32768) s += String.fromCharCode(...u8.subarray(i, i + 32768)); return btoa(s); };
+const unb64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const pad = n => String(n).padStart(2, '0');
+const nowLocal = () => { const d = new Date(); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`; };
+const fmtDate = s => { if (!s) return ''; const d = new Date(s); return isNaN(d) ? '' : d.toLocaleString('tr-TR', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }); };
+const fmtN = n => Number(n).toLocaleString('tr-TR');
+const fmtSize = n => n < 1e6 ? Math.max(1, Math.round(n / 1e3)) + ' KB' : n < 1e9 ? (n / 1e6).toFixed(1).replace('.', ',') + ' MB' : (n / 1e9).toFixed(2).replace('.', ',') + ' GB';
+const low = s => String(s || '').toLocaleLowerCase('tr');
+const safeUrl = u => { try { const x = new URL(/^[a-z][a-z0-9+.-]*:/i.test(u) ? u : 'https://' + u); return /^https?:$/.test(x.protocol) ? x.href : ''; } catch { return ''; } };
+let toastT;
+function toast(t) { const e = $('toast'); e.textContent = t; try { e.hidePopover(); } catch {} try { e.showPopover(); } catch {} clearTimeout(toastT); toastT = setTimeout(() => { try { e.hidePopover(); } catch {} }, 3500); }
+
+/* ---------- veritabanı (yalnız bu cihaz) ---------- */
+const CHUNK = 4 * 1024 * 1024;
+let db;
+const openDb = () => new Promise((ok, no) => {
+  const r = indexedDB.open('sosyal-kasa', 1);
+  r.onupgradeneeded = () => { for (const s of ['meta', 'records', 'media']) r.result.createObjectStore(s); };
+  r.onsuccess = () => { r.result.onversionchange = () => r.result.close(); ok(r.result); };
+  r.onerror = () => no(r.error);
+});
+const read = (store, fn) => new Promise((ok, no) => { const r = fn(db.transaction(store).objectStore(store)); r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
+// Her yazma, kasanın bu sekmede açılan kasa olduğunu aynı işlemde denetler: başka sekmede yedek geri yüklendiyse
+// eski anahtarla yazılan kayıtlar yeni kasayı bozamaz.
+const write = (stores, fn, vaultId) => new Promise((ok, no) => {
+  const t = db.transaction([...new Set(['meta', ...stores])], 'readwrite'); let why;
+  t.oncomplete = () => ok(); t.onabort = () => no(why || t.error || new Error('Kayıt yapılamadı'));
+  if (vaultId === undefined) { fn(t); return; }
+  const g = t.objectStore('meta').get('vault');
+  g.onsuccess = () => { if (g.result?.vaultId !== vaultId) { why = new Error('Kasa başka bir sekmede değişti. Sayfayı yenile.'); t.abort(); } else fn(t); };
+});
+
+/* ---------- şifreleme: PBKDF2-SHA256 + AES-256-GCM ---------- */
+const ITER = 600000;
+async function kek(pw, salt, iter) {
+  const k = await crypto.subtle.importKey('raw', te.encode(pw.normalize('NFKC')), 'PBKDF2', false, ['deriveKey']);
+  return crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt, iterations: iter }, k, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+}
+async function seal(key, bytes, aad) {
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv, additionalData: te.encode(aad) }, key, bytes));
+  const out = new Uint8Array(12 + ct.length); out.set(iv); out.set(ct, 12); return out;
+}
+const unseal = (key, u8, aad) => crypto.subtle.decrypt({ name: 'AES-GCM', iv: u8.subarray(0, 12), additionalData: te.encode(aad) }, key, u8.subarray(12));
+const importDek = raw => crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['encrypt', 'decrypt']);
+async function wrap(raw, pw, vaultId) { const salt = crypto.getRandomValues(new Uint8Array(16)); return { v: 1, vaultId, iter: ITER, salt, wrapped: await seal(await kek(pw, salt, ITER), raw, 'dek:' + vaultId) }; }
+async function unwrap(m, pw) {
+  const k = await kek(pw, m.salt, m.iter);
+  try { return new Uint8Array(await unseal(k, m.wrapped, 'dek:' + m.vaultId)); } catch { throw new Error('Ana şifre yanlış.'); }
+}
+
+/* ---------- oturum ---------- */
+let S = null; // açıkken: {key, vaultId, accounts, posts, settings}
+let tab = 'accounts', F = { q: '', acc: '', status: '', kind: '' }, urls = [], lastAct = Date.now(), dirty = false;
+const bc = 'BroadcastChannel' in self ? new BroadcastChannel('sosyal-kasa') : null;
+const tell = m => bc && bc.postMessage(m);
+if (bc) bc.onmessage = async e => { if (!S) { if (e.data === 'replaced') start(); return; } if (e.data === 'replaced') lock('Kasa başka bir sekmede değişti.'); else { const s = S; await loadAll(s); if (S === s && !$('dlg').open) render(); } };
+
+async function loadAll(s) {
+  const [keys, vals] = await Promise.all([read('records', o => o.getAllKeys()), read('records', o => o.getAll())]);
+  const accounts = [], posts = []; let settings = { autoLock: 5, lastBackup: 0 }, bad = 0;
+  await Promise.all(keys.map(async (id, i) => {
+    try { const r = JSON.parse(td.decode(await unseal(s.key, vals[i], 'rec:' + id)));
+      if (r.t === 'a') accounts.push(r); else if (r.t === 'p') posts.push(r); else if (r.t === 's') settings = { ...settings, ...r };
+    } catch { bad++; }
+  }));
+  Object.assign(s, { accounts, posts, settings, bad });
+}
+async function saveRec(...recs) {
+  const s = S, enc = await Promise.all(recs.map(async r => [r.id, await seal(s.key, te.encode(JSON.stringify(r)), 'rec:' + r.id)]));
+  await write(['records'], t => { for (const [id, v] of enc) t.objectStore('records').put(v, id); }, s.vaultId);
+  for (const r of recs) { if (r.t === 's') { s.settings = r; continue; } const l = r.t === 'a' ? s.accounts : s.posts, i = l.findIndex(x => x.id === r.id); i < 0 ? l.push(r) : l[i] = r; }
+  tell('changed');
+}
+const mediaRange = id => IDBKeyRange.bound([id, 0], [id, Infinity]);
+async function enter(raw, meta) {
+  const s = { key: await importDek(raw), vaultId: meta.vaultId }; raw.fill(0);
+  await loadAll(s); S = s; lastAct = Date.now();
+  $('lock').hidden = true; $('app').hidden = false; $('pw1').value = $('pw2').value = ''; $('lockErr').textContent = '';
+  render();
+  if (s.bad) toast(s.bad + ' kayıt okunamadı (bozulmuş).');
+  else cleanMedia(s).catch(() => {});
+  navigator.storage?.persist?.().catch?.(() => {});
+}
+// Yarım kalmış kayıtlardan arta kalan medyayı siler; bir saatten yenilere dokunmaz (başka sekmede kaydediliyor olabilir).
+async function cleanMedia(s) {
+  const used = new Set(s.posts.flatMap(p => p.media.map(m => m.id))), old = (Date.now() - 36e5).toString(36).padStart(9, '0');
+  const dead = [...new Set((await read('media', o => o.getAllKeys())).map(k => k[0]))].filter(id => !used.has(id) && id < old);
+  if (dead.length) await write(['media'], t => dead.forEach(id => t.objectStore('media').delete(mediaRange(id))), s.vaultId);
+}
+function freeUrls() { urls.forEach(u => URL.revokeObjectURL(u)); urls = []; }
+function lock(msg) {
+  S = null; dirty = false; freeUrls(); F = { q: '', acc: '', status: '', kind: '' };
+  for (const d of ['ask', 'dlg']) { $(d).close(); $(d).replaceChildren(); }
+  $('main').replaceChildren(); start(msg);
+}
+let fresh = false;
+async function start(msg) {
+  $('app').hidden = true; $('lock').hidden = false;
+  if (!window.isSecureContext || !crypto.subtle) { $('lockText').textContent = 'Bu tarayıcı burada şifreleme yapamıyor. Uygulamayı https adresinden, güncel bir tarayıcıyla aç.'; $('lockGo').disabled = $('lockRestore').disabled = true; return; }
+  try { db ||= await openDb(); fresh = !await read('meta', o => o.get('vault')); }
+  catch { $('lockText').textContent = 'Tarayıcı bu sayfaya veri saklama izni vermiyor. Gizli sekmedeysen normal sekmede aç.'; $('lockGo').disabled = true; return; }
+  $('lockText').textContent = fresh ? 'Hesapların ve paylaşımların yalnız bu cihazda, ana şifrenle şifrelenmiş olarak durur. Başlamak için en az 10 karakterlik bir ana şifre belirle.' : 'Kasayı açmak için ana şifreni yaz.';
+  $('pw2L').hidden = $('ackL').hidden = !fresh; if (!fresh) $('ackL').style.display = 'none'; else $('ackL').style.display = 'flex';
+  $('lockGo').textContent = fresh ? 'Kasayı oluştur' : 'Aç'; $('lockErr').textContent = msg || ''; $('pw1').focus();
+}
+const newPwErr = (a, b) => a.length < 10 ? 'Ana şifre en az 10 karakter olmalı.' : a !== b ? 'İki şifre aynı değil.' : '';
+$('lockForm').onsubmit = async e => {
+  e.preventDefault(); const pw = $('pw1').value, go = $('lockGo'); if (go.disabled) return; $('lockErr').textContent = '';
+  if (fresh) { const er = newPwErr(pw, $('pw2').value) || (!$('ack').checked && 'Devam etmek için uyarıyı onayla.'); if (er) { $('lockErr').textContent = er; return; } }
+  go.disabled = true; const label = go.textContent; go.textContent = 'Açılıyor…';
+  try {
+    if (fresh) {
+      const raw = crypto.getRandomValues(new Uint8Array(32)), m = await wrap(raw, pw, uid());
+      await write(['meta'], t => t.objectStore('meta').add(m, 'vault')); tell('replaced'); await enter(raw, m);
+    } else { const m = await read('meta', o => o.get('vault')); if (!m) { start(); return; } await enter(await unwrap(m, pw), m); }
+    go.textContent = label;
+  } catch (x) { go.textContent = label; $('lockErr').textContent = x.name === 'ConstraintError' ? 'Kasa zaten var. Sayfayı yenile.' : x.message; $('pw1').select(); }
+  finally { go.disabled = false; }
+};
+$('lockBtn').onclick = async () => { if (!dirty || await ask('Kaydedilmemiş değişiklikler silinsin mi?', 'Kilitle')) lock(); };
+for (const ev of ['pointerdown', 'keydown', 'input', 'scroll']) document.addEventListener(ev, () => { lastAct = Date.now(); }, { capture: true, passive: true });
+let busy = 0; // kaydetme/yedekleme sürerken kendiliğinden kilitlenmez
+function checkIdle() {
+  if (!S || busy) return;
+  if (!document.hidden && [...document.querySelectorAll('video')].some(v => !v.paused)) lastAct = Date.now();
+  if (Date.now() - lastAct > S.settings.autoLock * 60000) lock('Bir süre işlem yapılmadığı için kilitlendi.');
+}
+setInterval(checkIdle, 5000); document.addEventListener('visibilitychange', checkIdle);
+addEventListener('beforeunload', e => { if (dirty || busy) e.preventDefault(); });
+
+/* ---------- medya ---------- */
+async function storeMedia(file, id, s) {
+  const n = Math.ceil(file.size / CHUNK) || 1;
+  for (let i = 0; i < n; i++) {
+    const v = await seal(s.key, await file.slice(i * CHUNK, (i + 1) * CHUNK).arrayBuffer(), `med:${id}:${i}:${n}`);
+    await write(['media'], t => t.objectStore('media').put(v, [id, i]), s.vaultId);
+  }
+  return n;
+}
+async function loadMedia(m, s) {
+  const parts = [];
+  for (let i = 0; i < m.n; i++) { const c = await read('media', o => o.get([m.id, i])); if (!c) throw new Error('Dosyanın bir bölümü eksik.'); parts.push(new Blob([await unseal(s.key, c, `med:${m.id}:${i}:${m.n}`)])); }
+  return new Blob(parts, { type: /^(image|video)\//.test(m.type) && !/svg/.test(m.type) ? m.type : 'application/octet-stream' });
+}
+// Kartlarda gösterilen küçük resim; açılamayan biçimlerde (ör. bazı HEIC dosyaları) boş kalır, dosya yine saklanır.
+function thumb(file) {
+  return new Promise(done => {
+    const u = URL.createObjectURL(file), vid = file.type.startsWith('video/'), el = document.createElement(vid ? 'video' : 'img');
+    const end = r => { clearTimeout(t); URL.revokeObjectURL(u); el.onerror = null; done(r); }, t = setTimeout(() => end(''), 8000);
+    const draw = () => { try { const w = el.videoWidth || el.naturalWidth, h = el.videoHeight || el.naturalHeight, k = Math.min(1, 480 / Math.max(w, h)), c = document.createElement('canvas'); c.width = Math.max(1, w * k); c.height = Math.max(1, h * k); const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(el, 0, 0, c.width, c.height); end(c.toDataURL('image/jpeg', .75)); } catch { end(''); } };
+    el.onerror = () => end('');
+    if (vid) { el.muted = true; el.playsInline = true; el.preload = 'auto'; el.onloadeddata = () => { el.onseeked = draw; el.currentTime = Math.min(.5, (el.duration || 1) / 4); }; } else el.onload = draw;
+    el.src = u;
+  });
+}
+
+/* ---------- sabitler ---------- */
+const PLAT = { instagram: ['Instagram', 'IG', '#b52b78'], youtube: ['YouTube', 'YT', '#c4161c'], tiktok: ['TikTok', 'TT', '#1b1b1f'], facebook: ['Facebook', 'f', '#1a62c6'], x: ['X (Twitter)', 'X', '#26292c'], linkedin: ['LinkedIn', 'in', '#0a5fa8'], pinterest: ['Pinterest', 'P', '#b0101f'], threads: ['Threads', '@', '#333'], telegram: ['Telegram', 'TG', '#1e77a8'], whatsapp: ['WhatsApp', 'WA', '#15744a'], snapchat: ['Snapchat', 'SC', '#80700a'], twitch: ['Twitch', 'TW', '#6c3bbd'], etsy: ['Etsy', 'E', '#b8480f'], other: ['Diğer', '•', '#52625f'] };
+const STAT = { idea: 'Fikir', draft: 'Taslak', planned: 'Planlandı', done: 'Paylaşıldı' };
+const KIND = { image: 'Görüntü', video: 'Video', short: 'Reels / Shorts', story: 'Hikâye', text: 'Yazı' };
+const pl = a => PLAT[a.platform] || PLAT.other;
+const plName = a => a.platform === 'other' && a.platformName ? a.platformName : pl(a)[0];
+const mark = (a, s = '') => `<span class="mark ${s}" style="background:${pl(a)[2]}" title="${esc(plName(a))}">${esc(pl(a)[1])}</span>`;
+const accName = a => a.channel || a.username || plName(a);
+const isLate = p => p.status === 'planned' && p.date && p.date < nowLocal();
+const opts = (o, v) => Object.entries(o).map(([k, t]) => `<option value="${k}"${k === v ? ' selected' : ''}>${esc(Array.isArray(t) ? t[0] : t)}</option>`).join('');
+
+/* ---------- ekranlar ---------- */
+function render() {
+  if (!S) return;
+  document.querySelectorAll('nav button').forEach(b => b.dataset.tab === tab ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
+  ({ accounts: viewAccounts, posts: viewPosts, settings: viewSettings })[tab]();
+}
+document.querySelector('nav').onclick = e => { const t = e.target.dataset.tab; if (t) { tab = t; F.q = ''; render(); scrollTo(0, 0); } };
+const backupNote = () => {
+  const n = S.accounts.length + S.posts.length, l = S.settings.lastBackup;
+  if (!n || Date.now() - l < 14 * 864e5) return '';
+  return `<div class="note row"><span class="grow">${l ? 'Son yedeğin 14 günden eski.' : 'Henüz yedek almadın.'} Tarayıcı verileri silinirse kayıtlar da gider.</span><button data-act="backup">Yedek al</button></div>`;
+};
+function viewAccounts() {
+  $('main').innerHTML = backupNote() + `<div class="row head"><h2>Hesaplar</h2><button class="go" data-act="newAcc">Hesap ekle</button></div>` +
+    (S.accounts.length ? `<div class="row tools"><input id="q" type="search" class="grow" placeholder="Hesap, kanal, e-posta ara" aria-label="Hesaplarda ara" autocomplete="off" value="${esc(F.q)}"></div><div class="accs" id="list"></div>`
+      : `<div class="empty"><h3>Henüz hesap yok</h3><p class="mut">Instagram, YouTube, TikTok veya başka bir hesabını ekleyerek başla.</p></div>`);
+  if (!S.accounts.length) return;
+  $('q').oninput = e => { F.q = e.target.value; listAccounts(); }; listAccounts();
+}
+function listAccounts() {
+  const q = low(F.q), pwN = {}; S.accounts.forEach(a => { if (a.password) pwN[a.password] = (pwN[a.password] || 0) + 1; });
+  const l = S.accounts.filter(a => low([plName(a), a.channel, a.username, a.email, a.phone, a.url, a.notes].join(' ')).includes(q)).sort((a, b) => plName(a).localeCompare(plName(b), 'tr') || accName(a).localeCompare(accName(b), 'tr'));
+  $('list').innerHTML = l.map(a => {
+    const kv = (lab, key, secret) => a[key] ? `<div class="kv"><span>${lab}</span><b data-val="${key}">${secret ? '••••••••' : esc(a[key])}</b><span class="row">${secret ? `<button class="mini" data-act="show" data-key="${key}" aria-label="${lab}: göster">Göster</button>` : ''}<button class="mini" data-act="copy" data-key="${key}" aria-label="${lab}: kopyala">Kopyala</button></span></div>` : '';
+    const h = a.hist || [], cur = h.at(-1), prev = h.at(-2), d = cur && prev ? cur.n - prev.n : 0, n = S.posts.filter(p => p.accounts.includes(a.id)).length, u = a.url && safeUrl(a.url);
+    return `<article class="acc" data-id="${a.id}"><div class="top">${mark(a)}<div><h3>${esc(accName(a))}</h3><p class="mut">${esc(plName(a))}${a.active === false ? ', kullanılmıyor' : ''}</p></div></div><div>
+    ${cur ? `<p><span class="big">${fmtN(cur.n)}</span> takipçi${d ? ` <span class="mut">(${d > 0 ? '+' : '−'}${fmtN(Math.abs(d))}, ${new Date(prev.d).toLocaleDateString('tr-TR')} tarihinden beri)</span>` : ''}</p>` : ''}
+    ${kv('Hesap adı', 'username')}${kv('E-posta', 'email')}${kv('Telefon', 'phone')}${kv('Şifre', 'password', 1)}${kv('Yedek kodlar (2 adımlı doğrulama)', 'codes', 1)}
+    ${pwN[a.password] > 1 ? `<p class="warn">Bu şifre ${pwN[a.password]} hesapta aynı. Her hesaba ayrı şifre ver.</p>` : a.password && a.password.length < 10 ? '<p class="warn">Bu şifre kısa. En az 12 karakter kullan.</p>' : ''}
+    ${a.notes ? `<p class="text mut" style="padding-top:8px">${esc(a.notes)}</p>` : ''}</div>
+    <div class="row foot"><button class="mini" data-act="editAcc">Düzenle</button><button class="mini" data-act="accPosts">Paylaşımlar (${n})</button>${u ? `<a class="btn mini row" style="color:inherit;text-decoration:none" href="${esc(u)}" target="_blank" rel="noopener noreferrer">Profili aç</a>` : ''}</div></article>`;
+  }).join('') || '<p class="mut">Aramana uyan hesap yok.</p>';
+}
+function viewPosts() {
+  const late = S.posts.filter(isLate).length, next = S.posts.filter(p => p.status === 'planned' && p.date >= nowLocal()).sort((a, b) => a.date < b.date ? -1 : 1)[0];
+  $('main').innerHTML = backupNote() + `<div class="row head"><h2>Paylaşımlar</h2><button class="go" data-act="newPost">Paylaşım ekle</button></div>` +
+    (S.posts.length ? `${late || next ? `<div class="note">${late ? `<p><b>${late} paylaşımın planlanan zamanı geçti.</b> Paylaştıysan durumunu "Paylaşıldı" yap.</p>` : ''}${next ? `<p>Sıradaki: <b>${esc(next.title || 'Başlıksız')}</b>, ${fmtDate(next.date)}</p>` : ''}</div>` : ''}
+    <div class="row tools"><input id="q" type="search" class="grow" placeholder="Başlık, açıklama, etiket ara" aria-label="Paylaşımlarda ara" autocomplete="off" value="${esc(F.q)}">
+    <select id="fAcc" aria-label="Hesaba göre süz"><option value="">Bütün hesaplar</option>${S.accounts.map(a => `<option value="${a.id}"${F.acc === a.id ? ' selected' : ''}>${esc(accName(a) + ' · ' + plName(a))}</option>`).join('')}</select>
+    <select id="fStatus" aria-label="Duruma göre süz"><option value="">Bütün durumlar</option>${opts(STAT, F.status)}</select><select id="fKind" aria-label="Türe göre süz"><option value="">Bütün türler</option>${opts(KIND, F.kind)}</select></div><div class="posts" id="list"></div>`
+      : `<div class="empty"><h3>Henüz paylaşım yok</h3><p class="mut">Görüntü, video ve açıklamayı birlikte sakla; ne zaman, hangi hesapta paylaşacağını yaz.</p></div>`);
+  if (!S.posts.length) return;
+  $('q').oninput = e => { F.q = e.target.value; listPosts(); };
+  for (const [i, k] of [['fAcc', 'acc'], ['fStatus', 'status'], ['fKind', 'kind']]) $(i).onchange = e => { F[k] = e.target.value; listPosts(); };
+  listPosts();
+}
+const postTag = p => `<span class="tag ${isLate(p) ? 'late' : p.status}">${isLate(p) ? 'Zamanı geçti' : STAT[p.status]}</span>`;
+let shown = 60;
+function listPosts() {
+  const q = low(F.q);
+  const l = S.posts.filter(p => (!F.acc || p.accounts.includes(F.acc)) && (!F.status || p.status === F.status) && (!F.kind || p.kind === F.kind) && low([p.title, p.caption, p.tags, p.link].join(' ')).includes(q))
+    .sort((a, b) => (b.date || nowLocal()).localeCompare(a.date || nowLocal()) || b.created - a.created);
+  $('list').innerHTML = l.slice(0, shown).map(p => {
+    const m = p.media.find(x => x.thumb) || p.media[0], as = S.accounts.filter(a => p.accounts.includes(a.id));
+    return `<button class="post" data-act="openPost" data-id="${p.id}"><span class="pic">${m?.thumb ? `<img src="${esc(m.thumb)}" alt="">` : `<span>${KIND[p.kind] || ''}</span>`}${p.media.length > 1 ? `<span class="tagv">${p.media.length} dosya</span>` : m?.type.startsWith('video/') ? '<span class="tagv">Video</span>' : ''}</span>
+    <span class="in"><span class="row">${postTag(p)}${as.map(a => mark(a, 's')).join('')}</span><h3>${esc(p.title || 'Başlıksız')}</h3>${p.caption ? `<span class="cap">${esc(p.caption)}</span>` : ''}${p.date ? `<span class="mut">${fmtDate(p.date)}</span>` : ''}</span></button>`;
+  }).join('') + (l.length > shown ? `<button data-act="more">Daha fazla göster (${l.length - shown})</button>` : '') || '<p class="mut">Bu süzgece uyan paylaşım yok.</p>';
+}
+async function viewSettings() {
+  const st = S.settings;
+  $('main').innerHTML = `<h2 style="margin-bottom:22px">Ayarlar</h2>
+  <section class="set"><h3>Yedek</h3><p>Yedek dosyası bütün hesapları, paylaşımları, görüntü ve videoları içerir. Şifrelidir; yalnız yedeği aldığın andaki ana şifreyle açılır. Başka bir telefona veya bilgisayara geçerken de bunu kullan.</p><p class="mut">Son yedek: ${st.lastBackup ? new Date(st.lastBackup).toLocaleString('tr-TR') : 'yok'}</p><div class="row"><button class="go" data-act="backup">Yedek al</button><button data-act="restore">Yedekten geri yükle</button></div></section>
+  <section class="set"><h3>Otomatik kilit</h3><label>İşlem yapılmazsa kilitle<select id="auto">${[1, 5, 15, 30].map(m => `<option value="${m}"${m === st.autoLock ? ' selected' : ''}>${m} dakika sonra</option>`).join('')}</select></label></section>
+  <section class="set"><h3>Ana şifre</h3><button data-act="changePw">Ana şifreyi değiştir</button></section>
+  <section class="set"><h3>Gizlilik</h3><p>Sunucu, üyelik veya bulut yok. Kayıtlar yalnız bu tarayıcıda durur ve sayfanın dışarıya veri göndermesi kapalıdır. Bu yüzden takipçi ve beğeni sayılarını sen girersin; uygulama hesaplarına bağlanmaz.</p><p class="mut" id="space"></p></section>
+  <section class="set"><h3>Kasayı sil</h3><p>Bu cihazdaki bütün kayıtlar silinir. Yedek dosyaların kalır.</p><button class="del" data-act="wipe">Bütün kayıtları sil</button></section>`;
+  $('auto').onchange = guard(async e => { await saveRec({ ...S.settings, id: 'settings', t: 's', autoLock: +e.target.value }); toast('Kaydedildi'); });
+  const e = await navigator.storage?.estimate?.(), per = await navigator.storage?.persisted?.();
+  if (e && $('space')) $('space').textContent = `Kullanılan yer: ${fmtSize(e.usage || 0)}. Tarayıcının verdiği üst sınır: ${fmtSize(e.quota || 0)}.` + (per ? '' : ' Tarayıcı kalıcı saklama sözü vermedi; uygulamayı ana ekrana ekle ve düzenli yedek al.');
+}
+
+/* ---------- pencereler ---------- */
+const guard = f => async (...a) => { try { return await f(...a); } catch (x) { console.error(x); toast(x.name === 'QuotaExceededError' ? 'Cihazda yer kalmadı; kayıt yapılmadı.' : 'Olmadı: ' + x.message); } };
+function ask(text, yes, inputs = '') {
+  return new Promise(ok => {
+    const d = $('ask'); d.innerHTML = `<form method="dialog"><h3>${esc(text)}</h3>${inputs}<div class="row" style="justify-content:flex-end"><button type="button" id="askNo">Vazgeç</button><button class="go" value="ok">${esc(yes)}</button></div></form>`;
+    d.returnValue = ''; $('askNo').onclick = () => d.close('');
+    d.onclose = () => { const r = d.returnValue === 'ok' && [...d.querySelectorAll('input')].map(i => i.value); d.replaceChildren(); ok(r); };
+    d.showModal();
+  });
+}
+const pwInput = l => `<label>${l}<input type="password" autocomplete="off" required></label>`;
+function openDlg(html) { freeUrls(); const d = $('dlg'); d.innerHTML = html; dirty = false; if (!d.open) d.showModal(); d.scrollTop = 0; d.oninput = () => { if (d.querySelector('form')) dirty = true; }; }
+async function closeDlg(force) { if (busy) return; if (dirty && !force && !await ask('Kaydedilmemiş değişiklikler silinsin mi?', 'Sil')) return; dirty = false; $('dlg').close(); }
+$('dlg').oncancel = e => { if (e.target !== $('dlg')) return; e.preventDefault(); closeDlg(); };
+$('dlg').onclose = () => { dirty = false; freeUrls(); $('dlg').replaceChildren(); };
+const fld = (l, id, v, x = '') => `<label>${l}<input id="${id}" value="${esc(v)}" autocomplete="off" ${x}></label>`;
+const working = async (btn, text, f) => { const t = btn?.textContent; busy++; if (btn) { btn.disabled = true; btn.textContent = text; } try { return await f(); } finally { busy--; lastAct = Date.now(); if (btn) { btn.disabled = false; btn.textContent = t; } } };
+
+function editAcc(a) {
+  const n = !a; a ||= { id: uid(), t: 'a', platform: 'instagram', created: Date.now(), hist: [] };
+  const raw = 'autocapitalize="off" autocorrect="off" spellcheck="false"';
+  openDlg(`<form id="f"><h2>${n ? 'Hesap ekle' : 'Hesabı düzenle'}</h2><div class="two">
+  <label>Sosyal medya<select id="aP">${opts(PLAT, a.platform)}</select></label><div id="aPNw">${fld('Platformun adı', 'aPN', a.platformName)}</div>
+  ${fld('Kanal / sayfa adı', 'aC', a.channel)}${fld('Hesap adı (kullanıcı adı)', 'aU', a.username, raw)}${fld('E-posta adresi', 'aE', a.email, 'inputmode="email" ' + raw)}${fld('Telefon', 'aT', a.phone, 'type="tel"')}</div>
+  <div><label for="aS">Şifre</label><div class="row" style="margin-top:4px"><input class="grow" style="width:auto" id="aS" type="password" autocomplete="new-password" ${raw} value="${esc(a.password)}"><button type="button" class="mini" id="aShow">Göster</button><button type="button" class="mini" id="aGen">Şifre üret</button></div></div>
+  <label>Yedek kodlar (2 adımlı doğrulama)<textarea id="aK" autocomplete="off" ${raw} style="min-height:64px">${esc(a.codes)}</textarea></label>
+  <div class="two">${fld('Profil bağlantısı', 'aL', a.url, 'inputmode="url" ' + raw)}${fld('Takipçi / abone sayısı', 'aF', a.hist.at(-1)?.n, 'type="number" min="0" step="1" inputmode="numeric"')}</div>
+  <label>Notlar<textarea id="aN" autocomplete="off">${esc(a.notes)}</textarea></label>
+  <div class="chips"><label><input type="checkbox" id="aA"${a.active === false ? '' : ' checked'}>Hesap kullanılıyor</label></div>
+  <p class="err" id="fErr" role="alert"></p><div class="row end">${n ? '' : '<button type="button" class="del" id="fDel" style="margin-right:auto">Hesabı sil</button>'}<button type="button" data-act="close">Vazgeç</button><button class="go" id="fGo">Kaydet</button></div></form>`);
+  const sync = () => { $('aPNw').hidden = $('aP').value !== 'other'; }; $('aP').onchange = sync; sync();
+  const show = on => { $('aS').type = on ? 'text' : 'password'; $('aShow').textContent = on ? 'Gizle' : 'Göster'; }; $('aShow').onclick = () => show($('aS').type === 'password');
+  $('aGen').onclick = async () => { if ($('aS').value && !await ask('Yazılı şifrenin yerine yenisi üretilsin mi?', 'Üret')) return; if (!$('aS')) return; $('aS').value = genPw(); show(true); dirty = true; };
+  if (!n) $('fDel').onclick = guard(async () => {
+    if (!await ask(`"${accName(a)}" hesabı silinsin mi? Paylaşımları kalır, yalnız bu hesapla bağı kalkar.`, 'Sil')) return;
+    const s = S, ps = s.posts.filter(p => p.accounts.includes(a.id)).map(p => ({ ...p, accounts: p.accounts.filter(x => x !== a.id) }));
+    if (ps.length) await saveRec(...ps);
+    await write(['records'], t => t.objectStore('records').delete(a.id), s.vaultId); s.accounts = s.accounts.filter(x => x.id !== a.id); if (F.acc === a.id) F.acc = '';
+    tell('changed'); closeDlg(true); render(); toast('Hesap silindi');
+  });
+  $('f').onsubmit = guard(async e => {
+    e.preventDefault(); if (busy) return; const v = i => $(i).value.trim();
+    if (!v('aC') && !v('aU') && !v('aE')) { $('fErr').textContent = 'Kanal adı, hesap adı veya e-postadan en az birini yaz.'; return; }
+    if (v('aL') && !safeUrl(v('aL'))) { $('fErr').textContent = 'Profil bağlantısı geçerli bir web adresi değil.'; return; }
+    const r = { ...a, platform: v('aP'), platformName: v('aPN'), channel: v('aC'), username: v('aU'), email: v('aE'), phone: v('aT'), password: $('aS').value, codes: v('aK'), url: v('aL'), notes: v('aN'), active: $('aA').checked, hist: [...a.hist] };
+    const fo = v('aF'); if (fo !== '' && +fo !== r.hist.at(-1)?.n) r.hist.push({ d: Date.now(), n: +fo });
+    await working($('fGo'), 'Kaydediliyor…', () => saveRec(r)); closeDlg(true); render(); toast('Hesap kaydedildi');
+  });
+}
+function genPw() {
+  const sets = ['abcdefghijkmnpqrstuvwxyz', 'ABCDEFGHJKLMNPQRSTUVWXYZ', '23456789', '!#%+-_=?'], all = sets.join('');
+  const pick = s => { const lim = 256 - 256 % s.length; let b; do b = crypto.getRandomValues(new Uint8Array(1))[0]; while (b >= lim); return s[b % s.length]; };
+  let p; do p = Array.from({ length: 20 }, () => pick(all)).join(''); while (!sets.every(s => [...p].some(c => s.includes(c)))); return p;
+}
+function editPost(p) {
+  const n = !p; p ||= { id: uid(), t: 'p', accounts: F.acc ? [F.acc] : [], status: 'draft', kind: 'image', media: [], created: Date.now(), stats: {} };
+  const media = p.media.map(m => ({ ...m })), num = 'type="number" min="0" step="1" inputmode="numeric"';
+  openDlg(`<form id="f"><h2>${n ? 'Paylaşım ekle' : 'Paylaşımı düzenle'}</h2>${fld('Başlık', 'pT', p.title)}
+  <div><span class="lab">Hangi hesaplarda?</span>${S.accounts.length ? `<div class="chips">${S.accounts.map(a => `<label><input type="checkbox" name="acc" value="${a.id}"${p.accounts.includes(a.id) ? ' checked' : ''}>${mark(a, 's')}<span>${esc(accName(a))}</span></label>`).join('')}</div>` : '<p class="mut">Önce hesap eklersen burada seçebilirsin.</p>'}</div>
+  <div><span class="lab">Görüntü ve videolar</span><div class="media" id="pM" style="margin-block:6px 8px"></div><button type="button" id="pAdd">Dosya seç</button><input id="pFile" type="file" accept="image/*,video/*" multiple hidden></div>
+  <label>Açıklama<textarea id="pC" autocomplete="off">${esc(p.caption)}</textarea></label>${fld('Etiketler', 'pH', p.tags, 'placeholder="#ornek #etiket"')}
+  <div class="two"><label>Tür<select id="pK">${opts(KIND, p.kind)}</select></label><label>Durum<select id="pS">${opts(STAT, p.status)}</select></label>${fld('Paylaşım zamanı', 'pD', p.date, 'type="datetime-local"')}${fld('Paylaşımın bağlantısı', 'pL', p.link, 'inputmode="url"')}</div>
+  <fieldset id="pSt" style="border:0;padding:0;margin:0"><legend class="lab" style="padding:0 0 8px">Sonuçlar</legend><div class="two">${fld('Görüntülenme', 'sV', p.stats.v, num)}${fld('Beğeni', 'sL', p.stats.l, num)}${fld('Yorum', 'sC', p.stats.c, num)}${fld('Paylaşma / kaydetme', 'sS', p.stats.s, num)}</div></fieldset>
+  <p class="err" id="fErr" role="alert"></p><div class="row end"><button type="button" data-act="close">Vazgeç</button><button class="go" id="fGo">Kaydet</button></div></form>`);
+  const form = $('f'), draw = () => { $('pM').innerHTML = media.map((m, i) => `<div>${m.thumb ? `<img src="${esc(m.thumb)}" alt="">` : ''}<p>${esc(m.name)}</p><p class="mut">${fmtSize(m.size)}</p><button type="button" class="mini" data-rm="${i}">Çıkar</button></div>`).join(''); };
+  const sync = () => { $('pSt').hidden = $('pS').value !== 'done'; }; $('pS').onchange = sync; sync(); draw();
+  $('pM').onclick = e => { const i = e.target.dataset.rm; if (i !== undefined) { media.splice(i, 1); dirty = true; draw(); } };
+  $('pAdd').onclick = () => $('pFile').click();
+  $('pFile').onchange = guard(async e => {
+    const fs = [...e.target.files]; e.target.value = ''; lastAct = Date.now(); let skip = 0;
+    await working($('pAdd'), 'Hazırlanıyor…', async () => { for (const f of fs) { if (!/^(image|video)\//.test(f.type) || !f.size) { skip++; continue; } const th = await thumb(f); if (!form.isConnected) return; media.push({ id: uid(), name: f.name, type: f.type, size: f.size, thumb: th, file: f }); dirty = true; draw(); } });
+    if (skip) toast(skip + ' dosya eklenmedi: yalnız görüntü ve video olur.');
+  });
+  form.onsubmit = guard(async e => {
+    e.preventDefault(); if (busy) return; const v = i => $(i).value.trim(), er = t => { $('fErr').textContent = t; };
+    if (!v('pT') && !v('pC') && !media.length) return er('Başlık, açıklama veya dosyadan en az birini ekle.');
+    if (v('pS') === 'planned' && !v('pD')) return er('Planlanan paylaşım için zaman seç.');
+    if (v('pL') && !safeUrl(v('pL'))) return er('Bağlantı geçerli bir web adresi değil.');
+    const s = S, stats = {}; for (const [k, i] of [['v', 'sV'], ['l', 'sL'], ['c', 'sC'], ['s', 'sS']]) if (v(i) !== '') stats[k] = +v(i);
+    const r = { ...p, title: v('pT'), caption: v('pC'), tags: v('pH'), kind: v('pK'), status: v('pS'), date: v('pD'), link: v('pL'), stats, accounts: [...form.querySelectorAll('[name=acc]:checked')].map(c => c.value) };
+    await working($('fGo'), 'Şifrelenip kaydediliyor…', async () => {
+      for (const m of media) if (m.file) { m.n = await storeMedia(m.file, m.id, s); delete m.file; }
+      r.media = media; await saveRec(r);
+      const gone = p.media.filter(m => !media.some(x => x.id === m.id)); if (gone.length) await write(['media'], t => gone.forEach(m => t.objectStore('media').delete(mediaRange(m.id))), s.vaultId);
+    });
+    closeDlg(true); render(); toast('Paylaşım kaydedildi');
+  });
+}
+async function openPost(p) {
+  const as = S.accounts.filter(a => p.accounts.includes(a.id)), u = p.link && safeUrl(p.link), st = [['v', 'görüntülenme'], ['l', 'beğeni'], ['c', 'yorum'], ['s', 'paylaşma / kaydetme']].filter(([k]) => p.stats[k] !== undefined);
+  openDlg(`<div data-id="${p.id}"><div class="row">${postTag(p)}<span class="mut">${KIND[p.kind]}${p.date ? ', ' + fmtDate(p.date) : ''}</span></div><h2 style="overflow-wrap:anywhere">${esc(p.title || 'Başlıksız')}</h2>
+  ${as.length ? `<div class="row">${as.map(a => mark(a, 's') + `<span>${esc(accName(a))}</span>`).join('')}</div>` : ''}<div class="view">${p.media.map((m, i) => `<div data-m="${i}"><p class="mut">Açılıyor: ${esc(m.name)}</p></div>`).join('')}</div>
+  ${p.caption ? `<p class="text">${esc(p.caption)}</p>` : ''}${p.tags ? `<p class="text mut">${esc(p.tags)}</p>` : ''}${p.caption || p.tags ? '<div><button class="mini" data-act="copyCap">Açıklama ve etiketleri kopyala</button></div>' : ''}
+  ${p.status === 'done' && st.length ? `<div class="stats">${st.map(([k, l]) => `<span><span class="big">${fmtN(p.stats[k])}</span> ${l}</span>`).join('')}</div>` : ''}${u ? `<p><a href="${esc(u)}" target="_blank" rel="noopener noreferrer" style="color:var(--go)">Paylaşımı aç</a></p>` : ''}
+  <div class="row end"><button class="del" data-act="delPost" style="margin-right:auto">Sil</button>${p.status === 'done' ? '' : '<button data-act="markDone">Paylaşıldı yap</button>'}<button data-act="editPost">Düzenle</button><button class="go" data-act="close">Kapat</button></div></div>`);
+  const s = S, root = $('dlg').firstElementChild;
+  for (let i = 0; i < p.media.length; i++) {
+    const m = p.media[i], box = root.querySelector(`[data-m="${i}"]`);
+    try {
+      const b = await loadMedia(m, s); if (S !== s || !root.isConnected) return;
+      const url = URL.createObjectURL(b); urls.push(url); box.replaceChildren();
+      const vid = m.type.startsWith('video/'), el = document.createElement(vid ? 'video' : 'img'); if (vid) { el.controls = true; el.playsInline = true; } else el.alt = m.name;
+      el.onerror = () => { const t = document.createElement('p'); t.className = 'mut'; t.textContent = 'Tarayıcı bu biçimi gösteremiyor; dosyayı indirebilirsin.'; el.replaceWith(t); }; el.src = url;
+      const a = document.createElement('a'); a.href = url; a.download = m.name; a.textContent = `İndir: ${m.name} (${fmtSize(m.size)})`; a.className = 'mut'; box.append(el, a);
+    } catch (x) { if (!root.isConnected) return; box.textContent = `${m.name} açılamadı: ${x.message || 'dosya bozulmuş.'}`; }
+  }
+}
+async function copy(t, secret) { await navigator.clipboard.writeText(t); toast(secret ? 'Kopyalandı. Pano 45 saniye sonra temizlenir.' : 'Kopyalandı'); clearTimeout(copy.t); if (secret) copy.t = setTimeout(() => navigator.clipboard.writeText('').catch(() => {}), 45000); }
+
+/* ---------- yedek: "KASA1\n" + 4 bayt başlık uzunluğu + JSON başlık + şifreli medya parçaları ---------- */
+const MAGIC = te.encode('KASA1\n');
+async function backup(btn) {
+  const s = S;
+  await working(btn, 'Yedek hazırlanıyor…', async () => {
+    const meta = await read('meta', o => o.get('vault')); if (meta?.vaultId !== s.vaultId) throw new Error('Kasa başka bir sekmede değişti. Sayfayı yenile.');
+    const ids = await read('records', o => o.getAllKeys()), recs = await read('records', o => o.getAll()), used = new Set(s.posts.flatMap(p => p.media.map(m => m.id)));
+    const keys = (await read('media', o => o.getAllKeys())).filter(k => used.has(k[0])), parts = [], media = [];
+    for (const k of keys) { const c = await read('media', o => o.get(k)); if (!c) throw new Error('Yedek alınırken kayıtlar değişti. Yeniden dene.'); media.push([k[0], k[1], c.length]); parts.push(new Blob([c])); }
+    const head = te.encode(JSON.stringify({ created: Date.now(), meta: { ...meta, salt: b64(meta.salt), wrapped: b64(meta.wrapped) }, records: ids.map((id, i) => [id, b64(recs[i])]), media })), len = new Uint8Array(4); new DataView(len.buffer).setUint32(0, head.length);
+    const url = URL.createObjectURL(new Blob([MAGIC, len, head, ...parts], { type: 'application/octet-stream' })), a = document.createElement('a');
+    a.href = url; a.download = `sosyal-kasa-${nowLocal().slice(0, 16).replace(/[:T]/g, '-')}.kasa`; a.click(); setTimeout(() => URL.revokeObjectURL(url), 60000);
+    if (S === s) await saveRec({ ...s.settings, id: 'settings', t: 's', lastBackup: Date.now() });
+  });
+  render(); toast('Yedek indirildi. Dosyayı güvenli bir yere kopyala.');
+}
+$('restoreFile').onchange = guard(async e => {
+  const f = e.target.files[0]; e.target.value = ''; lastAct = Date.now(); if (!f) return;
+  const bad = () => new Error('Bu dosya sağlam bir Sosyal Kasa yedeği değil.');
+  let h, off;
+  try {
+    const top = new Uint8Array(await f.slice(0, 10).arrayBuffer()); if (top.length < 10 || MAGIC.some((b, i) => top[i] !== b)) throw 0;
+    const n = new DataView(top.buffer).getUint32(6); off = 10 + n; h = JSON.parse(await f.slice(10, off).text());
+    h.meta.salt = unb64(h.meta.salt); h.meta.wrapped = unb64(h.meta.wrapped); h.records = h.records.map(([id, d]) => [String(id), unb64(d)]);
+    if (h.meta.v !== 1 || !(h.meta.iter >= 1e5 && h.meta.iter <= 1e7) || off + h.media.reduce((t, m) => t + m[2], 0) !== f.size) throw 0;
+  } catch { throw bad(); }
+  const a = await ask(fresh ? 'Yedeği aldığın andaki ana şifreyi yaz.' : 'Bu cihazdaki kayıtların yerine yedektekiler gelecek. Yedeğin ana şifresini yaz.', 'Geri yükle', pwInput('Yedeğin ana şifresi')); if (!a) return;
+  toast('Yedek yükleniyor…'); const btn = S ? null : $('lockRestore');
+  await working(btn, 'Yükleniyor…', async () => {
+    const raw = await unwrap(h.meta, a[0]), key = await importDek(raw), need = new Map(), have = new Set(h.media.map(m => m[0] + ':' + m[1]));
+    try { for (const [id, d] of h.records) { const r = JSON.parse(td.decode(await unseal(key, d, 'rec:' + id))); if (r.t === 'p') for (const m of r.media) { need.set(m.id, m.n); for (let i = 0; i < m.n; i++) if (!have.has(m.id + ':' + i)) throw 0; } } } catch { throw bad(); }
+    // Önce medya eklenir (kimlikler benzersiz, eski kayıtlar etkilenmez); her parça doğrulanır. Asıl değişim tek işlemdedir.
+    for (const [id, i, n] of h.media) {
+      const c = new Uint8Array(await f.slice(off, off += n).arrayBuffer());
+      try { await unseal(key, c, `med:${id}:${i}:${need.get(id)}`); } catch { throw bad(); }
+      await write(['media'], t => t.objectStore('media').put(c, [id, i]));
+    }
+    await write(['records'], t => { const o = t.objectStore('records'); o.clear(); for (const [id, d] of h.records) o.put(d, id); t.objectStore('meta').put(h.meta, 'vault'); });
+    tell('replaced'); $('dlg').close(); F = { q: '', acc: '', status: '', kind: '' }; await enter(raw, h.meta);
+    if (h.created > S.settings.lastBackup) { await saveRec({ ...S.settings, id: 'settings', t: 's', lastBackup: h.created }); render(); }
+  });
+  toast('Yedek geri yüklendi');
+});
+$('lockRestore').onclick = () => $('restoreFile').click();
+
+/* ---------- düğmeler ---------- */
+document.addEventListener('click', guard(async e => {
+  const b = e.target.closest('[data-act]'); if (!b || !S || b.disabled) return;
+  const id = b.closest('[data-id]')?.dataset.id, a = S.accounts.find(x => x.id === id), p = S.posts.find(x => x.id === id), s = S;
+  switch (b.dataset.act) {
+    case 'close': closeDlg(); break;
+    case 'newAcc': editAcc(); break;
+    case 'editAcc': editAcc(a); break;
+    case 'accPosts': tab = 'posts'; F = { q: '', acc: id, status: '', kind: '' }; render(); scrollTo(0, 0); break;
+    case 'show': { const v = b.closest('.kv').querySelector('[data-val]'), on = b.textContent === 'Göster'; v.textContent = on ? a[b.dataset.key] : '••••••••'; b.textContent = on ? 'Gizle' : 'Göster'; break; }
+    case 'copy': await copy(a[b.dataset.key], ['password', 'codes'].includes(b.dataset.key)); break;
+    case 'newPost': editPost(); break;
+    case 'openPost': await openPost(p); break;
+    case 'editPost': editPost(p); break;
+    case 'copyCap': await copy([p.caption, p.tags].filter(Boolean).join('\n\n')); break;
+    case 'more': shown += 60; listPosts(); break;
+    case 'markDone': { const r = { ...p, status: 'done', date: !p.date || p.date > nowLocal() ? nowLocal() : p.date }; await saveRec(r); render(); await openPost(r); break; }
+    case 'delPost': if (await ask('Bu paylaşım, dosyalarıyla birlikte silinsin mi?', 'Sil')) {
+      await write(['records', 'media'], t => { t.objectStore('records').delete(p.id); p.media.forEach(m => t.objectStore('media').delete(mediaRange(m.id))); }, s.vaultId);
+      s.posts = s.posts.filter(x => x.id !== p.id); tell('changed'); closeDlg(true); render(); toast('Paylaşım silindi');
+    } break;
+    case 'backup': await backup(b); break;
+    case 'restore': $('restoreFile').click(); break;
+    case 'changePw': {
+      const r = await ask('Ana şifreyi değiştir', 'Değiştir', pwInput('Şimdiki ana şifre') + pwInput('Yeni ana şifre') + pwInput('Yeni ana şifre (tekrar)')); if (!r) break;
+      const er = newPwErr(r[1], r[2]); if (er) throw new Error(er);
+      await working(b, 'Değiştiriliyor…', async () => { const raw = await unwrap(await read('meta', o => o.get('vault')), r[0]), m = await wrap(raw, r[1], s.vaultId); raw.fill(0); await write(['meta'], t => t.objectStore('meta').put(m, 'vault'), s.vaultId); });
+      toast('Ana şifre değişti. Eski yedekler eski şifreyle açılır; yeni yedek al.'); break;
+    }
+    case 'wipe': {
+      const r = await ask('Bütün kayıtlar bu cihazdan kalıcı olarak silinecek. Onaylamak için ana şifreni yaz.', 'Kalıcı olarak sil', pwInput('Ana şifre')); if (!r) break;
+      (await unwrap(await read('meta', o => o.get('vault')), r[0])).fill(0);
+      await write(['records', 'media'], t => { for (const n of ['meta', 'records', 'media']) t.objectStore(n).clear(); }, s.vaultId); tell('replaced'); lock('Kasa silindi.'); break;
+    }
+  }
+}));
+start();
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
+</body>
+</html>
