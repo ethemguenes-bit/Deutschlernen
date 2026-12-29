@@ -187,7 +187,7 @@ function viewS3Calc() {
   return exHead('🧮', 'var(--green-bg)', 'Puan hesaplayıcı', D ? 'DTZ · gerçek ya da deneme puanlarını gir' : 'Goethe-Zertifikat B1 · modüller ayrı')
     + `<div class="exseg two" role="group" aria-label="Sınav"><button data-s3calc="d" aria-pressed="${D}">🇩🇪 DTZ</button><button data-s3calc="g" aria-pressed="${!D}">🎓 Goethe B1</button></div>${sl}<div id="s3cres">${s3CalcRes()}</div>`
     + (D ? '<p class="a3rule">Sprechen her zaman hedef seviyede olmalı. B1 için: Sprechen B1, diğer iki bölümden biri B1 ve kalan bölüm en az A2. <span class="muted">Kaynak: g.a.s.t.</span></p>'
-      : '<p class="a3rule">Her modül ayrı değerlendirilir; her modülde geçmek için 100 üzerinden 60 puan gerekir. Geçemediğin modülü tek başına tekrar alabilirsin. <span class="muted">Goethe-Institut sitesine buradan erişemediğim için bu bilgiyi kontrol edemedim.</span></p>'
+      : '<p class="a3rule">Her modül ayrı değerlendirilir; her modülde geçmek için 100 üzerinden 60 puan gerekir. Geçemediğin modülü tek başına tekrar alabilirsin. <span class="muted">Lesen ve Hören: doğru sayısı × 3,33. Kaynak: Goethe-Institut, Durchführungsbestimmungen B1 (29.12.2026).</span></p>'
         + exRow('✍️', 'Goethe Schreiben modül denemesi', 'go:goetheschmod', '60 dk'));
 }
 

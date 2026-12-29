@@ -217,6 +217,18 @@ Teknik plan ve kurulum adımları: [`sunucu/ogretmen/README.md`](sunucu/ogretmen
 
 ---
 
+## Sınav bölümü, adım 2 · v159
+
+- Goethe B1 Lesen ve Hören: ikişer set, 120 özgün soru (`goetheveri.js`). Biçim ve puan Goethe-Institut belgelerinden.
+- Sıradaki: daha çok DTZ seti (adım 3), sonra telc B2 ve Goethe B2 (adım 4).
+
+### Çözülmeyenler
+- Almanca metinleri öğretmen ya da uzman incelemedi.
+- Dinleme cihazın seslendirmesiyle okunur. Tartışmada üç kişi iki ses ve perde farkıyla ayrılır; cihazda tek Almanca ses varsa ayırt etmek zorlaşır.
+- Goethe B1 Sprechen modül denemesi yok. Gerçek telefonda denenmedi.
+
+---
+
 ## Testleri çalıştırma
 
 Şu altı test veri dosyalarını yerinde yeniden üretir; birbirleriyle ya da başka testlerle aynı anda çalıştırılmamalı: `b1deneme`, `gramer-ek`, `gramer-katalog`, `hikaye-pilot`, `okuma`, `soru-bankasi`.

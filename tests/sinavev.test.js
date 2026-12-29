@@ -10,18 +10,18 @@ const c = { Date: FD, S: { settings: {} }, tab: 'study', sess: null, quiz: null,
   soruKaydet: (id, d) => { kayit.push([id, d]); c.S.soru = c.S.soru || {}; c.srAdim(c.S.soru[id] || (c.S.soru[id] = {}), d); } };
 c.scrollTo = () => {}; c.window = c; vm.createContext(c);
 const i0 = html.indexOf('function shuffle(a)');
-vm.runInContext([html.slice(i0, html.indexOf('\n', i0)), rd('tekrar.js'), rd('sinav2veri.js'), rd('denemeveri.js'), rd('sinav2.js'), rd('sorubankasi.js'),
+vm.runInContext([html.slice(i0, html.indexOf('\n', i0)), rd('tekrar.js'), rd('sinav2veri.js'), rd('denemeveri.js'), rd('goetheveri.js'), rd('sinav2.js'), rd('sorubankasi.js'),
   'const sbHazir = () => !window.bankaYok, sbYukle = () => Promise.reject(), MM = Object.fromEntries(Object.entries(SORU_BANKASI).map(([id, e]) => [id, { id, t: e.tip === "mc" ? "sec" : "x", q: e.q, a: e.a, o: e.o, n: e.acik, gk: e.gk }])), soruMap = () => MM;',
   rd('sinavev.js'), 'Object.assign(this,{hqSetler,hqKur,hqSoru,hqBasla,hqCevap,hqSec,hqSira,seIlerleme,seKalan,seEx,viewHq,viewSe,seHandle,srAdim,gunNo,hq:()=>HQ});'].join('\n'), c);
 const B = c.SORU_BANKASI, metin = x => `${x.kind}${x.set}.${x.ti}.${x.ii}`;
 // Havuz: bütün DTZ set soruları, deneme sınavları hariç
 ok(c.hqSetler('dtz', true).length === 90 && c.hqSetler('dtz', false).length === 50, 'DTZ havuzu 50 Lesen + 40 Hören');
-const G = c.hqSetler('goethe', true); ok(G.length && G.every(x => { const t = c[x.kind === 'h' ? 'DTZ_H' : 'DTZ_L'][x.set].teile[x.ti].n; return x.kind === 'l' ? t === 3 || t === 4 : t < 4; }), 'Goethe: yalnız benzer metin türleri');
+const G = c.hqSetler('goethe', true), GT = (x, D) => D[x.set].teile[x.ti].n; ok(['gl', 'gh', 'l', 'h'].every(k => G.some(x => x.kind === k)) && G.every(x => ({ gl: [2, 4, 5], gh: [1], l: [3, 4], h: [1, 2, 3] })[x.kind].includes(GT(x, { gl: c.GOETHE_L, gh: c.GOETHE_H, l: c.DTZ_L, h: c.DTZ_H }[x.kind]))), 'Goethe: kısa metinli bölümler'); ok(!c.hqSetler('goethe', false).some(x => x.kind.endsWith('h')), 'ses yoksa Goethe dinleme yok');
 // Her set sorusunun cevabı seçeneklerde ve nedeni var
-for (const x of c.hqSetler('dtz', true)) { const z = c.hqSoru(x); ok(z.o[z.a] && z.neden && z.soru, x.key); }
+for (const x of [...c.hqSetler('dtz', true), ...G]) { const z = c.hqSoru(x); ok(z.o[z.a] && z.neden && z.soru, x.key); }
 for (const [id, e] of Object.entries(B)) if (e.tip === 'mc') { const z = c.hqSoru({ id }); if (!(z.a >= 0 && z.o[z.a] === e.a[0] && z.neden)) assert.fail(id + ' cevabı seçeneklerde yok'); } n++;
 // Karışan şıklarda açıklama harf söylemez; ilanlarda sıra sabit (açıklama a/b der)
-for (const x of c.hqSetler('dtz', true)) { const z = c.hqSoru(x); if (z.q.rf || z.t.m || ['yn', 'ads', 'board'].includes(z.t.typ)) continue; assert.ok(!/(^|[\s(„])[a-c]( |:|\)|,|\.|$)/.test(z.neden), x.key + ' açıklaması harf söylüyor'); } n++;
+for (const x of [...c.hqSetler('dtz', true), ...G]) { const z = c.hqSoru(x); if (z.q.rf || z.t.m || ['yn', 'ads', 'board'].includes(z.t.typ)) continue; assert.ok(!/(^|[\s(„])[a-c]( |:|\)|,|\.|$)/.test(z.neden), x.key + ' açıklaması harf söylüyor'); } n++;
 ok(/t\.typ === 'ads' \? id/.test(rd('sinav2.js')) && /z\.t\.typ === 'ads'\)/.test(rd('sinavev.js')), 'ilan şıkları karışmaz');
 // Dağılım
 for (let k = 0; k < 40; k++) {
@@ -43,8 +43,7 @@ c.S.settings.sinav = 'dtz'; c.hqBasla(); { const H = c.hq(); ok(H.q.length === 1
 c.S.s2 = { best: { 'l0-2': 5 } }; c.S.hs = { 'l0-2.0.0': { s: 1 }, 'l0-3.0.0': { s: 1 }, 'h0-0.0.0': { s: 0 } }; ok(c.seIlerleme('l').join() === '6,50' && c.seIlerleme('h').join() === '0,40', 'ilerleme iki kez sayılmaz');
 // Tarih
 c.S.settings.sinavT = '2027-01-24'; ok(c.seKalan() === 10, 'kalan gün'); ok(c.seKalan('2027-01-14') === 0 && c.seKalan('2027-01-10') === -4 && c.seKalan('') === null && c.seKalan('x') === null, 'bugün, geçmiş, boş, bozuk');
-// Kart dürüst: Goethe'de Lesen/Hören yok
-c.S.settings.sinav = 'goethe'; ok((c.viewSe().match(/disabled/g) || []).length === 2 && c.viewSe().includes('henüz yok'), 'Goethe Lesen/Hören açık söylenir');
+c.S.settings.sinav = 'goethe'; ok(c.viewSe().includes('goethelesen') && c.viewSe().includes('goethehoren') && !c.viewSe().includes('henüz yok'), 'Goethe kartı');
 c.S.settings.sinav = 'dtz'; ok(c.viewSe().includes('dtzlesen') && c.viewSe().includes('dtzdeneme') && !/resmî|garanti/.test(c.viewSe()), 'DTZ kartı');
 c.S.settings.sinav = 'xx'; ok(c.seEx() === '', 'bozuk ayar');
 ok(rd('gunplan.js').includes('${viewSe()}') && rd('menu.js').includes('bas = viewSe()') && rd('sw.js').includes('./sinavev.js'), 'Bugün, Sınav ve önbellek');

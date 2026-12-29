@@ -54,7 +54,7 @@ function ksHedefIs(k, lv, w) {
     gramer: [['Soru bankasında karışık test çöz', 'go:soru'], [ust ? 'Akıllı tekrardaki soruları bitir' : 'Ek gramer pratiklerinden 2 ders çöz', ust ? 'go:tekrarm' : 'go:gek']],
     is: [['Mesleki Almanca’dan bir diyalog canlandır', 'go:meslek'], ['İş yazışması örneklerini incele', 'href:rehber.html#/s/beruf']],
     dtz: [['DTZ Hören setlerinden birini çöz', 'go:dtzhoren'], ['DTZ Lesen setlerinden birini çöz', 'go:dtzlesen'], ['DTZ mektubu yaz', 'go:dtzschreib'], ['DTZ konuşma görevi çalış', 'go:dtzsprech']],
-    goethe: ust ? [[`Goethe ${ust.toUpperCase()} görevlerinden birini çalış`, 'go:sinav' + ust]] : [['Goethe B1 sunumu hazırla', 'go:goethepraes'], ['Goethe B1 yazma görevi çöz', 'go:goetheschreib']],
+    goethe: ust ? [[`Goethe ${ust.toUpperCase()} görevlerinden birini çalış`, 'go:sinav' + ust]] : [['Goethe B1 sunumu hazırla', 'go:goethepraes'], ['Goethe B1 yazma görevi çöz', 'go:goetheschreib'], ['Goethe B1 Lesen setinden bir bölüm çöz', 'go:goethelesen'], ['Goethe B1 Hören setinden bir bölüm çöz', 'go:goethehoren']],
     telc: [[`telc ${ust ? ust.toUpperCase() : 'A2·B1'} görevlerinden birini çalış`, 'go:telc' + (ust || 'a2b1')]] }[k];
   return L[w % L.length];
 }
