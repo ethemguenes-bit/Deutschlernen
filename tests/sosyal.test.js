@@ -8,7 +8,7 @@ const dump = () => new Promise(ok => { const o = indexedDB.open('sosyal-kasa'); 
 (async () => {
   await new Promise(k => srv.listen(0, '127.0.0.1', k)); const URL_ = `http://127.0.0.1:${srv.address().port}/`;
   const b = await chromium.launch(), errs = [];
-  const open = async o => { const c = await b.newContext({ acceptDownloads: true, permissions: ['clipboard-read', 'clipboard-write'], ...o }), p = await c.newPage(); p.on('pageerror', e => errs.push(e.message)); p.on('console', m => m.type() === 'error' && errs.push(m.text())); await p.goto(URL_); return p; };
+  const open = async o => { const c = await b.newContext({ acceptDownloads: true, permissions: ['clipboard-read', 'clipboard-write'], ...o }), p = await c.newPage(); p.setDefaultTimeout(10000); p.on('pageerror', e => errs.push(e.message)); p.on('console', m => m.type() === 'error' && errs.push(m.text())); await p.goto(URL_); return p; };
   const shot = (p, n) => process.env.SHOT && p.screenshot({ path: path.join(process.env.SHOT, n + '.png') });
   const act = (p, a) => p.locator(`[data-act=${a}]`).first().click();
   try {
@@ -52,6 +52,15 @@ const dump = () => new Promise(ok => { const o = indexedDB.open('sosyal-kasa'); 
     // Kaydedilmemiş form uyarısı ve otomatik kilit
     await act(q, 'newPost'); await q.fill('#pT', 'x'); await act(q, 'close'); assert(await q.locator('#ask').isVisible()); await q.click('#askNo'); assert(await q.locator('#pT').isVisible());
     await q.evaluate(() => { lastAct = 0; checkIdle(); }); assert(await q.locator('#lock').isVisible()); assert(!await q.locator('#dlg').isVisible());
+    // Android köprüsü (sahte KasaApp): yedek parça parça yazılır, geri tuşu pencereyi kapatır, vazgeçince yedek sayılmaz
+    const w = await open({ viewport: { width: 390, height: 800 } });
+    await w.addInitScript(() => { const o = []; window.T = { o, yes: true }; window.KasaApp = { create: n => { T.name = n; setTimeout(() => kasaSaveReady(T.yes)); }, append: s => { o.push(atob(s)); return true; }, finish: () => (T.done = true), abort: () => {}, copy: (t, s) => { T.clip = [t, s]; } }; }); await w.reload();
+    await w.locator('#pw2').waitFor(); await w.setInputFiles('#restoreFile', bk); await w.fill('#ask input', PW); await w.click('#ask .go'); await w.locator('.acc').first().waitFor();
+    await w.locator('[data-act=copy][data-key=password]').first().click(); assert.deepEqual(await w.evaluate(() => T.clip), ['AYNI-parola-55', true]);
+    await act(w, 'newAcc'); assert.equal(await w.evaluate(() => kasaBack()), true); await w.locator('#dlg').waitFor({ state: 'hidden' }); assert.equal(await w.evaluate(() => kasaBack()), false);
+    await w.click('[data-tab=settings]'); await w.evaluate(() => { T.yes = false; }); await w.click('#main [data-act=backup]'); await w.waitForTimeout(500); assert(!await w.evaluate(() => T.done)); await w.evaluate(() => { T.yes = true; });
+    await w.click('#main [data-act=backup]'); await w.getByText('Yedek kaydedildi').waitFor(); const ab = path.join(tmp, 'a.kasa'); fs.writeFileSync(ab, Buffer.from(await w.evaluate(() => btoa(T.o.join(''))), 'base64'));
+    await res(ab, PW); await q.locator('#app').waitFor(); await q.click('[data-tab=accounts]'); assert.equal(await q.locator('.acc').count(), 2);
     // Silme
     await p.click('[data-tab=settings]'); await act(p, 'wipe'); await p.fill('#ask input', PW + '2'); await p.click('#ask .go'); await p.locator('#pw2').waitFor(); x = await p.evaluate(dump); assert.equal(x.n + x.m, 0);
     assert.deepEqual(errs.filter(e => !/^Error: (Bu dosya sağlam|Ana şifre yanlış)/.test(e)), []); // beklenen iki hata dışında

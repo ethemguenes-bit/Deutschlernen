@@ -141,6 +141,10 @@ Numaradan Code 128 barkod üretir (ör. paket numarası), barkodu PNG olarak ind
 
 Sosyal medya hesaplarını (platform, hesap ve kanal adı, e-posta, şifre, yedek kodlar, takipçi sayısı) ve paylaşımları (görüntü, video, açıklama, etiket, durum, zaman, sonuçlar) tutan kapalı devre uygulama. Sunucusu yoktur: kayıtlar yalnız tarayıcının IndexedDB'sinde, ana şifreyle şifreli durur (PBKDF2-SHA256 600.000 tur, AES-256-GCM); sayfanın dışarıya bağlanması CSP ile kapalıdır. Ana şifre unutulursa kayıtlar açılamaz. Yedek (`.kasa`) şifreli tek dosyadır, **bu depoya konmaz**. Dosyalar değişince `sosyal/sw.js` içindeki sürümü yükselt. Test: `node tests/sosyal.test.js` (Playwright gerekir).
 
+## Sosyal Kasa Android uygulaması (`sosyal-android/`)
+
+`sosyal/` sayfasını APK olarak paketler. Hiçbir izin istemez; INTERNET izni olmadığı için ağa bağlanamaz. Kayıtlar uygulamanın kendi alanındadır: tarayıcıdaki kasadan ayrıdır, `.kasa` yedeğiyle taşınır, uygulama kaldırılınca silinir. Derleme: `KASA_KEYSTORE=… KASA_KEYPASS=… sosyal-android/build.sh`. İmza anahtarı depoda değildir, kullanıcıdadır; güncellemeler aynı anahtarla imzalanmalıdır.
+
 ## Satzheft Android uygulaması (`satzheft-android/`)
 
 Satzheft'i internetsiz çalışan bir Android uygulaması olarak paketler. Bütün sayfalar APK'nın içinde ve yalnız telefondan erişilen küçük bir sunucuyla açılır; dış bağlantılar (ör. Wikimedia fotoğrafları) tarayıcıda açılır. Android WebView'de tarayıcı seslendirmesi olmadığı için `android-tts.js` köprüsü `speechSynthesis`'i telefonun Almanca TextToSpeech sesine bağlar. Telefonun geri tuşu uygulamanın geri düğmesine basar. Paket adı `com.ethemguenes.satzheft.offline`: yayındaki uygulamayla çakışmaz. Mikrofonla cevap verme bu pakette çalışmaz; ilerleme yalnız o telefonda kalır.

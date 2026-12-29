@@ -301,7 +301,7 @@ document.querySelector('nav').onclick = e => { const t = e.target.dataset.tab; i
 const backupNote = () => {
   const n = S.accounts.length + S.posts.length, l = S.settings.lastBackup;
   if (!n || Date.now() - l < 14 * 864e5) return '';
-  return `<div class="note row"><span class="grow">${l ? 'Son yedeğin 14 günden eski.' : 'Henüz yedek almadın.'} Tarayıcı verileri silinirse kayıtlar da gider.</span><button data-act="backup">Yedek al</button></div>`;
+  return `<div class="note row"><span class="grow">${l ? 'Son yedeğin 14 günden eski.' : 'Henüz yedek almadın.'} ${APP ? 'Uygulama kaldırılırsa' : 'Tarayıcı verileri silinirse'} kayıtlar da gider.</span><button data-act="backup">Yedek al</button></div>`;
 };
 function viewAccounts() {
   $('main').innerHTML = backupNote() + `<div class="row head"><h2>Hesaplar</h2><button class="go" data-act="newAcc">Hesap ekle</button></div>` +
@@ -355,11 +355,11 @@ async function viewSettings() {
   <section class="set"><h3>Yedek</h3><p>Yedek dosyası bütün hesapları, paylaşımları, görüntü ve videoları içerir. Şifrelidir; yalnız yedeği aldığın andaki ana şifreyle açılır. Başka bir telefona veya bilgisayara geçerken de bunu kullan.</p><p class="mut">Son yedek: ${st.lastBackup ? new Date(st.lastBackup).toLocaleString('tr-TR') : 'yok'}</p><div class="row"><button class="go" data-act="backup">Yedek al</button><button data-act="restore">Yedekten geri yükle</button></div></section>
   <section class="set"><h3>Otomatik kilit</h3><label>İşlem yapılmazsa kilitle<select id="auto">${[1, 5, 15, 30].map(m => `<option value="${m}"${m === st.autoLock ? ' selected' : ''}>${m} dakika sonra</option>`).join('')}</select></label></section>
   <section class="set"><h3>Ana şifre</h3><button data-act="changePw">Ana şifreyi değiştir</button></section>
-  <section class="set"><h3>Gizlilik</h3><p>Sunucu, üyelik veya bulut yok. Kayıtlar yalnız bu tarayıcıda durur ve sayfanın dışarıya veri göndermesi kapalıdır. Bu yüzden takipçi ve beğeni sayılarını sen girersin; uygulama hesaplarına bağlanmaz.</p><p class="mut" id="space"></p></section>
+  <section class="set"><h3>Gizlilik</h3><p>Sunucu, üyelik veya bulut yok. Kayıtlar yalnız ${APP ? 'bu uygulamada' : 'bu tarayıcıda'} durur ve sayfanın dışarıya veri göndermesi kapalıdır. Bu yüzden takipçi ve beğeni sayılarını sen girersin; uygulama hesaplarına bağlanmaz.</p><p class="mut" id="space"></p></section>
   <section class="set"><h3>Kasayı sil</h3><p>Bu cihazdaki bütün kayıtlar silinir. Yedek dosyaların kalır.</p><button class="del" data-act="wipe">Bütün kayıtları sil</button></section>`;
   $('auto').onchange = guard(async e => { await saveRec({ ...S.settings, id: 'settings', t: 's', autoLock: +e.target.value }); toast('Kaydedildi'); });
   const e = await navigator.storage?.estimate?.(), per = await navigator.storage?.persisted?.();
-  if (e && $('space')) $('space').textContent = `Kullanılan yer: ${fmtSize(e.usage || 0)}. Tarayıcının verdiği üst sınır: ${fmtSize(e.quota || 0)}.` + (per ? '' : ' Tarayıcı kalıcı saklama sözü vermedi; uygulamayı ana ekrana ekle ve düzenli yedek al.');
+  if (e && $('space')) $('space').textContent = `Kullanılan yer: ${fmtSize(e.usage || 0)}. Tarayıcının verdiği üst sınır: ${fmtSize(e.quota || 0)}.` + (per ? '' : APP ? '' : ' Tarayıcı kalıcı saklama sözü vermedi; uygulamayı ana ekrana ekle ve düzenli yedek al.');
 }
 
 /* ---------- pencereler ---------- */
@@ -465,27 +465,49 @@ async function openPost(p) {
       const url = URL.createObjectURL(b); urls.push(url); box.replaceChildren();
       const vid = m.type.startsWith('video/'), el = document.createElement(vid ? 'video' : 'img'); if (vid) { el.controls = true; el.playsInline = true; } else el.alt = m.name;
       el.onerror = () => { const t = document.createElement('p'); t.className = 'mut'; t.textContent = 'Tarayıcı bu biçimi gösteremiyor; dosyayı indirebilirsin.'; el.replaceWith(t); }; el.src = url;
-      const a = document.createElement('a'); a.href = url; a.download = m.name; a.textContent = `İndir: ${m.name} (${fmtSize(m.size)})`; a.className = 'mut'; box.append(el, a);
+      const a = document.createElement('a'); a.href = url; a.download = m.name; a.textContent = `İndir: ${m.name} (${fmtSize(m.size)})`; a.className = 'mut'; if (APP) a.onclick = guard(async e => { e.preventDefault(); if (await working(null, '', () => saveFile(b, m.name))) toast('Dosya kaydedildi'); }); box.append(el, a);
     } catch (x) { if (!root.isConnected) return; box.textContent = `${m.name} açılamadı: ${x.message || 'dosya bozulmuş.'}`; }
   }
 }
-async function copy(t, secret) { await navigator.clipboard.writeText(t); toast(secret ? 'Kopyalandı. Pano 45 saniye sonra temizlenir.' : 'Kopyalandı'); clearTimeout(copy.t); if (secret) copy.t = setTimeout(() => navigator.clipboard.writeText('').catch(() => {}), 45000); }
+/* ---------- Android uygulaması (sosyal-android/) köprüsü; tarayıcıda KasaApp yoktur ---------- */
+const APP = window.KasaApp;
+// Dosyayı kullanıcının seçtiği yere yazar. Vazgeçilirse false döner.
+async function saveFile(blob, name) {
+  if (!APP) { const u = URL.createObjectURL(blob), a = document.createElement('a'); a.href = u; a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(u), 60000); return true; }
+  if (saveFile.on) throw new Error('Başka bir dosya kaydediliyor.');
+  saveFile.on = true;
+  try {
+    if (!await new Promise(ok => { window.kasaSaveReady = ok; APP.create(name, blob.type); })) return false;
+    const N = 3 * 262144; // 3'ün katı değilse de her parça ayrı çözülür
+    for (let i = 0; i < blob.size; i += N) if (!APP.append(b64(new Uint8Array(await blob.slice(i, i + N).arrayBuffer())))) { APP.abort(); throw new Error('Dosya yazılamadı. Yer kalmamış olabilir.'); }
+    if (!APP.finish()) { APP.abort(); throw new Error('Dosya yazılamadı.'); }
+    return true;
+  } finally { saveFile.on = false; window.kasaSaveReady = null; }
+}
+window.kasaBack = () => {
+  if ($('ask').open) { $('ask').close(''); return true; }
+  if ($('dlg').open) { closeDlg(); return true; }
+  if (S && tab !== 'accounts') { tab = 'accounts'; F.q = ''; render(); return true; }
+  return false;
+};
+async function copy(t, secret) { if (APP) { APP.copy(t, !!secret); toast(secret ? 'Kopyalandı. Pano 45 saniye sonra temizlenir.' : 'Kopyalandı'); return; } await navigator.clipboard.writeText(t); toast(secret ? 'Kopyalandı. Pano 45 saniye sonra temizlenir.' : 'Kopyalandı'); clearTimeout(copy.t); if (secret) copy.t = setTimeout(() => navigator.clipboard.writeText('').catch(() => {}), 45000); }
 
 /* ---------- yedek: "KASA1\n" + 4 bayt başlık uzunluğu + JSON başlık + şifreli medya parçaları ---------- */
 const MAGIC = te.encode('KASA1\n');
 async function backup(btn) {
-  const s = S;
+  const s = S; let done = false;
   await working(btn, 'Yedek hazırlanıyor…', async () => {
     const meta = await read('meta', o => o.get('vault')); if (meta?.vaultId !== s.vaultId) throw new Error('Kasa başka bir sekmede değişti. Sayfayı yenile.');
     const ids = await read('records', o => o.getAllKeys()), recs = await read('records', o => o.getAll()), used = new Set(s.posts.flatMap(p => p.media.map(m => m.id)));
     const keys = (await read('media', o => o.getAllKeys())).filter(k => used.has(k[0])), parts = [], media = [];
     for (const k of keys) { const c = await read('media', o => o.get(k)); if (!c) throw new Error('Yedek alınırken kayıtlar değişti. Yeniden dene.'); media.push([k[0], k[1], c.length]); parts.push(new Blob([c])); }
     const head = te.encode(JSON.stringify({ created: Date.now(), meta: { ...meta, salt: b64(meta.salt), wrapped: b64(meta.wrapped) }, records: ids.map((id, i) => [id, b64(recs[i])]), media })), len = new Uint8Array(4); new DataView(len.buffer).setUint32(0, head.length);
-    const url = URL.createObjectURL(new Blob([MAGIC, len, head, ...parts], { type: 'application/octet-stream' })), a = document.createElement('a');
-    a.href = url; a.download = `sosyal-kasa-${nowLocal().slice(0, 16).replace(/[:T]/g, '-')}.kasa`; a.click(); setTimeout(() => URL.revokeObjectURL(url), 60000);
+    done = await saveFile(new Blob([MAGIC, len, head, ...parts], { type: 'application/octet-stream' }), `sosyal-kasa-${nowLocal().slice(0, 16).replace(/[:T]/g, '-')}.kasa`);
+    if (!done) return;
     if (S === s) await saveRec({ ...s.settings, id: 'settings', t: 's', lastBackup: Date.now() });
   });
-  render(); toast('Yedek indirildi. Dosyayı güvenli bir yere kopyala.');
+  if (!done) return;
+  render(); toast(APP ? 'Yedek kaydedildi.' : 'Yedek indirildi. Dosyayı güvenli bir yere kopyala.');
 }
 $('restoreFile').onchange = guard(async e => {
   const f = e.target.files[0]; e.target.value = ''; lastAct = Date.now(); if (!f) return;
@@ -553,7 +575,7 @@ document.addEventListener('click', guard(async e => {
   }
 }));
 start();
-if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+if (!APP && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 </script>
 </body>
 </html>
