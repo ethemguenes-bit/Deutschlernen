@@ -58,6 +58,10 @@ main{padding-block:24px 80px}
 .tools{margin-bottom:18px}.tools select{width:auto;flex:1 1 140px}
 .note{background:var(--soft);border-radius:8px;padding:12px 14px;margin-bottom:18px}
 /* hesaplar */
+.xrow{border:1px solid var(--line);border-radius:10px;padding:12px;display:grid;gap:8px}.xrow textarea{min-height:48px}
+input[type=checkbox]{accent-color:var(--go)}
+textarea.sec{-webkit-text-security:disc}
+.more summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;color:var(--go)}.more[open]>div{display:grid;gap:10px}
 .grp{border:1px solid var(--line);border-radius:12px;margin-bottom:14px}
 .grp summary{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:12px 16px;min-height:60px;cursor:pointer;list-style:none;border-radius:12px}
 .grp summary::-webkit-details-marker{display:none}.grp summary::before{content:"";flex:none;width:9px;height:9px;border:solid var(--go);border-width:0 3px 3px 0;transform:rotate(-45deg);margin-right:4px}.grp[open] summary::before{transform:rotate(45deg)}
@@ -325,13 +329,13 @@ function viewAccounts() {
 }
 function listAccounts() {
   const q = low(F.q), pwN = {}; S.accounts.forEach(a => { if (a.password) pwN[a.password] = (pwN[a.password] || 0) + 1; });
-  const l = S.accounts.filter(a => low([plName(a), a.channel, a.username, a.email, a.phone, a.url, a.notes].join(' ')).includes(q)).sort((a, b) => plName(a).localeCompare(plName(b), 'tr') || accName(a).localeCompare(accName(b), 'tr'));
+  const l = S.accounts.filter(a => low([plName(a), a.channel, a.username, a.email, a.phone, a.url, a.notes, ...(a.extra || []).map(x => x.s ? x.k : x.k + ' ' + x.v)].join(' ')).includes(q)).sort((a, b) => plName(a).localeCompare(plName(b), 'tr') || accName(a).localeCompare(accName(b), 'tr'));
   const card = a => {
-    const kv = (lab, key, secret) => a[key] ? `<div class="kv"><span>${lab}</span><b data-val="${key}">${secret ? '••••••••' : esc(a[key])}</b><span class="row">${secret ? `<button class="mini" data-act="show" data-key="${key}" aria-label="${lab}: göster">Göster</button>` : ''}<button class="mini" data-act="copy" data-key="${key}" aria-label="${lab}: kopyala">Kopyala</button></span></div>` : '';
+    const kv = (lab, key, secret) => accVal(a, key) ? `<div class="kv"><span>${lab}</span><b data-val="${key}">${secret ? '••••••••' : esc(accVal(a, key))}</b><span class="row">${secret ? `<button class="mini" data-act="show" data-key="${key}" aria-label="${lab}: göster">Göster</button>` : ''}<button class="mini" data-act="copy" data-key="${key}" aria-label="${lab}: kopyala">Kopyala</button></span></div>` : '';
     const h = a.hist || [], cur = h.at(-1), prev = h.at(-2), d = cur && prev ? cur.n - prev.n : 0, n = S.posts.filter(p => p.accounts.includes(a.id)).length, u = a.url && safeUrl(a.url);
     return `<article class="acc" data-id="${a.id}"><div class="top">${mark(a)}<div><h3>${esc(accName(a))}</h3><p class="mut">${esc(plName(a))}${a.active === false ? ', kullanılmıyor' : ''}</p></div></div><div>
     ${cur ? `<p><span class="big">${fmtN(cur.n)}</span> takipçi${d ? ` <span class="mut">(${d > 0 ? '+' : '−'}${fmtN(Math.abs(d))}, ${new Date(prev.d).toLocaleDateString('tr-TR')} tarihinden beri)</span>` : ''}</p>` : ''}
-    ${kv('Hesap adı', 'username')}${kv('E-posta', 'email')}${kv('Telefon', 'phone')}${kv('Şifre', 'password', 1)}${kv('Yedek kodlar (2 adımlı doğrulama)', 'codes', 1)}
+    ${kv('Hesap adı', 'username')}${kv('E-posta', 'email')}${kv('Telefon', 'phone')}${kv('Şifre', 'password', 1)}${kv('Yedek kodlar (2 adımlı doğrulama)', 'codes', 1)}${(a.extra || []).map((x, i) => kv(esc(x.k), 'x:' + i, x.s)).join('')}
     ${pwN[a.password] > 1 ? `<p class="warn">Bu şifre ${pwN[a.password]} hesapta aynı. Her hesaba ayrı şifre ver.</p>` : a.password && a.password.length < 10 ? '<p class="warn">Bu şifre kısa. En az 12 karakter kullan.</p>' : ''}
     ${a.notes ? `<p class="text mut" style="padding-top:8px">${esc(a.notes)}</p>` : ''}</div>
     <div class="row foot"><button class="mini" data-act="editAcc">Düzenle</button><button class="mini" data-act="accPosts">Paylaşımlar (${n})</button>${u ? `<a class="btn mini row" style="color:inherit;text-decoration:none" href="${esc(u)}" target="_blank" rel="noopener noreferrer">Profili aç</a>` : ''}</div></article>`;
@@ -401,6 +405,22 @@ $('dlg').onclose = () => { dirty = false; freeUrls(); $('dlg').replaceChildren()
 const fld = (l, id, v, x = '') => `<label>${l}<input id="${id}" value="${esc(v)}" autocomplete="off" ${x}></label>`;
 const working = async (btn, text, f) => { const t = btn?.textContent; busy++; if (btn) { btn.disabled = true; btn.textContent = text; } try { return await f(); } finally { busy--; lastAct = Date.now(); if (btn) { btn.disabled = false; btn.textContent = t; } } };
 
+/* Ek bilgiler: hesabın sabit alanlarına sığmayan her şey. Kayıtta a.extra = [{k: başlık, v: değer, s: gizli mi}] */
+const XTRA = ['Biyografi', 'Hesap türü', 'Konu', 'Açılış tarihi', 'Doğum tarihi', 'Hesap sahibi', 'Kurtarma e-postası', 'Kurtarma telefonu', 'Hesap numarası (ID)', 'Para kazanma', 'Ödeme bilgisi', 'Bağlı sayfa / mağaza'], XSEC = ['Ödeme bilgisi'];
+const accVal = (a, key) => key.startsWith('x:') ? a.extra[+key.slice(2)].v : a[key];
+const isSecret = (a, key) => key.startsWith('x:') ? a.extra[+key.slice(2)].s : ['password', 'codes'].includes(key);
+function extraUI(box, list, pre) {
+  let n = 0; box.innerHTML = `<div style="display:grid;gap:10px" data-xs></div><p class="mut" style="margin:8px 0 6px">Eklemek istediğin bilgiye dokun:</p><div class="plats">${XTRA.map(k => `<button type="button" class="mini" data-k="${esc(k)}">${esc(k)}</button>`).join('')}<button type="button" class="mini" data-k="">Başka bir bilgi</button></div>`;
+  const rows = box.querySelector('[data-xs]'), add = (x, focus) => {
+    const i = pre + n++, d = document.createElement('div'); d.className = 'xrow';
+    d.innerHTML = `${fld('Bilginin adı', i + 'k', x.k)}<label>Bilgi<textarea id="${i}v" rows="1" autocomplete="off" autocapitalize="off" spellcheck="false" class="${x.s ? 'sec' : ''}">${esc(x.v)}</textarea></label><div class="row" style="justify-content:space-between"><label class="row" style="gap:8px;min-height:44px"><input type="checkbox" id="${i}s" style="width:20px;min-height:20px;height:20px;margin:0"${x.s ? ' checked' : ''}>Gizli tut</label><button type="button" class="mini" data-x>Çıkar</button></div>`;
+    rows.append(d); $(i + 's').onchange = e => $(i + 'v').classList.toggle('sec', e.target.checked); d.querySelector('[data-x]').onclick = () => { d.remove(); dirty = true; }; d.dataset.i = i;
+    if (focus) { dirty = true; $(i + (x.k ? 'v' : 'k')).focus(); }
+  };
+  (list || []).forEach(x => add(x)); box.querySelector('.plats').onclick = e => { const k = e.target.dataset.k; if (k !== undefined) add({ k, v: '', s: XSEC.includes(k) }, true); };
+  // Değeri boş satırlar kaydedilmez; adı boş olan "Bilgi" adını alır
+  return () => [...rows.children].map(({ dataset: { i } }) => ({ k: $(i + 'k').value.trim() || 'Bilgi', v: $(i + 'v').value.trim(), s: $(i + 's').checked })).filter(x => x.v);
+}
 function editAcc(a) {
   const n = !a; a ||= { id: uid(), t: 'a', platform: 'instagram', created: Date.now(), hist: [] };
   const raw = 'autocapitalize="off" autocorrect="off" spellcheck="false"';
@@ -410,9 +430,11 @@ function editAcc(a) {
   <div><label for="aS">Şifre</label><div class="row" style="margin-top:4px"><input class="grow" style="width:auto" id="aS" type="password" autocomplete="new-password" ${raw} value="${esc(a.password)}"><button type="button" class="mini" id="aShow">Göster</button><button type="button" class="mini" id="aGen">Şifre üret</button></div></div>
   <label>Yedek kodlar (2 adımlı doğrulama)<textarea id="aK" autocomplete="off" ${raw} style="min-height:64px">${esc(a.codes)}</textarea></label>
   <div class="two">${fld('Profil bağlantısı', 'aL', a.url, 'inputmode="url" ' + raw)}${fld('Takipçi / abone sayısı', 'aF', a.hist.at(-1)?.n, 'type="number" min="0" step="1" inputmode="numeric"')}</div>
+  <div><span class="lab" style="margin-bottom:6px">Ek bilgiler</span><div id="aX"></div></div>
   <label>Notlar<textarea id="aN" autocomplete="off">${esc(a.notes)}</textarea></label>
   <div class="chips"><label><input type="checkbox" id="aA"${a.active === false ? '' : ' checked'}>Hesap kullanılıyor</label></div>
   <p class="err" id="fErr" role="alert"></p><div class="row end">${n ? '' : '<button type="button" class="del" id="fDel" style="margin-right:auto">Hesabı sil</button>'}<button type="button" data-act="close">Vazgeç</button><button class="go" id="fGo">Kaydet</button></div></form>`);
+  const getX = extraUI($('aX'), a.extra, 'ax');
   const sync = () => { $('aPNw').hidden = $('aP').value !== 'other'; }; $('aP').onchange = sync; sync();
   const show = on => { $('aS').type = on ? 'text' : 'password'; $('aShow').textContent = on ? 'Gizle' : 'Göster'; }; $('aShow').onclick = () => show($('aS').type === 'password');
   $('aGen').onclick = async () => { if ($('aS').value && !await ask('Yazılı şifrenin yerine yenisi üretilsin mi?', 'Üret')) return; if (!$('aS')) return; $('aS').value = genPw(); show(true); dirty = true; };
@@ -427,7 +449,7 @@ function editAcc(a) {
     e.preventDefault(); if (busy) return; const v = i => $(i).value.trim();
     if (!v('aC') && !v('aU') && !v('aE')) { $('fErr').textContent = 'Kanal adı, hesap adı veya e-postadan en az birini yaz.'; return; }
     if (v('aL') && !safeUrl(v('aL'))) { $('fErr').textContent = 'Profil bağlantısı geçerli bir web adresi değil.'; return; }
-    const r = { ...a, platform: v('aP'), platformName: v('aPN'), channel: v('aC'), username: v('aU'), email: v('aE'), phone: v('aT'), password: $('aS').value, codes: v('aK'), url: v('aL'), notes: v('aN'), active: $('aA').checked, hist: [...a.hist] };
+    const r = { ...a, platform: v('aP'), platformName: v('aPN'), channel: v('aC'), username: v('aU'), email: v('aE'), phone: v('aT'), password: $('aS').value, codes: v('aK'), url: v('aL'), notes: v('aN'), extra: getX(), active: $('aA').checked, hist: [...a.hist] };
     const fo = v('aF'); if (fo !== '' && +fo !== r.hist.at(-1)?.n) r.hist.push({ d: Date.now(), n: +fo });
     // E-postanın kendi adresi değiştiyse ona bağlı hesaplar da istenirse yeni adrese geçer
     const linked = !n && a.platform === 'email' && a.email && r.email && mailKey(a) !== mailKey(r) ? S.accounts.filter(x => x.id !== a.id && mailKey(x) === mailKey(a)) : [];
@@ -437,20 +459,22 @@ function editAcc(a) {
 }
 // Bir e-postaya tek seferde birden çok hesap: her platform düğmesi bir satır ekler (aynı platform iki kez de olur)
 function addMany(key) {
-  const mail = S.accounts.find(a => mailKey(a) === key).email.trim(), have = S.accounts.filter(a => mailKey(a) === key && a.platform !== 'email').length, raw = 'autocapitalize="off" autocorrect="off" spellcheck="false"'; let n = 0;
+  const mail = S.accounts.find(a => mailKey(a) === key).email.trim(), have = S.accounts.filter(a => mailKey(a) === key && a.platform !== 'email').length, raw = 'autocapitalize="off" autocorrect="off" spellcheck="false"', getX = {}; let n = 0;
   openDlg(`<form id="f"><h2>Hesap ekle</h2><p style="overflow-wrap:anywhere"><b>${esc(mail)}</b>${have ? `, şu an ${have} hesap bağlı` : ''}</p><p>Bu e-postayla açılmış hesapların platformlarına dokun. Aynı platforma iki kez dokunursan iki hesap eklenir.</p>
   <div class="plats">${Object.entries(PLAT).filter(([k]) => k !== 'email').map(([k, v]) => `<button type="button" data-p="${k}">${mark({ platform: k }, 's')}${esc(v[0])}</button>`).join('')}</div><div id="rows" style="display:grid;gap:12px"></div>
   <p class="err" id="fErr" role="alert"></p><div class="row end"><button type="button" data-act="close">Vazgeç</button><button class="go" id="fGo" disabled>Kaydet</button></div></form>`);
   const rows = $('rows'), sync = () => { const c = rows.children.length; $('fGo').disabled = !c; $('fGo').textContent = c ? `${c} hesabı kaydet` : 'Kaydet'; dirty = !!c; };
   document.querySelector('.plats').onclick = e => {
     const p = e.target.closest('[data-p]')?.dataset.p; if (!p) return; const i = n++, d = document.createElement('div'); d.className = 'newrow'; d.dataset.p = p;
-    d.innerHTML = `<div class="row">${mark({ platform: p }, 's')}<b class="grow">${esc(PLAT[p][0])}</b><button type="button" class="mini" data-x>Çıkar</button></div><div class="two">${p === 'other' ? fld('Platformun adı', 'nN' + i, '') : ''}${fld('Hesap adı (kullanıcı adı)', 'nU' + i, '', raw)}${fld('Kanal / sayfa adı', 'nC' + i, '')}</div><div><label for="nS${i}">Şifre</label><div class="row" style="margin-top:4px"><input class="grow" style="width:auto" id="nS${i}" type="password" autocomplete="new-password" ${raw}><button type="button" class="mini" data-s>Göster</button></div></div>`;
-    d.dataset.i = i; rows.append(d); sync(); $(p === 'other' ? 'nN' + i : 'nU' + i).focus();
+    d.innerHTML = `<div class="row">${mark({ platform: p }, 's')}<b class="grow">${esc(PLAT[p][0])}</b><button type="button" class="mini" data-x>Çıkar</button></div><div class="two">${p === 'other' ? fld('Platformun adı', 'nN' + i, '') : ''}${fld('Hesap adı (kullanıcı adı)', 'nU' + i, '', raw)}${fld('Kanal / sayfa adı', 'nC' + i, '')}</div><div><label for="nS${i}">Şifre</label><div class="row" style="margin-top:4px"><input class="grow" style="width:auto" id="nS${i}" type="password" autocomplete="new-password" ${raw}><button type="button" class="mini" data-s>Göster</button></div></div>
+      <details class="more"><summary>Daha fazla bilgi ekle</summary><div>${fld('Telefon', 'nT' + i, '', 'type="tel"')}${fld('Profil bağlantısı', 'nL' + i, '', 'inputmode="url" ' + raw)}${fld('Takipçi / abone sayısı', 'nF' + i, '', 'type="number" min="0" step="1" inputmode="numeric"')}<label>Notlar<textarea id="nO${i}" autocomplete="off" style="min-height:64px"></textarea></label><div id="nX${i}"></div></div></details>`;
+    d.dataset.i = i; rows.append(d); getX[i] = extraUI($('nX' + i), [], 'nx' + i + '-'); sync(); $(p === 'other' ? 'nN' + i : 'nU' + i).focus();
   };
-  rows.onclick = e => { const d = e.target.closest('.newrow'); if (!d) return; if ('x' in e.target.dataset) { d.remove(); sync(); } else if ('s' in e.target.dataset) { const q = $('nS' + d.dataset.i), on = q.type === 'password'; q.type = on ? 'text' : 'password'; e.target.textContent = on ? 'Gizle' : 'Göster'; } };
+  rows.onclick = e => { const d = e.target.closest('.newrow'); if (!d || e.target.closest('.xrow')) return; if ('x' in e.target.dataset) { d.remove(); sync(); } else if ('s' in e.target.dataset) { const q = $('nS' + d.dataset.i), on = q.type === 'password'; q.type = on ? 'text' : 'password'; e.target.textContent = on ? 'Gizle' : 'Göster'; } };
   $('f').onsubmit = guard(async e => {
     e.preventDefault(); if (busy || !rows.children.length) return; const v = i => $(i)?.value.trim() || '';
-    const recs = [...rows.children].map((d, j) => { const i = d.dataset.i; return { id: uid(), t: 'a', platform: d.dataset.p, platformName: v('nN' + i), channel: v('nC' + i), username: v('nU' + i), email: mail, password: $('nS' + i).value, created: Date.now() + j, hist: [], active: true }; });
+    for (const d of rows.children) if (v('nL' + d.dataset.i) && !safeUrl(v('nL' + d.dataset.i))) { d.querySelector('.more').open = true; $('fErr').textContent = 'Profil bağlantısı geçerli bir web adresi değil.'; $('nL' + d.dataset.i).focus(); return; }
+    const recs = [...rows.children].map((d, j) => { const i = d.dataset.i; return { id: uid(), t: 'a', platform: d.dataset.p, platformName: v('nN' + i), channel: v('nC' + i), username: v('nU' + i), email: mail, password: $('nS' + i).value, phone: v('nT' + i), url: v('nL' + i), notes: v('nO' + i), extra: getX[i](), created: Date.now() + j, hist: v('nF' + i) === '' ? [] : [{ d: Date.now(), n: +v('nF' + i) }], active: true }; });
     await working($('fGo'), 'Kaydediliyor…', () => saveRec(...recs)); openG.set(key, true); closeDlg(true); render(); toast(recs.length + ' hesap kaydedildi');
   });
 }
@@ -668,8 +692,8 @@ document.addEventListener('click', guard(async e => {
     case 'addTo': addMany(b.closest('details').dataset.mail); break;
     case 'fromImg': $('ocrFile').click(); break;
     case 'accPosts': tab = 'posts'; F = { q: '', acc: id, status: '', kind: '' }; render(); scrollTo(0, 0); break;
-    case 'show': { const v = b.closest('.kv').querySelector('[data-val]'), on = b.textContent === 'Göster'; v.textContent = on ? a[b.dataset.key] : '••••••••'; b.textContent = on ? 'Gizle' : 'Göster'; break; }
-    case 'copy': await copy(a[b.dataset.key], ['password', 'codes'].includes(b.dataset.key)); break;
+    case 'show': { const v = b.closest('.kv').querySelector('[data-val]'), on = b.textContent === 'Göster'; v.textContent = on ? accVal(a, b.dataset.key) : '••••••••'; b.textContent = on ? 'Gizle' : 'Göster'; break; }
+    case 'copy': await copy(accVal(a, b.dataset.key), isSecret(a, b.dataset.key)); break;
     case 'newPost': editPost(); break;
     case 'openPost': await openPost(p); break;
     case 'editPost': editPost(p); break;
