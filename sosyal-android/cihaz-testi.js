@@ -1,0 +1,45 @@
+// APK'yı açık bir Android öykünücüsünde (userdebug) uçtan uca dener. Çalıştırma: node sosyal-android/cihaz-testi.js <apk>
+const { execFileSync } = require('child_process'), assert = require('assert'), fs = require('fs');
+const adb = (...a) => execFileSync('adb', a, { maxBuffer: 1e9, timeout: 60000 }), sh = c => adb('shell', c).toString().trim();
+const sleep = ms => new Promise(r => setTimeout(r, ms)), PKG = 'com.ethemguenes.sosyalkasa', PW = 'deneme-sifre-12';
+let ws, seq = 0; const wait = new Map();
+async function until(f, what, ms = 40000) { const t = Date.now(); let e; while (Date.now() - t < ms) { try { const r = await f(); if (r) return r; } catch (x) { e = x; } await sleep(500); } throw new Error('Olmadı: ' + what + (e ? ' / ' + e.message : '')); }
+async function connect() {
+  await until(async () => {
+    const pid = sh('pidof ' + PKG); adb('forward', 'tcp:9333', 'localabstract:webview_devtools_remote_' + pid);
+    const l = await (await fetch('http://127.0.0.1:9333/json')).json(); const w = new WebSocket(l[0].webSocketDebuggerUrl);
+    await new Promise((ok, no) => { w.onopen = ok; w.onerror = () => no(new Error('ws')); }); ws = w;
+    w.onmessage = m => { const d = JSON.parse(m.data); if (wait.has(d.id)) { wait.get(d.id)(d.result); wait.delete(d.id); } }; return true;
+  }, 'sayfaya bağlanma');
+}
+async function js(expression) {
+  const id = ++seq, r = await Promise.race([new Promise(ok => { wait.set(id, ok); ws.send(JSON.stringify({ id, method: 'Runtime.evaluate', params: { expression, awaitPromise: true, returnByValue: true, userGesture: true } })); }), sleep(30000).then(() => { throw new Error('zaman aşımı: ' + expression.slice(0, 60)); })]);
+  if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || r.exceptionDetails.text); return r.result.value;
+}
+const shot = n => { const f = `ekran-${n}.png`; fs.writeFileSync(f, adb('exec-out', 'screencap', '-p')); };
+const ok = t => console.log('TAMAM', t);
+async function tap(re, what) { await until(() => {
+  sh('uiautomator dump /sdcard/u.xml'); const x = sh('cat /sdcard/u.xml');
+  for (const n of x.match(/<node [^>]*>/g) || []) { const t = (n.match(/ text="([^"]*)"/) || [])[1] || (n.match(/content-desc="([^"]*)"/) || [])[1] || ''; const b = n.match(/bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/); if (re.test(t) && b) { sh(`input tap ${(+b[1] + +b[3]) >> 1} ${(+b[2] + +b[4]) >> 1}`); return true; } }
+}, what); }
+const focus = () => sh('dumpsys window | grep mCurrentFocus');
+const unlock = async () => { await until(() => js(`!lock.hidden && !!lockText.textContent && !fresh`), 'kilit ekranı'); await js(`pw1.value='${PW}'; lockGo.click()`); await until(() => js(`!app.hidden && !!S`), 'kilit açma'); };
+(async () => {
+  adb('install', '-r', process.argv[2]); sh('logcat -c'); sh(`am start -W -n ${PKG}/.MainActivity`); await connect();
+  await until(() => js(`typeof KasaApp==='object' && isSecureContext && lockText.textContent.length>40`), 'ilk ekran'); await sleep(1500); shot('1-kilit'); ok('internet izni olmadan sayfa açıldı; WebView ' + await js(`navigator.userAgent.match(/Chrome\\/[\\d.]+/)[0]`));
+  await js(`pw1.value=pw2.value='${PW}'; ack.checked=true; lockGo.click()`); await until(() => js(`!app.hidden`), 'kasa kurma'); ok('kasa kuruldu');
+  await js(`document.querySelector('[data-act=newAcc]').click(); aC.value='Deneme Kanalı'; aU.value='deneme'; aE.value='deneme@example.com'; aS.value='Parola-Deneme-1'; aL.value='example.com/x'; fGo.click()`); await until(() => js(`!!document.querySelector('.acc') && !dlg.open`), 'hesap'); await sleep(800); shot('2-hesap'); ok('hesap kaydedildi');
+  await js(`(async()=>{document.querySelector('[data-tab=posts]').click(); document.querySelector('[data-act=newPost]').click(); pT.value='Deneme'; const c=document.createElement('canvas');c.width=c.height=400;const g=c.getContext('2d');g.fillStyle='#c23a17';g.fillRect(0,0,400,400); const b=await new Promise(r=>c.toBlob(r)); const d=new DataTransfer(); d.items.add(new File([b,new Uint8Array(9e6)],'resim.png',{type:'image/png'})); pFile.files=d.files; pFile.onchange({target:pFile})})()`);
+  await until(() => js(`!!document.querySelector('#pM img')`), 'küçük resim'); await js(`fGo.click()`); await until(() => js(`!!document.querySelector('.post img') && !dlg.open`), 'paylaşım'); ok('9 MB dosyalı paylaşım kaydedildi');
+  sh('am force-stop ' + PKG); sh(`am start -W -n ${PKG}/.MainActivity`); await connect(); await unlock(); assert.equal(await js(`S.accounts[0].password+S.posts.length+S.bad`), 'Parola-Deneme-110'); ok('kapatıp açınca kayıtlar duruyor');
+  await js(`document.querySelector('[data-tab=posts]').click(); document.querySelector('.post').click()`); await until(() => js(`document.querySelector('.view img')?.naturalWidth===400`), 'medya açma'); await sleep(800); shot('3-paylasim'); ok('medya şifresi çözülüp gösterildi');
+  sh('input keyevent 4'); await until(() => js(`!dlg.open`), 'geri tuşu'); ok('geri tuşu pencereyi kapattı');
+  await js(`document.querySelector('[data-tab=accounts]').click(); document.querySelector('[data-act=copy][data-key=password]').click()`); await sleep(1000); ok('kopyalama hatasız: ' + await js(`toast.textContent||document.getElementById('toast').textContent`));
+  await js(`document.querySelector('[data-tab=settings]').click(); document.querySelector('#main [data-act=backup]').click()`); await until(() => /documentsui/i.test(focus()), 'kayıt yeri seçici'); await sleep(1500); shot('4-kayit-yeri'); await tap(/^(save|kaydet)$/i, 'Kaydet düğmesi');
+  await until(() => js(`S.settings.lastBackup>0`), 'yedek'); const f = sh('ls /sdcard/Download/*.kasa /sdcard/*/*.kasa 2>/dev/null').split('\n')[0]; adb('pull', f, 'yedek.kasa'); const raw = fs.readFileSync('yedek.kasa'); assert.equal(raw.subarray(0, 6).toString(), 'KASA1\n'); assert(raw.length > 9e6); assert(!raw.includes('Parola-Deneme')); ok('şifreli yedek yazıldı: ' + raw.length + ' bayt');
+  sh(`pm clear ${PKG}`); sh(`am start -W -n ${PKG}/.MainActivity`); await connect(); await until(() => js(`fresh && lockText.textContent.length>40`), 'boş kasa'); await js(`lockRestore.click()`); await until(() => /documentsui/i.test(focus()), 'dosya seçici'); await sleep(1500); shot('5-dosya-sec'); await tap(/\.kasa$/, 'yedek dosyası');
+  await until(() => js(`ask.id==='ask'?ask.open:document.getElementById('ask').open`), 'yedek şifresi penceresi'); await js(`document.querySelector('#ask input').value='${PW}'; document.querySelector('#ask .go').click()`); await until(() => js(`!!S && S.accounts.length===1 && S.posts.length===1`), 'geri yükleme'); ok('yedek geri yüklendi');
+  await js(`document.querySelector('[data-tab=accounts]').click(); document.querySelector('.acc a').click()`); await until(() => !focus().includes(PKG), 'bağlantı'); ok('bağlantı dışarıda açıldı: ' + focus().slice(-60));
+  sh(`am start -n ${PKG}/.MainActivity`); await sleep(2000); assert(await js(`!!S`)); sh('input keyevent 4'); await until(() => !focus().includes(PKG), 'geri ile çıkış'); ok('geri tuşu uygulamayı arka plana aldı');
+  assert(!/FATAL EXCEPTION/.test(sh(`logcat -d -s AndroidRuntime`))); console.log('BÜTÜN CİHAZ TESTLERİ GEÇTİ'); process.exit(0);
+})().catch(e => { console.log('HATA', e.message); try { shot('hata'); console.log(focus(), sh('logcat -d | grep -iE "chromium|AndroidRuntime|sosyalkasa" | tail -40')); } catch {} process.exit(1); });

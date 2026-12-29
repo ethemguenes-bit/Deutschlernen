@@ -1,0 +1,38 @@
+# Sosyal Kasa APK'sını sanal bir telefonda dener. Yalnız deneme: geçici anahtarla imzalar, hiçbir şey yayınlamaz.
+name: Sosyal Kasa cihaz testi
+on:
+  push:
+    branches: [claude/bold-franklin-umhggb]
+    paths: [sosyal-android/**, .github/workflows/sosyal-kasa-test.yml]
+permissions:
+  contents: read
+jobs:
+  cihaz:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Derle
+        env: { KASA_KEYPASS: gecici-deneme }
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q android-sdk-platform-23 aapt apksigner dalvik-exchange zipalign >/dev/null
+          export KASA_KEYSTORE=$RUNNER_TEMP/deneme.jks
+          keytool -genkeypair -keystore $KASA_KEYSTORE -storepass $KASA_KEYPASS -alias kasa -keyalg RSA -keysize 2048 -validity 100 -dname CN=Deneme
+          env PATH=/usr/bin:$PATH ./sosyal-android/build.sh
+      - name: Sanal telefon
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules; sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+          S=$ANDROID_HOME; I="system-images;android-34;google_apis;x86_64"
+          yes | $S/cmdline-tools/latest/bin/sdkmanager "$I" emulator platform-tools >/dev/null
+          echo no | $S/cmdline-tools/latest/bin/avdmanager create avd -n k -k "$I" -d pixel_5
+          nohup $S/emulator/emulator -avd k -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect > emu.log 2>&1 &
+          echo "$S/platform-tools" >> $GITHUB_PATH; export PATH=$S/platform-tools:$PATH
+          timeout 400 sh -c 'adb wait-for-device; until [ "$(adb shell getprop sys.boot_completed | tr -d "\r")" = 1 ]; do sleep 3; done' || { tail -30 emu.log; exit 1; }
+          sleep 15; adb shell settings put global window_animation_scale 0; adb shell settings put global hide_error_dialogs 1
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Dene
+        run: node sosyal-android/cihaz-testi.js sosyal-android/build/Sosyal-Kasa.apk
+      - name: Ekranlar
+        if: always()
+        run: for f in ekran-*.png; do convert "$f" -resize 360x "${f%.png}.jpg"; echo "@@$f"; base64 -w0 "${f%.png}.jpg"; echo; done
