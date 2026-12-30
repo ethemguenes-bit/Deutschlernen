@@ -195,3 +195,59 @@ Dün öğretmen, bugün 944 gündür cezaevinde. Ailesi: "İnfazı ertelensin, t
 ## Yayın önerisi
 - Dört videoyu aynı gün paylaşmayın; aralarına en az bir gün koyun. Önerilen sıra: Boş Sandalye → Tahta → Mektup → Dün/Bugün.
 - Instagram'da gönderiyi profilde sabitleyin. Ailenin ya da konuyu Meclis'e taşıyan milletvekilinin hesabı ortak gönderi (collab) olarak eklenebilir.
+
+---
+
+## 5) Kelepçe kısa videosu – `asuman_birinci_kelepce.mp4` (kapak: `kapak_kelepce.jpg`)
+
+### X
+```
+"Bir elim yatağa kelepçeli, bir elimde seruma takılı yattım."
+
+Ağır hasta olduğu bilinen Asuman Birinci, hastaneden yeniden cezaevine gönderildi.
+
+İnfazının ertelenmesi için daha ne olması gerekiyor? @abakingurlek
+
+#AdaletsizlikYılı2026
+```
+
+### Instagram / Facebook
+```
+"Bir elim yatağa kelepçeli, bir elimde seruma takılı yattım." ⛓️
+
+Bu cümleyi fizik öğretmeni Asuman Birinci, eşine yazdığı mektupta yazdı.
+
+Ailesine göre ağır hasta. Aralık ayında mide kanaması ve böbrek yetmezliği nedeniyle hastaneye kaldırıldı. Üç gün sonra yeniden cezaevine gönderildi.
+
+944 gündür ailesinden ayrı.
+
+İnfazının ertelenmesi için daha ne olması gerekiyor?
+
+Bilgiler ailesinin anlatımına dayanmaktadır.
+
+#AsumanBirinci #HastaMahpuslar #YaşamHakkı #SağlıkHakkı #AdaletsizlikYılı2026 #AdaletTerazisi
+```
+
+### YouTube Shorts
+**Başlık:**
+```
+"Bir Elim Yatağa Kelepçeli" | Ağır Hasta Asuman Birinci Yeniden Cezaevinde
+```
+**Açıklama:**
+```
+Fizik öğretmeni Asuman Birinci'nin eşine yazdığı mektuptan: "Bir elim yatağa kelepçeli, bir elimde seruma takılı yattım." Ailesine göre ağır hasta. Aralık ayında mide kanaması ve böbrek yetmezliği nedeniyle hastaneye kaldırıldı, üç gün sonra yeniden cezaevine gönderildi. 944 gündür ailesinden ayrı. İnfazının ertelenmesi için daha ne olması gerekiyor?
+
+#AsumanBirinci #HastaMahpuslar #shorts
+```
+
+### TikTok
+```
+"Bir elim yatağa kelepçeli, bir elimde seruma takılı yattım." İnfazının ertelenmesi için daha ne olması gerekiyor? ⛓️
+#AsumanBirinci #HastaMahpuslar #YaşamHakkı #AdaletsizlikYılı2026 #keşfet
+```
+
+### Instagram Story
+```
+Görsel: kapak_kelepce.jpg
+Yazı: "Hastaneden yeniden cezaevine." + gönderi bağlantısı çıkartması
+```
