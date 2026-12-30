@@ -148,67 +148,134 @@ def hook_frame(lt):
     ctext(d, 'Neyin suç olmadığını kendisinden dinleyin.', yb + 520, MS('SemiBold', 36), (210, 210, 210))
     return im
 
-def file_frame(k, lt):
-    im = BG.copy(); band(im); d = ImageDraw.Draw(im)
-    pw, ph = 920, 1180; px, py = (W - pw) // 2, 330
-    paper = make_paper(pw, ph) if not hasattr(file_frame, 'P') else file_frame.P; file_frame.P = paper
-    p = paper.copy(); pd = ImageDraw.Draw(p)
-    pd.text((50, 44), 'DOSYA', font=CO(40), fill=RED); pd.line([50, 100, pw - 50, 100], fill=INK, width=3)
-    rows = [('AD', 'Ahmet Şık'), ('MESLEK', 'Araştırmacı gazeteci'), ('KİTAP', "'İmamın Ordusu' (cemaat üzerine)"),
-            ('SONUÇ', 'Yargılandı, tutuklandı'), ('ÖDÜL', '2014 UNESCO Dünya Basın Özgürlüğü Ödülü'), ('BUGÜN', 'TİP İstanbul Milletvekili')]
-    y = 140; nshow = int(lt / 0.42) + 1
-    for i, (a, b) in enumerate(rows[:nshow]):
-        pd.text((50, y), a, font=CO(30), fill=(120, 100, 85))
-        lines = wrap(pd, b, CO(38), pw - 300); yy = y
-        for ln in lines: pd.text((250, yy), ln, font=CO(38), fill=INK); yy += 48
-        y = max(y + 82, yy + 34)
-    pd.line([50, y, pw - 50, y], fill=INK, width=2)
-    if lt > 2.4:
-        pd.text((50, y + 30), 'Cemaat mensubu değil.', font=PF(54), fill=INK)
-        pd.text((50, y + 100), 'Darbe girişiminden 74 gün sonra', font=PF(44), fill=INK)
-        pd.text((50, y + 158), 'şunları söyledi:', font=PF(44), fill=INK)
-    rot = -1.5; pr = p.rotate(rot, expand=True, resample=Image.BICUBIC, fillcolor=(0, 0, 0)); m = pr.convert('L').point(lambda v: 255 if v > 3 else 0)
+NL = 0.15   # anlatım ses gecikmesi
+N1S = [(0.0, 3.0, 'Washington, 27 Eylül 2016.'), (3.0, 10.3, "Darbe girişiminin üzerinden 74 gün geçmişti ve Türkiye'de on binlerce kişi gözaltına alınmıştı."),
+       (10.3, 13.9, 'Kameranın karşısındaki isim cemaat mensubu değildi.'),
+       (13.9, 22.2, "Aksine, cemaat üzerine yazdığı 'İmamın Ordusu' kitabı nedeniyle yargılanmış ve tutuklanmış bir gazeteciydi: Ahmet Şık.")]
+N2S = [(0.0, 5.8, 'Ardından en zor ihtimali ele aldı. Ya darbeyi gerçekten onlar planladıysa?')]
+N3S = [(0.0, 7.6, 'Bu sözlerin ardından geçen yıllarda, saydığı eylemlerin çoğu davalarda örgüt üyeliği delili olarak gösterildi.'),
+       (7.6, 12.1, 'Bir bankadaki hesap, bir okula kayıt, bir gazeteye abonelik.'),
+       (12.1, 22.1, "Avrupa İnsan Hakları Mahkemesi Büyük Dairesi, 2023'teki Yalçınkaya kararında bu tür delillere dayanan mahkûmiyetin hak ihlali olduğuna hükmetti."),
+       (22.1, 26.6, 'Ahmet Şık bugün Türkiye İşçi Partisi İstanbul milletvekili.'), (26.6, 29.3, 'Sorusu ise hâlâ cevap bekliyor.')]
+
+def nsub(im, subs, at, y=1640):
+    cur = [x for x in subs if x[0] <= at < x[1]]
+    if not cur: return
+    d = ImageDraw.Draw(im); f = PF(44); yy = y
+    for ln in wrap(d, cur[0][2], f, 960): ctext(d, ln, yy, f, (226, 206, 160)); yy += 58
+def narr_tag(im):
+    d = ImageDraw.Draw(im); d.text((48, 232), 'ANLATIM', font=CO(28), fill=(150, 140, 125))
+def dim_still(t, blur=10, br=0.32):
+    fr = src(t).resize((int(760 * 1920 / 536), 1920), Image.LANCZOS); x = (fr.width - W) // 2
+    return ImageEnhance.Brightness(fr.crop((x, 0, x + W, H)).filter(ImageFilter.GaussianBlur(blur))).enhance(br)
+
+_PAPER = {}
+def paper(w, h):
+    if (w, h) not in _PAPER: _PAPER[(w, h)] = make_paper(w, h)
+    return _PAPER[(w, h)].copy()
+def put_paper(im, p, px, py, rot=-1.5):
+    pr = p.rotate(rot, expand=True, resample=Image.BICUBIC, fillcolor=(0, 0, 0)); m = pr.convert('L').point(lambda v: 255 if v > 3 else 0)
     sh = Image.new('L', im.size, 0); sh.paste(m, (px + 16, py + 22)); sh = sh.filter(ImageFilter.GaussianBlur(18))
     im.paste((0, 0, 0), (0, 0), sh.point(lambda v: int(v * .7))); im.paste(pr, (px, py), m)
-    if lt > 2.4: stamp(im, '27.09.2016', W - 260, 400, 64, (lt - 2.4) / 0.4, rot=8)
-    return im
 
-def final_frame(lt):
-    im = BG.copy(); band(im); d = ImageDraw.Draw(im); a = lambda t0: ease((lt - t0) * 2.5)
-    ctext(d, 'Bu sözler', 330, PF(70), tuple(int(v * a(0)) for v in (230, 230, 230)))
-    ctext(d, '27 Eylül 2016\'da', 420, AN(110), tuple(int(v * a(0)) for v in (255, 255, 255)))
-    ctext(d, 'söylendi.', 560, PF(70), tuple(int(v * a(0)) for v in (230, 230, 230)))
-    if lt > 1.0:
-        yy = 760
-        for ln in ['Bu eylemlerin çoğu', 'sonraki davalarda', '"örgüt üyeliği"', 'delili olarak gösterildi.']:
-            ctext(d, ln, yy, AN(92), tuple(int(v * a(1.0)) for v in (RED if 'örgüt' in ln else (255, 255, 255)))); yy += 112
-    if lt > 2.4:
-        ctext(d, 'AİHM Büyük Daire, Yalçınkaya kararında (2023)', 1290, MS('SemiBold', 32), tuple(int(v * a(2.4)) for v in (200, 200, 200)))
-        ctext(d, 'ByLock ve banka hesabı gibi delillere dayanan', 1336, MS('SemiBold', 32), tuple(int(v * a(2.4)) for v in (200, 200, 200)))
-        ctext(d, 'mahkûmiyeti hak ihlali saydı.', 1382, MS('SemiBold', 32), tuple(int(v * a(2.4)) for v in (200, 200, 200)))
-    if lt > 3.6:
-        ctext(d, 'Sizce bunlar suç mu?', 1530, AN(96), tuple(int(v * a(3.6)) for v in GOLD))
-    return im
+def n1_frame(lt):
+    at = lt - NL
+    if at < 3.0:
+        im = dim_still(5.0, 12, 0.3 + 0.05 * lt); band(im); narr_tag(im); d = ImageDraw.Draw(im); a = ease(lt * 1.5)
+        ctext(d, 'WASHINGTON', 620, AN(150), tuple(int(v * a) for v in (255, 255, 255)))
+        ctext(d, '27 EYLÜL 2016', 800, AN(110), tuple(int(v * a) for v in RED))
+        ctext(d, 'Mikrofon Amerika röportajı', 950, MS('SemiBold', 36), tuple(int(v * a) for v in (200, 200, 200)))
+    elif at < 10.3:
+        k = at - 3.0; im = dim_still(5.0, 16, 0.22); band(im); narr_tag(im); d = ImageDraw.Draw(im)
+        ctext(d, '15 TEMMUZ 2016', 470, CO(52), (200, 190, 170)); ctext(d, '↓', 540, MS('Bold', 60), (150, 140, 125))
+        ctext(d, '27 EYLÜL 2016', 620, CO(52), (200, 190, 170))
+        n = int(round(74 * ease(k / 1.6))); ctext(d, f'{n}', 720, AN(300), 'white'); ctext(d, 'GÜN', 1075, AN(90), RED)
+        if k > 3.2:
+            a = ease((k - 3.2) * 2); ctext(d, 'On binlerce kişi', 1220, AN(84), tuple(int(v * a) for v in (255, 255, 255)))
+            ctext(d, 'gözaltına alınmıştı.', 1320, AN(84), tuple(int(v * a) for v in (255, 255, 255)))
+    else:
+        k = at - 10.3; im = BG.copy(); band(im); narr_tag(im)
+        pw, ph = 920, 820; p = paper(pw, ph); pd = ImageDraw.Draw(p)
+        pd.text((50, 44), 'DOSYA', font=CO(40), fill=RED); pd.line([50, 100, pw - 50, 100], fill=INK, width=3)
+        rows = [('AD', 'Ahmet Şık'), ('MESLEK', 'Araştırmacı gazeteci'), ('CEMAAT', 'Mensubu değil'), ('KİTAP', "'İmamın Ordusu' (cemaat üzerine)"),
+                ('SONUÇ', 'Yargılandı, tutuklandı'), ('ÖDÜL', '2014 UNESCO Dünya Basın Özgürlüğü Ödülü'), ('BUGÜN', 'TİP İstanbul Milletvekili')]
+        times = [0.0, 0.6, 1.2, 4.0, 6.5, 8.6, 9.6]
+        y = 140
+        for (a_, b_), t0 in zip(rows, times):
+            if k < t0: break
+            pd.text((50, y), a_, font=CO(30), fill=(120, 100, 85)); yy = y
+            for ln in wrap(pd, b_, CO(38), pw - 300): pd.text((250, yy), ln, font=CO(38), fill=RED if a_ == 'CEMAAT' else INK); yy += 48
+            y = max(y + 82, yy + 34)
+        put_paper(im, p, (W - pw) // 2, 320)
+        stamp(im, '27.09.2016', W - 250, 380, 60, k / 0.4, rot=8)
+        if k > 10.6: stamp(im, 'AHMET ŞIK', W // 2, 1300, 120, (k - 10.6) / 0.45, rot=-6)
+    nsub(im, N1S, at); return im
 
-HOOK = 1.25; FILE = 4.2; SPEECH = 36.45; FINAL = 6.0
-SEGS = [('hook', HOOK), ('file', FILE), ('speech', SPEECH), ('final', FINAL)]
-XF = 0.2
+def n2_frame(lt):
+    at = lt - NL; im = dim_still(14.5, 8, 0.28); band(im); narr_tag(im); d = ImageDraw.Draw(im); a = ease(lt * 2)
+    ctext(d, 'EN ZOR İHTİMAL', 640, AN(130), tuple(int(v * a) for v in (255, 255, 255)))
+    if at > 2.5:
+        b = ease((at - 2.5) * 2)
+        ctext(d, 'Ya darbeyi gerçekten', 860, AN(90), tuple(int(v * b) for v in GOLD)); ctext(d, 'onlar planladıysa?', 970, AN(90), tuple(int(v * b) for v in GOLD))
+    nsub(im, N2S, at); return im
+
+def n3_frame(lt):
+    at = lt - NL; im = BG.copy(); band(im); narr_tag(im); d = ImageDraw.Draw(im)
+    if at < 7.6:
+        y0 = 430
+        for i, (_, txt) in enumerate(LIST):
+            yy = y0 + i * 80; d.rectangle([90, yy + 12, 116, yy + 38], outline=(200, 200, 200), width=4); d.text((140, yy), txt, font=MS('Bold', 44), fill=(225, 225, 225))
+        ctext(d, 'SONRAKİ DAVALARDA:', 330, CO(40), GOLD)
+        if at > 3.0: stamp(im, '"ÖRGÜT ÜYELİĞİ" DELİLİ', W // 2, 1150, 80, (at - 3.0) / 0.5, rot=-7)
+    elif at < 12.1:
+        k = at - 7.6; ctext(d, 'DELİL OLARAK GÖSTERİLENLER', 330, CO(40), GOLD)
+        for i, (t0, txt) in enumerate([(0.0, 'BANKA HESABI'), (1.4, 'OKUL KAYDI'), (2.6, 'GAZETE ABONELİĞİ')]):
+            if k < t0: continue
+            a = ease((k - t0) * 3); yy = 470 + i * 280; x0 = 110 + int(60 * (1 - a))
+            d.rectangle([x0, yy, W - 110, yy + 210], outline=tuple(int(v * a) for v in RED), width=6)
+            ctext(d, txt, yy + 52, AN(100), tuple(int(v * a) for v in (255, 255, 255)), x=(x0 + W - 110) // 2)
+    elif at < 22.1:
+        k = at - 12.1; pw, ph = 900, 900; p = paper(pw, ph); pd = ImageDraw.Draw(p)
+        pd.text((pw // 2, 60), 'AVRUPA İNSAN HAKLARI MAHKEMESİ', font=CO(38), fill=INK, anchor='ma')
+        pd.text((pw // 2, 120), 'BÜYÜK DAİRE', font=CO(38), fill=INK, anchor='ma'); pd.line([60, 190, pw - 60, 190], fill=INK, width=3)
+        if k > 1.0: pd.text((pw // 2, 260), 'Yalçınkaya – Türkiye', font=PF(70), fill=INK, anchor='ma')
+        if k > 1.8: pd.text((pw // 2, 380), '2023', font=AN(120), fill=INK, anchor='ma')
+        if k > 3.5:
+            yy = 580
+            for ln in ['Bu tür delillere dayanan', 'mahkûmiyet:']: pd.text((pw // 2, yy), ln, font=CO(40), fill=INK, anchor='ma'); yy += 56
+        put_paper(im, p, (W - pw) // 2, 330, 1.2)
+        if k > 5.6: stamp(im, 'HAK İHLALİ', W // 2, 1175, 120, (k - 5.6) / 0.5, rot=-8)
+    elif at < 26.6:
+        k = at - 22.1; yb = videobox(im, 8.0 + k * 0.5, 1.0 + 0.02 * k, 330); d = ImageDraw.Draw(im); a = ease(k * 2)
+        ctext(d, 'BUGÜN', 1220, CO(44), tuple(int(v * a) for v in GOLD)); ctext(d, 'TİP İSTANBUL MİLLETVEKİLİ', 1290, AN(100), tuple(int(v * a) for v in (255, 255, 255)))
+    else:
+        k = at - 26.6; a = ease(k * 2)
+        ctext(d, 'Sorusu hâlâ', 560, PF(80), tuple(int(v * a) for v in (230, 230, 230))); ctext(d, 'cevap bekliyor.', 660, PF(80), tuple(int(v * a) for v in (230, 230, 230)))
+        if k > 1.6:
+            b = ease((k - 1.6) * 2); ctext(d, '"BU SUÇ OLAMAZ Kİ."', 880, AN(110), tuple(int(v * b) for v in RED))
+            ctext(d, 'Sizce bunlar suç mu?', 1080, AN(96), tuple(int(v * b) for v in GOLD))
+    nsub(im, N3S, at); return im
+
+HOOK = 1.25
+SEGS = [('hook', HOOK, 0), ('n1', 22.6, 0), ('speech', 12.9, 0.0), ('n2', 6.1, 0), ('speech', 36.45 - 12.9, 12.9), ('n3', 32.5, 0)]
+XF = 0.25
 
 def frame_at(t):
     acc = 0
-    for i, (nm, du) in enumerate(SEGS):
+    for i, (nm, du, ss) in enumerate(SEGS):
         if t < acc + du or i == len(SEGS) - 1:
             lt = t - acc
             if nm == 'hook': return hook_frame(lt)
-            if nm == 'file': return file_frame(lt / du, lt)
-            if nm == 'speech': return speech_frame(min(lt, SPEECH - 0.01), lt)
-            return final_frame(lt)
+            if nm == 'n1': return n1_frame(lt)
+            if nm == 'n2': return n2_frame(lt)
+            if nm == 'n3': return n3_frame(lt)
+            return speech_frame(min(ss + lt, 36.44), lt)
         acc += du
 
 def render():
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                           '-c:v', 'libx264', '-crf', '19', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', f'{TMP}/v.mp4'], stdin=subprocess.PIPE)
-    total = sum(s[1] for s in SEGS); N = int(total * FPS); bounds = np.cumsum([0] + [s[1] for s in SEGS])
+    total = sum(x[1] for x in SEGS); N = int(total * FPS); bounds = np.cumsum([0] + [x[1] for x in SEGS])
     pts = [float(x) for x in os.environ.get('PREVIEW', '').split(',') if x]; first = None
     for fi in range(N):
         t = fi / FPS; im = frame_at(t)
@@ -226,18 +293,20 @@ def audio(Tt):
     n = int(Tt * SR); voice = np.zeros((n, 2), np.float32)
     af = f'aresample={SR},highpass=f=80,afade=t=in:d=0.03,loudnorm=I=-16:TP=-2'
     hk = rd(['-ss', '35.2', '-t', str(HOOK), '-i', SRC, '-af', af]); voice[:len(hk)] = hk[:n]
-    sp = rd(['-ss', '0', '-t', str(SPEECH), '-i', SRC, '-af', af + f',afade=t=out:st={SPEECH - 0.08}:d=0.08']); s0 = int((HOOK + FILE) * SR)
-    voice[s0:s0 + len(sp)] = sp[:n - s0]
-    m = rd(['-i', MUSIC]); m = np.tile(m, (n // len(m) + 1, 1))[:n] * 0.28
+    acc = 0; hits = [0.0]
+    for nm, du, ss in SEGS:
+        if nm == 'speech':
+            sp = rd(['-ss', str(ss), '-t', str(du), '-i', SRC, '-af', af + f',afade=t=out:st={du - 0.08}:d=0.08']); i = int(acc * SR); voice[i:i + len(sp)] = sp[:n - i]
+        elif nm.startswith('n'):
+            v = rd(['-i', f'{D}/anlatim{nm[1]}.mp3', '-af', f'aresample={SR},highpass=f=60,loudnorm=I=-16:TP=-2']) * 0.95
+            i = int((acc + NL) * SR); L = min(len(v), n - i); voice[i:i + L] = v[:L]; hits.append(acc)
+        acc += du
+    m = rd(['-i', MUSIC]); m = np.tile(m, (n // len(m) + 1, 1))[:n] * 0.30
     env = np.convolve(np.abs(voice).mean(1), np.ones(int(0.3 * SR)) / int(0.3 * SR), 'same'); m *= (1 - 0.65 * np.clip(env / 0.04, 0, 1))[:, None]
     fo = int(1.0 * SR); m[-fo:] *= np.linspace(1, 0, fo)[:, None]
     tt = np.arange(int(0.7 * SR)) / SR; hit = (np.sin(2 * np.pi * 48 * tt) * np.exp(-tt * 5) * 0.55)[:, None]
-    for at in (0.0, HOOK + FILE + 35.2, HOOK + FILE + SPEECH):
+    for at in hits:
         i = int(at * SR); L = min(len(hit), n - i); m[i:i + L] += hit[:L]
-    tk = np.zeros(int(0.03 * SR)); tk[:200] = rng.normal(0, 0.25, 200) * np.exp(-np.arange(200) / 40)
-    for j in range(6):                                          # daktilo tıkı – dosya satırları
-        for q in range(5):
-            i = int((HOOK + j * 0.42 + q * 0.06) * SR); m[i:i + len(tk)] += tk[:, None] * 0.8
     (voice + m).astype(np.float32).tofile(f'{TMP}/mix.f32')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', f'{TMP}/mix.f32',
                     '-af', 'alimiter=limit=0.89:level=false,loudnorm=I=-14:TP=-1.5', '-ar', str(SR), f'{TMP}/mix.wav'], check=True)
