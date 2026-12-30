@@ -1,4 +1,4 @@
-"""Ahmet Şık – 'Bu suç olamaz ki' kısa belgesel (9:16). Kaynak: Mikrofon Amerika röportajı, Washington 27.09.2016."""
+"""Ahmet Şık – 'Bu suç olamaz ki' kısa belgesel (9:16). Kaynak: Mikrofon Amerika röportajı, 27.09.2016."""
 import os, subprocess, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
@@ -27,9 +27,15 @@ def _ld(ss, t, vf):
                          capture_output=True).stdout
     n = len(raw) // (760 * 536 * 3); return np.frombuffer(raw, np.uint8)[:n * 760 * 536 * 3].reshape(n, 536, 760, 3)
 FA = _ld(0, CUT, 'crop=760:536:380:0'); FB = _ld(CUT, 36.5 - CUT, 'crop=500:353:722:45,scale=760:536:flags=lanczos')
+def _cover(im, box, fs=30):
+    reg = im.crop(box).filter(ImageFilter.GaussianBlur(30)); im.paste(reg, box[:2])
+    d = ImageDraw.Draw(im); x0, y0, x1, y1 = box
+    d.rectangle([x0 + 4, y0 + 18, x1, y0 + 22 + fs + 12], fill=(12, 11, 11))
+    d.text((x0 + 10, y0 + 26), '27.09.2016', font=CO(fs), fill=(235, 225, 205))
+    return im
 def src(t):
-    if t < CUT: return Image.fromarray(FA[min(len(FA) - 1, max(0, int(t * 30)))])
-    return Image.fromarray(FB[min(len(FB) - 1, max(0, int((t - CUT) * 30)))])
+    if t < CUT: return _cover(Image.fromarray(FA[min(len(FA) - 1, max(0, int(t * 30)))]), (612, 80, 760, 178), 22)
+    return _cover(Image.fromarray(FB[min(len(FB) - 1, max(0, int((t - CUT) * 30)))]), (440, 52, 760, 192))
 
 # ---------- doku ----------
 rng = np.random.default_rng(7)
@@ -81,7 +87,7 @@ def videobox(im, t, zoom=1.0, y=300):
     d = ImageDraw.Draw(im); d.rectangle([x - 10, y - 10, x + w + 10, y + h + 10], fill=(232, 225, 210))
     im.paste(fr, (x, y)); return y + h
 def datetag(im, y):
-    d = ImageDraw.Draw(im); d.text((48, y), '27.09.2016 · WASHINGTON · KAYNAK: MİKROFON AMERİKA', font=CO(25), fill=(170, 160, 145))
+    d = ImageDraw.Draw(im); d.text((48, y), '27.09.2016 · KAYNAK: MİKROFON AMERİKA RÖPORTAJI', font=CO(25), fill=(170, 160, 145))
 def chapter(im, n, title, k):
     d = ImageDraw.Draw(im); a = ease(k * 3)
     d.text((48, 232), f'BÖLÜM {n}/4', font=CO(28), fill=tuple(int(v * a) for v in GOLD))
@@ -108,7 +114,7 @@ SUBS = [(0.0, 6.1, 'Gülen cemaati mensubu olmak ya da Gülen cemaati ile ilişk
         (35.2, 36.45, 'Bu suç olamaz ki.')]
 CHAP = [(0.0, 1, 'SUÇ NEDİR?'), (6.1, 2, 'DELİL NEREDE?'), (12.9, 3, 'VELEV Kİ…'), (22.0, 4, 'BUNA RAĞMEN BİLE')]
 KEY = [(0.0, 6.1, ['SUÇ DEĞİL'], ['suç', 'değil,']), (6.1, 12.9, ['SOMUT VE İNANDIRICI', 'DELİL'], ['somut', 'inandırıcı', 'delillerini']),
-       (12.9, 22.0, ['DARBEYİ O PLANLAMIŞ', 'OLSA BİLE…'], ['velev', 'ki'])]
+       (12.9, 22.0, ['VELEV Kİ…'], ['velev', 'ki'])]
 LIST = [(22.0, 'Cemaat mensubu olmak'), (24.9, 'Gazetelerinde, televizyonunda çalışmak'), (29.5, 'Kurumsal ilişki kurmak'),
         (31.0, 'Okullarına gitmek'), (32.3, 'Öğretmenlik yapmak'), (33.8, 'Himmete bağış yapmak')]
 
@@ -149,7 +155,7 @@ def hook_frame(lt):
     return im
 
 NL = 0.15   # anlatım ses gecikmesi
-N1S = [(0.0, 3.0, 'Washington, 27 Eylül 2016.'), (3.0, 10.3, "Darbe girişiminin üzerinden 74 gün geçmişti ve Türkiye'de on binlerce kişi gözaltına alınmıştı."),
+N1S = [(0.0, 3.0, '27 Eylül 2016.'), (3.0, 10.3, "Darbe girişiminin üzerinden 74 gün geçmişti ve Türkiye'de on binlerce kişi gözaltına alınmıştı."),
        (10.3, 13.9, 'Kameranın karşısındaki isim cemaat mensubu değildi.'),
        (13.9, 22.2, "Aksine, cemaat üzerine yazdığı 'İmamın Ordusu' kitabı nedeniyle yargılanmış ve tutuklanmış bir gazeteciydi: Ahmet Şık.")]
 N2S = [(0.0, 5.8, 'Ardından en zor ihtimali ele aldı. Ya darbeyi gerçekten onlar planladıysa?')]
@@ -179,12 +185,11 @@ def put_paper(im, p, px, py, rot=-1.5):
     im.paste((0, 0, 0), (0, 0), sh.point(lambda v: int(v * .7))); im.paste(pr, (px, py), m)
 
 def n1_frame(lt):
-    at = lt - NL
+    at = lt - NL + N1CUT
     if at < 3.0:
         im = dim_still(5.0, 12, 0.3 + 0.05 * lt); band(im); narr_tag(im); d = ImageDraw.Draw(im); a = ease(lt * 1.5)
-        ctext(d, 'WASHINGTON', 620, AN(150), tuple(int(v * a) for v in (255, 255, 255)))
-        ctext(d, '27 EYLÜL 2016', 800, AN(110), tuple(int(v * a) for v in RED))
-        ctext(d, 'Mikrofon Amerika röportajı', 950, MS('SemiBold', 36), tuple(int(v * a) for v in (200, 200, 200)))
+        ctext(d, '27 EYLÜL 2016', 700, AN(150), tuple(int(v * a) for v in RED))
+        ctext(d, 'Bir röportajdan', 950, MS('SemiBold', 36), tuple(int(v * a) for v in (200, 200, 200)))
     elif at < 10.3:
         k = at - 3.0; im = dim_still(5.0, 16, 0.22); band(im); narr_tag(im); d = ImageDraw.Draw(im)
         ctext(d, '15 TEMMUZ 2016', 470, CO(52), (200, 190, 170)); ctext(d, '↓', 540, MS('Bold', 60), (150, 140, 125))
@@ -257,7 +262,8 @@ def n3_frame(lt):
     nsub(im, N3S, at); return im
 
 HOOK = 1.25
-SEGS = [('hook', HOOK, 0), ('n1', 22.6, 0), ('speech', 12.9, 0.0), ('n2', 6.1, 0), ('speech', 36.45 - 12.9, 12.9), ('n3', 32.5, 0)]
+N1CUT = 0.95   # anlatım 1'in başındaki 'Washington' kelimesi kesildi
+SEGS = [('hook', HOOK, 0), ('n1', 22.6 - N1CUT, 0), ('speech', 36.45, 0.0), ('n3', 32.5, 0)]
 XF = 0.25
 
 def frame_at(t):
@@ -298,7 +304,7 @@ def audio(Tt):
         if nm == 'speech':
             sp = rd(['-ss', str(ss), '-t', str(du), '-i', SRC, '-af', af + f',afade=t=out:st={du - 0.08}:d=0.08']); i = int(acc * SR); voice[i:i + len(sp)] = sp[:n - i]
         elif nm.startswith('n'):
-            v = rd(['-i', f'{D}/anlatim{nm[1]}.mp3', '-af', f'aresample={SR},highpass=f=60,loudnorm=I=-16:TP=-2']) * 0.95
+            v = rd((['-ss', str(N1CUT)] if nm == 'n1' else []) + ['-i', f'{D}/anlatim{nm[1]}.mp3', '-af', f'aresample={SR},highpass=f=60,loudnorm=I=-16:TP=-2']) * 0.95
             i = int((acc + NL) * SR); L = min(len(v), n - i); voice[i:i + L] = v[:L]; hits.append(acc)
         acc += du
     m = rd(['-i', MUSIC]); m = np.tile(m, (n // len(m) + 1, 1))[:n] * 0.30
