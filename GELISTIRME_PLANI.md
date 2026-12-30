@@ -246,3 +246,9 @@ Teknik plan ve kurulum adımları: [`sunucu/ogretmen/README.md`](sunucu/ogretmen
 ```sh
 for f in tests/*.test.js; do node "$f" > /tmp/t.log 2>&1 && tail -1 /tmp/t.log || { echo "HATA: $f"; tail -20 /tmp/t.log; }; done
 ```
+
+## v163 — Daha çok B1 sorusu
+
+- Soru bankasına 238 özgün B1 sorusu eklendi: 34 konunun her birine 7 soru. B1 toplamı 806'dan 1.044'e, banka 3.877'den 4.115'e çıktı.
+- Eski soruların metni, kimliği ve ilerleme kaydı değişmedi. Konu içi zorluk dağılımı otomatik hesaplandığı için bazı eski B1 sorularının kolay/orta/zor etiketi değişti.
+- Sorular yapay zekâ ile yazıldı; öğretmen ya da dil uzmanı incelemedi.

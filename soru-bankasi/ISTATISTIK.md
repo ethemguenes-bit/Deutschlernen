@@ -2,9 +2,9 @@
 
 Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
-- Bankadaki soru: **3877** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
+- Bankadaki soru: **4115** (merkezî kaynak: `soru-bankasi/kaynak/*.json`)
 - Tam gramer derslerindeki alıştırma: **1873** (ders dosyalarında; konu kimliğiyle dizinde)
-- Toplam: **5750**
+- Toplam: **5988**
 
 ## Seviyeye göre
 
@@ -12,7 +12,7 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 |---|---|---|---|
 | A1 | 639 | 365 | 1004 |
 | A2 | 635 | 364 | 999 |
-| B1 | 806 | 442 | 1248 |
+| B1 | 1044 | 442 | 1486 |
 | B2 | 960 | 377 | 1337 |
 | C1 | 837 | 325 | 1162 |
 
@@ -29,12 +29,12 @@ Otomatik üretildi: `node tools/soru_bankasi_build.js`. Elle düzenleme.
 
 | Tip | Soru |
 |---|---|
-| çoktan seçmeli | 2031 |
-| boşluk doldurma (yazarak) | 822 |
+| çoktan seçmeli | 2168 |
+| boşluk doldurma (yazarak) | 855 |
 | cümle kurma | 423 |
 | Türkçeden Almancaya çeviri | 25 |
-| hata düzeltme (tam cümle) | 286 |
-| dönüştürme (tam cümle) | 290 |
+| hata düzeltme (tam cümle) | 320 |
+| dönüştürme (tam cümle) | 324 |
 
 Tam ders alıştırmalarının tipleri: multiple_choice 345, gap_fill 646, word_order 156, error_correction 275, transform 270, translation 181.
 
@@ -44,9 +44,9 @@ Zorluk otomatik atanır: çoktan seçmeli 1, boşluk ve cümle kurma 2, çeviri 
 
 | Zorluk | Soru |
 |---|---|
-| kolay | 1133 |
-| orta | 1762 |
-| zor | 982 |
+| kolay | 1205 |
+| orta | 1864 |
+| zor | 1046 |
 
 ## Müfredat konusuna göre
 
@@ -110,40 +110,40 @@ Hedef: konu başına en az 30 doğrulanmış soru (banka + ders alıştırması)
 | A2-26 | Satzverbindungen: deshalb, dann, sondern | 22 | 13 | 35 | 0 |
 | A2-27 | Wortstellung im Mittelfeld: Grundlagen | 21 | 13 | 34 | 0 |
 | A2-28 | Infinitiv mit zu: häufige Wendungen | 21 | 13 | 34 | 0 |
-| B1-01 | Präteritum: weitere Verben | 23 | 13 | 36 | 0 |
-| B1-02 | Plusquamperfekt | 21 | 13 | 34 | 0 |
-| B1-03 | Futur I und Zukunft mit Präsens | 28 | 13 | 41 | 0 |
-| B1-04 | Genitiv bei Nomen | 28 | 13 | 41 | 0 |
-| B1-05 | Genitivpräpositionen | 29 | 13 | 42 | 0 |
-| B1-06 | Adjektivdeklination vollständig | 30 | 13 | 43 | 0 |
-| B1-07 | N-Deklination | 26 | 13 | 39 | 0 |
-| B1-08 | Relativsätze im Nominativ | 21 | 13 | 34 | 0 |
-| B1-09 | Relativsätze im Akkusativ | 21 | 13 | 34 | 0 |
-| B1-10 | Relativsätze im Dativ | 21 | 13 | 34 | 0 |
-| B1-11 | Relativsätze mit Präposition | 21 | 13 | 34 | 0 |
-| B1-12 | Infinitiv mit zu: System | 35 | 13 | 48 | 0 |
-| B1-13 | Finalsätze mit um ... zu | 21 | 13 | 34 | 0 |
-| B1-14 | Finalsätze mit damit | 21 | 13 | 34 | 0 |
-| B1-15 | ohne ... zu und statt ... zu | 28 | 13 | 41 | 0 |
-| B1-16 | Konjunktiv II: würde und synthetische Formen | 21 | 13 | 34 | 0 |
-| B1-17 | Irreale Konditionalsätze und Wünsche | 21 | 13 | 34 | 0 |
-| B1-18 | Vorgangspassiv im Präsens | 21 | 13 | 34 | 0 |
-| B1-19 | Vorgangspassiv im Präteritum und Perfekt | 23 | 13 | 36 | 0 |
-| B1-20 | Passiv mit Modalverben | 21 | 13 | 34 | 0 |
-| B1-21 | Temporalsätze mit als und wenn | 21 | 13 | 34 | 0 |
-| B1-22 | Temporalsätze mit bevor und nachdem | 21 | 13 | 34 | 0 |
-| B1-23 | Temporalsätze mit während, seitdem, bis, sobald | 21 | 13 | 34 | 0 |
-| B1-24 | Kausal- und Konsekutivverbindungen | 21 | 13 | 34 | 0 |
-| B1-25 | Konzessivsätze mit obwohl und obgleich | 21 | 13 | 34 | 0 |
-| B1-26 | Zweiteilige Konnektoren | 22 | 13 | 35 | 0 |
-| B1-27 | Verben mit festen Präpositionen | 43 | 13 | 56 | 0 |
-| B1-28 | Pronominaladverbien | 21 | 13 | 34 | 0 |
-| B1-29 | Reflexive Verben: Akkusativ/Dativ | 21 | 13 | 34 | 0 |
-| B1-30 | Adverbien und Satzgliedstellung | 21 | 13 | 34 | 0 |
-| B1-31 | Negationsstellung und Fokus | 22 | 13 | 35 | 0 |
-| B1-32 | Wortbildung: Präfixe und Suffixe | 28 | 13 | 41 | 0 |
-| B1-33 | Partizipialadjektive: Einstieg | 21 | 13 | 34 | 0 |
-| B1-34 | Interpunktion in komplexen Sätzen | 21 | 13 | 34 | 0 |
+| B1-01 | Präteritum: weitere Verben | 30 | 13 | 43 | 0 |
+| B1-02 | Plusquamperfekt | 28 | 13 | 41 | 0 |
+| B1-03 | Futur I und Zukunft mit Präsens | 35 | 13 | 48 | 0 |
+| B1-04 | Genitiv bei Nomen | 35 | 13 | 48 | 0 |
+| B1-05 | Genitivpräpositionen | 36 | 13 | 49 | 0 |
+| B1-06 | Adjektivdeklination vollständig | 37 | 13 | 50 | 0 |
+| B1-07 | N-Deklination | 33 | 13 | 46 | 0 |
+| B1-08 | Relativsätze im Nominativ | 28 | 13 | 41 | 0 |
+| B1-09 | Relativsätze im Akkusativ | 28 | 13 | 41 | 0 |
+| B1-10 | Relativsätze im Dativ | 28 | 13 | 41 | 0 |
+| B1-11 | Relativsätze mit Präposition | 28 | 13 | 41 | 0 |
+| B1-12 | Infinitiv mit zu: System | 42 | 13 | 55 | 0 |
+| B1-13 | Finalsätze mit um ... zu | 28 | 13 | 41 | 0 |
+| B1-14 | Finalsätze mit damit | 28 | 13 | 41 | 0 |
+| B1-15 | ohne ... zu und statt ... zu | 35 | 13 | 48 | 0 |
+| B1-16 | Konjunktiv II: würde und synthetische Formen | 28 | 13 | 41 | 0 |
+| B1-17 | Irreale Konditionalsätze und Wünsche | 28 | 13 | 41 | 0 |
+| B1-18 | Vorgangspassiv im Präsens | 28 | 13 | 41 | 0 |
+| B1-19 | Vorgangspassiv im Präteritum und Perfekt | 30 | 13 | 43 | 0 |
+| B1-20 | Passiv mit Modalverben | 28 | 13 | 41 | 0 |
+| B1-21 | Temporalsätze mit als und wenn | 28 | 13 | 41 | 0 |
+| B1-22 | Temporalsätze mit bevor und nachdem | 28 | 13 | 41 | 0 |
+| B1-23 | Temporalsätze mit während, seitdem, bis, sobald | 28 | 13 | 41 | 0 |
+| B1-24 | Kausal- und Konsekutivverbindungen | 28 | 13 | 41 | 0 |
+| B1-25 | Konzessivsätze mit obwohl und obgleich | 28 | 13 | 41 | 0 |
+| B1-26 | Zweiteilige Konnektoren | 29 | 13 | 42 | 0 |
+| B1-27 | Verben mit festen Präpositionen | 50 | 13 | 63 | 0 |
+| B1-28 | Pronominaladverbien | 28 | 13 | 41 | 0 |
+| B1-29 | Reflexive Verben: Akkusativ/Dativ | 28 | 13 | 41 | 0 |
+| B1-30 | Adverbien und Satzgliedstellung | 28 | 13 | 41 | 0 |
+| B1-31 | Negationsstellung und Fokus | 29 | 13 | 42 | 0 |
+| B1-32 | Wortbildung: Präfixe und Suffixe | 35 | 13 | 48 | 0 |
+| B1-33 | Partizipialadjektive: Einstieg | 28 | 13 | 41 | 0 |
+| B1-34 | Interpunktion in komplexen Sätzen | 28 | 13 | 41 | 0 |
 | B2-01 | Futur II | 34 | 13 | 47 | 0 |
 | B2-02 | Konjunktiv I | 34 | 13 | 47 | 0 |
 | B2-03 | Indirekte Rede: Tempus und Ersatzformen | 34 | 13 | 47 | 0 |
