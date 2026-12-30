@@ -8,7 +8,7 @@ vm.runInContext([rd('sinav2veri.js'), rd('dtzveri.js'), rd('denemeveri.js'), rd(
 // Biçim: Goethe model sınavındaki bölüm, soru ve süre sayıları
 const BIC = { gl: [6, 6, 7, 7, 4], gh: [10, 5, 7, 8] }, soru = t => t.items.flatMap(i => i.qs);
 const gor = new Set();
-for (const k of ['gl', 'gh']) { ok(c.s2Data(k).length === 2, k + ' iki set');
+for (const k of ['gl', 'gh']) { ok(c.s2Data(k).length === 3, k + ' üç set');
   c.s2Data(k).forEach((D, si) => { ok(D.teile.map(t => soru(t).length).join() === BIC[k].join(), `${k} set ${si + 1} soru sayıları`);
     if (k === 'gl') ok(D.teile.reduce((a, t) => a + t.dk, 0) === 65, 'Lesen 65 dk'); else ok(D.teile.map(t => t.mal).join() === '2,1,1,2', 'dinleme sayıları');
     D.teile.forEach(t => t.items.forEach(it => { const X = Array.isArray(it.x) ? it.x.map(l => l[1]) : [it.x || ''];
@@ -25,7 +25,7 @@ for (const k of ['gl', 'gh']) { ok(c.s2Data(k).length === 2, k + ' iki set');
 ok([30, 29, 25, 20, 18, 17, 15, 10, 5, 0].map(c.goethePuan).join() === '100,97,83,67,60,57,50,33,17,0', 'puan tablosu');
 // Akış: sınav gibi, tam test, hepsi doğru
 for (const [k, N, tb] of [['gl', 30, 'goethelq'], ['gh', 30, 'goethehq']]) {
-  for (const set of [0, 1]) { c.s2Start(k, set, 'e', c.s2Data(k)[set].teile.map((_, i) => i)); ok(c.tab === tb, 'ekran'); let g = 0;
+  for (const set of [0, 1, 2]) { c.s2Start(k, set, 'e', c.s2Data(k)[set].teile.map((_, i) => i)); ok(c.tab === tb, 'ekran'); let g = 0;
     ok(!!c.s2().end === (k === 'gl') && (k === 'gh' || Math.round((c.s2().end - Date.now()) / 60000) === 65), 'süre');
     while (!c.s2().done && g++ < 60) { const st = c.s2().steps[c.s2().i], t = c.s2Data(k)[set].teile[st.ti], it = t.items[st.ii], h = c.viewS2Task(); assert.ok(!/undefined|class="a2tip"/.test(h), 'sınavda açıklama yok');
       if (g === 3) { const once = c.s2(); c.sil(); c.viewS2List(k); ok(c.s2() === once, 'yarım kalan sınav kayıttan döner'); }

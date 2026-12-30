@@ -1,4 +1,4 @@
-// Goethe-Zertifikat B1 biçiminde Lesen ve Hören: 2'şer set, her sette 30 soru (v159).
+// Goethe-Zertifikat B1 biçiminde Lesen ve Hören: 3'er set, her sette 30 soru (v159; Set 3 v164).
 // Bütün metin ve sorular bu uygulama için yapay zekâ ile yazıldı; resmî sınav sorusu değildir, uzman incelemesi yapılmadı.
 // Biçim (bölüm, soru sayısı, süre, dinleme sayısı): Goethe-Institut "Zertifikat B1 Modellsatz Erwachsene"; metinleri kullanılmadı.
 // Puan: "Durchführungsbestimmungen B1": doğru sayısı × 3,33, yuvarlanır; modülde geçme 60 / 100.
@@ -160,7 +160,83 @@ Fahrräder und Kinderwagen gehören in den Fahrradraum und nicht ins Treppenhaus
     Q('Klavier spielen darf man …', ['werktags höchstens zwei Stunden am Tag.', 'auch sonntags bis 20 Uhr.', 'nur, wenn die Nachbarn einverstanden sind.'], 'höchstens zwei Stunden am Tag', '„höchstens“ = en fazla. Komşulara haber verme kuralı parti için.', 'informieren Sie bitte vorher Ihre Nachbarn'),
     Q('Den Keller …', ['putzen die Mieter.', 'putzt eine Firma.', 'putzt der Hausmeister.'], 'Für den Keller sind die Mieter selbst verantwortlich', 'Firma yalnız merdivenleri temizliyor.', 'Das Treppenhaus wird einmal in der Woche von einer Firma geputzt'),
     Q('Fahrräder …', ['dürfen nicht im Treppenhaus stehen.', 'stellt man in die Waschküche.', 'darf man nur nachts ins Treppenhaus stellen.'], 'gehören in den Fahrradraum und nicht ins Treppenhaus', 'Yangında yol açık kalmalı. „gehören in“ = yeri orasıdır.'),
-    Q('Wer eine Katze haben möchte, muss …', ['den Vermieter fragen.', 'die Nachbarn informieren.', 'nichts weiter tun.'], 'brauchen Sie die schriftliche Erlaubnis des Vermieters', '„Erlaubnis“ = izin. İzinsiz olanlar yalnız küçük hayvanlar.', 'Kleine Tiere wie Vögel oder Hamster sind erlaubt')] }] }] }];
+    Q('Wer eine Katze haben möchte, muss …', ['den Vermieter fragen.', 'die Nachbarn informieren.', 'nichts weiter tun.'], 'brauchen Sie die schriftliche Erlaubnis des Vermieters', '„Erlaubnis“ = izin. İzinsiz olanlar yalnız küçük hayvanlar.', 'Kleine Tiere wie Vögel oder Hamster sind erlaubt')] }] }] },
+{ ad: 'Set 3', teile: [
+  { ...L1, items: [{ x: `Ein halbes Jahr auf der Insel
+
+Hallo zusammen,
+heute schreibe ich euch zum letzten Mal von der Insel. Morgen fährt mein Schiff, und mein halbes Jahr als Freiwillige im Vogelschutz ist vorbei.
+Vor einem Jahr saß ich noch jeden Tag in Kassel im Büro und habe Rechnungen geprüft. Die Arbeit war nicht schlecht, aber irgendwann konnte ich keine Zahlen mehr sehen. Als mir mein Chef eine Pause ohne Gehalt anbot, habe ich nicht lange überlegt. Von der Stelle hier hat mir meine Cousine erzählt. Eine Anzeige hatte ich gar nicht gesehen.
+Unser Haus liegt allein am Strand, zum nächsten Laden braucht man zu Fuß fast eine Stunde. Wir waren zu viert: zwei Studenten, ein Rentner und ich. Ich hatte Sorge, dass es mit so verschiedenen Leuten Streit gibt. Das Gegenteil war der Fall: Abends haben wir zusammen gekocht und stundenlang geredet.
+Mein Tag begann um fünf Uhr. Dann habe ich die Vögel gezählt und alles in eine Liste geschrieben. Das klingt langweilig, aber diese ruhigen Stunden mochte ich am liebsten. Schwieriger waren die Führungen für Touristen. Vor Gruppen zu sprechen, macht mich nervös, und daran hat sich bis heute nichts geändert.
+Im April gab es einen starken Sturm. Drei Tage lang fuhr kein Schiff, und am Ende hatten wir nur noch Nudeln. Angst hatte ich nicht, aber ich habe gelernt, wie wenig man eigentlich braucht.
+Und jetzt? Am Montag sitze ich wieder in meinem alten Büro. Ich freue mich sogar darauf, vor allem auf die Kollegen. Ganz ohne Natur geht es aber nicht mehr: In Kassel habe ich schon eine Gruppe gefunden, die am Wochenende Vögel beobachtet. Beim nächsten Treffen bin ich dabei.
+Eure Judith`, qs: [
+    R('Judith hat durch eine Anzeige von der Stelle auf der Insel erfahren.', 0, 'hat mir meine Cousine erzählt', 'İşi kuzeninden duymuş; ilanı hiç görmemiş.', 'Eine Anzeige hatte ich gar nicht gesehen'),
+    R('Judith hat sich mit den anderen Freiwilligen gut verstanden.', 1, 'Das Gegenteil war der Fall', 'Kavga çıkar diye korkmuş, ama tam tersi olmuş („das Gegenteil“).', 'dass es mit so verschiedenen Leuten Streit gibt'),
+    R('Judith hat es Spaß gemacht, die Vögel zu zählen.', 1, 'diese ruhigen Stunden mochte ich am liebsten', '„Das klingt langweilig, aber …“: kulağa sıkıcı geliyor, ama en sevdiği saatler bunlarmış.', 'Das klingt langweilig'),
+    R('Heute ist es für Judith kein Problem mehr, vor Gruppen zu sprechen.', 0, 'daran hat sich bis heute nichts geändert', 'Hâlâ heyecanlanıyor: „bis heute nichts geändert“ = bugüne kadar değişmedi.'),
+    R('Während des Sturms hatte Judith große Angst.', 0, 'Angst hatte ich nicht', 'Yalnız yiyecek azalmış; korkmamış.', 'am Ende hatten wir nur noch Nudeln'),
+    R('Judith geht zurück an ihren früheren Arbeitsplatz.', 1, 'Am Montag sitze ich wieder in meinem alten Büro', '„früher“ = „alt“: eski iş yerine dönüyor.')] }] },
+  { ...L2, items: [
+    { x: `Ein Kino für 900 Einwohner
+
+Als das letzte Kino in der Nähe schloss, mussten die Menschen in Oberfeld 40 Kilometer fahren, um einen Film zu sehen. Das wollten einige von ihnen nicht akzeptieren. Vor drei Jahren haben sie deshalb in der alten Feuerwehr ihres Dorfes ein eigenes Kino eröffnet. Es hat 60 Plätze, und die Sessel stammen aus einem Theater, das umgebaut wurde.
+Verdienen möchte hier niemand etwas. 25 Freiwillige verkaufen Karten, kümmern sich um die Technik und putzen nach der Vorstellung. „Das Schwierigste ist nicht das Geld“, sagt Vereinsleiter Bernd Acker. „Schwierig war immer die Frage, welchen Film wir zeigen.“ Darum entscheidet seit letztem Jahr das Publikum: Nach jeder Vorstellung kann man einen Zettel mit einem Wunsch in einen Kasten werfen. Gezeigt wird der Film, den die meisten sehen möchten.
+Am beliebtesten ist der Sonntagnachmittag. Dann gibt es vor dem Film selbst gebackenen Kuchen, und danach bleiben fast alle noch sitzen, um sich zu unterhalten. „Manche kennen den Film schon und kommen trotzdem“, erzählt Acker. „Ihnen geht es um die Gemeinschaft.“ Im nächsten Winter will der Verein zum ersten Mal auch Filme in anderen Sprachen zeigen, denn im Dorf leben inzwischen Familien aus neun Ländern.`, qs: [
+      Q('In diesem Text geht es um ein Kino, …', ['das Dorfbewohner selbst organisieren.', 'das in einem alten Theater liegt.', 'das bald schließen muss.'], 'in der alten Feuerwehr ihres Dorfes ein eigenes Kino eröffnet', 'Köylüler sinemayı kendileri kurmuş, gönüllüler çalışıyor. Tiyatrodan gelen yalnız koltuklar.', 'die Sessel stammen aus einem Theater'),
+      Q('Welcher Film gezeigt wird, …', ['bestimmen die Besucher.', 'bestimmt Bernd Acker.', 'hängt vom Preis ab.'], 'Darum entscheidet seit letztem Jahr das Publikum', '„das Publikum“ = seyirciler. En çok istenen film gösteriliyor.'),
+      Q('Manche Leute kommen am Sonntagnachmittag vor allem, weil sie …', ['gern mit anderen zusammen sind.', 'dann weniger für die Karte bezahlen.', 'einen neuen Film sehen wollen.'], 'Ihnen geht es um die Gemeinschaft', '„Gemeinschaft“ = birliktelik. Filmi zaten biliyorlar.', 'Manche kennen den Film schon und kommen trotzdem')] },
+    { x: `Eine Stunde länger schlafen
+
+Am Gymnasium in Bergstadt beginnt der Unterricht seit einem Jahr erst um neun Uhr statt um acht. Die Idee kam nicht von den Schülern, sondern von der Schulärztin. Sie hatte bemerkt, dass viele Jugendliche schon am Morgen mit Kopfschmerzen zu ihr kamen.
+Jetzt hat die Schule 600 Schülerinnen und Schüler gefragt, wie sie die neue Zeit finden. Drei von vier sind zufrieden. Sie fühlen sich im Unterricht wacher und frühstücken häufiger zu Hause. Die Noten sind allerdings nicht besser geworden. „Das haben wir auch nicht erwartet“, sagt Schulleiterin Petra Lindner. „Wichtiger ist mir, dass die Jugendlichen jetzt seltener fehlen.“
+Nicht alle sind begeistert. Weil der Unterricht nun bis 16 Uhr dauert, bleibt manchen weniger Zeit für Sport und Freunde. Auch für Familien, in denen die Eltern früh zur Arbeit müssen, war die neue Zeit zuerst ein Problem. Für sie hat die Schule eine Lösung gefunden: Die Bibliothek öffnet schon um halb acht. Dort kann man lesen oder Hausaufgaben machen. Im Sommer entscheidet die Schule, ob es bei der neuen Zeit bleibt. Vorher sollen auch die Lehrer ihre Meinung sagen.`, qs: [
+      Q('Der Unterricht beginnt später, weil …', ['es vielen Jugendlichen morgens nicht gut ging.', 'die Schüler selbst diese Idee hatten.', 'die Lehrer morgens zu müde waren.'], 'dass viele Jugendliche schon am Morgen mit Kopfschmerzen zu ihr kamen', 'Fikir öğrencilerden değil, baş ağrılarını fark eden okul doktorundan geliyor.', 'Die Idee kam nicht von den Schülern'),
+      Q('Seit der Änderung …', ['kommen die Schüler regelmäßiger zum Unterricht.', 'bekommen die Schüler bessere Noten.', 'frühstücken die Schüler öfter in der Schule.'], 'dass die Jugendlichen jetzt seltener fehlen', '„seltener fehlen“ = daha az devamsızlık. Notlar değişmedi, kahvaltı da evde.', 'Die Noten sind allerdings nicht besser geworden'),
+      Q('Schüler, die schon früh kommen, …', ['können in der Bibliothek bleiben.', 'bekommen dort ein Frühstück.', 'dürfen nachmittags früher gehen.'], 'Die Bibliothek öffnet schon um halb acht', '„halb acht“ = 7.30. Orada okuyabilir ya da ödev yapabilirler.')] }] },
+  { ...L3, intro: 'Einige Bekannte planen ihren Urlaub. Welche Anzeige passt? Für eine Situation gibt es keine passende Anzeige.', m: [
+    'Bauernhof Huber: Ferien mit Kühen und Ziegen! Große Familienzimmer, Kinder dürfen im Stall helfen. Hunde sind leider nicht erlaubt.',
+    'Städtereise Wien: Drei Tage mit dem Bus, Hotel im Zentrum, Stadtführung inklusive. Abfahrt jeden Freitag.',
+    'Segelschule Wind: Kurs für Anfänger ab 18 Jahren, eine Woche. Sie schlafen auf dem Schiff.',
+    'Berghütte Adler: Kein Internet, kein Fernseher, keine Straße. Für alle, die Ruhe suchen.',
+    'Sprachreise Dublin: Vormittags Englischkurs, nachmittags Ausflüge. Wohnen bei Gastfamilien. Für Erwachsene.',
+    'Ferienwohnung am Meer: Zwei Zimmer, Garten, Hunde willkommen. Nur von Oktober bis März.',
+    'Feriencamp am See: Zwei Wochen Sport und Spaß für 12- bis 16-Jährige, mit Betreuern. Im Juli und August.',
+    'Kurhotel Sonnenhof: Massagen und Gymnastik für einen gesunden Rücken. Aufzug vorhanden.',
+    'Radreise Bodensee: Sieben Tage, jeden Tag 40 Kilometer. Ihr Gepäck bringen wir mit dem Auto ins nächste Hotel.',
+    'Last Minute Kreta: Eine Woche Strandhotel, Flug inklusive. Abflug schon diesen Samstag!', NIX], items: [
+    SIT('Herr Ahrens hat im November Urlaub und möchte seinen Hund mitnehmen.', 5, 'Köpek kabul ediliyor („willkommen“) ve ev ekimden marta kadar açık.'),
+    SIT('Emma ist 14. Ihre Eltern müssen im Sommer arbeiten, aber sie möchte gern wegfahren.', 6, '12–16 yaş için, görevliler eşliğinde („mit Betreuern“), temmuz ve ağustosta.'),
+    SIT('Familie Blum möchte mit ihren Kindern und ihrem Hund auf einem Bauernhof wohnen.', 10, 'Çiftlik ilanı var, ama köpek yasak („nicht erlaubt“). Bu yüzden uygun ilan yok.'),
+    SIT('Kadir hat ein neues Fahrrad und möchte damit eine Woche unterwegs sein, aber ohne schweres Gepäck.', 8, 'Yedi günlük bisiklet turu; bagajı („Gepäck“) araba taşıyor.'),
+    SIT('Olga hat ganz plötzlich eine Woche frei bekommen und möchte sofort in den Süden fliegen.', 9, 'Uçak bu cumartesi kalkıyor. „Last Minute“ = son dakika.'),
+    SIT('Jens braucht eine Fremdsprache für seinen Beruf und möchte sie im Urlaub üben.', 4, 'Sabahları İngilizce kursu, konaklama aile yanında.'),
+    SIT('Frau Nowak hat oft Rückenschmerzen und möchte im Urlaub etwas dagegen tun.', 7, 'Sırt için masaj ve jimnastik.')] },
+  { ...L4, intro: 'Sie lesen Kommentare zum Thema „Geschäfte ohne Bargeld“.', items: [
+    J('Meine Enkel bekommen von mir ab und zu fünf Euro für ein Eis. Kinder verstehen erst, was etwas kostet, wenn sie das Geld in der Hand halten und an der Kasse abgeben. Mit einer Karte lernen sie das nie. — Birgit, 58', 'Ist Birgit für Geschäfte ohne Bargeld?', 0, 'Mit einer Karte lernen sie das nie', 'Çocukların paranın değerini kartla öğrenemeyeceğini söylüyor.'),
+    J('In meiner Bäckerei zähle ich jeden Abend eine Stunde lang Münzen und bringe sie dann zur Bank. Wenn jemand mit der Karte zahlt, ist alles in drei Sekunden erledigt. Von mir aus könnten wir morgen damit anfangen. — Kemal, 37', 'Ist Kemal für Geschäfte ohne Bargeld?', 1, 'Von mir aus könnten wir morgen damit anfangen', '„Von mir aus“ = bana kalsa: hemen yarın başlayalım.'),
+    J('Ich selbst habe seit Monaten keinen Geldschein mehr benutzt, ich zahle alles mit dem Handy. Aber letzte Woche hat im Supermarkt die Technik nicht funktioniert. Einkaufen konnten nur die Leute mit Münzen und Scheinen. Beides muss möglich bleiben. — Svenja, 26', 'Ist Svenja für Geschäfte ohne Bargeld?', 0, 'Beides muss möglich bleiben', 'Kendisi telefonla ödüyor, ama nakit de kalsın istiyor.'),
+    J('Viele denken, dass Leute in meinem Alter nur mit Scheinen zahlen. So ein Unsinn! Mir hat man einmal am Geldautomaten die Brieftasche gestohlen. Ohne Bargeld in der Tasche fühle ich mich viel sicherer, und so sollte es überall sein. — Rolf, 71', 'Ist Rolf für Geschäfte ohne Bargeld?', 1, 'so sollte es überall sein', 'Nakitsiz daha güvende hissediyor; her yerde böyle olsun diyor.'),
+    J('Praktisch ist es ja, das gebe ich zu. Aber wer immer mit der Karte zahlt, zeigt der Bank sein ganzes Leben: wann er in der Apotheke war, wo er isst, was er kauft. Das geht niemanden etwas an. Darauf lasse ich mich nicht ein. — Aylin, 33', 'Ist Aylin für Geschäfte ohne Bargeld?', 0, 'Darauf lasse ich mich nicht ein', '„sich auf etwas einlassen“ = bir şeye razı olmak. Pratik buluyor, ama kabul etmiyor.'),
+    J('Ich bin Busfahrer. Früher musste ich ständig Geld wechseln, und wir hatten immer Verspätung. Seit man bei uns nur noch mit Karte zahlen kann, sind wir pünktlich. Am Anfang haben viele geschimpft, heute spricht keiner mehr darüber. Die Läden sollten es genauso machen. — Marek, 45', 'Ist Marek für Geschäfte ohne Bargeld?', 1, 'Die Läden sollten es genauso machen', 'Otobüste işe yaramış; dükkânlar da aynısını yapsın istiyor.'),
+    J('Ich berate Menschen, die Schulden haben. Viele von ihnen geben mit der Karte mehr aus, als sie haben, ohne es zu merken. Mit Scheinen im Portemonnaie sehen sie sofort, wie viel noch da ist. Diese Möglichkeit darf man ihnen nicht wegnehmen. — Ines, 50', 'Ist Ines für Geschäfte ohne Bargeld?', 0, 'Diese Möglichkeit darf man ihnen nicht wegnehmen', '„wegnehmen“ = elinden almak: nakit imkânı kalmalı.')] },
+  { ...L5, items: [{ intro: 'Sie möchten einen Kurs an der Volkshochschule besuchen und lesen die Regeln.', x: `Volkshochschule am Park: Regeln für Teilnehmer
+
+Anmeldung
+Sie können sich persönlich, per Post oder im Internet anmelden, aber nicht am Telefon. Wer schon etwas gelernt hat, macht vor einem Sprachkurs bitte einen kostenlosen Test. So finden wir die richtige Gruppe für Sie.
+Bezahlung
+Bezahlen Sie den Kurs bitte spätestens eine Woche vor dem Beginn. Schüler, Studierende und Arbeitslose zahlen die Hälfte. Schicken Sie uns dafür eine Kopie Ihres Ausweises. Bücher sind nicht im Preis enthalten.
+Abmeldung
+Bis zehn Tage vor Kursbeginn können Sie sich kostenlos abmelden. Danach müssen Sie den ganzen Preis bezahlen, auch wenn Sie krank sind. Sie dürfen aber eine andere Person an Ihrer Stelle schicken.
+Wenn der Kurs ausfällt
+Bei weniger als acht Anmeldungen findet der Kurs nicht statt, und Sie bekommen Ihr Geld zurück. Ist eine Lehrkraft krank, holen wir die Stunde am Ende des Kurses nach.
+Im Kursraum
+Getränke sind erlaubt, essen können Sie in der Cafeteria. Eine Bescheinigung über den Kurs bekommen Sie, wenn Sie mindestens 80 Prozent der Stunden besucht haben.`, qs: [
+    Q('Für einen Kurs kann man sich … anmelden.', ['im Internet', 'am Telefon', 'nur persönlich'], 'persönlich, per Post oder im Internet anmelden', 'Üç yol var; telefon özellikle dışarıda bırakılmış.', 'aber nicht am Telefon'),
+    Q('Wer keine Arbeit hat, …', ['zahlt nur den halben Preis.', 'bekommt die Bücher umsonst.', 'muss erst nach dem Kurs bezahlen.'], 'Schüler, Studierende und Arbeitslose zahlen die Hälfte', '„arbeitslos“ = işsiz; „die Hälfte“ = yarısı. Kitaplar fiyata dâhil değil.', 'Bücher sind nicht im Preis enthalten'),
+    Q('Wenn man zwei Tage vor dem Kurs krank wird, …', ['darf jemand anderes den Platz nehmen.', 'bekommt man sein Geld zurück.', 'kann man sich noch kostenlos abmelden.'], 'Sie dürfen aber eine andere Person an Ihrer Stelle schicken', 'Ücretsiz iptal yalnız 10 gün öncesine kadar. Sonra ancak yerine başkası gelebilir.', 'auch wenn Sie krank sind'),
+    Q('Wenn die Lehrkraft krank ist, …', ['findet der Unterricht später statt.', 'zahlt man für den Kurs weniger.', 'kommt immer eine andere Lehrkraft.'], 'holen wir die Stunde am Ende des Kurses nach', '„nachholen“ = telafi etmek.')] }] }] }];
 
 window.GOETHE_H = [
 { ad: 'Set 1', teile: [
@@ -305,5 +381,82 @@ window.GOETHE_H = [
     M('Jemand aus meiner Familie hat zu Hause keinen richtigen Arbeitsplatz.', 0, 'Meine Schwester hat in ihrer Wohnung gar keinen Platz für einen Schreibtisch', 'Sunucu kız kardeşini örnek veriyor.'),
     M('Wer neu in der Firma ist, muss am Anfang im Büro arbeiten.', 2, 'Neue Kollegen müssen zuerst ins Büro kommen', 'Patronun kuralı: yanında biri oturunca daha hızlı öğreniyorlar.'),
     M('Viele Firmen haben bestimmte Tage für die Arbeit im Büro.', 0, 'In vielen Firmen gibt es inzwischen feste Bürotage', '„feste Bürotage“ = belirli ofis günleri. Genel durumu sunucu anlatıyor.'),
-    M('Ich lebe weit weg von meiner Firma.', 1, 'ich wohne inzwischen 300 Kilometer von meiner Firma entfernt', '„entfernt“ = uzakta.')] }] }] }];
+    M('Ich lebe weit weg von meiner Firma.', 1, 'ich wohne inzwischen 300 Kilometer von meiner Firma entfernt', '„entfernt“ = uzakta.')] }] }] },
+{ ad: 'Set 3', teile: [
+  { ...H1, items: [
+    { intro: 'Sie hören eine Nachricht auf dem Anrufbeantworter.', x: 'Guten Tag, Herr Costa, hier ist die Musikschule Klang, mein Name ist Vogel. Es geht um den Klavierunterricht Ihrer Tochter. Frau Berg hat sich leider die Hand verletzt und kann bis Ende März nicht unterrichten. Die Stunden fallen aber nicht aus, denn ihr Kollege, Herr Simon, übernimmt sie. Er kann allerdings nur donnerstags und nicht wie bisher dienstags. Passt das für Sie? Bitte schreiben Sie uns bis Freitag eine kurze Nachricht. Die Noten soll Ihre Tochter wie immer mitbringen. Vielen Dank.', qs: [
+      R('Bis Ende März hat die Tochter keinen Klavierunterricht.', 0, 'Die Stunden fallen aber nicht aus', '„ausfallen“ = iptal olmak. Dersleri başka bir öğretmen veriyor.', 'kann bis Ende März nicht unterrichten'),
+      Q('Der Unterricht bei Herrn Simon ist immer am …', ['Donnerstag.', 'Dienstag.', 'Freitag.'], 'Er kann allerdings nur donnerstags', 'Salı eski gündü; cuma, cevap için son gün.', 'nicht wie bisher dienstags')] },
+    { intro: 'Sie hören eine Information im Radio.', x: 'Und jetzt noch ein Hinweis für alle, die am Sonntag ins Zentrum möchten. Wegen des Stadtlaufs sind dort die Straßen von 8 bis 14 Uhr für Autos gesperrt. Busse und Straßenbahnen fahren, aber nicht so oft wie sonst. Mehr als 3000 Läuferinnen und Läufer haben sich angemeldet. Wer zuschauen möchte, geht am besten zur alten Brücke, denn dort spielt den ganzen Vormittag Musik. Am Rathaus, wo die Läufer ankommen, wird es wahrscheinlich sehr voll.', qs: [
+      R('Am Sonntagvormittag kann man nicht mit dem Bus ins Zentrum fahren.', 0, 'Busse und Straßenbahnen fahren', 'Kapalı olan yalnız araba trafiği; otobüs daha seyrek ama çalışıyor.', 'für Autos gesperrt'),
+      Q('Das Radio empfiehlt den Zuschauern, …', ['zur alten Brücke zu gehen.', 'am Rathaus zu warten.', 'erst am Nachmittag zu kommen.'], 'geht am besten zur alten Brücke', '„am besten“ = en iyisi. Belediye binası çok kalabalık olacak.', 'wird es wahrscheinlich sehr voll')] },
+    { intro: 'Sie hören eine Durchsage auf einem Schiff.', x: 'Guten Morgen, liebe Fahrgäste, hier spricht Ihr Kapitän. Willkommen an Bord! Unsere Fahrt zur Insel dauert heute etwa zwei Stunden. Das ist eine halbe Stunde länger als sonst, denn der Wind ist stark. Bitte bleiben Sie deshalb im Schiff und gehen Sie nicht nach draußen. Unser Restaurant ist geöffnet, warmes Essen gibt es aber erst ab elf Uhr. Wenn Ihnen schlecht wird, hilft Ihnen unser Personal gern. Ich wünsche Ihnen trotz des Wetters eine gute Fahrt.', qs: [
+      R('Die Fahrt dauert heute länger als normalerweise.', 1, 'eine halbe Stunde länger als sonst', '„als sonst“ = her zamankinden. Neden: güçlü rüzgâr.'),
+      Q('Die Fahrgäste sollen …', ['drinnen bleiben.', 'im Restaurant warten.', 'warme Kleidung anziehen.'], 'gehen Sie nicht nach draußen', '„im Schiff bleiben“ = „drinnen bleiben“. „warm“ burada yemek için söyleniyor.', 'warmes Essen gibt es aber erst ab elf Uhr')] },
+    { intro: 'Sie hören eine Durchsage im Zoo.', x: 'Liebe Besucherinnen und Besucher, um 15 Uhr bekommen unsere Pinguine ihr Futter. Kommen Sie ein paar Minuten früher, dann sehen Sie besser. Unsere Tierpflegerin beantwortet danach gern Ihre Fragen. Das Elefantenhaus wird zurzeit umgebaut und ist geschlossen, die Elefanten können Sie aber draußen sehen. Und noch eine Bitte: Geben Sie den Tieren kein Brot, denn davon werden sie krank. Das richtige Futter bekommen Sie am Eingang. Dort gibt es auch Karten für das Ponyreiten.', qs: [
+      R('Heute kann man keine Elefanten sehen.', 0, 'die Elefanten können Sie aber draußen sehen', 'Kapalı olan yalnız fil evi; filler dışarıda.', 'Das Elefantenhaus wird zurzeit umgebaut und ist geschlossen'),
+      Q('Am Eingang bekommt man …', ['Futter für die Tiere.', 'Brot für die Tiere.', 'Antworten auf seine Fragen.'], 'Das richtige Futter bekommen Sie am Eingang', 'Ekmek hayvanları hasta ediyor. Soruları penguenlerin yanındaki bakıcı yanıtlıyor.', 'Unsere Tierpflegerin beantwortet danach gern Ihre Fragen')] },
+    { intro: 'Sie hören eine Nachricht auf der Mailbox.', x: 'Hallo Jonas, hier ist Selma. Es geht um das Geschenk für Herrn Paulsen. Die anderen Kollegen möchten ihm einen Koffer schenken, weil er als Rentner viel reisen will. Die Idee finde ich gut. Ich habe schon von allen Geld bekommen, nur deins fehlt noch, zehn Euro pro Person. Kannst du mir das bitte morgen mitbringen? Den Koffer kaufe ich dann am Samstag. Ach ja, und sag Herrn Paulsen nichts, es soll eine Überraschung sein! Tschüss!', qs: [
+      R('Herr Paulsen hört bald auf zu arbeiten.', 1, 'weil er als Rentner viel reisen will', '„Rentner“ = emekli: emekli olunca gezmek istiyor.'),
+      Q('Jonas soll morgen …', ['Geld mitbringen.', 'einen Koffer kaufen.', 'mit Herrn Paulsen sprechen.'], 'nur deins fehlt noch, zehn Euro pro Person', 'Bavulu Selma cumartesi alacak. Herr Paulsen’e ise hiçbir şey söylenmeyecek.', 'Den Koffer kaufe ich dann am Samstag')] }] },
+  { ...H2, items: [{ intro: 'Sie nehmen an einer Führung durch ein Theater teil.', x: 'Guten Tag und herzlich willkommen im Stadttheater! Ich heiße Vera Blum und arbeite hier seit zwölf Jahren. Nein, nicht als Schauspielerin, das fragen mich alle. Ich leite die Werkstatt, in der wir die Kostüme nähen. Heute zeige ich Ihnen, was die Zuschauer normalerweise nicht sehen. Zuerst etwas Geschichte: Unser Haus ist ungefähr 150 Jahre alt. Im Krieg wurde ein Teil davon zerstört, und danach benutzte die Stadt das Gebäude viele Jahre als Lager. Erst 1962 wurde hier wieder Theater gespielt. Wir gehen gleich zu den Kostümen. Dort hängen mehr als 8000 Kleider, Mäntel und Hosen. Wir kaufen nur sehr wenig, das meiste nähen wir selbst. Und wenn ein Stück nicht mehr gespielt wird, ändern wir die Kostüme für das nächste. Einmal im Jahr, immer im Juni, verkaufen wir alte Sachen. Da stehen die Leute schon am frühen Morgen vor der Tür! Danach besuchen wir die Bühne. Bitte fassen Sie dort nichts an, denn heute Abend ist eine Vorstellung, und alles steht schon an seinem Platz. Fotografieren dürfen Sie gern, aber nur ohne Blitz. Zum Schluss treffen wir in der Kantine einen unserer Schauspieler, Herrn Arndt. Er erzählt Ihnen, wie er seine Texte lernt, und beantwortet Ihre Fragen. Und wer heute Abend noch bleiben möchte: Mit dem Ticket von dieser Führung bekommen Sie Ihre Theaterkarte zum halben Preis. So, dann kommen Sie bitte mit!', qs: [
+    Q('Frau Blum arbeitet im Theater …', ['in der Kostümwerkstatt.', 'als Schauspielerin.', 'an der Kasse.'], 'Ich leite die Werkstatt, in der wir die Kostüme nähen', '„leiten“ = yönetmek. Oyuncu olmadığını kendisi söylüyor.', 'Nein, nicht als Schauspielerin'),
+    Q('Nach dem Krieg war das Gebäude lange Zeit …', ['ein Lager.', 'eine Werkstatt.', 'ein Geschäft.'], 'benutzte die Stadt das Gebäude viele Jahre als Lager', '„Lager“ = depo. Tiyatro ancak 1962’de yeniden başlamış.', 'Erst 1962 wurde hier wieder Theater gespielt'),
+    Q('Die meisten Kostüme …', ['macht das Theater selbst.', 'kauft das Theater neu.', 'leiht das Theater aus.'], 'das meiste nähen wir selbst', '„nähen“ = dikmek. Çok azı satın alınıyor.', 'Wir kaufen nur sehr wenig'),
+    Q('Auf der Bühne darf man …', ['Fotos machen.', 'die Sachen anfassen.', 'mit Herrn Arndt sprechen.'], 'Fotografieren dürfen Sie gern', 'Fotoğraf serbest, yalnız flaşsız („ohne Blitz“). Oyuncuyla kantinde buluşuluyor.', 'Bitte fassen Sie dort nichts an'),
+    Q('Wer an der Führung teilnimmt, …', ['zahlt heute weniger für die Vorstellung.', 'darf kostenlos in die Vorstellung.', 'kann heute alte Kostüme kaufen.'], 'bekommen Sie Ihre Theaterkarte zum halben Preis', '„zum halben Preis“ = yarı fiyatına. Kostüm satışı haziranda.', 'Einmal im Jahr, immer im Juni, verkaufen wir alte Sachen')] }] },
+  { ...H3, wer: { A: 'Birte', B: 'Hannes' }, items: [{ intro: 'Sie sind im Park und hören, wie sich Birte und Hannes über einen Hund unterhalten.', x: [
+    ['A', 'Hannes! Du mit einem Hund? Das glaube ich ja nicht!'],
+    ['B', 'Hallo Birte! Ja, das ist Frieda. Sie ist seit drei Wochen bei mir.'],
+    ['A', 'Ist die süß! Sie ist sicher noch ganz jung, oder?'],
+    ['B', 'Nein, sie ist schon sieben. Das denken alle, weil sie so klein ist.'],
+    ['A', 'Und wo hast du sie gekauft?'],
+    ['B', 'Sie kommt aus dem Tierheim. Eigentlich wollte ich dort nur meinem Neffen die Tiere zeigen. Aber dann lag Frieda da in der Ecke und hat mich angeschaut.'],
+    ['A', 'Und du hast sie gleich mitgenommen?'],
+    ['B', 'So schnell geht das nicht. Ich musste erst dreimal mit ihr spazieren gehen, und dann hat sich eine Mitarbeiterin sogar meine Wohnung angesehen.'],
+    ['A', 'Das finde ich richtig. Und was machst du mit ihr, wenn du arbeitest?'],
+    ['B', 'Mein Chef ist sehr nett, ich darf sie ins Büro mitbringen. Da liegt sie unter meinem Schreibtisch und schläft.'],
+    ['A', 'Und was sagen die Kollegen?'],
+    ['B', 'Die freuen sich. Nur einer hat Angst vor Hunden, deshalb arbeite ich jetzt in einem anderen Zimmer.'],
+    ['A', 'Kostet so ein Tier eigentlich viel?'],
+    ['B', 'Das Futter ist nicht teuer, sie frisst ja wenig. Aber der Tierarzt! Frieda hatte Probleme mit den Zähnen, das waren gleich 300 Euro.'],
+    ['A', 'Oh je. Tut es dir manchmal leid, dass du sie genommen hast?'],
+    ['B', 'Höchstens morgens um sechs, wenn es regnet. Früher bin ich ja nur mit dem Auto gefahren. Jetzt gehe ich jeden Tag zwei Stunden zu Fuß und fühle mich viel besser.'],
+    ['A', 'Und im August? Da wolltest du doch nach Portugal fliegen.'],
+    ['B', 'Die Reise habe ich abgesagt. Wir fahren lieber an die Ostsee, da kann Frieda mitkommen.'],
+    ['A', 'Verstehe. Aber wenn du mal jemanden brauchst: Ich passe gern auf sie auf.'],
+    ['B', 'Wirklich? Das wäre toll! Nächsten Mittwoch muss ich nämlich abends zu einer Feier.'],
+    ['A', 'Mittwoch passt mir gut. Bring sie einfach um sechs vorbei!']], qs: [
+    R('Frieda ist noch ein junger Hund.', 0, 'sie ist schon sieben', 'Küçük olduğu için herkes genç sanıyor.', 'weil sie so klein ist'),
+    R('Hannes ist ins Tierheim gegangen, weil er einen Hund haben wollte.', 0, 'Eigentlich wollte ich dort nur meinem Neffen die Tiere zeigen', '„eigentlich … nur“ = aslında sadece: yeğenine hayvanları gösterecekti.'),
+    R('Das Tierheim wollte wissen, wie Hannes wohnt.', 1, 'hat sich eine Mitarbeiterin sogar meine Wohnung angesehen', 'Bir çalışan evine gelip bakmış.'),
+    R('Frieda bleibt allein zu Hause, wenn Hannes arbeitet.', 0, 'ich darf sie ins Büro mitbringen', 'Şefi izin vermiş, köpek ofiste.'),
+    R('Für das Futter muss Hannes viel Geld ausgeben.', 0, 'Das Futter ist nicht teuer', 'Pahalı olan veterinermiş, mama değil.', 'das waren gleich 300 Euro'),
+    R('Hannes bewegt sich jetzt mehr als früher.', 1, 'Jetzt gehe ich jeden Tag zwei Stunden zu Fuß', '„sich bewegen“ = hareket etmek. Eskiden yalnız arabayla gidiyormuş.', 'Früher bin ich ja nur mit dem Auto gefahren'),
+    R('Birte kümmert sich am Mittwochabend um Frieda.', 1, 'Mittwoch passt mir gut', '„auf jemanden aufpassen“ = „sich kümmern um“ = ilgilenmek.')] }] },
+  { ...H4, wer: { M: 'Moderatorin', A: 'Frau Haas', B: 'Herr Yıldız' }, m: ['Moderatorin', 'Claudia Haas, Köchin', 'Deniz Yıldız, Student'], items: [{ intro: 'Die Moderatorin der Sendung „Alltag heute“ spricht mit der Köchin Claudia Haas und dem Studenten Deniz Yıldız über das Thema „Essen bestellen oder selbst kochen?“. Wer sagt was?', x: [
+    ['M', 'Guten Tag und willkommen bei „Alltag heute“. Immer mehr Menschen lassen sich ihr Essen nach Hause bringen. Darüber spreche ich mit der Köchin Claudia Haas und dem Studenten Deniz Yıldız. Herr Yıldız, wie oft bestellen Sie?'],
+    ['B', 'Drei- bis viermal in der Woche. Tagsüber bin ich an der Universität, und abends arbeite ich in einem Kino. Wenn ich um elf nach Hause komme, habe ich keine Lust mehr, in der Küche zu stehen.'],
+    ['A', 'Das verstehe ich, Herr Yıldız. Aber Nudeln mit Gemüse sind in fünfzehn Minuten fertig. Auf eine Bestellung wartet man oft viel länger.'],
+    ['B', 'Dafür muss ich hinterher nicht abwaschen! Außerdem kann ich jeden Tag etwas aus einem anderen Land probieren. Das könnte ich selbst gar nicht kochen.'],
+    ['M', 'Und das Geld? Ich habe einmal einen Monat lang alles aufgeschrieben, was ich bestellt habe. Am Ende waren es fast 200 Euro.'],
+    ['B', 'Stimmt, billig ist es nicht. Ich spare dafür bei anderen Dingen, zum Beispiel habe ich kein Auto.'],
+    ['A', 'Mich stört noch etwas anderes: der viele Müll. Für ein einziges Abendessen bekommt man drei Plastikdosen und eine Tüte.'],
+    ['M', 'Einige Restaurants liefern ihr Essen inzwischen in Dosen, die man wieder zurückgeben kann. Machen Sie das auch, Frau Haas?'],
+    ['A', 'Wir liefern gar nicht. Mein Essen soll heiß auf den Tisch kommen, und nach zwanzig Minuten auf dem Fahrrad schmeckt es einfach nicht mehr.'],
+    ['B', 'Da haben Sie leider recht. Pommes bestelle ich deshalb nie.'],
+    ['A', 'Am schlimmsten finde ich aber, dass viele junge Leute gar nicht mehr kochen lernen. Ich gebe jeden Montag einen Kurs in einer Schule, und manche Kinder haben noch nie eine Kartoffel geschält.'],
+    ['B', 'Bei mir war das anders. Mein Vater hat jeden Sonntag mit uns gekocht. Ich kann es also, ich habe nur keine Zeit.'],
+    ['M', 'Könnten Sie sich denn vorstellen, wieder mehr zu kochen, Herr Yıldız?'],
+    ['B', 'Wenn ich mit dem Studium fertig bin, sicher. Am liebsten mit Freunden, denn allein macht es mir keinen Spaß.'],
+    ['A', 'Dann kommen Sie doch einmal in meinen Kurs! Hilfe kann ich immer gebrauchen.'],
+    ['M', 'Das ist doch ein schönes Angebot. Vielen Dank Ihnen beiden für das Gespräch.']], qs: [
+    M('Nach der Arbeit möchte ich nicht mehr kochen.', 2, 'habe ich keine Lust mehr, in der Küche zu stehen', 'Gece on birde eve dönen öğrenci.'),
+    M('Selbst kochen geht oft schneller als bestellen.', 1, 'Auf eine Bestellung wartet man oft viel länger', 'Aşçı: makarna on beş dakikada hazır.'),
+    M('Durch das Bestellen lerne ich Gerichte aus vielen Ländern kennen.', 2, 'jeden Tag etwas aus einem anderen Land probieren', '„Gericht“ = yemek. Sipariş vermeyi savunan öğrenci.'),
+    M('Ich habe notiert, wie viel ich für bestelltes Essen bezahlt habe.', 0, 'Ich habe einmal einen Monat lang alles aufgeschrieben', '„notieren“ = „aufschreiben“ = not almak. Sunucu kendi deneyimini anlatıyor.'),
+    M('Mir gefällt nicht, dass so viel Abfall entsteht.', 1, 'Mich stört noch etwas anderes: der viele Müll', '„Abfall“ = „Müll“ = çöp.'),
+    M('Manche Restaurants nehmen ihre Verpackungen wieder zurück.', 0, 'in Dosen, die man wieder zurückgeben kann', 'Bilgiyi soru sormadan önce sunucu veriyor.'),
+    M('Ich zeige Kindern regelmäßig, wie man kocht.', 1, 'Ich gebe jeden Montag einen Kurs in einer Schule', '„jeden Montag“ = „regelmäßig“ = düzenli olarak. Kursu aşçı veriyor.'),
+    M('In meiner Familie haben wir regelmäßig zusammen gekocht.', 2, 'Mein Vater hat jeden Sonntag mit uns gekocht', 'Babasıyla her pazar yemek yapmış.')] }] }] }];
 })();

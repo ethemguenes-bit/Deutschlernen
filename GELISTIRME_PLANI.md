@@ -252,3 +252,10 @@ for f in tests/*.test.js; do node "$f" > /tmp/t.log 2>&1 && tail -1 /tmp/t.log |
 - Soru bankasına 238 özgün B1 sorusu eklendi: 34 konunun her birine 7 soru. B1 toplamı 806'dan 1.044'e, banka 3.877'den 4.115'e çıktı.
 - Eski soruların metni, kimliği ve ilerleme kaydı değişmedi. Konu içi zorluk dağılımı otomatik hesaplandığı için bazı eski B1 sorularının kolay/orta/zor etiketi değişti.
 - Sorular yapay zekâ ile yazıldı; öğretmen ya da dil uzmanı incelemedi.
+
+## v164 — Goethe B1 Set 3
+
+- Goethe B1 Lesen ve Hören için üçüncü set: 30 + 30 özgün soru (`goetheveri.js`). Toplam 3 set, 180 soru; "Hemen soru çöz" Goethe havuzuna kendiliğinden girer.
+- Denetim: kanıt cümlesi, uzunluk, denge ve tekrar testleri; LanguageTool ile yazım ve dil bilgisi; ayrıca her soru tek tek yeniden okundu.
+- Sınav bölümündeki DTZ satırlarında kalan "2 set" yazısı "5 set" oldu (v160'tan beri 5 set var).
+- Metinler yapay zekâ ile yazıldı; öğretmen ya da dil uzmanı incelemedi.

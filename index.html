@@ -1222,46 +1222,46 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script><script src="rehber/kelimebild3.js"></script>
-<script src="blocks.js?v=163"></script>
-<script src="kilavuz.js?v=163"></script>
-<script src="insa.js?v=163"></script>
-<script src="poliglot.js?v=163"></script>
-<script src="onek.js?v=163"></script>
-<script src="hikaye.js?v=163"></script>
-<script src="hikayedizin.js?v=163"></script>
-<script src="gramerkatalog.js?v=163"></script>
-<script src="tekrar.js?v=163"></script>
-<script src="besser.js?v=163"></script>
-<script src="kelimeek.js?v=163"></script>
-<script src="kelimeses.js?v=163"></script>
-<script src="cumleses.js?v=163"></script>
-<script src="ileri.js?v=163"></script>
-<script src="film.js?v=163"></script>
-<script src="sorudizin.js?v=163"></script>
-<script src="sorular.js?v=163"></script>
-<script src="bugun.js?v=163"></script>
-<script src="gunplan.js?v=163"></script>
-<script src="hata.js?v=163"></script>
-<script src="kisisel.js?v=163"></script>
-<script src="meslekveri.js?v=163"></script>
-<script src="meslek.js?v=163"></script>
-<script src="hafizaveri.js?v=163"></script>
-<script src="hafiza.js?v=163"></script>
-<script src="ogretmen.js?v=163"></script>
-<script src="erisim.js?v=163"></script>
-<script src="menu.js?v=163"></script>
-<script src="sinav2veri.js?v=163"></script>
-<script src="dtzveri.js?v=163"></script>
-<script src="goetheveri.js?v=163"></script>
-<script src="sinav2.js?v=163"></script>
-<script src="denemeveri.js?v=163"></script>
-<script src="sinav3.js?v=163"></script>
-<script src="telcsb.js?v=163"></script>
-<script src="b1denemeveri.js?v=163"></script>
-<script src="b1deneme.js?v=163"></script>
-<script src="sinavev.js?v=163"></script>
-<script src="gramerekdizin.js?v=163"></script>
-<script src="gramerek.js?v=163"></script>
+<script src="blocks.js?v=164"></script>
+<script src="kilavuz.js?v=164"></script>
+<script src="insa.js?v=164"></script>
+<script src="poliglot.js?v=164"></script>
+<script src="onek.js?v=164"></script>
+<script src="hikaye.js?v=164"></script>
+<script src="hikayedizin.js?v=164"></script>
+<script src="gramerkatalog.js?v=164"></script>
+<script src="tekrar.js?v=164"></script>
+<script src="besser.js?v=164"></script>
+<script src="kelimeek.js?v=164"></script>
+<script src="kelimeses.js?v=164"></script>
+<script src="cumleses.js?v=164"></script>
+<script src="ileri.js?v=164"></script>
+<script src="film.js?v=164"></script>
+<script src="sorudizin.js?v=164"></script>
+<script src="sorular.js?v=164"></script>
+<script src="bugun.js?v=164"></script>
+<script src="gunplan.js?v=164"></script>
+<script src="hata.js?v=164"></script>
+<script src="kisisel.js?v=164"></script>
+<script src="meslekveri.js?v=164"></script>
+<script src="meslek.js?v=164"></script>
+<script src="hafizaveri.js?v=164"></script>
+<script src="hafiza.js?v=164"></script>
+<script src="ogretmen.js?v=164"></script>
+<script src="erisim.js?v=164"></script>
+<script src="menu.js?v=164"></script>
+<script src="sinav2veri.js?v=164"></script>
+<script src="dtzveri.js?v=164"></script>
+<script src="goetheveri.js?v=164"></script>
+<script src="sinav2.js?v=164"></script>
+<script src="denemeveri.js?v=164"></script>
+<script src="sinav3.js?v=164"></script>
+<script src="telcsb.js?v=164"></script>
+<script src="b1denemeveri.js?v=164"></script>
+<script src="b1deneme.js?v=164"></script>
+<script src="sinavev.js?v=164"></script>
+<script src="gramerekdizin.js?v=164"></script>
+<script src="gramerek.js?v=164"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5811,7 +5811,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v163';
+const APP_VER = 'v164';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -6899,8 +6899,8 @@ function viewDtz() {
       rehber: exTable([['🎧 Hören · 20 soru', '25 dk'], ['📰 Lesen · 25 soru', '45 dk'], ['✍️ Schreiben · 1 mektup (2 görevden 1)', '30 dk'], ['🗣️ Sprechen · iki kişi birlikte', '≈16 dk']])
         + `<p class="exnote">🏅 <b>B1 için:</b> Sprechen B1 olmalı; ayrıca Hören + Lesen ya da Schreiben bölümlerinden biri B1, kalan bölüm en az A2 olmalı. <span class="muted">B1 puanları: Hören + Lesen 33–45 / 45 · Schreiben 15–20 / 20 · Sprechen 75–100 / 100 (kaynak: g.a.s.t.)</span></p>`
         + exRow('🧮', 'Puan hesaplayıcı · A2 / B1', 'go:puanhesap'),
-      lesen: exRow('📰', 'Lesen · tabela, ilan, kısa metin, mektupta boşluk', 'go:dtzlesen', '2 set'),
-      horen: exRow('🎧', 'Hören · telefon mesajı, anons, konuşma, görüş', 'go:dtzhoren', '2 set'),
+      lesen: exRow('📰', 'Lesen · tabela, ilan, kısa metin, mektupta boşluk', 'go:dtzlesen', '5 set'),
+      horen: exRow('🎧', 'Hören · telefon mesajı, anons, konuşma, görüş', 'go:dtzhoren', '5 set'),
       schreiben: exRow('✍️', 'Schreiben · 4 madde, kelime sınırı yok', 'go:dtzschreib') + exRow('✉️', 'Örnek mektuplar', 'go:mektup'),
       sprechen: exRow('🗣️', 'Sprechen · tanıtım, resim, birlikte planlama', 'go:dtzsprech', 'Teil 1–3'),
       deneme: exRow('⏱️', 'Deneme sınavı · 4 bölüm, gerçek süreler', 'go:dtzdeneme', '2 deneme') + exRow('📝', 'Satzheft B1 · Deneme 01 (özgün karma, resmî DTZ formatı değil)', 'go:b1d', 'B1 Denemeleri'),
@@ -6925,8 +6925,8 @@ function viewGoethe() {
     + exPlan({
       rehber: exTable([['🎧 Hören · 4 bölüm', '40 dk'], ['📰 Lesen · 5 bölüm', '65 dk'], ['✍️ Schreiben · 3 görev', '60 dk'], ['🗣️ Sprechen · 3 görev (+15 dk hazırlık)', '≈15 dk']])
         + exRow('🧮', 'Puan hesaplayıcı · 4 modül', 'go:puanhesap', '60/100'),
-      lesen: exRow('📰', 'Lesen · blog, gazete metni, ilan, görüş, kural', 'go:goethelesen', '2 set'),
-      horen: exRow('🎧', 'Hören · mesaj ve anons, konuşma, sohbet, tartışma', 'go:goethehoren', '2 set'),
+      lesen: exRow('📰', 'Lesen · blog, gazete metni, ilan, görüş, kural', 'go:goethelesen', '3 set'),
+      horen: exRow('🎧', 'Hören · mesaj ve anons, konuşma, sohbet, tartışma', 'go:goethehoren', '3 set'),
       schreiben: exRow('✍️', 'Schreiben · e-posta (≈80), görüş (≈80), resmî e-posta (≈40)', 'go:goetheschreib', '3 görev') + exRow('✉️', 'Örnek mektuplar', 'go:mektup'),
       sprechen: exRow('🗣️', 'Sprechen · planlama, sunum, geri bildirim', 'go:goethesprech', '3 görev'),
       deneme: exRow('✍️', 'Schreiben modül denemesi · 3 görev', 'go:goetheschmod', '60 dk') + exRow('📰', 'Lesen modül denemesi · 30 soru', 'go:goethelesen', '65 dk') + exRow('🎧', 'Hören modül denemesi · 30 soru', 'go:goethehoren', '≈40 dk') + `<p class="exnote">Lesen ve Hören denemesi için sayfada „Sınav gibi“ seçip tam testi başlat. Sprechen modül denemesi henüz yok.</p>` + exRow('📝', 'Satzheft B1 · Deneme 01 (özgün karma, resmî Goethe formatı değil)', 'go:b1d', 'B1 Denemeleri'),
