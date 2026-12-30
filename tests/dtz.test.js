@@ -13,21 +13,20 @@ for (const k of ['h', 'l']) { ok(c.s2Data(k).length === 5, k + ': beş set');
       if (it.x) { const m = X.join(' '); ok(!metin.has(m), 'metin tekrarı yok'); metin.add(m); }
       it.qs.forEach(q => { const o = q.rf ? ['R', 'F'] : q.o || t.m, ad = `${k}${si} Teil ${t.n}: ${q.q}`;
         ok(o[q.a] != null && new Set(o).size === o.length && q.tip, ad); for (const f of ['h', 's']) if (q[f]) ok(X.some(x => x.includes(q[f])), `${ad}: "${q[f]}" metinde geçiyor`);
-        if (!yeni) return; if (!['board', 'anz', 'gap'].includes(t.typ)) ok(q.h, ad + ': kanıt parçası');
+        if (!yeni && !t.rev) return; if (!['board', 'anz', 'gap'].includes(t.typ)) ok(q.h, ad + ': kanıt parçası');
         if (q.q && q.q !== 'Welcher Satz passt?') { ok(!gor.has(q.q) || /^Was soll/.test(q.q), 'soru tekrarı yok: ' + ad); gor.add(q.q); }
         if (!q.rf && !t.m) ok(o.length === 3 && !/(^|[\s(„])[a-h]( |:|\)|,|\.|$)/.test(q.tip), ad + ': 3 seçenek, açıklama harf söylemez'); }); }));
-    if (!yeni) return;
     if (k === 'l') { const [T1, T2, , T4, T5] = D.teile, a = soru(T2).map(q => q.a), yer = T1.board.r.map(r => r[0]);
       ok(T2.typ === 'anz' && T2.m.length === 9 && T2.nix === 'X' && new Set(a).size === 5 && a.filter(x => x === 8).length === 1, 'Teil 2: 8 ilan, her ilan en çok bir kez, bir durum X');
-      ok(soru(T1).every(q => yer.includes(q.o[0]) && yer.includes(q.o[1]) && q.o[2] === 'andere Seite') && soru(T1).filter(q => q.a === 2).length === 1, 'Teil 1: satırlar tabelada, bir soru tabelada yok');
+      ok(soru(T1).every(q => yer.includes(q.o[0]) && yer.includes(q.o[1]) && q.o[2].startsWith('ander')) && soru(T1).filter(q => q.a === 2).length === 1, 'Teil 1: satırlar tabelada, bir soru tabelada yok');
       ok(T4.items.length === 1 && soru(T4).every(q => q.rf), 'Teil 4: bilgi metni, 3 Richtig/Falsch'); ok([1, 2, 3, 4, 5, 6].every(i => T5.items[0].x.includes(`[${i}]`)), 'Teil 5: altı boşluk'); }
     else { ok(D.teile[3].m.length === 6 && new Set(soru(D.teile[3]).map(q => q.a)).size === 3, 'Hören Teil 4: 6 cümle, 3 farklı cevap'); ok(D.teile[2].items.every(i => i.qs.length === 2 && i.qs[0].rf && !i.qs[1].rf), 'Hören Teil 3: R/F ve seçenekli'); }
   }); }
 { const rf = ['h', 'l'].flatMap(k => c.s2Data(k).slice(2).flatMap(D => D.teile.flatMap(soru))).filter(q => q.rf), r = rf.filter(q => !q.a).length / rf.length; ok(r > 0.35 && r < 0.65, 'Richtig/Falsch dengeli: ' + r); }
 // Akış: sınav gibi, tam test, hepsi doğru
-for (const [k, N] of [['h', 20], ['l', 25]]) for (const set of [2, 3, 4]) { c.s2Start(k, set, 'e', BIC[k].map((_, i) => i)); let g = 0;
+for (const [k, N] of [['h', 20], ['l', 25]]) for (const set of [0, 1, 2, 3, 4]) { c.s2Start(k, set, 'e', BIC[k].map((_, i) => i)); let g = 0;
   while (!c.s2().done && g++ < 60) { const st = c.s2().steps[c.s2().i], t = c.s2Data(k)[set].teile[st.ti], it = t.items[st.ii], h = c.viewS2Task(); assert.ok(!/undefined|class="a2tip"/.test(h)); if (t.typ === 'anz') assert.ok(h.includes('<span class="l">X</span>') && h.includes('<span class="l">h</span>'));
     it.qs.forEach((q, qi) => c.s2Handle({ dataset: { s2a: `${st.ti}.${st.ii}.${qi}:${q.a}` } }, '')); c.s2Handle({ dataset: {} }, 's2next'); }
   ok(c.viewS2Task().includes(`${N} / ${N}`) && c.S.s2.best[`${k}${set}-all`] === N, `${k} set ${set + 1} tam test`); }
-c.S.s2.set.l = 0; ok(c.viewS2List('l').includes('sınavdakinden farklı'), 'Set 1 ve 2 biçim notu'); c.S.s2.set.l = 2; ok(!c.viewS2List('l').includes('sınavdakinden farklı') && c.viewS2List('l').includes('uzman incelemesinden geçmedi'), 'yeni setler notsuz, dürüst açıklama');
+ok(!/typ: '(ads|yn)'/.test(rd('sinav2veri.js')), 'eski biçim kalmadı'); c.S.s2.set.l = 0; c.S.s2.best['l0-1r'] = null; c.S.s2.best['l0-1'] = 4; ok(!c.viewS2List('l').includes('sınavdakinden farklı') && c.viewS2List('l').includes('0 / 5') && c.viewS2List('l').includes('uzman incelemesinden geçmedi'), 'not kalktı, eski sonuç yeni sorulara sayılmıyor, dürüst açıklama');
 console.log(`dtz: ${n} kontrol geçti`);

@@ -13,7 +13,7 @@ function hqSetler(ex, ses) {
   for (const kind of (ex === 'goethe' ? ['gl', 'gh', 'l', 'h'] : ['l', 'h']).filter(k => ses || !s2Hor(k))) s2Data(kind).forEach((D, set) => D.teile.forEach((t, ti) => {
     if (ex === 'goethe' && !(kind === 'gl' ? t.n === 2 || t.n > 3 : kind === 'gh' ? t.n === 1 : kind === 'l' ? t.n === 3 || t.n === 4 : t.n < 4)) return;
     if (t.typ === 'anz') return; // 8 ilanlı eşleştirme tek soru için uzun
-    t.items.forEach((it, ii) => it.qs.forEach((q, qi) => out.push({ kind, set, ti, ii, qi, key: `${kind}${set}-${ti}.${ii}.${qi}` })));
+    t.items.forEach((it, ii) => it.qs.forEach((q, qi) => out.push({ kind, set, ti, ii, qi, key: `${s2Key(kind, set, ti)}.${ii}.${qi}` })));
   }));
   return out;
 }
@@ -93,7 +93,7 @@ function seKalan(d = S.settings.sinavT) { const m = /^(\d{4})-(\d\d)-(\d\d)$/.ex
 function seIlerleme(kind) {
   const b = s2St().best, hs = S.hs || {}, c = {}; let ok = 0, n = 0;
   for (const k in hs) if (hs[k].s) { const t = k.split('.')[0]; c[t] = (c[t] || 0) + 1; }
-  s2Data(kind).forEach((D, s) => D.teile.forEach((t, ti) => { const k = `${kind}${s}-${ti}`; ok += Math.max(b[k] || 0, c[k] || 0); n += t.items.reduce((a, it) => a + it.qs.length, 0); }));
+  s2Data(kind).forEach((D, s) => D.teile.forEach((t, ti) => { const k = s2Key(kind, s, ti); ok += Math.max(b[k] || 0, c[k] || 0); n += t.items.reduce((a, it) => a + it.qs.length, 0); }));
   return [ok, n];
 }
 function viewSe() {

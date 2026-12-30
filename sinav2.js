@@ -7,6 +7,8 @@ const s2Data = k => ({ h: window.DTZ_H, l: window.DTZ_L, gh: window.GOETHE_H, gl
 const s2Hor = k => k === 'h' || k === 'gh', s2Goe = k => k === 'gh' || k === 'gl', s2Ad = k => s2Hor(k) ? 'Hören' : 'Lesen';
 const S2_TAB = { h: ['dtzhoren', 'dtzhq'], l: ['dtzlesen', 'dtzlq'], gh: ['goethehoren', 'goethehq'], gl: ['goethelesen', 'goethelq'] };
 const s2Dk = (k, D, teile) => k === 'l' ? teile.length > 1 ? 45 : 9 : teile.reduce((a, ti) => a + (D.teile[ti].dk || 0), 0); // Lesen süresi (dk)
+/* Bir Teil'in sonuç anahtarı. Soruları değişen Teil (rev) yeni anahtar alır; eski sonuç kayıtta kalır ama yeni sorulara sayılmaz. */
+const s2Key = (kind, set, ti) => `${kind}${set}-${ti}${s2Data(kind)[set].teile[ti].rev ? 'r' : ''}`;
 const s2SoruN = D => D.teile.reduce((a, t) => a + t.items.reduce((b, it) => b + it.qs.length, 0), 0);
 /* Goethe modül puanı: doğru sayısı × 3,33, yuvarlanır (Durchführungsbestimmungen B1) */
 const goethePuan = ok => Math.round(ok * 3.33);
@@ -127,10 +129,10 @@ function viewS2List(kind) {
   return head + resume + `<div class="exseg two" role="group" aria-label="Mod"><button data-s2mode="p" aria-pressed="${mode === 'p'}">🎯 Alıştırma</button><button data-s2mode="e" aria-pressed="${mode === 'e'}">⏱️ Sınav gibi</button></div>
     <p class="a2info">${info}</p>
     <div class="a2sets">${SETS.map((x, i) => `<button data-s2set="${kind}:${i}" aria-pressed="${i === set}">${esc(x.ad)}</button>`).join('')}</div>
-    ${D.teile.map((t, ti) => { const b = s.best[`${kind}${set}-${ti}`], n = t.items.reduce((a, it) => a + it.qs.length, 0);
+    ${D.teile.map((t, ti) => { const b = s.best[s2Key(kind, set, ti)], n = t.items.reduce((a, it) => a + it.qs.length, 0);
       return `<button class="a2teil" data-s2teil="${kind}:${ti}"><span class="n">${t.n}</span><span class="t"><b lang="de">${esc(t.ad)}</b><small>${esc(t.tr)} · ${n} soru</small></span><span class="st${b === n ? '' : ' no'}">${b == null ? `0 / ${n}` : `${b === n ? '✓ ' : ''}${b} / ${n}`}</span></button>`; }).join('')}
     <button class="a2big" data-act="s2full" data-k="${kind}">▶ Tam ${s2Ad(kind)} testi · ${topN} soru${s.best[`${kind}${set}-all`] != null ? ` · en iyi ${s.best[`${kind}${set}-all`]}` : ''}</button>
-    <p class="a2info">${G ? 'Metinler ve sorular bu uygulama için yapay zekâ ile yazıldı; resmî sınav sorusu değildir ve uzman incelemesinden geçmedi. Bölüm ve soru sayısı Goethe-Institut\'un B1 model sınavına göre.' + (H ? ' Dinleme metinlerini cihazın sesi okur.' : '') : 'Metinler ve sorular bu uygulama için yapay zekâ ile yazıldı; resmî sınav sorusu değildir ve uzman incelemesinden geçmedi. Biçim Goethe-Institut\'un DTZ model sınavına göre.' + (!H && set < 2 ? ' Set 1 ve 2\'de Teil 2 ve Teil 4 sınavdakinden farklı ve daha kısadır; gerçek biçim için Set 3, 4 ve 5\'i çöz.' : '')}</p>`;
+    <p class="a2info">${G ? 'Metinler ve sorular bu uygulama için yapay zekâ ile yazıldı; resmî sınav sorusu değildir ve uzman incelemesinden geçmedi. Bölüm ve soru sayısı Goethe-Institut\'un B1 model sınavına göre.' + (H ? ' Dinleme metinlerini cihazın sesi okur.' : '') : 'Metinler ve sorular bu uygulama için yapay zekâ ile yazıldı; resmî sınav sorusu değildir ve uzman incelemesinden geçmedi. Biçim Goethe-Institut\'un DTZ model sınavına göre.'}</p>`;
 }
 
 /* ---------- Sprechen 1B / 2B: Rückfragen ---------- */
@@ -255,8 +257,8 @@ function s2Handle(t, a) {
   if (a === 's2next' && S2) { s2Stop();
     if (S2.i < S2.steps.length - 1) { S2.i++; if (S2.dn != null) save(); s2Sakla(); render(); $('#main').scrollTop = 0; window.scrollTo(0, 0); return true; }
     if (S2.dn != null) { s3RunDone(); return true; }
-    S2.done = true; s2Sakla(); const r = s2Score(), s = s2St(), key = `${S2.kind}${S2.set}-${S2.teile.length > 1 ? 'all' : S2.teile[0]}`; s.best[key] = Math.max(s.best[key] || 0, r.ok);
-    if (S2.teile.length > 1) Object.entries(r.per).forEach(([ti, [ok]]) => { const k2 = `${S2.kind}${S2.set}-${ti}`; s.best[k2] = Math.max(s.best[k2] || 0, ok); });
+    S2.done = true; s2Sakla(); const r = s2Score(), s = s2St(), key = S2.teile.length > 1 ? `${S2.kind}${S2.set}-all` : s2Key(S2.kind, S2.set, S2.teile[0]); s.best[key] = Math.max(s.best[key] || 0, r.ok);
+    if (S2.teile.length > 1) Object.entries(r.per).forEach(([ti, [ok]]) => { const k2 = s2Key(S2.kind, S2.set, ti); s.best[k2] = Math.max(s.best[k2] || 0, ok); });
     save(); render(); $('#main').scrollTop = 0; window.scrollTo(0, 0); return true; }
   if (a === 's2again' && S2) { s2Start(S2.kind, S2.set, S2.mode, S2.teile); return true; }
   if (a === 's2list' && S2) { const k = S2.kind; S2 = null; s2Go(S2_TAB[k][0]); return true; }

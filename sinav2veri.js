@@ -5,6 +5,10 @@
 (() => {
 const Q = (q, o, a, h, tip, s) => ({ q, o, a, h, tip, s });
 const RF = (q, a, h, tip) => ({ q, rf: true, a, h, tip });
+// Lesen Teil 2 ve 4, v162'den beri resmî biçimde: 8 ilan (a–h) + X; bilgi metni + 3 Richtig/Falsch. rev: sorular değişti, sonuçlar yeni anahtarla tutulur (s2Key, sinav2.js).
+const SIT = (q, a, tip) => ({ qs: [{ q, a, h: null, tip }] });
+const ANZ = (m, items) => ({ n: 2, ad: 'Anzeigen', tr: '8 ilan · hangisi kime uygun?', typ: 'anz', nix: 'X', rev: 1, intro: 'Welche Anzeige passt zu welcher Situation? Für eine Situation gibt es keine passende Anzeige (X).', m: [...m, 'Keine passende Anzeige'], items });
+const INFO = (x, qs) => ({ n: 4, ad: 'Informationstext', tr: 'Bilgi metni · doğru mu yanlış mı?', rev: 1, items: [{ x, qs }] });
 
 window.DTZ_H = [
 /* ---------------- HÖREN · SET 1 ---------------- */
@@ -109,12 +113,12 @@ window.DTZ_L = [
   { qs: [Q('Sie suchen ein Geschenk für Ihre Mutter: eine Halskette.', ['1. Stock', 'EG', 'anderer Stock'], 1, null, '„Halskette“ = kolye → „Schmuck“ (takı), zemin kat (EG).')] },
   { qs: [Q('Sie haben eine Jacke gekauft, aber sie ist zu klein. Sie möchten sie umtauschen.', ['2. Stock', '4. Stock', 'anderer Stock'], 1, null, '„umtauschen“ = değiştirmek → „Kundenservice“ (müşteri hizmetleri), 4. Stock. Tuzak: ceket reyonu değil.')] },
   { qs: [Q('Sie brauchen einen neuen Fernseher.', ['3. Stock', 'EG', 'anderer Stock'], 2, null, 'Tabelada elektronik yok → „anderer Stock“ (başka kat).')] }] },
-{ n: 2, ad: 'Anzeigen', tr: 'İlanlar · hangisi uygun?', typ: 'ads', items: [
-  { qs: [Q('Sie suchen für Ihren Sohn (8 Jahre) einen Schwimmkurs am Wochenende.', ['Schwimmschule Delfin: Kurse für Kinder von 6 bis 10 Jahren, samstags 10–11 Uhr. Anmeldung: 0511 23 45 67', 'Aqua-Fitness für Erwachsene ab 50: dienstags und donnerstags 9 Uhr, Hallenbad Süd.'], 0, null, 'a: çocuklar için ve cumartesi. b: yetişkinler için, hafta içi.')] },
-  { qs: [Q('Sie möchten am Abend Deutsch lernen, weil Sie tagsüber arbeiten.', ['Volkshochschule: Deutschkurs B1, Montag bis Freitag 8:30–12:30 Uhr, Beginn 3. März.', 'Sprachschule Lingua: Deutsch B1 für Berufstätige, dienstags und donnerstags 18:30–21:00 Uhr.'], 1, null, '„Berufstätige“ = çalışanlar; akşam 18:30. a sabah kursu.')] },
-  { qs: [Q('Ihre Waschmaschine ist kaputt. Sie möchten eine gebrauchte kaufen.', ['Verkaufe Waschmaschine, 3 Jahre alt, funktioniert gut, 120 €. Nur Abholung. Tel. 0176 555 12 34', 'Reparatur von Waschmaschinen und Kühlschränken – schnell und günstig! Elektro Kraus, Tel. 0511 98 76 54'], 0, null, '„gebraucht“ = ikinci el. b sadece tamir hizmeti.')] },
-  { qs: [Q('Sie ziehen um und brauchen Hilfe beim Transport der Möbel.', ['Möbelhaus Wohnwelt: große Auswahl an Sofas und Betten. Lieferung kostenlos ab 500 €.', 'Studenten helfen beim Umzug: zwei starke Leute mit Transporter, 25 € pro Stunde.'], 1, null, '„Umzug“ = taşınma. a mobilya satıyor, taşıma yapmıyor.')] },
-  { qs: [Q('Sie suchen eine Babysitterin für Freitagabend.', ['Erfahrene Tagesmutter hat noch Plätze frei: Montag bis Freitag 7–15 Uhr.', 'Schülerin (17) sucht Babysitter-Jobs am Wochenende und abends. Tel. 0157 444 32 10'], 1, null, '„abends“ = akşamları. Tagesmutter sadece gündüz çalışıyor.')] }] },
+ANZ(['Schwimmschule Delfin: Kurse für Kinder von 6 bis 10 Jahren, samstags 10–11 Uhr.', 'Volkshochschule: Deutschkurs B1, Montag bis Freitag 8:30–12:30 Uhr. Beginn im März.', 'Verkaufe Waschmaschine, 3 Jahre alt, funktioniert gut, 120 Euro. Nur Abholung.', 'Möbelhaus Wohnwelt: große Auswahl an Sofas und Betten. Lieferung kostenlos ab 500 Euro.', 'Studenten helfen beim Umzug: zwei starke Leute mit Transporter, 25 Euro pro Stunde.', 'Schülerin (17) passt auf Ihre Kinder auf, abends und am Wochenende.', 'Aqua-Fitness für Erwachsene ab 50: dienstags und donnerstags 9 Uhr, Hallenbad Süd.', 'Reparatur von Waschmaschinen und Kühlschränken, schnell und günstig! Elektro Kraus.'], [
+  SIT('Frau Omar arbeitet jeden Tag bis 17 Uhr und möchte einen Deutschkurs besuchen.', 8, 'Almanca kursu var, ama yalnız sabahları. Frau Omar gündüz çalışıyor: uygun ilan yok.'),
+  SIT('Die Waschmaschine von Herrn Kim ist kaputt. Er möchte aber keine andere kaufen.', 7, '„Reparatur“ = tamir. Öbür ilan ikinci el makine satıyor, onu istemiyor.'),
+  SIT('Familie Ruiz möchte am Samstagabend ins Theater. Die Kinder sind drei und fünf Jahre alt.', 5, '„auf Kinder aufpassen“ = çocuklara bakmak; akşam ve hafta sonu.'),
+  SIT('Frau Berger ist 63 und möchte am Vormittag etwas für ihre Gesundheit tun.', 6, '50 yaş üstü için suda spor, saat 9’da.'),
+  SIT('Ivo zieht in eine andere Straße und hat kein Auto für seine Möbel.', 4, '„Umzug“ = taşınma. Yanlarında „Transporter“ (kamyonet) var; mobilya mağazası yalnız kendi sattığını getirir.')]),
 { n: 3, ad: 'Kurze Texte', tr: 'Kısa metinler', items: [
   { x: 'Liebe Eltern, am Mittwoch, dem 12. Juni, ist unsere Schule wegen einer Lehrerfortbildung geschlossen. Für Kinder, deren Eltern arbeiten müssen, bieten wir von 8 bis 13 Uhr eine Betreuung in der Turnhalle an. Bitte melden Sie Ihr Kind bis Freitag im Sekretariat an. Ihre Schulleitung',
     qs: [RF('Am 12. Juni gibt es keinen Unterricht.', 0, 'ist unsere Schule wegen einer Lehrerfortbildung geschlossen', 'Okul kapalı → ders yok. „Lehrerfortbildung“ = öğretmen eğitimi.'),
@@ -125,13 +129,19 @@ window.DTZ_L = [
   { x: 'Immer mehr Menschen fahren mit dem Fahrrad zur Arbeit. In unserer Stadt hat sich die Zahl der Radfahrer in den letzten fünf Jahren verdoppelt. Die Stadt will deshalb bis 2028 zwanzig Kilometer neue Radwege bauen. Nicht alle Autofahrer sind zufrieden: Für die Radwege fallen viele Parkplätze weg.',
     qs: [RF('Heute fahren weniger Menschen mit dem Rad als vor fünf Jahren.', 1, 'hat sich die Zahl der Radfahrer in den letzten fünf Jahren verdoppelt', '„verdoppelt“ = iki katına çıktı.'),
       Q('Warum sind manche Autofahrer unzufrieden?', ['Es gibt mehr Staus.', 'Es gibt weniger Parkplätze.', 'Die Radwege sind zu teuer.'], 1, 'Für die Radwege fallen viele Parkplätze weg', '„wegfallen“ = ortadan kalkmak.')] }] },
-{ n: 4, ad: 'Meinungen', tr: 'Görüşler · evet mi hayır mı?', typ: 'yn', intro: 'In einer Zeitung lesen Sie Kommentare zum Thema „Hunde im Restaurant“.', items: [
-  { x: 'Mein Hund ist ruhig und liegt immer unter dem Tisch. Warum soll ich ihn allein zu Hause lassen? In Frankreich ist das ganz normal. — Petra, 45',
-    qs: [Q('Ist Petra für Hunde im Restaurant?', ['Ja', 'Nein'], 0, 'Warum soll ich ihn allein zu Hause lassen?', 'Köpeğini evde bırakmak istemiyor → evet.')] },
-  { x: 'Ich habe eine Hundeallergie. Wenn ein Hund im Restaurant ist, muss ich wieder gehen. Essen und Tiere passen für mich nicht zusammen. — Murat, 32',
-    qs: [Q('Ist Murat für Hunde im Restaurant?', ['Ja', 'Nein'], 1, 'Essen und Tiere passen für mich nicht zusammen', 'Alerjisi var; yemek ve hayvan bir arada olmaz diyor → hayır.')] },
-  { x: 'Hunde sind oft besser erzogen als manche Kinder! Ich gehe gern mit meinem Dackel essen, und die meisten Wirte freuen sich über ihn. — Jonas, 28',
-    qs: [Q('Ist Jonas für Hunde im Restaurant?', ['Ja', 'Nein'], 0, 'Ich gehe gern mit meinem Dackel essen', 'Köpeğiyle yemeğe gitmeyi seviyor → evet. „erzogen“ = terbiyeli.')] }] },
+INFO(`Stadtauto Lindental: So funktioniert Carsharing
+
+Wer kann mitmachen?
+Sie müssen mindestens 21 Jahre alt sein und seit einem Jahr einen Führerschein haben. Die Anmeldung kostet einmal 20 Euro. Danach zahlen Sie nur, wenn Sie fahren.
+Auto buchen
+Sie buchen das Auto mit unserer App oder am Telefon. Mit der App öffnen Sie auch die Tür. Bitte prüfen Sie das Auto vor der Fahrt. Wenn Sie einen Schaden sehen, machen Sie ein Foto und schicken Sie es uns.
+Unterwegs
+Benzin ist im Preis enthalten. Im Auto liegt eine Karte, mit der Sie an der Tankstelle bezahlen. Rauchen ist verboten. Hunde dürfen nur in einer Transportbox mitfahren.
+Rückgabe
+Bringen Sie das Auto pünktlich an denselben Platz zurück. Der Tank muss mindestens zu einem Viertel voll sein. Wenn Sie später kommen, rufen Sie uns bitte vorher an.`, [
+  RF('Man bezahlt jeden Monat 20 Euro.', 1, 'Die Anmeldung kostet einmal 20 Euro', '„einmal“ = bir kez. Sonra yalnız kullandıkça ödeniyor.'),
+  RF('Für das Benzin muss man nicht extra bezahlen.', 0, 'Benzin ist im Preis enthalten', '„enthalten“ = dâhil.'),
+  RF('Man kann das Auto auf jedem Parkplatz in der Stadt abstellen.', 1, 'an denselben Platz zurück', '„derselbe Platz“ = aynı yer: aldığın yere geri getiriyorsun.')]),
 { n: 5, ad: 'Brief', tr: 'Mektupta boşluk', typ: 'gap', items: [
   { x: 'Sehr geehrte Frau Schneider,\nvielen Dank für Ihre Einladung [1] Elternabend am Montag. Leider kann ich nicht kommen, [2] ich bis 19 Uhr arbeiten muss. Mein Mann ist an diesem Abend [3] nicht da, er ist auf Geschäftsreise. Können Sie mir bitte sagen, [4] das nächste Treffen stattfindet? Ich interessiere mich sehr [5] das Thema Schulwechsel. Vielleicht können Sie mir die Informationen auch per E-Mail [6]?\nMit freundlichen Grüßen\nAyşe Demir',
     qs: [Q(null, ['zum', 'zur', 'im'], 0, null, 'der Elternabend → zu + dem = zum.'), Q(null, ['deshalb', 'weil', 'trotzdem'], 1, null, 'Fiil sonda („arbeiten muss“) → yan cümle: weil.'),
@@ -148,12 +158,12 @@ window.DTZ_L = [
   { qs: [Q('Sie haben ein Auto gekauft und brauchen ein Kennzeichen.', ['2. Stock', '1. Stock', 'anderer Stock'], 1, null, '„Kennzeichen“ = plaka → Kfz-Zulassung (araç tescil), 1. Stock.')] },
   { qs: [Q('Ihre Aufenthaltserlaubnis läuft bald ab.', ['1. Stock', '2. Stock', 'anderer Stock'], 1, null, '„Aufenthaltserlaubnis“ = oturma izni → Ausländerbehörde (yabancılar dairesi).')] },
   { qs: [Q('Sie möchten einen Bibliotheksausweis beantragen.', ['EG', '1. Stock', 'anderer Stock'], 2, null, 'Tabelada kütüphane yok → „anderer Stock“. Tuzak: „Ausweis“ kelimesi 1. Stock\'ta geçiyor ama kimlik kartı için.')] }] },
-{ n: 2, ad: 'Anzeigen', tr: 'İlanlar · hangisi uygun?', typ: 'ads', items: [
-  { qs: [Q('Sie suchen eine Wohnung mit Balkon für Ihre Familie mit zwei Kindern.', ['3-Zimmer-Wohnung, 78 m², 2. OG, großer Balkon, Spielplatz im Hof, 890 € warm. Tel. 0511 22 33 44', '1-Zimmer-Apartment, 32 m², möbliert, ideal für Studenten, 450 € warm.'], 0, null, 'a: 3 oda, balkon, oyun alanı. b: tek oda, öğrenci için.')] },
-  { qs: [Q('Sie möchten Ihr altes Fahrrad verkaufen.', ['Fahrradwerkstatt Kette: Reparatur aller Marken, Mo–Sa 9–18 Uhr.', 'Wir kaufen gebrauchte Fahrräder! Faire Preise, sofort Bargeld. Radhaus Nord, Lindenstraße 5'], 1, null, '„Wir kaufen“ = biz satın alıyoruz → sen satabilirsin. a sadece tamir.')] },
-  { qs: [Q('Sie haben Rückenschmerzen und möchten Sport machen.', ['Rückenfit: sanfte Gymnastik für einen gesunden Rücken, mittwochs 18 Uhr, die Krankenkasse zahlt mit.', 'Fußballverein SV Grün-Weiß sucht Spieler für die erste Mannschaft. Training dreimal pro Woche.'], 0, null, '„sanfte Gymnastik für den Rücken“ = sırt için hafif jimnastik.')] },
-  { qs: [Q('Sie suchen einen Minijob am Wochenende.', ['Wir suchen Bürokaufmann/-frau in Vollzeit, Montag bis Freitag, ab sofort.', 'Bäckerei Sonnenschein sucht Verkäufer/in für Samstag und Sonntag, 7–12 Uhr, auf Minijob-Basis.'], 1, null, 'b: hafta sonu, Minijob. a: tam zamanlı, hafta içi.')] },
-  { qs: [Q('Ihre Kinder brauchen in den Sommerferien eine Betreuung.', ['Ferienprogramm im Jugendzentrum: Ausflüge, Basteln und Sport für Kinder von 6 bis 12 Jahren, 1.–12. August, 8–16 Uhr.', 'Nachhilfe in Mathe und Englisch für die Klassen 5–10, das ganze Jahr, 15 € pro Stunde.'], 0, null, '„Ferienprogramm“ = tatil programı. b özel ders (Nachhilfe).')] }] },
+ANZ(['3-Zimmer-Wohnung mit großem Balkon, 78 Quadratmeter, Spielplatz im Hof, 890 Euro warm.', 'Apartment mit einem Zimmer und allen Möbeln, ideal für Studenten, 450 Euro warm.', 'Fahrradwerkstatt Kette: Reparatur aller Marken, Montag bis Samstag 9–18 Uhr.', 'Wir kaufen gebrauchte Fahrräder! Faire Preise, sofort Bargeld. Radhaus Nord.', 'Rückenfit: leichte Gymnastik für einen gesunden Rücken, mittwochs 18 Uhr. Die Krankenkasse zahlt mit.', 'Fußballverein Grün-Weiß sucht Spieler für die erste Mannschaft. Training dreimal pro Woche.', 'Bäckerei Sonnenschein sucht Verkäufer/in für Samstag und Sonntag, 7–12 Uhr.', 'Ferienprogramm im Jugendzentrum: Ausflüge, Basteln und Sport für Kinder von 6 bis 12 Jahren, 1. bis 12. August.'], [
+  SIT('Nora beginnt ihr Studium und hat noch keine Möbel.', 1, 'Eşyalı tek oda, öğrenciler için.'),
+  SIT('Herr Adam fährt nicht mehr Rad und braucht sein Fahrrad nicht mehr.', 3, '„Wir kaufen“ = biz satın alıyoruz, yani bisikletini onlara satabilir. Öbürü yalnız tamir ediyor.'),
+  SIT('Lina sucht eine Arbeit für den Samstagabend.', 8, 'Fırın hafta sonu eleman arıyor, ama yalnız sabah 7–12 arası. Bu yüzden uygun ilan yok.'),
+  SIT('Frau Wolf sitzt viel am Schreibtisch. Am Abend tut ihr der Rücken weh.', 4, 'Sırt için hafif jimnastik, akşam 18’de.'),
+  SIT('Herr und Frau Dogan müssen im August arbeiten. Ihre Kinder sind sieben und neun.', 7, '„Ferienprogramm“ = tatil programı, 6–12 yaş için.')]),
 { n: 3, ad: 'Kurze Texte', tr: 'Kısa metinler', items: [
   { x: 'Liebe Mieterinnen und Mieter, am Dienstag, dem 8. Oktober, wird von 9 bis 15 Uhr das Wasser im ganzen Haus abgestellt, weil neue Leitungen eingebaut werden. Bitte füllen Sie vorher Wasser in Flaschen ab. Die Waschküche im Keller bleibt den ganzen Tag geschlossen. Ihre Hausverwaltung',
     qs: [RF('Am 8. Oktober gibt es den ganzen Tag kein Wasser.', 1, 'von 9 bis 15 Uhr', 'Su sadece 9–15 arası kesik. Bütün gün kapalı olan çamaşırhane.'),
@@ -164,13 +174,19 @@ window.DTZ_L = [
   { x: 'Die Stadtbibliothek hat ab Januar einen neuen Service: Jeden Samstag von 10 bis 12 Uhr helfen Ehrenamtliche älteren Menschen bei Fragen rund um Smartphone und Computer. Die Beratung ist kostenlos, eine Anmeldung ist nicht nötig. Bringen Sie einfach Ihr eigenes Gerät mit.',
     qs: [RF('Man muss sich für die Beratung anmelden.', 1, 'eine Anmeldung ist nicht nötig', '„nicht nötig“ = gerekli değil.'),
       Q('Für wen ist das Angebot?', ['für Kinder', 'für ältere Menschen', 'für Studenten'], 1, 'älteren Menschen', '„ältere Menschen“ = yaşlılar. „Ehrenamtliche“ = gönüllüler.')] }] },
-{ n: 4, ad: 'Meinungen', tr: 'Görüşler · evet mi hayır mı?', typ: 'yn', intro: 'In einem Forum lesen Sie Kommentare zum Thema „Schuluniform für alle Schüler“.', items: [
-  { x: 'Bei uns in der Klasse gibt es immer Streit, wer die teuersten Turnschuhe hat. Mit einer Uniform wären alle gleich. — Leonie, 15',
-    qs: [Q('Ist Leonie für Schuluniformen?', ['Ja', 'Nein'], 0, 'Mit einer Uniform wären alle gleich', 'Üniformayla herkes eşit olur diyor → evet.')] },
-  { x: 'Kleidung ist ein Teil der Persönlichkeit. Die Kinder sollen selbst entscheiden, was sie anziehen. — Ahmet, 40',
-    qs: [Q('Ist Ahmet für Schuluniformen?', ['Ja', 'Nein'], 1, 'Die Kinder sollen selbst entscheiden, was sie anziehen', 'Çocuklar kendi seçmeli → hayır.')] },
-  { x: 'Ich muss morgens nicht mehr überlegen, was ich anziehe, und meine Eltern sparen Geld. In meiner alten Schule in England fand ich das super. — Sophie, 16',
-    qs: [Q('Ist Sophie für Schuluniformen?', ['Ja', 'Nein'], 0, 'In meiner alten Schule in England fand ich das super', 'Avantajları sayıyor ve „super“ diyor → evet.')] }] },
+INFO(`Sperrmüll: So werden Sie große Dinge los
+
+Was ist Sperrmüll?
+Sperrmüll sind Möbel, Matratzen und Teppiche, die nicht in die Mülltonne passen. Elektrogeräte, Farben und Autoreifen gehören nicht dazu. Diese bringen Sie bitte zum Recyclinghof.
+Termin
+Sie können zweimal im Jahr kostenlos Sperrmüll abholen lassen. Jeder weitere Termin kostet 35 Euro. Melden Sie sich im Internet oder mit der Karte aus dem Müllkalender an. Nach etwa drei Wochen bekommen Sie einen Termin.
+Am Tag der Abholung
+Stellen Sie die Sachen bis 6 Uhr morgens an die Straße, aber nicht früher als am Abend vorher. Der Gehweg muss für Fußgänger frei bleiben. Unsere Mitarbeiter gehen nicht in Wohnungen oder Keller.
+Tipp
+Ist Ihr altes Sofa noch gut? Dann verschenken Sie es doch! Auf unserer Internetseite gibt es dafür einen kostenlosen Tauschmarkt.`, [
+  RF('Einen alten Kühlschrank kann man zum Sperrmüll stellen.', 1, 'Elektrogeräte, Farben und Autoreifen gehören nicht dazu', 'Buzdolabı elektrikli alet („Elektrogerät“): geri dönüşüm merkezine („Recyclinghof“) götürülür.'),
+  RF('Beim dritten Termin im Jahr muss man bezahlen.', 0, 'Jeder weitere Termin kostet 35 Euro', 'İki kez ücretsiz, sonraki her randevu 35 Euro.'),
+  RF('Die Mitarbeiter holen die Sachen aus der Wohnung.', 1, 'Unsere Mitarbeiter gehen nicht in Wohnungen oder Keller', 'Eşyaları senin sokağa koyman gerekiyor.')]),
 { n: 5, ad: 'Brief', tr: 'Mektupta boşluk', typ: 'gap', items: [
   { x: 'Sehr geehrter Herr Brandt,\nich wohne seit drei Jahren [1] Ihrem Haus in der Gartenstraße 12. Leider gibt es seit zwei Wochen ein Problem: Das Fenster im Bad lässt sich nicht mehr richtig [2]. Ich habe den Hausmeister schon angerufen, [3] er hatte noch keine Zeit. Jetzt ist es nachts sehr kalt, und ich mache mir Sorgen [4] Schimmel. Könnten Sie bitte jemanden schicken, [5] das Fenster repariert? Ich bin jeden Tag ab 16 Uhr zu Hause.\nIch danke Ihnen [6] Voraus.\nMit freundlichen Grüßen\nElif Doğan',
     qs: [Q(null, ['im', 'in', 'an'], 1, null, '„in Ihrem Haus“: „Ihrem“ artikelin yerinde; „im“ (= in dem) olmaz.'), Q(null, ['schließen', 'schließt', 'geschlossen'], 0, null, 'sich lassen + mastar: „lässt sich nicht schließen“ = kapanmıyor.'),

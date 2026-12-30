@@ -234,7 +234,7 @@ Teknik plan ve kurulum adımları: [`sunucu/ogretmen/README.md`](sunucu/ogretmen
 - Sıradaki: telc B2 ve Goethe B2 (adım 4).
 
 ### Çözülmeyenler
-- Eski Set 1 ve 2'de Lesen Teil 2 (iki ilandan seçme) ve Teil 4 (görüşler, Ja/Nein) resmî biçimden farklı; sayfasında yazıyor. İki deneme sınavı v161'de düzeltildi; eski sonuçlar kendi sorularıyla görünmeye devam eder.
+- Çözüldü: iki deneme sınavı v161'de, Set 1 ve 2 v162'de resmî biçime getirildi. Eski sonuçlar kayıtta durur.
 - Almanca metinleri öğretmen ya da uzman incelemedi. Dinleme cihazın sesiyle. Gerçek telefonda denenmedi.
 
 ---
