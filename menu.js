@@ -8,6 +8,7 @@ const MENU = [
   ] },
   { k: 'gram', ad: 'Gramer', ic: '<path d="M4 5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h7M9 12h5"/>', items: [
     ['sgram', '📚', 'Dersler A1–C1', 'act', () => tab === 'read' && learnSub === 'grammar'],
+    ['a1t', '🔁', 'A1 Tekrarı', 'tab', /^a1t/],
     ['soru', '❓', 'Soru bankası', 'tab', /^soru/],
     ['gek', '➕', 'Ek gramer pratikleri', 'tab', /^gek/],
   ] },

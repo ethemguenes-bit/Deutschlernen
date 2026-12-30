@@ -259,3 +259,10 @@ for f in tests/*.test.js; do node "$f" > /tmp/t.log 2>&1 && tail -1 /tmp/t.log |
 - Denetim: kanıt cümlesi, uzunluk, denge ve tekrar testleri; LanguageTool ile yazım ve dil bilgisi; ayrıca her soru tek tek yeniden okundu.
 - Sınav bölümündeki DTZ satırlarında kalan "2 set" yazısı "5 set" oldu (v160'tan beri 5 set var).
 - Metinler yapay zekâ ile yazıldı; öğretmen ya da dil uzmanı incelemedi.
+
+## v165 — A1 Tekrarı ve gramer düzeltme turu 2
+
+- **A1 Tekrarı** (Gramer bölümünde): kullanıcının yüklediği "Almanca A1 Alıştırma Kitapçığı"ndan 51 konu, 1.020 soru (`a1tekrarveri.js`, `a1tekrar.js`). Kitapçıkta hazırlayan ve kullanım hakkı bilgisi yok.
+- Kitapçıktan farklar: 12 sorunun cümlesi değişti (22-A5 "im Bus einsteigen" → "in den Bus"; 23-B'deki 10 cümle "Ich brauche ein Kind" yerine "Ich sehe …"; 27-A10 "bei dem Fenster" → "von dem Haus"), 4 soruya ipucu eklendi (4-B5, 8-B5, 20-B4, 46-A2), 2 Türkçe karşılık açıldı (34-A7, 36-A3); 22, 23, 40 ve 43. konunun kural notu tamamlandı; birden çok doğru cevabı olan sorulara ek cevaplar eklendi.
+- Gramer düzeltme turu 2: 12 tam ders ve 2 kısa ders. Rapor: `gramer-katalog/RAPOR_DUZELTME_2.md`.
+- Öğretmen ya da dil uzmanı incelemesi yapılmadı.

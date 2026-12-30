@@ -1061,6 +1061,10 @@ em.tk{background:var(--accent-bg);color:var(--accent)} em.tc{background:var(--am
 .qm .qi svg{width:20px;height:20px}
 .qm b{font-size:14px;line-height:1.2} .qm>span:last-child{font-size:11.5px;color:var(--ink-soft);line-height:1.3}
 .card.quiz{gap:14px}
+.a1tno{font-size:13px!important;font-weight:700;color:var(--ink-soft);min-width:22px;text-align:center}.lang.a1ty{text-transform:none;letter-spacing:0;font-size:14px}
+.a1tn{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(10,1fr);gap:5px}.a1tn li{position:relative;border:1px solid var(--line);border-radius:8px;text-align:center;font-size:12px;font-weight:600;padding:5px 0;color:var(--ink-soft)}
+.a1tn li.ok{background:var(--green-bg);border-color:var(--green);color:var(--ink)}.a1tn li.no{background:var(--red-bg);border-color:var(--red);color:var(--ink);text-decoration:underline}.a1tn .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.a1tkey{margin:8px 0 0;padding-left:26px;font-size:14px;line-height:1.55;overflow-wrap:anywhere}
 .qopts{display:flex;flex-direction:column;gap:8px}
 .qopt{border:1.5px solid var(--line);border-radius:12px;background:var(--sheet);padding:12px 14px;text-align:left;font-size:16px;line-height:1.35;color:var(--ink);min-height:52px}
 .qopt[lang="de"]{font-family:var(--f-sent);font-size:17px}
@@ -1222,46 +1226,48 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script><script src="rehber/kelimebild3.js"></script>
-<script src="blocks.js?v=164"></script>
-<script src="kilavuz.js?v=164"></script>
-<script src="insa.js?v=164"></script>
-<script src="poliglot.js?v=164"></script>
-<script src="onek.js?v=164"></script>
-<script src="hikaye.js?v=164"></script>
-<script src="hikayedizin.js?v=164"></script>
-<script src="gramerkatalog.js?v=164"></script>
-<script src="tekrar.js?v=164"></script>
-<script src="besser.js?v=164"></script>
-<script src="kelimeek.js?v=164"></script>
-<script src="kelimeses.js?v=164"></script>
-<script src="cumleses.js?v=164"></script>
-<script src="ileri.js?v=164"></script>
-<script src="film.js?v=164"></script>
-<script src="sorudizin.js?v=164"></script>
-<script src="sorular.js?v=164"></script>
-<script src="bugun.js?v=164"></script>
-<script src="gunplan.js?v=164"></script>
-<script src="hata.js?v=164"></script>
-<script src="kisisel.js?v=164"></script>
-<script src="meslekveri.js?v=164"></script>
-<script src="meslek.js?v=164"></script>
-<script src="hafizaveri.js?v=164"></script>
-<script src="hafiza.js?v=164"></script>
-<script src="ogretmen.js?v=164"></script>
-<script src="erisim.js?v=164"></script>
-<script src="menu.js?v=164"></script>
-<script src="sinav2veri.js?v=164"></script>
-<script src="dtzveri.js?v=164"></script>
-<script src="goetheveri.js?v=164"></script>
-<script src="sinav2.js?v=164"></script>
-<script src="denemeveri.js?v=164"></script>
-<script src="sinav3.js?v=164"></script>
-<script src="telcsb.js?v=164"></script>
-<script src="b1denemeveri.js?v=164"></script>
-<script src="b1deneme.js?v=164"></script>
-<script src="sinavev.js?v=164"></script>
-<script src="gramerekdizin.js?v=164"></script>
-<script src="gramerek.js?v=164"></script>
+<script src="blocks.js?v=165"></script>
+<script src="kilavuz.js?v=165"></script>
+<script src="insa.js?v=165"></script>
+<script src="poliglot.js?v=165"></script>
+<script src="onek.js?v=165"></script>
+<script src="hikaye.js?v=165"></script>
+<script src="hikayedizin.js?v=165"></script>
+<script src="gramerkatalog.js?v=165"></script>
+<script src="tekrar.js?v=165"></script>
+<script src="besser.js?v=165"></script>
+<script src="kelimeek.js?v=165"></script>
+<script src="kelimeses.js?v=165"></script>
+<script src="cumleses.js?v=165"></script>
+<script src="ileri.js?v=165"></script>
+<script src="film.js?v=165"></script>
+<script src="sorudizin.js?v=165"></script>
+<script src="sorular.js?v=165"></script>
+<script src="bugun.js?v=165"></script>
+<script src="gunplan.js?v=165"></script>
+<script src="hata.js?v=165"></script>
+<script src="kisisel.js?v=165"></script>
+<script src="meslekveri.js?v=165"></script>
+<script src="meslek.js?v=165"></script>
+<script src="a1tekrarveri.js?v=165"></script>
+<script src="a1tekrar.js?v=165"></script>
+<script src="hafizaveri.js?v=165"></script>
+<script src="hafiza.js?v=165"></script>
+<script src="ogretmen.js?v=165"></script>
+<script src="erisim.js?v=165"></script>
+<script src="menu.js?v=165"></script>
+<script src="sinav2veri.js?v=165"></script>
+<script src="dtzveri.js?v=165"></script>
+<script src="goetheveri.js?v=165"></script>
+<script src="sinav2.js?v=165"></script>
+<script src="denemeveri.js?v=165"></script>
+<script src="sinav3.js?v=165"></script>
+<script src="telcsb.js?v=165"></script>
+<script src="b1denemeveri.js?v=165"></script>
+<script src="b1deneme.js?v=165"></script>
+<script src="sinavev.js?v=165"></script>
+<script src="gramerekdizin.js?v=165"></script>
+<script src="gramerek.js?v=165"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5515,16 +5521,16 @@ const LESSONS = [
   ex: [['Ich kaufe einen Kaffee.', 'Bir kahve alıyorum.'], ['Siehst du den Bus?', 'Otobüsü görüyor musun?'], ['Wir haben keinen Balkon.', 'Balkonumuz yok.'], ['Ich brauche eine Tasche.', 'Bir çantaya ihtiyacım var.'], ['Er trinkt das Wasser.', 'Suyu içiyor.']],
   tips: ['Türkçedeki "-i" hâline benzer: Adamı görüyorum = Ich sehe den Mann.',
     'İyi haber: Nominativ\'den Akkusativ\'e geçerken yalnız eril tekil artikel değişir. Dişil, nötr ve çoğul artikeller aynı kalır.',
-    '"haben", "kaufen", "brauchen", "sehen", "trinken", "essen", "möchten" hep Akkusativ ister.',
+    '"haben", "kaufen", "brauchen", "sehen", "trinken", "essen" ve kibar istek biçimi "möchte" hep Akkusativ ister.',
     'Zamirler de değişir: ich → mich, du → dich, er → ihn, wir → uns.'],
   quiz: ['SB-01265', 'SB-01266', 'SB-01267', 'SB-01268'],
   link: /\b(den|einen|keinen|meinen|deinen|ihn|mich|dich)\b/u },
-{ id: 'a1-modal', level: 'A1', title: 'Modalverben', sub: 'können, müssen, wollen, möchten…',
+{ id: 'a1-modal', level: 'A1', title: 'Modalverben', sub: 'können, müssen, wollen, möchte…',
   rule: 'Nötr ana bildirme cümlesinde modal fiil 2. öğede çekilir, asıl fiil mastar olarak sona (sağ parantez) gider. Evet/hayır sorusunda modal fiil başa gelir; yan cümlede sıra farklıdır.',
   info: [
     { t: 'slots', rows: [['Örnek', [['Ich', 's'], ['kann', 'v'], ['heute nicht', 'o'], ['kommen.', 'v2']]], ['Soru', [['Musst', 'v'], ['du', 's'], ['morgen', 'o'], ['arbeiten?', 'v2']]]] },
     { t: 'table', head: ['', 'können', 'müssen', 'wollen', 'möchte (mögen)'], rows: [['ich', 'kann', 'muss', 'will', 'möchte'], ['du', 'kannst', 'musst', 'willst', 'möchtest'], ['er / sie', 'kann', 'muss', 'will', 'möchte'], ['wir / sie / Sie', 'können', 'müssen', 'wollen', 'möchten']] },
-    { t: 'pairs', rows: [['können', '-ebilmek'], ['müssen', 'zorunda olmak'], ['wollen / möchten', 'istemek / istemek (kibar)'], ['dürfen', 'izni olmak'], ['sollen', '-meli (başkası istiyor)']] }
+    { t: 'pairs', rows: [['können', '-ebilmek'], ['müssen', 'zorunda olmak'], ['wollen / möchte', 'istemek / istemek (kibar)'], ['dürfen', 'izni olmak'], ['sollen', '-meli (başkası istiyor)']] }
   ],
   ex: [['Ich kann gut schwimmen.', 'İyi yüzebilirim.'], ['Du musst mehr schlafen.', 'Daha çok uyumalısın.'], ['Wir wollen nach Spanien fahren.', 'İspanya\'ya gitmek istiyoruz.'], ['Hier darf man nicht parken.', 'Buraya park edilmez.'], ['Ich möchte einen Tee.', 'Bir çay istiyorum.']],
   tips: ['Asıl fiilin sona gitmesi Türkçeye benzer: "Bugün gel-emem" → Ich kann heute nicht kommen.',
@@ -5811,7 +5817,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v164';
+const APP_VER = 'v165';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);
@@ -5872,6 +5878,7 @@ function viewGrammar() {
   const lv = gkLvl(), done = GK.topics.filter(gkDone).length;
   const next = GK.topics.find(t => t.lv === lv && !gkDone(t));
   return `<div><h3>Gramer</h3><p class="muted small">A1–C1 müfredatı: ${GK.topics.length} konu, hepsinde tam ders var. ${done} konu çalışıldı, ${ksPek(GK.topics)} konu pekişti.</p></div>
+    <button class="lrow" data-tab="a1t"><span>🔁 <b>A1 Tekrarı</b> · ${A1T.length} konu, ${A1T.length * A1T_N} soru</span>${CHEV}</button>
     <button class="lrow" data-tab="soru"><span>❓ <b>Soru bankası</b> · ${SORU_KONU.length} konu, ${soruStat(SORU_KONU).n} soru</span>${CHEV}</button>
     <button class="lrow" data-tab="gek"><span>➕ <b>Ek gramer pratikleri</b> · A1–B1, ${GEKD.n} kısa ders (özgün paket)</span>${CHEV}</button>
     <form class="hsearch" id="gksearch" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="gkq" type="search" value="${esc(gkQ)}" placeholder="Konu ara: Dativ, weil, A2-11 …" autocomplete="off" spellcheck="false" aria-label="Gramer konusu ara"></form>
@@ -6042,7 +6049,7 @@ function gkLessonHtml(t, L) {
       <p class="muted small">Lisans: <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Değişiklikler: etkileşimli alıştırmalar tek boşluklu ya da çoktan seçmeli sorulara bölündü, Türkçe yönerge, ipucu ve açıklama eklendi. Uyarlanan sorular da aynı lisansla paylaşılır.</p></details></section>`; })(gkZum(L)) : ''}
     <section class="sheet gk-sec" id="gks-konus" tabindex="-1"><h4 aria-level="2">Konuş ve yaz</h4><p class="muted small">Bu görevler otomatik puanlanmaz. Cevabını yaz ya da sesli söyle, sonra örnekle ve ölçütlerle karşılaştır.</p>${L.production.map(p => `<div class="gk-prod"><p><b>${p.type === 'speaking' ? '🗣 Konuşma' : '✍️ Yazma'}:</b> ${esc(p.promptTr)}</p>
       <textarea class="gk-ta" data-gkp="${p.id}" rows="3" lang="de" spellcheck="false" aria-label="Cevabın">${esc((st.p || {})[p.id] || '')}</textarea>
-      <details><summary>Örnek cevap ve ölçütler</summary><p class="de" lang="de">${esc(p.sampleDe)}</p>${tr(p.sampleTr)}<ul class="tips">${p.rubric.map(r => `<li>${esc(r)}</li>`).join('')}</ul></details></div>`).join('')}</section>
+      <details><summary>Örnek cevap ve ölçütler</summary><p class="de" lang="de" style="white-space:pre-line">${esc(p.sampleDe)}</p>${tr(p.sampleTr)}<ul class="tips">${p.rubric.map(r => `<li>${esc(r)}</li>`).join('')}</ul></details></div>`).join('')}</section>
     <section class="sheet gk-sec"><h4 aria-level="2">Tekrar kartları</h4><p class="muted small">Türkçe cümleyi gör, Almancasını hatırla. Kartları cümle ezberine eklersen aralıklı tekrar takvimine girer.</p>
       <ul class="gk-cards">${L.review.map(r => `<li><details><summary>${esc(r.frontTr)}</summary><p class="de" lang="de">${esc(r.backDe)}</p></details></li>`).join('')}</ul>
       ${inCards >= L.review.length ? `<p class="small">✓ Kartların hepsi cümle ezberinde.</p><button class="btn wide" data-act="gkcardgo">Bu kartları şimdi tekrar et</button>` : `<button class="btn wide" data-act="gkcards">Kartları cümle ezberine ekle (${L.review.length - inCards})</button>`}</section>
@@ -6185,7 +6192,7 @@ function gkHandle(t, a) {
   if (a === 'gkphizli' && gkTopic) { gkPrStart(gkTopic, 'hizli'); return true; }
   if (a === 'gkpfiil' && gkTopic) { gkPrStart(gkTopic, 'fiil'); return true; }
   if (a === 'gkpos') { const o = lsJSON(GKPOS, {})[gkTopic], el = o && document.querySelectorAll('.nb > .gk-sec')[o.b], m = $('#main'); if (el) m.scrollTop += el.getBoundingClientRect().top - m.getBoundingClientRect().top - 70 + o.y; return true; }
-  if (hdHandle(t, a) || ksHandle(t, a) || ogrHandle(t, a) || mesHandle(t, a) || hafHandle(t, a)) return true;
+  if (hdHandle(t, a) || ksHandle(t, a) || ogrHandle(t, a) || mesHandle(t, a) || a1tHandle(t, a) || hafHandle(t, a)) return true;
   if (t.dataset.gktok && gkPr && !gkPr.fb) { gkPr.ord.push(+t.dataset.gktok); render(); return true; }
   if (t.dataset.gkun && gkPr && !gkPr.fb) { gkPr.ord.splice(+t.dataset.gkun, 1); render(); return true; }
   if (t.dataset.gkself && gkPr && gkPr.fb) { const q = gkSoru(gkLes(gkPr.id), gkPr.qs[gkPr.i]); gkPr.fb.self = +t.dataset.gkself; gkRecord(q, gkPr.fb.self, gkPr.txt); render(); return true; }
@@ -6594,7 +6601,7 @@ function speakTts(text, rate) {
 
 /* ---------- rendering ---------- */
 const TAB_PARENT = { bugun: 'study', hq: 'study', ogretmen: 'pratik', meslek: 'pratik', meslekm: 'meslek', mesdia: 'meslekm', hafiza: 'pratik', hafizak: 'hafiza', hafizat: 'hafiza', hatak: 'hata', tespit: 'hedef', gunsoru: 'study', b2schmod: 'sinavb2', c1schmod: 'sinavc1', dtzdeneme: 'dtz', dtzdq: 'dtzdeneme', dtzdres: 'dtzdeneme', puanhesap: 'dtz', goetheschmod: 'goetheschreib', goetheschmodq: 'goetheschmod', dtzhoren: 'dtz', dtzlesen: 'dtz', dtzhq: 'dtzhoren', dtzlq: 'dtzlesen', goethehoren: 'goethe', goethelesen: 'goethe', goethehq: 'goethehoren', goethelq: 'goethelesen', dtzrueck: 'dtzsprech', dtzrueckq: 'dtzrueck', goethemein: 'goetheschreib', goethemeinq: 'goethemein', goethepraes: 'goethesprech', goethepraesq: 'goethepraes', goetherm: 'goethesprech', dtz: 'study', dtzschreib: 'dtz', dtzsprech: 'dtz', goethe: 'study', goetheschreib: 'goethe', goethesprech: 'goethe', gramer: 'study', sinavb2: 'study', sinavc1: 'study', besser: 'kelime', besserk: 'besser', bessert: 'besserk', bessers: 'besserk', onek: 'study', onekr: 'onek', onekt: 'onekr', onekd: 'onek', pol: 'study', polst: 'pol', polc: 'polst', polr: 'pol', insa: 'blok', kilavuz: 'study', kilkonu: 'kilavuz', kilkart: 'kilkonu', tanit: 'kilavuz', tanitmetin: 'kilavuz', blok: 'study', blokdetay: 'blok', kutuphane: 'blok', sinav: 'study', rehber: 'study', kelime: 'study', cumle: 'study', list: 'cumle', film: 'cumle', soru: 'study', sorut: 'soru', read: 'study', game: 'kelime' };
-Object.assign(TAB_PARENT, { gek: 'read', gekd: 'gek', b1d: 'study', b1dq: 'b1d', b1dres: 'b1d', sinavb2: 'goetheh', sinavc1: 'goetheh', telcb2: 'telc', telcc1: 'telc', telca2b1: 'telc', telcsb: 'telcb2', telcsbq: 'telcsb', sinavperf: 'study', mektup: 'study', yol: 'study', fiil: 'study', konus: 'study', tekrarm: 'study', goetheh: 'study', telc: 'study', pol: 'yol', onek: 'fiil', goethe: 'goetheh' });
+Object.assign(TAB_PARENT, { a1t: 'read', a1tk: 'a1t', a1ts: 'a1t', gek: 'read', gekd: 'gek', b1d: 'study', b1dq: 'b1d', b1dres: 'b1d', sinavb2: 'goetheh', sinavc1: 'goetheh', telcb2: 'telc', telcc1: 'telc', telca2b1: 'telc', telcsb: 'telcb2', telcsbq: 'telcsb', sinavperf: 'study', mektup: 'study', yol: 'study', fiil: 'study', konus: 'study', tekrarm: 'study', goetheh: 'study', telc: 'study', pol: 'yol', onek: 'fiil', goethe: 'goetheh' });
 /* v151: üst ekranlar beş ana bölüme bağlı (MENU, menu.js) */
 Object.assign(TAB_PARENT, { soru: 'read', kelime: 'pratik', fiil: 'pratik', onek: 'pratik', pol: 'pratik', konus: 'pratik', cumle: 'pratik', blok: 'pratik', quiz: 'cumle',
   dtz: 'sinavm', goetheh: 'sinavm', telc: 'sinavm', b1d: 'sinavm', mektup: 'sinavm', sinavperf: 'sinavm', stats: 'profil', settings: 'profil', ilerleme: 'profil', hata: 'profil', haftam: 'profil', hedef: 'profil', rozet: 'profil', favori: 'profil', search: 'study' });
@@ -6701,6 +6708,9 @@ function ekranCiz() {
   else if (tab === 'haftam') v.innerHTML = viewHaftam();
   else if (tab === 'rozet') v.innerHTML = viewRozet();
   else if (tab === 'ogretmen') v.innerHTML = viewOgretmen();
+  else if (tab === 'a1t') v.innerHTML = viewA1t();
+  else if (tab === 'a1tk') v.innerHTML = viewA1tK();
+  else if (tab === 'a1ts') v.innerHTML = viewA1tS();
   else if (tab === 'meslek') v.innerHTML = viewMeslek();
   else if (tab === 'meslekm') v.innerHTML = viewMeslekM();
   else if (tab === 'mesdia') v.innerHTML = viewMesDia();
@@ -7181,6 +7191,7 @@ function searchResults() {
   const hits = [];
   for (const m of MENU) for (const x of m.items) if (homeNorm(x[2]).includes(q)) hits.push({ tag: 'Bölüm', cls: 'ts', ad: x[1] + ' ' + x[2], tr: m.ad, at: menuAt(x) });
   for (const t of GK.topics) if (homeNorm(t.id + ' ' + t.de + ' ' + t.tr).includes(q)) hits.push({ tag: 'Gramer', cls: 'ts', de: t.de, tr: t.id + ' · ' + t.tr, at: `data-gk="${t.id}"` });
+  for (const t of A1T) if (homeNorm(t.de + ' ' + t.tr).includes(q)) hits.push({ tag: 'A1 Tekrarı', cls: 'ts', de: t.de, tr: t.n + ' · ' + t.tr, at: `data-a1tk="${t.n}"` });
   for (const w of KEL) if (homeNorm(w.de + ' ' + w.tr).includes(q)) hits.push({ tag: 'Kelime', cls: 'tk', de: w.de, tr: w.tr + ' · ' + w.lvl, say: w.de });
   for (const s of allSentences()) if (homeNorm(s.de + ' ' + s.tr).includes(q)) hits.push({ tag: 'Cümle', cls: 'tc', de: s.de, tr: s.tr, say: s.de });
   for (const m of MESLEK) { if (homeNorm(m.ad + ' ' + m.alt).includes(q)) hits.push({ tag: 'Mesleki', cls: 'ts', ad: m.em + ' ' + m.ad, tr: m.alt, at: `data-mes="${m.id}"` }); for (const x of m.s) if (homeNorm(x.de + ' ' + x.tr).includes(q)) hits.push({ tag: 'Mesleki', cls: 'tc', de: x.de, tr: x.tr, say: x.de }); for (const x of m.k) if (!mesKelMap.has(x.de) && homeNorm(x.de + ' ' + x.tr).includes(q)) hits.push({ tag: 'Mesleki', cls: 'tk', de: x.de, tr: x.tr + ' · ' + x.lv, say: x.de }); }
@@ -8649,7 +8660,7 @@ function yedekUygula(o, yedeksiz) {
 
 /* Wegweiser (rehber.html) sayfasına geçerken bulunulan ekran saklanır; oradaki geri tuşu buraya o ekranla döner.
    Yalnız geri tuşu "satzheft.back" işaretini koyar; 🏠 düğmesi ve normal açılış ana sayfadan başlar. */
-const RET_TABS = ['study', 'pratik', 'sinavm', 'profil', 'ilerleme', 'hata', 'haftam', 'hedef', 'rozet', 'gunsoru', 'meslek', 'hafiza', 'favori', 'b1d', 'gek', 'read', 'yol', 'fiil', 'konus', 'tekrarm', 'goetheh', 'telc', 'telcb2', 'telcc1', 'telca2b1', 'telcsb', 'sinavperf', 'mektup', 'kelime', 'gramer', 'onek', 'soru', 'cumle', 'blok', 'kilavuz', 'pol', 'dtz', 'goethe', 'sinavb2', 'sinavc1', 'dtzschreib', 'goetheschreib', 'goethelesen', 'goethehoren', 'search', 'stats', 'settings'];
+const RET_TABS = ['study', 'pratik', 'sinavm', 'profil', 'ilerleme', 'hata', 'haftam', 'hedef', 'rozet', 'gunsoru', 'a1t', 'meslek', 'hafiza', 'favori', 'b1d', 'gek', 'read', 'yol', 'fiil', 'konus', 'tekrarm', 'goetheh', 'telc', 'telcb2', 'telcc1', 'telca2b1', 'telcsb', 'sinavperf', 'mektup', 'kelime', 'gramer', 'onek', 'soru', 'cumle', 'blok', 'kilavuz', 'pol', 'dtz', 'goethe', 'sinavb2', 'sinavc1', 'dtzschreib', 'goetheschreib', 'goethelesen', 'goethehoren', 'search', 'stats', 'settings'];
 function rememberReturn() {
   try { sessionStorage.setItem('satzheft.ret', JSON.stringify({ tab: tab === 'bugun' ? 'study' : tab, learnSub, rlvl: rehberLvl, gk: gkTopic, gklv: gkLvSec, at: Date.now() })); } catch (e) {}
 }

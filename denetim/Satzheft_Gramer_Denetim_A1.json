@@ -2,7 +2,7 @@
  "meta": {
   "dosya": "Satzheft_Gramer_Denetim_A1.json",
   "uygulama": "Satzheft",
-  "uygulama_surumu": "v164",
+  "uygulama_surumu": "v165",
   "olusturma_tarihi": "2026-12-30",
   "kodlama": "UTF-8",
   "uretici": "node tools/gramer_denetim_olustur.js",
@@ -23,7 +23,7 @@
   "koruma": "Kaynak kayıtlar değiştirilmeden aktarıldı. \"_\" ile başlayan alanlar denetim için eklendi; silindiklerinde kayıt kaynak dosyadakiyle birebir aynıdır.",
   "kaynaklar": {
    "tam_dersler": "gramer-katalog/dersler/*.json",
-   "kisa_dersler": "index.html (satır 5449…)",
+   "kisa_dersler": "index.html (satır 5455…)",
    "wegweiser": "rehber/grammatik.js, rehber/b2.js, rehber/b2extra.js, rehber/c1.js, rehber/c1extra.js",
    "quiz_sorulari": "sorubankasi.js (kısa ders ve Wegweiser mini testleri; çözülmüş hâli _quiz_sorulari alanında)"
   },
@@ -8144,7 +8144,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "A1-08"
    ],
@@ -8635,7 +8635,8 @@
      "promptTr": "Almancaya çevir.",
      "sourceTr": "Arabalar evin önünde duruyor.",
      "acceptedAnswers": [
-      "Die Autos stehen vor dem Haus."
+      "Die Autos stehen vor dem Haus.",
+      "Vor dem Haus stehen die Autos."
      ],
      "explanationTr": "Auto → Autos.",
      "_denetim_kimligi": "A1-10-Q13",
@@ -8831,7 +8832,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "A1-05",
     "A1-08"
@@ -9317,7 +9318,8 @@
      "promptTr": "Almancaya çevir.",
      "sourceTr": "Kapının önünde bir adam bekliyor.",
      "acceptedAnswers": [
-      "Ein Mann wartet vor der Tür."
+      "Ein Mann wartet vor der Tür.",
+      "Vor der Tür wartet ein Mann."
      ],
      "explanationTr": "ein Mann: Nominativ.",
      "_denetim_kimligi": "A1-11-Q13",
@@ -13262,7 +13264,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "A1-05",
     "A1-15"
@@ -13737,7 +13739,9 @@
      "promptTr": "Almancaya çevir.",
      "sourceTr": "Otobüs zamanında gelmiyor.",
      "acceptedAnswers": [
-      "Der Bus kommt nicht pünktlich."
+      "Der Bus kommt nicht pünktlich.",
+      "Der Bus kommt nicht rechtzeitig.",
+      "Der Bus ist nicht pünktlich."
      ],
      "explanationTr": "nicht zarfın önünde.",
      "_denetim_kimligi": "A1-16-Q13",
@@ -13911,7 +13915,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 4,
+   "contentVersion": 5,
    "prerequisiteIds": [
     "A1-10"
    ],
@@ -14410,7 +14414,9 @@
      "promptTr": "Almancaya çevir.",
      "sourceTr": "Randevu ona çeyrek kala.",
      "acceptedAnswers": [
-      "Der Termin ist um Viertel vor zehn."
+      "Der Termin ist um Viertel vor zehn.",
+      "Der Termin ist um neun Uhr fünfundvierzig.",
+      "Der Termin ist um 9.45 Uhr."
      ],
      "explanationTr": "Viertel vor zehn = 9.45.",
      "_denetim_kimligi": "A1-17-Q13",
@@ -15589,7 +15595,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "intro",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A1-05",
     "A1-03"
@@ -16144,8 +16150,8 @@
      "id": "A1-19-P01",
      "type": "writing",
      "promptTr": "Yurt kurallarını yaz: ne yapılabilir, ne yapılmalı, ne yasak (können, müssen, dürfen nicht).",
-     "sampleDe": "Hier kann man kochen und Wäsche waschen. Man muss um 22 Uhr leise sein. Man darf im Zimmer nicht rauchen.",
-     "sampleTr": "Burada yemek pişirilebilir, çamaşır yıkanabilir. Saat 22'de sessiz olunmalı. Odada sigara içmek yasak.",
+     "sampleDe": "Hier kann man kochen und Wäsche waschen. Man muss ab 22 Uhr leise sein. Man darf im Zimmer nicht rauchen.",
+     "sampleTr": "Burada yemek pişirilebilir, çamaşır yıkanabilir. Saat 22'den sonra sessiz olunmalı. Odada sigara içmek yasak.",
      "rubric": [
       "Üç farklı modal",
       "Mastar sonda",
@@ -17905,7 +17911,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "A1-19",
     "A1-20"
@@ -18374,7 +18380,7 @@
     {
      "id": "A1-21-Q10",
      "type": "transform",
-     "promptTr": "'möchten' ekle.",
+     "promptTr": "Kibar istek biçimiyle yaz (ich möchte …).",
      "sourceDe": "Ich besuche am Wochenende meine Eltern.",
      "acceptedAnswers": [
       "Ich möchte am Wochenende meine Eltern besuchen."
@@ -21168,7 +21174,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "intro",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A1-17",
     "A1-23"
@@ -21628,7 +21634,9 @@
      "sourceTr": "Doğum günüm 12 Mayıs'ta.",
      "acceptedAnswers": [
       "Mein Geburtstag ist am 12. Mai.",
-      "Mein Geburtstag ist am zwölften Mai."
+      "Mein Geburtstag ist am zwölften Mai.",
+      "Ich habe am 12. Mai Geburtstag.",
+      "Ich habe am zwölften Mai Geburtstag."
      ],
      "explanationTr": "am + tarih.",
      "_denetim_kimligi": "A1-25-Q12",
@@ -21874,7 +21882,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A1-05",
     "A1-16"
@@ -21915,7 +21923,7 @@
     {
      "titleTr": "Virgül",
      "explanationTr": "aber, denn, sondern'den önce virgül konur. und / oder ile iki tam cümle bağlanırken virgül isteğe bağlıdır. Bu bağlaçlar yalnız cümleleri değil öğeleri de bağlayabilir; o zaman virgül konmaz: Ich kaufe Brot und Milch.",
-     "formula": "Ich komme, aber ich bin spät.",
+     "formula": "Ich komme, aber ich habe wenig Zeit.",
      "_denetim_kimligi": "A1-26-KR03",
      "_kaynak_yolu": "/rules/2"
     }
@@ -22129,8 +22137,8 @@
      ]
     },
     {
-     "wrong": "Ich komme aber ich bin spät.",
-     "correct": "Ich komme, aber ich bin spät.",
+     "wrong": "Ich komme aber ich habe wenig Zeit.",
+     "correct": "Ich komme, aber ich habe wenig Zeit.",
      "explanationTr": "aber'den önce virgül.",
      "_denetim_kimligi": "A1-26-ERR04",
      "_kaynak_yolu": "/commonErrors/3"
@@ -22803,7 +22811,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 4,
+   "contentVersion": 5,
    "prerequisiteIds": [
     "A1-12",
     "A1-02"
@@ -23284,7 +23292,9 @@
      "sourceTr": "Saat çoktan on oldu.",
      "acceptedAnswers": [
       "Es ist schon zehn Uhr.",
-      "Es ist schon zehn."
+      "Es ist schon zehn.",
+      "Es ist schon 10 Uhr.",
+      "Es ist bereits zehn Uhr."
      ],
      "explanationTr": "es ist + saat.",
      "_denetim_kimligi": "A1-27-Q13",
@@ -24698,7 +24708,7 @@
    "_denetim_kimligi": "KD:a1-praesens",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5450,
+   "_kaynak_satiri": 5456,
    "_kayit_kimligi": "a1-praesens",
    "_bagli_konular": [
     "A1-03",
@@ -24892,7 +24902,7 @@
    "_denetim_kimligi": "KD:a1-sein-haben",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5464,
+   "_kaynak_satiri": 5470,
    "_kayit_kimligi": "a1-sein-haben",
    "_bagli_konular": [
     "A1-02"
@@ -25142,7 +25152,7 @@
    "_denetim_kimligi": "KD:a1-artikel",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5477,
+   "_kaynak_satiri": 5483,
    "_kayit_kimligi": "a1-artikel",
    "_bagli_konular": [
     "A1-08",
@@ -25369,7 +25379,7 @@
    "_denetim_kimligi": "KD:a1-satzbau",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5491,
+   "_kaynak_satiri": 5497,
    "_kayit_kimligi": "a1-satzbau",
    "_bagli_konular": [
     "A1-05",
@@ -25656,7 +25666,7 @@
    "_denetim_kimligi": "KD:a1-akkusativ",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5508,
+   "_kaynak_satiri": 5514,
    "_kayit_kimligi": "a1-akkusativ",
    "_bagli_konular": [
     "A1-12",
@@ -25770,7 +25780,7 @@
    "tips": [
     "Türkçedeki \"-i\" hâline benzer: Adamı görüyorum = Ich sehe den Mann.",
     "İyi haber: Nominativ'den Akkusativ'e geçerken yalnız eril tekil artikel değişir. Dişil, nötr ve çoğul artikeller aynı kalır.",
-    "\"haben\", \"kaufen\", \"brauchen\", \"sehen\", \"trinken\", \"essen\", \"möchten\" hep Akkusativ ister.",
+    "\"haben\", \"kaufen\", \"brauchen\", \"sehen\", \"trinken\", \"essen\" ve kibar istek biçimi \"möchte\" hep Akkusativ ister.",
     "Zamirler de değişir: ich → mich, du → dich, er → ihn, wir → uns."
    ],
    "quiz": [
@@ -25875,7 +25885,7 @@
    "_denetim_kimligi": "KD:a1-modal",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5522,
+   "_kaynak_satiri": 5528,
    "_kayit_kimligi": "a1-modal",
    "_bagli_konular": [
     "A1-19",
@@ -25884,7 +25894,7 @@
    "id": "a1-modal",
    "level": "A1",
    "title": "Modalverben",
-   "sub": "können, müssen, wollen, möchten…",
+   "sub": "können, müssen, wollen, möchte…",
    "rule": "Nötr ana bildirme cümlesinde modal fiil 2. öğede çekilir, asıl fiil mastar olarak sona (sağ parantez) gider. Evet/hayır sorusunda modal fiil başa gelir; yan cümlede sıra farklıdır.",
    "info": [
     {
@@ -25990,7 +26000,7 @@
        "zorunda olmak"
       ],
       [
-       "wollen / möchten",
+       "wollen / möchte",
        "istemek / istemek (kibar)"
       ],
       [
@@ -26020,7 +26030,7 @@
       {
        "_denetim_kimligi": "KD:a1-modal-INFO03-3",
        "_kaynak_yolu": "/info/2/rows/2",
-       "de": "wollen / möchten",
+       "de": "wollen / möchte",
        "tr": "istemek / istemek (kibar)"
       },
       {
@@ -26169,7 +26179,7 @@
    "_denetim_kimligi": "KD:a1-trennbar",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5536,
+   "_kaynak_satiri": 5542,
    "_kayit_kimligi": "a1-trennbar",
    "_bagli_konular": [
     "A1-20",
@@ -26417,7 +26427,7 @@
    "_denetim_kimligi": "KD:a1-negation",
    "_tur": "kisa_ders",
    "_kaynak_dosya": "index.html",
-   "_kaynak_satiri": 5549,
+   "_kaynak_satiri": 5555,
    "_kayit_kimligi": "a1-negation",
    "_bagli_konular": [
     "A1-15",

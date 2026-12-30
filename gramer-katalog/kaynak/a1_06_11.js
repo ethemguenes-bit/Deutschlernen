@@ -217,7 +217,7 @@ L({ id: "A1-09", cv: 4, related: ["A1-08", "A1-15"], src: "Indefinitartikel und 
   rev: [["recall", "Bu bir çanta.", "Das ist eine Tasche."], ["recognition", "Bunlar elma.", "Das sind Äpfel."], ["production", "O iyi bir doktor.", "Er ist ein guter Arzt."], ["contrast", "O doktor. / O çok iyi bir doktor.", "Er ist Arzt. / Er ist ein sehr guter Arzt."]]
 });
 
-L({ id: "A1-10", cv: 3, related: ["A1-08", "A1-17"], src: "Pluralbildung des Substantivs",
+L({ id: "A1-10", cv: 4, related: ["A1-08", "A1-17"], src: "Pluralbildung des Substantivs",
   sub: ["-e / ¨-e", "-er / ¨-er", "-(e)n", "-s", "eksiz / ¨"],
   goals: ["Almancadaki beş temel çoğul yapısını tanır.", "Sözlükteki çoğul bilgisini (der Tisch, -e) okur.", "Bazı yaygın eğilimleri uygular: -ung → -en, dişil -e → -n, -er/-el ile biten eril/nötr → çoğu zaman eksiz."],
   rules: [
@@ -262,7 +262,7 @@ L({ id: "A1-10", cv: 3, related: ["A1-08", "A1-17"], src: "Pluralbildung des Sub
     fix("Die Lehrers kommen.", ["Die Lehrer kommen."], "Lehrer: eksiz çoğul."),
     tr("Çoğula çevir.", "Das Kind spielt im Garten.", ["Die Kinder spielen im Garten."], "die Kinder spielen."),
     tr("Çoğula çevir.", "Die Frau arbeitet im Krankenhaus.", ["Die Frauen arbeiten im Krankenhaus."], "Frau → Frauen; fiil -en."),
-    tl("Arabalar evin önünde duruyor.", ["Die Autos stehen vor dem Haus."], "Auto → Autos.")
+    tl("Arabalar evin önünde duruyor.", ["Die Autos stehen vor dem Haus.", "Vor dem Haus stehen die Autos."], "Auto → Autos.")
   ],
   prod: [
     ["writing", "Alışveriş listesi yaz: en az altı ürün, sayılarıyla ve çoğul biçimleriyle (zwei Äpfel, drei Tomaten …).", "zwei Äpfel, drei Tomaten, sechs Eier, zwei Flaschen Wasser, vier Brötchen, zwei Zwiebeln", "iki elma, üç domates, altı yumurta, iki şişe su, dört küçük ekmek, iki soğan", ["Altı doğru çoğul", "En az üç farklı çoğul tipi", "Sayı + çoğul"]],
@@ -271,7 +271,7 @@ L({ id: "A1-10", cv: 3, related: ["A1-08", "A1-17"], src: "Pluralbildung des Sub
   rev: [["recall", "İki çocuk oynuyor.", "Zwei Kinder spielen."], ["recognition", "Daireler pahalı.", "Die Wohnungen sind teuer."], ["production", "İki erkek kardeşim var.", "Ich habe zwei Brüder."], ["contrast", "Öğretmen geliyor. / Öğretmenler geliyor.", "Der Lehrer kommt. / Die Lehrer kommen."]]
 });
 
-L({ id: "A1-11", cv: 3, related: ["A1-12", "A1-18"], src: "Kasus: Nominativ",
+L({ id: "A1-11", cv: 4, related: ["A1-12", "A1-18"], src: "Kasus: Nominativ",
   sub: ["özne Nominativ'de", "wer? / was?", "sein / werden / bleiben + Nominativ", "Nominativ artikel tablosu"],
   goals: ["Cümlenin öznesini bulur ve Nominativ'de olduğunu bilir.", "wer? / was? sorusuyla özneyi sorar.", "sein, werden, bleiben'den sonra gelen ismin de Nominativ olduğunu bilir (Das ist der Lehrer)."],
   rules: [
@@ -316,7 +316,7 @@ L({ id: "A1-11", cv: 3, related: ["A1-12", "A1-18"], src: "Kasus: Nominativ",
     fix("Wen ist das?", ["Wer ist das?"], "Özne sorusu: wer."),
     tr("'Heute' ile başlat.", "Der Bus kommt heute spät.", ["Heute kommt der Bus spät."], "Özne fiilden sonra; artikel değişmez."),
     tl("Bu benim komşum.", ["Das ist mein Nachbar.", "Das ist meine Nachbarin."], "sein + Nominativ."),
-    tl("Kapının önünde bir adam bekliyor.", ["Ein Mann wartet vor der Tür."], "ein Mann: Nominativ.")
+    tl("Kapının önünde bir adam bekliyor.", ["Ein Mann wartet vor der Tür.", "Vor der Tür wartet ein Mann."], "ein Mann: Nominativ.")
   ],
   prod: [
     ["writing", "Bir aile fotoğrafını anlat: 'Das ist …' ile dört kişi, her birine bir cümle daha ekle.", "Das ist mein Vater. Er ist Busfahrer. Das ist meine Mutter. Sie ist Köchin. Das ist mein Bruder. Er wird Lehrer. Das sind meine Großeltern.", "Bu babam. Otobüs şoförü. Bu annem. Aşçı. Bu kardeşim. Öğretmen olacak. Bunlar büyükannem ve büyükbabam.", ["Das ist + Nominativ", "sein / werden + meslek", "Çoğulda Das sind"]],

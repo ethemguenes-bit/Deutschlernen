@@ -161,7 +161,7 @@ L({ id: "A1-15", cv: 4, related: ["A1-09", "A1-16"], src: "Negation: kein",
   rev: [["recall", "Arabam yok.", "Ich habe kein Auto."], ["recognition", "Erkek kardeşi yok.", "Er hat keinen Bruder."], ["production", "Vaktimiz yok.", "Wir haben keine Zeit."], ["contrast", "Arabam yok. / Araba yeni değil.", "Ich habe kein Auto. / Das Auto ist nicht neu."]]
 });
 
-L({ id: "A1-16", cv: 3, related: ["A1-15", "A1-21"], src: "Negation: nicht",
+L({ id: "A1-16", cv: 4, related: ["A1-15", "A1-21"], src: "Negation: nicht",
   sub: ["cümle olumsuzluğu", "nicht'in konumu", "sıfat / zarf / edat öbeği önünde", "öğe olumsuzluğu (sondern)"],
   goals: ["Fiil, sıfat ve belirli isimli cümleleri nicht ile olumsuz yapar.", "nicht'i temel konumlara yerleştirir: sonda, sıfat ve edat öbeğinin önünde, sağ parantezin önünde.", "Bir öğeyi nicht … sondern ile düzeltir."],
   rules: [
@@ -206,7 +206,7 @@ L({ id: "A1-16", cv: 3, related: ["A1-15", "A1-21"], src: "Negation: nicht",
     fix("Er wohnt in Köln nicht.", ["Er wohnt nicht in Köln."], "Edat öbeğinin önünde."),
     fix("Das ist kein mein Auto.", ["Das ist nicht mein Auto."], "İyelikli isim: nicht."),
     tl("Bugün gelemem.", ["Ich kann heute nicht kommen.", "Heute kann ich nicht kommen."], "nicht mastarın önünde."),
-    tl("Otobüs zamanında gelmiyor.", ["Der Bus kommt nicht pünktlich."], "nicht zarfın önünde.")
+    tl("Otobüs zamanında gelmiyor.", ["Der Bus kommt nicht pünktlich.", "Der Bus kommt nicht rechtzeitig.", "Der Bus ist nicht pünktlich."], "nicht zarfın önünde.")
   ],
   prod: [
     ["writing", "Bir yanlış anlamayı düzelt: arkadaşın seni karıştırıyor. Üç cümlede nicht … sondern kullan.", "Ich wohne nicht in Köln, sondern in Bonn. Ich bin nicht Lehrer, sondern Ingenieur. Und mein Auto ist nicht rot, sondern blau.", "Köln'de değil, Bonn'da oturuyorum. Öğretmen değilim, mühendisim. Arabam da kırmızı değil, mavi.", ["nicht doğru konumda", "sondern ile düzeltme", "Üç cümle"]],
@@ -215,7 +215,7 @@ L({ id: "A1-16", cv: 3, related: ["A1-15", "A1-21"], src: "Negation: nicht",
   rev: [["recall", "Bugün gelmiyorum.", "Ich komme heute nicht."], ["recognition", "Köln'de oturmuyor.", "Er wohnt nicht in Köln."], ["production", "Bugün gelemem.", "Ich kann heute nicht kommen."], ["contrast", "Bu benim telefonum değil. / Bu telefon değil.", "Das ist nicht mein Handy. / Das ist kein Handy."]]
 });
 
-L({ id: "A1-17", cv: 4, related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitangaben",
+L({ id: "A1-17", cv: 5, related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitangaben",
   sub: ["sayılar: birler önce (einundzwanzig)", "resmî ve gündelik saat", "wie viel / wie viele", "ölçü ve miktar (ein Kilo Äpfel)"],
   goals: ["0–1000 arası sayıları söyler ve yazar; birleri onlardan önce söyler.", "Saati resmî ve gündelik biçimde söyler (halb acht = 7.30).", "Miktarı ölçü adlarıyla verir (ein Kilo Tomaten, zwei Flaschen Wasser)."],
   rules: [
@@ -262,7 +262,7 @@ L({ id: "A1-17", cv: 4, related: ["A1-10", "A1-25"], src: "Numeralia; Uhrzeitang
     fix("Ich kaufe ein Kilo von Tomaten.", ["Ich kaufe ein Kilo Tomaten."], "von gerekmez."),
     tr("Gündelik söyleyişle yaz.", "Es ist sieben Uhr fünfundvierzig.", ["Es ist Viertel vor acht."], "7.45 = Viertel vor acht."),
     tl("Bu otuz beş avro.", ["Das kostet fünfunddreißig Euro.", "Das kostet 35 Euro.", "Das sind fünfunddreißig Euro.", "Das sind 35 Euro.", "Das macht fünfunddreißig Euro.", "Das macht 35 Euro."], "fünfunddreißig."),
-    tl("Randevu ona çeyrek kala.", ["Der Termin ist um Viertel vor zehn."], "Viertel vor zehn = 9.45."),
+    tl("Randevu ona çeyrek kala.", ["Der Termin ist um Viertel vor zehn.", "Der Termin ist um neun Uhr fünfundvierzig.", "Der Termin ist um 9.45 Uhr."], "Viertel vor zehn = 9.45."),
     gap("Meine Mutter ist ___ Jahre alt. (60)", "60'ı yazıyla yaz.", ["sechzig"], "Onluk: sechzig (sechs değil sech-). Tam onlukta birler ve und yoktur.")
   ],
   prod: [
@@ -326,7 +326,7 @@ L({ id: "A1-18", cv: 4, related: ["A1-02", "A2-15"], src: "Adjektiv: prädikativ
   rev: [["recall", "Oda küçük.", "Das Zimmer ist klein."], ["recognition", "İyi Almanca konuşuyor.", "Sie spricht gut Deutsch."], ["production", "Bu fazla pahalı.", "Das ist zu teuer."], ["contrast", "Ceket çok büyük. / Ceket fazla büyük.", "Die Jacke ist sehr groß. / Die Jacke ist zu groß."]]
 });
 
-L({ id: "A1-19", cv: 2, related: ["A1-21", "A2-04"], src: "Modalverben",
+L({ id: "A1-19", cv: 3, related: ["A1-21", "A2-04"], src: "Modalverben",
   sub: ["können, müssen, dürfen, wollen, sollen, mögen", "möchten (istek)", "ich/er biçimi eksiz", "mastar sonda"],
   goals: ["Modal fiilleri Präsens'te çekimler; ich ve er biçiminin eksiz olduğunu bilir (ich kann, er muss).", "Modal fiil + sonda mastar yapısını kurar.", "Altı modalın temel anlamlarını ve kibar istek için möchte'yi kullanır."],
   rules: [
@@ -375,7 +375,7 @@ L({ id: "A1-19", cv: 2, related: ["A1-21", "A2-04"], src: "Modalverben",
     tl("Balık sever misin?", ["Magst du Fisch?", "Isst du gern Fisch?"], "mögen: sevmek.")
   ],
   prod: [
-    ["writing", "Yurt kurallarını yaz: ne yapılabilir, ne yapılmalı, ne yasak (können, müssen, dürfen nicht).", "Hier kann man kochen und Wäsche waschen. Man muss um 22 Uhr leise sein. Man darf im Zimmer nicht rauchen.", "Burada yemek pişirilebilir, çamaşır yıkanabilir. Saat 22'de sessiz olunmalı. Odada sigara içmek yasak.", ["Üç farklı modal", "Mastar sonda", "nicht dürfen = yasak"]],
+    ["writing", "Yurt kurallarını yaz: ne yapılabilir, ne yapılmalı, ne yasak (können, müssen, dürfen nicht).", "Hier kann man kochen und Wäsche waschen. Man muss ab 22 Uhr leise sein. Man darf im Zimmer nicht rauchen.", "Burada yemek pişirilebilir, çamaşır yıkanabilir. Saat 22'den sonra sessiz olunmalı. Odada sigara içmek yasak.", ["Üç farklı modal", "Mastar sonda", "nicht dürfen = yasak"]],
     ["speaking", "Kafede sipariş ver ve bir şey sor: möchte, kann, darf kullan.", "Ich möchte einen Tee, bitte. Kann ich mit Karte zahlen? Darf ich hier sitzen?", "Bir çay rica ediyorum. Kartla ödeyebilir miyim? Buraya oturabilir miyim?", ["möchte ile kibar istek", "Soru: modal başta", "Mastar sonda"]]
   ],
   rev: [["recall", "Çalışmak zorundayım.", "Ich muss arbeiten."], ["recognition", "Burada sigara içilmez.", "Hier darf man nicht rauchen."], ["production", "Bir kahve istiyorum.", "Ich möchte einen Kaffee."], ["contrast", "Gelmek zorunda değilsin. / Gelmen yasak.", "Du musst nicht kommen. / Du darfst nicht kommen."]]

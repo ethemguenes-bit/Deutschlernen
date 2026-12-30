@@ -1,5 +1,5 @@
 // A1-25 … A1-28
-L({ id: "A1-25", cv: 2, related: ["A1-17", "A2-12"], src: "Temporale Präpositionen",
+L({ id: "A1-25", cv: 3, related: ["A1-17", "A2-12"], src: "Temporale Präpositionen",
   sub: ["um + saat", "am + gün / gün bölümü", "im + ay / mevsim", "von … bis", "ab"],
   goals: ["Saat için um, gün ve gün bölümü için am, ay ve mevsim için im kullanır.", "Zaman aralığını von … bis ile, başlangıcı ab ile verir.", "Sık istisnaları bilir (in der Nacht, am Wochenende, zu Weihnachten)."],
   rules: [
@@ -44,7 +44,7 @@ L({ id: "A1-25", cv: 2, related: ["A1-17", "A2-12"], src: "Temporale Präpositio
     fix("Wir treffen uns um Freitag.", ["Wir treffen uns am Freitag."], "Gün: am."),
     fix("Am Juli habe ich Urlaub.", ["Im Juli habe ich Urlaub."], "Ay: im."),
     tr("Saati 'um' ile ekle: 19 Uhr.", "Wir essen zu Abend.", ["Wir essen um 19 Uhr zu Abend.", "Um 19 Uhr essen wir zu Abend."], "um + saat."),
-    tl("Doğum günüm 12 Mayıs'ta.", ["Mein Geburtstag ist am 12. Mai.", "Mein Geburtstag ist am zwölften Mai."], "am + tarih."),
+    tl("Doğum günüm 12 Mayıs'ta.", ["Mein Geburtstag ist am 12. Mai.", "Mein Geburtstag ist am zwölften Mai.", "Ich habe am 12. Mai Geburtstag.", "Ich habe am zwölften Mai Geburtstag."], "am + tarih."),
     tl("Akşam televizyon izliyorum.", ["Am Abend sehe ich fern.", "Ich sehe am Abend fern."], "am Abend.")
   ],
   prod: [
@@ -54,13 +54,13 @@ L({ id: "A1-25", cv: 2, related: ["A1-17", "A2-12"], src: "Temporale Präpositio
   rev: [["recall", "Kurs sekizde başlıyor.", "Der Kurs beginnt um acht."], ["recognition", "Temmuzda Türkiye'ye gidiyoruz.", "Im Juli fahren wir in die Türkei."], ["production", "Dokuzdan beşe kadar çalışıyorum.", "Ich arbeite von neun bis fünf."], ["contrast", "Akşam okuyorum. / Gece uyuyorum.", "Am Abend lese ich. / In der Nacht schlafe ich."]]
 });
 
-L({ id: "A1-26", cv: 2, related: ["A1-05", "A2-21", "A2-26"], src: "Koordinierende Konjunktionen",
+L({ id: "A1-26", cv: 3, related: ["A1-05", "A2-21", "A2-26"], src: "Koordinierende Konjunktionen",
   sub: ["und, oder, aber, denn, sondern", "sıfır konum: V2 korunur", "virgül kuralı", "denn / weil"],
   goals: ["und, oder, aber, denn, sondern ile iki ana cümleyi bağlar.", "Bu bağlaçlardan sonra fiilin yine ikinci öğede kaldığını bilir (…, denn ich bin müde).", "aber, denn ve sondern'den önce virgül koyar; und / oder iki ana cümleyi bağlarken virgül isteğe bağlıdır, öğeleri bağlarken (Brot und Milch) virgül yoktur."],
   rules: [
     ["Sıfır konum", "und, oder, aber, denn, sondern öğe sayılmaz (sıfır konum). Sonrasındaki cümle normal V2 düzenindedir.", "…, denn + Subjekt + Verb", "Hafıza: ADUSO (aber, denn, und, sondern, oder)."],
     ["Anlamlar", "und: ve. oder: veya. aber: ama. denn: çünkü (neden, ana cümle düzeni). sondern: aksine, … değil … (olumsuzdan sonra).", "aber · denn · und · sondern · oder", "denn ile weil aynı anlam ama weil'den sonra fiil sona gider (A2-21)."],
-    ["Virgül", "aber, denn, sondern'den önce virgül konur. und / oder ile iki tam cümle bağlanırken virgül isteğe bağlıdır. Bu bağlaçlar yalnız cümleleri değil öğeleri de bağlayabilir; o zaman virgül konmaz: Ich kaufe Brot und Milch.", "Ich komme, aber ich bin spät.", null]
+    ["Virgül", "aber, denn, sondern'den önce virgül konur. und / oder ile iki tam cümle bağlanırken virgül isteğe bağlıdır. Bu bağlaçlar yalnız cümleleri değil öğeleri de bağlayabilir; o zaman virgül konmaz: Ich kaufe Brot und Milch.", "Ich komme, aber ich habe wenig Zeit.", null]
   ],
   tables: [["Bağlaçlar", ["Bağlaç", "Anlam", "Örnek"], [["und", "ve", "Ich koche und du spülst."], ["oder", "veya", "Kommst du heute oder morgen?"], ["aber", "ama", "Ich bin müde, aber ich arbeite."], ["denn", "çünkü", "Ich bleibe zu Hause, denn ich bin krank."], ["sondern", "değil … ", "Ich trinke keinen Kaffee, sondern Tee."]]]],
   ex: [
@@ -83,7 +83,7 @@ L({ id: "A1-26", cv: 2, related: ["A1-05", "A2-21", "A2-26"], src: "Koordinieren
     ["Ich bleibe zu Hause, denn ich krank bin.", "Ich bleibe zu Hause, denn ich bin krank.", "denn'den sonra V2."],
     ["Ich bin müde, aber arbeite ich.", "Ich bin müde, aber ich arbeite.", "aber öğe sayılmaz; özne + fiil."],
     ["Er wohnt nicht in Köln, aber in Bonn.", "Er wohnt nicht in Köln, sondern in Bonn.", "Düzeltme: sondern."],
-    ["Ich komme aber ich bin spät.", "Ich komme, aber ich bin spät.", "aber'den önce virgül."]
+    ["Ich komme aber ich habe wenig Zeit.", "Ich komme, aber ich habe wenig Zeit.", "aber'den önce virgül."]
   ],
   mem: [["rule", "ADUSO: aber, denn, und, sondern, oder: sıfır konumdadır, cümleyi değiştirmez."], ["image", "Bu bağlaçlar iki vagonu bağlayan kancadır; vagonların içi değişmez."]],
   q: [
@@ -108,7 +108,7 @@ L({ id: "A1-26", cv: 2, related: ["A1-05", "A2-21", "A2-26"], src: "Koordinieren
   rev: [["recall", "Yorgunum ama çalışıyorum.", "Ich bin müde, aber ich arbeite."], ["recognition", "Evde kalıyorum çünkü hastayım.", "Ich bleibe zu Hause, denn ich bin krank."], ["production", "Kahve değil, çay içiyorum.", "Ich trinke keinen Kaffee, sondern Tee."], ["contrast", "denn / weil: Gelmiyorum çünkü hastayım.", "Ich komme nicht, denn ich bin krank. / Ich komme nicht, weil ich krank bin."]]
 });
 
-L({ id: "A1-27", cv: 4, related: ["A1-12", "A1-02"], src: "Das Pronomen es",
+L({ id: "A1-27", cv: 5, related: ["A1-12", "A1-02"], src: "Das Pronomen es",
   sub: ["es gibt + Akkusativ", "hava: es regnet", "saat: es ist acht", "Wie geht es dir?", "es gibt / sein farkı"],
   goals: ["Bir yerde bir şeyin var olduğunu es gibt + Akkusativ ile söyler.", "Hava ve saat ifadelerinde kişisiz es kullanır (Es regnet. Es ist acht.).", "Wie geht es dir? kalıbını ve cevaplarını kullanır."],
   rules: [
@@ -153,7 +153,7 @@ L({ id: "A1-27", cv: 4, related: ["A1-12", "A1-02"], src: "Das Pronomen es",
     fix("Heute es ist kalt.", ["Heute ist es kalt."], "Fiil ikinci."),
     tr("Soruya çevir.", "Es gibt hier einen Park.", ["Gibt es hier einen Park?"], "Fiil başta."),
     tl("Üzgünüm, geç kaldım.", ["Es tut mir leid, ich komme zu spät.", "Tut mir leid, ich komme zu spät.", "Es tut mir leid, ich bin zu spät.", "Tut mir leid, ich bin zu spät.", "Entschuldigung, ich bin zu spät."], "Kalıp; konuşmada 'ich bin zu spät' da çok yaygındır."),
-    tl("Saat çoktan on oldu.", ["Es ist schon zehn Uhr.", "Es ist schon zehn."], "es ist + saat.")
+    tl("Saat çoktan on oldu.", ["Es ist schon zehn Uhr.", "Es ist schon zehn.", "Es ist schon 10 Uhr.", "Es ist bereits zehn Uhr."], "es ist + saat.")
   ],
   prod: [
     ["writing", "Mahallen hakkında yaz: neler var, neler yok (es gibt / es gibt kein-) ve bugün hava nasıl.", "In meinem Viertel gibt es einen Park und zwei Supermärkte. Es gibt auch eine Moschee. Aber es gibt kein Kino. Heute ist es sonnig und warm.", "Mahallemde bir park ve iki süpermarket var. Bir cami de var. Ama sinema yok. Bugün hava güneşli ve sıcak.", ["es gibt + Akkusativ", "Olumsuzda kein-", "Hava cümlesi"]],

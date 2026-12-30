@@ -53,7 +53,7 @@ L({ id: "A1-20", cv: 2, related: ["A1-21", "A2-05"], src: "Trennbare Verben (Par
   rev: [["recall", "Seni ararım.", "Ich rufe dich an."], ["recognition", "Kurs dokuzda başlıyor.", "Der Kurs fängt um neun an."], ["production", "Yarın erken kalkmam lazım.", "Ich muss morgen früh aufstehen."], ["contrast", "Bugün seni ararım. / Bugün seni arayabilirim.", "Ich rufe dich heute an. / Ich kann dich heute anrufen."]]
 });
 
-L({ id: "A1-21", cv: 3, related: ["A1-19", "A1-20", "A1-28"], src: "Satzklammer (Verbalklammer)",
+L({ id: "A1-21", cv: 4, related: ["A1-19", "A1-20", "A1-28"], src: "Satzklammer (Verbalklammer)",
   sub: ["sol parantez: çekimli fiil", "sağ parantez: mastar / ön ek / Partizip", "orta alan", "soru ve emirde parantez"],
   goals: ["Ana cümlede iki parçalı fiilleri parantez biçiminde kurar.", "Diğer öğeleri iki parça arasına (orta alana) yerleştirir.", "Modal, ayrılabilen fiil ve Perfekt'te aynı düzeni tanır."],
   rules: [
@@ -95,7 +95,7 @@ L({ id: "A1-21", cv: 3, related: ["A1-19", "A1-20", "A1-28"], src: "Satzklammer 
     gap("Der Zug kommt um 10 Uhr in Köln ___.", "ankommen", ["an"], "Ön ek sonda."),
     fix("Ich kann kommen morgen.", ["Ich kann morgen kommen."], "Mastar en sonda."),
     fix("Wir rufen an dich heute.", ["Wir rufen dich heute an."], "Ön ek en sonda."),
-    tr("'möchten' ekle.", "Ich besuche am Wochenende meine Eltern.", ["Ich möchte am Wochenende meine Eltern besuchen."], "möchte … besuchen."),
+    tr("Kibar istek biçimiyle yaz (ich möchte …).", "Ich besuche am Wochenende meine Eltern.", ["Ich möchte am Wochenende meine Eltern besuchen."], "möchte … besuchen."),
     tr("Soruya çevir.", "Du kannst mir helfen.", ["Kannst du mir helfen?"], "Sol parantez başta."),
     tl("Bisikletimi buraya bırakabilir miyim?", ["Darf ich hier mein Fahrrad abstellen?", "Kann ich hier mein Fahrrad abstellen?", "Darf ich mein Fahrrad hier abstellen?", "Kann ich mein Fahrrad hier abstellen?", "Könnte ich mein Fahrrad hier abstellen?"], "Darf … abstellen."),
     tl("Lütfen ışığı kapat!", ["Mach bitte das Licht aus!", "Mach das Licht bitte aus!"], "Mach … aus.")
