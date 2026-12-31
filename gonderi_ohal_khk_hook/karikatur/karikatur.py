@@ -136,15 +136,15 @@ HOOK_PH = [(113.6, 'Çocuğuna pantolon alamadığı için intihar etti.', ['pan
 CLIPS_KISA = [
     dict(a=0.0, b=5.21, img='K2', box=('HAMİLE KADINLAR', 'CEZAEVİNDE DOĞUM YAPTI'),
          ph=[(0.0, 'Hamile kadınlar, lohusa kadınlar cezaevindeydi.', ['hamile', 'lohusa']), (2.9, 'Cezaevinde doğum yaptılar.', ['doğum'])]),
-    dict(a=54.66, b=66.25, img='K8', box=("EN AZ 140 KHK'LI", 'İNTİHAR ETTİ'),
+    dict(a=54.66, b=66.6, img='K8', box=("EN AZ 140 KHK'LI", 'İNTİHAR ETTİ'),
          ph=[(54.66, 'Süründüre süründüre öldürmeye çalıştınız.', ['öldürmeye']), (57.7, 'Depresyonlar, yoksulluklar, sosyal dışlamalar içinde bıraktınız.', ['yoksulluklar']),
              (62.2, "En az 140 KHK'lı intihar etti,", ['140', 'intihar']), (64.6, 'yine vicdanınız sızlamadı.', ['vicdanınız'])]),
     dict(a=78.70, b=86.35, img='K10', box=('İNSANLAR KAÇIRILDI', 'AYLARCA İŞKENCE'),
          ph=[(78.7, 'İnsanlar kaçırıldı.', ['kaçırıldı']), (80.0, 'En az 35 kişi aylarca kaçırıldı ve işkence edildi,', ['35', 'işkence']), (84.1, 've onlardan üçü yok şu anda.', ['üçü', 'yok'])]),
     dict(a=91.11, b=97.72, img='K9' if os.path.exists(f'{K}/K9.png') else 'K10', box=('ÜÇÜ HÂLÂ YOK', '"NE DİRİLERİ VAR, NE ÖLÜLERİ"'), cont=True,
          ph=[(91.11, 'Sunay Elmas, Ayhan Oran, Yusuf Bilge Tunç…', ['sunay', 'ayhan', 'yusuf']), (93.7, 'Yok şu anda. Yok!', ['yok']), (95.7, 'Ne dirileri var, ne ölüleri var!', ['dirileri', 'ölüleri'])]),
-    dict(a=66.25, b=70.51, img='K12', box=('"UMURUNUZDA DEĞİL"', ''),
-         ph=[(66.25, 'Umurunuzda değil.', ['umurunuzda']), (67.6, 'Binlerce defa burada size anlattım.', ['binlerce'])]),
+    dict(a=66.7, b=72.5, img='K12', box=('"UMURUNUZDA DEĞİL"', ''),
+         ph=[(66.7, 'Umurunuzda değil.', ['umurunuzda']), (67.6, 'Binlerce defa burada size anlattım,', ['binlerce']), (70.4, 'vicdanınız hiçbir defa sızlamadı.', ['hiçbir'])]),
 ]
 END = 3.2
 

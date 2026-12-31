@@ -21,13 +21,13 @@ CLIPS = [
  dict(a=44.2, b=54.66, img=K7, box=('YÜZ BİNLERCE KİŞİ', 'İŞİNDEN ATILDI'), ph=[
    (44.2, 'KHK zulmüne imza attınız;', ['zulmüne']), (45.8, 'yüz binlerce kişiyi işinden attınız, aç susuz bıraktınız,', ['yüz', 'binlerce', 'susuz']),
    (50.4, 'özel sektörde çalıştırmadınız, pasaportlarını iptal ettiniz,', ['pasaportlarını'])]),
- dict(a=54.66, b=66.25, img='K8', box=("EN AZ 140 KHK'LI", 'İNTİHAR ETTİ'), ph=[
+ dict(a=54.66, b=66.65, img='K8', box=("EN AZ 140 KHK'LI", 'İNTİHAR ETTİ'), ph=[
    (54.66, 'Süründüre süründüre öldürmeye çalıştınız.', ['öldürmeye']), (57.7, 'Depresyonlar, yoksulluklar, sosyal dışlamalar içinde bıraktınız.', ['yoksulluklar']),
    (62.2, "En az 140 KHK'lı intihar etti,", ['140', 'intihar']), (64.6, 'yine vicdanınız sızlamadı.', ['vicdanınız'])]),
- dict(a=66.25, b=72.0, img='K12', box=('"UMURUNUZDA DEĞİL"', ''), ph=[
-   (66.25, 'Umurunuzda değil.', ['umurunuzda']), (67.6, 'Binlerce defa burada size anlattım,', ['binlerce']), (70.4, 'vicdanınız hiçbir defa sızlamadı.', ['hiçbir'])]),
- dict(a=72.0, b=78.7, img='K10', view=DOOR, box=('CEZAEVLERİ', 'AĞZINA KADAR DOLDU'), ph=[
-   (72.0, 'Cezaevleri ağzına kadar, legal kriterlerin illegal kabul edildiği mahpuslarla doldu.', ['illegal', 'doldu'])]),
+ dict(a=66.65, b=72.5, img='K12', box=('"UMURUNUZDA DEĞİL"', ''), ph=[
+   (66.65, 'Umurunuzda değil.', ['umurunuzda']), (67.6, 'Binlerce defa burada size anlattım,', ['binlerce']), (70.4, 'vicdanınız hiçbir defa sızlamadı.', ['hiçbir'])]),
+ dict(a=72.5, b=78.7, img='K10', view=DOOR, box=('CEZAEVLERİ', 'AĞZINA KADAR DOLDU'), ph=[
+   (72.5, 'Cezaevleri ağzına kadar, legal kriterlerin illegal kabul edildiği mahpuslarla doldu.', ['illegal', 'doldu'])]),
  dict(a=78.7, b=91.11, img='K10', view=DOOR, box=('İNSANLAR KAÇIRILDI', 'AYLARCA İŞKENCE'), ph=[
    (78.7, 'İnsanlar kaçırıldı.', ['kaçırıldı']), (80.0, 'En az 35 kişi kaçırıldı ve aylarca işkence edildi,', ['35', 'işkence']),
    (84.1, 've onlardan üçü yok şu anda.', ['üçü', 'yok']), (86.35, 'Bulunanlar ya cezaevlerinden ya Ankara Emniyet Müdürlüğü\'nden çıktı.', ['emniyet'])]),
