@@ -320,3 +320,9 @@ for f in tests/*.test.js; do node "$f" > /tmp/t.log 2>&1 && tail -1 /tmp/t.log |
 - 10 konu ve 200 soru daha (toplam 30 konu, 600 soru): zaman ifadeleri, Akkusativ ve Dativ edatları, edatlı fiiller, zu + mastar, kibar rica, welcher/dieser, jemand/niemand/etwas/nichts; günlük hayat: doktor ve eczane, ev arama ve komşular.
 - Günlük hayat konularının tek bir gramer dersi olmadığı için ders bağlantısı yok.
 - Öğretmen ya da dil uzmanı incelemesi yapılmadı.
+
+## v173 — A2 Tekrarı, 4. ve son parça
+
+- Son 10 konu ve 200 soru (toplam 40 konu, 800 soru): iş ve başvuru, resmî daire, alışveriş ve şikâyet, seyahat, randevu ve telefon, okul ve çocuk; als/wenn, sık yapılan hatalar, kısa mesaj okuma, genel tekrar.
+- "Yeni konular hazırlanıyor" notu kaldırıldı; set tamamlandı.
+- Öğretmen ya da dil uzmanı incelemesi yapılmadı.

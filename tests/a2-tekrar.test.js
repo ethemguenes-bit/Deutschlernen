@@ -11,11 +11,11 @@ vm.runInContext([rd('gramerkatalog.js'), 'const GK_BY = Object.fromEntries(GRAME
   cut(sj, 'const soruNorm =', '\n'), cut(sj, 'const SORU_ESKI_YAZIM', '\n'), cut(sj, 'function soruYazKontrol', '\n}'), cut(sj, 'function soruCumleKontrol', '\n}'), rd('a1tekrarveri.js'), rd('a2tekrarveri.js'), rd('a1tekrar.js'),
   'Object.assign(this, { A1T, A2T, A2T_BOLUM, GK_BY, a1tSoru, a1tSecenek, a1tKontrol, a1tDolu, a1tSes, a1tBas, a1tMetin, a1tKayit, a1tSay, a1tTop, a1tListe, a1tBasla, a1tCevap, a1tKendi, a1tHandle, viewA1t, viewA1tK, viewA1tS, soruNorm, T: () => a1tT });'].join('\n;\n'), c);
 const { A1T, A2T, a1tSoru: Q, a1tKontrol: K } = c;
-ok(A2T.length >= 30 && A2T.every((t, i) => t.n === 201 + i), 'konular 201’den sıralı');
+ok(A2T.length === 40 && A2T.every((t, i) => t.n === 201 + i), 'konular 201’den sıralı');
 ok(A2T.every((t, i) => c.A2T_BOLUM[t.s] && (!i || t.s >= A2T[i - 1].s)) && c.A2T_BOLUM.every((b, i) => !i || A2T.some(t => t.s === i)), 'bölümler sıralı, boş bölüm yok');
 const ALL = [], norm = x => c.soruNorm(x).toLowerCase(), gor = new Set(), a1 = new Set(A1T.flatMap(t => t.b.flatMap(b => b.q.map(x => norm(x.split('~')[0])))));
 for (const t of A2T) {
-  ok(t.de && t.tr && t.k.length > 40 && t.b.length === 2 && t.b.every(b => b.y && b.q.length === 10), t.n + ': tam'); ok((t.gk.length || t.s === 6) && t.gk.every(id => c.GK_BY[id]), t.n + ': gramer dersi var');
+  ok(t.de && t.tr && t.k.length > 40 && t.b.length === 2 && t.b.every(b => b.y && b.q.length === 10), t.n + ': tam'); ok((t.gk.length || t.s >= 6) && t.gk.every(id => c.GK_BY[id]), t.n + ': gramer dersi var');
   ok(JSON.stringify(t) === JSON.stringify(t).normalize('NFC') && !/�/.test(JSON.stringify(t)), t.n + ': UTF-8 / NFC');
   for (let i = 0; i < 20; i++) ALL.push(Q(t.n, i));
 }
@@ -35,6 +35,7 @@ y(216, 1, 'ich nehme einen schirm mit, weil es regnet', false); y(216, 1, 'Ich n
 y(218, 1, 'Wenn ich müde bin, ich trinke einen Kaffee.', false); y(219, 5, 'Ich weiß nicht, ob Ben kommt zur Party.', false); y(220, 11, 'Ich habe Hunger. Deshalb koche ich Nudeln.', true); y(220, 11, 'Ich habe Hunger, deshalb ich koche Nudeln.', false);
 y(223, 11, 'zu dem', true); y(223, 12, 'zum', false); y(225, 3, 'auszumachen', true); y(225, 3, 'zu ausmachen', false);
 y(226, 11, 'Könnten Sie mir ein Taxi rufen?', true); y(226, 11, 'Könnten Sie mir rufen ein Taxi?', false); y(227, 13, 'dieser', false); y(222, 11, 'Ohne', true);
+y(237, 11, 'Als ich ein Kind war, ich hatte lange Haare.', false); y(238, 11, 'Ich bleibe im Bett, weil ich bin krank.', false); y(238, 14, 'Wir haben gestern Pizza gegessen', true); y(239, 1, 'um 20.30 Uhr', true); y(239, 1, 'um 20.00 Uhr', false); y(239, 11, 'falsch', true); y(239, 11, 'richtig', false); y(240, 19, 'Wir hoffen, dass wir euch bald besuchen.', true);
 // Kayıt: A1 ile karışmaz
 c.a1tBasla('dev:3'); c.a1tCevap('bin'); ok(c.tab === 'a1ts' && c.a1tTop().ok === 1 && c.a1tTop('a2').ok === 0, 'A1 cevabı A2 sayılmaz');
 c.a1tBasla('dev:201'); ok(c.tab === 'a2ts' && c.T().ids.length === 20, 'A2 testi'); c.a1tCevap(0); ok(c.a1tTop().ok === 1 && c.a1tTop('a2').bos === A2T.length * 20 - 1 && c.a1tKayit(3)[0] === '1', 'A2 cevabı A1 sayılmaz');
