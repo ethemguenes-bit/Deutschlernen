@@ -31,7 +31,7 @@ class Seq:                                  # ana videoyu sırayla okur (bellek 
     def __init__(self): self.p = None; self.i = -1; self.cur = None
     def get(self, t):
         want = max(0, int(t * 30))
-        if self.p is None or want < self.i:
+        if self.p is None or want < self.i or want - self.i > 45:
             if self.p: self.p.kill()
             self.p = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', str(want / 30), '-i', SRC, '-vf', VF, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
             self.i = want - 1
@@ -72,13 +72,15 @@ TOP = [(0.0, 'HAMİLE KADINLAR', 'CEZAEVİNDE DOĞUM YAPTI'), (9.5, 'ERLER, ASKE
        (58.5, "EN AZ 140 KHK'LI", 'İNTİHAR ETTİ'), (72.0, 'İNSANLAR KAÇIRILDI', '"NE DİRİLERİ VAR, NE ÖLÜLERİ"'),
        (98.5, 'EMNİYETTE İŞKENCE', 'BARO RAPORLARINDA'), (110.0, 'ÇOCUĞUNA PANTOLON ALAMADI', 'İNTİHAR ETTİ'), (118.5, 'COVID ÖLÜMLERİ', '"ÖRTBAS EDİLDİ"')]
 
-def main_frame(st):
+def main_frame(st, ov=None):
     im = BG.copy(); band(im); d = ImageDraw.Draw(im)
-    i = max(j for j, x in enumerate(TOP) if x[0] <= st + 1e-6); t0, a1, a2 = TOP[i]; k = ease((st - t0) * 3)
+    if ov: i, TT, t0, a1, a2 = ov
+    else: i = max(j for j, x in enumerate(TOP) if x[0] <= st + 1e-6); TT = TOP; t0, a1, a2 = TOP[i]
+    k = ease((st - t0) * 3)
     d.text((44, 220), 'KÜRSÜDEN SÖYLEDİKLERİ', font=CO(30), fill=(160, 150, 140))
-    d.text((W - 44, 220), f'{i + 1:02d} / {len(TOP)}', font=CO(30), fill=GOLD, anchor='ra')
-    for j in range(len(TOP)):
-        x0 = 44 + j * ((W - 88) // len(TOP)); d.rectangle([x0, 268, x0 + (W - 88) // len(TOP) - 8, 274], fill=RED if j <= i else (60, 60, 60))
+    d.text((W - 44, 220), f'{i + 1:02d} / {len(TT):02d}', font=CO(30), fill=GOLD, anchor='ra')
+    for j in range(len(TT)):
+        x0 = 44 + j * ((W - 88) // len(TT)); d.rectangle([x0, 268, x0 + (W - 88) // len(TT) - 8, 274], fill=RED if j <= i else (60, 60, 60))
     ctext(d, a1, 1030, AN(118 if len(a1) < 18 else 92), fade((255, 255, 255), k))
     if a2: ctext(d, a2, 1180, AN(104 if len(a2) < 20 else 76), fade(RED, k))
     video(im, st, 1.0 + 0.03 * min(1, (st - t0) / 10))
