@@ -55,13 +55,13 @@ L({ id: "A2-06", cv: 2, related: ["A1-23", "A1-13", "A2-08"], src: "Personalpron
   rev: [["recall", "Bana yardım edebilir misiniz?", "Können Sie mir helfen?"], ["recognition", "Üşüyorum.", "Mir ist kalt."], ["production", "Onlarla sinemaya gidiyorum.", "Ich gehe mit ihnen ins Kino."], ["contrast", "Beni görüyor. / Bana yardım ediyor.", "Er sieht mich. / Er hilft mir."]]
 });
 
-L({ id: "A2-07", cv: 2, related: ["A1-23", "A2-06", "A2-10"], src: "Dativ: Artikelwörter und Plural",
+L({ id: "A2-07", cv: 3, related: ["A1-23", "A2-06", "A2-10"], src: "Dativ: Artikelwörter und Plural",
   sub: ["dem / der / dem / den", "einem / einer / einem", "meinem / meiner / meinen", "çoğulda -n", "-s ve -n çoğullarında ek yok"],
   goals: ["Belirli, belirsiz ve iyelik artikelini Dativ'de çekimler.", "Dativ çoğulunda isme -n ekler (mit den Kindern) ve istisnaları bilir (den Autos, den Frauen).", "Dativ edatları ve fiillerinde artikeli doğru seçer."],
   rules: [
     ["Artikeller", "Eril ve nötr: dem / einem / meinem. Dişil: der / einer / meiner. Çoğul: den / – / meinen.", "-m (eril, nötr) · -r (dişil) · -n (çoğul)", "Dişil Dativ der, eril Nominativ der ile aynı görünür; bağlamdan ayırt edilir."],
     ["Çoğul -n", "Dativ çoğulda isim de -n alır: die Kinder → mit den Kindern, die Freunde → mit den Freunden.", "den + Nomen-n", "Çoğulu zaten -n ile (die Frauen) ya da -s ile (die Autos) bitenler ek almaz."],
-    ["Kelime türleri", "kein, dein, sein, ihr, unser, euer de aynı ekleri alır: keinem, ihrer, unseren.", "mit meinem Bruder · mit meiner Schwester · mit meinen Eltern", null]
+    ["Kelime türleri", "kein, dein, sein, ihr, unser, euer de aynı ekleri alır: keinem, ihrer, unseren.", "mit meinem Bruder · mit meiner Schwester · mit meinen Eltern", "euer ek alınca ortadaki e düşer: eurem, eurer, euren."]
   ],
   tables: [["Dativ", ["", "Eril", "Dişil", "Nötr", "Çoğul"], [["Belirli", "dem Mann", "der Frau", "dem Kind", "den Kindern"], ["Belirsiz", "einem Mann", "einer Frau", "einem Kind", "Kindern"], ["İyelik", "meinem Mann", "meiner Frau", "meinem Kind", "meinen Kindern"], ["Olumsuz", "keinem Mann", "keiner Frau", "keinem Kind", "keinen Kindern"]]]],
   ex: [
@@ -99,8 +99,8 @@ L({ id: "A2-07", cv: 2, related: ["A1-23", "A2-06", "A2-10"], src: "Dativ: Artik
     ord("Sıraya koy: Arkadaşlarına bir mesaj yazıyor.", ["er", "schreibt", "seinen", "Freunden", "eine", "Nachricht"], ["Er schreibt seinen Freunden eine Nachricht."], "Dativ çoğul + Akk."),
     fix("Ich spiele mit den Kinder.", ["Ich spiele mit den Kindern."], "Kindern."),
     fix("Ich wohne bei meine Eltern.", ["Ich wohne bei meinen Eltern."], "meinen."),
-    tr("Çoğula çevir.", "Ich spreche mit dem Kollegen.", ["Ich spreche mit den Kollegen."], "Kollegen zaten -n ile biter."),
-    tr("Çoğula çevir.", "Das Buch gehört dem Kind.", ["Das Buch gehört den Kindern."], "den Kindern."),
+    tr("Yalnız Dativ ismini çoğul yap.", "Ich spreche mit dem Kollegen.", ["Ich spreche mit den Kollegen."], "Kollegen zaten -n ile biter."),
+    tr("Yalnız Dativ ismini çoğul yap.", "Das Buch gehört dem Kind.", ["Das Buch gehört den Kindern."], "den Kindern."),
     tl("Bir arkadaşla Berlin'e gidiyorum.", ["Ich fahre mit einem Freund nach Berlin.", "Ich fahre mit einer Freundin nach Berlin."], "einem / einer.")
   ],
   prod: [
@@ -110,7 +110,7 @@ L({ id: "A2-07", cv: 2, related: ["A1-23", "A2-06", "A2-10"], src: "Dativ: Artik
   rev: [["recall", "Çocuklarla konuşuyorum.", "Ich spreche mit den Kindern."], ["recognition", "Anne ve babasının yanında yaşıyor.", "Er wohnt bei seinen Eltern."], ["production", "Kızıma para veriyorum.", "Ich gebe meiner Tochter Geld."], ["contrast", "Kardeşimi ziyaret ediyorum. / Kardeşime yardım ediyorum.", "Ich besuche meinen Bruder. / Ich helfe meinem Bruder."]]
 });
 
-L({ id: "A2-08", cv: 3, related: ["A2-06", "A2-07", "A2-27"], src: "Verben mit Dativ- und Akkusativobjekt",
+L({ id: "A2-08", cv: 4, related: ["A2-06", "A2-07", "A2-27"], src: "Verben mit Dativ- und Akkusativobjekt",
   sub: ["geben, schenken, zeigen, schicken, erklären, bringen", "kişi Dativ, şey Akkusativ", "iki isim: Dativ önce", "Akkusativ zamir: önce"],
   goals: ["İki nesneli fiillerde kişiyi Dativ'e, şeyi Akkusativ'e koyar.", "İki isim nesnede genellikle Dativ'i önce koyar (Ich gebe dem Kind den Ball).", "Akkusativ bir zamir olduğunda onu öne alır (Ich gebe ihn dem Kind / Ich gebe ihn ihm)."],
   rules: [
@@ -148,15 +148,15 @@ L({ id: "A2-08", cv: 3, related: ["A2-06", "A2-07", "A2-27"], src: "Verben mit D
     gap("Kannst du ___ das erklären? (ich)", "alıcı", ["mir"], "Dativ: mir.", { mich: "Alıcı Dativ'de: mir." }),
     gap("Ich schicke ___ Mutter ein Paket. (mein)", "alıcı, dişil", ["meiner"], "meiner."),
     gap("Das Buch? Ich gebe ___ dir morgen.", "das Buch → zamir", ["es"], "Akk. zamir: es."),
-    mc("Doğru sıra hangisi?", ["Ich gebe es dir.", "Ich gebe dir es.", "Ich es gebe dir."], 0, "Akkusativ zamir önce.", { 1: "İki zamirde Akkusativ önce gelir.", 2: "Fiil ikinci öğe." }),
-    mc("Doğru sıra hangisi?", ["Ich gebe ihn dem Kind.", "Ich gebe dem Kind ihn.", "Ich gebe ihm dem Kind."], 0, "Akk. zamir isimden önce."),
+    mc("Nötr (vurgusuz) sıra hangisi?", ["Ich gebe es dir.", "Ich gebe dir es.", "Ich es gebe dir."], 0, "Akkusativ zamir önce.", { 1: "İki zamirde Akkusativ önce gelir.", 2: "Fiil ikinci öğe." }),
+    mc("Nötr (vurgusuz) sıra hangisi?", ["Ich gebe ihn dem Kind.", "Ich gebe dem Kind ihn.", "Ich gebe ihm dem Kind."], 0, "Akk. zamir isimden önce."),
     ord("Sıraya koy: Misafirlere daireyi gösteriyor.", ["er", "zeigt", "den", "Gästen", "die", "Wohnung"], ["Er zeigt den Gästen die Wohnung."], "Dativ önce."),
     ord("Sıraya koy: Lütfen bana hesabı getirin.", ["bringen", "Sie", "mir", "bitte", "die", "Rechnung"], ["Bringen Sie mir bitte die Rechnung."], "mir + die Rechnung."),
     fix("Ich gebe dir es morgen.", ["Ich gebe es dir morgen."], "es dir."),
     fix("Ich gebe das Kind den Ball.", ["Ich gebe dem Kind den Ball."], "dem Kind."),
     tr("Akkusativ nesneyi zamirle değiştir.", "Ich gebe dem Kind den Ball.", ["Ich gebe ihn dem Kind."], "ihn önce."),
     tr("İki nesneyi de zamirle değiştir.", "Ich zeige meiner Schwester das Foto.", ["Ich zeige es ihr."], "es ihr."),
-    tl("Bisikletini bana ödünç verebilir misin?", ["Kannst du mir dein Fahrrad leihen?", "Kannst du mir dein Rad leihen?"], "mir + dein Fahrrad.")
+    tl("Bisikletini bana ödünç verebilir misin?", ["Kannst du mir dein Fahrrad leihen?", "Kannst du mir dein Rad leihen?", "Könntest du mir dein Fahrrad leihen?", "Leihst du mir dein Fahrrad?", "Kannst du mir dein Fahrrad ausleihen?"], "mir + dein Fahrrad.")
   ],
   prod: [
     ["writing", "Bir doğum günü için kime ne hediye ettiğini ve kimin sana ne verdiğini yaz (beş cümle).", "Zu meinem Geburtstag hat mir meine Frau eine Uhr geschenkt. Meine Kinder haben mir ein Bild gemalt. Ich habe den Gästen Kuchen gegeben. Meine Schwester hat mir ein Buch geschickt.", "Doğum günümde karım bana bir saat hediye etti. Çocuklarım bana bir resim yaptı. Misafirlere pasta verdim. Kız kardeşim bana bir kitap gönderdi.", ["Dativ + Akkusativ", "Sıra doğru", "Perfekt"]],
@@ -165,7 +165,7 @@ L({ id: "A2-08", cv: 3, related: ["A2-06", "A2-07", "A2-27"], src: "Verben mit D
   rev: [["recall", "Kitabı sana veriyorum.", "Ich gebe dir das Buch."], ["recognition", "Misafirlere daireyi gösteriyor.", "Er zeigt den Gästen die Wohnung."], ["production", "Kitap mı? Onu sana yarın veririm.", "Das Buch? Ich gebe es dir morgen."], ["contrast", "Topu ona veriyorum. / Onu çocuğa veriyorum.", "Ich gebe ihm den Ball. / Ich gebe ihn dem Kind."]]
 });
 
-L({ id: "A2-09", cv: 2, related: ["A1-12", "A2-10", "A2-14"], src: "Präpositionen mit Akkusativ",
+L({ id: "A2-09", cv: 3, related: ["A1-12", "A2-10", "A2-14"], src: "Präpositionen mit Akkusativ",
   sub: ["durch, für, gegen, ohne, um", "bis", "birleşme: fürs, ums, durchs", "zamirlerle: für dich, ohne mich"],
   goals: ["durch, für, gegen, ohne, um edatlarından sonra Akkusativ kullanır.", "Bu edatların temel anlamlarını bilir (için, -siz, -e karşı, içinden, etrafında / saat).", "bis'i zaman ve yer için kullanır (bis Montag, bis Köln)."],
   rules: [
@@ -204,7 +204,7 @@ L({ id: "A2-09", cv: 2, related: ["A1-12", "A2-10", "A2-14"], src: "Präposition
     gap("Ohne ___ gehe ich nicht. (du)", "zamir", ["dich"], "ohne + dich.", { dir: "ohne Akkusativ ister: dich." }),
     gap("Danke für ___ Hilfe! (dein)", "die Hilfe", ["deine"], "deine."),
     gap("Ich komme ___ sieben, vielleicht etwas später.", "yaklaşık saat", ["gegen"], "gegen: sularında.", { um: "um kesin saattir; burada yaklaşık: gegen." }),
-    mc("'Kahveyi şekersiz içiyorum.' hangisi?", ["Ich trinke Kaffee ohne Zucker.", "Ich trinke Kaffee mit keinem Zucker.", "Ich trinke Kaffee ohne den Zucker."], 0, "ohne + artikelsiz."),
+    mc("'Kahveyi şekersiz içiyorum.' hangisi?", ["Ich trinke Kaffee ohne Zucker.", "Ich trinke Kaffee mit keinem Zucker.", "Ich trinke Kaffee ohne keinen Zucker."], 0, "ohne + artikelsiz."),
     mc("'Masanın etrafında oturuyoruz.' hangisi?", ["Wir sitzen um den Tisch.", "Wir sitzen um dem Tisch.", "Wir sitzen um der Tisch."], 0, "um + Akkusativ."),
     ord("Sıraya koy: Tren Köln'e kadar gidiyor.", ["der", "Zug", "fährt", "bis", "Köln"], ["Der Zug fährt bis Köln."], "bis + şehir."),
     fix("Das ist für meinem Bruder.", ["Das ist für meinen Bruder."], "meinen."),
@@ -220,11 +220,11 @@ L({ id: "A2-09", cv: 2, related: ["A1-12", "A2-10", "A2-14"], src: "Präposition
   rev: [["recall", "Bu kardeşim için.", "Das ist für meinen Bruder."], ["recognition", "Parkın içinden geçiyoruz.", "Wir gehen durch den Park."], ["production", "Sensiz gitmem.", "Ohne dich gehe ich nicht."], ["contrast", "Sekizde gelirim. / Sekiz sularında gelirim.", "Ich komme um acht. / Ich komme gegen acht."]]
 });
 
-L({ id: "A2-10", cv: 3, related: ["A2-07", "A1-24", "A2-11"], src: "Präpositionen mit Dativ",
+L({ id: "A2-10", cv: 4, related: ["A2-07", "A1-24", "A2-11"], src: "Präpositionen mit Dativ",
   sub: ["aus, bei, mit, nach, seit, von, zu", "außer, gegenüber", "birleşmeler: beim, vom, zum, zur", "seit + Präsens"],
   goals: ["aus, außer, bei, mit, nach, seit, von, zu, gegenüber'den sonra Dativ kullanır.", "Birleşmeleri (beim, vom, zum, zur) doğru yazar.", "seit ile hâlâ süren durumu Präsens'te anlatır (Ich wohne seit zwei Jahren hier)."],
   rules: [
-    ["Dativ edatları", "aus (-den, içinden), außer (-den başka), bei (yanında, -de), mit (ile), nach (sonra; -e: şehir), seit (-den beri), von (-den; -in), zu (-e), gegenüber (karşısında).", "Präposition + Dativ", "Hafıza: aus-bei-mit-nach-seit-von-zu (+ außer, gegenüber)."],
+    ["Dativ edatları", "aus (-den, içinden), außer (-den başka), bei (yanında, -de), mit (ile), nach (sonra; -e: şehir), seit (-den beri), von (-den; -in), zu (-e), gegenüber (karşısında).", "Präposition + Dativ", "Hafıza: aus-bei-mit-nach-seit-von-zu (+ außer, gegenüber). gegenüber zamirden sonra gelir: mir gegenüber."],
     ["Birleşmeler", "bei dem → beim, von dem → vom, zu dem → zum, zu der → zur.", "beim Arzt · vom Bahnhof · zum Markt · zur Post", "Vurgu varsa birleşmez: Ich gehe zu dem Arzt, den du kennst."],
     ["seit", "seit bir başlangıç noktası ve o noktadan bu yana geçen süreyi bildirir. Bugün de süren durum için Almancada çoğu zaman Präsens kullanılır (Türkçe '-den beri … -yor'). seit zamanı kendisi belirlemez: o zamandan beri olmayan ya da biten olaylar geçmiş zamanla da anlatılır: Seit gestern habe ich nichts gegessen.", "Ich wohne seit 2020 in Köln.", "Türkçedeki '-dir' / '-den beri'. Hâlâ orada oturuyorsan Ich habe seit … gewohnt yanlış anlam verir; doğru: Ich wohne seit … ."]
   ],
@@ -264,7 +264,7 @@ L({ id: "A2-10", cv: 3, related: ["A2-07", "A1-24", "A2-11"], src: "Präposition
     ord("Sıraya koy: Yemekten sonra çay içiyoruz.", ["nach", "dem", "Essen", "trinken", "wir", "Tee"], ["Nach dem Essen trinken wir Tee.", "Wir trinken nach dem Essen Tee."], "nach + Dativ; fiil ikinci."),
     fix("Ich fahre mit den Bus.", ["Ich fahre mit dem Bus."], "dem."),
     fix("Ich gehe zu die Post.", ["Ich gehe zur Post."], "zur."),
-    tr("seit ile yaz: (2019'dan beri / hâlâ)", "Ich lerne Deutsch. (2019)", ["Ich lerne seit 2019 Deutsch."], "seit + Präsens."),
+    tr("seit ile yaz: (2019'dan beri / hâlâ)", "Ich lerne Deutsch. (2019)", ["Ich lerne seit 2019 Deutsch.", "Seit 2019 lerne ich Deutsch.", "Ich lerne Deutsch seit 2019."], "seit + Präsens."),
     tl("Bu babamın arabası.", ["Das ist das Auto von meinem Vater.", "Das ist das Auto meines Vaters.", "Das ist Vaters Auto."], "von + Dativ (Genitiv da doğru)."),
     tl("Bir haftadır yağmur yağıyor.", ["Seit einer Woche regnet es.", "Es regnet seit einer Woche."], "seit + einer.")
   ],

@@ -1,5 +1,5 @@
 // A2-01 … A2-05
-L({ id: "A2-01", cv: 2, related: ["A1-28", "A2-02", "A2-05"], src: "Partizip II",
+L({ id: "A2-01", cv: 3, related: ["A1-28", "A2-02", "A2-05"], src: "Partizip II",
   sub: ["düzenli: ge-…-t", "güçlü: ge-…-en (kök değişimi)", "karma: ge-…-t + kök değişimi", "ayrılabilen: ein-ge-kauft", "ge- yok: be-/ver-/er-… ve -ieren"],
   goals: ["Düzenli, güçlü ve karma fiillerin Partizip II'sini kurar.", "Ayrılabilen fiillerde -ge-'yi ön ek ile kök arasına koyar (eingekauft, angerufen).", "Ayrılmayan ön ekli ve -ieren ile biten fiillerde ge- kullanmaz (bezahlt, verstanden, telefoniert)."],
   rules: [
@@ -45,7 +45,7 @@ L({ id: "A2-01", cv: 2, related: ["A1-28", "A2-02", "A2-05"], src: "Partizip II"
     fix("Wir haben auf dich gewartt.", ["Wir haben auf dich gewartet."], "-t kökü: gewartet."),
     tr("Perfekt'e çevir.", "Er ruft seine Mutter an.", ["Er hat seine Mutter angerufen."], "an-ge-rufen."),
     tr("Perfekt'e çevir.", "Der Mechaniker repariert das Auto.", ["Der Mechaniker hat das Auto repariert."], "repariert."),
-    tl("Bunu bilmiyordum.", ["Das habe ich nicht gewusst.", "Ich habe das nicht gewusst."], "gewusst.")
+    tl("Bunu bilmiyordum.", ["Das habe ich nicht gewusst.", "Ich habe das nicht gewusst.", "Das wusste ich nicht.", "Ich wusste das nicht."], "gewusst.")
   ],
   prod: [
     ["writing", "Taşınma gününü anlat: en az altı farklı Partizip (eingepackt, getragen, bezahlt, aufgebaut, telefoniert …).", "Am Samstag sind wir umgezogen. Wir haben alles eingepackt und die Kisten getragen. Mein Bruder hat die Möbel aufgebaut. Ich habe den Umzugswagen bezahlt und mit dem Vermieter telefoniert.", "Cumartesi taşındık. Her şeyi paketledik ve kutuları taşıdık. Kardeşim mobilyaları kurdu. Ben nakliye aracını ödedim ve ev sahibiyle telefonda konuştum.", ["Altı Partizip doğru", "En az bir ayrılabilen ve bir ayrılmayan fiil", "haben / sein seçimi"]],
@@ -54,11 +54,11 @@ L({ id: "A2-01", cv: 2, related: ["A1-28", "A2-02", "A2-05"], src: "Partizip II"
   rev: [["recall", "Alışveriş yaptım.", "Ich habe eingekauft."], ["recognition", "Soruyu anlamadım.", "Ich habe die Frage nicht verstanden."], ["production", "Uzun süre telefonda konuştuk.", "Wir haben lange telefoniert."], ["contrast", "Kapıyı açtım. / Parayı aldım.", "Ich habe die Tür aufgemacht. / Ich habe das Geld bekommen."]]
 });
 
-L({ id: "A2-02", cv: 3, related: ["A2-01", "A1-28"], src: "Perfekt: Hilfsverbselektion",
+L({ id: "A2-02", cv: 4, related: ["A2-01", "A1-28"], src: "Perfekt: Hilfsverbselektion",
   sub: ["haben: geçişli fiiller ve çoğu fiil", "sein: yer değiştirme", "sein: durum değişimi", "sein, bleiben, werden, passieren", "aynı fiil iki yardımcıyla (fahren)"],
   goals: ["Geçişsiz yer değiştirme ve durum değişimi bildiren fiillerin çoğunda sein seçer.", "sein, bleiben, werden, passieren, begegnen'in sein aldığını bilir.", "fahren gibi fiillerde nesne varsa haben seçer (Ich habe das Auto gefahren)."],
   rules: [
-    ["Çoğu fiil haben", "Akkusativ nesne alan fiiller, dönüşlü fiiller ve çoğu diğer fiil haben ile kurulur.", "haben + Partizip II", "Dönüşlü fiiller her zaman haben: Ich habe mich gefreut."],
+    ["Çoğu fiil haben", "Akkusativ nesne alan fiillerin neredeyse hepsi, Akkusativ dönüşlü fiiller (sich freuen) ve çoğu diğer fiil haben ile kurulur.", "haben + Partizip II", "Akkusativ dönüşlü fiillerde haben: Ich habe mich gefreut. begegnen ise uns ile de sein alır: Wir sind uns begegnet (karşılaştık)."],
     ["sein: hareket ve değişim", "A'dan B'ye yer değiştirme (gehen, fahren, fliegen, kommen, laufen) ve durum değişimi (aufstehen, einschlafen, aufwachen, sterben, wachsen) bildiren geçişsiz fiiller çoğunlukla sein alır. Her hareket ya da değişim sein almaz: Wir haben zwei Stunden getanzt (yalnız etkinlik); Er hat sich verändert (dönüşlü: haben).", "sein + Partizip II", "Varış noktası söylenmese de yer değiştirme sein alır: Ich bin durch den Park gelaufen."],
     ["Özel durumlar", "sein, bleiben, werden, passieren, gelingen, begegnen de sein alır. fahren, fliegen gibi fiiller Akkusativ nesneyle haben alır.", "Ich bin gefahren. · Ich habe das Auto gefahren.", "Güneyde sitzen, stehen, liegen sein ile de kullanılır: Ich bin gesessen (bölgesel)."]
   ],
@@ -100,7 +100,7 @@ L({ id: "A2-02", cv: 3, related: ["A2-01", "A1-28"], src: "Perfekt: Hilfsverbsel
     fix("Was hat passiert?", ["Was ist passiert?"], "ist passiert."),
     tr("Perfekt'e çevir.", "Sie fliegt in die Türkei.", ["Sie ist in die Türkei geflogen."], "fliegen: sein."),
     tr("Perfekt'e çevir.", "Ich stehe um sechs auf.", ["Ich bin um sechs aufgestanden."], "aufstehen: sein."),
-    tl("Hiç Berlin'de bulundun mu?", ["Bist du schon mal in Berlin gewesen?", "Warst du schon mal in Berlin?", "Bist du schon einmal in Berlin gewesen?"], "sein → ist gewesen.")
+    tl("Hiç Berlin'de bulundun mu?", ["Bist du schon mal in Berlin gewesen?", "Warst du schon mal in Berlin?", "Bist du schon einmal in Berlin gewesen?", "Warst du schon einmal in Berlin?"], "sein → ist gewesen.")
   ],
   prod: [
     ["writing", "Son tatilini anlat: en az üç sein ve üç haben fiili.", "Im Sommer sind wir in die Türkei geflogen. Wir sind drei Wochen bei meinen Eltern geblieben. Wir haben viel gegessen und oft im Meer gebadet. Einmal sind wir nach Ephesus gefahren und haben die Ruinen besichtigt.", "Yazın Türkiye'ye uçtuk. Üç hafta annemlerde kaldık. Çok yedik ve sık sık denize girdik. Bir kez Efes'e gittik ve kalıntıları gezdik.", ["sein / haben seçimi doğru", "Partizip sonda", "En az altı fiil"]],
@@ -109,7 +109,7 @@ L({ id: "A2-02", cv: 3, related: ["A2-01", "A1-28"], src: "Perfekt: Hilfsverbsel
   rev: [["recall", "Vardık.", "Wir sind angekommen."], ["recognition", "Ne oldu?", "Was ist passiert?"], ["production", "İki hafta İzmir'de kaldık.", "Wir sind zwei Wochen in Izmir geblieben."], ["contrast", "Köln'e gittim. / Otobüsü sürdüm.", "Ich bin nach Köln gefahren. / Ich habe den Bus gefahren."]]
 });
 
-L({ id: "A2-03", cv: 3, related: ["A1-02", "A2-04"], src: "Präteritum: sein und haben",
+L({ id: "A2-03", cv: 4, related: ["A1-02", "A2-04"], src: "Präteritum: sein und haben",
   sub: ["war, warst, war, waren, wart, waren", "hatte, hattest, hatte …", "ich = er (eksiz)", "konuşmada da Präteritum"],
   goals: ["sein ve haben'in Präteritum biçimlerini bütün kişilerde kullanır.", "ich ve er/sie/es biçimlerinin aynı olduğunu bilir (ich war, er war).", "Konuşmada sein ve haben için çoğu zaman Präteritum'u tercih eder (Ich war krank yerine Ich bin krank gewesen nadir)."],
   rules: [
@@ -154,7 +154,7 @@ L({ id: "A2-03", cv: 3, related: ["A1-02", "A2-04"], src: "Präteritum: sein und
     fix("Er hattet Fieber.", ["Er hatte Fieber."], "hatte."),
     tr("Präteritum'a çevir.", "Das Wetter ist schön.", ["Das Wetter war schön."], "war."),
     tr("Präteritum'a çevir.", "Wir haben keine Zeit.", ["Wir hatten keine Zeit."], "hatten."),
-    tl("Az paraları vardı ama mutluydular.", ["Sie hatten wenig Geld, aber sie waren glücklich."], "hatten / waren.")
+    tl("Az paraları vardı ama mutluydular.", ["Sie hatten wenig Geld, aber sie waren glücklich.", "Sie hatten wenig Geld, waren aber glücklich.", "Sie hatten wenig Geld, aber waren glücklich."], "hatten / waren.")
   ],
   prod: [
     ["writing", "Çocukluğunu anlat: en az dört war / hatte cümlesi.", "Als Kind war ich oft draußen. Wir hatten einen großen Garten. Mein Vater hatte einen kleinen Laden. Die Schule war nicht weit, und ich hatte viele Freunde.", "Çocukken sık sık dışarıdaydım. Büyük bir bahçemiz vardı. Babamın küçük bir dükkânı vardı. Okul uzak değildi ve çok arkadaşım vardı.", ["war / hatte doğru çekim", "Dört cümle", "Fiil ikinci"]],
@@ -163,7 +163,7 @@ L({ id: "A2-03", cv: 3, related: ["A1-02", "A2-04"], src: "Präteritum: sein und
   rev: [["recall", "Dün izinliydim.", "Ich hatte gestern frei."], ["recognition", "Neredeydin?", "Wo warst du?"], ["production", "Tatildeydik.", "Wir waren im Urlaub."], ["contrast", "Yorgunum. / Yorgundum.", "Ich bin müde. / Ich war müde."]]
 });
 
-L({ id: "A2-04", cv: 3, related: ["A1-19", "A2-03"], src: "Präteritum der Modalverben",
+L({ id: "A2-04", cv: 4, related: ["A1-19", "A2-03"], src: "Präteritum der Modalverben",
   sub: ["musste, konnte, durfte, wollte, sollte, mochte", "Umlaut düşer", "ich = er", "konuşmada Präteritum"],
   goals: ["Modal fiillerin Präteritum biçimlerini kullanır; Umlaut'un düştüğünü bilir (können → konnte).", "Modal + mastar yapısını geçmişte kurar (Ich musste länger arbeiten).", "Konuşmada modallar için Präteritum'u tercih eder."],
   rules: [
@@ -176,7 +176,7 @@ L({ id: "A2-04", cv: 3, related: ["A1-19", "A2-03"], src: "Präteritum der Modal
     ["Ich musste länger arbeiten.", "Daha uzun çalışmak zorunda kaldım.", "musste + mastar."],
     ["Er konnte nicht kommen.", "Gelemedi.", "konnte."],
     ["Als Kind durfte ich nicht allein rausgehen.", "Çocukken yalnız dışarı çıkmama izin yoktu.", "durfte."],
-    ["Ich wollte dich anrufen.", "Seni aramak istedim.", "wollte (möchten yerine)."],
+    ["Ich wollte dich anrufen.", "Seni aramak istedim.", "wollte (möchte-'nin geçmişi yerine)."],
     ["Du solltest doch Brot kaufen!", "Hani ekmek alacaktın!", "sollte: verilen görev."],
     ["Früher mochte ich keinen Fisch.", "Eskiden balık sevmezdim.", "mochte."],
     ["Wir konnten den Weg nicht finden.", "Yolu bulamadık.", "konnten."],
@@ -208,7 +208,7 @@ L({ id: "A2-04", cv: 3, related: ["A1-19", "A2-03"], src: "Präteritum der Modal
     fix("Er musstet arbeiten.", ["Er musste arbeiten."], "musste."),
     tr("Präteritum'a çevir.", "Ich muss zum Arzt gehen.", ["Ich musste zum Arzt gehen."], "musste."),
     tr("Präteritum'a çevir.", "Wir dürfen hier nicht parken.", ["Wir durften hier nicht parken."], "durften."),
-    tl("Hani ekmek alacaktın!", ["Du solltest doch Brot kaufen!"], "sollte.")
+    tl("Hani ekmek alacaktın!", ["Du solltest doch Brot kaufen!"], "sollte: verilen görev.", null, "Almancaya çevir (sollen ile: bu iş sana verilmişti).")
   ],
   prod: [
     ["writing", "Zor bir günü anlat: neler yapmak zorunda kaldın, neleri yapamadın, ne yapmak istiyordun?", "Gestern war ein schwerer Tag. Ich musste früh aufstehen, weil ich einen Termin hatte. Ich konnte nicht frühstücken. Am Abend wollte ich ins Kino gehen, aber ich musste noch arbeiten.", "Dün zor bir gündü. Erken kalkmak zorunda kaldım çünkü randevum vardı. Kahvaltı yapamadım. Akşam sinemaya gitmek istiyordum ama hâlâ çalışmam gerekiyordu.", ["musste / konnte / wollte doğru", "Mastar sonda", "Dört cümle"]],
@@ -217,11 +217,11 @@ L({ id: "A2-04", cv: 3, related: ["A1-19", "A2-03"], src: "Präteritum der Modal
   rev: [["recall", "Daha uzun çalışmak zorunda kaldım.", "Ich musste länger arbeiten."], ["recognition", "Gelemedi.", "Er konnte nicht kommen."], ["production", "Seni aramak istedim.", "Ich wollte dich anrufen."], ["contrast", "Bir kahve istiyorum. / Bir kahve istedim.", "Ich möchte einen Kaffee. / Ich wollte einen Kaffee."]]
 });
 
-L({ id: "A2-05", cv: 3, related: ["A1-20", "A2-01"], src: "Untrennbare Verben (Präfixverben)",
+L({ id: "A2-05", cv: 4, related: ["A1-20", "A2-01"], src: "Untrennbare Verben (Präfixverben)",
   sub: ["be-, emp-, ent-, er-, ge-, miss-, ver-, zer-", "ön ek ayrılmaz", "vurgu kökte", "Partizip'te ge- yok"],
   goals: ["Ayrılmayan ön ekleri tanır ve bu fiillerde ön eki ayırmaz.", "Bu fiillerin Partizip II'sini ge- olmadan kurar (vergessen, bekommen, erzählt).", "Ayrılabilen ve ayrılmayan ön ekli fiilleri cümlede karşılaştırır."],
   rules: [
-    ["Ön ekler", "be-, emp-, ent-, er-, ge-, miss-, ver-, zer- fiilden ayrılmaz. Vurgu kökte: beSUchen, verSTEhen.", "Ich verstehe dich. · Ich bekomme ein Paket.", "Ön ek fiilin anlamını değiştirir: kommen → bekommen (almak), stehen → verstehen (anlamak)."],
+    ["Ön ekler", "be-, emp-, ent-, er-, ge-, miss-, ver-, zer- fiilden ayrılmaz. Vurgu genellikle köktedir: beSUchen, verSTEhen (istisna: MISSverstehen).", "Ich verstehe dich. · Ich bekomme ein Paket.", "Ön ek fiilin anlamını değiştirir: kommen → bekommen (almak), stehen → verstehen (anlamak)."],
     ["Partizip II", "Ayrılmayan ön ekli fiillerde ge- yoktur: besucht, vergessen, erzählt, empfohlen, entschieden.", "be-sucht (ge-besucht değil)", null],
     ["Sahte arkadaş", "bekommen 'almak, elde etmek' demektir, İngilizce become değil. 'olmak' werden'dir.", "Ich bekomme ein Geschenk. (Hediye alıyorum.)", "Bazı ön ekler (über-, unter-, um-, durch-) anlama göre hem ayrılan hem ayrılmayan olabilir: Er übersetzt den Text (çeviriyor; Partizip: übersetzt) / Der Fährmann setzt uns über (karşıya geçiriyor; übergesetzt). Benzer: Er fährt das Schild um (UMfahren: devirmek; umgefahren) / Er umfährt den Stau (umFAHren: etrafından dolaşmak; umfahren). Vurgu ön ekteyse ayrılır ve ge- alır; kökteyse ayrılmaz ve ge- almaz."]
   ],
@@ -262,7 +262,7 @@ L({ id: "A2-05", cv: 3, related: ["A1-20", "A2-01"], src: "Untrennbare Verben (P
     fix("Ich bekomme Lehrer.", ["Ich werde Lehrer."], "olmak: werden."),
     tr("Perfekt'e çevir.", "Wir bezahlen das Essen.", ["Wir haben das Essen bezahlt."], "bezahlt."),
     tr("Perfekt'e çevir.", "Ich verstehe das Wort nicht.", ["Ich habe das Wort nicht verstanden."], "verstanden."),
-    tl("Affedersiniz, istasyon nerede?", ["Entschuldigen Sie, wo ist der Bahnhof?", "Entschuldigung, wo ist der Bahnhof?"], "entschuldigen.")
+    tl("Affedersiniz, istasyon nerede?", ["Entschuldigen Sie, wo ist der Bahnhof?", "Entschuldigung, wo ist der Bahnhof?", "Entschuldigen Sie bitte, wo ist der Bahnhof?"], "entschuldigen.")
   ],
   prod: [
     ["writing", "Geçen haftayı anlat: dört ayrılmayan fiil (besuchen, bekommen, vergessen, erzählen …) Perfekt'te.", "Letzte Woche habe ich meine Tante besucht. Sie hat mir viel von früher erzählt. Ich habe ein schönes Geschenk bekommen. Leider habe ich meinen Schirm bei ihr vergessen.", "Geçen hafta teyzemi ziyaret ettim. Bana eskilerden çok şey anlattı. Güzel bir hediye aldım. Maalesef şemsiyemi onda unuttum.", ["ge- yok", "Ön ek ayrılmamış", "Dört fiil"]],

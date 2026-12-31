@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 3,
+  "contentVersion": 4,
   "prerequisiteIds": [
     "A1-25",
     "A2-10"
@@ -45,7 +45,7 @@
     },
     {
       "titleTr": "schon / noch / erst",
-      "explanationTr": "schon: zaten, şimdiden (beklenenden erken/çok). noch: hâlâ, daha. erst: ancak, daha yeni (beklenenden geç/az). noch nicht: henüz değil. nicht mehr: artık değil.",
+      "explanationTr": "schon: zaten, şimdiden (olay beklenenden erken, miktar beklenenden çok). noch: hâlâ, daha. erst: ancak, daha yeni (olay beklenenden geç, miktar beklenenden az). noch nicht: henüz değil. nicht mehr: artık değil.",
       "formula": "schon fertig · noch nicht fertig · erst um zehn",
       "noteTr": "erst 'ilk önce' anlamında da kullanılır: Erst essen wir, dann gehen wir."
     }
@@ -176,7 +176,7 @@
           "tr": "Saat daha on (vakit var)."
         }
       ],
-      "explanationTr": "schon: beklenenden erken/çok; erst: beklenenden geç/az."
+      "explanationTr": "Şu anki saatte schon: saat sandığından ileri; erst: saat sandığından geri. Bir olayın saatinde: Er kommt schon um zehn (erken) / Er kommt erst um zehn (geç)."
     },
     {
       "titleTr": "noch nicht / nicht mehr",
@@ -298,7 +298,9 @@
       "stemDe": "Mein Sohn schläft ___.",
       "hintTr": "hâlâ",
       "acceptedAnswers": [
-        "noch"
+        "noch",
+        "immer noch",
+        "noch immer"
       ],
       "explanationTr": "noch."
     },
@@ -395,7 +397,9 @@
       "promptTr": "seit ile yeniden yaz (hâlâ çalışıyor).",
       "sourceDe": "Er hat vor drei Monaten hier angefangen.",
       "acceptedAnswers": [
-        "Er arbeitet seit drei Monaten hier."
+        "Er arbeitet seit drei Monaten hier.",
+        "Seit drei Monaten arbeitet er hier.",
+        "Er arbeitet hier seit drei Monaten."
       ],
       "explanationTr": "seit + Präsens."
     },
@@ -407,7 +411,11 @@
       "acceptedAnswers": [
         "Der Laden ist bis 20 Uhr geöffnet.",
         "Der Laden ist bis 20 Uhr offen.",
-        "Das Geschäft ist bis 20 Uhr geöffnet."
+        "Das Geschäft ist bis 20 Uhr geöffnet.",
+        "Das Geschäft ist bis 20 Uhr offen.",
+        "Der Laden hat bis 20 Uhr geöffnet.",
+        "Der Laden hat bis 20 Uhr offen.",
+        "Das Geschäft hat bis 20 Uhr geöffnet."
       ],
       "explanationTr": "bis."
     }

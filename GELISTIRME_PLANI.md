@@ -262,7 +262,15 @@ for f in tests/*.test.js; do node "$f" > /tmp/t.log 2>&1 && tail -1 /tmp/t.log |
 
 ## v165 — A1 Tekrarı ve gramer düzeltme turu 2
 
-- **A1 Tekrarı** (Gramer bölümünde): kullanıcının yüklediği "Almanca A1 Alıştırma Kitapçığı"ndan 51 konu, 1.020 soru (`a1tekrarveri.js`, `a1tekrar.js`). Kitapçıkta hazırlayan ve kullanım hakkı bilgisi yok.
+- **A1 Tekrarı** (Gramer bölümünde): kullanıcının yüklediği "Almanca A1 Alıştırma Kitapçığı"ndan 51 konu, 1.020 soru (`a1tekrarveri.js`, `a1tekrar.js`). Kitapçıkta hazırlayan ve kullanım hakkı bilgisi yazmıyor; kullanım hakkının kendisinde olduğunu uygulama sahibi bildirdi (2026-12-31).
 - Kitapçıktan farklar: 12 sorunun cümlesi değişti (22-A5 "im Bus einsteigen" → "in den Bus"; 23-B'deki 10 cümle "Ich brauche ein Kind" yerine "Ich sehe …"; 27-A10 "bei dem Fenster" → "von dem Haus"), 4 soruya ipucu eklendi (4-B5, 8-B5, 20-B4, 46-A2), 2 Türkçe karşılık açıldı (34-A7, 36-A3); 22, 23, 40 ve 43. konunun kural notu tamamlandı; birden çok doğru cevabı olan sorulara ek cevaplar eklendi.
 - Gramer düzeltme turu 2: 12 tam ders ve 2 kısa ders. Rapor: `gramer-katalog/RAPOR_DUZELTME_2.md`.
 - Öğretmen ya da dil uzmanı incelemesi yapılmadı.
+
+## v166 — A2 gramer dersleri satır satır okundu
+
+- Önceki turda okunmamış 26 A2 dersi baştan sona okundu; 23 ders düzeltildi (A2-06, A2-15 ve A2-18'de değişiklik gerekmedi; A2-11 ve A2-21 önceki turda okunmuştu).
+- Kural ve açıklama: "dönüşlü fiiller her zaman haben" kuralı (Wir sind uns begegnet), saatle schon/erst, ein'in cinsiyeti göstermediği hâller, miss- vurgusu, euer → eurem, mir gegenüber, sondaki "bitte"; "warum du so spät bist" → "kommst".
+- Belirsiz sorular: A2-04, 07, 08, 09, 17, 22, 25 ve 28'de yönerge, ipucu ya da seçenek netleştirildi.
+- 30 soruya 48 ek doğru cevap eklendi.
+- Soru ve kayıt kimlikleri değişmedi. Öğretmen ya da dil uzmanı incelemesi yapılmadı; dersler `draft` durumunda.

@@ -2,8 +2,8 @@
  "meta": {
   "dosya": "Satzheft_Gramer_Denetim_Dosyasi.json",
   "uygulama": "Satzheft",
-  "uygulama_surumu": "v165",
-  "olusturma_tarihi": "2026-12-30",
+  "uygulama_surumu": "v166",
+  "olusturma_tarihi": "2026-12-31",
   "kodlama": "UTF-8",
   "uretici": "node tools/gramer_denetim_olustur.js",
   "inceleme_durumu": "İnsan incelemesi yapılmadı (reviewStatus.human: none).",
@@ -26739,7 +26739,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 2,
+     "contentVersion": 3,
      "prerequisiteIds": [
       "A1-28",
       "A1-20"
@@ -27246,7 +27246,9 @@
        "sourceTr": "Bunu bilmiyordum.",
        "acceptedAnswers": [
         "Das habe ich nicht gewusst.",
-        "Ich habe das nicht gewusst."
+        "Ich habe das nicht gewusst.",
+        "Das wusste ich nicht.",
+        "Ich wusste das nicht."
        ],
        "explanationTr": "gewusst.",
        "_denetim_kimligi": "A2-01-Q13",
@@ -27657,7 +27659,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 3,
+     "contentVersion": 4,
      "prerequisiteIds": [
       "A2-01",
       "A1-02"
@@ -27681,9 +27683,9 @@
      "rules": [
       {
        "titleTr": "Çoğu fiil haben",
-       "explanationTr": "Akkusativ nesne alan fiiller, dönüşlü fiiller ve çoğu diğer fiil haben ile kurulur.",
+       "explanationTr": "Akkusativ nesne alan fiillerin neredeyse hepsi, Akkusativ dönüşlü fiiller (sich freuen) ve çoğu diğer fiil haben ile kurulur.",
        "formula": "haben + Partizip II",
-       "noteTr": "Dönüşlü fiiller her zaman haben: Ich habe mich gefreut.",
+       "noteTr": "Akkusativ dönüşlü fiillerde haben: Ich habe mich gefreut. begegnen ise uns ile de sein alır: Wir sind uns begegnet (karşılaştık).",
        "_denetim_kimligi": "A2-02-KR01",
        "_kaynak_yolu": "/rules/0"
       },
@@ -28160,7 +28162,8 @@
        "acceptedAnswers": [
         "Bist du schon mal in Berlin gewesen?",
         "Warst du schon mal in Berlin?",
-        "Bist du schon einmal in Berlin gewesen?"
+        "Bist du schon einmal in Berlin gewesen?",
+        "Warst du schon einmal in Berlin?"
        ],
        "explanationTr": "sein → ist gewesen.",
        "_denetim_kimligi": "A2-02-Q13",
@@ -29476,7 +29479,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 3,
+     "contentVersion": 4,
      "prerequisiteIds": [
       "A1-02",
       "A1-28"
@@ -29965,7 +29968,9 @@
        "promptTr": "Almancaya çevir.",
        "sourceTr": "Az paraları vardı ama mutluydular.",
        "acceptedAnswers": [
-        "Sie hatten wenig Geld, aber sie waren glücklich."
+        "Sie hatten wenig Geld, aber sie waren glücklich.",
+        "Sie hatten wenig Geld, waren aber glücklich.",
+        "Sie hatten wenig Geld, aber waren glücklich."
        ],
        "explanationTr": "hatten / waren.",
        "_denetim_kimligi": "A2-03-Q13",
@@ -30828,7 +30833,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 3,
+     "contentVersion": 4,
      "prerequisiteIds": [
       "A1-19",
       "A2-03"
@@ -30969,7 +30974,7 @@
       {
        "de": "Ich wollte dich anrufen.",
        "tr": "Seni aramak istedim.",
-       "analysisTr": "wollte (möchten yerine).",
+       "analysisTr": "wollte (möchte-'nin geçmişi yerine).",
        "_denetim_kimligi": "A2-04-EX04",
        "_kaynak_yolu": "/examples/3",
        "_tekrar": [
@@ -31332,12 +31337,12 @@
       {
        "id": "A2-04-Q13",
        "type": "translation",
-       "promptTr": "Almancaya çevir.",
+       "promptTr": "Almancaya çevir (sollen ile: bu iş sana verilmişti).",
        "sourceTr": "Hani ekmek alacaktın!",
        "acceptedAnswers": [
         "Du solltest doch Brot kaufen!"
        ],
-       "explanationTr": "sollte.",
+       "explanationTr": "sollte: verilen görev.",
        "_denetim_kimligi": "A2-04-Q13",
        "_kaynak_yolu": "/practice/12"
       }
@@ -31521,7 +31526,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 3,
+     "contentVersion": 4,
      "prerequisiteIds": [
       "A1-20",
       "A2-01"
@@ -31544,7 +31549,7 @@
      "rules": [
       {
        "titleTr": "Ön ekler",
-       "explanationTr": "be-, emp-, ent-, er-, ge-, miss-, ver-, zer- fiilden ayrılmaz. Vurgu kökte: beSUchen, verSTEhen.",
+       "explanationTr": "be-, emp-, ent-, er-, ge-, miss-, ver-, zer- fiilden ayrılmaz. Vurgu genellikle köktedir: beSUchen, verSTEhen (istisna: MISSverstehen).",
        "formula": "Ich verstehe dich. · Ich bekomme ein Paket.",
        "noteTr": "Ön ek fiilin anlamını değiştirir: kommen → bekommen (almak), stehen → verstehen (anlamak).",
        "_denetim_kimligi": "A2-05-KR01",
@@ -32033,7 +32038,8 @@
        "sourceTr": "Affedersiniz, istasyon nerede?",
        "acceptedAnswers": [
         "Entschuldigen Sie, wo ist der Bahnhof?",
-        "Entschuldigung, wo ist der Bahnhof?"
+        "Entschuldigung, wo ist der Bahnhof?",
+        "Entschuldigen Sie bitte, wo ist der Bahnhof?"
        ],
        "explanationTr": "entschuldigen.",
        "_denetim_kimligi": "A2-05-Q13",
@@ -33198,7 +33204,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 2,
+     "contentVersion": 3,
      "prerequisiteIds": [
       "A1-23",
       "A1-10",
@@ -33242,6 +33248,7 @@
        "titleTr": "Kelime türleri",
        "explanationTr": "kein, dein, sein, ihr, unser, euer de aynı ekleri alır: keinem, ihrer, unseren.",
        "formula": "mit meinem Bruder · mit meiner Schwester · mit meinen Eltern",
+       "noteTr": "euer ek alınca ortadaki e düşer: eurem, eurer, euren.",
        "_denetim_kimligi": "A2-07-KR03",
        "_kaynak_yolu": "/rules/2"
       }
@@ -33658,7 +33665,7 @@
       {
        "id": "A2-07-Q11",
        "type": "transform",
-       "promptTr": "Çoğula çevir.",
+       "promptTr": "Yalnız Dativ ismini çoğul yap.",
        "sourceDe": "Ich spreche mit dem Kollegen.",
        "acceptedAnswers": [
         "Ich spreche mit den Kollegen."
@@ -33670,7 +33677,7 @@
       {
        "id": "A2-07-Q12",
        "type": "transform",
-       "promptTr": "Çoğula çevir.",
+       "promptTr": "Yalnız Dativ ismini çoğul yap.",
        "sourceDe": "Das Buch gehört dem Kind.",
        "acceptedAnswers": [
         "Das Buch gehört den Kindern."
@@ -33895,7 +33902,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 3,
+     "contentVersion": 4,
      "prerequisiteIds": [
       "A1-12",
       "A2-06"
@@ -34226,7 +34233,7 @@
       {
        "id": "A2-08-Q05",
        "type": "multiple_choice",
-       "promptTr": "Doğru sıra hangisi?",
+       "promptTr": "Nötr (vurgusuz) sıra hangisi?",
        "options": [
         {
          "id": "a",
@@ -34255,7 +34262,7 @@
       {
        "id": "A2-08-Q06",
        "type": "multiple_choice",
-       "promptTr": "Doğru sıra hangisi?",
+       "promptTr": "Nötr (vurgusuz) sıra hangisi?",
        "options": [
         {
          "id": "a",
@@ -34377,7 +34384,10 @@
        "sourceTr": "Bisikletini bana ödünç verebilir misin?",
        "acceptedAnswers": [
         "Kannst du mir dein Fahrrad leihen?",
-        "Kannst du mir dein Rad leihen?"
+        "Kannst du mir dein Rad leihen?",
+        "Könntest du mir dein Fahrrad leihen?",
+        "Leihst du mir dein Fahrrad?",
+        "Kannst du mir dein Fahrrad ausleihen?"
        ],
        "explanationTr": "mir + dein Fahrrad.",
        "_denetim_kimligi": "A2-08-Q13",
@@ -34585,7 +34595,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 2,
+     "contentVersion": 3,
      "prerequisiteIds": [
       "A1-12"
      ],
@@ -34956,7 +34966,7 @@
         },
         {
          "id": "c",
-         "text": "Ich trinke Kaffee ohne den Zucker."
+         "text": "Ich trinke Kaffee ohne keinen Zucker."
         }
        ],
        "correctOptionIds": [
@@ -35432,7 +35442,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 3,
+     "contentVersion": 4,
      "prerequisiteIds": [
       "A2-07",
       "A1-24"
@@ -35458,7 +35468,7 @@
        "titleTr": "Dativ edatları",
        "explanationTr": "aus (-den, içinden), außer (-den başka), bei (yanında, -de), mit (ile), nach (sonra; -e: şehir), seit (-den beri), von (-den; -in), zu (-e), gegenüber (karşısında).",
        "formula": "Präposition + Dativ",
-       "noteTr": "Hafıza: aus-bei-mit-nach-seit-von-zu (+ außer, gegenüber).",
+       "noteTr": "Hafıza: aus-bei-mit-nach-seit-von-zu (+ außer, gegenüber). gegenüber zamirden sonra gelir: mir gegenüber.",
        "_denetim_kimligi": "A2-10-KR01",
        "_kaynak_yolu": "/rules/0"
       },
@@ -35917,7 +35927,9 @@
        "promptTr": "seit ile yaz: (2019'dan beri / hâlâ)",
        "sourceDe": "Ich lerne Deutsch. (2019)",
        "acceptedAnswers": [
-        "Ich lerne seit 2019 Deutsch."
+        "Ich lerne seit 2019 Deutsch.",
+        "Seit 2019 lerne ich Deutsch.",
+        "Ich lerne Deutsch seit 2019."
        ],
        "explanationTr": "seit + Präsens.",
        "_denetim_kimligi": "A2-10-Q11",
@@ -37481,7 +37493,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 3,
+     "contentVersion": 4,
      "prerequisiteIds": [
       "A1-25",
       "A2-10"
@@ -37521,7 +37533,7 @@
       },
       {
        "titleTr": "schon / noch / erst",
-       "explanationTr": "schon: zaten, şimdiden (beklenenden erken/çok). noch: hâlâ, daha. erst: ancak, daha yeni (beklenenden geç/az). noch nicht: henüz değil. nicht mehr: artık değil.",
+       "explanationTr": "schon: zaten, şimdiden (olay beklenenden erken, miktar beklenenden çok). noch: hâlâ, daha. erst: ancak, daha yeni (olay beklenenden geç, miktar beklenenden az). noch nicht: henüz değil. nicht mehr: artık değil.",
        "formula": "schon fertig · noch nicht fertig · erst um zehn",
        "noteTr": "erst 'ilk önce' anlamında da kullanılır: Erst essen wir, dann gehen wir.",
        "_denetim_kimligi": "A2-12-KR03",
@@ -37711,7 +37723,7 @@
          "_kaynak_yolu": "/contrasts/1/items/1"
         }
        ],
-       "explanationTr": "schon: beklenenden erken/çok; erst: beklenenden geç/az.",
+       "explanationTr": "Şu anki saatte schon: saat sandığından ileri; erst: saat sandığından geri. Bir olayın saatinde: Er kommt schon um zehn (erken) / Er kommt erst um zehn (geç).",
        "_denetim_kimligi": "A2-12-CT02",
        "_kaynak_yolu": "/contrasts/1"
       },
@@ -37876,7 +37888,9 @@
        "stemDe": "Mein Sohn schläft ___.",
        "hintTr": "hâlâ",
        "acceptedAnswers": [
-        "noch"
+        "noch",
+        "immer noch",
+        "noch immer"
        ],
        "explanationTr": "noch.",
        "_denetim_kimligi": "A2-12-Q06",
@@ -37991,7 +38005,9 @@
        "promptTr": "seit ile yeniden yaz (hâlâ çalışıyor).",
        "sourceDe": "Er hat vor drei Monaten hier angefangen.",
        "acceptedAnswers": [
-        "Er arbeitet seit drei Monaten hier."
+        "Er arbeitet seit drei Monaten hier.",
+        "Seit drei Monaten arbeitet er hier.",
+        "Er arbeitet hier seit drei Monaten."
        ],
        "explanationTr": "seit + Präsens.",
        "_denetim_kimligi": "A2-12-Q12",
@@ -38005,7 +38021,11 @@
        "acceptedAnswers": [
         "Der Laden ist bis 20 Uhr geöffnet.",
         "Der Laden ist bis 20 Uhr offen.",
-        "Das Geschäft ist bis 20 Uhr geöffnet."
+        "Das Geschäft ist bis 20 Uhr geöffnet.",
+        "Das Geschäft ist bis 20 Uhr offen.",
+        "Der Laden hat bis 20 Uhr geöffnet.",
+        "Der Laden hat bis 20 Uhr offen.",
+        "Das Geschäft hat bis 20 Uhr geöffnet."
        ],
        "explanationTr": "bis.",
        "_denetim_kimligi": "A2-12-Q13",
@@ -38429,7 +38449,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 3,
+     "contentVersion": 4,
      "prerequisiteIds": [
       "A1-13",
       "A2-06"
@@ -38472,7 +38492,7 @@
        "titleTr": "Dativ dönüşlü",
        "explanationTr": "Sık kalıp: cümlede başka bir Akkusativ nesne varsa dönüşlü zamir çoğunlukla Dativ olur: ich → mir, du → dir; diğerleri aynı. Ama asıl belirleyici fiilin yapısıdır: Ich vertraue mir (tek nesne, yine Dativ); Ich stelle mich vor (kendimi tanıtıyorum) / Ich stelle mir etwas vor (bir şeyi hayal ediyorum).",
        "formula": "Ich wasche mir die Hände. · Du putzt dir die Zähne.",
-       "noteTr": "Perfekt hep haben: Ich habe mich gefreut.",
+       "noteTr": "Perfekt haben ile kurulur: Ich habe mich gefreut.",
        "_denetim_kimligi": "A2-13-KR03",
        "_kaynak_yolu": "/rules/2"
       }
@@ -39429,7 +39449,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "intro",
      "status": "draft",
-     "contentVersion": 2,
+     "contentVersion": 3,
      "prerequisiteIds": [
       "A2-09",
       "A2-10",
@@ -39965,7 +39985,10 @@
        "sourceTr": "Şefle konuşmam lazım.",
        "acceptedAnswers": [
         "Ich muss mit dem Chef sprechen.",
-        "Ich muss mit der Chefin sprechen."
+        "Ich muss mit der Chefin sprechen.",
+        "Ich muss mit meinem Chef sprechen.",
+        "Ich muss mit meiner Chefin sprechen.",
+        "Ich muss mit dem Chef reden."
        ],
        "explanationTr": "mit + Dat.",
        "_denetim_kimligi": "A2-14-Q13",
@@ -42003,7 +42026,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 3,
+     "contentVersion": 4,
      "prerequisiteIds": [
       "A2-15",
       "A1-14"
@@ -42028,7 +42051,7 @@
      "rules": [
       {
        "titleTr": "Mantık",
-       "explanationTr": "ein eril ve nötrde hâli göstermez; bu yüzden sıfat görevi üstlenir: ein roter Mantel (der → -er), ein rotes Hemd (das → -es).",
+       "explanationTr": "ein, eril Nominativ'de ve nötr Nominativ/Akkusativ'de ek almaz, cinsiyeti göstermez; bu yüzden sıfat görevi üstlenir: ein roter Mantel (der → -er), ein rotes Hemd (das → -es).",
        "formula": "ein + Adj-er (m) · ein + Adj-es (n)",
        "noteTr": "der → -er, das → -es: artikelin son harfi sıfata geçer.",
        "_denetim_kimligi": "A2-16-KR01",
@@ -43269,7 +43292,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 2,
+     "contentVersion": 3,
      "prerequisiteIds": [
       "A1-18"
      ],
@@ -43736,7 +43759,7 @@
       {
        "id": "A2-17-Q11",
        "type": "transform",
-       "promptTr": "Olumsuz eşitlikle yaz (nicht so … wie).",
+       "promptTr": "Olumsuz eşitlikle yaz (nicht so teuer wie).",
        "sourceDe": "Das Hotel ist billiger als das andere.",
        "acceptedAnswers": [
         "Das Hotel ist nicht so teuer wie das andere."
@@ -43765,7 +43788,9 @@
        "sourceTr": "Babası kadar uzun.",
        "acceptedAnswers": [
         "Er ist genauso groß wie sein Vater.",
-        "Er ist so groß wie sein Vater."
+        "Er ist so groß wie sein Vater.",
+        "Sie ist genauso groß wie ihr Vater.",
+        "Sie ist so groß wie ihr Vater."
        ],
        "explanationTr": "so / genauso … wie.",
        "_denetim_kimligi": "A2-17-Q13",
@@ -45353,7 +45378,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 3,
+     "contentVersion": 4,
      "prerequisiteIds": [
       "A1-12",
       "A2-07"
@@ -45848,7 +45873,8 @@
        "sourceTr": "Hangisini alıyorsun? – Bunu. (der Pullover)",
        "acceptedAnswers": [
         "Welchen nimmst du? – Diesen hier.",
-        "Welchen nimmst du? – Diesen."
+        "Welchen nimmst du? – Diesen.",
+        "Welchen nimmst du? – Den hier."
        ],
        "explanationTr": "Zamir: welchen / diesen.",
        "_denetim_kimligi": "A2-19-Q13",
@@ -46107,7 +46133,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 2,
+     "contentVersion": 3,
      "prerequisiteIds": [
       "A1-15",
       "A1-13"
@@ -46606,7 +46632,8 @@
        "sourceTr": "Kalemi olan var mı?",
        "acceptedAnswers": [
         "Hat jemand einen Stift?",
-        "Hat jemand einen Kuli?"
+        "Hat jemand einen Kuli?",
+        "Hat jemand einen Kugelschreiber?"
        ],
        "explanationTr": "jemand.",
        "_denetim_kimligi": "A2-20-Q12",
@@ -46619,7 +46646,8 @@
        "sourceTr": "Birçok kişi cumartesi de çalışıyor.",
        "acceptedAnswers": [
         "Viele Leute arbeiten auch am Samstag.",
-        "Viele arbeiten auch am Samstag."
+        "Viele arbeiten auch am Samstag.",
+        "Viele Leute arbeiten auch samstags."
        ],
        "explanationTr": "viele + çoğul.",
        "_denetim_kimligi": "A2-20-Q13",
@@ -48445,7 +48473,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 3,
+     "contentVersion": 4,
      "prerequisiteIds": [
       "A2-21"
      ],
@@ -48928,7 +48956,7 @@
        "id": "A2-22-Q13",
        "type": "translation",
        "promptTr": "Almancaya çevir.",
-       "sourceTr": "Vakti olmadığını söylüyor. (o, kadın)",
+       "sourceTr": "Vakti olmadığını söylüyor. (o, kadın; dass ile)",
        "acceptedAnswers": [
         "Sie sagt, dass sie keine Zeit hat."
        ],
@@ -51050,7 +51078,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 2,
+     "contentVersion": 3,
      "prerequisiteIds": [
       "A2-21"
      ],
@@ -51442,7 +51470,8 @@
        "promptTr": "wenn ile birleştir (wenn başta).",
        "sourceDe": "Du brauchst Hilfe. Sag Bescheid.",
        "acceptedAnswers": [
-        "Wenn du Hilfe brauchst, sag Bescheid."
+        "Wenn du Hilfe brauchst, sag Bescheid.",
+        "Wenn du Hilfe brauchst, dann sag Bescheid."
        ],
        "explanationTr": "Emir ana cümlede.",
        "_denetim_kimligi": "A2-23-Q07",
@@ -51454,7 +51483,8 @@
        "promptTr": "wenn ile birleştir (wenn başta).",
        "sourceDe": "Der Zug hat Verspätung. Ich rufe dich an.",
        "acceptedAnswers": [
-        "Wenn der Zug Verspätung hat, rufe ich dich an."
+        "Wenn der Zug Verspätung hat, rufe ich dich an.",
+        "Wenn der Zug Verspätung hat, dann rufe ich dich an."
        ],
        "explanationTr": "hat, rufe.",
        "_denetim_kimligi": "A2-23-Q08",
@@ -51510,7 +51540,9 @@
        "sourceTr": "Boş olduğunda ne yaparsın?",
        "acceptedAnswers": [
         "Was machst du, wenn du frei hast?",
-        "Was machst du, wenn du Zeit hast?"
+        "Was machst du, wenn du Zeit hast?",
+        "Wenn du frei hast, was machst du?",
+        "Was machst du, wenn du Freizeit hast?"
        ],
        "explanationTr": "wenn + hast.",
        "_denetim_kimligi": "A2-23-Q12",
@@ -51523,7 +51555,8 @@
        "sourceTr": "Eve geldiğimde yemek yaparım.",
        "acceptedAnswers": [
         "Wenn ich nach Hause komme, koche ich.",
-        "Ich koche, wenn ich nach Hause komme."
+        "Ich koche, wenn ich nach Hause komme.",
+        "Wenn ich nach Hause komme, dann koche ich."
        ],
        "explanationTr": "wenn.",
        "_denetim_kimligi": "A2-23-Q13",
@@ -51958,7 +51991,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 2,
+     "contentVersion": 3,
      "prerequisiteIds": [
       "A2-22",
       "A1-06",
@@ -52096,9 +52129,9 @@
        "_kaynak_yolu": "/examples/5"
       },
       {
-       "de": "Kannst du mir sagen, warum du so spät bist?",
+       "de": "Kannst du mir sagen, warum du so spät kommst?",
        "tr": "Neden bu kadar geç kaldığını söyleyebilir misin?",
-       "analysisTr": "warum … bist.",
+       "analysisTr": "warum … kommst.",
        "_denetim_kimligi": "A2-24-EX07",
        "_kaynak_yolu": "/examples/6"
       },
@@ -52415,7 +52448,8 @@
        "promptTr": "Almancaya çevir.",
        "sourceTr": "Burada nereye park edilebileceğini biliyor musun?",
        "acceptedAnswers": [
-        "Weißt du, wo man hier parken kann?"
+        "Weißt du, wo man hier parken kann?",
+        "Weißt du, wo man hier parken darf?"
        ],
        "explanationTr": "kann sonda.",
        "_denetim_kimligi": "A2-24-Q12",
@@ -52856,7 +52890,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 3,
+     "contentVersion": 4,
      "prerequisiteIds": [
       "A1-19",
       "A2-04"
@@ -53137,7 +53171,7 @@
       {
        "wrong": "Würden Sie mir helfen bitte?",
        "correct": "Würden Sie mir bitte helfen?",
-       "explanationTr": "Mastar sonda.",
+       "explanationTr": "Temel sırada mastar sonda, bitte orta alanda. Konuşmada bitte virgülle sona da eklenir: Würden Sie mir helfen, bitte?",
        "_denetim_kimligi": "A2-25-ERR03",
        "_kaynak_yolu": "/commonErrors/2",
        "_tekrar": [
@@ -53337,7 +53371,7 @@
        "acceptedAnswers": [
         "Würden Sie mir bitte helfen?"
        ],
-       "explanationTr": "Mastar sonda.",
+       "explanationTr": "Temel sırada bitte orta alanda, mastar sonda.",
        "_denetim_kimligi": "A2-25-Q10",
        "_kaynak_yolu": "/practice/9",
        "_tekrar": [
@@ -53364,7 +53398,8 @@
        "promptTr": "Almancaya çevir.",
        "sourceTr": "Randevuyu ertelemek mümkün olur mu?",
        "acceptedAnswers": [
-        "Wäre es möglich, den Termin zu verschieben?"
+        "Wäre es möglich, den Termin zu verschieben?",
+        "Wäre es möglich, den Termin zu verlegen?"
        ],
        "explanationTr": "wäre.",
        "_denetim_kimligi": "A2-25-Q12",
@@ -53373,7 +53408,7 @@
       {
        "id": "A2-25-Q13",
        "type": "translation",
-       "promptTr": "Almancaya çevir.",
+       "promptTr": "Almancaya çevir (kibar, Konjunktiv II ile).",
        "sourceTr": "Yarın vaktiniz olur mu?",
        "acceptedAnswers": [
         "Hätten Sie morgen Zeit?"
@@ -53617,7 +53652,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "systematic",
      "status": "draft",
-     "contentVersion": 2,
+     "contentVersion": 3,
      "prerequisiteIds": [
       "A2-21",
       "A1-26",
@@ -53959,7 +53994,8 @@
        "stemDe": "Es regnet, ___ gehen wir spazieren.",
        "hintTr": "yine de",
        "acceptedAnswers": [
-        "trotzdem"
+        "trotzdem",
+        "dennoch"
        ],
        "explanationTr": "trotzdem.",
        "wrongAnswerFeedbackTr": {
@@ -53994,7 +54030,8 @@
        "hintTr": "sonra",
        "acceptedAnswers": [
         "dann",
-        "danach"
+        "danach",
+        "anschließend"
        ],
        "explanationTr": "dann.",
        "_denetim_kimligi": "A2-26-Q05",
@@ -54063,7 +54100,8 @@
        "promptTr": "deshalb ile birleştir.",
        "sourceDe": "Er hat morgen eine Prüfung. Er lernt viel.",
        "acceptedAnswers": [
-        "Er hat morgen eine Prüfung, deshalb lernt er viel."
+        "Er hat morgen eine Prüfung, deshalb lernt er viel.",
+        "Er hat morgen eine Prüfung, er lernt deshalb viel."
        ],
        "explanationTr": "deshalb + lernt er.",
        "_denetim_kimligi": "A2-26-Q08",
@@ -54075,7 +54113,8 @@
        "promptTr": "trotzdem ile birleştir.",
        "sourceDe": "Ich habe wenig Geld. Ich mache Urlaub.",
        "acceptedAnswers": [
-        "Ich habe wenig Geld, trotzdem mache ich Urlaub."
+        "Ich habe wenig Geld, trotzdem mache ich Urlaub.",
+        "Ich habe wenig Geld, ich mache trotzdem Urlaub."
        ],
        "explanationTr": "trotzdem + mache ich.",
        "_denetim_kimligi": "A2-26-Q09",
@@ -54118,7 +54157,9 @@
        "sourceTr": "Akşam yemeği yiyoruz, sonra televizyon izliyoruz.",
        "acceptedAnswers": [
         "Wir essen zu Abend, danach sehen wir fern.",
-        "Wir essen zu Abend, dann sehen wir fern."
+        "Wir essen zu Abend, dann sehen wir fern.",
+        "Wir essen zu Abend, danach schauen wir fern.",
+        "Wir essen zu Abend, dann schauen wir fern."
        ],
        "explanationTr": "danach + sehen wir.",
        "_denetim_kimligi": "A2-26-Q12",
@@ -54133,7 +54174,10 @@
         "Der Bus kam nicht, deshalb bin ich zu spät gekommen.",
         "Der Bus ist nicht gekommen, deshalb bin ich zu spät gekommen.",
         "Der Bus kam nicht, deswegen bin ich zu spät gekommen.",
-        "Der Bus kam nicht, darum bin ich zu spät gekommen."
+        "Der Bus kam nicht, darum bin ich zu spät gekommen.",
+        "Der Bus ist nicht gekommen, deswegen bin ich zu spät gekommen.",
+        "Der Bus ist nicht gekommen, darum bin ich zu spät gekommen.",
+        "Der Bus kam nicht, deshalb habe ich mich verspätet."
        ],
        "explanationTr": "deshalb.",
        "_denetim_kimligi": "A2-26-Q13",
@@ -54461,7 +54505,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "intro",
      "status": "draft",
-     "contentVersion": 2,
+     "contentVersion": 3,
      "prerequisiteIds": [
       "A2-08",
       "A1-21",
@@ -54886,7 +54930,8 @@
        "promptTr": "Nesneleri zamirle değiştir.",
        "sourceDe": "Ich gebe meinem Bruder morgen das Auto.",
        "acceptedAnswers": [
-        "Ich gebe es ihm morgen."
+        "Ich gebe es ihm morgen.",
+        "Morgen gebe ich es ihm."
        ],
        "explanationTr": "es ihm morgen.",
        "_denetim_kimligi": "A2-27-Q07",
@@ -54901,7 +54946,9 @@
        "promptTr": "'wegen des Regens' öğesini doğru yere ekle.",
        "sourceDe": "Ich fahre heute mit dem Bus zur Arbeit.",
        "acceptedAnswers": [
-        "Ich fahre heute wegen des Regens mit dem Bus zur Arbeit."
+        "Ich fahre heute wegen des Regens mit dem Bus zur Arbeit.",
+        "Heute fahre ich wegen des Regens mit dem Bus zur Arbeit.",
+        "Wegen des Regens fahre ich heute mit dem Bus zur Arbeit."
        ],
        "explanationTr": "Te – Ka – Mo – Lo.",
        "_denetim_kimligi": "A2-27-Q08",
@@ -55189,7 +55236,7 @@
      "levelBasis": "satzheft_proposed",
      "learningStage": "intro",
      "status": "draft",
-     "contentVersion": 4,
+     "contentVersion": 5,
      "prerequisiteIds": [
       "A1-21",
       "A2-05"
@@ -55538,7 +55585,7 @@
        "type": "gap_fill",
        "promptTr": "Boşluğu doldur.",
        "stemDe": "Es ist schwer, eine Wohnung zu ___.",
-       "hintTr": "mastar",
+       "hintTr": "bulmak",
        "acceptedAnswers": [
         "finden"
        ],
@@ -55667,7 +55714,8 @@
        "promptTr": "Almancaya çevir.",
        "sourceTr": "Dakik olmak önemli.",
        "acceptedAnswers": [
-        "Es ist wichtig, pünktlich zu sein."
+        "Es ist wichtig, pünktlich zu sein.",
+        "Pünktlich zu sein ist wichtig."
        ],
        "explanationTr": "Es ist + sıfat + zu.",
        "_denetim_kimligi": "A2-28-Q12",
@@ -55680,7 +55728,8 @@
        "sourceTr": "Kapıyı kilitlemeyi unutma!",
        "acceptedAnswers": [
         "Vergiss nicht, die Tür abzuschließen!",
-        "Vergiss nicht, die Tür zuzuschließen!"
+        "Vergiss nicht, die Tür zuzuschließen!",
+        "Vergiss nicht, die Tür abzusperren!"
        ],
        "explanationTr": "ab-zu-schließen.",
        "_denetim_kimligi": "A2-28-Q13",

@@ -1,5 +1,5 @@
 // A2-22 … A2-28
-L({ id: "A2-22", cv: 3, related: ["A2-21", "A2-24"], src: "Subjunktion dass",
+L({ id: "A2-22", cv: 4, related: ["A2-21", "A2-24"], src: "Subjunktion dass",
   sub: ["dass + fiil sonda", "düşünce/söyleme fiilleri", "virgül", "dass / das ayrımı", "dass yan cümlesi başta"],
   goals: ["dass ile yan cümle kurar ve çekimli fiili sona koyar.", "Düşünce, duygu ve söyleme fiillerinden (glauben, hoffen, sagen, wissen) sonra dass kullanır.", "dass (bağlaç) ile das (artikel / zamir) yazımını ayırt eder."],
   rules: [
@@ -44,7 +44,7 @@ L({ id: "A2-22", cv: 3, related: ["A2-21", "A2-24"], src: "Subjunktion dass",
     fix("Ich glaube, dass er ist krank.", ["Ich glaube, dass er krank ist."], "Fiil sona."),
     fix("Er sagt, dass er ruft später an.", ["Er sagt, dass er später anruft."], "anruft."),
     tl("Dakik olman önemli.", ["Es ist wichtig, dass du pünktlich bist."], "dass + bist."),
-    tl("Vakti olmadığını söylüyor. (o, kadın)", ["Sie sagt, dass sie keine Zeit hat."], "dass + hat.")
+    tl("Vakti olmadığını söylüyor. (o, kadın; dass ile)", ["Sie sagt, dass sie keine Zeit hat."], "dass + hat.")
   ],
   prod: [
     ["writing", "Yeni bir iş arkadaşı için görüşlerini yaz: Ich finde, dass … Ich hoffe, dass … Es ist wichtig, dass …", "Ich finde, dass unser Team sehr nett ist. Ich hoffe, dass du dich schnell wohlfühlst. Es ist wichtig, dass du Fragen stellst, wenn du etwas nicht verstehst.", "Ekibimizin çok iyi olduğunu düşünüyorum. Umarım kendini çabuk rahat hissedersin. Bir şeyi anlamazsan soru sorman önemli.", ["dass + fiil sonda", "Virgül", "Üç cümle"]],
@@ -53,7 +53,7 @@ L({ id: "A2-22", cv: 3, related: ["A2-21", "A2-24"], src: "Subjunktion dass",
   rev: [["recall", "Umarım gelirsin.", "Ich hoffe, dass du kommst."], ["recognition", "Hasta olduğunu düşünüyorum.", "Ich glaube, dass er krank ist."], ["production", "Dakik olman önemli.", "Es ist wichtig, dass du pünktlich bist."], ["contrast", "O hasta. / Hasta olduğunu düşünüyorum.", "Er ist krank. / Ich glaube, dass er krank ist."]]
 });
 
-L({ id: "A2-23", cv: 2, related: ["A2-21", "A2-22", "B1-21"], src: "Subjunktion wenn",
+L({ id: "A2-23", cv: 3, related: ["A2-21", "A2-22", "B1-21"], src: "Subjunktion wenn",
   sub: ["koşul: eğer", "tekrarlanan zaman: -dığında, her … -dığında", "wenn-cümlesi başta: fiil + fiil", "wenn / als (B1-21)", "wenn / ob"],
   goals: ["wenn ile koşul ve tekrarlanan zaman yan cümlesi kurar; fiili sona koyar.", "wenn-cümlesi başa gelince ana cümlenin çekimli fiille başladığını uygular (Wenn ich Zeit habe, komme ich).", "wenn ile ob'u karıştırmaz (ob: -ıp -madığını)."],
   rules: [
@@ -92,13 +92,13 @@ L({ id: "A2-23", cv: 2, related: ["A2-21", "A2-22", "B1-21"], src: "Subjunktion 
     mc("'Gelip gelmeyeceğini bilmiyorum.' hangisi?", ["Ich weiß nicht, ob er kommt.", "Ich weiß nicht, wenn er kommt.", "Ich weiß nicht, dass er kommt."], 0, "ob.", { 1: "wenn 'eğer' demektir; burada ob." }),
     gap("___ ich nach Hause komme, koche ich.", "-dığında", ["Wenn"], "wenn: tekrarlanan zaman."),
     gap("Ruf mich an, wenn du angekommen ___.", "Perfekt yardımcı", ["bist"], "ankommen: sein; sonda."),
-    tr("wenn ile birleştir (wenn başta).", "Du brauchst Hilfe. Sag Bescheid.", ["Wenn du Hilfe brauchst, sag Bescheid."], "Emir ana cümlede."),
-    tr("wenn ile birleştir (wenn başta).", "Der Zug hat Verspätung. Ich rufe dich an.", ["Wenn der Zug Verspätung hat, rufe ich dich an."], "hat, rufe."),
+    tr("wenn ile birleştir (wenn başta).", "Du brauchst Hilfe. Sag Bescheid.", ["Wenn du Hilfe brauchst, sag Bescheid.", "Wenn du Hilfe brauchst, dann sag Bescheid."], "Emir ana cümlede."),
+    tr("wenn ile birleştir (wenn başta).", "Der Zug hat Verspätung. Ich rufe dich an.", ["Wenn der Zug Verspätung hat, rufe ich dich an.", "Wenn der Zug Verspätung hat, dann rufe ich dich an."], "hat, rufe."),
     fix("Wenn ich Zeit habe, ich komme.", ["Wenn ich Zeit habe, komme ich."], "komme ich."),
     fix("Ich komme, wenn ich habe Zeit.", ["Ich komme, wenn ich Zeit habe."], "habe sonda."),
     gap("Immer ___ ich ihn sehe, lacht er.", "her … -dığında", ["wenn"], "immer wenn."),
-    tl("Boş olduğunda ne yaparsın?", ["Was machst du, wenn du frei hast?", "Was machst du, wenn du Zeit hast?"], "wenn + hast."),
-    tl("Eve geldiğimde yemek yaparım.", ["Wenn ich nach Hause komme, koche ich.", "Ich koche, wenn ich nach Hause komme."], "wenn.")
+    tl("Boş olduğunda ne yaparsın?", ["Was machst du, wenn du frei hast?", "Was machst du, wenn du Zeit hast?", "Wenn du frei hast, was machst du?", "Was machst du, wenn du Freizeit hast?"], "wenn + hast."),
+    tl("Eve geldiğimde yemek yaparım.", ["Wenn ich nach Hause komme, koche ich.", "Ich koche, wenn ich nach Hause komme.", "Wenn ich nach Hause komme, dann koche ich."], "wenn.")
   ],
   prod: [
     ["writing", "Kendi kurallarını yaz: dört wenn-cümlesi (Wenn ich müde bin, … / Wenn es regnet, …).", "Wenn ich müde bin, trinke ich einen Kaffee. Wenn es regnet, fahre ich mit dem Bus. Wenn meine Kinder krank sind, bleibe ich zu Hause. Wenn ich Zeit habe, lese ich ein Buch.", "Yorgun olduğumda bir kahve içerim. Yağmur yağarsa otobüsle giderim. Çocuklarım hasta olursa evde kalırım. Vaktim olursa kitap okurum.", ["wenn + fiil sonda", "Ana cümle fiille başlıyor", "Dört cümle"]],
@@ -107,7 +107,7 @@ L({ id: "A2-23", cv: 2, related: ["A2-21", "A2-22", "B1-21"], src: "Subjunktion 
   rev: [["recall", "Vaktim olursa gelirim.", "Wenn ich Zeit habe, komme ich."], ["recognition", "Vardığında beni ara.", "Ruf mich an, wenn du angekommen bist."], ["production", "Yağmur yağarsa otobüse binerim.", "Wenn es regnet, nehme ich den Bus."], ["contrast", "Vaktim olursa gelirim. / Vaktim olup olmadığını bilmiyorum.", "Ich komme, wenn ich Zeit habe. / Ich weiß nicht, ob ich Zeit habe."]]
 });
 
-L({ id: "A2-24", cv: 2, related: ["A2-22", "A1-06", "A1-07"], src: "Indirekte Fragesätze",
+L({ id: "A2-24", cv: 3, related: ["A2-22", "A1-06", "A1-07"], src: "Indirekte Fragesätze",
   sub: ["W-sözcüğü + fiil sonda", "ob (evet-hayır soruları)", "kibar giriş: Wissen Sie, …? Können Sie mir sagen, …?", "soru işareti ana cümleye göre"],
   goals: ["W-sorularını dolaylı soruya çevirir ve fiili sona koyar (…, wann der Zug kommt).", "Evet-hayır sorularını ob ile dolaylı yapar (…, ob der Zug pünktlich ist).", "Kibar sorular için Wissen Sie / Können Sie mir sagen girişlerini kullanır."],
   rules: [
@@ -123,7 +123,7 @@ L({ id: "A2-24", cv: 2, related: ["A2-22", "A1-06", "A1-07"], src: "Indirekte Fr
     ["Weißt du, wie spät es ist?", "Saatin kaç olduğunu biliyor musun?", "wie spät … ist."],
     ["Ich möchte wissen, wie viel das kostet.", "Bunun ne kadar olduğunu öğrenmek istiyorum.", "Bildirme: nokta."],
     ["Wissen Sie, ob die Apotheke heute offen ist?", "Eczanenin bugün açık olup olmadığını biliyor musunuz?", "ob."],
-    ["Kannst du mir sagen, warum du so spät bist?", "Neden bu kadar geç kaldığını söyleyebilir misin?", "warum … bist."],
+    ["Kannst du mir sagen, warum du so spät kommst?", "Neden bu kadar geç kaldığını söyleyebilir misin?", "warum … kommst."],
     ["Ich frage mich, wer das gemacht hat.", "Bunu kimin yaptığını merak ediyorum.", "wer … gemacht hat."],
     ["Sie fragt, ob wir morgen Zeit haben.", "Yarın vaktimiz olup olmadığını soruyor.", "ob."],
     ["Weißt du, wo man hier parken kann?", "Burada nereye park edilebileceğini biliyor musun?", "Modal sonda."]
@@ -151,7 +151,7 @@ L({ id: "A2-24", cv: 2, related: ["A2-22", "A1-06", "A1-07"], src: "Indirekte Fr
     mc("Doğru olan hangisi?", ["Sie fragt, ob wir morgen Zeit haben.", "Sie fragt, wenn wir morgen Zeit haben.", "Sie fragt, haben wir morgen Zeit."], 0, "ob + fiil sonda."),
     fix("Wissen Sie, wann kommt der Zug?", ["Wissen Sie, wann der Zug kommt?"], "Fiil sonda."),
     fix("Ich weiß nicht, wenn er kommt.", ["Ich weiß nicht, ob er kommt."], "ob."),
-    tl("Burada nereye park edilebileceğini biliyor musun?", ["Weißt du, wo man hier parken kann?"], "kann sonda."),
+    tl("Burada nereye park edilebileceğini biliyor musun?", ["Weißt du, wo man hier parken kann?", "Weißt du, wo man hier parken darf?"], "kann sonda."),
     tl("Bunu kimin yaptığını merak ediyorum.", ["Ich frage mich, wer das gemacht hat."], "wer … hat.")
   ],
   prod: [
@@ -161,7 +161,7 @@ L({ id: "A2-24", cv: 2, related: ["A2-22", "A1-06", "A1-07"], src: "Indirekte Fr
   rev: [["recall", "Trenin ne zaman geleceğini biliyor musunuz?", "Wissen Sie, wann der Zug kommt?"], ["recognition", "Gelip gelmeyeceğini bilmiyorum.", "Ich weiß nicht, ob er kommt."], ["production", "Postanenin nerede olduğunu söyleyebilir misiniz?", "Können Sie mir sagen, wo die Post ist?"], ["contrast", "İstasyon nerede? / İstasyonun nerede olduğunu biliyor musunuz?", "Wo ist der Bahnhof? / Wissen Sie, wo der Bahnhof ist?"]]
 });
 
-L({ id: "A2-25", cv: 3, related: ["A1-19", "A2-04", "B1-16"], src: "Konjunktiv II: Höflichkeitsformen",
+L({ id: "A2-25", cv: 4, related: ["A1-19", "A2-04", "B1-16"], src: "Konjunktiv II: Höflichkeitsformen",
   sub: ["könnten Sie …?", "hätte gern", "wäre", "würden Sie …?", "möchte / hätte gern"],
   goals: ["Kibar rica için Könnten Sie / Würden Sie kalıplarını kullanır.", "Sipariş ve istek için hätte gern ve möchte'yi kullanır.", "wäre ile kibar öneri ve değerlendirme yapar (Das wäre schön)."],
   rules: [
@@ -190,7 +190,7 @@ L({ id: "A2-25", cv: 3, related: ["A1-19", "A2-04", "B1-16"], src: "Konjunktiv I
   err: [
     ["Konnten Sie mir helfen? (rica)", "Könnten Sie mir helfen?", "Rica: Umlaut'lu könnten."],
     ["Ich will einen Kaffee. (kafede, kibar sipariş olarak)", "Ich hätte gern einen Kaffee.", "Gramer hatası değil, ama siparişte kaba durur; kibar biçim hätte gern ya da möchte.", "style"],
-    ["Würden Sie mir helfen bitte?", "Würden Sie mir bitte helfen?", "Mastar sonda."],
+    ["Würden Sie mir helfen bitte?", "Würden Sie mir bitte helfen?", "Temel sırada mastar sonda, bitte orta alanda. Konuşmada bitte virgülle sona da eklenir: Würden Sie mir helfen, bitte?"],
     ["Das würde nett sein. (doğal söyleyiş olarak)", "Das wäre nett.", "Gramer bakımından mümkün, ama sein ile wäre çok daha doğal.", "style"]
   ],
   mem: [["rule", "Kibarlık iki noktayla gelir: konnte → könnte, hatte → hätte, war → wäre."], ["image", "Garsona will değil, hätte gern: bir çiçek gibi uzat."]],
@@ -204,10 +204,10 @@ L({ id: "A2-25", cv: 3, related: ["A1-19", "A2-04", "B1-16"], src: "Konjunktiv I
     mc("'Gelemedim.' hangisi?", ["Ich konnte nicht kommen.", "Ich könnte nicht kommen.", "Ich würde nicht kommen."], 0, "Geçmiş: konnte.", { 1: "könnte 'gelemezdim' (varsayım) demektir." }),
     ord("Sıraya koy: Daha yavaş konuşur musunuz lütfen?", ["würden", "Sie", "bitte", "langsamer", "sprechen"], ["Würden Sie bitte langsamer sprechen?"], "Mastar sonda."),
     fix("Konnten Sie mir bitte helfen?", ["Könnten Sie mir bitte helfen?"], "könnten."),
-    fix("Würden Sie mir helfen bitte?", ["Würden Sie mir bitte helfen?"], "Mastar sonda."),
+    fix("Würden Sie mir helfen bitte?", ["Würden Sie mir bitte helfen?"], "Temel sırada bitte orta alanda, mastar sonda."),
     tr("Daha kibar yap (Könnten Sie …?).", "Schließen Sie das Fenster!", ["Könnten Sie bitte das Fenster schließen?", "Könnten Sie das Fenster schließen?", "Könnten Sie das Fenster bitte schließen?"], "Könnten + mastar sonda."),
-    tl("Randevuyu ertelemek mümkün olur mu?", ["Wäre es möglich, den Termin zu verschieben?"], "wäre."),
-    tl("Yarın vaktiniz olur mu?", ["Hätten Sie morgen Zeit?"], "hätten.")
+    tl("Randevuyu ertelemek mümkün olur mu?", ["Wäre es möglich, den Termin zu verschieben?", "Wäre es möglich, den Termin zu verlegen?"], "wäre."),
+    tl("Yarın vaktiniz olur mu?", ["Hätten Sie morgen Zeit?"], "hätten.", null, "Almancaya çevir (kibar, Konjunktiv II ile).")
   ],
   prod: [
     ["writing", "Ev sahibine kibar bir e-posta: bir tamir rica et ve bir randevu öner (könnten, wäre, hätte).", "Sehr geehrter Herr Krause, in meiner Küche tropft der Wasserhahn. Könnten Sie bitte einen Handwerker schicken? Hätten Sie diese Woche Zeit? Am besten wäre Donnerstag nach 16 Uhr. Das wäre sehr nett.", "Sayın Bay Krause, mutfağımda musluk damlatıyor. Lütfen bir usta gönderebilir misiniz? Bu hafta vaktiniz olur mu? En iyisi perşembe 16'dan sonra olur. Çok nazik olur.", ["könnte / hätte / wäre", "Mastar sonda", "Resmî ve kibar ton"]],
@@ -216,7 +216,7 @@ L({ id: "A2-25", cv: 3, related: ["A1-19", "A2-04", "B1-16"], src: "Konjunktiv I
   rev: [["recall", "Bunu tekrarlayabilir misiniz lütfen?", "Könnten Sie das bitte wiederholen?"], ["recognition", "Bir kahve rica ediyorum.", "Ich hätte gern einen Kaffee."], ["production", "Cuma nasıl olur?", "Wie wäre es mit Freitag?"], ["contrast", "Gelemedim. / Yarın gelebilir misiniz?", "Ich konnte nicht kommen. / Könnten Sie morgen kommen?"]]
 });
 
-L({ id: "A2-26", cv: 2, related: ["A2-21", "A1-26", "A1-05"], src: "Konjunktionaladverbien: deshalb, trotzdem, dann",
+L({ id: "A2-26", cv: 3, related: ["A2-21", "A1-26", "A1-05"], src: "Konjunktionaladverbien: deshalb, trotzdem, dann",
   sub: ["deshalb / deswegen / darum (bu yüzden)", "trotzdem (yine de)", "dann / danach (sonra)", "zarf = 1. öğe: fiil + özne", "sondern tekrar"],
   goals: ["deshalb, trotzdem, dann gibi bağlaç zarflarını kullanır ve sonrasında fiil + özne sırasını uygular.", "weil (neden) ile deshalb (sonuç) arasındaki yön farkını kurar.", "sondern ile olumsuz bir öğeyi düzeltir."],
   rules: [
@@ -251,17 +251,17 @@ L({ id: "A2-26", cv: 2, related: ["A2-21", "A1-26", "A1-05"], src: "Konjunktiona
   q: [
     ord("Sıraya koy: Hastayım, bu yüzden evde kalıyorum.", ["deshalb", "bleibe", "ich", "zu", "Hause"], ["Ich bin krank, deshalb bleibe ich zu Hause."], "deshalb + fiil + özne.", "Ich bin krank, "),
     ord("Sıraya koy: Yağmur yağıyor, yine de yürüyüşe çıkıyoruz.", ["trotzdem", "gehen", "wir", "spazieren"], ["Es regnet, trotzdem gehen wir spazieren."], "trotzdem + fiil.", "Es regnet, "),
-    gap("Es regnet, ___ gehen wir spazieren.", "yine de", ["trotzdem"], "trotzdem.", { deshalb: "Beklenmeyen sonuç: trotzdem." }),
+    gap("Es regnet, ___ gehen wir spazieren.", "yine de", ["trotzdem", "dennoch"], "trotzdem.", { deshalb: "Beklenmeyen sonuç: trotzdem." }),
     gap("Der Bus kam nicht, ___ bin ich zu spät gekommen.", "bu yüzden", ["deshalb", "deswegen", "darum"], "deshalb.", { trotzdem: "Beklenen sonuç: deshalb." }),
-    gap("Zuerst kaufe ich ein, ___ koche ich.", "sonra", ["dann", "danach"], "dann."),
+    gap("Zuerst kaufe ich ein, ___ koche ich.", "sonra", ["dann", "danach", "anschließend"], "dann."),
     mc("Doğru olan hangisi?", ["Ich bin krank, deshalb bleibe ich zu Hause.", "Ich bin krank, deshalb ich bleibe zu Hause.", "Ich bin krank, deshalb ich zu Hause bleibe."], 0, "deshalb + fiil + özne.", { 1: "deshalb'dan sonra fiil gelir.", 2: "deshalb fiili sona itmez." }),
     mc("Hangisi aynı anlamı verir? 'Ich bleibe zu Hause, weil ich krank bin.'", ["Ich bin krank, deshalb bleibe ich zu Hause.", "Ich bin krank, trotzdem bleibe ich zu Hause.", "Ich bleibe zu Hause, deshalb bin ich krank."], 0, "Neden → sonuç: deshalb.", { 2: "Bu, neden ile sonucu ters çevirir." }),
-    tr("deshalb ile birleştir.", "Er hat morgen eine Prüfung. Er lernt viel.", ["Er hat morgen eine Prüfung, deshalb lernt er viel."], "deshalb + lernt er."),
-    tr("trotzdem ile birleştir.", "Ich habe wenig Geld. Ich mache Urlaub.", ["Ich habe wenig Geld, trotzdem mache ich Urlaub."], "trotzdem + mache ich."),
+    tr("deshalb ile birleştir.", "Er hat morgen eine Prüfung. Er lernt viel.", ["Er hat morgen eine Prüfung, deshalb lernt er viel.", "Er hat morgen eine Prüfung, er lernt deshalb viel."], "deshalb + lernt er."),
+    tr("trotzdem ile birleştir.", "Ich habe wenig Geld. Ich mache Urlaub.", ["Ich habe wenig Geld, trotzdem mache ich Urlaub.", "Ich habe wenig Geld, ich mache trotzdem Urlaub."], "trotzdem + mache ich."),
     fix("Ich bin krank, deshalb ich bleibe zu Hause.", ["Ich bin krank, deshalb bleibe ich zu Hause."], "bleibe ich."),
     fix("Es regnet, trotzdem wir gehen raus.", ["Es regnet, trotzdem gehen wir raus."], "gehen wir."),
-    tl("Akşam yemeği yiyoruz, sonra televizyon izliyoruz.", ["Wir essen zu Abend, danach sehen wir fern.", "Wir essen zu Abend, dann sehen wir fern."], "danach + sehen wir."),
-    tl("Otobüs gelmedi, bu yüzden geç kaldım.", ["Der Bus kam nicht, deshalb bin ich zu spät gekommen.", "Der Bus ist nicht gekommen, deshalb bin ich zu spät gekommen.", "Der Bus kam nicht, deswegen bin ich zu spät gekommen.", "Der Bus kam nicht, darum bin ich zu spät gekommen."], "deshalb.")
+    tl("Akşam yemeği yiyoruz, sonra televizyon izliyoruz.", ["Wir essen zu Abend, danach sehen wir fern.", "Wir essen zu Abend, dann sehen wir fern.", "Wir essen zu Abend, danach schauen wir fern.", "Wir essen zu Abend, dann schauen wir fern."], "danach + sehen wir."),
+    tl("Otobüs gelmedi, bu yüzden geç kaldım.", ["Der Bus kam nicht, deshalb bin ich zu spät gekommen.", "Der Bus ist nicht gekommen, deshalb bin ich zu spät gekommen.", "Der Bus kam nicht, deswegen bin ich zu spät gekommen.", "Der Bus kam nicht, darum bin ich zu spät gekommen.", "Der Bus ist nicht gekommen, deswegen bin ich zu spät gekommen.", "Der Bus ist nicht gekommen, darum bin ich zu spät gekommen.", "Der Bus kam nicht, deshalb habe ich mich verspätet."], "deshalb.")
   ],
   prod: [
     ["writing", "Zor bir haftayı anlat: deshalb, trotzdem ve dann'i en az birer kez kullan.", "Diese Woche hatte ich viel Arbeit, deshalb war ich jeden Abend müde. Trotzdem bin ich zum Deutschkurs gegangen. Am Freitag habe ich zuerst eingekauft, dann habe ich mit meiner Familie gegessen.", "Bu hafta çok işim vardı, bu yüzden her akşam yorgundum. Yine de Almanca kursuna gittim. Cuma önce alışveriş yaptım, sonra ailemle yemek yedim.", ["Zarftan sonra fiil + özne", "deshalb / trotzdem anlamı", "Perfekt ile"]],
@@ -270,7 +270,7 @@ L({ id: "A2-26", cv: 2, related: ["A2-21", "A1-26", "A1-05"], src: "Konjunktiona
   rev: [["recall", "Hastayım, bu yüzden evde kalıyorum.", "Ich bin krank, deshalb bleibe ich zu Hause."], ["recognition", "Yağmur yağıyor, yine de yürüyüşe çıkıyoruz.", "Es regnet, trotzdem gehen wir spazieren."], ["production", "Önce alışveriş yapıyorum, sonra yemek pişiriyorum.", "Zuerst kaufe ich ein, dann koche ich."], ["contrast", "Hasta olduğum için … / Hastayım, bu yüzden …", "Ich bleibe zu Hause, weil ich krank bin. / Ich bin krank, deshalb bleibe ich zu Hause."]]
 });
 
-L({ id: "A2-27", cv: 2, related: ["A2-08", "A1-21", "A2-12"], src: "Wortstellung im Mittelfeld",
+L({ id: "A2-27", cv: 3, related: ["A2-08", "A1-21", "A2-12"], src: "Wortstellung im Mittelfeld",
   sub: ["zamirler isimlerden önce", "Akkusativ zamir + Dativ zamir", "TeKaMoLo eğilimi (zaman – sebep – tarz – yer)", "nicht'in yeri", "yeni bilgi sona"],
   goals: ["Orta alanda zamirleri isimlerden önce yerleştirir (Ich bringe es dir morgen).", "Zaman, sebep, tarz, yer öğelerini çoğunlukla bu sırayla dizer (heute wegen des Regens mit dem Bus nach Hause).", "Yeni ya da vurgulu bilginin sona doğru gittiğini bilir; sıranın esnek olduğunu anlar."],
   rules: [
@@ -309,8 +309,8 @@ L({ id: "A2-27", cv: 2, related: ["A2-08", "A1-21", "A2-12"], src: "Wortstellung
     mc("Doğru sıra hangisi?", ["Kannst du sie mir heute schicken?", "Kannst du mir sie heute schicken?", "Kannst du heute mir sie schicken?"], 0, "sie mir: Akk. zamir önce.", { 1: "İki zamirde Akkusativ önce gelir.", 2: "Zamirler zaman öğesinden önce gelir." }),
     mc("'Dün bir kitap aldım.' en doğal sıra hangisi?", ["Ich habe gestern ein Buch gekauft.", "Ich habe ein Buch gestern gekauft.", "Ich habe gekauft gestern ein Buch."], 0, "Belirsiz nesne yeni bilgi: sona doğru.", { 1: "Mümkün ama belirsiz nesnede zaman genellikle önce gelir.", 2: "Partizip sonda olmalı." }),
     mc("Nötr sıra hangisi?", ["Er ist gestern wegen des Staus zu spät gekommen.", "Er ist wegen des Staus zu spät gestern gekommen.", "Er ist zu spät wegen des Staus gestern gekommen."], 0, "Te – Ka – Mo."),
-    tr("Nesneleri zamirle değiştir.", "Ich gebe meinem Bruder morgen das Auto.", ["Ich gebe es ihm morgen."], "es ihm morgen."),
-    tr("'wegen des Regens' öğesini doğru yere ekle.", "Ich fahre heute mit dem Bus zur Arbeit.", ["Ich fahre heute wegen des Regens mit dem Bus zur Arbeit."], "Te – Ka – Mo – Lo."),
+    tr("Nesneleri zamirle değiştir.", "Ich gebe meinem Bruder morgen das Auto.", ["Ich gebe es ihm morgen.", "Morgen gebe ich es ihm."], "es ihm morgen."),
+    tr("'wegen des Regens' öğesini doğru yere ekle.", "Ich fahre heute mit dem Bus zur Arbeit.", ["Ich fahre heute wegen des Regens mit dem Bus zur Arbeit.", "Heute fahre ich wegen des Regens mit dem Bus zur Arbeit.", "Wegen des Regens fahre ich heute mit dem Bus zur Arbeit."], "Te – Ka – Mo – Lo."),
     fix("Ich bringe morgen dir es.", ["Ich bringe es dir morgen."], "es dir morgen."),
     fix("Kannst du mir sie schicken?", ["Kannst du sie mir schicken?"], "sie mir."),
     gap("Morgen gebe ich ___ das Geld. (er)", "Dativ zamir", ["ihm"], "ihm isimden önce."),
@@ -324,7 +324,7 @@ L({ id: "A2-27", cv: 2, related: ["A2-08", "A1-21", "A2-12"], src: "Wortstellung
   rev: [["recall", "Onu sana yarın getiririm.", "Ich bringe es dir morgen."], ["recognition", "Bugün işe otobüsle gidiyorum.", "Ich fahre heute mit dem Bus zur Arbeit."], ["production", "Onu bana bu akşam gönderebilir misin?", "Kannst du sie mir heute Abend schicken?"], ["contrast", "Mektubu dün yazdım. / Dün bir mektup yazdım.", "Ich habe den Brief gestern geschrieben. / Ich habe gestern einen Brief geschrieben."]]
 });
 
-L({ id: "A2-28", cv: 4, related: ["A1-21", "A2-05", "B1-12"], src: "Infinitiv mit zu",
+L({ id: "A2-28", cv: 5, related: ["A1-21", "A2-05", "B1-12"], src: "Infinitiv mit zu",
   sub: ["versuchen, anfangen, vorhaben, vergessen + zu", "Es ist + sıfat + zu", "Lust / Zeit haben + zu", "ayrılabilen: aufzustehen", "modal fiilden sonra zu yok"],
   goals: ["Sık fiil ve kalıplardan sonra zu + mastar kullanır (Ich versuche, früher aufzustehen).", "Ayrılabilen fiillerde zu'yu ön ek ile kök arasına koyar (anzurufen).", "Modal fiillerden ve gehen/lassen gibi fiillerden sonra zu kullanmaz."],
   rules: [
@@ -362,15 +362,15 @@ L({ id: "A2-28", cv: 4, related: ["A1-21", "A2-05", "B1-12"], src: "Infinitiv mi
     gap("Ich habe vergessen, dich ___. (anrufen)", "zu-mastar", ["anzurufen"], "an-zu-rufen."),
     gap("Hast du Lust, ins Kino ___ gehen?", "zu?", ["zu"], "Lust haben + zu."),
     gap("Ich muss heute ___. (arbeiten)", "modal", ["arbeiten"], "Modal: zu yok.", { "zu arbeiten": "Modal fiilden sonra zu gelmez." }),
-    gap("Es ist schwer, eine Wohnung zu ___.", "mastar", ["finden"], "zu finden."),
+    gap("Es ist schwer, eine Wohnung zu ___.", "bulmak", ["finden"], "zu finden."),
     mc("Doğru olan hangisi?", ["Ich muss arbeiten.", "Ich muss zu arbeiten.", "Ich muss arbeiten zu."], 0, "Modal: zu yok."),
     mc("Doğru olan hangisi?", ["Wir haben vor, meine Tante zu besuchen.", "Wir haben vor, meine Tante bezubesuchen.", "Wir haben vor, meine Tante besuchen."], 0, "Ayrılmayan: zu besuchen."),
     ord("Sıraya koy: Yazın İzmir'e uçmayı planlıyoruz.", ["im", "Sommer", "nach", "Izmir", "zu", "fliegen"], ["Wir haben vor, im Sommer nach Izmir zu fliegen."], "zu + mastar sonda.", "Wir haben vor, "),
     fix("Ich muss zu arbeiten.", ["Ich muss arbeiten."], "zu yok."),
     fix("Ich versuche, früher zu aufstehen.", ["Ich versuche, früher aufzustehen."], "aufzustehen."),
     tr("zu-mastar ile birleştir: Ich habe keine Zeit …", "Ich kaufe ein.", ["Ich habe keine Zeit, einzukaufen.", "Ich habe keine Zeit einzukaufen."], "ein-zu-kaufen."),
-    tl("Dakik olmak önemli.", ["Es ist wichtig, pünktlich zu sein."], "Es ist + sıfat + zu."),
-    tl("Kapıyı kilitlemeyi unutma!", ["Vergiss nicht, die Tür abzuschließen!", "Vergiss nicht, die Tür zuzuschließen!"], "ab-zu-schließen.")
+    tl("Dakik olmak önemli.", ["Es ist wichtig, pünktlich zu sein.", "Pünktlich zu sein ist wichtig."], "Es ist + sıfat + zu."),
+    tl("Kapıyı kilitlemeyi unutma!", ["Vergiss nicht, die Tür abzuschließen!", "Vergiss nicht, die Tür zuzuschließen!", "Vergiss nicht, die Tür abzusperren!"], "ab-zu-schließen.")
   ],
   prod: [
     ["writing", "Yeni yıl kararlarını yaz: vorhaben, versuchen, aufhören ve Es ist wichtig … zu.", "Ich habe vor, mehr Sport zu machen. Ich versuche, jeden Tag zehn neue Wörter zu lernen. Mein Mann will aufhören zu rauchen. Es ist wichtig, gesund zu leben.", "Daha çok spor yapmayı planlıyorum. Her gün on yeni kelime öğrenmeye çalışacağım. Kocam sigarayı bırakmak istiyor. Sağlıklı yaşamak önemli.", ["zu + mastar sonda", "Ayrılabilen fiilde zu ortada", "Modalda zu yok"]],

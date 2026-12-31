@@ -1,5 +1,5 @@
 // A2-17 … A2-20
-L({ id: "A2-17", cv: 2, related: ["A1-18", "A2-18"], src: "Komparation: Komparativ",
+L({ id: "A2-17", cv: 3, related: ["A1-18", "A2-18"], src: "Komparation: Komparativ",
   sub: ["sıfat + -er", "tek heceli: Umlaut (alt → älter)", "als / so … wie", "düzensizler: gut → besser, viel → mehr, gern → lieber"],
   goals: ["Sıfatların karşılaştırma biçimini -er ile kurar; sık Umlaut'lu biçimleri bilir (älter, größer).", "Farkı als, eşitliği so … wie ile söyler.", "Düzensiz biçimleri kullanır: besser, mehr, lieber, höher."],
   rules: [
@@ -43,9 +43,9 @@ L({ id: "A2-17", cv: 2, related: ["A1-18", "A2-18"], src: "Komparation: Komparat
     ord("Sıraya koy: Daha yavaş konuşabilir misin?", ["kannst", "du", "bitte", "langsamer", "sprechen"], ["Kannst du bitte langsamer sprechen?"], "langsamer."),
     fix("Der Zug ist schneller wie der Bus.", ["Der Zug ist schneller als der Bus."], "als."),
     fix("Er ist alter als ich.", ["Er ist älter als ich."], "älter."),
-    tr("Olumsuz eşitlikle yaz (nicht so … wie).", "Das Hotel ist billiger als das andere.", ["Das Hotel ist nicht so teuer wie das andere."], "nicht so … wie."),
+    tr("Olumsuz eşitlikle yaz (nicht so teuer wie).", "Das Hotel ist billiger als das andere.", ["Das Hotel ist nicht so teuer wie das andere."], "nicht so … wie."),
     tl("Şehirde daha çok kazanılıyor.", ["In der Stadt verdient man mehr.", "Man verdient in der Stadt mehr."], "mehr."),
-    tl("Babası kadar uzun.", ["Er ist genauso groß wie sein Vater.", "Er ist so groß wie sein Vater."], "so / genauso … wie.")
+    tl("Babası kadar uzun.", ["Er ist genauso groß wie sein Vater.", "Er ist so groß wie sein Vater.", "Sie ist genauso groß wie ihr Vater.", "Sie ist so groß wie ihr Vater."], "so / genauso … wie.")
   ],
   prod: [
     ["writing", "Türkiye'deki şehrinle Almanya'daki şehrini karşılaştır: dört cümle, als ve so … wie.", "Izmir ist größer als Kassel. Das Wetter in Izmir ist wärmer, aber Kassel ist grüner. Das Leben in Kassel ist teurer. Die Menschen sind hier nicht so laut wie in Izmir.", "İzmir Kassel'den büyük. İzmir'de hava daha sıcak ama Kassel daha yeşil. Kassel'de hayat daha pahalı. Buradaki insanlar İzmir'deki kadar gürültücü değil.", ["Komparativ doğru", "als / wie", "Dört karşılaştırma"]],
@@ -108,7 +108,7 @@ L({ id: "A2-18", cv: 3, related: ["A2-17", "A2-15"], src: "Komparation: Superlat
   rev: [["recall", "Bu yol en kısası.", "Dieser Weg ist am kürzesten."], ["recognition", "En çok döner yemeyi severim.", "Am liebsten esse ich Döner."], ["production", "Bu şehrin en iyi kahvesi.", "Das ist der beste Kaffee der Stadt."], ["contrast", "Bu tren en hızlısı. / Bu en hızlı tren.", "Dieser Zug ist am schnellsten. / Das ist der schnellste Zug."]]
 });
 
-L({ id: "A2-19", cv: 3, related: ["A1-12", "A2-07", "A2-15"], src: "Artikelwörter: dieser, welcher, was für ein",
+L({ id: "A2-19", cv: 4, related: ["A1-12", "A2-07", "A2-15"], src: "Artikelwörter: dieser, welcher, was für ein",
   sub: ["dieser / diese / dieses", "welcher? (hangi)", "was für ein? (ne tür)", "der-ekleri ile çekim", "zamir olarak: dieser hier"],
   goals: ["dieser ve welcher'i belirli artikel ekleriyle çekimler (diesen, welchem).", "Seçim için welcher, tür için was für ein ile soru sorar.", "dieser'i zamir olarak da kullanır (Ich nehme diesen)."],
   rules: [
@@ -154,7 +154,7 @@ L({ id: "A2-19", cv: 3, related: ["A1-12", "A2-07", "A2-15"], src: "Artikelwört
     fix("Welche Termin möchten Sie?", ["Welchen Termin möchten Sie?"], "welchen."),
     tr("Soru sor: hangi kazak? (welcher)", "Ich nehme den blauen Pullover.", ["Welchen Pullover nimmst du?", "Welchen Pullover nehmen Sie?"], "welchen."),
     tl("Her sabah çay içerim.", ["Jeden Morgen trinke ich Tee.", "Ich trinke jeden Morgen Tee."], "jeden."),
-    tl("Hangisini alıyorsun? – Bunu. (der Pullover)", ["Welchen nimmst du? – Diesen hier.", "Welchen nimmst du? – Diesen."], "Zamir: welchen / diesen.")
+    tl("Hangisini alıyorsun? – Bunu. (der Pullover)", ["Welchen nimmst du? – Diesen hier.", "Welchen nimmst du? – Diesen.", "Welchen nimmst du? – Den hier."], "Zamir: welchen / diesen.")
   ],
   prod: [
     ["writing", "Bir mağaza sohbeti yaz: satıcı welcher / was für ein ile soruyor, sen dieser ile cevap veriyorsun.", "Verkäufer: Was für eine Jacke suchen Sie? – Ich suche eine warme Winterjacke. – Welche Farbe möchten Sie? – Diese hier in Blau. Kann ich diese Jacke anprobieren?", "Satıcı: Nasıl bir ceket arıyorsunuz? – Sıcak bir kışlık ceket arıyorum. – Hangi rengi istersiniz? – Şu mavisini. Bu ceketi deneyebilir miyim?", ["was für ein / welcher doğru", "dieser ekleri", "Diyalog düzeni"]],
@@ -163,7 +163,7 @@ L({ id: "A2-19", cv: 3, related: ["A1-12", "A2-07", "A2-15"], src: "Artikelwört
   rev: [["recall", "Hangi randevuyu istersiniz?", "Welchen Termin möchten Sie?"], ["recognition", "Her gün bu otobüsle gidiyorum.", "Mit diesem Bus fahre ich jeden Tag."], ["production", "Nasıl bir araban var?", "Was für ein Auto hast du?"], ["contrast", "Hangi araba senin? / Nasıl bir araban var?", "Welches Auto gehört dir? / Was für ein Auto hast du?"]]
 });
 
-L({ id: "A2-20", cv: 2, related: ["A1-15", "A1-13"], src: "Indefinitpronomen",
+L({ id: "A2-20", cv: 3, related: ["A1-15", "A1-13"], src: "Indefinitpronomen",
   sub: ["man", "jemand / niemand", "etwas / nichts", "alle / viele / einige", "jeder"],
   goals: ["man ile genel özne kurar (Hier darf man nicht parken).", "jemand / niemand ve etwas / nichts zamirlerini kullanır.", "alle, viele, einige, jeder ile miktar bildirir ve fiili uyumlu çekimler."],
   rules: [
@@ -208,8 +208,8 @@ L({ id: "A2-20", cv: 2, related: ["A1-15", "A1-13"], src: "Indefinitpronomen",
     fix("Niemand ist nicht zu Hause.", ["Niemand ist zu Hause."], "Çift olumsuz yok."),
     fix("Hier dürfen man nicht parken.", ["Hier darf man nicht parken."], "darf."),
     tr("Olumsuz yap (niemand).", "Jemand hat angerufen.", ["Niemand hat angerufen."], "niemand."),
-    tl("Kalemi olan var mı?", ["Hat jemand einen Stift?", "Hat jemand einen Kuli?"], "jemand."),
-    tl("Birçok kişi cumartesi de çalışıyor.", ["Viele Leute arbeiten auch am Samstag.", "Viele arbeiten auch am Samstag."], "viele + çoğul.")
+    tl("Kalemi olan var mı?", ["Hat jemand einen Stift?", "Hat jemand einen Kuli?", "Hat jemand einen Kugelschreiber?"], "jemand."),
+    tl("Birçok kişi cumartesi de çalışıyor.", ["Viele Leute arbeiten auch am Samstag.", "Viele arbeiten auch am Samstag.", "Viele Leute arbeiten auch samstags."], "viele + çoğul.")
   ],
   prod: [
     ["writing", "Bir iş yerinin kurallarını man ile yaz; jeder ve niemand ile birer cümle ekle.", "Hier muss man pünktlich sein. Man darf im Büro nicht essen. Jeder hat einen eigenen Schrank. Niemand darf ohne Ausweis ins Lager.", "Burada dakik olmak gerekir. Ofiste yemek yenmez. Herkesin kendi dolabı var. Kimse kimliksiz depoya giremez.", ["man + tekil fiil", "jeder / niemand doğru", "Çift olumsuz yok"]],
