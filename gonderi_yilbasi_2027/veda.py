@@ -57,7 +57,21 @@ def kb(k, mode, z, fx=0.5, fy=0.5):
 PORTRE = None
 
 # ---------- zaman çizelgesi ----------
-HOOK = BAR
+# ---- zamanlama seslendirmeye göre (kadın sesi 3-2-1 dahil, sonra erkek sesi) ----
+V0 = 0.3                                              # kadın sesi başlangıcı
+FEM_CUT = 25.6                                         # kadın dosyasında "bir" sonrası
+_fs = [3.07, 5.07, 7.45, 9.17, 11.40, 13.91, 16.12, 18.17, 20.81]   # başlık cümleleri
+ST = [V0 + x - 0.12 for x in _fs]
+HOOK = ST[0]
+CDT = [V0 + x - 0.08 for x in (23.37, 24.25, 25.07)]  # üç / iki / bir
+P1 = CDT[0]
+MID = V0 + 25.42 + 0.3
+M_IN = 3.0                                             # erkek dosyası "Hoş geldin"den
+M0 = MID + 0.35 - 3.18                                 # erkek dosya zamanı + M0 = video zamanı
+WT = [M0 + x - 0.12 for x in (5.51, 9.60, 12.46, 15.40, 17.70, 19.48)]
+P2 = WT[0]; REV = P2 - MID
+P3 = M0 + 21.98 - 0.15
+TOTAL = M0 + 25.08 + 2.6; FIN = TOTAL - P3
 SC = [('CEZAEVİNDE', 'DOĞAN BEBEKLER', ['K2', 'ayakkabi', 'ayi']),
       ('KELEPÇEYLE', 'TEDAVİ EDİLEN HASTALAR', ['kelepce', 'tebesir', 'hastane']),
       ('BOŞ KALAN', 'SANDALYELER', ['sandalye', 'mektup', 'pencere']),
@@ -67,15 +81,9 @@ SC = [('CEZAEVİNDE', 'DOĞAN BEBEKLER', ['K2', 'ayakkabi', 'ayi']),
       ('CEZAEVİNDE', 'SÖNEN HAYATLAR', ['K8', 'karanfil', 'sapka']),
       ('PARMAKLIK ARDINDAN', 'TUTULAN ELLER', ['parmaklik', 'avlu', 'koridor']),
       ('VE HİÇ DUYULMAYAN', 'SESLER', ['K12', 'mikrofon', 'spot'])]
-SCD = 1.5 * BAR                                   # sahne başına 3,6 sn (3 görsel × 1,2 sn)
-P1 = HOOK + len(SC) * SCD                         # 34.8
-CD = 4 * BEAT; MID = P1 + CD                      # geri sayım 3-2-1 → gece yarısı 37.2
-REV = 5 * BEAT                                    # 2026 → 2027 dönüşümü
-P2 = MID + REV
 WI = [('Hiçbir bebek', 'cezaevinde doğmasın.', 'salincak'), ('Hiçbir hasta', 'kelepçeyle yatmasın.', 'omuz'),
       ('Her boş sandalye', 'yeniden dolsun.', 'sofra'), ('Mahkeme kararları', 'uygulansın.', 'terazi'),
       ('Her ses', 'duyulsun.', 'spot'), ('Herkes', 'evine dönsün.', 'kapi')]
-WID = BAR; P3 = P2 + len(WI) * WID; FIN = 2.5 * BAR; TOTAL = P3 + FIN
 
 rng = np.random.default_rng(11)
 GRAIN = [Image.fromarray(np.uint8(np.clip(128 + rng.normal(0, 18, (H // 3, W // 3)), 0, 255))).resize((W, H)) for _ in range(6)]
@@ -89,6 +97,8 @@ def vig(im, s=0.55):
 
 def clock(im, t):
     rem = max(0, MID - t); s = int(np.ceil(rem)); ss = 60 - s if s > 0 else 0
+    if t >= P1: ss = 57 + max(k for k in range(3) if CDT[k] <= t)
+    elif t > P1 - 3: ss = min(ss, 56)
     d = ImageDraw.Draw(im); d.rectangle([0, 0, W, 150], fill=(0, 0, 0))
     d.text((44, 36), '31 ARALIK 2026', font=CO(34), fill=(190, 190, 190))
     d.text((W - 44, 22), f'23:59:{ss:02d}', font=AN(84), fill=RED if rem < 10 else (255, 255, 255), anchor='ra')
@@ -111,10 +121,11 @@ def frame(t, fi):
         lay = Image.new('RGBA', (W, 220), (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
         dl.rounded_rectangle([60, 20, W - 60, 200], 18, outline=RED + (255,), width=12); dl.text((W // 2, 110), 'ADALETSİZLİK YILI', font=AN(110), fill=RED + (255,), anchor='mm')
         lay = lay.rotate(-6, expand=False, resample=Image.BICUBIC); im.paste(lay, (0, 1000), lay)
-        ctext(d, 'Unutmamak için…', 1300, PF(64), (230, 230, 230))
+        atext(im, 'Unutmamak için…', 1300, PF(64), (230, 230, 230), ease((t - V0 - 1.5) * 4))
         clock(im, t); return grain(im, fi)
     if t < P1:
-        i = int((t - HOOK) // SCD); lt = t - HOOK - i * SCD; l1, l2, ims = SC[i]; j = min(2, int(lt // (SCD / 3))); jt = lt - j * SCD / 3
+        i = max(k for k in range(len(ST)) if ST[k] <= t); SCD = (ST[i + 1] if i + 1 < len(ST) else P1) - ST[i]
+        lt = t - ST[i]; l1, l2, ims = SC[i]; j = min(2, int(lt // (SCD / 3))); jt = lt - j * SCD / 3
         z = 1.08 - 0.06 * ease(jt / (SCD / 3)) + (0.05 if jt < 0.08 else 0)        # her kesmede küçük "zoom punch"
         im = vig(kb(ims[j], 'soguk', z, 0.5 + 0.1 * (j - 1), 0.5))
         if i == 2 and j == 0:                                       # gerçek fotoğraf: Asuman Birinci (ailesinden)
@@ -125,7 +136,7 @@ def frame(t, fi):
         if jt < 2 / FPS and lt > 0.05: im = Image.blend(im, Image.new('RGB', (W, H), (255, 255, 255)), 0.35)
         clock(im, t); return grain(im, fi)
     if t < MID:                                                     # 3-2-1
-        lt = t - P1; n = 3 - int(lt // (CD / 3)); k = (lt % (CD / 3)) / (CD / 3)
+        ci = max(k for k in range(3) if CDT[k] <= t); n = 3 - ci; nx = CDT[ci + 1] if ci < 2 else MID; k = (t - CDT[ci]) / (nx - CDT[ci])
         im = Image.new('RGB', (W, H), (0, 0, 0)); d = ImageDraw.Draw(im)
         if n > 0:
             f = AN(int(700 * (1.25 - 0.25 * ease(k * 3)))); atext(im, str(n), H // 2, f, (255, 255, 255), 1 - 0.5 * k, anchor='mm')
@@ -141,7 +152,7 @@ def frame(t, fi):
         if k > 0.45: atext(im, 'HOŞ GELDİN', 1150, AN(110), (255, 255, 255), ease((k - 0.45) * 3))
         return grain(im, fi, 0.04)
     if t < P3:
-        i = int((t - P2) // WID); lt = t - P2 - i * WID; a, b, k = WI[i]
+        i = max(q for q in range(len(WT)) if WT[q] <= t); WID = (WT[i + 1] if i + 1 < len(WT) else P3) - WT[i]; lt = t - WT[i]; a, b, k = WI[i]
         im = kb(k, 'sicak', 1.0 + 0.07 * lt / WID); d = ImageDraw.Draw(im)
         sh = Image.new('L', (W, H), 0); ImageDraw.Draw(sh).rectangle([0, 1060, W, 1580], fill=190); sh = sh.filter(ImageFilter.GaussianBlur(80)); im.paste((0, 0, 0), (0, 0), sh)
         atext(im, '2027\'de', 1110, MS('Bold', 44), GOLD, ease(lt * 4))
@@ -188,12 +199,12 @@ def music(T):
             add(note(NT(ch[q % 3] + 12 * (q // 3 % 2)), 0.6, 0.06, 4.5), t + q * BEAT / 2, pan=0.3 * ((q % 2) * 2 - 1))
         if t >= HOOK:
             for q in range(4): add(kick(0.45 if q % 2 == 0 else 0.3), t + q * BEAT)
-        if t >= HOOK + 4 * SCD:
+        if t >= ST[4]:
             for q in range(8): add(tick(0.06), t + q * BEAT / 2 + BEAT / 4)
         b += 1; t += BAR
     for s in np.arange(0, P1, 1.0): add(tick(0.05), s)                 # saat tıkırtısı
-    for q in range(4): add(tick(0.25), P1 + q * BEAT); add(note(NT(45 + q * 2), 0.5, 0.12, 2), P1 + q * BEAT)
-    rise = np.arange(int(CD * SR)) / SR; add(np.sin(2 * np.pi * (200 + 300 * rise / CD) * rise) * 0.04 * (rise / CD), P1)
+    for q, ct in enumerate(CDT): add(tick(0.25), ct); add(note(NT(45 + q * 2), 0.5, 0.12, 2), ct)
+    CD = MID - P1; rise = np.arange(int(CD * SR)) / SR; add(np.sin(2 * np.pi * (200 + 300 * rise / CD) * rise) * 0.04 * (rise / CD), P1)
     add(kick(0.9), MID); add(bell(NT(60), 0.32), MID); add(bell(NT(67), 0.2), MID + 0.6); add(whoosh(1.2, 0.25), MID - 0.3)
     b = 0; t = MID + BAR / 2
     while t < TOTAL:                                                    # 2027: majör, umutlu
@@ -202,8 +213,8 @@ def music(T):
             for q in range(8): add(note(NT(ch[[0, 1, 2, 1][q % 4]] + 12), 0.8, 0.07, 3), t + q * BEAT / 2, pan=0.25 * ((q % 2) * 2 - 1))
             add(note(NT(ch[0] - 12), 2.0, 0.12, 1.2), t)
         b += 1; t += BAR
-    for k in range(len(WI)): add(whoosh(0.45, 0.08), P2 + k * WID - 0.2)
-    for k in range(len(SC)): add(whoosh(0.4, 0.10), HOOK + k * SCD - 0.18)
+    for wt in WT: add(whoosh(0.45, 0.08), wt - 0.2)
+    for st in ST: add(whoosh(0.4, 0.10), st - 0.18)
     add(bell(NT(72), 0.18), P3)
     fo = int(2.0 * SR); env = np.ones(n); env[-fo:] = np.linspace(1, 0, fo)
     return np.stack([L * env, Rr * env], 1).astype(np.float32)
@@ -230,6 +241,13 @@ if __name__ == '__main__':
     if T:
         music(T).tofile(f'{TMP}/m.f32')
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', f'{TMP}/m.f32',
-                        '-af', 'volume=0.5,loudnorm=I=-14:TP=-2:LRA=9,alimiter=limit=0.82:level=false', '-ar', str(SR), f'{TMP}/m.wav'], check=True)
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{TMP}/v.mp4', '-i', f'{TMP}/m.wav', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', str(SR), '-shortest', OUT], check=True)
+                        '-af', 'volume=0.5,loudnorm=I=-24:TP=-6', '-ar', str(SR), '-ac', '2', f'{TMP}/m.wav'], check=True)
+        vf = (f"[0:a]atrim=0:{FEM_CUT},asetpts=PTS-STARTPTS,aresample={SR},highpass=f=70,afade=t=out:st={FEM_CUT-0.15}:d=0.15,loudnorm=I=-16:TP=-2,aresample={SR},adelay={int(V0*1000)}|{int(V0*1000)}[f];"
+              f"[1:a]atrim={M_IN},asetpts=PTS-STARTPTS,aresample={SR},highpass=f=70,afade=t=in:d=0.05,loudnorm=I=-16:TP=-2,aresample={SR},adelay={int((M0+M_IN)*1000)}|{int((M0+M_IN)*1000)}[e];"
+              f"[f][e]amix=inputs=2:normalize=0[vo];[vo]asplit[vo1][vo2];"
+              f"[2:a][vo1]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[md];"
+              f"[md][vo2]amix=inputs=2:normalize=0,alimiter=limit=0.89:level=false,loudnorm=I=-14:TP=-1.5,aresample={SR}[a]")
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{D}/ses/kadin.mp3', '-i', f'{D}/ses/erkek.mp3', '-i', f'{TMP}/m.wav',
+                        '-filter_complex', vf, '-map', '[a]', '-ac', '2', '-ar', str(SR), '-t', str(T), f'{TMP}/mix.wav'], check=True)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{TMP}/v.mp4', '-i', f'{TMP}/mix.wav', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', str(SR), '-shortest', OUT], check=True)
         print(OUT, T)
