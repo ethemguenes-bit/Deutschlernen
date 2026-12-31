@@ -71,11 +71,15 @@ def speaker(t):
     if f:
         sm = _sm['f']; f = f if sm is None or abs(f[0] - sm[0]) > 90 else tuple(0.75 * np.array(sm) + 0.25 * np.array(f)); _sm['f'] = f
         _last['im'] = crop_face(RD.get(t), f); return _last['im']
+    if _sm['f'] is not None:                       # yüz yoksa da görüntü akmaya devam etsin (donma olmasın)
+        _last['im'] = crop_face(RD.get(t), _sm['f']); return _last['im']
     if _last['im'] is None: _last['im'] = still_crop(t)
     return _last['im']
 
 CX, CY, CR = W - 190, 262, 165
-def circle(im, face, tail=True):
+def circle(im, face, tail=True, alpha=1.0):
+    if alpha < 1.0:
+        lay = im.copy(); circle(lay, face, tail); im.paste(Image.blend(im, lay, max(0, alpha))); return
     d = ImageDraw.Draw(im)
     if tail: d.polygon([(CX - 120, CY + 110), (CX - 60, CY + 150), (CX - 250, CY + 300)], fill=INK)
     d.ellipse([CX - CR - 12, CY - CR - 12, CX + CR + 12, CY + CR + 12], fill=INK)
@@ -142,7 +146,7 @@ CLIPS_KISA = [
     dict(a=66.25, b=70.51, img='K12', box=('"UMURUNUZDA DEĞİL"', ''),
          ph=[(66.25, 'Umurunuzda değil.', ['umurunuzda']), (67.6, 'Binlerce defa burada size anlattım.', ['binlerce'])]),
 ]
-END = 4.6
+END = 3.2
 
 def build(clips):
     segs = [dict(a=HK[0], b=HK[1], img='K1', box=('TBMM KÜRSÜSÜNDEN', ''), ph=HOOK_PH, hook=True)] + clips
@@ -158,7 +162,7 @@ def frame(segs, total, t):
             im = kb('K12', lt / END * 0.5)
             if lt < 0.45:
                 old = kb(last['img'], 1.0, *(last.get('view') or (1.0, 1.08, 0.5, 0.5))); x = int(W * (1 - ease(lt / 0.45))); old.paste(im.crop((0, 0, W - x, H)), (x, 0)); im = old
-        name_strip(im); circle(im, _last['im'] or still_crop(last['b']), tail=False)
+        name_strip(im); circle(im, _last['im'] or still_crop(last['b']), tail=False, alpha=1 - ease(lt / 0.5))
         a = ease(lt * 2); bx = Image.new('RGBA', (W, H), (0, 0, 0, 0))
         capbox(im, 'BU SESİ', 'DUYAN OLDU MU?', lt, y=1180, big=1.6)
         return im
@@ -200,7 +204,7 @@ def render(segs, total, out):
         du = s['b'] - s['a']; x = rd(['-ss', f"{s['a']:.3f}", '-t', f'{du:.3f}', '-i', SRC, '-af', af + f',afade=t=in:d=0.03,afade=t=out:st={du - 0.06:.3f}:d=0.06'])
         i = int(s['t0'] * SR); L = min(len(x), n - i); v[i:i + L] = x[:L]
     m = rd(['-i', MUSIC]); m = np.tile(m, (n // len(m) + 1, 1))[:n] * 0.11
-    e0 = int(total * SR); m[e0:] *= 2.6; fo = int(1.2 * SR); m[-fo:] *= np.linspace(1, 0, fo)[:, None]
+    e0 = int(total * SR); m[e0:] *= 3.4; fo = int(1.2 * SR); m[-fo:] *= np.linspace(1, 0, fo)[:, None]
     rng = np.random.default_rng(3); L = int(0.42 * SR); env = np.sin(np.linspace(0, np.pi, L)) ** 2
     rust = np.convolve(rng.normal(0, 1, L), np.ones(6) / 6, 'same') * env * 0.10
     for i, s in enumerate(segs):
