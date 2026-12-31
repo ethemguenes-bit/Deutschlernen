@@ -1,5 +1,5 @@
 // B2-20 … B2-24
-L({ id: "B2-20", cv: 3, related: ["B1-24", "B2-28", "B2-19"], src: "Konsekutivsätze",
+L({ id: "B2-20", cv: 4, related: ["B1-24", "B2-28", "B2-19"], src: "Konsekutivsätze",
   sub: ["sodass / so dass", "so + sıfat + dass", "solch- / derart + dass", "zu + sıfat, als dass + Konj. II", "folglich, also (zarf karşılığı)"],
   goals: ["Bir eylemin sonucunu sodass ve so … dass ile anlatır.", "Ölçünün sonucu engellediğini zu … als dass + Konjunktiv II ile ifade eder.", "Sonuç yan cümlesini zarf (deshalb, folglich) ile ana cümleye çevirir."],
   rules: [
@@ -13,7 +13,7 @@ L({ id: "B2-20", cv: 3, related: ["B1-24", "B2-28", "B2-19"], src: "Konsekutivs�
     ["Er war so müde, dass er sofort einschlief.", "O kadar yorgundu ki hemen uyudu.", "so … dass."],
     ["Die Musik war so laut, dass wir uns nicht unterhalten konnten.", "Müzik o kadar yüksekti ki konuşamadık.", "so laut."],
     ["Sie hatte solche Angst, dass sie nicht sprechen konnte.", "Öyle korkmuştu ki konuşamadı.", "solche + isim."],
-    ["Der Film war derart langweilig, dass viele gingen.", "Film öylesine sıkıcıydı ki çoğu gitti.", "derart."],
+    ["Der Film war derart langweilig, dass viele gingen.", "Film öylesine sıkıcıydı ki birçok kişi çıkıp gitti.", "derart."],
     ["Die Wohnung ist zu teuer, als dass wir sie mieten könnten.", "Daire kiralayamayacağımız kadar pahalı.", "zu … als dass."],
     ["Er spricht zu schnell, als dass man ihn verstehen könnte.", "Anlaşılamayacak kadar hızlı konuşuyor.", "Konj. II."],
     ["Der Zug hatte Verspätung, sodass ich den Anschluss verpasste.", "Tren gecikti, bu yüzden aktarmayı kaçırdım.", "sodass."],
@@ -28,15 +28,15 @@ L({ id: "B2-20", cv: 3, related: ["B1-24", "B2-28", "B2-19"], src: "Konsekutivs�
     ["Es regnete, sodass blieben wir zu Hause.", "Es regnete, sodass wir zu Hause blieben.", "Fiil sonda."],
     ["Er war so müde, sodass er einschlief.", "Er war so müde, dass er einschlief.", "so … dass (sodass değil)."],
     ["Das Wasser ist zu kalt, als dass man kann baden.", "Das Wasser ist zu kalt, als dass man baden könnte.", "Konj. II, fiil sonda."],
-    ["Sie hatte so Angst, dass …", "Sie hatte solche Angst, dass …", "İsimle: solche."]
+    ["Sie hatte so Angst, dass … (yazı dilinde)", "Sie hatte solche Angst, dass …", "İsimle: solche Angst ya da so große Angst. so Angst konuşmada duyulur.", "style"]
   ],
   mem: [["rule", "so + sıfat + dass · solch- + isim + dass · zu + sıfat + als dass + Konj. II."], ["image", "zu … als dass: duvar çok yüksek, tırmanılamaz."]],
   q: [
     gap("Es schneite stark, ___ die Schule geschlossen wurde.", "sonuç", ["sodass", "so dass"], "sodass."),
-    gap("Er war ___ nervös, dass er zitterte.", "ölçü", ["so", "derart"], "so … dass."),
-    gap("Sie hatte ___ Hunger, dass sie alles aß.", "isimle", ["solchen", "so einen"], "solchen Hunger."),
+    gap("Er war ___ nervös, dass er zitterte.", "ölçü", ["so", "derart", "dermaßen"], "so … dass."),
+    gap("Sie hatte ___ Hunger, dass sie alles aß.", "isimle", ["solchen", "so einen", "so großen", "einen solchen", "solch einen"], "solchen Hunger."),
     gap("Der Koffer ist zu schwer, als dass ich ihn tragen ___.", "Konj. II", ["könnte"], "könnte."),
-    gap("Die Straße war gesperrt, ___ mussten wir umkehren.", "zarf (resmî)", ["folglich", "deshalb", "daher", "also"], "folglich + V2."),
+    gap("Die Straße war gesperrt, ___ mussten wir umkehren.", "zarf (resmî)", ["folglich", "deshalb", "daher", "also", "deswegen", "darum", "somit"], "folglich + V2."),
     mc("„Daire kiralayamayacağımız kadar pahalı.“", ["Die Wohnung ist zu teuer, als dass wir sie mieten könnten.", "Die Wohnung ist so teuer, sodass wir sie mieten.", "Die Wohnung ist zu teuer, dass wir sie mieten können."], 0, "zu … als dass + Konj. II."),
     mc("Doğru olan hangisi?", ["Er sprach so leise, dass niemand ihn hörte.", "Er sprach so leise, sodass niemand hörte ihn.", "Er sprach leise so, dass niemand ihn hörte."], 0, "so leise, dass + fiil sonda."),
     ord("Sıraya koy: O kadar yorgundu ki hemen uyudu.", ["Er", "war", "so", "müde", "dass", "er", "sofort", "einschlief"], ["Er war so müde, dass er sofort einschlief."], "so … dass."),
@@ -53,7 +53,7 @@ L({ id: "B2-20", cv: 3, related: ["B1-24", "B2-28", "B2-19"], src: "Konsekutivs�
   rev: [["recall", "O kadar yorgundu ki hemen uyudu.", "Er war so müde, dass er sofort einschlief."], ["recognition", "Çok yağmur yağdı, öyle ki maç iptal edildi.", "Es regnete stark, sodass das Spiel abgesagt wurde."], ["production", "Daire kiralayamayacağımız kadar pahalı.", "Die Wohnung ist zu teuer, als dass wir sie mieten könnten."], ["contrast", "sodass / so … dass", "Er arbeitete viel, sodass er müde war. / Er arbeitete so viel, dass er müde war."]]
 });
 
-L({ id: "B2-21", cv: 2, related: ["B1-17", "A2-23", "B2-22"], src: "Konditionalsätze",
+L({ id: "B2-21", cv: 3, related: ["B1-17", "A2-23", "B2-22"], src: "Konditionalsätze",
   sub: ["wenn / falls", "sofern (resmî, kısıtlayıcı)", "vorausgesetzt, dass / unter der Bedingung, dass", "im Fall, dass / für den Fall, dass", "bağlaçsız koşul: Sollte …"],
   goals: ["Koşulun niteliğine göre wenn, falls, sofern, vorausgesetzt seçer.", "Temkinli ya da resmî koşulları sollte ya da falls ile anlatır.", "Koşulu bei + isim ya da im Falle + Genitiv ile isim öbeğine çevirir."],
   rules: [
@@ -61,7 +61,7 @@ L({ id: "B2-21", cv: 2, related: ["B1-17", "A2-23", "B2-22"], src: "Konditionals
     ["sofern / vorausgesetzt", "sofern: '… olduğu sürece', resmî kısıtlama. vorausgesetzt, (dass): ön şart.", "Sofern nichts dazwischenkommt, beginnen wir um neun. · Wir fahren, vorausgesetzt, das Wetter ist gut.", "vorausgesetzt + V2 ya da + dass (fiil sonda)."],
     ["Diğer biçimler", "im Fall(e), dass / für den Fall, dass; bağlaçsız: Sollte … (temkinli, resmî koşul: olur da …). İsim öbeği: bei + Dativ, im Falle + Genitiv.", "Sollten Sie Fragen haben, rufen Sie an. · Bei Fragen rufen Sie an.", "Bağlaçsız koşulda fiil başta."]
   ],
-  tables: [["Koşul bağlaçları", ["Bağlaç", "Nüans", "Örnek"], [["wenn", "genel", "Wenn es regnet, …"], ["falls", "belirsiz", "Falls es regnet, …"], ["sofern", "resmî, kısıtlayıcı", "Sofern es möglich ist, …"], ["vorausgesetzt, dass", "ön şart", "vorausgesetzt, dass du hilfst"], ["für den Fall, dass", "önlem", "für den Fall, dass er anruft"], ["Sollte …", "olasılık düşük", "Sollte es regnen, …"]]]],
+  tables: [["Koşul bağlaçları", ["Bağlaç", "Nüans", "Örnek"], [["wenn", "genel", "Wenn es regnet, …"], ["falls", "belirsiz", "Falls es regnet, …"], ["sofern", "resmî, kısıtlayıcı", "Sofern es möglich ist, …"], ["vorausgesetzt, dass", "ön şart", "vorausgesetzt, dass du hilfst"], ["für den Fall, dass", "önlem", "für den Fall, dass er anruft"], ["Sollte …", "temkinli, resmî", "Sollte es regnen, …"]]]],
   ex: [
     ["Falls du Fragen hast, ruf mich an.", "Soruların olursa beni ara.", "falls."],
     ["Sofern nichts dazwischenkommt, sehen wir uns morgen.", "Bir aksilik olmazsa yarın görüşürüz.", "sofern."],
@@ -94,8 +94,8 @@ L({ id: "B2-21", cv: 2, related: ["B1-17", "A2-23", "B2-22"], src: "Konditionals
     mc("„Bei Fragen wenden Sie sich an uns.“ yan cümle karşılığı:", ["Wenn Sie Fragen haben, wenden Sie sich an uns.", "Obwohl Sie Fragen haben, wenden Sie sich an uns.", "Damit Sie Fragen haben, wenden Sie sich an uns."], 0, "bei → wenn."),
     mc("Doğru olan hangisi?", ["Sollte es schneien, fahren wir mit dem Zug.", "Sollte es schneien, wir fahren mit dem Zug.", "Es sollte schneien, fahren wir mit dem Zug."], 0, "Bağlaçsız + ana cümle fiille başlar."),
     ord("Sıraya koy: Soruların olursa beni ara.", ["Falls", "du", "Fragen", "hast", "ruf", "mich", "an"], ["Falls du Fragen hast, ruf mich an."], "falls … hast, ruf …"),
-    tr("Bağlaçsız koşula çevir.", "Falls es regnet, findet das Fest drinnen statt.", ["Sollte es regnen, findet das Fest drinnen statt."], "Sollte başta."),
-    tr("İsim öbeğine çevir.", "Wenn es brennt, benutzen Sie die Treppe.", ["Im Falle eines Brandes benutzen Sie die Treppe.", "Bei Feuer benutzen Sie die Treppe.", "Bei einem Brand benutzen Sie die Treppe."], "im Falle + Gen. / bei."),
+    tr("Bağlaçsız koşula çevir.", "Falls es regnet, findet das Fest drinnen statt.", ["Sollte es regnen, findet das Fest drinnen statt.", "Regnet es, findet das Fest drinnen statt."], "Sollte başta."),
+    tr("İsim öbeğine çevir.", "Wenn es brennt, benutzen Sie die Treppe.", ["Im Falle eines Brandes benutzen Sie die Treppe.", "Bei Feuer benutzen Sie die Treppe.", "Bei einem Brand benutzen Sie die Treppe.", "Im Brandfall benutzen Sie die Treppe.", "Im Falle eines Feuers benutzen Sie die Treppe."], "im Falle + Gen. / bei."),
     fix("Sofern ist das Wetter gut, gehen wir wandern.", ["Sofern das Wetter gut ist, gehen wir wandern."], "Fiil sonda."),
     fix("Falls du kommst, ich koche etwas.", ["Falls du kommst, koche ich etwas."], "Ana cümle: fiil önde."),
     tl("Bir aksilik olmazsa yarın görüşürüz.", ["Sofern nichts dazwischenkommt, sehen wir uns morgen.", "Wenn nichts dazwischenkommt, sehen wir uns morgen.", "Falls nichts dazwischenkommt, sehen wir uns morgen."], "sofern / wenn.")
@@ -107,7 +107,7 @@ L({ id: "B2-21", cv: 2, related: ["B1-17", "A2-23", "B2-22"], src: "Konditionals
   rev: [["recall", "Soruların olursa beni ara.", "Falls du Fragen hast, ruf mich an."], ["recognition", "Bir aksilik olmazsa yarın görüşürüz.", "Sofern nichts dazwischenkommt, sehen wir uns morgen."], ["production", "Sorularınız olursa yardımcı olurum (resmî).", "Sollten Sie Fragen haben, stehe ich Ihnen gern zur Verfügung."], ["contrast", "Eve gelince / gelirsem ararım", "Wenn ich nach Hause komme, … / Falls ich nach Hause komme, …"]]
 });
 
-L({ id: "B2-22", cv: 2, related: ["B1-25", "B2-21", "B2-25"], src: "Konzessivsätze",
+L({ id: "B2-22", cv: 3, related: ["B1-25", "B2-21", "B2-25"], src: "Konzessivsätze",
   sub: ["obwohl (tekrar)", "auch wenn / selbst wenn", "wenngleich / obgleich (resmî)", "trotzdem / dennoch (ana cümle)", "so … auch, wie … auch"],
   goals: ["Gerçek karşıtlık (obwohl) ile varsayımsal karşıtlığı (auch wenn, selbst wenn) ayırır.", "wenngleich / obgleich'i resmî metinlerde tanır.", "Ödünleme ilişkisini trotzdem, dennoch ve trotz + Genitiv ile yeniden yazar."],
   rules: [
@@ -136,19 +136,19 @@ L({ id: "B2-22", cv: 2, related: ["B1-25", "B2-21", "B2-25"], src: "Konzessivsä
     ["Auch wenn es regnet, ich gehe spazieren.", "Auch wenn es regnet, gehe ich spazieren.", "Ana cümle fiille başlar."],
     ["Es war kalt, trotzdem wir gingen raus.", "Es war kalt, trotzdem gingen wir raus.", "trotzdem + V2."],
     ["Selbst wenn ich Zeit habe hätte, …", "Selbst wenn ich Zeit hätte, …", "Konj. II: hätte."],
-    ["Trotzdem es kalt war, …", "Obwohl es kalt war, …", "Bağlaç: obwohl."]
+    ["Trotzdem es kalt war, … (yazı dilinde)", "Obwohl es kalt war, …", "Standart bağlaç obwohl. trotzdem bağlaç olarak yalnız konuşma dilinde duyulur; standartta zarftır.", "style"]
   ],
   mem: [["rule", "obwohl = gerçek · auch/selbst wenn = '… bile olsa' · trotzdem = V2."], ["image", "selbst wenn = 'dünya yıkılsa bile'."]],
   q: [
     gap("___ wenn es regnet, findet das Fest statt.", "… bile olsa", ["Auch", "Selbst"], "auch/selbst wenn."),
     gap("Selbst wenn ich Zeit ___, käme ich nicht. (haben, Konj. II)", "varsayım", ["hätte"], "hätte."),
     gap("Es war spät, ___ arbeitete sie weiter.", "zarf", ["trotzdem", "dennoch"], "trotzdem + V2.", { obwohl: "Ana cümle: trotzdem." }),
-    gap("___ die Kosten hoch sind, lohnt sich das Projekt. (resmî)", "resmî", ["Wenngleich", "Obgleich", "Obwohl"], "wenngleich."),
+    gap("___ die Kosten hoch sind, lohnt sich das Projekt.", "-e rağmen, resmî bağlaç", ["Wenngleich", "Obgleich", "Obwohl"], "wenngleich."),
     gap("So sehr er sich ___ bemühte, er schaffte es nicht.", "so … auch", ["auch"], "so … auch."),
     mc("„Param olsa bile bunu almazdım.“", ["Selbst wenn ich Geld hätte, würde ich das nicht kaufen.", "Obwohl ich Geld habe, kaufe ich das nicht.", "Selbst wenn ich Geld habe, würde ich das kaufen."], 0, "Varsayım: Konj. II."),
     mc("Doğru olan hangisi?", ["Es regnete, dennoch gingen wir spazieren.", "Es regnete, dennoch wir gingen spazieren.", "Es regnete, dennoch wir spazieren gingen."], 0, "dennoch + V2."),
     ord("Sıraya koy: Zor olsa da devam ediyorum.", ["Auch", "wenn", "es", "schwierig", "ist", "mache", "ich", "weiter"], ["Auch wenn es schwierig ist, mache ich weiter."], "auch wenn …, mache ich."),
-    tr("trotzdem ile yeniden yaz.", "Obwohl er müde war, half er uns.", ["Er war müde, trotzdem half er uns.", "Er war müde, hat uns aber trotzdem geholfen."], "trotzdem + V2."),
+    tr("trotzdem ile yeniden yaz.", "Obwohl er müde war, half er uns.", ["Er war müde, trotzdem half er uns.", "Er war müde, hat uns aber trotzdem geholfen.", "Er war müde, trotzdem hat er uns geholfen."], "trotzdem + V2."),
     tr("trotz + Genitiv ile yeniden yaz.", "Obwohl das Wetter schlecht war, kamen viele Leute.", ["Trotz des schlechten Wetters kamen viele Leute."], "trotz des schlechten Wetters."),
     fix("Es war kalt, trotzdem wir sind schwimmen gegangen.", ["Es war kalt, trotzdem sind wir schwimmen gegangen."], "V2."),
     fix("Selbst wenn ich reich bin wäre, würde ich arbeiten.", ["Selbst wenn ich reich wäre, würde ich arbeiten."], "wäre."),
@@ -215,7 +215,7 @@ L({ id: "B2-23", cv: 3, related: ["A2-17", "B1-26", "B2-20"], src: "Proportional
   rev: [["recall", "Ne kadar çok pratik yaparsam o kadar güven kazanırım.", "Je mehr ich übe, desto sicherer werde ich."], ["recognition", "Ne kadar erken o kadar iyi.", "Je früher, desto besser."], ["production", "Yükseldikçe hava soğur.", "Je höher man steigt, desto kälter wird es."], ["contrast", "desto / umso", "Je mehr, desto besser. / Je mehr, umso besser."]]
 });
 
-L({ id: "B2-24", cv: 2, related: ["B2-12", "B1-27", "C1-13"], src: "Funktionsverbgefüge",
+L({ id: "B2-24", cv: 3, related: ["B2-12", "B1-27", "C1-13"], src: "Funktionsverbgefüge",
   sub: ["isim + fiil kalıbı (zur Verfügung stehen)", "anlamı isim taşır, fiil işlevseldir", "tek fiil karşılığı (in Betracht ziehen = erwägen)", "edilgen anlamlı kalıplar (zur Diskussion kommen)", "resmî üslup"],
   goals: ["Sık kullanılan isim-fiil kalıplarını tanır ve tek fiil karşılıklarını bilir.", "Kalıplardaki edat ve artikel biçimini (zur, in, zum) doğru kullanır.", "Resmî yazılarda bu kalıpları uygun bağlamda kullanır."],
   rules: [
@@ -248,7 +248,7 @@ L({ id: "B2-24", cv: 2, related: ["B2-12", "B1-27", "C1-13"], src: "Funktionsver
   ],
   mem: [["rule", "Kalıbı bütün olarak öğren: Entscheidung → treffen, Antrag → stellen, Betracht → ziehen."], ["image", "Fiil boş bir kap, anlamı isim doldurur."]],
   q: [
-    gap("Wir müssen eine Entscheidung ___.", "fiil", ["treffen"], "eine Entscheidung treffen.", { machen: "Kalıp: treffen." }),
+    gap("Wir müssen eine Entscheidung ___.", "fiil", ["treffen", "fällen"], "eine Entscheidung treffen.", { machen: "Kalıp: treffen." }),
     gap("Sie hat einen Antrag auf ein Stipendium ___.", "Partizip II", ["gestellt"], "einen Antrag stellen."),
     gap("Das Zimmer steht Ihnen ab Montag zur ___.", "isim", ["Verfügung"], "zur Verfügung."),
     gap("Wir ziehen alle Möglichkeiten in ___.", "isim", ["Betracht"], "in Betracht ziehen."),
@@ -256,7 +256,7 @@ L({ id: "B2-24", cv: 2, related: ["B2-12", "B1-27", "C1-13"], src: "Funktionsver
     mc("„etwas in Betracht ziehen“ =", ["erwägen", "ablehnen", "vergessen"], 0, "göz önünde bulundurmak."),
     mc("Hangisi edilgen anlamlıdır?", ["Das Thema kam zur Sprache.", "Er brachte das Thema zur Sprache.", "Sie stellte das Thema zur Diskussion."], 0, "kommen: edilgen anlam."),
     ord("Sıraya koy: Sevincini dile getirdi.", ["Er", "brachte", "seine", "Freude", "zum", "Ausdruck"], ["Er brachte seine Freude zum Ausdruck."], "zum Ausdruck bringen."),
-    tr("Kalıpla yeniden yaz.", "Wir entscheiden morgen.", ["Wir treffen morgen eine Entscheidung.", "Morgen treffen wir eine Entscheidung."], "eine Entscheidung treffen."),
+    tr("Kalıpla yeniden yaz.", "Wir entscheiden morgen.", ["Wir treffen morgen eine Entscheidung.", "Morgen treffen wir eine Entscheidung.", "Wir fällen morgen eine Entscheidung."], "eine Entscheidung treffen."),
     tr("Tek fiille yeniden yaz.", "Sie übt Kritik an dem Plan.", ["Sie kritisiert den Plan."], "Kritik üben an → kritisieren."),
     fix("Ich möchte einen Antrag machen.", ["Ich möchte einen Antrag stellen."], "stellen."),
     fix("Wir nehmen diese Idee in Betracht.", ["Wir ziehen diese Idee in Betracht."], "ziehen."),

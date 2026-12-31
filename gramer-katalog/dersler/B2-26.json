@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 3,
+  "contentVersion": 4,
   "prerequisiteIds": [
     "B1-23",
     "B2-01",
@@ -231,8 +231,8 @@
       "id": "B2-26-Q02",
       "type": "gap_fill",
       "promptTr": "Boşluğu doldur.",
-      "stemDe": "___ du Fieber hast, bleibst du im Bett. (süre)",
-      "hintTr": "süre",
+      "stemDe": "___ du Fieber hast, bleibst du im Bett.",
+      "hintTr": "-dığı sürece",
       "acceptedAnswers": [
         "Solange"
       ],
@@ -245,8 +245,8 @@
       "id": "B2-26-Q03",
       "type": "gap_fill",
       "promptTr": "Boşluğu doldur.",
-      "stemDe": "___ ich hier wohne, fühle ich mich wohl. (den beri)",
-      "hintTr": "başlangıç",
+      "stemDe": "___ ich hier wohne, fühle ich mich wohl. ",
+      "hintTr": "-den beri",
       "acceptedAnswers": [
         "Seit",
         "Seitdem"
@@ -386,7 +386,9 @@
       "sourceTr": "Eve varır varmaz seni ararım.",
       "acceptedAnswers": [
         "Sobald ich zu Hause bin, rufe ich dich an.",
-        "Sobald ich zu Hause ankomme, rufe ich dich an."
+        "Sobald ich zu Hause ankomme, rufe ich dich an.",
+        "Sobald ich nach Hause komme, rufe ich dich an.",
+        "Ich rufe dich an, sobald ich zu Hause bin."
       ],
       "explanationTr": "sobald."
     }

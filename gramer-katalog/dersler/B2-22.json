@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "B1-25",
     "B2-21"
@@ -192,9 +192,10 @@
       "explanationTr": "Konj. II: hätte."
     },
     {
-      "wrong": "Trotzdem es kalt war, …",
+      "wrong": "Trotzdem es kalt war, … (yazı dilinde)",
       "correct": "Obwohl es kalt war, …",
-      "explanationTr": "Bağlaç: obwohl."
+      "explanationTr": "Standart bağlaç obwohl. trotzdem bağlaç olarak yalnız konuşma dilinde duyulur; standartta zarftır.",
+      "kind": "style"
     }
   ],
   "memoryAids": [
@@ -250,8 +251,8 @@
       "id": "B2-22-Q04",
       "type": "gap_fill",
       "promptTr": "Boşluğu doldur.",
-      "stemDe": "___ die Kosten hoch sind, lohnt sich das Projekt. (resmî)",
-      "hintTr": "resmî",
+      "stemDe": "___ die Kosten hoch sind, lohnt sich das Projekt.",
+      "hintTr": "-e rağmen, resmî bağlaç",
       "acceptedAnswers": [
         "Wenngleich",
         "Obgleich",
@@ -342,7 +343,8 @@
       "sourceDe": "Obwohl er müde war, half er uns.",
       "acceptedAnswers": [
         "Er war müde, trotzdem half er uns.",
-        "Er war müde, hat uns aber trotzdem geholfen."
+        "Er war müde, hat uns aber trotzdem geholfen.",
+        "Er war müde, trotzdem hat er uns geholfen."
       ],
       "explanationTr": "trotzdem + V2."
     },

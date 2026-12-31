@@ -283,3 +283,12 @@ for f in tests/*.test.js; do node "$f" > /tmp/t.log 2>&1 && tail -1 /tmp/t.log |
 - Belirsiz sorular: 14 derste yönerge, ipucu ya da cümle netleştirildi; var olmayan "altı çizili" yönergeleri kaldırıldı (biri A1-06'da).
 - 36 soruya 48 ek doğru cevap eklendi.
 - Soru ve kayıt kimlikleri değişmedi. Öğretmen ya da dil uzmanı incelemesi yapılmadı; dersler `draft` durumunda.
+
+## v168 — B2 gramer dersleri satır satır okundu
+
+- 29 B2 dersinin tamamı okundu; 23 ders düzeltildi (B2-11, 14, 15, 16, 17 ve 23'te değişiklik gerekmedi).
+- Almanca örnekler: B2-02 "Laut Polizei sei …" (çift işaretleme) → "Die Polizei teilte mit, der Fahrer sei …" ve örnek haberdeki Indikativ cümle; B2-10 "Ich habe die Haare schneiden lassen" → "mir die Haare"; B2-29 "Unsere Freundschaft ist lang" → "hält schon lange".
+- Gramer hatası gibi gösterilen ama mümkün olan 6 biçim üslup ya da bağlam notuna çevrildi (B2-01, 04, 20, 22, 27); B2-12, 18 ve 27'de konuşma dilinde ya da vurguyla mümkün biçimlerin "Hatayı düzelt" yönergesi değişti.
+- Türkçe: "Masa kurulmuş" → "Sofra kurulmuş", "ertesi gün", "birçok kişi çıkıp gitti".
+- 15 sorunun yönergesi ya da ipucu netleştirildi; 28 soruda kabul edilen cevap sayısı toplam 46 arttı.
+- Soru ve kayıt kimlikleri değişmedi. Öğretmen ya da dil uzmanı incelemesi yapılmadı; dersler `draft` durumunda.

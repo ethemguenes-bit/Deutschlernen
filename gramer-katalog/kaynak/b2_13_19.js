@@ -1,5 +1,5 @@
 // B2-13 … B2-15, B2-17 … B2-19 (B2-16 2. aşamada yazıldı)
-L({ id: "B2-13", cv: 3, related: ["B2-12", "B1-22", "C1-01"], src: "Verbalisierung",
+L({ id: "B2-13", cv: 4, related: ["B2-12", "B1-22", "C1-01"], src: "Verbalisierung",
   sub: ["isim öbeği → yan cümle", "nach / vor / bei → nachdem / bevor / wenn, als", "wegen / trotz → weil / obwohl", "zur / zum → um … zu / damit", "Genitiv → özne ya da nesne"],
   goals: ["Edat + isim öbeklerini uygun bağlaçla yan cümleye açar.", "İsimdeki gizli özneyi ve zamanı yan cümlede açıkça gösterir.", "Resmî metni günlük dile çevirirken fiilli üslubu kullanır."],
   rules: [
@@ -44,7 +44,7 @@ L({ id: "B2-13", cv: 3, related: ["B2-12", "B1-22", "C1-01"], src: "Verbalisieru
     tr("Yan cümleye aç.", "Nach der Reparatur des Autos fuhren wir weiter.", ["Nachdem das Auto repariert worden war, fuhren wir weiter.", "Nachdem man das Auto repariert hatte, fuhren wir weiter."], "Edilgen ya da man."),
     fix("Trotz es kalt war, gingen wir schwimmen.", ["Obwohl es kalt war, gingen wir schwimmen."], "obwohl."),
     fix("Nachdem er ankam, rief er an.", ["Nachdem er angekommen war, rief er an."], "Plusquamperfekt."),
-    tl("Hasta olmasına rağmen işe gitti.", ["Obwohl sie krank war, ging sie zur Arbeit.", "Obwohl er krank war, ging er zur Arbeit."], "obwohl.")
+    tl("Hasta olmasına rağmen işe gitti.", ["Obwohl sie krank war, ging sie zur Arbeit.", "Obwohl er krank war, ging er zur Arbeit.", "Sie ging zur Arbeit, obwohl sie krank war.", "Er ging zur Arbeit, obwohl er krank war."], "obwohl.")
   ],
   prod: [
     ["writing", "Resmî bir duyuruyu bir arkadaşına günlük dille anlat (fiilli üslup).", "Die Bibliothek ist zu, weil gebaut wird. Wenn die Arbeiten fertig sind, macht sie wieder auf. Wenn du Fragen hast, kannst du an der Information fragen. Um Bücher zurückzugeben, kannst du den Briefkasten benutzen.", "Kütüphane kapalı, çünkü inşaat var. Çalışmalar bitince yeniden açılıyor. Sorun olursa danışmaya sorabilirsin. Kitapları iade etmek için posta kutusunu kullanabilirsin.", ["Dört yan cümle", "Doğru bağlaç", "Günlük üslup"]],
@@ -215,7 +215,7 @@ L({ id: "B2-17", related: ["B1-04", "B1-11", "B1-08"], src: "Relativsatz im Geni
   rev: [["recall", "Bu, oğlu burada okuyan kadın.", "Das ist die Frau, deren Sohn hier studiert."], ["recognition", "Arabası çalınan adam polisi arıyor.", "Der Mann, dessen Auto gestohlen wurde, ruft die Polizei."], ["production", "Yardımıyla bunu başardığım meslektaşım …", "Mein Kollege, mit dessen Hilfe ich das geschafft habe, …"], ["contrast", "kızı … olan adam / kadın", "der Mann, dessen Tochter … / die Frau, deren Tochter …"]]
 });
 
-L({ id: "B2-18", cv: 2, related: ["B1-11", "B1-28", "C1-16"], src: "Relativsätze mit was und wo",
+L({ id: "B2-18", cv: 3, related: ["B1-11", "B1-28", "C1-16"], src: "Relativsätze mit was und wo",
   sub: ["alles, etwas, nichts, vieles + was", "das, das Einzige, das Beste + was", "bütün cümleye gönderme: was", "wo(r) + edat (worüber, wofür)", "yer: wo / in dem; zaman: als, wo (günlük)"],
   goals: ["Belirsiz zamirler ve sıfatlaşmış üstünlük derecelerinden sonra was kullanır.", "Edatlı fiillerle wo(r) + edat ilgi zamirini kurar.", "Yer bildiren ilgi cümlesinde wo ile in dem/in der seçeneğini bilir."],
   rules: [
@@ -254,13 +254,13 @@ L({ id: "B2-18", cv: 2, related: ["B1-11", "B1-28", "C1-16"], src: "Relativsätz
     gap("Die Stadt, ___ ich geboren bin, ist schön.", "yer", ["wo", "in der"], "wo / in der."),
     gap("Er hat gelogen, ___ mich enttäuscht.", "cümleye gönderme", ["was"], "was."),
     mc("Doğru olan hangisi?", ["Nichts, was du sagst, hilft.", "Nichts, das du sagst, hilft.", "Nichts, wo du sagst, hilft."], 0, "nichts + was."),
-    mc("„Minnettar olduğum çok şey var.“", ["Es gibt vieles, wofür ich dankbar bin.", "Es gibt vieles, für was ich dankbar bin.", "Es gibt vieles, das ich dankbar bin."], 0, "dankbar für → wofür."),
+    mc("„Minnettar olduğum çok şey var.“ Yazı dilinde hangisi?", ["Es gibt vieles, wofür ich dankbar bin.", "Es gibt vieles, für was ich dankbar bin.", "Es gibt vieles, das ich dankbar bin."], 0, "dankbar für → wofür."),
     ord("Sıraya koy: Söylediğin her şey önemli.", ["Alles", "was", "du", "sagst", "ist", "wichtig"], ["Alles, was du sagst, ist wichtig."], "alles, was …, ist."),
     tr("was ile birleştir.", "Sie hat gekündigt. Das hat alle überrascht.", ["Sie hat gekündigt, was alle überrascht hat."], "Cümleye gönderme."),
     tr("wo ile yeniden yaz.", "Das ist das Café, in dem wir uns kennengelernt haben.", ["Das ist das Café, wo wir uns kennengelernt haben."], "in dem → wo."),
-    fix("Das Einzige, das fehlt, ist Geld.", ["Das Einzige, was fehlt, ist Geld."], "das Einzige + was."),
-    fix("Das ist etwas, an was ich oft denke.", ["Das ist etwas, woran ich oft denke."], "woran."),
-    tl("Bu gördüğüm en güzel şey.", ["Das ist das Schönste, was ich je gesehen habe.", "Das ist das Schönste, was ich jemals gesehen habe."], "das Schönste + was.")
+    fix("Das Einzige, das fehlt, ist Geld.", ["Das Einzige, was fehlt, ist Geld."], "das Einzige + was (yaygın ve önerilen); das da mümkündür.", "Daha yaygın ilgi sözcüğüyle yaz."),
+    fix("Das ist etwas, an was ich oft denke.", ["Das ist etwas, woran ich oft denke."], "Yazı dilinde woran; an was konuşmada duyulur.", "Yazı diline çevir (wo(r) + edat)."),
+    tl("Bu gördüğüm en güzel şey.", ["Das ist das Schönste, was ich je gesehen habe.", "Das ist das Schönste, was ich jemals gesehen habe.", "Das ist das Schönste, das ich je gesehen habe."], "das Schönste + was.")
   ],
   prod: [
     ["writing", "Bir yılı değerlendir: was, wo(r)- ile en az beş ilgi cümlesi.", "Das Beste, was mir dieses Jahr passiert ist, war meine neue Stelle. Es gab vieles, worüber ich mich gefreut habe. Nur wenig, was ich geplant hatte, hat nicht geklappt. In Izmir, wo meine Familie wohnt, war ich zweimal.", "Bu yıl başıma gelen en iyi şey yeni işimdi. Sevindiğim çok şey oldu. Planladığım şeylerden çok azı tutmadı. Ailemin oturduğu İzmir'e iki kez gittim.", ["was / wo(r)-", "Doğru öncül", "Değerlendirme"]],
@@ -269,7 +269,7 @@ L({ id: "B2-18", cv: 2, related: ["B1-11", "B1-28", "C1-16"], src: "Relativsätz
   rev: [["recall", "Söylediğin her şey önemli.", "Alles, was du sagst, ist wichtig."], ["recognition", "Bu, konuşmamız gereken bir şey.", "Das ist etwas, worüber wir sprechen müssen."], ["production", "Doğduğum köy küçük.", "Das Dorf, wo ich geboren bin, ist klein."], ["contrast", "Okuduğum kitap / okuduğum her şey", "Das Buch, das ich lese … / Alles, was ich lese …"]]
 });
 
-L({ id: "B2-19", cv: 3, related: ["B1-15", "B2-13", "B1-24"], src: "Modalsätze",
+L({ id: "B2-19", cv: 4, related: ["B1-15", "B2-13", "B1-24"], src: "Modalsätze",
   sub: ["indem: yöntem/araç", "dadurch, dass", "ohne dass / ohne … zu", "statt dass / anstatt … zu", "wobei (eşlik eden durum)"],
   goals: ["Bir sonuca nasıl ulaşıldığını indem ve dadurch, dass ile anlatır.", "ohne dass / ohne … zu ve statt dass / statt … zu arasında özneye göre seçim yapar.", "durch + isim öbeğini indem-cümlesine çevirir."],
   rules: [
@@ -287,7 +287,7 @@ L({ id: "B2-19", cv: 3, related: ["B1-15", "B2-13", "B1-24"], src: "Modalsätze"
     ["Statt zu lernen, spielt er Computerspiele.", "Ders çalışmak yerine bilgisayar oyunu oynuyor.", "statt … zu."],
     ["Statt dass die Firma die Kosten übernimmt, müssen die Mitarbeiter zahlen.", "Masrafları firma karşılayacağı yerde çalışanlar ödemek zorunda.", "statt dass (farklı özne)."],
     ["Er hat das Problem gelöst, indem er den Chef anrief.", "Şefi arayarak sorunu çözdü.", "indem + geçmiş."],
-    ["Wir kamen pünktlich an, ohne dass wir uns beeilen mussten.", "Acele etmek zorunda kalmadan zamanında vardık.", "ohne dass."],
+    ["Wir kamen pünktlich an, ohne dass wir uns beeilen mussten.", "Acele etmek zorunda kalmadan zamanında vardık.", "Özne aynı: ohne uns beeilen zu müssen de olur, daha kısadır."],
     ["Sie hielt eine Rede, wobei sie sehr nervös war.", "Bir konuşma yaptı, bu sırada çok gergindi.", "wobei."]
   ],
   cmp: [
@@ -311,7 +311,7 @@ L({ id: "B2-19", cv: 3, related: ["B1-15", "B2-13", "B1-24"], src: "Modalsätze"
     mc("Doğru olan hangisi?", ["Er hat das gemacht, ohne mich zu fragen.", "Er hat das gemacht, ohne dass mich fragen.", "Er hat das gemacht, ohne zu mich fragen."], 0, "ohne + nesne + zu + mastar."),
     ord("Sıraya koy: Vedalaşmadan gitti.", ["Er", "ging", "ohne", "sich", "zu", "verabschieden"], ["Er ging, ohne sich zu verabschieden."], "ohne sich zu …"),
     tr("indem ile yeniden yaz.", "Durch regelmäßiges Training wird man fit.", ["Indem man regelmäßig trainiert, wird man fit.", "Man wird fit, indem man regelmäßig trainiert."], "durch → indem."),
-    tr("statt … zu ile birleştir.", "Er sieht fern. Er sollte lernen.", ["Statt zu lernen, sieht er fern.", "Er sieht fern, statt zu lernen.", "Anstatt zu lernen, sieht er fern."], "statt zu lernen."),
+    tr("statt … zu ile birleştir.", "Er sieht fern. Er sollte lernen.", ["Statt zu lernen, sieht er fern.", "Er sieht fern, statt zu lernen.", "Anstatt zu lernen, sieht er fern.", "Er sieht fern, anstatt zu lernen."], "statt zu lernen."),
     fix("Sie spart Geld, indem sie kocht selbst.", ["Sie spart Geld, indem sie selbst kocht."], "Fiil sonda."),
     fix("Er nahm mein Buch, ohne zu ich es wusste.", ["Er nahm mein Buch, ohne dass ich es wusste."], "ohne dass."),
     tl("Kart yazarak kelime öğreniyor.", ["Sie lernt Vokabeln, indem sie Karten schreibt.", "Er lernt Vokabeln, indem er Karten schreibt."], "indem.")

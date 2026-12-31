@@ -1,5 +1,5 @@
 // B2-07 … B2-10, B2-12 (B2-11 2. aşamada yazıldı)
-L({ id: "B2-07", cv: 3, related: ["B2-06", "B1-18", "B2-15"], src: "Zustandspassiv",
+L({ id: "B2-07", cv: 4, related: ["B2-06", "B1-18", "B2-15"], src: "Zustandspassiv",
   sub: ["sein + Partizip II", "işlem (wird geöffnet) ↔ sonuç (ist geöffnet)", "Präteritum: war geschlossen", "sıfat gibi kullanılan Partizip", "Zustandspassiv ile Perfekt farkı"],
   goals: ["Bir işlemin sonucunda oluşan durumu sein + Partizip II ile anlatır.", "Vorgangspassiv (wird geöffnet) ile Zustandspassiv'i (ist geöffnet) anlamca ayırır.", "Zustandspassiv'i etken Perfekt ile karıştırmaz."],
   rules: [
@@ -10,7 +10,7 @@ L({ id: "B2-07", cv: 3, related: ["B2-06", "B1-18", "B2-15"], src: "Zustandspass
   tables: [["Vorgang ↔ Zustand", ["Vorgangspassiv", "Zustandspassiv", "Türkçe"], [["Die Tür wird geöffnet.", "Die Tür ist geöffnet.", "açılıyor / açık"], ["Der Tisch wird gedeckt.", "Der Tisch ist gedeckt.", "kuruluyor / kurulu"], ["Das Problem wird gelöst.", "Das Problem ist gelöst.", "çözülüyor / çözülmüş"], ["Der Laden wurde geschlossen.", "Der Laden war geschlossen.", "kapatıldı / kapalıydı"]]]],
   ex: [
     ["Die Tür ist geöffnet.", "Kapı açık.", "Durum."],
-    ["Der Tisch ist schon gedeckt.", "Masa çoktan kurulmuş.", "Sonuç."],
+    ["Der Tisch ist schon gedeckt.", "Sofra çoktan kurulmuş.", "Sonuç."],
     ["Am Sonntag sind die Geschäfte geschlossen.", "Pazar günü mağazalar kapalı.", "Çoğul: sind."],
     ["Das Problem ist gelöst.", "Sorun çözülmüş.", "Sonuç durumu."],
     ["Als wir ankamen, war das Zimmer schon aufgeräumt.", "Vardığımızda oda çoktan toplanmıştı.", "Präteritum: war."],
@@ -50,10 +50,10 @@ L({ id: "B2-07", cv: 3, related: ["B2-06", "B1-18", "B2-15"], src: "Zustandspass
     ["writing", "Bir parti için hazırlıkları kontrol et: ne hazır, ne değil?", "Die Einladungen sind verschickt. Der Raum ist geschmückt, und die Getränke sind gekühlt. Nur der Kuchen ist noch nicht gebacken, er wird gerade gemacht.", "Davetiyeler gönderilmiş. Salon süslenmiş, içecekler soğutulmuş. Yalnız pasta henüz pişmedi, şu an yapılıyor.", ["Zustandspassiv", "Bir Vorgangspassiv karşıtı", "Liste mantığı"]],
     ["speaking", "Çalıştığın yerin açılış ve kapanış saatlerini anlat.", "Unser Büro ist montags bis freitags von 8 bis 17 Uhr geöffnet. Am Wochenende ist es geschlossen. Die Tür wird morgens um Viertel vor acht aufgeschlossen.", "Ofisimiz pazartesiden cumaya 8'den 17'ye kadar açık. Hafta sonu kapalı. Kapı sabah sekize çeyrek kala açılıyor.", ["ist geöffnet / geschlossen", "wird aufgeschlossen", "Saatler"]]
   ],
-  rev: [["recall", "Kapı açık.", "Die Tür ist geöffnet."], ["recognition", "Masa çoktan kurulmuş.", "Der Tisch ist schon gedeckt."], ["production", "Vardığımızda oda toplanmıştı.", "Als wir ankamen, war das Zimmer aufgeräumt."], ["contrast", "Açılıyor / açık", "Die Tür wird geöffnet. / Die Tür ist geöffnet."]]
+  rev: [["recall", "Kapı açık.", "Die Tür ist geöffnet."], ["recognition", "Sofra çoktan kurulmuş.", "Der Tisch ist schon gedeckt."], ["production", "Vardığımızda oda toplanmıştı.", "Als wir ankamen, war das Zimmer aufgeräumt."], ["contrast", "Açılıyor / açık", "Die Tür wird geöffnet. / Die Tür ist geöffnet."]]
 });
 
-L({ id: "B2-08", cv: 3, related: ["B2-07", "B1-32", "C1-05"], src: "Passiversatzformen",
+L({ id: "B2-08", cv: 4, related: ["B2-07", "B1-32", "C1-05"], src: "Passiversatzformen",
   sub: ["man + etken", "sich lassen + mastar", "sein + zu + mastar", "-bar / -lich sıfatları", "anlam ve üslup farkları"],
   goals: ["Edilgen yerine man, sich lassen, sein + zu ve -bar sıfatlarını kullanır.", "Hangi biçimin olanak, hangisinin zorunluluk anlattığını ayırt eder.", "Edilgen + modal cümleleri bu biçimlere dönüştürür."],
   rules: [
@@ -91,14 +91,14 @@ L({ id: "B2-08", cv: 3, related: ["B2-07", "B1-32", "C1-05"], src: "Passiversatz
     gap("Dieses Wasser ist nicht trink___.", "sıfat eki", ["bar"], "trinkbar."),
     gap("Der Antrag ist bis Ende März ___. (einreichen)", "sein + zu", ["einzureichen"], "ein-zu-reichen."),
     gap("Hier ___ man nicht rauchen. (dürfen)", "man", ["darf"], "man darf."),
-    mc("„Das ist nicht zu ändern.“ ne demektir?", ["Bu değiştirilemez.", "Bu değiştirilmemeli.", "Bunu değiştirmek istemiyorum."], 0, "sein + zu: olanak (olumsuz)."),
+    mc("„Das ist nicht zu ändern.“ genellikle ne demektir?", ["Bu değiştirilemez.", "Bu değiştirilmemeli.", "Bunu değiştirmek istemiyorum."], 0, "sein + zu: olanak (olumsuz)."),
     mc("„Das Formular kann online ausgefüllt werden.“ ile aynı:", ["Das Formular lässt sich online ausfüllen.", "Das Formular lässt online ausfüllen.", "Das Formular ist online ausgefüllt worden."], 0, "lässt sich + mastar."),
     ord("Sıraya koy: Bu kapı kapanmıyor.", ["Diese", "Tür", "lässt", "sich", "nicht", "schließen"], ["Diese Tür lässt sich nicht schließen."], "lässt sich nicht."),
     tr("sich lassen ile yeniden yaz.", "Der Fehler kann leicht korrigiert werden.", ["Der Fehler lässt sich leicht korrigieren."], "lässt sich korrigieren."),
     tr("sein + zu ile yeniden yaz.", "Die Unterlagen müssen bis Freitag abgegeben werden.", ["Die Unterlagen sind bis Freitag abzugeben."], "sind abzugeben."),
     fix("Das Wasser ist nicht trinken bar.", ["Das Wasser ist nicht trinkbar."], "trinkbar tek sözcük."),
     fix("Das Problem lässt sich lösen werden.", ["Das Problem lässt sich lösen."], "lässt sich + yalın mastar."),
-    tl("Sorun kolayca çözülebilir (sich lassen).", ["Das Problem lässt sich leicht lösen."], "lässt sich lösen.")
+    tl("Sorun kolayca çözülebilir (sich lassen).", ["Das Problem lässt sich leicht lösen.", "Das Problem lässt sich einfach lösen."], "lässt sich lösen.")
   ],
   prod: [
     ["writing", "Bir kurumun kurallarını yaz: sein + zu, sich lassen, -bar.", "Anträge sind schriftlich zu stellen. Die Formulare lassen sich auch online ausfüllen. Fehlende Unterlagen sind innerhalb von zwei Wochen nachzureichen. Unvollständige Anträge sind leider nicht bearbeitbar.", "Başvurular yazılı yapılmalıdır. Formlar çevrimiçi de doldurulabilir. Eksik belgeler iki hafta içinde tamamlanmalıdır. Eksik başvurular maalesef işleme alınamaz.", ["Üç farklı biçim", "Anlam doğru", "Resmî ton"]],
@@ -107,7 +107,7 @@ L({ id: "B2-08", cv: 3, related: ["B2-07", "B1-32", "C1-05"], src: "Passiversatz
   rev: [["recall", "Sorun kolayca çözülebilir.", "Das Problem lässt sich leicht lösen."], ["recognition", "Bu su içilemez.", "Das Wasser ist nicht trinkbar."], ["production", "Formların pazartesiye kadar teslim edilmesi gerekiyor.", "Die Formulare sind bis Montag abzugeben."], ["contrast", "açılabilir / açılmalı", "Das Fenster lässt sich öffnen. / Das Fenster ist zu öffnen."]]
 });
 
-L({ id: "B2-09", cv: 3, related: ["B2-03", "B2-10", "C1-10"], src: "Modalverben: epistemischer Gebrauch",
+L({ id: "B2-09", cv: 4, related: ["B2-03", "B2-10", "C1-10"], src: "Modalverben: epistemischer Gebrauch",
   sub: ["muss: kesine yakın çıkarım", "dürfte / könnte: olasılık", "kann nicht: imkânsızlık", "soll: başkasının iddiası (duyum)", "will: öznenin kendi iddiası", "geçmiş: muss … gewesen sein"],
   goals: ["Modal fiillerin öznel (tahmin/iddia) anlamını nesnel anlamından ayırır.", "Kesinlik derecesine göre muss, dürfte, könnte, kann nicht seçer.", "soll ve will ile aktarılan iddiayı anlatır; geçmiş için modal + Partizip II + haben/sein kullanır."],
   rules: [
@@ -152,7 +152,7 @@ L({ id: "B2-09", cv: 3, related: ["B2-03", "B2-10", "C1-10"], src: "Modalverben:
     tr("muss ile tahmine çevir.", "Ich bin sicher, dass sie den Bus verpasst hat.", ["Sie muss den Bus verpasst haben."], "muss … verpasst haben."),
     fix("Er soll gestern nach Paris geflogen haben.", ["Er soll gestern nach Paris geflogen sein."], "fliegen sein ile."),
     fix("Sie muss sehr müde gewesen.", ["Sie muss sehr müde gewesen sein."], "gewesen sein."),
-    tl("Yeni patronun çok sert olduğu söyleniyor.", ["Der neue Chef soll sehr streng sein."], "soll.")
+    tl("Yeni patronun çok sert olduğu söyleniyor.", ["Der neue Chef soll sehr streng sein.", "Die neue Chefin soll sehr streng sein."], "soll.")
   ],
   prod: [
     ["writing", "Gizemli bir olayı tahminlerle anlat: muss, dürfte, könnte, kann nicht, soll.", "Gestern ist im Büro ein Laptop verschwunden. Es muss jemand aus dem Haus gewesen sein, denn die Tür war abgeschlossen. Der Hausmeister kann es nicht gewesen sein, er war im Urlaub. Ein Kollege soll am Abend noch im Büro gewesen sein. Er dürfte mehr wissen.", "Dün ofiste bir dizüstü bilgisayar kayboldu. Binadan biri olmalı, çünkü kapı kilitliydi. Kapıcı olamaz, izindeydi. Bir meslektaşın akşam hâlâ ofiste olduğu söyleniyor. Muhtemelen o daha fazlasını biliyordur.", ["Beş modal", "Geçmiş yapı", "Mantıklı anlatım"]],
@@ -161,7 +161,7 @@ L({ id: "B2-09", cv: 3, related: ["B2-03", "B2-10", "C1-10"], src: "Modalverben:
   rev: [["recall", "Evde olmalı, ışık yanıyor.", "Er muss zu Hause sein, das Licht brennt."], ["recognition", "Bu doğru olamaz!", "Das kann nicht stimmen!"], ["production", "Randevuyu unutmuş olmalı.", "Sie muss den Termin vergessen haben."], ["contrast", "Zengin olduğu söyleniyor / (eskiden) zengin olduğunu iddia ediyor", "Er soll reich sein. / Er will reich gewesen sein."]]
 });
 
-L({ id: "B2-10", cv: 2, related: ["B2-11", "A2-04", "B2-04"], src: "Ersatzinfinitiv",
+L({ id: "B2-10", cv: 3, related: ["B2-11", "A2-04", "B2-04"], src: "Ersatzinfinitiv",
   sub: ["modal fiil + başka fiil: hat arbeiten müssen", "modal fiil tek başına: hat gemusst", "lassen, sehen, hören ile ikame mastarı", "Plusquamperfekt: hatte … müssen", "Konjunktiv II: hätte … sollen"],
   goals: ["Modal fiilin Perfekt'inde başka bir fiil varsa ikame mastarını (müssen, können) kullanır.", "Modal fiil tek başına kullanıldığında Partizip II'yi (gemusst, gekonnt) seçer.", "lassen ve algı fiilleriyle (sehen, hören) aynı yapıyı tanır."],
   rules: [
@@ -169,7 +169,7 @@ L({ id: "B2-10", cv: 2, related: ["B2-11", "A2-04", "B2-04"], src: "Ersatzinfini
     ["Tek başına modal", "Modal fiil başka bir fiil olmadan kullanılırsa normal Partizip II.", "Ich habe das nicht gewollt. · Er hat es gekonnt.", "Konuşmada çoğu zaman Präteritum tercih edilir: Ich musste arbeiten."],
     ["lassen / sehen / hören", "Aynı yapı: hat … reparieren lassen; hat … kommen sehen (sehen/hören'de Partizip de mümkündür).", "Ich habe mein Auto reparieren lassen.", "Yan cümlede sıra: …, dass ich habe arbeiten müssen (B2-11)."]
   ],
-  tables: [["Perfekt'te modal", ["Durum", "Örnek", "Türkçe"], [["+ başka fiil", "Ich habe lernen müssen.", "Ders çalışmak zorunda kaldım."], ["tek başına", "Ich habe es gemusst.", "Mecburdum."], ["lassen", "Ich habe die Haare schneiden lassen.", "Saçımı kestirdim."], ["Plusquam.", "Ich hatte warten müssen.", "Beklemek zorunda kalmıştım."], ["Konj. II", "Ich hätte kommen sollen.", "Gelmeliydim."]]]],
+  tables: [["Perfekt'te modal", ["Durum", "Örnek", "Türkçe"], [["+ başka fiil", "Ich habe lernen müssen.", "Ders çalışmak zorunda kaldım."], ["tek başına", "Ich habe es gemusst.", "Mecburdum."], ["lassen", "Ich habe mir die Haare schneiden lassen.", "Saçımı kestirdim."], ["Plusquam.", "Ich hatte warten müssen.", "Beklemek zorunda kalmıştım."], ["Konj. II", "Ich hätte kommen sollen.", "Gelmeliydim."]]]],
   ex: [
     ["Ich habe gestern lange arbeiten müssen.", "Dün uzun süre çalışmak zorunda kaldım.", "İkame mastarı."],
     ["Sie hat leider nicht kommen können.", "Maalesef gelemedi.", "können."],
@@ -203,7 +203,7 @@ L({ id: "B2-10", cv: 2, related: ["B2-11", "A2-04", "B2-04"], src: "Ersatzinfini
     mc("„Bunu istemedim.“", ["Das habe ich nicht gewollt.", "Das habe ich nicht wollen.", "Das bin ich nicht gewollt."], 0, "Tek başına: gewollt."),
     ord("Sıraya koy: Formu iki kez doldurmak zorunda kaldık.", ["Wir", "haben", "das", "Formular", "zweimal", "ausfüllen", "müssen"], ["Wir haben das Formular zweimal ausfüllen müssen."], "ausfüllen müssen."),
     tr("Perfekt'e çevir.", "Ich musste den Termin absagen.", ["Ich habe den Termin absagen müssen."], "habe … absagen müssen."),
-    tr("Perfekt'e çevir.", "Er ließ seine Haare schneiden.", ["Er hat seine Haare schneiden lassen.", "Er hat sich die Haare schneiden lassen."], "hat … schneiden lassen."),
+    tr("Perfekt'e çevir.", "Er ließ sich die Haare schneiden.", ["Er hat sich die Haare schneiden lassen."], "hat … schneiden lassen."),
     fix("Sie hat nicht schlafen gekonnt.", ["Sie hat nicht schlafen können."], "können."),
     fix("Wir sind zu Hause bleiben müssen.", ["Wir haben zu Hause bleiben müssen."], "haben."),
     tl("Maalesef gelemedi (Perfekt).", ["Sie hat leider nicht kommen können.", "Er hat leider nicht kommen können."], "hat … kommen können.")
@@ -215,7 +215,7 @@ L({ id: "B2-10", cv: 2, related: ["B2-11", "A2-04", "B2-04"], src: "Ersatzinfini
   rev: [["recall", "Dün uzun süre çalışmak zorunda kaldım.", "Ich habe gestern lange arbeiten müssen."], ["recognition", "Bisikletini tamir ettirdi.", "Er hat sein Fahrrad reparieren lassen."], ["production", "Maalesef gelemedi.", "Sie hat leider nicht kommen können."], ["contrast", "Gitmek zorunda kaldım / mecburdum", "Ich habe gehen müssen. / Ich habe gemusst."]]
 });
 
-L({ id: "B2-12", cv: 3, related: ["B2-13", "B1-05", "C1-01"], src: "Nominalisierung",
+L({ id: "B2-12", cv: 4, related: ["B2-13", "B1-05", "C1-01"], src: "Nominalisierung",
   sub: ["fiil → isim (-ung, mastar, gövde)", "sıfat → isim (-heit, -keit)", "özne/nesne → Genitiv ya da von", "yan cümle → edat öbeği (nach, vor, bei, wegen, trotz, zur)", "isimlerin artikelleri"],
   goals: ["Fiil ve sıfatları yaygın eklerle isimleştirir ve artikellerini bilir.", "Yan cümleleri nach, vor, bei, wegen, trotz, zu gibi edatlarla isim öbeğine çevirir.", "Fiilin öznesini/nesnesini Genitiv ya da von + Dativ ile isim öbeğine taşır."],
   rules: [
@@ -258,7 +258,7 @@ L({ id: "B2-12", cv: 3, related: ["B2-13", "B1-05", "C1-01"], src: "Nominalisier
     ord("Sıraya koy: Grev nedeniyle tren yok.", ["Wegen", "des", "Streiks", "fahren", "keine", "Züge"], ["Wegen des Streiks fahren keine Züge."], "wegen + Gen."),
     tr("İsim öbeğine çevir.", "Nachdem er angekommen war, rief er an.", ["Nach seiner Ankunft rief er an."], "nach seiner Ankunft."),
     tr("İsim öbeğine çevir.", "Obwohl sie krank war, ging sie zur Arbeit.", ["Trotz ihrer Krankheit ging sie zur Arbeit."], "trotz ihrer Krankheit."),
-    fix("Wegen dem starken Regen blieben wir zu Hause.", ["Wegen des starken Regens blieben wir zu Hause."], "Genitiv."),
+    fix("Wegen dem starken Regen blieben wir zu Hause.", ["Wegen des starken Regens blieben wir zu Hause."], "Yazı dilinde wegen + Genitiv; Dativ konuşmada yaygındır.", "Yazı diline çevir (Genitiv)."),
     fix("Der Lösung des Problems ist schwierig.", ["Die Lösung des Problems ist schwierig."], "die Lösung."),
     tl("Soğuğa rağmen yürüyüşe çıktık.", ["Trotz der Kälte gingen wir spazieren.", "Trotz der Kälte sind wir spazieren gegangen."], "trotz + Gen.")
   ],

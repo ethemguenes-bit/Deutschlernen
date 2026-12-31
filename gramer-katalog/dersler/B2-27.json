@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "prerequisiteIds": [
     "B1-30",
     "B2-16"
@@ -182,9 +182,10 @@
       "explanationTr": "Akk. zamir önce."
     },
     {
-      "wrong": "Ich gebe das Buch ihm.",
+      "wrong": "Ich gebe das Buch ihm. (vurgusuz cümlede)",
       "correct": "Ich gebe ihm das Buch.",
-      "explanationTr": "Zamir isimden önce."
+      "explanationTr": "Nötr sırada zamir isimden önce. ihm özellikle vurgulanıyorsa sona gelebilir: … das Buch IHM, nicht ihr.",
+      "kind": "context"
     },
     {
       "wrong": "Ich zeige dem Gast es.",
@@ -192,9 +193,10 @@
       "explanationTr": "Zamir isimden önce."
     },
     {
-      "wrong": "Er hat, dass er kommt, gesagt.",
+      "wrong": "Er hat, dass er kommt, gesagt. (doğal söyleyiş olarak)",
       "correct": "Er hat gesagt, dass er kommt.",
-      "explanationTr": "dass-cümlesi son alanda."
+      "explanationTr": "dass-cümlesi son alanda; orta alanda çok ağır durur.",
+      "kind": "style"
     }
   ],
   "memoryAids": [
@@ -266,7 +268,7 @@
     {
       "id": "B2-27-Q06",
       "type": "multiple_choice",
-      "promptTr": "Doğru sıra hangisi?",
+      "promptTr": "Vurgusuz (nötr) sıra hangisi?",
       "options": [
         {
           "id": "a",
@@ -357,12 +359,12 @@
     {
       "id": "B2-27-Q12",
       "type": "error_correction",
-      "promptTr": "Hatayı düzelt.",
+      "promptTr": "Nötr (vurgusuz) sıraya koy.",
       "sourceDe": "Ich schenke das Buch ihm.",
       "acceptedAnswers": [
         "Ich schenke ihm das Buch."
       ],
-      "explanationTr": "Zamir isimden önce."
+      "explanationTr": "Nötr sırada zamir isimden önce."
     },
     {
       "id": "B2-27-Q13",
@@ -371,7 +373,10 @@
       "sourceTr": "Bunu bana yarın açıklayabilir misin?",
       "acceptedAnswers": [
         "Kannst du mir das morgen erklären?",
-        "Kannst du mir das bitte morgen erklären?"
+        "Kannst du mir das bitte morgen erklären?",
+        "Kannst du es mir morgen erklären?",
+        "Können Sie mir das morgen erklären?",
+        "Können Sie mir das bitte morgen erklären?"
       ],
       "explanationTr": "Zamirler önce."
     }

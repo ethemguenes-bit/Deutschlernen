@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "B1-16",
     "B1-02"
@@ -187,9 +187,10 @@
       "explanationTr": "Yan cümle: hätte sonda."
     },
     {
-      "wrong": "Ich würde gekommen sein, wenn …",
+      "wrong": "Ich würde gekommen sein, wenn … (doğal söyleyiş olarak)",
       "correct": "Ich wäre gekommen, wenn …",
-      "explanationTr": "Geçmişte würde yerine wäre/hätte."
+      "explanationTr": "Gramer bakımından mümkün ama ağır; geçmişte wäre/hätte + Partizip II kullanılır.",
+      "kind": "style"
     }
   ],
   "memoryAids": [
@@ -244,7 +245,7 @@
       "type": "gap_fill",
       "promptTr": "Boşluğu doldur.",
       "stemDe": "Du hättest früher losfahren ___.",
-      "hintTr": "modal",
+      "hintTr": "modal: -malıydın",
       "acceptedAnswers": [
         "sollen",
         "müssen"
@@ -370,7 +371,9 @@
       "promptTr": "Almancaya çevir.",
       "sourceTr": "Senin yerinde olsam teklifi kabul ederdim (geçmiş).",
       "acceptedAnswers": [
-        "An deiner Stelle hätte ich das Angebot angenommen."
+        "An deiner Stelle hätte ich das Angebot angenommen.",
+        "Ich hätte an deiner Stelle das Angebot angenommen.",
+        "Wenn ich du gewesen wäre, hätte ich das Angebot angenommen."
       ],
       "explanationTr": "hätte angenommen."
     }

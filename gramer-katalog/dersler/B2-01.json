@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "prerequisiteIds": [
     "B1-03",
     "A2-02"
@@ -187,9 +187,10 @@
       "explanationTr": "ankommen sein ile."
     },
     {
-      "wrong": "…, dass er die Prüfung wird bestanden haben.",
+      "wrong": "…, dass er die Prüfung wird bestanden haben. (yazı dilinde)",
       "correct": "…, dass er die Prüfung bestanden haben wird.",
-      "explanationTr": "Yan cümlede wird en sonda."
+      "explanationTr": "Yan cümlede güvenli ve yaygın sıra: wird en sonda.",
+      "kind": "style"
     },
     {
       "wrong": "Bis Freitag werde ich das Projekt beendet sein.",
@@ -349,7 +350,8 @@
       "promptTr": "Futur II ile yaz (bis Freitag).",
       "sourceDe": "Ich schreibe die Hausarbeit.",
       "acceptedAnswers": [
-        "Bis Freitag werde ich die Hausarbeit geschrieben haben."
+        "Bis Freitag werde ich die Hausarbeit geschrieben haben.",
+        "Ich werde die Hausarbeit bis Freitag geschrieben haben."
       ],
       "explanationTr": "bis Freitag + werde … geschrieben haben."
     },
@@ -366,7 +368,7 @@
     {
       "id": "B2-01-Q12",
       "type": "error_correction",
-      "promptTr": "Hatayı düzelt.",
+      "promptTr": "Yan cümleyi yaygın sıraya koy (wird en sonda).",
       "sourceDe": "Ich denke, dass sie den Test wird bestanden haben.",
       "acceptedAnswers": [
         "Ich denke, dass sie den Test bestanden haben wird."
@@ -380,7 +382,9 @@
       "sourceTr": "Ay sonuna kadar kitabı okumuş olacağım.",
       "acceptedAnswers": [
         "Bis Ende des Monats werde ich das Buch gelesen haben.",
-        "Bis zum Monatsende werde ich das Buch gelesen haben."
+        "Bis zum Monatsende werde ich das Buch gelesen haben.",
+        "Bis Monatsende werde ich das Buch gelesen haben.",
+        "Ich werde das Buch bis Ende des Monats gelesen haben."
       ],
       "explanationTr": "werde … gelesen haben."
     }
