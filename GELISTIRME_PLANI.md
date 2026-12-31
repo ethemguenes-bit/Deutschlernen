@@ -314,3 +314,9 @@ for f in tests/*.test.js; do node "$f" > /tmp/t.log 2>&1 && tail -1 /tmp/t.log |
 - 10 konu ve 200 soru daha (toplam 20 konu, 400 soru): sıfatlar ve karşılaştırma (4 konu), dönüşlü fiiller, weil, dass, wenn, dolaylı sorular, deshalb/trotzdem/dann/sonst.
 - Soru Bankası, A1 Tekrarı ve A1–A2 dersleriyle aynı olan tam cümleler değiştirildi; "alt → älter" gibi tek sözcüklük biçim soruları ortak kalabilir.
 - Öğretmen ya da dil uzmanı incelemesi yapılmadı.
+
+## v172 — A2 Tekrarı, 3. parça
+
+- 10 konu ve 200 soru daha (toplam 30 konu, 600 soru): zaman ifadeleri, Akkusativ ve Dativ edatları, edatlı fiiller, zu + mastar, kibar rica, welcher/dieser, jemand/niemand/etwas/nichts; günlük hayat: doktor ve eczane, ev arama ve komşular.
+- Günlük hayat konularının tek bir gramer dersi olmadığı için ders bağlantısı yok.
+- Öğretmen ya da dil uzmanı incelemesi yapılmadı.
