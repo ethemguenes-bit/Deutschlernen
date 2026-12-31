@@ -82,7 +82,7 @@ def circle(im, face, tail=True):
     d.ellipse([CX - CR - 2, CY - CR - 2, CX + CR + 2, CY + CR + 2], fill=PAPER)
     fc = face.resize((2 * CR - 12, 2 * CR - 12), Image.LANCZOS); m = Image.new('L', fc.size, 0); ImageDraw.Draw(m).ellipse([0, 0, fc.width, fc.height], fill=255)
     im.paste(fc, (CX - fc.width // 2, CY - fc.height // 2), m)
-    d.text((CX, CY + CR + 22), 'CANLI KAYIT · TBMM', font=MS('ExtraBold', 22), fill=INK, anchor='ma')
+    d.text((CX, CY + CR + 22), 'TBMM GENEL KURULU KAYDI', font=MS('ExtraBold', 22), fill=INK, anchor='ma')
 
 def name_strip(im):
     st = Image.new('RGBA', (660, 150), (0, 0, 0, 0)); d = ImageDraw.Draw(st)
@@ -153,16 +153,25 @@ def build(clips):
 def frame(segs, total, t):
     if t >= total:                                             # kapanış
         lt = t - total; last = segs[-1]; kk = min(1, (last['b'] - last['a'] + lt) / (last['b'] - last['a'] + END))
-        im = kb(last['img'], kk); name_strip(im); circle(im, _last['im'] or still_crop(last['b']), tail=False)
+        if last['img'] == 'K12': im = kb('K12', kk, *(last.get('view') or (1.0, 1.08, 0.5, 0.5)))
+        else:
+            im = kb('K12', lt / END * 0.5)
+            if lt < 0.45:
+                old = kb(last['img'], 1.0, *(last.get('view') or (1.0, 1.08, 0.5, 0.5))); x = int(W * (1 - ease(lt / 0.45))); old.paste(im.crop((0, 0, W - x, H)), (x, 0)); im = old
+        name_strip(im); circle(im, _last['im'] or still_crop(last['b']), tail=False)
         a = ease(lt * 2); bx = Image.new('RGBA', (W, H), (0, 0, 0, 0))
         capbox(im, 'BU SESİ', 'DUYAN OLDU MU?', lt, y=1180, big=1.6)
         return im
     i = max(j for j, s in enumerate(segs) if s['t0'] <= t); s = segs[i]; lt = t - s['t0']; st = s['a'] + lt; dur = s['b'] - s['a']
-    same = i > 0 and segs[i - 1]['img'] == s['img']
-    first_img = [j for j in range(i + 1) if segs[j]['img'] == s['img']][0]; ki = (t - segs[first_img]['t0']) / max(1, sum(x['b'] - x['a'] for x in segs if x['img'] == s['img']))
-    im = kb(s['img'], ki, 1.0, 1.08, 0.5, 0.5)
+    key = lambda x: (x['img'], x.get('view')); same = i > 0 and key(segs[i - 1]) == key(s)
+    j0 = i
+    while j0 > 0 and key(segs[j0 - 1]) == key(s): j0 -= 1
+    j1 = i
+    while j1 < len(segs) - 1 and key(segs[j1 + 1]) == key(s): j1 += 1
+    span = segs[j1]['t0'] + segs[j1]['b'] - segs[j1]['a'] - segs[j0]['t0']; ki = (t - segs[j0]['t0']) / max(1, span)
+    vw = s.get('view') or (1.0, 1.08, 0.5, 0.5); im = kb(s['img'], ki, *vw)
     if i > 0 and not same and lt < 0.45:                       # sayfa çevirme: yeni sayfa sağdan kayar
-        p = segs[i - 1]; old = kb(p['img'], 1.0, 1.0, 1.08, 0.5, 0.5); e = ease(lt / 0.45); x = int(W * (1 - e))
+        p = segs[i - 1]; old = kb(p['img'], 1.0, *(p.get('view') or (1.0, 1.08, 0.5, 0.5))); e = ease(lt / 0.45); x = int(W * (1 - e))
         base = old.copy(); base.paste(im.crop((0, 0, W - x, H)), (x, 0))
         sh = Image.new('L', (60, H), 0); [sh.putpixel((c, 0), int(150 * (1 - c / 60))) for c in range(60)]
         if x > 0: base.paste((0, 0, 0), (max(0, x - 60), 0), sh.resize((60, H)).transpose(Image.FLIP_LEFT_RIGHT))
@@ -170,7 +179,7 @@ def frame(segs, total, t):
     name_strip(im); circle(im, speaker(st))
     ph = [p for p in s['ph'] if p[0] <= st + 1e-6]
     if ph: bubble(im, ph[-1][1], ph[-1][2], 1.0 if s.get('hook') and lt < 0.5 else (st - ph[-1][0]))
-    capbox(im, s['box'][0], s['box'][1], 1.0 if (s.get('hook') or s.get('cont')) else lt)
+    capbox(im, s['box'][0], s['box'][1], 1.0 if (s.get('hook') or s.get('cont') or (i > 0 and segs[i - 1]['box'] == s['box'])) else lt)
     return im
 
 def render(segs, total, out):
@@ -195,8 +204,10 @@ def render(segs, total, out):
     rng = np.random.default_rng(3); L = int(0.42 * SR); env = np.sin(np.linspace(0, np.pi, L)) ** 2
     rust = np.convolve(rng.normal(0, 1, L), np.ones(6) / 6, 'same') * env * 0.10
     for i, s in enumerate(segs):
-        if i > 0 and segs[i - 1]['img'] != s['img']:
+        if i > 0 and (segs[i - 1]['img'], segs[i - 1].get('view')) != (s['img'], s.get('view')):
             j = int(s['t0'] * SR); LL = min(L, n - j); m[j:j + LL] += rust[:LL, None]
+    if segs[-1]['img'] != 'K12':
+        j = int(total * SR); LL = min(L, n - j); m[j:j + LL] += rust[:LL, None]
     tt = np.arange(int(0.7 * SR)) / SR; hit = (np.sin(2 * np.pi * 48 * tt) * np.exp(-tt * 5) * 0.6)[:, None]
     for at in (0.0, total):
         j = int(at * SR); LL = min(len(hit), n - j); m[j:j + LL] += hit[:LL]
@@ -208,7 +219,7 @@ def render(segs, total, out):
 
 if __name__ == '__main__':
     mode = sys.argv[1] if len(sys.argv) > 1 else 'kisa'
-    clips = CLIPS_KISA if mode == 'kisa' else __import__('uzun_zaman').CLIPS
+    sys.path.insert(0, K); clips = CLIPS_KISA if mode == 'kisa' else __import__('uzun_zaman').CLIPS
     segs, total = build(clips)
     if os.environ.get('ONLY'):
         for t in os.environ['ONLY'].split(','): frame(segs, total, float(t)).save(f'{TMP}/o_{t}.jpg', quality=85)
