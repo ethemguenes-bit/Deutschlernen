@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 3,
+  "contentVersion": 4,
   "prerequisiteIds": [
     "B2-11",
     "B2-06"
@@ -182,9 +182,10 @@
       "explanationTr": "Oberfeld: yardımcı fiil öne."
     },
     {
-      "wrong": "…, dass die Aufgabe erledigt werden hätte können.",
+      "wrong": "…, dass die Aufgabe erledigt werden hätte können. (Almanya'da yazı dilinde)",
       "correct": "…, dass die Aufgabe hätte erledigt werden können.",
-      "explanationTr": "hätte kümenin başında."
+      "explanationTr": "Almanya'daki standart yazıda hätte kümenin başında; bu sıra Avusturya'da ve güneyde de kullanılır.",
+      "kind": "style"
     },
     {
       "wrong": "Wir haben das Auto reparieren gelassen.",
@@ -195,11 +196,11 @@
   "memoryAids": [
     {
       "type": "rule",
-      "textTr": "İki mastar yan yana gelince yardımcı fiil (hat/hätte/wird) hepsinin önüne çıkar."
+      "textTr": "İkame mastarı varsa hat/hätte bütün kümenin önüne çıkar. wird öne de sona da gelebilir."
     },
     {
       "type": "tip",
-      "textTr": "Kümeyi sondan oku: können ← werden ← erledigt ← hätte."
+      "textTr": "Önce baştaki hätte'yi, sonra kümeyi sondan oku: hätte → können → werden → erledigt."
     }
   ],
   "practice": [
@@ -370,7 +371,7 @@
     {
       "id": "C1-08-Q12",
       "type": "error_correction",
-      "promptTr": "Hatayı düzelt.",
+      "promptTr": "Almanya'daki standart yazı sırasına koy.",
       "sourceDe": "Sie sagt, dass die Arbeit erledigt werden hätte können.",
       "acceptedAnswers": [
         "Sie sagt, dass die Arbeit hätte erledigt werden können."
@@ -383,7 +384,8 @@
       "promptTr": "Almancaya çevir.",
       "sourceTr": "Rapor dün hazır olmalıydı.",
       "acceptedAnswers": [
-        "Der Bericht hätte gestern fertig sein sollen."
+        "Der Bericht hätte gestern fertig sein sollen.",
+        "Der Bericht hätte gestern fertig sein müssen."
       ],
       "explanationTr": "hätte + sein + sollen."
     }

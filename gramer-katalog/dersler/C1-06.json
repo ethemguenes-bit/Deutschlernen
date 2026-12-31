@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 3,
+  "contentVersion": 4,
   "prerequisiteIds": [
     "B2-03",
     "B2-04"
@@ -47,7 +47,7 @@
     {
       "titleTr": "Soru ve emir",
       "explanationTr": "Soru: ob / W-sözcüğü + Konj. Emir: sollen (kesin) ya da mögen (kibar).",
-      "formula": "Er fragte, ob ich Zeit habe. · Sie sagte, ich solle warten.",
+      "formula": "Er fragte, ob ich Zeit hätte. · Sie sagte, ich solle warten.",
       "noteTr": "möge daha resmî ve yumuşak."
     }
   ],
@@ -169,7 +169,7 @@
           "tr": "Hemen gelmemi söyledi."
         },
         {
-          "de": "Sie bat, ich möge sofort kommen.",
+          "de": "Sie bat mich, ich möge sofort kommen.",
           "tr": "Hemen gelmemi rica etti."
         }
       ],
@@ -183,9 +183,10 @@
       "explanationTr": "Geçmiş: sei + Partizip II."
     },
     {
-      "wrong": "Sie sagten, sie haben keine Zeit.",
+      "wrong": "Sie sagten, sie haben keine Zeit. (haber metni)",
       "correct": "Sie sagten, sie hätten keine Zeit.",
-      "explanationTr": "Konj. I = Indikativ → Konj. II."
+      "explanationTr": "Konj. I = Indikativ olduğundan resmî aktarımda Konj. II. Günlük dilde Indikativ de kullanılır.",
+      "kind": "style"
     },
     {
       "wrong": "Er fragte, ob ich habe Zeit.",
@@ -195,7 +196,8 @@
     {
       "wrong": "Er sagte, ich soll warten (haber metni).",
       "correct": "Er sagte, ich solle warten.",
-      "explanationTr": "Aktarımda Konj. I."
+      "explanationTr": "Aktarımda Konj. I.",
+      "kind": "style"
     }
   ],
   "memoryAids": [
@@ -212,7 +214,7 @@
     {
       "id": "C1-06-Q01",
       "type": "multiple_choice",
-      "promptTr": "„Sie sagten: ‚Wir haben keine Zeit.‘“ aktarım:",
+      "promptTr": "„Sie sagten: ‚Wir haben keine Zeit.‘“ haber dilinde aktarım:",
       "options": [
         {
           "id": "a",
@@ -347,7 +349,9 @@
       "sourceDe": "Die Firma: „Die Produktion wird eingestellt.“",
       "acceptedAnswers": [
         "Die Firma teilte mit, die Produktion werde eingestellt.",
-        "Die Firma sagte, die Produktion werde eingestellt."
+        "Die Firma sagte, die Produktion werde eingestellt.",
+        "Die Firma teilte mit, dass die Produktion eingestellt werde.",
+        "Die Firma sagte, dass die Produktion eingestellt werde."
       ],
       "explanationTr": "werde + Partizip II (edilgen)."
     },
@@ -358,7 +362,11 @@
       "sourceDe": "Sie sagte zu mir: „Warte hier!“",
       "acceptedAnswers": [
         "Sie sagte, ich solle hier warten.",
-        "Sie sagte mir, ich solle hier warten."
+        "Sie sagte mir, ich solle hier warten.",
+        "Sie sagte zu mir, ich solle hier warten.",
+        "Sie sagte, dass ich hier warten solle.",
+        "Sie sagte mir, dass ich hier warten solle.",
+        "Sie sagte, ich solle dort warten."
       ],
       "explanationTr": "Emir → solle."
     },
@@ -380,7 +388,7 @@
     {
       "id": "C1-06-Q12",
       "type": "error_correction",
-      "promptTr": "Hatayı düzelt.",
+      "promptTr": "Haber diline çevir (Konjunktiv ile).",
       "sourceDe": "Sie sagten, sie haben keine Rechnung erhalten.",
       "acceptedAnswers": [
         "Sie sagten, sie hätten keine Rechnung erhalten."

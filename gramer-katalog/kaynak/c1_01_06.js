@@ -1,5 +1,5 @@
 // C1-01 … C1-06 (C1-04 pilot dersi ayrı JSON'da)
-L({ id: "C1-01", cv: 3, related: ["B2-12", "B2-13", "C1-13"], src: "Nominalstil",
+L({ id: "C1-01", cv: 4, related: ["B2-12", "B2-13", "C1-13"], src: "Nominalstil",
   sub: ["Nominalstil: isimleşme + edat", "Verbalstil: fiil + yan cümle", "iki yönlü dönüşüm", "bilgi yoğunluğu ve resmîlik", "isimleşmede Genitiv ve edat seçimi"],
   goals: ["Fiil ağırlıklı bir cümleyi isim ağırlıklı (resmî) biçime ve tersine dönüştürür.", "İsimleşmede fiilin öznesini/nesnesini Genitiv ya da von/durch ile doğru bağlar.", "Metin türüne göre hangi üslubun uygun olduğuna karar verir."],
   rules: [
@@ -42,9 +42,9 @@ L({ id: "C1-01", cv: 3, related: ["B2-12", "B2-13", "C1-13"], src: "Nominalstil"
     tr("Nominalstil'e çevir (wegen ile).", "Weil die Preise erhöht wurden, sank die Nachfrage.", ["Wegen der Erhöhung der Preise sank die Nachfrage.", "Wegen der Preiserhöhung sank die Nachfrage.", "Aufgrund der Erhöhung der Preise sank die Nachfrage.", "Aufgrund der Preiserhöhung sank die Nachfrage."], "weil → wegen + isimleşme."),
     tr("Verbalstil'e çevir (indem ile).", "Durch regelmäßiges Üben verbessert man die Aussprache.", ["Man verbessert die Aussprache, indem man regelmäßig übt."], "durch → indem."),
     tr("Verbalstil'e çevir (obwohl ile).", "Trotz intensiver Bemühungen wurde keine Lösung gefunden.", ["Obwohl man sich intensiv bemüht hat, wurde keine Lösung gefunden.", "Obwohl man sich intensiv bemühte, wurde keine Lösung gefunden.", "Obwohl man sich intensiv bemüht hatte, wurde keine Lösung gefunden."], "trotz → obwohl."),
-    fix("Bei Ablehnung von dem Antrag informieren wir Sie.", ["Bei Ablehnung des Antrags informieren wir Sie."], "Genitiv."),
+    fix("Bei Ablehnung von dem Antrag informieren wir Sie.", ["Bei Ablehnung des Antrags informieren wir Sie."], "Genitiv.", "Resmî üsluba çevir (Genitiv ile)."),
     fix("Wegen die Preise steigen, kaufen weniger Leute.", ["Weil die Preise steigen, kaufen weniger Leute."], "wegen edat, yan cümle için weil."),
-    tl("Sınav başlamadan önce bütün telefonlar kapatılmalı (vor Beginn ile).", ["Vor Beginn der Prüfung müssen alle Handys ausgeschaltet werden.", "Vor Beginn der Prüfung müssen alle Telefone ausgeschaltet werden."], "vor + Genitiv.")
+    tl("Sınav başlamadan önce bütün telefonlar kapatılmalı (vor Beginn ile).", ["Vor Beginn der Prüfung müssen alle Handys ausgeschaltet werden.", "Vor Beginn der Prüfung müssen alle Telefone ausgeschaltet werden.", "Vor Prüfungsbeginn müssen alle Handys ausgeschaltet werden.", "Vor Beginn der Prüfung sind alle Handys auszuschalten."], "vor + Genitiv.")
   ],
   prod: [
     ["writing", "Bir e-postadaki üç cümleyi resmî bir duyuruya çevir (Nominalstil).", "E-Mail: Wenn Sie sich nicht anmelden, können Sie nicht teilnehmen. Nachdem wir die Unterlagen geprüft haben, melden wir uns. — Duyuru: Ohne Anmeldung ist keine Teilnahme möglich. Nach Prüfung der Unterlagen erhalten Sie eine Rückmeldung.", "E-posta: Kayıt olmazsanız katılamazsınız. Belgeleri inceledikten sonra size döneriz. — Duyuru: Kayıt olmadan katılım mümkün değildir. Belgeler incelendikten sonra size geri dönüş yapılır.", ["Edat ↔ bağlaç doğru", "Genitiv", "Anlam korunmuş"]],
@@ -53,7 +53,7 @@ L({ id: "C1-01", cv: 3, related: ["B2-12", "B2-13", "C1-13"], src: "Nominalstil"
   rev: [["recall", "Başvurunuz reddedilirse sizi yazılı olarak bilgilendiririz (bei ile).", "Bei Ablehnung des Antrags informieren wir Sie schriftlich."], ["recognition", "İnşaat bittikten sonra yol açılacak (nach ile, isim üslubu).", "Nach Abschluss der Bauarbeiten wird die Straße geöffnet."], ["production", "Düzenli alıştırmayla telaffuz gelişir (durch ile).", "Durch regelmäßiges Üben verbessert man die Aussprache."], ["contrast", "Ödeme yapılmazsa (resmî) / Ödemezseniz (doğrudan)", "Bei Nichtzahlung … / Wenn Sie nicht zahlen, …"]]
 });
 
-L({ id: "C1-02", cv: 3, related: ["B2-16", "B1-04", "C1-03"], src: "Nominalphrase",
+L({ id: "C1-02", cv: 4, related: ["B2-16", "B1-04", "C1-03"], src: "Nominalphrase",
   sub: ["Genitiv zinciri", "edatlı niteleme (die Angst vor …)", "sol niteleme: artikel + sıfat + isim", "sağ niteleme: Genitiv, edat, ilgi cümlesi", "çekim uyumu"],
   goals: ["Karmaşık bir isim grubunun çekirdeğini ve niteleyicilerini ayırt eder.", "Genitiv zincirinde ve edatlı nitelemelerde artikel ve sıfat çekimini doğru yapar.", "Uzun isim gruplarını gerektiğinde ilgi cümlesine açarak sadeleştirir."],
   rules: [
@@ -80,7 +80,7 @@ L({ id: "C1-02", cv: 3, related: ["B2-16", "B1-04", "C1-03"], src: "Nominalphras
   ],
   err: [
     ["Die Zahl der Teilnehmer sind gestiegen.", "Die Zahl der Teilnehmer ist gestiegen.", "Çekirdek isim tekil."],
-    ["das Interesse für Politik von jungen Menschen …", "das Interesse junger Menschen an Politik …", "Yazıda Genitiv tamlayan isimden hemen sonra gelir (junger Menschen), edat öbeği sonra. Interesse an daha yaygın; Interesse für da standarttır."],
+    ["das Interesse für Politik von jungen Menschen …", "das Interesse junger Menschen an Politik …", "Yazıda Genitiv tamlayan isimden hemen sonra gelir (junger Menschen), edat öbeği sonra. Interesse an daha yaygın; Interesse für da standarttır.", "style"],
     ["die Angst von Prüfungen", "die Angst vor Prüfungen", "Fiilin edatı korunur: vor."],
     ["die Meinung Experten", "die Meinung von Experten", "Artikelsiz çoğulda von."]
   ],
@@ -98,7 +98,7 @@ L({ id: "C1-02", cv: 3, related: ["B2-16", "B1-04", "C1-03"], src: "Nominalphras
     tr("Genitiv zincirini ilgi cümlesiyle sadeleştir.", "die Folgen der Änderung des Vertrags", ["die Folgen, die eine Änderung des Vertrags hätte", "die Folgen, die eine Änderung des Vertrags hat", "die Folgen, wenn der Vertrag geändert wird"], "Zincir kırılır."),
     fix("Die Zahl der Teilnehmer sind gestiegen.", ["Die Zahl der Teilnehmer ist gestiegen."], "Uyum."),
     fix("Die Angst von Prüfungen ist groß.", ["Die Angst vor Prüfungen ist groß."], "vor."),
-    tl("Toplantıya katılım zorunlu.", ["Die Teilnahme an der Sitzung ist Pflicht.", "Die Teilnahme an der Sitzung ist verpflichtend."], "Teilnahme an.")
+    tl("Toplantıya katılım zorunlu.", ["Die Teilnahme an der Sitzung ist Pflicht.", "Die Teilnahme an der Sitzung ist verpflichtend.", "Die Teilnahme an der Sitzung ist obligatorisch.", "Die Teilnahme am Treffen ist Pflicht."], "Teilnahme an.")
   ],
   prod: [
     ["writing", "Bir anket sonucunu üç cümleyle özetle; her cümlede en az bir Genitiv ya da edatlı niteleme olsun.", "Die Ergebnisse der Umfrage zeigen ein großes Interesse junger Menschen an Umweltthemen. Die Angst vieler Befragter vor dem Klimawandel ist gestiegen. Die Zahl der Teilnehmer an Demonstrationen hat sich verdoppelt.", "Anketin sonuçları gençlerin çevre konularına büyük ilgisini gösteriyor. Katılımcıların birçoğunun iklim değişikliği korkusu arttı. Gösterilere katılanların sayısı iki katına çıktı.", ["Doğru Genitiv", "Edat korunmuş", "Fiil uyumu"]],
@@ -107,7 +107,7 @@ L({ id: "C1-02", cv: 3, related: ["B2-16", "B1-04", "C1-03"], src: "Nominalphras
   rev: [["recall", "Sözleşmenin değiştirilmesinin sonuçları belirsiz.", "Die Folgen der Änderung des Vertrags sind unklar."], ["recognition", "Katılımcı sayısı arttı (çekirdek isim tekil).", "Die Zahl der Teilnehmer ist gestiegen."], ["production", "birçok öğrencinin sınav korkusu", "die Angst vieler Studierender vor Prüfungen"], ["contrast", "uzmanların görüşü (artikelli) / uzmanların görüşü (artikelsiz çoğul)", "die Meinung der Experten / die Meinung von Experten"]]
 });
 
-L({ id: "C1-03", cv: 3, related: ["B2-16", "C1-02", "C1-04"], src: "Partizipialkonstruktionen",
+L({ id: "C1-03", cv: 4, related: ["B2-16", "C1-02", "C1-04"], src: "Partizipialkonstruktionen",
   sub: ["genişletilmiş Partizip I/II niteleme", "serbest ortaç grubu (Von … überrascht, …)", "Partizip I = eşzaman, etken; Partizip II = tamamlanmış, edilgen", "ilgi cümlesine açma", "okunabilirlik"],
   goals: ["Genişletilmiş ortaç nitelemelerini ilgi cümlesine açar ve tersini yapar.", "Cümle başındaki serbest ortaç gruplarını doğru anlar ve kurar.", "Partizip I ile Partizip II arasındaki zaman ve çatı farkını gözetir."],
   rules: [
@@ -152,7 +152,7 @@ L({ id: "C1-03", cv: 3, related: ["B2-16", "C1-02", "C1-04"], src: "Partizipialk
     tr("Ortaç nitelemeye dönüştür.", "Die Petition, die von vielen Bürgern unterschrieben wurde, wurde übergeben.", ["Die von vielen Bürgern unterschriebene Petition wurde übergeben."], "von + ortaç."),
     tr("Serbest ortaç grubuna dönüştür.", "Weil er von der Reise erschöpft war, ging er früh schlafen.", ["Von der Reise erschöpft, ging er früh schlafen."], "weil-cümlesi → ortaç."),
     fix("Die gelobte vom Chef Mitarbeiterin bekam eine Prämie.", ["Die vom Chef gelobte Mitarbeiterin bekam eine Prämie."], "Tamlayıcı ortaçtan önce."),
-    tl("Evin önünde oynayan çocuklar gürültülü.", ["Die vor dem Haus spielenden Kinder sind laut."], "Partizip I.")
+    tl("Evin önünde oynayan çocuklar gürültülü (ortaç nitelemesiyle).", ["Die vor dem Haus spielenden Kinder sind laut."], "Partizip I.")
   ],
   prod: [
     ["writing", "Bir haber paragrafını iki biçimde yaz: önce ilgi cümleleriyle, sonra ortaç nitelemeleriyle.", "Die Studie, die im Mai veröffentlicht wurde, zeigt, dass die Mieten, die seit Jahren steigen, viele Familien belasten. — Die im Mai veröffentlichte Studie zeigt, dass die seit Jahren steigenden Mieten viele Familien belasten.", "Mayısta yayımlanan çalışma, yıllardır artan kiraların birçok aileye yük olduğunu gösteriyor (iki biçim).", ["Doğru ortaç türü", "Ek uyumu", "Anlam korunmuş"]],
@@ -161,7 +161,7 @@ L({ id: "C1-03", cv: 3, related: ["B2-16", "C1-02", "C1-04"], src: "Partizipialk
   rev: [["recall", "Sonuçlara şaşırarak fikrini değiştirdi.", "Von den Ergebnissen überrascht, änderte sie ihre Meinung."], ["recognition", "yıllardır artan kiralar (ortaçlı niteleme)", "die seit Jahren steigenden Mieten"], ["production", "müdür tarafından övülen çalışan", "der vom Chef gelobte Mitarbeiter"], ["contrast", "öven müdür (Partizip I) / övülen çalışan (Partizip II)", "der lobende Chef / der gelobte Mitarbeiter"]]
 });
 
-L({ id: "C1-05", cv: 3, related: ["B2-08", "B1-12", "C1-04"], src: "Modalverbähnliche Verben",
+L({ id: "C1-05", cv: 4, related: ["B2-08", "B1-12", "C1-04"], src: "Modalverbähnliche Verben",
   sub: ["sein + zu: zorunluluk/olanak (edilgen)", "haben + zu: zorunluluk (etken)", "nicht brauchen + zu", "scheinen + zu", "versprechen / drohen + zu (kiplik anlam)"],
   goals: ["sein + zu ve haben + zu yapılarını edilgen/etken anlamlarıyla ayırt eder.", "brauchen + zu, scheinen + zu, drohen/versprechen + zu yapılarını doğru kurar.", "Bu yapıları modal fiillerle karşılıklı dönüştürür."],
   rules: [
@@ -198,7 +198,7 @@ L({ id: "C1-05", cv: 3, related: ["B2-08", "B1-12", "C1-04"], src: "Modalverbäh
     mc("„Der Antrag ist bis Freitag einzureichen.“ =", ["Der Antrag muss bis Freitag eingereicht werden.", "Der Antrag kann bis Freitag einreichen.", "Der Antrag will bis Freitag eingereicht werden."], 0, "sein + zu: zorunluluk, edilgen."),
     mc("„Das Problem ist kaum zu lösen.“ =", ["Das Problem kann kaum gelöst werden.", "Das Problem muss kaum gelöst werden.", "Das Problem soll kaum gelöst werden."], 0, "kaum → olanak."),
     mc("„Die Brücke droht einzustürzen.“ ne demektir?", ["Köprü çökmek üzere.", "Köprü çökmekle tehdit ediyor (birini).", "Köprü çökmeyecek."], 0, "Kiplik drohen."),
-    gap("Sie haben die Gebühr bis Montag ___ zahlen.", "edat/parçacık", ["zu"], "haben + zu."),
+    gap("Sie haben die Gebühr bis Montag ___ zahlen.", "parçacık", ["zu"], "haben + zu."),
     gap("Sie brauchen nicht ___ kommen.", "parçacık", ["zu"], "brauchen + zu."),
     gap("Der Fehler ist leicht ___. (beheben)", "zu-mastar", ["zu beheben"], "sein + zu."),
     gap("Er scheint die Nachricht nicht bekommen zu ___.", "yardımcı fiil", ["haben"], "Perfekt mastar."),
@@ -216,13 +216,13 @@ L({ id: "C1-05", cv: 3, related: ["B2-08", "B1-12", "C1-04"], src: "Modalverbäh
   rev: [["recall", "Başvurunun cumaya kadar teslim edilmesi gerekiyor.", "Der Antrag ist bis Freitag einzureichen."], ["recognition", "Eski ev çökmek üzere (drohen ile).", "Das alte Haus droht einzustürzen."], ["production", "Gelmenize gerek yok.", "Sie brauchen nicht zu kommen."], ["contrast", "Bu ödenmeli (edilgen) / Ödemeniz gerekiyor (etken)", "Das ist zu bezahlen. / Sie haben zu bezahlen."]]
 });
 
-L({ id: "C1-06", cv: 3, related: ["B2-03", "B2-04", "C1-10"], src: "Indirekte Rede",
+L({ id: "C1-06", cv: 4, related: ["B2-03", "B2-04", "C1-10"], src: "Indirekte Rede",
   sub: ["Konj. I ve yedek Konj. II", "aktarımda zaman: sei gekommen, werde kommen", "aktarılan soru (ob, W-sözcüğü) ve emir (solle/möge)", "zamir ve zaman zarflarının kaydırılması", "aktarım fiilleri (betonen, einräumen, bestreiten)"],
   goals: ["Uzun bir açıklamayı Konj. I ile tutarlı biçimde aktarır, gerektiğinde Konj. II'ye geçer.", "Aktarılan sözde geçmiş, şimdi ve geleceği doğru biçimlerle verir.", "Aktarım fiili seçerek konuşanın tutumunu (kabul, ret, vurgu) yansıtır."],
   rules: [
     ["Biçim seçimi", "Resmî dolaylı anlatımda Konj. I sık tercih edilir; Indikativ'le aynıysa aktarımı belirginleştirmek için çoğunlukla Konj. II (ya da würde) seçilir. Günlük dilde Indikativ de standarttır.", "er habe · sie seien · sie hätten (haben = Indikativ)", "würde + mastar da yedek biçimdir."],
     ["Zaman", "Şimdi: er komme. Geçmiş: er sei gekommen / habe gesagt. Gelecek: er werde kommen.", "Sie sagte, sie habe das nicht gewusst.", "Aktarımda tek bir geçmiş biçimi vardır."],
-    ["Soru ve emir", "Soru: ob / W-sözcüğü + Konj. Emir: sollen (kesin) ya da mögen (kibar).", "Er fragte, ob ich Zeit habe. · Sie sagte, ich solle warten.", "möge daha resmî ve yumuşak."]
+    ["Soru ve emir", "Soru: ob / W-sözcüğü + Konj. Emir: sollen (kesin) ya da mögen (kibar).", "Er fragte, ob ich Zeit hätte. · Sie sagte, ich solle warten.", "möge daha resmî ve yumuşak."]
   ],
   tables: [["Konjunktiv I ve yedek biçim", ["Kişi", "sein", "haben", "kommen"], [["ich", "sei", "hätte (habe = Ind.)", "käme / würde kommen"], ["du", "sei(e)st", "habest", "kommest"], ["er/sie", "sei", "habe", "komme"], ["wir", "seien", "hätten", "kämen / würden kommen"], ["sie/Sie", "seien", "hätten", "kämen / würden kommen"]]]],
   ex: [
@@ -239,17 +239,17 @@ L({ id: "C1-06", cv: 3, related: ["B2-03", "B2-04", "C1-10"], src: "Indirekte Re
   ],
   cmp: [
     ["Konj. I / Indikativ", [["Er sagt, er sei krank.", "Hasta olduğunu söylüyor (aktarım)."], ["Er sagt, dass er krank ist.", "Hasta olduğunu söylüyor (gündelik)."]], "Haber dilinde Konj. I sözün kaynağını işaretler (aktarım); kendi başına şüphe bildirmez."],
-    ["sollen / mögen (emir)", [["Sie sagte, ich solle sofort kommen.", "Hemen gelmemi söyledi."], ["Sie bat, ich möge sofort kommen.", "Hemen gelmemi rica etti."]], "möge daha kibar ve resmî."]
+    ["sollen / mögen (emir)", [["Sie sagte, ich solle sofort kommen.", "Hemen gelmemi söyledi."], ["Sie bat mich, ich möge sofort kommen.", "Hemen gelmemi rica etti."]], "möge daha kibar ve resmî."]
   ],
   err: [
     ["Er sagte, er sei gestern gekommen sein.", "Er sagte, er sei gestern gekommen.", "Geçmiş: sei + Partizip II."],
-    ["Sie sagten, sie haben keine Zeit.", "Sie sagten, sie hätten keine Zeit.", "Konj. I = Indikativ → Konj. II."],
+    ["Sie sagten, sie haben keine Zeit. (haber metni)", "Sie sagten, sie hätten keine Zeit.", "Konj. I = Indikativ olduğundan resmî aktarımda Konj. II. Günlük dilde Indikativ de kullanılır.", "style"],
     ["Er fragte, ob ich habe Zeit.", "Er fragte, ob ich Zeit hätte.", "Yan cümlede fiil sonda; habe = Ind. olduğundan hätte."],
-    ["Er sagte, ich soll warten (haber metni).", "Er sagte, ich solle warten.", "Aktarımda Konj. I."]
+    ["Er sagte, ich soll warten (haber metni).", "Er sagte, ich solle warten.", "Aktarımda Konj. I.", "style"]
   ],
   mem: [["rule", "Konj. I'i dene; Indikativ'le aynıysa Konj. II'ye geç."], ["tip", "Aktarım fiili tutumu taşır: betonen (vurgu), einräumen (kabul), bestreiten (ret)."]],
   q: [
-    mc("„Sie sagten: ‚Wir haben keine Zeit.‘“ aktarım:", ["Sie sagten, sie hätten keine Zeit.", "Sie sagten, sie haben keine Zeit.", "Sie sagten, sie hatten keine Zeit."], 0, "haben = Ind. → hätten."),
+    mc("„Sie sagten: ‚Wir haben keine Zeit.‘“ haber dilinde aktarım:", ["Sie sagten, sie hätten keine Zeit.", "Sie sagten, sie haben keine Zeit.", "Sie sagten, sie hatten keine Zeit."], 0, "haben = Ind. → hätten."),
     mc("„Er sagte: ‚Ich bin gestern gekommen.‘“ aktarım:", ["Er sagte, er sei gestern gekommen.", "Er sagte, er komme gestern.", "Er sagte, er wäre gestern kommen."], 0, "sei + Partizip II."),
     mc("Hangi fiil kabul (ödün) bildirir?", ["einräumen", "bestreiten", "behaupten"], 0, "einräumen = kabul etmek."),
     gap("Die Sprecherin erklärte, man ___ die Entscheidung prüfen. (werden, Konj. I)", "Konj. I", ["werde"], "Gelecek."),
@@ -257,10 +257,10 @@ L({ id: "C1-06", cv: 3, related: ["B2-03", "B2-04", "C1-10"], src: "Indirekte Re
     gap("Er fragte, ___ wir morgen Zeit hätten.", "bağlaç", ["ob"], "Evet/hayır sorusu."),
     gap("Der Arzt sagte, ich ___ mich schonen. (sollen, Konj. I)", "Konj. I", ["solle"], "Emir aktarımı."),
     ord("Sıraya koy: Trenin ne zaman varacağını öğrenmek istedi.", ["Sie", "wollte", "wissen", "wann", "der", "Zug", "ankomme"], ["Sie wollte wissen, wann der Zug ankomme."], "W-sorusu, fiil sonda."),
-    tr("Dolaylı anlatıma çevir.", "Die Firma: „Die Produktion wird eingestellt.“", ["Die Firma teilte mit, die Produktion werde eingestellt.", "Die Firma sagte, die Produktion werde eingestellt."], "werde + Partizip II (edilgen)."),
-    tr("Dolaylı anlatıma çevir (emir).", "Sie sagte zu mir: „Warte hier!“", ["Sie sagte, ich solle hier warten.", "Sie sagte mir, ich solle hier warten."], "Emir → solle."),
+    tr("Dolaylı anlatıma çevir.", "Die Firma: „Die Produktion wird eingestellt.“", ["Die Firma teilte mit, die Produktion werde eingestellt.", "Die Firma sagte, die Produktion werde eingestellt.", "Die Firma teilte mit, dass die Produktion eingestellt werde.", "Die Firma sagte, dass die Produktion eingestellt werde."], "werde + Partizip II (edilgen)."),
+    tr("Dolaylı anlatıma çevir (emir).", "Sie sagte zu mir: „Warte hier!“", ["Sie sagte, ich solle hier warten.", "Sie sagte mir, ich solle hier warten.", "Sie sagte zu mir, ich solle hier warten.", "Sie sagte, dass ich hier warten solle.", "Sie sagte mir, dass ich hier warten solle.", "Sie sagte, ich solle dort warten."], "Emir → solle."),
     tr("Dolaylı anlatıma çevir (soru).", "Er fragte: „Wo wohnst du?“", ["Er fragte, wo ich wohnte.", "Er fragte mich, wo ich wohnte.", "Er fragte, wo ich wohnen würde.", "Er fragte mich, wo ich wohnen würde.", "Er fragte, wo ich wohne.", "Er fragte mich, wo ich wohne."], "W-sorusu, zamir kayar. ich wohne Indikativ ile aynı olduğundan wohnte / wohnen würde; wohne da sık kullanılır."),
-    fix("Sie sagten, sie haben keine Rechnung erhalten.", ["Sie sagten, sie hätten keine Rechnung erhalten."], "Konj. II yedek biçimi."),
+    fix("Sie sagten, sie haben keine Rechnung erhalten.", ["Sie sagten, sie hätten keine Rechnung erhalten."], "Konj. II yedek biçimi.", "Haber diline çevir (Konjunktiv ile)."),
     tl("Sanık olay yerinde bulunduğunu inkâr etti.", ["Der Angeklagte bestritt, am Tatort gewesen zu sein.", "Der Angeklagte bestritt, dass er am Tatort gewesen sei."], "bestreiten.")
   ],
   prod: [

@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 3,
+  "contentVersion": 4,
   "prerequisiteIds": [
     "C1-01",
     "C1-11",
@@ -175,7 +175,8 @@
     {
       "wrong": "Sehr geehrter Herr Weber, kannst du mir mal helfen?",
       "correct": "Sehr geehrter Herr Weber, könnten Sie mir bitte helfen?",
-      "explanationTr": "Hitap ve rica aynı kayıtta olmalı."
+      "explanationTr": "Hitap ve rica aynı kayıtta olmalı.",
+      "kind": "style"
     },
     {
       "wrong": "Hallo Frau Dr. Lang, ich hab Ihre Mail bekommen.",
@@ -186,12 +187,14 @@
     {
       "wrong": "Die Ergebnisse zeigen halt, dass die Methode wirkt.",
       "correct": "Die Ergebnisse zeigen, dass die Methode wirkt.",
-      "explanationTr": "Akademik metinde parçacık yok."
+      "explanationTr": "Akademik metinde parçacık yok.",
+      "kind": "style"
     },
     {
       "wrong": "Mit freundlichen Grüßen, tschüss!",
       "correct": "Mit freundlichen Grüßen",
-      "explanationTr": "Kapanış karışık kayıt."
+      "explanationTr": "Kapanış karışık kayıt.",
+      "kind": "style"
     }
   ],
   "memoryAids": [
@@ -344,7 +347,9 @@
       "acceptedAnswers": [
         "Könnten Sie mir bitte helfen?",
         "Könnten Sie mir bitte behilflich sein?",
-        "Könnten Sie mir helfen?"
+        "Könnten Sie mir helfen?",
+        "Würden Sie mir bitte helfen?",
+        "Könnten Sie mir bitte kurz helfen?"
       ],
       "explanationTr": "Sie + Konj. II."
     },
@@ -373,7 +378,7 @@
     {
       "id": "C1-24-Q12",
       "type": "error_correction",
-      "promptTr": "Hatayı düzelt.",
+      "promptTr": "Üslubu tutarlı hâle getir (resmî).",
       "sourceDe": "Sehr geehrter Herr Weber, kannst du mir mal helfen?",
       "acceptedAnswers": [
         "Sehr geehrter Herr Weber, könnten Sie mir bitte helfen?",
@@ -388,7 +393,9 @@
       "sourceTr": "Bu daha fazla inceleme gerektiriyor (akademik).",
       "acceptedAnswers": [
         "Dies bedarf einer weiteren Untersuchung.",
-        "Dies bedarf weiterer Untersuchung."
+        "Dies bedarf weiterer Untersuchung.",
+        "Das bedarf einer weiteren Untersuchung.",
+        "Dies bedarf weiterer Untersuchungen."
       ],
       "explanationTr": "bedürfen + Gen."
     }

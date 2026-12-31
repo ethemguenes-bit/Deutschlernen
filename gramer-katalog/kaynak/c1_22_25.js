@@ -1,5 +1,5 @@
 // C1-22 … C1-25
-L({ id: "C1-22", cv: 3, related: ["B1-26", "C1-19", "C1-23"], src: "Ellipse und Koordination",
+L({ id: "C1-22", cv: 4, related: ["B1-26", "C1-19", "C1-23"], src: "Ellipse und Koordination",
   sub: ["ortak öğenin düşmesi (Ich nehme Kaffee, sie Tee.)", "ortak özne/fiilin bir kez yazılması", "geriye eksiltme (Rückwärtsellipse): Ich kaufe und er bezahlt die Karten.", "paralellik ve hâl uyumu", "eksiltmenin sınırları"],
   goals: ["Sıralı cümlelerde ortak öğeyi doğru biçimde düşürür.", "Eksiltmede hâl ve biçim uyumunun korunması gerektiğini bilir.", "Anlamı bozan ya da belirsizleştiren eksiltmeleri düzeltir."],
   rules: [
@@ -21,7 +21,7 @@ L({ id: "C1-22", cv: 3, related: ["B1-26", "C1-19", "C1-23"], src: "Ellipse und 
     ["Die Mutter arbeitet in Berlin, der Vater in München.", "Anne Berlin'de, baba Münih'te çalışıyor.", "Fiil düştü."]
   ],
   cmp: [
-    ["Tam / eksiltili", [["Er trinkt Wasser, und sie trinkt Saft.", "O su içiyor, o da meyve suyu içiyor."], ["Er trinkt Wasser, sie Saft.", "O su, o meyve suyu içiyor."]], "Eksiltme metni sıkılaştırır."],
+    ["Tam / eksiltili", [["Er trinkt Wasser, und sie trinkt Saft.", "Adam su içiyor, kadın da meyve suyu içiyor."], ["Er trinkt Wasser, sie Saft.", "Adam su, kadın meyve suyu içiyor."]], "Eksiltme metni sıkılaştırır."],
     ["Uygun / uygunsuz eksiltme", [["Ich habe gelesen und geschrieben.", "Okudum ve yazdım (ortak haben)."], ["Er ist gekommen und hat geholfen.", "Geldi ve yardım etti (sein/haben farklı)."]], "Farklı yardımcı fiil düşürülemez."]
   ],
   err: [
@@ -44,7 +44,7 @@ L({ id: "C1-22", cv: 3, related: ["B1-26", "C1-19", "C1-23"], src: "Ellipse und 
     tr("Geriye eksiltmeyle (Rückwärtsellipse) birleştir.", "Ich kaufe die Karten, und er bezahlt die Karten.", ["Ich kaufe und er bezahlt die Karten."], "Ortak nesne bir kez."),
     fix("Ich helfe und unterstütze dich.", ["Ich helfe dir und unterstütze dich."], "Dativ."),
     fix("Er ist gekommen und geholfen.", ["Er ist gekommen und hat geholfen."], "hat."),
-    tl("Ben kahve, o çay alıyor.", ["Ich nehme Kaffee, sie Tee.", "Ich nehme Kaffee, er Tee."], "İleriye eksiltme (Vorwärtsellipse).")
+    tl("Ben kahve, o çay alıyor.", ["Ich nehme Kaffee, sie Tee.", "Ich nehme Kaffee, er Tee.", "Ich nehme einen Kaffee, sie einen Tee.", "Ich nehme einen Kaffee, er einen Tee."], "İleriye eksiltme (Vorwärtsellipse).")
   ],
   prod: [
     ["writing", "Bir ailenin üyelerinin ne yaptığını eksiltili paralel cümlelerle anlat (en az dört).", "Meine Mutter arbeitet als Lehrerin, mein Vater als Ingenieur. Meine Schwester studiert in Wien, mein Bruder in Graz. Am Wochenende kocht meine Mutter, mein Vater spült.", "Annem öğretmen, babam mühendis olarak çalışıyor. Kız kardeşim Viyana'da, erkek kardeşim Graz'da okuyor. Hafta sonu annem yemek yapıyor, babam bulaşık yıkıyor.", ["Doğru eksiltme", "Paralellik", "Anlam açık"]],
@@ -53,18 +53,18 @@ L({ id: "C1-22", cv: 3, related: ["B1-26", "C1-19", "C1-23"], src: "Ellipse und 
   rev: [["recall", "Ben kahve, o çay alıyor.", "Ich nehme Kaffee, sie Tee."], ["recognition", "Geldi ve yardım etti (farklı yardımcı fiil).", "Er ist gekommen und hat geholfen."], ["production", "Sana yardım ediyorum ve seni destekliyorum.", "Ich helfe dir und unterstütze dich."], ["contrast", "Şarkı söylüyor ve dans ediyor / Sana yardım ediyorum ve seni destekliyorum", "Sie singt und tanzt. / Ich helfe dir und unterstütze dich."]]
 });
 
-L({ id: "C1-23", cv: 3, related: ["B2-28", "C1-16", "C1-21"], src: "Textkohäsion",
-  sub: ["anafora: zamir ve işaret sözcüğü (dieser, jener, letzterer)", "sözcüksel gönderim: eşanlam, üst kavram", "zamir zarfları (darüber, dabei, dadurch)", "bağlayıcılarla metin akışı", "belirsiz gönderimi giderme"],
-  goals: ["Metinde zamir, işaret sözcüğü ve sözcüksel tekrarla tutarlı gönderim kurar.", "dieser / jener / letzterer / ersterer ile birden çok adayı ayırt eder.", "Belirsiz zamirleri bulup düzeltir."],
+L({ id: "C1-23", cv: 4, related: ["B2-28", "C1-16", "C1-21"], src: "Textkohäsion",
+  sub: ["anafora: zamir ve işaret sözcüğü (dieser, jener, Letzterer)", "sözcüksel gönderim: eşanlam, üst kavram", "zamir zarfları (darüber, dabei, dadurch)", "bağlayıcılarla metin akışı", "belirsiz gönderimi giderme"],
+  goals: ["Metinde zamir, işaret sözcüğü ve sözcüksel tekrarla tutarlı gönderim kurar.", "dieser / jener / Letzterer / Ersterer ile birden çok adayı ayırt eder.", "Belirsiz zamirleri bulup düzeltir."],
   rules: [
     ["Zamir ve işaret sözcüğü", "er/sie/es çoğu zaman önceki cümlenin öznesine (konusuna) gönderir; dieser çoğu zaman son anılan uygun isme. Bunlar eğilimdir: cins, sayı, konu ve vurgu gönderimi değiştirir. İki aday aynı cinsteyse ismi tekrarla: Peter rief Max an, weil Max Hilfe brauchte.", "Die Leitung prüfte den Vorschlag. Dieser wurde später angenommen.", "dieser çoğu zaman son anılan uygun isimdir (kesin bir algoritma değil)."],
     ["Sözcüksel gönderim", "Aynı varlığa eşanlamlı ya da üst kavramla gönderme: der Hund → das Tier.", "Merkel … die Kanzlerin … die Politikerin", "Tekrardan kaçınır ama okuyucu bağlantıyı kurabilmeli."],
     ["Zamir zarfları", "Önceki cümlenin içeriğine edatla gönderme: da(r) + edat.", "Er hat gewonnen. Darüber freut er sich.", "darüber = über die Tatsache, dass er gewonnen hat."]
   ],
-  tables: [["Gönderim araçları", ["Araç", "Örnek", "İşlev"], [["kişi zamiri", "Der Plan … Er …", "çoğunlukla önceki özne/konu"], ["dieser", "… Dieser wurde angenommen.", "son anılan, vurgulu"], ["ersterer / letzterer", "Studie und Bericht … Letzterer …", "iki adaydan birini seçme"], ["sözcüksel", "das Auto … der Wagen …", "tekrarı önleme"], ["zamir zarfı", "darauf, dabei, dadurch", "önermeye gönderme"], ["isim tekrarı", "… der Vorschlag …", "kesin netlik"]]]],
+  tables: [["Gönderim araçları", ["Araç", "Örnek", "İşlev"], [["kişi zamiri", "Der Plan … Er …", "çoğunlukla önceki özne/konu"], ["dieser", "… Dieser wurde angenommen.", "son anılan, vurgulu"], ["Ersterer / Letzterer", "Studie und Bericht … Letzterer …", "iki adaydan birini seçme"], ["sözcüksel", "das Auto … der Wagen …", "tekrarı önleme"], ["zamir zarfı", "darauf, dabei, dadurch", "önermeye gönderme"], ["isim tekrarı", "… der Vorschlag …", "kesin netlik"]]]],
   ex: [
     ["Die Leitung prüfte den Vorschlag. Dieser wurde später angenommen.", "Yönetim öneriyi inceledi. Öneri daha sonra kabul edildi.", "dieser = der Vorschlag."],
-    ["Die Studie und der Bericht liegen vor. Letzterer ist kürzer.", "Çalışma ve rapor hazır. Rapor daha kısa.", "letzterer: son anılan."],
+    ["Die Studie und der Bericht liegen vor. Letzterer ist kürzer.", "Çalışma ve rapor hazır. Rapor daha kısa.", "Letzterer: son anılan."],
     ["Er hat die Prüfung bestanden. Darüber freut er sich sehr.", "Sınavı geçti. Buna çok seviniyor.", "darüber: önerme."],
     ["Ein Hund lief auf die Straße. Das Tier wurde fast überfahren.", "Bir köpek yola fırladı. Hayvan neredeyse eziliyordu.", "Üst kavramla gönderim."],
     ["Anna traf ihre Kollegin. Diese war sehr aufgeregt.", "Anna meslektaşıyla karşılaştı. Meslektaşı çok heyecanlıydı.", "diese: son anılan, belirsizliği giderir."],
@@ -79,35 +79,35 @@ L({ id: "C1-23", cv: 3, related: ["B2-28", "C1-16", "C1-21"], src: "Textkohäsio
     ["Zamir / isim tekrarı", [["Er rief den Chef an. Er war nicht da.", "Müdürü aradı. O yoktu (belirsiz)."], ["Er rief den Chef an. Der Chef war nicht da.", "Müdürü aradı. Müdür yoktu."]], "Hukuki ve teknik metinlerde isim tekrarı tercih edilir."]
   ],
   err: [
-    ["Peter und Max kamen. Er war müde. (Max kastediliyor)", "Peter und Max kamen. Max war müde.", "Belirsiz zamir yerine isim."],
-    ["Die Studie und der Bericht liegen vor. Letztere ist kürzer. (rapor kastediliyor)", "… Letzterer ist kürzer.", "letzterer, gönderilen ismin cinsine uyar."],
+    ["Peter und Max kamen. Er war müde. (Max kastediliyor)", "Peter und Max kamen. Max war müde.", "Belirsiz zamir yerine isim.", "context"],
+    ["Die Studie und der Bericht liegen vor. Letztere ist kürzer. (rapor kastediliyor)", "… Letzterer ist kürzer.", "Letzterer, gönderilen ismin cinsine uyar; tek başına kullanılınca cümle içinde de büyük yazılır."],
     ["Er hat gewonnen. Darauf freut er sich. (olmuş olay)", "Er hat gewonnen. Darüber freut er sich.", "Olmuş olana: sich freuen über."],
     ["Der Vorschlag wurde geprüft. Dies wurde angenommen. (öneri kastediliyor)", "Der Vorschlag wurde geprüft. Er wurde angenommen. / Dieser wurde angenommen.", "dies genellikle bir önermeye gönderir."]
   ],
-  mem: [["rule", "Belirsizlik varsa: dieser, letzterer ya da ismi tekrar et."], ["tip", "Her zamiri okuyucunun gözüyle kontrol et: kime gönderiyor, tek bir aday mı var?"]],
+  mem: [["rule", "Belirsizlik varsa: dieser, Letzterer ya da ismi tekrar et."], ["tip", "Her zamiri okuyucunun gözüyle kontrol et: kime gönderiyor, tek bir aday mı var?"]],
   q: [
-    mc("„Die Studie und der Bericht liegen vor. ___ ist kürzer.“ (rapor)", ["Letzterer", "Letztere", "Ersterer"], 0, "der Bericht → letzterer."),
+    mc("„Die Studie und der Bericht liegen vor. ___ ist kürzer.“ (rapor)", ["Letzterer", "Letztere", "Ersterer"], 0, "der Bericht → Letzterer."),
     mc("„Anna traf Lisa. Diese war müde.“ — diese kimdir?", ["Lisa", "Anna", "belirsiz"], 0, "Son anılan."),
     mc("„Er hat gewonnen. ___ freut er sich.“", ["Darüber", "Darauf", "Dafür"], 0, "sich freuen über."),
     gap("Die Leitung prüfte den Vorschlag. ___ wurde später angenommen. (bu, eril)", "işaret zamiri", ["Dieser"], "dieser."),
-    gap("Die Preise sind gestiegen. ___ kaufen die Leute weniger. (bu yüzden)", "zamir zarfı", ["Dadurch", "Deshalb", "Daher", "Deswegen"], "Sonuç."),
+    gap("Die Preise sind gestiegen. ___ kaufen die Leute weniger. (bu yüzden)", "zamir zarfı", ["Dadurch", "Deshalb", "Daher", "Deswegen", "Darum", "Infolgedessen"], "Sonuç."),
     gap("Es gibt zwei Möglichkeiten: Die eine ist billig, die ___ schnell.", "zamir", ["andere"], "die eine … die andere."),
     gap("Wir haben das Problem besprochen. ___ kamen neue Fragen auf. (bu sırada)", "zamir zarfı", ["Dabei"], "dabei."),
     ord("Sıraya koy: Sınavı geçti. Buna çok seviniyor (ikinci cümle).", ["Darüber", "freut", "er", "sich", "sehr"], ["Darüber freut er sich sehr."], "Zamir zarfı Vorfeld'de."),
-    tr("Belirsizliği gider (Lisa kastediliyor).", "Anna traf Lisa. Sie war müde.", ["Anna traf Lisa. Diese war müde.", "Anna traf Lisa. Lisa war müde."], "diese ya da isim tekrarı."),
-    tr("Zamir zarfıyla birleştir.", "Er hat die Stelle bekommen. Er freut sich über die Tatsache, dass er die Stelle bekommen hat.", ["Er hat die Stelle bekommen. Darüber freut er sich.", "Er hat die Stelle bekommen. Er freut sich darüber."], "darüber."),
+    tr("Belirsizliği gider (Lisa kastediliyor).", "Anna traf Lisa. Sie war müde.", ["Anna traf Lisa. Diese war müde.", "Anna traf Lisa. Lisa war müde.", "Anna traf Lisa. Letztere war müde."], "diese ya da isim tekrarı."),
+    tr("Zamir zarfıyla birleştir.", "Er hat die Stelle bekommen. Er freut sich über die Tatsache, dass er die Stelle bekommen hat.", ["Er hat die Stelle bekommen. Darüber freut er sich.", "Er hat die Stelle bekommen. Er freut sich darüber.", "Er hat die Stelle bekommen und freut sich darüber."], "darüber."),
     fix("Er hat gewonnen. Darauf freut er sich.", ["Er hat gewonnen. Darüber freut er sich.", "Er hat gewonnen. Er freut sich darüber."], "über."),
     fix("Die Studie und der Bericht liegen vor. Letztere ist kürzer.", ["Die Studie und der Bericht liegen vor. Letzterer ist kürzer."], "Cinsiyet uyumu (rapor)."),
     tl("Yönetim öneriyi inceledi. Öneri daha sonra kabul edildi (dieser ile).", ["Die Leitung prüfte den Vorschlag. Dieser wurde später angenommen."], "dieser.")
   ],
   prod: [
     ["writing", "Bir olayı beş cümlede anlat; her cümle bir öncekine zamir, işaret sözcüğü ya da zamir zarfıyla bağlansın.", "Die Stadt plante einen neuen Radweg. Dieser sollte das Zentrum mit dem Bahnhof verbinden. Dafür mussten aber Parkplätze wegfallen. Darüber beschwerten sich viele Geschäftsleute. Deshalb wurde der Plan noch einmal geändert.", "Belediye yeni bir bisiklet yolu planladı. Bu yol merkezi istasyona bağlayacaktı. Bunun için otopark yerlerinin kaldırılması gerekiyordu. Bundan birçok esnaf şikâyet etti. Bu yüzden plan bir kez daha değiştirildi.", ["Gönderim açık", "Çeşitli araçlar", "Akış"]],
-    ["speaking", "İki kişiyi anlatırken kimin ne yaptığını karıştırmadan aktar.", "Mein Bruder und mein Cousin haben ein Café eröffnet. Ersterer kümmert sich um das Geld, letzterer um die Küche. Mein Bruder sagt, das funktioniert gut.", "Ağabeyim ve kuzenim bir kafe açtı. Ağabeyim parayla, kuzenim mutfakla ilgileniyor. Ağabeyim bunun iyi işlediğini söylüyor.", ["ersterer / letzterer", "İsim tekrarı", "Netlik"]]
+    ["speaking", "İki kişiyi anlatırken kimin ne yaptığını karıştırmadan aktar.", "Mein Bruder und mein Cousin haben ein Café eröffnet. Ersterer kümmert sich um das Geld, Letzterer um die Küche. Mein Bruder sagt, das funktioniert gut.", "Ağabeyim ve kuzenim bir kafe açtı. Ağabeyim parayla, kuzenim mutfakla ilgileniyor. Ağabeyim bunun iyi işlediğini söylüyor.", ["Ersterer / Letzterer", "İsim tekrarı", "Netlik"]]
   ],
-  rev: [["recall", "Yönetim öneriyi inceledi. Öneri daha sonra kabul edildi.", "Die Leitung prüfte den Vorschlag. Dieser wurde später angenommen."], ["recognition", "Çalışma ve rapor hazır. Rapor daha kısa (letzterer ile).", "Die Studie und der Bericht liegen vor. Letzterer ist kürzer."], ["production", "Sınavı geçti. Buna çok seviniyor.", "Er hat die Prüfung bestanden. Darüber freut er sich sehr."], ["contrast", "Anna Lisa'yla karşılaştı. O yorgundu (belirsiz) / … Lisa yorgundu", "Anna traf Lisa. Sie war müde. / Anna traf Lisa. Diese war müde."]]
+  rev: [["recall", "Yönetim öneriyi inceledi. Öneri daha sonra kabul edildi.", "Die Leitung prüfte den Vorschlag. Dieser wurde später angenommen."], ["recognition", "Çalışma ve rapor hazır. Rapor daha kısa (Letzterer ile).", "Die Studie und der Bericht liegen vor. Letzterer ist kürzer."], ["production", "Sınavı geçti. Buna çok seviniyor.", "Er hat die Prüfung bestanden. Darüber freut er sich sehr."], ["contrast", "Anna Lisa'yla karşılaştı. O yorgundu (belirsiz) / … Lisa yorgundu", "Anna traf Lisa. Sie war müde. / Anna traf Lisa. Diese war müde."]]
 });
 
-L({ id: "C1-24", cv: 3, related: ["C1-01", "C1-11", "C1-23"], src: "Register",
+L({ id: "C1-24", cv: 4, related: ["C1-01", "C1-11", "C1-23"], src: "Register",
   sub: ["konuşma / yazı", "samimi / resmî (du/Sie, hitap ve kapanış)", "akademik dil: kişisiz yapılar, temkin", "iş dili: hazır kalıplar", "aynı içeriğin farklı kayıtlarda üretimi"],
   goals: ["Aynı içeriği samimi, resmî ve akademik kayıtta ifade eder.", "Kayda özgü gramer araçlarını (kişisiz edilgen, Konj. II, Nominalstil, parçacıklar) seçer.", "Bir metindeki kayıt karışıklıklarını bulup düzeltir."],
   rules: [
@@ -133,10 +133,10 @@ L({ id: "C1-24", cv: 3, related: ["C1-01", "C1-11", "C1-23"], src: "Register",
     ["Resmî / akademik", [["Das muss geprüft werden.", "Bunun incelenmesi gerekiyor."], ["Dies bedarf einer weiteren Prüfung.", "Bu daha fazla inceleme gerektiriyor."]], "Akademik dil daha nominal ve kişisiz."]
   ],
   err: [
-    ["Sehr geehrter Herr Weber, kannst du mir mal helfen?", "Sehr geehrter Herr Weber, könnten Sie mir bitte helfen?", "Hitap ve rica aynı kayıtta olmalı."],
+    ["Sehr geehrter Herr Weber, kannst du mir mal helfen?", "Sehr geehrter Herr Weber, könnten Sie mir bitte helfen?", "Hitap ve rica aynı kayıtta olmalı.", "style"],
     ["Hallo Frau Dr. Lang, ich hab Ihre Mail bekommen.", "Sehr geehrte Frau Dr. Lang, ich habe Ihre Nachricht erhalten.", "Resmî yazıda kısaltma yok.", "style"],
-    ["Die Ergebnisse zeigen halt, dass die Methode wirkt.", "Die Ergebnisse zeigen, dass die Methode wirkt.", "Akademik metinde parçacık yok."],
-    ["Mit freundlichen Grüßen, tschüss!", "Mit freundlichen Grüßen", "Kapanış karışık kayıt."]
+    ["Die Ergebnisse zeigen halt, dass die Methode wirkt.", "Die Ergebnisse zeigen, dass die Methode wirkt.", "Akademik metinde parçacık yok.", "style"],
+    ["Mit freundlichen Grüßen, tschüss!", "Mit freundlichen Grüßen", "Kapanış karışık kayıt.", "style"]
   ],
   mem: [["rule", "Kaydı başta seç ve sonuna kadar koru: hitap, zamir, rica biçimi, kapanış."], ["tip", "Resmîleştirme araçları: Sie, Konj. II, edilgen, Nominalstil, hazır kalıp."]],
   q: [
@@ -148,11 +148,11 @@ L({ id: "C1-24", cv: 3, related: ["C1-01", "C1-11", "C1-23"], src: "Register",
     gap("Dies bedarf ___ weiteren Untersuchung. (Genitiv)", "artikel", ["einer"], "bedürfen + Gen."),
     gap("Die Ergebnisse deuten ___ hin, dass die Methode wirkt.", "zamir zarfı", ["darauf"], "hindeuten auf."),
     ord("Sıraya koy: Mesajınızı aldığımı bildiririm.", ["Hiermit", "bestätige", "ich", "den", "Erhalt", "Ihrer", "Nachricht"], ["Hiermit bestätige ich den Erhalt Ihrer Nachricht."], "Resmî kalıp."),
-    tr("Resmî kayda çevir.", "Kannst du mir mal helfen?", ["Könnten Sie mir bitte helfen?", "Könnten Sie mir bitte behilflich sein?", "Könnten Sie mir helfen?"], "Sie + Konj. II."),
+    tr("Resmî kayda çevir.", "Kannst du mir mal helfen?", ["Könnten Sie mir bitte helfen?", "Könnten Sie mir bitte behilflich sein?", "Könnten Sie mir helfen?", "Würden Sie mir bitte helfen?", "Könnten Sie mir bitte kurz helfen?"], "Sie + Konj. II."),
     tr("Akademik kayda çevir (es ist anzunehmen ile).", "Ich glaube, die Kosten steigen.", ["Es ist anzunehmen, dass die Kosten steigen."], "Kişisiz temkin."),
     tr("Samimi kayda çevir.", "Leider muss ich den Termin absagen.", ["Sorry, ich muss den Termin absagen.", "Sorry, ich schaff den Termin nicht.", "Tut mir leid, ich muss den Termin absagen."], "Samimi."),
-    fix("Sehr geehrter Herr Weber, kannst du mir mal helfen?", ["Sehr geehrter Herr Weber, könnten Sie mir bitte helfen?", "Sehr geehrter Herr Weber, könnten Sie mir helfen?"], "Kayıt uyumu."),
-    tl("Bu daha fazla inceleme gerektiriyor (akademik).", ["Dies bedarf einer weiteren Untersuchung.", "Dies bedarf weiterer Untersuchung."], "bedürfen + Gen.")
+    fix("Sehr geehrter Herr Weber, kannst du mir mal helfen?", ["Sehr geehrter Herr Weber, könnten Sie mir bitte helfen?", "Sehr geehrter Herr Weber, könnten Sie mir helfen?"], "Kayıt uyumu.", "Üslubu tutarlı hâle getir (resmî)."),
+    tl("Bu daha fazla inceleme gerektiriyor (akademik).", ["Dies bedarf einer weiteren Untersuchung.", "Dies bedarf weiterer Untersuchung.", "Das bedarf einer weiteren Untersuchung.", "Dies bedarf weiterer Untersuchungen."], "bedürfen + Gen.")
   ],
   prod: [
     ["writing", "Bir gecikmeyi üç kayıtta bildir: arkadaşa mesaj, müşteriye e-posta, rapor cümlesi.", "Mesaj: Sorry, ich bin spät dran, der Zug hatte Verspätung! — E-Mail: Leider verzögert sich die Lieferung aufgrund technischer Probleme. Wir bitten um Ihr Verständnis. — Bericht: Infolge technischer Störungen kam es zu Lieferverzögerungen.", "Mesaj: Kusura bakma, geç kaldım, tren rötar yaptı! — E-posta: Teknik sorunlar nedeniyle teslimat maalesef gecikiyor. Anlayışınızı rica ederiz. — Rapor: Teknik arızalar sonucunda teslimat gecikmeleri yaşandı.", ["Kayıt doğru", "Gramer araçları", "Anlam korunmuş"]],
@@ -161,7 +161,7 @@ L({ id: "C1-24", cv: 3, related: ["C1-01", "C1-11", "C1-23"], src: "Register",
   rev: [["recall", "Mesajınızı aldığımı bildiririm.", "Hiermit bestätige ich den Erhalt Ihrer Nachricht."], ["recognition", "Maliyetlerin artacağı varsayılabilir (akademik).", "Es ist anzunehmen, dass die Kosten steigen."], ["production", "Belgeleri bana gönderebilir misiniz? (resmî)", "Könnten Sie mir bitte die Unterlagen zusenden?"], ["contrast", "Bana bir yardım eder misin? (samimi) / Bana yardımcı olabilir misiniz? (resmî)", "Kannst du mir mal helfen? / Könnten Sie mir bitte behilflich sein?"]]
 });
 
-L({ id: "C1-25", cv: 3, related: ["C1-12", "C1-18", "C1-20"], src: "Ambiguität",
+L({ id: "C1-25", cv: 4, related: ["C1-12", "C1-18", "C1-20"], src: "Ambiguität",
   sub: ["bağlanma belirsizliği (mit dem Fernglas)", "zamir göndergesi belirsizliği", "olumsuzluk kapsamı (nicht alle / alle nicht)", "özne/nesne belirsizliği (Die Frau sieht das Mädchen.)", "netleştirme yolları: sıra, ilgi cümlesi, isim tekrarı"],
   goals: ["Gramer kaynaklı anlam belirsizliklerini tanır ve iki okumayı açıklar.", "Belirsizliği söz dizimi, ilgi cümlesi ya da sözcük seçimiyle giderir.", "Olumsuzluğun kapsamını (nicht'in yeri) bilinçli seçer."],
   rules: [
@@ -187,10 +187,10 @@ L({ id: "C1-25", cv: 3, related: ["C1-12", "C1-18", "C1-20"], src: "Ambiguität"
     ["Genitiv / an", [["die Kritik des Ministers", "bakanın (yaptığı ya da aldığı) eleştiri"], ["die Kritik am Minister", "bakana yönelik eleştiri"]], "Edat bağlantıyı netleştirir."]
   ],
   err: [
-    ["Peter rief Max an, weil er krank war. (Max kastediliyor)", "Peter rief Max an, weil dieser krank war.", "dieser ya da isim tekrarı."],
+    ["Peter rief Max an, weil er krank war. (Max kastediliyor)", "Peter rief Max an, weil dieser krank war.", "dieser ya da isim tekrarı.", "context"],
     ["Alle Studenten haben nicht bestanden. (anlam: hepsi değil)", "Nicht alle Studenten haben bestanden.", "Belirsiz: 'hiçbiri geçmedi' diye de okunabilir (konuşmada vurguyla ayrılır). Yazıda açık biçim: Nicht alle …", "context"],
-    ["Ich sah den Mann mit dem Fernglas. (kendi dürbünümle demek istiyorum)", "Mit dem Fernglas sah ich den Mann.", "Vorfeld ile netleştirme."],
-    ["Die Kritik des Ministers war scharf. (bakan eleştirildi)", "Die Kritik am Minister war scharf.", "an ile."]
+    ["Ich sah den Mann mit dem Fernglas. (kendi dürbünümle demek istiyorum)", "Mit dem Fernglas sah ich den Mann.", "Vorfeld ile netleştirme.", "context"],
+    ["Die Kritik des Ministers war scharf. (bakan eleştirildi)", "Die Kritik am Minister war scharf.", "an ile.", "context"]
   ],
   mem: [["rule", "Belirsizlik varsa: yer değiştir, ilgi cümlesine aç ya da ismi tekrar et."], ["tip", "Cümleyi iki farklı Türkçe çeviriyle oku; ikisi de mümkünse netleştir."]],
   q: [
@@ -202,10 +202,10 @@ L({ id: "C1-25", cv: 3, related: ["C1-12", "C1-18", "C1-20"], src: "Ambiguität"
     gap("Ich sah den Mann, ___ ein Fernglas hatte.", "ilgi zamiri", ["der"], "İlgi cümlesi."),
     gap("Die Kritik ___ Minister war scharf. (an + dem)", "edat", ["am"], "an."),
     ord("Sıraya koy: Adamı dürbünle gördüm (netleştirilmiş).", ["Mit", "dem", "Fernglas", "sah", "ich", "den", "Mann"], ["Mit dem Fernglas sah ich den Mann."], "Vorfeld."),
-    tr("İlgi cümlesiyle netleştir: dürbünü olan adam.", "Ich sah den Mann mit dem Fernglas.", ["Ich sah den Mann, der ein Fernglas hatte.", "Ich sah den Mann, der ein Fernglas trug."], "İlgi cümlesi."),
+    tr("İlgi cümlesiyle netleştir: dürbünü olan adam.", "Ich sah den Mann mit dem Fernglas.", ["Ich sah den Mann, der ein Fernglas hatte.", "Ich sah den Mann, der ein Fernglas trug.", "Ich sah den Mann, der ein Fernglas dabeihatte."], "İlgi cümlesi."),
     tr("Zamiri netleştir (Peter kastediliyor).", "Peter rief Max an, weil er Hilfe brauchte.", ["Peter rief Max an, weil Peter Hilfe brauchte.", "Weil Peter Hilfe brauchte, rief er Max an."], "İsim tekrarı ya da sıra."),
-    fix("Alle Studenten haben nicht bestanden. (anlam: hepsi değil)", ["Nicht alle Studenten haben bestanden."], "nicht alle."),
-    fix("Die Kritik des Ministers war scharf. (anlam: bakan eleştirildi)", ["Die Kritik am Minister war scharf."], "an."),
+    fix("Alle Studenten haben nicht bestanden. (anlam: hepsi değil)", ["Nicht alle Studenten haben bestanden."], "nicht alle.", "Belirsizliği gider."),
+    fix("Die Kritik des Ministers war scharf. (anlam: bakan eleştirildi)", ["Die Kritik am Minister war scharf."], "an.", "Belirsizliği gider."),
     tl("Bütün kitapları okumadım (hepsini değil).", ["Ich habe nicht alle Bücher gelesen."], "nicht alle.")
   ],
   prod: [

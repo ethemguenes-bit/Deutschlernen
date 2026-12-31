@@ -292,3 +292,12 @@ for f in tests/*.test.js; do node "$f" > /tmp/t.log 2>&1 && tail -1 /tmp/t.log |
 - Türkçe: "Masa kurulmuş" → "Sofra kurulmuş", "ertesi gün", "birçok kişi çıkıp gitti".
 - 15 sorunun yönergesi ya da ipucu netleştirildi; 28 soruda kabul edilen cevap sayısı toplam 46 arttı.
 - Soru ve kayıt kimlikleri değişmedi. Öğretmen ya da dil uzmanı incelemesi yapılmadı; dersler `draft` durumunda.
+
+## v169 — C1 gramer dersleri satır satır okundu
+
+- 25 C1 dersinin tamamı okundu; 22 ders düzeltildi (C1-04, 11 ve 18'de değişiklik gerekmedi).
+- Almanca: C1-06 "Sie bat, ich möge …" → "Sie bat mich, …"; C1-07 "könnten sich die Kosten lohnen" → "könnte sich der Aufwand lohnen"; C1-10 "Vielleicht könnte er auch …" → "Er könnte aber auch …"; C1-23 tek başına kullanılan "letzterer/ersterer" büyük yazıldı (Duden, D 72).
+- Kurallar: C1-06'da kural örneği kendi açıklamasıyla çelişiyordu ("ob ich Zeit habe" → "hätte"); C1-08'de yardımcı fiilin yeri ve küme okuma sırası, C1-10'da dürfte notu düzeltildi.
+- Gramer hatası gibi gösterilen ama mümkün, bölgesel ya da yalnız belirsiz/üsluba aykırı olan 14 biçim üslup ya da bağlam notuna çevrildi.
+- 10 sorunun yönergesi, ipucu ya da kaynak cümlesi netleştirildi; 25 soruya 39 doğru cevap eklendi.
+- Soru ve kayıt kimlikleri değişmedi. Öğretmen ya da dil uzmanı incelemesi yapılmadı; dersler `draft` durumunda.

@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 3,
+  "contentVersion": 4,
   "prerequisiteIds": [
     "B2-28",
     "B2-25"
@@ -206,9 +206,10 @@
       "explanationTr": "zwar … aber/doch."
     },
     {
-      "wrong": "Der Plan ist problematisch insofern, als er teuer ist.",
+      "wrong": "Der Plan ist problematisch insofern, als er teuer ist. (yazı dilinde)",
       "correct": "Der Plan ist insofern problematisch, als er teuer ist.",
-      "explanationTr": "insofern Mittelfeld'de, als Nachfeld'de."
+      "explanationTr": "Yaygın sıra: insofern Mittelfeld'de, als-cümlesi Nachfeld'de. insofern'in sıfattan sonra gelmesi ağır durur.",
+      "kind": "style"
     }
   ],
   "memoryAids": [
@@ -335,7 +336,9 @@
       "acceptedAnswers": [
         "gleichwohl",
         "dennoch",
-        "trotzdem"
+        "trotzdem",
+        "nichtsdestotrotz",
+        "nichtsdestoweniger"
       ],
       "explanationTr": "Ödünleme."
     },
@@ -377,7 +380,9 @@
       "acceptedAnswers": [
         "Die Wohnung ist zwar schön, aber sie ist sehr teuer.",
         "Die Wohnung ist zwar schön, aber sehr teuer.",
-        "Die Wohnung ist zwar schön, doch sie ist sehr teuer."
+        "Die Wohnung ist zwar schön, doch sie ist sehr teuer.",
+        "Die Wohnung ist zwar schön, doch sehr teuer.",
+        "Zwar ist die Wohnung schön, aber sie ist sehr teuer."
       ],
       "explanationTr": "Ödünleme."
     },
@@ -408,7 +413,8 @@
       "sourceTr": "Bu açıdan haklısın.",
       "acceptedAnswers": [
         "Insofern hast du recht.",
-        "In dieser Hinsicht hast du recht."
+        "In dieser Hinsicht hast du recht.",
+        "Insofern haben Sie recht."
       ],
       "explanationTr": "insofern."
     }

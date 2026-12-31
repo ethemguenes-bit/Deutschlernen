@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 3,
+  "contentVersion": 4,
   "prerequisiteIds": [
     "B2-28",
     "C1-16"
@@ -20,7 +20,7 @@
     "C1-21"
   ],
   "subtopics": [
-    "anafora: zamir ve işaret sözcüğü (dieser, jener, letzterer)",
+    "anafora: zamir ve işaret sözcüğü (dieser, jener, Letzterer)",
     "sözcüksel gönderim: eşanlam, üst kavram",
     "zamir zarfları (darüber, dabei, dadurch)",
     "bağlayıcılarla metin akışı",
@@ -28,7 +28,7 @@
   ],
   "objectivesTr": [
     "Metinde zamir, işaret sözcüğü ve sözcüksel tekrarla tutarlı gönderim kurar.",
-    "dieser / jener / letzterer / ersterer ile birden çok adayı ayırt eder.",
+    "dieser / jener / Letzterer / Ersterer ile birden çok adayı ayırt eder.",
     "Belirsiz zamirleri bulup düzeltir."
   ],
   "rules": [
@@ -71,7 +71,7 @@
           "son anılan, vurgulu"
         ],
         [
-          "ersterer / letzterer",
+          "Ersterer / Letzterer",
           "Studie und Bericht … Letzterer …",
           "iki adaydan birini seçme"
         ],
@@ -102,7 +102,7 @@
     {
       "de": "Die Studie und der Bericht liegen vor. Letzterer ist kürzer.",
       "tr": "Çalışma ve rapor hazır. Rapor daha kısa.",
-      "analysisTr": "letzterer: son anılan."
+      "analysisTr": "Letzterer: son anılan."
     },
     {
       "de": "Er hat die Prüfung bestanden. Darüber freut er sich sehr.",
@@ -179,12 +179,13 @@
     {
       "wrong": "Peter und Max kamen. Er war müde. (Max kastediliyor)",
       "correct": "Peter und Max kamen. Max war müde.",
-      "explanationTr": "Belirsiz zamir yerine isim."
+      "explanationTr": "Belirsiz zamir yerine isim.",
+      "kind": "context"
     },
     {
       "wrong": "Die Studie und der Bericht liegen vor. Letztere ist kürzer. (rapor kastediliyor)",
       "correct": "… Letzterer ist kürzer.",
-      "explanationTr": "letzterer, gönderilen ismin cinsine uyar."
+      "explanationTr": "Letzterer, gönderilen ismin cinsine uyar; tek başına kullanılınca cümle içinde de büyük yazılır."
     },
     {
       "wrong": "Er hat gewonnen. Darauf freut er sich. (olmuş olay)",
@@ -200,7 +201,7 @@
   "memoryAids": [
     {
       "type": "rule",
-      "textTr": "Belirsizlik varsa: dieser, letzterer ya da ismi tekrar et."
+      "textTr": "Belirsizlik varsa: dieser, Letzterer ya da ismi tekrar et."
     },
     {
       "type": "tip",
@@ -229,7 +230,7 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanationTr": "der Bericht → letzterer."
+      "explanationTr": "der Bericht → Letzterer."
     },
     {
       "id": "C1-23-Q02",
@@ -298,7 +299,9 @@
         "Dadurch",
         "Deshalb",
         "Daher",
-        "Deswegen"
+        "Deswegen",
+        "Darum",
+        "Infolgedessen"
       ],
       "explanationTr": "Sonuç."
     },
@@ -347,7 +350,8 @@
       "sourceDe": "Anna traf Lisa. Sie war müde.",
       "acceptedAnswers": [
         "Anna traf Lisa. Diese war müde.",
-        "Anna traf Lisa. Lisa war müde."
+        "Anna traf Lisa. Lisa war müde.",
+        "Anna traf Lisa. Letztere war müde."
       ],
       "explanationTr": "diese ya da isim tekrarı."
     },
@@ -358,7 +362,8 @@
       "sourceDe": "Er hat die Stelle bekommen. Er freut sich über die Tatsache, dass er die Stelle bekommen hat.",
       "acceptedAnswers": [
         "Er hat die Stelle bekommen. Darüber freut er sich.",
-        "Er hat die Stelle bekommen. Er freut sich darüber."
+        "Er hat die Stelle bekommen. Er freut sich darüber.",
+        "Er hat die Stelle bekommen und freut sich darüber."
       ],
       "explanationTr": "darüber."
     },
@@ -411,10 +416,10 @@
       "id": "C1-23-P02",
       "type": "speaking",
       "promptTr": "İki kişiyi anlatırken kimin ne yaptığını karıştırmadan aktar.",
-      "sampleDe": "Mein Bruder und mein Cousin haben ein Café eröffnet. Ersterer kümmert sich um das Geld, letzterer um die Küche. Mein Bruder sagt, das funktioniert gut.",
+      "sampleDe": "Mein Bruder und mein Cousin haben ein Café eröffnet. Ersterer kümmert sich um das Geld, Letzterer um die Küche. Mein Bruder sagt, das funktioniert gut.",
       "sampleTr": "Ağabeyim ve kuzenim bir kafe açtı. Ağabeyim parayla, kuzenim mutfakla ilgileniyor. Ağabeyim bunun iyi işlediğini söylüyor.",
       "rubric": [
-        "ersterer / letzterer",
+        "Ersterer / Letzterer",
         "İsim tekrarı",
         "Netlik"
       ]
@@ -430,7 +435,7 @@
     {
       "id": "C1-23-R02",
       "kind": "recognition",
-      "frontTr": "Çalışma ve rapor hazır. Rapor daha kısa (letzterer ile).",
+      "frontTr": "Çalışma ve rapor hazır. Rapor daha kısa (Letzterer ile).",
       "backDe": "Die Studie und der Bericht liegen vor. Letzterer ist kürzer."
     },
     {
