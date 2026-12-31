@@ -35,7 +35,7 @@ Milletvekili Ömer Faruk Gergerlioğlu, TBMM Genel Kurulu'ndaki konuşmasında O
 ```
 "Çocuğuna pantolon alamadığı için intihar etti."
 
-Ömer Faruk Gergerlioğlu TBMM kürsüsünden:
+Gergerlioğlu TBMM kürsüsünden:
 "Hamile kadınlar cezaevinde doğum yaptı."
 "En az 140 KHK'lı intihar etti."
 "Ne dirileri var, ne ölüleri var."
