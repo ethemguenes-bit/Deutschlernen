@@ -1,11 +1,17 @@
-// A1 Tekrarı ekranları (v165). Sorular a1tekrarveri.js'te. Kayıt: S.a1t[<konu no>] = 20 karakter: 0 çözülmedi, 1 doğru, 2 yanlış (son cevap).
+// A1 ve A2 Tekrarı ekranları (v165, v170). Sorular a1tekrarveri.js ve a2tekrarveri.js'te; konu numarası 200'den büyükse A2'dir. Kayıt: S.a1t[<konu no>] = 20 karakter: 0 çözülmedi, 1 doğru, 2 yanlış (son cevap).
 // Seçenek ve metin kuralları orada yazılı. Yazılı cevap denetimi sorular.js'teki soruYazKontrol / soruCumleKontrol ile yapılır.
 const A1T_N = 20, A1T_TEST = 20;
 let a1tCur = 1, a1tT = null; // açık konu; açık test { ids: [[konu, sıra]], i, ok, wrong, w, … }
-const a1tKonu = n => A1T.find(t => t.n === +n) || A1T[0];
+const A1T_HEP = [...A1T, ...A2T];
+const A1T_SET = {
+  a1: { k: 'a1', ad: 'A1 Tekrarı', L: A1T, B: A1T_BOLUM, not: 'Sorular, uygulamaya yüklenen „Almanca A1 Alıştırma Kitapçığı”ndan alındı. Resmî sınav sorusu değildir; öğretmen incelemesi yapılmadı.' },
+  a2: { k: 'a2', ad: 'A2 Tekrarı', L: A2T, B: A2T_BOLUM, not: 'Sorular bu uygulama için yapay zekâ yardımıyla yazıldı. Resmî sınav sorusu değildir; öğretmen incelemesi yapılmadı. Yeni konular hazırlanıyor.' }
+};
+const a1tSet = n => A1T_SET[+n > 200 ? 'a2' : 'a1'], a1tNo = n => n > 200 ? n - 200 : n; // ekranda görünen konu numarası
+const a1tKonu = n => A1T_HEP.find(t => t.n === +n) || A1T[0];
 const a1tKayit = n => { const x = S.a1t && typeof S.a1t === 'object' && S.a1t[n]; return typeof x === 'string' && x.length === A1T_N ? x : '0'.repeat(A1T_N); };
 const a1tSay = n => { const x = a1tKayit(n); return { ok: x.split('1').length - 1, y: x.split('2').length - 1, bos: x.split('0').length - 1 }; };
-const a1tTop = () => A1T.reduce((o, t) => { const s = a1tSay(t.n); return { ok: o.ok + s.ok, y: o.y + s.y, bos: o.bos + s.bos }; }, { ok: 0, y: 0, bos: 0 });
+const a1tTop = (k = 'a1') => A1T_SET[k].L.reduce((o, t) => { const s = a1tSay(t.n); return { ok: o.ok + s.ok, y: o.y + s.y, bos: o.bos + s.bos }; }, { ok: 0, y: 0, bos: 0 });
 /* "soru~doğru|ek doğru~seçenekler" satırını açar */
 function a1tSoru(n, i) {
   const t = a1tKonu(n), b = t.b[i < 10 ? 0 : 1], [q, a, o] = b.q[i % 10].split('~');
@@ -56,14 +62,14 @@ function a1tKontrol(q, v) {
 function a1tHazirla() { const T = a1tT, x = T.ids[T.i]; T.done = false; T.sel = null; T.txt = ''; T.not = ''; T.opts = null; if (x) { const q = a1tSoru(...x); if ('msc'.includes(q.tur)) T.opts = a1tSecenek(q); } }
 function a1tListe(w) {
   const all = n => Array.from({ length: A1T_N }, (_, i) => [n, i]), y = n => all(n).filter(([, i]) => a1tKayit(n)[i] === '2');
-  if (w === 'kar') return shuffle(A1T.flatMap(t => all(t.n))).slice(0, A1T_TEST);
-  if (w === 'yan') return shuffle(A1T.flatMap(t => y(t.n))).slice(0, A1T_TEST);
+  const g = w.match(/^(kar|yan)(2?)$/); // kar, yan: A1 · kar2, yan2: A2
+  if (g) return shuffle(A1T_SET[g[2] ? 'a2' : 'a1'].L.flatMap(t => g[1] === 'kar' ? all(t.n) : y(t.n))).slice(0, A1T_TEST);
   const [k, n] = w.split(':'); // hep:5 baştan · dev:5 kalanlar · yan:5 yanlışlar
   return k === 'hep' ? all(+n) : k === 'yan' ? y(+n) : all(+n).filter(([, i]) => a1tKayit(+n)[i] === '0');
 }
 function a1tBasla(w) {
   const ids = a1tListe(w); if (!ids.length) { toast('Burada çözülecek soru yok.'); return; }
-  a1tT = { w, ids, i: 0, ok: 0, wrong: [] }; a1tHazirla(); tab = 'a1ts'; render(); $('#main').scrollTop = 0;
+  a1tT = { w, k: a1tSet(ids[0][0]).k, ids, i: 0, ok: 0, wrong: [] }; a1tHazirla(); tab = a1tT.k + 'ts'; render(); $('#main').scrollTop = 0;
 }
 function a1tYaz(q, ok) { const x = a1tKayit(q.n); if (!S.a1t || typeof S.a1t !== 'object') S.a1t = {}; S.a1t[q.n] = x.slice(0, q.i) + (ok ? 1 : 2) + x.slice(q.i + 1); }
 function a1tCevap(v) { // v: seçenek sırası (sayı) ya da yazılan metin; null = cevabı göster
@@ -81,20 +87,19 @@ function a1tKendi() { // açık cevaplı soru: öğrenci kendi cevabını doğru
   T.dogru = T.kendi = true; T.ok++; T.wrong.pop(); a1tYaz(q, true); save(); a1tCiz();
 }
 /* ---------- Ekranlar ---------- */
-const A1T_NOT = 'Sorular, uygulamaya yüklenen „Almanca A1 Alıştırma Kitapçığı”ndan alındı. Resmî sınav sorusu değildir; öğretmen incelemesi yapılmadı.';
-function viewA1t() {
-  const s = a1tTop(), top = A1T.length * A1T_N, dev = A1T.find(t => a1tSay(t.n).bos), yap = top - s.bos;
-  return exHead('🔁', 'var(--green-bg)', 'A1 Tekrarı', `${A1T.length} konu · ${top} soru · her konuda 20 alıştırma`)
+function viewA1t(k = 'a1') {
+  const { ad: AD, L, B, not } = A1T_SET[k], e = k === 'a2' ? '2' : '', s = a1tTop(k), top = L.length * A1T_N, dev = L.find(t => a1tSay(t.n).bos), yap = top - s.bos;
+  return exHead('🔁', 'var(--green-bg)', AD, `${L.length} konu · ${top} soru · her konuda 20 alıştırma`)
     + `<div class="sbar"><div class="meter" aria-hidden="true"><i style="width:${Math.round(100 * s.ok / top)}%"></i></div><span class="cnt">${s.ok} / ${top} doğru</span></div>`
-    + (dev ? `<button class="btn primary wide" data-a1tgo="dev:${dev.n}">${yap ? 'Devam et' : 'Başla'}: ${dev.n}. ${esc(dev.tr)}</button>` : '')
-    + `<div class="row" style="gap:8px"><button class="btn" style="flex:1" data-a1tgo="kar">🔀 Karışık ${A1T_TEST} soru</button>${s.y ? `<button class="btn" style="flex:1" data-a1tgo="yan">🔁 Yanlışlarım (${s.y})</button>` : ''}</div>`
-    + A1T_BOLUM.map((ad, b) => !b ? '' : `<div class="exlh">${b}. ${esc(ad)}</div>` + A1T.filter(t => t.s === b).map(t => { const x = a1tSay(t.n), bit = !x.bos;
-      return `<button class="exrow${bit && !x.y ? ' done' : ''}" data-a1tk="${t.n}"><span class="e a1tno" aria-hidden="true">${t.n}</span><span class="l">${esc(t.tr)}<br><span class="muted small" lang="de">${esc(t.de)}</span></span><small>${x.bos === A1T_N ? '20 soru' : `${bit && !x.y ? '✓ ' : ''}${x.ok}/${A1T_N}`}</small>${CHEV}</button>`; }).join('')).join('')
-    + `<p class="exnote">${A1T_NOT}</p>`;
+    + (dev ? `<button class="btn primary wide" data-a1tgo="dev:${dev.n}">${yap ? 'Devam et' : 'Başla'}: ${a1tNo(dev.n)}. ${esc(dev.tr)}</button>` : '')
+    + `<div class="row" style="gap:8px"><button class="btn" style="flex:1" data-a1tgo="kar${e}">🔀 Karışık ${A1T_TEST} soru</button>${s.y ? `<button class="btn" style="flex:1" data-a1tgo="yan${e}">🔁 Yanlışlarım (${s.y})</button>` : ''}</div>`
+    + B.map((ad, b) => !b ? '' : `<div class="exlh">${b}. ${esc(ad)}</div>` + L.filter(t => t.s === b).map(t => { const x = a1tSay(t.n), bit = !x.bos;
+      return `<button class="exrow${bit && !x.y ? ' done' : ''}" data-a1tk="${t.n}"><span class="e a1tno" aria-hidden="true">${a1tNo(t.n)}</span><span class="l">${esc(t.tr)}<br><span class="muted small" lang="de">${esc(t.de)}</span></span><small>${x.bos === A1T_N ? '20 soru' : `${bit && !x.y ? '✓ ' : ''}${x.ok}/${A1T_N}`}</small>${CHEV}</button>`; }).join('')).join('')
+    + `<p class="exnote">${not}</p>`;
 }
 function viewA1tK() {
-  const t = a1tKonu(a1tCur), s = a1tSay(t.n), k = a1tKayit(t.n), bas = s.bos === A1T_N, on = A1T.find(x => x.n === t.n - 1), so = A1T.find(x => x.n === t.n + 1);
-  return `<div class="row" style="gap:6px;flex-wrap:wrap"><span class="chip">A1 Tekrarı</span><span class="chip">${t.n} / ${A1T.length}</span><span class="chip">${esc(A1T_BOLUM[t.s])}</span></div>
+  const t = a1tKonu(a1tCur), s = a1tSay(t.n), k = a1tKayit(t.n), bas = s.bos === A1T_N, set = a1tSet(t.n), on = A1T_HEP.find(x => x.n === t.n - 1), so = A1T_HEP.find(x => x.n === t.n + 1);
+  return `<div class="row" style="gap:6px;flex-wrap:wrap"><span class="chip">${set.ad}</span><span class="chip">${a1tNo(t.n)} / ${set.L.length}</span><span class="chip">${esc(set.B[t.s])}</span></div>
     <div><h3 class="stitle">${esc(t.tr)}</h3><p class="muted" lang="de" style="margin:0">${esc(t.de)}</p></div>
     <section class="sheet stack"><h4 style="margin:0">Kural</h4><p style="margin:0">${esc(t.k)}</p>
       ${t.gk.filter(id => GK_BY[id]).map(id => `<button class="lrow" data-gk="${id}"><span>📚 Ayrıntılı ders <small class="muted">${id}</small> <span lang="de">${esc(GK_BY[id].de)}</span></span>${CHEV}</button>`).join('')}</section>
@@ -108,17 +113,17 @@ function viewA1tK() {
     <div class="row" style="gap:8px">${on ? `<button class="btn" data-a1tk="${on.n}" style="flex:1">‹ Önceki</button>` : ''}${so ? `<button class="btn" data-a1tk="${so.n}" style="flex:1">Sonraki ›</button>` : ''}</div>`;
 }
 function viewA1tS() {
-  const T = a1tT; if (!T) { tab = 'a1t'; return viewA1t(); }
-  const n = T.ids.length, tek = +T.w.split(':')[1] || 0, geri = tek ? `data-a1tk="${tek}"` : 'data-tab="a1t"';
+  const T = a1tT; if (!T) { const k = tab === 'a2ts' ? 'a2' : 'a1'; tab = k + 't'; return viewA1t(k); }
+  const n = T.ids.length, tek = +T.w.split(':')[1] || 0, geri = tek ? `data-a1tk="${tek}"` : `data-tab="${T.k}t"`, kar = T.w.startsWith('kar');
   const top = `<div class="sbar"><button class="iconbtn" ${geri} aria-label="Testi bitir">${ICON.close}</button><div class="meter" aria-hidden="true"><i style="width:${Math.round(100 * T.i / n)}%"></i></div><span class="cnt">${Math.min(T.i + 1, n)} / ${n}</span></div>`;
   if (T.i >= n) {
-    const so = tek && A1T.find(x => x.n === tek + 1), y = tek ? a1tSay(tek).y : a1tTop().y;
-    return top + `<section class="sheet stack"><h3>${tek ? esc(a1tKonu(tek).tr) : T.w === 'kar' ? 'Karışık tekrar' : 'Yanlışlarım'} · bitti</h3>
+    const so = tek && A1T_HEP.find(x => x.n === tek + 1), y = tek ? a1tSay(tek).y : a1tTop(T.k).y;
+    return top + `<section class="sheet stack"><h3>${tek ? esc(a1tKonu(tek).tr) : kar ? 'Karışık tekrar' : 'Yanlışlarım'} · bitti</h3>
       <div class="today"><div class="${T.ok === n ? 'n-rev' : ''}"><strong>${T.ok}/${n}</strong><span>doğru</span></div><div class="n-rev"><strong>%${Math.round(100 * T.ok / n)}</strong><span>başarı</span></div><div class="${T.wrong.length ? 'n-learn' : ''}"><strong>${T.wrong.length}</strong><span>yanlış</span></div></div>
       ${T.wrong.length ? `<div class="qwrong"><div class="lang">Tekrar bak</div>${T.wrong.map(x => { const q = a1tSoru(...x); return `<div class="qwr"><b>${esc(q.q)}</b><span>→ ${esc(q.a[0])}</span></div>`; }).join('')}</div>` : '<p class="muted" style="margin:0">Hepsi doğru, tebrikler!</p>'}
-      ${y ? `<button class="btn primary wide" data-a1tgo="${tek ? 'yan:' + tek : 'yan'}">Yanlışlarımı çöz (${y})</button>` : ''}
-      ${so ? `<button class="btn${y ? '' : ' primary'} wide" data-a1tk="${so.n}">Sıradaki: ${so.n}. ${esc(so.tr)}</button>` : ''}
-      ${T.w === 'kar' ? '<button class="btn wide" data-a1tgo="kar">Yeni karışık test</button>' : ''}<button class="btn wide" ${geri}>${tek ? 'Konuya dön' : 'Konulara dön'}</button></section>`;
+      ${y ? `<button class="btn primary wide" data-a1tgo="${tek ? 'yan:' + tek : T.k === 'a2' ? 'yan2' : 'yan'}">Yanlışlarımı çöz (${y})</button>` : ''}
+      ${so ? `<button class="btn${y ? '' : ' primary'} wide" data-a1tk="${so.n}">Sıradaki: ${a1tNo(so.n)}. ${esc(so.tr)}</button>` : ''}
+      ${kar ? `<button class="btn wide" data-a1tgo="${T.w}">Yeni karışık test</button>` : ''}<button class="btn wide" ${geri}>${tek ? 'Konuya dön' : 'Konulara dön'}</button></section>`;
   }
   const q = a1tSoru(...T.ids[T.i]), tr = q.tur === 'm', al = a1tDolu(q), ek = q.a.slice(1, 5), cok = q.tur === 'a' && q.a[0].includes(' ');
   const cevap = tr || ['n', 'p'].includes(q.tur) ? 'tr' : 'de', attr = `id="a1tIn" lang="${cevap}" aria-label="Cevabın" placeholder="${q.tur === 'k' ? 'fiil / ön ek' : q.tur === 'a' ? 'Cümleyi yaz' : 'Cevabın'}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" ${T.done ? 'disabled' : ''} class="soruin${T.done ? (T.dogru ? ' good' : ' bad') : ''}"`;
@@ -129,20 +134,20 @@ function viewA1tS() {
   const fb = !T.done ? '' : `<div class="qfb ${T.dogru ? 'good' : 'bad'}" role="status"><b>${T.kendi ? 'Kendi değerlendirmen: doğru. Örnek cevap:' : T.dogru ? 'Doğru!' : q.tur === 'a' ? 'Örnek cevap:' : 'Doğrusu:'}</b> <span${tr ? '' : ' lang="de"'}>${T.dogru && T.opts ? (q.q.includes('___') ? esc(al) : '') : esc(al)}</span>${ek.length && !T.opts ? `<br><small>Bunlar da kabul edilir: <span lang="de" style="font-size:inherit">${esc(ek.join(' · '))}</span></small>` : ''}</div>
       ${T.not ? `<p style="margin:0"><b>${esc(T.not)}</b></p>` : ''}
       ${!T.dogru && !T.gos && q.tur === 'a' ? '<p class="muted small" style="margin:0">Bu soruda başka doğru cevaplar da olabilir. Cevabın aynı anlama geliyorsa kendin değerlendir.</p><button class="linkbtn" data-a1tkendi="1">Cevabım da doğru</button>' : ''}
-      <div class="row" style="gap:8px">${ses ? `<button class="btn" data-say="${esc(ses)}">${ICON.play} Dinle</button>` : ''}<button class="btn primary" id="a1tNext" data-a1tnext="1" style="flex:1">${T.i + 1 < n ? 'Sonraki' : 'Sonuç'}</button></div>${typeof hataBtn === 'function' ? hataBtn('a1-tekrar', q.n + '-' + (q.i + 1), q.t.de + ' · ' + q.q + ' → ' + q.a[0]) : ''}`;
-  return top + `<section class="sheet stack"><span class="chip" style="align-self:flex-start;white-space:normal">${q.n} · ${esc(q.t.tr)}</span><div class="lang a1ty">${esc(q.b.y)}</div><div class="prompt"${a1tTr(q) ? '' : ' lang="de"'}>${esc(a1tMetin(q))}</div>${govde}${fb}</section>
+      <div class="row" style="gap:8px">${ses ? `<button class="btn" data-say="${esc(ses)}">${ICON.play} Dinle</button>` : ''}<button class="btn primary" id="a1tNext" data-a1tnext="1" style="flex:1">${T.i + 1 < n ? 'Sonraki' : 'Sonuç'}</button></div>${typeof hataBtn === 'function' ? hataBtn(T.k + '-tekrar', a1tNo(q.n) + '-' + (q.i + 1), q.t.de + ' · ' + q.q + ' → ' + q.a[0]) : ''}`;
+  return top + `<section class="sheet stack"><span class="chip" style="align-self:flex-start;white-space:normal">${a1tNo(q.n)} · ${esc(q.t.tr)}</span><div class="lang a1ty">${esc(q.b.y)}</div><div class="prompt"${a1tTr(q) ? '' : ' lang="de"'}>${esc(a1tMetin(q))}</div>${govde}${fb}</section>
     <details class="how"><summary>Kural</summary><p style="margin:8px 0 0">${esc(q.t.k)}</p></details>`;
 }
 /* index.html'deki tıklama yöneticisi çağırır; işlediyse true döner */
 function a1tHandle(t, a) {
   const d = t.dataset;
-  if (d.a1tk) { a1tCur = +d.a1tk; tab = 'a1tk'; render(); $('#main').scrollTop = 0; return true; }
+  if (d.a1tk) { a1tCur = +d.a1tk; tab = a1tSet(a1tCur).k + 'tk'; render(); $('#main').scrollTop = 0; return true; }
   if (d.a1tgo) { const n = +d.a1tgo.split(':')[1]; if (n) a1tCur = n; a1tBasla(d.a1tgo); return true; }
   if (d.a1topt !== undefined) { a1tCevap(+d.a1topt); return true; }
   if (d.a1tgos) { a1tCevap(null); return true; }
   if (d.a1tkendi) { a1tKendi(); return true; }
   if (d.a1tnext && a1tT) { a1tT.i++; a1tT.gos = false; a1tHazirla(); render(); $('#main').scrollTop = 0; const i = $('#a1tIn'); if (i && i.focus) i.focus({ preventScroll: true }); return true; }
-  if (a === 'hback' && tab === 'a1ts' && a1tT && a1tT.w.includes(':')) { tab = 'a1tk'; render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'hback' && (tab === 'a1ts' || tab === 'a2ts') && a1tT && a1tT.w.includes(':')) { tab = a1tT.k + 'tk'; render(); $('#main').scrollTop = 0; return true; }
   return false;
 }
 document.addEventListener('submit', e => { if (e.target.id === 'a1tForm') { e.preventDefault(); a1tCevap($('#a1tIn').value); } });

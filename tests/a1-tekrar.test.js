@@ -8,7 +8,7 @@ const c = { S: { baska: { x: 1 } }, tab: 'a1t', document: { addEventListener() {
   exHead: (a, b, t, s) => `<h2>${t}</h2><p>${s}</p>`, CHEV: '', ICON: { close: 'x', play: '>' }, hataBtn: () => '' };
 c.window = c; vm.createContext(c); const sj = rd('sorular.js');
 vm.runInContext([rd('gramerkatalog.js'), 'const GK_BY = Object.fromEntries(GRAMER_KATALOG.topics.map(t => [t.id, t]));', cut(html, 'const esc =', '\n'), cut(html, 'function shuffle(a)', '\n'),
-  cut(sj, 'const soruNorm =', '\n'), cut(sj, 'const SORU_ESKI_YAZIM', '\n'), cut(sj, 'function soruYazKontrol', '\n}'), cut(sj, 'function soruCumleKontrol', '\n}'), rd('a1tekrarveri.js'), rd('a1tekrar.js'),
+  cut(sj, 'const soruNorm =', '\n'), cut(sj, 'const SORU_ESKI_YAZIM', '\n'), cut(sj, 'function soruYazKontrol', '\n}'), cut(sj, 'function soruCumleKontrol', '\n}'), rd('a1tekrarveri.js'), rd('a2tekrarveri.js'), rd('a1tekrar.js'),
   'Object.assign(this, { A1T, A1T_BOLUM, GK_BY, a1tSoru, a1tSecenek, a1tKontrol, a1tDolu, a1tSes, a1tBas, a1tMetin, a1tKayit, a1tSay, a1tTop, a1tListe, a1tBasla, a1tCevap, a1tKendi, a1tHandle, viewA1t, viewA1tK, viewA1tS, soruNorm, T: () => a1tT });'].join('\n;\n'), c);
 const { A1T, a1tSoru: Q, a1tKontrol: K } = c;
 // İçerik
@@ -66,6 +66,6 @@ c.S.a1t[7] = 'bozuk'; ok(c.a1tSay(7).bos === 20, 'bozuk kayıt sıfırdan sayıl
 for (const t of A1T) { c.a1tHandle({ dataset: { a1tk: String(t.n) } }); const h = c.viewA1tK(); ok(h.includes('Cevap anahtarı') && (h.match(/<li/g) || []).length === 40, t.n + ' konu sayfası'); }
 for (const t of A1T) { c.a1tBasla('hep:' + t.n); while (c.T().i < 20) { const h1 = c.viewA1tS(); c.T().opts ? c.a1tCevap(0) : c.a1tCevap(Q(...c.T().ids[c.T().i]).a[0]); const h2 = c.viewA1tS(); ok(!/undefined|NaN/.test(h1 + h2), `${t.n}-${c.T().i + 1} ekranı temiz`); c.a1tHandle({ dataset: { a1tnext: '1' } }); } }
 // Uygulamaya bağlantı
-ok(/<script src="a1tekrarveri\.js\?v=\d+"><\/script>\n<script src="a1tekrar\.js/.test(html) && html.includes('a1tHandle(t, a)') && html.includes('data-tab="a1t"'), 'index.html bağlantıları');
+ok(/<script src="a1tekrarveri\.js\?v=\d+"><\/script>\n<script src="a2tekrarveri\.js\?v=\d+"><\/script>\n<script src="a1tekrar\.js/.test(html) && html.includes('a1tHandle(t, a)') && html.includes('data-tab="a1t"'), 'index.html bağlantıları');
 ok(/yüklenen.*Alıştırma Kitapçığı.*öğretmen incelemesi yapılmadı/.test(rd('a1tekrar.js')), 'kaynak ve inceleme durumu yazıyor');
 console.log(`${n} kontrol · ${ALL.length} soru · Bütün testler geçti`);

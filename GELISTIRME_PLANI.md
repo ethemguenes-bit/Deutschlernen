@@ -301,3 +301,10 @@ for f in tests/*.test.js; do node "$f" > /tmp/t.log 2>&1 && tail -1 /tmp/t.log |
 - Gramer hatası gibi gösterilen ama mümkün, bölgesel ya da yalnız belirsiz/üsluba aykırı olan 14 biçim üslup ya da bağlam notuna çevrildi.
 - 10 sorunun yönergesi, ipucu ya da kaynak cümlesi netleştirildi; 25 soruya 39 doğru cevap eklendi.
 - Soru ve kayıt kimlikleri değişmedi. Öğretmen ya da dil uzmanı incelemesi yapılmadı; dersler `draft` durumunda.
+
+## v170 — A2 Tekrarı, 1. parça
+
+- **A2 Tekrarı** (Gramer bölümünde, A1 Tekrarı'nın altında): ilk 10 konu, 200 soru (`a2tekrarveri.js`). Geçmiş zaman (6 konu) ve Dativ, Akkusativ, edatlar (4 konu). Plan: 40 konu, 800 soru, 10'ar konuluk dört parça.
+- Sorular bu uygulama için yapay zekâ yardımıyla yazıldı (uygulamada da yazıyor). Soru Bankası, A1 Tekrarı ve A1–A2 dersleriyle aynı olan cümleler değiştirildi.
+- `a1tekrar.js` iki seti birden gösterir; A1 soruları ve kayıtları değişmedi, iki setin puanı, yanlışları ve karışık testi ayrıdır.
+- Öğretmen ya da dil uzmanı incelemesi yapılmadı.
