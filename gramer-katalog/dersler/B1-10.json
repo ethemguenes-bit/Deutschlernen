@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "prerequisiteIds": [
     "B1-08",
     "A2-07"
@@ -109,8 +109,8 @@
       "analysisTr": "gehören: dem."
     },
     {
-      "de": "Die Kollegen, denen ich vertraue, sind wenige.",
-      "tr": "Güvendiğim iş arkadaşları az.",
+      "de": "Es gibt nur wenige Kollegen, denen ich vertraue.",
+      "tr": "Güvendiğim iş arkadaşı az.",
       "analysisTr": "Çoğul: denen."
     },
     {
@@ -225,7 +225,7 @@
       "id": "B1-10-Q02",
       "type": "gap_fill",
       "promptTr": "Boşluğu doldur.",
-      "stemDe": "Die Kollegen, ___ ich vertraue, sind wenige.",
+      "stemDe": "Es gibt nur wenige Kollegen, ___ ich vertraue.",
       "hintTr": "ilgi zamiri",
       "acceptedAnswers": [
         "denen"
@@ -331,7 +331,7 @@
     {
       "id": "B1-10-Q09",
       "type": "transform",
-      "promptTr": "İlgi cümlesiyle birleştir.",
+      "promptTr": "İkinci cümleyi ilgi cümlesi yap.",
       "sourceDe": "Das ist der Kunde. Wir haben ihm geantwortet.",
       "acceptedAnswers": [
         "Das ist der Kunde, dem wir geantwortet haben."
@@ -341,7 +341,7 @@
     {
       "id": "B1-10-Q10",
       "type": "transform",
-      "promptTr": "İlgi cümlesiyle birleştir (dessen).",
+      "promptTr": "İkinci cümleyi ilgi cümlesi yap (dessen).",
       "sourceDe": "Der Mann wartet auf den Bus. Sein Auto ist kaputt.",
       "acceptedAnswers": [
         "Der Mann, dessen Auto kaputt ist, wartet auf den Bus."
@@ -385,8 +385,8 @@
       "id": "B1-10-P01",
       "type": "writing",
       "promptTr": "Hayatında önemli üç kişiyi tanıt: Dativ ve Genitiv ilgi cümleleriyle.",
-      "sampleDe": "Meine Tante ist die Person, der ich am meisten verdanke. Mein Freund Murat ist jemand, dem ich alles erzählen kann. Und meine Nachbarn, deren Kinder mit meinen spielen, sind wie eine zweite Familie, denen ich immer helfe.",
-      "sampleTr": "Teyzem en çok şey borçlu olduğum kişi. Arkadaşım Murat her şeyi anlatabildiğim biri. Çocukları benimkilerle oynayan komşularım da hep yardım ettiğim ikinci bir aile gibi.",
+      "sampleDe": "Meine Tante ist die Person, der ich am meisten verdanke. Mein Freund Murat ist jemand, dem ich alles erzählen kann. Und meine Nachbarn, deren Kinder mit meinen spielen und denen ich immer helfe, sind wie eine zweite Familie.",
+      "sampleTr": "Teyzem en çok şey borçlu olduğum kişi. Arkadaşım Murat her şeyi anlatabildiğim biri. Çocukları benimkilerle oynayan ve hep yardım ettiğim komşularım da ikinci bir aile gibi.",
       "rubric": [
         "dem / der / denen",
         "dessen / deren",
@@ -416,8 +416,8 @@
     {
       "id": "B1-10-R02",
       "kind": "recognition",
-      "frontTr": "Güvendiğim iş arkadaşları az.",
-      "backDe": "Die Kollegen, denen ich vertraue, sind wenige."
+      "frontTr": "Güvendiğim iş arkadaşı az.",
+      "backDe": "Es gibt nur wenige Kollegen, denen ich vertraue."
     },
     {
       "id": "B1-10-R03",

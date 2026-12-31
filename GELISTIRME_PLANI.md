@@ -274,3 +274,12 @@ for f in tests/*.test.js; do node "$f" > /tmp/t.log 2>&1 && tail -1 /tmp/t.log |
 - Belirsiz sorular: A2-04, 07, 08, 09, 17, 22, 25 ve 28'de yönerge, ipucu ya da seçenek netleştirildi.
 - 30 soruya 48 ek doğru cevap eklendi.
 - Soru ve kayıt kimlikleri değişmedi. Öğretmen ya da dil uzmanı incelemesi yapılmadı; dersler `draft` durumunda.
+
+## v167 — B1 gramer dersleri satır satır okundu
+
+- 34 B1 dersinin tamamı okundu; 29 ders düzeltildi (B1-13, 18, 19, 25 ve 31'de değişiklik gerekmedi).
+- Almanca örnekler: B1-10 örnek metnindeki yanlış ilgi zamiri bağlantısı ("eine zweite Familie, denen …") ve doğal olmayan "Die Kollegen …, sind wenige"; B1-05 "das Meeting erreichen", B1-07, B1-15 örnek metinleri.
+- Kural ve açıklama: ich/er biçimlerinde eksizlik yalnız güçlü fiillerde (B1-01), um … zu / damit özne kuralı (B1-14), "würde sein" yanlış değil, üslup notu (B1-16), seitdem zarf olarak da kullanılır (B1-23); Türkçe akrabalık adı (B1-04).
+- Belirsiz sorular: 14 derste yönerge, ipucu ya da cümle netleştirildi; var olmayan "altı çizili" yönergeleri kaldırıldı (biri A1-06'da).
+- 36 soruya 48 ek doğru cevap eklendi.
+- Soru ve kayıt kimlikleri değişmedi. Öğretmen ya da dil uzmanı incelemesi yapılmadı; dersler `draft` durumunda.

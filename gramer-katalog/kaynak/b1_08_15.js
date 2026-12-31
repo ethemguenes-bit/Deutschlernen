@@ -1,5 +1,5 @@
 // B1-08 … B1-12, B1-14, B1-15 (B1-13 pilot)
-L({ id: "B1-08", cv: 2, related: ["B1-09", "B1-10", "A2-22"], src: "Relativsätze",
+L({ id: "B1-08", cv: 3, related: ["B1-09", "B1-10", "A2-22"], src: "Relativsätze",
   sub: ["ilgi zamiri = artikel biçimi", "cins ve sayı ismin kendisinden", "fiil sonda", "virgül iki yanda", "Türkçe '-en / -an' sıfat-fiili"],
   goals: ["Nominativ ilgi zamirleriyle (der, die, das, die) ilgi cümlesi kurar.", "İlgi zamirinin cinsini ve sayısını önceki isimden alır.", "İlgi cümlesinde çekimli fiili sona koyar ve virgülleri doğru yerleştirir."],
   rules: [
@@ -40,11 +40,11 @@ L({ id: "B1-08", cv: 2, related: ["B1-09", "B1-10", "A2-22"], src: "Relativsätz
     mc("Doğru olan hangisi?", ["Wo ist der Zug, der nach Bonn fährt?", "Wo ist der Zug, der fährt nach Bonn?", "Wo ist der Zug, die nach Bonn fährt?"], 0, "der + fiil sonda.", { 1: "Fiil sona.", 2: "der Zug eril: der." }),
     mc("'Türkçe konuşan birini tanıyor musun?' hangisi?", ["Kennst du jemanden, der Türkisch spricht?", "Kennst du jemanden, was Türkisch spricht?", "Kennst du jemanden, wer Türkisch spricht?"], 0, "jemand → der."),
     ord("Sıraya koy: Balkonu olan bir daire arıyorum.", ["die", "einen", "Balkon", "hat"], ["Ich suche eine Wohnung, die einen Balkon hat."], "hat sonda.", "Ich suche eine Wohnung, "),
-    tr("İlgi cümlesiyle birleştir.", "Ich habe einen Freund. Er wohnt in Izmir.", ["Ich habe einen Freund, der in Izmir wohnt."], "er → der."),
-    tr("İlgi cümlesiyle birleştir.", "Das Buch gehört mir. Es liegt auf dem Tisch.", ["Das Buch, das auf dem Tisch liegt, gehört mir."], "Ortada ilgi cümlesi."),
+    tr("İkinci cümleyi ilgi cümlesi yap.", "Ich habe einen Freund. Er wohnt in Izmir.", ["Ich habe einen Freund, der in Izmir wohnt."], "er → der."),
+    tr("İkinci cümleyi ilgi cümlesi yap.", "Das Buch gehört mir. Es liegt auf dem Tisch.", ["Das Buch, das auf dem Tisch liegt, gehört mir."], "Ortada ilgi cümlesi."),
     fix("Der Mann, der steht dort, ist mein Onkel.", ["Der Mann, der dort steht, ist mein Onkel."], "Fiil sonda."),
     fix("Ich habe eine Freundin, der in Köln wohnt.", ["Ich habe eine Freundin, die in Köln wohnt."], "die."),
-    tl("Bu bana hep yardım eden iş arkadaşı.", ["Das ist der Kollege, der mir immer hilft."], "der … hilft.")
+    tl("Bu bana hep yardım eden iş arkadaşı.", ["Das ist der Kollege, der mir immer hilft.", "Das ist die Kollegin, die mir immer hilft."], "der … hilft.")
   ],
   prod: [
     ["writing", "İdeal ev arkadaşını tarif et: en az dört Nominativ ilgi cümlesi.", "Ich suche eine Mitbewohnerin, die ordentlich ist und nicht raucht. Ein Mitbewohner, der gern kocht, wäre auch toll. Ich möchte mit Menschen wohnen, die ruhig sind. Und ein Haustier, das viel bellt, möchte ich nicht.", "Düzenli olan ve sigara içmeyen bir ev arkadaşı arıyorum. Yemek yapmayı seven bir ev arkadaşı da harika olurdu. Sakin insanlarla oturmak istiyorum. Çok havlayan bir evcil hayvan istemiyorum.", ["der / die / das doğru", "Fiil sonda", "Virgüller"]],
@@ -53,7 +53,7 @@ L({ id: "B1-08", cv: 2, related: ["B1-09", "B1-10", "A2-22"], src: "Relativsätz
   rev: [["recall", "Orada duran adam amcam.", "Der Mann, der dort steht, ist mein Onkel."], ["recognition", "Köln'de oturan bir arkadaşım var.", "Ich habe eine Freundin, die in Köln wohnt."], ["production", "Balkonu olan bir daire arıyorum.", "Ich suche eine Wohnung, die einen Balkon hat."], ["contrast", "Bir arkadaşım var. İzmir'de oturuyor. / İzmir'de oturan bir arkadaşım var.", "Ich habe einen Freund. Er wohnt in Izmir. / Ich habe einen Freund, der in Izmir wohnt."]]
 });
 
-L({ id: "B1-09", related: ["B1-08", "B1-10", "A1-12"], src: "Relativsätze",
+L({ id: "B1-09", cv: 2, related: ["B1-08", "B1-10", "A1-12"], src: "Relativsätze",
   sub: ["Akkusativ ilgi zamiri: den, die, das, die", "yalnız eril değişir", "zamir nesne, özne başka", "Türkçe '-dığı'"],
   goals: ["Akkusativ ilgi zamirleriyle ilgi cümlesi kurar.", "Yalnız erilde der → den değiştiğini bilir.", "İlgi cümlesinde öznenin ayrı bir öğe olduğunu fark eder (der Film, den ich gesehen habe)."],
   rules: [
@@ -94,8 +94,8 @@ L({ id: "B1-09", related: ["B1-08", "B1-10", "A1-12"], src: "Relativsätze",
     mc("'Tanıdığım adam' hangisi?", ["der Mann, den ich kenne", "der Mann, der ich kenne", "der Mann, der mich kennt"], 0, "Nesne: den.", { 2: "Bu 'beni tanıyan adam' demek." }),
     mc("'Herkesin sevdiği iş arkadaşı' hangisi?", ["der Kollege, den alle mögen", "der Kollege, der alle mag", "der Kollege, den alle mag"], 0, "Özne alle (çoğul): mögen.", { 1: "Bu 'herkesi seven iş arkadaşı' demek." }),
     ord("Sıraya koy: Aldığım ayakkabılar çok küçük.", ["die", "Schuhe", "die", "ich", "gekauft", "habe", "sind", "zu", "klein"], ["Die Schuhe, die ich gekauft habe, sind zu klein."], "die: çoğul Akk."),
-    tr("İlgi cümlesiyle birleştir.", "Die Wohnung war zu teuer. Wir haben sie besichtigt.", ["Die Wohnung, die wir besichtigt haben, war zu teuer."], "sie → die."),
-    tr("İlgi cümlesiyle birleştir.", "Das ist der Arzt. Meine Nachbarin hat ihn empfohlen.", ["Das ist der Arzt, den meine Nachbarin empfohlen hat."], "ihn → den."),
+    tr("İkinci cümleyi ilgi cümlesi yap.", "Die Wohnung war zu teuer. Wir haben sie besichtigt.", ["Die Wohnung, die wir besichtigt haben, war zu teuer."], "sie → die."),
+    tr("İkinci cümleyi ilgi cümlesi yap.", "Das ist der Arzt. Meine Nachbarin hat ihn empfohlen.", ["Das ist der Arzt, den meine Nachbarin empfohlen hat."], "ihn → den."),
     fix("Das ist der Film, der ich gesehen habe.", ["Das ist der Film, den ich gesehen habe."], "den."),
     fix("Der Kuchen, den du hast gebacken, ist lecker.", ["Der Kuchen, den du gebacken hast, ist lecker."], "hast sonda."),
     tl("Hep söylediğin şarkının adı ne?", ["Wie heißt das Lied, das du immer singst?"], "das.")
@@ -107,7 +107,7 @@ L({ id: "B1-09", related: ["B1-08", "B1-10", "A1-12"], src: "Relativsätze",
   rev: [["recall", "Bu dün izlediğim film.", "Das ist der Film, den ich gestern gesehen habe."], ["recognition", "Pişirdiğin pasta lezzetli.", "Der Kuchen, den du gebacken hast, ist lecker."], ["production", "Okuduğum kitap heyecanlı.", "Das Buch, das ich lese, ist spannend."], ["contrast", "Beni tanıyan adam / Tanıdığım adam", "der Mann, der mich kennt / der Mann, den ich kenne"]]
 });
 
-L({ id: "B1-10", related: ["B1-09", "B1-11", "A2-07"], src: "Relativsätze",
+L({ id: "B1-10", cv: 2, related: ["B1-09", "B1-11", "A2-07"], src: "Relativsätze",
   sub: ["dem, der, dem, denen", "Dativ fiilleri: helfen, danken, gehören", "çoğul: denen", "Genitiv: dessen / deren (giriş)"],
   goals: ["Dativ ilgi zamirleriyle (dem, der, dem, denen) ilgi cümlesi kurar.", "Çoğul Dativ'deki özel biçimi (denen) kullanır.", "dessen / deren ile aitlik bildiren ilgi cümlesini tanır."],
   rules: [
@@ -120,7 +120,7 @@ L({ id: "B1-10", related: ["B1-09", "B1-11", "A2-07"], src: "Relativsätze",
     ["Das ist der Freund, dem ich oft helfe.", "Bu sık sık yardım ettiğim arkadaş.", "helfen + Dativ: dem."],
     ["Die Frau, der ich das Buch geschenkt habe, war glücklich.", "Kitabı hediye ettiğim kadın mutluydu.", "der: dişil Dat."],
     ["Das Kind, dem der Ball gehört, weint.", "Topun sahibi olan çocuk ağlıyor.", "gehören: dem."],
-    ["Die Kollegen, denen ich vertraue, sind wenige.", "Güvendiğim iş arkadaşları az.", "Çoğul: denen."],
+    ["Es gibt nur wenige Kollegen, denen ich vertraue.", "Güvendiğim iş arkadaşı az.", "Çoğul: denen."],
     ["Der Kunde, dem wir geantwortet haben, ist zufrieden.", "Cevap verdiğimiz müşteri memnun.", "antworten: dem."],
     ["Die Stadt, der ich viel verdanke, ist Berlin.", "Çok şey borçlu olduğum şehir Berlin.", "verdanken: der."],
     ["Die Kinder, denen das Spiel gefällt, spielen jeden Tag.", "Oyunu beğenen çocuklar her gün oynuyor.", "gefallen: denen."],
@@ -141,27 +141,27 @@ L({ id: "B1-10", related: ["B1-09", "B1-11", "A2-07"], src: "Relativsätze",
   mem: [["rule", "Kime? → dem / der / dem / denen. Kimin? → dessen / deren."], ["image", "denen uzundur çünkü çoğul: çok kişiye yetecek kadar harf."]],
   q: [
     gap("Das ist der Freund, ___ ich oft helfe.", "ilgi zamiri", ["dem"], "helfen + Dativ.", { den: "helfen Dativ ister: dem." }),
-    gap("Die Kollegen, ___ ich vertraue, sind wenige.", "ilgi zamiri", ["denen"], "Çoğul Dativ: denen.", { den: "Çoğul Dativ ilgi zamiri: denen." }),
+    gap("Es gibt nur wenige Kollegen, ___ ich vertraue.", "ilgi zamiri", ["denen"], "Çoğul Dativ: denen.", { den: "Çoğul Dativ ilgi zamiri: denen." }),
     gap("Die Frau, ___ ich das Buch geschenkt habe, war glücklich.", "ilgi zamiri", ["der"], "Dişil Dativ: der."),
     gap("Das Kind, ___ der Ball gehört, weint.", "ilgi zamiri", ["dem"], "gehören + Dativ."),
     gap("Der Mann, ___ Auto kaputt ist, wartet.", "kimin", ["dessen"], "Eril: dessen."),
     gap("Die Nachbarin, ___ Hund bellt, ist nett.", "kimin", ["deren"], "Dişil: deren."),
     mc("'Yardım ettiğim adam' hangisi?", ["der Mann, dem ich helfe", "der Mann, den ich helfe", "der Mann, der mir hilft"], 0, "helfen + Dat.", { 2: "Bu 'bana yardım eden adam' demek." }),
     mc("'Oyunu beğenen çocuklar' hangisi?", ["die Kinder, denen das Spiel gefällt", "die Kinder, die das Spiel gefällt", "die Kinder, den das Spiel gefällt"], 0, "gefallen + Dativ: denen."),
-    tr("İlgi cümlesiyle birleştir.", "Das ist der Kunde. Wir haben ihm geantwortet.", ["Das ist der Kunde, dem wir geantwortet haben."], "ihm → dem."),
-    tr("İlgi cümlesiyle birleştir (dessen).", "Der Mann wartet auf den Bus. Sein Auto ist kaputt.", ["Der Mann, dessen Auto kaputt ist, wartet auf den Bus."], "sein → dessen."),
+    tr("İkinci cümleyi ilgi cümlesi yap.", "Das ist der Kunde. Wir haben ihm geantwortet.", ["Das ist der Kunde, dem wir geantwortet haben."], "ihm → dem."),
+    tr("İkinci cümleyi ilgi cümlesi yap (dessen).", "Der Mann wartet auf den Bus. Sein Auto ist kaputt.", ["Der Mann, dessen Auto kaputt ist, wartet auf den Bus."], "sein → dessen."),
     fix("Das ist der Freund, den ich helfe.", ["Das ist der Freund, dem ich helfe."], "dem."),
     fix("Die Kollegen, den ich vertraue, sind nett.", ["Die Kollegen, denen ich vertraue, sind nett."], "denen."),
     tl("Bu ödevleri verdiğim öğretmen.", ["Das ist der Lehrer, dem ich die Hausaufgaben gegeben habe.", "Das ist die Lehrerin, der ich die Hausaufgaben gegeben habe."], "dem / der.")
   ],
   prod: [
-    ["writing", "Hayatında önemli üç kişiyi tanıt: Dativ ve Genitiv ilgi cümleleriyle.", "Meine Tante ist die Person, der ich am meisten verdanke. Mein Freund Murat ist jemand, dem ich alles erzählen kann. Und meine Nachbarn, deren Kinder mit meinen spielen, sind wie eine zweite Familie, denen ich immer helfe.", "Teyzem en çok şey borçlu olduğum kişi. Arkadaşım Murat her şeyi anlatabildiğim biri. Çocukları benimkilerle oynayan komşularım da hep yardım ettiğim ikinci bir aile gibi.", ["dem / der / denen", "dessen / deren", "Fiil sonda"]],
+    ["writing", "Hayatında önemli üç kişiyi tanıt: Dativ ve Genitiv ilgi cümleleriyle.", "Meine Tante ist die Person, der ich am meisten verdanke. Mein Freund Murat ist jemand, dem ich alles erzählen kann. Und meine Nachbarn, deren Kinder mit meinen spielen und denen ich immer helfe, sind wie eine zweite Familie.", "Teyzem en çok şey borçlu olduğum kişi. Arkadaşım Murat her şeyi anlatabildiğim biri. Çocukları benimkilerle oynayan ve hep yardım ettiğim komşularım da ikinci bir aile gibi.", ["dem / der / denen", "dessen / deren", "Fiil sonda"]],
     ["speaking", "Kayıp eşya: kime ait olduğunu ilgi cümlesiyle sor.", "Wem gehört diese Jacke? Ist das die Frau, der die Jacke gehört? Oder der Mann, dessen Tasche hier liegt?", "Bu ceket kimin? Ceketin sahibi bu kadın mı? Yoksa çantası burada duran adam mı?", ["gehören + Dativ", "dessen", "Soru dili"]]
   ],
-  rev: [["recall", "Bu sık sık yardım ettiğim arkadaş.", "Das ist der Freund, dem ich oft helfe."], ["recognition", "Güvendiğim iş arkadaşları az.", "Die Kollegen, denen ich vertraue, sind wenige."], ["production", "Arabası bozuk olan adam otobüs bekliyor.", "Der Mann, dessen Auto kaputt ist, wartet auf den Bus."], ["contrast", "Gördüğüm adam / Yardım ettiğim adam", "der Mann, den ich sehe / der Mann, dem ich helfe"]]
+  rev: [["recall", "Bu sık sık yardım ettiğim arkadaş.", "Das ist der Freund, dem ich oft helfe."], ["recognition", "Güvendiğim iş arkadaşı az.", "Es gibt nur wenige Kollegen, denen ich vertraue."], ["production", "Arabası bozuk olan adam otobüs bekliyor.", "Der Mann, dessen Auto kaputt ist, wartet auf den Bus."], ["contrast", "Gördüğüm adam / Yardım ettiğim adam", "der Mann, den ich sehe / der Mann, dem ich helfe"]]
 });
 
-L({ id: "B1-11", cv: 2, related: ["B1-10", "A2-14", "B1-28"], src: "Relativsätze",
+L({ id: "B1-11", cv: 3, related: ["B1-10", "A2-14", "B1-28"], src: "Relativsätze",
   sub: ["edat + ilgi zamiri", "hâli edat belirler", "edatlı fiiller: warten auf, sprechen über", "wo / worüber (yer ve şeyler için)"],
   goals: ["Edatlı ilgi cümlesi kurar: edat ilgi zamirinin önüne gelir (die Stadt, in der ich wohne).", "Zamirin hâlini edata göre seçer (mit + Dat., für + Akk.).", "Yer için wo, belirsiz şeyler için wo(r)+edat kullanımını tanır."],
   rules: [
@@ -202,11 +202,11 @@ L({ id: "B1-11", cv: 2, related: ["B1-10", "A2-14", "B1-28"], src: "Relativsätz
     gap("Das ist alles, ___ ich mich erinnere.", "wo(r)+edat", ["woran"], "sich erinnern an → woran."),
     mc("'Beklediğim otobüs' hangisi?", ["der Bus, auf den ich warte", "der Bus, den ich warte auf", "der Bus, auf dem ich warte"], 0, "auf + Akk.: auf den.", { 2: "warten auf Akkusativ ister." }),
     mc("'Konuştuğumuz konu' hangisi?", ["das Thema, über das wir sprechen", "das Thema, worüber wir sprechen über", "das Thema, über dem wir sprechen"], 0, "über das."),
-    tr("İlgi cümlesiyle birleştir.", "Das ist der Urlaub. Ich freue mich auf ihn.", ["Das ist der Urlaub, auf den ich mich freue."], "auf ihn → auf den."),
-    tr("İlgi cümlesiyle birleştir.", "Die Wohnung ist zu klein. Wir wohnen in der Wohnung.", ["Die Wohnung, in der wir wohnen, ist zu klein.", "Die Wohnung, wo wir wohnen, ist zu klein."], "in der / wo."),
+    tr("İkinci cümleyi ilgi cümlesi yap.", "Das ist der Urlaub. Ich freue mich auf ihn.", ["Das ist der Urlaub, auf den ich mich freue."], "auf ihn → auf den."),
+    tr("İkinci cümleyi ilgi cümlesi yap.", "Die Wohnung ist zu klein. Wir wohnen in der Wohnung.", ["Die Wohnung, in der wir wohnen, ist zu klein.", "Die Wohnung, wo wir wohnen, ist zu klein."], "in der / wo."),
     fix("Der Bus, den ich warte auf, kommt nicht.", ["Der Bus, auf den ich warte, kommt nicht."], "auf den."),
     fix("Der Kollege, mit den ich arbeite, ist nett.", ["Der Kollege, mit dem ich arbeite, ist nett."], "mit dem."),
-    tl("Dedemlerin yaşadığı köy deniz kenarında.", ["Das Dorf, in dem meine Großeltern leben, liegt am Meer.", "Das Dorf, wo meine Großeltern leben, liegt am Meer."], "in dem / wo.")
+    tl("Dedemlerin yaşadığı köy deniz kenarında.", ["Das Dorf, in dem meine Großeltern leben, liegt am Meer.", "Das Dorf, wo meine Großeltern leben, liegt am Meer.", "Das Dorf, in dem meine Großeltern wohnen, liegt am Meer.", "Das Dorf, wo meine Großeltern wohnen, liegt am Meer."], "in dem / wo.")
   ],
   prod: [
     ["writing", "Memleketini tanıt: edatlı ilgi cümleleriyle (in der, mit denen, auf die …).", "Ich komme aus Trabzon, einer Stadt, in der es viel regnet. Dort gibt es einen Markt, auf dem man frischen Fisch kaufen kann. Meine Freunde, mit denen ich zur Schule gegangen bin, wohnen noch dort. Das ist die Stadt, nach der ich mich am meisten sehne.", "Trabzon'danım, çok yağmur yağan bir şehir. Orada taze balık alınabilen bir pazar var. Birlikte okula gittiğim arkadaşlarım hâlâ orada oturuyor. En çok özlediğim şehir orası.", ["Edat + zamir", "Hâl doğru", "Fiil sonda"]],
@@ -215,7 +215,7 @@ L({ id: "B1-11", cv: 2, related: ["B1-10", "A2-14", "B1-28"], src: "Relativsätz
   rev: [["recall", "Bu doğduğum şehir.", "Das ist die Stadt, in der ich geboren bin."], ["recognition", "Beklediğim otobüs gelmiyor.", "Der Bus, auf den ich warte, kommt nicht."], ["production", "Birlikte çalıştığım iş arkadaşı çok iyi.", "Der Kollege, mit dem ich arbeite, ist sehr nett."], ["contrast", "tanıdığım iş arkadaşı / birlikte çalıştığım iş arkadaşı", "der Kollege, den ich kenne / der Kollege, mit dem ich arbeite"]]
 });
 
-L({ id: "B1-12", cv: 3, related: ["A2-28", "B1-13", "B1-15"], src: "Infinitiv mit zu",
+L({ id: "B1-12", cv: 4, related: ["A2-28", "B1-13", "B1-15"], src: "Infinitiv mit zu",
   sub: ["fiil + zu: versuchen, beschließen, bitten, empfehlen", "isim + zu: die Möglichkeit, die Zeit, die Lust", "sıfat + zu: Es ist leicht / möglich", "dass-cümlesi ile değiştirme", "mastarın yapanı ana cümlede olmalı"],
   goals: ["zu-mastar öbeğini fiil, isim ve sıfat kalıplarından sonra sistemli kullanır.", "zu-mastarı dass-cümlesine (ve tersine) çevirir; öznelerin aynı veya çıkarılabilir olmasına dikkat eder.", "Perfekt mastarı (gemacht zu haben) tanır."],
   rules: [
@@ -260,7 +260,7 @@ L({ id: "B1-12", cv: 3, related: ["A2-28", "B1-13", "B1-15"], src: "Infinitiv mi
     tr("zu-mastara çevir.", "Er behauptet, dass er krank gewesen ist.", ["Er behauptet, krank gewesen zu sein."], "Perfekt: gewesen zu sein."),
     fix("Ich habe beschlossen, zu umziehen.", ["Ich habe beschlossen, umzuziehen."], "umzuziehen."),
     fix("Ich hoffe, du zu kommen.", ["Ich hoffe, dass du kommst."], "dass."),
-    tl("Yeni bir dil öğrenmek kolay değil.", ["Es ist nicht leicht, eine neue Sprache zu lernen.", "Es ist nicht einfach, eine neue Sprache zu lernen."], "Es ist + sıfat + zu.")
+    tl("Yeni bir dil öğrenmek kolay değil.", ["Es ist nicht leicht, eine neue Sprache zu lernen.", "Es ist nicht einfach, eine neue Sprache zu lernen.", "Eine neue Sprache zu lernen ist nicht leicht.", "Eine neue Sprache zu lernen ist nicht einfach."], "Es ist + sıfat + zu.")
   ],
   prod: [
     ["writing", "Bir arkadaşına tavsiyeler ver: raten, empfehlen, Es ist wichtig … zu.", "Ich rate dir, jeden Tag ein bisschen Deutsch zu sprechen. Ich empfehle dir auch, deutsche Serien mit Untertiteln anzusehen. Es ist wichtig, keine Angst vor Fehlern zu haben.", "Her gün biraz Almanca konuşmanı öneririm. Altyazılı Almanca diziler izlemeni de tavsiye ederim. Hata yapmaktan korkmamak önemli.", ["zu-mastar sonda", "Ayrılabilen fiil", "Çeşitli kalıplar"]],
@@ -269,12 +269,12 @@ L({ id: "B1-12", cv: 3, related: ["A2-28", "B1-13", "B1-15"], src: "Infinitiv mi
   rev: [["recall", "Hamburg'a taşınmaya karar verdim.", "Ich habe beschlossen, nach Hamburg umzuziehen."], ["recognition", "Buraya park etmek yasak.", "Es ist verboten, hier zu parken."], ["production", "Sizinle tanışmış olmaktan memnunum.", "Ich freue mich, Sie kennengelernt zu haben."], ["contrast", "Gelmeyi umuyorum. / Gelmeni umuyorum.", "Ich hoffe zu kommen. / Ich hoffe, dass du kommst."]]
 });
 
-L({ id: "B1-14", cv: 2, related: ["B1-13", "A2-22", "B1-24"], src: "Finalsätze",
+L({ id: "B1-14", cv: 3, related: ["B1-13", "A2-22", "B1-24"], src: "Finalsätze",
   sub: ["damit + fiil sonda", "farklı özne → damit", "aynı özne → um … zu (tercih)", "damit + können", "wozu? sorusu"],
   goals: ["damit ile amaç yan cümlesi kurar; fiili sona koyar.", "Özneler farklıysa damit, aynıysa tercihen um … zu kullanır.", "damit'i 'bu sayede / ki' anlamında doğru bağlamda kullanır."],
   rules: [
     ["Yapı", "damit bir yan cümle bağlacıdır: çekimli fiil sonda.", "Ich spreche langsam, damit du mich verstehst.", "Soru: Wozu? / Warum? (Ne için?)"],
-    ["damit / um … zu", "İki cümlenin öznesi farklıysa yalnız damit kullanılır. Aynıysa ikisi de olur, um … zu daha doğaldır.", "Ich lerne, damit ich die Prüfung bestehe. = Ich lerne, um die Prüfung zu bestehen.", "damit cümlesinde modal fiil anlam gerekiyorsa kullanılabilir: Ich helfe dir, damit du nicht allein arbeiten musst. können çok sık görülür (damit ich … kann). wollen ise amaçla çakıştığı için çoğu zaman gereksiz durur."],
+    ["damit / um … zu", "İki cümlenin öznesi farklıysa damit kullanılır; um … zu'da eylemi ana cümlenin öznesi yapar. Özneler aynıysa ikisi de olur, um … zu daha doğaldır.", "Ich lerne, damit ich die Prüfung bestehe. = Ich lerne, um die Prüfung zu bestehen.", "damit cümlesinde modal fiil anlam gerekiyorsa kullanılabilir: Ich helfe dir, damit du nicht allein arbeiten musst. können çok sık görülür (damit ich … kann). wollen ise amaçla çakıştığı için çoğu zaman gereksiz durur."],
     ["damit (zarf) karışıklığı", "damit aynı zamanda 'onunla' anlamında zarf olabilir: Was machst du damit? Bağlaç damit'ten sonra fiil sondadır.", "Ich gebe dir Geld, damit du einkaufen kannst.", "Türkçe: '… -sın diye / -mesi için'."]
   ],
   tables: [["um … zu / damit", ["Durum", "Örnek"], [["Aynı özne", "Ich spare, um ein Auto zu kaufen."], ["Aynı özne (damit de olur)", "Ich spare, damit ich ein Auto kaufen kann."], ["Farklı özne", "Ich spare, damit meine Kinder studieren können."], ["Farklı özne (um … zu YANLIŞ)", "✗ Ich spare, um meine Kinder zu studieren."]]]],
@@ -306,15 +306,15 @@ L({ id: "B1-14", cv: 2, related: ["B1-13", "A2-22", "B1-24"], src: "Finalsätze"
     gap("Wir sparen, damit unsere Kinder studieren ___.", "modal", ["können"], "können sonda."),
     gap("Ich rufe dich an, damit du Bescheid ___. (wissen)", "fiil", ["weißt"], "weißt sonda."),
     gap("Ich stelle den Wecker, damit ich nicht ___. (verschlafen)", "fiil", ["verschlafe"], "verschlafe."),
-    mc("Doğru olan hangisi?", ["Ich helfe ihm, damit er die Prüfung besteht.", "Ich helfe ihm, um die Prüfung zu bestehen.", "Ich helfe ihm, damit er besteht die Prüfung."], 0, "Farklı özne: damit; fiil sonda.", { 1: "Bu, sınavı benim geçeceğimi söyler; özneler farklı.", 2: "Fiil sona." }),
+    mc("'Sınavı geçsin diye ona yardım ediyorum.' hangisi?", ["Ich helfe ihm, damit er die Prüfung besteht.", "Ich helfe ihm, um die Prüfung zu bestehen.", "Ich helfe ihm, damit er besteht die Prüfung."], 0, "Farklı özne: damit; fiil sonda.", { 1: "Bu, sınavı benim geçeceğimi söyler; özneler farklı.", 2: "Fiil sona." }),
     mc("Hangisi amaç bildirir?", ["Ich bleibe zu Hause, damit ich mich erhole.", "Ich bleibe zu Hause, weil ich müde bin.", "Ich bleibe zu Hause, obwohl ich gesund bin."], 0, "damit: amaç."),
     ord("Sıraya koy: Köpek kaçmasın diye bir çit yaptık.", ["damit", "der", "Hund", "nicht", "wegläuft"], ["Wir haben einen Zaun gebaut, damit der Hund nicht wegläuft."], "wegläuft sonda.", "Wir haben einen Zaun gebaut, "),
     tr("damit ile birleştir.", "Ich erkläre es noch einmal. Alle sollen es verstehen.", ["Ich erkläre es noch einmal, damit alle es verstehen.", "Ich erkläre es noch einmal, damit es alle verstehen."], "sollen düşer."),
     tr("um … zu ile yaz (aynı özne).", "Ich schreibe es auf, damit ich es nicht vergesse.", ["Ich schreibe es auf, um es nicht zu vergessen."], "um … zu."),
     fix("Ich spare, um meine Kinder studieren zu können.", ["Ich spare, damit meine Kinder studieren können."], "damit."),
     fix("Ich spreche langsam, damit du verstehst mich.", ["Ich spreche langsam, damit du mich verstehst."], "Fiil sonda."),
-    tl("Bu kadar soğumasın diye pencereyi kapat.", ["Mach das Fenster zu, damit es nicht so kalt wird."], "damit."),
-    tl("Haberin olsun diye seni arıyorum.", ["Ich rufe dich an, damit du Bescheid weißt."], "damit + weißt.")
+    tl("Bu kadar soğumasın diye pencereyi kapat.", ["Mach das Fenster zu, damit es nicht so kalt wird.", "Schließ das Fenster, damit es nicht so kalt wird."], "damit."),
+    tl("Haberin olsun diye seni arıyorum.", ["Ich rufe dich an, damit du Bescheid weißt.", "Ich rufe dich an, damit du es weißt."], "damit + weißt.")
   ],
   prod: [
     ["writing", "Ev kurallarını açıkla: her kuralın amacını damit ile yaz.", "Bitte macht abends die Musik leise, damit die Nachbarn schlafen können. Wir trennen den Müll, damit er recycelt werden kann. Und schließt immer die Haustür ab, damit niemand Fremdes ins Haus kommt.", "Komşular uyuyabilsin diye akşamları müziği kısın lütfen. Geri dönüştürülebilsin diye çöpü ayırıyoruz. Yabancı biri eve girmesin diye bina kapısını hep kilitleyin.", ["damit + fiil sonda", "Farklı özne", "Kurallar açık"]],
@@ -323,7 +323,7 @@ L({ id: "B1-14", cv: 2, related: ["B1-13", "A2-22", "B1-24"], src: "Finalsätze"
   rev: [["recall", "Beni anlaman için yavaş konuşuyorum.", "Ich spreche langsam, damit du mich verstehst."], ["recognition", "Çocuklarımız okuyabilsin diye para biriktiriyoruz.", "Wir sparen, damit unsere Kinder studieren können."], ["production", "Haberin olsun diye seni arıyorum.", "Ich rufe dich an, damit du Bescheid weißt."], ["contrast", "Sınavı geçmek için … / Sınavı geçsin diye …", "Ich lerne, um die Prüfung zu bestehen. / Ich helfe ihm, damit er die Prüfung besteht."]]
 });
 
-L({ id: "B1-15", cv: 4, related: ["B1-12", "B1-13", "B1-25"], src: "Infinitivkonstruktionen mit ohne und statt",
+L({ id: "B1-15", cv: 5, related: ["B1-12", "B1-13", "B1-25"], src: "Infinitivkonstruktionen mit ohne und statt",
   sub: ["ohne … zu: -meden, -madan", "statt / anstatt … zu: -mek yerine", "ohne dass / statt dass (farklı özne)", "zu-mastar sonda"],
   goals: ["ohne … zu ile 'bir şeyi yapmadan' anlamını kurar.", "statt … zu ile 'bir şeyi yapmak yerine' anlamını kurar.", "Özneler farklıysa ohne dass / statt dass kullanır."],
   rules: [
@@ -364,14 +364,14 @@ L({ id: "B1-15", cv: 4, related: ["B1-12", "B1-13", "B1-25"], src: "Infinitivkon
     mc("'Yürümek yerine taksiye bindik.' hangisi?", ["Wir haben ein Taxi genommen, statt zu Fuß zu gehen.", "Wir haben ein Taxi genommen, ohne zu Fuß zu gehen.", "Wir haben ein Taxi genommen, um zu Fuß zu gehen."], 0, "statt … zu.", { 1: "ohne '-meden' demek.", 2: "um 'için' demek." }),
     mc("Doğru olan hangisi?", ["Er ging, ohne zu bezahlen.", "Er ging, ohne bezahlen.", "Er ging, ohne zu bezahlt."], 0, "ohne + zu + mastar."),
     ord("Sıraya koy: Hata yapmadan Almanca öğrenilmez.", ["ohne", "Fehler", "zu", "machen"], ["Man kann nicht Deutsch lernen, ohne Fehler zu machen."], "ohne … zu machen.", "Man kann nicht Deutsch lernen, "),
-    tr("statt … zu ile yaz.", "Er ruft nicht an. Er schreibt eine Nachricht.", ["Statt anzurufen, schreibt er eine Nachricht.", "Anstatt anzurufen, schreibt er eine Nachricht.", "Er schreibt eine Nachricht, statt anzurufen."], "statt anzurufen."),
+    tr("statt … zu ile yaz.", "Er ruft nicht an. Er schreibt eine Nachricht.", ["Statt anzurufen, schreibt er eine Nachricht.", "Anstatt anzurufen, schreibt er eine Nachricht.", "Er schreibt eine Nachricht, statt anzurufen.", "Er schreibt eine Nachricht, anstatt anzurufen."], "statt anzurufen."),
     tr("ohne … zu ile yaz.", "Sie hilft dem Mann. Sie zögert nicht.", ["Sie hilft dem Mann, ohne zu zögern.", "Ohne zu zögern, hilft sie dem Mann."], "ohne zu zögern."),
     fix("Statt lernen, sieht er fern.", ["Statt zu lernen, sieht er fern."], "zu."),
     fix("Er nahm das Auto, ohne ich es wusste.", ["Er nahm das Auto, ohne dass ich es wusste."], "ohne dass."),
-    tl("Vedalaşmadan gitti.", ["Er ging, ohne sich zu verabschieden.", "Sie ging, ohne sich zu verabschieden.", "Er ist gegangen, ohne sich zu verabschieden."], "ohne sich zu verabschieden.")
+    tl("Vedalaşmadan gitti.", ["Er ging, ohne sich zu verabschieden.", "Sie ging, ohne sich zu verabschieden.", "Er ist gegangen, ohne sich zu verabschieden.", "Sie ist gegangen, ohne sich zu verabschieden."], "ohne sich zu verabschieden.")
   ],
   prod: [
-    ["writing", "Bir ev arkadaşından şikâyet et: ohne … zu ve statt … zu ile.", "Mein Mitbewohner isst mein Essen, ohne zu fragen. Statt das Geschirr zu spülen, lässt er es tagelang stehen. Gestern ist er spät nach Hause gekommen, ohne leise zu sein.", "Ev arkadaşım sormadan yemeğimi yiyor. Bulaşığı yıkamak yerine günlerce bekletiyor. Dün gece sessiz olmadan eve geç geldi.", ["ohne / statt + zu", "Ayrılabilen fiiller", "Doğal şikâyet"]],
+    ["writing", "Bir ev arkadaşından şikâyet et: ohne … zu ve statt … zu ile.", "Mein Mitbewohner isst mein Essen, ohne zu fragen. Statt das Geschirr zu spülen, lässt er es tagelang stehen. Gestern hat er bis spät in die Nacht Musik gehört, ohne an mich zu denken.", "Ev arkadaşım sormadan yemeğimi yiyor. Bulaşığı yıkamak yerine günlerce bekletiyor. Dün beni düşünmeden gece geç saate kadar müzik dinledi.", ["ohne / statt + zu", "Ayrılabilen fiiller", "Doğal şikâyet"]],
     ["speaking", "Tasarruf için ne yaptığını anlat: statt … zu.", "Statt jeden Tag mit dem Auto zu fahren, nehme ich das Fahrrad. Und statt im Restaurant zu essen, koche ich zu Hause. So spare ich viel Geld, ohne auf etwas Wichtiges zu verzichten.", "Her gün arabayla gitmek yerine bisiklete biniyorum. Lokantada yemek yerine evde yemek yapıyorum. Böylece önemli bir şeyden vazgeçmeden çok para biriktiriyorum.", ["statt … zu", "ohne … zu", "Akıcı anlatım"]]
   ],
   rev: [["recall", "Vedalaşmadan gitti.", "Er ging, ohne sich zu verabschieden."], ["recognition", "Ders çalışmak yerine televizyon izliyor.", "Statt zu lernen, sieht er fern."], ["production", "Formu okumadan imzaladı.", "Sie hat das Formular unterschrieben, ohne es zu lesen."], ["contrast", "Ödemeden gitti. / Biz fark etmeden gitti.", "Er ging, ohne zu bezahlen. / Er ging, ohne dass wir es merkten."]]

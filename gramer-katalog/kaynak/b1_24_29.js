@@ -1,5 +1,5 @@
 // B1-24, B1-26 … B1-29 (B1-25 pilot)
-L({ id: "B1-24", cv: 2, related: ["A2-21", "A2-26", "B1-25"], src: "Kausale und konsekutive Konnektoren",
+L({ id: "B1-24", cv: 3, related: ["A2-21", "A2-26", "B1-25"], src: "Kausale und konsekutive Konnektoren",
   sub: ["weil / da (yan cümle)", "denn (sıfır konum)", "nämlich (orta alan)", "deshalb / daher / deswegen (sonuç zarfı)", "sodass / so … dass (sonuç yan cümlesi)"],
   goals: ["Neden bildiren weil, da, denn, nämlich arasındaki söz dizimi farkını uygular.", "Sonuç bildiren deshalb / daher ile sodass, so … dass kullanır.", "Aynı ilişkiyi farklı bağlaçlarla yeniden yazar."],
   rules: [
@@ -35,8 +35,8 @@ L({ id: "B1-24", cv: 2, related: ["A2-21", "A2-26", "B1-25"], src: "Kausale und 
     gap("Ich gehe früh ins Bett, ___ ich bin müde.", "çünkü (sıfır konum)", ["denn"], "denn + ana cümle.", { weil: "Ana cümle düzeni: denn." }),
     gap("___ der Zug Verspätung hatte, kamen wir zu spät.", "neden (başta)", ["Da", "Weil"], "da / weil."),
     gap("Ich kann nicht kommen. Ich muss ___ arbeiten.", "açıklama", ["nämlich"], "nämlich orta alanda."),
-    gap("Es regnete stark, ___ das Spiel abgesagt wurde.", "sonuç", ["sodass", "so dass"], "sodass + fiil sonda."),
-    gap("Er war ___ müde, dass er sofort einschlief.", "o kadar", ["so"], "so … dass."),
+    gap("Es regnete stark, ___ das Spiel abgesagt wurde.", "sonuç", ["sodass", "so dass", "weshalb", "weswegen"], "sodass + fiil sonda."),
+    gap("Er war ___ müde, dass er sofort einschlief.", "o kadar", ["so", "derart", "dermaßen"], "so … dass."),
     mc("Doğru olan hangisi?", ["Es hat geregnet, deshalb ist das Spiel ausgefallen.", "Es hat geregnet, deshalb das Spiel ist ausgefallen.", "Es hat geregnet, deshalb das Spiel ausgefallen ist."], 0, "deshalb + fiil + özne."),
     mc("Hangisinde nämlich doğru yerde?", ["Ich bin nämlich krank.", "Nämlich bin ich krank.", "Ich bin krank nämlich, …"], 0, "Orta alanda."),
     ord("Sıraya koy: Kira arttı, bu yüzden yeni bir daire arıyoruz.", ["daher", "suchen", "wir", "eine", "neue", "Wohnung"], ["Die Miete ist gestiegen, daher suchen wir eine neue Wohnung."], "daher + fiil.", "Die Miete ist gestiegen, "),
@@ -44,7 +44,7 @@ L({ id: "B1-24", cv: 2, related: ["A2-21", "A2-26", "B1-25"], src: "Kausale und 
     tr("so … dass ile birleştir.", "Das Essen war sehr lecker. Ich habe zweimal nachgenommen.", ["Das Essen war so lecker, dass ich zweimal nachgenommen habe."], "so lecker, dass."),
     fix("Ich gehe früh ins Bett, denn ich müde bin.", ["Ich gehe früh ins Bett, denn ich bin müde."], "denn ich bin."),
     fix("Es regnete stark, sodass wurde das Spiel abgesagt.", ["Es regnete stark, sodass das Spiel abgesagt wurde."], "Fiil sonda."),
-    tl("Grev nedeniyle bugün otobüs yok.", ["Aufgrund des Streiks fahren heute keine Busse.", "Wegen des Streiks fahren heute keine Busse."], "aufgrund / wegen + Genitiv.")
+    tl("Grev nedeniyle bugün otobüs yok.", ["Aufgrund des Streiks fahren heute keine Busse.", "Wegen des Streiks fahren heute keine Busse.", "Infolge des Streiks fahren heute keine Busse.", "Wegen des Streiks gibt es heute keine Busse."], "aufgrund / wegen + Genitiv.")
   ],
   prod: [
     ["writing", "Bir kursu neden bıraktığını açıklayan kısa bir e-posta: weil, denn, nämlich, deshalb, sodass.", "Liebe Frau Krüger, leider kann ich den Kurs nicht weitermachen, weil ich eine neue Stelle habe. Ich arbeite nämlich jetzt im Schichtdienst. Die Arbeitszeiten ändern sich jede Woche, sodass ich nicht regelmäßig kommen kann. Deshalb möchte ich mich abmelden.", "Sevgili Bayan Krüger, maalesef kursa devam edemiyorum, çünkü yeni bir işim var. Şu an vardiyalı çalışıyorum. Çalışma saatleri her hafta değişiyor, öyle ki düzenli gelemiyorum. Bu yüzden kaydımı sildirmek istiyorum.", ["Beş bağlaç doğru", "Söz dizimi", "Resmî ton"]],
@@ -53,7 +53,7 @@ L({ id: "B1-24", cv: 2, related: ["A2-21", "A2-26", "B1-25"], src: "Kausale und 
   rev: [["recall", "Erken yatıyorum, çünkü yorgunum.", "Ich gehe früh ins Bett, denn ich bin müde."], ["recognition", "O kadar yorgundu ki hemen uyudu.", "Er war so müde, dass er sofort einschlief."], ["production", "Bugün gelemem. Çünkü çalışmam lazım.", "Ich kann heute nicht kommen. Ich muss nämlich arbeiten."], ["contrast", "…, weil ich müde bin. / …, denn ich bin müde.", "Ich gehe, weil ich müde bin. / Ich gehe, denn ich bin müde."]]
 });
 
-L({ id: "B1-26", cv: 2, related: ["A2-26", "A1-05", "B1-24"], src: "Mehrteilige Konnektoren",
+L({ id: "B1-26", cv: 3, related: ["A2-26", "A1-05", "B1-24"], src: "Mehrteilige Konnektoren",
   sub: ["sowohl … als auch", "weder … noch", "entweder … oder", "nicht nur … sondern auch", "zwar … aber", "je … desto"],
   goals: ["İkili bağlaçları (sowohl … als auch, weder … noch, entweder … oder, nicht nur … sondern auch, zwar … aber) anlamlarına göre kullanır.", "weder … noch ile olumsuzluğu tek kez ifade eder (ikinci olumsuz yok).", "je … desto + karşılaştırma ile orantı cümlesi kurar."],
   rules: [
@@ -95,10 +95,10 @@ L({ id: "B1-26", cv: 2, related: ["A2-26", "A1-05", "B1-24"], src: "Mehrteilige 
     mc("Doğru olan hangisi?", ["Je früher wir losfahren, desto weniger Stau gibt es.", "Je früher wir losfahren, desto es gibt weniger Stau.", "Je früher fahren wir los, desto weniger Stau gibt es."], 0, "je: fiil sonda; desto + karş. + fiil."),
     mc("'Ne aradı ne yazdı.' hangisi?", ["Er hat weder angerufen noch geschrieben.", "Er hat weder angerufen noch nicht geschrieben.", "Er hat nicht angerufen noch geschrieben."], 0, "weder … noch."),
     ord("Sıraya koy: Ne kadar çok çalışırsam o kadar iyi anlıyorum.", ["desto", "besser", "verstehe", "ich"], ["Je mehr ich lerne, desto besser verstehe ich."], "desto + besser + fiil + özne.", "Je mehr ich lerne, "),
-    tr("sowohl … als auch ile birleştir.", "Ich mag Katzen. Ich mag auch Hunde.", ["Ich mag sowohl Katzen als auch Hunde."], "sowohl … als auch."),
-    tr("weder … noch ile birleştir.", "Ich mag keine Katzen. Ich mag auch keine Hunde.", ["Ich mag weder Katzen noch Hunde."], "weder … noch: kein düşer."),
+    tr("sowohl … als auch ile birleştir.", "Ich mag Katzen. Ich mag auch Hunde.", ["Ich mag sowohl Katzen als auch Hunde.", "Ich mag sowohl Hunde als auch Katzen."], "sowohl … als auch."),
+    tr("weder … noch ile birleştir.", "Ich mag keine Katzen. Ich mag auch keine Hunde.", ["Ich mag weder Katzen noch Hunde.", "Ich mag weder Hunde noch Katzen."], "weder … noch: kein düşer."),
     fix("Ich trinke weder Kaffee noch keinen Tee.", ["Ich trinke weder Kaffee noch Tee."], "kein düşer."),
-    tl("Daire gerçi küçük ama ucuz.", ["Die Wohnung ist zwar klein, aber billig.", "Die Wohnung ist zwar klein, aber sie ist billig."], "zwar … aber.")
+    tl("Daire gerçi küçük ama ucuz.", ["Die Wohnung ist zwar klein, aber billig.", "Die Wohnung ist zwar klein, aber sie ist billig.", "Die Wohnung ist zwar klein, aber günstig.", "Zwar ist die Wohnung klein, aber sie ist billig."], "zwar … aber.")
   ],
   prod: [
     ["writing", "İki şehri karşılaştır (memleketin ve Almanya'daki şehrin): en az dört ikili bağlaç.", "Sowohl in Izmir als auch in Hamburg gibt es einen Hafen. Izmir ist zwar wärmer, aber Hamburg hat mehr Grünflächen. In Hamburg gibt es weder Berge noch Strände. Je länger ich hier lebe, desto mehr gefällt mir die Stadt.", "Hem İzmir'de hem Hamburg'da liman var. İzmir gerçi daha sıcak, ama Hamburg'da daha çok yeşil alan var. Hamburg'da ne dağ ne plaj var. Burada ne kadar uzun yaşarsam şehir o kadar çok hoşuma gidiyor.", ["Dört farklı ikili bağlaç", "je … desto sırası", "Karşılaştırma"]],
@@ -107,7 +107,7 @@ L({ id: "B1-26", cv: 2, related: ["A2-26", "A1-05", "B1-24"], src: "Mehrteilige 
   rev: [["recall", "Hem Türkçe hem Almanca konuşuyorum.", "Ich spreche sowohl Türkisch als auch Deutsch."], ["recognition", "Ne kahve ne çay içerim.", "Ich trinke weder Kaffee noch Tee."], ["production", "Ne kadar çok çalışırsam o kadar iyi anlıyorum.", "Je mehr ich lerne, desto besser verstehe ich."], ["contrast", "Hem kedileri hem köpekleri … / Ne kedileri ne köpekleri …", "Ich mag sowohl Katzen als auch Hunde. / Ich mag weder Katzen noch Hunde."]]
 });
 
-L({ id: "B1-27", cv: 2, related: ["A2-14", "B1-28", "B1-11"], src: "Verben mit Präpositionalobjekt",
+L({ id: "B1-27", cv: 3, related: ["A2-14", "B1-28", "B1-11"], src: "Verben mit Präpositionalobjekt",
   sub: ["edat sabittir, anlamla değil fiille öğrenilir", "Akkusativ edatlı: warten auf, sich freuen auf, denken an, sich kümmern um", "Dativ edatlı: teilnehmen an, sich beschäftigen mit, träumen von, Angst haben vor", "auf / über: sich freuen auf ≠ sich freuen über", "Türkçe hâl eki ile karşılaştırma"],
   goals: ["Sık edatlı fiilleri edatı ve hâliyle birlikte kullanır.", "Aynı fiilin farklı edatla farklı anlam taşıdığını bilir (sich freuen auf / über).", "Türkçedeki hâl ekinden farklı edatları (beklemek → warten auf) ezberler."],
   rules: [
@@ -115,7 +115,7 @@ L({ id: "B1-27", cv: 2, related: ["A2-14", "B1-28", "B1-11"], src: "Verben mit P
     ["Sık fiiller (Akk.)", "warten auf, sich freuen auf / über, denken an, sich erinnern an, sich kümmern um, sich interessieren für, sich ärgern über, sich bewerben um, sprechen über, sich verlassen auf.", "Ich interessiere mich für Musik.", "Türkçe: müziğe ilgi duyuyorum (yönelme), Almanca für."],
     ["Sık fiiller (Dat.)", "teilnehmen an, sich beschäftigen mit, anfangen mit, aufhören mit, träumen von, erzählen von, Angst haben vor, sich verabschieden von, fragen nach, abhängen von.", "Ich habe Angst vor Hunden.", "Türkçe: köpeklerden korkuyorum (ayrılma), Almanca vor."]
   ],
-  tables: [["Türkçe / Almanca", ["Türkçe", "Almanca", "Hâl"], [["-i beklemek", "warten auf", "Akk."], ["-i düşünmek", "denken an", "Akk."], ["-e ilgi duymak", "sich interessieren für", "Akk."], ["-den korkmak", "Angst haben vor", "Dat."], ["-e katılmak", "teilnehmen an", "Dat."], ["-ile uğraşmak", "sich beschäftigen mit", "Dat."], ["-i hayal etmek", "träumen von", "Dat."], ["-e bakmak (ilgilenmek)", "sich kümmern um", "Akk."]]]],
+  tables: [["Türkçe / Almanca", ["Türkçe", "Almanca", "Hâl"], [["-i beklemek", "warten auf", "Akk."], ["-i düşünmek", "denken an", "Akk."], ["-e ilgi duymak", "sich interessieren für", "Akk."], ["-den korkmak", "Angst haben vor", "Dat."], ["-e katılmak", "teilnehmen an", "Dat."], ["ile uğraşmak", "sich beschäftigen mit", "Dat."], ["-i hayal etmek", "träumen von", "Dat."], ["-e bakmak (ilgilenmek)", "sich kümmern um", "Akk."]]]],
   ex: [
     ["Ich warte auf den Bus.", "Otobüsü bekliyorum.", "warten auf + Akk."],
     ["Ich freue mich auf den Urlaub.", "Tatili dört gözle bekliyorum.", "Gelecek: auf."],
@@ -162,7 +162,7 @@ L({ id: "B1-27", cv: 2, related: ["A2-14", "B1-28", "B1-11"], src: "Verben mit P
   rev: [["recall", "Otobüsü bekliyorum.", "Ich warte auf den Bus."], ["recognition", "Oğlum köpeklerden korkuyor.", "Mein Sohn hat Angst vor Hunden."], ["production", "Sanata ilgi duyuyor.", "Sie interessiert sich für Kunst."], ["contrast", "Tatili dört gözle bekliyorum. / Hediyeye sevindim.", "Ich freue mich auf den Urlaub. / Ich freue mich über das Geschenk."]]
 });
 
-L({ id: "B1-28", cv: 2, related: ["B1-27", "A2-24", "B1-11"], src: "Pronominaladverbien",
+L({ id: "B1-28", cv: 3, related: ["B1-27", "A2-24", "B1-11"], src: "Pronominaladverbien",
   sub: ["da(r) + edat: darauf, daran, damit", "wo(r) + edat: worauf, woran, womit", "ünlüyle başlayan edatta r: darüber, worüber", "kişiler için edat + zamir: auf ihn", "dass / zu öncesinde ilerletici: darauf, dass …"],
   goals: ["Şeyler ve olaylar için da(r)+edat zamir zarfı kullanır (Ich warte darauf).", "Soru için wo(r)+edat kullanır (Worauf wartest du?); kişiler için edat + zamir (Auf wen?).", "da(r)-sözcüğünü dass-cümlesi ve zu-mastar öncesinde ileri işaretleyici olarak kullanır."],
   rules: [
@@ -202,8 +202,8 @@ L({ id: "B1-28", cv: 2, related: ["B1-27", "A2-24", "B1-11"], src: "Pronominalad
     gap("Denk bitte ___, Milch zu kaufen.", "ileri işaret", ["daran"], "daran + zu."),
     gap("Sie hat Angst ___, allein zu sein.", "ileri işaret", ["davor"], "davor + zu."),
     mc("'Annemi düşünüyorum.' → zamirle?", ["Ich denke an sie.", "Ich denke daran.", "Ich denke woran."], 0, "Kişi: an sie.", { 1: "daran şeyler için." }),
-    mc("'İşe neyle gidiyorsun?' hangisi?", ["Womit fährst du zur Arbeit?", "Mit was fährst du zur Arbeit?", "Wodurch fährst du zur Arbeit?"], 0, "womit (standart).", { 1: "Konuşmada duyulur ama standart: womit." }),
-    tr("Altı çizili şeyi zamir zarfıyla değiştir.", "Ich habe mich über das Geschenk gefreut.", ["Ich habe mich darüber gefreut."], "darüber."),
+    mc("'İşe neyle gidiyorsun?' standart dilde hangisi?", ["Womit fährst du zur Arbeit?", "Mit was fährst du zur Arbeit?", "Wodurch fährst du zur Arbeit?"], 0, "womit (standart).", { 1: "Konuşmada duyulur ama standart: womit." }),
+    tr("'über das Geschenk' öbeğini zamir zarfıyla değiştir.", "Ich habe mich über das Geschenk gefreut.", ["Ich habe mich darüber gefreut."], "darüber."),
     tr("Soru sor (şey).", "Ich beschäftige mich mit Geschichte.", ["Womit beschäftigst du dich?", "Womit beschäftigen Sie sich?"], "womit."),
     fix("Ich warte auf es.", ["Ich warte darauf."], "darauf."),
     fix("Woran wartest du?", ["Worauf wartest du?"], "worauf."),
@@ -216,7 +216,7 @@ L({ id: "B1-28", cv: 2, related: ["B1-27", "A2-24", "B1-11"], src: "Pronominalad
   rev: [["recall", "Neyi bekliyorsun?", "Worauf wartest du?"], ["recognition", "Süt almayı unutma lütfen.", "Denk bitte daran, Milch zu kaufen."], ["production", "Buna çok sevindim.", "Ich habe mich sehr darüber gefreut."], ["contrast", "Sınavı düşünüyorum → … / Annemi düşünüyorum → …", "Ich denke daran. / Ich denke an sie."]]
 });
 
-L({ id: "B1-29", cv: 3, related: ["A2-13", "A2-08", "B1-27"], src: "Reflexive Verben",
+L({ id: "B1-29", cv: 4, related: ["A2-13", "A2-08", "B1-27"], src: "Reflexive Verben",
   sub: ["Akkusativ dönüşlü: mich, dich, sich", "Dativ dönüşlü: mir, dir, sich", "başka nesne varsa Dativ", "sich etwas wünschen / ansehen / vorstellen", "sich vorstellen: tanıtmak / hayal etmek"],
   goals: ["Cümlede başka bir Akkusativ nesne olunca dönüşlü zamirin Dativ olduğunu uygular (Ich wasche mir die Hände).", "Dativ dönüşlü fiilleri kullanır: sich etwas wünschen, sich etwas ansehen, sich etwas leisten, sich etwas merken.", "sich vorstellen'in iki anlamını ayırt eder (Ich stelle mich vor / Ich stelle mir das vor)."],
   rules: [
@@ -262,7 +262,7 @@ L({ id: "B1-29", cv: 3, related: ["A2-13", "A2-08", "B1-27"], src: "Reflexive Ve
     tr("Nesne ekle: die Haare.", "Ich kämme mich.", ["Ich kämme mir die Haare."], "mich → mir."),
     fix("Ich wasche mich die Hände.", ["Ich wasche mir die Hände."], "mir."),
     fix("Ich wünsche mich ein Fahrrad.", ["Ich wünsche mir ein Fahrrad."], "mir."),
-    tl("Adresi aklında tut lütfen.", ["Merk dir bitte die Adresse.", "Merken Sie sich bitte die Adresse."], "sich etwas merken.")
+    tl("Adresi aklında tut lütfen.", ["Merk dir bitte die Adresse.", "Merken Sie sich bitte die Adresse.", "Merk dir die Adresse bitte.", "Bitte merk dir die Adresse."], "sich etwas merken.")
   ],
   prod: [
     ["writing", "Doğum günün için dilek listesi ve bir hayal: sich wünschen, sich leisten, sich vorstellen.", "Zum Geburtstag wünsche ich mir ein gutes Buch und einen Tag am Meer. Ein neues Handy kann ich mir gerade nicht leisten. Ich stelle mir vor, wie wir am Strand frühstücken – das wäre schön!", "Doğum günüm için iyi bir kitap ve denizde bir gün istiyorum. Yeni bir telefona şu an gücüm yetmez. Plajda kahvaltı ettiğimizi hayal ediyorum, güzel olurdu!", ["mir doğru", "sich vorstellen (Dat.)", "Doğal metin"]],

@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "prerequisiteIds": [
     "B1-09",
     "B1-10",
@@ -322,7 +322,7 @@
     {
       "id": "B1-11-Q09",
       "type": "transform",
-      "promptTr": "İlgi cümlesiyle birleştir.",
+      "promptTr": "İkinci cümleyi ilgi cümlesi yap.",
       "sourceDe": "Das ist der Urlaub. Ich freue mich auf ihn.",
       "acceptedAnswers": [
         "Das ist der Urlaub, auf den ich mich freue."
@@ -332,7 +332,7 @@
     {
       "id": "B1-11-Q10",
       "type": "transform",
-      "promptTr": "İlgi cümlesiyle birleştir.",
+      "promptTr": "İkinci cümleyi ilgi cümlesi yap.",
       "sourceDe": "Die Wohnung ist zu klein. Wir wohnen in der Wohnung.",
       "acceptedAnswers": [
         "Die Wohnung, in der wir wohnen, ist zu klein.",
@@ -367,7 +367,9 @@
       "sourceTr": "Dedemlerin yaşadığı köy deniz kenarında.",
       "acceptedAnswers": [
         "Das Dorf, in dem meine Großeltern leben, liegt am Meer.",
-        "Das Dorf, wo meine Großeltern leben, liegt am Meer."
+        "Das Dorf, wo meine Großeltern leben, liegt am Meer.",
+        "Das Dorf, in dem meine Großeltern wohnen, liegt am Meer.",
+        "Das Dorf, wo meine Großeltern wohnen, liegt am Meer."
       ],
       "explanationTr": "in dem / wo."
     }

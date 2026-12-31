@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 3,
+  "contentVersion": 4,
   "prerequisiteIds": [
     "A2-25",
     "A2-04"
@@ -204,9 +204,10 @@
       "explanationTr": "Tavsiye: solltest."
     },
     {
-      "wrong": "Das würde toll sein.",
+      "wrong": "Das würde toll sein. (doğal söyleyiş olarak)",
       "correct": "Das wäre toll.",
-      "explanationTr": "sein → wäre."
+      "explanationTr": "Gramer bakımından mümkün, ama sein ile wäre çok daha doğal.",
+      "kind": "style"
     }
   ],
   "memoryAids": [
@@ -370,12 +371,12 @@
     {
       "id": "B1-16-Q11",
       "type": "error_correction",
-      "promptTr": "Hatayı düzelt.",
+      "promptTr": "Daha doğal söyle (tek fiille).",
       "sourceDe": "Das würde toll sein.",
       "acceptedAnswers": [
         "Das wäre toll."
       ],
-      "explanationTr": "wäre."
+      "explanationTr": "sein ile wäre daha doğal."
     },
     {
       "id": "B1-16-Q12",
@@ -390,7 +391,7 @@
     {
       "id": "B1-16-Q13",
       "type": "translation",
-      "promptTr": "Almancaya çevir.",
+      "promptTr": "Almancaya çevir (du, tavsiye: sollen, Konjunktiv II).",
       "sourceTr": "Daha çok su içmelisin.",
       "acceptedAnswers": [
         "Du solltest mehr Wasser trinken."

@@ -1,5 +1,5 @@
 // A1-06 … A1-11
-L({ id: "A1-06", cv: 3, related: ["A1-05", "A1-07"], src: "Interrogativsätze: W-Fragen",
+L({ id: "A1-06", cv: 4, related: ["A1-05", "A1-07"], src: "Interrogativsätze: W-Fragen",
   sub: ["wer, was, wo, wohin, woher", "wann, wie, warum", "wie viel / wie viele", "soru sözcüğü + fiil + özne"],
   goals: ["Sık soru sözcüklerini anlamlarıyla tanır.", "W-sorusunu soru öğesi + çekimli fiil + diğer öğeler sırasıyla kurar; soru öğesi özne değilse özne çoğunlukla fiilden sonra gelir (Wo wohnst du? · Wer kommt? · Wie viele Kinder hast du?).", "wo / wohin / woher ve wie viel / wie viele ayrımını yapar."],
   rules: [
@@ -43,7 +43,7 @@ L({ id: "A1-06", cv: 3, related: ["A1-05", "A1-07"], src: "Interrogativsätze: W
     ord("Sıraya koy: Neden Almanca öğreniyorsun?", ["warum", "lernst", "du", "Deutsch"], ["Warum lernst du Deutsch?"], "warum + fiil + özne."),
     ord("Sıraya koy: Kızının adı ne?", ["wie", "heißt", "deine", "Tochter"], ["Wie heißt deine Tochter?"], "wie + heißt + özne."),
     fix("Wo du wohnst?", ["Wo wohnst du?"], "Fiil ikinci öğe."),
-    tr("Altı çizili kısmı soran W-sorusunu yaz: Ich komme aus Syrien. (aus Syrien)", "Ich komme aus Syrien.", ["Woher kommst du?", "Woher kommen Sie?"], "Köken: woher; özne ich → du / Sie."),
+    tr("'aus Syrien' kısmını soran W-sorusunu yaz.", "Ich komme aus Syrien.", ["Woher kommst du?", "Woher kommen Sie?"], "Köken: woher; özne ich → du / Sie."),
     tl("Kaç yaşındasın?", ["Wie alt bist du?"], "wie alt + sein."),
     tl("Hafta sonu ne yapıyorsun?", ["Was machst du am Wochenende?"], "was + machst du.")
   ],

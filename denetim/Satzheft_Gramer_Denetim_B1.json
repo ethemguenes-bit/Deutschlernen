@@ -2,7 +2,7 @@
  "meta": {
   "dosya": "Satzheft_Gramer_Denetim_B1.json",
   "uygulama": "Satzheft",
-  "uygulama_surumu": "v166",
+  "uygulama_surumu": "v167",
   "olusturma_tarihi": "2026-12-31",
   "kodlama": "UTF-8",
   "uretici": "node tools/gramer_denetim_olustur.js",
@@ -106,8 +106,8 @@
    "kisa_ders_ornek_cumle": 184,
    "wegweiser": 14,
    "wegweiser_ornek_cumle": 68,
-   "tekrar_eden_cumle_grubu": 758,
-   "tekrarlarda_gecen_kayit": 1825,
+   "tekrar_eden_cumle_grubu": 757,
+   "tekrarlarda_gecen_kayit": 1823,
    "C2": "C2 seviyesi v111 sürümünde uygulamadan kaldırıldı; C2 gramer konusu yok (0)."
   },
   "bolum": "B1 (tam dersler + kısa dersler)",
@@ -275,7 +275,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "A2-03",
     "A2-04",
@@ -295,7 +295,7 @@
    ],
    "objectivesTr": [
     "Sık kullanılan güçlü ve karışık fiillerin Präteritum biçimlerini tanır ve kullanır.",
-    "ich ve er/sie/es biçimlerinin eksiz olduğunu uygular (ich kam, er kam).",
+    "ich ve er/sie/es biçimlerinin aynı olduğunu uygular (güçlü fiilde eksiz: ich kam, er kam; karışık fiilde -te: ich brachte, er brachte).",
     "Yazılı anlatımda (hikâye, rapor) Präteritum, günlük konuşmada Perfekt seçer."
    ],
    "rules": [
@@ -759,7 +759,7 @@
     {
      "id": "B1-01-Q13",
      "type": "translation",
-     "promptTr": "Almancaya çevir.",
+     "promptTr": "Almancaya çevir (Präteritum ile).",
      "sourceTr": "Tren zamanında kalktı.",
      "acceptedAnswers": [
       "Der Zug fuhr pünktlich ab."
@@ -996,7 +996,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-01",
     "A2-02"
@@ -1409,7 +1409,8 @@
      "promptTr": "nachdem ile birleştir (önce: essen).",
      "sourceDe": "Er aß. Danach ging er spazieren.",
      "acceptedAnswers": [
-      "Nachdem er gegessen hatte, ging er spazieren."
+      "Nachdem er gegessen hatte, ging er spazieren.",
+      "Er ging spazieren, nachdem er gegessen hatte."
      ],
      "explanationTr": "nachdem + hatte gegessen.",
      "_denetim_kimligi": "B1-02-Q09",
@@ -1463,7 +1464,8 @@
      "promptTr": "Almancaya çevir.",
      "sourceTr": "Anahtarımı unutmuştum.",
      "acceptedAnswers": [
-      "Ich hatte meinen Schlüssel vergessen."
+      "Ich hatte meinen Schlüssel vergessen.",
+      "Ich hatte den Schlüssel vergessen."
      ],
      "explanationTr": "hatte vergessen.",
      "_denetim_kimligi": "B1-02-Q13",
@@ -1674,7 +1676,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "A2-02",
     "A1-21"
@@ -2153,7 +2155,8 @@
      "sourceTr": "Herhalde hasta. (o, erkek)",
      "acceptedAnswers": [
       "Er wird wohl krank sein.",
-      "Er ist wohl krank."
+      "Er ist wohl krank.",
+      "Er ist wahrscheinlich krank."
      ],
      "explanationTr": "wohl + Futur.",
      "_denetim_kimligi": "B1-03-Q13",
@@ -2366,7 +2369,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 4,
+   "contentVersion": 5,
    "prerequisiteIds": [
     "A2-07",
     "A1-08"
@@ -2684,9 +2687,10 @@
      "stemDe": "Am Ende des ___ war ich müde. (Tag)",
      "hintTr": "Genitiv",
      "acceptedAnswers": [
-      "Tages"
+      "Tages",
+      "Tags"
      ],
-     "explanationTr": "Tek heceli: -es.",
+     "explanationTr": "Tek heceli isimde çoğunlukla -es: Tages (Tags da doğru).",
      "_denetim_kimligi": "B1-04-Q04",
      "_kaynak_yolu": "/practice/3"
     },
@@ -2827,10 +2831,11 @@
     {
      "id": "B1-04-Q13",
      "type": "translation",
-     "promptTr": "Almancaya çevir.",
+     "promptTr": "Almancaya çevir (Genitiv ile).",
      "sourceTr": "Kursun maliyeti arttı.",
      "acceptedAnswers": [
-      "Die Kosten des Kurses sind gestiegen."
+      "Die Kosten des Kurses sind gestiegen.",
+      "Die Kosten des Kurses stiegen."
      ],
      "explanationTr": "des Kurses.",
      "_denetim_kimligi": "B1-04-Q13",
@@ -2843,7 +2848,7 @@
      "type": "writing",
      "promptTr": "Aile fotoğrafını anlat: Genitiv ile en az dört aitlik ilişkisi.",
      "sampleDe": "Links steht der Bruder meines Mannes. Neben ihm sitzt die Frau meines Schwagers. Das Kind meiner Schwester hält den Hund unseres Nachbarn. Im Hintergrund sieht man das Haus meiner Eltern.",
-     "sampleTr": "Solda eşimin kardeşi duruyor. Yanında eniştemin karısı oturuyor. Kız kardeşimin çocuğu komşumuzun köpeğini tutuyor. Arkada annemlerin evi görünüyor.",
+     "sampleTr": "Solda eşimin kardeşi duruyor. Yanında kayınbiraderimin eşi oturuyor. Kız kardeşimin çocuğu komşumuzun köpeğini tutuyor. Arkada annemlerin evi görünüyor.",
      "rubric": [
       "des / der doğru",
       "-s eki",
@@ -3027,7 +3032,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "B1-04",
     "A2-10"
@@ -3321,7 +3326,8 @@
      "stemDe": "___ des Staus kam ich zu spät.",
      "hintTr": "yüzünden",
      "acceptedAnswers": [
-      "Wegen"
+      "Wegen",
+      "Aufgrund"
      ],
      "explanationTr": "wegen.",
      "wrongAnswerFeedbackTr": {
@@ -3366,7 +3372,8 @@
      "stemDe": "Bitte antworten Sie ___ einer Woche.",
      "hintTr": "içinde",
      "acceptedAnswers": [
-      "innerhalb"
+      "innerhalb",
+      "binnen"
      ],
      "explanationTr": "innerhalb einer Woche.",
      "_denetim_kimligi": "B1-05-Q04",
@@ -3461,7 +3468,7 @@
      "id": "B1-05-Q09",
      "type": "transform",
      "promptTr": "Edat öbeğiyle yaz (trotz).",
-     "sourceDe": "Obwohl er Erfahrung hat, bekam er die Stelle nicht.",
+     "sourceDe": "Obwohl er Erfahrung hatte, bekam er die Stelle nicht.",
      "acceptedAnswers": [
       "Trotz seiner Erfahrung bekam er die Stelle nicht."
      ],
@@ -3519,7 +3526,8 @@
      "sourceTr": "Tatil sırasında çok okudum.",
      "acceptedAnswers": [
       "Während des Urlaubs habe ich viel gelesen.",
-      "Während des Urlaubs las ich viel."
+      "Während des Urlaubs las ich viel.",
+      "Während der Ferien habe ich viel gelesen."
      ],
      "explanationTr": "während des Urlaubs.",
      "_denetim_kimligi": "B1-05-Q13",
@@ -3531,8 +3539,8 @@
      "id": "B1-05-P01",
      "type": "writing",
      "promptTr": "İşverene kısa bir e-posta: geç kalmanın nedenini ve ne yaptığını Genitiv edatlarıyla açıkla.",
-     "sampleDe": "Sehr geehrte Frau Schmidt, wegen eines Unfalls auf der Autobahn bin ich heute leider zu spät gekommen. Trotz der Verspätung konnte ich das Meeting noch erreichen. Während der Mittagspause hole ich die Arbeit nach.",
-     "sampleTr": "Sayın Bayan Schmidt, otoyoldaki bir kaza yüzünden bugün maalesef geç kaldım. Gecikmeye rağmen toplantıya yetişebildim. Öğle arası sırasında işi telafi edeceğim.",
+     "sampleDe": "Sehr geehrte Frau Schmidt, wegen eines Unfalls auf der Autobahn bin ich heute leider zu spät gekommen. Trotz der Verspätung konnte ich noch am Meeting teilnehmen. Während der Mittagspause hole ich die Arbeit nach.",
+     "sampleTr": "Sayın Bayan Schmidt, otoyoldaki bir kaza yüzünden bugün maalesef geç kaldım. Gecikmeye rağmen toplantıya katılabildim. Öğle arası sırasında işi telafi edeceğim.",
      "rubric": [
       "wegen / trotz / während + Genitiv",
       "Resmî ton",
@@ -3731,7 +3739,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "consolidation",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A2-15",
     "A2-16",
@@ -4154,7 +4162,7 @@
     {
      "id": "B1-06-Q08",
      "type": "multiple_choice",
-     "promptTr": "Doğru olan hangisi?",
+     "promptTr": "Yazı dilinde (Genitiv) doğru olan hangisi?",
      "options": [
       {
        "id": "a",
@@ -4446,7 +4454,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "A2-07",
     "B1-04"
@@ -4885,7 +4893,8 @@
      "promptTr": "Özneyi nesne yap: Ich sehe …",
      "sourceDe": "Der Junge spielt im Park.",
      "acceptedAnswers": [
-      "Ich sehe den Jungen im Park."
+      "Ich sehe den Jungen im Park.",
+      "Ich sehe den Jungen im Park spielen."
      ],
      "explanationTr": "den Jungen.",
      "_denetim_kimligi": "B1-07-Q10",
@@ -4928,7 +4937,8 @@
      "sourceTr": "İsmi hatırlayamıyorum.",
      "acceptedAnswers": [
       "Ich kann mich an den Namen nicht erinnern.",
-      "Ich kann mich nicht an den Namen erinnern."
+      "Ich kann mich nicht an den Namen erinnern.",
+      "Ich erinnere mich nicht an den Namen."
      ],
      "explanationTr": "den Namen.",
      "_denetim_kimligi": "B1-07-Q13",
@@ -4940,8 +4950,8 @@
      "id": "B1-07-P01",
      "type": "writing",
      "promptTr": "İş yerinden kısa bir not: yeni iş arkadaşı, bir müşteri ve bir stajyer hakkında (n-isimlerle).",
-     "sampleDe": "Heute habe ich den neuen Kollegen kennengelernt. Er heißt Herr Becker. Am Nachmittag habe ich einem Kunden das Programm erklärt. Der Praktikant hat mir dabei geholfen. Ich habe dem Praktikanten dafür gedankt.",
-     "sampleTr": "Bugün yeni iş arkadaşıyla tanıştım. Adı Bay Becker. Öğleden sonra bir müşteriye programı açıkladım. Stajyer bana yardım etti. Stajyere bunun için teşekkür ettim.",
+     "sampleDe": "Heute habe ich den neuen Kollegen kennengelernt. Das ist Herr Becker. Am Nachmittag habe ich einem Kunden das Programm erklärt. Der Praktikant hat mir dabei geholfen. Ich habe dem Praktikanten dafür gedankt.",
+     "sampleTr": "Bugün yeni iş arkadaşıyla tanıştım. Bu, Bay Becker. Öğleden sonra bir müşteriye programı açıkladım. Stajyer bana yardım etti. Stajyere bunun için teşekkür ettim.",
      "rubric": [
       "Kollegen / Kunden / Praktikanten",
       "Hâl doğru",
@@ -5189,7 +5199,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A2-22",
     "A1-11"
@@ -5608,7 +5618,7 @@
     {
      "id": "B1-08-Q09",
      "type": "transform",
-     "promptTr": "İlgi cümlesiyle birleştir.",
+     "promptTr": "İkinci cümleyi ilgi cümlesi yap.",
      "sourceDe": "Ich habe einen Freund. Er wohnt in Izmir.",
      "acceptedAnswers": [
       "Ich habe einen Freund, der in Izmir wohnt."
@@ -5623,7 +5633,7 @@
     {
      "id": "B1-08-Q10",
      "type": "transform",
-     "promptTr": "İlgi cümlesiyle birleştir.",
+     "promptTr": "İkinci cümleyi ilgi cümlesi yap.",
      "sourceDe": "Das Buch gehört mir. Es liegt auf dem Tisch.",
      "acceptedAnswers": [
       "Das Buch, das auf dem Tisch liegt, gehört mir."
@@ -5668,7 +5678,8 @@
      "promptTr": "Almancaya çevir.",
      "sourceTr": "Bu bana hep yardım eden iş arkadaşı.",
      "acceptedAnswers": [
-      "Das ist der Kollege, der mir immer hilft."
+      "Das ist der Kollege, der mir immer hilft.",
+      "Das ist die Kollegin, die mir immer hilft."
      ],
      "explanationTr": "der … hilft.",
      "_denetim_kimligi": "B1-08-Q13",
@@ -5915,7 +5926,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-08",
     "A1-12"
@@ -6340,7 +6351,7 @@
     {
      "id": "B1-09-Q09",
      "type": "transform",
-     "promptTr": "İlgi cümlesiyle birleştir.",
+     "promptTr": "İkinci cümleyi ilgi cümlesi yap.",
      "sourceDe": "Die Wohnung war zu teuer. Wir haben sie besichtigt.",
      "acceptedAnswers": [
       "Die Wohnung, die wir besichtigt haben, war zu teuer."
@@ -6352,7 +6363,7 @@
     {
      "id": "B1-09-Q10",
      "type": "transform",
-     "promptTr": "İlgi cümlesiyle birleştir.",
+     "promptTr": "İkinci cümleyi ilgi cümlesi yap.",
      "sourceDe": "Das ist der Arzt. Meine Nachbarin hat ihn empfohlen.",
      "acceptedAnswers": [
       "Das ist der Arzt, den meine Nachbarin empfohlen hat."
@@ -6597,7 +6608,7 @@
      "parts": [
       [
        "o",
-       "Die Kollegen,"
+       "Es gibt nur wenige Kollegen,"
       ],
       [
        "r",
@@ -6609,15 +6620,7 @@
       ],
       [
        "v",
-       "vertraue,"
-      ],
-      [
-       "v",
-       "sind"
-      ],
-      [
-       "o",
-       "wenige."
+       "vertraue."
       ]
      ]
     }
@@ -6647,7 +6650,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-08",
     "A2-07"
@@ -6764,8 +6767,8 @@
      "_kaynak_yolu": "/examples/2"
     },
     {
-     "de": "Die Kollegen, denen ich vertraue, sind wenige.",
-     "tr": "Güvendiğim iş arkadaşları az.",
+     "de": "Es gibt nur wenige Kollegen, denen ich vertraue.",
+     "tr": "Güvendiğim iş arkadaşı az.",
      "analysisTr": "Çoğul: denen.",
      "_denetim_kimligi": "B1-10-EX04",
      "_kaynak_yolu": "/examples/3",
@@ -6929,7 +6932,7 @@
      "id": "B1-10-Q02",
      "type": "gap_fill",
      "promptTr": "Boşluğu doldur.",
-     "stemDe": "Die Kollegen, ___ ich vertraue, sind wenige.",
+     "stemDe": "Es gibt nur wenige Kollegen, ___ ich vertraue.",
      "hintTr": "ilgi zamiri",
      "acceptedAnswers": [
       "denen"
@@ -7049,7 +7052,7 @@
     {
      "id": "B1-10-Q09",
      "type": "transform",
-     "promptTr": "İlgi cümlesiyle birleştir.",
+     "promptTr": "İkinci cümleyi ilgi cümlesi yap.",
      "sourceDe": "Das ist der Kunde. Wir haben ihm geantwortet.",
      "acceptedAnswers": [
       "Das ist der Kunde, dem wir geantwortet haben."
@@ -7061,7 +7064,7 @@
     {
      "id": "B1-10-Q10",
      "type": "transform",
-     "promptTr": "İlgi cümlesiyle birleştir (dessen).",
+     "promptTr": "İkinci cümleyi ilgi cümlesi yap (dessen).",
      "sourceDe": "Der Mann wartet auf den Bus. Sein Auto ist kaputt.",
      "acceptedAnswers": [
       "Der Mann, dessen Auto kaputt ist, wartet auf den Bus."
@@ -7116,8 +7119,8 @@
      "id": "B1-10-P01",
      "type": "writing",
      "promptTr": "Hayatında önemli üç kişiyi tanıt: Dativ ve Genitiv ilgi cümleleriyle.",
-     "sampleDe": "Meine Tante ist die Person, der ich am meisten verdanke. Mein Freund Murat ist jemand, dem ich alles erzählen kann. Und meine Nachbarn, deren Kinder mit meinen spielen, sind wie eine zweite Familie, denen ich immer helfe.",
-     "sampleTr": "Teyzem en çok şey borçlu olduğum kişi. Arkadaşım Murat her şeyi anlatabildiğim biri. Çocukları benimkilerle oynayan komşularım da hep yardım ettiğim ikinci bir aile gibi.",
+     "sampleDe": "Meine Tante ist die Person, der ich am meisten verdanke. Mein Freund Murat ist jemand, dem ich alles erzählen kann. Und meine Nachbarn, deren Kinder mit meinen spielen und denen ich immer helfe, sind wie eine zweite Familie.",
+     "sampleTr": "Teyzem en çok şey borçlu olduğum kişi. Arkadaşım Murat her şeyi anlatabildiğim biri. Çocukları benimkilerle oynayan ve hep yardım ettiğim komşularım da ikinci bir aile gibi.",
      "rubric": [
       "dem / der / denen",
       "dessen / deren",
@@ -7156,8 +7159,8 @@
     {
      "id": "B1-10-R02",
      "kind": "recognition",
-     "frontTr": "Güvendiğim iş arkadaşları az.",
-     "backDe": "Die Kollegen, denen ich vertraue, sind wenige.",
+     "frontTr": "Güvendiğim iş arkadaşı az.",
+     "backDe": "Es gibt nur wenige Kollegen, denen ich vertraue.",
      "_denetim_kimligi": "B1-10-R02",
      "_kaynak_yolu": "/review/1",
      "_tekrar": [
@@ -7354,7 +7357,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-09",
     "B1-10",
@@ -7754,7 +7757,7 @@
     {
      "id": "B1-11-Q09",
      "type": "transform",
-     "promptTr": "İlgi cümlesiyle birleştir.",
+     "promptTr": "İkinci cümleyi ilgi cümlesi yap.",
      "sourceDe": "Das ist der Urlaub. Ich freue mich auf ihn.",
      "acceptedAnswers": [
       "Das ist der Urlaub, auf den ich mich freue."
@@ -7766,7 +7769,7 @@
     {
      "id": "B1-11-Q10",
      "type": "transform",
-     "promptTr": "İlgi cümlesiyle birleştir.",
+     "promptTr": "İkinci cümleyi ilgi cümlesi yap.",
      "sourceDe": "Die Wohnung ist zu klein. Wir wohnen in der Wohnung.",
      "acceptedAnswers": [
       "Die Wohnung, in der wir wohnen, ist zu klein.",
@@ -7810,7 +7813,9 @@
      "sourceTr": "Dedemlerin yaşadığı köy deniz kenarında.",
      "acceptedAnswers": [
       "Das Dorf, in dem meine Großeltern leben, liegt am Meer.",
-      "Das Dorf, wo meine Großeltern leben, liegt am Meer."
+      "Das Dorf, wo meine Großeltern leben, liegt am Meer.",
+      "Das Dorf, in dem meine Großeltern wohnen, liegt am Meer.",
+      "Das Dorf, wo meine Großeltern wohnen, liegt am Meer."
      ],
      "explanationTr": "in dem / wo.",
      "_denetim_kimligi": "B1-11-Q13",
@@ -8036,7 +8041,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "consolidation",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "A2-28",
     "A2-22"
@@ -8504,7 +8509,9 @@
      "sourceTr": "Yeni bir dil öğrenmek kolay değil.",
      "acceptedAnswers": [
       "Es ist nicht leicht, eine neue Sprache zu lernen.",
-      "Es ist nicht einfach, eine neue Sprache zu lernen."
+      "Es ist nicht einfach, eine neue Sprache zu lernen.",
+      "Eine neue Sprache zu lernen ist nicht leicht.",
+      "Eine neue Sprache zu lernen ist nicht einfach."
      ],
      "explanationTr": "Es ist + sıfat + zu.",
      "_denetim_kimligi": "B1-12-Q13",
@@ -9532,7 +9539,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-13",
     "A2-22"
@@ -9565,7 +9572,7 @@
     },
     {
      "titleTr": "damit / um … zu",
-     "explanationTr": "İki cümlenin öznesi farklıysa yalnız damit kullanılır. Aynıysa ikisi de olur, um … zu daha doğaldır.",
+     "explanationTr": "İki cümlenin öznesi farklıysa damit kullanılır; um … zu'da eylemi ana cümlenin öznesi yapar. Özneler aynıysa ikisi de olur, um … zu daha doğaldır.",
      "formula": "Ich lerne, damit ich die Prüfung bestehe. = Ich lerne, um die Prüfung zu bestehen.",
      "noteTr": "damit cümlesinde modal fiil anlam gerekiyorsa kullanılabilir: Ich helfe dir, damit du nicht allein arbeiten musst. können çok sık görülür (damit ich … kann). wollen ise amaçla çakıştığı için çoğu zaman gereksiz durur.",
      "_denetim_kimligi": "B1-14-KR02",
@@ -9855,7 +9862,7 @@
     {
      "id": "B1-14-Q05",
      "type": "multiple_choice",
-     "promptTr": "Doğru olan hangisi?",
+     "promptTr": "'Sınavı geçsin diye ona yardım ediyorum.' hangisi?",
      "options": [
       {
        "id": "a",
@@ -9989,7 +9996,8 @@
      "promptTr": "Almancaya çevir.",
      "sourceTr": "Bu kadar soğumasın diye pencereyi kapat.",
      "acceptedAnswers": [
-      "Mach das Fenster zu, damit es nicht so kalt wird."
+      "Mach das Fenster zu, damit es nicht so kalt wird.",
+      "Schließ das Fenster, damit es nicht so kalt wird."
      ],
      "explanationTr": "damit.",
      "_denetim_kimligi": "B1-14-Q12",
@@ -10001,7 +10009,8 @@
      "promptTr": "Almancaya çevir.",
      "sourceTr": "Haberin olsun diye seni arıyorum.",
      "acceptedAnswers": [
-      "Ich rufe dich an, damit du Bescheid weißt."
+      "Ich rufe dich an, damit du Bescheid weißt.",
+      "Ich rufe dich an, damit du es weißt."
      ],
      "explanationTr": "damit + weißt.",
      "_denetim_kimligi": "B1-14-Q13",
@@ -10242,7 +10251,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 4,
+   "contentVersion": 5,
    "prerequisiteIds": [
     "B1-12"
    ],
@@ -10663,7 +10672,8 @@
      "acceptedAnswers": [
       "Statt anzurufen, schreibt er eine Nachricht.",
       "Anstatt anzurufen, schreibt er eine Nachricht.",
-      "Er schreibt eine Nachricht, statt anzurufen."
+      "Er schreibt eine Nachricht, statt anzurufen.",
+      "Er schreibt eine Nachricht, anstatt anzurufen."
      ],
      "explanationTr": "statt anzurufen.",
      "_denetim_kimligi": "B1-15-Q09",
@@ -10721,7 +10731,8 @@
      "acceptedAnswers": [
       "Er ging, ohne sich zu verabschieden.",
       "Sie ging, ohne sich zu verabschieden.",
-      "Er ist gegangen, ohne sich zu verabschieden."
+      "Er ist gegangen, ohne sich zu verabschieden.",
+      "Sie ist gegangen, ohne sich zu verabschieden."
      ],
      "explanationTr": "ohne sich zu verabschieden.",
      "_denetim_kimligi": "B1-15-Q13",
@@ -10733,8 +10744,8 @@
      "id": "B1-15-P01",
      "type": "writing",
      "promptTr": "Bir ev arkadaşından şikâyet et: ohne … zu ve statt … zu ile.",
-     "sampleDe": "Mein Mitbewohner isst mein Essen, ohne zu fragen. Statt das Geschirr zu spülen, lässt er es tagelang stehen. Gestern ist er spät nach Hause gekommen, ohne leise zu sein.",
-     "sampleTr": "Ev arkadaşım sormadan yemeğimi yiyor. Bulaşığı yıkamak yerine günlerce bekletiyor. Dün gece sessiz olmadan eve geç geldi.",
+     "sampleDe": "Mein Mitbewohner isst mein Essen, ohne zu fragen. Statt das Geschirr zu spülen, lässt er es tagelang stehen. Gestern hat er bis spät in die Nacht Musik gehört, ohne an mich zu denken.",
+     "sampleTr": "Ev arkadaşım sormadan yemeğimi yiyor. Bulaşığı yıkamak yerine günlerce bekletiyor. Dün beni düşünmeden gece geç saate kadar müzik dinledi.",
      "rubric": [
       "ohne / statt + zu",
       "Ayrılabilen fiiller",
@@ -10948,7 +10959,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "A2-25",
     "A2-04"
@@ -11215,9 +11226,10 @@
      ]
     },
     {
-     "wrong": "Das würde toll sein.",
+     "wrong": "Das würde toll sein. (doğal söyleyiş olarak)",
      "correct": "Das wäre toll.",
-     "explanationTr": "sein → wäre.",
+     "explanationTr": "Gramer bakımından mümkün, ama sein ile wäre çok daha doğal.",
+     "kind": "style",
      "_denetim_kimligi": "B1-16-ERR04",
      "_kaynak_yolu": "/commonErrors/3",
      "_tekrar": [
@@ -11410,17 +11422,14 @@
     {
      "id": "B1-16-Q11",
      "type": "error_correction",
-     "promptTr": "Hatayı düzelt.",
+     "promptTr": "Daha doğal söyle (tek fiille).",
      "sourceDe": "Das würde toll sein.",
      "acceptedAnswers": [
       "Das wäre toll."
      ],
-     "explanationTr": "wäre.",
+     "explanationTr": "sein ile wäre daha doğal.",
      "_denetim_kimligi": "B1-16-Q11",
-     "_kaynak_yolu": "/practice/10",
-     "_tekrar": [
-      "B1-16-ERR04:yanlis"
-     ]
+     "_kaynak_yolu": "/practice/10"
     },
     {
      "id": "B1-16-Q12",
@@ -11440,7 +11449,7 @@
     {
      "id": "B1-16-Q13",
      "type": "translation",
-     "promptTr": "Almancaya çevir.",
+     "promptTr": "Almancaya çevir (du, tavsiye: sollen, Konjunktiv II).",
      "sourceTr": "Daha çok su içmelisin.",
      "acceptedAnswers": [
       "Du solltest mehr Wasser trinken."
@@ -11693,7 +11702,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-16",
     "A2-23"
@@ -12111,7 +12120,8 @@
      "promptTr": "Gerçek dışı koşula çevir.",
      "sourceDe": "Wenn wir mehr Platz haben, nehmen wir einen Hund.",
      "acceptedAnswers": [
-      "Wenn wir mehr Platz hätten, würden wir einen Hund nehmen."
+      "Wenn wir mehr Platz hätten, würden wir einen Hund nehmen.",
+      "Hätten wir mehr Platz, würden wir einen Hund nehmen."
      ],
      "explanationTr": "hätten … würden.",
      "_denetim_kimligi": "B1-17-Q09",
@@ -12169,7 +12179,8 @@
      "sourceTr": "Ben sen olsam teklifi kabul ederdim.",
      "acceptedAnswers": [
       "Wenn ich du wäre, würde ich das Angebot annehmen.",
-      "An deiner Stelle würde ich das Angebot annehmen."
+      "An deiner Stelle würde ich das Angebot annehmen.",
+      "Wenn ich an deiner Stelle wäre, würde ich das Angebot annehmen."
      ],
      "explanationTr": "Wenn ich du wäre …",
      "_denetim_kimligi": "B1-17-Q13",
@@ -13727,7 +13738,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-18",
     "A1-19"
@@ -14037,7 +14048,7 @@
      "type": "gap_fill",
      "promptTr": "Boşluğu doldur.",
      "stemDe": "Die Formulare ___ bis Freitag abgegeben werden.",
-     "hintTr": "modal",
+     "hintTr": "müssen",
      "acceptedAnswers": [
       "müssen"
      ],
@@ -14202,7 +14213,7 @@
     {
      "id": "B1-20-Q13",
      "type": "translation",
-     "promptTr": "Almancaya çevir.",
+     "promptTr": "Almancaya çevir (edilgen ile).",
      "sourceTr": "Buraya park edilemez.",
      "acceptedAnswers": [
       "Hier darf nicht geparkt werden."
@@ -14460,7 +14471,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 1,
+   "contentVersion": 2,
    "prerequisiteIds": [
     "B1-01",
     "A2-23"
@@ -14769,7 +14780,7 @@
      "type": "gap_fill",
      "promptTr": "Boşluğu doldur.",
      "stemDe": "Weißt du, ___ der Kurs beginnt?",
-     "hintTr": "soru",
+     "hintTr": "ne zaman",
      "acceptedAnswers": [
       "wann"
      ],
@@ -14880,7 +14891,9 @@
      "sourceDe": "Es schneite im Winter (immer). Wir bauten einen Schneemann.",
      "acceptedAnswers": [
       "Wenn es im Winter schneite, bauten wir einen Schneemann.",
-      "Immer wenn es im Winter schneite, bauten wir einen Schneemann."
+      "Immer wenn es im Winter schneite, bauten wir einen Schneemann.",
+      "Wir bauten einen Schneemann, wenn es im Winter schneite.",
+      "Wir bauten immer einen Schneemann, wenn es im Winter schneite."
      ],
      "explanationTr": "Tekrar: wenn.",
      "_denetim_kimligi": "B1-21-Q10",
@@ -14923,7 +14936,9 @@
      "sourceTr": "Telefon çaldığında duştaydım.",
      "acceptedAnswers": [
       "Als das Telefon klingelte, war ich unter der Dusche.",
-      "Als das Telefon geklingelt hat, war ich unter der Dusche."
+      "Als das Telefon geklingelt hat, war ich unter der Dusche.",
+      "Ich war unter der Dusche, als das Telefon klingelte.",
+      "Als das Telefon klingelte, stand ich unter der Dusche."
      ],
      "explanationTr": "als.",
      "_denetim_kimligi": "B1-21-Q13",
@@ -15161,7 +15176,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "B1-02",
     "A2-21"
@@ -15582,7 +15597,9 @@
      "promptTr": "nachdem ile birleştir (geçmiş).",
      "sourceDe": "Er kam an. Danach rief er an.",
      "acceptedAnswers": [
-      "Nachdem er angekommen war, rief er an."
+      "Nachdem er angekommen war, rief er an.",
+      "Nachdem er angekommen war, hat er angerufen.",
+      "Er rief an, nachdem er angekommen war."
      ],
      "explanationTr": "war angekommen … rief.",
      "_denetim_kimligi": "B1-22-Q09",
@@ -15643,7 +15660,9 @@
      "sourceTr": "Almanya'ya gelmeden önce hiç kar görmemiştim.",
      "acceptedAnswers": [
       "Bevor ich nach Deutschland kam, hatte ich nie Schnee gesehen.",
-      "Bevor ich nach Deutschland gekommen bin, hatte ich nie Schnee gesehen."
+      "Bevor ich nach Deutschland gekommen bin, hatte ich nie Schnee gesehen.",
+      "Bevor ich nach Deutschland kam, hatte ich noch nie Schnee gesehen.",
+      "Ich hatte nie Schnee gesehen, bevor ich nach Deutschland kam."
      ],
      "explanationTr": "bevor.",
      "_denetim_kimligi": "B1-22-Q13",
@@ -15914,7 +15933,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "B1-21",
     "A2-12"
@@ -16127,7 +16146,7 @@
        "_kaynak_yolu": "/contrasts/1/items/1"
       }
      ],
-     "explanationTr": "seit edat (Dativ) da, bağlaç da olabilir; seitdem bağlaç.",
+     "explanationTr": "seit edat (Dativ) da, bağlaç da olabilir; seitdem bağlaç ya da zarf olur (Seitdem lerne ich Deutsch: o zamandan beri).",
      "_denetim_kimligi": "B1-23-CT02",
      "_kaynak_yolu": "/contrasts/1"
     }
@@ -16392,7 +16411,9 @@
      "sourceTr": "Berlin'de oturduğumdan beri bisiklete biniyorum.",
      "acceptedAnswers": [
       "Seit ich in Berlin wohne, fahre ich Fahrrad.",
-      "Seitdem ich in Berlin wohne, fahre ich Fahrrad."
+      "Seitdem ich in Berlin wohne, fahre ich Fahrrad.",
+      "Seit ich in Berlin wohne, fahre ich Rad.",
+      "Ich fahre Fahrrad, seit ich in Berlin wohne."
      ],
      "explanationTr": "seit + Präsens.",
      "_denetim_kimligi": "B1-23-Q13",
@@ -16688,7 +16709,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A2-21",
     "A2-26"
@@ -17042,7 +17063,9 @@
      "hintTr": "sonuç",
      "acceptedAnswers": [
       "sodass",
-      "so dass"
+      "so dass",
+      "weshalb",
+      "weswegen"
      ],
      "explanationTr": "sodass + fiil sonda.",
      "_denetim_kimligi": "B1-24-Q04",
@@ -17055,7 +17078,9 @@
      "stemDe": "Er war ___ müde, dass er sofort einschlief.",
      "hintTr": "o kadar",
      "acceptedAnswers": [
-      "so"
+      "so",
+      "derart",
+      "dermaßen"
      ],
      "explanationTr": "so … dass.",
      "_denetim_kimligi": "B1-24-Q05",
@@ -17201,7 +17226,9 @@
      "sourceTr": "Grev nedeniyle bugün otobüs yok.",
      "acceptedAnswers": [
       "Aufgrund des Streiks fahren heute keine Busse.",
-      "Wegen des Streiks fahren heute keine Busse."
+      "Wegen des Streiks fahren heute keine Busse.",
+      "Infolge des Streiks fahren heute keine Busse.",
+      "Wegen des Streiks gibt es heute keine Busse."
      ],
      "explanationTr": "aufgrund / wegen + Genitiv.",
      "_denetim_kimligi": "B1-24-Q13",
@@ -18241,7 +18268,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A2-26",
     "A1-05"
@@ -18677,7 +18704,8 @@
      "promptTr": "sowohl … als auch ile birleştir.",
      "sourceDe": "Ich mag Katzen. Ich mag auch Hunde.",
      "acceptedAnswers": [
-      "Ich mag sowohl Katzen als auch Hunde."
+      "Ich mag sowohl Katzen als auch Hunde.",
+      "Ich mag sowohl Hunde als auch Katzen."
      ],
      "explanationTr": "sowohl … als auch.",
      "_denetim_kimligi": "B1-26-Q10",
@@ -18689,7 +18717,8 @@
      "promptTr": "weder … noch ile birleştir.",
      "sourceDe": "Ich mag keine Katzen. Ich mag auch keine Hunde.",
      "acceptedAnswers": [
-      "Ich mag weder Katzen noch Hunde."
+      "Ich mag weder Katzen noch Hunde.",
+      "Ich mag weder Hunde noch Katzen."
      ],
      "explanationTr": "weder … noch: kein düşer.",
      "_denetim_kimligi": "B1-26-Q11",
@@ -18717,7 +18746,9 @@
      "sourceTr": "Daire gerçi küçük ama ucuz.",
      "acceptedAnswers": [
       "Die Wohnung ist zwar klein, aber billig.",
-      "Die Wohnung ist zwar klein, aber sie ist billig."
+      "Die Wohnung ist zwar klein, aber sie ist billig.",
+      "Die Wohnung ist zwar klein, aber günstig.",
+      "Zwar ist die Wohnung klein, aber sie ist billig."
      ],
      "explanationTr": "zwar … aber.",
      "_denetim_kimligi": "B1-26-Q13",
@@ -19723,7 +19754,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A2-14",
     "A2-13"
@@ -19806,7 +19837,7 @@
        "Dat."
       ],
       [
-       "-ile uğraşmak",
+       "ile uğraşmak",
        "sich beschäftigen mit",
        "Dat."
       ],
@@ -23729,7 +23760,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "B1-27",
     "A2-24"
@@ -24115,7 +24146,7 @@
     {
      "id": "B1-28-Q08",
      "type": "multiple_choice",
-     "promptTr": "'İşe neyle gidiyorsun?' hangisi?",
+     "promptTr": "'İşe neyle gidiyorsun?' standart dilde hangisi?",
      "options": [
       {
        "id": "a",
@@ -24143,7 +24174,7 @@
     {
      "id": "B1-28-Q09",
      "type": "transform",
-     "promptTr": "Altı çizili şeyi zamir zarfıyla değiştir.",
+     "promptTr": "'über das Geschenk' öbeğini zamir zarfıyla değiştir.",
      "sourceDe": "Ich habe mich über das Geschenk gefreut.",
      "acceptedAnswers": [
       "Ich habe mich darüber gefreut."
@@ -24416,7 +24447,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "A2-13",
     "A2-08"
@@ -24915,7 +24946,9 @@
      "sourceTr": "Adresi aklında tut lütfen.",
      "acceptedAnswers": [
       "Merk dir bitte die Adresse.",
-      "Merken Sie sich bitte die Adresse."
+      "Merken Sie sich bitte die Adresse.",
+      "Merk dir die Adresse bitte.",
+      "Bitte merk dir die Adresse."
      ],
      "explanationTr": "sich etwas merken.",
      "_denetim_kimligi": "B1-29-Q13",
@@ -25135,7 +25168,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A2-27",
     "A2-12"
@@ -25574,7 +25607,7 @@
     {
      "id": "B1-30-Q09",
      "type": "transform",
-     "promptTr": "Altı çizili öğeyi başa al: 'dort'.",
+     "promptTr": "'dort' öğesini başa al.",
      "sourceDe": "Ich habe dort meine Frau kennengelernt.",
      "acceptedAnswers": [
       "Dort habe ich meine Frau kennengelernt."
@@ -25635,7 +25668,8 @@
      "sourceTr": "Bunu bilmiyorum.",
      "acceptedAnswers": [
       "Das weiß ich nicht.",
-      "Ich weiß das nicht."
+      "Ich weiß das nicht.",
+      "Ich weiß es nicht."
      ],
      "explanationTr": "Nesne 1. konumda.",
      "_denetim_kimligi": "B1-30-Q13",
@@ -26550,7 +26584,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A2-05",
     "B1-06"
@@ -27028,7 +27062,8 @@
      "promptTr": "Almancaya çevir.",
      "sourceTr": "Bugün güneşli ve rüzgârlı.",
      "acceptedAnswers": [
-      "Heute ist es sonnig und windig."
+      "Heute ist es sonnig und windig.",
+      "Es ist heute sonnig und windig."
      ],
      "explanationTr": "-ig.",
      "_denetim_kimligi": "B1-32-Q13",
@@ -27208,7 +27243,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "intro",
    "status": "draft",
-   "contentVersion": 2,
+   "contentVersion": 3,
    "prerequisiteIds": [
     "A2-01",
     "B1-06"
@@ -27675,7 +27710,8 @@
      "sourceTr": "Dikkat, kaynar su!",
      "acceptedAnswers": [
       "Vorsicht, kochendes Wasser!",
-      "Vorsicht, heißes Wasser!"
+      "Vorsicht, heißes Wasser!",
+      "Vorsicht, kochend heißes Wasser!"
      ],
      "explanationTr": "kochendes.",
      "_denetim_kimligi": "B1-33-Q13",
@@ -27924,7 +27960,7 @@
    "levelBasis": "satzheft_proposed",
    "learningStage": "systematic",
    "status": "draft",
-   "contentVersion": 3,
+   "contentVersion": 4,
    "prerequisiteIds": [
     "B1-12",
     "B1-11",
@@ -28414,7 +28450,8 @@
      "sourceDe": "Ich habe Zeit. Ich rufe dich an.",
      "acceptedAnswers": [
       "Wenn ich Zeit habe, rufe ich dich an.",
-      "Ich rufe dich an, wenn ich Zeit habe."
+      "Ich rufe dich an, wenn ich Zeit habe.",
+      "Wenn ich Zeit habe, dann rufe ich dich an."
      ],
      "explanationTr": "Yan cümle ile ana cümle arasında virgül.",
      "commaStrict": true,
@@ -28456,7 +28493,8 @@
      "promptTr": "Almancaya çevir.",
      "sourceTr": "Bugün alışverişe gitmeye hevesim yok.",
      "acceptedAnswers": [
-      "Ich habe keine Lust, heute einkaufen zu gehen."
+      "Ich habe keine Lust, heute einkaufen zu gehen.",
+      "Ich habe heute keine Lust, einkaufen zu gehen."
      ],
      "explanationTr": "İsme bağlı zu-mastar: virgül zorunlu.",
      "commaStrict": true,
@@ -31439,7 +31477,7 @@
    ]
   },
   {
-   "cumle": "Die Kollegen, denen ich vertraue, sind wenige.",
+   "cumle": "Es gibt nur wenige Kollegen, denen ich vertraue.",
    "adet": 2,
    "kimlikler": [
     "B1-10-EX04",
@@ -31778,14 +31816,6 @@
    "kimlikler": [
     "B1-16-ERR03:dogru",
     "KD:b1-konjunktiv2-EX03"
-   ]
-  },
-  {
-   "cumle": "Das würde toll sein.",
-   "adet": 2,
-   "kimlikler": [
-    "B1-16-ERR04:yanlis",
-    "B1-16-Q11"
    ]
   },
   {

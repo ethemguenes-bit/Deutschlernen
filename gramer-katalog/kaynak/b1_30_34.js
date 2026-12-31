@@ -1,5 +1,5 @@
 // B1-30 … B1-34
-L({ id: "B1-30", cv: 2, related: ["A2-27", "A2-12", "B1-31"], src: "Adverbien und Stellung der Satzglieder",
+L({ id: "B1-30", cv: 3, related: ["A2-27", "A2-12", "B1-31"], src: "Adverbien und Stellung der Satzglieder",
   sub: ["zarf türleri: zaman, yer, tarz, neden", "cümle zarfları: leider, vielleicht, zum Glück, wahrscheinlich", "1. konum (Vorfeld): vurgu ve bağlantı", "orta alanda sıra", "gern / lieber / am liebsten"],
   goals: ["Zarfları türlerine göre tanır ve orta alanda doğal sıraya koyar.", "Cümle zarflarını (leider, vielleicht, zum Glück) orta alanın başında ya da 1. konumda kullanır.", "Bir öğeyi vurgulamak veya önceki cümleye bağlamak için 1. konuma taşır; fiilin ikinci kaldığını korur."],
   rules: [
@@ -41,11 +41,11 @@ L({ id: "B1-30", cv: 2, related: ["A2-27", "A2-12", "B1-31"], src: "Adverbien un
     gap("Am ___ esse ich Döner.", "en çok", ["liebsten"], "am liebsten."),
     mc("Doğru olan hangisi?", ["Zum Glück hat niemand etwas gemerkt.", "Zum Glück niemand hat etwas gemerkt.", "Zum Glück niemand etwas gemerkt hat."], 0, "Fiil ikinci."),
     mc("Doğru olan hangisi?", ["Ich kann leider nicht kommen.", "Ich kann nicht leider kommen.", "Ich leider kann nicht kommen."], 0, "leider nicht'ten önce; fiil ikinci."),
-    tr("Altı çizili öğeyi başa al: 'dort'.", "Ich habe dort meine Frau kennengelernt.", ["Dort habe ich meine Frau kennengelernt."], "Fiil + özne."),
+    tr("'dort' öğesini başa al.", "Ich habe dort meine Frau kennengelernt.", ["Dort habe ich meine Frau kennengelernt."], "Fiil + özne."),
     tr("wahrscheinlich ekle.", "Ich gehe heute früher nach Hause.", ["Ich gehe heute wahrscheinlich früher nach Hause.", "Wahrscheinlich gehe ich heute früher nach Hause.", "Ich gehe wahrscheinlich heute früher nach Hause."], "Cümle zarfı."),
     fix("Leider ich kann nicht kommen.", ["Leider kann ich nicht kommen."], "kann ich."),
     fix("Ich trinke mehr gern Tee.", ["Ich trinke lieber Tee."], "lieber."),
-    tl("Bunu bilmiyorum.", ["Das weiß ich nicht.", "Ich weiß das nicht."], "Nesne 1. konumda.")
+    tl("Bunu bilmiyorum.", ["Das weiß ich nicht.", "Ich weiß das nicht.", "Ich weiß es nicht."], "Nesne 1. konumda.")
   ],
   prod: [
     ["writing", "Bir davete kibar bir ret yaz: leider, vielleicht, hoffentlich, zum Glück ve farklı 1. konumlar.", "Liebe Sabine, vielen Dank für die Einladung! Leider kann ich am Samstag nicht kommen, ich muss arbeiten. Vielleicht können wir uns nächste Woche treffen? Zum Glück habe ich am Mittwoch frei. Hoffentlich habt ihr eine schöne Party!", "Sevgili Sabine, davet için çok teşekkürler! Maalesef cumartesi gelemiyorum, çalışmam gerekiyor. Belki gelecek hafta buluşabiliriz? Neyse ki çarşamba boşum. Umarım güzel bir parti olur!", ["Cümle zarfları", "Fiil ikinci", "Kibar ton"]],
@@ -108,7 +108,7 @@ L({ id: "B1-31", cv: 2, related: ["A1-16", "B1-30", "A1-26"], src: "Negation",
   rev: [["recall", "Bilmiyordum.", "Ich habe es nicht gewusst."], ["recognition", "Bunu ben değil, kardeşim yaptı.", "Nicht ich habe das gemacht, sondern mein Bruder."], ["production", "Vaktin yok mu? – Var, vaktim var.", "Hast du keine Zeit? – Doch, ich habe Zeit."], ["contrast", "Kitabı okumadım. / Kitabı değil, makaleyi okudum.", "Ich habe das Buch nicht gelesen. / Ich habe nicht das Buch gelesen, sondern den Artikel."]]
 });
 
-L({ id: "B1-32", cv: 2, related: ["A2-05", "B1-06", "B1-33"], src: "Wortbildung",
+L({ id: "B1-32", cv: 3, related: ["A2-05", "B1-06", "B1-33"], src: "Wortbildung",
   sub: ["isim ekleri: -ung, -heit, -keit, -schaft (die)", "-er / -in: yapan kişi", "sıfat ekleri: -lich, -ig, -bar, -los", "ön ekler: un-, miss-", "birleşik isimler: cins son parçadan"],
   goals: ["Sık isim eklerini tanır ve cinslerini çıkarır (-ung, -heit, -keit, -schaft → die).", "Fiil ve isimlerden sıfat türetir (-lich, -ig, -bar, -los) ve un- ile olumsuz anlam verir.", "Birleşik isimlerde cinsin son parçadan geldiğini uygular (die Haustür)."],
   rules: [
@@ -154,7 +154,7 @@ L({ id: "B1-32", cv: 2, related: ["A2-05", "B1-06", "B1-33"], src: "Wortbildung"
     tr("İsimden isim yap (-schaft).", "der Freund", ["die Freundschaft", "Freundschaft"], "-schaft."),
     fix("Das ist inmöglich.", ["Das ist unmöglich."], "un-."),
     fix("Das Haustür ist offen.", ["Die Haustür ist offen."], "die."),
-    tl("Bugün güneşli ve rüzgârlı.", ["Heute ist es sonnig und windig."], "-ig.")
+    tl("Bugün güneşli ve rüzgârlı.", ["Heute ist es sonnig und windig.", "Es ist heute sonnig und windig."], "-ig.")
   ],
   prod: [
     ["writing", "Bir iş ilanı yaz: türetilmiş kelimelerle (Erfahrung, Zuverlässigkeit, freundlich, flexibel …).", "Wir suchen eine freundliche und zuverlässige Verkäuferin. Erfahrung im Verkauf ist wünschenswert. Wir bieten einen sicheren Arbeitsplatz, eine gute Bezahlung und kostenlose Weiterbildung. Pünktlichkeit und Teamfähigkeit sind uns wichtig.", "Güler yüzlü ve güvenilir bir satış elemanı arıyoruz. Satış deneyimi tercih sebebidir. Güvenli bir iş yeri, iyi maaş ve ücretsiz eğitim sunuyoruz. Dakiklik ve takım çalışması bizim için önemli.", ["En az altı türetilmiş kelime", "Cins doğru", "İlan dili"]],
@@ -163,7 +163,7 @@ L({ id: "B1-32", cv: 2, related: ["A2-05", "B1-06", "B1-33"], src: "Wortbildung"
   rev: [["recall", "Giriş ücretsiz.", "Der Eintritt ist kostenlos."], ["recognition", "Bu iyi bir çözüm değil.", "Das ist keine gute Lösung."], ["production", "Bu su içilebilir mi?", "Ist das Wasser trinkbar?"], ["contrast", "özgürlük / imkân", "die Freiheit / die Möglichkeit"]]
 });
 
-L({ id: "B1-33", cv: 2, related: ["A2-01", "B1-06", "B1-32"], src: "Partizipialattribute",
+L({ id: "B1-33", cv: 3, related: ["A2-01", "B1-06", "B1-32"], src: "Partizipialattribute",
   sub: ["Partizip I: mastar + d (weinend)", "Partizip II: gekocht, geöffnet", "sıfat gibi çekilir", "Partizip I = etken, süren; Partizip II = edilgen/bitmiş", "ilgi cümlesi karşılığı"],
   goals: ["Partizip I'i (mastar + -d) ve Partizip II'yi isim önünde sıfat olarak kullanır.", "Ortaç sıfatı sıfat çekimine göre çeker (das weinende Kind, ein gekochtes Ei).", "Partizip I'in süren/etken, Partizip II'nin bitmiş/edilgen anlamını ilgi cümlesiyle eşler."],
   rules: [
@@ -208,7 +208,7 @@ L({ id: "B1-33", cv: 2, related: ["A2-01", "B1-06", "B1-32"], src: "Partizipiala
     fix("Das weinend Kind sucht seine Mutter.", ["Das weinende Kind sucht seine Mutter."], "weinende."),
     fix("Die gestohlende Tasche wurde gefunden.", ["Die gestohlene Tasche wurde gefunden."], "gestohlene."),
     ord("Sıraya koy: Bu iyi maaşlı bir iş.", ["das", "ist", "ein", "gut", "bezahlter", "Job"], ["Das ist ein gut bezahlter Job."], "gut + Partizip II."),
-    tl("Dikkat, kaynar su!", ["Vorsicht, kochendes Wasser!", "Vorsicht, heißes Wasser!"], "kochendes.")
+    tl("Dikkat, kaynar su!", ["Vorsicht, kochendes Wasser!", "Vorsicht, heißes Wasser!", "Vorsicht, kochend heißes Wasser!"], "kochendes.")
   ],
   prod: [
     ["writing", "Bir kafede gördüklerini anlat: en az beş ortaç sıfat.", "Im Café sitzt eine lesende Frau am Fenster. Neben ihr steht ein dampfender Kaffee. Ein spielendes Kind lacht laut. Auf dem Tisch liegt eine geöffnete Zeitung, und an der Wand hängt ein gemaltes Bild.", "Kafede pencere kenarında kitap okuyan bir kadın oturuyor. Yanında buharı tüten bir kahve duruyor. Oynayan bir çocuk yüksek sesle gülüyor. Masada açık bir gazete var, duvarda da resmedilmiş bir tablo asılı.", ["Partizip I / II", "Sıfat çekimi", "Betimleme"]],
@@ -217,7 +217,7 @@ L({ id: "B1-33", cv: 2, related: ["A2-01", "B1-06", "B1-32"], src: "Partizipiala
   rev: [["recall", "Ağlayan çocuk annesini arıyor.", "Das weinende Kind sucht seine Mutter."], ["recognition", "Çalınan çanta bulundu.", "Die gestohlene Tasche wurde gefunden."], ["production", "Artan fiyatlar bir sorun.", "Steigende Preise sind ein Problem."], ["contrast", "kaynayan su / kaynatılmış su", "das kochende Wasser / das gekochte Wasser"]]
 });
 
-L({ id: "B1-34", cv: 3, related: ["B1-12", "B1-11", "B1-25"], src: "Zeichensetzung: Komma",
+L({ id: "B1-34", cv: 4, related: ["B1-12", "B1-11", "B1-25"], src: "Zeichensetzung: Komma",
   sub: ["yan cümle önce ve sonra virgül", "ilgi cümlesi iki yanda", "zu-mastarda virgül: genişletilmiş mastar öbeği, um / ohne / statt, tek sözcüklü mastar, çok parçalı yüklem", "und / oder önünde virgül yok (sayımda)", "doğrudan konuşma: „…“"],
   goals: ["Ana ve yan cümle arasına virgül koyar; ortadaki yan ve ilgi cümlesini iki virgülle ayırır.", "zu-mastarda virgülün zorunlu olduğu (genişletilmiş öbek, um/ohne/statt), isteğe bağlı olduğu (tek sözcüklü mastar) ve konmadığı (çok parçalı yüklem) durumları ayırır.", "Sayımda und/oder önüne virgül koymaz; doğrudan konuşmayı Almanca tırnak ve noktalama ile yazar."],
   rules: [
@@ -259,10 +259,10 @@ L({ id: "B1-34", cv: 3, related: ["B1-12", "B1-11", "B1-25"], src: "Zeichensetzu
     mc("Doğru noktalama hangisi?", ["Sie ist nicht reich, aber glücklich.", "Sie ist nicht reich aber glücklich.", "Sie ist nicht reich, aber, glücklich."], 0, "aber önünde virgül."),
     vk(fix("Ich glaube dass er kommt.", ["Ich glaube, dass er kommt."], "Virgül.")),
     vk(fix("Das Buch, das ich lese ist spannend.", ["Das Buch, das ich lese, ist spannend."], "İkinci virgül.")),
-    vk(tr("wenn ile birleştir ve virgülü koy.", "Ich habe Zeit. Ich rufe dich an.", ["Wenn ich Zeit habe, rufe ich dich an.", "Ich rufe dich an, wenn ich Zeit habe."], "Yan cümle ile ana cümle arasında virgül.")),
+    vk(tr("wenn ile birleştir ve virgülü koy.", "Ich habe Zeit. Ich rufe dich an.", ["Wenn ich Zeit habe, rufe ich dich an.", "Ich rufe dich an, wenn ich Zeit habe.", "Wenn ich Zeit habe, dann rufe ich dich an."], "Yan cümle ile ana cümle arasında virgül.")),
     vk(fix("Ich kaufe Brot, Käse, und Milch.", ["Ich kaufe Brot, Käse und Milch."], "und önünde virgül yok.")),
     vk(fix("Er ging ohne sich zu verabschieden.", ["Er ging, ohne sich zu verabschieden."], "ohne … zu: virgül.")),
-    vk(tl("Bugün alışverişe gitmeye hevesim yok.", ["Ich habe keine Lust, heute einkaufen zu gehen."], "İsme bağlı zu-mastar: virgül zorunlu.")),
+    vk(tl("Bugün alışverişe gitmeye hevesim yok.", ["Ich habe keine Lust, heute einkaufen zu gehen.", "Ich habe heute keine Lust, einkaufen zu gehen."], "İsme bağlı zu-mastar: virgül zorunlu.")),
     ord("Sıraya koy: Vakti olup olmadığını bilmiyorum.", ["ob", "er", "Zeit", "hat"], ["Ich weiß nicht, ob er Zeit hat."], "ob önünde virgül; fiil sonda.", "Ich weiß nicht, ")
   ],
   prod: [

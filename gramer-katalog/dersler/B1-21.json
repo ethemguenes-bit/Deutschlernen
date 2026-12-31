@@ -9,7 +9,7 @@
   "levelBasis": "satzheft_proposed",
   "learningStage": "systematic",
   "status": "draft",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "prerequisiteIds": [
     "B1-01",
     "A2-23"
@@ -238,7 +238,7 @@
       "type": "gap_fill",
       "promptTr": "Boşluğu doldur.",
       "stemDe": "Weißt du, ___ der Kurs beginnt?",
-      "hintTr": "soru",
+      "hintTr": "ne zaman",
       "acceptedAnswers": [
         "wann"
       ],
@@ -337,7 +337,9 @@
       "sourceDe": "Es schneite im Winter (immer). Wir bauten einen Schneemann.",
       "acceptedAnswers": [
         "Wenn es im Winter schneite, bauten wir einen Schneemann.",
-        "Immer wenn es im Winter schneite, bauten wir einen Schneemann."
+        "Immer wenn es im Winter schneite, bauten wir einen Schneemann.",
+        "Wir bauten einen Schneemann, wenn es im Winter schneite.",
+        "Wir bauten immer einen Schneemann, wenn es im Winter schneite."
       ],
       "explanationTr": "Tekrar: wenn."
     },
@@ -368,7 +370,9 @@
       "sourceTr": "Telefon çaldığında duştaydım.",
       "acceptedAnswers": [
         "Als das Telefon klingelte, war ich unter der Dusche.",
-        "Als das Telefon geklingelt hat, war ich unter der Dusche."
+        "Als das Telefon geklingelt hat, war ich unter der Dusche.",
+        "Ich war unter der Dusche, als das Telefon klingelte.",
+        "Als das Telefon klingelte, stand ich unter der Dusche."
       ],
       "explanationTr": "als."
     }
