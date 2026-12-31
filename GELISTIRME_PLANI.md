@@ -308,3 +308,9 @@ for f in tests/*.test.js; do node "$f" > /tmp/t.log 2>&1 && tail -1 /tmp/t.log |
 - Sorular bu uygulama için yapay zekâ yardımıyla yazıldı (uygulamada da yazıyor). Soru Bankası, A1 Tekrarı ve A1–A2 dersleriyle aynı olan cümleler değiştirildi.
 - `a1tekrar.js` iki seti birden gösterir; A1 soruları ve kayıtları değişmedi, iki setin puanı, yanlışları ve karışık testi ayrıdır.
 - Öğretmen ya da dil uzmanı incelemesi yapılmadı.
+
+## v171 — A2 Tekrarı, 2. parça
+
+- 10 konu ve 200 soru daha (toplam 20 konu, 400 soru): sıfatlar ve karşılaştırma (4 konu), dönüşlü fiiller, weil, dass, wenn, dolaylı sorular, deshalb/trotzdem/dann/sonst.
+- Soru Bankası, A1 Tekrarı ve A1–A2 dersleriyle aynı olan tam cümleler değiştirildi; "alt → älter" gibi tek sözcüklük biçim soruları ortak kalabilir.
+- Öğretmen ya da dil uzmanı incelemesi yapılmadı.
