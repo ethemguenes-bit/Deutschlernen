@@ -1,0 +1,434 @@
+== ar-wareneingang B1 arbeit [logistik]
+Im Wareneingang | Mal kabulde | Teslimattaki eksik ve hasarı bildirmek | Bir kamyon mal getirdi. Kontrol ediyorsun, bir şeyler tutmuyor. | Kamyon şoförü | Depo çalışanı
+P Zwölf Paletten, bitte hier unterschreiben. | On iki palet, lütfen burayı imzalayın.
+* Einen Moment, ich muss die Ware erst _prüfen_. | Bir dakika, önce malı kontrol etmem gerek. | Erst prüfe ich die Ware, einen Moment bitte.
+> Önce paletleri sayman gerektiğini söyle (zählen). = Einen Moment, ich muss die Paletten erst zählen. = Erst zähle ich die Paletten, einen Moment bitte.
+w prüfen=kontrol etmek; die Ware=mal
+P Muss das sein? Ich habe noch drei Kunden. | Şart mı? Daha üç müşterim var.
+* Ohne Kontrolle darf ich den _Lieferschein_ nicht unterschreiben. | Kontrol etmeden irsaliyeyi imzalayamam. | Leider ja, ohne Kontrolle unterschreibe ich keinen Lieferschein.
+> Kontrolsüz paletleri almaya iznin olmadığını söyle (annehmen). = Ohne Kontrolle darf ich die Paletten nicht annehmen. = Leider ja, ohne Kontrolle nehme ich keine Paletten an.
+w der Lieferschein=irsaliye; unterschreiben=imzalamak
+/ Kuralı açıkla | Hızlandırmayı öner | Wenn Sie mir helfen, sind wir in fünf Minuten fertig. | Bana yardım ederseniz beş dakikada bitiririz. | Helfen Sie mir kurz, dann geht es schneller.
+/P Na gut, ich lese vor, und Sie zählen. | Peki, ben okuyayım, siz sayın.
+/S Einverstanden, fangen wir hinten an. | Anlaştık, arkadan başlayalım. | Gut, wir beginnen hinten.
+/> 2
+P Und, stimmt alles? | Ee, her şey tamam mı?
+* Nein, es _fehlen_ zwei Paletten, und ein Karton ist beschädigt. | Hayır, iki palet eksik ve bir koli hasarlı. | Leider nicht. Zwei Paletten fehlen, und ein Karton ist kaputt.
+> Üç koli eksik, bir palet ıslak, de (nass). = Nein, es fehlen drei Kartons, und eine Palette ist nass. = Leider nicht. Drei Kartons fehlen, und eine Palette ist nass.
+w fehlen=eksik olmak; beschädigt=hasarlı
+P Das war beim Laden noch nicht so! | Yüklerken böyle değildi!
+* Das glaube ich Ihnen, aber ich muss es _notieren_. | Size inanıyorum, ama bunu not etmem gerek. | Mag sein, trotzdem muss ich das notieren.
+> Size inanıyorum ama fotoğraf çekmem gerek, de. = Das glaube ich Ihnen, aber ich muss ein Foto machen. = Mag sein, trotzdem muss ich ein Foto machen.
+w notieren=not etmek; glauben=inanmak
+P Schreiben Sie das bitte auf beide Exemplare. | Lütfen bunu iki nüshaya da yazın.
+* Gern, und Sie _bestätigen_ es mit Ihrer Unterschrift. | Tabii, siz de imzanızla onaylayın. | Mache ich. Bitte bestätigen Sie es mit Ihrer Unterschrift.
+> Tarih ve saatle onaylamasını iste. = Gern, und Sie bestätigen es mit Datum und Uhrzeit. = Mache ich. Bitte bestätigen Sie es mit Datum und Uhrzeit.
+w bestätigen=onaylamak; die Unterschrift=imza
+P So, erledigt. Dann bis nächste Woche. | Tamam, oldu. Haftaya görüşürüz.
+! Wohin soll ich die leeren Paletten stellen? | Boş paletleri nereye koyayım? | Links neben das Tor, bitte. / Die können Sie gleich wieder mitnehmen.
+F Aldığın bozuk ya da eksik bir ürünü ve ne yaptığını anlat.
+I A warehouse loading dock with pallets, one dented cardboard box, a worker with a clipboard and a truck driver waiting.
+
+== ar-kommissionieren A2 arbeit [logistik]
+Den Auftrag fertig machen | Siparişi hazırlamak | Sipariş toplarken eksik ürünü bildirmek | Depoda sipariş topluyorsun. Bir ürün rafta yok. | Vardiya amiri | Depo çalışanı
+S Chef, im Fach sieben ist nichts mehr. | Şef, yedinci gözde hiçbir şey kalmamış. | Chef, das Fach sieben ist leer.
+P Welcher Artikel ist das? | Hangi ürün o?
+* Die blauen Handschuhe, _Größe_ L. | Mavi eldivenler, L beden. | Das sind die blauen Handschuhe in Größe L.
+> Siyah tişörtler, M beden, de (das T-Shirt). = Die schwarzen T-Shirts, Größe M. = Das sind die schwarzen T-Shirts in Größe M.
+w der Handschuh=eldiven; das Fach=göz, bölme
+P Wie viele brauchst du? | Kaç tane lazım?
+* Ich brauche noch _zwanzig_ Paar. | Yirmi çift daha lazım. | Mir fehlen noch zwanzig Paar.
+> On koli daha gerektiğini söyle. = Ich brauche noch zehn Kartons. = Mir fehlen noch zehn Kartons.
+w das Paar=çift; noch=daha
+P Im System stehen noch fünfzig. | Sistemde hâlâ elli tane görünüyor.
+* _Vielleicht_ liegen sie im falschen Regal. | Belki yanlış raftadırlar. | Dann sind sie vielleicht im falschen Regal.
+> Belki diğer holdeler, de. = Vielleicht liegen sie in der anderen Halle. = Dann sind sie vielleicht in der anderen Halle.
+w vielleicht=belki; falsch=yanlış
+/ Yanlış raf olabilir de | Aramaya vaktin olmadığını söyle | Der Lkw fährt aber in zehn Minuten ab! | Ama kamyon on dakika sonra kalkıyor! | Aber in zehn Minuten fährt der Lkw!
+/P Dann schick den Rest morgen nach. | O zaman kalanını yarın gönder.
+/S Gut, ich schreibe es auf den Zettel. | Tamam, kâğıda yazıyorum. | Okay, ich notiere es.
+/> 2
+P Gute Idee. Schau mal in Reihe neun. | İyi fikir. Dokuzuncu sıraya bir bak.
+* Da sind sie ja! Soll ich sie gleich _umräumen_? | İşte oradalar! Hemen yerlerine taşıyayım mı? | Gefunden! Soll ich sie gleich ins richtige Fach legen?
+> Onları hemen sayayım mı, diye sor. = Da sind sie ja! Soll ich sie gleich zählen? = Gefunden! Soll ich sie gleich zählen?
+w umräumen=yerini değiştirmek; gleich=hemen
+P Nein, mach zuerst deinen Auftrag fertig. | Hayır, önce siparişini bitir.
+* Okay, der ist in fünf _Minuten_ verpackt. | Tamam, beş dakikaya paketlenmiş olur. | Gut, in fünf Minuten ist alles verpackt.
+> Yarım saate hazır olacağını söyle. = Okay, der ist in einer halben Stunde fertig. = Gut, in einer halben Stunde ist alles fertig.
+w verpackt=paketlenmiş; der Auftrag=sipariş
+! Ist dein Scanner geladen? | Tarayıcın şarjlı mı? | Ja, er ist noch fast voll. / Nein, ich brauche einen neuen Akku.
+F Bir eşyayı ararken nasıl bulduğunu anlat.
+I A warehouse aisle with labeled bins, one empty, a worker holding a barcode scanner next to a cart with boxes.
+
+== ar-stapler B1 arbeit [logistik]
+Eingeparkt im Lager | Depoda yol kapalı | Kuralı hatırlatıp kibarca uyarmak | Bir meslektaşın forklifti acil çıkışın önüne park etmiş. | Meslektaş | Sen
+S Tarek, kannst du mal kurz kommen? | Tarek, bir dakika gelebilir misin? | Tarek, hast du mal eine Minute?
+P Was ist los? Ich muss gleich weiter. | Ne oldu? Hemen devam etmem lazım.
+* Dein Stapler steht direkt vor dem _Notausgang_. | Forkliftin tam acil çıkışın önünde duruyor. | Du hast den Stapler direkt vor dem Notausgang geparkt.
+> Paletin yangın söndürücünün önünde durduğunu söyle (der Feuerlöscher). = Deine Palette steht direkt vor dem Feuerlöscher. = Du hast die Palette direkt vor den Feuerlöscher gestellt.
+w der Notausgang=acil çıkış; direkt=tam, doğrudan
+P Ach, das ist doch nur für zwei Minuten. | Aman, alt tarafı iki dakika.
+* In zwei Minuten kann aber viel _passieren_. | Ama iki dakikada çok şey olabilir. | Auch in zwei Minuten kann etwas passieren.
+> Bir saniyede çok şey olabilir, de (die Sekunde). = In einer Sekunde kann aber viel passieren. = Auch in einer Sekunde kann etwas passieren.
+w passieren=olmak, meydana gelmek; viel=çok
+/ Tehlikeyi anlat | Geçen kazayı hatırlat | Denk an den Unfall im letzten Winter! | Geçen kışki kazayı düşün! | Erinnerst du dich an den Unfall im Winter?
+/P Ja, das war schlimm. Du hast ja recht. | Evet, kötüydü. Haklısın tabii.
+/S Stell ihn bitte einfach neben die Ladestation. | Lütfen onu şarj istasyonunun yanına koyuver. | Dann stell ihn bitte neben die Ladestation.
+/> 2
+P Na gut. Und wo soll ich ihn hinstellen? | Peki. Nereye koyayım o zaman?
+* Neben der Ladestation ist noch _Platz_. | Şarj istasyonunun yanında hâlâ yer var. | Da drüben an der Ladestation ist noch Platz.
+> Duvarın önünde yer olduğunu söyle. = Vor der Wand ist noch Platz. = Da drüben vor der Wand ist noch Platz.
+w der Platz=yer; neben=yanında
+P Gerade wollte ich dort sowieso hin. | Zaten ben de oraya gidecektim.
+* Umso _besser_, dann lädt er auch gleich. | Daha iyi ya, hemen şarj da olur. | Perfekt, dann kann er auch gleich laden.
+> Daha iyi ya, o zaman herkesin yeri olur, de. = Umso besser, dann haben alle Platz. = Perfekt, dann haben auch alle genug Platz.
+w umso besser=daha iyi ya; laden=şarj olmak
+P Sagst du es dem Chef? | Şefe söyleyecek misin?
+* Nein, aber pass _bitte_ nächstes Mal besser auf. | Hayır, ama lütfen bir dahakine daha dikkatli ol. | Nein, aber beim nächsten Mal passt du bitte besser auf.
+> Hayır, ama lütfen hep kaskını tak, de. = Nein, aber trag bitte immer deinen Helm. = Nein, aber setz bitte immer deinen Helm auf.
+w aufpassen=dikkat etmek; nächstes Mal=bir dahaki sefere
+! Darf ich auch rückwärts durch die Halle fahren? | Holde geri geri de gidebilir miyim? | Ja, wenn die Ladung zu hoch ist. / Ja, aber langsam und mit Blick nach hinten.
+F Birini nazikçe uyarman gereken bir durumu anlat.
+I A forklift parked in front of a green emergency exit door, a colleague pointing toward a charging station.
+
+== ar-zusteller-kunde A2 arbeit [paket]
+Der Kunde ist nicht zu Hause | Müşteri evde yok | Telefonda teslimat çözümü bulmak | Paketi getirdin ama kapı açılmıyor. Müşteriyi arıyorsun. | Müşteri | Kurye
+S Guten Tag, hier ist Ihr Paketbote. | İyi günler, ben kuryeniz. | Hallo, ich bin Ihr Paketbote.
+P Oh, ich bin gerade bei der Arbeit. | Ah, şu an işteyim.
+* Kann ich das Paket beim _Nachbarn_ abgeben? | Paketi komşuya bırakabilir miyim? | Darf ich das Paket bei einem Nachbarn abgeben?
+> Paketi garaja koyup koyamayacağını sor (in die Garage stellen). = Kann ich das Paket in die Garage stellen? = Darf ich das Paket in die Garage stellen?
+w abgeben=bırakmak, teslim etmek; der Nachbar=komşu
+/ Komşuyu öner | Yarın tekrar gelmeyi öner | Soll ich morgen noch einmal kommen? | Yarın bir daha geleyim mi? | Ich könnte auch morgen wiederkommen.
+/P Morgen bin ich ab drei Uhr da. | Yarın üçten sonra evdeyim.
+/S Gut, dann komme ich nach drei. | Tamam, üçten sonra gelirim. | Alles klar, morgen nach drei.
+/> 4
+P Ja, versuchen Sie es bei Frau Lang. | Evet, Bayan Lang'ı deneyin.
+* In welchem _Stock_ wohnt sie? | Kaçıncı katta oturuyor? | Wo wohnt sie denn genau?
+> Kaç numarada oturduğunu sor (die Hausnummer). = In welcher Hausnummer wohnt sie? = Welche Hausnummer hat sie?
+w der Stock=kat; wohnen=oturmak
+P Im Erdgeschoss, gleich rechts. | Zemin katta, hemen sağda.
+* Gut, ich lege Ihnen eine _Karte_ in den Briefkasten. | Tamam, posta kutunuza bir kart bırakıyorum. | Alles klar, Sie finden eine Karte im Briefkasten.
+> Ona bir mesaj yazacağını söyle. = Gut, ich schreibe Ihnen eine Nachricht. = Alles klar, Sie bekommen eine Nachricht.
+w der Briefkasten=posta kutusu; die Karte=kart
+P Danke! Ist es ein großes Paket? | Teşekkürler! Büyük bir paket mi?
+* Nicht groß, aber ziemlich _schwer_. | Büyük değil, ama epey ağır. | Nein, aber es ist ziemlich schwer.
+> Küçük değil, ama çok hafif, de (leicht). = Nicht klein, aber sehr leicht. = Ja, aber es ist sehr leicht.
+w ziemlich=epey; schwer=ağır
+P Das ist mein neuer Kaffeeautomat! | O benim yeni kahve makinem!
+* Dann viel _Spaß_ damit! | O zaman güle güle kullanın! | Na dann, viel Spaß mit dem Kaffee!
+> Afiyet olsun, de. = Dann guten Appetit! = Na dann, guten Appetit!
+w der Spaß=eğlence, keyif; damit=onunla
+! Kann ich das Paket auch selbst abholen? | Paketi kendim de alabilir miyim? | Ja, ab morgen in der Filiale. / Nein, leider nur hier.
+F Evde yokken gelen bir paketi ve sonra ne olduğunu anlat.
+I A courier at a closed door talking on the phone with a parcel under the arm, a mailbox and a notification card.
+
+== ar-sanitaeter-team B1 arbeit [pflege]
+Im Rettungswagen | Ambulansta | Ekipte görev paylaşmak | Acil çağrı geldi. Ekip arkadaşınla yola çıkıyorsunuz. | Ekip arkadaşı | Sağlık görevlisi
+P Wir haben einen Einsatz: Sturz in der Wohnung. | Görevimiz var: evde düşme.
+* Wie _alt_ ist der Patient? | Hasta kaç yaşında? | Weißt du, wie alt der Patient ist?
+> Hastanın bilincinin açık olup olmadığını sor (ansprechbar). = Ist der Patient ansprechbar? = Weißt du, ob der Patient ansprechbar ist?
+w der Einsatz=görev, çağrı; der Patient=hasta
+P Achtzig, er hat Schmerzen in der Hüfte. | Seksen, kalçasında ağrı var.
+* Dann nehmen wir gleich die _Trage_ mit. | O zaman sedyeyi hemen yanımıza alıyoruz. | In dem Fall nehmen wir die Trage sofort mit.
+> O zaman oksijeni de alıyoruz, de (der Sauerstoff). = Dann nehmen wir auch den Sauerstoff mit. = In dem Fall nehmen wir auch den Sauerstoff mit.
+w die Trage=sedye; mitnehmen=yanına almak
+P Gut. Wer spricht mit ihm? | İyi. Onunla kim konuşacak?
+* Ich spreche mit ihm, und du misst den _Blutdruck_. | Ben konuşurum, sen tansiyonu ölçersin. | Das mache ich. Misst du bitte den Blutdruck?
+> Sen kızıyla konuşursun, o ilaçları sorar, de (nach den Medikamenten fragen). = Ich spreche mit der Tochter, und du fragst nach den Medikamenten. = Ich rede mit der Tochter. Fragst du bitte nach den Medikamenten?
+w der Blutdruck=tansiyon; messen=ölçmek
+/ Görevi paylaş | Acil hekimi çağırmayı öner | Sollen wir vorsorglich den Notarzt rufen? | Önlem olarak acil hekimini çağıralım mı? | Brauchen wir vielleicht einen Notarzt dazu?
+/P Erst sehen wir ihn uns an. | Önce bir bakalım.
+/S Gut, aber dann entscheiden wir schnell. | Tamam, ama o zaman çabuk karar verelim. | Okay, dann entscheiden wir vor Ort.
+/> 2
+P Alles klar. Hast du die Adresse im Navi? | Tamam. Adresi navigasyona girdin mi?
+* Ja, _sechs_ Minuten, aber die Straße ist gesperrt. | Evet, altı dakika, ama cadde kapalı. | Ja, es sind sechs Minuten, nur ist die Straße gesperrt.
+> On dakika, ama trafik var, de (der Stau). = Ja, zehn Minuten, aber es gibt Stau. = Ja, es sind zehn Minuten, nur gibt es Stau.
+w gesperrt=kapalı; die Straße=cadde
+P Dann fahre ich über den Ring. | O zaman çevre yolundan giderim.
+* Gut, ich sage der _Leitstelle_ Bescheid. | Tamam, merkeze haber veriyorum. | Dann informiere ich die Leitstelle.
+> Hastaneye haber vereceğini söyle. = Gut, ich sage dem Krankenhaus Bescheid. = Dann informiere ich das Krankenhaus.
+w die Leitstelle=komuta merkezi; Bescheid sagen=haber vermek
+! Ist jemand beim Patienten? | Hastanın yanında biri var mı? | Ja, seine Tochter ist da. / Nein, er ist allein und hat selbst angerufen.
+F Birine acil yardım gerektiği bir durumu anlat.
+I An ambulance interior with two paramedics planning, a stretcher, a blood pressure monitor and a city map on a screen.
+
+== ar-altenpflege-morgen A2 arbeit [pflege]
+Morgens beim Bewohner | Sabah bakım evinde | Yaşlı birine bakım verirken konuşmak | Bakım evinde çalışıyorsun ve Bay Hoffmann'ı uyandırıyorsun. | Sakin | Bakıcı
+S Guten Morgen, Herr Hoffmann, haben Sie gut geschlafen? | Günaydın Bay Hoffmann, iyi uyudunuz mu? | Guten Morgen, Herr Hoffmann! Wie haben Sie geschlafen?
+P Ach, ich war oft wach. | Ah, sık sık uyanıktım.
+* Das tut mir leid. Haben Sie _Schmerzen_? | Üzüldüm. Ağrınız var mı? | Oh, das tut mir leid. Tut Ihnen etwas weh?
+> Üşüyüp üşümediğini sor. = Das tut mir leid. Ist Ihnen kalt? = Oh, das tut mir leid. Frieren Sie?
+w die Schmerzen=ağrı; leidtun=üzmek
+P Nein, es war nur so laut. | Hayır, yalnızca çok gürültülüydü.
+* Ich mache jetzt die _Vorhänge_ auf, ja? | Şimdi perdeleri açıyorum, olur mu? | Darf ich die Vorhänge aufmachen?
+> Pencereyi açacağını söyle. = Ich mache jetzt das Fenster auf, ja? = Darf ich das Fenster aufmachen?
+w der Vorhang=perde; aufmachen=açmak
+/ Perdeyi aç | Biraz daha uyumasını öner | Möchten Sie noch eine halbe Stunde liegen bleiben? | Yarım saat daha yatmak ister misiniz? | Wollen Sie noch ein bisschen schlafen?
+/P Oh ja, das wäre schön. | Ah evet, güzel olur.
+/S Gut, dann komme ich um acht wieder. | Tamam, o zaman sekizde yine gelirim. | Dann bis acht Uhr, Herr Hoffmann.
+/P Aber vergessen Sie mich nicht! | Ama beni unutmayın!
+/S Bestimmt nicht, ich bringe auch den Kaffee mit. | Kesinlikle unutmam, kahveyi de getiririm. | Niemals, versprochen!
+P Ja, heute scheint ja die Sonne! | Evet, bugün güneş var!
+* Was möchten Sie heute _anziehen_? | Bugün ne giymek istersiniz? | Welche Kleidung möchten Sie heute tragen?
+> Kahvaltıda ne yemek istediğini sor. = Was möchten Sie heute frühstücken? = Was möchten Sie zum Frühstück essen?
+w anziehen=giymek; heute=bugün
+P Das blaue Hemd, mein Sohn kommt zu Besuch. | Mavi gömleği, oğlum ziyarete geliyor.
+* Wie schön! Können Sie _allein_ aufstehen? | Ne güzel! Tek başınıza kalkabilir misiniz? | Das freut mich! Schaffen Sie das Aufstehen allein?
+> Yürüteçle gidip gidemeyeceğini sor (der Rollator). = Wie schön! Können Sie mit dem Rollator gehen? = Das freut mich! Schaffen Sie es mit dem Rollator?
+w aufstehen=kalkmak; allein=tek başına
+P Mit Ihrer Hand geht es besser. | Elinizi tutunca daha kolay.
+* Gern, wir machen das ganz _langsam_. | Tabii, çok yavaş yapalım. | Natürlich, wir haben Zeit, ganz langsam.
+> Bunu birlikte yapalım, de. = Gern, wir machen das zusammen. = Natürlich, wir machen das zusammen.
+w langsam=yavaş; ganz=çok, tamamen
+! Welcher Tag ist heute eigentlich? | Bugün günlerden ne? | Heute ist Mittwoch. / Sonntag, und es gibt Kuchen!
+F Yaşlı bir yakınını ya da tanıdığını anlat: nasıl biri, ne sever?
+I A caregiver opening yellow curtains in a cozy nursing home room, an elderly man sitting on the bed, a blue shirt on a chair.
+
+== ar-verkauf-beratung B1 arbeit [handel]
+Kunden beraten | Müşteriye danışmanlık | Ürünleri karşılaştırıp öneri vermek | Elektronik mağazasında satış danışmanısın. Müşteri elektrikli süpürge arıyor. | Müşteri | Satış danışmanı
+P Entschuldigung, ich suche einen Staubsauger. | Affedersiniz, elektrikli süpürge arıyorum.
+* Gern. Haben Sie _Teppiche_ oder eher glatte Böden? | Tabii. Halınız mı var, daha çok düz zemin mi? | Was haben Sie zu Hause, Teppiche oder glatte Böden?
+> Büyük mü küçük mü bir evi olduğunu sor. = Gern. Haben Sie eine große oder eine kleine Wohnung? = Wie groß ist denn Ihre Wohnung?
+w der Teppich=halı; der Boden=zemin
+P Beides, und einen Hund habe ich auch. | İkisi de, bir de köpeğim var.
+* Dann _empfehle_ ich Ihnen dieses Modell, es ist besonders stark. | O zaman size bu modeli öneririm, özellikle güçlü. | In dem Fall würde ich Ihnen dieses Modell empfehlen, es ist sehr stark.
+> Bu cihazı önerdiğini, özellikle sessiz olduğunu söyle (das Gerät, leise). = Dann empfehle ich Ihnen dieses Gerät, es ist besonders leise. = Ich würde Ihnen dieses Gerät empfehlen, es ist sehr leise.
+w empfehlen=önermek; besonders=özellikle
+/ Model öner | Bütçesini sor | Wie viel möchten Sie denn ungefähr ausgeben? | Aşağı yukarı ne kadar harcamak istersiniz? | An welchen Preis haben Sie gedacht?
+/P Nicht mehr als hundertfünfzig Euro. | Yüz elli avrodan fazla değil.
+/S Da habe ich genau das Richtige für Sie. | Size tam uygun olanı var. | Dann passt dieses Modell hier gut.
+/> 0
+P Ist er nicht sehr laut? | Çok gürültülü değil mi?
+* Im _Gegenteil_, er ist leiser als die meisten anderen. | Aksine, çoğundan daha sessiz. | Nein, im Gegenteil, er ist sogar sehr leise.
+> Aksine, ötekilerden daha hafif, de. = Im Gegenteil, er ist leichter als die meisten anderen. = Nein, im Gegenteil, er ist sogar sehr leicht.
+w im Gegenteil=aksine; leise=sessiz
+P Und was passiert, wenn er kaputtgeht? | Bozulursa ne olur?
+* Sie haben zwei Jahre _Garantie_ und können ihn bei uns abgeben. | İki yıl garantiniz var, bize getirebilirsiniz. | Die Garantie gilt zwei Jahre, Sie bringen ihn einfach zu uns.
+> Üç yıl garanti, tamir ücretsiz, de (die Reparatur). = Sie haben drei Jahre Garantie, und die Reparatur ist kostenlos. = Die Garantie gilt drei Jahre, und die Reparatur kostet nichts.
+w die Garantie=garanti; abgeben=teslim etmek
+P Ich muss noch kurz darüber nachdenken. | Biraz düşünmem gerek.
+* Lassen Sie sich _Zeit_, ich bin hier vorne. | Acele etmeyin, ben şu öndeyim. | Kein Problem, ich bin da vorne, wenn Sie Fragen haben.
+> Sakince deneyin, ben yan reyondayım, de (ausprobieren, nebenan). = Probieren Sie ihn in Ruhe aus, ich bin nebenan. = Sie können ihn gern ausprobieren, ich bin nebenan.
+w sich Zeit lassen=acele etmemek; vorne=önde
+! Haben Sie den auch in Rot? | Bunun kırmızısı da var mı? | Leider nur in Schwarz und Grau. / Ja, den kann ich bestellen.
+F Aldığın bir aleti birine öner: neden iyi, kime uygun?
+I An electronics store aisle with three colorful vacuum cleaners, a shop assistant explaining, a customer with a small dog.
+
+== ar-restaurant-bestellung A2 arbeit [gastro]
+Gäste bedienen | Masaya servis | Sipariş alıp öneride bulunmak | Restoranda garsonsun. Masaya yeni müşteri oturdu. | Müşteri | Garson
+S Guten Abend! Haben Sie schon gewählt? | İyi akşamlar! Seçtiniz mi? | Guten Abend, möchten Sie schon bestellen?
+P Noch nicht. Was empfehlen Sie? | Henüz değil. Ne önerirsiniz?
+* Der _Fisch_ ist heute ganz frisch. | Balık bugün çok taze. | Ich empfehle den Fisch, er ist ganz frisch.
+> Çorbanın bugün çok güzel olduğunu söyle. = Die Suppe ist heute sehr gut. = Ich empfehle die Suppe, sie ist sehr gut.
+w der Fisch=balık; frisch=taze
+P Ist da Knoblauch drin? | İçinde sarımsak var mı?
+* Da _frage_ ich schnell in der Küche nach. | Mutfağa hemen sorayım. | Einen Moment, ich frage in der Küche.
+> Şefe soracağını söyle (der Koch). = Da frage ich schnell den Koch. = Einen Moment, ich frage den Koch.
+w nachfragen=sorup öğrenmek; die Küche=mutfak
+/ Mutfağa sor | Alternatif öner | Ja, aber die Pasta ist ohne Knoblauch. | Evet, ama makarna sarımsaksız. | Ja, leider. Die Nudeln sind aber ohne Knoblauch.
+/P Gut, dann nehme ich die Pasta. | Peki, o zaman makarnayı alayım.
+/S Gern. Und was möchten Sie trinken? | Tabii. Ne içmek istersiniz? | Sehr gern. Möchten Sie auch etwas trinken?
+/P Ein Wasser ohne Kohlensäure, bitte. | Bir gazsız su lütfen.
+/> 4
+P Danke, das ist sehr nett. | Teşekkürler, çok naziksiniz.
+* Nein, da ist kein _Knoblauch_ drin. | Hayır, içinde sarımsak yok. | Der Koch sagt, es ist kein Knoblauch drin.
+> İçinde süt olmadığını söyle. = Nein, da ist keine Milch drin. = Der Koch sagt, es ist keine Milch drin.
+w der Knoblauch=sarımsak; drin=içinde
+P Dann nehme ich den Fisch und ein Wasser. | O zaman balık ve bir su alayım.
+* Möchten Sie dazu _Kartoffeln_ oder Reis? | Yanına patates mi pilav mı istersiniz? | Mit Kartoffeln oder mit Reis?
+> Yanına salata mı sebze mi istediğini sor. = Möchten Sie dazu Salat oder Gemüse? = Mit Salat oder mit Gemüse?
+w die Kartoffel=patates; dazu=yanına
+P Kartoffeln, bitte. | Patates lütfen.
+* Sehr gern. Das _dauert_ etwa zwanzig Minuten. | Memnuniyetle. Yaklaşık yirmi dakika sürer. | Gern, in ungefähr zwanzig Minuten ist es fertig.
+> Yaklaşık on dakika sürer, de. = Sehr gern. Das dauert etwa zehn Minuten. = Gern, in ungefähr zehn Minuten ist es fertig.
+w dauern=sürmek; etwa=yaklaşık
+! Können wir später getrennt bezahlen? | Sonra ayrı ayrı ödeyebilir miyiz? | Ja, natürlich, kein Problem. / Gern, sagen Sie mir einfach Bescheid.
+F Bir restoran müşterisine üç yemek öner.
+I A cozy restaurant table with a fresh fish dish, potatoes, a glass of water and a waiter writing an order.
+
+== ar-beschwerde-gast B1 arbeit [gastro]
+Ein unzufriedener Gast | Memnun kalmayan müşteri | Şikâyeti ciddiye alıp çözüm sunmak | Restoranda garsonsun. Müşteri yemeğinden memnun değil. | Müşteri | Garson
+P Entschuldigung, das Steak ist ja ganz kalt! | Affedersiniz, bu biftek buz gibi!
+* Oh, das tut mir wirklich _leid_, ich nehme es sofort zurück. | Ah, gerçekten üzgünüm, hemen geri alıyorum. | Das tut mir sehr leid, ich bringe es gleich zurück in die Küche.
+> Çok üzgün olduğunu, hemen yeni bir tane getireceğini söyle. = Oh, das tut mir wirklich leid, ich bringe sofort ein neues. = Das tut mir sehr leid, Sie bekommen gleich ein neues.
+w zurücknehmen=geri almak; kalt=soğuk
+P Und wir haben vierzig Minuten gewartet! | Üstelik kırk dakika bekledik!
+* Sie haben allen _Grund_, sich zu ärgern. | Kızmakta sonuna kadar haklısınız. | Ich verstehe gut, dass Sie sich ärgern.
+> Şikâyet etmekte haklı olduğunu söyle (sich beschweren). = Sie haben allen Grund, sich zu beschweren. = Ich verstehe gut, dass Sie sich beschweren.
+w der Grund=neden, hak; sich ärgern=kızmak
+/ Anlayış göster | Nedenini açıkla | In der Küche ist heute leider ein Kollege ausgefallen. | Maalesef bugün mutfakta bir arkadaşımız gelemedi. | Uns fehlt heute leider ein Koch.
+/P Das ist ärgerlich, aber dafür kann ich nichts. | Bu can sıkıcı, ama benim suçum değil.
+/S Natürlich nicht, deshalb möchte ich es gutmachen. | Elbette değil, bu yüzden telafi etmek istiyorum. | Da haben Sie recht, und ich möchte es gutmachen.
+/> 0
+P Und was machen Sie jetzt? | Peki şimdi ne yapacaksınız?
+* Sie bekommen ein neues Steak, und die _Getränke_ gehen auf uns. | Yeni bir biftek geliyor, içecekler de bizden. | Ich bringe Ihnen ein neues, und die Getränke übernehmen wir.
+> Yeni bir çorba geliyor, tatlı da bizden, de. = Sie bekommen eine neue Suppe, und der Nachtisch geht auf uns. = Ich bringe Ihnen eine neue, und den Nachtisch übernehmen wir.
+w auf uns gehen=bizden olmak; das Getränk=içecek
+P Das ist ein Wort. Aber bitte nicht zu blutig! | İşte bu güzel. Ama lütfen fazla kanlı olmasın!
+* Selbstverständlich, ich gebe es _persönlich_ weiter. | Elbette, bizzat iletiyorum. | Natürlich, ich sage es dem Koch persönlich.
+> Elbette, hemen iletiyorum, de. = Selbstverständlich, ich gebe es sofort weiter. = Natürlich, ich sage es dem Koch sofort.
+w weitergeben=iletmek; persönlich=bizzat
+P Gut, dann warten wir noch einmal. | Peki, o zaman bir daha bekleriz.
+* Darf ich Ihnen _inzwischen_ etwas Brot bringen? | Bu arada size biraz ekmek getireyim mi? | Möchten Sie in der Zwischenzeit etwas Brot?
+> Bu arada çocuklara resim kalemi getirmeyi teklif et (die Stifte). = Darf ich den Kindern inzwischen Stifte bringen? = Möchten die Kinder in der Zwischenzeit malen?
+w inzwischen=bu arada; bringen=getirmek
+P Ja, das nehmen wir gern. | Evet, seve seve alırız.
+! Kann ich bitte mit dem Chef sprechen? | Patronla konuşabilir miyim lütfen? | Natürlich, ich hole ihn sofort. / Er ist heute nicht da, aber ich notiere alles.
+F Memnun kalmadığın bir hizmeti ve nasıl çözüldüğünü anlat.
+I A restaurant scene with a slightly annoyed guest, a cold steak on a plate and a waiter apologizing warmly with a bread basket.
+
+== ar-gehaltsabrechnung B1 arbeit
+Fehler in der Lohnabrechnung | Maaş bordrosunda hata | Eksik ödemeyi netleştirmek | Maaş bordronda fazla mesailer eksik. | Muhasebe çalışanı | Çalışan
+S Guten Tag, ich habe eine Frage zu meiner Abrechnung. | İyi günler, bordromla ilgili bir sorum var. | Guten Tag, mit meiner Abrechnung stimmt etwas nicht.
+P Ja, was ist damit? | Evet, nesi var?
+* Meine _Überstunden_ vom März sind nicht dabei. | Mart ayındaki fazla mesailerim yok. | Es fehlen die Überstunden vom März.
+> Gece vardiyası ek ücretinin olmadığını söyle (der Nachtzuschlag). = Mein Nachtzuschlag vom März ist nicht dabei. = Es fehlt der Nachtzuschlag vom März.
+w die Überstunde=fazla mesai; dabei=içinde
+P Wie viele Stunden waren das? | Kaç saatti?
+* Genau _vierzehn_, ich habe sie mir notiert. | Tam on dört, not almıştım. | Es waren genau vierzehn, hier ist meine Liste.
+> Tam yirmi, şefin imzaladı, de. = Genau zwanzig, mein Chef hat sie unterschrieben. = Es waren genau zwanzig, und mein Chef hat sie unterschrieben.
+w notieren=not etmek; genau=tam
+/ Saatleri söyle | Maaş sınıfının da yanlış olduğunu söyle | Und auch meine Steuerklasse stimmt nicht mehr. | Vergi sınıfım da artık doğru değil. | Außerdem ist die Steuerklasse falsch.
+/P Haben Sie denn geheiratet? | Evlendiniz mi?
+/S Ja, im Februar. Ich bringe Ihnen die Urkunde. | Evet, şubatta. Size belgeyi getiririm. | Ja, im Februar, die Urkunde habe ich dabei.
+/> 0
+P Ah, ich sehe es. Der Zettel kam zu spät. | Ha, gördüm. Kâğıt geç gelmiş.
+* Werden sie dann mit dem _nächsten_ Gehalt bezahlt? | O zaman bir sonraki maaşla mı ödenir? | Bekomme ich das Geld dann mit dem nächsten Gehalt?
+> Bu hafta ödenip ödenmeyeceğini sor. = Werden sie dann noch diese Woche bezahlt? = Bekomme ich das Geld dann noch diese Woche?
+w nächste=sonraki; das Gehalt=maaş
+P Ja, im April steht es mit drauf. | Evet, nisanda ekli olur.
+* Könnten Sie mir das kurz _schriftlich_ geben? | Bunu bana kısaca yazılı verebilir misiniz? | Können Sie mir das bitte kurz per E-Mail schreiben?
+> Bunu sana açıklayıp açıklayamayacağını sor. = Könnten Sie mir das kurz erklären? = Können Sie mir das bitte kurz erklären?
+w schriftlich=yazılı; geben=vermek
+P Klar, ich schicke Ihnen gleich eine E-Mail. | Tabii, hemen bir e-posta gönderiyorum.
+* Danke, dann bin ich _beruhigt_. | Teşekkürler, içim rahatladı. | Vielen Dank, das beruhigt mich.
+> Teşekkür et, çok yardımcı olduğunu söyle. = Danke, das hat mir sehr geholfen. = Vielen Dank, das hilft mir sehr.
+w beruhigt=rahatlamış; danke=teşekkürler
+P Melden Sie sich, falls noch etwas unklar ist. | Anlaşılmayan bir şey olursa haber verin.
+! Wer hat Ihnen die Stunden genehmigt? | Mesaileri kim onayladı? | Mein Schichtleiter, Herr Wolf. / Das stand so im Dienstplan.
+F Bir hesapta ya da belgede fark ettiğin bir hatayı anlat.
+I A payslip with a magnifying glass over missing overtime hours, a calculator and a friendly accountant at a computer.
+
+== ar-vorstellungsgespraech-lager B1 arbeit [logistik,produktion]
+Bewerbung im Lager | Depo işi görüşmesi | Deneyimini ve güçlü yanlarını anlatmak | Lojistik firmasında iş görüşmesindesin. | İşe alım sorumlusu | Aday
+P Erzählen Sie doch kurz etwas über sich. | Kısaca kendinizden söz edin.
+* Ich habe fünf Jahre als _Lagerist_ gearbeitet, zuletzt bei einer Spedition. | Beş yıl depocu olarak çalıştım, en son bir nakliye firmasında. | Zuletzt war ich bei einer Spedition, insgesamt habe ich fünf Jahre im Lager gearbeitet.
+> Üç yıl satıcı olarak, en son bir fırında çalıştığını söyle (der Verkäufer, die Bäckerei). = Ich habe drei Jahre als Verkäufer gearbeitet, zuletzt bei einer Bäckerei. = Zuletzt war ich bei einer Bäckerei, insgesamt habe ich drei Jahre als Verkäufer gearbeitet.
+w zuletzt=en son; die Spedition=nakliye firması
+P Warum möchten Sie wechseln? | Neden değiştirmek istiyorsunuz?
+* Die Firma ist _umgezogen_, der Weg ist jetzt zu weit. | Firma taşındı, yol artık çok uzun. | Weil die Firma umgezogen ist und der Weg zu lang wurde.
+> Firmanın kapandığını, yeni bir görev aradığını söyle (schließen). = Die Firma hat geschlossen, ich suche eine neue Aufgabe. = Weil die Firma geschlossen hat und ich eine neue Aufgabe suche.
+w umziehen=taşınmak; der Weg=yol
+/ Yolu gerekçe göster | Gelişme isteğini söyle | Ich möchte mich weiterentwickeln, und dort ging das nicht. | Kendimi geliştirmek istiyorum, orada mümkün değildi. | Dort konnte ich mich leider nicht weiterentwickeln.
+/P Was genau möchten Sie denn lernen? | Tam olarak ne öğrenmek istiyorsunuz?
+/S Ich würde gern mit dem Lagersystem arbeiten. | Depo sistemiyle çalışmak isterim. | Vor allem die Arbeit mit dem Lagersystem.
+/> 0
+P Was sind Ihre Stärken? | Güçlü yanlarınız neler?
+* Ich bin _zuverlässig_ und behalte auch bei Stress die Ruhe. | Güvenilirim ve stres altında da sakin kalırım. | Zu meinen Stärken gehört, dass ich zuverlässig bin und ruhig bleibe.
+> Dakik olduğunu ve çabuk öğrendiğini söyle (pünktlich). = Ich bin pünktlich und lerne sehr schnell. = Zu meinen Stärken gehört, dass ich pünktlich bin und schnell lerne.
+w zuverlässig=güvenilir; die Ruhe=sakinlik
+P Könnten Sie auch nachts arbeiten? | Geceleri de çalışabilir misiniz?
+* Ja, solange die _Schichten_ rechtzeitig feststehen. | Evet, vardiyalar önceden belli olduğu sürece. | Ja, wenn ich die Schichten rechtzeitig weiß.
+> Evet, hafta sonları boş olduğu sürece, de. = Ja, solange ich am Wochenende frei habe. = Ja, wenn die Wochenenden frei sind.
+w solange=-dığı sürece; rechtzeitig=zamanında
+P Das ist bei uns selbstverständlich. Haben Sie noch Fragen? | Bu bizde doğal. Sorunuz var mı?
+* Ja, wie läuft die _Einarbeitung_ bei Ihnen ab? | Evet, sizde işe alıştırma nasıl yürüyor? | Mich würde interessieren, wie die Einarbeitung abläuft.
+> Sizde bir iş günü nasıl geçer, diye sor. = Ja, wie läuft ein Arbeitstag bei Ihnen ab? = Mich würde interessieren, wie ein Arbeitstag abläuft.
+w die Einarbeitung=işe alıştırma; ablaufen=yürümek, geçmek
+P Die ersten zwei Wochen hilft Ihnen ein Kollege. | İlk iki hafta size bir meslektaş yardım eder.
+! Wann könnten Sie bei uns anfangen? | Bizde ne zaman başlayabilirsiniz? | Sofort, ich bin gerade frei. / In vier Wochen, wegen der Kündigungsfrist.
+F İş görüşmesinde olduğu gibi bir dakikada kendini tanıt.
+I A job interview in a logistics office with a window view of shelves, a CV folder and a safety vest on a chair.
+
+== ar-homeoffice B1 arbeit
+Videokonferenz mit Problemen | Sorunlu görüntülü toplantı | Teknik aksaklıkta toplantıyı sürdürmek | Evden çalışıyorsun. Toplantıda ses sorunları var. | Meslektaş | Sen
+P Hallo zusammen! Könnt ihr mich hören? | Herkese merhaba! Beni duyuyor musunuz?
+* Wir _sehen_ dich, aber der Ton fehlt noch. | Seni görüyoruz, ama ses henüz gelmiyor. | Das Bild ist da, aber wir hören dich nicht.
+> Seni duyuyoruz, ama görüntü yok, de. = Wir hören dich, aber das Bild fehlt noch. = Der Ton ist da, aber wir sehen dich nicht.
+w der Ton=ses; fehlen=eksik olmak
+P Und jetzt? | Ya şimdi?
+* _Ja_, jetzt ist es viel besser. | Evet, şimdi çok daha iyi. | Super, jetzt hören wir dich gut.
+> Hayır, hâlâ çok kısık, de (leise). = Nein, es ist immer noch zu leise. = Leider bist du immer noch sehr leise.
+w viel besser=çok daha iyi; jetzt=şimdi
+P Gut. Kannst du bitte die Liste zeigen? | Tamam. Listeyi gösterebilir misin lütfen?
+* Moment, ich _teile_ meinen Bildschirm. | Bir saniye, ekranımı paylaşıyorum. | Einen Moment, ich gebe meinen Bildschirm frei.
+> Dosyayı sohbete göndereceğini söyle (in den Chat). = Moment, ich schicke die Datei in den Chat. = Einen Moment, die Datei kommt in den Chat.
+w teilen=paylaşmak; der Bildschirm=ekran
+/ Ekranı paylaş | Dosyayı açamadığını söyle | Ich kann die Datei leider gerade nicht öffnen. | Maalesef dosyayı şu an açamıyorum. | Die Datei geht bei mir leider nicht auf.
+/P Kein Problem, dann mache ich das. | Sorun değil, o zaman ben yaparım.
+/S Danke, ich starte den Rechner danach neu. | Teşekkürler, sonra bilgisayarı yeniden başlatırım. | Danke, ich probiere es später noch einmal.
+/> 2
+P Ah ja, ich sehe sie. Was ist neu? | Ah evet, görüyorum. Yeni ne var?
+* Die gelben _Zeilen_ sind noch offen, der Rest ist erledigt. | Sarı satırlar henüz açık, gerisi tamam. | Offen sind nur noch die gelben Zeilen.
+> Kırmızı noktalar acil, gerisi bekleyebilir, de. = Die roten Punkte sind dringend, der Rest kann warten. = Dringend sind nur die roten Punkte.
+w die Zeile=satır; erledigt=tamamlanmış
+P Was war das für ein Geräusch? | O ses neydi?
+* Entschuldigung, es hat an der _Tür_ geklingelt. | Özür dilerim, kapı çaldı. | Entschuldigt, bei mir hat es gerade geklingelt.
+> Özür dilerim, çocuğum eve geldi, de. = Entschuldigung, mein Kind ist nach Hause gekommen. = Entschuldigt, mein Kind ist gerade nach Hause gekommen.
+w klingeln=çalmak (zil); die Tür=kapı
+P Kein Problem, wir machen kurz Pause. | Sorun değil, kısa bir ara verelim.
+! Wer schreibt heute das Protokoll? | Bugün tutanağı kim yazıyor? | Das kann ich machen. / Letztes Mal war ich dran, wer möchte?
+F Evden çalışmanın iyi ve kötü yanlarını anlat.
+I A home desk with a laptop showing a video call grid, a cat on the keyboard, a headset and a doorbell ringing symbol.
+
+== ar-gewerkschaft B2 arbeit
+Über Arbeitsbedingungen diskutieren | Çalışma koşullarını tartışmak | Ekip toplantısında talebi gerekçelendirmek | Yeni vardiya planı ekipte tepki çekti. Ekip adına konuşuyorsun. | Bölüm müdürü | Ekip temsilcisi
+P Ich höre, dass es Unmut über den neuen Dienstplan gibt. | Yeni çizelge yüzünden hoşnutsuzluk olduğunu duyuyorum.
+* Ja, viele _fühlen_ sich übergangen, weil niemand gefragt wurde. | Evet, kimseye sorulmadığı için birçok kişi yok sayılmış hissediyor. | Viele haben das Gefühl, übergangen worden zu sein, weil niemand gefragt wurde.
+> Birçoğu aşırı yüklü hissediyor, çünkü iki kişi eksik, de (überlastet). = Ja, viele fühlen sich überlastet, weil zwei Leute fehlen. = Viele haben das Gefühl, überlastet zu sein, weil zwei Leute fehlen.
+w übergehen=yok saymak; sich fühlen=hissetmek
+P Wir mussten schnell auf die vielen Aufträge reagieren. | Çok sayıdaki siparişe hızlı tepki vermek zorundaydık.
+* Das ist _nachvollziehbar_, trotzdem müssen Familien planen können. | Bu anlaşılır, yine de aileler plan yapabilmeli. | Das verstehe ich, aber auch Familien müssen planen können.
+> Anlaşılır, yine de dinlenme sürelerine uyulmalı, de (die Ruhezeiten einhalten). = Das ist nachvollziehbar, trotzdem müssen die Ruhezeiten eingehalten werden. = Das verstehe ich, aber die Ruhezeiten müssen eingehalten werden.
+w nachvollziehbar=anlaşılır; trotzdem=yine de
+/ Aileleri savun | Yasayı anımsat | Laut Vertrag muss der Plan vier Wochen vorher aushängen. | Sözleşmeye göre plan dört hafta önce asılmalı. | Im Vertrag steht, dass der Plan vier Wochen vorher feststeht.
+/P Da haben Sie recht, das war diesmal nicht der Fall. | Haklısınız, bu kez öyle olmadı.
+/S Dann sollten wir festhalten, dass es eine Ausnahme bleibt. | O hâlde bunun istisna kalacağını kayda geçirmeliyiz. | Können wir festhalten, dass das eine Ausnahme war?
+/> 2
+P Was genau schlagen Sie vor? | Tam olarak ne öneriyorsunuz?
+* Wir wünschen uns, dass jeder zwei freie _Wochenenden_ im Monat hat. | Herkesin ayda iki boş hafta sonu olmasını istiyoruz. | Unser Vorschlag wäre, dass jeder zwei Wochenenden im Monat frei hat.
+> Herkesin vardiya değiştirebilmesini istediğinizi söyle. = Wir wünschen uns, dass jeder seine Schicht tauschen kann. = Unser Vorschlag wäre, dass jeder seine Schicht tauschen kann.
+w der Vorschlag=öneri; frei=boş, izinli
+P Und wer arbeitet dann samstags? | O zaman cumartesileri kim çalışacak?
+* Es gibt durchaus Kollegen, die _freiwillig_ samstags arbeiten würden. | Cumartesi gönüllü çalışacak arkadaşlar pekâlâ var. | Einige Kollegen würden samstags sogar freiwillig arbeiten.
+> Geceyi yeğleyen arkadaşlar da var, de (lieber nachts). = Es gibt durchaus Kollegen, die lieber nachts arbeiten würden. = Einige Kollegen würden sogar lieber nachts arbeiten.
+w freiwillig=gönüllü; durchaus=pekâlâ
+P Das war mir nicht bewusst. Machen Sie mir eine Liste. | Bunun farkında değildim. Bana bir liste yapın.
+* Die bekommen Sie bis Freitag, _vorausgesetzt_, der Plan ruht so lange. | Cumaya kadar alırsınız, yeter ki plan o zamana dek beklesin. | Gern, bis Freitag, sofern der neue Plan bis dahin nicht gilt.
+> Yarına kadar alırsınız, yeter ki ekip kabul etsin, de (zustimmen). = Die bekommen Sie bis morgen, vorausgesetzt, das Team stimmt zu. = Gern, bis morgen, sofern das Team zustimmt.
+w vorausgesetzt=yeter ki, şartıyla; ruhen=askıda kalmak
+P Einverstanden, bis dahin bleibt alles beim Alten. | Anlaştık, o zamana kadar her şey eskisi gibi.
+! Spricht das ganze Team mit einer Stimme? | Bütün ekip aynı görüşte mi? | Im Großen und Ganzen ja. / Nicht ganz, zwei Kollegen sehen es anders.
+F İşte değiştirmek istediğin bir kuralı savun, karşı görüşe de yer ver.
+I A team meeting around a large shift schedule on the wall, one person speaking confidently, others listening.
+
+== ar-projekt-verspaetung B2 arbeit
+Ein Projekt verspätet sich | Proje gecikiyor | Gecikmeyi açıklayıp yeni tarih önermek | Müşteriyle toplantıdasın. Teslim tarihi tutmuyor. | Müşteri temsilcisi | Proje sorumlusu
+P Ehrlich gesagt hatten wir mit der Lieferung im Mai gerechnet. | Açıkçası teslimatı mayısta bekliyorduk.
+* Mir ist bewusst, dass Sie sich auf den Termin _verlassen_ haben. | O tarihe güvendiğinizin farkındayım. | Ich weiß, dass Sie sich auf diesen Termin verlassen haben.
+> Bunun sizin için ek masraf demek olduğunun farkındayım, de. = Mir ist bewusst, dass das für Sie zusätzliche Kosten bedeutet. = Ich weiß, dass das für Sie Mehrkosten bedeutet.
+w sich verlassen auf=güvenmek; bewusst=farkında
+P Woran ist es denn gescheitert? | Peki neden olmadı?
+* Ein _Zulieferer_ ist ausgefallen, und der Ersatz kam erst letzte Woche. | Bir tedarikçi devre dışı kaldı, yedek ancak geçen hafta geldi. | Uns ist ein Zulieferer ausgefallen, Ersatz gab es erst letzte Woche.
+> Bir makine bozuldu, parça ancak dün geldi, de (das Ersatzteil). = Eine Maschine ist ausgefallen, und das Ersatzteil kam erst gestern. = Uns ist eine Maschine ausgefallen, das Ersatzteil kam erst gestern.
+w der Zulieferer=tedarikçi; ausfallen=devre dışı kalmak
+/ Nedeni açıkla | Kendi payını kabul et | Wir haben den Aufwand schlicht unterschätzt. | İş yükünü düpedüz küçümsedik. | Da haben wir uns bei der Planung verschätzt.
+/P Diese Offenheit schätze ich, aber sie löst mein Problem nicht. | Bu açıklığı takdir ediyorum, ama sorunumu çözmüyor.
+/S Deshalb habe ich Ihnen zwei Lösungen mitgebracht. | Bu yüzden size iki çözüm getirdim. | Darum möchte ich Ihnen zwei Lösungen vorstellen.
+/> 0
+P Und wie geht es jetzt weiter? | Peki şimdi nasıl ilerleyeceğiz?
+* Ich schlage vor, dass wir in _zwei_ Schritten liefern. | İki aşamada teslim etmemizi öneriyorum. | Mein Vorschlag wäre, in zwei Schritten zu liefern.
+> Her hafta rapor vermenizi önerdiğini söyle (berichten). = Ich schlage vor, dass wir jede Woche berichten. = Mein Vorschlag wäre, jede Woche zu berichten.
+w der Schritt=aşama, adım; liefern=teslim etmek
+P Was würden wir denn zuerst bekommen? | Önce neyi alırdık?
+* Den Teil, ohne den Sie nicht _starten_ können, und zwar bis zum 15. Mai. | Onsuz başlayamayacağınız kısmı, hem de 15 Mayıs'a kadar. | Bis zum 15. Mai bekommen Sie alles, was Sie für den Start brauchen.
+> Kalanı haziran sonuna kadar alacağını söyle (der Rest). = Den wichtigsten Teil sofort und den Rest bis Ende Juni. = Bis Ende Juni bekommen Sie dann auch den Rest.
+w und zwar=hem de; der Teil=kısım
+P Und wenn auch das nicht klappt? | O da olmazsa?
+* Dann kommen wir Ihnen beim _Preis_ entgegen, das sichere ich Ihnen zu. | O zaman fiyatta kolaylık sağlarız, bunun sözünü veriyorum. | In diesem Fall bekommen Sie einen Nachlass, das sage ich Ihnen zu.
+> O zaman ek masrafı üstleneceğinizi söyle (übernehmen). = Dann übernehmen wir die Mehrkosten, das sichere ich Ihnen zu. = In diesem Fall übernehmen wir die Mehrkosten, das sage ich Ihnen zu.
+w entgegenkommen=kolaylık göstermek; zusichern=söz vermek
+P Damit kann ich arbeiten. Schicken Sie mir das bitte schriftlich. | Bununla ilerleyebilirim. Lütfen yazılı gönderin.
+! Warum haben Sie uns nicht früher informiert? | Bizi neden daha önce bilgilendirmediniz? | Da haben Sie recht, das hätten wir tun müssen. / Wir hofften bis zuletzt, den Termin zu halten.
+F Zamanında bitiremediğin bir işi ve nasıl telafi ettiğini anlat.
+I A project timeline on a glass wall with a delayed milestone, two people shaking hands over a revised plan.

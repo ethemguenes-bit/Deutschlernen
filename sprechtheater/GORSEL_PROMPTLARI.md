@@ -10,6 +10,48 @@ Her sahne için bir görsel. ChatGPT'ye promptu yapıştır, 4:3 (ör. 1200×900
 A cozy bakery counter with fresh rolls, a dark rye loaf and a paper coffee cup. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
 ```
 
+**`al-wecker`** Sabah telaşı
+
+```
+A sunny kitchen in the morning with a steaming coffee pot, a slice of bread with cheese and a round alarm clock. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-wetter`** Hava nasıl?
+
+```
+A green city park under a bright sun with one small rain cloud, two friends with jackets meeting at the gate. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-kaffee-bestellen`** Kafede
+
+```
+A small café table with a large milk coffee and a slice of apple pie, a friendly waiter with a notepad next to it. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-familie`** Aileden söz etmek
+
+```
+A framed family photo with three generations smiling, standing on a small wooden table next to a phone. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-freizeit`** Ne yapmayı seversin?
+
+```
+A football, a cooking pot with a wooden spoon and a pair of sports shoes arranged like a friendly still life on grass. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-geburtstag`** Doğum günü kutlamak
+
+```
+A birthday cake with candles, colorful balloons and a wrapped book with a ribbon on a festive living room table. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-paket-nachbar`** Komşudaki paket
+
+```
+A neighbor at an apartment door handing over a large cardboard parcel, a small note stuck on the opposite door. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
 **`al-lift-nachbar`** Asansörde kısa sohbet
 
 ```
@@ -28,7 +70,193 @@ A modern hair salon chair with a round mirror, scissors, a comb and a small towe
 Two neighbors chatting at a sunny bus stop, one holding a grocery bag, trees and low apartment houses behind them. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
 ```
 
+**`al-tagesablauf`** Günlük düzenim
+
+```
+A circular clock landscape showing a day: sunrise with a bicycle, a workplace, children at school and a bed under the moon. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-sprachkurs`** Almanca kursunda
+
+```
+A cheerful language classroom with a teacher at a green board, adult learners raising hands, notebooks and pencils on desks. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-handy-kaputt`** Telefonum bozuk
+
+```
+A smartphone with a cracked screen lying on a stair step, a small toolbox and a repair shop sign in the background. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-kochen-zusammen`** Birlikte yemek yapmak
+
+```
+Two friends cooking in a bright kitchen, a pot of lentil soup steaming, chopped onions, a lemon and a wooden spoon on the counter. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-post`** Postanede
+
+```
+A post office counter with a brown parcel on a scale, colorful stamps and a globe in the background. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-bibliothek`** Kütüphanede
+
+```
+A cozy public library with tall colorful shelves, a reading lamp, a stack of picture dictionaries and a library card. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-kinder-kita`** Çocuğu kreşten almak
+
+```
+A colorful kindergarten garden with a small child holding a painted picture, a parent at the gate and a friendly teacher. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-fundsache`** Kayıp eşya bürosunda
+
+```
+A lost and found shelf with umbrellas, a small black leather bag, glasses and a toy bear, a clerk handing over the bag. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-haustier`** Parkta bir köpek
+
+```
+A friendly brown dog sitting on a park path, its owner holding a leash and a passer-by kneeling to pet it, autumn trees. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-zug-verpasst`** Tren kaçtı
+
+```
+A lone traveler on a railway platform watching the red tail lights of a leaving train, a large station clock above. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-waschsalon`** Çamaşırhanede
+
+```
+A retro self-service laundry with round washing machine doors, a coin machine, a basket of colorful clothes and a bench. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-kino`** Sinemaya gitmek
+
+```
+A vintage cinema entrance with glowing lights, a bucket of popcorn, two tickets and a film reel. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-schwimmbad`** Yüzme havuzunda
+
+```
+An indoor swimming pool with a small slide, a child in arm floats, a colorful towel and a pool noodle. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-foto-entwickeln`** Vesikalık çektirmek
+
+```
+A small photo studio with a stool, a white backdrop, a camera on a tripod and a printed strip of passport photos. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-nachbarschaftsfest`** Mahalle şenliğinde
+
+```
+A cheerful street festival with string lights, a waffle stand, long wooden tables and neighbors chatting between old houses. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-sport-studio`** Spor salonunda deneme
+
+```
+A modern gym reception with a towel, a water bottle and a contract on a clipboard, treadmills softly blurred behind. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-umzug-helfen`** Taşınmaya yardım
+
+```
+Friends carrying moving boxes and a washing machine down a stairwell toward a small white van, a pizza box on top of a carton. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-nachrichten`** Haberler hakkında konuşmak
+
+```
+A break table with a folded newspaper, two coffee cups and a small bright city bus model driving across the page. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-nachhilfe`** Ders yardımı
+
+```
+A young tutor and a teenage boy at a desk with geometry tools, a notebook full of numbers and a small lamp. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-gewohnheiten`** İyi niyetler
+
+```
+An open planner with a check mark list, running shoes, an apple and a phone turned face down on a wooden desk. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-ausflug-planen`** Gezi planlamak
+
+```
+Two friends with backpacks on a lakeside path, forested hills, a red regional train in the distance and a picnic basket. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-tafel`** Gönüllü yardım
+
+```
+Volunteers sorting crates of fresh vegetables and bread in a bright community hall, a small delivery van at the door. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-technik-hilfe`** İnternet çalışmıyor
+
+```
+A young neighbor helping an elderly person with a blinking internet router on a small table, a curious cat next to the cable. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-garten`** Ortak bahçede
+
+```
+A community garden with raised wooden beds, tomato plants with a few yellow leaves, a watering can and a straw hat. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-heimat`** Memleketini anlatmak
+
+```
+A steep green tea hillside above the sea with a small town, a balcony with a tea set in the foreground. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-geld-sparen`** Para ve tasarruf
+
+```
+A piggy bank, a handwritten budget notebook, coins and a takeaway coffee cup on a kitchen table. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-generationen`** Eskiden her şey farklıydı
+
+```
+An elderly man with a hat and a younger person with a smartphone chatting on a waiting room bench, an old rotary phone in a thought cloud. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-nachhaltig`** Günlük yaşamda sürdürülebilirlik
+
+```
+A shared kitchen with neatly sorted recycling bins, glass jars, a cloth bag with vegetables and two roommates talking. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`al-zeitmanagement`** İş ile aile arasında
+
+```
+A tired person balancing a laptop, a child's backpack and groceries on a tightrope between an office and a house. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
 ## İş hayatı (`arbeit`)
+
+**`ar-vorstellen`** İlk iş günü
+
+```
+A new employee with a name badge shaking hands with a smiling colleague in a bright warehouse entrance. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-pause`** Molada
+
+```
+A factory break room table with two lunch boxes, rice with vegetables, a bread roll and thermos cups, safety helmets on hooks. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
 
 **`ar-spaet`** İşe geç kalıyorum
 
@@ -54,6 +282,60 @@ A parcel courier at an open apartment door handing a cardboard box to a smiling 
 Close view of a hand signing on a handheld delivery scanner held by a courier, a parcel between them on the doorstep. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
 ```
 
+**`ar-krankmelden`** Hastayım
+
+```
+A person wrapped in a blanket on a sofa with a thermometer and tea, holding a phone to the ear. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-werkzeug`** Alet ödünç almak
+
+```
+A workshop bench with an electric drill, a red box of drill bits, safety glasses and a loose metal shelf in the background. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-urlaub`** İzin istemek
+
+```
+An office desk with a wall calendar where August days are marked, a vacation form, sunglasses and a small toy airplane. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-zusteller-route`** Yeni güzergâh
+
+```
+A yellow delivery van with open doors full of parcels, a hand truck and a city map on the seat, morning light. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-sicherheitsunterweisung`** Güvenlik kuralları
+
+```
+A safety trainer showing yellow floor lanes in a warehouse, safety shoes, a helmet and an assembly point sign with arrows. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-kommissionieren`** Siparişi hazırlamak
+
+```
+A warehouse aisle with labeled bins, one empty, a worker holding a barcode scanner next to a cart with boxes. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-zusteller-kunde`** Müşteri evde yok
+
+```
+A courier at a closed door talking on the phone with a parcel under the arm, a mailbox and a notification card. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-altenpflege-morgen`** Sabah bakım evinde
+
+```
+A caregiver opening yellow curtains in a cozy nursing home room, an elderly man sitting on the bed, a blue shirt on a chair. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-restaurant-bestellung`** Masaya servis
+
+```
+A cozy restaurant table with a fresh fish dish, potatoes, a glass of water and a waiter writing an order. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
 **`ar-schichttausch`** Vardiya değiştirmek
 
 ```
@@ -72,6 +354,108 @@ Two coworkers in work clothes talking in a break room, a shift calendar on the w
 A factory worker in safety glasses pointing at a stopped machine with a warning light while a supervisor listens with a clipboard. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
 ```
 
+**`ar-pflege-uebergabe`** Serviste nöbet devri
+
+```
+A nurse station at dawn with two caregivers over a clipboard, a medication tray and a softly lit hospital corridor. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-kueche-stress`** Mutfakta yoğunluk
+
+```
+A busy restaurant kitchen with steaming pots, order slips on a rail, a cook plating soup and a waiter at the pass. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-kasse`** Kasada sorun
+
+```
+A supermarket checkout with a wedge of cheese on the belt, a price tag mix-up, a calm cashier and an impatient customer. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-maschine-stoerung`** Makine durdu
+
+```
+A factory hall with a stopped machine, a blinking red warning light, a barrier tape and a worker phoning maintenance. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-feedback`** Geri bildirim görüşmesi
+
+```
+A friendly one-on-one meeting at a small table with two coffee cups, a feedback sheet and a plant, soft daylight. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-teilzeit`** Yarı zamanlıya geçmek
+
+```
+A parent with a small backpack in one hand and a work badge in the other, a clock showing three o'clock above a kindergarten door. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-wareneingang`** Mal kabulde
+
+```
+A warehouse loading dock with pallets, one dented cardboard box, a worker with a clipboard and a truck driver waiting. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-stapler`** Depoda yol kapalı
+
+```
+A forklift parked in front of a green emergency exit door, a colleague pointing toward a charging station. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-sanitaeter-team`** Ambulansta
+
+```
+An ambulance interior with two paramedics planning, a stretcher, a blood pressure monitor and a city map on a screen. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-verkauf-beratung`** Müşteriye danışmanlık
+
+```
+An electronics store aisle with three colorful vacuum cleaners, a shop assistant explaining, a customer with a small dog. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-beschwerde-gast`** Memnun kalmayan müşteri
+
+```
+A restaurant scene with a slightly annoyed guest, a cold steak on a plate and a waiter apologizing warmly with a bread basket. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-gehaltsabrechnung`** Maaş bordrosunda hata
+
+```
+A payslip with a magnifying glass over missing overtime hours, a calculator and a friendly accountant at a computer. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-vorstellungsgespraech-lager`** Depo işi görüşmesi
+
+```
+A job interview in a logistics office with a window view of shelves, a CV folder and a safety vest on a chair. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-homeoffice`** Sorunlu görüntülü toplantı
+
+```
+A home desk with a laptop showing a video call grid, a cat on the keyboard, a headset and a doorbell ringing symbol. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-gewerkschaft`** Çalışma koşullarını tartışmak
+
+```
+A team meeting around a large shift schedule on the wall, one person speaking confidently, others listening. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-projekt-verspaetung`** Proje gecikiyor
+
+```
+A project timeline on a glass wall with a delayed milestone, two people shaking hands over a revised plan. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ar-zeugnis`** Çalışma belgesi istemek
+
+```
+A farewell scene in an office: a small bouquet, a reference letter with a pen and two people shaking hands by a window. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
 ## Alışveriş (`einkaufen`)
 
 **`ei-supermarkt-suche`** Markette ürün aramak
@@ -86,10 +470,106 @@ A supermarket aisle with a friendly clerk pointing to shelves with rice bags and
 A tidy supermarket aisle with milk, bread and red tomatoes, a shopper with a basket talking to a friendly employee. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
 ```
 
+**`ei-obst-markt`** Pazarda
+
+```
+A colorful farmers market stall with tomatoes, strawberries and cucumbers in wooden crates, a striped awning and a scale. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ei-schuhe`** Ayakkabı almak
+
+```
+A shoe store bench with brown winter boots, a foot measuring device and open shoe boxes, a shop assistant kneeling. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ei-supermarkt-kasse`** Market kasasında
+
+```
+A supermarket checkout belt with bread, cheese and milk, a card reader and a friendly cashier holding a receipt. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
 **`ei-umtausch`** Ürün değiştirmek
 
 ```
 A clothing store counter with a folded jacket, a paper receipt and a shopping bag. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ei-kleidung-groesse`** Giyinme kabininde
+
+```
+A fitting room with a mirror, long trousers being pinned by a tailor, a white shirt hanging on a hook. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ei-online-retoure`** İade göndermek
+
+```
+A parcel shop counter with a shoe box being relabeled, a phone showing a code and a stack of return packages. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ei-apotheke-kosmetik`** Kişisel bakım mağazasında
+
+```
+A bright drugstore shelf with hand cream tubes, a tester jar and a shop assistant demonstrating on the back of a hand. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ei-metzger`** Et reyonunda
+
+```
+A butcher counter with fresh ground beef on a scale, a butcher in a white apron and a shopping list on the glass. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ei-flohmarkt`** Bitpazarında pazarlık
+
+```
+A flea market table with a seventies orange table lamp, an old mirror, books and two people bargaining with a smile. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ei-buchladen`** Kitapçıda hediye
+
+```
+A warm bookstore with a children's horse book, yellow wrapping paper, ribbon and scissors on the counter. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ei-baumarkt`** Yapı markette
+
+```
+A hardware store aisle with drawers of screws and wall plugs, a rental drill and a small bathroom shelf. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ei-pfand`** Depozito otomatında
+
+```
+A bottle return machine in a supermarket with plastic bottles in a crate, a full indicator light and a helpful employee. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ei-moebel`** Kanepe almak
+
+```
+A furniture showroom with a gray sofa bed half unfolded, a measuring tape, fabric samples and a small delivery truck model. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ei-reklamation-geraet`** Su ısıtıcı arızalı
+
+```
+A service counter with a steaming faulty kettle, a receipt and a new boxed kettle being handed over. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ei-handyvertrag`** Telefon tarifesi seçmek
+
+```
+A phone store counter comparing three tariff cards, a smartphone with video icons and a magnifying glass over small print. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ei-optiker`** Gözlükçüde
+
+```
+An optician's shop with an eye chart, a row of glasses frames, a customer trying simple round glasses in a mirror. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
+```
+
+**`ei-kaffeefahrt`** Israrcı satıcıyı reddetmek
+
+```
+A shopping mall stand with a shiny water filter and loud discount signs, a calm visitor raising a hand to decline. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
 ```
 
 ## Sağlık (`gesundheit`)
