@@ -2,7 +2,7 @@
 
 Her sahne için bir görsel. ChatGPT'ye promptu yapıştır, 4:3 (ör. 1200×900) indir, `<kimlik>.webp` adıyla `feature/src/main/assets/gorseller/` klasörüne koy ve uygulamayı yeniden derle. Kod değişmez. Görseli olmayan sahnede konunun simgesi görünür. Tek görselle bütün konuyu kapatmak için dosyayı konu adıyla koy (ör. `alltag.webp`).
 
-Hazır: 53, kalan: 197. Aşağıda yalnız kalanların promptu var.
+Hazır: 75, kalan: 175. Aşağıda yalnız kalanların promptu var.
 
 ## Hazır olanlar
 
@@ -59,6 +59,28 @@ Hazır: 53, kalan: 197. Aşağıda yalnız kalanların promptu var.
 - Vatandaşlık görüşmesi (`be-einbuergerung`)
 - Karara itiraz etme (`c1-widerspruch`)
 - Kişisel veriler hakkında bilgi (`be-auskunft-datenschutz`)
+- Pizza sipariş etmek (`te-pizza`)
+- Yanlış numara (`te-falsch-verbunden`)
+- Telefonla randevu almak (`te-termin-arzt`)
+- Geç kalıyorum (`te-arbeit-verspaetung`)
+- Masa ayırtmak (`te-tisch-reservieren`)
+- Çalışma saatlerini sormak (`te-auskunft-oeffnung`)
+- Kötü bağlantı (`te-schlechte-verbindung`)
+- Demiryolunu aramak (`te-bahn-erstattung`)
+- Müşteri hizmetlerini aramak (`te-hotline`)
+- Telefon görüşmesi (`b1-telefon`)
+- Not bırakmak (`te-nachricht-hinterlassen`)
+- İnternet kesildi (`te-internet-stoerung`)
+- Usta çağırmak (`te-handwerker`)
+- Başvurunun durumunu sormak (`te-bewerbung-nachfragen`)
+- Ev sahibini aramak (`te-vermieter`)
+- Aboneliği iptal etmek (`te-abo-kuendigen`)
+- Telefonda tahlil sonucu (`te-arzt-ergebnis`)
+- Reklam aramasını bitirmek (`te-werbeanruf`)
+- Telefonda pazarlık (`te-verhandeln`)
+- Evim (`wo-zimmer`)
+- Masa nereye? (`wo-moebel-stellen`)
+- Kalorifer ısıtmıyor (`wo-heizung`)
 
 ## Günlük yaşam (`alltag`)
 
@@ -630,139 +652,7 @@ A parent-teacher talk in a classroom with small chairs, a child's comic drawings
 Two friends on the phone in split view, one on a noisy street and one in a cozy kitchen, a small map with a pin. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
 ```
 
-**`te-pizza`** Pizza sipariş etmek
-
-```
-A pizza maker with a phone at a wood oven, two pizza boxes and a delivery scooter outside the window. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`te-falsch-verbunden`** Yanlış numara
-
-```
-An old-fashioned telephone cord tangled into a question mark, two surprised people on each end. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`te-termin-arzt`** Telefonla randevu almak
-
-```
-A smartphone in a call next to a calendar page and a cute tooth figure with a mirror tool. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`te-arbeit-verspaetung`** Geç kalıyorum
-
-```
-A bus stop in early morning light, a worker checking the time and phoning, a warehouse gate in the distance. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`te-tisch-reservieren`** Masa ayırtmak
-
-```
-A restaurant host writing in a reservation book while holding a phone, a family dinner table with candles in the background. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`te-auskunft-oeffnung`** Çalışma saatlerini sormak
-
-```
-A museum entrance with banners, a receptionist on the phone, an audio guide headset and a bus line sign. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`te-schlechte-verbindung`** Kötü bağlantı
-
-```
-A courier next to a van holding a phone with broken signal waves, a street sign partly hidden by fog. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`te-bahn-erstattung`** Demiryolunu aramak
-
-```
-A railway hotline agent with a headset, a cancelled train on a display board and a ticket on a smartphone. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`te-hotline`** Müşteri hizmetlerini aramak
-
-```
-A home router with a blinking red light, a laptop showing a blank screen and a headset floating beside it. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`b1-telefon`** Telefon görüşmesi
-
-```
-A person on the phone at a kitchen table with an invoice and a pen, a reception desk with a headset shown in a soft speech bubble. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`te-nachricht-hinterlassen`** Not bırakmak
-
-```
-An office receptionist writing a message on a notepad with a phone on the shoulder, a closed meeting room door behind. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`te-internet-stoerung`** İnternet kesildi
-
-```
-A frustrated person on a hotline with a red blinking router, a tangled cable and a technician van outside. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`te-handwerker`** Usta çağırmak
-
-```
-A locksmith on the phone next to a van, a door lock with a stuck key, a tenant peeking from behind the door. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`te-bewerbung-nachfragen`** Başvurunun durumunu sormak
-
-```
-A candidate phoning at a desk with an application folder and a calendar marked three weeks, a phone icon connected to an office building. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`te-vermieter`** Ev sahibini aramak
-
-```
-A tenant on the phone in a bathroom pointing at a damp corner, an open window and a calendar with three weeks crossed. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`te-abo-kuendigen`** Aboneliği iptal etmek
-
-```
-A stack of unread magazines tied with a ribbon, a hand holding a phone and a calendar page marked September 30. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`te-arzt-ergebnis`** Telefonda tahlil sonucu
-
-```
-A medical assistant on the phone with a lab report, blood sample tubes, iron-rich food icons like spinach and an orange juice glass. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`te-werbeanruf`** Reklam aramasını bitirmek
-
-```
-A family dinner table with a ringing phone showing an unknown number, a red warning triangle and a calm person declining. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`te-verhandeln`** Telefonda pazarlık
-
-```
-A small transport business owner on the phone with a contract draft, a van outside the window, an apple and a pear on the desk. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
 ## Ev ve komşuluk (`wohnen`)
-
-**`wo-zimmer`** Evim
-
-```
-A cozy cutaway dollhouse-style apartment with three rooms, a bright small kitchen and a balcony full of flowers. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`wo-moebel-stellen`** Masa nereye?
-
-```
-Two friends arranging a sofa, lamp and table in an empty bright apartment with moving boxes and a tea pot. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`wo-heizung`** Kalorifer ısıtmıyor
-
-```
-A cold radiator in a cozy apartment room, a thermometer showing low temperature, a toolbox and a person wrapped in a blanket. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
 
 **`a2-nachbar`** Komşuya paket bırakma
 

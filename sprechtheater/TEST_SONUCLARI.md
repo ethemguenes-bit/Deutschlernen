@@ -1,8 +1,8 @@
-# Test sonuçları, 2.3 (1 Ocak 2027)
+# Test sonuçları, 2.4 (1 Ocak 2027)
 
 **2.0 raporundaki hata:** `:core:test` satırı için 74 / 74 yazılmıştı, ama Gradle içerik dosyalarını test girdisi saymadığından bu sonuç güncel 250 sahneyle alınmamıştı. Yeniden koşunca 4 test kaldı (her birinde tek bir cümle ya da etiket). Hataların dördü de 2.1'de düzeltildi, testler artık her içerik değişikliğinde yeniden koşuyor.
 
-Emülatör sonuçları 2.0 ile alındı; 2.1, 2.2 ve 2.3 emülatörde yeniden çalıştırılmadı. Bu sürümler yalnız görselleri, görselin gösterimini ve birkaç cümleyi değiştirdi; birim ve ekran testlerinin tamamı 2.3 ile koştu.
+Emülatör sonuçları 2.0 ile alındı; 2.1, 2.2, 2.3 ve 2.4 emülatörde yeniden çalıştırılmadı. Bu sürümler yalnız görselleri, görselin gösterimini ve birkaç cümleyi değiştirdi; birim ve ekran testlerinin tamamı 2.4 ile koştu.
 
 ## Özet
 
