@@ -11,7 +11,7 @@ vm.runInContext([rd('gramerkatalog.js'), 'const GK_BY = Object.fromEntries(GRAME
   cut(sj, 'const soruNorm =', '\n'), cut(sj, 'const SORU_ESKI_YAZIM', '\n'), cut(sj, 'function soruYazKontrol', '\n}'), cut(sj, 'function soruCumleKontrol', '\n}'), rd('a1tekrarveri.js'), rd('a2tekrarveri.js'), rd('b1tekrarveri.js'), rd('a1tekrar.js'),
   'Object.assign(this, { A1T, A2T, B1T, B1T_BOLUM, GK_BY, a1tSoru, a1tSecenek, a1tKontrol, a1tDolu, a1tSes, a1tBas, a1tMetin, a1tKayit, a1tSay, a1tTop, a1tListe, a1tBasla, a1tCevap, a1tKendi, a1tHandle, viewA1t, viewA1tK, viewA1tS, soruNorm, T: () => a1tT });'].join('\n;\n'), c);
 const { A1T, A2T, B1T, a1tSoru: Q, a1tKontrol: K } = c;
-ok(B1T.length >= 10 && B1T.every((t, i) => t.n === 301 + i), 'konular 301’den sıralı');
+ok(B1T.length >= 20 && B1T.every((t, i) => t.n === 301 + i), 'konular 301’den sıralı');
 ok(B1T.every((t, i) => c.B1T_BOLUM[t.s] && (!i || t.s >= B1T[i - 1].s)) && c.B1T_BOLUM.every((b, i) => !i || B1T.some(t => t.s === i)), 'bölümler sıralı, boş bölüm yok');
 const ALL = [], norm = x => c.soruNorm(x).toLowerCase(), gor = new Set(), a1 = new Set([...A1T, ...A2T].flatMap(t => t.b.flatMap(b => b.q.map(x => norm(x.split('~')[0])))));
 for (const t of B1T) {
@@ -31,6 +31,8 @@ const y = (n, i, v, b) => ok(K(Q(n, i - 1), v).ok === b, `${n}-${i} „${v}” �
 y(301, 1, 'ging', true); y(301, 1, 'gehte', false); y(301, 6, 'wisste', false); y(302, 11, 'Nachdem ich den Brief gelesen hatte rief ich sie an', true); y(302, 11, 'Nachdem ich den Brief gelesen hatte, ich rief sie an.', false);
 y(305, 12, 'Ich lerne jeden Abend, denn ich die Prüfung bestehen möchte.', false); y(306, 11, 'Obwohl es kalt ist, er trägt keine Jacke.', false); y(307, 12, 'Das ist die Ärztin, die ich kenne gut.', false); y(308, 12, 'Kennst du die Frau, der der Hund gehört?', true);
 y(309, 11, 'Ich fahre zum Flughafen, um meine Tante zu abholen.', false); y(309, 12, 'Er lernt Deutsch, um in Österreich arbeiten zu können.', true); y(310, 13, 'Er hat das Haus verlassen, ohne zu abschließen.', false);
+y(311, 11, 'hatte', false); y(312, 11, 'Wenn ich Geld hätte, ich würde das Fahrrad kaufen.', false); y(312, 12, 'Wenn es nicht regnete, würden wir spazieren gehen.', true); y(313, 11, 'Der Aufzug wird reparieren.', false); y(314, 14, 'Der Täter ist gefunden geworden.', false);
+y(315, 13, 'des Hunds', true); y(315, 12, 'des Wand', false); y(317, 13, 'Herr', false); y(319, 11, 'Worauf', true); y(319, 11, 'worauf', true); y(319, 12, 'wovon', false); y(320, 12, 'Er wird dich zurückrufen', true); y(320, 12, 'Er wird dich rufen zurück', false);
 // Kayıt: A1 ve A2 ile karışmaz
 c.a1tBasla('dev:3'); c.a1tCevap('bin'); c.a1tBasla('dev:201'); c.a1tCevap(0); ok(c.a1tTop().ok === 1 && c.a1tTop('a2').bos === 799 && c.a1tTop('b1').bos === B1T.length * 20, 'A1 ve A2 cevabı B1 sayılmaz');
 c.a1tBasla('dev:301'); ok(c.tab === 'b1ts' && c.T().ids.length === 20, 'B1 testi'); c.a1tCevap('ging'); ok(c.a1tTop().ok === 1 && c.a1tTop('a2').bos === 799 && c.a1tTop('b1').ok === 1, 'B1 cevabı A1 ve A2 sayılmaz');

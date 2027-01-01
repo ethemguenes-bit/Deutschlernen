@@ -337,3 +337,8 @@ for f in tests/*.test.js; do node "$f" > /tmp/t.log 2>&1 && tail -1 /tmp/t.log |
 - Gramer bölümüne B1 Tekrarı menüsü: 10 konu, 200 soru (plan: 40 konu, 800 soru). Konular: Präteritum, Plusquamperfekt, zaman bağlaçları, neden/sonuç, obwohl/trotzdem, ilgi cümleleri, um … zu/damit, ohne/statt … zu.
 - `a1tekrar.js` artık üç set taşır; konu numaraları 1–51, 201–240, 301–. A1 ve A2 kayıtları değişmedi.
 - Öğretmen ya da dil uzmanı incelemesi yapılmadı.
+
+## v176 — B1 Tekrarı, 2. parça
+
+- 10 konu ve 200 soru daha (toplam 20 konu, 400 soru): Konjunktiv II, gerçek dışı koşul, Passiv (2 konu), Genitiv, sıfat çekimi, n-Deklination, edatlı fiiller, darauf/worauf, Futur I.
+- Öğretmen ya da dil uzmanı incelemesi yapılmadı.
