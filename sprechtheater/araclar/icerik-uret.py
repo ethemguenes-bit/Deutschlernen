@@ -59,19 +59,23 @@ GRAMER = [
     ("Konjunktiv II", r"\b(?i:wäre|wären|hätte|hätten|würde|würden|würdest|könnte|könnten|könntest|dürfte|müsste|bräuchte|sollte|sollten|käme|ginge)\b"),
     ("Modalverb", r"\b(?i:kann|kannst|können|könnt|muss|musst|müssen|darf|dürfen|soll|sollen|will|willst|wollen|möchte|möchten|möchtest)\b"),
     ("weil-Satz", r"\bweil\b"), ("dass-Satz", r"\bdass\b"), ("wenn-Satz", r"\bwenn\b"), ("ob-Satz", r",\s*ob\b"), ("obwohl-Satz", r"\bobwohl\b"), ("damit-Satz", r",\s*damit\b"),
-    ("Relativsatz", r"\w, (?:die|der|das|den|dem|denen|deren|dessen)\b [^.!?,]*\b\w+(?:t|en|e|st|ist|war|hat|sind)(?=[.,!?])"),
-    ("Infinitiv mit zu", r"\bzu \w+en\b|\b\w+zu\w+en\b(?=[.,!?])|\bum\b[^.!?]*\bzu\b"),
+    ("Infinitiv mit zu", r"\bzu (?!Ihnen\b|ihnen\b|trocken\b|klein\b|euren?\b|meinen\b|unseren\b)[a-zäöü]\w+e?n\b(?! )|\bzu (?!Ihnen\b|ihnen\b|trocken\b|klein\b)[a-zäöü]\w+e?n(?=[.,!?])|\b(?:weg|an|zurück|zu)zu\w+en\b(?=[.,!?])|\bum\b[^.,!?]*\bzu \w+en\b"),
     ("Passiv", r"\b(wird|werden|wurde|wurden|worden)\b[^.!?]*\b" + PART),
     ("Futur", r"\b(werde|wird|werden|wirst)\b[^.!?]*\b\w+en(?=[.!?])"),
     ("Dativ", r"\b(mit|bei|nach|von|aus|seit|zu|beim|zum|zur|vom) (?:dem|der|den|einem|einer|meinem|meiner|Ihrem|Ihrer|ihm|ihr|mir|Ihnen)?\b"),
     ("Akkusativ", r"\b(den|einen|keinen|meinen|Ihren|diesen|jeden)\b"),
-    ("Komparativ", r"\b(besser|mehr|lieber|schneller|später|früher|günstiger|größer|kleiner|länger|einfacher|leiser|billiger)\b"),
+    ("Komparativ", r"\b(besser|lieber|schneller|später|früher|günstiger|größer|kleiner|länger|einfacher|leiser|billiger|mehr als)\b"),
     ("W-Frage", r"(?:^|, |[.!] )(?:Wo|Was|Wer|Wie|Wann|Warum|Woher|Wohin|Welche\w*|Womit|Worum)\b[^.!]*\?"),
-    ("Reflexivverb", r"\b(mich|dich|sich|uns)\b (?=\w)"),
+    ("Reflexivverb", r"\bsich\b|\b[Ii]ch\b[^,.!?]*\bmich\b|\b[Dd]u\b[^,.!?]*\bdich\b|\b[Ww]ir\b[^,.!?]*\buns\b|\bfreue mich\b"),
 ]
-def gramer(cumleler):
+# Yüzeyden ayırt edilemeyenler elle işaretlenir: „Ja, das ist …“ ilgi cümlesi, „ist beschädigt“ Perfekt değildir.
+ELLE = {"Relativsatz": """al-geld-sparen ar-gewerkschaft ar-zeugnis be-auskunft-datenschutz c1-widerspruch ge-betriebsarzt ge-psychologe ge-rezept-bestellen ge-zweite-meinung
+    pr-computer pr-falsche-rechnung so-entschuldigung so-heimweh so-smalltalk-zug so-tabu ve-stadt-verkehrswende wo-hausordnung""".split()}
+DEGIL = {"Perfekt": """ar-kommissionieren ar-sanitaeter-team ar-wareneingang be-auskunft-datenschutz be-buchstabieren ge-betriebsarzt pr-computer pr-karte-gesperrt pr-reklamation-hotel
+    te-auskunft-oeffnung te-bewerbung-nachfragen wo-mietvertrag""".split(), "Futur": ["be-einspruch", "c1-miete"]}
+def gramer(kid, cumleler):
     t = " ".join(cumleler)
-    return [ad for ad, r in GRAMER if re.search(r, t)][:8]
+    return ([ad for ad, idler in ELLE.items() if kid in idler] + [ad for ad, r in GRAMER if re.search(r, t) and kid not in DEGIL.get(ad, [])])[:8]
 
 def tonlama(de):
     """Cümle türünden çıkan tonlama kuralı; sahneye özel ipucu '+' ile yazılır."""
@@ -205,7 +209,7 @@ def derle(s, kal):
         k = kalip_bul(c["de"], kal)
         if k: c["pattern"] = {"de": k["de"], "tr": k["tr"]}; c["patternId"] = k["id"]
     hepsi = [l["de"] for l in s["lines"]] + [l["de"] for b in s["branches"] for l in b["lines"]]
-    d.update(grammar=gramer(hepsi), sentences=s["sents"], dialogue=s["lines"], branches=s["branches"],
+    d.update(grammar=gramer(s["id"], hepsi), sentences=s["sents"], dialogue=s["lines"], branches=s["branches"],
              rolePlay={"partnerRole": partner, "userRole": ben, "introTr": ortam, "turns": s["surprises"]}, freeTasks=s["free"], imagePrompt=f"{s['image']} {STIL}")
     return temiz(d)
 

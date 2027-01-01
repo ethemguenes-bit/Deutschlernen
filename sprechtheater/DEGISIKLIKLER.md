@@ -3,6 +3,7 @@
 ## 2.7
 
 - Yeni sahne: "Musluk tamiri" (Der Klempner ist da, A2), görseliyle. Toplam 251 sahne, 89 görsel.
+- Sahnelerdeki dil bilgisi etiketleri düzeltildi. Örneğin "Ja, das ist …" gibi cümleler yüzünden 94 sahnede ilgi cümlesi yazıyordu; gerçekte 17 sahnede var.
 
 ## 2.6
 
