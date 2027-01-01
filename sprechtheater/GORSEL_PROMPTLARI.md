@@ -1,6 +1,6 @@
 # Görsel promptları
 
-Hazır: 88, kalan: 162. Burada yalnız kalanlar var, onarlı paketler hâlinde.
+Hazır: 89, kalan: 162. Burada yalnız kalanlar var, onarlı paketler hâlinde.
 
 1. ChatGPT'de yeni sohbet aç, bir paketin kutusunu olduğu gibi yapıştır. İlk görseli yapar.
 2. Her görselden sonra `devam` yaz, sıradakini yapar.

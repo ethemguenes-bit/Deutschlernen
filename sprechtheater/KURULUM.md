@@ -20,7 +20,7 @@ Altta beş bölüm var:
 | Bölüm | Ne işe yarar |
 |---|---|
 | Bugün | Haftanın sahnesi ve seçtiğin süreye göre günün programı |
-| Sahneler | 250 sahne ve kendi sahnelerin; arama, konu, seviye ve meslek filtresi |
+| Sahneler | 251 sahne ve kendi sahnelerin; arama, konu, seviye ve meslek filtresi |
 | Stüdyo | Seçtiğin sahneyle bütün konuşma ve ezber çalışmaları |
 | Tekrar | Günü gelen cümleler ve tekrar eden hatalarına mini dersler |
 | Gelişim | Ezber, serbest konuşma ve dinleme ayrı ayrı; puan birbirine karışmaz |
@@ -132,7 +132,7 @@ Bu iki yol belgelendi; Satzheft'in kendisinde henüz bir değişiklik yapılmad�
 
 ## 8. Uygulamanın JSON tanımı
 
-`uygulama.json` uygulamanın tamamını tek dosyada anlatır: kurallar, ekranlar, ayarlar, veritabanı, servisler, test durumu, 250 sahne ve 250 kalıp. Uygulama bu dosyayı okumaz; içerik değiştirmek için `icerik/` klasörü kullanılır. Kod ya da içerik değişince `python3 araclar/uygulama-json.py` yeniden üretir.
+`uygulama.json` uygulamanın tamamını tek dosyada anlatır: kurallar, ekranlar, ayarlar, veritabanı, servisler, test durumu, 251 sahne ve 250 kalıp. Uygulama bu dosyayı okumaz; içerik değiştirmek için `icerik/` klasörü kullanılır. Kod ya da içerik değişince `python3 araclar/uygulama-json.py` yeniden üretir.
 
 ## Lisanslar
 

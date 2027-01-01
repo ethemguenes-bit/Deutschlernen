@@ -83,7 +83,7 @@ modlar = must([{"kod": k, "ad": a, "aciklama": b, "gun": next((g["gun"] for g in
 asamalar = must([{"no": int(n), "kod": k, "ad": a, "gorunen": h} for k, n, a, h in re.findall(r'(\w+)\((\d), "([^"]+)", "([^"]+)"\)', mem)], 4, "Aşama")
 kontrol = must([{"kod": k, "ad": a, "aciklama": b} for k, a, b in re.findall(r'^    (\w+)\("([^"]+)", "([^"]+)"\),', one(r"enum class Checker(.*?)\n\}", settings), re.M)], 3, "Kontrol yöntemi")
 bolumler = must([{"rota": r, "ad": a} for r, a in re.findall(r'\w+\("(\w+)", "([^"]+)", Ic\.\w+\)', one(r"enum class Tab(.*?)\n\}", app))], 5, "Alt menü")
-BOLUM = {"bugun": "Haftanın sahnesi, sıradaki gün ve seçilen süreye göre günün programı", "sahneler": "250 sahne ve kendi sahneleri; arama, konu, seviye ve meslek filtresi", "studyo": "Seçilen sahneyle bütün çalışma biçimleri",
+BOLUM = {"bugun": "Haftanın sahnesi, sıradaki gün ve seçilen süreye göre günün programı", "sahneler": "251 sahne ve kendi sahneleri; arama, konu, seviye ve meslek filtresi", "studyo": "Seçilen sahneyle bütün çalışma biçimleri",
          "tekrar": "Günü gelen cümleler, hata türlerine göre mini dersler", "gelisim": "Ezber, serbest konuşma ve dinleme ayrı ayrı; süre ve hafta ilerlemesi"}
 for b in bolumler: b["icerik"] = BOLUM[b["rota"]]
 studyo = [{"bolum": t, "calismalar": re.findall(r"Mode\.(\w+)", m)} for t, m in re.findall(r'group\("([^"]+)", (.*?)\)', studio)]
@@ -107,7 +107,7 @@ def sahne(k):
     d = load(DERS / f"{k['id']}.json") if (DERS / f"{k['id']}.json").exists() else load(SAHNE / f"{k['id']}.json")
     ek = SAHNE / f"{k['id']}.ek.json"
     return {**d, **(load(ek) if ek.exists() else {})}
-sahneler = must([sahne(k) for k in KATALOG], 250, "Sahne")
+sahneler = must([sahne(k) for k in KATALOG], 251, "Sahne")
 kaliplar = must(load(VARLIK / "kaliplar/kaliplar.json"), 250, "Kalıp")
 say = lambda anahtar: {k: sum(d.get(anahtar) == k for d in sahneler) for k in dict.fromkeys(d.get(anahtar) for d in sahneler)}
 seviye = {k: n for k, n in sorted(say("level").items())}

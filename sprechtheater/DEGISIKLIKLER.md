@@ -1,5 +1,9 @@
 # SprechTheater: değişiklik raporu
 
+## 2.7
+
+- Yeni sahne: "Musluk tamiri" (Der Klempner ist da, A2), görseliyle. Toplam 251 sahne, 89 görsel.
+
 ## 2.6
 
 - Ev ve komşuluk konusuna 6 sahne görseli eklendi (toplam 88).
@@ -81,5 +85,5 @@ Eski 19 ders dosyası değişmedi; kimlikleri ve cümle sıraları aynı, yanlar
 ## Bilinen sınırlar
 
 - Sahneler ve çeviriler yapay zekâyla yazıldı, **bir öğretmen incelemedi**.
-- 250 sahnenin 88'inin görseli var; öbürlerinde konu simgesi görünür. Kalan promptlar `GORSEL_PROMPTLARI.md` içinde.
+- 251 sahnenin 89'unun görseli var; öbürlerinde konu simgesi görünür. Kalan promptlar `GORSEL_PROMPTLARI.md` içinde.
 - Neyin denenip neyin denenmediği: `TEST_SONUCLARI.md`.

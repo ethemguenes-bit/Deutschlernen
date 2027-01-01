@@ -1,14 +1,14 @@
-# Test sonuçları, 2.6 (1 Ocak 2027)
+# Test sonuçları, 2.7 (1 Ocak 2027)
 
-**2.0 raporundaki hata:** `:core:test` satırı için 74 / 74 yazılmıştı, ama Gradle içerik dosyalarını test girdisi saymadığından bu sonuç güncel 250 sahneyle alınmamıştı. Yeniden koşunca 4 test kaldı (her birinde tek bir cümle ya da etiket). Hataların dördü de 2.1'de düzeltildi, testler artık her içerik değişikliğinde yeniden koşuyor.
+**2.0 raporundaki hata:** `:core:test` satırı için 74 / 74 yazılmıştı, ama Gradle içerik dosyalarını test girdisi saymadığından bu sonuç güncel 251 sahneyle alınmamıştı. Yeniden koşunca 4 test kaldı (her birinde tek bir cümle ya da etiket). Hataların dördü de 2.1'de düzeltildi, testler artık her içerik değişikliğinde yeniden koşuyor.
 
-Emülatör sonuçları 2.0 ile alındı; 2.1, 2.2, 2.3, 2.4, 2.5 ve 2.6 emülatörde yeniden çalıştırılmadı. Bu sürümler yalnız görselleri, görselin gösterimini ve birkaç cümleyi değiştirdi; birim ve ekran testlerinin tamamı 2.6 ile koştu.
+Emülatör sonuçları 2.0 ile alındı; 2.1, 2.2, 2.3, 2.4, 2.5, 2.6 ve 2.7 emülatörde yeniden çalıştırılmadı. Bu sürümler yalnız görselleri, görselin gösterimini ve birkaç cümleyi değiştirdi, 2.7 bir sahne ekledi; birim ve ekran testlerinin tamamı 2.7 ile koştu.
 
 ## Özet
 
 | Küme | Sonuç |
 |---|---|
-| `:core:test` kurallar, 250 sahne ve 250 kalıbın denetimi, gerçek Vosk modeliyle ses | 74 / 74 |
+| `:core:test` kurallar, 251 sahne ve 250 kalıbın denetimi, gerçek Vosk modeliyle ses | 74 / 74 |
 | `:providers:test` haricî servisler, sahte sunucuya karşı | 11 / 11 |
 | `:app:testDebugUnitTest` ekranlar, akış, veritabanı geçişi, küçük ekran (Robolectric) | 43 / 43 |
 | `androidTest`, Android 11 emülatörü: gerçek mikrofon yolu, TTS sistemi, Keystore, Vosk | 5 / 5 |

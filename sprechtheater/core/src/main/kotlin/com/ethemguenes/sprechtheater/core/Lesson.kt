@@ -72,7 +72,7 @@ enum class Pack(val id: String, val titleTr: String) {
     companion object { fun of(id: String) = entries.firstOrNull { it.id == id } }
 }
 
-/** Liste ekranları için özet; 250 sahnenin tamamı açılışta okunmaz. */
+/** Liste ekranları için özet; Sahnelerin tamamı açılışta okunmaz. */
 @Serializable
 data class LessonInfo(
     val id: String, val titleDe: String, val titleTr: String, val topic: String, val level: Level, val category: String = "",
