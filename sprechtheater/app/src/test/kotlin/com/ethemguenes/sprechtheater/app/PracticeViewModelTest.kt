@@ -9,6 +9,7 @@ import com.ethemguenes.sprechtheater.data.Checker
 import com.ethemguenes.sprechtheater.providers.ProviderException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.test.resetMain
 import kotlinx.coroutines.test.setMain
@@ -25,7 +26,9 @@ class PracticeViewModelTest {
 
     private fun until(what: String, ok: () -> Boolean) { val end = System.currentTimeMillis() + 10_000; while (!ok()) { if (System.currentTimeMillis() > end) fail("olmadı: $what, ${g.log}"); Thread.sleep(5) } }
     private fun vm(mode: Mode, lesson: String? = "a2-paket") = PracticeViewModel(g, mode, lesson).also { v -> until("yükleme") { !v.ui.value.loading } }
-    private fun PracticeViewModel.say(text: String) { g.heard = text; act(UserAction.Record); act(UserAction.Finish); until("geri bildirim") { ui.value.machine.phase == Phase.FEEDBACK }; Thread.sleep(60) }
+    /** Sonuç ekrana veritabanından önce gelir; sabit süre beklemek yüklü bilgisayarda yetmez. */
+    private val job = PracticeViewModel::class.java.getDeclaredField("evaluation").apply { isAccessible = true }
+    private fun PracticeViewModel.say(text: String) { g.heard = text; act(UserAction.Record); act(UserAction.Finish); until("geri bildirim") { ui.value.machine.phase == Phase.FEEDBACK }; until("kaydetme") { (job.get(this) as Job?)?.isActive != true } }
     private fun reviews() = runBlocking { g.dao.reviews().first() }
 
     @Test fun `on dakikalik sessizlikte uygulama ne konusur ne ilerler`() {

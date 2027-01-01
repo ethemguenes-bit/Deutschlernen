@@ -1,14 +1,44 @@
-# Test sonuçları (1 Ocak 2027)
+# Test sonuçları, 2.0 (1 Ocak 2027)
 
 ## Özet
 
 | Küme | Sonuç |
 |---|---|
-| `:core:test` kurallar, ders dosyaları, gerçek Vosk modeliyle ses | 55 / 55 |
+| `:core:test` kurallar, 250 sahne ve 250 kalıbın denetimi, gerçek Vosk modeliyle ses | 74 / 74 |
 | `:providers:test` haricî servisler, sahte sunucuya karşı | 11 / 11 |
-| `:app:testDebugUnitTest` ekranlar ve akış (Robolectric; gerçek veritabanı, sahte mikrofon) | 19 / 19 |
-| `androidTest`, Android 11 emülatörü: gerçek mikrofon yolu, TTS sistemi, Keystore, Vosk | 5 / 5 |
+| `:app:testDebugUnitTest` ekranlar, akış, veritabanı geçişi, küçük ekran (Robolectric) | 43 / 43 |
+| `androidTest`, Android 11 emülatörü | ANDROIDTEST |
 | Canlı API çağrıları | **yapılamadı** |
+
+## 1.0'dan 2.0'a geçiş (Android 11 emülatörü)
+
+Gerçek 1.0 APK'sı kurulup açıldı. Oluşturduğu veritabanına ve ayarlarına örnek veri yazıldı, sonra imzalı 2.0 APK'sı üstüne kuruldu. Veriler uygulama ekranından değil doğrudan dosyaya girildi.
+
+| Veri | Sonuç |
+|---|---|
+| Üç günlük ilerleme, tekrar takvimi, denemeler, çalışma süresi | Korundu; "4. güne başla" açılıyor |
+| Ses kaydı (dosya ve kaydı) | Korundu |
+| Kendi metni | Korundu, Sahneler listesinin başında |
+| Seviye, süre, haftanın metni | Korundu |
+| Veritabanı sürümü | 1 → 2 |
+
+## Bu sürümde elle denenenler (imzalı x86_64 paketi, Android 11, 360 dp, internetsiz)
+
+| Durum | Sonuç |
+|---|---|
+| Beş bölüm, sahne sayfası, diyalog | Açılıyor, taşma yok |
+| 50 sn sessiz kayıt | Kesilmedi; cümle "1 / 5"te kaldı, sonraki teklif edilmedi |
+| Sessiz kaydı bitirince | "Ses algılanamadı"; hata yazılmadı, ilerlemedi |
+| Almanca ses motoru yokken | Çökmedi, ne yapılacağını söyledi; konuşma çalışmaya devam etti |
+
+Küçük ekran (320 × 568 dp, %130 yazı ve koyu tema) ve normal telefon ekranı Robolectric'te bütün ana ekranlarda gezildi.
+
+## İçerik denetimi
+
+- Üretici: 0 hata; 14 uyarı, hepsi iki sahnede birden geçen gündelik sözler.
+- LanguageTool: bütün sahneler ve kalıplar tarandı; kalan uyarılar tek tek incelendi, özel ad ve üslup uyarıları.
+- Kalıp etiketleri elle gözden geçirildi; yanlış eşleşenler kaldırıldı.
+- Öğretmen incelemesi **yapılmadı**.
 
 ## Konuşma kuralları
 
@@ -29,7 +59,7 @@
 
 Ses testlerindeki konuşmalar yapay sestir, gerçek bir öğrencinin sesi değildir.
 
-**Teslim edilen sürüm** (küçültülmüş, imzalı, x86_64 eşi) Android 11'de kuruldu; açılış, hafta seçimi, kayıt ve Vosk ile kontrol çalıştı. Sessiz kayıt "Ses algılanamadı" dedi, hata yazmadı, ilerlemedi. Kayıt ve kontrol adımı, teslimden bir önceki derlemede denendi; aradaki tek fark ana ekranın yüklenişi ve sonuç kutusunun yeridir. Son derlemede açılış ve ders ekranı denendi. Telefona giden `arm64-v8a` ve `armeabi-v7a` paketleri aynı kaynaktan derlendi ama çalıştırılmadı.
+Telefona giden `arm64-v8a` ve `armeabi-v7a` paketleri aynı kaynaktan derlendi ama çalıştırılmadı.
 
 Cihaz testlerinden önce paketin önceden derlenmesi gerekti (`adb shell cmd package compile -m speed -f …`): hızlandırmasız emülatörde kurulumdan sonraki ilk açılış 20 saniyeyi geçip "yanıt vermiyor" uyarısına takıldı.
 
@@ -41,8 +71,11 @@ Cihaz testlerinden önce paketin önceden derlenmesi gerekti (`adb shell cmd pac
 - **Canlı yapay zekâ ve haricî transkripsiyon:** OpenAI çağrıları denendi, hesapta kredi olmadığı için 429 döndü. Anthropic ve Azure için anahtar yoktu. İstek ve cevap biçimleri yalnız sahte sunucuyla denendi. Kredi olunca: `SPRECHTHEATER_CANLI=1 ./gradlew :providers:test`.
 - **ML Kit çevirisi:** derleniyor, çalıştırılmadı (emülatörde internet yok).
 - **Android 8–10 ve 12 üstü** üzerinde çalıştırma.
-- Ders metinlerinin öğretmen incelemesi.
+- **Üç ayrı başarı ve mini dersler** kural testleriyle denendi; haftalar süren gerçek kullanımda izlenmedi.
+- Sahnelerin öğretmen incelemesi.
 
 ## Testlerin bulduğu ve düzeltilen hatalar
 
-Koyu temada ana yazıların siyah kalması · dersler yüklenmeden menüye basılınca haftanın metninin açılmaması · ses motoru yanıt vermeyince düğmelerin açıklamasız kaybolması · büyük yazıda bölünen düğmeler · ana ekran yüklenirken satırların kayması · kontrol sonucunun ses uyarısının altında kalması · uzun sessizliğin kontrolü geciktirmesi (3 sn'den uzun sessizliğin ortası artık çözülmüyor; kayıt dosyası değişmiyor).
+**2.0:** yanlış cümleye bağlanan kalıp etiketleri · iki soru birden soran partner sözleri · yinelenen sahne başlıkları · rolü olmayan sahnede "Sen: Sen" yazısı · kapalıymış gibi görünen yan düğmeler.
+
+**1.0:** Koyu temada ana yazıların siyah kalması · dersler yüklenmeden menüye basılınca haftanın metninin açılmaması · ses motoru yanıt vermeyince düğmelerin açıklamasız kaybolması · büyük yazıda bölünen düğmeler · ana ekran yüklenirken satırların kayması · kontrol sonucunun ses uyarısının altında kalması · uzun sessizliğin kontrolü geciktirmesi (3 sn'den uzun sessizliğin ortası artık çözülmüyor; kayıt dosyası değişmiyor).

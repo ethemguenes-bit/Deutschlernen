@@ -87,7 +87,7 @@ fun LessonScreen(graph: Graph, id: String, nav: NavHostController, back: () -> U
         Text(listOf(lesson.level.name).plus(lesson.packs.mapNotNull { Pack.of(it)?.titleTr }).joinToString(" · "), style = MaterialTheme.typography.labelMedium, color = ink.accent)
         if (lesson.goalTr.isNotBlank()) { Gap(10); Text("Amaç: ${lesson.goalTr}") }
         Gap(4); Soft(lesson.scenarioTr)
-        if (lesson.rolePlay.userRole.isNotBlank()) Soft("Sen: ${lesson.rolePlay.userRole} · Karşındaki: ${lesson.rolePlay.partnerRole}")
+        if (lesson.rolePlay.userRole.isNotBlank()) Soft((if (lesson.rolePlay.userRole == "Sen") "" else "Sen: ${lesson.rolePlay.userRole} · ") + "Karşındaki: ${lesson.rolePlay.partnerRole}")
         lesson.note?.let { Gap(6); Soft(it) }
         Gap(14)
         if (settings.activeLesson != id) BigButton("Bu haftanın sahnesi yap") { graph.settings.update { it.copy(activeLesson = id, studioLesson = id) } }

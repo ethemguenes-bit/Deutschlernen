@@ -204,8 +204,8 @@ belge = {
     "testDurumu": {
         "tarih": "2027-01-01", "ayrinti": "TEST_SONUCLARI.md",
         "kumeler": [
-            {"ad": ":core:test", "gecen": 55, "atlanan": 0}, {"ad": ":providers:test", "gecen": 11, "atlanan": 4, "not": "Canlı API testleri çalıştırılamadı; kalanlar sahte sunucuyla"},
-            {"ad": ":app:testDebugUnitTest", "gecen": 19, "atlanan": 0}, {"ad": "androidTest", "gecen": 5, "atlanan": 0, "ortam": "Android 11 emülatörü"},
+            {"ad": ":core:test", "gecen": 74, "atlanan": 0}, {"ad": ":providers:test", "gecen": 11, "atlanan": 4, "not": "Canlı API testleri çalıştırılamadı; kalanlar sahte sunucuyla"},
+            {"ad": ":app:testDebugUnitTest", "gecen": 43, "atlanan": 0}, {"ad": "androidTest", "gecen": 5, "atlanan": 0, "ortam": "Android 11 emülatörü"},
         ],
         "denenmeyen": ["Gerçek telefon", "Gerçek Almanca seslendirme sesi", "Aksanlı konuşmada tanıma isabeti", "Canlı yapay zekâ, haricî transkripsiyon ve telaffuz servisi", "ML Kit çevirisi", "Android 8–10 ve 12 üstü"],
     },

@@ -184,7 +184,7 @@ fun BigButton(text: String, modifier: Modifier = Modifier, enabled: Boolean = tr
 
 @Composable
 fun SideButton(text: String, modifier: Modifier = Modifier, enabled: Boolean = true, icon: ImageVector? = null, onClick: () -> Unit) =
-    OutlinedButton(onClick, modifier.heightIn(min = 48.dp), enabled, RoundedCornerShape(16.dp), contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp)) { if (icon != null) { Icon(icon, null, Modifier.size(20.dp)); Spacer(Modifier.width(8.dp)) }; Text(text, style = MaterialTheme.typography.labelLarge) }
+    OutlinedButton(onClick, modifier.heightIn(min = 48.dp), enabled, RoundedCornerShape(16.dp), ButtonDefaults.outlinedButtonColors(contentColor = LocalInk.current.accent), contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp)) { if (icon != null) { Icon(icon, null, Modifier.size(20.dp)); Spacer(Modifier.width(8.dp)) }; Text(text, style = MaterialTheme.typography.labelLarge) }
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable

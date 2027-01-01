@@ -206,11 +206,14 @@ private fun Script(vm: PracticeViewModel, ui: PracticeUi, item: PracticeItem) {
 private fun Talk(vm: PracticeViewModel, ui: PracticeUi, item: PracticeItem) {
     val ink = LocalInk.current; val m = ui.machine; val role = ui.lesson?.rolePlay
     val answered = m.phase == Phase.FEEDBACK
-    if (m.index == 0 && ui.mode != Mode.SURPRISE) { Soft("${role?.introTr} Rolün: ${if (ui.mode == Mode.SWAP) role?.partnerRole else role?.userRole}."); Gap() }
+    if (m.index == 0 && ui.mode != Mode.SURPRISE) {
+        val mine = if (ui.mode == Mode.SWAP) role?.partnerRole else role?.userRole
+        Soft(role?.introTr.orEmpty() + if (mine == "Sen") "" else " Rolün: $mine."); Gap()
+    }
     if (ui.mode == Mode.SURPRISE && item.situation.isNotBlank()) { Soft(item.situation); Gap() }
     if (item.given.isBlank()) Text("Konuşmayı sen başlat.", style = MaterialTheme.typography.titleLarge)
     else {
-        Text((if (ui.mode == Mode.SWAP) role?.userRole else role?.partnerRole).orEmpty(), style = MaterialTheme.typography.labelMedium, color = ink.soft)
+        Text((if (ui.mode == Mode.SWAP) role?.userRole.takeIf { it != "Sen" } ?: "Karşındaki" else role?.partnerRole).orEmpty(), style = MaterialTheme.typography.labelMedium, color = ink.soft)
         DeText(item.given, style = deLarge)
         if (ui.revealed) Text(item.givenTr, color = ink.soft)
         if (!m.micOpen) TextButton({ vm.reveal(!ui.revealed) }, contentPadding = PaddingValues(0.dp)) { Text(if (ui.revealed) "Türkçesini gizle" else "Türkçesini göster") }

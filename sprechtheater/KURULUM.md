@@ -43,7 +43,7 @@ Başlarken **Bugün → Programımı kur** ile seviyeni, günlük süreni, mesle
 
 | Küme | Çalışma |
 |---|---|
-| Duy ve söyle | Dinle ve tekrar et, gölgeleme, dinlediğini anlama, ilk ve son kaydını karşılaştırma |
+| Duy ve söyle | Dinle ve tekrar et, shadowing (sesle birlikte söyleme), dinlediğini anlama, ilk ve son kaydını karşılaştırma |
 | Ezberle | Parça parça, sondan başa, kademeli gizleme, sesli ezber |
 | Kendin kur | Türkçeden Almancaya, cümle dönüştürme, serbest anlatım, serbest konuşma, kalıp kütüphanesi (250 kalıp) |
 | Karşılıklı konuş | Rol yapma, rol değiştirme, dallanan diyalog, beklenmedik sorular |

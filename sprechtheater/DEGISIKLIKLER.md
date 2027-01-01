@@ -1,0 +1,54 @@
+# SprechTheater 2.0: değişiklik raporu
+
+## Arayüz
+
+- Uzun menü yerine altta beş bölüm: **Bugün, Sahneler, Stüdyo, Tekrar, Gelişim**.
+- Material 3; koyu petrol yeşili, kırık beyaz, yumuşak yeşil. Açık ve koyu tema. Büyük yazı ve ekran okuyucu desteklenir.
+- Konuşma ekranında yalnız o an gereken düğmeler var; mikrofon düğmesi büyük ve başparmağın ulaştığı yerde.
+- **Programımı kur:** seviye, günlük süre, meslek ve konular. Yalnız sıralamayı değiştirir.
+
+## İçerik
+
+| | 1.0 | 2.0 |
+|---|---|---|
+| Sahne | 19 | 250 (A1 34, A2 92, B1 96, B2 21, C1 7) |
+| Ezber cümlesi | 111 | 1270 |
+| Cümle kalıbı | – | 250, her biri 10 örnekle |
+| Diyalog satırı | – | 2813 |
+| Dallanan diyalog | – | 250 (her sahnede bir) |
+| Partnerin ek ve beklenmedik soruları | 115 | 371 |
+
+Günlük yaşam 40 · iş 35 · alışveriş 20 · sağlık 25 · resmî kurumlar 25 · telefon 20 · konut 20 · ulaşım 20 · sosyal 25 · sorun çözme 20.
+
+Meslek paketleri: perakende 20, lojistik 14, bakım 12, üretim 11, paket dağıtımı 11, gastronomi 9 sahne.
+
+Eski 19 ders dosyası değişmedi; kimlikleri ve cümle sıraları aynı, yanlarına diyalog ve dal eklendi.
+
+## Yeni çalışmalar
+
+- **Duyma:** shadowing (sesle birlikte söyleme), dinlediğini anlama, ilk ve son kaydı karşılaştırma.
+- **Ezber:** parça parça, sondan başa, kademeli gizleme.
+- **Kurma:** Türkçeden Almancaya, kalıplarla cümle kurma.
+- **Diyalog:** rol değiştirme, cevabına göre ayrılan diyalog, beklenmedik sorular.
+- **Hatalar:** artikel, fiil çekimi, kelime sırası, eksik ve yanlış kelime ayrı ayrı sayılır; tekrar eden türe mini ders açılır.
+- **Gelişim:** ezber, serbest konuşma ve dinleme üç ayrı başarıdır. Otomatik kontrolün sonucu ile senin "doğruydu" kararın ayrı tutulur.
+- **Kendi sahnelerin:** diyaloğu satır satır yazma, JSON dosyası olarak dışa ve içe aktarma.
+- **Ücretli servisler:** aylık istek sınırı.
+
+## Değişmeyen temel kural
+
+"Bitirdim, kontrol et" denmeden uygulama konuşmaz, değerlendirmez, ilerlemez. Sessizliğin hiçbir etkisi yoktur. Yeni çalışmaların hepsi aynı kurala bağlıdır. Ses tanımadan telaffuz puanı üretilmez.
+
+## Teknik
+
+- Sürüm 2.0 (kod 2), aynı imza anahtarı: 1.0'ın üstüne kurulur.
+- Veritabanı 1 → 2: yalnız ekleme yapılır, hiçbir satır silinmez.
+- Sahne şeması 2; eski dersler şema 1 olarak okunmaya devam eder.
+- `icerik/` + `araclar/icerik-uret.py`: içerik kısa bir yazımdan üretilir; yinelenen cümle, eksik çeviri, kopuk dal ve karışık dil otomatik bulunur. Almanca ayrıca LanguageTool ile tarandı.
+- Kalıp etiketi yalnız eşleşme kesinse gösterilir; 18 sahnede hiçbir cümlenin etiketi yok.
+
+## Bilinen sınırlar
+
+- Sahneler ve çeviriler yapay zekâyla yazıldı, **bir öğretmen incelemedi**.
+- Sahne görselleri henüz yok; yerlerinde konu simgesi görünür. 250 prompt `GORSEL_PROMPTLARI.md` içinde.
+- Neyin denenip neyin denenmediği: `TEST_SONUCLARI.md`.
