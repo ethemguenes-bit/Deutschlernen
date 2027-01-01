@@ -342,3 +342,9 @@ for f in tests/*.test.js; do node "$f" > /tmp/t.log 2>&1 && tail -1 /tmp/t.log |
 
 - 10 konu ve 200 soru daha (toplam 20 konu, 400 soru): Konjunktiv II, gerçek dışı koşul, Passiv (2 konu), Genitiv, sıfat çekimi, n-Deklination, edatlı fiiller, darauf/worauf, Futur I.
 - Öğretmen ya da dil uzmanı incelemesi yapılmadı.
+
+## v177 — B1 Tekrarı, 3. parça
+
+- 10 konu ve 200 soru daha (toplam 30 konu, 600 soru): ikili bağlaçlar, je … desto, was/wo ilgi cümlesi, lassen, kelime sırası, olumsuzluk, mich/mir, kelime yapımı; iş hayatı ve başvuru, sağlık ve sigorta.
+- lassen ve günlük hayat konularının ayrı gramer dersi olmadığı için ders bağlantısı yok.
+- Öğretmen ya da dil uzmanı incelemesi yapılmadı.
