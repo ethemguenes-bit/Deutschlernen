@@ -7,7 +7,7 @@
 | `:core:test` kurallar, 250 sahne ve 250 kalıbın denetimi, gerçek Vosk modeliyle ses | 74 / 74 |
 | `:providers:test` haricî servisler, sahte sunucuya karşı | 11 / 11 |
 | `:app:testDebugUnitTest` ekranlar, akış, veritabanı geçişi, küçük ekran (Robolectric) | 43 / 43 |
-| `androidTest`, Android 11 emülatörü | ANDROIDTEST |
+| `androidTest`, Android 11 emülatörü: gerçek mikrofon yolu, TTS sistemi, Keystore, Vosk | 5 / 5 |
 | Canlı API çağrıları | **yapılamadı** |
 
 ## 1.0'dan 2.0'a geçiş (Android 11 emülatörü)
