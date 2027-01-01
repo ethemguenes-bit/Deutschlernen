@@ -105,7 +105,7 @@ function viewSe() {
     <button class="bggo" data-act="${HQ && !HQ.yuk && HQ.i < HQ.q.length && HQ.ex === ex ? 'hqdev' : 'hqbas'}">⚡ ${HQ && !HQ.yuk && HQ.i < HQ.q.length && HQ.ex === ex ? `Kaldığın yerden devam et · ${HQ.i + 1} / ${HQ.q.length}` : 'Hemen soru çöz'}</button>
     ${var_ ? `<div class="setiles">${dz ? T('📰', 'Lesen', 'dtzlesen', P('l')) + T('🎧', 'Hören', 'dtzhoren', P('h')) + T('✍️', 'Schreiben', 'dtzschreib', 'görevler') + T('🗣️', 'Sprechen', 'dtzsprech', 'görevler')
       : T('📰', 'Lesen', 'goethelesen', P('gl')) + T('🎧', 'Hören', 'goethehoren', P('gh')) + T('✍️', 'Schreiben', 'goetheschreib', 'görevler') + T('🗣️', 'Sprechen', 'goethesprech', 'görevler')}</div>
-    <button class="btn wide" data-go="${dz ? 'dtzdeneme' : 'goetheschmod'}">⏱️ ${dz ? 'DTZ deneme sınavı · 4 bölüm' : 'Schreiben modül denemesi · 60 dk'}</button>` : ''}</section>`;
+    <button class="btn wide" data-go="${dz ? 'dtzdeneme' : 'goetheschmod'}">⏱️ ${dz ? 'DTZ deneme sınavı · 4 bölüm' : 'Schreiben modül denemesi · 60 dk'}</button>${dz ? '' : '<button class="btn wide" data-go="goethesprmod">🗣️ Sprechen modül denemesi · ≈30 dk</button>'}` : ''}</section>`;
 }
 function seHandle(t, a) {
   const d = t.dataset;

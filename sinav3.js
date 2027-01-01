@@ -52,7 +52,7 @@ async function s3RecStart(key) {
   let stream; try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (e) { toast('Mikrofon izni verilmedi'); return; }
   const mr = new MediaRecorder(stream), parts = []; S3MR = mr; mr.key = key; mr.t0 = Date.now();
   mr.ondataavailable = e => { if (e.data && e.data.size) parts.push(e.data); };
-  mr.onstop = () => { stream.getTracks().forEach(t => t.stop()); if (S3REC[key]) URL.revokeObjectURL(S3REC[key]); if (parts.length) S3REC[key] = URL.createObjectURL(new Blob(parts, { type: mr.mimeType || 'audio/webm' })); if (S3MR === mr) S3MR = null; if (tab === 'dtzdq') render(); };
+  mr.onstop = () => { stream.getTracks().forEach(t => t.stop()); if (S3REC[key]) URL.revokeObjectURL(S3REC[key]); if (parts.length) S3REC[key] = URL.createObjectURL(new Blob(parts, { type: mr.mimeType || 'audio/webm' })); if (S3MR === mr) S3MR = null; if (tab === 'dtzdq' || tab === 'goethesprmodq') render(); };
   mr.start(); render();
 }
 function s3RecUi(key) {

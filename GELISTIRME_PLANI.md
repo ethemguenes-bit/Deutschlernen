@@ -353,3 +353,12 @@ for f in tests/*.test.js; do node "$f" > /tmp/t.log 2>&1 && tail -1 /tmp/t.log |
 
 - Son 10 konu ve 200 soru (toplam 40 konu, 800 soru): ev ve kira, eğitim, medya, çevre ve trafik, resmî yazışma; görüş bildirme, mektup kalıpları, sık hatalar, kısa metin okuma, genel tekrar.
 - "Yeni konular hazırlanıyor" notu kaldırıldı. Resmî sınav sorusu değildir; öğretmen ya da dil uzmanı incelemesi yapılmadı.
+
+## v179 — Goethe B1 Sprechen modül denemesi
+
+- 3 özgün set (`goethesprechveri.js`), ekranlar `goethesprech.js`: hazırlık 15 dk, Teil 1–3, resmî formdaki 10 ölçütle kendi puanlaması, örnek cevaplar, geçmiş.
+- Biçim ve puanlar: Goethe-Institut B1 Modellsatz, Übungssatz (Sprechen – Bewertung, Bewertungskriterien) ve Durchführungsbestimmungen (1.9.2025).
+
+### Çözülmeyenler
+- Partner gerçek değildir: cümleleri hazırdır, söyleneni anlamaz. Konuşma otomatik puanlanmaz.
+- Almanca metinleri öğretmen incelemedi. Gerçek telefonda denenmedi.
