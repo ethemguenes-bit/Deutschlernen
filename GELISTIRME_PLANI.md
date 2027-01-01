@@ -331,3 +331,9 @@ for f in tests/*.test.js; do node "$f" > /tmp/t.log 2>&1 && tail -1 /tmp/t.log |
 
 - Kullanıcı bildirimi: "Cümlenin tamamını yaz" hangi dilde yazılacağını söylemiyordu. Artık çeviri istenmediği ve cevabın Almanca olduğu yazıyor; cevaptan önce kısa bir örnek var.
 - A1 artikel sorularında "belirli/belirsiz artikel" yerine der/die/das ve ein/eine yazıyor. Soruların kendisi, cevaplar ve kimlikler değişmedi.
+
+## v175 — B1 Tekrarı, 1. parça
+
+- Gramer bölümüne B1 Tekrarı menüsü: 10 konu, 200 soru (plan: 40 konu, 800 soru). Konular: Präteritum, Plusquamperfekt, zaman bağlaçları, neden/sonuç, obwohl/trotzdem, ilgi cümleleri, um … zu/damit, ohne/statt … zu.
+- `a1tekrar.js` artık üç set taşır; konu numaraları 1–51, 201–240, 301–. A1 ve A2 kayıtları değişmedi.
+- Öğretmen ya da dil uzmanı incelemesi yapılmadı.

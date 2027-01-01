@@ -1,4 +1,4 @@
-// A2 Tekrarı verisi (v170'ten beri): 20 konu × 20 soru = 400 soru. Sorular bu uygulama için yapay zekâ yardımıyla yazıldı; öğretmen ya da dil uzmanı incelemesi yapılmadı.
+// A2 Tekrarı verisi (v170'ten beri): 40 konu × 20 soru = 800 soru. Sorular bu uygulama için yapay zekâ yardımıyla yazıldı; öğretmen ya da dil uzmanı incelemesi yapılmadı.
 // Biçim a1tekrarveri.js ile aynı (tür harfleri orada açıklı). Konu numarası 200 + sıra: kayıt S.a1t[201…] altında tutulur, A1 Tekrarı kayıtlarına karışmaz.
 const A2T_BOLUM = [null, "Geçmiş zaman", "Dativ, Akkusativ ve edatlar", "Sıfatlar ve karşılaştırma", "Dönüşlü fiiller ve cümle bağlama", "Edatlar, kibar rica ve zamirler", "Günlük hayat", "Karışık tekrar"];
 const A2T = [

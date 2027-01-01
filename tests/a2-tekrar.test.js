@@ -8,7 +8,7 @@ const c = { S: { baska: { x: 1 } }, tab: 'a2t', document: { addEventListener() {
   exHead: (a, b, t, s) => `<h2>${t}</h2><p>${s}</p>`, CHEV: '', ICON: { close: 'x', play: '>' }, hataBtn: () => '' };
 c.window = c; vm.createContext(c); const sj = rd('sorular.js');
 vm.runInContext([rd('gramerkatalog.js'), 'const GK_BY = Object.fromEntries(GRAMER_KATALOG.topics.map(t => [t.id, t]));', cut(html, 'const esc =', '\n'), cut(html, 'function shuffle(a)', '\n'),
-  cut(sj, 'const soruNorm =', '\n'), cut(sj, 'const SORU_ESKI_YAZIM', '\n'), cut(sj, 'function soruYazKontrol', '\n}'), cut(sj, 'function soruCumleKontrol', '\n}'), rd('a1tekrarveri.js'), rd('a2tekrarveri.js'), rd('a1tekrar.js'),
+  cut(sj, 'const soruNorm =', '\n'), cut(sj, 'const SORU_ESKI_YAZIM', '\n'), cut(sj, 'function soruYazKontrol', '\n}'), cut(sj, 'function soruCumleKontrol', '\n}'), rd('a1tekrarveri.js'), rd('a2tekrarveri.js'), rd('b1tekrarveri.js'), rd('a1tekrar.js'),
   'Object.assign(this, { A1T, A2T, A2T_BOLUM, GK_BY, a1tSoru, a1tSecenek, a1tKontrol, a1tDolu, a1tSes, a1tBas, a1tMetin, a1tKayit, a1tSay, a1tTop, a1tListe, a1tBasla, a1tCevap, a1tKendi, a1tHandle, viewA1t, viewA1tK, viewA1tS, soruNorm, T: () => a1tT });'].join('\n;\n'), c);
 const { A1T, A2T, a1tSoru: Q, a1tKontrol: K } = c;
 ok(A2T.length === 40 && A2T.every((t, i) => t.n === 201 + i), 'konular 201’den sıralı');
@@ -40,7 +40,7 @@ y(237, 11, 'Als ich ein Kind war, ich hatte lange Haare.', false); y(238, 11, 'I
 c.a1tBasla('dev:3'); c.a1tCevap('bin'); ok(c.tab === 'a1ts' && c.a1tTop().ok === 1 && c.a1tTop('a2').ok === 0, 'A1 cevabı A2 sayılmaz');
 c.a1tBasla('dev:201'); ok(c.tab === 'a2ts' && c.T().ids.length === 20, 'A2 testi'); c.a1tCevap(0); ok(c.a1tTop().ok === 1 && c.a1tTop('a2').bos === A2T.length * 20 - 1 && c.a1tKayit(3)[0] === '1', 'A2 cevabı A1 sayılmaz');
 c.a1tHandle({ dataset: {} }, 'hback'); ok(c.tab === 'a2tk', 'geri: A2 konusuna döner'); c.S.a1t[202] = '2'.repeat(20); c.S.a1t[4] = '2'.repeat(20);
-for (let r = 0; r < 10; r++) { for (const w of ['kar2', 'yan2']) ok(c.a1tListe(w).every(x => x[0] > 200), w + ' yalnız A2'); for (const w of ['kar', 'yan']) ok(c.a1tListe(w).every(x => x[0] < 200), w + ' yalnız A1'); }
+for (let r = 0; r < 10; r++) { for (const w of ['kar2', 'yan2']) ok(c.a1tListe(w).every(x => x[0] > 200 && x[0] < 300), w + ' yalnız A2'); for (const w of ['kar', 'yan']) ok(c.a1tListe(w).every(x => x[0] < 200), w + ' yalnız A1'); }
 c.a1tBasla('kar2'); while (c.T().i < 20) { c.T().opts ? c.a1tCevap(0) : c.a1tCevap('x'); c.a1tHandle({ dataset: { a1tnext: '1' } }); } { const h = c.viewA1tS(); ok(h.includes('data-a1tgo="kar2"') && h.includes('data-tab="a2t"') && h.includes('data-a1tgo="yan2"'), 'sonuç ekranı A2’de kalır'); }
 { const h = c.viewA1t('a2'); ok(h.includes('A2 Tekrarı') && h.includes('data-a1tk="201"') && !h.includes('>201<') && !h.includes('data-a1tk="1"') && /öğretmen incelemesi yapılmadı/.test(h), 'A2 listesi'); ok(!c.viewA1t().includes('data-a1tk="201"'), 'A1 listesinde A2 yok'); }
 for (const t of A2T) {

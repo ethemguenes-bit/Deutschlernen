@@ -1,13 +1,15 @@
-// A1 ve A2 Tekrarı ekranları (v165, v170). Sorular a1tekrarveri.js ve a2tekrarveri.js'te; konu numarası 200'den büyükse A2'dir. Kayıt: S.a1t[<konu no>] = 20 karakter: 0 çözülmedi, 1 doğru, 2 yanlış (son cevap).
+// A1, A2 ve B1 Tekrarı ekranları (v165, v170, v175). Sorular a1tekrarveri.js, a2tekrarveri.js ve b1tekrarveri.js'te; konu numarası 201'den başlıyorsa A2, 301'den başlıyorsa B1'dir. Kayıt: S.a1t[<konu no>] = 20 karakter: 0 çözülmedi, 1 doğru, 2 yanlış (son cevap).
 // Seçenek ve metin kuralları orada yazılı. Yazılı cevap denetimi sorular.js'teki soruYazKontrol / soruCumleKontrol ile yapılır.
 const A1T_N = 20, A1T_TEST = 20;
 let a1tCur = 1, a1tT = null; // açık konu; açık test { ids: [[konu, sıra]], i, ok, wrong, w, … }
-const A1T_HEP = [...A1T, ...A2T];
+const A1T_HEP = [...A1T, ...A2T, ...B1T];
 const A1T_SET = {
   a1: { k: 'a1', ad: 'A1 Tekrarı', L: A1T, B: A1T_BOLUM, not: 'Sorular, uygulamaya yüklenen „Almanca A1 Alıştırma Kitapçığı”ndan alındı. Resmî sınav sorusu değildir; öğretmen incelemesi yapılmadı.' },
-  a2: { k: 'a2', ad: 'A2 Tekrarı', L: A2T, B: A2T_BOLUM, not: 'Sorular bu uygulama için yapay zekâ yardımıyla yazıldı. Resmî sınav sorusu değildir; öğretmen incelemesi yapılmadı.' }
+  a2: { k: 'a2', ad: 'A2 Tekrarı', L: A2T, B: A2T_BOLUM, not: 'Sorular bu uygulama için yapay zekâ yardımıyla yazıldı. Resmî sınav sorusu değildir; öğretmen incelemesi yapılmadı.' },
+  b1: { k: 'b1', ad: 'B1 Tekrarı', L: B1T, B: B1T_BOLUM, not: 'Sorular bu uygulama için yapay zekâ yardımıyla yazıldı. Resmî sınav sorusu değildir; öğretmen incelemesi yapılmadı. Yeni konular hazırlanıyor.' }
 };
-const a1tSet = n => A1T_SET[+n > 200 ? 'a2' : 'a1'], a1tNo = n => n > 200 ? n - 200 : n; // ekranda görünen konu numarası
+const A1T_EK = { a1: '', a2: '2', b1: '3' }; // karışık test ve yanlışlar: kar, kar2, kar3
+const a1tSet = n => A1T_SET[+n > 300 ? 'b1' : +n > 200 ? 'a2' : 'a1'], a1tNo = n => n > 200 ? n % 100 : n; // ekranda görünen konu numarası
 const a1tKonu = n => A1T_HEP.find(t => t.n === +n) || A1T[0];
 const a1tKayit = n => { const x = S.a1t && typeof S.a1t === 'object' && S.a1t[n]; return typeof x === 'string' && x.length === A1T_N ? x : '0'.repeat(A1T_N); };
 const a1tSay = n => { const x = a1tKayit(n); return { ok: x.split('1').length - 1, y: x.split('2').length - 1, bos: x.split('0').length - 1 }; };
@@ -62,8 +64,8 @@ function a1tKontrol(q, v) {
 function a1tHazirla() { const T = a1tT, x = T.ids[T.i]; T.done = false; T.sel = null; T.txt = ''; T.not = ''; T.opts = null; if (x) { const q = a1tSoru(...x); if ('msc'.includes(q.tur)) T.opts = a1tSecenek(q); } }
 function a1tListe(w) {
   const all = n => Array.from({ length: A1T_N }, (_, i) => [n, i]), y = n => all(n).filter(([, i]) => a1tKayit(n)[i] === '2');
-  const g = w.match(/^(kar|yan)(2?)$/); // kar, yan: A1 · kar2, yan2: A2
-  if (g) return shuffle(A1T_SET[g[2] ? 'a2' : 'a1'].L.flatMap(t => g[1] === 'kar' ? all(t.n) : y(t.n))).slice(0, A1T_TEST);
+  const g = w.match(/^(kar|yan)([23]?)$/); // kar, yan: A1 · kar2, yan2: A2 · kar3, yan3: B1
+  if (g) return shuffle(A1T_SET[{ 2: 'a2', 3: 'b1' }[g[2]] || 'a1'].L.flatMap(t => g[1] === 'kar' ? all(t.n) : y(t.n))).slice(0, A1T_TEST);
   const [k, n] = w.split(':'); // hep:5 baştan · dev:5 kalanlar · yan:5 yanlışlar
   return k === 'hep' ? all(+n) : k === 'yan' ? y(+n) : all(+n).filter(([, i]) => a1tKayit(+n)[i] === '0');
 }
@@ -88,7 +90,7 @@ function a1tKendi() { // açık cevaplı soru: öğrenci kendi cevabını doğru
 }
 /* ---------- Ekranlar ---------- */
 function viewA1t(k = 'a1') {
-  const { ad: AD, L, B, not } = A1T_SET[k], e = k === 'a2' ? '2' : '', s = a1tTop(k), top = L.length * A1T_N, dev = L.find(t => a1tSay(t.n).bos), yap = top - s.bos;
+  const { ad: AD, L, B, not } = A1T_SET[k], e = A1T_EK[k], s = a1tTop(k), top = L.length * A1T_N, dev = L.find(t => a1tSay(t.n).bos), yap = top - s.bos;
   return exHead('🔁', 'var(--green-bg)', AD, `${L.length} konu · ${top} soru · her konuda 20 alıştırma`)
     + `<div class="sbar"><div class="meter" aria-hidden="true"><i style="width:${Math.round(100 * s.ok / top)}%"></i></div><span class="cnt">${s.ok} / ${top} doğru</span></div>`
     + (dev ? `<button class="btn primary wide" data-a1tgo="dev:${dev.n}">${yap ? 'Devam et' : 'Başla'}: ${a1tNo(dev.n)}. ${esc(dev.tr)}</button>` : '')
@@ -113,7 +115,7 @@ function viewA1tK() {
     <div class="row" style="gap:8px">${on ? `<button class="btn" data-a1tk="${on.n}" style="flex:1">‹ Önceki</button>` : ''}${so ? `<button class="btn" data-a1tk="${so.n}" style="flex:1">Sonraki ›</button>` : ''}</div>`;
 }
 function viewA1tS() {
-  const T = a1tT; if (!T) { const k = tab === 'a2ts' ? 'a2' : 'a1'; tab = k + 't'; return viewA1t(k); }
+  const T = a1tT; if (!T) { const k = A1T_SET[tab.slice(0, 2)] ? tab.slice(0, 2) : 'a1'; tab = k + 't'; return viewA1t(k); }
   const n = T.ids.length, tek = +T.w.split(':')[1] || 0, geri = tek ? `data-a1tk="${tek}"` : `data-tab="${T.k}t"`, kar = T.w.startsWith('kar');
   const top = `<div class="sbar"><button class="iconbtn" ${geri} aria-label="Testi bitir">${ICON.close}</button><div class="meter" aria-hidden="true"><i style="width:${Math.round(100 * T.i / n)}%"></i></div><span class="cnt">${Math.min(T.i + 1, n)} / ${n}</span></div>`;
   if (T.i >= n) {
@@ -121,7 +123,7 @@ function viewA1tS() {
     return top + `<section class="sheet stack"><h3>${tek ? esc(a1tKonu(tek).tr) : kar ? 'Karışık tekrar' : 'Yanlışlarım'} · bitti</h3>
       <div class="today"><div class="${T.ok === n ? 'n-rev' : ''}"><strong>${T.ok}/${n}</strong><span>doğru</span></div><div class="n-rev"><strong>%${Math.round(100 * T.ok / n)}</strong><span>başarı</span></div><div class="${T.wrong.length ? 'n-learn' : ''}"><strong>${T.wrong.length}</strong><span>yanlış</span></div></div>
       ${T.wrong.length ? `<div class="qwrong"><div class="lang">Tekrar bak</div>${T.wrong.map(x => { const q = a1tSoru(...x); return `<div class="qwr"><b>${esc(q.q)}</b><span>→ ${esc(q.a[0])}</span></div>`; }).join('')}</div>` : '<p class="muted" style="margin:0">Hepsi doğru, tebrikler!</p>'}
-      ${y ? `<button class="btn primary wide" data-a1tgo="${tek ? 'yan:' + tek : T.k === 'a2' ? 'yan2' : 'yan'}">Yanlışlarımı çöz (${y})</button>` : ''}
+      ${y ? `<button class="btn primary wide" data-a1tgo="${tek ? 'yan:' + tek : 'yan' + A1T_EK[T.k]}">Yanlışlarımı çöz (${y})</button>` : ''}
       ${so ? `<button class="btn${y ? '' : ' primary'} wide" data-a1tk="${so.n}">Sıradaki: ${a1tNo(so.n)}. ${esc(so.tr)}</button>` : ''}
       ${kar ? `<button class="btn wide" data-a1tgo="${T.w}">Yeni karışık test</button>` : ''}<button class="btn wide" ${geri}>${tek ? 'Konuya dön' : 'Konulara dön'}</button></section>`;
   }
@@ -147,7 +149,7 @@ function a1tHandle(t, a) {
   if (d.a1tgos) { a1tCevap(null); return true; }
   if (d.a1tkendi) { a1tKendi(); return true; }
   if (d.a1tnext && a1tT) { a1tT.i++; a1tT.gos = false; a1tHazirla(); render(); $('#main').scrollTop = 0; const i = $('#a1tIn'); if (i && i.focus) i.focus({ preventScroll: true }); return true; }
-  if (a === 'hback' && (tab === 'a1ts' || tab === 'a2ts') && a1tT && a1tT.w.includes(':')) { tab = a1tT.k + 'tk'; render(); $('#main').scrollTop = 0; return true; }
+  if (a === 'hback' && /^(a1|a2|b1)ts$/.test(tab) && a1tT && a1tT.w.includes(':')) { tab = a1tT.k + 'tk'; render(); $('#main').scrollTop = 0; return true; }
   return false;
 }
 document.addEventListener('submit', e => { if (e.target.id === 'a1tForm') { e.preventDefault(); a1tCevap($('#a1tIn').value); } });

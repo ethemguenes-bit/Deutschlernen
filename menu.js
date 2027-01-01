@@ -10,6 +10,7 @@ const MENU = [
     ['sgram', '📚', 'Dersler A1–C1', 'act', () => tab === 'read' && learnSub === 'grammar'],
     ['a1t', '🔁', 'A1 Tekrarı', 'tab', /^a1t/],
     ['a2t', '🔁', 'A2 Tekrarı', 'tab', /^a2t/],
+    ['b1t', '🔁', 'B1 Tekrarı', 'tab', /^b1t/],
     ['soru', '❓', 'Soru bankası', 'tab', /^soru/],
     ['gek', '➕', 'Ek gramer pratikleri', 'tab', /^gek/],
   ] },
