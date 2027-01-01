@@ -99,6 +99,10 @@ Mevcut Satzheft Android paketi (`satzheft-android/`) Gradle kullanmadan `aapt`/`
 
 Bu iki yol belgelendi; Satzheft'in kendisinde henüz bir değişiklik yapılmadı.
 
+## Uygulamanın JSON tanımı
+
+`uygulama.json` uygulamanın tamamını tek dosyada anlatır: kurallar, ekranlar, ayarlar, veritabanı, servisler, test durumu ve bütün dersler. Uygulama bu dosyayı okumaz; ders değiştirmek için `dersler/` klasörü kullanılır. Kod ya da ders değişince `python3 araclar/uygulama-json.py` yeniden üretir.
+
 ## Lisanslar
 
 Vosk ve Almanca model: Apache 2.0 · Literata ve Schibsted Grotesk: SIL OFL (`lisanslar/`). Ders metinleri yapay zekâyla yazıldı, öğretmen incelemesinden geçmedi. Ders dosyası biçimi: `feature/src/main/assets/dersler/README.md`.
