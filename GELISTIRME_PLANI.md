@@ -348,3 +348,8 @@ for f in tests/*.test.js; do node "$f" > /tmp/t.log 2>&1 && tail -1 /tmp/t.log |
 - 10 konu ve 200 soru daha (toplam 30 konu, 600 soru): ikili bağlaçlar, je … desto, was/wo ilgi cümlesi, lassen, kelime sırası, olumsuzluk, mich/mir, kelime yapımı; iş hayatı ve başvuru, sağlık ve sigorta.
 - lassen ve günlük hayat konularının ayrı gramer dersi olmadığı için ders bağlantısı yok.
 - Öğretmen ya da dil uzmanı incelemesi yapılmadı.
+
+## v178 — B1 Tekrarı, 4. ve son parça
+
+- Son 10 konu ve 200 soru (toplam 40 konu, 800 soru): ev ve kira, eğitim, medya, çevre ve trafik, resmî yazışma; görüş bildirme, mektup kalıpları, sık hatalar, kısa metin okuma, genel tekrar.
+- "Yeni konular hazırlanıyor" notu kaldırıldı. Resmî sınav sorusu değildir; öğretmen ya da dil uzmanı incelemesi yapılmadı.

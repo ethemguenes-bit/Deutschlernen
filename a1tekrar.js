@@ -6,7 +6,7 @@ const A1T_HEP = [...A1T, ...A2T, ...B1T];
 const A1T_SET = {
   a1: { k: 'a1', ad: 'A1 Tekrarı', L: A1T, B: A1T_BOLUM, not: 'Sorular, uygulamaya yüklenen „Almanca A1 Alıştırma Kitapçığı”ndan alındı. Resmî sınav sorusu değildir; öğretmen incelemesi yapılmadı.' },
   a2: { k: 'a2', ad: 'A2 Tekrarı', L: A2T, B: A2T_BOLUM, not: 'Sorular bu uygulama için yapay zekâ yardımıyla yazıldı. Resmî sınav sorusu değildir; öğretmen incelemesi yapılmadı.' },
-  b1: { k: 'b1', ad: 'B1 Tekrarı', L: B1T, B: B1T_BOLUM, not: 'Sorular bu uygulama için yapay zekâ yardımıyla yazıldı. Resmî sınav sorusu değildir; öğretmen incelemesi yapılmadı. Yeni konular hazırlanıyor.' }
+  b1: { k: 'b1', ad: 'B1 Tekrarı', L: B1T, B: B1T_BOLUM, not: 'Sorular bu uygulama için yapay zekâ yardımıyla yazıldı. Resmî sınav sorusu değildir; öğretmen incelemesi yapılmadı.' }
 };
 const A1T_EK = { a1: '', a2: '2', b1: '3' }; // karışık test ve yanlışlar: kar, kar2, kar3
 const a1tSet = n => A1T_SET[+n > 300 ? 'b1' : +n > 200 ? 'a2' : 'a1'], a1tNo = n => n > 200 ? n % 100 : n; // ekranda görünen konu numarası
