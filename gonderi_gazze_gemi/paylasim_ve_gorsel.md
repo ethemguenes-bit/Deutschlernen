@@ -22,6 +22,27 @@ Protesto mu, ticaret mi? İkisi aynı anda olabilir mi? 👇
 #Gazze #Filistin #İsrail #Ticaret #Gergerlioğlu #GalataKöprüsü #AdaletTerazisi
 ```
 
+## Facebook Reels
+```
+Köprüde "Gazze" yürüyüşü… Limanda 59 gemi. 🚢
+
+Resmî söylem: İsrail ile ticaret durduruldu.
+Peki liman kayıtları ne diyor?
+
+Turkey Unfolding araştırmasına göre:
+🔹 64 gemi incelendi
+🔹 54'ünün aralıkta iki ülkede de liman kaydı var
+🔹 Kasım–aralıkta sayı en az 59
+🔹 Yükler doğrulanmış değil, ama gemi isimleri ortada
+
+Ömer Faruk Gergerlioğlu soruyor: "Daha kaç gemi göstereyim kardeşim?"
+
+Protesto mu, ticaret mi? İkisi aynı anda olabilir mi?
+Siz ne düşünüyorsunuz? Yorumlara yazın, paylaşarak daha çok kişiye ulaştırın. 👇
+
+#Gazze #Filistin #İsrail #Gergerlioğlu #AdaletTerazisi
+```
+
 ## YouTube Shorts
 **Başlık:** `Köprüde "Gazze" Yürüyüşü, Limanda 59 Gemi | Protesto mu, Ticaret mi?`
 **Açıklama:**
