@@ -56,14 +56,9 @@ class DeviceTranscription(private val context: Context) : TranscriptionProvider 
                 Recognizer(model(), Wav.RATE.toFloat()).use { rec ->
                     rec.setWords(true)
                     val out = ArrayList<HeardWord>()
-                    wav.inputStream().buffered().use { input ->
-                        input.skip(Wav.HEADER.toLong())
-                        val buffer = ByteArray(16_000)
-                        while (true) {
-                            coroutineContext.ensureActive()
-                            val n = input.read(buffer); if (n <= 0) break
-                            if (rec.acceptWaveForm(buffer, n)) out += VoskResult.words(rec.result)
-                        }
+                    Wav.readSpeech(wav) { buffer, n ->
+                        coroutineContext.ensureActive()
+                        if (rec.acceptWaveForm(buffer, n)) out += VoskResult.words(rec.result)
                     }
                     out + VoskResult.words(rec.finalResult)
                 }

@@ -1,5 +1,8 @@
 package com.ethemguenes.sprechtheater.ui
 
+import android.app.Activity
+import androidx.compose.ui.platform.LocalView
+import androidx.core.view.WindowCompat
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -26,6 +29,9 @@ import kotlinx.coroutines.flow.map
 fun SprechTheaterApp(graph: Graph, startLesson: String? = null) {
     val settings by graph.settings.flow.collectAsStateWithLifecycle()
     val dark = when (settings.theme) { ThemeMode.SYSTEM -> isSystemInDarkTheme(); ThemeMode.DARK -> true; ThemeMode.LIGHT -> false }
+    val view = LocalView.current
+    // Tema telefon ayarından farklı seçilebilir; üst ve alt çubuğun simgeleri uygulamanınkine uysun.
+    SideEffect { (view.context as? Activity)?.window?.let { w -> WindowCompat.getInsetsController(w, view).run { isAppearanceLightStatusBars = !dark; isAppearanceLightNavigationBars = !dark } } }
     NotebookTheme(dark, settings.textScale) {
         val nav = rememberNavController()
         val back: () -> Unit = { nav.popBackStack() }
@@ -68,11 +74,12 @@ private fun Home(graph: Graph, nav: NavHostController) {
     val next = Day.next(done)
 
     Page("SprechTheater", null) {
+        // Menü, kart yerine oturunca çıkar: yüklenirken kayan satırda yanlış düğmeye basılmasın.
+        if (loaded == null) { Soft("Metinler açılıyor…"); return@Page }
         Sheet(color = LocalInk.current.accentBg) {
             Text("Bugünkü çalışma", style = MaterialTheme.typography.titleMedium)
             Gap(6)
-            if (loaded == null) Soft("Metinler açılıyor…")
-            else if (lesson == null) {
+            if (lesson == null) {
                 Text("Haftalık metnini seç. Her gün küçük bir adımla o metni konuşmana katacaksın.")
                 Gap()
                 BigButton("Haftanın metnini seç") { nav.navigate("lessons") }
@@ -97,8 +104,8 @@ private fun Home(graph: Graph, nav: NavHostController) {
         }
         Gap(8)
         // Seçili hafta varsa çalışmalar onunla açılır; değiştirmek için "Haftalık tiyatro metinleri".
-        fun practice(m: Mode) = (if (loaded == null) settings.activeLesson else lesson?.id).let { id -> nav.navigate(if (id.isNullOrEmpty()) "pick/$m" else "practice/$m/$id") }
-        MenuRow("Haftalık tiyatro metinleri", if (loaded == null) "A1–C1" else "${lessons.size} metin, A1–C1") { nav.navigate("lessons") }
+        fun practice(m: Mode) = nav.navigate(if (lesson != null) "practice/$m/${lesson.id}" else "pick/$m")
+        MenuRow("Haftalık tiyatro metinleri", "${lessons.size} metin, A1–C1") { nav.navigate("lessons") }
         MenuRow("Sesli ezber", "Dört aşamada ezberle") { practice(Mode.MEMORIZE) }
         MenuRow("Rol yapma", "Karşılıklı konuş") { practice(Mode.ROLEPLAY) }
         MenuRow("Cümle dönüştürme", "Kalıbı koru, parçaları değiştir") { practice(Mode.TRANSFORM) }

@@ -26,6 +26,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
@@ -79,10 +80,13 @@ fun Written(text: AnnotatedString, style: TextStyle, modifier: Modifier = Modifi
 @Composable
 fun Written(text: String, style: TextStyle, modifier: Modifier = Modifier, color: Color = Color.Unspecified) = Written(AnnotatedString(text), style, modifier, color)
 
-/** Dört ezber aşaması her zaman tek satırda; ekran okuyucu seçili olanı söyler. */
+/** Dört ezber aşaması tek satırda; büyük yazıda ikişer ikişer. Ekran okuyucu seçili olanı söyler. */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
-fun StagePicker(selected: Stage, onSelect: (Stage) -> Unit) = Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-    val ink = LocalInk.current
+fun StagePicker(selected: Stage, onSelect: (Stage) -> Unit) {
+  val ink = LocalInk.current
+  val perRow = if (LocalDensity.current.fontScale > 1.15f) 2 else 4
+  FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp), maxItemsInEachRow = perRow) {
     Stage.entries.forEach { s ->
         val on = s == selected
         Column(
@@ -95,6 +99,7 @@ fun StagePicker(selected: Stage, onSelect: (Stage) -> Unit) = Row(Modifier.fillM
             Text(s.titleTr, style = MaterialTheme.typography.labelMedium, textAlign = TextAlign.Center)
         }
     }
+  }
 }
 
 @Composable
@@ -111,7 +116,7 @@ fun Gap(h: Int = 12) = Spacer(Modifier.height(h.dp))
 /** Haftanın yedi günü, yedi parça. Sayısı yanındaki yazıda da var; ekran okuyucu onu okur. */
 @Composable
 fun SevenDays(done: Int) = Row(Modifier.fillMaxWidth().semantics { contentDescription = "7 günün $done tanesi tamam" }, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-    repeat(7) { Box(Modifier.weight(1f).height(6.dp).clip(RoundedCornerShape(3.dp)).background(if (it < done) LocalInk.current.green else LocalInk.current.line)) }
+    repeat(7) { Box(Modifier.weight(1f).height(6.dp).clip(RoundedCornerShape(3.dp)).background(if (it < done) LocalInk.current.green else LocalInk.current.soft.copy(alpha = .3f))) }
 }
 
 @Composable
@@ -131,7 +136,7 @@ fun SideButton(text: String, modifier: Modifier = Modifier, enabled: Boolean = t
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun <T> Choices(options: List<T>, selected: T, label: (T) -> String, onSelect: (T) -> Unit) =
-    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
         options.forEach { o -> FilterChip(o == selected, { onSelect(o) }, { Text(label(o)) }, Modifier.heightIn(min = 48.dp)) }
     }
 

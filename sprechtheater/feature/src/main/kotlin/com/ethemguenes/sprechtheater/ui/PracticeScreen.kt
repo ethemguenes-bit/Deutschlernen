@@ -31,6 +31,7 @@ import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
@@ -105,9 +106,9 @@ private fun Stage(graph: Graph, vm: PracticeViewModel, ui: PracticeUi, close: ()
                 Gap(10)
             }
             NotebookSheet { Script(vm, ui, item) }
-            VoiceNotice(graph)
             if (m.phase == Phase.FEEDBACK) m.evaluation?.let { Gap(); Feedback(vm, ui, it) }
             m.error?.let { Gap(); Sheet(Modifier.semantics { liveRegion = LiveRegionMode.Polite }, color = ink.amberBg) { Text(it) } }
+            VoiceNotice(graph)
             Gap(16)
         }
         Dock(vm, ui)
@@ -152,7 +153,8 @@ private fun Script(vm: PracticeViewModel, ui: PracticeUi, item: PracticeItem) {
             }
             if (stage != Stage.SCENE && item.tr.isNotBlank()) Text(item.tr, style = if (stage == Stage.MEANING) MaterialTheme.typography.titleLarge else MaterialTheme.typography.bodyLarge, color = if (stage == Stage.MEANING) ink.ink else ink.soft)
             if (stage == Stage.SCENE || item.tr.isBlank() && stage == Stage.MEANING) Text(item.situation, style = MaterialTheme.typography.titleLarge)
-            if (!m.micOpen) Row {
+            @OptIn(ExperimentalLayoutApi::class)
+            if (!m.micOpen && m.phase != Phase.FEEDBACK) FlowRow {
                 if (ui.stage == Stage.GAPS && !shown) TextButton({ vm.otherGaps() }, contentPadding = PaddingValues(end = 16.dp)) { Text("Başka kelimeleri gizle") }
                 if (ui.stage != Stage.FULL) RevealButton(vm, ui, "Göster")
             }
@@ -283,8 +285,8 @@ private fun Dock(vm: PracticeViewModel, ui: PracticeUi) {
                 if (!m.sounding) TextButton({ vm.act(UserAction.ListenToMyself) }) { Text("Kendimi dinle") }
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                     SideButton("Tekrar söyle", Modifier.weight(1f).heightIn(min = 56.dp)) { vm.act(UserAction.Retry) }
-                    Button({ vm.act(UserAction.Next) }, Modifier.weight(1f).heightIn(min = 56.dp), shape = RoundedCornerShape(12.dp)) {
-                        Text(if (m.isLast) "Bitir" else if (ui.mode == Mode.ROLEPLAY) "Devam et" else "Sonraki cümle", fontWeight = FontWeight.Bold)
+                    Button({ vm.act(UserAction.Next) }, Modifier.weight(1f).heightIn(min = 56.dp), shape = RoundedCornerShape(12.dp), contentPadding = PaddingValues(horizontal = 8.dp)) {
+                        Text(if (m.isLast) "Bitir" else if (ui.mode == Mode.ROLEPLAY) "Devam et" else "Sonraki cümle", textAlign = TextAlign.Center, fontWeight = FontWeight.Bold)
                     }
                 }
                 if (ui.usesAi && !m.isLast) TextButton({ vm.finishSession() }) { Text("Konuşmayı bitir") }

@@ -1,5 +1,8 @@
 package com.ethemguenes.sprechtheater.app
 
+import androidx.compose.material3.LocalContentColor
+import androidx.compose.ui.graphics.luminance
+import com.ethemguenes.sprechtheater.ui.NotebookTheme
 import android.Manifest
 import android.app.Application
 import androidx.activity.ComponentActivity
@@ -62,6 +65,11 @@ class ScreensTest {
     @Test fun `serbest anlatimda almanca gizli`() {
         g.settings.update { it.copy(activeLesson = "a2-paket") }; start(); tap("Haftalık tiyatro metinleri"); tap("Paketzustellung"); tap("Serbest anlatım"); wait("Takıldım")
         rule.onAllNodesWithText("Guten Tag, ich habe ein Paket für Sie.").assertCountEquals(0); rule.onAllNodesWithText("Dinle 1×").assertCountEquals(0)
+    }
+    @Test fun `koyu temada renksiz yazi okunur kalir`() {
+        var dark = androidx.compose.ui.graphics.Color.Unspecified; var light = dark
+        rule.setContent { NotebookTheme(true) { dark = LocalContentColor.current }; NotebookTheme(false) { light = LocalContentColor.current } }
+        rule.waitForIdle(); Assert.assertTrue("$dark", dark.luminance() > .6f); Assert.assertTrue("$light", light.luminance() < .1f)
     }
     @Test fun `butun sayfalar acilir`() {
         start(); for (p in listOf("Hata defterim", "Tekrar edilmesi gereken cümleler", "İlerleme durumum", "Ayarlar")) { tap(p); rule.onNodeWithContentDescription("Geri").performClick(); wait("SprechTheater") }

@@ -50,6 +50,16 @@ class RulesTest {
         assertEquals("Danke.", OneQuestion.enforce(" Danke. "))
     }
     @Test fun `sonraki gun`() { assertEquals(Day.MEMORIZE, Day.next(setOf(1, 2, 4))); assertNull(Day.next((1..7).toSet())) }
+    @Test fun `yalniz uzun sessizligin ortasi atlanir`() {
+        fun tone(sec: Int, amp: Int) = ByteArray(sec * 32_000).also { b -> for (i in b.indices step 2) { val v = if (i / 2 % 40 < 20) amp else -amp; b[i] = v.toByte(); b[i + 1] = (v shr 8).toByte() } }
+        fun seconds(vararg p: ByteArray): Double { val a = p.reduce(ByteArray::plus); val f = java.io.File.createTempFile("ses", ".wav").apply { writeBytes(Wav.header(a.size) + a) }
+            return (Wav.speechParts(f).sumOf { it.last - it.first + 1 } / 32_000.0).also { f.delete() } }
+        assertEquals(4.0, seconds(tone(1, 3000), tone(2, 0), tone(1, 3000)), 0.0)            // kısa duraksama aynen kalır
+        assertEquals(4.0, seconds(tone(1, 3000), tone(120, 0), tone(1, 3000)), 0.0)          // iki dakika → iki saniye
+        assertEquals(122.0, seconds(tone(1, 3000), tone(120, 300), tone(1, 3000)), 0.0)      // kısık ses sessizlik değildir
+        assertEquals(2.0, seconds(tone(60, 0)), 0.0)
+        assertEquals(0.0, seconds(ByteArray(0)), 0.0)
+    }
     @Test fun `uzun kayit parcalara bolunur, ses kaybolmaz`() {
         val f = File.createTempFile("ses", ".wav"); f.writeBytes(Wav.header(0) + ByteArray(100_001 * 2) { (it % 7).toByte() }); Wav.finish(f)
         val parts = Wav.chunks(f, 64_000)

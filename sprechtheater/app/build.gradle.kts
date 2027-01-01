@@ -50,6 +50,7 @@ dependencies {
     testImplementation(libs.androidx.junit)
     testImplementation(platform(libs.compose.bom))
     testImplementation(libs.compose.ui.test)
+    testImplementation(libs.compose.material3)
     testImplementation(libs.coroutines.test)
     debugImplementation(libs.compose.ui.test.manifest)
 

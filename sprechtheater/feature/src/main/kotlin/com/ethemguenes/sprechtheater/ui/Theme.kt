@@ -56,6 +56,7 @@ fun NotebookTheme(darkMode: Boolean = isSystemInDarkTheme(), textScale: Float = 
     )
     val d = LocalDensity.current
     CompositionLocalProvider(LocalInk provides c, LocalDensity provides Density(d.density, d.fontScale * textScale)) {
-        MaterialTheme(colorScheme = scheme, typography = type, content = content)
+        // Kökte Surface yok: renk verilmeyen yazı bunu kullanır. Olmazsa koyu temada siyah kalır.
+        MaterialTheme(colorScheme = scheme, typography = type) { CompositionLocalProvider(LocalContentColor provides c.ink, content = content) }
     }
 }

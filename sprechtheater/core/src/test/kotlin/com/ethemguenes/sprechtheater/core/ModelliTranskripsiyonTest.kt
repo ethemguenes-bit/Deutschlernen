@@ -29,20 +29,17 @@ class ModelliTranskripsiyonTest {
         return b.copyOfRange(at, b.size)
     }
     /** Gerçek odadaki gibi hafif gürültülü sessizlik. */
-    private fun silence(seconds: Int) = ByteArray(seconds * 32_000).also { b ->
-        val r = java.util.Random(1); for (i in b.indices step 2) { val v = (r.nextGaussian() * 12).toInt(); b[i] = v.toByte(); b[i + 1] = (v shr 8).toByte() }
+    private fun silence(seconds: Int, noise: Int = 12) = ByteArray(seconds * 32_000).also { b ->
+        val r = java.util.Random(1); for (i in b.indices step 2) { val v = (r.nextGaussian() * noise).toInt(); b[i] = v.toByte(); b[i + 1] = (v shr 8).toByte() }
     }
     private fun transcribe(vararg parts: ByteArray): List<HeardWord> {
         val audio = ByteArrayOutputStream().also { o -> parts.forEach(o::write) }.toByteArray()
         return Recognizer(model, 16_000f).use { rec ->
             rec.setWords(true)
             val out = ArrayList<HeardWord>()
-            var at = 0
-            while (at < audio.size) {
-                val n = minOf(8000, audio.size - at)
-                if (rec.acceptWaveForm(audio.copyOfRange(at, at + n), n)) out += VoskResult.words(rec.result)
-                at += n
-            }
+            val file = File.createTempFile("ses", ".wav").apply { writeBytes(Wav.header(audio.size) + audio) }
+            Wav.readSpeech(file) { b, n -> if (rec.acceptWaveForm(b, n)) out += VoskResult.words(rec.result) }
+            file.delete()
             out + VoskResult.words(rec.finalResult)
         }
     }
@@ -52,6 +49,15 @@ class ModelliTranskripsiyonTest {
 
     @Test fun `cumle ortasinda 30 saniye duraksama`() {
         val h = transcribe(silence(5), pcm("a"), silence(30), pcm("b"), silence(10))
+        assertEquals(h.toString(), Verdict.CORRECT, AnswerChecker.check(target, h).verdict)
+    }
+    @Test fun `gurultulu odada uzun duraksama`() {
+        val h = transcribe(silence(5, 200), pcm("a"), silence(30, 200), pcm("b"), silence(10, 200))
+        assertEquals(h.toString(), Verdict.CORRECT, AnswerChecker.check(target, h).verdict)
+    }
+    @Test fun `uzun sessizlikten sonra kisik sesle devam`() {
+        val quiet = pcm("b").also { b -> for (i in b.indices step 2) { val v = (((b[i + 1].toInt() shl 8) or (b[i].toInt() and 0xff)) * 0.25).toInt(); b[i] = v.toByte(); b[i + 1] = (v shr 8).toByte() } }
+        val h = transcribe(pcm("a"), silence(60), quiet, silence(60))
         assertEquals(h.toString(), Verdict.CORRECT, AnswerChecker.check(target, h).verdict)
     }
     @Test fun `kelime arama ve tekrar`() {
