@@ -87,8 +87,12 @@ for i in range(3): STRIP.paste(LIST.crop((i * cw, 0, (i + 1) * cw, LIST.height))
 STRIP = STRIP.resize((int(cw * 1.7), int(STRIP.height * 1.7)), Image.LANCZOS)
 
 # ---------- zaman çizelgesi ----------
-T_HOOK, T_RES, T_64, T_LIST, T_QUO, T_FLIP, T_END = 0, 3.2, 7.2, 12.0, 18.6, 24.6, 29.4
-TOTAL = 34.0
+T_HOOK, T_RES, T_64, T_LIST, T_QUO, T_FLIP, T_END = 0, 4.95, 10.5, 18.2, 25.5, 30.9, 33.9
+TOTAL = 41.0
+STAMP = T_RES + 3.55                                   # "Peki kayıtlar ne diyor?"
+# seslendirme parçaları: (dosya, başla, bitir, video ofseti)
+VO = [('kadin', 0.0, 2.2, 0.2), ('erkek', 0.0, 2.9, 2.25), ('kadin', 2.45, 6.2, 2.5), ('erkek', 3.05, 5.3, 5.49),
+      ('kadin', 6.45, 21.32, 4.04), ('erkek', 5.5, 10.1, 20.02), ('erkek', 10.4, 15.9, 20.52), ('erkek', 16.3, 18.6, 20.42)]
 SRC = 'Kaynak: Turkey Unfolding araştırması · Gemilerin yükleri doğrulanmış değil'
 
 def band_src(im, a=1.0):
@@ -118,40 +122,47 @@ def frame(t):
         atext(im, 'RESMÎ SÖYLEM', (W // 2, 580), MS('ExtraBold', 40), TEAL)
         atext(im, 'İsrail ile ticaret', (W // 2, 680), AN(104), NAVY, ease(lt * 4)); atext(im, 'durduruldu.', (W // 2, 810), AN(104), NAVY, ease(lt * 4 - 0.4))
         atext(im, 'Limanlar İsrail gemilerine kapatıldı.', (W // 2, 990), MS('SemiBold', 36), (70, 70, 80), ease(lt * 3 - 1))
-        if lt > 2.2:                                                       # soru damgası
-            k = (lt - 2.2) * 5; s = Image.new('RGBA', (760, 200), (0, 0, 0, 0)); ds = ImageDraw.Draw(s)
+        if t > STAMP:                                                      # soru damgası
+            k = (t - STAMP) * 5; s = Image.new('RGBA', (760, 200), (0, 0, 0, 0)); ds = ImageDraw.Draw(s)
             ds.rounded_rectangle([10, 10, 750, 190], 16, outline=RED + (255,), width=10); ds.text((380, 100), 'PEKİ KAYITLAR?', font=AN(110), fill=RED + (255,), anchor='mm')
             s = s.rotate(-7, expand=True, resample=Image.BICUBIC); sc = 1 + 0.6 * (1 - ease(k)); s = s.resize((int(s.width * sc), int(s.height * sc)))
             im.paste(s, (W // 2 - s.width // 2, 1260 - s.height // 2), s)
         return im
     if t < T_LIST:                                                         # 64 gemi → 54 kırmızı
         lt = t - T_64; im = Image.new('RGB', (W, H), NAVY); d = ImageDraw.Draw(im)
-        n = min(64, int(64 * ease(lt / 1.4))); atext(im, f'{n}', (W // 2, 230), AN(240), WHITE); atext(im, 'GEMİ İNCELENDİ', (W // 2, 500), MS('Black', 58), (200, 200, 210))
-        red = int(54 * ease((lt - 1.8) / 1.4)) if lt > 1.8 else 0
+        n = min(64, int(64 * ease(lt / 2.5))); atext(im, f'{n}', (W // 2, 230), AN(240), WHITE); atext(im, 'GEMİ İNCELENDİ', (W // 2, 500), MS('Black', 58), (200, 200, 210))
+        red = int(54 * ease((lt - 4.5) / 1.4)) if lt > 4.5 else 0
         for i in range(64):
             if i >= n: break
             x = 110 + (i % 8) * 110; y = 640 + (i // 8) * 92; c = RED if i < red else (90, 100, 120)
             d.polygon([(x, y + 30), (x + 90, y + 30), (x + 78, y + 56), (x + 12, y + 56)], fill=c); d.rectangle([x + 22, y + 8, x + 66, y + 30], fill=c)
-        if lt > 1.8:
-            atext(im, f'{red} GEMİNİN', (W // 2, 1400), AN(110), RED, ease((lt - 1.8) * 3))
-            atext(im, 'aralıkta iki ülkede de', (W // 2, 1530), MS('Bold', 50), WHITE, ease((lt - 2.0) * 3)); atext(im, 'liman kaydı var', (W // 2, 1595), MS('Bold', 50), WHITE, ease((lt - 2.1) * 3))
+        if lt > 4.5:
+            atext(im, f'{red} GEMİNİN', (W // 2, 1400), AN(110), RED, ease((lt - 4.5) * 3))
+            atext(im, 'aralıkta iki ülkede de', (W // 2, 1530), MS('Bold', 50), WHITE, ease((lt - 4.7) * 3)); atext(im, 'liman kaydı var', (W // 2, 1595), MS('Bold', 50), WHITE, ease((lt - 4.8) * 3))
         band_src(im, ease(lt * 3)); return im
     if t < T_QUO:                                                          # isimler hızla akar
         lt = t - T_LIST; im = Image.new('RGB', (W, H), (236, 234, 228)); d = ImageDraw.Draw(im)
         y = int(-((STRIP.height - 1100) * (lt / (T_QUO - T_LIST)) ** 1.2)); im.paste(STRIP, ((W - STRIP.width) // 2, 330 + y))
         d.rectangle([0, 0, W, 330], fill=NAVY); atext(im, 'TEK TEK İSİMLERİ', (W // 2, 70), AN(96), WHITE); atext(im, 'gemi adı · IMO numarası', (W // 2, 210), MS('SemiBold', 40), (190, 200, 210))
         d.rectangle([0, 1440, W, H], fill=NAVY)
-        k = ease((lt - 2.5) * 3); atext(im, 'KASIM–ARALIK', (W // 2, 1490), MS('ExtraBold', 48), GOLD, k); atext(im, 'EN AZ 59 GEMİ', (W // 2, 1560), AN(140), RED, k)
+        if lt < 4.0:
+            k = ease((lt - 0.2) * 4); atext(im, 'KASIM–ARALIK', (W // 2, 1490), MS('ExtraBold', 48), GOLD, k); atext(im, 'EN AZ 59 GEMİ', (W // 2, 1560), AN(140), RED, k)
+        else:
+            k = ease((lt - 4.0) * 4); atext(im, 'YÜKLER DOĞRULANMIŞ DEĞİL', (W // 2, 1490), MS('ExtraBold', 44), GOLD, k); atext(im, 'AMA İSİMLER ORTADA', (W // 2, 1565), AN(120), WHITE, ease((lt - 4.9) * 4))
         band_src(im); return im
     if t < T_FLIP:                                                         # Gergerlioğlu alıntısı
         lt = t - T_QUO; im = bridge_scene(W, H, t); im = ImageEnhance.Brightness(ImageEnhance.Color(im).enhance(0.3)).enhance(0.3); d = ImageDraw.Draw(im)
         q1 = '"Daha kaç gemi'; q2 = 'göstereyim kardeşim?"'; q3 = '"Hanzala size soracak'; q4 = 'bu ikiyüzlülüğü."'
         def tw(s, st): n = int(max(0, lt - st) * 26); return s[:n]
-        atext(im, tw(q1, 0.2), (W // 2, 480), PF(96), WHITE); atext(im, tw(q2, 0.8), (W // 2, 600), PF(96), WHITE)
-        atext(im, tw(q3, 2.4), (W // 2, 860), PF(82), GOLD); atext(im, tw(q4, 3.2), (W // 2, 970), PF(82), GOLD)
+        atext(im, tw(q1, 2.6), (W // 2, 480), PF(96), WHITE); atext(im, tw(q2, 3.1), (W // 2, 600), PF(96), WHITE)
+        atext(im, tw(q3, 3.9), (W // 2, 860), PF(82), GOLD); atext(im, tw(q4, 4.5), (W // 2, 970), PF(82), GOLD)
+        atext(im, 'soruyor:', (W // 2, 300), MS('Bold', 44), (200, 200, 200), ease((lt - 0.8) * 3))
         name_band(im, lt * 3); return im
     if t < T_END:                                                          # hızlı karşıtlık: köprü / liman
-        lt = t - T_FLIP; i = int(lt / 0.6); k = (lt % 0.6) / 0.6
+        lt = t - T_FLIP
+        if t < 32.2: i, k = 0, (t - 31.0) / 0.6
+        elif t < 32.9: i, k = 1, (t - 32.2) / 0.6
+        else: i = 2 + int((t - 32.9) / 0.25); k = 0.5 + ((t - 32.9) % 0.25) / 0.25
         if i % 2 == 0: im = bridge_scene(W, H, t); a, b, c = 'KÖPRÜDE', 'SLOGAN', WHITE
         else: im = port_scene(W, H, t); a, b, c = 'LİMANDA', 'GEMİ', RED
         im = ImageEnhance.Brightness(im).enhance(0.7)
@@ -160,9 +171,9 @@ def frame(t):
         return im
     lt = t - T_END; im = Image.new('RGB', (W, H), (0, 0, 0)); d = ImageDraw.Draw(im)       # kapanış sorusu
     top = bridge_scene(W, 560, t); bot = port_scene(W, 560, t); im.paste(ImageEnhance.Brightness(top).enhance(0.6), (0, 0)); im.paste(ImageEnhance.Brightness(bot).enhance(0.6), (0, H - 560))
-    pop(im, 'PROTESTO MU,', (W // 2, 800), AN(140), WHITE, lt * 4); pop(im, 'TİCARET Mİ?', (W // 2, 960), AN(160), RED, lt * 4 - 0.4)
-    atext(im, 'İkisi aynı anda olabilir mi?', (W // 2, 1110), PF(64), (230, 230, 230), ease(lt * 3 - 1.5))
-    atext(im, 'ADALET TERAZİSİ', (W // 2, 1300), MS('ExtraBold', 36), (200, 200, 200), ease(lt * 3 - 2.5))
+    pop(im, 'PROTESTO MU,', (W // 2, 800), AN(140), WHITE, (t - 34.0) * 4); pop(im, 'TİCARET Mİ?', (W // 2, 960), AN(160), RED, (t - 35.1) * 4)
+    atext(im, 'İkisi aynı anda olabilir mi?', (W // 2, 1110), PF(64), (230, 230, 230), ease((t - 36.75) * 3))
+    atext(im, 'ADALET TERAZİSİ', (W // 2, 1300), MS('ExtraBold', 36), (200, 200, 200), ease((t - 38.6) * 3))
     return im
 
 # ---------- müzik: gerilimli ----------
@@ -178,9 +189,10 @@ def music(T):
             add(V.kick(0.55 if k % 2 == 0 else 0.35), at)
             add(V.tick(0.08), at + bpm / 2)
         if at >= T_64 and at < T_QUO and k % 2 == 0: add(V.note(NT([50, 53, 57, 55][k // 2 % 4]), 0.5, 0.08, 5), at)
-    for k in range(int((T_END - T_FLIP) / 0.6) + 1): add(V.kick(0.8), T_FLIP + k * 0.6); add(V.whoosh(0.35, 0.12), T_FLIP + k * 0.6 - 0.15)
+    for at in (31.0, 32.2) + tuple(32.9 + 0.25 * k for k in range(4)): add(V.kick(0.8), at); add(V.whoosh(0.35, 0.12), at - 0.15)
+    add(V.kick(0.9), 34.0); add(V.kick(0.9), 35.1)
     for at in (T_RES, T_64, T_LIST, T_QUO, T_END): add(V.whoosh(0.6, 0.2), at - 0.3); add(V.kick(0.9), at)
-    add(V.bell(NT(41), 0.35), T_RES + 2.2); add(V.bell(NT(38), 0.4), T_END)
+    add(V.bell(NT(41), 0.35), STAMP); add(V.bell(NT(38), 0.4), T_END)
     for k in range(int(64 * 1)):                                          # sayaç tıkları
         at = T_64 + 1.4 * k / 64
         if k % 3 == 0: add(V.tick(0.10), at)
@@ -198,7 +210,17 @@ if __name__ == '__main__':
     for fi in range(N): p.stdin.write(frame(fi / FPS).tobytes())
     p.stdin.close(); p.wait()
     music(N / FPS).tofile(f'{TMP}/m.f32')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', f'{TMP}/m.f32', '-i', f'{TMP}/v.mp4',
-                    '-af', 'volume=0.5,loudnorm=I=-14:TP=-2:LRA=9,alimiter=limit=0.82:level=false', '-ar', str(SR),
-                    '-map', '1:v', '-map', '0:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', OUT], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', f'{TMP}/m.f32',
+                    '-af', 'volume=0.5,loudnorm=I=-24:TP=-6', '-ar', str(SR), '-ac', '2', f'{TMP}/m.wav'], check=True)
+    ins = ['-i', f'{D}/ses/kadin.mp3', '-i', f'{D}/ses/erkek.mp3', '-i', f'{TMP}/m.wav']
+    src = {'kadin': 0, 'erkek': 1}; fc = []; labs = ''
+    for j, (f, a0, a1, off) in enumerate(VO):
+        dl = int((a0 + off) * 1000)
+        fc.append(f"[{src[f]}:a]atrim={a0}:{a1},asetpts=PTS-STARTPTS,aresample={SR},highpass=f=70,afade=t=in:d=0.03,afade=t=out:st={a1-a0-0.08}:d=0.08,adelay={dl}|{dl}[s{j}]")
+        labs += f'[s{j}]'
+    fc.append(f"{labs}amix=inputs={len(VO)}:normalize=0,loudnorm=I=-16:TP=-2,aresample={SR},asplit[v1][v2]")
+    fc.append("[2:a][v1]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[md]")
+    fc.append(f"[md][v2]amix=inputs=2:normalize=0,alimiter=limit=0.89:level=false,loudnorm=I=-14:TP=-1.5,aresample={SR}[a]")
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', ';'.join(fc), '-map', '[a]', '-ac', '2', '-ar', str(SR), '-t', str(N / FPS), f'{TMP}/mix.wav'], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{TMP}/v.mp4', '-i', f'{TMP}/mix.wav', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', str(SR), '-shortest', OUT], check=True)
     print(OUT, N / FPS)
