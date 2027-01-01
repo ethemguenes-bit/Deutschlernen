@@ -29,7 +29,7 @@
 
 Ses testlerindeki konuşmalar yapay sestir, gerçek bir öğrencinin sesi değildir.
 
-**Teslim edilen sürüm** (küçültülmüş, imzalı, x86_64 eşi) Android 11'de kuruldu; açılış, hafta seçimi, kayıt ve Vosk ile kontrol çalıştı. Sessiz kayıt "Ses algılanamadı" dedi, hata yazmadı, ilerlemedi. Telefona giden `arm64-v8a` ve `armeabi-v7a` paketleri aynı kaynaktan derlendi ama çalıştırılmadı.
+**Teslim edilen sürüm** (küçültülmüş, imzalı, x86_64 eşi) Android 11'de kuruldu; açılış, hafta seçimi, kayıt ve Vosk ile kontrol çalıştı. Sessiz kayıt "Ses algılanamadı" dedi, hata yazmadı, ilerlemedi. Kayıt ve kontrol adımı, teslimden bir önceki derlemede denendi; aradaki tek fark ana ekranın yüklenişi ve sonuç kutusunun yeridir. Son derlemede açılış ve ders ekranı denendi. Telefona giden `arm64-v8a` ve `armeabi-v7a` paketleri aynı kaynaktan derlendi ama çalıştırılmadı.
 
 Cihaz testlerinden önce paketin önceden derlenmesi gerekti (`adb shell cmd package compile -m speed -f …`): hızlandırmasız emülatörde kurulumdan sonraki ilk açılış 20 saniyeyi geçip "yanıt vermiyor" uyarısına takıldı.
 
