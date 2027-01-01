@@ -93,4 +93,76 @@ class PracticeViewModelTest {
         vm(Mode.REPEAT).say("x"); assertEquals(1, runBlocking { g.dao.allRecordings() }.size); assertEquals(1, g.recordingsDir.list()!!.size)
         g.settings.update { it.copy(keepRecordings = false) }; vm(Mode.REPEAT).say("x"); assertEquals(1, runBlocking { g.dao.allRecordings() }.size)
     }
+
+    // --- 2.0 çalışma biçimleri ---
+    private fun mistakes() = runBlocking { g.dao.mistakes().first() }
+    private fun attempts() = runBlocking { g.dao.attemptsSince(0).first() }
+
+    @Test fun `parcali ve geriye dogru ezber cumlenin tamaminda biter, ara adim sayilmaz`() {
+        for (mode in listOf(Mode.CHUNKS, Mode.BACKWARD)) {
+            val v = vm(mode, "al-baecker"); val items = v.ui.value.items; val de = "Guten Morgen, ich hätte gern vier Brötchen."
+            val first = items.takeWhile { it.key == "al-baecker#0" }; assertTrue(first.size > 1); assertTrue(first.dropLast(1).all { it.step }); assertEquals(de, first.last().de); assertFalse(first.last().step)
+            assertTrue(if (mode == Mode.CHUNKS) de.startsWith(first[0].de) else de.endsWith(first[0].de))
+            val before = attempts().size; v.say("ganz falsch"); assertEquals(before, attempts().size); assertTrue(reviews().isEmpty()); assertEquals(0, v.ui.value.toRepeat)
+        }
+    }
+    @Test fun `kademeli gizleme artar, yalniz son kademe sayilir`() {
+        val v = vm(Mode.HIDE, "al-baecker"); assertEquals(Fading.shares, v.ui.value.items.take(4).map { it.share }); assertEquals(listOf(true, true, true, false), v.ui.value.items.take(4).map { it.step })
+    }
+    @Test fun `golgeleme sirasinda mikrofon kapali kalir`() {
+        val v = vm(Mode.SHADOW); v.act(UserAction.Listen(0.75f)); assertFalse(g.mic.isOpen); v.act(UserAction.Record); assertEquals("mikrofon açık", g.log.last()); assertTrue("sus" in g.log)
+    }
+    @Test fun `turkceden almancaya cevap gizliyken dinlenemez`() {
+        val v = vm(Mode.TR2DE); assertEquals("", v.ui.value.sound); v.reveal(true); assertEquals(v.ui.value.item!!.de, v.ui.value.sound)
+    }
+    @Test fun `rol degistirmede kullanici partnerin sozlerini soyler`() {
+        val v = vm(Mode.SWAP, "al-baecker"); val i = v.ui.value.items; assertEquals("Guten Morgen! Was darf es sein?", i[0].de); assertEquals("", i[0].given); assertTrue(i[1].given.contains("vier Brötchen")); assertTrue(i.all { it.key == null })
+        v.say("guten morgen was darf es sein"); assertEquals(Verdict.CORRECT, v.ui.value.machine.evaluation!!.verdict); assertTrue(reviews().isEmpty())
+    }
+    @Test fun `dalda soylenen cevap konusmanin yonunu degistirir`() {
+        val v = vm(Mode.BRANCH, "al-baecker"); v.act(UserAction.Next); assertEquals(2, v.ui.value.item!!.choices.size)
+        v.say("ja einen kaffee zum mitnehmen bitte"); until("dal") { v.ui.value.chosen == 1 }; v.act(UserAction.Next); assertEquals("Mit Milch und Zucker?", v.ui.value.item!!.given)
+    }
+    @Test fun `anlasilmayan dalda uygulama yol secmez, kullanici secer`() {
+        val v = vm(Mode.BRANCH, "al-baecker"); v.act(UserAction.Next); v.say("das wetter ist schön"); assertNull(v.ui.value.chosen); assertEquals(Verdict.SELF_CHECK, v.ui.value.machine.evaluation!!.verdict)
+        v.choose(1); assertEquals("Mit Milch und Zucker?", v.ui.value.items[2].given); v.choose(0); assertEquals("Geschnitten oder am Stück?", v.ui.value.items[2].given)
+    }
+    @Test fun `diyalogda baska bir cevap yanlis sayilmaz`() {
+        val v = vm(Mode.ROLEPLAY, "al-baecker"); v.say("hallo haben sie heute auch kuchen da"); assertEquals(Verdict.SELF_CHECK, v.ui.value.machine.evaluation!!.verdict); assertTrue(attempts().isEmpty())
+        v.judge(Recall.GOOD); until("karar") { attempts().size == 1 }; assertTrue(attempts().single().let { it.self && it.good })
+    }
+    @Test fun `beklenmedik sorular baska sahnelerden de gelir`() {
+        val v = vm(Mode.SURPRISE, "al-baecker"); assertTrue(v.ui.value.items.size >= 4); assertEquals("al-baecker", v.ui.value.items[0].lessonId); assertTrue(v.ui.value.items.any { it.lessonId != "al-baecker" }); assertTrue(v.ui.value.items.all { it.given.isNotBlank() && it.de.isNotBlank() })
+        assertTrue(vm(Mode.SURPRISE, "-").ui.value.items.isNotEmpty())
+    }
+    @Test fun `hata turune gore saklanir, uc tekrarda mini ders olur ve dogru soyledikce azalir`() {
+        repeat(3) { vm(Mode.MEMORIZE).say("guten tag ich habe eine paket für sie") }
+        val m = mistakes().single(); assertEquals(listOf("ARTICLE", 3, "a2-paket#0"), listOf(m.kind, m.count, m.key)); assertEquals(MistakeKind.ARTICLE, MiniLessons.from(listOf(m.note!!)).single().kind)
+        val due = reviews().single().dueDay
+        val v = vm(Mode.MINI, "ARTICLE"); assertTrue(v.ui.value.item!!.gap.isNotEmpty()); v.say("guten tag ich habe ein paket für sie"); until("azalma") { mistakes().single().count == 1 }; assertEquals(due, reviews().single().dueDay)
+        vm(Mode.MINI, "ARTICLE").ui.value.let { assertTrue("artık yeterli tekrar yok", it.items.isEmpty()) }
+    }
+    @Test fun `ses tanima yanildi denince hata turu de geri alinir`() {
+        val v = vm(Mode.MEMORIZE); v.say("guten tag ich habe eine paket für sie"); assertEquals(1, mistakes().size); v.wasCorrect(); until("geri alma") { mistakes().isEmpty() }
+    }
+    @Test fun `kalip calismasi ve kurulan cumle`() {
+        val id = runBlocking { g.lessons.patterns() }.first().id; assertEquals(5, vm(Mode.PATTERN, id).ui.value.items.size)
+        g.built = PracticeItem("kalip/x/1", "kalip", listOf("Ich hätte gern einen Kaffee."), "kahve"); val v = vm(Mode.PATTERN, "kurulan"); v.say("ich hätte gern einen kaffee"); assertEquals(Verdict.CORRECT, v.ui.value.machine.evaluation!!.verdict)
+    }
+    @Test fun `aylik istek siniri dolunca servise gidilmez`() {
+        g.settings.update { it.copy(aiLimit = 1, textConsent = true) }; g.secrets.set(com.ethemguenes.sprechtheater.data.SecretName.CHAT, "x")
+        g.chatReply = """{"ok":true}"""
+        runBlocking { g.coach()!!.judge("a", "b", "c") }; assertEquals(1, g.chatCalls)
+        val e = runCatching { runBlocking { g.coach()!!.judge("a", "b", "c") } }.exceptionOrNull(); assertTrue("$e", e is ProviderException && "sınır" in e.message!!); assertEquals(1, g.chatCalls)
+        g.day += 40; runBlocking { g.coach()!!.judge("a", "b", "c") }; assertEquals(2, g.chatCalls)
+    }
+    @Test fun `duzenlenen sahnede tekrar karti cumlesini izler`() {
+        val a = OwnScenes.build("own-1", "Test", "yer", "P", "S", Level.A2, listOf(Line("S", "Guten Tag.", "İyi günler."), Line("P", "Hallo.", "Merhaba."), Line("S", "Ich komme morgen.", "Yarın geliyorum.")))
+        val b = OwnScenes.build("own-1", "Test", "yer", "P", "S", Level.A2, listOf(Line("S", "Ich komme morgen.", "Yarın geliyorum."), Line("P", "Gut.", "İyi."), Line("S", "Bis dann.", "Görüşürüz.")))
+        runBlocking {
+            g.lessons.saveOwn(listOf(a), 1); g.dao.addIfMissing(a.sentences.mapIndexed { i, s -> com.ethemguenes.sprechtheater.data.ReviewEntity("own-1#$i", "own-1", s.de, s.tr, i, g.day, 1, false) })
+            g.lessons.replaceOwn(a, b)
+        }
+        val r = reviews().associateBy { it.de }; assertEquals("own-1#0", r["Ich komme morgen."]!!.key); assertEquals(1, r["Ich komme morgen."]!!.stage); assertTrue(r["Guten Tag."]!!.key.startsWith("own-1#eski-")); assertEquals(2, vm(Mode.REVIEW, null).ui.value.items.size)
+    }
 }

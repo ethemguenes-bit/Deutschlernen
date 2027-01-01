@@ -6,7 +6,10 @@ import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties
 import android.util.Base64
 import androidx.core.content.edit
+import com.ethemguenes.sprechtheater.core.Category
 import com.ethemguenes.sprechtheater.core.Level
+import com.ethemguenes.sprechtheater.core.Pack
+import com.ethemguenes.sprechtheater.core.Profile
 import com.ethemguenes.sprechtheater.providers.ChatKind
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -44,7 +47,20 @@ data class Settings(
     val audioConsent: Boolean = false,
     /** Yazıya dökülen cümlelerin yapay zekâ servisine gönderilmesine verilen onay. */
     val textConsent: Boolean = false,
-)
+    val pack: Pack? = null,
+    val topics: Set<Category> = emptySet(),
+    /** Program soruları bir kez yanıtlandı. */
+    val profileSet: Boolean = false,
+    /** Stüdyoda çalışılan sahne; seçilmediyse haftanın sahnesi. */
+    val studioLesson: String? = null,
+    /** Ücretli servislere bir ayda en çok kaç istek gidebilir. */
+    val aiLimit: Int = 200,
+    val aiMonth: String = "",
+    val aiCalls: Int = 0,
+) {
+    val profile get() = Profile(level, minutes, pack, topics)
+    fun callsIn(month: String) = if (aiMonth == month) aiCalls else 0
+}
 
 class SettingsStore(context: Context) {
     private val prefs: SharedPreferences = context.getSharedPreferences("sprechtheater", Context.MODE_PRIVATE)
@@ -60,6 +76,8 @@ class SettingsStore(context: Context) {
             putString("activeLesson", s.activeLesson); putBoolean("aiRoleplay", s.aiRoleplay); putString("chatKind", s.chatKind.name)
             putString("chatModel", s.chatModel); putString("chatUrl", s.chatUrl); putString("speechModel", s.speechModel); putString("speechUrl", s.speechUrl)
             putString("azureRegion", s.azureRegion); putBoolean("audioConsent", s.audioConsent); putBoolean("textConsent", s.textConsent)
+            putString("pack", s.pack?.id); putStringSet("topics", s.topics.map { it.id }.toSet()); putBoolean("profileSet", s.profileSet); putString("studioLesson", s.studioLesson)
+            putInt("aiLimit", s.aiLimit); putString("aiMonth", s.aiMonth); putInt("aiCalls", s.aiCalls)
         }
         state.value = s
     }
@@ -72,6 +90,8 @@ class SettingsStore(context: Context) {
             enum("checker", d.checker), prefs.getBoolean("partnerSpeaks", d.partnerSpeaks), prefs.getBoolean("keepRecordings", d.keepRecordings),
             prefs.getString("activeLesson", null), prefs.getBoolean("aiRoleplay", d.aiRoleplay), enum("chatKind", d.chatKind), text("chatModel"), text("chatUrl"),
             text("speechModel"), text("speechUrl"), text("azureRegion"), prefs.getBoolean("audioConsent", false), prefs.getBoolean("textConsent", false),
+            Pack.of(prefs.getString("pack", "").orEmpty()), prefs.getStringSet("topics", null).orEmpty().mapNotNull(Category::of).toSet(), prefs.getBoolean("profileSet", false),
+            prefs.getString("studioLesson", null), prefs.getInt("aiLimit", d.aiLimit), text("aiMonth"), prefs.getInt("aiCalls", 0),
         )
     }
 }

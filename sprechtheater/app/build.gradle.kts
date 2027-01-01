@@ -37,7 +37,11 @@ android {
     buildFeatures { compose = true }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
     packaging { resources.excludes += "/META-INF/{AL2.0,LGPL2.1}" }
-    testOptions { unitTests.isIncludeAndroidResources = true }
+    testOptions { unitTests { isIncludeAndroidResources = true; all {
+        // Ekran görüntüsü klasörü: ./gradlew … -Pekran=/yol
+        providers.gradleProperty("ekran").orNull?.let { d -> it.systemProperty("ekran", d) }
+        it.maxParallelForks = 3; it.maxHeapSize = "1500m"
+    } } }
 }
 kotlin { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17) } }
 dependencies {

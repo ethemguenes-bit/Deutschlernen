@@ -6,6 +6,8 @@ import com.ethemguenes.sprechtheater.Graph
 import com.ethemguenes.sprechtheater.audio.*
 import com.ethemguenes.sprechtheater.core.*
 import com.ethemguenes.sprechtheater.data.*
+import com.ethemguenes.sprechtheater.providers.ChatMessage
+import com.ethemguenes.sprechtheater.providers.ChatProvider
 import com.ethemguenes.sprechtheater.providers.TranscriptionProvider
 import kotlinx.coroutines.flow.MutableStateFlow
 import java.io.File
@@ -16,6 +18,8 @@ class FakeGraph(context: Context) : Graph(context) {
     var heard: String = ""
     var day = 20_000L
     var failTranscription: Exception? = null
+    var chatReply = ""; var chatCalls = 0
+    override fun chat() = object : ChatProvider { override suspend fun complete(system: String, messages: List<ChatMessage>, jsonOnly: Boolean): String { chatCalls++; return chatReply } }
 
     override val db = Room.inMemoryDatabaseBuilder(context, SprechTheaterDb::class.java).allowMainThreadQueries().build()
     override val secrets = object : Secrets {

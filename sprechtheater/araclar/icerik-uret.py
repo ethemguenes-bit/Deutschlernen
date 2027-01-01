@@ -115,6 +115,7 @@ def sahneler():
                 if s is None: continue
                 if s["bas"] is None:
                     s["bas"] = bol(line)
+                    if s["ek"]: s["bas"] = ["", "", s["bas"][0], "", "", ""]  # eski metinde yalnız amaç eklenir
                     if len(s["bas"]) != 6: hata(yer, "ikinci satır 6 alan olmalı")
                     continue
                 tur, _, govde = line.partition(" ")
@@ -190,7 +191,7 @@ def denetle(s, ek):
             for t in c["transforms"]:
                 if t["de"] == c["de"]: hata(y, "dönüştürme aynı: " + c["de"])
     if not s["branches"]: hata(y, "dal yok")
-    if not s["surprises"]: hata(y, "beklenmedik soru yok")
+    if not s["surprises"] and not ek: hata(y, "beklenmedik soru yok")
     if not s["image"]: hata(y, "görsel promptu yok")
     for a in s["surprises"]:
         if sorular(a["de"]) != 1: hata(y, "sürprizde tek soru olmalı: " + a["de"])
@@ -241,10 +242,15 @@ def main():
     dosya, katalog, prompt = {}, [], []
     for s in yeni: dosya[s["id"] + ".json"] = derle(s, rx)
     for s in ekler:
-        d = derle(s, rx)
+        d = derle(s, rx); e = json.loads((ESKI / f"{s['id']}.json").read_text(encoding="utf-8")); s["eski"] = e
         for k in ("sentences", "freeTasks", "level", "titleDe", "titleTr", "scenarioTr", "topic", "rolePlay"): d.pop(k, None)
         dosya[s["id"] + ".ek.json"] = d
-        e = json.loads((ESKI / f"{s['id']}.json").read_text(encoding="utf-8")); s["eski"] = e
+        # Ezberlenmiş cümle diyalogda geçiyorsa aynı tekrar kartını kullanır.
+        sira_ = {c["de"]: i for i, c in enumerate(e["sentences"])}
+        for l in d["dialogue"]:
+            if l["who"] == "S" and l["de"] in sira_: l["sentence"] = sira_[l["de"]]
+        # Yeni beklenmedik sorular eskilerin yanına eklenir; eski metnin geri kalanı değişmez.
+        if s["surprises"]: d["rolePlay"] = {**e["rolePlay"], "turns": e["rolePlay"]["turns"] + s["surprises"]}
     sira = {k: i for i, k in enumerate(KATEGORI)}; sv = "A1 A2 B1 B2 C1".split()
     for s in sorted(ham, key=lambda s: (sira[s["category"]], sv.index(s["level"]))):
         e = s.get("eski")

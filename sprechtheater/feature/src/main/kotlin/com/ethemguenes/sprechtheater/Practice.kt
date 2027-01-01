@@ -7,6 +7,7 @@ import com.ethemguenes.sprechtheater.data.AttemptEntity
 import com.ethemguenes.sprechtheater.data.Checker
 import com.ethemguenes.sprechtheater.data.DayProgressEntity
 import com.ethemguenes.sprechtheater.data.RecordingEntity
+import com.ethemguenes.sprechtheater.data.MistakeEntity
 import com.ethemguenes.sprechtheater.data.ReviewEntity
 import com.ethemguenes.sprechtheater.providers.ProviderException
 import kotlinx.coroutines.CancellationException
@@ -15,19 +16,33 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.io.File
 
-enum class Mode(val titleTr: String, val day: Day?) {
-    REPEAT("Dinleme ve tekrar", Day.REPEAT),
-    MEMORIZE("Sesli ezber", Day.MEMORIZE),
-    REHEARSE("Tiyatro provası", Day.REHEARSE),
-    TRANSFORM("Cümle dönüştürme", Day.TRANSFORM),
-    FREE("Serbest anlatım", Day.FREE),
-    ROLEPLAY("Rol yapma", Day.ROLEPLAY),
-    FREETALK("Serbest konuşma", null),
-    REVIEW("Tekrar", null),
+enum class Mode(val titleTr: String, val aboutTr: String, val day: Day?, val skill: Skill) {
+    REPEAT("Dinle ve tekrar et", "Cümleyi dinle, sonra kendin söyle", Day.REPEAT, Skill.MEMORY),
+    SHADOW("Shadowing", "Sesle birlikte söyle, sonra tek başına", null, Skill.MEMORY),
+    CHUNKS("Parçalı ezber", "Cümleyi baştan büyüt", null, Skill.MEMORY),
+    BACKWARD("Geriye doğru ezber", "Cümlenin sonundan başla", null, Skill.MEMORY),
+    HIDE("Kademeli kelime gizleme", "Her turda daha az kelime görünür", null, Skill.MEMORY),
+    MEMORIZE("Sesli ezber", "Dört aşamada ezberle", Day.MEMORIZE, Skill.MEMORY),
+    REHEARSE("Tiyatro provası", "Vurgu ve tonla sahnele", Day.REHEARSE, Skill.MEMORY),
+    TRANSFORM("Cümle dönüştürme", "Kalıbı koru, parçaları değiştir", Day.TRANSFORM, Skill.MEMORY),
+    TR2DE("Türkçeden Almancaya", "Türkçesini gör, Almancasını söyle", null, Skill.MEMORY),
+    FREE("Serbest anlatım", "Sahneyi Almancasını görmeden anlat", Day.FREE, Skill.FREE),
+    ROLEPLAY("Rol yapma", "Partnerin sözüne cevap ver", Day.ROLEPLAY, Skill.FREE),
+    SWAP("Rol değiştirme", "Bu kez karşı tarafı sen oyna", null, Skill.FREE),
+    BRANCH("Dallanan diyalog", "Cevabın konuşmanın yönünü değiştirir", null, Skill.FREE),
+    SURPRISE("Beklenmedik sorular", "Hazırlıksız soruları cevapla", null, Skill.FREE),
+    FREETALK("Serbest konuşma", "Görevi kendi cümlelerinle anlat", null, Skill.FREE),
+    LISTEN("Dinlediğini anlama", "Duyduğun sözün anlamını seç", null, Skill.LISTENING),
+    PATTERN("Kalıp çalışması", "Kalıbı yeni cümlelerde kullan", null, Skill.MEMORY),
+    MINI("Mini ders", "Tekrar eden hatana özel", null, Skill.MEMORY),
+    REVIEW("Tekrar", "Günü gelen cümleler", null, Skill.MEMORY);
+    /** Karşılıklı konuşma: önce partnerin sözü gelir. */
+    val talk get() = this == ROLEPLAY || this == SWAP || this == BRANCH || this == SURPRISE
 }
 
 /** Konuşulacak tek adım. [key] yoksa sonuç hata defterine yazılmaz. */
@@ -46,6 +61,20 @@ data class PracticeItem(
     val stress: List<String> = emptyList(),
     val tip: String = "",
     val slots: List<String> = emptyList(),
+    /** Üstte görünen yer: "Cümle 2/6 · adım 1/3". */
+    val label: String = "",
+    /** Cümlenin yalnız bir parçası ya da ara kademe; sonucu sayılmaz, hata defterine yazılmaz. */
+    val step: Boolean = false,
+    /** Kademeli gizlemede gizlenen kelime oranı. */
+    val share: Double? = null,
+    /** Mini derste boşluk olarak gösterilen kelimeler. */
+    val gap: Set<String> = emptySet(),
+    /** Diyalogdaki kendi sözün: yakın söylenirse ayrıntılı kontrol edilir. */
+    val line: Boolean = false,
+    val choices: List<Choice> = emptyList(),
+    val at: Int = -1,
+    val closing: String = "",
+    val closingTr: String = "",
 ) { val de get() = targets.firstOrNull().orEmpty() }
 
 enum class Consent { AUDIO, TEXT }
@@ -70,7 +99,27 @@ data class PracticeUi(
     val toRepeat: Int = 0,
     val pronunciation: String? = null,
     val canAssessPronunciation: Boolean = false,
-) { val item get() = items.getOrNull(machine.index) }
+    /** Karşılıklı konuşmada istenen yardım: 1 Türkçe ne diyeceği, 2 Almancası. */
+    val help: Int = 0,
+    /** Dallanan diyalogda seçilen yol; null ise henüz anlaşılamadı. */
+    val chosen: Int? = null,
+    /** Mini dersin hata türü ya da çalışılan kalıp. */
+    val topic: String = "",
+    val topicTr: String = "",
+) {
+    val item get() = items.getOrNull(machine.index)
+    /** Şu an dinlenebilecek Almanca. Cevap gizliyken kullanıcı istemeden duyulmaz. */
+    val sound: String get() {
+        val i = item ?: return ""
+        val answered = machine.phase == Phase.FEEDBACK || revealed
+        return when {
+            mode.talk -> i.given.ifBlank { if (help >= 2 || machine.phase == Phase.FEEDBACK) i.de else "" }
+            i.given.isNotBlank() -> if (answered && i.de.isNotBlank()) i.de else i.given
+            mode == Mode.FREE || mode == Mode.TR2DE || mode == Mode.PATTERN || mode == Mode.MINI -> if (answered) i.de else ""
+            else -> i.de
+        }
+    }
+}
 
 class PracticeViewModel(private val graph: Graph, private val mode: Mode, private val lessonId: String?) : ViewModel() {
     private val state = MutableStateFlow(PracticeUi(mode = mode))
@@ -83,38 +132,90 @@ class PracticeViewModel(private val graph: Graph, private val mode: Mode, privat
     private var clock: Job? = null
     /** "Aslında doğru söyledim" denirse geri konacak kayıt. */
     private var undo: Pair<String, ReviewEntity?>? = null
+    private var undoMistakes: List<Pair<MistakeEntity, MistakeEntity?>> = emptyList()
+    private val taken = HashMap<Int, Int>()
     private var attemptId: Long? = null
     private var consentTicket = 0
 
     init { viewModelScope.launch { load() } }
 
     private suspend fun load() {
-        val lesson = lessonId?.let { graph.lessons.get(it) }
+        val lesson = lessonId?.takeIf { mode != Mode.PATTERN && mode != Mode.MINI }?.let { graph.lessons.get(it) }
+        val pattern = lessonId?.takeIf { mode == Mode.PATTERN }?.let { graph.lessons.pattern(it) }
+        val kind = lessonId?.takeIf { mode == Mode.MINI }?.let { id -> MistakeKind.entries.firstOrNull { it.name == id } }
+        val ai = mode == Mode.ROLEPLAY && graph.settings.value.aiRoleplay && graph.aiReady
         val items = when {
             mode == Mode.REVIEW -> reviewItems()
+            mode == Mode.PATTERN -> if (pattern == null) listOfNotNull(graph.built) else pattern.examples.withIndex().shuffled().take(5).map { (i, e) ->
+                PracticeItem("kalip/${pattern.id}#$i", "kalip", listOf(e.de), e.tr) }
+            mode == Mode.MINI -> kind?.let { miniItems(it) }.orEmpty()
+            mode == Mode.SURPRISE -> surprises(lesson)
             lesson == null -> emptyList()
+            ai && lesson.dialogue.isNotEmpty() -> lesson.dialogue.firstOrNull { !it.mine }.let { listOf(PracticeItem(lessonId = lesson.id, given = it?.de.orEmpty(), givenTr = it?.tr.orEmpty())) }
             else -> itemsFor(lesson)
         }
         take.delete()
-        val ai = mode == Mode.ROLEPLAY && graph.settings.value.aiRoleplay && graph.aiReady
         state.value = PracticeUi(
             loading = false, mode = mode, lesson = lesson, items = items, usesAi = ai,
             machine = PracticeState(size = if (ai) AI_TURNS else maxOf(1, items.size)),
             stage = if (mode == Mode.MEMORIZE) Stage.GAPS else Stage.FULL,
             canAssessPronunciation = graph.pronunciation() != null,
+            help = startHelp, topic = pattern?.de ?: kind?.lessonTr.orEmpty(), topicTr = pattern?.tr ?: kind?.tipTr.orEmpty(),
         )
     }
+    /** Rol değiştirmede sözler ezberlenmedi; ne diyeceğinin Türkçesi baştan görünür. */
+    private val startHelp = if (mode == Mode.SWAP) 1 else 0
 
     private fun itemsFor(l: Lesson): List<PracticeItem> = when (mode) {
         Mode.TRANSFORM -> l.sentences.flatMapIndexed { i, s ->
             if (s.transforms.isNotEmpty()) s.transforms.mapIndexed { j, t -> transformItem(l, i, j, s, t) }
             else listOf(PracticeItem(lessonId = l.id, task = "Cümlede bir şeyi değiştir: kişi, nesne, yer ya da zaman.", given = s.de, givenTr = s.tr))
         }
-        Mode.ROLEPLAY -> (l.rolePlay.turns.filter { !it.surprise } + l.rolePlay.turns.filter { it.surprise }.shuffled().take(2))
-            .map { PracticeItem(lessonId = l.id, given = it.de, givenTr = it.tr, targets = it.ideas) }
+        Mode.ROLEPLAY, Mode.BRANCH -> if (l.dialogue.isNotEmpty()) talkItems(l)
+            else (l.rolePlay.turns.filter { !it.surprise } + l.rolePlay.turns.filter { it.surprise }.shuffled().take(2)).map { turnItem(l, it) }
+        Mode.SWAP -> if (l.dialogue.isNotEmpty()) talkItems(l) else emptyList()
         Mode.FREETALK -> l.freeTasks.map { PracticeItem(lessonId = l.id, task = it) }
+        Mode.CHUNKS -> steps(l) { Chunks.forward(it) }
+        Mode.BACKWARD -> steps(l) { Chunks.backward(it) }
+        Mode.HIDE -> l.sentences.flatMapIndexed { i, s -> Fading.shares.mapIndexed { j, share ->
+            val last = j == Fading.shares.lastIndex
+            sentenceItem(l, i, s).copy(share = share, step = !last, label = "Cümle ${i + 1}/${l.sentences.size} · kademe ${j + 1}/${Fading.shares.size}")
+        } }
         else -> l.sentences.mapIndexed { i, s -> sentenceItem(l, i, s) }
     }
+
+    private fun steps(l: Lesson, grow: (String) -> List<String>) = l.sentences.flatMapIndexed { i, s ->
+        val parts = grow(s.de)
+        parts.mapIndexed { j, part ->
+            val last = j == parts.lastIndex
+            sentenceItem(l, i, s).copy(targets = listOf(part), step = !last, label = "Cümle ${i + 1}/${l.sentences.size} · adım ${j + 1}/${parts.size}")
+        }
+    }
+    private fun talkItems(l: Lesson) = DialogueFlow.beats(l, taken, swap = mode == Mode.SWAP, branching = mode == Mode.BRANCH).map { b ->
+        val s = b.line.sentence?.takeIf { mode != Mode.SWAP }
+        PracticeItem(
+            s?.let { sentenceKey(l.id, it) }, l.id, listOf(b.line.de) + b.line.alternatives, b.line.tr, given = b.given, givenTr = b.givenTr,
+            slots = s?.let { l.sentences.getOrNull(it)?.slots }.orEmpty(), line = true, choices = b.choices, at = b.at, closing = b.closing, closingTr = b.closingTr,
+        )
+    }
+    private fun turnItem(l: Lesson, t: Turn) = PracticeItem(lessonId = l.id, given = t.de, givenTr = t.tr, targets = t.ideas)
+
+    /** Önce sahnenin kendi soruları, sonra aynı konudan ve seviyeye uygun başka sahnelerinkiler. */
+    private suspend fun surprises(lesson: Lesson?): List<PracticeItem> {
+        val level = lesson?.level ?: graph.settings.value.level
+        val more = graph.lessons.infos.first().filter { !it.custom && it.id != lesson?.id && it.level <= level }.shuffled()
+            .sortedByDescending { (if (it.category == lesson?.category) 2 else 0) + (if (it.level == level) 1 else 0) }.take(SURPRISES)
+        return (listOfNotNull(lesson) + more.mapNotNull { graph.lessons.get(it.id) })
+            .flatMap { l -> l.rolePlay.turns.filter { it.surprise }.map { turnItem(l, it).copy(situation = l.scenarioTr) } }.take(SURPRISES)
+    }
+
+    private suspend fun miniItems(kind: MistakeKind): List<PracticeItem> =
+        MiniLessons.from(graph.dao.mistakes().first().mapNotNull { it.note }).firstOrNull { it.kind == kind }?.items.orEmpty().map { n ->
+            val base = byKey(n.key, n.de) ?: PracticeItem(n.key, n.key.substringBefore('#'), listOf(n.de), n.tr)
+            // Kelime sırasında gizlenecek tek kelime yoktur; cümle Türkçesinden kurulur.
+            base.copy(given = "", givenTr = "", tr = base.tr.ifBlank { n.tr }.ifBlank { base.task }, task = "", gap = if (kind == MistakeKind.WORD_ORDER) emptySet() else GermanText.tokens(n.want).toSet(),
+                label = if (n.got.isBlank()) "Geçen sefer eksikti: ${n.want}" else if (n.want.isBlank()) "" else "Geçen sefer: ${n.got}")
+        }
 
     private fun sentenceItem(l: Lesson, i: Int, s: Sentence) = PracticeItem(
         sentenceKey(l.id, i), l.id, listOf(s.de) + s.alternatives, s.tr, s.situation.ifBlank { l.scenarioTr }, stress = s.stress, tip = s.tip, slots = s.slots,
@@ -125,18 +226,15 @@ class PracticeViewModel(private val graph: Graph, private val mode: Mode, privat
 
     private suspend fun reviewItems(): List<PracticeItem> {
         val due = graph.dao.due(graph.today(), 100)
-        val n = DailyPlan.reviewCount(graph.settings.value.minutes, due.size)
-        return due.take(n).map { r ->
-            val l = graph.lessons.get(r.lessonId)
-            val (i, j) = r.key.substringAfterLast('#').split("/").map { it.toIntOrNull() }.let { it.getOrNull(0) to it.getOrNull(1) }
-            val s = i?.let { l?.sentences?.getOrNull(it) }
-            val t = j?.let { s?.transforms?.getOrNull(it) }
-            when {
-                l != null && s != null && t != null && t.de == r.de -> transformItem(l, i, j, s, t)
-                l != null && s != null && s.de == r.de -> sentenceItem(l, i, s)
-                else -> PracticeItem(r.key, r.lessonId, listOf(r.de), r.tr, r.tr)
-            }
-        }
+        return due.take(DailyPlan.reviewCount(graph.settings.value.minutes, due.size)).map { r -> byKey(r.key, r.de) ?: PracticeItem(r.key, r.lessonId, listOf(r.de), r.tr, r.tr) }
+    }
+    /** Kayıtlı anahtardan alıştırmayı yeniden kurar; metin o günden beri değiştiyse null. */
+    private suspend fun byKey(key: String, de: String): PracticeItem? {
+        val l = graph.lessons.get(key.substringBeforeLast('#')) ?: return null
+        val n = key.substringAfterLast('#').split("/").map { it.toIntOrNull() }
+        val i = n.getOrNull(0) ?: return null; val s = l.sentences.getOrNull(i) ?: return null
+        val j = n.getOrNull(1); val t = j?.let { s.transforms.getOrNull(it) }
+        return if (t != null && t.de == de) transformItem(l, i, j, s, t) else if (j == null && s.de == de) sentenceItem(l, i, s) else null
     }
 
     // --- Kullanıcı eylemleri ---
@@ -156,17 +254,26 @@ class PracticeViewModel(private val graph: Graph, private val mode: Mode, privat
         dispatch(action)
         val new = state.value.machine
         if (new.index != old.index) {
-            state.value = state.value.copy(revealed = false, maskRound = 0)
+            state.value = state.value.copy(revealed = false, maskRound = 0, help = startHelp, chosen = null)
             // Partner yalnız kullanıcının onayından sonra konuşur.
-            if (mode == Mode.ROLEPLAY && action == UserAction.Next && graph.settings.value.partnerSpeaks) dispatch(UserAction.Listen(1f))
+            if (mode.talk && action == UserAction.Next && graph.settings.value.partnerSpeaks && state.value.item?.given?.isNotBlank() == true) dispatch(UserAction.Listen(1f))
         }
         if (new.finished && !old.finished) complete()
-        if (new.phase == Phase.RECORDING || (new.phase == Phase.READY && old.phase != Phase.READY)) { undo = null; attemptId = null; state.value = state.value.copy(judged = null) }
+        if (new.phase == Phase.RECORDING || (new.phase == Phase.READY && old.phase != Phase.READY)) { undo = null; undoMistakes = emptyList(); attemptId = null; state.value = state.value.copy(judged = null, chosen = null) }
     }
 
     fun setStage(stage: Stage) { state.value = state.value.copy(stage = stage, revealed = false) }
     fun otherGaps() { state.value = state.value.copy(maskRound = state.value.maskRound + 1) }
     fun reveal(show: Boolean) { state.value = state.value.copy(revealed = show) }
+    fun help(level: Int) { state.value = state.value.copy(help = level) }
+    /** Dallanan diyalogda yol: ses tanıma anlayamadıysa ya da yanıldıysa kullanıcı seçer. */
+    fun choose(n: Int) {
+        val s = state.value; val item = s.item ?: return; val l = s.lesson ?: return
+        if (item.choices.isEmpty() || s.machine.phase != Phase.FEEDBACK) return
+        taken[item.at] = n
+        val items = s.items.take(s.machine.index + 1) + talkItems(l).drop(s.machine.index + 1)
+        state.value = s.copy(chosen = n, items = items, machine = s.machine.copy(size = items.size, evaluation = s.machine.evaluation?.copy(reference = item.choices[n].targets.first())))
+    }
     fun background() = dispatch(SystemEvent.AppInBackground)
     fun retryVoice() { (graph.speaker as? com.ethemguenes.sprechtheater.audio.AndroidSpeaker)?.start() }
 
@@ -191,7 +298,7 @@ class PracticeViewModel(private val graph: Graph, private val mode: Mode, privat
         val s = state.value
         if (s.judged != null || s.machine.phase != Phase.FEEDBACK) return
         state.value = s.copy(judged = recall)
-        viewModelScope.launch { record(recall, s.machine.evaluation ?: return@launch, s.item) }
+        viewModelScope.launch { record(recall, s.machine.evaluation ?: return@launch, s.item, self = true) }
     }
 
     /** Ses tanıma yanıldıysa kullanıcı sonucu düzeltir; hata defterine eklenen kayıt geri alınır. */
@@ -203,6 +310,7 @@ class PracticeViewModel(private val graph: Graph, private val mode: Mode, privat
             attemptId?.let { graph.dao.correctAttempt(it, true) }
             undo?.let { (key, old) -> if (old == null) graph.dao.deleteReview(key) else graph.dao.save(old) }
             undo = null
+            undoMistakes.forEach { (new, old) -> if (old == null) graph.dao.delete(new) else graph.dao.save(old) }; undoMistakes = emptyList()
         }
     }
 
@@ -242,18 +350,11 @@ class PracticeViewModel(private val graph: Graph, private val mode: Mode, privat
             }
             Effect.CloseMic -> { clock?.cancel(); graph.recorder.close(); state.value = state.value.copy(recordedMillis = Wav.millis(take), quietSeconds = 0) }
             Effect.DiscardAudio -> { evaluation?.cancel(); take.delete(); state.value = state.value.copy(recordedMillis = 0) }
-            is Effect.Speak -> graph.speaker.speak(textToSpeak(), effect.rate) { dispatch(SystemEvent.SoundEnded) }
+            is Effect.Speak -> graph.speaker.speak(state.value.sound, effect.rate) { dispatch(SystemEvent.SoundEnded) }
             Effect.PlayRecording -> graph.player.play(take) { dispatch(SystemEvent.SoundEnded) }
             Effect.StopSound -> { graph.speaker.stop(); graph.player.stop() }
             is Effect.Evaluate -> startEvaluation(effect.ticket)
         }
-    }
-
-    /** Dönüştürme ve rol oyununda cevap verilmeden önce verilen söz, sonra örnek cevap okunur. */
-    private fun textToSpeak(): String {
-        val s = state.value; val item = s.item ?: return ""
-        val answered = s.machine.phase == Phase.FEEDBACK || s.revealed
-        return if (item.given.isNotBlank() && !(answered && mode == Mode.TRANSFORM && item.de.isNotBlank())) item.given else item.de
     }
 
     private fun startClock() {
@@ -298,12 +399,18 @@ class PracticeViewModel(private val graph: Graph, private val mode: Mode, privat
         val checked = AnswerChecker.check(item.targets, heard, item.slots)
         val text = checked.heard
         if (checked.verdict == Verdict.NOTHING_HEARD) return checked
+        val good = checked.verdict == Verdict.CORRECT || checked.verdict == Verdict.CORRECT_OTHER_WORDS
         return when (mode) {
+            Mode.BRANCH -> {
+                val way = if (item.choices.isEmpty()) null else AnswerChecker.closest(item.choices.map { it.targets }, heard)
+                if (way == null && item.choices.isNotEmpty()) return Evaluation(Verdict.SELF_CHECK, text)
+                answerInTalk(item, AnswerChecker.check(way?.let { item.choices[it].targets } ?: item.targets, heard, item.slots)).also { pending = way }
+            }
+            Mode.SURPRISE -> if (good) checked.copy(verdict = Verdict.CORRECT, noteTr = "") else coach?.judge(text, "Soruya uygun bir cevap: " + item.givenTr + " (" + item.given + ")", item.de) ?: Evaluation(Verdict.SELF_CHECK, text, reference = item.de)
             Mode.ROLEPLAY -> if (ui.usesAi && coach != null) {
                 // Geçmiş: önceki sorular ve söylenenler.
                 coach.roleplay(ui.lesson!!, ui.items.take(ui.machine.index).mapIndexed { i, it -> it.given to said.getOrElse(i) { "" } }, item.given, text)
-            } else if (checked.verdict == Verdict.CORRECT || checked.verdict == Verdict.CORRECT_OTHER_WORDS) checked.copy(verdict = Verdict.CORRECT, noteTr = "")
-            else Evaluation(Verdict.SELF_CHECK, text, reference = item.de)
+            } else answerInTalk(item, checked)
             Mode.FREETALK -> coach?.freeTalk(item.task, ui.lesson?.level ?: settings.level, text) ?: Evaluation(Verdict.SELF_CHECK, text)
             else -> when {
                 checked.verdict == Verdict.UNSURE && checked.issues.isEmpty() && coach != null -> coach.judge(text, item.tr.ifBlank { item.task }, item.de)
@@ -312,10 +419,18 @@ class PracticeViewModel(private val graph: Graph, private val mode: Mode, privat
             }
         }
     }
+    /** Diyalogda metne yakın söz ayrıntılı kontrol edilir; bambaşka bir cevap yanlış sayılmaz, kararı kullanıcı verir. */
+    private fun answerInTalk(item: PracticeItem, e: Evaluation) = when {
+        e.verdict == Verdict.CORRECT || e.verdict == Verdict.CORRECT_OTHER_WORDS -> e.copy(verdict = Verdict.CORRECT, noteTr = "")
+        item.line && e.verdict == Verdict.NEEDS_WORK -> e
+        else -> Evaluation(Verdict.SELF_CHECK, e.heard, reference = item.de)
+    }
+    private var pending: Int? = null
     private val said = ArrayList<String>()
 
     private suspend fun afterFeedback(e: Evaluation, item: PracticeItem) {
         if (mode == Mode.ROLEPLAY) { val i = state.value.machine.index; while (said.size <= i) said += ""; said[i] = e.heard }
+        pending?.let { choose(it) }; pending = null
         keep(item, e)
         when (e.verdict) {
             Verdict.CORRECT, Verdict.CORRECT_OTHER_WORDS -> record(Recall.GOOD, e, item)
@@ -324,31 +439,44 @@ class PracticeViewModel(private val graph: Graph, private val mode: Mode, privat
         }
     }
 
-    private suspend fun record(recall: Recall, e: Evaluation, item: PracticeItem?) {
+    private suspend fun record(recall: Recall, e: Evaluation, item: PracticeItem?, self: Boolean = false) {
         item ?: return
-        state.value = state.value.let { if (recall == Recall.GOOD) it.copy(good = it.good + 1) else it.copy(toRepeat = it.toRepeat + 1) }
-        val today = graph.today()
-        val key = item.key
-        attemptId = graph.dao.add(AttemptEntity(key = key ?: "${item.lessonId}/${mode.name}/${state.value.machine.index}", mode = mode.name, good = recall == Recall.GOOD, day = today, at = graph.now()))
+        if (item.step) return
+        val good = recall == Recall.GOOD
+        state.value = state.value.let { if (good) it.copy(good = it.good + 1) else it.copy(toRepeat = it.toRepeat + 1) }
+        val today = graph.today(); val key = item.key
+        attemptId = graph.dao.add(AttemptEntity(key = key ?: "${item.lessonId}/${mode.name}/${state.value.machine.index}", mode = mode.name, good = good, day = today, at = graph.now(), self = self))
         if (key == null || item.de.isBlank()) return
+        if (recall == Recall.WRONG) noteMistakes(key, item, e, today)
+        else if (good && mode == Mode.MINI) lessonId?.let { graph.dao.improved(it, key) }
         val old = graph.dao.review(key)
         undo = key to old
         val card = when {
+            // Boşluklu cümleyi tamamlamak, cümlenin bütününü hatırlamak değildir; tekrar tarihi ilerlemez.
+            good && mode == Mode.MINI -> return
             old != null -> Spacing.review(old.card, recall, today)
-            recall == Recall.GOOD -> return
+            good -> return
             else -> Spacing.newMistake(today)
         }
         val note = e.issues.joinToString(" ") { it.explanationTr }
         val base = old ?: ReviewEntity(key, item.lessonId, item.de, item.tr.ifBlank { item.task }, 0, today, 0, false)
-        graph.dao.save(base.with(card).let { if (recall == Recall.GOOD) it else it.copy(lastHeard = e.heard, lastNote = note) })
+        graph.dao.save(base.with(card).let { if (good) it else it.copy(lastHeard = e.heard, lastNote = note) })
+    }
+
+    private suspend fun noteMistakes(key: String, item: PracticeItem, e: Evaluation, today: Long) {
+        undoMistakes = e.issues.mapNotNull { i -> MistakeKind.of(i.kind)?.let { it to i } }.distinctBy { (k, i) -> k to i.want }.map { (kind, i) ->
+            val old = graph.dao.mistake(kind.name, key, i.want)
+            val new = MistakeEntity(kind.name, key, item.lessonId, e.reference.ifBlank { item.de }.takeIf { it in item.targets } ?: item.de, item.tr.ifBlank { item.task }, i.want, i.got, (old?.count ?: 0) + 1, today)
+            graph.dao.save(new); new to old
+        }
     }
 
     private suspend fun keep(item: PracticeItem, e: Evaluation) {
-        if (!graph.settings.value.keepRecordings || !take.exists()) return
+        if (item.step || !graph.settings.value.keepRecordings || !take.exists()) return
         val now = graph.now()
         val file = File(graph.recordingsDir, "$now.wav")
         withContext(Dispatchers.IO) { runCatching { take.copyTo(file, overwrite = true) } }.onFailure { file.delete(); return }
-        graph.dao.add(RecordingEntity(title = item.de.ifBlank { item.task.ifBlank { item.given } }, path = file.path, millis = Wav.millis(file), at = now))
+        graph.dao.add(RecordingEntity(title = item.de.ifBlank { item.task.ifBlank { item.given } }, path = file.path, millis = Wav.millis(file), at = now, key = item.key.orEmpty()))
     }
 
     private fun complete() {
@@ -365,5 +493,5 @@ class PracticeViewModel(private val graph: Graph, private val mode: Mode, privat
 
     override fun onCleared() { graph.recorder.close(); graph.speaker.stop(); graph.player.stop(); take.delete() }
 
-    private companion object { const val AI_TURNS = 10 }
+    private companion object { const val AI_TURNS = 10; const val SURPRISES = 8 }
 }

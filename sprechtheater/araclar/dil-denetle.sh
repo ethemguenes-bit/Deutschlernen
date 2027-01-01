@@ -19,8 +19,8 @@ for f in sorted(glob.glob("feature/src/main/assets/sahneler/*.json")):
     d = json.load(open(f)); i = os.path.basename(f)[:-5]
     if i == "katalog" or only not in d.get("category", "") + " " + i: continue
     def line(l): put(i, l["de"]); [put(i, a) for a in l.get("alternatives", []) + l.get("ideas", [])]
-    for l in d["dialogue"] + d["rolePlay"]["turns"]: line(l)
-    for b in d["branches"]: line(b); [line(l) for l in b.get("lines", [])]
+    for l in d["dialogue"] + d.get("rolePlay", {}).get("turns", []): line(l)
+    for b in d.get("branches", []): line(b); [line(l) for l in b.get("lines", [])]
     for s in d.get("sentences", []):
         for t in s["transforms"]: [put(i, x) for x in [t["de"]] + t.get("accept", [])]
 if not only or only == "kalip":

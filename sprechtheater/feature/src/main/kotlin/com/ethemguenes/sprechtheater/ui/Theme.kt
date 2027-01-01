@@ -19,16 +19,16 @@ import com.ethemguenes.sprechtheater.R
 /** Satzheft'in defter paleti; iki uygulama yan yana dururken akraba görünsün. */
 @Immutable
 data class Ink(
-    val paper: Color, val sheet: Color, val ink: Color, val soft: Color, val line: Color, val rule: Color, val margin: Color,
+    val paper: Color, val sheet: Color, val ink: Color, val soft: Color, val line: Color,
     val accent: Color, val onAccent: Color, val accentBg: Color, val red: Color, val redBg: Color, val green: Color, val greenBg: Color, val amber: Color, val amberBg: Color,
 )
 private val light = Ink(
-    Color(0xFFF4F6FB), Color(0xFFFFFFFF), Color(0xFF1B2350), Color(0xFF5B6385), Color(0xFFDDE2EF), Color(0x1F2F4FD8), Color(0x66C02F26),
-    Color(0xFF2F4FD8), Color(0xFFFFFFFF), Color(0xFFE8ECFD), Color(0xFFC02F26), Color(0xFFFBE8E6), Color(0xFF167049), Color(0xFFE2F3EA), Color(0xFF905C0D), Color(0xFFFBEFD8),
+    Color(0xFFF6F7F2), Color(0xFFFFFFFF), Color(0xFF12302E), Color(0xFF51666A), Color(0xFFDBE4DD),
+    Color(0xFF0F5257), Color(0xFFFFFFFF), Color(0xFFDFECE2), Color(0xFFB3382C), Color(0xFFFAE9E5), Color(0xFF21704C), Color(0xFFDDF0E3), Color(0xFF85590F), Color(0xFFFAF0DA),
 )
 private val dark = Ink(
-    Color(0xFF10131C), Color(0xFF181C28), Color(0xFFE6E9F6), Color(0xFF99A1C0), Color(0xFF2A3044), Color(0x298EA2FF), Color(0x66FF8C80),
-    Color(0xFF8EA2FF), Color(0xFF0E1330), Color(0xFF232B4D), Color(0xFFFF8C80), Color(0xFF3A1F1D), Color(0xFF62D3A1), Color(0xFF173129), Color(0xFFF0C068), Color(0xFF352B15),
+    Color(0xFF0B1C1E), Color(0xFF14292B), Color(0xFFE7F0EB), Color(0xFF9FB5B2), Color(0xFF2A4344),
+    Color(0xFF93D2C0), Color(0xFF06302E), Color(0xFF1C3F3F), Color(0xFFFF9C8F), Color(0xFF41241F), Color(0xFF7ED6A7), Color(0xFF18382B), Color(0xFFEEC374), Color(0xFF382E17),
 )
 val LocalInk = staticCompositionLocalOf { light }
 

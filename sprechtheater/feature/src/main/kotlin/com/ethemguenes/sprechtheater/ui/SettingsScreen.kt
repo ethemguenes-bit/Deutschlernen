@@ -12,8 +12,6 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.ethemguenes.sprechtheater.Graph
-import com.ethemguenes.sprechtheater.core.DailyPlan
-import com.ethemguenes.sprechtheater.core.Level
 import com.ethemguenes.sprechtheater.data.Checker
 import com.ethemguenes.sprechtheater.data.SecretName
 import com.ethemguenes.sprechtheater.data.Settings
@@ -22,12 +20,11 @@ import com.ethemguenes.sprechtheater.providers.ChatKind
 import com.ethemguenes.sprechtheater.providers.OpenAiTranscription
 
 @Composable
-fun SettingsScreen(graph: Graph, back: () -> Unit, recordings: () -> Unit) {
+fun SettingsScreen(graph: Graph, back: () -> Unit, profile: () -> Unit, recordings: () -> Unit) {
     val s by graph.settings.flow.collectAsStateWithLifecycle()
     fun set(change: (Settings) -> Settings) = graph.settings.update(change)
     Page("Ayarlar", back) {
-        SectionTitle("Seviyem"); Choices(Level.entries, s.level, { it.name }) { v -> set { it.copy(level = v) } }
-        SectionTitle("Günlük çalışma"); Choices(DailyPlan.options, s.minutes, { "$it dk" }) { v -> set { it.copy(minutes = v) } }
+        GoRow(Ic.Tune, "Programım", listOfNotNull("Seviye ${s.level}", "günde ${s.minutes} dk", s.pack?.titleTr).joinToString(" · "), onClick = profile)
         SectionTitle("Tema"); Choices(ThemeMode.entries, s.theme, { it.titleTr }) { v -> set { it.copy(theme = v) } }
         SectionTitle("Yazı boyutu"); Choices(listOf(0.9f, 1f, 1.15f, 1.3f), s.textScale, { when (it) { 0.9f -> "Küçük"; 1f -> "Normal"; 1.15f -> "Büyük"; else -> "Çok büyük" } }) { v -> set { it.copy(textScale = v) } }
 
@@ -54,6 +51,11 @@ fun SettingsScreen(graph: Graph, back: () -> Unit, recordings: () -> Unit) {
         KeyField(graph, SecretName.CHAT, "API anahtarı")
         Field("Model", s.chatModel, s.chatKind.defaultModel) { v -> set { it.copy(chatModel = v) } }
         Field("Servis adresi", s.chatUrl, s.chatKind.defaultUrl) { v -> set { it.copy(chatUrl = v) } }
+
+        SectionTitle("Ücretli istek sınırı")
+        Text("Bu ay ${s.callsIn(graph.month())} / ${s.aiLimit} istek gönderildi.")
+        Soft("Yapay zekâ, transkripsiyon ve telaffuz istekleri birlikte sayılır. Sınır dolunca hiçbir şey gönderilmez, çevrimdışı çalışma sürer. Ücreti kendi hesabın üzerinden servis sağlayıcı alır; tutarı uygulama bilemez, sağlayıcının kullanım sayfasından izle.")
+        Gap(6); Choices(listOf(50, 200, 500, 2000), s.aiLimit, { "$it" }) { v -> set { it.copy(aiLimit = v) } }
 
         SectionTitle("Telaffuz değerlendirmesi (isteğe bağlı, ücretli API)")
         Soft("Azure Speech kullanır. Ayrı bir özelliktir; kelime kontrolünü etkilemez.")

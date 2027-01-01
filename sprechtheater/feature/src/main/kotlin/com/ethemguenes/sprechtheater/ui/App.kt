@@ -1,29 +1,38 @@
 package com.ethemguenes.sprechtheater.ui
 
 import android.app.Activity
-import androidx.compose.ui.platform.LocalView
-import androidx.core.view.WindowCompat
+import androidx.compose.foundation.background
 import androidx.compose.foundation.isSystemInDarkTheme
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
-import androidx.compose.material3.HorizontalDivider
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
+import androidx.compose.material3.*
 import androidx.compose.runtime.*
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.unit.dp
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Density
+import androidx.core.view.WindowCompat
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.navigation.NavBackStackEntry
+import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
+import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.ethemguenes.sprechtheater.Graph
 import com.ethemguenes.sprechtheater.Mode
-import com.ethemguenes.sprechtheater.core.*
+import com.ethemguenes.sprechtheater.core.Day
 import com.ethemguenes.sprechtheater.data.ThemeMode
-import kotlinx.coroutines.flow.map
+
+enum class Tab(val route: String, val titleTr: String, val icon: ImageVector) {
+    TODAY("bugun", "Bugün", Ic.Today), SCENES("sahneler", "Sahneler", Ic.Scenes), STUDIO("studyo", "Stüdyo", Ic.Mic),
+    REVIEW("tekrar", "Tekrar", Ic.Review), PROGRESS("gelisim", "Gelişim", Ic.Progress),
+}
+
+fun NavHostController.tab(t: Tab) = navigate(t.route) { popUpTo(graph.findStartDestination().id) { saveState = true }; launchSingleTop = true; restoreState = true }
+private fun NavBackStackEntry.arg(name: String) = arguments?.getString(name).orEmpty()
 
 @Composable
 fun SprechTheaterApp(graph: Graph, startLesson: String? = null) {
@@ -35,22 +44,56 @@ fun SprechTheaterApp(graph: Graph, startLesson: String? = null) {
     NotebookTheme(dark, settings.textScale) {
         val nav = rememberNavController()
         val back: () -> Unit = { nav.popBackStack() }
-        NavHost(nav, startDestination = "home") {
-            composable("home") { Home(graph, nav) }
-            composable("lessons") { LessonList(graph, "Haftalık tiyatro metinleri", back) { nav.navigate("lesson/$it") } }
-            composable("lesson/{id}") { e -> LessonScreen(graph, e.arguments?.getString("id").orEmpty(), nav, back) }
-            composable("understand/{id}") { e -> UnderstandScreen(graph, e.arguments?.getString("id").orEmpty(), back) }
-            composable("pick/{mode}") { e -> val m = Mode.valueOf(e.arguments?.getString("mode")!!); LessonList(graph, m.titleTr, back) { nav.navigate("practice/$m/$it") } }
-            composable("practice/{mode}/{id}") { e -> PracticeScreen(graph, Mode.valueOf(e.arguments?.getString("mode")!!), e.arguments?.getString("id"), back) }
-            composable("review") { PracticeScreen(graph, Mode.REVIEW, null, back) }
-            composable("mistakes") { MistakesScreen(graph, back) }
-            composable("due") { DueScreen(graph, back) { nav.navigate("review") } }
-            composable("progress") { ProgressScreen(graph, back) }
-            composable("add") { AddTextScreen(graph, back) { id -> nav.popBackStack(); nav.navigate("lesson/$id") } }
-            composable("settings") { SettingsScreen(graph, back) { nav.navigate("recordings") } }
-            composable("recordings") { RecordingsScreen(graph, back) }
+        val here by nav.currentBackStackEntryAsState()
+        val tab = Tab.entries.firstOrNull { it.route == here?.destination?.route }
+        Column(Modifier.fillMaxSize().background(LocalInk.current.paper)) {
+            Box(Modifier.weight(1f).then(if (tab != null) Modifier.consumeWindowInsets(WindowInsets.navigationBars) else Modifier)) {
+                NavHost(nav, startDestination = Tab.TODAY.route) {
+                    composable(Tab.TODAY.route) { TodayScreen(graph, nav) }
+                    composable(Tab.SCENES.route) { ScenesScreen(graph, "Sahneler", null, { IconAction(Ic.Edit, "Kendi sahnelerim") { nav.navigate("kendi") } }) { nav.navigate("lesson/$it") } }
+                    composable(Tab.STUDIO.route) { StudioScreen(graph, nav) }
+                    composable(Tab.REVIEW.route) { ReviewHome(graph, nav) }
+                    composable(Tab.PROGRESS.route) { ProgressScreen(graph, nav) }
+
+                    composable("lesson/{id}") { e -> LessonScreen(graph, e.arg("id"), nav, back) }
+                    composable("understand/{id}") { e -> UnderstandScreen(graph, e.arg("id"), { nav.navigate("kalip/$it") }, back) }
+                    composable("sec") { ScenesScreen(graph, "Sahne seç", back) { id -> graph.settings.update { it.copy(studioLesson = id) }; back() } }
+                    composable("practice/{mode}/{id}") { e -> PracticeScreen(graph, Mode.valueOf(e.arg("mode")), e.arg("id"), back) }
+                    composable("review") { PracticeScreen(graph, Mode.REVIEW, null, back) }
+                    composable("dinle/{id}") { e -> ListenScreen(graph, e.arg("id"), back) }
+                    composable("karsilastir/{id}") { e -> CompareScreen(graph, e.arg("id"), back) }
+                    composable("kaliplar") { PatternList(graph, back) { nav.navigate("kalip/$it") } }
+                    composable("kalip/{id}") { e -> PatternScreen(graph, e.arg("id"), nav, back) }
+                    composable("mistakes") { MistakesScreen(graph, back) }
+                    composable("hatalar/{kind}") { e -> MistakeKindScreen(graph, e.arg("kind"), nav, back) }
+                    composable("due") { DueScreen(graph, back) { nav.navigate("review") } }
+                    composable("kendi") { OwnScenesScreen(graph, nav, back) }
+                    composable("yaz/{id}") { e -> EditorScreen(graph, e.arg("id").takeIf { it != "yeni" }, back) { id -> nav.popBackStack(); if (nav.currentDestination?.route != "lesson/{id}") nav.navigate("lesson/$id") } }
+                    composable("add") { AddTextScreen(graph, back) { id -> nav.popBackStack(); nav.navigate("lesson/$id") } }
+                    composable("profil") { ProfileScreen(graph, back) }
+                    composable("settings") { SettingsScreen(graph, back, { nav.navigate("profil") }) { nav.navigate("recordings") } }
+                    composable("recordings") { RecordingsScreen(graph, back) }
+                }
+            }
+            if (tab != null) TabBar(tab) { nav.tab(it) }
         }
         LaunchedEffect(startLesson) { if (startLesson != null && graph.lessons.get(startLesson) != null) nav.navigate("lesson/$startLesson") }
+    }
+}
+
+/** Beş bölüm. Adlar dar ekranda da tek satırda kalsın diye yazı büyütmesi burada sınırlıdır; simgeler büyümez. */
+@Composable
+private fun TabBar(selected: Tab, open: (Tab) -> Unit) {
+    val c = LocalInk.current; val d = LocalDensity.current
+    CompositionLocalProvider(LocalDensity provides Density(d.density, d.fontScale.coerceAtMost(1.1f))) {
+        NavigationBar(containerColor = c.sheet, tonalElevation = androidx.compose.ui.unit.Dp(0f)) {
+            Tab.entries.forEach { t ->
+                NavigationBarItem(
+                    t == selected, { if (t != selected) open(t) }, { Icon(t.icon, null) }, label = { Text(t.titleTr, maxLines = 1, softWrap = false, overflow = TextOverflow.Visible, style = MaterialTheme.typography.labelSmall) },
+                    colors = NavigationBarItemDefaults.colors(selectedIconColor = c.onAccent, indicatorColor = c.accent, selectedTextColor = c.accent, unselectedIconColor = c.soft, unselectedTextColor = c.soft),
+                )
+            }
+        }
     }
 }
 
@@ -59,71 +102,4 @@ fun dayRoute(day: Day, lessonId: String) = when (day) {
     Day.UNDERSTAND -> "understand/$lessonId"
     else -> "practice/${Mode.entries.first { it.day == day }}/$lessonId"
 }
-
-@Composable
-private fun Home(graph: Graph, nav: NavHostController) {
-    val settings by graph.settings.flow.collectAsStateWithLifecycle()
-    val loaded by graph.lessons.all.collectAsStateWithLifecycle(null)
-    val lessons = loaded.orEmpty()
-    val progress by graph.dao.progress().collectAsStateWithLifecycle(emptyList())
-    val today = graph.today()
-    val due by remember { graph.dao.reviews().map { all -> all.count { !it.learned && it.dueDay <= graph.today() } } }.collectAsStateWithLifecycle(0)
-    val seconds by remember { graph.dao.studyTime().map { t -> t.firstOrNull { it.day == graph.today() }?.seconds ?: 0 } }.collectAsStateWithLifecycle(0L)
-    val lesson = lessons.firstOrNull { it.id == settings.activeLesson }
-    val done = progress.filter { it.lessonId == lesson?.id }.map { it.number }.toSet()
-    val next = Day.next(done)
-
-    Page("SprechTheater", null) {
-        // Menü, kart yerine oturunca çıkar: yüklenirken kayan satırda yanlış düğmeye basılmasın.
-        if (loaded == null) { Soft("Metinler açılıyor…"); return@Page }
-        Sheet(color = LocalInk.current.accentBg) {
-            Text("Bugünkü çalışma", style = MaterialTheme.typography.titleMedium)
-            Gap(6)
-            if (lesson == null) {
-                Text("Haftalık metnini seç. Her gün küçük bir adımla o metni konuşmana katacaksın.")
-                Gap()
-                BigButton("Haftanın metnini seç") { nav.navigate("lessons") }
-            } else {
-                Text(lesson.titleDe, style = deMedium)
-                if (next != null) {
-                    Text("${next.number}. gün: ${next.titleTr}", style = MaterialTheme.typography.titleSmall)
-                    Soft(next.taskTr)
-                } else Text("Bu haftanın yedi günü tamam.")
-                if (due > 0) { Gap(6); Soft("Önce $due cümlenin tekrar günü geldi; bugün ${DailyPlan.reviewCount(settings.minutes, due)} tanesi yeter.") }
-                Gap()
-                SevenDays(done.size)
-                Gap(6)
-                Soft("Bugün ${seconds / 60} / ${settings.minutes} dakika")
-                Gap()
-                if (due > 0) { BigButton("Tekrarla başla") { nav.navigate("review") }; Gap(8) }
-                if (next != null) {
-                    if (due > 0) SideButton("${next.number}. güne geç", Modifier.fillMaxWidth()) { nav.navigate(dayRoute(next, lesson.id)) }
-                    else BigButton("${next.number}. güne başla") { nav.navigate(dayRoute(next, lesson.id)) }
-                } else if (due == 0) BigButton("Yeni hafta seç") { nav.navigate("lessons") }
-            }
-        }
-        Gap(8)
-        // Seçili hafta varsa çalışmalar onunla açılır; değiştirmek için "Haftalık tiyatro metinleri".
-        fun practice(m: Mode) = nav.navigate(if (lesson != null) "practice/$m/${lesson.id}" else "pick/$m")
-        MenuRow("Haftalık tiyatro metinleri", "${lessons.size} metin, A1–C1") { nav.navigate("lessons") }
-        MenuRow("Sesli ezber", "Dört aşamada ezberle") { practice(Mode.MEMORIZE) }
-        MenuRow("Rol yapma", "Karşılıklı konuş") { practice(Mode.ROLEPLAY) }
-        MenuRow("Cümle dönüştürme", "Kalıbı koru, parçaları değiştir") { practice(Mode.TRANSFORM) }
-        MenuRow("Serbest konuşma", "Kendi cümlelerinle anlat") { practice(Mode.FREETALK) }
-        MenuRow("Hata defterim", "Otomatik kaydedilen cümleler") { nav.navigate("mistakes") }
-        MenuRow("Tekrar edilmesi gereken cümleler", if (due > 0) "Bugün $due cümle" else "Bugün tekrar yok") { nav.navigate("due") }
-        MenuRow("İlerleme durumum", "Günler, süre, öğrenilen cümleler") { nav.navigate("progress") }
-        MenuRow("Kendi metnimi ekle", "Yapıştır, haftaya dönüştür") { nav.navigate("add") }
-        MenuRow("Ayarlar", "Seviye, süre, ses, gizlilik") { nav.navigate("settings") }
-    }
-}
-
-@Composable
-private fun MenuRow(title: String, sub: String, onClick: () -> Unit) {
-    Column(Modifier.fillMaxWidth().clickable(role = Role.Button, onClick = onClick)) {
-        Row(Modifier.fillMaxWidth().heightIn(min = 64.dp).padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
-            Column(Modifier.weight(1f)) { Text(title, style = MaterialTheme.typography.titleMedium); Soft(sub) }
-        }
-        HorizontalDivider(color = LocalInk.current.line)
-    }
-}
+fun modeRoute(mode: Mode, lessonId: String) = if (mode == Mode.LISTEN) "dinle/$lessonId" else "practice/$mode/$lessonId"
