@@ -20,7 +20,8 @@ object Masker {
         val parts = sentence.split(" ").filter { it.isNotEmpty() }
         val candidates = parts.indices.filter { parts[it].any(Char::isLetter) }
         if (candidates.isEmpty()) return parts.map { MaskedWord(it, false) }
-        val count = (candidates.size * share).toInt().coerceIn(1, maxOf(1, candidates.size - 1))
+        // Bütün kelimeler yalnız son kademede (pay 1) gizlenir.
+        val count = if (share >= 1) candidates.size else (candidates.size * share).toInt().coerceIn(1, maxOf(1, candidates.size - 1))
         val random = Random(sentence.hashCode() * 31 + round)
         val hidden = candidates.shuffled(random)
             .sortedBy { if (GermanText.norm(parts[it].trim('.', ',', '!', '?')) in smallWords) 1 else 0 }

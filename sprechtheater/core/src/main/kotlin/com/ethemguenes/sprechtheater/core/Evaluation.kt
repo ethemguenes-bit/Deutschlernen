@@ -14,7 +14,7 @@ enum class Verdict {
 
 enum class IssueKind { UNFINISHED, WORD_ORDER, WRONG_WORD, ARTICLE, VERB_FORM, ENDING, MISSING, EXTRA, AI }
 
-data class Issue(val kind: IssueKind, val explanationTr: String)
+data class Issue(val kind: IssueKind, val explanationTr: String, val want: String = "", val got: String = "")
 
 data class HeardWord(val text: String, val confidence: Float = 1f)
 

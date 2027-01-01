@@ -21,7 +21,65 @@ data class Lesson(
     val custom: Boolean = false,
     /** Kullanıcı metinlerinde çeviri ve analizin nereden geldiği. */
     val note: String? = null,
+    /** Dosya biçimi: 1 = ilk sürüm (diyalogsuz), 2 = diyaloglu sahne. Eski dosyalar olduğu gibi okunur. */
+    val schema: Int = 1,
+    val category: String = "",
+    val goalTr: String = "",
+    /** Meslek paketleri, bkz. [Pack]. */
+    val packs: List<String> = emptyList(),
+    val grammar: List<String> = emptyList(),
+    val imagePrompt: String = "",
+    val dialogue: List<Line> = emptyList(),
+    val branches: List<Branch> = emptyList(),
 )
+
+/** Diyalogdaki bir söz. [who]: "P" partner, "S" kullanıcı. */
+@Serializable
+data class Line(
+    val who: String,
+    val de: String,
+    val tr: String,
+    val alternatives: List<String> = emptyList(),
+    /** Bu söz ezber cümlesiyse sırası. */
+    val sentence: Int? = null,
+    /** Bu sözde konuşma ayrılabiliyorsa ana yolun Türkçe adı. */
+    val choiceTr: String = "",
+) { val mine get() = who == "S" }
+
+/** [at] sırasındaki kullanıcı sözünün yerine söylenebilecek başka söz ve ardından gelen konuşma. */
+@Serializable
+data class Branch(
+    val at: Int,
+    val choiceTr: String,
+    val de: String,
+    val tr: String,
+    val alternatives: List<String> = emptyList(),
+    val lines: List<Line> = emptyList(),
+    /** Daldan sonra ana diyaloğun hangi sözünden sürüleceği; null ise konuşma biter. */
+    val back: Int? = null,
+)
+
+enum class Category(val id: String, val titleTr: String) {
+    ALLTAG("alltag", "Günlük yaşam"), ARBEIT("arbeit", "İş hayatı"), EINKAUFEN("einkaufen", "Alışveriş"), GESUNDHEIT("gesundheit", "Sağlık"),
+    BEHOERDE("behoerde", "Resmî kurumlar"), TELEFON("telefon", "Telefon"), WOHNEN("wohnen", "Ev ve komşuluk"), VERKEHR("verkehr", "Ulaşım ve araç"),
+    SOZIALES("soziales", "Sosyal ilişkiler"), PROBLEME("probleme", "Sorun çözme");
+    companion object { fun of(id: String) = entries.firstOrNull { it.id == id } }
+}
+
+enum class Pack(val id: String, val titleTr: String) {
+    LOGISTIK("logistik", "Lojistik ve depo"), PAKET("paket", "Paket dağıtımı"), PFLEGE("pflege", "Sağlık ve bakım"),
+    HANDEL("handel", "Perakende"), GASTRO("gastro", "Gastronomi"), PRODUKTION("produktion", "Üretim");
+    companion object { fun of(id: String) = entries.firstOrNull { it.id == id } }
+}
+
+/** Liste ekranları için özet; 250 sahnenin tamamı açılışta okunmaz. */
+@Serializable
+data class LessonInfo(
+    val id: String, val titleDe: String, val titleTr: String, val topic: String, val level: Level, val category: String = "",
+    val packs: List<String> = emptyList(), val sentences: Int = 0, val lines: Int = 0, val custom: Boolean = false,
+)
+
+fun Lesson.info() = LessonInfo(id, titleDe, titleTr, topic, level, category, packs, sentences.size, dialogue.size, custom)
 
 @Serializable
 data class Sentence(
@@ -31,6 +89,8 @@ data class Sentence(
     val situation: String = "",
     val words: List<Word> = emptyList(),
     val pattern: Word? = null,
+    /** Kalıp kütüphanesindeki karşılığı, varsa. */
+    val patternId: String = "",
     val alternatives: List<String> = emptyList(),
     /** Vurgulanacak kelimeler (cümlede geçtiği gibi). */
     val stress: List<String> = emptyList(),

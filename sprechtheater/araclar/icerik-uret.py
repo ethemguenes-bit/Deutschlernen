@@ -1,0 +1,273 @@
+#!/usr/bin/env python3
+"""icerik/ altındaki kısa yazımı uygulamanın okuduğu JSON dosyalarına çevirir ve denetler.
+
+Sahne yazımı (icerik/sahneler/*.txt):
+  == kimlik SEVİYE kategori [paket,paket]
+  Almanca başlık | Türkçe başlık | amaç | ortam | partner rolü | kullanıcı rolü
+  P söz | Türkçesi                      partnerin sözü
+  S söz | Türkçesi | alternatif / alt.  kullanıcının sözü
+  * söz | Türkçesi | alternatif / alt.  kullanıcının sözü, aynı zamanda ezber cümlesi; _vurgulu kelime_
+  > görev = yeni cümle = başka doğru    son ezber cümlesi için dönüştürme
+  w de=tr; de=tr                        son ezber cümlesinin kelimeleri
+  + ipucu                               isteğe bağlı
+  ~ Kaya; Lindenstraße 8                isteğe bağlı: kişiye göre değişen bölüm, yerine ne denirse kabul
+  / ana seçenek | dal seçeneği | söz | Türkçesi | alternatifler   son kullanıcı sözünde ayrılan dal
+  /P, /S                                dalın devamı
+  /> n                                  daldan sonra ana diyalogda n söz atlayıp sür; yazılmazsa konuşma dalda biter
+  ! soru | Türkçesi | örnek cevap / ..  beklenmedik soru
+  F görev                               serbest konuşma
+  I prompt                              görsel için İngilizce betimleme
+Başlığı "== +kimlik" olan blok, dersler/ içindeki eski bir derse yalnız yeni alanları ekler; eski cümleler değişmez.
+
+Kullanım: python3 araclar/icerik-uret.py [--denetle]"""
+import json, pathlib, re, sys, collections
+
+R = pathlib.Path(__file__).resolve().parent.parent
+SRC, KAL = R / "icerik/sahneler", R / "icerik/kaliplar"
+OUT, ESKI = R / "feature/src/main/assets/sahneler", R / "feature/src/main/assets/dersler"
+KATEGORI = ["alltag", "arbeit", "einkaufen", "gesundheit", "behoerde", "telefon", "wohnen", "verkehr", "soziales", "probleme"]
+KONU = dict(zip(KATEGORI, ["Günlük yaşam", "İş hayatı", "Alışveriş", "Sağlık", "Resmî kurumlar", "Telefon", "Ev ve komşuluk", "Ulaşım ve araç", "Sosyal ilişkiler", "Sorun çözme"]))
+PAKET = {"logistik", "paket", "pflege", "handel", "gastro", "produktion"}
+ISLEV = ["rica", "soru", "aciklama", "sorun", "ozur", "gorus", "gecmis", "plan", "surdurme"]
+STIL = ("Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, "
+        "soft studio light, clean off-white background, no text, no letters, no logos, 4:3.")
+hatalar, uyarilar = [], []
+def hata(yer, m): hatalar.append(f"{yer}: {m}")
+def uyari(yer, m): uyarilar.append(f"{yer}: {m}")
+
+def bol(s, sep="|"): return [x.strip() for x in s.split(sep)]
+def alts(s): return [x for x in bol(s, " / ") if x] if s else []
+
+# --- Gramer etiketleri: yüzey işaretlerinden bulunur, listede yalnız güvenle tanınanlar vardır ---
+AUX = r"(?:habe|hast|hat|haben|habt|bin|bist|ist|sind|seid)"
+PART = r"(?:ge\w{2,}(?:t|en)|\w{2,7}ge\w{2,}(?:t|en)|(?:be|ver|er|ent|zer|über|unter)\w{2,}(?:t|en)|\w+iert)"
+GRAMER = [
+    ("Perfekt", rf"\b{AUX}\b[^.!?;]*\b{PART}(?=[.,!?]|$| und| weil| dass)"),
+    ("Präteritum", r"\b(war|waren|warst|hatte|hatten|wurde|wurden|musste|mussten|konnte|konnten|wollte|wollten|gab|kam|sollte)\b"),
+    ("Konjunktiv II", r"\b(wäre|wären|hätte|hätten|würde|würden|würdest|könnte|könnten|könntest|dürfte|müsste|bräuchte|sollte|sollten|käme|ginge)\b"),
+    ("Modalverb", r"\b(kann|kannst|können|könnt|muss|musst|müssen|darf|dürfen|soll|sollen|will|willst|wollen|möchte|möchten|möchtest)\b"),
+    ("weil-Satz", r"\bweil\b"), ("dass-Satz", r"\bdass\b"), ("wenn-Satz", r"\bwenn\b"), ("ob-Satz", r",\s*ob\b"), ("obwohl-Satz", r"\bobwohl\b"), ("damit-Satz", r",\s*damit\b"),
+    ("Relativsatz", r"\w, (?:die|der|das|den|dem|denen|deren|dessen)\b [^.!?,]*\b\w+(?:t|en|e|st|ist|war|hat|sind)(?=[.,!?])"),
+    ("Infinitiv mit zu", r"\bzu \w+en\b|\b\w+zu\w+en\b(?=[.,!?])|\bum\b[^.!?]*\bzu\b"),
+    ("Passiv", r"\b(wird|werden|wurde|wurden|worden)\b[^.!?]*\b" + PART),
+    ("Futur", r"\b(werde|wird|werden|wirst)\b[^.!?]*\b\w+en(?=[.!?])"),
+    ("Dativ", r"\b(mit|bei|nach|von|aus|seit|zu|beim|zum|zur|vom) (?:dem|der|den|einem|einer|meinem|meiner|Ihrem|Ihrer|ihm|ihr|mir|Ihnen)?\b"),
+    ("Akkusativ", r"\b(den|einen|keinen|meinen|Ihren|diesen|jeden)\b"),
+    ("Komparativ", r"\b(besser|mehr|lieber|schneller|später|früher|günstiger|größer|kleiner|länger|einfacher|leiser|billiger)\b"),
+    ("W-Frage", r"(?:^|, |[.!] )(?:Wo|Was|Wer|Wie|Wann|Warum|Woher|Wohin|Welche\w*|Womit|Worum)\b[^.!]*\?"),
+    ("Reflexivverb", r"\b(mich|dich|sich|uns)\b (?=\w)"),
+]
+def gramer(cumleler):
+    t = " ".join(cumleler)
+    return [ad for ad, r in GRAMER if re.search(r, t)][:8]
+
+def tonlama(de):
+    """Cümle türünden çıkan tonlama kuralı; sahneye özel ipucu '+' ile yazılır."""
+    son = re.split(r"(?<=[.!?…])\s+", de)[-1]
+    if son.endswith("?"):
+        if re.match(r"(?:\w+, )?(Wo|Was|Wer|Wem|Wen|Wie|Wann|Warum|Wieso|Woher|Wohin|Welche|Womit|Worum|Wofür|An wen|Ab wann|Bis wann|Für wann|Um wie)", son): return "Soru kelimesiyle başlayan soruda ses sonda hafifçe iner."
+        return "Evet/hayır sorusunda ses cümlenin sonunda yükselir."
+    if re.search(r", (weil|dass|wenn|ob|damit|obwohl|sobald|bevor|nachdem)\b", son): return "Virgülde ses havada kalır, cümle sonunda iner."
+    if son.endswith("!"): return "Kısa ve canlı söyle; güç vurgulu kelimede."
+    return ""
+
+def kaliplar():
+    out, gorulen = [], set()
+    for f in sorted(KAL.glob("*.txt")):
+        k = None
+        for no, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+            line = line.strip(); yer = f"{f.name}:{no}"
+            if not line or line.startswith("#"): continue
+            if line.startswith("== "):
+                p = bol(line[3:], " | ")
+                if len(p) < 6: hata(yer, "kalıp başlığı 6 alan olmalı"); k = None; continue
+                kid, islev, level, de, tr, rx = p[:6]
+                if islev not in ISLEV: hata(yer, f"işlev: {islev}")
+                if kid in gorulen: hata(yer, f"yinelenen kalıp {kid}")
+                gorulen.add(kid)
+                k = {"id": kid, "function": islev, "level": level, "de": de, "tr": tr, "regex": rx, "template": p[6] if len(p) > 6 else "", "examples": []}
+                out.append(k)
+            elif k:
+                p = bol(line, " = ")
+                if len(p) != 2: hata(yer, "örnek 'Almanca = Türkçe' olmalı"); continue
+                k["examples"].append({"de": p[0], "tr": p[1]})
+    tum = collections.Counter(e["de"] for k in out for e in k["examples"])
+    for k in out:
+        if len(k["examples"]) != 10: hata(k["id"], f"{len(k['examples'])} örnek (10 olmalı)")
+        r = re.compile(k["regex"], re.I)
+        for e in k["examples"]:
+            if not r.search(e["de"]): hata(k["id"], f"örnek kalıba uymuyor: {e['de']}")
+            if tum[e["de"]] > 1: hata(k["id"], f"yinelenen örnek: {e['de']}")
+    return out
+
+def sahneler():
+    out, s, son, dal = [], None, None, None
+    for f in sorted(SRC.glob("*.txt")):
+        for no, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+            line = line.strip(); yer = f"{f.name}:{no}"
+            if not line or line.startswith("#"): continue
+            try:
+                if line.startswith("== "):
+                    m = re.fullmatch(r"== (\+?)([a-z0-9-]+) (A1|A2|B1|B2|C1) (\w+)(?: \[([\w,]+)\])?", line)
+                    if not m: hata(yer, "başlık okunamadı"); s = None; continue
+                    s = dict(yer=yer, ek=bool(m[1]), id=m[2], level=m[3], category=m[4], packs=m[5].split(",") if m[5] else [], bas=None, lines=[], sents=[], branches=[], surprises=[], free=[], image="")
+                    son = dal = None; out.append(s); continue
+                if s is None: continue
+                if s["bas"] is None:
+                    s["bas"] = bol(line)
+                    if len(s["bas"]) != 6: hata(yer, "ikinci satır 6 alan olmalı")
+                    continue
+                tur, _, govde = line.partition(" ")
+                p = bol(govde)
+                if tur in ("P", "S", "*"):
+                    dal = None; de = p[0]; stress = re.findall(r"_([^_]+)_", de); de = de.replace("_", "")
+                    l = {"who": "P" if tur == "P" else "S", "de": de, "tr": p[1], "alternatives": alts(p[2]) if len(p) > 2 else []}
+                    if tur == "*":
+                        if s["ek"]: hata(yer, "ek blokta ezber cümlesi olmaz")
+                        son = {"de": de, "tr": p[1], "alternatives": l["alternatives"], "stress": stress, "words": [], "transforms": [], "tip": tonlama(de)}
+                        l["sentence"] = len(s["sents"]); s["sents"].append(son)
+                    s["lines"].append(l)
+                elif tur == ">":
+                    a = bol(govde, " = "); son["transforms"].append({"askTr": a[0], "de": a[1], **({"accept": a[2:]} if a[2:] else {})})
+                elif tur == "w": son["words"] = [dict(zip(("de", "tr"), bol(x, "="))) for x in bol(govde, ";") if x]
+                elif tur == "+": son["tip"] = govde
+                elif tur == "~": son["slots"] = bol(govde, ";")
+                elif tur == "/":
+                    i = len(s["lines"]) - 1
+                    if s["lines"][i]["who"] != "S": hata(yer, "dal kullanıcı sözünden sonra gelmeli")
+                    s["lines"][i]["choiceTr"] = p[0]
+                    dal = {"at": i, "choiceTr": p[1], "de": p[2], "tr": p[3], "alternatives": alts(p[4]) if len(p) > 4 else [], "lines": []}
+                    s["branches"].append(dal)
+                elif tur in ("/P", "/S"): dal["lines"].append({"who": tur[1], "de": p[0], "tr": p[1], "alternatives": alts(p[2]) if len(p) > 2 else []})
+                elif tur == "/>": dal["back"] = dal["at"] + 1 + int(govde)
+                elif tur == "!": s["surprises"].append({"de": p[0], "tr": p[1], "ideas": alts(p[2]) if len(p) > 2 else [], "surprise": True})
+                elif tur == "F": s["free"].append(govde)
+                elif tur == "I": s["image"] = govde
+                else: hata(yer, f"bilinmeyen satır: {tur}")
+            except (IndexError, TypeError, KeyError, ValueError) as e: hata(yer, f"satır okunamadı ({type(e).__name__}): {line[:60]}")
+    return out
+
+def temiz(o):
+    if isinstance(o, dict): return {k: temiz(v) for k, v in o.items() if v not in ("", [], None)}
+    return [temiz(x) for x in o] if isinstance(o, list) else o
+
+def derle(s, kal):
+    t_de, t_tr, amac, ortam, partner, ben = s["bas"]
+    d = {"id": s["id"], "schema": 2, "topic": KONU.get(s["category"], "?"), "category": s["category"], "packs": s["packs"], "level": s["level"],
+         "titleDe": t_de, "titleTr": t_tr, "goalTr": amac, "scenarioTr": ortam}
+    for c in s["sents"]:
+        i = next(i for i, l in enumerate(s["lines"]) if l.get("sentence") is not None and s["sents"][l["sentence"]] is c)
+        once = next((l for l in reversed(s["lines"][:i]) if l["who"] == "P"), None) if i and s["lines"][i - 1]["who"] == "P" else None
+        c["situation"] = f"{partner}: „{once['de']}“ ({once['tr']}) Cevabını ver." if once else (ortam if i == 0 else "Sözünü sürdür.")
+        for k, r in kal:
+            if r.search(c["de"]): c["pattern"] = {"de": k["de"], "tr": k["tr"]}; c["patternId"] = k["id"]; break
+    hepsi = [l["de"] for l in s["lines"]] + [l["de"] for b in s["branches"] for l in b["lines"]]
+    d.update(grammar=gramer(hepsi), sentences=s["sents"], dialogue=s["lines"], branches=s["branches"],
+             rolePlay={"partnerRole": partner, "userRole": ben, "introTr": ortam, "turns": s["surprises"]}, freeTasks=s["free"], imagePrompt=f"{s['image']} {STIL}")
+    return temiz(d)
+
+KISALTMA = re.compile(r"\b(z\. ?B|Dr|Nr|Str|ca|Uhr \d+)\.")
+def sorular(t): return t.count("?")
+def kelime(t): return re.findall(r"[\wäöüÄÖÜß'-]+", t)
+SINIR = {"A1": 11, "A2": 14, "B1": 18, "B2": 23, "C1": 30}
+
+def denetle(s, ek):
+    y = f"{s['id']}"
+    if s["category"] not in KATEGORI: hata(y, "kategori yok: " + s["category"])
+    for p in s["packs"]:
+        if p not in PAKET: hata(y, "paket yok: " + p)
+    if not 8 <= len(s["lines"]) <= 16: hata(y, f"diyalog {len(s['lines'])} söz (8–16)")
+    if not ek:
+        if not 5 <= len(s["sents"]) <= 8: hata(y, f"{len(s['sents'])} ezber cümlesi (5–8)")
+        if not s["free"]: hata(y, "serbest görev yok")
+        for c in s["sents"]:
+            if not c["transforms"]: hata(y, "dönüştürme yok: " + c["de"])
+            if not c["stress"]: hata(y, "vurgu yok: " + c["de"])
+            if not c["words"]: hata(y, "kelime yok: " + c["de"])
+            if not c["alternatives"]: hata(y, "alternatif yok: " + c["de"])
+            for w in c["words"]:
+                if not w.get("tr"): hata(y, f"kelime çevirisi yok: {w}")
+            for t in c["transforms"]:
+                if t["de"] == c["de"]: hata(y, "dönüştürme aynı: " + c["de"])
+    if not s["branches"]: hata(y, "dal yok")
+    if not s["surprises"]: hata(y, "beklenmedik soru yok")
+    if not s["image"]: hata(y, "görsel promptu yok")
+    for a in s["surprises"]:
+        if sorular(a["de"]) != 1: hata(y, "sürprizde tek soru olmalı: " + a["de"])
+        if not a["ideas"]: hata(y, "sürprizin örnek cevabı yok: " + a["de"])
+    for l in s["lines"]:
+        if l["who"] == "P" and sorular(l["de"]) > 1: hata(y, "partner iki soru soruyor: " + l["de"])
+    for b in s["branches"]:
+        if b.get("back") is not None and b["back"] >= len(s["lines"]): hata(y, "dal dönüşü diyalogun dışında")
+        if not b["lines"] and b.get("back") is None: hata(y, "dal boş")
+        ana = [s["lines"][b["at"]]["de"]] + s["lines"][b["at"]]["alternatives"]
+        if b["de"] in ana: hata(y, "dal ana yolla aynı")
+    for l in s["lines"] + [x for b in s["branches"] for x in b["lines"] + [b]] + s["surprises"]:
+        de, tr = l["de"], l["tr"]
+        if not tr: hata(y, "çeviri yok: " + de); continue
+        if not re.search(r"[.!?…]$", de): hata(y, "noktalama: " + de)
+        if re.search(r"[ğışİĞŞçÇ]", de): hata(y, "Almancada Türkçe harf: " + de)
+        if de.endswith("?") != tr.endswith("?"): uyari(y, f"soru işareti uyuşmuyor: {de} | {tr}")
+        n, m = len(de), len(tr)
+        if n > 20 and not 0.45 < m / n < 1.7: uyari(y, f"çeviri uzunluğu: {de} | {tr}")
+        for c in re.split(r"(?<=[.!?])\s+", KISALTMA.sub("x", de)):
+            if len(kelime(c)) > SINIR[s["level"]]: uyari(y, f"{s['level']} için uzun ({len(kelime(c))}): {c}")
+        sayi = lambda x: sorted(re.findall(r"\d+", x))
+        if sayi(de) != sayi(tr): uyari(y, f"sayılar farklı: {de} | {tr}")
+
+def main():
+    kal = kaliplar()
+    rx = [(k, re.compile(k["regex"], re.I)) for k in sorted(kal, key=lambda k: -len(k["regex"]))]
+    ham = sahneler()
+    yeni, ekler = [s for s in ham if not s["ek"]], [s for s in ham if s["ek"]]
+    eski_id = json.loads((ESKI / "index.json").read_text(encoding="utf-8"))
+    for s in ham:
+        if s["bas"] is None: hata(s["id"], "boş blok")
+        else: denetle(s, s["ek"])
+    say = collections.Counter(s["id"] for s in yeni)
+    for i, n in say.items():
+        if n > 1 or i in eski_id: hata(i, "kimlik yineleniyor")
+    gor = {}
+    for s in yeni:
+        for c in s["sents"]:
+            k = re.sub(r"\W+", " ", c["de"].lower())
+            if k in gor: uyari(s["id"], f"ezber cümlesi {gor[k]} içinde de var: {c['de']}")
+            gor[k] = s["id"]
+    bas = collections.Counter(s["bas"][0] for s in yeni if s["bas"])
+    for b, n in bas.items():
+        if n > 1: hata(b, "başlık yineleniyor")
+    for u in uyarilar: print("uyarı", u)
+    if hatalar: print("\n".join("HATA " + h for h in hatalar)); sys.exit(1)
+    dosya, katalog, prompt = {}, [], []
+    for s in yeni: dosya[s["id"] + ".json"] = derle(s, rx)
+    for s in ekler:
+        d = derle(s, rx)
+        for k in ("sentences", "freeTasks", "level", "titleDe", "titleTr", "scenarioTr", "topic", "rolePlay"): d.pop(k, None)
+        dosya[s["id"] + ".ek.json"] = d
+        e = json.loads((ESKI / f"{s['id']}.json").read_text(encoding="utf-8")); s["eski"] = e
+    sira = {k: i for i, k in enumerate(KATEGORI)}; sv = "A1 A2 B1 B2 C1".split()
+    for s in sorted(ham, key=lambda s: (sira[s["category"]], sv.index(s["level"]))):
+        e = s.get("eski")
+        katalog.append(temiz({"id": s["id"], "titleDe": e["titleDe"] if e else s["bas"][0], "titleTr": e["titleTr"] if e else s["bas"][1], "topic": e["topic"] if e else KONU[s["category"]],
+                        "level": s["level"], "category": s["category"], "packs": s["packs"], "sentences": len(e["sentences"] if e else s["sents"]), "lines": len(s["lines"])}))
+        prompt.append((s["category"], s["id"], katalog[-1]["titleTr"], f"{s['image']} {STIL}"))
+    dosya["katalog.json"] = katalog
+    yaz = {OUT / k: json.dumps(v, ensure_ascii=False, separators=(",", ":")) + "\n" for k, v in dosya.items()}
+    yaz[OUT.parent / "kaliplar/kaliplar.json"] = json.dumps(kal, ensure_ascii=False, separators=(",", ":")) + "\n"
+    md = ["# Görsel promptları", "", "Her sahne için bir görsel. ChatGPT'ye promptu yapıştır, 4:3 (ör. 1200×900) indir, `<kimlik>.webp` adıyla `feature/src/main/assets/gorseller/` klasörüne koy ve uygulamayı yeniden derle. "
+          "Kod değişmez. Görseli olmayan sahnede konunun simgesi görünür. Tek görselle bütün konuyu kapatmak için dosyayı konu adıyla koy (ör. `alltag.webp`).", ""]
+    for c in KATEGORI:
+        md += [f"## {KONU[c]} (`{c}`)", ""] + [x for cc, i, t, p in prompt if cc == c for x in (f"**`{i}`** {t}", "", "```", p, "```", "")]
+    yaz[R / "GORSEL_PROMPTLARI.md"] = "\n".join(md)
+    fazla = {p for p in OUT.glob("*.json")} - set(yaz) if OUT.exists() else set()
+    if "--denetle" in sys.argv:
+        bozuk = [p.name for p, t in yaz.items() if not p.exists() or p.read_text(encoding="utf-8") != t] + [p.name for p in fazla]
+        if bozuk: sys.exit("Güncel değil: " + ", ".join(bozuk[:9]))
+    else:
+        for p in fazla: p.unlink()
+        for p, t in yaz.items(): p.parent.mkdir(parents=True, exist_ok=True); p.write_text(t, encoding="utf-8")
+    kats = collections.Counter(s["category"] for s in ham); svs = collections.Counter(s["level"] for s in ham); pk = collections.Counter(p for s in ham for p in s["packs"])
+    cum = [c for s in yeni for c in s["sents"]]
+    print(f"{len(ham)} sahne ({len(yeni)} yeni, {len(ekler)} eski) {dict(kats)} {dict(svs)} paket {dict(pk)}; {len(cum)} yeni ezber cümlesi, kalıbı bulunan {sum('patternId' in c for c in cum)}; "
+          f"{len(kal)} kalıp, {sum(len(k['examples']) for k in kal)} örnek; {len(uyarilar)} uyarı")
+main()

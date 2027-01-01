@@ -21,11 +21,12 @@ object AnswerChecker {
         val heardText = heard.joinToString(" ") { it.text }
         val confidence = HashMap<String, Float>()
         val raw = heard.flatMap { h -> GermanText.tokens(h.text).onEach { confidence[it] = minOf(confidence[it] ?: 1f, h.confidence) } }
-        val clean = collapseRepeats(raw.filter { it !in GermanText.fillers })
+        val spoken = raw.filter { it !in GermanText.fillers }
+        val clean = collapseRepeats(spoken)
         if (clean.isEmpty()) return Evaluation(Verdict.NOTHING_HEARD, heardText, noteTr = "Konuşma algılanamadı. Kaydını dinleyip yeniden deneyebilirsin.")
         if (targets.isEmpty() || targets.all { it.isBlank() }) return Evaluation(Verdict.SELF_CHECK, heardText)
 
-        val best = targets.map { align(it, clean, slots) }.withIndex().minBy { it.value.cost + it.index * 0.01 }
+        val best = targets.map { alignBest(it, clean, spoken, slots) }.withIndex().minBy { it.value.cost + it.index * 0.01 }
         val a = best.value
         val originals = GermanText.words(a.reference).associateBy { GermanText.norm(it) }
         val (issues, badHeard, uncertain) = explain(a, originals, confidence)
@@ -51,6 +52,17 @@ object AnswerChecker {
         )
     }
 
+    /** Söylenen, seçeneklerden hangisine en yakın? Hiçbirine benzemiyorsa null: karar kullanıcınındır. */
+    fun closest(options: List<List<String>>, heard: List<HeardWord>): Int? {
+        val spoken = heard.flatMap { GermanText.tokens(it.text) }.filter { it !in GermanText.fillers }
+        val clean = collapseRepeats(spoken)
+        if (clean.isEmpty()) return null
+        val cost = options.map { o -> o.filter { it.isNotBlank() }.minOfOrNull { t -> alignBest(t, clean, spoken, emptyList()).let { it.cost / it.target.size } } ?: 9.0 }
+        val best = cost.indices.minByOrNull { cost[it] } ?: return null
+        val second = cost.filterIndexed { i, _ -> i != best }.minOrNull() ?: 9.0
+        return best.takeIf { cost[best] < 0.6 && second - cost[best] > 0.1 }
+    }
+
     /** "ein ein Paket", "ich habe ich habe ein Paket" → tekrarlar tek sayılır. */
     internal fun collapseRepeats(words: List<String>): List<String> {
         val out = words.toMutableList()
@@ -61,6 +73,13 @@ object AnswerChecker {
             }
         }
         return out
+    }
+
+    /** Cümlenin kendisinde yinelenen kelime olabilir ("Könnten Sie sie …", "Das verstehe ich. Ich …"); o zaman söylenenin ham hâli daha iyi uyar. */
+    private fun alignBest(reference: String, clean: List<String>, spoken: List<String>, slots: List<String>): Alignment {
+        val a = align(reference, clean, slots)
+        if (a.cost == 0.0 || clean.size == spoken.size) return a
+        return align(reference, spoken, slots).takeIf { it.cost < a.cost } ?: a
     }
 
     private fun align(reference: String, heardRaw: List<String>, slots: List<String>): Alignment {
@@ -155,7 +174,7 @@ object AnswerChecker {
         for (del in cells.filter { it.op == Op.DEL }) {
             val ins = cells.firstOrNull { it.op == Op.INS && a.heard[it.h] == a.target[del.t] } ?: continue
             cells.remove(del); cells.remove(ins); bad += ins.h; sure = true
-            issues += Issue(IssueKind.WORD_ORDER, "Söz dizimi: „${show(a.target[del.t])}“ yanlış yerde. Doğrusu: „${context(a, del.t, ::show)}“")
+            issues += Issue(IssueKind.WORD_ORDER, "Söz dizimi: „${show(a.target[del.t])}“ yanlış yerde. Doğrusu: „${context(a, del.t, ::show)}“", context(a, del.t, ::show))
         }
         for (c in cells.filter { it.op == Op.SUB }) {
             val want = a.target[c.t]; val got = a.heard[c.h]
@@ -164,11 +183,11 @@ object AnswerChecker {
             issues += when {
                 isArticle(want) && isArticle(got) -> {
                     val noun = a.target.drop(c.t + 1).map(::show).firstOrNull { it.first().isUpperCase() && !isArticle(GermanText.norm(it)) }
-                    Issue(IssueKind.ARTICLE, "„${show(want)}“ olmalı, „$got“ değil" + if (noun != null) ": „${show(want)} $noun“." else ".")
+                    Issue(IssueKind.ARTICLE, "„${show(want)}“ olmalı, „$got“ değil" + if (noun != null) ": „${show(want)} $noun“." else ".", listOfNotNull(show(want), noun).joinToString(" "), got)
                 }
-                sameVerb(want, got) -> Issue(IssueKind.VERB_FORM, "Fiil çekimi: „${show(want)}“ olmalı, „$got“ değil.")
-                related(want, got) -> Issue(IssueKind.ENDING, "Kelime biçimi: „${show(want)}“ olmalı, „$got“ duyuldu.")
-                else -> Issue(IssueKind.WRONG_WORD, "„${show(want)}“ yerine „$got“ duyuldu.")
+                sameVerb(want, got) -> Issue(IssueKind.VERB_FORM, "Fiil çekimi: „${show(want)}“ olmalı, „$got“ değil.", show(want), got)
+                related(want, got) -> Issue(IssueKind.ENDING, "Kelime biçimi: „${show(want)}“ olmalı, „$got“ duyuldu.", show(want), got)
+                else -> Issue(IssueKind.WRONG_WORD, "„${show(want)}“ yerine „$got“ duyuldu.", show(want), got)
             }
         }
         val missing = cells.filter { it.op == Op.DEL }.map { it.t }
@@ -177,17 +196,19 @@ object AnswerChecker {
         val tail = missing.filter { it > lastSpoken }
         if (tail.size >= 2) {
             sure = true
-            issues += Issue(IssueKind.UNFINISHED, "Cümle yarım kaldı. Devamı: „${a.target.subList(tail.first(), a.target.size).joinToString(" ", transform = ::show)}“")
+            val rest = a.target.subList(tail.first(), a.target.size).joinToString(" ", transform = ::show)
+            issues += Issue(IssueKind.UNFINISHED, "Cümle yarım kaldı. Devamı: „$rest“", rest)
         }
         for (run in groupRuns(if (tail.size >= 2) missing - tail.toSet() else missing)) {
             sure = true
             val words = run.joinToString(" ") { show(a.target[it]) }
-            issues += Issue(IssueKind.MISSING, if (run.size == 1) "„$words“ kelimesi eksik." else "„$words“ bölümü eksik.")
+            issues += Issue(IssueKind.MISSING, if (run.size == 1) "„$words“ kelimesi eksik." else "„$words“ bölümü eksik.", words)
         }
         for (run in groupRuns(cells.filter { it.op == Op.INS }.map { it.h })) {
             bad += run
             if (run.any { (conf[a.heard[it]] ?: 1f) >= CONFIDENT }) sure = true
-            issues += Issue(IssueKind.EXTRA, "„${run.joinToString(" ") { a.heard[it] }}“ fazladan duyuldu.")
+            val extra = run.joinToString(" ") { a.heard[it] }
+            issues += Issue(IssueKind.EXTRA, "„$extra“ fazladan duyuldu.", got = extra)
         }
         return Triple(issues, bad, issues.isNotEmpty() && !sure)
     }
