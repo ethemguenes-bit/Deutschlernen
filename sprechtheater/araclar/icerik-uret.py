@@ -29,6 +29,18 @@ KATEGORI = ["alltag", "arbeit", "einkaufen", "gesundheit", "behoerde", "telefon"
 KONU = dict(zip(KATEGORI, ["Günlük yaşam", "İş hayatı", "Alışveriş", "Sağlık", "Resmî kurumlar", "Telefon", "Ev ve komşuluk", "Ulaşım ve araç", "Sosyal ilişkiler", "Sorun çözme"]))
 PAKET = {"logistik", "paket", "pflege", "handel", "gastro", "produktion"}
 ISLEV = ["rica", "soru", "aciklama", "sorun", "ozur", "gorus", "gecmis", "plan", "surdurme"]
+SOHBET = """Create {n} separate images, one per scene in the numbered list below. Make only image 1 now. When I write "devam", make the next one.
+
+Rules for every image:
+- One image shows one scene. Never combine scenes, no collage, no split screen, no panels.
+- Landscape 4:3, high resolution. The scene fills the whole frame up to the edges, no empty border, no platform or podium under it.
+- Style: polished soft 3D cartoon, rounded friendly shapes, expressive faces, warm soft daylight, slightly blurred background. Main colors deep petrol green, off-white and sage with one warm accent (yellow or orange).
+- Show people from about the knees up, faces clearly visible, heads not touching the top edge.
+- If the scene does not say who the main person is, use the same man every time: about 35, wavy dark brown hair, short dark beard, dark green sweater or jacket. Everyone else must look clearly different from him in age, hair and clothing.
+- No words, letters, numbers, logos or flags. Signs and papers show simple symbols or blank lines.
+- Same style in all images.
+
+Scenes:"""
 STIL = ("Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, "
         "soft studio light, clean off-white background, no text, no letters, no logos, 4:3.")
 hatalar, uyarilar = [], []
@@ -290,14 +302,19 @@ def main():
     dosya["katalog.json"] = katalog
     yaz = {OUT / k: json.dumps(v, ensure_ascii=False, separators=(",", ":")) + "\n" for k, v in dosya.items()}
     yaz[OUT.parent / "kaliplar/kaliplar.json"] = json.dumps(kal, ensure_ascii=False, separators=(",", ":")) + "\n"
-    md = ["# Görsel promptları", "", "Her sahne için bir görsel. ChatGPT'ye promptu yapıştır, 4:3 (ör. 1200×900) indir, `<kimlik>.webp` adıyla `feature/src/main/assets/gorseller/` klasörüne koy ve uygulamayı yeniden derle. "
-          "Kod değişmez. Görseli olmayan sahnede konunun simgesi görünür. Tek görselle bütün konuyu kapatmak için dosyayı konu adıyla koy (ör. `alltag.webp`).", ""]
     var = {f.stem for f in (OUT.parent / "gorseller").glob("*.webp")}
-    if var - {i for _, i, _, _ in prompt} - set(KATEGORI): sys.exit("Sahnesi olmayan görsel: " + ", ".join(sorted(var - {i for _, i, _, _ in prompt} - set(KATEGORI))))
-    hazir = [f"- {t} (`{i}`)" for _, i, t, _ in prompt if i in var]
-    md += [f"Hazır: {len(hazir)}, kalan: {len(prompt) - len(hazir)}. Aşağıda yalnız kalanların promptu var.", "", "## Hazır olanlar", ""] + hazir + [""]
-    for c in KATEGORI:
-        md += [f"## {KONU[c]} (`{c}`)", ""] + [x for cc, i, t, p in prompt if cc == c and i not in var for x in (f"**`{i}`** {t}", "", "```", p, "```", "")]
+    fazlalik = var - {i for _, i, _, _ in prompt} - set(KATEGORI)
+    if fazlalik: sys.exit("Sahnesi olmayan görsel: " + ", ".join(sorted(fazlalik)))
+    sira = ["behoerde", "telefon", "wohnen", "einkaufen", "gesundheit", "alltag", "arbeit", "verkehr", "soziales", "probleme"]
+    assert set(sira) == set(KATEGORI)
+    kalan = [(c, i, t, p[:-len(STIL)].strip()) for k in sira for c, i, t, p in prompt if c == k and i not in var]
+    md = ["# Görsel promptları", "", f"Hazır: {len(prompt) - len(kalan)}, kalan: {len(kalan)}. Burada yalnız kalanlar var, onarlı paketler hâlinde.", "",
+          "1. ChatGPT'de yeni sohbet aç, bir paketin kutusunu olduğu gibi yapıştır. İlk görseli yapar.", "2. Her görselden sonra `devam` yaz, sıradakini yapar.",
+          "3. Birini beğenmezsen `3 numarayı yeniden yap` gibi yaz.", "4. Birkaç sahneyi tek görselde birleştirirse `her sahne ayrı bir görsel olsun` yaz.", "5. Her paket için yeni sohbet aç. Görselleri istediğin sırayla, adlarını değiştirmeden gönderebilirsin.", ""]
+    for n in range(0, len(kalan), 10):
+        paket = kalan[n:n + 10]
+        md += [f"## Paket {n // 10 + 1}: " + ", ".join(dict.fromkeys(KONU[c] for c, *_ in paket)), ""] + [f"{k}. {t} (`{i}`)" for k, (_, i, t, _) in enumerate(paket, 1)]
+        md += ["", "```", SOHBET.format(n=len(paket)), ""] + [f"{k}. {p}" for k, (*_, p) in enumerate(paket, 1)] + ["```", ""]
     yaz[R / "GORSEL_PROMPTLARI.md"] = "\n".join(md)
     fazla = {p for p in OUT.glob("*.json")} - set(yaz) if OUT.exists() else set()
     if "--denetle" in sys.argv:
