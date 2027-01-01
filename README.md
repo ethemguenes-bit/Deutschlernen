@@ -152,7 +152,7 @@ Kendi deposuna taşındı: https://github.com/ethemguenes-bit/sosyal-kasa. Burad
 
 ## Satzheft Android uygulaması (`satzheft-android/`)
 
-Satzheft'i internetsiz çalışan bir Android uygulaması olarak paketler. Bütün sayfalar APK'nın içinde ve yalnız telefondan erişilen küçük bir sunucuyla açılır; dış bağlantılar (ör. Wikimedia fotoğrafları) tarayıcıda açılır. Android WebView'de tarayıcı seslendirmesi olmadığı için `android-tts.js` köprüsü `speechSynthesis`'i telefonun Almanca TextToSpeech sesine bağlar. Telefonun geri tuşu uygulamanın geri düğmesine basar. Paket adı `com.ethemguenes.satzheft.offline`: yayındaki uygulamayla çakışmaz. Mikrofonla cevap verme bu pakette çalışmaz; ilerleme yalnız o telefonda kalır.
+Satzheft'i internetsiz çalışan bir Android uygulaması olarak paketler. Bütün sayfalar APK'nın içinde ve yalnız telefondan erişilen küçük bir sunucuyla açılır; dış bağlantılar (ör. Wikimedia fotoğrafları) tarayıcıda açılır. Android WebView'de tarayıcı seslendirmesi olmadığı için `android-tts.js` köprüsü `speechSynthesis`'i telefonun Almanca TextToSpeech sesine bağlar. Telefonun geri tuşu uygulamanın geri düğmesine basar. Paket adı `com.ethemguenes.satzheft.offline`: yayındaki uygulamayla çakışmaz. Ses kaydı (v180): konuşma alıştırmalarındaki kayıt düğmesi çalışır; Android mikrofon iznini ilk kayıtta sorar, kayıt telefondan çıkmaz. Söyleneni yazıya çeviren cevap (ses tanıma) bu pakette çalışmaz; ilerleme yalnız o telefonda kalır.
 
 Derleme: `satzheft-android/build.sh [tam|hafif|ikisi]` → `satzheft-android/Satzheft-vNNN-tam.apk` / `-hafif.apk` (sürüm `sw.js` içindeki `VERSION`'dan alınır).
 - **Tam** (≈120 MB): bütün kayıtlı kelime ve cümle sesleri içinde, tamamen internetsiz.

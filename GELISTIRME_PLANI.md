@@ -362,3 +362,8 @@ for f in tests/*.test.js; do node "$f" > /tmp/t.log 2>&1 && tail -1 /tmp/t.log |
 ### Çözülmeyenler
 - Partner gerçek değildir: cümleleri hazırdır, söyleneni anlamaz. Konuşma otomatik puanlanmaz.
 - Almanca metinleri öğretmen incelemedi. Gerçek telefonda denenmedi.
+
+## v180 — APK'da mikrofon izni
+
+- Android uygulamasında mikrofon izni hiç yoktu; kayıt düğmeleri (DTZ, B1 ve Goethe B1 konuşma, rehber) "izin verilmedi" diyordu. İzin ve WebView köprüsü eklendi; yalnız uygulamanın kendi sayfasına, yalnız ses için, ilk kayıtta sorularak.
+- Gerçek telefonda denenmedi. Ses tanıma (söyleneni yazıya çevirme) APK'da çalışmaz.

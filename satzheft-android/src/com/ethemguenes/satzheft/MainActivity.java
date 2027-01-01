@@ -1,15 +1,18 @@
 package com.ethemguenes.satzheft;
 
+import android.Manifest;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.DialogInterface;
 import android.content.SharedPreferences;
+import android.content.pm.PackageManager;
 import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
 import android.speech.tts.TextToSpeech;
 import android.speech.tts.UtteranceProgressListener;
 import android.webkit.JavascriptInterface;
+import android.webkit.PermissionRequest;
 import android.webkit.ValueCallback;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
@@ -69,10 +72,41 @@ public class MainActivity extends Activity {
                 return true;
             }
         });
-        web.setWebChromeClient(new WebChromeClient());
+        web.setWebChromeClient(new WebChromeClient() {
+            @Override public void onPermissionRequest(final PermissionRequest r) {
+                runOnUiThread(new Runnable() { public void run() { mikrofonIstegi(r); } });
+            }
+            @Override public void onPermissionRequestCanceled(PermissionRequest r) { if (mikrofon == r) mikrofon = null; }
+        });
         if (b != null) web.restoreState(b);
         else web.loadUrl("http://127.0.0.1:" + server.port() + "/index.html");
         checkUpdate(false);
+    }
+
+    /* Mikrofon: sayfadaki kayıt düğmesi istediğinde. Yalnız uygulamanın kendi sayfasına ve yalnız ses için verilir (kamera vb. reddedilir).
+       Android izni ilk kayıtta sorar; kayıt sayfanın belleğinde kalır, hiçbir yere gönderilmez. */
+    static final int IZIN_MIKROFON = 1;
+    private PermissionRequest mikrofon;
+
+    private void mikrofonIstegi(PermissionRequest r) {
+        Uri o = r.getOrigin();
+        boolean bizim = o != null && "127.0.0.1".equals(o.getHost()) && server != null && o.getPort() == server.port();
+        boolean ses = r.getResources().length == 1 && PermissionRequest.RESOURCE_AUDIO_CAPTURE.equals(r.getResources()[0]);
+        if (!bizim || !ses) { r.deny(); return; }
+        if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) { r.grant(new String[] { PermissionRequest.RESOURCE_AUDIO_CAPTURE }); return; }
+        if (mikrofon != null) { r.deny(); return; }
+        mikrofon = r;
+        requestPermissions(new String[] { Manifest.permission.RECORD_AUDIO }, IZIN_MIKROFON);
+    }
+
+    @Override public void onRequestPermissionsResult(int kod, String[] izinler, int[] sonuc) {
+        if (kod != IZIN_MIKROFON) { super.onRequestPermissionsResult(kod, izinler, sonuc); return; }
+        PermissionRequest r = mikrofon; mikrofon = null;
+        boolean verildi = sonuc.length > 0 && sonuc[0] == PackageManager.PERMISSION_GRANTED;
+        if (r != null) { if (verildi) r.grant(new String[] { PermissionRequest.RESOURCE_AUDIO_CAPTURE }); else r.deny(); }
+        // "Bir daha sorma" seçildiyse Android pencere açmaz: yolu söyle
+        if (!verildi && sonuc.length > 0 && !shouldShowRequestPermissionRationale(Manifest.permission.RECORD_AUDIO))
+            say("Kayıt için: Ayarlar → Uygulamalar → Satzheft → İzinler → Mikrofon");
     }
 
     /* Güncelleme uyarısı: en çok 12 saatte bir GitHub'daki son "satzheft-apk-vNNN" sürümüne bakar.

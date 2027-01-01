@@ -130,5 +130,7 @@ ok(idx.includes('toplam 300') && idx.includes('doğrulanmadı') && idx.includes(
   ok(ma.includes('checkUpdate(false);') && ma.includes('static final String TAG = "satzheft-apk-v";') && ma.includes('12L * 3600 * 1000') && ma.includes('Bu sürümü atla'), 'güncelleme uyarısı: 12 saatte bir, satzheft-apk-v sürümleri');
   ok(ma.includes('"SatzheftApp"') && ma.includes('checkUpdate(true)') && ma.includes('if (!manual && best == pref.getInt("atla", 0)) return;') && ma.includes('Güncelsin'), 'Ayarlar → Güncellemeleri denetle: 12 saat sınırı ve atla tercihi olmadan');
   ok(ma.includes('rel.optBoolean("draft") || rel.optBoolean("prerelease")') && ma.includes('server.isLight() ? "-hafif.apk" : "-tam.apk"'), 'taslak sürüm atlanıyor; APK türüne göre dosya');
-  ok(ya.includes('TAG="satzheft-apk-v$V"') && ya.includes('zaten yayınlanmış') && ya.includes('uploads.github.com'), 'yayınlama betiği aynı sürümü iki kez yayınlamıyor'); }
+  ok(ya.includes('TAG="satzheft-apk-v$V"') && ya.includes('zaten yayınlanmış') && ya.includes('uploads.github.com'), 'yayınlama betiği aynı sürümü iki kez yayınlamıyor');
+  ok(mf.includes('android.permission.RECORD_AUDIO') && mf.includes('android.permission.MODIFY_AUDIO_SETTINGS') && /microphone" android:required="false"/.test(mf) && !/CAMERA|LOCATION|CONTACTS|STORAGE/.test(mf), 'yalnız mikrofon izni eklendi; mikrofonsuz cihaza da kurulur');
+  ok(ma.includes('onPermissionRequest(final PermissionRequest r)') && ma.includes('"127.0.0.1".equals(o.getHost())') && ma.includes('o.getPort() == server.port()') && ma.includes('if (!bizim || !ses) { r.deny(); return; }') && ma.includes('onRequestPermissionsResult'), 'mikrofon yalnız uygulamanın kendi sayfasına ve yalnız ses için'); }
 console.log(n + ' kontrol · Bütün testler geçti');
