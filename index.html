@@ -1226,49 +1226,49 @@ textarea.ans:focus{border-style:solid;border-color:var(--accent);outline:none}
 <script src="rehber/woerter.js"></script>
 <script src="rehber/kelimebild.js"></script>
 <script src="rehber/kelimebild2.js"></script><script src="rehber/kelimebild3.js"></script>
-<script src="blocks.js?v=173"></script>
-<script src="kilavuz.js?v=173"></script>
-<script src="insa.js?v=173"></script>
-<script src="poliglot.js?v=173"></script>
-<script src="onek.js?v=173"></script>
-<script src="hikaye.js?v=173"></script>
-<script src="hikayedizin.js?v=173"></script>
-<script src="gramerkatalog.js?v=173"></script>
-<script src="tekrar.js?v=173"></script>
-<script src="besser.js?v=173"></script>
-<script src="kelimeek.js?v=173"></script>
-<script src="kelimeses.js?v=173"></script>
-<script src="cumleses.js?v=173"></script>
-<script src="ileri.js?v=173"></script>
-<script src="film.js?v=173"></script>
-<script src="sorudizin.js?v=173"></script>
-<script src="sorular.js?v=173"></script>
-<script src="bugun.js?v=173"></script>
-<script src="gunplan.js?v=173"></script>
-<script src="hata.js?v=173"></script>
-<script src="kisisel.js?v=173"></script>
-<script src="meslekveri.js?v=173"></script>
-<script src="meslek.js?v=173"></script>
-<script src="a1tekrarveri.js?v=173"></script>
-<script src="a2tekrarveri.js?v=173"></script>
-<script src="a1tekrar.js?v=173"></script>
-<script src="hafizaveri.js?v=173"></script>
-<script src="hafiza.js?v=173"></script>
-<script src="ogretmen.js?v=173"></script>
-<script src="erisim.js?v=173"></script>
-<script src="menu.js?v=173"></script>
-<script src="sinav2veri.js?v=173"></script>
-<script src="dtzveri.js?v=173"></script>
-<script src="goetheveri.js?v=173"></script>
-<script src="sinav2.js?v=173"></script>
-<script src="denemeveri.js?v=173"></script>
-<script src="sinav3.js?v=173"></script>
-<script src="telcsb.js?v=173"></script>
-<script src="b1denemeveri.js?v=173"></script>
-<script src="b1deneme.js?v=173"></script>
-<script src="sinavev.js?v=173"></script>
-<script src="gramerekdizin.js?v=173"></script>
-<script src="gramerek.js?v=173"></script>
+<script src="blocks.js?v=174"></script>
+<script src="kilavuz.js?v=174"></script>
+<script src="insa.js?v=174"></script>
+<script src="poliglot.js?v=174"></script>
+<script src="onek.js?v=174"></script>
+<script src="hikaye.js?v=174"></script>
+<script src="hikayedizin.js?v=174"></script>
+<script src="gramerkatalog.js?v=174"></script>
+<script src="tekrar.js?v=174"></script>
+<script src="besser.js?v=174"></script>
+<script src="kelimeek.js?v=174"></script>
+<script src="kelimeses.js?v=174"></script>
+<script src="cumleses.js?v=174"></script>
+<script src="ileri.js?v=174"></script>
+<script src="film.js?v=174"></script>
+<script src="sorudizin.js?v=174"></script>
+<script src="sorular.js?v=174"></script>
+<script src="bugun.js?v=174"></script>
+<script src="gunplan.js?v=174"></script>
+<script src="hata.js?v=174"></script>
+<script src="kisisel.js?v=174"></script>
+<script src="meslekveri.js?v=174"></script>
+<script src="meslek.js?v=174"></script>
+<script src="a1tekrarveri.js?v=174"></script>
+<script src="a2tekrarveri.js?v=174"></script>
+<script src="a1tekrar.js?v=174"></script>
+<script src="hafizaveri.js?v=174"></script>
+<script src="hafiza.js?v=174"></script>
+<script src="ogretmen.js?v=174"></script>
+<script src="erisim.js?v=174"></script>
+<script src="menu.js?v=174"></script>
+<script src="sinav2veri.js?v=174"></script>
+<script src="dtzveri.js?v=174"></script>
+<script src="goetheveri.js?v=174"></script>
+<script src="sinav2.js?v=174"></script>
+<script src="denemeveri.js?v=174"></script>
+<script src="sinav3.js?v=174"></script>
+<script src="telcsb.js?v=174"></script>
+<script src="b1denemeveri.js?v=174"></script>
+<script src="b1deneme.js?v=174"></script>
+<script src="sinavev.js?v=174"></script>
+<script src="gramerekdizin.js?v=174"></script>
+<script src="gramerek.js?v=174"></script>
 <script>
 "use strict";
 const DATA = `#A1 · Tanışma
@@ -5818,7 +5818,7 @@ function igHtml(ig) {
 }
 function lessonStat(id) { return (S.lessons || {})[id] || null; }
 /* Hata bildir: önceden doldurulmuş GitHub issue bağlantısı. Yalnız içerik kimliği, kısa metin ve sürüm gönderilir; kişisel veri yok. */
-const APP_VER = 'v173';
+const APP_VER = 'v174';
 function hataUrl(tur, id, metin) {
   const body = `İçerik türü: ${tur}\nKimlik: ${id}\nSürüm: ${APP_VER}\nİçerik: ${String(metin || '').slice(0, 300)}\n\nSorun nedir? (lütfen yazın)\n\nDoğrusu ne olmalı?\n`;
   return 'https://github.com/ethemguenes-bit/Deutschlernen/issues/new?labels=' + encodeURIComponent('içerik hatası') + '&title=' + encodeURIComponent(`[${tur}] ${id}`) + '&body=' + encodeURIComponent(body);

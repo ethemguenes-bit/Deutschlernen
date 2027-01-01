@@ -326,3 +326,8 @@ for f in tests/*.test.js; do node "$f" > /tmp/t.log 2>&1 && tail -1 /tmp/t.log |
 - Son 10 konu ve 200 soru (toplam 40 konu, 800 soru): iş ve başvuru, resmî daire, alışveriş ve şikâyet, seyahat, randevu ve telefon, okul ve çocuk; als/wenn, sık yapılan hatalar, kısa mesaj okuma, genel tekrar.
 - "Yeni konular hazırlanıyor" notu kaldırıldı; set tamamlandı.
 - Öğretmen ya da dil uzmanı incelemesi yapılmadı.
+
+## v174 — Cümle dönüştürme yönergeleri
+
+- Kullanıcı bildirimi: "Cümlenin tamamını yaz" hangi dilde yazılacağını söylemiyordu. Artık çeviri istenmediği ve cevabın Almanca olduğu yazıyor; cevaptan önce kısa bir örnek var.
+- A1 artikel sorularında "belirli/belirsiz artikel" yerine der/die/das ve ein/eine yazıyor. Soruların kendisi, cevaplar ve kimlikler değişmedi.

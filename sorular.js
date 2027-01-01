@@ -217,9 +217,10 @@ function viewSoruT() {
       <form id="soruForm" class="stack" style="gap:10px"><input id="soruIn" type="text" lang="de" aria-label="Cevabın" placeholder="Cevabın" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" value="${esc(T.txt)}" ${T.done ? 'disabled' : ''} class="soruin${T.done ? (T.dogru ? ' good' : ' bad') : ''}">
       ${T.done ? '' : `<button class="btn primary wide">Kontrol et</button>`}</form>`;
   } else if (q.t === 'duz' || q.t === 'don') {
-    body = `<div class="lang">${q.t === 'duz' ? 'Hatayı bul ve cümleyi düzelt' : esc(q.y)}</div><div class="prompt${q.t === 'duz' ? ' qhata' : ''}" lang="de">${esc(q.q)}</div>
-      <form id="soruForm" class="stack" style="gap:10px"><textarea id="soruIn" rows="2" lang="de" aria-label="${q.t === 'duz' ? 'Düzeltilmiş cümle' : 'Dönüştürülmüş cümle'}" placeholder="Cümlenin tamamını yaz" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" ${T.done ? 'disabled' : ''} class="soruin${T.done ? (T.dogru ? ' good' : ' bad') : ''}">${esc(T.txt)}</textarea>
-      <p class="muted small" style="margin:0">${q.t === 'duz' ? 'Hatalı cümle kutuda; düzeltip gönder.' : 'Cümlenin tamamını yaz.'} Büyük/küçük harf ve ä ö ü ß dikkate alınır.</p>
+    body = `${q.t === 'duz' ? '<div class="lang">Hatayı bul ve cümleyi düzelt</div>' : `<p style="margin:0"><b>${esc(q.y)}</b></p>`}<div class="prompt${q.t === 'duz' ? ' qhata' : ''}" lang="de">${esc(q.q)}</div>
+      <form id="soruForm" class="stack" style="gap:10px"><textarea id="soruIn" rows="2" lang="de" aria-label="${q.t === 'duz' ? 'Düzeltilmiş cümle' : 'Dönüştürülmüş cümle'}" placeholder="${q.t === 'duz' ? 'Doğru Almanca cümle' : 'Yeni Almanca cümle'}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" ${T.done ? 'disabled' : ''} class="soruin${T.done ? (T.dogru ? ' good' : ' bad') : ''}">${esc(T.txt)}</textarea>
+      <p class="muted small" style="margin:0">${q.t === 'duz' ? 'Hatalı Almanca cümle kutuda; düzeltip gönder.' : T.done ? 'Cevap Almanca yazılır.' : 'Türkçeye çevirme. İstenen değişikliği yap, cümlenin tamamını Almanca yaz.'} Büyük/küçük harf ve ä ö ü ß dikkate alınır.</p>${q.t === 'don' && !T.done ? `
+      <p class="muted small" style="margin:0">Örnek: Özneyi "wir" yap. <span lang="de">Ich lerne.</span> → <span lang="de">Wir lernen.</span></p>` : ''}
       ${T.done ? '' : `<button class="btn primary wide">Kontrol et</button>`}</form>`;
   } else {
     const used = new Set(T.built);
