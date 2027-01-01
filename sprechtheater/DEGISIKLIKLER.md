@@ -1,5 +1,9 @@
 # SprechTheater: değişiklik raporu
 
+## 2.3
+
+- Resmî kurumlar konusuna 19 sahne görseli eklendi (toplam 53; bu konuda 6 sahne kaldı).
+
 ## 2.2
 
 - 24 sahne görseli eklendi; sağlık konusundaki 25 sahnenin hepsi artık görselli (toplam 34).
@@ -64,5 +68,5 @@ Eski 19 ders dosyası değişmedi; kimlikleri ve cümle sıraları aynı, yanlar
 ## Bilinen sınırlar
 
 - Sahneler ve çeviriler yapay zekâyla yazıldı, **bir öğretmen incelemedi**.
-- 250 sahnenin 34'ünün görseli var; öbürlerinde konu simgesi görünür. Kalan promptlar `GORSEL_PROMPTLARI.md` içinde.
+- 250 sahnenin 53'ünün görseli var; öbürlerinde konu simgesi görünür. Kalan promptlar `GORSEL_PROMPTLARI.md` içinde.
 - Neyin denenip neyin denenmediği: `TEST_SONUCLARI.md`.

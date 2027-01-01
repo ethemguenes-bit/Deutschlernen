@@ -2,7 +2,7 @@
 
 Her sahne için bir görsel. ChatGPT'ye promptu yapıştır, 4:3 (ör. 1200×900) indir, `<kimlik>.webp` adıyla `feature/src/main/assets/gorseller/` klasörüne koy ve uygulamayı yeniden derle. Kod değişmez. Görseli olmayan sahnede konunun simgesi görünür. Tek görselle bütün konuyu kapatmak için dosyayı konu adıyla koy (ör. `alltag.webp`).
 
-Hazır: 34, kalan: 216. Aşağıda yalnız kalanların promptu var.
+Hazır: 53, kalan: 197. Aşağıda yalnız kalanların promptu var.
 
 ## Hazır olanlar
 
@@ -40,6 +40,25 @@ Hazır: 34, kalan: 216. Aşağıda yalnız kalanların promptu var.
 - Sokakta ilk yardım (`ge-erste-hilfe`)
 - Tükenmişlikten söz etmek (`ge-psychologe`)
 - Ameliyat öncesi görüşme (`ge-zweite-meinung`)
+- Dairede sıra almak (`be-nummer-ziehen`)
+- Adını harf harf söylemek (`be-buchstabieren`)
+- Adres kaydı yaptırmak (`be-anmeldung`)
+- Form doldurmak (`be-formular-hilfe`)
+- Çocuk parası başvurusu (`be-kindergeld`)
+- Ehliyeti değiştirmek (`be-fuehrerschein`)
+- Çocuğu okula yazdırmak (`be-schule-anmelden`)
+- Oturum iznini uzatmak (`be-aufenthalt`)
+- Banka hesabı açmak (`be-bankkonto`)
+- Dil sınavına kayıt (`be-sprachpruefung`)
+- Resmî randevuyu ertelemek (`be-termin-verschieben`)
+- Polise hırsızlık bildirmek (`be-polizei-diebstahl`)
+- Park cezası (`be-knoellchen`)
+- Jobcenter görüşmesi (`b2-jobcenter`)
+- Resmî kurumlarda işlem yapma (`b2-behoerde`)
+- Karara itiraz (`be-einspruch`)
+- Vatandaşlık görüşmesi (`be-einbuergerung`)
+- Karara itiraz etme (`c1-widerspruch`)
+- Kişisel veriler hakkında bilgi (`be-auskunft-datenschutz`)
 
 ## Günlük yaşam (`alltag`)
 
@@ -567,78 +586,6 @@ A shopping mall stand with a shiny water filter and loud discount signs, a calm 
 
 ## Resmî kurumlar (`behoerde`)
 
-**`be-nummer-ziehen`** Dairede sıra almak
-
-```
-A city office lobby with a ticket machine, a number display, an information desk and an elevator sign. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`be-buchstabieren`** Adını harf harf söylemek
-
-```
-An office desk with a computer form showing blank name fields, alphabet blocks and a clerk typing with a friendly face. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`be-anmeldung`** Adres kaydı yaptırmak
-
-```
-A city office service counter with a house model, an official form with a blank stamp mark and a waiting number display. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`be-formular-hilfe`** Form doldurmak
-
-```
-A clipboard form with blank lines, a pen, reading glasses and a helpful office clerk pointing at a field. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`be-kindergeld`** Çocuk parası başvurusu
-
-```
-A family benefits office desk with a birth certificate, baby shoes, a form and proud parents with a newborn. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`be-fuehrerschein`** Ehliyeti değiştirmek
-
-```
-A driver's licence office counter with a Turkish licence, an eye test chart, a first aid kit and a small car model. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`be-schule-anmelden`** Çocuğu okula yazdırmak
-
-```
-A primary school office with a colorful backpack, a school supply list, a secretary and a shy girl holding her parent's hand. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`be-aufenthalt`** Oturum iznini uzatmak
-
-```
-An immigration office desk with a passport, payslips, a fingerprint scanner glowing green and a polite clerk. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`be-bankkonto`** Banka hesabı açmak
-
-```
-A bank branch desk with a contract, a debit card, a passport and a friendly advisor, a small coin stack icon. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`be-sprachpruefung`** Dil sınavına kayıt
-
-```
-An adult education center desk with an exam registration form, a pencil, an hourglass and speech bubbles on a poster. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`be-termin-verschieben`** Resmî randevuyu ertelemek
-
-```
-A person on the phone holding an official letter next to a big desk calendar with one date highlighted. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`be-polizei-diebstahl`** Polise hırsızlık bildirmek
-
-```
-A police station desk with an officer typing a report, a worried person describing a stolen wallet, a subway map. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
 **`be-steuerberatung`** Vergi beyannamesi yardımı
 
 ```
@@ -673,48 +620,6 @@ A vehicle registration office with license plates, a car key, a small used car m
 
 ```
 A parent-teacher talk in a classroom with small chairs, a child's comic drawings on the table and warm light. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`be-knoellchen`** Park cezası
-
-```
-A car under a no-stopping sign with a ticket on the windshield, a hospital entrance in the background, light snow. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`b2-jobcenter`** Jobcenter görüşmesi
-
-```
-A consultant and a job seeker at an office desk with application folders, a computer screen and a small plant between them. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`b2-behoerde`** Resmî kurumlarda işlem yapma
-
-```
-A visitor at a modern public office counter handing over a folder of documents, a clerk behind glass and a ticket number display above. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`be-einspruch`** Karara itiraz
-
-```
-An office counter where a person shows a stamped confirmation letter to a surprised clerk with a thick file. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`be-einbuergerung`** Vatandaşlık görüşmesi
-
-```
-A citizenship interview with two people at a table, a constitution booklet, a small plant and a city skyline through the window. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`c1-widerspruch`** Karara itiraz etme
-
-```
-A composed person presenting a marked official letter across a desk to a caseworker, a calendar with a circled deadline on the wall. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`be-auskunft-datenschutz`** Kişisel veriler hakkında bilgi
-
-```
-A modern office meeting about data privacy: a folder with a padlock symbol, a laptop with a shield icon and two serious people talking. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
 ```
 
 ## Telefon (`telefon`)
