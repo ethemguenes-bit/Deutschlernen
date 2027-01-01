@@ -85,18 +85,19 @@ class SessizlikEkranTest {
         repeat(8) { n -> d.wait(Until.findObject(By.textContains(t)), if (n == 0) 20_000 else 2_000)?.let { it.click(); Thread.sleep(1_500); return }; d.swipe(360, 1100, 360, 500, 30) }
         throw AssertionError("ekranda yok: $t")
     }
+    private fun studyo(mod: String) { find("Stüdyo"); d.findObject(By.text("Stüdyo")).click(); Thread.sleep(2_000); tap(mod) }
     /** Kayıt sürerken: ekran değişmedi, sıradaki cümle teklif edilmedi, motordan tek kelime istenmedi. */
     private fun staysQuiet(ms: Long, before: Int) {
         val end = System.currentTimeMillis() + ms; var looks = 0
         while (System.currentTimeMillis() < end) {
-            assertTrue(d.hasObject(By.text("Bitirdim, kontrol et"))); assertTrue(d.hasObject(By.text("1 / 5"))); assertFalse(d.hasObject(By.text("Sonraki cümle")))
+            assertTrue(d.hasObject(By.text("Bitirdim, kontrol et"))); assertTrue(d.hasObject(By.text("1 / 5"))); assertFalse(d.hasObject(By.text("Sonraki")))
             looks++; Thread.sleep(1_000)
         }
         Log.i("CihazTest", "$ms ms sessizlikte $looks kez bakıldı"); assertTrue(looks > 1); assertEquals(before, spoken().size)
     }
 
     @Test fun uc_hizda_seslendirir_ve_kayitta_susar() {
-        tap("Haftalık tiyatro metinleri"); tap("Paketzustellung"); tap("Dinleme ve tekrar")
+        studyo("Dinle ve tekrar et")
         for ((i, b) in listOf("Dinle 1×", "0,75×", "0,5×").withIndex()) {
             tap(b); val end = System.currentTimeMillis() + 30_000
             while (spoken().size <= i && System.currentTimeMillis() < end) Thread.sleep(500)
@@ -107,7 +108,7 @@ class SessizlikEkranTest {
     }
 
     @Test fun sessiz_kayit_bitirilince_hata_yazilmaz_ve_ilerlenmez() {
-        tap("Sesli ezber"); tap("Konuşmaya başla"); find("Kayıt "); staysQuiet(15_000, 0)
+        studyo("Sesli ezber"); tap("Konuşmaya başla"); find("Kayıt "); staysQuiet(15_000, 0)
         tap("Bitirdim, kontrol et"); find("Ses algılanamadı", 900_000) // hızlandırmasız emülatörde Vosk çok yavaş
         assertTrue(d.hasObject(By.text("1 / 5"))); assertEquals(0, spoken().size)
     }

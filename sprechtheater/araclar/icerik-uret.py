@@ -152,6 +152,36 @@ def temiz(o):
     if isinstance(o, dict): return {k: temiz(v) for k, v in o.items() if v not in ("", [], None)}
     return [temiz(x) for x in o] if isinstance(o, list) else o
 
+# Regex'i cümledeki kullanımı şaşmadan gösteren kalıplar. Öbürleri yalnız çerçevesi aynen geçerse bağlanır: yanlış etiket, etiketsizlikten kötüdür.
+GUVENLI = set("""r-kann-ich q-muss-ich q-soll-ich r-moechte r-darf-ich q-haben-sie q-wie-viel r-brauche o-tut-leid v-vor-zeit s-moment q-welche s-in-ordnung r-ich-nehme
+r-koennten-mir o-naechstes-mal r-koennen-sie o-leider o-entschuldigung s-klar s-aber s-vorstellen p-seit-tagen p-tut-weh v-bevor r-haette-gern q-gibt-es g-lieber n-naechste-woche
+g-vielleicht n-wuerde-gern-tun q-wissen-sie q-bis-wann v-musste q-wie-waere g-hoffe n-falls n-wenn p-wegen e-es-gibt r-sagen-bescheid q-wie-heisst r-kannst-du r-koenntest-du n-sobald
+p-kaputt q-wie-lange q-ab-wann q-wo-finde q-wie-komme r-am-apparat r-nachricht e-obwohl e-weil e-damit e-trotzdem o-wollte-nicht o-haette-sollen n-lass-uns e-ich-komme-aus e-wohne
+p-schmerzen g-vorschlag s-zusammenfassen n-verschieben n-treffen v-ploetzlich n-bis q-was-bedeutet o-haette-gedacht s-auf-wiederhoeren v-war r-koennten e-man-muss p-noch-nicht-da
+g-ich-finde-dass q-und-wenn o-sicher""".split())
+def cerceve(de):
+    """„Könnten Sie mir …?“ → bu sözler, bu sırayla, tek cümlenin içinde."""
+    out = []
+    for dal in de.split(" / "):
+        dal = re.sub(r"\([^)]*\)", "", dal).strip()
+        par = [x.strip(" ,.!?:") for x in dal.split("…")]; dolu = [x for x in par if x]
+        if not dolu: continue
+        soz = [" ".join("(?:" + "|".join(map(re.escape, w.split("/"))) + ")" if "/" in w else re.escape(w) for w in re.sub(r"[,.!?]", "", x).split()).replace(" ", r",? ") for x in dolu]
+        out.append((r"\b" + r"\b[^.!?]*?\b".join(soz) + r"\b", sum(map(len, dolu))))
+    return [(re.compile(r, re.I), n) for r, n in out]
+# Sözler aynı ama kullanım başka: bu cümlelere etiket konmaz.
+ELE = {"s-stimmt": r"stimmt (?:so|nicht|etwas)|(?:der|die) stimmt", "n-wenn": r"wie wäre|ohne wenn", "g-ich-finde": r"(?:wo|den|das|ihn) finde ich|formular", "v-habe": r"$^", "e-wohne": r"zur Miete",
+    "e-damit": r"^(?!.*, damit )", "q-oder": r"^(?!.*, oder\?)", "s-doch": r"^(?!doch\b)", "s-wirklich": r"^(?!.*wirklich\?)", "s-moment": r"\bim Mom", "s-und-selbst": r"^(?!.*und (?:sie|du|dir|ihnen)\?)",
+    "p-zu": r"zu Hause", "o-schon-gut": r"auch kein", "r-am-apparat": r"^(?!.*könnte ich)", "o-entschuldigung": r"keine entsch", "p-kaputt": r"nicht kaputt", "p-schmerzen": r"haben sie",
+    "g-ich-denke": r"denke daran", "q-haben-sie": r"das haben sie", "o-haette-gedacht": r"dachte an", "r-kann-ich": r"(?:andererseits|das) kann ich", "q-muss-ich": r"staub muss"}
+CER = {}
+def kalip_bul(de, kal):
+    en = None
+    for k, r in kal:
+        n = max([n for c, n in CER.setdefault(k["id"], None) or CER.__setitem__(k["id"], cerceve(k["de"])) or CER[k["id"]] if c.search(de)] + ([len(re.sub(r"[ …,.!?/]", "", k["de"].split(" / ")[0]))] if k["id"] in GUVENLI and r.search(de) else []), default=0)
+        if n and not (k["id"] in ELE and re.search(ELE[k["id"]], de, re.I)) and (en is None or n > en[0]): en = (n, k)
+    return en and en[1]
+
 def derle(s, kal):
     t_de, t_tr, amac, ortam, partner, ben = s["bas"]
     d = {"id": s["id"], "schema": 2, "topic": KONU.get(s["category"], "?"), "category": s["category"], "packs": s["packs"], "level": s["level"],
@@ -160,8 +190,8 @@ def derle(s, kal):
         i = next(i for i, l in enumerate(s["lines"]) if l.get("sentence") is not None and s["sents"][l["sentence"]] is c)
         once = next((l for l in reversed(s["lines"][:i]) if l["who"] == "P"), None) if i and s["lines"][i - 1]["who"] == "P" else None
         c["situation"] = f"{partner}: „{once['de']}“ ({once['tr']}) Cevabını ver." if once else (ortam if i == 0 else "Sözünü sürdür.")
-        for k, r in kal:
-            if r.search(c["de"]): c["pattern"] = {"de": k["de"], "tr": k["tr"]}; c["patternId"] = k["id"]; break
+        k = kalip_bul(c["de"], kal)
+        if k: c["pattern"] = {"de": k["de"], "tr": k["tr"]}; c["patternId"] = k["id"]
     hepsi = [l["de"] for l in s["lines"]] + [l["de"] for b in s["branches"] for l in b["lines"]]
     d.update(grammar=gramer(hepsi), sentences=s["sents"], dialogue=s["lines"], branches=s["branches"],
              rolePlay={"partnerRole": partner, "userRole": ben, "introTr": ortam, "turns": s["surprises"]}, freeTasks=s["free"], imagePrompt=f"{s['image']} {STIL}")

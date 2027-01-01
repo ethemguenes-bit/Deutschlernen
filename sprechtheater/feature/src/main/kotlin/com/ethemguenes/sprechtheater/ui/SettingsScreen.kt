@@ -68,7 +68,7 @@ fun SettingsScreen(graph: Graph, back: () -> Unit, profile: () -> Unit, recordin
         Toggle("Metinlerim yapay zekâya gönderilebilir", "Yazıya dökülen cümleler ve eklediğin metinler için onay.", s.textConsent) { v -> set { it.copy(textConsent = v) } }
         Gap(8); SideButton("Ses kayıtlarım", Modifier.fillMaxWidth(), onClick = recordings)
         Gap(20)
-        Soft("Hazır metinler yapay zekâyla yazıldı, bir öğretmen tarafından incelenmedi. Cihazdaki ses tanıma: Vosk (Apache 2.0). Yazı tipleri: Literata, Schibsted Grotesk (OFL).")
+        Soft("Hazır metinler yapay zekâyla yazıldı, bir öğretmen tarafından incelenmedi. Cihazdaki ses tanıma: Vosk (Apache 2.0). Yazı tipleri: Literata, Schibsted Grotesk (OFL). Simgeler: Material Design (Apache 2.0).")
     }
 }
 

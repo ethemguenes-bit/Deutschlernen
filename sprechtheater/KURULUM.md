@@ -11,9 +11,23 @@ Almanca cümleleri tiyatro repliği gibi ezberleten, sonra kendi cümlene çevir
 
 Kurulumda internet, hesap ya da API anahtarı gerekmez.
 
+**1.0'dan geçiş:** Eski sürümü silme, 2.0'ı üstüne kur. Kayıtların, ilerlemen, hata defterin ve kendi metinlerin kalır. Silersen hepsi gider.
+
 ## 2. Kullanım
 
-**Haftanın metnini seç → Bu haftanın metni yap → 1. günden başla.**
+Altta beş bölüm var:
+
+| Bölüm | Ne işe yarar |
+|---|---|
+| Bugün | Haftanın sahnesi ve seçtiğin süreye göre günün programı |
+| Sahneler | 250 sahne ve kendi sahnelerin; arama, konu, seviye ve meslek filtresi |
+| Stüdyo | Seçtiğin sahneyle bütün konuşma ve ezber çalışmaları |
+| Tekrar | Günü gelen cümleler ve tekrar eden hatalarına mini dersler |
+| Gelişim | Ezber, serbest konuşma ve dinleme ayrı ayrı; puan birbirine karışmaz |
+
+Başlarken **Bugün → Programımı kur** ile seviyeni, günlük süreni, mesleğini ve konularını seç. Bu yalnız sıralamayı değiştirir, hiçbir sahne kilitli değildir.
+
+**Bir sahneyi yedi günde öğrenmek:** Sahneyi aç → haftanın sahnesi yap → 1. günden başla.
 
 | Gün | Ne yaparsın |
 |---|---|
@@ -25,13 +39,22 @@ Kurulumda internet, hesap ya da API anahtarı gerekmez.
 | 6 Serbest anlatım | Almancası gizli; alternatif doğru cümleler de kabul edilir |
 | 7 Gerçek hayat | Karşındaki tek tek soru sorar |
 
+**Stüdyodaki çalışmalar**
+
+| Küme | Çalışma |
+|---|---|
+| Duy ve söyle | Dinle ve tekrar et, gölgeleme, dinlediğini anlama, ilk ve son kaydını karşılaştırma |
+| Ezberle | Parça parça, sondan başa, kademeli gizleme, sesli ezber |
+| Kendin kur | Türkçeden Almancaya, cümle dönüştürme, serbest anlatım, serbest konuşma, kalıp kütüphanesi (250 kalıp) |
+| Karşılıklı konuş | Rol yapma, rol değiştirme, dallanan diyalog, beklenmedik sorular |
+
 **Konuşurken:** "Konuşmaya başla"ya bas ve acele etme. Susman, düşünmen, kelime araman kaydı bitirmez. Uygulama "Bitirdim, kontrol et"e basana kadar konuşmaz, puan vermez, ilerlemez. "Duraklat" ile ara verip aynı kayda devam edebilir, "Baştan" ile sıfırlayabilirsin. Kontrolden sonra da yeni cümleye yalnız sen geçersin.
 
 **Kontrol sonucu:** Uygulama söylediğini yazıya döker ve metinle karşılaştırır; en çok iki hatayı kısa Türkçe açıklar. Bu bir telaffuz puanı değildir. Ses tanıma yanlış anlarsa "Ses tanıma yanıldı, doğru söyledim"e basabilirsin.
 
-**Hata defterim** yanlış cümleleri kendiliğinden toplar; **Tekrar edilmesi gereken cümleler** 1, 3, 7, 14, 30 gün aralığıyla gelir, aralığı cümle başına değiştirebilirsin.
+**Hata defterim** (Tekrar bölümünde) yanlış cümleleri kendiliğinden toplar; günü gelen cümleler 1, 3, 7, 14, 30 gün aralığıyla gelir, aralığı cümle başına değiştirebilirsin.
 
-**Kendi metnimi ekle:** Almanca metni yapıştır, cümlelere ayır, düzenle, yedi günlük programa dönüştür.
+**Kendi sahnelerim** (Sahneler bölümünde): Kendi diyaloğunu satır satır yaz ya da Almanca metni yapıştır, cümlelere ayır, düzenle, programa dönüştür. Sahnelerini JSON dosyası olarak dışa aktarıp başka telefonda içe aktarabilirsin.
 
 | İş | İnternetsiz, ücretsiz | Ek gereken |
 |---|---|---|
@@ -49,6 +72,8 @@ Anahtar yalnız telefonda, Android Keystore ile şifreli durur; kaynak kodda ve 
 | aynı | OpenAI ya da uyumlu bir servis (kendi sunucun dahil) | Yapay zekâ › OpenAI uyumlu, anahtar, model, servis adresi |
 | Haricî transkripsiyon | OpenAI uyumlu `/audio/transcriptions` | Söylediklerim nasıl kontrol edilsin? › Haricî transkripsiyon |
 | Telaffuz değerlendirmesi | Azure Speech | Azure anahtarı ve bölge (ör. `westeurope`) |
+
+**Maliyet sınırı:** Ayarlar'da ücretli servislere ayda en çok kaç istek gideceğini seçersin; sınıra gelince istek gönderilmez, ücretsiz çalışmalar sürer.
 
 Anahtar girmek yetmez: ses ve metin gönderimi için ayrı ayrı onay istenir, Gizlilik bölümünden geri alınır. Yeni sağlayıcı eklemek için `providers` modülündeki `ChatProvider`, `TranscriptionProvider` ya da `PronunciationProvider` arayüzünü uygula ve `ProviderFactory`'ye ekle; ekranlar değişmez.
 
@@ -99,10 +124,16 @@ Mevcut Satzheft Android paketi (`satzheft-android/`) Gradle kullanmadan `aapt`/`
 
 Bu iki yol belgelendi; Satzheft'in kendisinde henüz bir değişiklik yapılmadı.
 
-## Uygulamanın JSON tanımı
+## 7. İçerik ve görseller
 
-`uygulama.json` uygulamanın tamamını tek dosyada anlatır: kurallar, ekranlar, ayarlar, veritabanı, servisler, test durumu ve bütün dersler. Uygulama bu dosyayı okumaz; ders değiştirmek için `dersler/` klasörü kullanılır. Kod ya da ders değişince `python3 araclar/uygulama-json.py` yeniden üretir.
+**Sahne ve kalıplar** `icerik/` altında kısa bir yazımla durur; `python3 araclar/icerik-uret.py` bunları denetleyip uygulamanın okuduğu JSON'a çevirir. Üretici yinelenen cümle ve başlığı, eksik çeviriyi, iki soruluk partner sözünü, kopuk dalı ve Almancaya karışmış Türkçe harfi bulur, hata varsa dosya yazmaz. `bash araclar/dil-denetle.sh` Almancayı LanguageTool ile denetler. Biçim: `feature/src/main/assets/dersler/README.md`.
+
+**Görseller:** `GORSEL_PROMPTLARI.md` içinde her sahne için bir ChatGPT promptu var. Görseli `<kimlik>.webp` adıyla `feature/src/main/assets/gorseller/` klasörüne koyup uygulamayı yeniden derle. Görsel yoksa konunun simgesi görünür; bir kısmını hazırlayıp kalanını sonra eklemek sorun olmaz.
+
+## 8. Uygulamanın JSON tanımı
+
+`uygulama.json` uygulamanın tamamını tek dosyada anlatır: kurallar, ekranlar, ayarlar, veritabanı, servisler, test durumu, 250 sahne ve 250 kalıp. Uygulama bu dosyayı okumaz; içerik değiştirmek için `icerik/` klasörü kullanılır. Kod ya da içerik değişince `python3 araclar/uygulama-json.py` yeniden üretir.
 
 ## Lisanslar
 
-Vosk ve Almanca model: Apache 2.0 · Literata ve Schibsted Grotesk: SIL OFL (`lisanslar/`). Ders metinleri yapay zekâyla yazıldı, öğretmen incelemesinden geçmedi. Ders dosyası biçimi: `feature/src/main/assets/dersler/README.md`.
+Vosk ve Almanca model: Apache 2.0 · Literata ve Schibsted Grotesk: SIL OFL (`lisanslar/`) · Material Design simgeleri: Apache 2.0. Sahneler yapay zekâyla yazıldı, öğretmen incelemesinden geçmedi. Ders dosyası biçimi: `feature/src/main/assets/dersler/README.md`.

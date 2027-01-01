@@ -1,6 +1,22 @@
-# Ders dosyası biçimi
+# Sahne dosyası biçimi
 
-Her dosya bir haftalık metindir. Yeni ders eklemek için: `<kimlik>.json` dosyasını bu klasöre koy, kimliği `index.json` listesine ekle, sonra `./gradlew :core:test` çalıştır (`LessonsTest` bütün dosyaları denetler). Kod değişmez.
+Bu klasördeki 19 dosya 1.0'ın dersleridir ve olduğu gibi kalır; ilerleme bunların kimliğine ve cümle sırasına bağlıdır. 2.0'ın getirdiği diyalog ve dallar `sahneler/<kimlik>.ek.json` dosyalarından eklenir. Yeni sahneler `sahneler/` klasöründedir ve elle yazılmaz: `icerik/sahneler/*.txt` düzenlenir, `python3 araclar/icerik-uret.py` çalıştırılır. Yazım kuralları o betiğin başındadır.
+
+**Şema sürümü:** `schema` yoksa 1, yeni sahnelerde 2. Uygulama tanımadığı alanı yok sayar.
+
+2. sürümün eklediği alanlar:
+
+| Alan | Anlamı |
+|---|---|
+| `category`, `packs` | Konu (10) ve meslek paketleri (6) |
+| `goalTr` | Sahnenin amacı |
+| `grammar` | Sahnede geçen gramer konuları |
+| `dialogue` | Sırayla sözler: `who` P (partner) ya da S (kullanıcı), `de`, `tr`, `alternatives`; `sentence` varsa o söz ezber cümlesidir |
+| `branches` | `at`: hangi sözde ayrıldığı; `choiceTr`, `de`, `tr`, `lines`: dalın devamı; `back`: ana diyaloğa dönülen yer, yoksa konuşma dalda biter |
+| `sentences[].patternId` | `kaliplar/kaliplar.json` içindeki kalıp. Yalnız eşleşme kesinse yazılır |
+| `imagePrompt` | Görsel için İngilizce betimleme |
+
+## 1. sürümün alanları
 
 ```json
 {
@@ -29,4 +45,4 @@ Her dosya bir haftalık metindir. Yeni ders eklemek için: `<kimlik>.json` dosya
 }
 ```
 
-Gerçek dosyalarda yorum satırı olmaz. Kurallar: her rol oyunu sırasında en çok bir soru; `stress` kelimeleri cümlede aynen geçer; her cümlede Türkçe anlam ve sahne yönergesi vardır.
+Gerçek dosyalarda yorum satırı olmaz. `./gradlew :core:test` bütün dosyaları denetler (`LessonsTest`). Kurallar: her rol oyunu sırasında en çok bir soru; `stress` kelimeleri cümlede aynen geçer; her cümlede Türkçe anlam ve sahne yönergesi vardır.
