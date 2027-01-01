@@ -1,0 +1,316 @@
+{
+  "id": "b1-telefon",
+  "topic": "Telefon görüşmesi",
+  "level": "B1",
+  "titleDe": "Ein Telefongespräch",
+  "titleTr": "Telefon görüşmesi",
+  "scenarioTr": "Bir firmayı arıyorsun, ama görüşmek istediğin kişi yerinde değil.",
+  "sentences": [
+    {
+      "de": "Guten Tag, hier spricht Elif Demir.",
+      "tr": "İyi günler, ben Elif Demir.",
+      "slots": [
+        "Elif Demir"
+      ],
+      "words": [
+        {
+          "de": "hier spricht …",
+          "tr": "(telefonda) ben …"
+        }
+      ],
+      "pattern": {
+        "de": "Hier spricht …",
+        "tr": "Ben … (telefonda)"
+      },
+      "alternatives": [
+        "Guten Tag, mein Name ist Elif Demir.",
+        "Guten Tag, Elif Demir hier."
+      ],
+      "situation": "Telefonda kendini tanıt.",
+      "stress": [
+        "Demir"
+      ],
+      "tip": "Almanya'da telefonda önce ad söylenir.",
+      "transforms": [
+        {
+          "askTr": "Firma adına ara: von der Firma Krause.",
+          "de": "Guten Tag, hier spricht Elif Demir von der Firma Krause.",
+          "accept": [
+            "Guten Tag, mein Name ist Elif Demir von der Firma Krause."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Könnte ich bitte mit Herrn Wagner sprechen?",
+      "tr": "Bay Wagner ile görüşebilir miyim lütfen?",
+      "words": [
+        {
+          "de": "sprechen mit",
+          "tr": "ile konuşmak"
+        },
+        {
+          "de": "Herrn",
+          "tr": "Herr (Dativ/Akkusativ)"
+        }
+      ],
+      "pattern": {
+        "de": "Könnte ich bitte mit … sprechen?",
+        "tr": "… ile görüşebilir miyim?"
+      },
+      "alternatives": [
+        "Kann ich bitte mit Herrn Wagner sprechen?",
+        "Ich möchte bitte mit Herrn Wagner sprechen.",
+        "Ich würde gern mit Herrn Wagner sprechen."
+      ],
+      "situation": "Kiminle görüşmek istediğini söyle.",
+      "stress": [
+        "Herrn Wagner"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Herr Wagner“ yerine „Frau Klein“ kullan.",
+          "de": "Könnte ich bitte mit Frau Klein sprechen?",
+          "accept": [
+            "Kann ich bitte mit Frau Klein sprechen?"
+          ]
+        },
+        {
+          "askTr": "„birisiyle“ görüşmek iste: muhasebeden biri (jemandem aus der Buchhaltung).",
+          "de": "Könnte ich bitte mit jemandem aus der Buchhaltung sprechen?",
+          "accept": [
+            "Kann ich bitte mit jemandem aus der Buchhaltung sprechen?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Es geht um meine Rechnung vom letzten Monat.",
+      "tr": "Konu geçen ayki faturam.",
+      "words": [
+        {
+          "de": "es geht um",
+          "tr": "konu …"
+        },
+        {
+          "de": "die Rechnung",
+          "tr": "fatura"
+        },
+        {
+          "de": "der letzte Monat",
+          "tr": "geçen ay"
+        }
+      ],
+      "pattern": {
+        "de": "Es geht um + Akkusativ",
+        "tr": "Konu …"
+      },
+      "alternatives": [
+        "Ich rufe wegen meiner Rechnung vom letzten Monat an.",
+        "Ich habe eine Frage zu meiner Rechnung vom letzten Monat."
+      ],
+      "situation": "Neden aradığını söyle.",
+      "stress": [
+        "Rechnung"
+      ],
+      "transforms": [
+        {
+          "askTr": "„fatura“ yerine „başvurum“ (meine Bewerbung) kullan.",
+          "de": "Es geht um meine Bewerbung.",
+          "accept": [
+            "Ich rufe wegen meiner Bewerbung an."
+          ]
+        },
+        {
+          "askTr": "„wegen“ ile yeniden kur.",
+          "de": "Ich rufe wegen meiner Rechnung vom letzten Monat an."
+        }
+      ]
+    },
+    {
+      "de": "Wann ist er denn wieder erreichbar?",
+      "tr": "Kendisine ne zaman tekrar ulaşabilirim?",
+      "words": [
+        {
+          "de": "erreichbar",
+          "tr": "ulaşılabilir"
+        },
+        {
+          "de": "wieder",
+          "tr": "tekrar"
+        }
+      ],
+      "pattern": {
+        "de": "Wann ist … erreichbar?",
+        "tr": "…'e ne zaman ulaşılır?"
+      },
+      "alternatives": [
+        "Wann kann ich ihn wieder erreichen?",
+        "Wann ist er wieder da?"
+      ],
+      "situation": "Yerinde değil. Ne zaman ulaşabileceğini sor.",
+      "stress": [
+        "erreichbar"
+      ],
+      "transforms": [
+        {
+          "askTr": "„er“ yerine „Frau Klein“ kullan.",
+          "de": "Wann ist Frau Klein denn wieder erreichbar?",
+          "accept": [
+            "Wann kann ich Frau Klein wieder erreichen?"
+          ]
+        },
+        {
+          "askTr": "Yarın ulaşılıp ulaşılamayacağını sor.",
+          "de": "Ist er morgen wieder erreichbar?",
+          "accept": [
+            "Kann ich ihn morgen erreichen?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Könnten Sie ihm ausrichten, dass ich angerufen habe?",
+      "tr": "Aradığımı kendisine iletebilir misiniz?",
+      "words": [
+        {
+          "de": "ausrichten",
+          "tr": "(haber) iletmek"
+        },
+        {
+          "de": "anrufen – angerufen",
+          "tr": "aramak"
+        }
+      ],
+      "pattern": {
+        "de": "Könnten Sie ihm ausrichten, dass …?",
+        "tr": "Ona … dığını iletebilir misiniz?"
+      },
+      "alternatives": [
+        "Können Sie ihm ausrichten, dass ich angerufen habe?",
+        "Könnten Sie ihm bitte sagen, dass ich angerufen habe?"
+      ],
+      "situation": "Not bırak: aradığını iletsinler.",
+      "stress": [
+        "ausrichten"
+      ],
+      "tip": "Yan cümlede fiil sondadır: „…, dass ich angerufen habe“.",
+      "transforms": [
+        {
+          "askTr": "„ihm“ yerine „ihr“ kullan.",
+          "de": "Könnten Sie ihr ausrichten, dass ich angerufen habe?",
+          "accept": [
+            "Können Sie ihr ausrichten, dass ich angerufen habe?"
+          ]
+        },
+        {
+          "askTr": "„aradığımı“ yerine „geri aramasını“ ilet (mich zurückrufen soll).",
+          "de": "Könnten Sie ihm ausrichten, dass er mich zurückrufen soll?",
+          "accept": [
+            "Können Sie ihm ausrichten, dass er mich zurückrufen soll?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Entschuldigung, die Verbindung ist schlecht. Könnten Sie das wiederholen?",
+      "tr": "Pardon, hat kötü. Tekrar edebilir misiniz?",
+      "words": [
+        {
+          "de": "die Verbindung",
+          "tr": "bağlantı, hat"
+        },
+        {
+          "de": "wiederholen",
+          "tr": "tekrar etmek"
+        }
+      ],
+      "pattern": {
+        "de": "Könnten Sie das wiederholen?",
+        "tr": "Tekrar edebilir misiniz?"
+      },
+      "alternatives": [
+        "Entschuldigung, ich höre Sie schlecht. Könnten Sie das wiederholen?",
+        "Die Verbindung ist schlecht. Können Sie das bitte wiederholen?"
+      ],
+      "situation": "Anlamadın, hat kötü. Tekrar iste.",
+      "stress": [
+        "wiederholen"
+      ],
+      "transforms": [
+        {
+          "askTr": "„tekrar etmek“ yerine „daha yavaş konuşmak“ (langsamer sprechen) kullan.",
+          "de": "Könnten Sie bitte langsamer sprechen?",
+          "accept": [
+            "Können Sie bitte langsamer sprechen?",
+            "Entschuldigung, könnten Sie langsamer sprechen?"
+          ]
+        },
+        {
+          "askTr": "Adını harf harf söylemesini iste (Ihren Namen buchstabieren).",
+          "de": "Könnten Sie Ihren Namen buchstabieren?",
+          "accept": [
+            "Könnten Sie bitte Ihren Namen buchstabieren?",
+            "Können Sie Ihren Namen buchstabieren?"
+          ]
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "Santral görevlisi",
+    "userRole": "Arayan",
+    "introTr": "Telefon açılıyor.",
+    "turns": [
+      {
+        "de": "Firma Bergmann, guten Tag. Was kann ich für Sie tun?",
+        "tr": "Bergmann firması, iyi günler. Nasıl yardımcı olabilirim?",
+        "ideas": [
+          "Guten Tag, hier spricht Elif Demir. Könnte ich bitte mit Herrn Wagner sprechen?"
+        ]
+      },
+      {
+        "de": "Worum geht es denn?",
+        "tr": "Konu nedir?",
+        "ideas": [
+          "Es geht um meine Rechnung vom letzten Monat."
+        ]
+      },
+      {
+        "de": "Herr Wagner ist gerade in einer Besprechung. Kann ich ihm etwas ausrichten?",
+        "tr": "Bay Wagner şu an toplantıda. Kendisine bir şey ileteyim mi?",
+        "ideas": [
+          "Ja, könnten Sie ihm ausrichten, dass ich angerufen habe?"
+        ]
+      },
+      {
+        "de": "Gern. Unter welcher Nummer kann er Sie erreichen?",
+        "tr": "Tabii. Size hangi numaradan ulaşabilir?",
+        "ideas": [
+          "Unter der Nummer 0170 …"
+        ]
+      },
+      {
+        "de": "Ich kann Sie kaum verstehen. Sind Sie unterwegs?",
+        "tr": "Sizi zor duyuyorum. Yolda mısınız?",
+        "ideas": [
+          "Ja, ich bin im Zug. Ich rufe später noch einmal an."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Haben Sie zufällig Ihre Kundennummer da?",
+        "tr": "Müşteri numaranız yanınızda mı acaba?",
+        "ideas": [
+          "Einen Moment bitte, ich suche sie.",
+          "Nein, die habe ich gerade nicht."
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "Bir telesekretere mesaj bırak: kimsin, neden aradın, nasıl ulaşırlar.",
+    "Yanlış bir fatura için müşteri hizmetlerini ara."
+  ]
+}

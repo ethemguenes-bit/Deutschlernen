@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+    <queries>
+        <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
+    </queries>
+    <application>
+        <!-- Başka bir uygulama (ör. Satzheft) modülü buradan açar: SprechTheaterActivity.intent(...) -->
+        <activity
+            android:name="com.ethemguenes.sprechtheater.SprechTheaterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SprechTheater"
+            android:windowSoftInputMode="adjustResize" />
+    </application>
+</manifest>

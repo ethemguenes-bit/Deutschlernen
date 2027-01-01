@@ -1,0 +1,343 @@
+{
+  "id": "a1-einkaufen",
+  "topic": "Market alışverişi",
+  "level": "A1",
+  "titleDe": "Im Supermarkt",
+  "titleTr": "Market alışverişi",
+  "scenarioTr": "Süpermarkettesin. Bir ürünü bulamıyorsun, sonra kasaya geçiyorsun.",
+  "sentences": [
+    {
+      "de": "Entschuldigung, wo finde ich die Milch?",
+      "tr": "Affedersiniz, sütü nerede bulabilirim?",
+      "words": [
+        {
+          "de": "finden",
+          "tr": "bulmak"
+        },
+        {
+          "de": "die Milch",
+          "tr": "süt"
+        },
+        {
+          "de": "Entschuldigung",
+          "tr": "affedersiniz"
+        }
+      ],
+      "pattern": {
+        "de": "Wo finde ich …?",
+        "tr": "…'i nerede bulabilirim?"
+      },
+      "alternatives": [
+        "Entschuldigung, wo ist die Milch?",
+        "Entschuldigen Sie, wo finde ich die Milch?",
+        "Wo finde ich die Milch?"
+      ],
+      "situation": "Bir çalışana sütün yerini sor.",
+      "stress": [
+        "Milch"
+      ],
+      "transforms": [
+        {
+          "askTr": "Ürünü değiştir: pirinç (der Reis).",
+          "de": "Entschuldigung, wo finde ich den Reis?",
+          "accept": [
+            "Entschuldigung, wo ist der Reis?"
+          ]
+        },
+        {
+          "askTr": "Ürünü değiştir: yumurtalar (die Eier).",
+          "de": "Entschuldigung, wo finde ich die Eier?",
+          "accept": [
+            "Entschuldigung, wo sind die Eier?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Haben Sie auch frisches Brot?",
+      "tr": "Taze ekmeğiniz de var mı?",
+      "words": [
+        {
+          "de": "frisch",
+          "tr": "taze"
+        },
+        {
+          "de": "das Brot",
+          "tr": "ekmek"
+        },
+        {
+          "de": "auch",
+          "tr": "de, da"
+        }
+      ],
+      "pattern": {
+        "de": "Haben Sie …?",
+        "tr": "…iniz var mı?"
+      },
+      "alternatives": [
+        "Gibt es auch frisches Brot?",
+        "Haben Sie frisches Brot?"
+      ],
+      "situation": "Taze ekmek olup olmadığını sor.",
+      "stress": [
+        "frisches"
+      ],
+      "transforms": [
+        {
+          "askTr": "Ürünü değiştir: laktozsuz süt (laktosefreie Milch).",
+          "de": "Haben Sie auch laktosefreie Milch?",
+          "accept": [
+            "Gibt es auch laktosefreie Milch?"
+          ]
+        },
+        {
+          "askTr": "Daha küçük bir poşet (eine kleinere Tüte) sor.",
+          "de": "Haben Sie auch eine kleinere Tüte?",
+          "accept": [
+            "Gibt es auch eine kleinere Tüte?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ich hätte gern ein Kilo Tomaten.",
+      "tr": "Bir kilo domates rica ediyorum.",
+      "words": [
+        {
+          "de": "ich hätte gern",
+          "tr": "… rica ediyorum"
+        },
+        {
+          "de": "das Kilo",
+          "tr": "kilo"
+        },
+        {
+          "de": "die Tomate, die Tomaten",
+          "tr": "domates"
+        }
+      ],
+      "pattern": {
+        "de": "Ich hätte gern …",
+        "tr": "… rica ediyorum / almak istiyorum"
+      },
+      "alternatives": [
+        "Ich möchte ein Kilo Tomaten.",
+        "Ein Kilo Tomaten, bitte.",
+        "Ich nehme ein Kilo Tomaten."
+      ],
+      "situation": "Tezgâhta bir kilo domates iste.",
+      "stress": [
+        "Kilo Tomaten"
+      ],
+      "tip": "„hätte gern“ kulağa „istiyorum“dan daha kibar gelir.",
+      "transforms": [
+        {
+          "askTr": "Miktarı değiştir: iki kilo.",
+          "de": "Ich hätte gern zwei Kilo Tomaten.",
+          "accept": [
+            "Ich möchte zwei Kilo Tomaten.",
+            "Zwei Kilo Tomaten, bitte."
+          ]
+        },
+        {
+          "askTr": "Ürünü değiştir: 200 gram peynir (Käse).",
+          "de": "Ich hätte gern zweihundert Gramm Käse.",
+          "accept": [
+            "Ich möchte zweihundert Gramm Käse."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Wie viel kostet das?",
+      "tr": "Bu ne kadar?",
+      "words": [
+        {
+          "de": "wie viel",
+          "tr": "ne kadar"
+        },
+        {
+          "de": "kosten",
+          "tr": "fiyatı … olmak"
+        }
+      ],
+      "pattern": {
+        "de": "Wie viel kostet …?",
+        "tr": "… ne kadar?"
+      },
+      "alternatives": [
+        "Was kostet das?",
+        "Wie teuer ist das?"
+      ],
+      "situation": "Fiyatını sor.",
+      "stress": [
+        "kostet"
+      ],
+      "transforms": [
+        {
+          "askTr": "Çoğul sor: domatesler.",
+          "de": "Wie viel kosten die Tomaten?",
+          "accept": [
+            "Was kosten die Tomaten?"
+          ]
+        },
+        {
+          "askTr": "Ekmeğin fiyatını sor.",
+          "de": "Wie viel kostet das Brot?",
+          "accept": [
+            "Was kostet das Brot?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Kann ich mit Karte zahlen?",
+      "tr": "Kartla ödeyebilir miyim?",
+      "words": [
+        {
+          "de": "die Karte",
+          "tr": "kart"
+        },
+        {
+          "de": "zahlen",
+          "tr": "ödemek"
+        },
+        {
+          "de": "bar",
+          "tr": "nakit"
+        }
+      ],
+      "pattern": {
+        "de": "Kann ich …?",
+        "tr": "… yapabilir miyim?"
+      },
+      "alternatives": [
+        "Kann ich mit der Karte bezahlen?",
+        "Kann ich mit Karte bezahlen?",
+        "Nehmen Sie Karten?"
+      ],
+      "situation": "Kasada kartla ödeyip ödeyemeyeceğini sor.",
+      "stress": [
+        "Karte"
+      ],
+      "transforms": [
+        {
+          "askTr": "Nakit ödemek istediğini sor (bar).",
+          "de": "Kann ich bar zahlen?",
+          "accept": [
+            "Kann ich bar bezahlen?"
+          ]
+        },
+        {
+          "askTr": "„Ich“ yerine „wir“ kullan.",
+          "de": "Können wir mit Karte zahlen?",
+          "accept": [
+            "Können wir mit Karte bezahlen?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ich brauche keine Tüte, danke.",
+      "tr": "Poşet istemiyorum, teşekkürler.",
+      "words": [
+        {
+          "de": "brauchen",
+          "tr": "ihtiyacı olmak"
+        },
+        {
+          "de": "die Tüte",
+          "tr": "poşet"
+        },
+        {
+          "de": "der Kassenbon",
+          "tr": "fiş"
+        }
+      ],
+      "pattern": {
+        "de": "Ich brauche kein- …",
+        "tr": "Bana … lazım değil"
+      },
+      "alternatives": [
+        "Eine Tüte brauche ich nicht, danke.",
+        "Nein danke, ich brauche keine Tüte."
+      ],
+      "situation": "Kasiyer poşet soruyor; istemediğini söyle.",
+      "stress": [
+        "keine"
+      ],
+      "transforms": [
+        {
+          "askTr": "Fişi istemediğini söyle (der Kassenbon).",
+          "de": "Ich brauche keinen Kassenbon, danke.",
+          "accept": [
+            "Den Kassenbon brauche ich nicht, danke."
+          ]
+        },
+        {
+          "askTr": "Şimdi poşet iste.",
+          "de": "Ich brauche eine Tüte, bitte.",
+          "accept": [
+            "Ich hätte gern eine Tüte."
+          ]
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "Market çalışanı",
+    "userRole": "Müşteri",
+    "introTr": "Süpermarkette bir çalışan sana yaklaşıyor.",
+    "turns": [
+      {
+        "de": "Guten Tag, kann ich Ihnen helfen?",
+        "tr": "İyi günler, yardımcı olabilir miyim?",
+        "ideas": [
+          "Ja, wo finde ich die Milch?"
+        ]
+      },
+      {
+        "de": "Suchen Sie normale oder laktosefreie Milch?",
+        "tr": "Normal süt mü arıyorsunuz, laktozsuz mu?",
+        "ideas": [
+          "Ich suche normale Milch."
+        ]
+      },
+      {
+        "de": "Möchten Sie sonst noch etwas?",
+        "tr": "Başka bir şey ister misiniz?",
+        "ideas": [
+          "Ich hätte gern ein Kilo Tomaten."
+        ]
+      },
+      {
+        "de": "Zahlen Sie bar oder mit Karte?",
+        "tr": "Nakit mi kartla mı ödüyorsunuz?",
+        "ideas": [
+          "Mit Karte, bitte."
+        ]
+      },
+      {
+        "de": "Die Karte funktioniert leider nicht. Haben Sie Bargeld?",
+        "tr": "Kart maalesef çalışmıyor. Nakitiniz var mı?",
+        "ideas": [
+          "Ja, einen Moment bitte.",
+          "Nein, leider nicht."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Haben Sie eine Kundenkarte?",
+        "tr": "Müşteri kartınız var mı?",
+        "ideas": [
+          "Nein, ich habe keine Kundenkarte."
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "Pazarda alışveriş yap: selam, ürün, miktar, fiyat, teşekkür.",
+    "Aldığın bir üründe sorun var; kasada bunu anlat."
+  ]
+}

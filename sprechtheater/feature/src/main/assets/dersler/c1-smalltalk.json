@@ -1,0 +1,321 @@
+{
+  "id": "c1-smalltalk",
+  "topic": "Günlük sohbet",
+  "level": "C1",
+  "titleDe": "Anspruchsvoller Small Talk",
+  "titleTr": "İleri düzey sohbet",
+  "scenarioTr": "Bir davette tanımadığın biriyle sohbet ediyorsun. Konu iş, şehir ve güncel hayat.",
+  "sentences": [
+    {
+      "de": "Wie sind Sie eigentlich auf diese Veranstaltung aufmerksam geworden?",
+      "tr": "Bu etkinlikten nasıl haberdar oldunuz?",
+      "words": [
+        {
+          "de": "aufmerksam werden auf",
+          "tr": "farkına varmak, haberdar olmak"
+        },
+        {
+          "de": "die Veranstaltung",
+          "tr": "etkinlik"
+        },
+        {
+          "de": "eigentlich",
+          "tr": "aslında, bu arada"
+        }
+      ],
+      "pattern": {
+        "de": "aufmerksam werden auf + Akkusativ",
+        "tr": "…'den haberdar olmak"
+      },
+      "alternatives": [
+        "Wie sind Sie auf diese Veranstaltung aufmerksam geworden?",
+        "Wie haben Sie eigentlich von dieser Veranstaltung erfahren?"
+      ],
+      "situation": "Sohbeti açık uçlu bir soruyla başlat.",
+      "stress": [
+        "aufmerksam"
+      ],
+      "tip": "„eigentlich“ soruyu yumuşatır; vurgusuz söylenir.",
+      "transforms": [
+        {
+          "askTr": "„Veranstaltung“ yerine „Unternehmen“ (das, şirket) kullan.",
+          "de": "Wie sind Sie eigentlich auf dieses Unternehmen aufmerksam geworden?",
+          "accept": [
+            "Wie sind Sie auf dieses Unternehmen aufmerksam geworden?"
+          ]
+        },
+        {
+          "askTr": "„erfahren von“ ile yeniden kur.",
+          "de": "Wie haben Sie eigentlich von dieser Veranstaltung erfahren?",
+          "accept": [
+            "Wie haben Sie von dieser Veranstaltung erfahren?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ehrlich gesagt bin ich eher zufällig hier gelandet.",
+      "tr": "Dürüst olmak gerekirse buraya daha çok tesadüfen düştüm.",
+      "words": [
+        {
+          "de": "ehrlich gesagt",
+          "tr": "dürüst olmak gerekirse"
+        },
+        {
+          "de": "zufällig",
+          "tr": "tesadüfen"
+        },
+        {
+          "de": "landen",
+          "tr": "(mecazi) düşmek, gelmek"
+        }
+      ],
+      "pattern": {
+        "de": "Ehrlich gesagt …",
+        "tr": "Dürüst olmak gerekirse …"
+      },
+      "alternatives": [
+        "Ich bin ehrlich gesagt eher zufällig hier gelandet.",
+        "Um ehrlich zu sein, bin ich eher zufällig hier gelandet."
+      ],
+      "situation": "Kendini samimi bir itirafla tanıt.",
+      "stress": [
+        "ehrlich gesagt",
+        "zufällig"
+      ],
+      "transforms": [
+        {
+          "askTr": "„burada“ yerine „in diesem Beruf“ (bu meslekte) kullan.",
+          "de": "Ehrlich gesagt bin ich eher zufällig in diesem Beruf gelandet.",
+          "accept": [
+            "Ich bin ehrlich gesagt eher zufällig in diesem Beruf gelandet."
+          ]
+        },
+        {
+          "askTr": "„Um ehrlich zu sein“ ile başla.",
+          "de": "Um ehrlich zu sein, bin ich eher zufällig hier gelandet."
+        }
+      ]
+    },
+    {
+      "de": "Da bin ich ganz Ihrer Meinung, allerdings mit einer Einschränkung.",
+      "tr": "Bu konuda tamamen sizinle aynı fikirdeyim, yalnız bir kayıtla.",
+      "words": [
+        {
+          "de": "der Meinung sein",
+          "tr": "fikrinde olmak"
+        },
+        {
+          "de": "allerdings",
+          "tr": "yalnız, ne var ki"
+        },
+        {
+          "de": "die Einschränkung",
+          "tr": "kısıtlama, çekince"
+        }
+      ],
+      "pattern": {
+        "de": "Ich bin ganz Ihrer Meinung.",
+        "tr": "Tamamen sizinle aynı fikirdeyim."
+      },
+      "alternatives": [
+        "Ich bin ganz Ihrer Meinung, allerdings mit einer Einschränkung.",
+        "Da stimme ich Ihnen zu, allerdings mit einer Einschränkung."
+      ],
+      "situation": "Katıl ama bir çekince bırak.",
+      "stress": [
+        "allerdings"
+      ],
+      "transforms": [
+        {
+          "askTr": "„zustimmen“ ile yeniden kur.",
+          "de": "Da stimme ich Ihnen zu, allerdings mit einer Einschränkung.",
+          "accept": [
+            "Ich stimme Ihnen zu, allerdings mit einer Einschränkung."
+          ]
+        },
+        {
+          "askTr": "Tamamen karşı olduğunu kibarca söyle (anderer Meinung).",
+          "de": "Da bin ich leider anderer Meinung.",
+          "accept": [
+            "Da bin ich anderer Meinung.",
+            "Da bin ich ganz anderer Meinung."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Je länger ich hier lebe, desto mehr schätze ich die Ruhe.",
+      "tr": "Burada ne kadar uzun yaşarsam sessizliğin değerini o kadar çok biliyorum.",
+      "words": [
+        {
+          "de": "je … desto …",
+          "tr": "ne kadar … o kadar …"
+        },
+        {
+          "de": "schätzen",
+          "tr": "değer vermek"
+        },
+        {
+          "de": "die Ruhe",
+          "tr": "sessizlik, huzur"
+        }
+      ],
+      "pattern": {
+        "de": "Je + karşılaştırma …, desto + karşılaştırma …",
+        "tr": "Ne kadar … o kadar …"
+      },
+      "alternatives": [
+        "Je länger ich hier wohne, desto mehr schätze ich die Ruhe.",
+        "Je länger ich hier lebe, umso mehr schätze ich die Ruhe."
+      ],
+      "situation": "Şehirle ilişkinin nasıl değiştiğini anlat.",
+      "stress": [
+        "länger",
+        "mehr"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Ruhe“ yerine „Pünktlichkeit“ (dakiklik) kullan.",
+          "de": "Je länger ich hier lebe, desto mehr schätze ich die Pünktlichkeit.",
+          "accept": [
+            "Je länger ich hier lebe, umso mehr schätze ich die Pünktlichkeit."
+          ]
+        },
+        {
+          "askTr": "Yeni kur: Ne kadar çok konuşursam o kadar güvenli oluyorum (sprechen, sicher).",
+          "de": "Je mehr ich spreche, desto sicherer werde ich.",
+          "accept": [
+            "Je mehr ich spreche, umso sicherer werde ich."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Das hätte ich mir vor zehn Jahren nie träumen lassen.",
+      "tr": "On yıl önce bunu hayal bile edemezdim.",
+      "words": [
+        {
+          "de": "sich etwas träumen lassen",
+          "tr": "hayal etmek"
+        },
+        {
+          "de": "nie",
+          "tr": "asla"
+        }
+      ],
+      "pattern": {
+        "de": "Das hätte ich mir nie träumen lassen.",
+        "tr": "Bunu hayal bile edemezdim."
+      },
+      "alternatives": [
+        "Vor zehn Jahren hätte ich mir das nie träumen lassen.",
+        "Das hätte ich vor zehn Jahren nie gedacht."
+      ],
+      "situation": "Hayatındaki büyük değişime şaşkınlığını göster.",
+      "stress": [
+        "nie"
+      ],
+      "tip": "Çift mastar: „hätte … träumen lassen“, „gelassen“ değil.",
+      "transforms": [
+        {
+          "askTr": "„träumen lassen“ yerine „vorstellen können“ kullan.",
+          "de": "Das hätte ich mir vor zehn Jahren nie vorstellen können.",
+          "accept": [
+            "Vor zehn Jahren hätte ich mir das nie vorstellen können."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ich will Sie nicht länger aufhalten, es war mir ein Vergnügen.",
+      "tr": "Sizi daha fazla alıkoymayayım, benim için bir zevkti.",
+      "words": [
+        {
+          "de": "aufhalten",
+          "tr": "alıkoymak"
+        },
+        {
+          "de": "das Vergnügen",
+          "tr": "zevk"
+        }
+      ],
+      "pattern": {
+        "de": "Es war mir ein Vergnügen.",
+        "tr": "Benim için bir zevkti."
+      },
+      "alternatives": [
+        "Ich möchte Sie nicht länger aufhalten, es war mir ein Vergnügen.",
+        "Ich will Sie nicht länger aufhalten, es hat mich sehr gefreut."
+      ],
+      "situation": "Sohbeti zarifçe bitir.",
+      "stress": [
+        "Vergnügen"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Vergnügen“ yerine „Freude“ (die) kullan.",
+          "de": "Ich will Sie nicht länger aufhalten, es war mir eine Freude.",
+          "accept": [
+            "Ich möchte Sie nicht länger aufhalten, es war mir eine Freude."
+          ]
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "Davetli bir konuk",
+    "userRole": "Sen",
+    "introTr": "Elinde içecek, yanına biri geliyor.",
+    "turns": [
+      {
+        "de": "Was für ein schöner Abend. Kennen Sie hier viele Leute?",
+        "tr": "Ne güzel bir akşam. Burada çok kişi tanıyor musunuz?",
+        "ideas": [
+          "Ehrlich gesagt bin ich eher zufällig hier gelandet."
+        ]
+      },
+      {
+        "de": "Das geht mir genauso. Was machen Sie denn beruflich?",
+        "tr": "Ben de öyle. Mesleğiniz ne?",
+        "ideas": [
+          "Ich arbeite in der Logistik. Das hätte ich mir vor zehn Jahren nie träumen lassen."
+        ]
+      },
+      {
+        "de": "Interessant! Wie empfinden Sie das Leben in Deutschland?",
+        "tr": "İlginç! Almanya'daki hayatı nasıl buluyorsunuz?",
+        "ideas": [
+          "Je länger ich hier lebe, desto mehr schätze ich die Ruhe."
+        ]
+      },
+      {
+        "de": "Manche sagen ja, die Deutschen seien distanziert. Sehen Sie das auch so?",
+        "tr": "Bazıları Almanların mesafeli olduğunu söylüyor. Siz de öyle mi düşünüyorsunuz?",
+        "ideas": [
+          "Zum Teil schon, allerdings mit einer Einschränkung: Man braucht einfach mehr Zeit."
+        ]
+      },
+      {
+        "de": "Was halten Sie eigentlich vom Homeoffice?",
+        "tr": "Evden çalışma hakkında ne düşünüyorsunuz?",
+        "ideas": [
+          "Es hat Vorteile, allerdings fehlt mir der persönliche Kontakt."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Verzeihen Sie, wie war noch gleich Ihr Name?",
+        "tr": "Kusura bakmayın, adınız neydi?",
+        "ideas": [
+          "Kein Problem. Mein Name ist Demir, Elif Demir."
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "Son okuduğun ya da izlediğin bir şeyi öner ve gerekçelendir.",
+    "Türkiye ile Almanya'daki misafirlik kültürünü karşılaştır."
+  ]
+}

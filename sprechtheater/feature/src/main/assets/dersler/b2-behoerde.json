@@ -1,0 +1,331 @@
+{
+  "id": "b2-behoerde",
+  "topic": "Resmî kurumlarda işlem yapma",
+  "level": "B2",
+  "titleDe": "Auf dem Amt",
+  "titleTr": "Resmî kurumlarda işlem yapma",
+  "scenarioTr": "Bürgeramt ya da Ausländerbehörde'desin. Bir belgeni uzatman ve adresini bildirmen gerekiyor.",
+  "sentences": [
+    {
+      "de": "Ich möchte meinen Aufenthaltstitel verlängern lassen.",
+      "tr": "Oturum iznimi uzattırmak istiyorum.",
+      "words": [
+        {
+          "de": "der Aufenthaltstitel",
+          "tr": "oturum izni"
+        },
+        {
+          "de": "verlängern lassen",
+          "tr": "uzattırmak"
+        }
+      ],
+      "pattern": {
+        "de": "etwas … lassen",
+        "tr": "bir şeyi … tırmak (başkasına yaptırmak)"
+      },
+      "alternatives": [
+        "Ich würde gern meinen Aufenthaltstitel verlängern lassen.",
+        "Ich möchte meinen Aufenthaltstitel verlängern.",
+        "Ich muss meinen Aufenthaltstitel verlängern lassen."
+      ],
+      "situation": "Gişede hangi işlem için geldiğini söyle.",
+      "stress": [
+        "Aufenthaltstitel",
+        "verlängern"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Aufenthaltstitel“ yerine „Reisepass“ (pasaport) kullan.",
+          "de": "Ich möchte meinen Reisepass verlängern lassen.",
+          "accept": [
+            "Ich würde gern meinen Reisepass verlängern lassen."
+          ]
+        },
+        {
+          "askTr": "Diplomanı tanıttırmak istediğini söyle (mein Zeugnis anerkennen lassen).",
+          "de": "Ich möchte mein Zeugnis anerkennen lassen.",
+          "accept": [
+            "Ich würde gern mein Zeugnis anerkennen lassen."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Online war leider kein Termin mehr verfügbar.",
+      "tr": "İnternette maalesef hiç randevu kalmamıştı.",
+      "words": [
+        {
+          "de": "verfügbar",
+          "tr": "mevcut, müsait"
+        },
+        {
+          "de": "der Termin",
+          "tr": "randevu"
+        }
+      ],
+      "pattern": {
+        "de": "… war nicht / kein … verfügbar",
+        "tr": "… mevcut değildi"
+      },
+      "alternatives": [
+        "Leider war online kein Termin mehr verfügbar.",
+        "Online gab es leider keinen Termin mehr.",
+        "Im Internet gab es leider keinen Termin mehr."
+      ],
+      "situation": "Neden randevusuz geldiğini açıkla.",
+      "stress": [
+        "kein Termin"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Termin“ yerine „Formular“ (das) kullan.",
+          "de": "Online war leider kein Formular verfügbar.",
+          "accept": [
+            "Leider war online kein Formular verfügbar.",
+            "Online gab es leider kein Formular."
+          ]
+        },
+        {
+          "askTr": "„weil“ ile bağla: Randevusuz geldim, çünkü … (Ich bin ohne Termin gekommen, …)",
+          "de": "Ich bin ohne Termin gekommen, weil online kein Termin mehr verfügbar war.",
+          "accept": [
+            "Ich bin ohne Termin gekommen, weil online leider kein Termin mehr verfügbar war."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ich habe alle erforderlichen Unterlagen dabei.",
+      "tr": "Gerekli tüm belgeler yanımda.",
+      "words": [
+        {
+          "de": "erforderlich",
+          "tr": "gerekli"
+        },
+        {
+          "de": "dabeihaben",
+          "tr": "yanında bulundurmak"
+        }
+      ],
+      "pattern": {
+        "de": "Ich habe … dabei.",
+        "tr": "… yanımda"
+      },
+      "alternatives": [
+        "Alle erforderlichen Unterlagen habe ich dabei.",
+        "Ich habe alle notwendigen Unterlagen dabei.",
+        "Ich habe alle nötigen Unterlagen mitgebracht."
+      ],
+      "situation": "Hazırlıklı geldiğini göster.",
+      "stress": [
+        "alle"
+      ],
+      "transforms": [
+        {
+          "askTr": "Fotoğrafın eksik olduğunu söyle: her şey var, yalnız fotoğraf yok (bis auf das Foto).",
+          "de": "Ich habe alle Unterlagen dabei, bis auf das Foto.",
+          "accept": [
+            "Ich habe alle erforderlichen Unterlagen dabei, bis auf das Foto.",
+            "Bis auf das Foto habe ich alle Unterlagen dabei."
+          ]
+        },
+        {
+          "askTr": "Asıllarının yanında olup olmadığını değil, kopyaların yanında olduğunu söyle (Kopien).",
+          "de": "Ich habe alle Kopien dabei.",
+          "accept": [
+            "Ich habe alle erforderlichen Kopien dabei."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Könnten Sie mir beim Ausfüllen dieses Formulars behilflich sein?",
+      "tr": "Bu formu doldururken bana yardımcı olabilir misiniz?",
+      "words": [
+        {
+          "de": "das Ausfüllen",
+          "tr": "doldurma"
+        },
+        {
+          "de": "behilflich sein",
+          "tr": "yardımcı olmak"
+        },
+        {
+          "de": "das Formular",
+          "tr": "form"
+        }
+      ],
+      "pattern": {
+        "de": "jemandem bei etwas behilflich sein",
+        "tr": "birine bir konuda yardımcı olmak"
+      },
+      "alternatives": [
+        "Könnten Sie mir bei diesem Formular helfen?",
+        "Könnten Sie mir beim Ausfüllen dieses Formulars helfen?",
+        "Können Sie mir beim Ausfüllen helfen?"
+      ],
+      "situation": "Formda takıldın. Resmî dille yardım iste.",
+      "stress": [
+        "behilflich"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Formular“ yerine „Antrag“ (der, başvuru) kullan.",
+          "de": "Könnten Sie mir beim Ausfüllen dieses Antrags behilflich sein?",
+          "accept": [
+            "Könnten Sie mir beim Ausfüllen dieses Antrags helfen?"
+          ]
+        },
+        {
+          "askTr": "Çevirmen olup olmadığını sor (einen Dolmetscher).",
+          "de": "Gibt es hier einen Dolmetscher?",
+          "accept": [
+            "Haben Sie einen Dolmetscher?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Mit welcher Bearbeitungszeit muss ich rechnen?",
+      "tr": "Ne kadarlık bir işlem süresi beklemeliyim?",
+      "words": [
+        {
+          "de": "die Bearbeitungszeit",
+          "tr": "işlem süresi"
+        },
+        {
+          "de": "rechnen mit",
+          "tr": "hesaba katmak, beklemek"
+        }
+      ],
+      "pattern": {
+        "de": "rechnen mit + Dativ",
+        "tr": "…'i beklemek, hesaba katmak"
+      },
+      "alternatives": [
+        "Wie lange dauert die Bearbeitung?",
+        "Wie lang ist die Bearbeitungszeit?",
+        "Mit welcher Wartezeit muss ich rechnen?"
+      ],
+      "situation": "Ne kadar süreceğini sor.",
+      "stress": [
+        "Bearbeitungszeit"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Bearbeitungszeit“ yerine „Kosten“ (çoğul) kullan.",
+          "de": "Mit welchen Kosten muss ich rechnen?"
+        },
+        {
+          "askTr": "Hızlandırılıp hızlandırılamayacağını sor (beschleunigen).",
+          "de": "Kann man das beschleunigen?",
+          "accept": [
+            "Könnte man das beschleunigen?",
+            "Lässt sich das beschleunigen?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Könnte ich bis dahin eine vorläufige Bescheinigung bekommen?",
+      "tr": "O zamana kadar geçici bir belge alabilir miyim?",
+      "words": [
+        {
+          "de": "vorläufig",
+          "tr": "geçici"
+        },
+        {
+          "de": "die Bescheinigung",
+          "tr": "belge, yazı"
+        },
+        {
+          "de": "bis dahin",
+          "tr": "o zamana kadar"
+        }
+      ],
+      "pattern": {
+        "de": "Könnte ich … bekommen?",
+        "tr": "… alabilir miyim?"
+      },
+      "alternatives": [
+        "Kann ich bis dahin eine vorläufige Bescheinigung bekommen?",
+        "Bekomme ich bis dahin eine vorläufige Bescheinigung?"
+      ],
+      "situation": "Beklerken elinde bir belge olsun istiyorsun.",
+      "stress": [
+        "vorläufige"
+      ],
+      "transforms": [
+        {
+          "askTr": "Belgeyi işveren için iste (für meinen Arbeitgeber).",
+          "de": "Könnte ich eine Bescheinigung für meinen Arbeitgeber bekommen?",
+          "accept": [
+            "Kann ich eine Bescheinigung für meinen Arbeitgeber bekommen?"
+          ]
+        },
+        {
+          "askTr": "Makbuz iste (eine Quittung).",
+          "de": "Könnte ich eine Quittung bekommen?",
+          "accept": [
+            "Kann ich eine Quittung bekommen?"
+          ]
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "Memur",
+    "userRole": "Başvuran",
+    "introTr": "Numaran yandı, gişeye geçiyorsun.",
+    "turns": [
+      {
+        "de": "Guten Tag. Was führt Sie zu uns?",
+        "tr": "İyi günler. Sizi buraya getiren nedir?",
+        "ideas": [
+          "Ich möchte meinen Aufenthaltstitel verlängern lassen."
+        ]
+      },
+      {
+        "de": "Haben Sie denn einen Termin?",
+        "tr": "Randevunuz var mı?",
+        "ideas": [
+          "Nein, online war leider kein Termin mehr verfügbar."
+        ]
+      },
+      {
+        "de": "Na gut, ausnahmsweise. Haben Sie Ihre Unterlagen dabei?",
+        "tr": "Peki, bir istisna yapalım. Belgeleriniz yanınızda mı?",
+        "ideas": [
+          "Ja, ich habe alle erforderlichen Unterlagen dabei."
+        ]
+      },
+      {
+        "de": "Danke. Hier fehlt noch eine Angabe. Könnten Sie das ergänzen?",
+        "tr": "Teşekkürler. Burada bir bilgi eksik. Tamamlar mısınız?",
+        "ideas": [
+          "Ja, aber könnten Sie mir beim Ausfüllen dieses Formulars behilflich sein?"
+        ]
+      },
+      {
+        "de": "Ihr Arbeitsvertrag ist befristet. Wird er denn verlängert?",
+        "tr": "İş sözleşmeniz süreli. Uzatılacak mı?",
+        "ideas": [
+          "Ja, mein Arbeitgeber hat mir das schon zugesagt."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Unser System ist gerade ausgefallen. Könnten Sie morgen wiederkommen?",
+        "tr": "Sistemimiz az önce çöktü. Yarın tekrar gelebilir misiniz?",
+        "ideas": [
+          "Das ist schwierig, weil ich arbeiten muss. Gibt es eine andere Möglichkeit?"
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "Adres değişikliğini bildir: eski ev, yeni ev, tarih, kimlerle.",
+    "Aldığın resmî mektubu anlamadın. Gişede konuyu anlat ve sor."
+  ]
+}

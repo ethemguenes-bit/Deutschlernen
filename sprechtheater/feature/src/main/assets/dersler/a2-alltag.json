@@ -1,0 +1,320 @@
+{
+  "id": "a2-alltag",
+  "topic": "Günlük sohbet",
+  "level": "A2",
+  "titleDe": "Plaudern im Alltag",
+  "titleTr": "Günlük sohbet",
+  "scenarioTr": "Asansörde ya da durakta tanıdık bir komşuyla karşılaştın. Kısa bir sohbet.",
+  "sentences": [
+    {
+      "de": "Na, wie geht's Ihnen heute?",
+      "tr": "E, bugün nasılsınız?",
+      "words": [
+        {
+          "de": "na",
+          "tr": "e, hadi (samimi giriş)"
+        },
+        {
+          "de": "es geht mir gut",
+          "tr": "iyiyim"
+        }
+      ],
+      "pattern": {
+        "de": "Wie geht's Ihnen?",
+        "tr": "Nasılsınız?"
+      },
+      "alternatives": [
+        "Wie geht es Ihnen heute?",
+        "Hallo, wie geht es Ihnen?",
+        "Na, wie geht's?"
+      ],
+      "situation": "Sohbeti başlat: halini sor.",
+      "stress": [
+        "Ihnen"
+      ],
+      "transforms": [
+        {
+          "askTr": "Samimi sor (du).",
+          "de": "Na, wie geht's dir heute?",
+          "accept": [
+            "Wie geht es dir heute?",
+            "Wie geht es dir?"
+          ]
+        },
+        {
+          "askTr": "Ailesini sor (Ihrer Familie).",
+          "de": "Wie geht es Ihrer Familie?",
+          "accept": [
+            "Na, wie geht's Ihrer Familie?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Mir geht's gut, aber ich bin ein bisschen müde.",
+      "tr": "İyiyim ama biraz yorgunum.",
+      "words": [
+        {
+          "de": "müde",
+          "tr": "yorgun, uykulu"
+        },
+        {
+          "de": "ein bisschen",
+          "tr": "biraz"
+        }
+      ],
+      "pattern": {
+        "de": "Mir geht's gut, aber …",
+        "tr": "İyiyim ama …"
+      },
+      "alternatives": [
+        "Mir geht es gut, aber ich bin etwas müde.",
+        "Gut, aber ich bin ein bisschen müde."
+      ],
+      "situation": "İyi olduğunu ama yorgun olduğunu söyle.",
+      "stress": [
+        "müde"
+      ],
+      "transforms": [
+        {
+          "askTr": "„müde“ yerine „erkältet“ (nezleli) kullan.",
+          "de": "Mir geht's gut, aber ich bin ein bisschen erkältet.",
+          "accept": [
+            "Gut, aber ich bin ein bisschen erkältet."
+          ]
+        },
+        {
+          "askTr": "„ich“ yerine çocuklar hakkında söyle (die Kinder).",
+          "de": "Mir geht's gut, aber die Kinder sind ein bisschen müde.",
+          "accept": [
+            "Gut, aber die Kinder sind ein bisschen müde."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Das Wetter ist heute richtig schön, oder?",
+      "tr": "Bugün hava gerçekten güzel, değil mi?",
+      "words": [
+        {
+          "de": "das Wetter",
+          "tr": "hava durumu"
+        },
+        {
+          "de": "richtig",
+          "tr": "gerçekten"
+        }
+      ],
+      "pattern": {
+        "de": "…, oder?",
+        "tr": "…, değil mi?"
+      },
+      "alternatives": [
+        "Heute ist das Wetter richtig schön, oder?",
+        "Heute ist es richtig schön, oder?",
+        "Schönes Wetter heute, oder?"
+      ],
+      "situation": "Havadan söz aç.",
+      "stress": [
+        "richtig schön"
+      ],
+      "tip": "„oder?“ sonda yükselen tonla söylenir; onay bekler.",
+      "transforms": [
+        {
+          "askTr": "„schön“ yerine „kalt“ kullan.",
+          "de": "Das Wetter ist heute richtig kalt, oder?",
+          "accept": [
+            "Es ist heute richtig kalt, oder?"
+          ]
+        },
+        {
+          "askTr": "Dünü anlat: war.",
+          "de": "Das Wetter war gestern richtig schön, oder?",
+          "accept": [
+            "Gestern war das Wetter richtig schön, oder?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Was haben Sie am Wochenende gemacht?",
+      "tr": "Hafta sonu ne yaptınız?",
+      "words": [
+        {
+          "de": "das Wochenende",
+          "tr": "hafta sonu"
+        },
+        {
+          "de": "machen – gemacht",
+          "tr": "yapmak"
+        }
+      ],
+      "pattern": {
+        "de": "Was haben Sie … gemacht?",
+        "tr": "… ne yaptınız?"
+      },
+      "alternatives": [
+        "Was haben Sie denn am Wochenende gemacht?",
+        "Wie war Ihr Wochenende?"
+      ],
+      "situation": "Hafta sonunu sor.",
+      "stress": [
+        "Wochenende"
+      ],
+      "transforms": [
+        {
+          "askTr": "Zamanı değiştir: dün akşam (gestern Abend).",
+          "de": "Was haben Sie gestern Abend gemacht?"
+        },
+        {
+          "askTr": "Geleceği sor: Hafta sonu ne yapıyorsunuz?",
+          "de": "Was machen Sie am Wochenende?"
+        }
+      ]
+    },
+    {
+      "de": "Wir waren mit den Kindern im Park.",
+      "tr": "Çocuklarla parktaydık.",
+      "words": [
+        {
+          "de": "das Kind, die Kinder",
+          "tr": "çocuk"
+        },
+        {
+          "de": "mit den Kindern",
+          "tr": "çocuklarla"
+        }
+      ],
+      "pattern": {
+        "de": "Wir waren in / im …",
+        "tr": "…'deydik"
+      },
+      "alternatives": [
+        "Ich war mit den Kindern im Park.",
+        "Wir sind mit den Kindern in den Park gegangen."
+      ],
+      "situation": "Kendi hafta sonunu tek cümleyle anlat.",
+      "stress": [
+        "Kindern",
+        "Park"
+      ],
+      "transforms": [
+        {
+          "askTr": "Yeri değiştir: yüzme havuzu (das Schwimmbad).",
+          "de": "Wir waren mit den Kindern im Schwimmbad.",
+          "accept": [
+            "Ich war mit den Kindern im Schwimmbad."
+          ]
+        },
+        {
+          "askTr": "Kişiyi değiştir: arkadaşlarla (mit Freunden).",
+          "de": "Wir waren mit Freunden im Park.",
+          "accept": [
+            "Ich war mit Freunden im Park."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "So, ich muss leider weiter. Bis bald!",
+      "tr": "Neyse, maalesef gitmem lazım. Görüşürüz!",
+      "words": [
+        {
+          "de": "ich muss weiter",
+          "tr": "devam etmem / gitmem lazım"
+        },
+        {
+          "de": "bis bald",
+          "tr": "görüşmek üzere"
+        }
+      ],
+      "pattern": {
+        "de": "Ich muss leider …",
+        "tr": "Maalesef … yapmam lazım"
+      },
+      "alternatives": [
+        "Ich muss leider los. Bis bald!",
+        "So, ich muss jetzt leider gehen. Bis bald!",
+        "Ich muss leider weiter. Tschüss!"
+      ],
+      "situation": "Sohbeti kibarca bitir.",
+      "stress": [
+        "weiter"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Bis bald“ yerine „Bis morgen“ kullan.",
+          "de": "So, ich muss leider weiter. Bis morgen!",
+          "accept": [
+            "Ich muss leider weiter. Bis morgen!"
+          ]
+        },
+        {
+          "askTr": "İşe gitmen gerektiğini söyle (zur Arbeit).",
+          "de": "So, ich muss leider zur Arbeit. Bis bald!",
+          "accept": [
+            "Ich muss leider zur Arbeit. Bis bald!"
+          ]
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "Komşu",
+    "userRole": "Sen",
+    "introTr": "Asansörü birlikte bekliyorsunuz.",
+    "turns": [
+      {
+        "de": "Ach, hallo! Lange nicht gesehen. Wie geht's Ihnen?",
+        "tr": "Aa, merhaba! Uzun zamandır görüşmedik. Nasılsınız?",
+        "ideas": [
+          "Mir geht's gut, aber ich bin ein bisschen müde. Und Ihnen?"
+        ]
+      },
+      {
+        "de": "Auch gut, danke. Haben Sie im Moment viel Arbeit?",
+        "tr": "Ben de iyiyim. Bu ara işiniz çok mu?",
+        "ideas": [
+          "Ja, sehr viel.",
+          "Nein, im Moment geht es."
+        ]
+      },
+      {
+        "de": "Und was haben Sie am Wochenende gemacht?",
+        "tr": "Peki hafta sonu ne yaptınız?",
+        "ideas": [
+          "Wir waren mit den Kindern im Park."
+        ]
+      },
+      {
+        "de": "Schön! Haben Sie schon Pläne für den Sommer?",
+        "tr": "Ne güzel! Yaz için planınız var mı?",
+        "ideas": [
+          "Ja, wir fahren in die Türkei.",
+          "Nein, noch nicht."
+        ]
+      },
+      {
+        "de": "Haben Sie gestern Abend auch den Lärm gehört?",
+        "tr": "Dün akşam siz de gürültüyü duydunuz mu?",
+        "ideas": [
+          "Ja, das war sehr laut.",
+          "Nein, ich habe nichts gehört."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Möchten Sie am Sonntag zum Kaffee kommen?",
+        "tr": "Pazar günü kahveye gelmek ister misiniz?",
+        "ideas": [
+          "Ja, sehr gern! Um wie viel Uhr?"
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "Hafta sonunu beş cümleyle anlat.",
+    "En sevdiğin mevsimi ve nedenini anlat."
+  ]
+}

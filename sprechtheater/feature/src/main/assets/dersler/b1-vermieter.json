@@ -1,0 +1,331 @@
+{
+  "id": "b1-vermieter",
+  "topic": "Ev sahibiyle görüşme",
+  "level": "B1",
+  "titleDe": "Gespräch mit dem Vermieter",
+  "titleTr": "Ev sahibiyle görüşme",
+  "scenarioTr": "Kaloriferin günlerdir çalışmıyor. Ev sahibini arıyorsun.",
+  "sentences": [
+    {
+      "de": "Seit drei Tagen ist die Heizung in meiner Wohnung kaputt.",
+      "tr": "Üç gündür dairemdeki kalorifer bozuk.",
+      "words": [
+        {
+          "de": "die Heizung",
+          "tr": "kalorifer, ısıtma"
+        },
+        {
+          "de": "die Wohnung",
+          "tr": "daire"
+        },
+        {
+          "de": "kaputt",
+          "tr": "bozuk"
+        }
+      ],
+      "pattern": {
+        "de": "Seit … ist … kaputt.",
+        "tr": "…'dir … bozuk"
+      },
+      "alternatives": [
+        "Die Heizung in meiner Wohnung ist seit drei Tagen kaputt.",
+        "Meine Heizung ist seit drei Tagen kaputt.",
+        "Seit drei Tagen funktioniert die Heizung in meiner Wohnung nicht."
+      ],
+      "situation": "Arızayı ve süresini bildir.",
+      "stress": [
+        "Heizung",
+        "drei Tagen"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Heizung“ yerine „Spülmaschine“ (bulaşık makinesi) ve „mutfağımda“ kullan.",
+          "de": "Seit drei Tagen ist die Spülmaschine in meiner Küche kaputt.",
+          "accept": [
+            "Die Spülmaschine in meiner Küche ist seit drei Tagen kaputt."
+          ]
+        },
+        {
+          "askTr": "Süreyi değiştir: bir hafta.",
+          "de": "Seit einer Woche ist die Heizung in meiner Wohnung kaputt.",
+          "accept": [
+            "Die Heizung in meiner Wohnung ist seit einer Woche kaputt."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Wir haben nur noch fünfzehn Grad im Schlafzimmer.",
+      "tr": "Yatak odasında yalnızca on beş derece var.",
+      "words": [
+        {
+          "de": "das Grad",
+          "tr": "derece"
+        },
+        {
+          "de": "das Schlafzimmer",
+          "tr": "yatak odası"
+        },
+        {
+          "de": "nur noch",
+          "tr": "artık yalnız"
+        }
+      ],
+      "pattern": {
+        "de": "Wir haben nur noch …",
+        "tr": "Artık yalnızca … var"
+      },
+      "alternatives": [
+        "Im Schlafzimmer haben wir nur noch fünfzehn Grad.",
+        "Im Schlafzimmer sind es nur noch fünfzehn Grad."
+      ],
+      "situation": "Durumun ciddiyetini bir sayıyla göster.",
+      "stress": [
+        "fünfzehn Grad"
+      ],
+      "transforms": [
+        {
+          "askTr": "Yeri değiştir: çocuk odası (das Kinderzimmer).",
+          "de": "Wir haben nur noch fünfzehn Grad im Kinderzimmer.",
+          "accept": [
+            "Im Kinderzimmer haben wir nur noch fünfzehn Grad."
+          ]
+        },
+        {
+          "askTr": "Sıcak suyun hiç olmadığını söyle (kein warmes Wasser).",
+          "de": "Wir haben kein warmes Wasser.",
+          "accept": [
+            "Wir haben kein warmes Wasser mehr."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Könnten Sie so schnell wie möglich einen Handwerker schicken?",
+      "tr": "Mümkün olduğunca çabuk bir usta gönderebilir misiniz?",
+      "words": [
+        {
+          "de": "der Handwerker",
+          "tr": "usta, tamirci"
+        },
+        {
+          "de": "so schnell wie möglich",
+          "tr": "mümkün olduğunca çabuk"
+        },
+        {
+          "de": "schicken",
+          "tr": "göndermek"
+        }
+      ],
+      "pattern": {
+        "de": "so schnell wie möglich",
+        "tr": "mümkün olduğunca çabuk"
+      },
+      "alternatives": [
+        "Können Sie so schnell wie möglich einen Handwerker schicken?",
+        "Könnten Sie bitte möglichst schnell einen Handwerker schicken?"
+      ],
+      "situation": "Ne istediğini kibar ama net söyle.",
+      "stress": [
+        "so schnell wie möglich"
+      ],
+      "transforms": [
+        {
+          "askTr": "Zamanı değiştir: bugün hâlâ (heute noch).",
+          "de": "Könnten Sie heute noch einen Handwerker schicken?",
+          "accept": [
+            "Können Sie heute noch einen Handwerker schicken?"
+          ]
+        },
+        {
+          "askTr": "„göndermek“ yerine „bana geri dönmek“ (mich zurückrufen) kullan.",
+          "de": "Könnten Sie mich so schnell wie möglich zurückrufen?",
+          "accept": [
+            "Können Sie mich so schnell wie möglich zurückrufen?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ich bin ab sechzehn Uhr zu Hause.",
+      "tr": "Saat on altıdan itibaren evdeyim.",
+      "words": [
+        {
+          "de": "ab",
+          "tr": "…'den itibaren"
+        },
+        {
+          "de": "zu Hause",
+          "tr": "evde"
+        }
+      ],
+      "pattern": {
+        "de": "ab … Uhr",
+        "tr": "saat …'den itibaren"
+      },
+      "alternatives": [
+        "Ab sechzehn Uhr bin ich zu Hause.",
+        "Ich bin ab vier Uhr zu Hause.",
+        "Ab vier bin ich zu Hause."
+      ],
+      "situation": "Ustanın ne zaman gelebileceğini söyle.",
+      "stress": [
+        "sechzehn"
+      ],
+      "transforms": [
+        {
+          "askTr": "Bütün gün evde olduğunu söyle (den ganzen Tag).",
+          "de": "Ich bin den ganzen Tag zu Hause."
+        },
+        {
+          "askTr": "Eşinin yarın evde olduğunu söyle (meine Frau).",
+          "de": "Meine Frau ist morgen zu Hause.",
+          "accept": [
+            "Morgen ist meine Frau zu Hause.",
+            "Mein Mann ist morgen zu Hause."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Wer übernimmt denn die Kosten für die Reparatur?",
+      "tr": "Tamir masrafını kim karşılıyor?",
+      "words": [
+        {
+          "de": "die Kosten",
+          "tr": "masraf (çoğul)"
+        },
+        {
+          "de": "die Reparatur",
+          "tr": "tamir"
+        },
+        {
+          "de": "übernehmen",
+          "tr": "üstlenmek"
+        }
+      ],
+      "pattern": {
+        "de": "die Kosten übernehmen",
+        "tr": "masrafı karşılamak"
+      },
+      "alternatives": [
+        "Wer bezahlt die Reparatur?",
+        "Wer übernimmt die Kosten?",
+        "Wer zahlt die Reparatur?"
+      ],
+      "situation": "Masrafı kimin ödeyeceğini sor.",
+      "stress": [
+        "Kosten"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Siz mi üstleniyorsunuz?“ diye sor.",
+          "de": "Übernehmen Sie die Kosten für die Reparatur?",
+          "accept": [
+            "Übernehmen Sie die Kosten?"
+          ]
+        },
+        {
+          "askTr": "„Reparatur“ yerine „Handwerker“ kullan.",
+          "de": "Wer übernimmt denn die Kosten für den Handwerker?",
+          "accept": [
+            "Wer bezahlt den Handwerker?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Könnten Sie mir das bitte schriftlich bestätigen?",
+      "tr": "Bunu bana yazılı olarak onaylar mısınız?",
+      "words": [
+        {
+          "de": "schriftlich",
+          "tr": "yazılı"
+        },
+        {
+          "de": "bestätigen",
+          "tr": "onaylamak"
+        }
+      ],
+      "pattern": {
+        "de": "Könnten Sie mir … bestätigen?",
+        "tr": "Bana … onaylar mısınız?"
+      },
+      "alternatives": [
+        "Können Sie mir das bitte schriftlich bestätigen?",
+        "Könnten Sie mir das bitte per E-Mail bestätigen?",
+        "Könnten Sie mir das schriftlich geben?"
+      ],
+      "situation": "Söz aldın. Yazılı onay iste.",
+      "stress": [
+        "schriftlich"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Randevuyu“ onaylat (den Termin).",
+          "de": "Könnten Sie mir den Termin bitte schriftlich bestätigen?",
+          "accept": [
+            "Können Sie mir den Termin bitte schriftlich bestätigen?",
+            "Könnten Sie mir den Termin bestätigen?"
+          ]
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "Ev sahibi",
+    "userRole": "Kiracı",
+    "introTr": "Ev sahibi telefonu açıyor, biraz acelesi var.",
+    "turns": [
+      {
+        "de": "Krüger, hallo. Wer ist da?",
+        "tr": "Krüger, alo. Kim o?",
+        "ideas": [
+          "Guten Tag, Herr Krüger, hier ist Ihr Mieter aus dem zweiten Stock. Seit drei Tagen ist die Heizung kaputt."
+        ]
+      },
+      {
+        "de": "Ach. Haben Sie schon das Ventil überprüft?",
+        "tr": "Öyle mi. Vanayı kontrol ettiniz mi?",
+        "ideas": [
+          "Ja, das habe ich schon gemacht. Wir haben nur noch fünfzehn Grad im Schlafzimmer."
+        ]
+      },
+      {
+        "de": "Gut, ich rufe eine Firma an. Wann sind Sie denn zu Hause?",
+        "tr": "Tamam, bir firma arayacağım. Ne zaman evdesiniz?",
+        "ideas": [
+          "Ich bin ab sechzehn Uhr zu Hause."
+        ]
+      },
+      {
+        "de": "Das sollte klappen. Gibt es sonst noch etwas?",
+        "tr": "O olur. Başka bir şey var mı?",
+        "ideas": [
+          "Ja, wer übernimmt denn die Kosten für die Reparatur?"
+        ]
+      },
+      {
+        "de": "Vor nächster Woche hat die Firma keine Zeit. Können Sie so lange warten?",
+        "tr": "Firmanın gelecek haftadan önce vakti yok. O kadar bekleyebilir misiniz?",
+        "ideas": [
+          "Nein, das ist zu lang. Wir haben kleine Kinder."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Haben Ihre Nachbarn das gleiche Problem?",
+        "tr": "Komşularınızda da aynı sorun var mı?",
+        "ideas": [
+          "Ja, im dritten Stock ist es auch kalt.",
+          "Nein, nur bei uns."
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "Ev sahibine sesli mesaj bırak: sorun, süre, istek.",
+    "Taşınmak istiyorsun. Ev sahibine nedenini ve tarihini anlat."
+  ]
+}

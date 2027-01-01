@@ -1,0 +1,308 @@
+{
+  "id": "b2-konflikt",
+  "topic": "İş yerinde sorun bildirme",
+  "level": "B2",
+  "titleDe": "Ein schwieriges Gespräch mit dem Chef",
+  "titleTr": "Şefle zor bir görüşme",
+  "scenarioTr": "Fazla mesailer birikti. Şefinden özel bir görüşme istedin.",
+  "sentences": [
+    {
+      "de": "Hätten Sie einen Moment Zeit? Ich würde gern etwas ansprechen.",
+      "tr": "Bir dakikanız var mı? Bir konuyu açmak istiyorum.",
+      "words": [
+        {
+          "de": "ansprechen",
+          "tr": "(konuyu) açmak"
+        },
+        {
+          "de": "der Moment",
+          "tr": "an"
+        }
+      ],
+      "pattern": {
+        "de": "Ich würde gern etwas ansprechen.",
+        "tr": "Bir konuyu açmak istiyorum."
+      },
+      "alternatives": [
+        "Haben Sie einen Moment Zeit? Ich würde gern etwas ansprechen.",
+        "Haben Sie kurz Zeit? Ich möchte etwas ansprechen."
+      ],
+      "situation": "Şefinin kapısını çaldın. Görüşmeyi aç.",
+      "stress": [
+        "ansprechen"
+      ],
+      "transforms": [
+        {
+          "askTr": "„etwas ansprechen“ yerine „mit Ihnen über meinen Urlaub sprechen“ kullan.",
+          "de": "Hätten Sie einen Moment Zeit? Ich würde gern mit Ihnen über meinen Urlaub sprechen.",
+          "accept": [
+            "Haben Sie einen Moment Zeit? Ich würde gern mit Ihnen über meinen Urlaub sprechen."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Mir ist aufgefallen, dass ich regelmäßig Überstunden mache.",
+      "tr": "Düzenli olarak fazla mesai yaptığım dikkatimi çekti.",
+      "words": [
+        {
+          "de": "auffallen – aufgefallen",
+          "tr": "dikkat çekmek"
+        },
+        {
+          "de": "die Überstunde",
+          "tr": "fazla mesai"
+        },
+        {
+          "de": "regelmäßig",
+          "tr": "düzenli"
+        }
+      ],
+      "pattern": {
+        "de": "Mir ist aufgefallen, dass …",
+        "tr": "… dikkatimi çekti"
+      },
+      "alternatives": [
+        "Ich habe bemerkt, dass ich regelmäßig Überstunden mache.",
+        "Mir fällt auf, dass ich regelmäßig Überstunden mache."
+      ],
+      "situation": "Gözlemini suçlamadan söyle.",
+      "stress": [
+        "regelmäßig",
+        "Überstunden"
+      ],
+      "tip": "„Mir ist aufgefallen“ suçlamadan konu açar; „Sie geben mir zu viel Arbeit“ ise suçlar.",
+      "transforms": [
+        {
+          "askTr": "Fazla mesai yerine „hafta sonu çalışmak“ (am Wochenende arbeite) kullan.",
+          "de": "Mir ist aufgefallen, dass ich regelmäßig am Wochenende arbeite.",
+          "accept": [
+            "Ich habe bemerkt, dass ich regelmäßig am Wochenende arbeite."
+          ]
+        },
+        {
+          "askTr": "„ich“ yerine „unser Team“ kullan.",
+          "de": "Mir ist aufgefallen, dass unser Team regelmäßig Überstunden macht.",
+          "accept": [
+            "Ich habe bemerkt, dass unser Team regelmäßig Überstunden macht."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Auf Dauer schaffe ich das gesundheitlich nicht.",
+      "tr": "Uzun vadede sağlık açısından bunu kaldıramam.",
+      "words": [
+        {
+          "de": "auf Dauer",
+          "tr": "uzun vadede"
+        },
+        {
+          "de": "schaffen",
+          "tr": "başarmak, üstesinden gelmek"
+        },
+        {
+          "de": "gesundheitlich",
+          "tr": "sağlık açısından"
+        }
+      ],
+      "pattern": {
+        "de": "Auf Dauer …",
+        "tr": "Uzun vadede …"
+      },
+      "alternatives": [
+        "Das schaffe ich auf Dauer gesundheitlich nicht.",
+        "Auf Dauer halte ich das gesundheitlich nicht aus."
+      ],
+      "situation": "Sonucun ne olacağını dürüstçe söyle.",
+      "stress": [
+        "auf Dauer"
+      ],
+      "transforms": [
+        {
+          "askTr": "„gesundheitlich“ yerine „zeitlich“ (zaman açısından) kullan.",
+          "de": "Auf Dauer schaffe ich das zeitlich nicht.",
+          "accept": [
+            "Das schaffe ich auf Dauer zeitlich nicht."
+          ]
+        },
+        {
+          "askTr": "„ich“ yerine „wir“ kullan.",
+          "de": "Auf Dauer schaffen wir das gesundheitlich nicht.",
+          "accept": [
+            "Das schaffen wir auf Dauer gesundheitlich nicht."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Könnten wir die Aufgaben im Team anders verteilen?",
+      "tr": "Görevleri ekipte farklı dağıtabilir miyiz?",
+      "words": [
+        {
+          "de": "die Aufgabe",
+          "tr": "görev"
+        },
+        {
+          "de": "verteilen",
+          "tr": "dağıtmak"
+        }
+      ],
+      "pattern": {
+        "de": "Könnten wir … anders …?",
+        "tr": "… farklı … abilir miyiz?"
+      },
+      "alternatives": [
+        "Können wir die Aufgaben im Team anders verteilen?",
+        "Wäre es möglich, die Aufgaben im Team anders zu verteilen?"
+      ],
+      "situation": "Somut bir çözüm öner.",
+      "stress": [
+        "anders verteilen"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Aufgaben“ yerine „Schichten“ kullan.",
+          "de": "Könnten wir die Schichten im Team anders verteilen?",
+          "accept": [
+            "Können wir die Schichten im Team anders verteilen?"
+          ]
+        },
+        {
+          "askTr": "Fazla mesaiyi izinle telafi etmeyi öner (die Überstunden abbauen).",
+          "de": "Könnte ich die Überstunden abbauen?",
+          "accept": [
+            "Kann ich die Überstunden abbauen?",
+            "Könnten wir die Überstunden abbauen?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Mir ist wichtig, dass wir gemeinsam eine Lösung finden.",
+      "tr": "Birlikte bir çözüm bulmamız benim için önemli.",
+      "words": [
+        {
+          "de": "gemeinsam",
+          "tr": "birlikte"
+        },
+        {
+          "de": "die Lösung",
+          "tr": "çözüm"
+        }
+      ],
+      "pattern": {
+        "de": "Mir ist wichtig, dass …",
+        "tr": "… benim için önemli"
+      },
+      "alternatives": [
+        "Es ist mir wichtig, dass wir gemeinsam eine Lösung finden.",
+        "Mir ist wichtig, dass wir zusammen eine Lösung finden."
+      ],
+      "situation": "İş birliği istediğini vurgula.",
+      "stress": [
+        "gemeinsam"
+      ],
+      "transforms": [
+        {
+          "askTr": "„çözüm bulmak“ yerine „açıkça konuşmak“ (offen miteinander sprechen) kullan.",
+          "de": "Mir ist wichtig, dass wir offen miteinander sprechen.",
+          "accept": [
+            "Es ist mir wichtig, dass wir offen miteinander sprechen."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Wann könnten wir darüber noch einmal sprechen?",
+      "tr": "Bunu ne zaman tekrar konuşabiliriz?",
+      "words": [
+        {
+          "de": "darüber",
+          "tr": "bunun hakkında"
+        },
+        {
+          "de": "noch einmal",
+          "tr": "bir daha"
+        }
+      ],
+      "pattern": {
+        "de": "Wann könnten wir …?",
+        "tr": "Ne zaman … abiliriz?"
+      },
+      "alternatives": [
+        "Wann können wir noch einmal darüber sprechen?",
+        "Wann könnten wir noch einmal darüber sprechen?",
+        "Wann sprechen wir noch einmal darüber?"
+      ],
+      "situation": "Görüşmeyi bir sonraki adımla bitir.",
+      "stress": [
+        "Wann"
+      ],
+      "transforms": [
+        {
+          "askTr": "Gelecek hafta olup olmadığını sor.",
+          "de": "Könnten wir nächste Woche noch einmal darüber sprechen?",
+          "accept": [
+            "Können wir nächste Woche noch einmal darüber sprechen?"
+          ]
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "Şef",
+    "userRole": "Çalışan",
+    "introTr": "Şef bilgisayarından başını kaldırıyor.",
+    "turns": [
+      {
+        "de": "Kommen Sie rein. Worum geht es?",
+        "tr": "Buyurun. Konu nedir?",
+        "ideas": [
+          "Ich würde gern etwas ansprechen. Mir ist aufgefallen, dass ich regelmäßig Überstunden mache."
+        ]
+      },
+      {
+        "de": "Im Moment haben wir eben viel zu tun. Ist das wirklich so schlimm?",
+        "tr": "Şu an işimiz çok işte. Gerçekten o kadar kötü mü?",
+        "ideas": [
+          "Auf Dauer schaffe ich das gesundheitlich nicht."
+        ]
+      },
+      {
+        "de": "Ich verstehe. Was schlagen Sie vor?",
+        "tr": "Anlıyorum. Ne öneriyorsunuz?",
+        "ideas": [
+          "Könnten wir die Aufgaben im Team anders verteilen?"
+        ]
+      },
+      {
+        "de": "Das muss ich erst mit den anderen besprechen. Sind Sie damit einverstanden?",
+        "tr": "Bunu önce diğerleriyle konuşmalıyım. Uygun mu?",
+        "ideas": [
+          "Ja, natürlich. Wann könnten wir darüber noch einmal sprechen?"
+        ]
+      },
+      {
+        "de": "Ihre Kollegen beschweren sich nicht. Woran liegt das?",
+        "tr": "İş arkadaşlarınız şikâyet etmiyor. Bunun nedeni ne?",
+        "ideas": [
+          "Das weiß ich nicht. Ich kann nur für mich sprechen."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Könnten Sie diese Woche trotzdem noch einmal länger bleiben?",
+        "tr": "Yine de bu hafta bir kez daha geç kalabilir misiniz?",
+        "ideas": [
+          "Diese Woche ja, aber danach brauchen wir eine Lösung."
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "Maaş artışı iste: gerekçe, örnek, istek.",
+    "Bir iş arkadaşının davranışı seni rahatsız ediyor. Konuşmayı canlandır."
+  ]
+}

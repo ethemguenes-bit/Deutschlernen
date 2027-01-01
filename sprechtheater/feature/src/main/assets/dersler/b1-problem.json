@@ -1,0 +1,337 @@
+{
+  "id": "b1-problem",
+  "topic": "İş yerinde sorun bildirme",
+  "level": "B1",
+  "titleDe": "Ein Problem melden",
+  "titleTr": "İş yerinde sorun bildirme",
+  "scenarioTr": "Makinede bir arıza fark ettin ve vardiya amirine bildiriyorsun.",
+  "sentences": [
+    {
+      "de": "Ich muss Ihnen ein Problem melden.",
+      "tr": "Size bir sorun bildirmem gerekiyor.",
+      "words": [
+        {
+          "de": "melden",
+          "tr": "bildirmek"
+        },
+        {
+          "de": "das Problem",
+          "tr": "sorun"
+        }
+      ],
+      "pattern": {
+        "de": "Ich muss Ihnen … melden.",
+        "tr": "Size … bildirmem gerekiyor"
+      },
+      "alternatives": [
+        "Ich möchte ein Problem melden.",
+        "Ich muss ein Problem melden.",
+        "Es gibt ein Problem, das ich Ihnen melden muss."
+      ],
+      "situation": "Amirine git ve bir sorun bildireceğini söyle.",
+      "stress": [
+        "Problem"
+      ],
+      "transforms": [
+        {
+          "askTr": "„sorun“ yerine „kaza“ (der Unfall) kullan.",
+          "de": "Ich muss Ihnen einen Unfall melden.",
+          "accept": [
+            "Ich muss einen Unfall melden.",
+            "Ich möchte einen Unfall melden."
+          ]
+        },
+        {
+          "askTr": "„sorun“ yerine „hasar“ (der Schaden) kullan.",
+          "de": "Ich muss Ihnen einen Schaden melden.",
+          "accept": [
+            "Ich muss einen Schaden melden.",
+            "Ich möchte einen Schaden melden."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Die Maschine in Halle zwei funktioniert nicht mehr.",
+      "tr": "İkinci holdeki makine artık çalışmıyor.",
+      "words": [
+        {
+          "de": "die Halle",
+          "tr": "hol, üretim salonu"
+        },
+        {
+          "de": "funktionieren",
+          "tr": "çalışmak (cihaz)"
+        }
+      ],
+      "pattern": {
+        "de": "… funktioniert nicht mehr.",
+        "tr": "… artık çalışmıyor"
+      },
+      "alternatives": [
+        "Die Maschine in Halle zwei geht nicht mehr.",
+        "Die Maschine in Halle zwei ist kaputt.",
+        "In Halle zwei funktioniert die Maschine nicht mehr."
+      ],
+      "situation": "Neyin, nerede bozulduğunu söyle.",
+      "stress": [
+        "Halle zwei",
+        "nicht mehr"
+      ],
+      "tip": "Cihazlar için „arbeiten“ değil „funktionieren“ denir.",
+      "transforms": [
+        {
+          "askTr": "„makine“ yerine „yazıcı“ (der Drucker) ve „ofiste“ (im Büro) kullan.",
+          "de": "Der Drucker im Büro funktioniert nicht mehr.",
+          "accept": [
+            "Der Drucker im Büro geht nicht mehr.",
+            "Der Drucker im Büro ist kaputt."
+          ]
+        },
+        {
+          "askTr": "Çoğul yap: bilgisayarlar (die Computer).",
+          "de": "Die Computer in Halle zwei funktionieren nicht mehr.",
+          "accept": [
+            "Die Computer in Halle zwei gehen nicht mehr."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Seit heute Morgen macht sie ein lautes Geräusch.",
+      "tr": "Bu sabahtan beri yüksek bir ses çıkarıyor.",
+      "words": [
+        {
+          "de": "das Geräusch",
+          "tr": "ses, gürültü"
+        },
+        {
+          "de": "laut",
+          "tr": "yüksek sesli"
+        },
+        {
+          "de": "seit heute Morgen",
+          "tr": "bu sabahtan beri"
+        }
+      ],
+      "pattern": {
+        "de": "Seit … macht … ein Geräusch.",
+        "tr": "…'den beri ses çıkarıyor"
+      },
+      "alternatives": [
+        "Sie macht seit heute Morgen ein lautes Geräusch.",
+        "Sie ist seit heute Morgen sehr laut."
+      ],
+      "situation": "Belirtiyi ve ne zaman başladığını anlat.",
+      "stress": [
+        "heute Morgen",
+        "lautes"
+      ],
+      "transforms": [
+        {
+          "askTr": "Zamanı değiştir: dünden beri.",
+          "de": "Seit gestern macht sie ein lautes Geräusch.",
+          "accept": [
+            "Sie macht seit gestern ein lautes Geräusch."
+          ]
+        },
+        {
+          "askTr": "„laut“ yerine „seltsam“ (tuhaf) kullan.",
+          "de": "Seit heute Morgen macht sie ein seltsames Geräusch.",
+          "accept": [
+            "Sie macht seit heute Morgen ein seltsames Geräusch."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ich habe sie sofort ausgeschaltet, damit nichts passiert.",
+      "tr": "Bir şey olmasın diye onu hemen kapattım.",
+      "words": [
+        {
+          "de": "ausschalten – ausgeschaltet",
+          "tr": "kapatmak"
+        },
+        {
+          "de": "sofort",
+          "tr": "hemen"
+        },
+        {
+          "de": "passieren",
+          "tr": "olmak (olay)"
+        }
+      ],
+      "pattern": {
+        "de": "…, damit … + fiil sonda",
+        "tr": "… sın diye"
+      },
+      "alternatives": [
+        "Damit nichts passiert, habe ich sie sofort ausgeschaltet.",
+        "Ich habe sie gleich ausgeschaltet, damit nichts passiert."
+      ],
+      "situation": "Ne yaptığını ve amacını söyle.",
+      "stress": [
+        "sofort",
+        "nichts"
+      ],
+      "transforms": [
+        {
+          "askTr": "„ausschalten“ yerine „absperren“ (abgesperrt, kapatıp çevirmek) kullan: „den Bereich“.",
+          "de": "Ich habe den Bereich sofort abgesperrt, damit nichts passiert.",
+          "accept": [
+            "Damit nichts passiert, habe ich den Bereich sofort abgesperrt."
+          ]
+        },
+        {
+          "askTr": "Amacı değiştir: kimse yaralanmasın (sich niemand verletzt).",
+          "de": "Ich habe sie sofort ausgeschaltet, damit sich niemand verletzt.",
+          "accept": [
+            "Damit sich niemand verletzt, habe ich sie sofort ausgeschaltet."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Könnten Sie bitte einen Techniker rufen?",
+      "tr": "Lütfen bir teknisyen çağırabilir misiniz?",
+      "words": [
+        {
+          "de": "der Techniker",
+          "tr": "teknisyen"
+        },
+        {
+          "de": "rufen",
+          "tr": "çağırmak"
+        }
+      ],
+      "pattern": {
+        "de": "Könnten Sie bitte … rufen?",
+        "tr": "… çağırabilir misiniz?"
+      },
+      "alternatives": [
+        "Können Sie bitte einen Techniker rufen?",
+        "Könnten Sie bitte den Techniker anrufen?",
+        "Wir brauchen einen Techniker."
+      ],
+      "situation": "Teknisyen çağırmasını rica et.",
+      "stress": [
+        "Techniker"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Techniker“ yerine „Elektriker“ kullan.",
+          "de": "Könnten Sie bitte einen Elektriker rufen?",
+          "accept": [
+            "Können Sie bitte einen Elektriker rufen?"
+          ]
+        },
+        {
+          "askTr": "Senin çağırman gerekip gerekmediğini sor (Soll ich …).",
+          "de": "Soll ich einen Techniker rufen?",
+          "accept": [
+            "Soll ich den Techniker rufen?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Was soll ich in der Zwischenzeit machen?",
+      "tr": "Bu arada ben ne yapayım?",
+      "words": [
+        {
+          "de": "die Zwischenzeit",
+          "tr": "bu arada geçen süre"
+        },
+        {
+          "de": "sollen",
+          "tr": "(benden beklenen) …malı"
+        }
+      ],
+      "pattern": {
+        "de": "Was soll ich … machen?",
+        "tr": "… ne yapayım?"
+      },
+      "alternatives": [
+        "Was soll ich so lange machen?",
+        "Was soll ich inzwischen machen?",
+        "Und was mache ich in der Zwischenzeit?"
+      ],
+      "situation": "Makine dururken ne yapman gerektiğini sor.",
+      "stress": [
+        "Zwischenzeit"
+      ],
+      "transforms": [
+        {
+          "askTr": "„ich“ yerine „wir“ kullan.",
+          "de": "Was sollen wir in der Zwischenzeit machen?",
+          "accept": [
+            "Was sollen wir so lange machen?"
+          ]
+        },
+        {
+          "askTr": "Hol birde çalışıp çalışmayacağını sor.",
+          "de": "Soll ich in der Zwischenzeit in Halle eins arbeiten?",
+          "accept": [
+            "Soll ich so lange in Halle eins arbeiten?"
+          ]
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "Vardiya amiri",
+    "userRole": "Çalışan",
+    "introTr": "Amirin masasına gidiyorsun.",
+    "turns": [
+      {
+        "de": "Ja, was gibt's?",
+        "tr": "Evet, ne oldu?",
+        "ideas": [
+          "Ich muss Ihnen ein Problem melden."
+        ]
+      },
+      {
+        "de": "Welche Maschine ist es denn?",
+        "tr": "Hangi makine?",
+        "ideas": [
+          "Die Maschine in Halle zwei funktioniert nicht mehr."
+        ]
+      },
+      {
+        "de": "Seit wann ist das so?",
+        "tr": "Ne zamandan beri böyle?",
+        "ideas": [
+          "Seit heute Morgen macht sie ein lautes Geräusch."
+        ]
+      },
+      {
+        "de": "Haben Sie schon etwas unternommen?",
+        "tr": "Bir şey yaptınız mı?",
+        "ideas": [
+          "Ja, ich habe sie sofort ausgeschaltet, damit nichts passiert."
+        ]
+      },
+      {
+        "de": "Ist jemand verletzt?",
+        "tr": "Yaralanan var mı?",
+        "ideas": [
+          "Nein, zum Glück ist niemand verletzt."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Der Techniker kommt erst um drei. Schaffen wir die Lieferung trotzdem?",
+        "tr": "Teknisyen ancak üçte geliyor. Teslimatı yine de yetiştirir miyiz?",
+        "ideas": [
+          "Ja, wenn wir in Halle eins arbeiten.",
+          "Nein, ich glaube nicht."
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "Geçen hafta iş yerinde yaşadığın bir sorunu baştan sona anlat.",
+    "Bir iş kazasını bildir: ne, nerede, ne zaman, kim."
+  ]
+}

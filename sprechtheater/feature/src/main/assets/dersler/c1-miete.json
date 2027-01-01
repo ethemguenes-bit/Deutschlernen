@@ -1,0 +1,316 @@
+{
+  "id": "c1-miete",
+  "topic": "Ev sahibiyle görüşme",
+  "level": "C1",
+  "titleDe": "Verhandlung über die Miete",
+  "titleTr": "Kira pazarlığı",
+  "scenarioTr": "Ev sahibi kirayı yükseltmek istiyor. Evde giderilmemiş kusurlar var; pazarlık ediyorsun.",
+  "sentences": [
+    {
+      "de": "Die angekündigte Mieterhöhung halte ich für unverhältnismäßig.",
+      "tr": "Bildirilen kira artışını orantısız buluyorum.",
+      "words": [
+        {
+          "de": "ankündigen",
+          "tr": "önceden bildirmek"
+        },
+        {
+          "de": "die Mieterhöhung",
+          "tr": "kira artışı"
+        },
+        {
+          "de": "unverhältnismäßig",
+          "tr": "orantısız"
+        }
+      ],
+      "pattern": {
+        "de": "etwas für … halten",
+        "tr": "bir şeyi … bulmak, … saymak"
+      },
+      "alternatives": [
+        "Ich halte die angekündigte Mieterhöhung für unverhältnismäßig.",
+        "Ich finde die angekündigte Mieterhöhung unverhältnismäßig."
+      ],
+      "situation": "Zam hakkındaki görüşünü resmî dille söyle.",
+      "stress": [
+        "unverhältnismäßig"
+      ],
+      "transforms": [
+        {
+          "askTr": "„unverhältnismäßig“ yerine „nicht gerechtfertigt“ kullan.",
+          "de": "Die angekündigte Mieterhöhung halte ich für nicht gerechtfertigt.",
+          "accept": [
+            "Ich halte die angekündigte Mieterhöhung für nicht gerechtfertigt."
+          ]
+        },
+        {
+          "askTr": "„Mieterhöhung“ yerine „Ihr Vorschlag“ (sinnvoll) kullan.",
+          "de": "Ihren Vorschlag halte ich für sinnvoll.",
+          "accept": [
+            "Ich halte Ihren Vorschlag für sinnvoll."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Der Schimmel im Bad ist nach wie vor nicht beseitigt worden.",
+      "tr": "Banyodaki küf hâlâ giderilmedi.",
+      "words": [
+        {
+          "de": "der Schimmel",
+          "tr": "küf"
+        },
+        {
+          "de": "nach wie vor",
+          "tr": "hâlâ, eskisi gibi"
+        },
+        {
+          "de": "beseitigen",
+          "tr": "gidermek"
+        }
+      ],
+      "pattern": {
+        "de": "… ist nicht … worden",
+        "tr": "… yapılmadı (edilgen)"
+      },
+      "alternatives": [
+        "Der Schimmel im Bad wurde nach wie vor nicht beseitigt.",
+        "Nach wie vor ist der Schimmel im Bad nicht beseitigt worden."
+      ],
+      "situation": "Karşı argüman getir: giderilmeyen bir kusur.",
+      "stress": [
+        "nach wie vor"
+      ],
+      "transforms": [
+        {
+          "askTr": "„küf“ yerine „penceredeki hasar“ (der Schaden am Fenster) kullan.",
+          "de": "Der Schaden am Fenster ist nach wie vor nicht beseitigt worden.",
+          "accept": [
+            "Der Schaden am Fenster wurde nach wie vor nicht beseitigt."
+          ]
+        },
+        {
+          "askTr": "Kalorifer için söyle: tamir edilmedi (reparieren).",
+          "de": "Die Heizung ist nach wie vor nicht repariert worden.",
+          "accept": [
+            "Die Heizung wurde nach wie vor nicht repariert."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Unter diesen Umständen erwarte ich ein Entgegenkommen Ihrerseits.",
+      "tr": "Bu koşullarda sizden bir kolaylık bekliyorum.",
+      "words": [
+        {
+          "de": "die Umstände",
+          "tr": "koşullar"
+        },
+        {
+          "de": "das Entgegenkommen",
+          "tr": "anlayış, kolaylık"
+        },
+        {
+          "de": "Ihrerseits",
+          "tr": "sizin tarafınızdan"
+        }
+      ],
+      "pattern": {
+        "de": "Unter diesen Umständen …",
+        "tr": "Bu koşullarda …"
+      },
+      "alternatives": [
+        "Ich erwarte unter diesen Umständen ein Entgegenkommen Ihrerseits.",
+        "Unter diesen Umständen erwarte ich ein Entgegenkommen von Ihnen."
+      ],
+      "situation": "Beklentini kararlı ama saygılı söyle.",
+      "stress": [
+        "Entgegenkommen"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Entgegenkommen“ yerine „Lösung“ (die) kullan.",
+          "de": "Unter diesen Umständen erwarte ich eine Lösung Ihrerseits.",
+          "accept": [
+            "Unter diesen Umständen erwarte ich eine Lösung von Ihnen."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ich wäre bereit, einer moderaten Anpassung zuzustimmen.",
+      "tr": "Makul bir ayarlamayı kabul etmeye hazırım.",
+      "words": [
+        {
+          "de": "bereit sein",
+          "tr": "hazır olmak"
+        },
+        {
+          "de": "moderat",
+          "tr": "ılımlı, makul"
+        },
+        {
+          "de": "die Anpassung",
+          "tr": "uyarlama"
+        },
+        {
+          "de": "zustimmen + Dativ",
+          "tr": "kabul etmek"
+        }
+      ],
+      "pattern": {
+        "de": "Ich wäre bereit, … zu …",
+        "tr": "… meye hazırım"
+      },
+      "alternatives": [
+        "Einer moderaten Anpassung würde ich zustimmen.",
+        "Ich bin bereit, einer moderaten Anpassung zuzustimmen."
+      ],
+      "situation": "Uzlaşma işareti ver.",
+      "stress": [
+        "moderaten"
+      ],
+      "tip": "„zustimmen“ Dativ ister: „einer Anpassung“.",
+      "transforms": [
+        {
+          "askTr": "„Anpassung“ yerine „Kompromiss“ (der) kullan.",
+          "de": "Ich wäre bereit, einem Kompromiss zuzustimmen.",
+          "accept": [
+            "Ich bin bereit, einem Kompromiss zuzustimmen."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Vorausgesetzt, die Mängel werden bis Ende des Monats behoben.",
+      "tr": "Kusurların ay sonuna kadar giderilmesi şartıyla.",
+      "words": [
+        {
+          "de": "vorausgesetzt",
+          "tr": "… şartıyla"
+        },
+        {
+          "de": "der Mangel, die Mängel",
+          "tr": "kusur"
+        },
+        {
+          "de": "beheben – behoben",
+          "tr": "gidermek"
+        }
+      ],
+      "pattern": {
+        "de": "Vorausgesetzt, …",
+        "tr": "… olması şartıyla"
+      },
+      "alternatives": [
+        "Vorausgesetzt, dass die Mängel bis Ende des Monats behoben werden.",
+        "Aber nur, wenn die Mängel bis Ende des Monats behoben werden."
+      ],
+      "situation": "Şartını koy.",
+      "stress": [
+        "vorausgesetzt",
+        "Ende des Monats"
+      ],
+      "transforms": [
+        {
+          "askTr": "Süreyi değiştir: iki hafta içinde (innerhalb von zwei Wochen).",
+          "de": "Vorausgesetzt, die Mängel werden innerhalb von zwei Wochen behoben.",
+          "accept": [
+            "Vorausgesetzt, dass die Mängel innerhalb von zwei Wochen behoben werden."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Lassen Sie uns das Ergebnis bitte schriftlich festhalten.",
+      "tr": "Sonucu lütfen yazılı hâle getirelim.",
+      "words": [
+        {
+          "de": "das Ergebnis",
+          "tr": "sonuç"
+        },
+        {
+          "de": "schriftlich festhalten",
+          "tr": "yazıya dökmek"
+        }
+      ],
+      "pattern": {
+        "de": "Lassen Sie uns …",
+        "tr": "… elim / alım"
+      },
+      "alternatives": [
+        "Lassen Sie uns das bitte schriftlich festhalten.",
+        "Wir sollten das Ergebnis schriftlich festhalten.",
+        "Halten wir das Ergebnis bitte schriftlich fest."
+      ],
+      "situation": "Görüşmeyi güvenceye al.",
+      "stress": [
+        "schriftlich"
+      ],
+      "transforms": [
+        {
+          "askTr": "Yeni bir randevu kararlaştırmayı öner (einen neuen Termin vereinbaren).",
+          "de": "Lassen Sie uns einen neuen Termin vereinbaren.",
+          "accept": [
+            "Lassen Sie uns bitte einen neuen Termin vereinbaren."
+          ]
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "Ev sahibi",
+    "userRole": "Kiracı",
+    "introTr": "Ev sahibiyle mutfakta oturuyorsunuz.",
+    "turns": [
+      {
+        "de": "Sie haben mein Schreiben bekommen. Sind Sie mit der neuen Miete einverstanden?",
+        "tr": "Yazımı aldınız. Yeni kirayı kabul ediyor musunuz?",
+        "ideas": [
+          "Nein, die angekündigte Mieterhöhung halte ich für unverhältnismäßig."
+        ]
+      },
+      {
+        "de": "Alles wird teurer, auch für mich. Was genau stört Sie daran?",
+        "tr": "Her şey pahalanıyor, benim için de. Sizi tam olarak ne rahatsız ediyor?",
+        "ideas": [
+          "Der Schimmel im Bad ist nach wie vor nicht beseitigt worden."
+        ]
+      },
+      {
+        "de": "Haben Sie denn regelmäßig gelüftet?",
+        "tr": "Peki düzenli havalandırdınız mı?",
+        "ideas": [
+          "Ja, selbstverständlich, mehrmals am Tag. Die Ursache ist die undichte Wand."
+        ]
+      },
+      {
+        "de": "Was wäre denn Ihr Vorschlag?",
+        "tr": "Öneriniz ne olurdu?",
+        "ideas": [
+          "Ich wäre bereit, einer moderaten Anpassung zuzustimmen, vorausgesetzt, die Mängel werden behoben."
+        ]
+      },
+      {
+        "de": "Ich könnte die Wohnung auch teurer vermieten. Ist Ihnen das bewusst?",
+        "tr": "Daireyi daha pahalıya da kiralayabilirim. Bunun farkında mısınız?",
+        "ideas": [
+          "Das mag sein, aber ich bin seit Jahren ein zuverlässiger Mieter."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Könnten Sie die Renovierung auch selbst übernehmen?",
+        "tr": "Tadilatı siz de üstlenebilir misiniz?",
+        "ideas": [
+          "Nur, wenn die Kosten mit der Miete verrechnet werden."
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "Ev sahibini ikna et: üç gerekçe, bir uzlaşma önerisi.",
+    "Komşunla gürültü sorununu diplomatik bir dille çöz."
+  ]
+}

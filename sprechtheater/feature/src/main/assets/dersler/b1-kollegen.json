@@ -1,0 +1,329 @@
+{
+  "id": "b1-kollegen",
+  "topic": "İş arkadaşlarıyla konuşma",
+  "level": "B1",
+  "titleDe": "Mit Kollegen sprechen",
+  "titleTr": "İş arkadaşlarıyla konuşma",
+  "scenarioTr": "Molada ve vardiya değişiminde iş arkadaşlarınla konuşuyorsun.",
+  "sentences": [
+    {
+      "de": "Kannst du mir kurz helfen? Ich komme hier nicht weiter.",
+      "tr": "Bana biraz yardım eder misin? Burada takıldım.",
+      "words": [
+        {
+          "de": "helfen + Dativ",
+          "tr": "yardım etmek"
+        },
+        {
+          "de": "nicht weiterkommen",
+          "tr": "takılıp kalmak"
+        },
+        {
+          "de": "kurz",
+          "tr": "kısaca"
+        }
+      ],
+      "pattern": {
+        "de": "Ich komme nicht weiter.",
+        "tr": "Takıldım, ilerleyemiyorum."
+      },
+      "alternatives": [
+        "Könntest du mir kurz helfen? Ich komme hier nicht weiter.",
+        "Hilfst du mir kurz? Ich komme hier nicht weiter."
+      ],
+      "situation": "Takıldın. İş arkadaşından yardım iste.",
+      "stress": [
+        "helfen",
+        "nicht weiter"
+      ],
+      "transforms": [
+        {
+          "askTr": "Resmî söyle (Sie).",
+          "de": "Können Sie mir kurz helfen? Ich komme hier nicht weiter.",
+          "accept": [
+            "Könnten Sie mir kurz helfen? Ich komme hier nicht weiter."
+          ]
+        },
+        {
+          "askTr": "„mir“ yerine „uns“ kullan.",
+          "de": "Kannst du uns kurz helfen? Wir kommen hier nicht weiter.",
+          "accept": [
+            "Könntest du uns kurz helfen? Wir kommen hier nicht weiter."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Könntest du am Samstag meine Schicht übernehmen?",
+      "tr": "Cumartesi vardiyamı devralabilir misin?",
+      "words": [
+        {
+          "de": "die Schicht",
+          "tr": "vardiya"
+        },
+        {
+          "de": "übernehmen",
+          "tr": "devralmak, üstlenmek"
+        }
+      ],
+      "pattern": {
+        "de": "Könntest du … übernehmen?",
+        "tr": "… devralabilir misin?"
+      },
+      "alternatives": [
+        "Kannst du am Samstag meine Schicht übernehmen?",
+        "Würdest du am Samstag meine Schicht übernehmen?"
+      ],
+      "situation": "Cumartesi vardiyasını devretmek istiyorsun. Rica et.",
+      "stress": [
+        "Schicht",
+        "Samstag"
+      ],
+      "transforms": [
+        {
+          "askTr": "Zamanı değiştir: yarın sabah (morgen früh).",
+          "de": "Könntest du morgen früh meine Schicht übernehmen?",
+          "accept": [
+            "Kannst du morgen früh meine Schicht übernehmen?"
+          ]
+        },
+        {
+          "askTr": "Değiş tokuş öner: tauschen.",
+          "de": "Könntest du am Samstag mit mir die Schicht tauschen?",
+          "accept": [
+            "Könntest du mit mir am Samstag die Schicht tauschen?",
+            "Können wir am Samstag die Schicht tauschen?",
+            "Kannst du am Samstag mit mir die Schicht tauschen?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ich muss meinen Sohn vom Flughafen abholen.",
+      "tr": "Oğlumu havaalanından almam gerekiyor.",
+      "words": [
+        {
+          "de": "abholen",
+          "tr": "(gidip) almak"
+        },
+        {
+          "de": "der Flughafen",
+          "tr": "havaalanı"
+        }
+      ],
+      "pattern": {
+        "de": "Ich muss … abholen.",
+        "tr": "…'i almam gerekiyor"
+      },
+      "alternatives": [
+        "Ich muss nämlich meinen Sohn vom Flughafen abholen.",
+        "Da muss ich meinen Sohn vom Flughafen abholen."
+      ],
+      "situation": "Nedenini açıkla.",
+      "stress": [
+        "Flughafen"
+      ],
+      "transforms": [
+        {
+          "askTr": "„oğlum“ yerine „kızım“ kullan.",
+          "de": "Ich muss meine Tochter vom Flughafen abholen."
+        },
+        {
+          "askTr": "„weil“ ile başla.",
+          "de": "Weil ich meinen Sohn vom Flughafen abholen muss."
+        }
+      ]
+    },
+    {
+      "de": "Dafür übernehme ich gern deine nächste Spätschicht.",
+      "tr": "Karşılığında bir sonraki akşam vardiyanı seve seve alırım.",
+      "words": [
+        {
+          "de": "dafür",
+          "tr": "buna karşılık"
+        },
+        {
+          "de": "die Spätschicht",
+          "tr": "akşam vardiyası"
+        },
+        {
+          "de": "die Frühschicht",
+          "tr": "sabah vardiyası"
+        }
+      ],
+      "pattern": {
+        "de": "Dafür … ich gern …",
+        "tr": "Karşılığında seve seve …"
+      },
+      "alternatives": [
+        "Dafür mache ich gern deine nächste Spätschicht.",
+        "Ich übernehme dafür gern deine nächste Spätschicht."
+      ],
+      "situation": "Karşılığında bir teklif yap.",
+      "stress": [
+        "dafür",
+        "Spätschicht"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Spätschicht“ yerine „Frühschicht“ kullan.",
+          "de": "Dafür übernehme ich gern deine nächste Frühschicht.",
+          "accept": [
+            "Dafür mache ich gern deine nächste Frühschicht."
+          ]
+        },
+        {
+          "askTr": "Kahve ısmarlamayı teklif et (dir einen Kaffee ausgeben).",
+          "de": "Dafür gebe ich dir gern einen Kaffee aus.",
+          "accept": [
+            "Dafür gebe ich dir einen Kaffee aus."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Hast du schon gehört, dass wir einen neuen Chef bekommen?",
+      "tr": "Yeni bir şefimiz olacağını duydun mu?",
+      "words": [
+        {
+          "de": "hören",
+          "tr": "duymak"
+        },
+        {
+          "de": "der Chef",
+          "tr": "şef, patron"
+        },
+        {
+          "de": "bekommen",
+          "tr": "almak, edinmek"
+        }
+      ],
+      "pattern": {
+        "de": "Hast du schon gehört, dass …?",
+        "tr": "… duydun mu?"
+      },
+      "alternatives": [
+        "Hast du gehört, dass wir einen neuen Chef bekommen?",
+        "Weißt du schon, dass wir einen neuen Chef bekommen?"
+      ],
+      "situation": "Molada bir haber ver: yeni şef geliyor.",
+      "stress": [
+        "neuen Chef"
+      ],
+      "transforms": [
+        {
+          "askTr": "„şef“ yerine „iş arkadaşı, kadın“ (Kollegin) kullan.",
+          "de": "Hast du schon gehört, dass wir eine neue Kollegin bekommen?",
+          "accept": [
+            "Weißt du schon, dass wir eine neue Kollegin bekommen?"
+          ]
+        },
+        {
+          "askTr": "Herr Wolf'un ayrıldığını sor (geht).",
+          "de": "Hast du schon gehört, dass Herr Wolf geht?",
+          "accept": [
+            "Hast du gehört, dass Herr Wolf geht?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Sag mir einfach bis Donnerstag Bescheid.",
+      "tr": "Perşembeye kadar haber ver yeter.",
+      "words": [
+        {
+          "de": "Bescheid sagen",
+          "tr": "haber vermek"
+        },
+        {
+          "de": "bis",
+          "tr": "…'e kadar"
+        }
+      ],
+      "pattern": {
+        "de": "Sag mir Bescheid.",
+        "tr": "Bana haber ver."
+      },
+      "alternatives": [
+        "Sag mir bitte bis Donnerstag Bescheid.",
+        "Gib mir einfach bis Donnerstag Bescheid."
+      ],
+      "situation": "Ne zamana kadar cevap beklediğini söyle.",
+      "stress": [
+        "Donnerstag"
+      ],
+      "transforms": [
+        {
+          "askTr": "Resmî söyle (Sie).",
+          "de": "Sagen Sie mir einfach bis Donnerstag Bescheid.",
+          "accept": [
+            "Sagen Sie mir bitte bis Donnerstag Bescheid."
+          ]
+        },
+        {
+          "askTr": "„ich“ten söz et: ben sana haber veririm.",
+          "de": "Ich sage dir bis Donnerstag Bescheid.",
+          "accept": [
+            "Ich gebe dir bis Donnerstag Bescheid."
+          ]
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "İş arkadaşı Jan",
+    "userRole": "Sen",
+    "introTr": "Mola odasında kahve alıyorsunuz.",
+    "turns": [
+      {
+        "de": "Hey, du siehst gestresst aus. Was ist los?",
+        "tr": "Hey, stresli görünüyorsun. Ne oldu?",
+        "ideas": [
+          "Könntest du am Samstag meine Schicht übernehmen?"
+        ]
+      },
+      {
+        "de": "Am Samstag, hm. Warum kannst du denn nicht?",
+        "tr": "Cumartesi, hm. neden yapamıyorsun?",
+        "ideas": [
+          "Ich muss meinen Sohn vom Flughafen abholen."
+        ]
+      },
+      {
+        "de": "Verstehe. Und was bekomme ich dafür?",
+        "tr": "Anladım. Karşılığında bana ne var?",
+        "ideas": [
+          "Dafür übernehme ich gern deine nächste Spätschicht."
+        ]
+      },
+      {
+        "de": "Klingt fair. Bis wann musst du es wissen?",
+        "tr": "Adil görünüyor. Ne zamana kadar bilmen lazım?",
+        "ideas": [
+          "Sag mir einfach bis Donnerstag Bescheid."
+        ]
+      },
+      {
+        "de": "Hast du das schon mit der Chefin besprochen?",
+        "tr": "Bunu şefle konuştun mu?",
+        "ideas": [
+          "Nein, noch nicht. Ich wollte zuerst dich fragen."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Kommst du eigentlich am Freitag mit zum Essen?",
+        "tr": "Bu arada cuma yemeğe geliyor musun?",
+        "ideas": [
+          "Ja, gern! Wo treffen wir uns?",
+          "Leider kann ich nicht."
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "Yeni bir iş arkadaşına bir iş gününün nasıl geçtiğini anlat.",
+    "İş arkadaşınla bir yanlış anlaşılma oldu. Konuyu aç ve çöz."
+  ]
+}

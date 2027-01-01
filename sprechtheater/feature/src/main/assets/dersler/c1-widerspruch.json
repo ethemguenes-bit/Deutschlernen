@@ -1,0 +1,326 @@
+{
+  "id": "c1-widerspruch",
+  "topic": "Resmî kurumlarda işlem yapma",
+  "level": "C1",
+  "titleDe": "Einen Bescheid anfechten",
+  "titleTr": "Karara itiraz etme",
+  "scenarioTr": "Başvurun reddedildi. Kurumda itirazını sözlü olarak gerekçelendiriyorsun.",
+  "sentences": [
+    {
+      "de": "Ich möchte gegen diesen Bescheid Widerspruch einlegen.",
+      "tr": "Bu karara itiraz etmek istiyorum.",
+      "words": [
+        {
+          "de": "der Bescheid",
+          "tr": "resmî karar yazısı"
+        },
+        {
+          "de": "Widerspruch einlegen",
+          "tr": "itirazda bulunmak"
+        }
+      ],
+      "pattern": {
+        "de": "Widerspruch gegen … einlegen",
+        "tr": "…'e itiraz etmek"
+      },
+      "alternatives": [
+        "Ich lege gegen diesen Bescheid Widerspruch ein.",
+        "Gegen diesen Bescheid möchte ich Widerspruch einlegen.",
+        "Ich möchte Widerspruch gegen diesen Bescheid einlegen."
+      ],
+      "situation": "Elindeki ret yazısını göster, ne yapmak istediğini söyle.",
+      "stress": [
+        "Widerspruch"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Bescheid“ yerine „Kündigung“ (die, fesih) kullan.",
+          "de": "Ich möchte gegen diese Kündigung Widerspruch einlegen.",
+          "accept": [
+            "Ich lege gegen diese Kündigung Widerspruch ein.",
+            "Ich möchte Widerspruch gegen diese Kündigung einlegen."
+          ]
+        },
+        {
+          "askTr": "Geçmiş zamanda söyle: süresi içinde itiraz ettim (fristgerecht).",
+          "de": "Ich habe fristgerecht Widerspruch eingelegt.",
+          "accept": [
+            "Ich habe gegen diesen Bescheid fristgerecht Widerspruch eingelegt."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Die Begründung ist für mich nicht nachvollziehbar.",
+      "tr": "Gerekçe bana göre anlaşılır değil.",
+      "words": [
+        {
+          "de": "die Begründung",
+          "tr": "gerekçe"
+        },
+        {
+          "de": "nachvollziehbar",
+          "tr": "anlaşılır, makul"
+        }
+      ],
+      "pattern": {
+        "de": "… ist (nicht) nachvollziehbar",
+        "tr": "… anlaşılır (değil)"
+      },
+      "alternatives": [
+        "Für mich ist die Begründung nicht nachvollziehbar.",
+        "Ich kann die Begründung nicht nachvollziehen."
+      ],
+      "situation": "Gerekçeyi neden kabul etmediğini nazik ama net söyle.",
+      "stress": [
+        "nicht nachvollziehbar"
+      ],
+      "transforms": [
+        {
+          "askTr": "„nachvollziehen“ fiiliyle yeniden kur.",
+          "de": "Ich kann die Begründung nicht nachvollziehen.",
+          "accept": [
+            "Die Begründung kann ich nicht nachvollziehen."
+          ]
+        },
+        {
+          "askTr": "„Begründung“ yerine „Berechnung“ (hesaplama) kullan.",
+          "de": "Die Berechnung ist für mich nicht nachvollziehbar.",
+          "accept": [
+            "Ich kann die Berechnung nicht nachvollziehen."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Offenbar wurden wichtige Unterlagen nicht berücksichtigt.",
+      "tr": "Görünüşe göre önemli belgeler dikkate alınmamış.",
+      "words": [
+        {
+          "de": "offenbar",
+          "tr": "görünüşe göre"
+        },
+        {
+          "de": "berücksichtigen",
+          "tr": "dikkate almak"
+        }
+      ],
+      "pattern": {
+        "de": "… wurde(n) nicht berücksichtigt",
+        "tr": "… dikkate alınmadı"
+      },
+      "alternatives": [
+        "Wichtige Unterlagen wurden offenbar nicht berücksichtigt.",
+        "Offenbar hat man wichtige Unterlagen nicht berücksichtigt.",
+        "Offensichtlich wurden wichtige Unterlagen nicht berücksichtigt."
+      ],
+      "situation": "Hatanın nerede olduğunu düşündüğünü edilgen çatıyla söyle.",
+      "stress": [
+        "offenbar",
+        "nicht berücksichtigt"
+      ],
+      "tip": "Edilgen çatı kimseyi suçlamadan hatayı gösterir.",
+      "transforms": [
+        {
+          "askTr": "„Unterlagen“ yerine „mein Einkommen“ (gelirim) kullan.",
+          "de": "Offenbar wurde mein Einkommen nicht berücksichtigt.",
+          "accept": [
+            "Mein Einkommen wurde offenbar nicht berücksichtigt."
+          ]
+        },
+        {
+          "askTr": "„berücksichtigt“ yerine „falsch bewertet“ kullan.",
+          "de": "Offenbar wurden wichtige Unterlagen falsch bewertet.",
+          "accept": [
+            "Wichtige Unterlagen wurden offenbar falsch bewertet."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ich bitte Sie, den Sachverhalt erneut zu prüfen.",
+      "tr": "Durumu yeniden incelemenizi rica ediyorum.",
+      "words": [
+        {
+          "de": "der Sachverhalt",
+          "tr": "olay, durum"
+        },
+        {
+          "de": "erneut",
+          "tr": "yeniden"
+        },
+        {
+          "de": "prüfen",
+          "tr": "incelemek"
+        }
+      ],
+      "pattern": {
+        "de": "Ich bitte Sie, … zu …",
+        "tr": "… menizi rica ediyorum"
+      },
+      "alternatives": [
+        "Ich möchte Sie bitten, den Sachverhalt erneut zu prüfen.",
+        "Bitte prüfen Sie den Sachverhalt erneut."
+      ],
+      "situation": "Kurumdan ne beklediğini söyle.",
+      "stress": [
+        "erneut"
+      ],
+      "transforms": [
+        {
+          "askTr": "„prüfen“ yerine „mir die Entscheidung zu erläutern“ (kararı açıklamak) kullan.",
+          "de": "Ich bitte Sie, mir die Entscheidung zu erläutern.",
+          "accept": [
+            "Ich möchte Sie bitten, mir die Entscheidung zu erläutern."
+          ]
+        },
+        {
+          "askTr": "„Sachverhalt“ yerine „Antrag“ kullan.",
+          "de": "Ich bitte Sie, den Antrag erneut zu prüfen.",
+          "accept": [
+            "Ich möchte Sie bitten, den Antrag erneut zu prüfen.",
+            "Ich bitte Sie, meinen Antrag erneut zu prüfen."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Andernfalls sehe ich mich gezwungen, rechtlichen Rat einzuholen.",
+      "tr": "Aksi hâlde hukuki danışmanlık almak zorunda kalacağım.",
+      "words": [
+        {
+          "de": "andernfalls",
+          "tr": "aksi hâlde"
+        },
+        {
+          "de": "sich gezwungen sehen",
+          "tr": "kendini mecbur hissetmek"
+        },
+        {
+          "de": "rechtlicher Rat",
+          "tr": "hukuki danışmanlık"
+        }
+      ],
+      "pattern": {
+        "de": "Ich sehe mich gezwungen, … zu …",
+        "tr": "… mek zorunda kalıyorum"
+      },
+      "alternatives": [
+        "Sonst sehe ich mich gezwungen, rechtlichen Rat einzuholen.",
+        "Andernfalls muss ich rechtlichen Rat einholen."
+      ],
+      "situation": "Sakin bir tonla sonraki adımını belirt.",
+      "stress": [
+        "gezwungen",
+        "rechtlichen Rat"
+      ],
+      "transforms": [
+        {
+          "askTr": "„rechtlichen Rat einholen“ yerine „einen Anwalt einschalten“ (avukat tutmak) kullan.",
+          "de": "Andernfalls sehe ich mich gezwungen, einen Anwalt einzuschalten.",
+          "accept": [
+            "Sonst sehe ich mich gezwungen, einen Anwalt einzuschalten."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Könnten Sie mir den Eingang meines Widerspruchs bestätigen?",
+      "tr": "İtirazımın size ulaştığını onaylar mısınız?",
+      "words": [
+        {
+          "de": "der Eingang",
+          "tr": "(belgenin) ulaşması, girişi"
+        },
+        {
+          "de": "bestätigen",
+          "tr": "onaylamak"
+        }
+      ],
+      "pattern": {
+        "de": "den Eingang … bestätigen",
+        "tr": "…'in alındığını onaylamak"
+      },
+      "alternatives": [
+        "Können Sie mir den Eingang meines Widerspruchs bestätigen?",
+        "Würden Sie mir den Eingang meines Widerspruchs bestätigen?",
+        "Könnten Sie mir bestätigen, dass mein Widerspruch eingegangen ist?"
+      ],
+      "situation": "Dilekçeyi bıraktın. Alındı onayı iste.",
+      "stress": [
+        "Eingang"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Widerspruch“ yerine „Antrag“ kullan.",
+          "de": "Könnten Sie mir den Eingang meines Antrags bestätigen?",
+          "accept": [
+            "Können Sie mir den Eingang meines Antrags bestätigen?"
+          ]
+        },
+        {
+          "askTr": "„Widerspruch“ yerine „Unterlagen“ kullan.",
+          "de": "Könnten Sie mir den Eingang meiner Unterlagen bestätigen?",
+          "accept": [
+            "Können Sie mir den Eingang meiner Unterlagen bestätigen?"
+          ]
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "Dosya sorumlusu",
+    "userRole": "İtiraz eden",
+    "introTr": "Görevli dosyanı ekranda açıyor.",
+    "turns": [
+      {
+        "de": "Sie hatten um ein Gespräch gebeten. Worum geht es genau?",
+        "tr": "Görüşme istemiştiniz. Konu tam olarak nedir?",
+        "ideas": [
+          "Ich möchte gegen diesen Bescheid Widerspruch einlegen."
+        ]
+      },
+      {
+        "de": "Die Entscheidung wurde doch ausführlich begründet. Was ist daran unklar?",
+        "tr": "Karar ayrıntılı gerekçelendirildi. Neresi belirsiz?",
+        "ideas": [
+          "Die Begründung ist für mich nicht nachvollziehbar. Offenbar wurden wichtige Unterlagen nicht berücksichtigt."
+        ]
+      },
+      {
+        "de": "Um welche Unterlagen handelt es sich denn?",
+        "tr": "Hangi belgelerden söz ediyorsunuz?",
+        "ideas": [
+          "Es geht um die Nachweise über mein Einkommen, die ich im Mai eingereicht habe."
+        ]
+      },
+      {
+        "de": "Und was erwarten Sie jetzt konkret von uns?",
+        "tr": "Peki bizden somut olarak ne bekliyorsunuz?",
+        "ideas": [
+          "Ich bitte Sie, den Sachverhalt erneut zu prüfen."
+        ]
+      },
+      {
+        "de": "Die Frist ist meines Erachtens bereits abgelaufen. Wann haben Sie den Bescheid erhalten?",
+        "tr": "Kanımca süre doldu. Kararı ne zaman aldınız?",
+        "ideas": [
+          "Ich habe ihn erst am Zwölften erhalten, also innerhalb der Frist."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Wären Sie mit einer Ratenzahlung einverstanden?",
+        "tr": "Taksitli ödemeyi kabul eder miydiniz?",
+        "ideas": [
+          "Darüber ließe sich reden, sofern der Bescheid korrigiert wird."
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "İtirazını baştan sona üç argümanla savun.",
+    "Karşı tarafı oyna: kararın neden doğru olduğunu savun."
+  ]
+}

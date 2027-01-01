@@ -1,0 +1,296 @@
+{
+  "id": "a1-weg",
+  "topic": "Adres sorma",
+  "level": "A1",
+  "titleDe": "Nach dem Weg fragen",
+  "titleTr": "Adres sorma",
+  "scenarioTr": "Şehirde bir adres arıyorsun ve yoldan geçen birine soruyorsun.",
+  "sentences": [
+    {
+      "de": "Entschuldigung, ich suche die Gartenstraße.",
+      "tr": "Affedersiniz, Gartenstraße'yi arıyorum.",
+      "slots": [
+        "Gartenstraße"
+      ],
+      "words": [
+        {
+          "de": "suchen",
+          "tr": "aramak"
+        },
+        {
+          "de": "die Straße",
+          "tr": "cadde, sokak"
+        }
+      ],
+      "pattern": {
+        "de": "Ich suche …",
+        "tr": "…'i arıyorum"
+      },
+      "alternatives": [
+        "Entschuldigen Sie, ich suche die Gartenstraße.",
+        "Entschuldigung, wo ist die Gartenstraße?"
+      ],
+      "situation": "Yoldan geçen birine hangi sokağı aradığını söyle.",
+      "stress": [
+        "Gartenstraße"
+      ],
+      "transforms": [
+        {
+          "askTr": "Yeri değiştir: istasyon (der Bahnhof).",
+          "de": "Entschuldigung, ich suche den Bahnhof.",
+          "accept": [
+            "Entschuldigen Sie, ich suche den Bahnhof."
+          ]
+        },
+        {
+          "askTr": "Yeri değiştir: bir eczane (die Apotheke).",
+          "de": "Entschuldigung, ich suche eine Apotheke.",
+          "accept": [
+            "Entschuldigen Sie, ich suche eine Apotheke."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ist das weit von hier?",
+      "tr": "Buradan uzak mı?",
+      "words": [
+        {
+          "de": "weit",
+          "tr": "uzak"
+        },
+        {
+          "de": "von hier",
+          "tr": "buradan"
+        },
+        {
+          "de": "in der Nähe",
+          "tr": "yakında"
+        }
+      ],
+      "pattern": {
+        "de": "Ist das …?",
+        "tr": "Bu … mı?"
+      },
+      "alternatives": [
+        "Ist es weit von hier?",
+        "Ist das weit?"
+      ],
+      "situation": "Uzak olup olmadığını sor.",
+      "stress": [
+        "weit"
+      ],
+      "transforms": [
+        {
+          "askTr": "Yakında olup olmadığını sor (in der Nähe).",
+          "de": "Ist das in der Nähe?",
+          "accept": [
+            "Ist es in der Nähe?"
+          ]
+        },
+        {
+          "askTr": "Yürüyerek gidilip gidilemeyeceğini sor (zu Fuß).",
+          "de": "Kann ich zu Fuß gehen?",
+          "accept": [
+            "Kann man zu Fuß gehen?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Muss ich hier links oder rechts gehen?",
+      "tr": "Buradan sola mı sağa mı gitmeliyim?",
+      "words": [
+        {
+          "de": "links",
+          "tr": "sol"
+        },
+        {
+          "de": "rechts",
+          "tr": "sağ"
+        },
+        {
+          "de": "geradeaus",
+          "tr": "düz"
+        },
+        {
+          "de": "müssen",
+          "tr": "zorunda olmak"
+        }
+      ],
+      "pattern": {
+        "de": "Muss ich …?",
+        "tr": "… yapmam gerekiyor mu?"
+      },
+      "alternatives": [
+        "Gehe ich hier links oder rechts?",
+        "Muss ich links oder rechts gehen?"
+      ],
+      "situation": "Yönü sor: sol mu, sağ mı?",
+      "stress": [
+        "links",
+        "rechts"
+      ],
+      "transforms": [
+        {
+          "askTr": "Düz gidip gitmeyeceğini sor (geradeaus).",
+          "de": "Muss ich hier geradeaus gehen?",
+          "accept": [
+            "Gehe ich hier geradeaus?"
+          ]
+        },
+        {
+          "askTr": "Araba ile olduğunu düşün: gehen yerine fahren.",
+          "de": "Muss ich hier links oder rechts fahren?",
+          "accept": [
+            "Fahre ich hier links oder rechts?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Können Sie mir das auf der Karte zeigen?",
+      "tr": "Bunu bana haritada gösterebilir misiniz?",
+      "words": [
+        {
+          "de": "die Karte",
+          "tr": "harita"
+        },
+        {
+          "de": "zeigen",
+          "tr": "göstermek"
+        },
+        {
+          "de": "mir",
+          "tr": "bana"
+        }
+      ],
+      "pattern": {
+        "de": "Können Sie mir …?",
+        "tr": "Bana … yapabilir misiniz?"
+      },
+      "alternatives": [
+        "Können Sie mir das auf dem Handy zeigen?",
+        "Könnten Sie mir das auf der Karte zeigen?"
+      ],
+      "situation": "Haritada göstermesini rica et.",
+      "stress": [
+        "zeigen"
+      ],
+      "transforms": [
+        {
+          "askTr": "„göstermek“ yerine „yazmak“ (aufschreiben) kullan.",
+          "de": "Können Sie mir das aufschreiben?",
+          "accept": [
+            "Könnten Sie mir das aufschreiben?"
+          ]
+        },
+        {
+          "askTr": "„mir“ yerine „uns“ kullan.",
+          "de": "Können Sie uns das auf der Karte zeigen?",
+          "accept": [
+            "Könnten Sie uns das auf der Karte zeigen?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Vielen Dank für Ihre Hilfe!",
+      "tr": "Yardımınız için çok teşekkürler!",
+      "words": [
+        {
+          "de": "die Hilfe",
+          "tr": "yardım"
+        },
+        {
+          "de": "danken",
+          "tr": "teşekkür etmek"
+        }
+      ],
+      "pattern": {
+        "de": "Vielen Dank für …",
+        "tr": "… için teşekkürler"
+      },
+      "alternatives": [
+        "Danke für Ihre Hilfe!",
+        "Vielen Dank, das ist sehr nett!"
+      ],
+      "situation": "Yardımı için teşekkür et.",
+      "stress": [
+        "Vielen Dank"
+      ],
+      "transforms": [
+        {
+          "askTr": "Bilgi için teşekkür et (die Information).",
+          "de": "Vielen Dank für die Information!",
+          "accept": [
+            "Danke für die Information!"
+          ]
+        },
+        {
+          "askTr": "Samimi teşekkür et (deine).",
+          "de": "Vielen Dank für deine Hilfe!",
+          "accept": [
+            "Danke für deine Hilfe!"
+          ]
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "Yoldan geçen kişi",
+    "userRole": "Adres arayan",
+    "introTr": "Elinde telefon, sokakta duruyorsun. Biri sana bakıyor.",
+    "turns": [
+      {
+        "de": "Kann ich Ihnen helfen?",
+        "tr": "Yardımcı olabilir miyim?",
+        "ideas": [
+          "Ja, ich suche die Gartenstraße."
+        ]
+      },
+      {
+        "de": "Welche Hausnummer suchen Sie?",
+        "tr": "Kaç numarayı arıyorsunuz?",
+        "ideas": [
+          "Ich suche die Nummer 12."
+        ]
+      },
+      {
+        "de": "Sind Sie zu Fuß oder mit dem Auto hier?",
+        "tr": "Yaya mısınız, arabayla mı?",
+        "ideas": [
+          "Ich bin zu Fuß."
+        ]
+      },
+      {
+        "de": "Gehen Sie geradeaus und dann links. Haben Sie das verstanden?",
+        "tr": "Düz gidin, sonra sola. Anladınız mı?",
+        "ideas": [
+          "Ja, geradeaus und dann links.",
+          "Können Sie das bitte wiederholen?"
+        ]
+      },
+      {
+        "de": "Die Straße ist heute gesperrt. Kennen Sie den Park?",
+        "tr": "Yol bugün kapalı. Parkı biliyor musunuz?",
+        "ideas": [
+          "Nein, den Park kenne ich nicht."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Ich bin leider auch nicht von hier. Haben Sie ein Handy mit Internet?",
+        "tr": "Maalesef ben de buralı değilim. İnternetli telefonunuz var mı?",
+        "ideas": [
+          "Ja, aber der Akku ist leer."
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "Evinden en yakın markete nasıl gidildiğini anlat.",
+    "Kayboldun. Bir arkadaşını ara ve nerede olduğunu anlat."
+  ]
+}

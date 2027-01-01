@@ -1,0 +1,328 @@
+{
+  "id": "a2-arzt",
+  "topic": "Doktor randevusu",
+  "level": "A2",
+  "titleDe": "Ein Arzttermin",
+  "titleTr": "Doktor randevusu",
+  "scenarioTr": "Muayenehaneyi arıyorsun. Ağrın var ve randevu istiyorsun.",
+  "sentences": [
+    {
+      "de": "Guten Tag, ich möchte einen Termin machen.",
+      "tr": "İyi günler, bir randevu almak istiyorum.",
+      "words": [
+        {
+          "de": "der Termin",
+          "tr": "randevu"
+        },
+        {
+          "de": "einen Termin machen",
+          "tr": "randevu almak"
+        }
+      ],
+      "pattern": {
+        "de": "Ich möchte …",
+        "tr": "… istiyorum"
+      },
+      "alternatives": [
+        "Guten Tag, ich hätte gern einen Termin.",
+        "Guten Tag, ich brauche einen Termin.",
+        "Guten Tag, ich möchte einen Termin vereinbaren."
+      ],
+      "situation": "Muayenehaneyi aradın. Selam ver ve ne istediğini söyle.",
+      "stress": [
+        "Termin"
+      ],
+      "transforms": [
+        {
+          "askTr": "„almak“ yerine „iptal etmek“ (absagen) kullan, bu defa „meinen Termin“.",
+          "de": "Guten Tag, ich möchte meinen Termin absagen.",
+          "accept": [
+            "Ich möchte meinen Termin absagen."
+          ]
+        },
+        {
+          "askTr": "Çocuğun için iste (für mein Kind).",
+          "de": "Ich möchte einen Termin für mein Kind machen.",
+          "accept": [
+            "Ich möchte einen Termin für mein Kind.",
+            "Guten Tag, ich möchte einen Termin für mein Kind machen."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ich habe seit drei Tagen starke Rückenschmerzen.",
+      "tr": "Üç gündür şiddetli sırt ağrım var.",
+      "words": [
+        {
+          "de": "die Rückenschmerzen",
+          "tr": "sırt ağrısı"
+        },
+        {
+          "de": "stark",
+          "tr": "şiddetli"
+        },
+        {
+          "de": "seit drei Tagen",
+          "tr": "üç gündür"
+        }
+      ],
+      "pattern": {
+        "de": "Ich habe seit … Schmerzen.",
+        "tr": "…'den beri ağrım var"
+      },
+      "alternatives": [
+        "Seit drei Tagen habe ich starke Rückenschmerzen.",
+        "Mein Rücken tut seit drei Tagen sehr weh."
+      ],
+      "situation": "Neyin var, ne zamandan beri? Anlat.",
+      "stress": [
+        "drei Tagen",
+        "Rückenschmerzen"
+      ],
+      "transforms": [
+        {
+          "askTr": "Şikâyeti değiştir: baş ağrısı (Kopfschmerzen).",
+          "de": "Ich habe seit drei Tagen starke Kopfschmerzen.",
+          "accept": [
+            "Seit drei Tagen habe ich starke Kopfschmerzen."
+          ]
+        },
+        {
+          "askTr": "Zamanı değiştir: dünden beri (seit gestern).",
+          "de": "Ich habe seit gestern starke Rückenschmerzen.",
+          "accept": [
+            "Seit gestern habe ich starke Rückenschmerzen."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Haben Sie diese Woche noch etwas frei?",
+      "tr": "Bu hafta hâlâ boş yeriniz var mı?",
+      "words": [
+        {
+          "de": "frei haben",
+          "tr": "boş yeri olmak"
+        },
+        {
+          "de": "diese Woche",
+          "tr": "bu hafta"
+        }
+      ],
+      "pattern": {
+        "de": "Haben Sie … etwas frei?",
+        "tr": "… boşluğunuz var mı?"
+      },
+      "alternatives": [
+        "Ist diese Woche noch etwas frei?",
+        "Haben Sie diese Woche noch einen Termin frei?",
+        "Haben Sie diese Woche noch einen Termin?"
+      ],
+      "situation": "Bu hafta boş yer olup olmadığını sor.",
+      "stress": [
+        "diese Woche"
+      ],
+      "transforms": [
+        {
+          "askTr": "Zamanı değiştir: yarın.",
+          "de": "Haben Sie morgen noch etwas frei?",
+          "accept": [
+            "Ist morgen noch etwas frei?",
+            "Haben Sie morgen noch einen Termin frei?"
+          ]
+        },
+        {
+          "askTr": "Zamanı değiştir: gelecek pazartesi (nächsten Montag).",
+          "de": "Haben Sie nächsten Montag noch etwas frei?",
+          "accept": [
+            "Ist nächsten Montag noch etwas frei?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Am Vormittag kann ich leider nicht.",
+      "tr": "Öğleden önce maalesef müsait değilim.",
+      "words": [
+        {
+          "de": "der Vormittag",
+          "tr": "öğleden önce"
+        },
+        {
+          "de": "leider",
+          "tr": "maalesef"
+        }
+      ],
+      "pattern": {
+        "de": "Am … kann ich leider nicht.",
+        "tr": "… maalesef yapamam / gelemem"
+      },
+      "alternatives": [
+        "Vormittags kann ich leider nicht.",
+        "Leider kann ich am Vormittag nicht.",
+        "Am Vormittag habe ich leider keine Zeit."
+      ],
+      "situation": "Önerilen saat öğleden önce; uymadığını kibarca söyle.",
+      "stress": [
+        "Vormittag"
+      ],
+      "transforms": [
+        {
+          "askTr": "Zamanı değiştir: salı günü (am Dienstag).",
+          "de": "Am Dienstag kann ich leider nicht.",
+          "accept": [
+            "Leider kann ich am Dienstag nicht."
+          ]
+        },
+        {
+          "askTr": "Nedenini ekle: çalışmam gerekiyor (weil ich arbeiten muss).",
+          "de": "Am Vormittag kann ich leider nicht, weil ich arbeiten muss."
+        }
+      ]
+    },
+    {
+      "de": "Muss ich etwas mitbringen?",
+      "tr": "Bir şey getirmem gerekiyor mu?",
+      "words": [
+        {
+          "de": "mitbringen",
+          "tr": "yanında getirmek"
+        },
+        {
+          "de": "die Versichertenkarte",
+          "tr": "sağlık sigortası kartı"
+        }
+      ],
+      "pattern": {
+        "de": "Muss ich …?",
+        "tr": "… yapmam gerekiyor mu?"
+      },
+      "alternatives": [
+        "Soll ich etwas mitbringen?",
+        "Was muss ich mitbringen?"
+      ],
+      "situation": "Yanında bir şey getirmen gerekip gerekmediğini sor.",
+      "stress": [
+        "mitbringen"
+      ],
+      "transforms": [
+        {
+          "askTr": "Aç karnına gelmen gerekip gerekmediğini sor (nüchtern kommen).",
+          "de": "Muss ich nüchtern kommen?",
+          "accept": [
+            "Soll ich nüchtern kommen?"
+          ]
+        },
+        {
+          "askTr": "Kartını getirmen gerekip gerekmediğini sor (meine Karte).",
+          "de": "Muss ich meine Karte mitbringen?",
+          "accept": [
+            "Soll ich meine Karte mitbringen?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Gut, dann komme ich am Freitag um zehn Uhr.",
+      "tr": "Tamam, o zaman cuma günü saat onda geliyorum.",
+      "words": [
+        {
+          "de": "dann",
+          "tr": "o zaman"
+        },
+        {
+          "de": "am Freitag",
+          "tr": "cuma günü"
+        },
+        {
+          "de": "um zehn Uhr",
+          "tr": "saat onda"
+        }
+      ],
+      "pattern": {
+        "de": "Dann komme ich am … um …",
+        "tr": "O zaman … günü saat …'de geliyorum"
+      },
+      "alternatives": [
+        "Gut, ich komme am Freitag um zehn.",
+        "Okay, dann bin ich am Freitag um zehn Uhr da.",
+        "Also am Freitag um zehn Uhr."
+      ],
+      "situation": "Randevuyu tekrar ederek onayla: cuma, saat on.",
+      "stress": [
+        "Freitag",
+        "zehn"
+      ],
+      "transforms": [
+        {
+          "askTr": "Günü ve saati değiştir: pazartesi, saat 8.",
+          "de": "Gut, dann komme ich am Montag um acht Uhr.",
+          "accept": [
+            "Gut, ich komme am Montag um acht Uhr."
+          ]
+        },
+        {
+          "askTr": "„ich“ yerine „wir“ kullan.",
+          "de": "Gut, dann kommen wir am Freitag um zehn Uhr."
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "Muayenehane görevlisi",
+    "userRole": "Hasta",
+    "introTr": "Telefon çalıyor, karşıda görevli açıyor.",
+    "turns": [
+      {
+        "de": "Praxis Doktor Schneider, guten Tag. Was kann ich für Sie tun?",
+        "tr": "Doktor Schneider muayenehanesi, iyi günler. Size nasıl yardımcı olabilirim?",
+        "ideas": [
+          "Guten Tag, ich möchte einen Termin machen."
+        ]
+      },
+      {
+        "de": "Was haben Sie denn für Beschwerden?",
+        "tr": "Şikâyetiniz nedir?",
+        "ideas": [
+          "Ich habe seit drei Tagen starke Rückenschmerzen."
+        ]
+      },
+      {
+        "de": "Können Sie morgen um neun Uhr kommen?",
+        "tr": "Yarın saat dokuzda gelebilir misiniz?",
+        "ideas": [
+          "Am Vormittag kann ich leider nicht. Haben Sie am Nachmittag etwas frei?"
+        ]
+      },
+      {
+        "de": "Waren Sie schon einmal bei uns?",
+        "tr": "Daha önce bize geldiniz mi?",
+        "ideas": [
+          "Nein, ich bin zum ersten Mal da. Muss ich etwas mitbringen?"
+        ]
+      },
+      {
+        "de": "Haben Sie auch Fieber?",
+        "tr": "Ateşiniz de var mı?",
+        "ideas": [
+          "Nein, Fieber habe ich nicht.",
+          "Ja, 38 Grad."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Der Arzt ist nächste Woche im Urlaub. Ist es dringend?",
+        "tr": "Doktor gelecek hafta izinde. Acil mi?",
+        "ideas": [
+          "Ja, es ist dringend. Die Schmerzen sind sehr stark."
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "Doktora son bir haftada nasıl hissettiğini anlat.",
+    "Randevuna gidemeyeceksin. Ara, özür dile, yeni gün iste."
+  ]
+}

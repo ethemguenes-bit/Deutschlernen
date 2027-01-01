@@ -1,0 +1,325 @@
+{
+  "id": "a2-nachbar",
+  "topic": "Komşuya paket bırakma",
+  "level": "A2",
+  "titleDe": "Ein Paket für den Nachbarn",
+  "titleTr": "Komşuya paket bırakma",
+  "scenarioTr": "Kuryesin. Alıcı evde yok; paketi komşuya bırakmak istiyorsun.",
+  "sentences": [
+    {
+      "de": "Entschuldigen Sie die Störung.",
+      "tr": "Rahatsız ettiğim için özür dilerim.",
+      "words": [
+        {
+          "de": "die Störung",
+          "tr": "rahatsızlık"
+        },
+        {
+          "de": "entschuldigen",
+          "tr": "affetmek"
+        }
+      ],
+      "pattern": {
+        "de": "Entschuldigen Sie …",
+        "tr": "… için kusura bakmayın"
+      },
+      "alternatives": [
+        "Entschuldigung für die Störung.",
+        "Entschuldigung, dass ich störe.",
+        "Entschuldigen Sie bitte, dass ich störe."
+      ],
+      "situation": "Komşu kapıyı açtı. Önce rahatsız ettiğin için özür dile.",
+      "stress": [
+        "Störung"
+      ],
+      "transforms": [
+        {
+          "askTr": "„rahatsızlık“ yerine „gecikme“ (die Verspätung) kullan.",
+          "de": "Entschuldigen Sie die Verspätung.",
+          "accept": [
+            "Entschuldigung für die Verspätung."
+          ]
+        },
+        {
+          "askTr": "Samimi söyle (du).",
+          "de": "Entschuldige die Störung.",
+          "accept": [
+            "Entschuldige bitte die Störung."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ihr Nachbar ist leider nicht zu Hause.",
+      "tr": "Komşunuz maalesef evde değil.",
+      "words": [
+        {
+          "de": "der Nachbar",
+          "tr": "komşu (erkek)"
+        },
+        {
+          "de": "die Nachbarin",
+          "tr": "komşu (kadın)"
+        },
+        {
+          "de": "zu Hause",
+          "tr": "evde"
+        }
+      ],
+      "pattern": {
+        "de": "… ist nicht zu Hause",
+        "tr": "… evde değil"
+      },
+      "alternatives": [
+        "Leider ist Ihr Nachbar nicht zu Hause.",
+        "Ihr Nachbar ist leider nicht da."
+      ],
+      "situation": "Komşunun evde olmadığını söyle.",
+      "stress": [
+        "nicht zu Hause"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Nachbar“ yerine „Nachbarin“ kullan.",
+          "de": "Ihre Nachbarin ist leider nicht zu Hause.",
+          "accept": [
+            "Ihre Nachbarin ist leider nicht da.",
+            "Leider ist Ihre Nachbarin nicht zu Hause."
+          ]
+        },
+        {
+          "askTr": "Herr Koch'un evde olmadığını söyle.",
+          "de": "Herr Koch ist leider nicht zu Hause.",
+          "accept": [
+            "Herr Koch ist leider nicht da."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Könnten Sie das Paket für ihn annehmen?",
+      "tr": "Paketi onun için teslim alabilir misiniz?",
+      "words": [
+        {
+          "de": "annehmen",
+          "tr": "teslim almak, kabul etmek"
+        },
+        {
+          "de": "für ihn",
+          "tr": "onun (erkek) için"
+        }
+      ],
+      "pattern": {
+        "de": "Könnten Sie … für ihn …?",
+        "tr": "Onun için … yapabilir misiniz?"
+      },
+      "alternatives": [
+        "Können Sie das Paket für ihn annehmen?",
+        "Würden Sie das Paket für ihn annehmen?",
+        "Könnten Sie das Paket für Ihren Nachbarn annehmen?"
+      ],
+      "situation": "Paketi komşusu için almasını rica et.",
+      "stress": [
+        "annehmen"
+      ],
+      "transforms": [
+        {
+          "askTr": "„ihn“ yerine „sie“ (kadın) kullan.",
+          "de": "Könnten Sie das Paket für sie annehmen?",
+          "accept": [
+            "Können Sie das Paket für sie annehmen?"
+          ]
+        },
+        {
+          "askTr": "„Paket“ yerine „Brief“ kullan.",
+          "de": "Könnten Sie den Brief für ihn annehmen?",
+          "accept": [
+            "Können Sie den Brief für ihn annehmen?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ich werfe ihm eine Karte in den Briefkasten.",
+      "tr": "Posta kutusuna onun için bir kart atıyorum.",
+      "words": [
+        {
+          "de": "der Briefkasten",
+          "tr": "posta kutusu"
+        },
+        {
+          "de": "die Karte",
+          "tr": "bilgi kartı"
+        },
+        {
+          "de": "werfen",
+          "tr": "atmak"
+        }
+      ],
+      "pattern": {
+        "de": "Ich werfe … in den Briefkasten.",
+        "tr": "… posta kutusuna atıyorum"
+      },
+      "alternatives": [
+        "Ich lege ihm eine Karte in den Briefkasten.",
+        "Er bekommt eine Karte in den Briefkasten.",
+        "Ich werfe eine Karte in seinen Briefkasten."
+      ],
+      "situation": "Komşunun haberi olsun diye ne yapacağını söyle.",
+      "stress": [
+        "Karte",
+        "Briefkasten"
+      ],
+      "tip": "Yön bildirir: in + Akkusativ → „in den Briefkasten“.",
+      "transforms": [
+        {
+          "askTr": "„ihm“ yerine „ihr“ (kadın) kullan.",
+          "de": "Ich werfe ihr eine Karte in den Briefkasten.",
+          "accept": [
+            "Ich lege ihr eine Karte in den Briefkasten."
+          ]
+        },
+        {
+          "askTr": "„Karte“ yerine „Nachricht“ kullan.",
+          "de": "Ich werfe ihm eine Nachricht in den Briefkasten.",
+          "accept": [
+            "Ich lege ihm eine Nachricht in den Briefkasten."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Dann weiß er, dass das Paket bei Ihnen ist.",
+      "tr": "Böylece paketin sizde olduğunu bilir.",
+      "words": [
+        {
+          "de": "wissen",
+          "tr": "bilmek"
+        },
+        {
+          "de": "bei Ihnen",
+          "tr": "sizde"
+        }
+      ],
+      "pattern": {
+        "de": "…, dass … + fiil sonda",
+        "tr": "… dığını"
+      },
+      "alternatives": [
+        "So weiß er, dass das Paket bei Ihnen ist.",
+        "Dann weiß er, dass Sie das Paket haben."
+      ],
+      "situation": "Kartın neye yarayacağını açıkla.",
+      "stress": [
+        "bei Ihnen"
+      ],
+      "transforms": [
+        {
+          "askTr": "„bei Ihnen“ yerine „im Keller“ (bodrumda) kullan.",
+          "de": "Dann weiß er, dass das Paket im Keller ist.",
+          "accept": [
+            "So weiß er, dass das Paket im Keller ist."
+          ]
+        },
+        {
+          "askTr": "„er“ yerine „sie“ (kadın) kullan.",
+          "de": "Dann weiß sie, dass das Paket bei Ihnen ist.",
+          "accept": [
+            "So weiß sie, dass das Paket bei Ihnen ist."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Das ist sehr nett von Ihnen, danke!",
+      "tr": "Çok naziksiniz, teşekkürler!",
+      "words": [
+        {
+          "de": "nett",
+          "tr": "nazik, hoş"
+        },
+        {
+          "de": "von Ihnen",
+          "tr": "sizin tarafınızdan"
+        }
+      ],
+      "pattern": {
+        "de": "Das ist sehr nett von Ihnen.",
+        "tr": "Çok naziksiniz."
+      },
+      "alternatives": [
+        "Vielen Dank, das ist sehr nett von Ihnen!",
+        "Das ist sehr freundlich von Ihnen, danke!"
+      ],
+      "situation": "Kabul etti. İçtenlikle teşekkür et.",
+      "stress": [
+        "sehr nett"
+      ],
+      "transforms": [
+        {
+          "askTr": "Samimi söyle (du).",
+          "de": "Das ist sehr nett von dir, danke!",
+          "accept": [
+            "Das ist sehr lieb von dir, danke!"
+          ]
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "Komşu",
+    "userRole": "Kurye",
+    "introTr": "Komşu kapıyı temkinli açıyor.",
+    "turns": [
+      {
+        "de": "Ja, hallo. Was möchten Sie?",
+        "tr": "Evet, merhaba. Ne istiyorsunuz?",
+        "ideas": [
+          "Entschuldigen Sie die Störung. Ihr Nachbar ist leider nicht zu Hause."
+        ]
+      },
+      {
+        "de": "Ach so. Und was kann ich da machen?",
+        "tr": "Anladım. Peki ben ne yapabilirim?",
+        "ideas": [
+          "Könnten Sie das Paket für ihn annehmen?"
+        ]
+      },
+      {
+        "de": "Ist es denn groß?",
+        "tr": "Büyük mü peki?",
+        "ideas": [
+          "Nein, es ist klein.",
+          "Ja, aber es ist nicht schwer."
+        ]
+      },
+      {
+        "de": "Und woher weiß Herr Koch, dass ich sein Paket habe?",
+        "tr": "Peki Herr Koch paketinin bende olduğunu nereden bilecek?",
+        "ideas": [
+          "Ich werfe ihm eine Karte in den Briefkasten."
+        ]
+      },
+      {
+        "de": "Muss ich dafür etwas bezahlen?",
+        "tr": "Bunun için bir şey ödemem gerekiyor mu?",
+        "ideas": [
+          "Nein, Sie müssen nichts bezahlen. Ich brauche nur Ihre Unterschrift."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Ich fahre morgen in den Urlaub. Geht das trotzdem?",
+        "tr": "Yarın tatile çıkıyorum. Yine de olur mu?",
+        "ideas": [
+          "Dann frage ich lieber einen anderen Nachbarn. Danke!"
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "Alıcıyı telefonla ara ve paketin kimde olduğunu anlat.",
+    "Komşu kabul etmedi. Ne yapacağını anlat."
+  ]
+}

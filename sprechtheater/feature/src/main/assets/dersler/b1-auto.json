@@ -1,0 +1,350 @@
+{
+  "id": "b1-auto",
+  "topic": "Araç arızasını anlatma",
+  "level": "B1",
+  "titleDe": "Eine Autopanne",
+  "titleTr": "Araç arızasını anlatma",
+  "scenarioTr": "Araban yolda kaldı. Yol yardımı arıyorsun, sonra tamirciye anlatıyorsun.",
+  "sentences": [
+    {
+      "de": "Mein Auto springt nicht mehr an.",
+      "tr": "Arabam artık çalışmıyor (marş almıyor).",
+      "words": [
+        {
+          "de": "anspringen",
+          "tr": "(motor) çalışmak, marş almak"
+        },
+        {
+          "de": "der Motor",
+          "tr": "motor"
+        }
+      ],
+      "pattern": {
+        "de": "… springt nicht an.",
+        "tr": "… marş almıyor"
+      },
+      "alternatives": [
+        "Mein Auto startet nicht mehr.",
+        "Mein Wagen springt nicht mehr an.",
+        "Das Auto springt nicht mehr an."
+      ],
+      "situation": "Yol yardımına sorunu tek cümleyle söyle.",
+      "stress": [
+        "nicht mehr an"
+      ],
+      "tip": "„anspringen“ ayrılır: „springt … an“. Vurgu „an“ üzerinde.",
+      "transforms": [
+        {
+          "askTr": "„araba“ yerine „motor“ kullan (der Motor).",
+          "de": "Der Motor springt nicht mehr an.",
+          "accept": [
+            "Der Motor startet nicht mehr."
+          ]
+        },
+        {
+          "askTr": "Geçmiş zamanda söyle: bu sabah çalışmadı.",
+          "de": "Mein Auto ist heute Morgen nicht angesprungen.",
+          "accept": [
+            "Heute Morgen ist mein Auto nicht angesprungen."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ich stehe auf der A3, kurz hinter Köln.",
+      "tr": "A3 üzerindeyim, Köln'ü biraz geçince.",
+      "slots": [
+        "Köln",
+        "A3"
+      ],
+      "words": [
+        {
+          "de": "stehen",
+          "tr": "durmak"
+        },
+        {
+          "de": "kurz hinter",
+          "tr": "hemen sonrasında"
+        },
+        {
+          "de": "die Autobahn",
+          "tr": "otoyol"
+        }
+      ],
+      "pattern": {
+        "de": "Ich stehe auf / an …",
+        "tr": "…'de duruyorum"
+      },
+      "alternatives": [
+        "Ich bin auf der A3, kurz hinter Köln.",
+        "Ich stehe auf der Autobahn A3, kurz hinter Köln."
+      ],
+      "situation": "Nerede kaldığını söyle.",
+      "stress": [
+        "kurz hinter"
+      ],
+      "transforms": [
+        {
+          "askTr": "Yeri değiştir: bir benzin istasyonunda (an einer Tankstelle).",
+          "de": "Ich stehe an einer Tankstelle.",
+          "accept": [
+            "Ich bin an einer Tankstelle."
+          ]
+        },
+        {
+          "askTr": "Yeri değiştir: otoparkta (auf dem Parkplatz).",
+          "de": "Ich stehe auf dem Parkplatz.",
+          "accept": [
+            "Ich bin auf dem Parkplatz."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Plötzlich ist eine rote Lampe angegangen.",
+      "tr": "Birden kırmızı bir ışık yandı.",
+      "words": [
+        {
+          "de": "plötzlich",
+          "tr": "aniden"
+        },
+        {
+          "de": "die Lampe",
+          "tr": "lamba, ikaz ışığı"
+        },
+        {
+          "de": "angehen – angegangen",
+          "tr": "yanmak (ışık)"
+        }
+      ],
+      "pattern": {
+        "de": "Plötzlich ist … angegangen.",
+        "tr": "Birden … yandı"
+      },
+      "alternatives": [
+        "Eine rote Lampe ist plötzlich angegangen.",
+        "Plötzlich hat eine rote Lampe geleuchtet."
+      ],
+      "situation": "Arızadan hemen önce ne gördüğünü anlat.",
+      "stress": [
+        "rote Lampe"
+      ],
+      "transforms": [
+        {
+          "askTr": "„yandı“ yerine „söndü“ (motor için: ausgegangen) kullan.",
+          "de": "Plötzlich ist der Motor ausgegangen.",
+          "accept": [
+            "Der Motor ist plötzlich ausgegangen."
+          ]
+        },
+        {
+          "askTr": "„rot“ yerine „gelb“ kullan.",
+          "de": "Plötzlich ist eine gelbe Lampe angegangen.",
+          "accept": [
+            "Eine gelbe Lampe ist plötzlich angegangen."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Es riecht verbrannt, und vorne kommt Rauch heraus.",
+      "tr": "Yanık kokuyor ve önden duman çıkıyor.",
+      "words": [
+        {
+          "de": "riechen",
+          "tr": "kokmak"
+        },
+        {
+          "de": "verbrannt",
+          "tr": "yanık"
+        },
+        {
+          "de": "der Rauch",
+          "tr": "duman"
+        },
+        {
+          "de": "vorne",
+          "tr": "önde"
+        }
+      ],
+      "pattern": {
+        "de": "Es riecht …",
+        "tr": "… kokuyor"
+      },
+      "alternatives": [
+        "Es riecht verbrannt und vorne kommt Rauch raus.",
+        "Vorne kommt Rauch heraus, und es riecht verbrannt."
+      ],
+      "situation": "Ne kokuyor, ne görüyorsun?",
+      "stress": [
+        "verbrannt",
+        "Rauch"
+      ],
+      "transforms": [
+        {
+          "askTr": "Kokuyu değiştir: benzin (nach Benzin).",
+          "de": "Es riecht nach Benzin."
+        },
+        {
+          "askTr": "Altından su aktığını söyle (unten kommt Wasser).",
+          "de": "Unten kommt Wasser heraus.",
+          "accept": [
+            "Unten kommt Wasser raus."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Wie lange dauert es, bis jemand kommt?",
+      "tr": "Birinin gelmesi ne kadar sürer?",
+      "words": [
+        {
+          "de": "dauern",
+          "tr": "sürmek"
+        },
+        {
+          "de": "bis",
+          "tr": "…'e kadar"
+        },
+        {
+          "de": "jemand",
+          "tr": "birisi"
+        }
+      ],
+      "pattern": {
+        "de": "Wie lange dauert es, bis …?",
+        "tr": "… ne kadar sürer?"
+      },
+      "alternatives": [
+        "Wie lange dauert das, bis jemand kommt?",
+        "Wann kommt jemand?",
+        "Wie lange muss ich warten?"
+      ],
+      "situation": "Ne kadar bekleyeceğini sor.",
+      "stress": [
+        "Wie lange"
+      ],
+      "transforms": [
+        {
+          "askTr": "„jemand kommt“ yerine „das Auto fertig ist“ kullan.",
+          "de": "Wie lange dauert es, bis das Auto fertig ist?",
+          "accept": [
+            "Wie lange dauert das, bis das Auto fertig ist?"
+          ]
+        },
+        {
+          "askTr": "Arabayı yarın alıp alamayacağını sor (abholen).",
+          "de": "Kann ich das Auto morgen abholen?",
+          "accept": [
+            "Kann ich mein Auto morgen abholen?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Was würde die Reparatur ungefähr kosten?",
+      "tr": "Tamir aşağı yukarı ne kadar tutar?",
+      "words": [
+        {
+          "de": "ungefähr",
+          "tr": "yaklaşık"
+        },
+        {
+          "de": "die Reparatur",
+          "tr": "tamir"
+        },
+        {
+          "de": "der Kostenvoranschlag",
+          "tr": "fiyat teklifi"
+        }
+      ],
+      "pattern": {
+        "de": "Was würde … kosten?",
+        "tr": "… ne kadar tutar?"
+      },
+      "alternatives": [
+        "Wie viel würde die Reparatur ungefähr kosten?",
+        "Was kostet die Reparatur ungefähr?",
+        "Wie viel kostet die Reparatur ungefähr?"
+      ],
+      "situation": "Tamircide fiyatı sor.",
+      "stress": [
+        "ungefähr"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Reparatur“ yerine „yeni bir akü“ (eine neue Batterie) kullan.",
+          "de": "Was würde eine neue Batterie ungefähr kosten?",
+          "accept": [
+            "Was kostet eine neue Batterie ungefähr?"
+          ]
+        },
+        {
+          "askTr": "Yazılı fiyat teklifi iste (einen Kostenvoranschlag).",
+          "de": "Könnten Sie mir einen Kostenvoranschlag machen?",
+          "accept": [
+            "Könnten Sie mir bitte einen Kostenvoranschlag machen?",
+            "Können Sie mir einen Kostenvoranschlag machen?",
+            "Ich hätte gern einen Kostenvoranschlag."
+          ]
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "Yol yardım görevlisi",
+    "userRole": "Sürücü",
+    "introTr": "Yol yardım hattını aradın.",
+    "turns": [
+      {
+        "de": "Pannenhilfe, guten Tag. Was ist passiert?",
+        "tr": "Yol yardım, iyi günler. Ne oldu?",
+        "ideas": [
+          "Mein Auto springt nicht mehr an."
+        ]
+      },
+      {
+        "de": "Wo genau stehen Sie?",
+        "tr": "Tam olarak neredesiniz?",
+        "ideas": [
+          "Ich stehe auf der A3, kurz hinter Köln."
+        ]
+      },
+      {
+        "de": "Haben Sie vorher etwas bemerkt?",
+        "tr": "Öncesinde bir şey fark ettiniz mi?",
+        "ideas": [
+          "Plötzlich ist eine rote Lampe angegangen."
+        ]
+      },
+      {
+        "de": "Gut, ich schicke jemanden. Haben Sie noch eine Frage?",
+        "tr": "Tamam, birini gönderiyorum. Başka sorunuz var mı?",
+        "ideas": [
+          "Ja, wie lange dauert es, bis jemand kommt?"
+        ]
+      },
+      {
+        "de": "Sind Sie und alle Mitfahrer in Sicherheit?",
+        "tr": "Siz ve tüm yolcular güvende misiniz?",
+        "ideas": [
+          "Ja, wir stehen hinter der Leitplanke."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Sind Sie bei uns Mitglied?",
+        "tr": "Bizde üyeliğiniz var mı?",
+        "ideas": [
+          "Ja, seit zwei Jahren.",
+          "Nein, was kostet das dann?"
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "Tamirciye arabandaki sorunu baştan sona anlat.",
+    "Arıza yüzünden işe geç kalacaksın. Şefini ara."
+  ]
+}

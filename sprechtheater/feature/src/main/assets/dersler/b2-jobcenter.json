@@ -1,0 +1,336 @@
+{
+  "id": "b2-jobcenter",
+  "topic": "Jobcenter görüşmesi",
+  "level": "B2",
+  "titleDe": "Gespräch im Jobcenter",
+  "titleTr": "Jobcenter görüşmesi",
+  "scenarioTr": "Jobcenter'da danışmanınla görüşüyorsun: iş arama, kurs ve belgeler.",
+  "sentences": [
+    {
+      "de": "Ich habe eine Einladung zu einem Beratungsgespräch bekommen.",
+      "tr": "Bir danışma görüşmesine davet aldım.",
+      "words": [
+        {
+          "de": "die Einladung",
+          "tr": "davet, çağrı"
+        },
+        {
+          "de": "das Beratungsgespräch",
+          "tr": "danışma görüşmesi"
+        }
+      ],
+      "pattern": {
+        "de": "eine Einladung zu … bekommen",
+        "tr": "…'e davet almak"
+      },
+      "alternatives": [
+        "Ich bin zu einem Beratungsgespräch eingeladen.",
+        "Ich wurde zu einem Beratungsgespräch eingeladen."
+      ],
+      "situation": "Girişte neden geldiğini söyle.",
+      "stress": [
+        "Beratungsgespräch"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Beratungsgespräch“ yerine „Vorstellungsgespräch“ (iş görüşmesi) kullan.",
+          "de": "Ich habe eine Einladung zu einem Vorstellungsgespräch bekommen.",
+          "accept": [
+            "Ich bin zu einem Vorstellungsgespräch eingeladen.",
+            "Ich wurde zu einem Vorstellungsgespräch eingeladen."
+          ]
+        },
+        {
+          "askTr": "Edilgen kur: davet edildim.",
+          "de": "Ich wurde zu einem Beratungsgespräch eingeladen.",
+          "accept": [
+            "Ich bin zu einem Beratungsgespräch eingeladen worden."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ich bin seit März arbeitslos und suche aktiv nach einer Stelle.",
+      "tr": "Marttan beri işsizim ve aktif olarak iş arıyorum.",
+      "words": [
+        {
+          "de": "arbeitslos",
+          "tr": "işsiz"
+        },
+        {
+          "de": "die Stelle",
+          "tr": "iş, kadro"
+        },
+        {
+          "de": "aktiv",
+          "tr": "aktif olarak"
+        }
+      ],
+      "pattern": {
+        "de": "suchen nach + Dativ",
+        "tr": "… aramak"
+      },
+      "alternatives": [
+        "Seit März bin ich arbeitslos und suche aktiv nach einer Stelle.",
+        "Ich bin seit März arbeitslos und suche aktiv eine Stelle."
+      ],
+      "situation": "Durumunu özetle: ne zamandır, ne yapıyorsun?",
+      "stress": [
+        "aktiv"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Stelle“ yerine „Ausbildungsplatz“ (der, mesleki eğitim yeri) kullan.",
+          "de": "Ich bin seit März arbeitslos und suche aktiv nach einem Ausbildungsplatz.",
+          "accept": [
+            "Ich bin seit März arbeitslos und suche aktiv einen Ausbildungsplatz."
+          ]
+        },
+        {
+          "askTr": "„obwohl“ ile birleştir: aktif aradığım hâlde işsizim.",
+          "de": "Obwohl ich aktiv nach einer Stelle suche, bin ich seit März arbeitslos.",
+          "accept": [
+            "Ich bin seit März arbeitslos, obwohl ich aktiv nach einer Stelle suche."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "In den letzten Wochen habe ich mich auf zehn Stellen beworben.",
+      "tr": "Son haftalarda on işe başvurdum.",
+      "words": [
+        {
+          "de": "sich bewerben auf – beworben",
+          "tr": "…'e başvurmak"
+        }
+      ],
+      "pattern": {
+        "de": "sich bewerben auf + Akkusativ",
+        "tr": "…'e başvurmak"
+      },
+      "alternatives": [
+        "Ich habe mich in den letzten Wochen auf zehn Stellen beworben.",
+        "In den letzten Wochen habe ich zehn Bewerbungen geschrieben."
+      ],
+      "situation": "Çabanı bir sayıyla kanıtla.",
+      "stress": [
+        "zehn"
+      ],
+      "tip": "„sich bewerben“ dönüşlüdür: ich habe mich beworben.",
+      "transforms": [
+        {
+          "askTr": "Firmaya başvur: bei einer Logistikfirma.",
+          "de": "Ich habe mich bei einer Logistikfirma beworben.",
+          "accept": [
+            "In den letzten Wochen habe ich mich bei einer Logistikfirma beworben."
+          ]
+        },
+        {
+          "askTr": "„ich“ yerine „wir“ kullan.",
+          "de": "In den letzten Wochen haben wir uns auf zehn Stellen beworben.",
+          "accept": [
+            "Wir haben uns in den letzten Wochen auf zehn Stellen beworben."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Gäbe es die Möglichkeit, einen Sprachkurs zu finanzieren?",
+      "tr": "Bir dil kursunun masrafını karşılama imkânı olur mu?",
+      "words": [
+        {
+          "de": "die Möglichkeit",
+          "tr": "imkân"
+        },
+        {
+          "de": "finanzieren",
+          "tr": "finanse etmek"
+        },
+        {
+          "de": "die Förderung",
+          "tr": "teşvik, destek"
+        }
+      ],
+      "pattern": {
+        "de": "Gäbe es die Möglichkeit, … zu …?",
+        "tr": "… imkânı olur mu?"
+      },
+      "alternatives": [
+        "Gibt es die Möglichkeit, einen Sprachkurs zu finanzieren?",
+        "Wäre es möglich, einen Sprachkurs zu finanzieren?",
+        "Könnten Sie einen Sprachkurs finanzieren?"
+      ],
+      "situation": "Kurs desteği olup olmadığını kibarca sor.",
+      "stress": [
+        "Möglichkeit"
+      ],
+      "transforms": [
+        {
+          "askTr": "„dil kursu“ yerine „ehliyet“ (den Führerschein) kullan.",
+          "de": "Gäbe es die Möglichkeit, den Führerschein zu finanzieren?",
+          "accept": [
+            "Gibt es die Möglichkeit, den Führerschein zu finanzieren?",
+            "Wäre es möglich, den Führerschein zu finanzieren?"
+          ]
+        },
+        {
+          "askTr": "Randevuyu erteleme imkânını sor (den Termin zu verschieben).",
+          "de": "Gäbe es die Möglichkeit, den Termin zu verschieben?",
+          "accept": [
+            "Gibt es die Möglichkeit, den Termin zu verschieben?",
+            "Wäre es möglich, den Termin zu verschieben?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Welche Unterlagen muss ich bis wann nachreichen?",
+      "tr": "Hangi belgeleri ne zamana kadar sonradan vermem gerekiyor?",
+      "words": [
+        {
+          "de": "die Unterlagen",
+          "tr": "belgeler"
+        },
+        {
+          "de": "nachreichen",
+          "tr": "sonradan teslim etmek"
+        },
+        {
+          "de": "die Frist",
+          "tr": "süre, son tarih"
+        }
+      ],
+      "pattern": {
+        "de": "Welche … muss ich bis wann …?",
+        "tr": "Hangi …'i ne zamana kadar … gerekiyor?"
+      },
+      "alternatives": [
+        "Welche Unterlagen soll ich bis wann nachreichen?",
+        "Bis wann muss ich welche Unterlagen nachreichen?"
+      ],
+      "situation": "Eksik belgeleri ve son tarihi tek soruda sor.",
+      "stress": [
+        "welche",
+        "bis wann"
+      ],
+      "transforms": [
+        {
+          "askTr": "„nachreichen“ yerine „ausfüllen“ ve „Formulare“ kullan.",
+          "de": "Welche Formulare muss ich bis wann ausfüllen?",
+          "accept": [
+            "Welche Formulare soll ich bis wann ausfüllen?"
+          ]
+        },
+        {
+          "askTr": "Sürenin uzatılıp uzatılamayacağını sor (die Frist verlängern).",
+          "de": "Könnten Sie die Frist verlängern?",
+          "accept": [
+            "Können Sie die Frist verlängern?",
+            "Könnte man die Frist verlängern?",
+            "Kann man die Frist verlängern?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ich wäre Ihnen dankbar, wenn Sie mir das kurz erklären könnten.",
+      "tr": "Bunu bana kısaca açıklayabilirseniz size minnettar olurum.",
+      "words": [
+        {
+          "de": "dankbar",
+          "tr": "minnettar"
+        },
+        {
+          "de": "erklären",
+          "tr": "açıklamak"
+        }
+      ],
+      "pattern": {
+        "de": "Ich wäre Ihnen dankbar, wenn …",
+        "tr": "… minnettar olurum"
+      },
+      "alternatives": [
+        "Ich wäre dankbar, wenn Sie mir das kurz erklären könnten.",
+        "Es wäre nett, wenn Sie mir das kurz erklären könnten.",
+        "Könnten Sie mir das bitte kurz erklären?"
+      ],
+      "situation": "Bir ifadeyi anlamadın. Açıklamasını nazikçe iste.",
+      "stress": [
+        "dankbar",
+        "erklären"
+      ],
+      "transforms": [
+        {
+          "askTr": "„erklären“ yerine „aufschreiben“ kullan.",
+          "de": "Ich wäre Ihnen dankbar, wenn Sie mir das kurz aufschreiben könnten.",
+          "accept": [
+            "Es wäre nett, wenn Sie mir das kurz aufschreiben könnten."
+          ]
+        },
+        {
+          "askTr": "„açıklamak“ yerine „yardım etmek“ kullan (mir dabei helfen).",
+          "de": "Ich wäre Ihnen dankbar, wenn Sie mir dabei helfen könnten.",
+          "accept": [
+            "Es wäre nett, wenn Sie mir dabei helfen könnten."
+          ]
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "Jobcenter danışmanı",
+    "userRole": "Danışan",
+    "introTr": "Danışman dosyanı açıyor.",
+    "turns": [
+      {
+        "de": "Guten Tag, nehmen Sie Platz. Wie ist denn Ihre aktuelle Situation?",
+        "tr": "İyi günler, oturun. Şu anki durumunuz nasıl?",
+        "ideas": [
+          "Ich bin seit März arbeitslos und suche aktiv nach einer Stelle."
+        ]
+      },
+      {
+        "de": "Was haben Sie seit unserem letzten Gespräch unternommen?",
+        "tr": "Son görüşmemizden beri neler yaptınız?",
+        "ideas": [
+          "In den letzten Wochen habe ich mich auf zehn Stellen beworben."
+        ]
+      },
+      {
+        "de": "Woran liegt es Ihrer Meinung nach, dass es noch nicht geklappt hat?",
+        "tr": "Sizce henüz olmamasının nedeni ne?",
+        "ideas": [
+          "Ich glaube, mein Deutsch ist noch nicht gut genug. Gäbe es die Möglichkeit, einen Sprachkurs zu finanzieren?"
+        ]
+      },
+      {
+        "de": "Das prüfe ich gern. Mir fehlen aber noch Unterlagen. Haben Sie Ihre Zeugnisse dabei?",
+        "tr": "Bunu memnuniyetle inceleyeyim. Ama belgeleriniz eksik. Diplomalarınız yanınızda mı?",
+        "ideas": [
+          "Leider nicht alle. Welche Unterlagen muss ich bis wann nachreichen?"
+        ]
+      },
+      {
+        "de": "Könnten Sie sich auch eine Stelle im Schichtdienst vorstellen?",
+        "tr": "Vardiyalı bir iş de düşünebilir misiniz?",
+        "ideas": [
+          "Ja, grundsätzlich schon.",
+          "Das ist schwierig, weil ich kleine Kinder habe."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Ich habe hier ein Angebot in einer anderen Stadt. Wären Sie bereit umzuziehen?",
+        "tr": "Burada başka bir şehirde bir teklif var. Taşınmaya hazır olur musunuz?",
+        "ideas": [
+          "Darüber müsste ich erst mit meiner Familie sprechen."
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "Danışmana mesleki geçmişini ve hedefini anlat.",
+    "Bir randevuyu kaçırdın. Nedenini açıkla ve yeni randevu iste."
+  ]
+}

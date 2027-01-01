@@ -1,0 +1,292 @@
+{
+  "id": "a2-paket",
+  "topic": "Paket teslimatı",
+  "level": "A2",
+  "titleDe": "Paketzustellung",
+  "titleTr": "Paket teslimatı",
+  "scenarioTr": "Kuryesin. Kapıyı çaldın, bir müşteri kapıyı açtı.",
+  "sentences": [
+    {
+      "de": "Guten Tag, ich habe ein Paket für Sie.",
+      "tr": "İyi günler, sizin için bir paketim var.",
+      "words": [
+        {
+          "de": "das Paket",
+          "tr": "paket"
+        },
+        {
+          "de": "für Sie",
+          "tr": "sizin için"
+        }
+      ],
+      "pattern": {
+        "de": "Ich habe … für Sie.",
+        "tr": "Sizin için bir … var."
+      },
+      "alternatives": [
+        "Guten Tag, hier ist ein Paket für Sie.",
+        "Guten Tag, ich bringe ein Paket für Sie.",
+        "Hallo, ein Paket für Sie."
+      ],
+      "situation": "Kapıyı açan kişiyi selamla ve neden geldiğini söyle.",
+      "stress": [
+        "Paket"
+      ],
+      "tip": "„Paket“ kelimesinde vurgu ikinci hecede: Pa-KET.",
+      "transforms": [
+        {
+          "askTr": "„Paket“ yerine „Brief“ kullan (der Brief).",
+          "de": "Ich habe einen Brief für Sie.",
+          "accept": [
+            "Guten Tag, ich habe einen Brief für Sie."
+          ]
+        },
+        {
+          "askTr": "„Paket“ yerine „Nachricht“ kullan (die Nachricht).",
+          "de": "Ich habe eine Nachricht für Sie.",
+          "accept": [
+            "Guten Tag, ich habe eine Nachricht für Sie."
+          ]
+        },
+        {
+          "askTr": "Çoğul yap: iki paket.",
+          "de": "Ich habe zwei Pakete für Sie.",
+          "accept": [
+            "Guten Tag, ich habe zwei Pakete für Sie."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ist das Ihr Name?",
+      "tr": "Bu sizin adınız mı?",
+      "words": [
+        {
+          "de": "der Name",
+          "tr": "ad"
+        },
+        {
+          "de": "Ihr",
+          "tr": "sizin (resmî)"
+        }
+      ],
+      "pattern": {
+        "de": "Ist das Ihr …?",
+        "tr": "Bu sizin …iniz mi?"
+      },
+      "alternatives": [
+        "Sind Sie das?",
+        "Ist das Ihr Name hier?"
+      ],
+      "situation": "Paketteki adı göster ve doğrulat.",
+      "stress": [
+        "Ihr Name"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Name“ yerine „Unterschrift“ kullan (die Unterschrift).",
+          "de": "Ist das Ihre Unterschrift?"
+        },
+        {
+          "askTr": "„Name“ yerine „Adresse“ kullan (die Adresse).",
+          "de": "Ist das Ihre Adresse?"
+        }
+      ]
+    },
+    {
+      "de": "Ich brauche noch Ihre Unterschrift.",
+      "tr": "Bir de imzanıza ihtiyacım var.",
+      "words": [
+        {
+          "de": "brauchen",
+          "tr": "ihtiyacı olmak"
+        },
+        {
+          "de": "die Unterschrift",
+          "tr": "imza"
+        },
+        {
+          "de": "noch",
+          "tr": "daha, bir de"
+        }
+      ],
+      "pattern": {
+        "de": "Ich brauche (noch) …",
+        "tr": "Bana (bir de) … lazım"
+      },
+      "alternatives": [
+        "Ich brauche bitte noch Ihre Unterschrift.",
+        "Ich bräuchte noch Ihre Unterschrift.",
+        "Jetzt brauche ich noch Ihre Unterschrift."
+      ],
+      "situation": "İmzaya ihtiyacın olduğunu söyle.",
+      "stress": [
+        "Unterschrift"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Unterschrift“ yerine „Ausweis“ kullan (der Ausweis).",
+          "de": "Ich brauche noch Ihren Ausweis.",
+          "accept": [
+            "Ich bräuchte noch Ihren Ausweis."
+          ]
+        },
+        {
+          "askTr": "„Unterschrift“ yerine „Telefonnummer“ kullan.",
+          "de": "Ich brauche noch Ihre Telefonnummer.",
+          "accept": [
+            "Ich bräuchte noch Ihre Telefonnummer."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Könnten Sie bitte hier unterschreiben?",
+      "tr": "Burayı imzalayabilir misiniz lütfen?",
+      "words": [
+        {
+          "de": "unterschreiben",
+          "tr": "imzalamak"
+        },
+        {
+          "de": "hier",
+          "tr": "burada, buraya"
+        }
+      ],
+      "pattern": {
+        "de": "Könnten Sie bitte …?",
+        "tr": "… yapabilir misiniz? (kibar)"
+      },
+      "alternatives": [
+        "Können Sie bitte hier unterschreiben?",
+        "Würden Sie bitte hier unterschreiben?",
+        "Bitte unterschreiben Sie hier."
+      ],
+      "situation": "Nereye imza atacağını göster ve rica et.",
+      "stress": [
+        "hier"
+      ],
+      "tip": "Soru sonunda sesini hafifçe yükselt.",
+      "transforms": [
+        {
+          "askTr": "„imzalamak“ yerine „beklemek“ (warten) kullan.",
+          "de": "Könnten Sie bitte hier warten?",
+          "accept": [
+            "Können Sie bitte hier warten?"
+          ]
+        },
+        {
+          "askTr": "Adını yazmasını rica et (Ihren Namen schreiben).",
+          "de": "Könnten Sie bitte hier Ihren Namen schreiben?",
+          "accept": [
+            "Können Sie bitte hier Ihren Namen schreiben?",
+            "Könnten Sie bitte Ihren Namen hier schreiben?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Vielen Dank und einen schönen Tag noch!",
+      "tr": "Çok teşekkürler, iyi günler!",
+      "words": [
+        {
+          "de": "der Tag",
+          "tr": "gün"
+        },
+        {
+          "de": "schön",
+          "tr": "güzel"
+        }
+      ],
+      "pattern": {
+        "de": "Einen schönen Tag noch!",
+        "tr": "İyi günler! (ayrılırken)"
+      },
+      "alternatives": [
+        "Danke schön und einen schönen Tag!",
+        "Vielen Dank und auf Wiedersehen!"
+      ],
+      "situation": "Teşekkür et ve iyi dileklerle ayrıl.",
+      "stress": [
+        "schönen Tag"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Tag“ yerine „Abend“ kullan.",
+          "de": "Vielen Dank und einen schönen Abend noch!"
+        },
+        {
+          "askTr": "„Tag“ yerine „Wochenende“ kullan (das Wochenende).",
+          "de": "Vielen Dank und ein schönes Wochenende noch!",
+          "accept": [
+            "Vielen Dank und ein schönes Wochenende!"
+          ]
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "Müşteri",
+    "userRole": "Kurye",
+    "introTr": "Kapıyı çaldın. Müşteri kapıyı açıyor.",
+    "turns": [
+      {
+        "de": "Ja bitte, wer sind Sie?",
+        "tr": "Buyurun, kimsiniz?",
+        "ideas": [
+          "Guten Tag, ich habe ein Paket für Sie."
+        ]
+      },
+      {
+        "de": "Oh, ein Paket. Von wem ist das denn?",
+        "tr": "Aa, paket. Kimden acaba?",
+        "ideas": [
+          "Das steht hier auf dem Paket.",
+          "Das weiß ich leider nicht."
+        ]
+      },
+      {
+        "de": "Ach ja, das habe ich bestellt. Was muss ich jetzt machen?",
+        "tr": "Ah evet, onu sipariş ettim. Şimdi ne yapmam gerekiyor?",
+        "ideas": [
+          "Ich brauche noch Ihre Unterschrift. Könnten Sie bitte hier unterschreiben?"
+        ]
+      },
+      {
+        "de": "So, fertig. Ist das alles?",
+        "tr": "Tamam, bitti. Hepsi bu kadar mı?",
+        "ideas": [
+          "Ja, das ist alles. Vielen Dank und einen schönen Tag noch!"
+        ]
+      },
+      {
+        "de": "Das Paket ist ja kaputt! Was machen wir jetzt?",
+        "tr": "Ama paket hasarlı! Şimdi ne yapacağız?",
+        "ideas": [
+          "Das tut mir leid. Sie müssen das Paket nicht annehmen."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Ich bin nicht Frau Weber, ich bin die Nachbarin. Kann ich das Paket trotzdem nehmen?",
+        "tr": "Ben Bayan Weber değilim, komşusuyum. Yine de paketi alabilir miyim?",
+        "ideas": [
+          "Ja, gern. Wie ist Ihr Name?"
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Kommen Sie morgen auch noch mal vorbei?",
+        "tr": "Yarın da tekrar uğrayacak mısınız?",
+        "ideas": [
+          "Ja, morgen komme ich wieder."
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "Müşteri evde yok. Telefonda ona durumu anlat.",
+    "Bugün teslim ettiğin en zor paketi anlat."
+  ]
+}

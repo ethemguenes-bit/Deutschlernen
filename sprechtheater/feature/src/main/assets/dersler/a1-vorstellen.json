@@ -1,0 +1,338 @@
+{
+  "id": "a1-vorstellen",
+  "topic": "Kendini tanıtma",
+  "level": "A1",
+  "titleDe": "Ich stelle mich vor",
+  "titleTr": "Kendini tanıtma",
+  "scenarioTr": "Almanca kursunun ilk günü. Yanındaki kişiyle tanışıyorsun.",
+  "sentences": [
+    {
+      "de": "Hallo, ich heiße Elif Demir.",
+      "tr": "Merhaba, adım Elif Demir.",
+      "slots": [
+        "Elif Demir"
+      ],
+      "words": [
+        {
+          "de": "heißen",
+          "tr": "adı … olmak"
+        },
+        {
+          "de": "ich heiße",
+          "tr": "benim adım"
+        }
+      ],
+      "pattern": {
+        "de": "Ich heiße …",
+        "tr": "Adım …"
+      },
+      "alternatives": [
+        "Hallo, mein Name ist Elif Demir.",
+        "Hallo, ich bin Elif Demir."
+      ],
+      "situation": "Selam ver ve adını söyle.",
+      "stress": [
+        "heiße"
+      ],
+      "tip": "„heiße“ kelimesindeki ß uzun ve sert bir s'dir.",
+      "transforms": [
+        {
+          "askTr": "„ich“ yerine „sie“ (o, kadın) ile tanıt: Adı Maria.",
+          "de": "Sie heißt Maria.",
+          "accept": [
+            "Ihr Name ist Maria."
+          ]
+        },
+        {
+          "askTr": "Karşındakine adını resmî olarak sor.",
+          "de": "Wie heißen Sie?",
+          "accept": [
+            "Wie ist Ihr Name?"
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ich komme aus der Türkei.",
+      "tr": "Türkiye'den geliyorum.",
+      "words": [
+        {
+          "de": "kommen aus",
+          "tr": "…'den gelmek"
+        },
+        {
+          "de": "die Türkei",
+          "tr": "Türkiye (artikelle kullanılır)"
+        }
+      ],
+      "pattern": {
+        "de": "Ich komme aus …",
+        "tr": "…'den geliyorum"
+      },
+      "alternatives": [
+        "Ich bin aus der Türkei."
+      ],
+      "situation": "Hangi ülkeden geldiğini söyle.",
+      "stress": [
+        "Türkei"
+      ],
+      "transforms": [
+        {
+          "askTr": "Ülkeyi değiştir: Suriye (Syrien, artikelsiz).",
+          "de": "Ich komme aus Syrien.",
+          "accept": [
+            "Ich bin aus Syrien."
+          ]
+        },
+        {
+          "askTr": "Kişiyi değiştir: biz.",
+          "de": "Wir kommen aus der Türkei.",
+          "accept": [
+            "Wir sind aus der Türkei."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ich wohne seit zwei Jahren in Köln.",
+      "tr": "İki yıldır Köln'de oturuyorum.",
+      "slots": [
+        "Köln"
+      ],
+      "words": [
+        {
+          "de": "wohnen",
+          "tr": "oturmak, ikamet etmek"
+        },
+        {
+          "de": "seit",
+          "tr": "…'den beri"
+        },
+        {
+          "de": "das Jahr, die Jahre",
+          "tr": "yıl"
+        }
+      ],
+      "pattern": {
+        "de": "seit + Dativ",
+        "tr": "…'den beri"
+      },
+      "alternatives": [
+        "Ich lebe seit zwei Jahren in Köln.",
+        "Seit zwei Jahren wohne ich in Köln."
+      ],
+      "situation": "Nerede ve ne zamandan beri oturduğunu söyle.",
+      "stress": [
+        "zwei Jahren"
+      ],
+      "transforms": [
+        {
+          "askTr": "Süreyi değiştir: üç ay (drei Monate).",
+          "de": "Ich wohne seit drei Monaten in Köln.",
+          "accept": [
+            "Ich lebe seit drei Monaten in Köln."
+          ]
+        },
+        {
+          "askTr": "Şehri değiştir: Berlin.",
+          "de": "Ich wohne seit zwei Jahren in Berlin.",
+          "accept": [
+            "Ich lebe seit zwei Jahren in Berlin."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ich arbeite als Fahrer.",
+      "tr": "Şoför olarak çalışıyorum.",
+      "words": [
+        {
+          "de": "arbeiten als",
+          "tr": "… olarak çalışmak"
+        },
+        {
+          "de": "der Fahrer",
+          "tr": "şoför (erkek)"
+        },
+        {
+          "de": "die Fahrerin",
+          "tr": "şoför (kadın)"
+        }
+      ],
+      "pattern": {
+        "de": "Ich arbeite als …",
+        "tr": "… olarak çalışıyorum (artikel yok)"
+      },
+      "alternatives": [
+        "Ich bin Fahrer.",
+        "Ich bin Fahrer von Beruf.",
+        "Ich arbeite als Fahrerin."
+      ],
+      "situation": "Mesleğini söyle.",
+      "stress": [
+        "Fahrer"
+      ],
+      "tip": "Meslek söylerken artikel kullanılmaz: „als Fahrer“.",
+      "transforms": [
+        {
+          "askTr": "Mesleği değiştir: aşçı (Koch).",
+          "de": "Ich arbeite als Koch.",
+          "accept": [
+            "Ich bin Koch.",
+            "Ich arbeite als Köchin.",
+            "Ich bin Köchin."
+          ]
+        },
+        {
+          "askTr": "Kişiyi değiştir: eşim (mein Mann).",
+          "de": "Mein Mann arbeitet als Fahrer.",
+          "accept": [
+            "Mein Mann ist Fahrer."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Ich lerne seit einem Jahr Deutsch.",
+      "tr": "Bir yıldır Almanca öğreniyorum.",
+      "words": [
+        {
+          "de": "lernen",
+          "tr": "öğrenmek"
+        },
+        {
+          "de": "seit einem Jahr",
+          "tr": "bir yıldır"
+        }
+      ],
+      "pattern": {
+        "de": "seit + Dativ",
+        "tr": "…'den beri"
+      },
+      "alternatives": [
+        "Seit einem Jahr lerne ich Deutsch.",
+        "Ich lerne Deutsch seit einem Jahr."
+      ],
+      "situation": "Ne zamandır Almanca öğrendiğini söyle.",
+      "stress": [
+        "Deutsch"
+      ],
+      "transforms": [
+        {
+          "askTr": "Dili değiştir: İngilizce.",
+          "de": "Ich lerne seit einem Jahr Englisch.",
+          "accept": [
+            "Seit einem Jahr lerne ich Englisch."
+          ]
+        },
+        {
+          "askTr": "Süreyi değiştir: altı ay (sechs Monate).",
+          "de": "Ich lerne seit sechs Monaten Deutsch.",
+          "accept": [
+            "Seit sechs Monaten lerne ich Deutsch."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Und wie heißen Sie?",
+      "tr": "Peki sizin adınız ne?",
+      "words": [
+        {
+          "de": "und",
+          "tr": "ve, peki"
+        },
+        {
+          "de": "wie",
+          "tr": "nasıl"
+        }
+      ],
+      "pattern": {
+        "de": "Wie heißen Sie?",
+        "tr": "Adınız ne?"
+      },
+      "alternatives": [
+        "Und wie ist Ihr Name?",
+        "Und wie heißt du?"
+      ],
+      "situation": "Karşındakine adını sor.",
+      "stress": [
+        "Sie"
+      ],
+      "tip": "Soruyu geri verirken vurguyu „Sie“ kelimesine koy.",
+      "transforms": [
+        {
+          "askTr": "Samimi biçimde (du) sor.",
+          "de": "Und wie heißt du?",
+          "accept": [
+            "Und wie ist dein Name?"
+          ]
+        },
+        {
+          "askTr": "Nerede oturduğunu sor (resmî).",
+          "de": "Und wo wohnen Sie?",
+          "accept": [
+            "Wo wohnen Sie?"
+          ]
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "Kurs arkadaşı",
+    "userRole": "Yeni kursiyer",
+    "introTr": "Kurs başlamadan önce yan sırandaki kişi seninle konuşuyor.",
+    "turns": [
+      {
+        "de": "Hallo! Wie heißen Sie?",
+        "tr": "Merhaba! Adınız ne?",
+        "ideas": [
+          "Ich heiße Elif Demir.",
+          "Mein Name ist Elif."
+        ]
+      },
+      {
+        "de": "Woher kommen Sie?",
+        "tr": "Nerelisiniz?",
+        "ideas": [
+          "Ich komme aus der Türkei."
+        ]
+      },
+      {
+        "de": "Wohnen Sie schon lange hier?",
+        "tr": "Uzun zamandır mı burada oturuyorsunuz?",
+        "ideas": [
+          "Ja, ich wohne seit zwei Jahren in Köln."
+        ]
+      },
+      {
+        "de": "Was machen Sie beruflich?",
+        "tr": "Ne iş yapıyorsunuz?",
+        "ideas": [
+          "Ich arbeite als Fahrer.",
+          "Ich suche im Moment Arbeit."
+        ]
+      },
+      {
+        "de": "Entschuldigung, können Sie Ihren Namen buchstabieren?",
+        "tr": "Pardon, adınızı harf harf söyler misiniz?",
+        "ideas": [
+          "Ja, gern. E, L, I, F."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Warum lernen Sie Deutsch?",
+        "tr": "Neden Almanca öğreniyorsunuz?",
+        "ideas": [
+          "Ich brauche Deutsch für die Arbeit."
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "Kendini altı cümleyle tanıt: ad, ülke, şehir, iş, dil, hobi.",
+    "Bir arkadaşını tanıt (er / sie kullan)."
+  ]
+}

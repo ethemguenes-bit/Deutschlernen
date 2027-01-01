@@ -1,0 +1,274 @@
+{
+  "id": "a2-unterschrift",
+  "topic": "Müşteriden imza isteme",
+  "level": "A2",
+  "titleDe": "Um eine Unterschrift bitten",
+  "titleTr": "Müşteriden imza isteme",
+  "scenarioTr": "Teslimatta ya da iş bitiminde müşteriden imza istiyorsun. Müşteri önce neden imzalaması gerektiğini soruyor.",
+  "sentences": [
+    {
+      "de": "Ich brauche bitte eine Unterschrift von Ihnen.",
+      "tr": "Sizden bir imza rica ediyorum.",
+      "words": [
+        {
+          "de": "die Unterschrift",
+          "tr": "imza"
+        },
+        {
+          "de": "von Ihnen",
+          "tr": "sizden"
+        }
+      ],
+      "pattern": {
+        "de": "Ich brauche … von Ihnen.",
+        "tr": "Sizden … lazım"
+      },
+      "alternatives": [
+        "Ich bräuchte bitte eine Unterschrift von Ihnen.",
+        "Ich brauche noch eine Unterschrift von Ihnen.",
+        "Ich brauche bitte Ihre Unterschrift."
+      ],
+      "situation": "Müşteriden imza iste.",
+      "stress": [
+        "Unterschrift"
+      ],
+      "transforms": [
+        {
+          "askTr": "„imza“ yerine „telefon numarası“ kullan (eine Telefonnummer).",
+          "de": "Ich brauche bitte eine Telefonnummer von Ihnen.",
+          "accept": [
+            "Ich brauche bitte Ihre Telefonnummer."
+          ]
+        },
+        {
+          "askTr": "„ich“ yerine „wir“ kullan.",
+          "de": "Wir brauchen bitte eine Unterschrift von Ihnen.",
+          "accept": [
+            "Wir brauchen noch eine Unterschrift von Ihnen."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Sie bestätigen damit nur, dass Sie das Paket bekommen haben.",
+      "tr": "Bununla yalnızca paketi aldığınızı onaylıyorsunuz.",
+      "words": [
+        {
+          "de": "bestätigen",
+          "tr": "onaylamak"
+        },
+        {
+          "de": "damit",
+          "tr": "bununla"
+        },
+        {
+          "de": "bekommen",
+          "tr": "almak"
+        }
+      ],
+      "pattern": {
+        "de": "Sie bestätigen damit, dass …",
+        "tr": "Bununla … dığını onaylıyorsunuz"
+      },
+      "alternatives": [
+        "Damit bestätigen Sie nur, dass Sie das Paket bekommen haben.",
+        "Das bestätigt nur, dass Sie das Paket bekommen haben."
+      ],
+      "situation": "Neden imza gerektiğini açıkla.",
+      "stress": [
+        "nur",
+        "bekommen"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Paket“ yerine „Schlüssel“ (der Schlüssel, anahtar) kullan.",
+          "de": "Sie bestätigen damit nur, dass Sie den Schlüssel bekommen haben.",
+          "accept": [
+            "Damit bestätigen Sie nur, dass Sie den Schlüssel bekommen haben."
+          ]
+        },
+        {
+          "askTr": "İşin bittiğini onaylat (die Arbeit ist fertig).",
+          "de": "Sie bestätigen damit nur, dass die Arbeit fertig ist.",
+          "accept": [
+            "Damit bestätigen Sie nur, dass die Arbeit fertig ist."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Sie können direkt auf dem Display unterschreiben.",
+      "tr": "Doğrudan ekranda imzalayabilirsiniz.",
+      "words": [
+        {
+          "de": "das Display",
+          "tr": "ekran"
+        },
+        {
+          "de": "direkt",
+          "tr": "doğrudan"
+        }
+      ],
+      "pattern": {
+        "de": "Sie können direkt …",
+        "tr": "Doğrudan … yapabilirsiniz"
+      },
+      "alternatives": [
+        "Unterschreiben Sie bitte direkt auf dem Display.",
+        "Sie können hier auf dem Display unterschreiben."
+      ],
+      "situation": "El terminalini uzat ve nerede imzalayacağını söyle.",
+      "stress": [
+        "Display"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Display“ yerine „Papier“ (das Papier) kullan.",
+          "de": "Sie können direkt auf dem Papier unterschreiben.",
+          "accept": [
+            "Unterschreiben Sie bitte direkt auf dem Papier."
+          ]
+        },
+        {
+          "askTr": "Parmakla imzalanabileceğini söyle (mit dem Finger).",
+          "de": "Sie können mit dem Finger unterschreiben.",
+          "accept": [
+            "Sie können direkt mit dem Finger unterschreiben."
+          ]
+        }
+      ]
+    },
+    {
+      "de": "Und hier bitte noch Ihren Namen in Druckbuchstaben.",
+      "tr": "Buraya da adınızı büyük harflerle lütfen.",
+      "words": [
+        {
+          "de": "die Druckbuchstaben",
+          "tr": "matbaa (büyük) harfleri"
+        },
+        {
+          "de": "noch",
+          "tr": "bir de"
+        }
+      ],
+      "pattern": {
+        "de": "Und hier bitte noch …",
+        "tr": "Buraya da … lütfen"
+      },
+      "alternatives": [
+        "Und schreiben Sie hier bitte noch Ihren Namen in Druckbuchstaben.",
+        "Hier bitte noch Ihren Namen in Druckbuchstaben."
+      ],
+      "situation": "İmzanın altına adını okunaklı yazmasını iste.",
+      "stress": [
+        "Namen"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Name“ yerine „Datum“ (das Datum, tarih) iste.",
+          "de": "Und hier bitte noch das Datum."
+        },
+        {
+          "askTr": "„Name“ yerine „Adresse“ iste.",
+          "de": "Und hier bitte noch Ihre Adresse."
+        }
+      ]
+    },
+    {
+      "de": "Möchten Sie eine Kopie haben?",
+      "tr": "Bir kopya ister misiniz?",
+      "words": [
+        {
+          "de": "die Kopie",
+          "tr": "kopya"
+        }
+      ],
+      "pattern": {
+        "de": "Möchten Sie …?",
+        "tr": "… ister misiniz?"
+      },
+      "alternatives": [
+        "Möchten Sie eine Kopie?",
+        "Brauchen Sie eine Kopie?",
+        "Wollen Sie eine Kopie haben?"
+      ],
+      "situation": "Müşteriye bir nüsha teklif et.",
+      "stress": [
+        "Kopie"
+      ],
+      "transforms": [
+        {
+          "askTr": "„Kopie“ yerine „Quittung“ (die Quittung, makbuz) teklif et.",
+          "de": "Möchten Sie eine Quittung haben?",
+          "accept": [
+            "Möchten Sie eine Quittung?",
+            "Brauchen Sie eine Quittung?"
+          ]
+        },
+        {
+          "askTr": "Kopyayı e-postayla göndermeyi teklif et (Soll ich …).",
+          "de": "Soll ich Ihnen eine Kopie per E-Mail schicken?",
+          "accept": [
+            "Soll ich Ihnen die Kopie per E-Mail schicken?"
+          ]
+        }
+      ]
+    }
+  ],
+  "rolePlay": {
+    "partnerRole": "Müşteri",
+    "userRole": "Kurye / teknisyen",
+    "introTr": "Müşteri imza konusunda biraz çekingen.",
+    "turns": [
+      {
+        "de": "Warum muss ich denn unterschreiben?",
+        "tr": "Neden imzalamam gerekiyor ki?",
+        "ideas": [
+          "Sie bestätigen damit nur, dass Sie das Paket bekommen haben."
+        ]
+      },
+      {
+        "de": "Wo soll ich unterschreiben?",
+        "tr": "Nereyi imzalayayım?",
+        "ideas": [
+          "Sie können direkt auf dem Display unterschreiben."
+        ]
+      },
+      {
+        "de": "Das sieht aber nicht schön aus. Reicht das so?",
+        "tr": "Pek güzel olmadı. Böyle yeterli mi?",
+        "ideas": [
+          "Ja, das reicht. Und hier bitte noch Ihren Namen in Druckbuchstaben."
+        ]
+      },
+      {
+        "de": "Bekomme ich auch etwas davon?",
+        "tr": "Bundan bana da bir şey veriyor musunuz?",
+        "ideas": [
+          "Ja, möchten Sie eine Kopie haben?"
+        ]
+      },
+      {
+        "de": "Ich habe meine Brille nicht hier. Was steht denn da?",
+        "tr": "Gözlüğüm yanımda değil. Orada ne yazıyor?",
+        "ideas": [
+          "Da steht, dass Sie das Paket bekommen haben."
+        ],
+        "surprise": true
+      },
+      {
+        "de": "Kann auch mein Sohn unterschreiben?",
+        "tr": "Oğlum da imzalayabilir mi?",
+        "ideas": [
+          "Ja, wenn er schon achtzehn ist.",
+          "Nein, leider nicht."
+        ],
+        "surprise": true
+      }
+    ]
+  },
+  "freeTasks": [
+    "Müşteri imzalamak istemiyor. Onu sakince ikna et.",
+    "Yeni bir iş arkadaşına imza almanın nasıl yapıldığını anlat."
+  ]
+}
