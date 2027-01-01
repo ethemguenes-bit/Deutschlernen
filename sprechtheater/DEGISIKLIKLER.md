@@ -1,5 +1,9 @@
 # SprechTheater: değişiklik raporu
 
+## 2.6
+
+- Ev ve komşuluk konusuna 6 sahne görseli eklendi (toplam 88).
+
 ## 2.5
 
 - 7 sahne görseli eklendi: resmî kurumlarda 5, ev ve komşulukta 2 (toplam 82; resmî kurumlarda 1 sahne kaldı).
@@ -77,5 +81,5 @@ Eski 19 ders dosyası değişmedi; kimlikleri ve cümle sıraları aynı, yanlar
 ## Bilinen sınırlar
 
 - Sahneler ve çeviriler yapay zekâyla yazıldı, **bir öğretmen incelemedi**.
-- 250 sahnenin 82'sinin görseli var; öbürlerinde konu simgesi görünür. Kalan promptlar `GORSEL_PROMPTLARI.md` içinde.
+- 250 sahnenin 88'inin görseli var; öbürlerinde konu simgesi görünür. Kalan promptlar `GORSEL_PROMPTLARI.md` içinde.
 - Neyin denenip neyin denenmediği: `TEST_SONUCLARI.md`.
