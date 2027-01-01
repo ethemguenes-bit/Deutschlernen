@@ -4,7 +4,7 @@ D = os.path.dirname(os.path.abspath(__file__)); SRC = f'{D}/kaynak.mp4'; OUT = f
 SEG = [(0.0, 5.25),        # Bir gece yarısı yatağımın etrafı 8-10 kişi tarafından sarıldı.
        (46.13, 49.17),     # Ama bir şekilde bunların içerisinden çıkmayı başardım.
        (19.72, 29.01),     # Evi polis tarafından basıldı … gazeteci Tuğba Tekerek … gözlemlerini anlattı.
-       (33.91, 39.40),     # Küçücük bir yere insanlar tıkıştırılmış … ufacık bir alanınız yok.
+       (33.91, 40.48),     # Küçücük bir yere insanlar tıkıştırılmış … ufacık bir alanınız yok.
        (60.46, 71.27),     # Koğuşta yalnızca zorluklar değil başka hayatlar da vardı … hikâyelerini anlattılar.
        (79.20, 83.41)]     # "Gerçek er ya da geç ortaya çıkacak" kartı
 
