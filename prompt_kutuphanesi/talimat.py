@@ -905,6 +905,166 @@ Talepleri:
 Kısa versiyon / bölme: 1. bölüm rakamlar + durum (20–25 sn), 2. bölüm sonuçlar + talepler (30–35 sn); her bölüm kendi kapanış kartıyla, "Devamı" kartı yok.
 Üretici: gonderi_335_hasta_mahpus/hasta_mahpus.py (PART=1/2); varyant: gonderi_asuman_nefes/nefes.py. Örnek kare: prompt_kutuphanesi/tasarim_23_sayac_monitor.png.""",
  notlar="Sayaçlı üst panel + konuşmacı penceresi + damgalar + zayıf kalp çizgisi + talepler kartı; iki bölüme bölünebilir. İlk kullanım: 335 ağır hasta mahpus (Prof. Dr. Mühip Kanko, Aralık 2026); varyant: Asuman Birinci'ye Nefes Ol."),
+dict(no="24", ad="Tasarım 24 – Kürsüden Karikatür Tarzı", durum="Hazır", sure="45 (kısa) / 137 (uzun)", etiketler="Karikatür; TBMM; Meclis konuşması; konuşmacı köşede; yüz takibi; konuşma balonu; sayfa çevirme; illüstrasyon",
+ ton="Ağır bir kürsü konuşmasını, konuşmanın seyrine göre akan karikatür sahneleriyle anlatan; ciddi ama alışılmışın dışında, göz alıcı bir tarz.",
+ claude="""Kürsüden Karikatür tarzında hazırla.
+Kaynak video: [dosya] · Konuşmacı: [ad, unvan] (ad yalnızca senden / ekrandaki yazıdan)
+Sahne listesi: konuşmayı konulara böl, her konu için bir karikatür promptu yaz (K1…Kn), ortak stil bloğuyla.
+Görselleri ben üretip göndereceğim; eksik olanın yerine en yakın sahneyi farklı kadrajla kullan.
+Kısa versiyon: [ör. 45 sn, en güçlü 4–5 konu + hook]; uzun versiyon: konuşmanın tamamı.
+[İstersen: Önce yorum yap, onayımı bekle.]""",
+ video="""Kurgu talimatı (Kürsüden Karikatür):
+- Format: 9:16, 1080x1920, 30 fps. Zemin tam ekran karikatür (Ken Burns: yavaş zoom + kaydırma), sahne değişiminde sayfa çevirme geçişi + kâğıt hışırtısı.
+- Konuşmacı: sağ üst köşede daire pencere (r≈165 px), yüz takibiyle (YuNet, 5 fps, süreklilik kuralı: önceki konuma en yakın yüz) ortalanır; yüz bulunamazsa son koordinatta canlı kare akar (asla donmaz). Daire altında "TBMM GENEL KURULU KAYDI" (CANLI yazılmaz).
+- İsim şeridi baştan sona: AD SOYAD / unvan · konuşma yeri.
+- Konuşma balonu: el yazısı font (PatrickHand 86), anahtar kelimeler kırmızı; konu başlığı sarı kutuda iki satır (ör. EN AZ 140 KHK'LI / İNTİHAR ETTİ).
+- 0. kare hook: konuşmanın en sarsıcı cümlesi + ona ait karikatür.
+- Kesitler tam cümle: her sınır otomatik dökümle kontrol edilir, önceki cümlenin son kelimesi sızmaz, kapanış cümlesi yarım kalmaz.
+- Kapanış kartı (~3 sn): son karikatür + dev soru (ör. BU SESİ / DUYAN OLDU MU?), daire pencere söner, müzik yükselir.
+- Kontrol: freezedetect ve silencedetect temiz; daire bölgesinde 1 sn'den uzun sabit kare yok. Videoda hashtag yok.""",
+ gorsel="""Karikatür sahneleri (ChatGPT / Gemini, 9:16), her biri konuşmadaki bir konu için.
+Ortak stil: Editorial cartoon illustration, warm cream paper background, ink outlines with watercolor wash, muted red and ochre accents, expressive but respectful figures, no text, no speech bubbles, vertical 9:16.
+Kaçın: no text, no letters, no real politician likeness, no party logos, no gore, no photorealism.
+Örnek sahneler: cezaevinde bebek beşiği yanında hamile kadın · yağmurda çocuk pantolonuna bakan baba · uzun boş sofra · duymayan kulaklar sırası (meclis sıraları) · terazi ve ip.
+Kapak: videodan gerçek kare (karikatür + daire içinde konuşmacının gerçek karesi + başlık kutusu); yapay zekâ yüzü yok.""",
+ negatif="text, letters, watermark, logos, real politician faces, gore, blood, photorealistic, 3D render",
+ araclar="ChatGPT/Gemini (karikatürler, kullanıcı üretir) + Claude Code (Python + PIL + ffmpeg; OpenCV YuNet yüz takibi; yerel otomatik döküm ile kesim kontrolü)",
+ aciklama="""“[En sarsıcı alıntı].” 💔
+
+[Ad], TBMM kürsüsünden [konu] döneminde yaşananları tek tek saydı:
+• "[alıntı 1]"
+• "[alıntı 2]"
+• "[alıntı 3]"
+
+[Kapanış sorusu] 👇
+İfadeler konuşmacıya aittir. Kaynak: [kaynak hesap].""",
+ x="""“[En sarsıcı alıntı].”
+
+[Soyad] TBMM kürsüsünden:
+"[alıntı 1]"
+"[alıntı 2]"
+
+[Kapanış sorusu]""",
+ hashtag="#[Konuşmacı] #KHK #OHAL #İnsanHakları #AdaletTerazisi",
+ muzik="Piyano + yumuşak yaylı fon -18 dB, konuşma altında ducking; sayfa çevirmede kâğıt hışırtısı, başlık kutusunda hafif tık; kapanışta müzik ×3 yükselir. " + SES,
+ diger="""Kontrol listesi: konuşmacı adı doğru kaynaktan mı? · yüz takibi sağ/sol geçişlerde kaçırıyor mu (tam kare tara)? · donma yok mu (freezedetect, daire bölgesi farkı)? · her kesit tam cümle mi, sınırda kelime sızıyor mu? · CANLI/SON DAKİKA yok mu? · −14 LUFS?
+Kısa versiyon: hook + 4 konu + kapanış cümlesi, ~45 sn.
+Üretici: gonderi_ohal_khk_hook/karikatur/karikatur.py (kisa|uzun), yuz_takip.py, uzun_zaman.py; promptlar: karikatur/talimat.md. Örnek kare: prompt_kutuphanesi/tasarim_24_kursuden_karikatur.png.""",
+ notlar="Tam ekran karikatür + sağ üstte yüz takipli konuşmacı dairesi + el yazısı balon + sayfa çevirme. İlk kullanım: Ömer Faruk Gergerlioğlu OHAL-KHK kürsü konuşması (Aralık 2026)."),
+dict(no="25", ad="Tasarım 25 – Belgesel Anlatım Tarzı", durum="Hazır", sure="90", etiketler="Belgesel; anlatıcı sesi; röportaj; bölüm kartları; arşiv; tarih etiketi; hakkaniyet",
+ ton="Ağırbaşlı belgesel: anlatıcı sesi bağlamı kurar, asıl konuşma bölümler hâlinde akar, tarafsız ama etkileyici.",
+ claude="""Belgesel Anlatım tarzında hazırla.
+Kaynak video: [dosya, tarih, kaynak] · Konuşmacı: [ad, kısa tanıtım]
+Anlatım: 2–3 bölüm metni yaz (ElevenLabs, tek paragraf); hassas ifadeleri (yer adı, tarih çağrışımı) çıkar.
+Bölümler: [ör. Giriş · Konuşma · Kapanış]
+[İstersen: Önce yorum yap, onayımı bekle.]""",
+ video="""Kurgu talimatı (Belgesel Anlatım):
+- Format: 9:16, 30 fps, ~90 sn. 0. kare hook (1–1,5 sn): konuşmanın en güçlü cümlesi, dev yazı.
+- Akış: hook → anlatım 1 (bağlam, arşiv görünümü, tarih kartı) → konuşma (kaynak video kutuda, çekime göre ayrı kırpma, yavaş zoom) → anlatım 3 (kapanış, anahtar sözcük kartı).
+- Bölüm kartları: "27 EYLÜL 2016 / Bir röportajdan" gibi; tarih etiketi "TARİH · KAYNAK: …". Kaynak videoda yanıltıcı/istenmeyen yakılmış yazı varsa bulanıklaştırıp koyu kutuyla örtülür.
+- Altyazı: konuşma boyunca, anahtar kelime vurgulu; isim bandı baştan sona.
+- Kırpma sınırı taşmaz (siyah şerit kontrolü); videoda hashtag yok.""",
+ gorsel=KAPAK_N("Belgesel Anlatım", "Düzen: koyu arşiv zemin, ortada konuşmacının gerçek karesi, üstte tarih etiketi, altta dev alıntı."),
+ negatif="", araclar="ElevenLabs (anlatıcı sesi) + Claude Code (Python + PIL + ffmpeg; otomatik döküm ile kesim kontrolü)",
+ aciklama="""[Tarih]. [Konuşmacı] bir röportajda şunu söyledi:
+"[alıntı]"
+
+[1–2 cümle bağlam]
+İfadeler konuşmacıya aittir. Kaynak: [kaynak].""",
+ x="""[Tarih], [konuşmacı]:
+"[alıntı]"
+
+[tek cümle bağlam]""",
+ hashtag="#[Konuşmacı] #Hukuk #Adalet #Belgesel #AdaletTerazisi",
+ muzik="Belgesel tonu: düşük yaylı + piyano -18 dB, anlatım ve konuşma altında ducking. Anlatıcı sesi -16 LUFS. " + SES,
+ diger="""Kontrol listesi: hassas çağrışımlı ifadeler çıkarıldı mı (yer adı, tarih)? · kaynak videodaki yakılmış yazı örtüldü mü? · kırpmada siyah şerit yok mu? · anlatım tek paragraf mı? · −14 LUFS?
+Kısa versiyon: hook + konuşmanın en güçlü 20 sn'si + kapanış anlatımı, 35–40 sn.
+Üretici: gonderi_ahmet_sik/belgesel.py (SEGS, N1CUT, _cover).""",
+ notlar="Anlatıcı sesi + bölüm kartları + kutudaki arşiv konuşması. İlk kullanım: Ahmet Şık – \"Bu suç olamaz\" (Aralık 2026)."),
+dict(no="26", ad="Tasarım 26 – Yıl Dönümü (Veda & Dilek) Tarzı", durum="Hazır", sure="50-60", etiketler="Yılbaşı; veda; dilek; geri sayım; derleme; arşiv görselleri; iki ses; soğuk-sıcak renk",
+ ton="Yılın mağduriyetlerini hızla hatırlatan soğuk bir geri sayım, gece yarısıyla umutlu ve sıcak dileklere dönüşür.",
+ claude="""Yıl Dönümü tarzında hazırla: [eski yıl]'a veda, [yeni yıl]'a giriş.
+Görsel havuzu: sistemde kayıtlı görseller ve gerçek kareler.
+Mağduriyet başlıkları: [8–9 başlık] · Dilekler: [5–6 dilek]
+Seslendirme: [tek ses / iki ses – geri sayıma kadar ses 1, sonrası ses 2]""",
+ video="""Kurgu talimatı (Yıl Dönümü):
+- Format: 9:16, 30 fps, 50–60 sn. Üstte saat bandı (31 ARALIK · 23:59:ss, ilerleme çubuğu, son saniyelerde kırmızı); geri sayımda saniyeler 57-58-59.
+- Bölüm 1 (soğuk): 0. kare "[YIL] / ADALETSİZLİK YILI" damgası; her başlık 3 görsel, görsel başına 0,7–1,2 sn, kesmede zoom punch + beyaz flaş; görseller soluk ve soğuk renkli. Başlık iki satır (beyaz + kırmızı), zıplayarak gelir.
+- Geri sayım: siyah ekran dev 3-2-1.
+- Gece yarısı: beyaz flaş → gün doğumu; eski yılın son rakamı düşer, yenisi altın sarısı yükselir, "HOŞ GELDİN".
+- Bölüm 2 (sıcak): her dilek bir sıcak görselde, italik serif iki satır, ışık sızması.
+- Kapanış: "[YIL] ADALET YILI OLSUN" + hesap adı.
+- Seslendirme varsa her başlık/dilek söylendiği anda gelir. Gerçek fotoğraf kullanılırsa polaroid çerçevede adıyla. "Temsili görsel" yazısı konmaz.""",
+ gorsel="Sistemde kayıtlı görseller (karikatürler, sahne görselleri) + gerçek kareler; yeni görsel gerekmez. Kapak: videodan gerçek kare (ör. 2027 rakam dönüşümü).",
+ negatif="", araclar="Claude Code (Python + PIL + ffmpeg; müzik numpy ile bestelenir) + ElevenLabs (isteğe bağlı iki ses)",
+ aciklama="""[Eski yıl]… Unutmamak için. 🕯️
+
+[başlık 1].
+[başlık 2].
+…
+
+[Yeni yıl]'de [dilek 1].
+[dilek 2].
+Herkes evine dönsün.
+
+[Yeni yıl] adalet yılı olsun. 🤍""",
+ x="""[Eski yıl]: [3–4 başlık].
+
+[Yeni yıl]'de [2–3 dilek].
+
+[Yeni yıl] adalet yılı olsun.""",
+ hashtag="#[YeniYıl] #YeniYıl #Adalet #İnsanHakları #AdaletTerazisi",
+ muzik="Numpy ile özgün müzik: eski yıl bölümü minör (Am-F-C-G), nabız vuruşu + saat tıkırtısı; geri sayımda tık + yükselen ton; gece yarısı çan + darbe; yeni yıl bölümü majör (C-G-Am-F), arpej. Seslendirme altında sidechain. " + SES,
+ diger="""Kontrol listesi: 0. kare güçlü mü? · geri sayım rakamı ile saat uyumlu mu? · seslendirme geçişleri doğru yerde mi? · "Temsili görsel" yazısı yok mu? · −14 LUFS?
+Kısa versiyon: 5 başlık + geri sayım + 3 dilek, ~30 sn.
+Üretici: gonderi_yilbasi_2027/veda.py (ST/CDT/WT zamanları, VO karışımı).""",
+ notlar="Saat bandı + soğuk hızlı derleme + 3-2-1 + rakam dönüşümü + sıcak dilekler. İlk kullanım: 2026'ya veda, 2027'ye giriş (31 Aralık 2026)."),
+dict(no="27", ad="Tasarım 27 – Çifte Söylem Tarzı", durum="Hazır", sure="35-45", etiketler="Çifte söylem; bölünmüş ekran; eleştirel; veri; resmî söylem; alıntı; illüstrasyon; iki ses",
+ ton="Eleştirel ve tempolu: resmî söylemle kayıtları yan yana koyar, veriyi kaynağıyla verir, soruyu izleyiciye bırakır.",
+ claude="""Çifte Söylem tarzında hazırla.
+Söylem: [ör. Köprüde Gazze yürüyüşü / resmî açıklama] · Kayıt: [veri, kaynak, uyarı notu]
+Alıntı: [konuşmacı, unvan, cümle]
+Seslendirme: [yok / tek ses / iki ses: olgular – sorular]
+Görseller: [düz illüstrasyon / kullanıcı görselleri]""",
+ video="""Kurgu talimatı (Çifte Söylem):
+- Format: 9:16, 30 fps, 35–45 sn. 0. kare: yatay bölünmüş ekran – üstte söylem sahnesi, altta kayıt sahnesi, ortada kırmızı bant (ör. AYNI İKTİDAR.), sayaç 0→rakam.
+- Resmî söylem kartı (krem kart, lacivert yazı) + eğik kırmızı damga (PEKİ KAYITLAR?).
+- Veri: simge ızgarası (ör. 64 gemi, 54'ü kırmızıya döner), kaynak belgeden gerçek liste hızla akar; altta sabit kaynak bandı (Kaynak: … · doğrulanmamış kısım).
+- Alıntı: daktilo efektiyle italik serif, isim bandı (kırmızı/siyah).
+- Final: iki sahne hızla yer değiştirir (KÖPRÜDE SLOGAN / LİMANDA GEMİ), kapanış sorusu (PROTESTO MU, TİCARET Mİ?).
+- Seslendirmeli sürümde her vurgu söylendiği anda gelir. Kaynak görseldeki "Temsili görsel" yazısı kırpılır.""",
+ gorsel="""Temsili görseller (ChatGPT / Gemini, 9:16) – yoksa PIL ile düz illüstrasyon.
+Ortak stil: Flat vector editorial illustration, muted dusk palette (navy, brick red, warm grey), faceless simplified figures, no text, no logos, no real people.
+Sahneler: söylem sahnesi (ör. köprüde bayraklı kalabalık) · kayıt sahnesi (ör. gece limanı, vinçler, konteyner gemisi) · ikiye bölünmüş kompozisyon · kayıt defteri yakın plan · pankart ve halat.""",
+ negatif="text, letters, watermark, logos, party flags, recognizable faces, photorealism",
+ araclar="Claude Code (Python + PIL ile çizim + ffmpeg; müzik numpy) + ElevenLabs (iki ses, v3 duygu etiketleri) + isteğe bağlı ChatGPT/Gemini görselleri",
+ aciklama="""[Söylem]. [Kayıt]. 🚢
+
+[Kaynak] araştırmasına göre:
+▪️ [veri 1]
+▪️ [veri 2]
+▪️ [doğrulanmamış kısım]
+
+Resmî söylem: [söylem].
+
+[Konuşmacı, unvan]: "[alıntı]"
+
+[Kapanış sorusu] 👇""",
+ x="""[Söylem].
+[Kayıt].
+
+[Kaynak]: [veri]. [uyarı].
+
+[Konuşmacı]: "[alıntı]"
+
+[Kapanış sorusu]""",
+ hashtag="#[Konu] #[Konuşmacı] #AdaletTerazisi",
+ muzik="Numpy gerilim müziği: koyu drone + 0,5 sn vuruş + tık; bölüm geçişlerinde whoosh + darbe, damgada çan; finalde her değişimde darbe. Seslendirme altında sidechain. " + SES,
+ diger="""Kontrol listesi: her veri kaynağa atfedildi mi? · doğrulanmamış kısım ekranda ve metinde mi? · resmî söylem kartının dayanağı kontrol edildi mi? · "ikiyüzlülük" gibi yargılar konuşmacıya mı ait? · −14 LUFS?
+Seslendirme (iki ses): ses 1 olgular/veriler (ciddi, veri vurgulu), ses 2 sorular/kapanış (alaycı → coşkulu → ağır); v3 etiketleri: [serious] [emphasized] [ironic] [passionate] [slow, grave].
+Kısa versiyon: hook + söylem + veri + kapanış sorusu, ~25 sn.
+Üretici: gonderi_gazze_gemi/gemi.py (T_* zamanları, VO listesi).""",
+ notlar="Bölünmüş ekran + resmî söylem kartı + kaynaklı veri + alıntı + hızlı karşıtlık + soru. İlk kullanım: Köprüde slogan, limanda gemi (Ocak 2027)."),
 ]
 
 # ---------- Markdown ----------
