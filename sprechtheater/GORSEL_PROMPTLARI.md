@@ -2,7 +2,7 @@
 
 Her sahne için bir görsel. ChatGPT'ye promptu yapıştır, 4:3 (ör. 1200×900) indir, `<kimlik>.webp` adıyla `feature/src/main/assets/gorseller/` klasörüne koy ve uygulamayı yeniden derle. Kod değişmez. Görseli olmayan sahnede konunun simgesi görünür. Tek görselle bütün konuyu kapatmak için dosyayı konu adıyla koy (ör. `alltag.webp`).
 
-Hazır: 10, kalan: 240. Aşağıda yalnız kalanların promptu var.
+Hazır: 34, kalan: 216. Aşağıda yalnız kalanların promptu var.
 
 ## Hazır olanlar
 
@@ -15,7 +15,31 @@ Hazır: 10, kalan: 240. Aşağıda yalnız kalanların promptu var.
 - Ayakkabı almak (`ei-schuhe`)
 - Market kasasında (`ei-supermarkt-kasse`)
 - Ürün değiştirmek (`ei-umtausch`)
+- Hasta olmak (`ge-erkaeltet`)
+- Neresi ağrıyor? (`ge-koerperteile`)
+- Eczanede (`ge-apotheke`)
+- Doktor sekreterliğinde kayıt (`ge-praxis-empfang`)
+- Doktor randevusu (`a2-arzt`)
+- Diş hekiminde (`ge-zahnarzt`)
+- Çocuk doktorunda (`ge-kinderarzt`)
+- Reçete istemek (`ge-rezept-bestellen`)
+- Hastane ziyareti (`ge-krankenhaus-besuch`)
+- Gıda alerjisi (`ge-allergie`)
+- Aşı randevusu (`ge-impfung`)
+- Daha sağlıklı beslenmek (`ge-ernaehrung`)
 - Kan aldırmak (`ge-blut-abnehmen`)
+- İş yeri hekiminde (`ge-betriebsarzt`)
+- Acil çağrı 112 (`ge-notruf`)
+- İşten kaynaklanan sırt ağrısı (`ge-rueckenschmerzen`)
+- Fizyoterapide (`ge-physio`)
+- Sağlık sigortasını aramak (`ge-krankenkasse`)
+- Uyuyamıyorum (`ge-stress-schlaf`)
+- Yaşlı anne baba için yardım (`ge-pflegegrad`)
+- Acil serviste (`ge-notaufnahme`)
+- Hasta yakınını sakinleştirmek (`ge-angehoerige`)
+- Sokakta ilk yardım (`ge-erste-hilfe`)
+- Tükenmişlikten söz etmek (`ge-psychologe`)
+- Ameliyat öncesi görüşme (`ge-zweite-meinung`)
 
 ## Günlük yaşam (`alltag`)
 
@@ -540,150 +564,6 @@ A shopping mall stand with a shiny water filter and loud discount signs, a calm 
 ```
 
 ## Sağlık (`gesundheit`)
-
-**`ge-erkaeltet`** Hasta olmak
-
-```
-A person on a sofa with a scarf, a steaming cup of tea, tissues and a friend at the door carrying a pot of soup. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-koerperteile`** Neresi ağrıyor?
-
-```
-A friendly doctor examining a patient's back in a bright room, a simple body chart on the wall. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-apotheke`** Eczanede
-
-```
-A friendly pharmacy counter with a green cross shape, a small pill box, throat lozenges and a cup of tea. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-praxis-empfang`** Doktor sekreterliğinde kayıt
-
-```
-A medical practice reception desk with a clipboard form, a health insurance card and a small waiting area with chairs. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`a2-arzt`** Doktor randevusu
-
-```
-A person with back pain sitting on a sofa making a phone call, a wall calendar and a small medical cross symbol floating nearby. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-zahnarzt`** Diş hekiminde
-
-```
-A calm dental office with a modern chair, a dentist showing a tooth model and a slightly nervous patient. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-kinderarzt`** Çocuk doktorunda
-
-```
-A colorful pediatric practice with a small boy on a parent's lap, a doctor with a stethoscope and a teddy bear. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-rezept-bestellen`** Reçete istemek
-
-```
-A phone call scene split in two: a receptionist at a practice desk and a patient at home holding an empty pill box. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-krankenhaus-besuch`** Hastane ziyareti
-
-```
-A hospital room with a patient with a bandaged leg, crutches by the bed, a visitor bringing colorful flowers. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-allergie`** Gıda alerjisi
-
-```
-A dinner table with a nut cake marked with a warning symbol, a pot of vegetable soup and two friends talking. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-impfung`** Aşı randevusu
-
-```
-A vaccination room with a yellow vaccination booklet, a plaster on an upper arm and a smiling nurse. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-ernaehrung`** Daha sağlıklı beslenmek
-
-```
-A nutrition stand with a colorful plate, whole grain bread, eggs, vegetables and a large water bottle next to coffee cups. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-betriebsarzt`** İş yeri hekiminde
-
-```
-An occupational health office with a hearing test headset, a protective mask, an inhaler and a doctor taking notes. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-notruf`** Acil çağrı 112
-
-```
-A calm street scene with an ambulance with blue light, a person kneeling next to an elderly man wrapped in a blanket, a phone in hand. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-rueckenschmerzen`** İşten kaynaklanan sırt ağrısı
-
-```
-A doctor pointing at a spine model while a parcel courier in work clothes holds their lower back. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-physio`** Fizyoterapide
-
-```
-A bright physiotherapy room with an exercise ball and resistance bands, a therapist supporting a patient's raised arm. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-krankenkasse`** Sağlık sigortasını aramak
-
-```
-A call center advisor with a headset and a customer at a kitchen table with an insurance card and medical papers. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-stress-schlaf`** Uyuyamıyorum
-
-```
-A bedroom at night with a clock showing three, a person awake looking at the ceiling, a coffee cup on the nightstand. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-pflegegrad`** Yaşlı anne baba için yardım
-
-```
-An advisor at a desk with brochures, a daughter with an elderly mother holding a cane, a cozy house icon. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-notaufnahme`** Acil serviste
-
-```
-An emergency room reception with a person holding a bandaged hand, a nurse with a clipboard and a clock on the wall. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-angehoerige`** Hasta yakınını sakinleştirmek
-
-```
-A hospital corridor where a caregiver gently talks to a worried woman with a coat over her arm, a glass of water. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-erste-hilfe`** Sokakta ilk yardım
-
-```
-Two passers-by helping an unconscious person in the recovery position on a sidewalk, one phoning, a jacket as a blanket. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-psychologe`** Tükenmişlikten söz etmek
-
-```
-A calm counseling room with two armchairs, a plant, a box of tissues and soft light through a large window. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-zweite-meinung`** Ameliyat öncesi görüşme
-
-```
-A surgeon explaining a knee model and an X-ray image to a thoughtful patient holding a notebook of questions. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
 
 ## Resmî kurumlar (`behoerde`)
 

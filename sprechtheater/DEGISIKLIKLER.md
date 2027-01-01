@@ -1,5 +1,10 @@
 # SprechTheater: değişiklik raporu
 
+## 2.2
+
+- 24 sahne görseli eklendi; sağlık konusundaki 25 sahnenin hepsi artık görselli (toplam 34).
+- `araclar/gorsel-ayir.py`: tek dosyada üç sahne olan görselleri ayırır.
+
 ## 2.1
 
 - İlk 10 sahne görseli eklendi: süpermarket (üç sahne), pazar, ayakkabı mağazası, ürün değiştirme, kan aldırma, çalışma koşulları toplantısı, geciken proje, çalışma belgesi.
@@ -59,5 +64,5 @@ Eski 19 ders dosyası değişmedi; kimlikleri ve cümle sıraları aynı, yanlar
 ## Bilinen sınırlar
 
 - Sahneler ve çeviriler yapay zekâyla yazıldı, **bir öğretmen incelemedi**.
-- 250 sahnenin 10'unun görseli var; öbürlerinde konu simgesi görünür. Kalan promptlar `GORSEL_PROMPTLARI.md` içinde.
+- 250 sahnenin 34'ünün görseli var; öbürlerinde konu simgesi görünür. Kalan promptlar `GORSEL_PROMPTLARI.md` içinde.
 - Neyin denenip neyin denenmediği: `TEST_SONUCLARI.md`.
