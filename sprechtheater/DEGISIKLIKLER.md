@@ -1,4 +1,13 @@
-# SprechTheater 2.0: değişiklik raporu
+# SprechTheater: değişiklik raporu
+
+## 2.1
+
+- İlk 10 sahne görseli eklendi: süpermarket (üç sahne), pazar, ayakkabı mağazası, ürün değiştirme, kan aldırma, çalışma koşulları toplantısı, geciken proje, çalışma belgesi.
+- Dört içerik hatası düzeltildi: iki sahnede birden ezberletilen cümle, öbür seçenekle karışan dal, doğru sayılmayan bir alternatif, dil bilgisi etiketi boş kalan sahne.
+- İçerik testleri artık her içerik değişikliğinde yeniden koşar; 2.0'da eski sonuç tekrar gösteriliyordu.
+- Sahne sayfasında görsel kesilmeden, 4:3 gösterilir.
+
+# 2.0
 
 ## Arayüz
 
@@ -50,5 +59,5 @@ Eski 19 ders dosyası değişmedi; kimlikleri ve cümle sıraları aynı, yanlar
 ## Bilinen sınırlar
 
 - Sahneler ve çeviriler yapay zekâyla yazıldı, **bir öğretmen incelemedi**.
-- Sahne görselleri henüz yok; yerlerinde konu simgesi görünür. 250 prompt `GORSEL_PROMPTLARI.md` içinde.
+- 250 sahnenin 10'unun görseli var; öbürlerinde konu simgesi görünür. Kalan promptlar `GORSEL_PROMPTLARI.md` içinde.
 - Neyin denenip neyin denenmediği: `TEST_SONUCLARI.md`.

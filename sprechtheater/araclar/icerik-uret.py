@@ -43,9 +43,9 @@ AUX = r"(?:habe|hast|hat|haben|habt|bin|bist|ist|sind|seid)"
 PART = r"(?:ge\w{2,}(?:t|en)|\w{2,7}ge\w{2,}(?:t|en)|(?:be|ver|er|ent|zer|über|unter)\w{2,}(?:t|en)|\w+iert)"
 GRAMER = [
     ("Perfekt", rf"\b{AUX}\b[^.!?;]*\b{PART}(?=[.,!?]|$| und| weil| dass)"),
-    ("Präteritum", r"\b(war|waren|warst|hatte|hatten|wurde|wurden|musste|mussten|konnte|konnten|wollte|wollten|gab|kam|sollte)\b"),
-    ("Konjunktiv II", r"\b(wäre|wären|hätte|hätten|würde|würden|würdest|könnte|könnten|könntest|dürfte|müsste|bräuchte|sollte|sollten|käme|ginge)\b"),
-    ("Modalverb", r"\b(kann|kannst|können|könnt|muss|musst|müssen|darf|dürfen|soll|sollen|will|willst|wollen|möchte|möchten|möchtest)\b"),
+    ("Präteritum", r"\b(?i:war|waren|warst|hatte|hatten|wurde|wurden|musste|mussten|konnte|konnten|wollte|wollten|gab|kam|sollte)\b"),
+    ("Konjunktiv II", r"\b(?i:wäre|wären|hätte|hätten|würde|würden|würdest|könnte|könnten|könntest|dürfte|müsste|bräuchte|sollte|sollten|käme|ginge)\b"),
+    ("Modalverb", r"\b(?i:kann|kannst|können|könnt|muss|musst|müssen|darf|dürfen|soll|sollen|will|willst|wollen|möchte|möchten|möchtest)\b"),
     ("weil-Satz", r"\bweil\b"), ("dass-Satz", r"\bdass\b"), ("wenn-Satz", r"\bwenn\b"), ("ob-Satz", r",\s*ob\b"), ("obwohl-Satz", r"\bobwohl\b"), ("damit-Satz", r",\s*damit\b"),
     ("Relativsatz", r"\w, (?:die|der|das|den|dem|denen|deren|dessen)\b [^.!?,]*\b\w+(?:t|en|e|st|ist|war|hat|sind)(?=[.,!?])"),
     ("Infinitiv mit zu", r"\bzu \w+en\b|\b\w+zu\w+en\b(?=[.,!?])|\bum\b[^.!?]*\bzu\b"),
@@ -292,8 +292,12 @@ def main():
     yaz[OUT.parent / "kaliplar/kaliplar.json"] = json.dumps(kal, ensure_ascii=False, separators=(",", ":")) + "\n"
     md = ["# Görsel promptları", "", "Her sahne için bir görsel. ChatGPT'ye promptu yapıştır, 4:3 (ör. 1200×900) indir, `<kimlik>.webp` adıyla `feature/src/main/assets/gorseller/` klasörüne koy ve uygulamayı yeniden derle. "
           "Kod değişmez. Görseli olmayan sahnede konunun simgesi görünür. Tek görselle bütün konuyu kapatmak için dosyayı konu adıyla koy (ör. `alltag.webp`).", ""]
+    var = {f.stem for f in (OUT.parent / "gorseller").glob("*.webp")}
+    if var - {i for _, i, _, _ in prompt} - set(KATEGORI): sys.exit("Sahnesi olmayan görsel: " + ", ".join(sorted(var - {i for _, i, _, _ in prompt} - set(KATEGORI))))
+    hazir = [f"- {t} (`{i}`)" for _, i, t, _ in prompt if i in var]
+    md += [f"Hazır: {len(hazir)}, kalan: {len(prompt) - len(hazir)}. Aşağıda yalnız kalanların promptu var.", "", "## Hazır olanlar", ""] + hazir + [""]
     for c in KATEGORI:
-        md += [f"## {KONU[c]} (`{c}`)", ""] + [x for cc, i, t, p in prompt if cc == c for x in (f"**`{i}`** {t}", "", "```", p, "```", "")]
+        md += [f"## {KONU[c]} (`{c}`)", ""] + [x for cc, i, t, p in prompt if cc == c and i not in var for x in (f"**`{i}`** {t}", "", "```", p, "```", "")]
     yaz[R / "GORSEL_PROMPTLARI.md"] = "\n".join(md)
     fazla = {p for p in OUT.glob("*.json")} - set(yaz) if OUT.exists() else set()
     if "--denetle" in sys.argv:

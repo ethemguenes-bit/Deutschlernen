@@ -64,10 +64,10 @@ class LayoutTest {
     private fun tour(name: String, scale: Float, theme: ThemeMode) {
         this.name = name
         val app = ApplicationProvider.getApplicationContext<Application>(); g = FakeGraph(app); Shadows.shadowOf(app).grantPermissions(Manifest.permission.RECORD_AUDIO)
-        g.settings.update { it.copy(activeLesson = "ve-panne", studioLesson = "al-baecker", profileSet = true, minutes = 30, theme = theme) }
+        g.settings.update { it.copy(activeLesson = "ei-schuhe", studioLesson = "al-baecker", profileSet = true, minutes = 30, theme = theme) }
         rule.setContent { CompositionLocalProvider(LocalDensity provides Density(LocalDensity.current.density, scale)) { SprechTheaterApp(g) } }
         wait("Günün programı"); wait("Haftanın sahnesi"); check("1-bugun")
-        tab("Sahneler"); wait("sahne"); check("2-sahneler"); rule.onNodeWithContentDescription("Seviye ve meslek filtresi").performClick(); check("2-filtre"); rule.onNodeWithContentDescription("Kendi sahnelerim").performClick(); check("2-kendi"); tap("Diyalog yaz"); check("2-yaz"); repeat(2) { rule.onNodeWithContentDescription("Geri").performClick(); rule.waitForIdle() }
+        tab("Sahneler"); wait("sahne"); check("2-sahneler"); rule.onNode(hasSetTextAction()).performTextReplacement("Schuhe kaufen"); tap("Ayakkabı almak"); wait("Diyalog"); Thread.sleep(1500); check("2-gorsel"); rule.onNodeWithContentDescription("Geri").performClick(); rule.waitForIdle(); rule.onNodeWithContentDescription("Seviye ve meslek filtresi").performClick(); check("2-filtre"); rule.onNodeWithContentDescription("Kendi sahnelerim").performClick(); check("2-kendi"); tap("Diyalog yaz"); check("2-yaz"); repeat(2) { rule.onNodeWithContentDescription("Geri").performClick(); rule.waitForIdle() }
         tab("Stüdyo"); wait("Rol yapma"); check("3-studyo")
         tap("Dinle ve tekrar et"); wait("Konuşmaya başla"); check("3-hazir"); g.heard = "guten morgen ich hätte gern drei brötchen"; tap("Konuşmaya başla"); check("3-kayit"); tap("Duraklat"); check("3-durak"); tap("Bitirdim, kontrol et"); wait("Bir daha dene"); check("3-sonuc"); rule.onNodeWithContentDescription("Çalışmadan çık").performClick(); rule.waitForIdle(); if (rule.onAllNodesWithText("Çık").fetchSemanticsNodes().isNotEmpty()) tap("Çık")
         tap("Dallanan diyalog"); wait("Konuşmaya başla"); tap("Atla"); check("3-dal"); rule.onNodeWithContentDescription("Çalışmadan çık").performClick()

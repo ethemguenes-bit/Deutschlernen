@@ -80,7 +80,7 @@ fun LessonScreen(graph: Graph, id: String, nav: NavHostController, back: () -> U
     DisposableEffect(Unit) { onDispose { graph.speaker.stop() } }
     val ink = LocalInk.current
     Page(Category.of(lesson.category)?.titleTr ?: lesson.topic, back) {
-        ScenePicture(graph, id, lesson.category, Modifier.fillMaxWidth().height(if (graph.picture(id, lesson.category) != null) 210.dp else 96.dp).clip(RoundedCornerShape(20.dp)), 44)
+        ScenePicture(graph, id, lesson.category, Modifier.fillMaxWidth().then(if (graph.picture(id, lesson.category) != null) Modifier.aspectRatio(4f / 3f) else Modifier.height(96.dp)).clip(RoundedCornerShape(20.dp)), 44)
         Gap(14)
         Text(lesson.titleDe, style = deLarge); Text(lesson.titleTr, style = MaterialTheme.typography.titleSmall, color = ink.soft)
         Gap(8)

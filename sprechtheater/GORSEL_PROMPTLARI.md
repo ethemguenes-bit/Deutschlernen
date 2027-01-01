@@ -2,6 +2,21 @@
 
 Her sahne için bir görsel. ChatGPT'ye promptu yapıştır, 4:3 (ör. 1200×900) indir, `<kimlik>.webp` adıyla `feature/src/main/assets/gorseller/` klasörüne koy ve uygulamayı yeniden derle. Kod değişmez. Görseli olmayan sahnede konunun simgesi görünür. Tek görselle bütün konuyu kapatmak için dosyayı konu adıyla koy (ör. `alltag.webp`).
 
+Hazır: 10, kalan: 240. Aşağıda yalnız kalanların promptu var.
+
+## Hazır olanlar
+
+- Çalışma koşullarını tartışmak (`ar-gewerkschaft`)
+- Proje gecikiyor (`ar-projekt-verspaetung`)
+- Çalışma belgesi istemek (`ar-zeugnis`)
+- Markette ürün aramak (`ei-supermarkt-suche`)
+- Market alışverişi (`a1-einkaufen`)
+- Pazarda (`ei-obst-markt`)
+- Ayakkabı almak (`ei-schuhe`)
+- Market kasasında (`ei-supermarkt-kasse`)
+- Ürün değiştirmek (`ei-umtausch`)
+- Kan aldırmak (`ge-blut-abnehmen`)
+
 ## Günlük yaşam (`alltag`)
 
 **`al-baecker`** Fırında
@@ -438,61 +453,7 @@ A job interview in a logistics office with a window view of shelves, a CV folder
 A home desk with a laptop showing a video call grid, a cat on the keyboard, a headset and a doorbell ringing symbol. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
 ```
 
-**`ar-gewerkschaft`** Çalışma koşullarını tartışmak
-
-```
-A team meeting around a large shift schedule on the wall, one person speaking confidently, others listening. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ar-projekt-verspaetung`** Proje gecikiyor
-
-```
-A project timeline on a glass wall with a delayed milestone, two people shaking hands over a revised plan. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ar-zeugnis`** Çalışma belgesi istemek
-
-```
-A farewell scene in an office: a small bouquet, a reference letter with a pen and two people shaking hands by a window. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
 ## Alışveriş (`einkaufen`)
-
-**`ei-supermarkt-suche`** Markette ürün aramak
-
-```
-A supermarket aisle with a friendly clerk pointing to shelves with rice bags and pasta, small shopping cart. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`a1-einkaufen`** Market alışverişi
-
-```
-A tidy supermarket aisle with milk, bread and red tomatoes, a shopper with a basket talking to a friendly employee. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ei-obst-markt`** Pazarda
-
-```
-A colorful farmers market stall with tomatoes, strawberries and cucumbers in wooden crates, a striped awning and a scale. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ei-schuhe`** Ayakkabı almak
-
-```
-A shoe store bench with brown winter boots, a foot measuring device and open shoe boxes, a shop assistant kneeling. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ei-supermarkt-kasse`** Market kasasında
-
-```
-A supermarket checkout belt with bread, cheese and milk, a card reader and a friendly cashier holding a receipt. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ei-umtausch`** Ürün değiştirmek
-
-```
-A clothing store counter with a folded jacket, a paper receipt and a shopping bag. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
 
 **`ei-kleidung-groesse`** Giyinme kabininde
 
@@ -650,12 +611,6 @@ A vaccination room with a yellow vaccination booklet, a plaster on an upper arm 
 
 ```
 A nutrition stand with a colorful plate, whole grain bread, eggs, vegetables and a large water bottle next to coffee cups. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
-```
-
-**`ge-blut-abnehmen`** Kan vermeye
-
-```
-A medical practice room with labeled blood sample tubes, an arm with a cotton pad and a reclining chair. Soft 3D illustration, rounded friendly clay-like shapes, small isometric diorama, deep petrol green, off-white and soft sage palette with one warm accent, soft studio light, clean off-white background, no text, no letters, no logos, 4:3.
 ```
 
 **`ge-betriebsarzt`** İş yeri hekiminde

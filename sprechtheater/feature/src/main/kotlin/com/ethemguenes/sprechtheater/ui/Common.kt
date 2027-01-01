@@ -10,6 +10,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.BiasAlignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
@@ -99,11 +100,11 @@ fun ScenePicture(graph: Graph, id: String, category: String, modifier: Modifier 
     val context = LocalContext.current
     val file = remember(id) { graph.picture(id, category) }
     val bitmap by produceState<ImageBitmap?>(null, file) {
-        value = file?.let { f -> withContext(Dispatchers.IO) { runCatching { context.assets.open(f).use { BitmapFactory.decodeStream(it, null, BitmapFactory.Options().apply { inSampleSize = if (icon < 30) 6 else 2 }) }?.asImageBitmap() }.getOrNull() } }
+        value = file?.let { f -> withContext(Dispatchers.IO) { runCatching { context.assets.open(f).use { BitmapFactory.decodeStream(it, null, BitmapFactory.Options().apply { inSampleSize = if (icon < 30) 6 else 1 }) }?.asImageBitmap() }.getOrNull() } }
     }
     Box(modifier.background(LocalInk.current.accentBg), Alignment.Center) {
         val b = bitmap
-        if (b != null) Image(b, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+        if (b != null) Image(b, null, Modifier.fillMaxSize(), BiasAlignment(0f, -0.7f), ContentScale.Crop)
         else Icon(Ic.of(Category.of(category)), null, Modifier.size(icon.dp), tint = LocalInk.current.accent)
     }
 }

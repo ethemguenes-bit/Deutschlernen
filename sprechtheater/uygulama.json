@@ -4,8 +4,8 @@
   "uygulama": {
     "ad": "SprechTheater",
     "paket": "com.ethemguenes.sprechtheater",
-    "surum": "2.0",
-    "surumKodu": 2,
+    "surum": "2.1",
+    "surumKodu": 3,
     "amac": "Almanca cümleleri tiyatro repliği gibi ezberletip günlük konuşmada kullanılır hâle getirmek",
     "arayuzDili": "tr",
     "hedefDil": "de",
@@ -3395,6 +3395,7 @@
         "goalTr": "Doğum gününü kutlayıp hediye vermek",
         "scenarioTr": "Arkadaşının doğum günü partisine geldin.",
         "grammar": [
+          "Modalverb",
           "dass-Satz",
           "Dativ"
         ],
@@ -7898,6 +7899,7 @@
         "scenarioTr": "Treni kaçırdın ve arkadaşın seni bekliyor. Onu arıyorsun.",
         "grammar": [
           "Perfekt",
+          "Modalverb",
           "wenn-Satz",
           "Akkusativ",
           "Komparativ",
@@ -12270,13 +12272,13 @@
         "scenarioTr": "Ortak bahçede küçük bir bölümün var. Domateslerin iyi görünmüyor.",
         "grammar": [
           "Perfekt",
+          "Modalverb",
           "dass-Satz",
           "Relativsatz",
           "Infinitiv mit zu",
           "Dativ",
           "Akkusativ",
-          "Komparativ",
-          "W-Frage"
+          "Komparativ"
         ],
         "sentences": [
           {
@@ -14389,6 +14391,7 @@
         "goalTr": "Molada kısa bir sohbet etmek",
         "scenarioTr": "Mola odasındasın. Bir iş arkadaşı yanına oturuyor.",
         "grammar": [
+          "Modalverb",
           "Relativsatz",
           "Dativ",
           "W-Frage"
@@ -14692,6 +14695,7 @@
         "scenarioTr": "Tren durdu, vardiyan yarım saat sonra başlıyor. Amirini arıyorsun.",
         "grammar": [
           "Perfekt",
+          "Modalverb",
           "dass-Satz",
           "Relativsatz",
           "Dativ",
@@ -15667,6 +15671,7 @@
         "goalTr": "Paketi teslim edip imza almak",
         "grammar": [
           "Perfekt",
+          "Konjunktiv II",
           "Modalverb",
           "Dativ",
           "Akkusativ",
@@ -17422,6 +17427,7 @@
         "goalTr": "Kuralları anlayıp geri sormak",
         "scenarioTr": "Yeni işinde güvenlik eğitimi alıyorsun.",
         "grammar": [
+          "Modalverb",
           "wenn-Satz",
           "Relativsatz",
           "Dativ",
@@ -17738,6 +17744,7 @@
         "scenarioTr": "Depoda sipariş topluyorsun. Bir ürün rafta yok.",
         "grammar": [
           "Perfekt",
+          "Modalverb",
           "Relativsatz",
           "Akkusativ",
           "Komparativ",
@@ -18059,6 +18066,7 @@
         "goalTr": "Telefonda teslimat çözümü bulmak",
         "scenarioTr": "Paketi getirdin ama kapı açılmıyor. Müşteriyi arıyorsun.",
         "grammar": [
+          "Modalverb",
           "Dativ",
           "Akkusativ"
         ],
@@ -19015,6 +19023,7 @@
         "scenarioTr": "Mola odası. Cuma akşamı önemli bir işin var.",
         "grammar": [
           "Präteritum",
+          "Konjunktiv II",
           "damit-Satz",
           "Dativ",
           "Reflexivverb"
@@ -19683,6 +19692,7 @@
         "grammar": [
           "Perfekt",
           "Präteritum",
+          "Konjunktiv II",
           "Modalverb",
           "Dativ",
           "Akkusativ",
@@ -20135,6 +20145,7 @@
         "goalTr": "Arızayı amirine eksiksiz bildirmek",
         "grammar": [
           "Perfekt",
+          "Konjunktiv II",
           "Modalverb",
           "damit-Satz",
           "Akkusativ",
@@ -21498,12 +21509,12 @@
         "grammar": [
           "Perfekt",
           "Konjunktiv II",
+          "Modalverb",
           "dass-Satz",
           "Dativ",
           "Akkusativ",
           "Komparativ",
-          "W-Frage",
-          "Reflexivverb"
+          "W-Frage"
         ],
         "sentences": [
           {
@@ -23652,6 +23663,7 @@
         "grammar": [
           "Perfekt",
           "Präteritum",
+          "Konjunktiv II",
           "Dativ",
           "W-Frage"
         ],
@@ -24273,6 +24285,7 @@
         "grammar": [
           "Perfekt",
           "Präteritum",
+          "Modalverb",
           "Relativsatz",
           "Akkusativ",
           "Komparativ",
@@ -26607,6 +26620,7 @@
         "goalTr": "Numara söyleyip ayakkabı denemek",
         "scenarioTr": "Ayakkabı mağazasındasın, kışlık bot arıyorsun.",
         "grammar": [
+          "Modalverb",
           "Relativsatz",
           "Dativ",
           "Komparativ",
@@ -26913,7 +26927,7 @@
         "scenarioTr": "Market kasasında sıran geldi.",
         "grammar": [
           "Präteritum",
-          "Dativ",
+          "Modalverb",
           "Akkusativ"
         ],
         "sentences": [
@@ -26953,11 +26967,11 @@
             "patternId": "o-leider"
           },
           {
-            "de": "Kann ich mit Karte zahlen?",
-            "tr": "Kartla ödeyebilir miyim?",
+            "de": "Mit Karte, bitte.",
+            "tr": "Kartla, lütfen.",
             "alternatives": [
-              "Mit Karte, bitte.",
-              "Geht das mit Karte?"
+              "Ich zahle mit Karte.",
+              "Kann ich mit Karte zahlen?"
             ],
             "stress": [
               "Karte"
@@ -26981,13 +26995,7 @@
                 ]
               }
             ],
-            "tip": "Evet/hayır sorusunda ses cümlenin sonunda yükselir.",
-            "situation": "Kasiyer: „Das macht zwölf Euro achtzig.“ (On iki avro seksen sent.) Cevabını ver.",
-            "pattern": {
-              "de": "Kann ich …?",
-              "tr": "… yapabilir miyim?"
-            },
-            "patternId": "r-kann-ich"
+            "situation": "Kasiyer: „Das macht zwölf Euro achtzig.“ (On iki avro seksen sent.) Cevabını ver."
           },
           {
             "de": "Brauche ich die Geheimzahl?",
@@ -27109,11 +27117,11 @@
           },
           {
             "who": "S",
-            "de": "Kann ich mit Karte zahlen?",
-            "tr": "Kartla ödeyebilir miyim?",
+            "de": "Mit Karte, bitte.",
+            "tr": "Kartla, lütfen.",
             "alternatives": [
-              "Mit Karte, bitte.",
-              "Geht das mit Karte?"
+              "Ich zahle mit Karte.",
+              "Kann ich mit Karte zahlen?"
             ],
             "sentence": 1,
             "choiceTr": "Kartla öde"
@@ -27627,6 +27635,7 @@
         "goalTr": "Giysi denerken beden ve renk sormak",
         "scenarioTr": "Mağazada bir pantolon deniyorsun.",
         "grammar": [
+          "Modalverb",
           "Dativ",
           "Akkusativ"
         ],
@@ -28557,6 +28566,7 @@
         "scenarioTr": "Akşama misafir var. Kasaptan et alıyorsun.",
         "grammar": [
           "Konjunktiv II",
+          "Modalverb",
           "Dativ",
           "Komparativ",
           "W-Frage"
@@ -29187,6 +29197,7 @@
         "goalTr": "Hediye için öneri istemek",
         "scenarioTr": "Arkadaşının çocuğu için kitap arıyorsun.",
         "grammar": [
+          "Konjunktiv II",
           "Modalverb",
           "Dativ",
           "W-Frage"
@@ -30757,6 +30768,7 @@
         "scenarioTr": "Telefon mağazasında yeni tarife arıyorsun.",
         "grammar": [
           "Konjunktiv II",
+          "Modalverb",
           "dass-Satz",
           "wenn-Satz",
           "Dativ",
@@ -31082,6 +31094,7 @@
         "scenarioTr": "Uzağı iyi göremiyorsun. Gözlükçüdesin.",
         "grammar": [
           "Perfekt",
+          "Präteritum",
           "Konjunktiv II",
           "Modalverb",
           "wenn-Satz",
@@ -32028,6 +32041,7 @@
         "goalTr": "Basitçe neyin olduğunu söylemek",
         "scenarioTr": "Evde hastasın. Arkadaşın arıyor.",
         "grammar": [
+          "Präteritum",
           "Dativ",
           "Akkusativ",
           "W-Frage"
@@ -33006,6 +33020,8 @@
         "goalTr": "Muayenehanede kayıt yaptırmak ve form doldurmak",
         "scenarioTr": "Muayenehaneye ilk kez geldin. Bankoda duruyorsun.",
         "grammar": [
+          "Präteritum",
+          "Konjunktiv II",
           "Modalverb",
           "Dativ",
           "Akkusativ",
@@ -34417,6 +34433,7 @@
         "scenarioTr": "Tansiyon ilacın bitiyor. Muayenehaneyi arıyorsun.",
         "grammar": [
           "Konjunktiv II",
+          "Modalverb",
           "Relativsatz",
           "Dativ",
           "W-Frage"
@@ -35970,12 +35987,13 @@
         "category": "gesundheit",
         "level": "A2",
         "titleDe": "Zur Blutabnahme",
-        "titleTr": "Kan vermeye",
+        "titleTr": "Kan aldırmak",
         "goalTr": "Hazırlık sorularını yanıtlamak",
         "scenarioTr": "Sabah kan tahliline geldin.",
         "grammar": [
           "Perfekt",
           "Präteritum",
+          "Modalverb",
           "Akkusativ",
           "Komparativ",
           "W-Frage",
@@ -36610,6 +36628,7 @@
         "scenarioTr": "Sokakta yaşlı bir adam yere yığıldı. 112'yi aradın.",
         "grammar": [
           "Perfekt",
+          "Modalverb",
           "dass-Satz",
           "Dativ",
           "Akkusativ",
@@ -37268,6 +37287,7 @@
         "scenarioTr": "Omuz ameliyatından sonra ilk seanstasın.",
         "grammar": [
           "Perfekt",
+          "Konjunktiv II",
           "Modalverb",
           "dass-Satz",
           "Dativ",
@@ -37586,6 +37606,8 @@
         "goalTr": "Masraf onayı ve belge sormak",
         "scenarioTr": "Gözlük ve kür için sigortayı arıyorsun.",
         "grammar": [
+          "Konjunktiv II",
+          "Modalverb",
           "Relativsatz",
           "Dativ",
           "Akkusativ",
@@ -38217,14 +38239,14 @@
         "goalTr": "Bakım desteği hakkında danışmak",
         "scenarioTr": "Annen tek başına zorlanıyor. Bakım danışma merkezindesin.",
         "grammar": [
+          "Präteritum",
           "Konjunktiv II",
           "Modalverb",
           "dass-Satz",
           "Infinitiv mit zu",
           "Dativ",
           "Akkusativ",
-          "Komparativ",
-          "W-Frage"
+          "Komparativ"
         ],
         "sentences": [
           {
@@ -43627,6 +43649,7 @@
         "grammar": [
           "Perfekt",
           "Präteritum",
+          "Modalverb",
           "Relativsatz",
           "Dativ",
           "Akkusativ",
@@ -44868,6 +44891,7 @@
         "scenarioTr": "Ev arkadaşın zaten ödüyor, ama sana da mektup geldi.",
         "grammar": [
           "Perfekt",
+          "Konjunktiv II",
           "Modalverb",
           "Relativsatz",
           "Reflexivverb"
@@ -45813,6 +45837,7 @@
         "grammar": [
           "Perfekt",
           "Präteritum",
+          "Modalverb",
           "Dativ",
           "Akkusativ",
           "Reflexivverb"
@@ -46923,6 +46948,7 @@
         "goalTr": "Randevusuz gelip oturum kartını uzatmak",
         "grammar": [
           "Präteritum",
+          "Konjunktiv II",
           "Modalverb",
           "Dativ",
           "Akkusativ",
@@ -47993,12 +48019,12 @@
         "grammar": [
           "Perfekt",
           "Präteritum",
+          "Konjunktiv II",
           "Modalverb",
           "Relativsatz",
           "Infinitiv mit zu",
           "Passiv",
-          "Dativ",
-          "Akkusativ"
+          "Dativ"
         ],
         "dialogue": [
           {
@@ -49363,6 +49389,7 @@
         "goalTr": "Telefonda randevu almak ve saati netleştirmek",
         "scenarioTr": "Diş hekimini arıyorsun.",
         "grammar": [
+          "Präteritum",
           "Konjunktiv II",
           "Modalverb",
           "Relativsatz",
@@ -49730,6 +49757,7 @@
         "scenarioTr": "Otobüs gelmedi. İş yerini arıyorsun.",
         "grammar": [
           "Perfekt",
+          "Modalverb",
           "Relativsatz",
           "Komparativ",
           "W-Frage"
@@ -51959,6 +51987,7 @@
         "category": "telefon",
         "goalTr": "Ulaşılamayan birine not bırakmak",
         "grammar": [
+          "Konjunktiv II",
           "Modalverb",
           "dass-Satz",
           "Dativ",
@@ -52727,6 +52756,7 @@
         "scenarioTr": "Kapı kilidin takılıyor. Çilingiri arıyorsun.",
         "grammar": [
           "Konjunktiv II",
+          "Modalverb",
           "Futur",
           "Dativ",
           "Akkusativ",
@@ -53362,6 +53392,7 @@
         "scenarioTr": "Banyoda küf var, ikinci kez arıyorsun.",
         "grammar": [
           "Perfekt",
+          "Konjunktiv II",
           "Infinitiv mit zu",
           "Dativ",
           "Reflexivverb"
@@ -54615,6 +54646,7 @@
         "scenarioTr": "Küçük bir nakliye işin var. Müşteri telefonda fiyat konuşuyor.",
         "grammar": [
           "Konjunktiv II",
+          "Modalverb",
           "wenn-Satz",
           "ob-Satz",
           "Dativ",
@@ -56165,6 +56197,7 @@
         ],
         "goalTr": "Komşudan paketi almasını rica etmek",
         "grammar": [
+          "Konjunktiv II",
           "Modalverb",
           "Dativ",
           "Akkusativ"
@@ -56908,6 +56941,7 @@
           "Perfekt",
           "Präteritum",
           "Konjunktiv II",
+          "Modalverb",
           "Relativsatz",
           "Dativ",
           "Akkusativ",
@@ -57508,6 +57542,7 @@
         "goalTr": "Komşudan tatilde yardım istemek",
         "scenarioTr": "İki haftalığına tatile gidiyorsun.",
         "grammar": [
+          "Konjunktiv II",
           "Modalverb",
           "wenn-Satz",
           "Relativsatz",
@@ -58124,6 +58159,7 @@
         "scenarioTr": "Gece on bir. Üst kattan yüksek sesle müzik geliyor. Kapıyı çaldın.",
         "grammar": [
           "Perfekt",
+          "Konjunktiv II",
           "Modalverb",
           "Dativ",
           "Komparativ"
@@ -58780,6 +58816,7 @@
         "goalTr": "Arızayı bildirip onarım tarihi almak",
         "grammar": [
           "Perfekt",
+          "Konjunktiv II",
           "Relativsatz",
           "Dativ",
           "Akkusativ",
@@ -60782,6 +60819,7 @@
         "grammar": [
           "Perfekt",
           "Konjunktiv II",
+          "Modalverb",
           "Akkusativ",
           "W-Frage",
           "Reflexivverb"
@@ -61825,6 +61863,7 @@
         "category": "verkehr",
         "goalTr": "Adres sormak ve tarifi anlamak",
         "grammar": [
+          "Modalverb",
           "Dativ",
           "Akkusativ"
         ],
@@ -64433,6 +64472,7 @@
         "scenarioTr": "Hafta sonu için araba kiralıyorsun.",
         "grammar": [
           "Perfekt",
+          "Modalverb",
           "dass-Satz",
           "Relativsatz",
           "Akkusativ",
@@ -66837,12 +66877,12 @@
         "grammar": [
           "Perfekt",
           "Präteritum",
+          "Konjunktiv II",
           "Modalverb",
           "wenn-Satz",
           "Relativsatz",
           "Dativ",
-          "Akkusativ",
-          "W-Frage"
+          "Akkusativ"
         ],
         "sentences": [
           {
@@ -69432,7 +69472,7 @@
             "de": "Ein Buch. Ich hoffe, es gefällt dir.",
             "tr": "Bir kitap. Umarım beğenirsin.",
             "alternatives": [
-              "Es ist ein Buch, mach es auf!"
+              "Ein Buch. Gefällt es dir?"
             ],
             "lines": [
               {
@@ -69814,6 +69854,7 @@
         "scenarioTr": "Meslektaşının evinde akşam yemeğindesin.",
         "grammar": [
           "Perfekt",
+          "Modalverb",
           "Dativ"
         ],
         "sentences": [
@@ -69821,7 +69862,7 @@
             "de": "Das riecht ja wunderbar!",
             "tr": "Harika kokuyor!",
             "alternatives": [
-              "Mhm, das riecht aber gut!"
+              "Oh, das riecht aber gut!"
             ],
             "stress": [
               "riecht"
@@ -70005,7 +70046,7 @@
             "de": "Das riecht ja wunderbar!",
             "tr": "Harika kokuyor!",
             "alternatives": [
-              "Mhm, das riecht aber gut!"
+              "Oh, das riecht aber gut!"
             ],
             "sentence": 0
           },
@@ -70757,6 +70798,7 @@
         "goalTr": "Halini sorup yardım etmek",
         "scenarioTr": "Arkadaşın üzgün görünüyor.",
         "grammar": [
+          "Konjunktiv II",
           "Modalverb",
           "wenn-Satz",
           "Relativsatz",
@@ -73694,12 +73736,12 @@
         "grammar": [
           "Perfekt",
           "Präteritum",
+          "Konjunktiv II",
           "Modalverb",
           "dass-Satz",
           "Relativsatz",
           "Infinitiv mit zu",
-          "Dativ",
-          "Akkusativ"
+          "Dativ"
         ],
         "sentences": [
           {
@@ -76309,6 +76351,9 @@
         "titleTr": "Yardıma ihtiyacım var",
         "goalTr": "Basit cümleyle yardım istemek",
         "scenarioTr": "Sokakta telefonun çalışmıyor.",
+        "grammar": [
+          "Modalverb"
+        ],
         "sentences": [
           {
             "de": "Mein Handy ist kaputt.",
@@ -76912,13 +76957,13 @@
         "scenarioTr": "Anahtarını kaybettin. Dün gittiğin kafeye soruyorsun.",
         "grammar": [
           "Perfekt",
+          "Konjunktiv II",
           "Modalverb",
           "wenn-Satz",
           "Relativsatz",
           "Dativ",
           "Akkusativ",
-          "W-Frage",
-          "Reflexivverb"
+          "W-Frage"
         ],
         "sentences": [
           {
@@ -77249,6 +77294,7 @@
         "grammar": [
           "Perfekt",
           "Präteritum",
+          "Modalverb",
           "Akkusativ",
           "W-Frage",
           "Reflexivverb"
@@ -77554,6 +77600,7 @@
         "scenarioTr": "Banka kartın çalındı. Kapatma hattını arıyorsun.",
         "grammar": [
           "Perfekt",
+          "Modalverb",
           "Dativ",
           "Akkusativ"
         ],
@@ -77867,6 +77914,7 @@
         "scenarioTr": "Uygulamada “teslim edildi” yazıyor, paket yok.",
         "grammar": [
           "Perfekt",
+          "Modalverb",
           "Dativ",
           "Akkusativ",
           "W-Frage"
@@ -78194,6 +78242,7 @@
         "scenarioTr": "Asansör iki kat arasında durdu. Acil düğmeye bastın.",
         "grammar": [
           "Perfekt",
+          "Modalverb",
           "Dativ",
           "Akkusativ",
           "Komparativ",
@@ -79801,12 +79850,12 @@
         "grammar": [
           "Perfekt",
           "Präteritum",
+          "Konjunktiv II",
           "Modalverb",
           "weil-Satz",
           "Dativ",
           "Akkusativ",
-          "Komparativ",
-          "W-Frage"
+          "Komparativ"
         ],
         "sentences": [
           {
@@ -82163,6 +82212,8 @@
         "scenarioTr": "Tüketici danışmanlığındasın. İnternette istemeden abone oldun.",
         "grammar": [
           "Präteritum",
+          "Konjunktiv II",
+          "Modalverb",
           "Dativ",
           "Akkusativ",
           "Reflexivverb"
