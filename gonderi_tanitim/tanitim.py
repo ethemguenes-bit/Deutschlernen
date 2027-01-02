@@ -168,7 +168,7 @@ def music(T):
         b += 1; t += bar
     c = 0
     while c * CYC < T: add(V.tick(0.05), c * CYC + 5 * AID); c += 1            # gerçek fotoğraf geçişinde tık
-    for k in PH.values(): add(V.whoosh(0.5, 0.15), k - 0.25)
+    for k in PH.values(): add(V.whoosh(0.5, 0.15), max(0.0, k - 0.25))
     add(V.bell(NT(60), 0.25), PH['end'])
     fo = int(1.5 * SR); env = np.ones(n); env[-fo:] = np.linspace(1, 0, fo)
     return np.stack([L * env, Rr * env], 1).astype(np.float32)
