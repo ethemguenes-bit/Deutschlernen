@@ -101,19 +101,24 @@ def wrap(txt, f, mw):
     return out + [cur]
 
 # ---------- cümle zamanları (taslak; seslendirme gelince güncellenir) ----------
-PH = dict(hook1=0.0, hook2=1.5, list=3.2, mlk=11.0, wie=19.0, at=26.5, cta=31.0, end=36.0)
-TOTAL = 40.0
+V0 = 0.15                                                       # seslendirme başlangıcı (ses/ses.mp3)
+PH = dict(hook1=0.0, hook2=1.93, list=4.05, mlk=13.9, wie=21.0, at=26.8, cta=30.8, end=34.5)
+LT = [4.05, 6.05, 8.3]                                          # mağduriyet başlıkları söylendiği an
+QD = {'mlk': 2.0, 'wie': 1.85}                                  # alıntının kendisi başlayana kadar
+CT = [31.9, 32.85, 33.65]                                       # takip et / yorum yap / paylaş
+SON = 37.05                                                     # "Mağdurların sesi ol."
+TOTAL = 40.5
 LIST = [('CEZAEVİNDE DOĞAN', 'BEBEKLER'), ('KELEPÇEYLE TEDAVİ', 'EDİLEN HASTALAR'), ('BİR GECEDE HAYATINDAN', 'KOPARILANLAR')]
 MLK = ('“Herhangi bir yerdeki adaletsizlik, her yerdeki adalete karşı bir tehdittir.”', 'Martin Luther King Jr.')
 WIE = ('“Tarafsızlık zalime yardım eder, asla mağdura değil.”', 'Elie Wiesel')
 CTA = ['TAKİP ET', 'YORUM YAP', 'PAYLAŞ']
 HANDLE = '@adaletterazis_i'
 
-def quote_card(im, q, who, lt):
+def quote_card(im, q, who, lt, qd=0.0):
     shade(im, 560, 1400, 200); f = PF(74); lines = wrap(q, f, W - 180)
     y = 980 - len(lines) * 50
-    for i, l in enumerate(lines): atext(im, l, (W // 2, y + i * 100), f, WHITE, ease((lt - 0.15 * i) * 3))
-    atext(im, '— ' + who, (W // 2, y + len(lines) * 100 + 30), MS('Bold', 42), GOLD, ease((lt - 0.8) * 3))
+    atext(im, who.upper(), (W // 2, y - 110), MS('ExtraBold', 44), GOLD, ease(lt * 3))
+    for i, l in enumerate(lines): atext(im, l, (W // 2, y + i * 100), f, WHITE, ease((lt - qd - 0.5 * i) * 3))
 
 def frame(t):
     if t < PH['list']:                                           # HOOK
@@ -122,14 +127,14 @@ def frame(t):
         if t >= PH['hook2']: pop(im, 'SEN KONUŞABİLİRSİN.', (W // 2, 1450), AN(118), RED, (t - PH['hook2']) * 4)
         return im
     if t < PH['mlk']:                                            # mağduriyetler
-        im = background(t); shade(im, 1180, 1580, 200); n = len(LIST); seg = (PH['mlk'] - PH['list']) / n
-        i = min(n - 1, int((t - PH['list']) / seg)); lt = t - PH['list'] - i * seg
+        im = background(t); shade(im, 1180, 1580, 200)
+        i = max(k for k in range(len(LT)) if LT[k] <= t); lt = t - LT[i]
         pop(im, LIST[i][0], (W // 2, 1300), AN(96), WHITE, lt * 4); pop(im, LIST[i][1], (W // 2, 1440), AN(110), RED, lt * 4 - 0.3)
         return im
     if t < PH['wie']:
-        im = background(t, 0.55, 3, True); quote_card(im, *MLK, t - PH['mlk']); return im
+        im = background(t, 0.55, 3, True); quote_card(im, *MLK, t - PH['mlk'], QD['mlk']); return im
     if t < PH['at']:
-        im = background(t, 0.55, 3, True); quote_card(im, *WIE, t - PH['wie']); return im
+        im = background(t, 0.55, 3, True); quote_card(im, *WIE, t - PH['wie'], QD['wie']); return im
     if t < PH['cta']:                                            # hesap
         lt = t - PH['at']; im = background(t, 0.7, 0, True); shade(im, 650, 1350, 210)
         pop(im, 'ADALET TERAZİSİ', (W // 2, 820), AN(130), WHITE, lt * 3)
@@ -140,9 +145,8 @@ def frame(t):
     if t < PH['end']:                                            # çağrı
         lt = t - PH['cta']; im = background(t, 0.75, 0, True); shade(im, 560, 1500, 200)
         atext(im, 'KAYITSIZ KALMA.', (W // 2, 640), MS('Black', 62), GOLD, ease(lt * 3))
-        seg = (PH['end'] - PH['cta'] - 1.0) / 3
         for i, c in enumerate(CTA):
-            k = (lt - 0.6 - i * seg) * 4
+            k = (t - CT[i] + 0.1) * 4
             if k > 0:
                 y = 830 + i * 190; d = ImageDraw.Draw(im); w = int(720 * ease(k))
                 d.rounded_rectangle([W // 2 - w // 2, y - 75, W // 2 + w // 2, y + 75], 20, fill=RED if i == 1 else (255, 255, 255))
@@ -150,8 +154,8 @@ def frame(t):
         return im
     lt = t - PH['end']; im = background(t, 0.5, 4, True); shade(im, 600, 1450, 220)       # kapanış
     pop(im, 'BİRLİKTE', (W // 2, 760), AN(150), WHITE, lt * 3); pop(im, 'DAHA GÜÇLÜYÜZ.', (W // 2, 920), AN(130), WHITE, lt * 3 - 0.3)
-    pop(im, 'MAĞDURLARIN SESİ OL.', (W // 2, 1110), AN(110), RED, lt * 3 - 1.0)
-    atext(im, HANDLE, (W // 2, 1280), MS('ExtraBold', 56), GOLD, ease((lt - 1.6) * 3))
+    pop(im, 'MAĞDURLARIN SESİ OL.', (W // 2, 1110), AN(110), RED, (t - SON + 0.1) * 3)
+    atext(im, HANDLE, (W // 2, 1280), MS('ExtraBold', 56), GOLD, ease((t - SON - 0.8) * 3))
     return im
 
 def music(T):
@@ -173,6 +177,17 @@ def music(T):
     fo = int(1.5 * SR); env = np.ones(n); env[-fo:] = np.linspace(1, 0, fo)
     return np.stack([L * env, Rr * env], 1).astype(np.float32)
 
+def mix(T):
+    music(T).tofile(f'{TMP}/m.f32')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', f'{TMP}/m.f32',
+                    '-af', 'volume=0.5,loudnorm=I=-24:TP=-6', '-ar', str(SR), '-ac', '2', f'{TMP}/m.wav'], check=True)
+    dl = int(V0 * 1000)
+    fc = (f"[0:a]aresample={SR},highpass=f=70,loudnorm=I=-16:TP=-2,aresample={SR},adelay={dl}|{dl},asplit[v1][v2];"
+          "[1:a][v1]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[md];"
+          f"[md][v2]amix=inputs=2:normalize=0,alimiter=limit=0.89:level=false,loudnorm=I=-14:TP=-1.5,aresample={SR}[a]")
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{D}/ses/ses.mp3', '-i', f'{TMP}/m.wav', '-filter_complex', fc, '-map', '[a]', '-ac', '2', '-ar', str(SR), '-t', str(T), f'{TMP}/mix.wav'], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{TMP}/v.mp4', '-i', f'{TMP}/mix.wav', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', str(SR), '-shortest', OUT], check=True)
+
 if __name__ == '__main__':
     REAL = reals()
     only = [float(x) for x in os.environ.get('ONLY', '').split(',') if x]
@@ -184,8 +199,5 @@ if __name__ == '__main__':
     N = int(TOTAL * FPS)
     for fi in range(N): p.stdin.write(frame(fi / FPS).tobytes())
     p.stdin.close(); p.wait()
-    music(N / FPS).tofile(f'{TMP}/m.f32')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', f'{TMP}/m.f32', '-i', f'{TMP}/v.mp4',
-                    '-af', 'volume=0.5,loudnorm=I=-14:TP=-2:LRA=9,alimiter=limit=0.82:level=false', '-ar', str(SR),
-                    '-map', '1:v', '-map', '0:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', OUT], check=True)
+    mix(N / FPS)
     print(OUT, N / FPS)
