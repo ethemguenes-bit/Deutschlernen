@@ -135,7 +135,7 @@ def frame(t):
         pop(im, 'ADALET TERAZİSİ', (W // 2, 820), AN(130), WHITE, lt * 3)
         atext(im, 'Duyulmayan sesleri duyurmak için burada.', (W // 2, 950), PF(56), GOLD, ease((lt - 0.5) * 3))
         atext(im, HANDLE, (W // 2, 1080), MS('ExtraBold', 60), WHITE, ease((lt - 1.0) * 3))
-        atext(im, 'Instagram · X · TikTok · YouTube · Facebook', (W // 2, 1175), MS('SemiBold', 36), (210, 210, 210), ease((lt - 1.3) * 3))
+        atext(im, 'Instagram · X · YouTube · Facebook', (W // 2, 1175), MS('SemiBold', 36), (210, 210, 210), ease((lt - 1.3) * 3))
         return im
     if t < PH['end']:                                            # çağrı
         lt = t - PH['cta']; im = background(t, 0.75, 0, True); shade(im, 560, 1500, 200)
