@@ -182,7 +182,7 @@ def mix(T):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', f'{TMP}/m.f32',
                     '-af', 'volume=0.5,loudnorm=I=-24:TP=-6', '-ar', str(SR), '-ac', '2', f'{TMP}/m.wav'], check=True)
     dl = int(V0 * 1000)
-    fc = (f"[0:a]aresample={SR},highpass=f=70,loudnorm=I=-16:TP=-2,aresample={SR},adelay={dl}|{dl},asplit[v1][v2];"
+    fc = (f"[0:a]aresample={SR},highpass=f=70,loudnorm=I=-16:TP=-2,aresample={SR},adelay={dl}|{dl},apad,asplit[v1][v2];"
           "[1:a][v1]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[md];"
           f"[md][v2]amix=inputs=2:normalize=0,alimiter=limit=0.89:level=false,loudnorm=I=-14:TP=-1.5,aresample={SR}[a]")
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{D}/ses/ses.mp3', '-i', f'{TMP}/m.wav', '-filter_complex', fc, '-map', '[a]', '-ac', '2', '-ar', str(SR), '-t', str(T), f'{TMP}/mix.wav'], check=True)
